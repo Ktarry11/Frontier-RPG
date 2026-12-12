@@ -48,6 +48,8 @@ class TownState:
         self.settlers = {}
         #: warm recruits who've already written asking to move in
         self.asked = []
+        #: settlers out on errands: {rid: {"kind", "back_at", "chunk"?}} (world/town/errands.py)
+        self.errands = {}
 
     @property
     def founded(self):
@@ -87,7 +89,8 @@ class TownState:
                 "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None,
                 "recent": list(self.recent), "favourites": list(self.favourites), "clearing": dict(self.clearing),
                 "unlocked": list(self.unlocked), "news": list(self.news),
-                "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked)}
+                "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
+                "errands": {k: dict(v) for k, v in self.errands.items()}}
 
     def load_dict(self, d):
         self.reset()
@@ -107,6 +110,7 @@ class TownState:
         self.news = list(d.get("news") or [])
         self.settlers = {k: dict(v) for k, v in (d.get("settlers") or {}).items()}
         self.asked = list(d.get("asked") or [])
+        self.errands = {k: dict(v) for k, v in (d.get("errands") or {}).items()}
 
 
 _TOWN = None

@@ -869,6 +869,8 @@ class Market:
             town.tick()                                                  # building and clearing over time
             from world.town.settlers import post_asks
             post_asks(self.clock, self.mail)                             # warm Friends ask to move in
+            from world.town.errands import process as _errands
+            _errands(self.clock, self.party, self.mail)                  # settlers home from errands
         except Exception as e:          # nor the deed
             import logging
             logging.getLogger(__name__).warning("town deed: %s", e)

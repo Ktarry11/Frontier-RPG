@@ -48,6 +48,8 @@ class RecruitDialogScreen(BaseScreen):
         # YOUR TOWN (world/town/settlers.py): a Friend can be offered a home, and a settler at home talks about it
         self.home_button = pygame.Rect(SCREEN_WIDTH // 2 - 120, SCREEN_HEIGHT - 148, 240, 44)
         self.home_line = None
+        self.errand_open = False          # the errand list (world/town/errands.py) is showing
+        self.errand_rects = []            # [(kind, rect)]
         try:
             from world.town import settlers as _S
             from world.town.town_map import TOWN_ZONE
@@ -133,6 +135,27 @@ class RecruitDialogScreen(BaseScreen):
                     self._do_recruit()
                     self.result_message = f"\"{reply}\"  {self.result_message or ''}".strip()
                 return True
+        if self.errand_open:
+            for kind, rect in self.errand_rects:
+                if rect.collidepoint(pos):
+                    from world.town import errands as _E
+                    from world.market.market import market_of
+                    try:
+                        clock = market_of(self.state_manager.get_party()).clock
+                    except Exception:  # noqa: BLE001
+                        clock = 0.0
+                    why = _E.send(rid, kind, clock)
+                    if why is None:
+                        self.errand_open = False
+                        hours = _E.KINDS[kind]["hours"]
+                        when = f"{hours:g} market hours" if hours < 24 else f"{hours / 24:g} market days"
+                        self.result_message = (f"{self.recruit.name} is off on a {_E.KINDS[kind]['name'].lower()}. "
+                                               f"Back in about {when}, with a parcel in the mail.")
+                        self.reply = ""
+                    return True
+        if self._can_send_errand() and self.home_button.collidepoint(pos):
+            self.errand_open = not self.errand_open
+            return True
         if not self.in_party and self._can_offer_home() and self.home_button.collidepoint(pos):
             from world.town import settlers as _S
             from world.market.market import market_of
@@ -151,6 +174,10 @@ class RecruitDialogScreen(BaseScreen):
             self.reply = self.bonds.line(rid, "asked_to_stay")
             return True
         return False
+
+    def _can_send_errand(self):
+        """A settler at home, in town, not with you."""
+        return bool(self.home_line and not self.in_party and self.reply is None and self._moment() is None)
 
     def _can_offer_home(self):
         if self.reply is not None:
@@ -220,7 +247,8 @@ class RecruitDialogScreen(BaseScreen):
             return
         if self.bond is not None:
             ok, _why = self.bonds.can_hire(self.recruit.recruit_id)
-            if not ok:
+            from world.town.errands import away as _on_errand
+            if not ok or _on_errand(self.recruit.recruit_id):
                 return
             self.bonds.heard_walkout_talk(self.recruit.recruit_id)
         character = manager.build_or_restore(self.recruit, self._player_level)
@@ -305,6 +333,9 @@ class RecruitDialogScreen(BaseScreen):
         y = 130
 
         ok, why = self.bonds.can_hire(rid)
+        from world.town.errands import away as _on_errand
+        if _on_errand(rid):
+            ok, why = False, f"{self.recruit.name} has set off on an errand for the town."  # nobody to hire until they are back
         talk = None if self.in_party else self.bonds.walkout_talk(rid)
         if not self.in_party and not ok:
             y = self._draw_wrapped_text(screen, why or f"{self.recruit.name} isn't ready to talk "
@@ -349,6 +380,11 @@ class RecruitDialogScreen(BaseScreen):
             return
         if moment is None and self._can_offer_home():
             self.renderer.draw_button(screen, self.home_button, "Offer a home in town")
+        if self._can_send_errand():
+            self.renderer.draw_button(screen, self.home_button, "Close errands" if self.errand_open
+                                      else "Send on an errand")
+            if self.errand_open:
+                self._render_errands(screen)
         if self.reply is not None and self.result_message and not self.joined:
             self._draw_wrapped_text(screen, self.result_message, (40, SCREEN_HEIGHT - 150),
                                     max_width=SCREEN_WIDTH - 80, color=(120, 240, 140))
@@ -361,6 +397,30 @@ class RecruitDialogScreen(BaseScreen):
             else:
                 self.renderer.draw_button(screen, self.join_button, "Recruit")
             self.renderer.draw_button(screen, self.leave_button, "Not Now")
+
+    def _render_errands(self, screen):
+        from world.town import errands as _E
+        self.errand_rects = []
+        rid = self.recruit.recruit_id
+        top = self.home_button.y - 12 - len(_E.ORDER) * 42
+        panel = pygame.Rect(SCREEN_WIDTH // 2 - 330, top - 14, 660, len(_E.ORDER) * 42 + 18)
+        pygame.draw.rect(screen, (14, 16, 26), panel, border_radius=6)
+        pygame.draw.rect(screen, (120, 100, 60), panel, 1, border_radius=6)
+        for i, kind in enumerate(_E.ORDER):
+            k = _E.KINDS[kind]
+            rect = pygame.Rect(panel.x + 10, top + i * 42, 300, 34)
+            why = _E.why_not(rid, kind)
+            hours = k["hours"]
+            when = f"{hours:g} hours" if hours < 24 else f"{hours / 24:g} day{'s' if hours != 24 else ''}"
+            if why:
+                self.renderer.draw_button(screen, rect, f"{k['name']} ({when})", color=(50, 46, 46),
+                                          text_color=(140, 130, 130))
+                self.renderer.draw_text(screen, why, (rect.right + 14, rect.y + 7), color=(200, 140, 120))
+            else:
+                self.renderer.draw_button(screen, rect, f"{k['name']} ({when})")
+                self.renderer.draw_text(screen, _E.SUMMARY[kind], (rect.right + 14, rect.y + 7),
+                                        color=(170, 170, 180))
+                self.errand_rects.append((kind, rect))
 
     def _render_joined(self, screen):
         self._draw_wrapped_text(screen, self.result_message or "", (40, 100),

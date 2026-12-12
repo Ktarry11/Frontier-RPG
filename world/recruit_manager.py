@@ -599,7 +599,9 @@ class RecruitManager:
         if state == self.IN_PARTY:
             return None
         # living in your town (world/town/settlers.py): they're on their doorstep there
-        from world.town.settlers import location as _town_home
+        from world.town.settlers import location as _town_home, out_on_errand as _errand
+        if _errand(recruit.recruit_id):
+            return None                 # out on an errand for the town (world/town/errands.py): nowhere to be found
         at_home = _town_home(recruit.recruit_id)
         if at_home is not None:
             return at_home
