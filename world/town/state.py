@@ -52,6 +52,8 @@ class TownState:
         self.errands = {}
         #: the highest rank the town has reached, so each rank's land opens once (world/town/rank.py)
         self.rank_reached = 0
+        #: the last market day rent was paid (world/town/rent.py); -1 until the town starts counting
+        self.rent_day = -1
 
     @property
     def founded(self):
@@ -94,7 +96,7 @@ class TownState:
                 "unlocked": list(self.unlocked), "news": list(self.news),
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
                 "errands": {k: dict(v) for k, v in self.errands.items()},
-                "rank_reached": self.rank_reached}
+                "rank_reached": self.rank_reached, "rent_day": self.rent_day}
 
     def load_dict(self, d):
         self.reset()
@@ -116,6 +118,7 @@ class TownState:
         self.asked = list(d.get("asked") or [])
         self.errands = {k: dict(v) for k, v in (d.get("errands") or {}).items()}
         self.rank_reached = int(d.get("rank_reached") or 0)
+        self.rent_day = int(d.get("rent_day", -1))
 
 
 _TOWN = None
