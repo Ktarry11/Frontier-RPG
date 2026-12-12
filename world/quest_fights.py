@@ -41,7 +41,10 @@ class QuestFightRunner:
         return self.fight_id is not None
 
     def _armed(self, fight_id):
-        """True while some active quest still needs this fight won."""
+        """True while some active quest still needs this fight won (or, for a raid on your town, while it waits)."""
+        if fight_id == "town_raid":
+            from world.town.raids import armed
+            return armed()
         from world.quest import ObjectiveType, QuestStatus
         from world.quest_manager import get_quest_manager
         for q in get_quest_manager().quests.values():
@@ -88,6 +91,8 @@ class QuestFightRunner:
         level = f.get("level")
         if getattr(self, "party_level", None) and level:
             level = max(level, self.party_level)
+        if level and self.wave == len(f["waves"]) - 1:
+            level += int(f.get("leader_levels", 0))       # a raid's leader comes in a little above the rest
         out = []
         for name in f["waves"][self.wave]:
             m = creature_manager.spawn_creature(name, level=level, zone_name=zone)
@@ -110,13 +115,21 @@ class QuestFightRunner:
         self.wave += 1
         if self.wave < len(f["waves"]):
             return self.enemies(creature_manager)
-        from world.quest_manager import get_quest_manager
-        get_quest_manager().record_fight_won(self.fight_id)
+        if self.fight_id == "town_raid":
+            self.raid_won = True                 # the combat screen pays the spoils (world/town/raids.won)
+        else:
+            from world.quest_manager import get_quest_manager
+            get_quest_manager().record_fight_won(self.fight_id)
         self.fight_id, self.wave = None, 0
         return None
 
-    def lost(self):
-        """Lost or fled: back to wave 1, waiting where it was."""
+    def lost(self, fled=False):
+        """Lost or fled: back to wave 1, waiting where it was. A raid on your town that you lose (not flee) is over:
+        the raiders take the day's rent and goods (world/town/raids.lost)."""
+        if self.fight_id == "town_raid" and not fled:
+            from world.town.raids import lost
+            from world.town.works import now
+            lost(now())
         self.fight_id, self.wave = None, 0
 
     def won_text(self, fight_id):

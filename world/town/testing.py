@@ -141,3 +141,24 @@ def reset():
     town.reset_town()
     _install()
     return "Your town is gone. The deed will come again at level 25."
+
+
+def raid_now(party):
+    """Raiders at the edge of town right now (any rank, any gap)."""
+    from world.town import raids as R
+    t = get_town()
+    if not t.founded:
+        return "Found the town first."
+    m = _market(party)
+    always = type("Always", (), {"random": staticmethod(lambda: 0.0),
+                                 "choice": staticmethod(lambda xs: __import__("random").choice(xs))})
+    t.raid, t.raid_last, t.raid_rolled = None, -100, -1
+    import world.town.rank as Rk
+    real = Rk.rank
+    try:
+        Rk.rank = lambda s=None: max(R.RAID_RANK, real(s))
+        said = R.roll(m.clock, True, t, always)
+    finally:
+        Rk.rank = real
+    _install()
+    return said or "The raiders didn't come."

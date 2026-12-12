@@ -125,6 +125,11 @@ def parts(rid, state=None):
         out.append(("favourite", FAVOURITE if likes[0] in standing else 0))
     out.append(("comforts", min(COMFORT_CAP, sum(p for k, p in COMFORTS.items() if k in standing))))
     out.append(("rank", min(RANK_CAP, PER_RANK * r)))
+    from world.town.works import now as _now
+    today = int(float(_now()) // 24)
+    knocks = sum(int(h["points"]) for h in getattr(t, "mood_hits", []) if int(h["until"]) >= today)
+    if knocks:
+        out.append(("raid", knocks))           # shaken or unsettled by a raid (world/town/raids.py)
     liked, grating = _neighbours(rid, t)
     out.append(("liked", min(LIKE_CAP, LIKE * len(liked))))
     if grating:
