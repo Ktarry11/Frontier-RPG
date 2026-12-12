@@ -13,7 +13,14 @@ costs about as much again as the cabin's own gold, so clearing and working build
 plus ROTATING herbs and ore near your level, a different pick each week. Their gear shelf is off: they're not a
 smithy.
 
-Would-be settlers, envoys and strangers come later; each will be another entry in the rotation.
+FACTION ENVOYS. From ENVOY_RANK, an envoy from one of the factions you're Honored or better with comes for ENVOY_DAYS
+of each week (days 2 and 3), the factions taking it in turns. Kyle: envoys bring "a small shop of supplies and decor
+only (no rep gear, since rep items stay on the quartermaster's shelf)" and "a small rep trickle while they stay,
+capped at Revered like non-heroic dungeons". So an envoy sells up to ENVOY_SHELF of their home's food, drink and
+potions (what the faction's own home vendors stock, never its reputation rewards), and each market day they're in town
+the faction's standing rises by ENVOY_REP, until it reaches Revered. Their town quests and decor come later.
+
+Would-be settlers and strangers come later; each will be another entry in the rotation.
 """
 import random
 import zlib
@@ -43,6 +50,13 @@ MERCHANTS = [
                  "happy that makes me. Come and look at what's on the wagon before somebody else does."},
 ]
 
+ENVOY_RANK = 4
+ENVOY_DAYS = (2, 3)
+ENVOY_SHELF = 8
+ENVOY_REP = 100
+ENVOY_CAP = "revered"
+SUPPLY_TYPES = ("meal", "food", "drink", "health_potion", "mana_potion", "elixir", "cure", "status_potion")
+
 _CACHE = {}
 
 
@@ -67,6 +81,81 @@ def here(clock, state=None):
     if day < WEEK - STAY:
         return None
     return merchant_for(week)
+
+
+def envoys_possible():
+    """Factions that could send an envoy: Honored or better, not secret, with a home to bring supplies from."""
+    from world.faction_manager import get_faction_manager
+    fm = get_faction_manager()
+    return sorted(fid for fid, f in fm.factions.items()
+                  if not f.secret and f.home_zone and f.at_least("honored"))
+
+
+def envoy_here(clock, state=None):
+    """The faction whose envoy is in town at this market hour, as its id, or None."""
+    t = state or get_town()
+    if not t.founded:
+        return None
+    from world.town.rank import rank
+    if rank(t) < ENVOY_RANK:
+        return None
+    week, day = week_of(clock)
+    if day not in ENVOY_DAYS:
+        return None
+    who = envoys_possible()
+    return who[int(week) % len(who)] if who else None
+
+
+def envoy_shelf(faction_id, level):
+    """Up to ENVOY_SHELF supplies from the faction's home vendors, the best you can use first."""
+    from world.faction_manager import get_faction_manager
+    from world.vendor_manager import get_vendor_manager
+    from entities.consumable_manager import get_consumable_manager
+    f = get_faction_manager().get(faction_id)
+    db = get_consumable_manager().consumables_db
+    seen = {}
+    for v in get_vendor_manager().vendors_by_zone.get(f.home_zone, []):
+        for sid in v.sells:
+            d = db.get(sid) if isinstance(sid, str) else None
+            if d and d.get("consumable_type") in SUPPLY_TYPES:
+                seen[sid] = int(d.get("required_level") or 1)
+    fits = sorted((sid for sid, need in seen.items() if need <= level), key=lambda s: (-seen[s], s))
+    return fits[:ENVOY_SHELF]
+
+
+def _mid(name):
+    """A faction's name in the middle of a sentence ("the Crimson Codex", "Orgrimmar")."""
+    return "the " + name[4:] if name.startswith("The ") else name
+
+
+def envoy_name(faction_id):
+    from world.faction_manager import get_faction_manager
+    return f"Envoy of {_mid(get_faction_manager().get(faction_id).name)}"
+
+
+def envoy_greeting(faction_id):
+    from world.faction_manager import get_faction_manager
+    name = get_faction_manager().get(faction_id).name
+    return (f"{name} asked me to come out and see how your town is getting on, since you've done so much for us. "
+            f"I've brought a few supplies from home to sell while I'm here, and I'll make sure they hear good "
+            f"things about this place when I get back.")
+
+
+def envoy_pay(clock, state=None):
+    """Once a market day while an envoy's in town, their faction's standing rises a little, up to Revered.
+    Returns (faction id, gained) or None."""
+    t = state or get_town()
+    fid = envoy_here(clock, t)
+    day = int(float(clock) // 24)
+    if fid is None or getattr(t, "envoy_day", -1) == day:
+        return None
+    t.envoy_day = day
+    from world.faction_manager import get_faction_manager
+    fm = get_faction_manager()
+    if fm.get(fid).at_least(ENVOY_CAP):
+        return fid, 0
+    gained, _up = fm.award(fid, ENVOY_REP, reason="town envoy")
+    return fid, gained
 
 
 def pack(week, level):
@@ -111,22 +200,32 @@ def vendors(clock=None, state=None):
     t = state or get_town()
     from world.town.works import now
     clock = now() if clock is None else clock
-    who = here(clock, t)
-    if who is None:
+    who, fid = here(clock, t), envoy_here(clock, t)
+    if who is None and fid is None:
         return []
     spot = _pitch(t)
     if spot is None:
         return []
     week = week_of(clock)[0]
     level = _level()
-    key = (who["id"], week, spot, level // 5)
+    key = (who["id"] if who else fid, week, spot, level // 5)
     v = _CACHE.get(key)
     if v is None:
         from world.vendor_manager import VendorNPC
         from world.town.town_map import TOWN_ZONE
-        v = VendorNPC(who["id"], who["name"], TOWN_ZONE, spot[0], spot[1], "npc", pack(week, level), True, "neutral",
-                      sells_gear=False, race=who["race"], gender=who["gender"], greeting=who["greeting"])
-        v.price_by_id = dict(GOODS_PRICE)
+        if who is not None:
+            v = VendorNPC(who["id"], who["name"], TOWN_ZONE, spot[0], spot[1], "npc", pack(week, level), True,
+                          "neutral", sells_gear=False, race=who["race"], gender=who["gender"],
+                          greeting=who["greeting"])
+            v.price_by_id = dict(GOODS_PRICE)
+        else:
+            from world.faction_manager import get_faction_manager
+            from world.race_registry import get_zone_default_race
+            home = get_faction_manager().get(fid).home_zone
+            v = VendorNPC(f"visitor_envoy_{fid}", envoy_name(fid), TOWN_ZONE, spot[0], spot[1], "npc",
+                          envoy_shelf(fid, level), True, "neutral", sells_gear=False,
+                          race=get_zone_default_race(home), gender="male" if week % 2 else "female",
+                          greeting=envoy_greeting(fid))
         _CACHE.clear()
         _CACHE[key] = v
     return [v]
@@ -135,11 +234,22 @@ def vendors(clock=None, state=None):
 def news(clock, state=None):
     """A line for the town's news the first hour a merchant's in town this week, else None."""
     t = state or get_town()
-    who = here(clock, t)
-    if who is None:
-        return None
     week = week_of(clock)[0]
-    if getattr(t, "visitor_week", -1) == week:
-        return None
-    t.visitor_week = week
-    return f"{who['name']}, a travelling merchant, has set up near the waystone for the next two days."
+    who = here(clock, t)
+    if who is not None:
+        if getattr(t, "visitor_week", -1) == week:
+            return None
+        t.visitor_week = week
+        return f"{who['name']}, a travelling merchant, has set up near the waystone for the next two days."
+    fid = envoy_here(clock, t)
+    if fid is not None:
+        if getattr(t, "envoy_week", -1) == week:
+            return None
+        t.envoy_week = week
+        return f"An envoy from {_mid(_faction_name(fid))} has come to visit, and they'll be in town for the next two days."
+    return None
+
+
+def _faction_name(fid):
+    from world.faction_manager import get_faction_manager
+    return get_faction_manager().get(fid).name

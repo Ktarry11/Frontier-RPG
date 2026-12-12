@@ -131,6 +131,8 @@ def tick(zone_manager=None, wallet=None):
     came = _visitor(works.now(), t)
     if came:
         said.append(came)
+    from world.town.visitors import envoy_pay as _envoy_pay
+    _envoy_pay(works.now(), t)
     # rent, once a market day (world/town/rent.py)
     from world.town import rent as _rent
     w = wallet or works.live_wallet()
