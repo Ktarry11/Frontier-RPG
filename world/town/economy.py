@@ -25,7 +25,7 @@ GOODS = {
                    "description": "Heavy canvas and sacking for roofs, awnings, tents and everything in between."},
     "town_iron": {"name": "Iron Fittings",
                   "description": "Nails, hinges, brackets and bands. Nothing in your town stands up without them."},
-    # raw goods for the production chains (world/town/production.py); icons are stand-ins until sheet TI2
+    # raw goods for the production chains (world/town/production.py); icons from sheet TI2
     "town_logs": {"name": "Logs", "description": "Felled trunks, trimmed and stacked. The sawmill turns them into "
                                                  "Timber."},
     "town_rough_stone": {"name": "Rough Stone",
