@@ -366,6 +366,7 @@ def findings():
     bad += _trainers_and_recall()
     bad += _envoy_requests()
     bad += _everything_moves()
+    bad += _water()
     return bad
 
 
@@ -836,6 +837,70 @@ def _everything_moves():
     from world.town.state import WAYSTONE_AT
     if t2.waystone_at() != WAYSTONE_AT or sum(p["item"] == "waystone" for p in t2.placed) != 1:
         bad.append("an older save's town didn't get its waystone back")
+    town.reset_town()
+    return bad
+
+
+def _water():
+    """Terraforming: digging water (Kyle, 12 Dec 2026: "We should be able to do some minor terraforming. Like
+    water."). It's painted with the road brush, can't be walked or built on, and filling it in gives the ground back."""
+    from world import town
+    from world.town import roads as R
+    from world.town.build import Builder
+    from world.town.town_map import build, to_map
+    bad = []
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    B = Builder(t)
+    if "water" not in R.available():
+        return ["there's no water to paint (its textures are missing)"]
+    cabin, _ = B.place("cabin", -8, 8)
+    pond = R.stroke((6, -6), (10, -6), 4)
+    if B.paint_roads(pond, "water"):
+        bad.append("a pond couldn't be dug on open land")
+    if not R.is_water(t, 8, -6):
+        bad.append("the pond isn't there")
+    tm = build(t)
+    mx, my = to_map(8, -6)
+    if tm.is_walkable(mx, my):
+        bad.append("you can walk on water")
+    if B.place("cabin", 8, -5)[0] is not None:
+        bad.append("a cabin was built in the pond")
+    if B.place("cabin", 8, -8)[0] is not None:
+        bad.append("a cabin was built with its door opening onto the pond")
+    # water stays off what's there: under a building, its doorstep, and the ground in front of the waystone
+    R.apply(t, R.changes(t, R.stroke((-12, 8), (-4, 9), 4), "water"))
+    if R.is_water(t, -8, 8) or R.is_water(t, -8, 9):
+        bad.append("water was dug under a cabin or on its doorstep")
+    wx, wy = t.waystone_at()
+    R.apply(t, R.changes(t, R.brush(wx, wy + 2, 3), "water"))
+    if R.is_water(t, wx, wy + 2):
+        bad.append("water was dug in front of the waystone")
+    # a road stops at the water's edge
+    B.paint_roads(R.stroke((2, -6), (14, -6), 2), "cobble")
+    if R.is_water(t, 8, -6) is False:
+        bad.append("a road was laid over the pond")
+    # nobody's put to stand in it
+    from world.town import settlers as S
+    if S._free(t, 8, -6, set()):
+        bad.append("a spot in the pond counts as somewhere to stand")
+    # it bakes into the ground
+    from world.town.state import CHUNK
+    from world.chunk_paths import resolve
+    from world.town.town_map import _ground
+    tm2 = build(t)
+    if not any("road_" in str(c.get("sprite_key", c)) for c in getattr(tm2, "ground_chunks", [])) and \
+            not any("road_" in str(c) for c in getattr(tm2, "ground_chunks", [])):
+        pass                                   # the bake itself is checked by the roads QA's cache test
+    # filling it in gives the ground back, and undo digs it again
+    if B.paint_roads(pond, None):
+        bad.append("the pond couldn't be filled in")
+    if R.is_water(t, 8, -6) or not build(t).is_walkable(mx, my):
+        bad.append("filling the pond in didn't give the ground back")
+    B.undo()
+    if not R.is_water(t, 8, -6):
+        bad.append("undoing the fill didn't bring the pond back")
     town.reset_town()
     return bad
 

@@ -29,7 +29,7 @@ from world.town.town_map import box, base_tiles, footprint, to_map, to_world, SI
 PANEL_W = 360
 ZOOMS = [10, 14, 20, 28]
 THUMB = 74
-TAB_LABELS = {"buildings": "Build", "street": "Street", "roads": "Roads", "nature": "Nature",
+TAB_LABELS = {"buildings": "Build", "street": "Street", "roads": "Ground", "nature": "Nature",
               "furniture": "Furnish", "trophies": "Trophy"}
 #: the panel's tabs: the catalogue's own, with Roads (painted, world/town/roads.py) after Street
 PANEL_TABS = ["buildings", "street", "roads", "nature", "furniture", "trophies"]
@@ -305,7 +305,7 @@ class BuildMode:
             what = ", ".join(f"{n} {names.get(g, g)}" for g, n in cost.items()) or "free"
             self._say(f"{name} ({what} a tile). Drag on your land to lay it; [ and ] for the brush, Esc to stop.")
         else:
-            self._say("Drag over road to take it up; any goods it cost come back. Esc to stop.")
+            self._say("Drag over road to take it up, or over water to fill it in; any goods it cost come back. Esc to stop.")
 
     def _blueprint_key(self):
         """B: with things selected, save them as a blueprint; otherwise pick up the next saved one."""
@@ -669,7 +669,7 @@ class BuildMode:
         """The road surfaces you can paint, as swatches, and a "take up" swatch. Returns the y the list starts at."""
         from world.town import roads as R
         r = self.renderer
-        r.draw_text(screen, f"Roads (brush {self.road_w}, [ ] to change)", (p.x + 12, top - 2), color=(170, 160, 130),
+        r.draw_text(screen, f"Roads and water (brush {self.road_w}, [ ] to change)", (p.x + 12, top - 2), color=(170, 160, 130),
                     size="small")
         y = top + 16
         for n, surface in enumerate(R.available() + [""]):
@@ -694,7 +694,7 @@ class BuildMode:
                     what = ", ".join(f"{n} {names.get(g, g)}" for g, n in cost.items()) or "free"
                     line = f"{name}: {what} a tile"
                 else:
-                    line = "Take road up: any goods it cost come back"
+                    line = "Take road up or fill water in: any goods it cost come back"
                 r.draw_text(screen, line, (p.x + 12, end), color=(240, 215, 150), size="small")
                 break
         return end + 24
