@@ -376,7 +376,11 @@ class CastScreen(BaseScreen):
         return (center_x - font.size(text)[0] // 2, y)
 
     def render(self, screen):
-        screen.fill((22, 22, 30))
+        # the caster's own class painting under a veil (ui/backdrops.py; Kyle, 11 Dec 2026: the screen felt empty)
+        from ui import backdrops as _bd
+        actor = getattr(self, "selected_caster", None)
+        _bd.fill(screen, _bd.class_bg(getattr(actor, "char_class", "")) if actor is not None else "menu_camp",
+                 (22, 22, 30))
 
         title = "Cast"
         self.renderer.draw_text(
@@ -436,8 +440,11 @@ class CastScreen(BaseScreen):
         self._roster_rects = []
         self._effect_hits = []
         self._card_hits = []
-        pygame.draw.rect(screen, (50, 50, 60),
-                         (self.ROSTER_X, self.ROSTER_Y, self.ROSTER_WIDTH, self.ROSTER_HEIGHT), 2)
+        _panel = pygame.Rect(self.ROSTER_X, self.ROSTER_Y, self.ROSTER_WIDTH, self.ROSTER_HEIGHT)
+        _shade = pygame.Surface(_panel.size, pygame.SRCALPHA)
+        _shade.fill((12, 13, 20, 170))
+        screen.blit(_shade, _panel.topleft)
+        pygame.draw.rect(screen, (120, 105, 70), _panel, 2)
         self.renderer.draw_text(screen, "Party", (self.ROSTER_X + 10, self.HEADER_Y),
                                 color=(200, 200, 100), size="large")
 
@@ -602,8 +609,11 @@ class CastScreen(BaseScreen):
     def _render_abilities(self, screen):
         self._ability_rects = []
         self._ability_hover_rects = []
-        pygame.draw.rect(screen, (50, 50, 60),
-                         (self.ABILITY_X, self.ABILITY_Y, self.ABILITY_WIDTH, self.ABILITY_HEIGHT), 2)
+        _panel = pygame.Rect(self.ABILITY_X, self.ABILITY_Y, self.ABILITY_WIDTH, self.ABILITY_HEIGHT)
+        _shade = pygame.Surface(_panel.size, pygame.SRCALPHA)
+        _shade.fill((12, 13, 20, 170))
+        screen.blit(_shade, _panel.topleft)
+        pygame.draw.rect(screen, (120, 105, 70), _panel, 2)
 
         actor = self.selected_caster
         if actor is None:

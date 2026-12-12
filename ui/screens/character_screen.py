@@ -170,6 +170,32 @@ class CharacterCreationScreen(BaseScreen):
 
         # Back button
         self.back_button = pygame.Rect(20, 20, 100, 50)
+        self._relayout()
+
+    #: the class panel on the right (ui/class_blurbs.py): name, roles, what it's like, lore and its specialisations
+    INFO_RECT = pygame.Rect(812, 20, SCREEN_WIDTH - 812 - 16, SCREEN_HEIGHT - 36)
+
+    def _relayout(self):
+        """A WHOLE COLUMN FOR THE CLASS (Kyle, 11 Dec 2026: "include potential specs for each class bro... and what
+        they are... some lore"). The class grid, the appearance controls, the start card, the name and Create all
+        move into the left two thirds, and the right third is the class's own panel."""
+        x0, y0, w, h, cs, rs = 30, 110, 148, 40, 154, 46
+        for i, b in enumerate(self.class_buttons):
+            b.update(x0 + (i % 5) * cs, y0 + (i // 5) * rs, w, h)
+        self.class_btn_size = (w, h)
+        self.stats_preview_pos = self.INFO_RECT.topleft
+        self.appearance_x, self.appearance_y = 30, 426
+        for i, b in enumerate(self.race_buttons):
+            b.update(30 + i * 96, self.appearance_y, 88, 36)
+        self._sync_gender_buttons()
+        px = (self.race_buttons[-1].right if self.race_buttons else 120) + 16
+        self.preview_rect = pygame.Rect(px, self.appearance_y - 10, 60, 90)
+        self.variant_prev_button = pygame.Rect(self.preview_rect.right + 8, self.appearance_y + 20, 30, 30)
+        self.variant_next_button = pygame.Rect(self.variant_prev_button.right + 8, self.appearance_y + 20, 30, 30)
+        self.start_card_rect.update(30, 540, 430, 140)
+        self.start_buttons = [self.start_card_rect]
+        self.name_box = pygame.Rect(480, 562, 314, 38)
+        self.create_button = pygame.Rect(480, 622, 314, 52)
 
     def _picker_event(self, event):
         """The start picker is modal: a card picks its start and closes it; Close, Escape or a click off the cards
@@ -343,11 +369,10 @@ class CharacterCreationScreen(BaseScreen):
         self.gender_buttons = []
         gender_btn_w = 80
         gender_btn_h = 36
-        race_btn_w = 90
-        base_x = self.appearance_x + len(self.available_races) * (race_btn_w + 8) + 20
+        # under the race row (the right third of the screen is the class panel now)
         for i, gender in enumerate(self._genders(race)):
             self.gender_buttons.append(pygame.Rect(
-                base_x + i * (gender_btn_w + 8), self.appearance_y, gender_btn_w, gender_btn_h
+                self.appearance_x + i * (gender_btn_w + 8), self.appearance_y + 46, gender_btn_w, gender_btn_h
             ))
         self.selected_gender_index = min(self.selected_gender_index, max(0, len(self._genders(race)) - 1))
         self.selected_variant = self._first_look()  # reset variant when race/gender changes - stale index from a
@@ -530,52 +555,71 @@ class CharacterCreationScreen(BaseScreen):
         pass
     
     def _draw_class_preview(self, screen, class_name):
-        """The class you've picked: its name, the roles it can fill, what it's like to play, and its starting health
-        and resource (ui/class_blurbs.py; Kyle, 11 Dec 2026: "a one-line role and fantasy summary would help a lot")."""
-        from ui.class_blurbs import blurb
-        x, y = self.stats_preview_pos
-        rect = pygame.Rect(x, y, SCREEN_WIDTH - x - 20, 286)
-        self.renderer.draw_panel(screen, rect)
-        tx, tw = rect.x + 14, rect.width - 28
-        self.renderer.draw_text(screen, class_name, (tx, rect.y + 12), color=COLOR_GOLD, size="large")
-        roles, summary = blurb(class_name)
-        ty = rect.y + 56
-        for line in self.renderer.wrap_text(roles, tw, size="small"):
-            self.renderer.draw_text(screen, line, (tx, ty), color=(150, 210, 160), size="small")
-            ty += 18
-        ty += 8
-        for line in self.renderer.wrap_text(summary, tw):
-            self.renderer.draw_text(screen, line, (tx, ty), color=(225, 225, 232))
-            ty += 24
+        """The class you've picked (ui/class_blurbs.py): its name and roles, how it plays, a little lore, each of its
+        specialisations and what it does, then its starting health and resource."""
+        from ui.class_blurbs import info
+        d = info(class_name)
+        rect = self.INFO_RECT
+        shade = pygame.Surface(rect.size, pygame.SRCALPHA)
+        shade.fill((12, 13, 22, 222))
+        screen.blit(shade, rect.topleft)
+        pygame.draw.rect(screen, (150, 125, 75), rect, 2, border_radius=4)
+        tx, tw = rect.x + 18, rect.width - 36
+        self.renderer.draw_text(screen, class_name, (tx, rect.y + 14), color=COLOR_GOLD, size="large")
+        y = rect.y + 58
+        for line in self.renderer.wrap_text(d["roles"], tw, size="small"):
+            self.renderer.draw_text(screen, line, (tx, y), color=(150, 210, 160), size="small")
+            y += 18
+        y += 8
+        for line in self.renderer.wrap_text(d["summary"], tw):
+            self.renderer.draw_text(screen, line, (tx, y), color=(232, 232, 238))
+            y += 22
+        y += 10
+        for line in self.renderer.wrap_text(d["lore"], tw, size="small"):
+            self.renderer.draw_text(screen, line, (tx, y), color=(178, 172, 160), size="small")
+            y += 17
+        y += 14
+        if d["specs"]:
+            self.renderer.draw_text(screen, "Specialisations", (tx, y), color=(220, 195, 130))
+            y += 26
+            for name, line in d["specs"]:
+                self.renderer.draw_text(screen, name, (tx, y), color=(240, 222, 170), size="small")
+                y += 18
+                for part in self.renderer.wrap_text(line, tw - 12, size="small"):
+                    self.renderer.draw_text(screen, part, (tx + 12, y), color=(200, 200, 210), size="small")
+                    y += 16
+                y += 6
         temp = Character("Preview", class_name)
         try:
             from combat.abilities import get_class_resource
             res = get_class_resource(class_name, temp).value.replace("_", " ").title()
         except Exception:      # noqa: BLE001
             res = "Mana"
-        stat = f"Health {round(temp.health)}"
-        if res == "Mana":
-            stat += f"     Mana {round(temp.mana)}"
-        else:
-            stat += f"     {res}"
-        self.renderer.draw_text(screen, stat, (tx, rect.bottom - 30), color=(170, 170, 185), size="small")
+        stat = f"Starts with {round(temp.health)} health"
+        stat += f" and {round(temp.mana)} mana" if res == "Mana" else f", and fights with {res}"
+        self.renderer.draw_text(screen, stat, (tx, rect.bottom - 28), color=(160, 160, 175), size="small")
 
     def render(self, screen):
         """Draw character creation screen."""
+        # the chosen class's painting under a veil (ui/backdrops.py; Kyle, 11 Dec 2026: "we can have a nice
+        # background in there bro")
+        from ui import backdrops as _bd
+        if 0 <= self.selected_class < len(self.classes):
+            _bd.fill(screen, _bd.class_bg(self.classes[self.selected_class]), (0, 0, 0))
         # Title
         self.renderer.draw_text(
-            screen, "Create Character", (SCREEN_WIDTH // 2 - 150, 50),
+            screen, "Create Character", (412 - self.renderer.font_large.size("Create Character")[0] // 2, 34),
             color=COLOR_WHITE, size="large"
         )
         
         # Class selection
-        self.renderer.draw_text(screen, "Select Class:", (100, 150))
+        self.renderer.draw_text(screen, "Choose a class", (30, 84), color=COLOR_GOLD)
         for i, class_name in enumerate(self.classes):
             color = (150, 200, 150) if i == self.selected_class else COLOR_DARK_GRAY
             self.renderer.draw_button(screen, self.class_buttons[i], class_name, color=color)
 
         # Appearance section
-        self.renderer.draw_text(screen, "Appearance:", (self.appearance_x, self.appearance_y - 24), color=COLOR_GOLD)
+        self.renderer.draw_text(screen, "Appearance", (self.appearance_x, self.appearance_y - 26), color=COLOR_GOLD)
 
         for i, race in enumerate(self.available_races):
             color = (150, 200, 150) if i == self.selected_race_index else COLOR_DARK_GRAY
