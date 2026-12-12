@@ -140,6 +140,10 @@ def tick(zone_manager=None, wallet=None):
     came = _visitor(works.now(), t)
     if came:
         said.append(came)
+    from world.town.guests import news as _guests
+    looking = _guests(works.now(), t)
+    if looking:
+        said.append(looking)
     from world.town.visitors import envoy_pay as _envoy_pay
     _envoy_pay(works.now(), t)
     # rent, once a market day (world/town/rent.py)

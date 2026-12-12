@@ -605,6 +605,11 @@ class RecruitManager:
         at_home = _town_home(recruit.recruit_id)
         if at_home is not None:
             return at_home
+        # come to look round your town for the day (world/town/guests.py)
+        from world.town.guests import location as _looking
+        visiting = _looking(recruit.recruit_id)
+        if visiting is not None:
+            return visiting
         if state == self.DISMISSED:
             if not recruit.has_home():
                 # No home defined: they wait where you first found them
