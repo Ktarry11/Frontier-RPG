@@ -25,6 +25,16 @@ GOODS = {
                    "description": "Heavy canvas and sacking for roofs, awnings, tents and everything in between."},
     "town_iron": {"name": "Iron Fittings",
                   "description": "Nails, hinges, brackets and bands. Nothing in your town stands up without them."},
+    # raw goods for the production chains (world/town/production.py); icons are stand-ins until sheet TI2
+    "town_logs": {"name": "Logs", "description": "Felled trunks, trimmed and stacked. The sawmill turns them into "
+                                                 "Timber."},
+    "town_rough_stone": {"name": "Rough Stone",
+                         "description": "Raw stone straight from the quarry face. The workshop dresses it into "
+                                        "building Stone."},
+    "town_ore": {"name": "Raw Ore", "description": "Iron-bearing rock from the mine. The smithy works it into Iron "
+                                                   "Fittings."},
+    "town_flax": {"name": "Flax", "description": "Bundled flax stalks from the fields. The tailor's loft weaves it "
+                                                 "into Cloth."},
     "charted_fragment": {"name": "Charted Fragment",
                          "description": "A shard of something mapped where nothing should be. The Unmapped pays in "
                                         "them, and your town spends them."},
