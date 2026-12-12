@@ -43,4 +43,4 @@ def plan(clock, state=None):
     if f and f.get("rank") and f.get("day") in (None, day):
         return None
     t.festival = {"event": eid, "season": season(clock), "day": day}
-    return events.get(eid)["welcome"]
+    return events.text(eid, day)["welcome"]

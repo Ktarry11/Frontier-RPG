@@ -99,7 +99,8 @@ def gifts(clock, party, mail, rng=None):
         if not spec:
             f["gifted"] = True
             return None
-        body = e.get("gift") or "Everybody brought something, and it's all in here."
+        from world.town.events import text as _text
+        body = _text(f["event"], f["day"]).get("gift") or "Everybody brought something, and it's all in here."
     else:
         spec = {"goods": True, "gathered": {"herb": list(GIFT["gathered"]), "ore": list(GIFT["gathered"])},
                 "one_gathered": True}
