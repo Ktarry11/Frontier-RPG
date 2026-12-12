@@ -16,6 +16,9 @@ straight away, and nothing you do can leave a settler stuck unhappy.
     expectations                 a growing town is expected to have these: from rank 3 no inn costs -12,
                                  from rank 4 no market -8, from rank 5 no well -5
     their favourite work         +6   if the kind of building their class likes best is standing (production.FITS)
+    comforts                     a bakery, brewery, bathhouse, healer's house, schoolhouse, shrine, bandstand,
+                                 stage, festival pavilion, gazebo, apiary or sparring ring, each counted once
+                                 (COMFORTS), up to +12
     the town growing             +2 a rank, up to +16
     neighbours they like         +5 each living within NEAR tiles, up to +10
     neighbours who grate         -8 each living within NEAR tiles
@@ -46,6 +49,10 @@ PLACES = {"inn": 8, "market": 5, "well": 3}
 EXPECT = {"inn": 3, "market": 4, "well": 5}
 MISSING = {"inn": 12, "market": 8, "well": 5}
 FAVOURITE = 6
+#: comforts: things that make a town a nicer place to live, each kind counted once, up to COMFORT_CAP in all
+COMFORTS = {"bakery": 3, "brewery": 3, "bathhouse": 3, "healer_house": 3, "schoolhouse": 2, "shrine": 2,
+            "bandstand": 2, "stage": 2, "festival_pavilion": 2, "gazebo": 1, "apiary": 1, "sparring_ring": 1}
+COMFORT_CAP = 12
 PER_RANK, RANK_CAP = 2, 16
 LIKE, LIKE_CAP = 5, 10
 GRATE = -8
@@ -116,6 +123,7 @@ def parts(rid, state=None):
     likes = FITS.get(_class_of(rid) or "", [])
     if likes:
         out.append(("favourite", FAVOURITE if likes[0] in standing else 0))
+    out.append(("comforts", min(COMFORT_CAP, sum(p for k, p in COMFORTS.items() if k in standing))))
     out.append(("rank", min(RANK_CAP, PER_RANK * r)))
     liked, grating = _neighbours(rid, t)
     out.append(("liked", min(LIKE_CAP, LIKE * len(liked))))

@@ -678,6 +678,25 @@ def _settlers():
             h = Image.open(ROOT / it["sprite"]).size[1]
             if h < it["height"] * 34 - 1:
                 bad.append(f"{iid} is drawn taller than its picture ({h}px for {it['height']} tiles)")
+    # crafting halls (world/town/halls.py): a hall for every profession; the bonus only in your own town
+    from world.town import halls as Ha
+    import json as _json
+    profs = _json.loads((ROOT / "data/professions/professions.json").read_text())["professions"]
+    for prof in profs:
+        if prof in ("mining", "herbalism", "woodcutting", "skinning", "fishing") and not Ha.hall_kinds(prof):
+            continue
+        if not Ha.hall_kinds(prof):
+            bad.append(f"no hall for {prof}")
+    th = town.reset_town()
+    th.deed = True
+    th.found("forest")
+    if Ha.chance("alchemy", th, in_town=True) != 0:
+        bad.append("a town with no lab gave an alchemy bonus")
+    th.place("alchemist_lab", 6, 6)
+    if Ha.chance("alchemy", th, in_town=True) != Ha.HALL_CHANCE or Ha.chance("alchemy", th, in_town=False) != 0:
+        bad.append("the alchemist's lab bonus isn't there in town only")
+    if Ha.chance("tailoring", th, in_town=True) != 0:
+        bad.append("an alchemist's lab helped tailoring")
     # night (world/town/night.py): every round-2 building has lit art, and the night curve is day at noon
     from world.town import night as Nt
     for _id, _l, pic, *_r in Ca.ROUND2:
