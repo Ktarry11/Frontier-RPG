@@ -60,6 +60,9 @@ class TownState:
         self.festival = None
         #: the last market week a travelling merchant was announced (world/town/visitors.py)
         self.visitor_week = -1
+        #: the last week an envoy was announced, and the last day their faction's standing was raised
+        self.envoy_week = -1
+        self.envoy_day = -1
 
     @property
     def founded(self):
@@ -103,7 +106,8 @@ class TownState:
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
                 "errands": {k: dict(v) for k, v in self.errands.items()},
                 "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
-                "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week}
+                "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week,
+                "envoy_week": self.envoy_week, "envoy_day": self.envoy_day}
 
     def load_dict(self, d):
         self.reset()
@@ -129,6 +133,8 @@ class TownState:
         self.made_day = int(d.get("made_day", -1))
         self.festival = dict(d["festival"]) if d.get("festival") else None
         self.visitor_week = int(d.get("visitor_week", -1))
+        self.envoy_week = int(d.get("envoy_week", -1))
+        self.envoy_day = int(d.get("envoy_day", -1))
 
 
 _TOWN = None
