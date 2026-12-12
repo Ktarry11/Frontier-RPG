@@ -61,8 +61,8 @@ def footprint(path, height):
     return max(1, round(height * aspect(path))), max(1, round(height))
 
 
-def build(state):
-    """The town's Tilemap, from scratch."""
+def build(state, at=None):
+    """The town's Tilemap, from scratch. `at` is the market hour (for what's still being built)."""
     tm = Tilemap(TOWN_ZONE, SIZE, SIZE, "Your own claim at the edge of the world.")
     tm.region = ""
     tm.is_cave = False
@@ -85,7 +85,7 @@ def build(state):
     _ground(tm, state)
     _wilds(tm, state, biome)
     for rec in state.placed:
-        add_placed(tm, rec)
+        add_placed(tm, rec, at)
     return tm
 
 
@@ -115,34 +115,63 @@ def wild_chunks(state):
     return out
 
 
-def _wilds(tm, state, biome):
-    """Trees and rocks on the wild land, the same every time for a given chunk and biome."""
-    # trees are most of it, then rocks, then the odd bit of debris (world/town/biomes.py keeps them apart, so
-    # clearing a chunk can pay by what stood on it)
+def wild_props(state, cx, cy):
+    """[(path, height, kind, x, y)] standing on a wild chunk, x, y the bottom-centre in world tiles: the same every
+    time for a given chunk and biome, so clearing pays for exactly what the map showed."""
+    biome = B.get(state.biome) or B.get("forest")
+    # trees are most of it, then rocks, then the odd bit of debris (world/town/biomes.py keeps them apart)
     weight = {"tree": 5, "rock": 2, "debris": 2}
     wilds = B.wilds(biome)
     if not wilds:
-        return
+        return []
     pool = [w for w in wilds for _ in range(weight[w[2]])]
+    rng = random.Random(f"{state.biome}:{cx}:{cy}")
+    out = []
+    for _ in range(rng.randint(*WILD_PER_CHUNK)):
+        path, h, kind = rng.choice(pool)
+        out.append((path, h, kind, cx * CHUNK + rng.randint(0, CHUNK - 1), cy * CHUNK + rng.randint(0, CHUNK - 1)))
+    return out
+
+
+def _wilds(tm, state, biome):
+    """Trees, rocks and debris on the wild land you can see; a survey stake on land being cleared."""
     for (cx, cy) in sorted(wild_chunks(state)):
-        rng = random.Random(f"{state.biome}:{cx}:{cy}")
-        for _ in range(rng.randint(*WILD_PER_CHUNK)):
-            path, h, _kind = rng.choice(pool)
+        for path, h, _kind, bx, by in wild_props(state, cx, cy):
             w, h = footprint(path, h)
-            bx = cx * CHUNK + rng.randint(0, CHUNK - 1)
-            by = cy * CHUNK + rng.randint(0, CHUNK - 1)
             mx, my = to_map(bx - w // 2, by - h + 1)
             tm.add_landmark(path, mx, my, w, h, solid=False)
+        if f"{cx},{cy}" in state.clearing:
+            from world.town import art
+            sx, sy = to_map(cx * CHUNK + CHUNK // 2, cy * CHUNK + CHUNK // 2)
+            w, h = footprint(art("tb_cleared_marker"), 3)
+            tm.add_landmark(art("tb_cleared_marker"), sx - w // 2, sy - h + 1, w, h, solid=False)
 
 
-def add_placed(tm, rec):
-    """Put one placed thing on the map: its picture, and its base made solid."""
+def add_placed(tm, rec, at=None):
+    """Put one placed thing on the map: its picture, and its base made solid. A plan is a survey stake you can walk
+    through; a building going up is scaffolding on its own footprint (world/town/works.py)."""
     from world.town.catalog import get as item
+    from world.town.works import status
     it = item(rec["item"])
     if not it:
         return None
+    st = status(rec, at)
+    if st == "plan":
+        from world.town import art
+        bx, by = to_map(rec["x"], rec["y"])
+        w, h = footprint(art("tb_cleared_marker"), 2)
+        tm.add_landmark(art("tb_cleared_marker"), bx - w // 2, by - h + 1, w, h, solid=False)
+        tm.landmarks[-1]["town_uid"] = rec["uid"]
+        return None
     ax, ay, w, h = box(rec)
     sprite = it["sprite"] + ("#mirror" if rec.get("mirror") and it.get("mirror", True) else "")
+    if st == "building":
+        from world.town import art
+        scaffold = art("tb_scaffold_large" if it["height"] > 5.5 else "tb_scaffold_small")
+        sw, sh = footprint(scaffold, it["height"])
+        bx, by = to_map(rec["x"], rec["y"])
+        ax, ay, w, h = bx - sw // 2, by - sh + 1, sw, sh
+        sprite = scaffold
     lm = tm.add_landmark(sprite, ax, ay, w, h, solid=False)
     for (x, y) in base_tiles(rec):
         if 0 <= x < SIZE and 0 <= y < SIZE and tm.interaction_layer[y][x] is None:

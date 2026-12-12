@@ -37,6 +37,12 @@ class TownState:
         #: build mode's quick bar: the last things placed, and the ones starred
         self.recent = []
         self.favourites = []
+        #: chunks being cleared: {"cx,cy": market hour it's done} (world/town/works.py)
+        self.clearing = {}
+        #: props bought with Charted Fragments; once bought, placed freely
+        self.unlocked = []
+        #: what's happened in town since you were last there (finished buildings, cleared land)
+        self.news = []
 
     @property
     def founded(self):
@@ -74,7 +80,8 @@ class TownState:
         return {"deed": self.deed, "biome": self.biome, "name": self.name,
                 "chunks": sorted([list(c) for c in self.chunks]), "placed": [dict(p) for p in self.placed],
                 "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None,
-                "recent": list(self.recent), "favourites": list(self.favourites)}
+                "recent": list(self.recent), "favourites": list(self.favourites), "clearing": dict(self.clearing),
+                "unlocked": list(self.unlocked), "news": list(self.news)}
 
     def load_dict(self, d):
         self.reset()
@@ -89,6 +96,9 @@ class TownState:
         self.return_to = tuple(rt) if rt else None
         self.recent = list(d.get("recent") or [])
         self.favourites = list(d.get("favourites") or [])
+        self.clearing = dict(d.get("clearing") or {})
+        self.unlocked = list(d.get("unlocked") or [])
+        self.news = list(d.get("news") or [])
 
 
 _TOWN = None
