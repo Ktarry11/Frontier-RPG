@@ -19,7 +19,7 @@ from pathlib import Path
 DIR = Path(__file__).resolve().parents[2] / "data" / "saves" / "blueprints"
 VERSION = 1
 #: never carried, whatever the catalogue says: there's only ever one of each
-ONE_ONLY = {"first_tent", "unmapped_gate"}
+ONE_ONLY = {"first_tent", "unmapped_gate", "waystone"}
 
 
 def _slug(name):

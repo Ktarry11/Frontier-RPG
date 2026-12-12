@@ -36,8 +36,20 @@ REWARDS = {
 MABRY_AT = (0, -2)
 
 
-def mabry():
-    x, y = to_map(*MABRY_AT)
+def mabry(state=None):
+    """Mabry stands a little to the side of your waystone, wherever you've moved it (MABRY_AT is his spot beside it
+    where the stone first stands)."""
+    t = state or get_town()
+    from world.town.state import WAYSTONE_AT
+    sx, sy = t.waystone_at()
+    wx, wy = sx + MABRY_AT[0] - WAYSTONE_AT[0], sy + MABRY_AT[1] - WAYSTONE_AT[1]
+    from world.town.build import occupied
+    taken = occupied(t)
+    for dx, dy in ((0, 0), (-1, 0), (1, 0), (-2, 1), (0, 2), (-3, 0)):
+        if t.is_open(wx + dx, wy + dy) and to_map(wx + dx, wy + dy) not in taken:
+            wx, wy = wx + dx, wy + dy
+            break
+    x, y = to_map(wx, wy)
     return {"npc_id": "town_settler_mabry", "name": "Mabry Thistlewood", "zone": TOWN_ZONE, "x": x, "y": y,
             "race": "human", "gender": "male", "appearance_variant": 3, "facing": "down",
             "greeting": "Mabry pulls his pipe out of his mouth and nods. \"Morning. Ground's still here, so that's "

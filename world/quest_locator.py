@@ -160,7 +160,12 @@ def npc_place(npc_id):
     """'Name (Zone)' for an ambient or vendor NPC id, or '' when unknown - used by the deliver / hand-in hints."""
     try:
         from world.ambient_npc_manager import get_ambient_npc_manager
-        npc = get_ambient_npc_manager().npcs.get(npc_id)
+        am = get_ambient_npc_manager()
+        npc = am.npcs.get(npc_id)
+        if npc is None:
+            # your town's people are made from the town as it stands (Mabry follows the waystone)
+            from world.town.town_map import TOWN_ZONE
+            npc = next((n for n in am.get_npcs_in_zone(TOWN_ZONE) if n.npc_id == npc_id), None)
         if npc is not None:
             return f"{npc.name} ({str(npc.zone).replace('_', ' ').title()})"
     except Exception:
