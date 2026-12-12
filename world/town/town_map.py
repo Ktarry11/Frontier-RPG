@@ -1,0 +1,151 @@
+"""Your town as a map (claude/unmapped_town_design.md, section 3).
+
+The town is built at runtime from its state (world/town/state.py), never baked into the ready world, because every
+character's town is different and it changes while you play.
+
+THE CANVAS is SIZE x SIZE tiles with world tile (0, 0) at (ORIGIN, ORIGIN), so the first clearing sits in the middle
+and the land can open ORIGIN tiles in every direction (25 land chunks each way: endless in practice, and raising
+SIZE later moves nothing, since the town keeps everything in world tiles). Waystones and other fixed things therefore
+have fixed map tiles.
+
+  * Open land is walkable, on the biome's baked ground (tools/bake_town_ground.py), laid down repeating.
+  * Land not opened yet is wild: the same ground, blocked, and thick with the biome's trees and rocks for WILD_DEPTH
+    chunks out from the open land. Further out nobody can see it, so nothing is drawn there.
+  * Everything placed is a landmark with its base solid, the way the handbuilt towns place props.
+"""
+import random
+
+from world.tilemap import Tilemap
+from world.town import biomes as B
+from world.town.state import CHUNK
+
+TOWN_ZONE = "Frontier Claim"
+SIZE = 600
+ORIGIN = 300
+GROUND_CHUNK = 20
+GROUND_FIELD = 120
+#: chunks of wild trees drawn round the open land
+WILD_DEPTH = 2
+#: wild props per wild chunk
+WILD_PER_CHUNK = (5, 8)
+
+
+def to_map(wx, wy):
+    return wx + ORIGIN, wy + ORIGIN
+
+
+def to_world(mx, my):
+    return mx - ORIGIN, my - ORIGIN
+
+
+def _aspect(path):
+    from PIL import Image
+    with Image.open(path) as im:
+        return im.width / im.height
+
+
+_ASPECT = {}
+
+
+def aspect(path):
+    if path not in _ASPECT:
+        try:
+            _ASPECT[path] = _aspect(path)
+        except OSError:
+            _ASPECT[path] = 1.0
+    return _ASPECT[path]
+
+
+def footprint(path, height):
+    """(width, height) in tiles for a sprite drawn `height` tiles tall."""
+    return max(1, round(height * aspect(path))), int(height)
+
+
+def build(state):
+    """The town's Tilemap, from scratch."""
+    tm = Tilemap(TOWN_ZONE, SIZE, SIZE, "Your own claim at the edge of the world.")
+    tm.region = ""
+    tm.is_cave = False
+    tm.is_player_town = True
+    biome = B.get(state.biome) or B.get("forest")
+    base = {"island": "sand", "desert": "sand", "coast": "grass", "tundra": "stone", "mountain": "stone",
+            "seam_waste": "dirt"}.get(state.biome, "grass")
+    # every tile blocked, then the open land opened
+    for y in range(SIZE):
+        row_b, row_c = tm.base_layer[y], tm.collision_layer[y]
+        for x in range(SIZE):
+            row_b[x] = base
+            row_c[x] = "landmark"
+    for (cx, cy) in state.chunks:
+        mx0, my0 = to_map(cx * CHUNK, cy * CHUNK)
+        for y in range(my0, my0 + CHUNK):
+            for x in range(mx0, mx0 + CHUNK):
+                if 0 <= x < SIZE and 0 <= y < SIZE:
+                    tm.collision_layer[y][x] = None
+    _ground(tm, state)
+    _wilds(tm, state, biome)
+    for rec in state.placed:
+        add_placed(tm, rec)
+    return tm
+
+
+def _ground(tm, state):
+    """The biome's baked field, repeating. Only round the open land: nobody sees further."""
+    d = B.baked_dir(state.biome or "forest")
+    min_cx, min_cy, max_cx, max_cy = state.bounds()
+    pad = (WILD_DEPTH + 1) * CHUNK
+    x0, y0 = to_map(min_cx * CHUNK - pad, min_cy * CHUNK - pad)
+    x1, y1 = to_map((max_cx + 1) * CHUNK + pad, (max_cy + 1) * CHUNK + pad)
+    x0, y0 = max(0, x0 - x0 % GROUND_CHUNK), max(0, y0 - y0 % GROUND_CHUNK)
+    for my in range(y0, min(SIZE, y1), GROUND_CHUNK):
+        for mx in range(x0, min(SIZE, x1), GROUND_CHUNK):
+            fx, fy = mx % GROUND_FIELD, my % GROUND_FIELD
+            tm.add_ground_chunk(f"{d}/ground_{fx}_{fy}.webp", mx, my, GROUND_CHUNK, GROUND_CHUNK)
+
+
+def wild_chunks(state):
+    """The not-yet-opened chunks within WILD_DEPTH of the open land: the ones you can see."""
+    out = set()
+    for (cx, cy) in state.chunks:
+        for dy in range(-WILD_DEPTH, WILD_DEPTH + 1):
+            for dx in range(-WILD_DEPTH, WILD_DEPTH + 1):
+                c = (cx + dx, cy + dy)
+                if c not in state.chunks:
+                    out.add(c)
+    return out
+
+
+def _wilds(tm, state, biome):
+    """Trees and rocks on the wild land, the same every time for a given chunk and biome."""
+    wilds = biome.get("wilds") or []
+    if not wilds:
+        return
+    for (cx, cy) in sorted(wild_chunks(state)):
+        rng = random.Random(f"{state.biome}:{cx}:{cy}")
+        for _ in range(rng.randint(*WILD_PER_CHUNK)):
+            path, h = rng.choice(wilds)
+            w, h = footprint(path, h)
+            bx = cx * CHUNK + rng.randint(0, CHUNK - 1)
+            by = cy * CHUNK + rng.randint(0, CHUNK - 1)
+            mx, my = to_map(bx - w // 2, by - h + 1)
+            tm.add_landmark(path, mx, my, w, h, solid=False)
+
+
+def add_placed(tm, rec):
+    """Put one placed thing on the map: its picture, and its base made solid."""
+    from world.town.catalog import get as item
+    it = item(rec["item"])
+    if not it:
+        return None
+    w, h = footprint(it["sprite"], it["height"])
+    bx, by = to_map(rec["x"], rec["y"])          # bottom-centre of the base
+    ax, ay = bx - w // 2, by - h + 1
+    lm = tm.add_landmark(it["sprite"], ax, ay, w, h, solid=False)
+    rows = max(1, round(h * it.get("solid", 0.35)))
+    for y in range(by - rows + 1, by + 1):
+        for x in range(ax, ax + w):
+            if 0 <= x < SIZE and 0 <= y < SIZE and tm.interaction_layer[y][x] is None:
+                tm.collision_layer[y][x] = "landmark"
+    if tm.landmarks:
+        tm.landmarks[-1]["town_uid"] = rec["uid"]
+    return lm
