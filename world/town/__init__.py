@@ -69,6 +69,23 @@ def home_npcs(state=None):
             "greeting": WAYSTONE_LINES["home"], "town_waystone": "home", "invisible": True}]
     from world.town.intro import mabry
     out.append(mabry(t))                   # the first settler (world/town/intro.py)
+    out += mailboxes(t)
+    return out
+
+
+def mailboxes(state=None):
+    """Your town's mailbox opens your mail, the same as a city's (world/mail.py): stand in front of a finished one and
+    press Space. The mailbox you built is the picture, so the record itself isn't drawn."""
+    t = state or get_town()
+    from world.town.catalog import kind_of
+    from world.town.works import status
+    out = []
+    for rec in t.placed:
+        if kind_of(rec["item"]) != "mailbox" or status(rec) != "done":
+            continue
+        mx, my = to_map(rec["x"], rec["y"] + 1)
+        out.append({"npc_id": f"town_mailbox_{rec['uid']}", "name": "Mailbox", "zone": TOWN_ZONE, "x": mx, "y": my,
+                    "greeting": "Your town's own mailbox.", "is_mailbox": True, "invisible": True})
     return out
 
 
