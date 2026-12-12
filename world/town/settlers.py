@@ -141,17 +141,24 @@ DAY = [(6, 13, "work"), (13, 17, "market"), (18, 23, "inn")]
 SPOTS = [(0, 1), (-1, 1), (1, 1), (-2, 1), (2, 1), (0, 2), (-1, 2), (1, 2), (-2, 2), (2, 2), (-3, 1), (3, 1)]
 
 
-def _hour(at=None):
+def _now(at=None):
     from world.town.works import now
-    return float(now() if at is None else at) % 24.0
+    return float(now() if at is None else at)
+
+
+def _hour(at=None):
+    return _now(at) % 24.0
 
 
 def place_of(rid, at=None, state=None):
-    """The building they're at right now, and why: (record, "home" | "work" | "market" | "inn")."""
+    """The building they're at right now, and why: (record, "home" | "work" | "market" | "inn" | "festival")."""
     t = state or get_town()
     home = home_of(rid, t)
     if home is None:
         return None, None
+    from world.town import festival
+    if festival.on(_now(at), t):              # a rank-up party: everyone round the waystone
+        return festival.square(), "festival"
     h = _hour(at)
     for start, end, what in DAY:
         if start <= h < end:
@@ -194,7 +201,7 @@ def location(rid, at=None):
     when = float(now() if at is None else at)
     key = (round(when, 1), id(t), t._next_uid, len(t.placed), tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
            sum(1 for r in t.placed if r.get("plan") or r.get("done_at") is not None),
-           tuple((r["uid"], r["x"], r["y"]) for r in t.placed))
+           tuple((r["uid"], r["x"], r["y"]) for r in t.placed), str(t.festival))
     if _LOC["key"] != key:
         _LOC["key"], _LOC["where"] = key, {}
     if rid not in _LOC["where"]:
@@ -216,8 +223,10 @@ def _location(rid, at):
     # everyone at this building right now, in a fixed order, each on the next free spot round it
     here = sorted(r for r in t.settlers if r not in t.errands and place_of(r, at, t)[0] is rec)
     taken = set()
+    from world.town import festival
+    ring = festival.SPOTS if why == "festival" else SPOTS
     for who in here:
-        for dx, dy in SPOTS:
+        for dx, dy in ring:
             wx, wy = rec["x"] + dx, rec["y"] + dy
             if _free(t, wx, wy, taken):
                 taken.add(to_map(wx, wy))
