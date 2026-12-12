@@ -191,7 +191,7 @@ def finish(game, score, shown, wallet=None, mail=None, at=None, state=None, extr
 
 def _result_line(game, p, score, best, prize):
     who, theirs = best
-    first = who.split()[0]
+    first = who if who.split()[0] in ("Old", "Young") else who.split()[0]
     what = {"race": "the footrace", "archery": "the archery", "cooking": "the cooking contest"}.get(game, game)
     if p == 1:
         said = f"You've won {what}, and {first} is the first to shake your hand."

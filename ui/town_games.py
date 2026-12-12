@@ -1,6 +1,6 @@
 """The festival games played at a table or the butts (world/town/games.py has the rules and the prizes).
 
-ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind. A red
+ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind. A green
 dot shows where the arrow will land, wind included (Kyle, 12 Dec 2026: the first instructions were "weird as shit"), so
 it's a game of timing: loose with Space or a click when the dot crosses the gold.
 
@@ -95,7 +95,7 @@ class ArcheryGame:
     def render(self, screen):
         r = self.r
         box = _frame(r, screen, "Archery at the Midsummer Bonfire",
-                     "You get five arrows. The red dot shows where your arrow will land, with the wind already "
+                     "You get five arrows. The green dot shows where your arrow will land, with the wind already "
                      "counted in. Press Space or click when the dot is over the gold.")
         cx, cy, rad = box.x + 280, box.y + 300, 190
         colours = [(240, 240, 235), (240, 240, 235), (40, 40, 44), (40, 40, 44), (70, 120, 210), (70, 120, 210),
@@ -116,7 +116,7 @@ class ArcheryGame:
             # where the arrow will land: the sight carried by this arrow's wind
             lx, ly = int(cx + (sx + self.wind[0]) * rad), int(cy + (sy + self.wind[1]) * rad)
             pygame.draw.circle(screen, (20, 20, 20), (lx, ly), 8)
-            pygame.draw.circle(screen, (235, 60, 60), (lx, ly), 6)
+            pygame.draw.circle(screen, (90, 240, 120), (lx, ly), 6)
             # the wind, under the target
             wx, wy = box.x + 280, box.bottom - 40
             ex, ey = wx + self.wind[0] * 220, wy + self.wind[1] * 220 * 0.4
@@ -140,7 +140,7 @@ class ArcheryGame:
         r.draw_text(screen, f"Total:  {sum(s[2] for s in self.shots)}", (x, box.y + 270), color=(240, 215, 160))
         r.draw_text(screen, "The town's best", (x, box.y + 310), color=(236, 214, 158))
         for i, (who, score) in enumerate(sorted(G.entrants("archery", int(G._day())), key=lambda w: -w[1])[:5]):
-            r.draw_text(screen, f"{who.split()[0]}: {score}", (x, box.y + 336 + i * 20), color=(190, 190, 195),
+            r.draw_text(screen, f"{who}: {score}", (x, box.y + 336 + i * 20), color=(190, 190, 195),
                         size="small")
         if self.result:
             for j, part in enumerate(r.wrap_text(self.result + " Press Space to go back to the party.",
@@ -207,7 +207,7 @@ class CookingGame:
         base = G.dish_points(self.dish, self.level)
         total = base + sum(self.points)
         line = G.finish("cooking", total, total, extra={"dish": getattr(self.dish, "name", "a dish")})
-        says = G.judge_line(total, self.judges[0].split()[0]) if self.judges else ""
+        says = G.judge_line(total, self.judges[0]) if self.judges else ""
         self.result = f"{says} {line} The judges gave you {total} out of 50.".strip()
 
     def update(self, dt):
