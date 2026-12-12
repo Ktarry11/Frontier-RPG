@@ -58,7 +58,7 @@ def aspect(path):
 
 def footprint(path, height):
     """(width, height) in tiles for a sprite drawn `height` tiles tall."""
-    return max(1, round(height * aspect(path))), int(height)
+    return max(1, round(height * aspect(path))), max(1, round(height))
 
 
 def build(state):
@@ -141,15 +141,33 @@ def add_placed(tm, rec):
     it = item(rec["item"])
     if not it:
         return None
-    w, h = footprint(it["sprite"], it["height"])
-    bx, by = to_map(rec["x"], rec["y"])          # bottom-centre of the base
-    ax, ay = bx - w // 2, by - h + 1
-    lm = tm.add_landmark(it["sprite"], ax, ay, w, h, solid=False)
-    rows = max(1, round(h * it.get("solid", 0.35)))
-    for y in range(by - rows + 1, by + 1):
-        for x in range(ax, ax + w):
-            if 0 <= x < SIZE and 0 <= y < SIZE and tm.interaction_layer[y][x] is None:
-                tm.collision_layer[y][x] = "landmark"
+    ax, ay, w, h = box(rec)
+    sprite = it["sprite"] + ("#mirror" if rec.get("mirror") and it.get("mirror", True) else "")
+    lm = tm.add_landmark(sprite, ax, ay, w, h, solid=False)
+    for (x, y) in base_tiles(rec):
+        if 0 <= x < SIZE and 0 <= y < SIZE and tm.interaction_layer[y][x] is None:
+            tm.collision_layer[y][x] = "landmark"
     if tm.landmarks:
         tm.landmarks[-1]["town_uid"] = rec["uid"]
     return lm
+
+
+def box(rec):
+    """(anchor_x, anchor_y, width, height) on the map for a placed record: x, y is the bottom-centre of its base."""
+    from world.town.catalog import get as item
+    it = item(rec["item"])
+    w, h = footprint(it["sprite"], it["height"])
+    bx, by = to_map(rec["x"], rec["y"])
+    return bx - w // 2, by - h + 1, w, h
+
+
+def base_tiles(rec):
+    """The map tiles a placed thing's solid base covers (its bottom `solid` share, full width)."""
+    from world.town.catalog import get as item
+    it = item(rec["item"])
+    if not it:
+        return []
+    ax, ay, w, h = box(rec)
+    rows = round(h * float(it.get("solid", 0.35)))
+    by = ay + h - 1
+    return [(x, y) for y in range(by - rows + 1, by + 1) for x in range(ax, ax + w)]

@@ -1,0 +1,3415 @@
+{
+ "_about": "Built by tools/build_town_catalog.py; don't edit by hand.",
+ "props": [
+  {
+   "id": "p_dh_anvil",
+   "name": "Anvil",
+   "sprite": "assets/tiles/dawnhaven/props/dh_anvil.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_moon_barrels",
+   "name": "Moon Barrels",
+   "sprite": "assets/tiles/ashenvale/props/ash_moon_barrels.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_cider_barrel",
+   "name": "Cider Barrel",
+   "sprite": "assets/tiles/caelora/props/cs_cider_barrel.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_barrels",
+   "name": "Barrels",
+   "sprite": "assets/tiles/dawnhaven/props/dh_barrels.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_gob_explosive_barrels",
+   "name": "Explosive Barrels",
+   "sprite": "assets/tiles/goblin_shared/props/gob_explosive_barrels.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_barrel_group",
+   "name": "Barrel Group",
+   "sprite": "assets/tiles/market/props/barrel_group.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_barrel_cactus",
+   "name": "Barrel Cactus",
+   "sprite": "assets/tiles/southern_needles/props/sn_barrel_cactus.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_barrel_stack",
+   "name": "Barrel Stack",
+   "sprite": "assets/tiles/stranglethorn/props/stv_barrel_stack.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_sap_barrels",
+   "name": "Sap Barrels",
+   "sprite": "assets/tiles/worldtree/props/wt_sap_barrels.png",
+   "height": 1.3,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_lab_bench",
+   "name": "Lab Bench",
+   "sprite": "assets/tiles/caelora/props/cs_lab_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_pergola_bench",
+   "name": "Pergola Bench",
+   "sprite": "assets/tiles/caelora/props/cs_pergola_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_sanctuary_bench",
+   "name": "Sanctuary Bench",
+   "sprite": "assets/tiles/caelora/props/cs_sanctuary_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_star_bench",
+   "name": "Star Bench",
+   "sprite": "assets/tiles/caelora/props/cs_star_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_bench",
+   "name": "Bench",
+   "sprite": "assets/tiles/dawnhaven/props/dh_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_golden_tree_bench",
+   "name": "Golden Tree Bench",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_golden_tree_bench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ab_workbench",
+   "name": "Workbench",
+   "sprite": "assets/tiles/sky/props/ab_workbench.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_arena_benches",
+   "name": "Arena Benches",
+   "sprite": "assets/tiles/stranglethorn/props/stv_arena_benches.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_boulder",
+   "name": "Boulder",
+   "sprite": "assets/tiles/aspen/props/asp_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_boulder_lichen",
+   "name": "Boulder Lichen",
+   "sprite": "assets/tiles/aspen/props/asp_boulder_lichen.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_boulder_split",
+   "name": "Boulder Split",
+   "sprite": "assets/tiles/aspen/props/asp_boulder_split.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_lichen_boulder",
+   "name": "Lichen Boulder",
+   "sprite": "assets/tiles/azshara/props/az_lichen_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_br_mossy_boulder",
+   "name": "Mossy Boulder",
+   "sprite": "assets/tiles/barrens/props/br_mossy_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_br_sandstone_boulders",
+   "name": "Sandstone Boulders",
+   "sprite": "assets/tiles/barrens/props/br_sandstone_boulders.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_gnawed_crystal_boulder",
+   "name": "Gnawed Crystal Boulder",
+   "sprite": "assets/tiles/caelora/props/cs_gnawed_crystal_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_storm_boulder",
+   "name": "Storm Boulder",
+   "sprite": "assets/tiles/caelora/props/cs_storm_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_seep_boulder",
+   "name": "Seep Boulder",
+   "sprite": "assets/tiles/deadwind/props/dw_seep_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_moss_boulder",
+   "name": "Moss Boulder",
+   "sprite": "assets/tiles/feralas/props/fe_moss_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_river_boulders",
+   "name": "River Boulders",
+   "sprite": "assets/tiles/feralas/props/fe_river_boulders.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_cup_boulder",
+   "name": "Cup Boulder",
+   "sprite": "assets/tiles/moonglade/props/mg_cup_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_shore_boulders",
+   "name": "Shore Boulders",
+   "sprite": "assets/tiles/moonglade/props/mg_shore_boulders.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_ice_boulder_frozen",
+   "name": "Ice Boulder Frozen",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_ice_boulder_frozen.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_snow_boulder",
+   "name": "Snow Boulder",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_snow_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cen_mossy_boulder",
+   "name": "Mossy Boulder 2",
+   "sprite": "assets/tiles/shimmering_flats/props/cen_mossy_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_boulder",
+   "name": "Boulder 2",
+   "sprite": "assets/tiles/sky/props/sk_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_boulder",
+   "name": "Crystal Boulder",
+   "sprite": "assets/tiles/sky/props/sk_crystal_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_gold_boulder",
+   "name": "Gold Boulder",
+   "sprite": "assets/tiles/sky/props/sk_gold_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_boulder_red",
+   "name": "Boulder Red",
+   "sprite": "assets/tiles/southern_needles/props/sn_boulder_red.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_moss_boulder",
+   "name": "Moss Boulder 2",
+   "sprite": "assets/tiles/stonetalon/props/st_moss_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_obsidian_boulder",
+   "name": "Obsidian Boulder",
+   "sprite": "assets/tiles/stonetalon/props/st_obsidian_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_boulder_mossy",
+   "name": "Boulder Mossy",
+   "sprite": "assets/tiles/stranglethorn/props/stv_boulder_mossy.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_lichen_boulder",
+   "name": "Lichen Boulder 2",
+   "sprite": "assets/tiles/underdark/props/ud_lichen_boulder.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ashx_spirit_brazier",
+   "name": "Spirit Brazier",
+   "sprite": "assets/tiles/ashenvale_corruption/props/ashx_spirit_brazier.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_coral_brazier",
+   "name": "Coral Brazier",
+   "sprite": "assets/tiles/feralas/props/fe_coral_brazier.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ab_scroll_brazier",
+   "name": "Scroll Brazier",
+   "sprite": "assets/tiles/sky/props/ab_scroll_brazier.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_cold_brazier",
+   "name": "Cold Brazier",
+   "sprite": "assets/tiles/sky/props/sk_cold_brazier.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_arcane_brazier",
+   "name": "Arcane Brazier",
+   "sprite": "assets/tiles/underdark/props/ud_arcane_brazier.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_footbridge",
+   "name": "Footbridge",
+   "sprite": "assets/tiles/ashenvale/props/ash_footbridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_bridge_snap",
+   "name": "Bridge Snap",
+   "sprite": "assets/tiles/caelora/props/cs_bridge_snap.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_footbridge",
+   "name": "Footbridge 2",
+   "sprite": "assets/tiles/caelora/props/cs_footbridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_root_bridge",
+   "name": "Root Bridge",
+   "sprite": "assets/tiles/caelora/props/cs_root_bridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_rope_bridge",
+   "name": "Rope Bridge",
+   "sprite": "assets/tiles/caelora/props/cs_rope_bridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_root_bridge_tree",
+   "name": "Root Bridge Tree",
+   "sprite": "assets/tiles/feralas/props/fe_root_bridge_tree.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_bridge_stub",
+   "name": "Bridge Stub",
+   "sprite": "assets/tiles/sky/props/sk_bridge_stub.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_tiragarde_drawbridge",
+   "name": "Tiragarde Drawbridge",
+   "sprite": "assets/tiles/tiragarde_keep/props/tiragarde_drawbridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_uc_footbridge",
+   "name": "Footbridge 3",
+   "sprite": "assets/tiles/undercity/props/uc_footbridge.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_nightbloom_bush",
+   "name": "Nightbloom Bush",
+   "sprite": "assets/tiles/ashenvale/props/ash_nightbloom_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_crimson_bush",
+   "name": "Crimson Bush",
+   "sprite": "assets/tiles/azshara/props/az_crimson_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_mote_bush",
+   "name": "Mote Bush",
+   "sprite": "assets/tiles/caelora/props/cs_mote_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_thornbush",
+   "name": "Thornbush",
+   "sprite": "assets/tiles/deadwind/props/dw_thornbush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_thorn_bush",
+   "name": "Thorn Bush",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_thorn_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_bigleaf_bush",
+   "name": "Bigleaf Bush",
+   "sprite": "assets/tiles/feralas/props/fe_bigleaf_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_berry_bush",
+   "name": "Berry Bush",
+   "sprite": "assets/tiles/moonglade/props/mg_berry_bush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_thornbush",
+   "name": "Thornbush 2",
+   "sprite": "assets/tiles/southern_needles/props/sn_thornbush.png",
+   "height": 1.8,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_dig_cart",
+   "name": "Dig Cart",
+   "sprite": "assets/tiles/azshara/props/az_dig_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_nb_cart",
+   "name": "Cart",
+   "sprite": "assets/tiles/burning_steppes/props/nb_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_bakery_cart",
+   "name": "Bakery Cart",
+   "sprite": "assets/tiles/caelora/props/cs_bakery_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_haul_cart",
+   "name": "Crystal Haul Cart",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_haul_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_hay_cart",
+   "name": "Hay Cart",
+   "sprite": "assets/tiles/caelora/props/cs_hay_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_sap_barrel_cart",
+   "name": "Sap Barrel Cart",
+   "sprite": "assets/tiles/caelora/props/cs_sap_barrel_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_supply_cart",
+   "name": "Supply Cart",
+   "sprite": "assets/tiles/caelora/props/cs_supply_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_handcart",
+   "name": "Handcart",
+   "sprite": "assets/tiles/dawnhaven/props/dh_handcart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_farm_cart",
+   "name": "Farm Cart",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_farm_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_gob_ore_cart",
+   "name": "Ore Cart",
+   "sprite": "assets/tiles/goblin_shared/props/gob_ore_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_gob_payroll_cart",
+   "name": "Payroll Cart",
+   "sprite": "assets/tiles/goblin_shared/props/gob_payroll_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_parcel_cart",
+   "name": "Parcel Cart",
+   "sprite": "assets/tiles/market/props/parcel_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_bh_market_cart",
+   "name": "Market Cart",
+   "sprite": "assets/tiles/mulgore/props/bh_market_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_na_rope_cart",
+   "name": "Rope Cart",
+   "sprite": "assets/tiles/mulgore/props/na_rope_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wm_ore_cart",
+   "name": "Ore Cart 2",
+   "sprite": "assets/tiles/mulgore/props/wm_ore_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sc_supply_cart",
+   "name": "Supply Cart 2",
+   "sprite": "assets/tiles/plaguelands/props/sc_supply_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ab_ore_cart",
+   "name": "Ore Cart 3",
+   "sprite": "assets/tiles/sky/props/ab_ore_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_ore_cart",
+   "name": "Ore Cart 4",
+   "sprite": "assets/tiles/stonetalon/props/st_ore_cart.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_supply_crates",
+   "name": "Supply Crates",
+   "sprite": "assets/tiles/ashenvale/props/ash_supply_crates.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_relic_crate",
+   "name": "Relic Crate",
+   "sprite": "assets/tiles/azshara/props/az_relic_crate.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_scroll_crate",
+   "name": "Scroll Crate",
+   "sprite": "assets/tiles/caelora/props/cs_scroll_crate.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_tarp_crates",
+   "name": "Tarp Crates",
+   "sprite": "assets/tiles/caelora/props/cs_tarp_crates.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_sun_crates",
+   "name": "Sun Crates",
+   "sprite": "assets/tiles/dawnhaven/props/dh_sun_crates.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_sample_crate",
+   "name": "Sample Crate",
+   "sprite": "assets/tiles/deadwind/props/dw_sample_crate.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fw_infernal_crater",
+   "name": "Infernal Crater",
+   "sprite": "assets/tiles/felwood/props/fw_infernal_crater.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_na_gear_crate",
+   "name": "Gear Crate",
+   "sprite": "assets/tiles/mulgore/props/na_gear_crate.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sf_crate_stack",
+   "name": "Crate Stack",
+   "sprite": "assets/tiles/shimmering_flats/props/sf_crate_stack.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sw_fish_crates",
+   "name": "Fish Crates",
+   "sprite": "assets/tiles/shimmering_flats/props/sw_fish_crates.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_crate_stack",
+   "name": "Crate Stack 2",
+   "sprite": "assets/tiles/stranglethorn/props/stv_crate_stack.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_crate_tarp",
+   "name": "Crate Tarp",
+   "sprite": "assets/tiles/stranglethorn/props/stv_crate_tarp.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_fish_crates",
+   "name": "Fish Crates 2",
+   "sprite": "assets/tiles/stranglethorn/props/stv_fish_crates.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_tiragarde_barrel_crate_cluster",
+   "name": "Tiragarde Barrel Crate Cluster",
+   "sprite": "assets/tiles/tiragarde_keep/props/tiragarde_barrel_crate_cluster.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_uc_crate_stack",
+   "name": "Crate Stack 3",
+   "sprite": "assets/tiles/undercity/props/uc_crate_stack.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_frozen_crate",
+   "name": "Frozen Crate",
+   "sprite": "assets/tiles/underdark/props/ud_frozen_crate.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_moonstone_crystals",
+   "name": "Moonstone Crystals",
+   "sprite": "assets/tiles/ashenvale/props/ash_moonstone_crystals.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_arcane_crystal",
+   "name": "Arcane Crystal",
+   "sprite": "assets/tiles/azshara/props/az_arcane_crystal.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_birdcage",
+   "name": "Crystal Birdcage",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_birdcage.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_burst",
+   "name": "Crystal Burst",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_burst.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_dark",
+   "name": "Crystal Dark",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_dark.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_grey_core",
+   "name": "Crystal Grey Core",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_grey_core.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_saw_frame",
+   "name": "Crystal Saw Frame",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_saw_frame.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_saw_rig",
+   "name": "Crystal Saw Rig",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_saw_rig.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_sundial",
+   "name": "Crystal Sundial",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_sundial.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_winch",
+   "name": "Crystal Winch",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_winch.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_root_crystal",
+   "name": "Root Crystal",
+   "sprite": "assets/tiles/caelora/props/cs_root_crystal.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_sap_crystal_cluster",
+   "name": "Sap Crystal Cluster",
+   "sprite": "assets/tiles/caelora/props/cs_sap_crystal_cluster.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_slag_crystals",
+   "name": "Slag Crystals",
+   "sprite": "assets/tiles/deadwind/props/dw_slag_crystals.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_moon_crystals",
+   "name": "Moon Crystals",
+   "sprite": "assets/tiles/moonglade/props/mg_moon_crystals.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_crystal_wardstone",
+   "name": "Crystal Wardstone",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_crystal_wardstone.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ab_crystal_lathe",
+   "name": "Crystal Lathe",
+   "sprite": "assets/tiles/sky/props/ab_crystal_lathe.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ae_crystal_stand",
+   "name": "Crystal Stand",
+   "sprite": "assets/tiles/sky/props/ae_crystal_stand.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ff_last_crystal",
+   "name": "Last Crystal",
+   "sprite": "assets/tiles/sky/props/ff_last_crystal.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_blue",
+   "name": "Crystal Blue",
+   "sprite": "assets/tiles/sky/props/sk_crystal_blue.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_dim",
+   "name": "Crystal Dim",
+   "sprite": "assets/tiles/sky/props/sk_crystal_dim.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_gold",
+   "name": "Crystal Gold",
+   "sprite": "assets/tiles/sky/props/sk_crystal_gold.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_ring",
+   "name": "Crystal Ring",
+   "sprite": "assets/tiles/sky/props/sk_crystal_ring.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_slab",
+   "name": "Crystal Slab",
+   "sprite": "assets/tiles/sky/props/sk_crystal_slab.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_crystal_spire",
+   "name": "Crystal Spire",
+   "sprite": "assets/tiles/sky/props/sk_crystal_spire.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_float_crystal",
+   "name": "Float Crystal",
+   "sprite": "assets/tiles/sky/props/sk_float_crystal.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_crystal_door",
+   "name": "Crystal Door",
+   "sprite": "assets/tiles/sky/props/wt_crystal_door.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_glow_crystals",
+   "name": "Glow Crystals",
+   "sprite": "assets/tiles/sky/props/wt_glow_crystals.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_crystal_cyan",
+   "name": "Crystal Cyan",
+   "sprite": "assets/tiles/underdark/props/ud_crystal_cyan.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_crystal_float",
+   "name": "Crystal Float",
+   "sprite": "assets/tiles/underdark/props/ud_crystal_float.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_crystal_spire",
+   "name": "Crystal Spire 2",
+   "sprite": "assets/tiles/underdark/props/ud_crystal_spire.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_crystal_violet",
+   "name": "Crystal Violet",
+   "sprite": "assets/tiles/underdark/props/ud_crystal_violet.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_crystal_shard",
+   "name": "Crystal Shard",
+   "sprite": "assets/tiles/worldtree/props/wt_crystal_shard.png",
+   "height": 2.5,
+   "solid": 0.4,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_echo_fence",
+   "name": "Echo Fence",
+   "sprite": "assets/tiles/deadwind/props/dw_echo_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_iron_fence",
+   "name": "Iron Fence",
+   "sprite": "assets/tiles/deadwind/props/dw_iron_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_cemetery_fence",
+   "name": "Cemetery Fence",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_cemetery_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_farm_fence",
+   "name": "Farm Fence",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_farm_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_rail_fence",
+   "name": "Rail Fence",
+   "sprite": "assets/tiles/feralas/props/fe_rail_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_gob_scrap_fence",
+   "name": "Scrap Fence",
+   "sprite": "assets/tiles/goblin_shared/props/gob_scrap_fence.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pl_fence_broken",
+   "name": "Fence Broken",
+   "sprite": "assets/tiles/plaguelands/props/pl_fence_broken.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fern_cluster",
+   "name": "Cluster",
+   "sprite": "assets/tiles/ashenvale/props/fern_cluster.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_ferns",
+   "name": "Ferns",
+   "sprite": "assets/tiles/aspen/props/asp_ferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_gold_fern",
+   "name": "Gold Fern",
+   "sprite": "assets/tiles/caelora/props/cs_gold_fern.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_withered_ferns",
+   "name": "Withered Ferns",
+   "sprite": "assets/tiles/caelora/props/cs_withered_ferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_swordferns",
+   "name": "Swordferns",
+   "sprite": "assets/tiles/feralas/props/fe_swordferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_fern",
+   "name": "Fern",
+   "sprite": "assets/tiles/moonglade/props/mg_fern.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cen_ferns",
+   "name": "Ferns 2",
+   "sprite": "assets/tiles/shimmering_flats/props/cen_ferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_glow_ferns",
+   "name": "Glow Ferns",
+   "sprite": "assets/tiles/sky/props/wt_glow_ferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_ferns_big",
+   "name": "Ferns Big",
+   "sprite": "assets/tiles/stonetalon/props/st_ferns_big.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_fern_clump",
+   "name": "Fern Clump",
+   "sprite": "assets/tiles/stranglethorn/props/stv_fern_clump.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_ferns",
+   "name": "Ferns 3",
+   "sprite": "assets/tiles/worldtree/props/wt_ferns.png",
+   "height": 1.5,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_wildflowers",
+   "name": "Wildflowers",
+   "sprite": "assets/tiles/aspen/props/asp_wildflowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_flower_arch",
+   "name": "Flower Arch",
+   "sprite": "assets/tiles/caelora/props/cs_flower_arch.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_flower_box",
+   "name": "Flower Box",
+   "sprite": "assets/tiles/caelora/props/cs_flower_box.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fw_moonflowers",
+   "name": "Moonflowers",
+   "sprite": "assets/tiles/felwood/props/fw_moonflowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_dream_flowers",
+   "name": "Dream Flowers",
+   "sprite": "assets/tiles/feralas/props/fe_dream_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_flower_shrub",
+   "name": "Flower Shrub",
+   "sprite": "assets/tiles/feralas/props/fe_flower_shrub.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_highland_flowers",
+   "name": "Highland Flowers",
+   "sprite": "assets/tiles/feralas/props/fe_highland_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_flower_hedge",
+   "name": "Flower Hedge",
+   "sprite": "assets/tiles/moonglade/props/mg_flower_hedge.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_gold_flowers",
+   "name": "Gold Flowers",
+   "sprite": "assets/tiles/moonglade/props/mg_gold_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_star_flowers",
+   "name": "Star Flowers",
+   "sprite": "assets/tiles/moonglade/props/mg_star_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_bellflowers",
+   "name": "Bellflowers",
+   "sprite": "assets/tiles/sky/props/sk_bellflowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_flower_log",
+   "name": "Flower Log",
+   "sprite": "assets/tiles/sky/props/sk_flower_log.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_rubble_flowers",
+   "name": "Rubble Flowers",
+   "sprite": "assets/tiles/sky/props/sk_rubble_flowers.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_ginger_flower",
+   "name": "Ginger Flower",
+   "sprite": "assets/tiles/stranglethorn/props/stv_ginger_flower.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_dry_fountain",
+   "name": "Dry Fountain",
+   "sprite": "assets/tiles/azshara/props/az_dry_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_star_fountain",
+   "name": "Star Fountain",
+   "sprite": "assets/tiles/caelora/props/cs_star_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_tiered_fountain",
+   "name": "Tiered Fountain",
+   "sprite": "assets/tiles/caelora/props/cs_tiered_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_fountain",
+   "name": "Fountain",
+   "sprite": "assets/tiles/dawnhaven/props/dh_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_dry_fountain",
+   "name": "Dry Fountain 2",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_dry_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_dry_fountain",
+   "name": "Dry Fountain 3",
+   "sprite": "assets/tiles/sky/props/sk_dry_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_mist_fountain",
+   "name": "Mist Fountain",
+   "sprite": "assets/tiles/sky/props/sk_mist_fountain.png",
+   "height": 3,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_grass_tussock",
+   "name": "Grass Tussock",
+   "sprite": "assets/tiles/aspen/props/asp_grass_tussock.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_br_golden_grass_tuft",
+   "name": "Golden Grass Tuft",
+   "sprite": "assets/tiles/barrens/props/br_golden_grass_tuft.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_tan_dune_grass",
+   "name": "Dune Grass",
+   "sprite": "assets/tiles/shimmering_flats/props/tan_dune_grass.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_grass_tuft",
+   "name": "Grass Tuft",
+   "sprite": "assets/tiles/southern_needles/props/sn_grass_tuft.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_haystack",
+   "name": "Haystack",
+   "sprite": "assets/tiles/caelora/props/cs_haystack.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_haystack",
+   "name": "Haystack 2",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_haystack.png",
+   "height": 2,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_cube_hedge",
+   "name": "Cube Hedge",
+   "sprite": "assets/tiles/caelora/props/cs_cube_hedge.png",
+   "height": 1.5,
+   "solid": 0.6,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_hedge_maze",
+   "name": "Hedge Maze",
+   "sprite": "assets/tiles/caelora/props/cs_hedge_maze.png",
+   "height": 1.5,
+   "solid": 0.6,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_hedge",
+   "name": "Hedge",
+   "sprite": "assets/tiles/dawnhaven/props/dh_hedge.png",
+   "height": 1.5,
+   "solid": 0.6,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_avenue_column_lamp",
+   "name": "Avenue Column Lamp",
+   "sprite": "assets/tiles/caelora/props/cs_avenue_column_lamp.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_lamp_sign",
+   "name": "Lamp Sign",
+   "sprite": "assets/tiles/caelora/props/cs_lamp_sign.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_dh_lamp_post",
+   "name": "Lamp Post",
+   "sprite": "assets/tiles/dawnhaven/props/dh_lamp_post.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_street_lamp",
+   "name": "Street Lamp",
+   "sprite": "assets/tiles/dawnhaven/props/dh_street_lamp.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_iron_lamp",
+   "name": "Iron Lamp",
+   "sprite": "assets/tiles/deadwind/props/dw_iron_lamp.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_elven_lamp_post",
+   "name": "Elven Lamp Post",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_elven_lamp_post.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sf_lamp_post",
+   "name": "Lamp Post 2",
+   "sprite": "assets/tiles/shimmering_flats/props/sf_lamp_post.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sw_harbour_lamp",
+   "name": "Harbour Lamp",
+   "sprite": "assets/tiles/shimmering_flats/props/sw_harbour_lamp.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_lamp_cluster",
+   "name": "Lamp Cluster",
+   "sprite": "assets/tiles/stranglethorn/props/stv_lamp_cluster.png",
+   "height": 2.5,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_moon_lantern",
+   "name": "Moon Lantern",
+   "sprite": "assets/tiles/ashenvale/props/ash_moon_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_branch_lantern",
+   "name": "Branch Lantern",
+   "sprite": "assets/tiles/caelora/props/cs_branch_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_lantern",
+   "name": "Crystal Lantern",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_cut_crystal_lantern",
+   "name": "Cut Crystal Lantern",
+   "sprite": "assets/tiles/caelora/props/cs_cut_crystal_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_lantern_fungus",
+   "name": "Lantern Fungus",
+   "sprite": "assets/tiles/caelora/props/cs_lantern_fungus.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_rope_rail_lantern",
+   "name": "Rope Rail Lantern",
+   "sprite": "assets/tiles/caelora/props/cs_rope_rail_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_spirit_lantern",
+   "name": "Spirit Lantern",
+   "sprite": "assets/tiles/dawnhaven/props/dh_spirit_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ql_lantern_post",
+   "name": "Lantern Post",
+   "sprite": "assets/tiles/plaguelands/props/ql_lantern_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_bog_lantern_post",
+   "name": "Bog Lantern Post",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_bog_lantern_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pw_float_lantern",
+   "name": "Float Lantern",
+   "sprite": "assets/tiles/sea/props/pw_float_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ff_fallen_lantern",
+   "name": "Fallen Lantern",
+   "sprite": "assets/tiles/sky/props/ff_fallen_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_lantern_pillar",
+   "name": "Lantern Pillar",
+   "sprite": "assets/tiles/sky/props/sk_lantern_pillar.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_stone_lantern",
+   "name": "Stone Lantern",
+   "sprite": "assets/tiles/sky/props/sk_stone_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_dock_lantern",
+   "name": "Dock Lantern",
+   "sprite": "assets/tiles/stranglethorn/props/stv_dock_lantern.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_uc_lantern_post",
+   "name": "Lantern Post 2",
+   "sprite": "assets/tiles/undercity/props/uc_lantern_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_nb_lily_cattails",
+   "name": "Lily Cattails",
+   "sprite": "assets/tiles/barrens/props/nb_lily_cattails.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_glow_lilies",
+   "name": "Glow Lilies",
+   "sprite": "assets/tiles/caelora/props/cs_glow_lilies.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_lily_cluster",
+   "name": "Lily Cluster",
+   "sprite": "assets/tiles/moonglade/props/mg_lily_cluster.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_moon_lilies",
+   "name": "Moon Lilies",
+   "sprite": "assets/tiles/moonglade/props/mg_moon_lilies.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_sky_lilies",
+   "name": "Sky Lilies",
+   "sprite": "assets/tiles/sky/props/sk_sky_lilies.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_sun_lilies",
+   "name": "Sun Lilies",
+   "sprite": "assets/tiles/sky/props/sk_sun_lilies.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_lily_pads",
+   "name": "Lily Pads",
+   "sprite": "assets/tiles/stranglethorn/props/stv_lily_pads.png",
+   "height": 1,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_log_pile",
+   "name": "Log Pile",
+   "sprite": "assets/tiles/ashenvale/props/ash_log_pile.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fallen_log",
+   "name": "Fallen Log",
+   "sprite": "assets/tiles/ashenvale/props/fallen_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_autumn_log",
+   "name": "Autumn Log",
+   "sprite": "assets/tiles/azshara/props/az_autumn_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_gold_log_stack",
+   "name": "Gold Log Stack",
+   "sprite": "assets/tiles/caelora/props/cs_gold_log_stack.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_log_sledge",
+   "name": "Log Sledge",
+   "sprite": "assets/tiles/caelora/props/cs_log_sledge.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_red_log",
+   "name": "Red Log",
+   "sprite": "assets/tiles/dawnhaven/props/dh_red_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_fungus_log",
+   "name": "Fungus Log",
+   "sprite": "assets/tiles/deadwind/props/dw_fungus_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_nurse_log",
+   "name": "Nurse Log",
+   "sprite": "assets/tiles/feralas/props/fe_nurse_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_mossy_log",
+   "name": "Mossy Log",
+   "sprite": "assets/tiles/moonglade/props/mg_mossy_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_log_deck",
+   "name": "Log Deck",
+   "sprite": "assets/tiles/stonetalon/props/st_log_deck.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_log_redwood",
+   "name": "Log Redwood",
+   "sprite": "assets/tiles/stonetalon/props/st_log_redwood.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_log_sled",
+   "name": "Log Sled",
+   "sprite": "assets/tiles/stonetalon/props/st_log_sled.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_logged_stump",
+   "name": "Logged Stump",
+   "sprite": "assets/tiles/stonetalon/props/st_logged_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_st_nurse_log",
+   "name": "Nurse Log 2",
+   "sprite": "assets/tiles/stonetalon/props/st_nurse_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_bleached_log",
+   "name": "Bleached Log",
+   "sprite": "assets/tiles/stranglethorn/props/stv_bleached_log.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_log_mossy",
+   "name": "Log Mossy",
+   "sprite": "assets/tiles/stranglethorn/props/stv_log_mossy.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_glow_mushroom_ring",
+   "name": "Glow Mushroom Ring",
+   "sprite": "assets/tiles/ashenvale/props/ash_glow_mushroom_ring.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_glow_mushrooms",
+   "name": "Glow Mushrooms",
+   "sprite": "assets/tiles/ashenvale/props/ash_glow_mushrooms.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_glow_mushrooms",
+   "name": "Glow Mushrooms 2",
+   "sprite": "assets/tiles/caelora/props/cs_glow_mushrooms.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_giant_mushrooms",
+   "name": "Giant Mushrooms",
+   "sprite": "assets/tiles/feralas/props/fe_giant_mushrooms.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_glow_mushroom_ring",
+   "name": "Glow Mushroom Ring 2",
+   "sprite": "assets/tiles/moonglade/props/mg_glow_mushroom_ring.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_silver_mushrooms",
+   "name": "Silver Mushrooms",
+   "sprite": "assets/tiles/moonglade/props/mg_silver_mushrooms.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_mushroom_ring",
+   "name": "Mushroom Ring",
+   "sprite": "assets/tiles/stranglethorn/props/stv_mushroom_ring.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_pale_mushrooms",
+   "name": "Pale Mushrooms",
+   "sprite": "assets/tiles/worldtree/props/wt_pale_mushrooms.png",
+   "height": 1.5,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_measuring_post",
+   "name": "Measuring Post",
+   "sprite": "assets/tiles/caelora/props/cs_measuring_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_spirit_post",
+   "name": "Spirit Post",
+   "sprite": "assets/tiles/caelora/props/cs_spirit_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_mooring_post",
+   "name": "Mooring Post",
+   "sprite": "assets/tiles/dawnhaven/props/dh_mooring_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_kf_mooring_post",
+   "name": "Mooring Post 2",
+   "sprite": "assets/tiles/sea/props/kf_mooring_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_lk_tether_post",
+   "name": "Tether Post",
+   "sprite": "assets/tiles/sky/props/lk_tether_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_lk_wind_chime_post",
+   "name": "Wind Chime Post",
+   "sprite": "assets/tiles/sky/props/lk_wind_chime_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_anchor_post",
+   "name": "Anchor Post",
+   "sprite": "assets/tiles/southern_needles/props/sn_anchor_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_barnacle_post",
+   "name": "Barnacle Post",
+   "sprite": "assets/tiles/stranglethorn/props/stv_barnacle_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_palisade_post",
+   "name": "Palisade Post",
+   "sprite": "assets/tiles/stranglethorn/props/stv_palisade_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_rope_post",
+   "name": "Rope Post",
+   "sprite": "assets/tiles/worldtree/props/wt_rope_post.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_reeds",
+   "name": "Reeds",
+   "sprite": "assets/tiles/feralas/props/fe_reeds.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_bog_reeds_cluster",
+   "name": "Reeds Cluster",
+   "sprite": "assets/tiles/haunted_forest/props/bog_reeds_cluster.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_reed_bed",
+   "name": "Reed Bed",
+   "sprite": "assets/tiles/moonglade/props/mg_reed_bed.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_reed_clump",
+   "name": "Reed Clump",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_reed_clump.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_pool_reeds",
+   "name": "Pool Reeds",
+   "sprite": "assets/tiles/worldtree/props/wt_pool_reeds.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rock_outcrop_large",
+   "name": "Outcrop Large",
+   "sprite": "assets/tiles/ashenvale/props/rock_outcrop_large.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rock_outcrop_small",
+   "name": "Outcrop Small",
+   "sprite": "assets/tiles/ashenvale/props/rock_outcrop_small.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mountain_rock",
+   "name": "Mountain Rock",
+   "sprite": "assets/tiles/barrens/props/mountain_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_rock_outcrop",
+   "name": "Outcrop",
+   "sprite": "assets/tiles/barrens/props/rock_outcrop.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_fern_rocks",
+   "name": "Fern Rocks",
+   "sprite": "assets/tiles/feralas/props/fe_fern_rocks.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_trading_rock_tauren",
+   "name": "Trading Rock Tauren",
+   "sprite": "assets/tiles/market/props/trading_rock_tauren.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_rock_outcrop",
+   "name": "Rock Outcrop",
+   "sprite": "assets/tiles/moonglade/props/mg_rock_outcrop.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_na_nurse_rock",
+   "name": "Nurse Rock",
+   "sprite": "assets/tiles/mulgore/props/na_nurse_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sea_barnacle_rock",
+   "name": "Barnacle Rock",
+   "sprite": "assets/tiles/sea/props/sea_barnacle_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ff_sinking_rock",
+   "name": "Sinking Rock",
+   "sprite": "assets/tiles/sky/props/ff_sinking_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_float_rock",
+   "name": "Float Rock",
+   "sprite": "assets/tiles/sky/props/sk_float_rock.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_rock_pillar",
+   "name": "Rock Pillar",
+   "sprite": "assets/tiles/sky/props/sk_rock_pillar.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_rock_arch",
+   "name": "Rock Arch",
+   "sprite": "assets/tiles/southern_needles/props/sn_rock_arch.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_rock_spire",
+   "name": "Rock Spire",
+   "sprite": "assets/tiles/southern_needles/props/sn_rock_spire.png",
+   "height": 2.2,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_glow_shrooms",
+   "name": "Glow Shrooms",
+   "sprite": "assets/tiles/azshara/props/az_glow_shrooms.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_shroom_canopy",
+   "name": "Shroom Canopy",
+   "sprite": "assets/tiles/underdark/props/ud_shroom_canopy.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_shroom_cluster_blue",
+   "name": "Shroom Cluster Blue",
+   "sprite": "assets/tiles/underdark/props/ud_shroom_cluster_blue.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_shroom_small",
+   "name": "Shroom Small",
+   "sprite": "assets/tiles/underdark/props/ud_shroom_small.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_shroom_squat_ochre",
+   "name": "Shroom Squat Ochre",
+   "sprite": "assets/tiles/underdark/props/ud_shroom_squat_ochre.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_shroom_tall_violet",
+   "name": "Shroom Tall Violet",
+   "sprite": "assets/tiles/underdark/props/ud_shroom_tall_violet.png",
+   "height": 2,
+   "solid": 0.3,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_inn_sign",
+   "name": "Inn Sign",
+   "sprite": "assets/tiles/ashenvale/props/ash_inn_sign.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_ash_signal_horn",
+   "name": "Signal Horn",
+   "sprite": "assets/tiles/ashenvale/props/ash_signal_horn.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_ash_signpost",
+   "name": "Signpost",
+   "sprite": "assets/tiles/ashenvale/props/ash_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_br_signpost",
+   "name": "Signpost 2",
+   "sprite": "assets/tiles/barrens/props/br_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_cs_broken_signal",
+   "name": "Broken Signal",
+   "sprite": "assets/tiles/caelora/props/cs_broken_signal.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_cs_inn_signpost",
+   "name": "Inn Signpost",
+   "sprite": "assets/tiles/caelora/props/cs_inn_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_cs_signpost",
+   "name": "Signpost 3",
+   "sprite": "assets/tiles/caelora/props/cs_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_dw_rotted_signpost",
+   "name": "Rotted Signpost",
+   "sprite": "assets/tiles/deadwind/props/dw_rotted_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_ek_signpost",
+   "name": "Signpost 4",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_signpost.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_sf_signboard",
+   "name": "Signboard",
+   "sprite": "assets/tiles/shimmering_flats/props/sf_signboard.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_stv_dock_signboard",
+   "name": "Dock Signboard",
+   "sprite": "assets/tiles/stranglethorn/props/stv_dock_signboard.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_stv_shore_sign",
+   "name": "Shore Sign",
+   "sprite": "assets/tiles/stranglethorn/props/stv_shore_sign.png",
+   "height": 2,
+   "solid": 0.2,
+   "tab": "street",
+   "style": null,
+   "mirror": false
+  },
+  {
+   "id": "p_ash_market_stall",
+   "name": "Market Stall",
+   "sprite": "assets/tiles/ashenvale/props/ash_market_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_nightsaber_stall",
+   "name": "Nightsaber Stall",
+   "sprite": "assets/tiles/ashenvale/props/ash_nightsaber_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_crystal_stall",
+   "name": "Crystal Stall",
+   "sprite": "assets/tiles/caelora/props/cs_crystal_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_fruit_stall",
+   "name": "Fruit Stall",
+   "sprite": "assets/tiles/caelora/props/cs_fruit_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_herb_stall",
+   "name": "Herb Stall",
+   "sprite": "assets/tiles/caelora/props/cs_herb_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_silk_stall",
+   "name": "Silk Stall",
+   "sprite": "assets/tiles/caelora/props/cs_silk_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_stall_arcane",
+   "name": "Stall Arcane",
+   "sprite": "assets/tiles/dawnhaven/props/dh_stall_arcane.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_stall_cloth",
+   "name": "Stall Cloth",
+   "sprite": "assets/tiles/dawnhaven/props/dh_stall_cloth.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_stall_fish",
+   "name": "Stall Fish",
+   "sprite": "assets/tiles/dawnhaven/props/dh_stall_fish.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_stall_fruit",
+   "name": "Stall Fruit",
+   "sprite": "assets/tiles/dawnhaven/props/dh_stall_fruit.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_market_stall_small",
+   "name": "Market Stall Small",
+   "sprite": "assets/tiles/market/props/market_stall_small.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_quartermaster_stall",
+   "name": "Quartermaster Stall",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_quartermaster_stall.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_elf_statue_head",
+   "name": "Elf Statue Head",
+   "sprite": "assets/tiles/ashenvale/props/ash_elf_statue_head.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_elune_statue",
+   "name": "Elune Statue",
+   "sprite": "assets/tiles/ashenvale/props/ash_elune_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_barnacle_statue",
+   "name": "Barnacle Statue",
+   "sprite": "assets/tiles/azshara/props/az_barnacle_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_az_noble_statue",
+   "name": "Noble Statue",
+   "sprite": "assets/tiles/azshara/props/az_noble_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_guardian_statue",
+   "name": "Guardian Statue",
+   "sprite": "assets/tiles/caelora/props/cs_guardian_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_magister_lens_statue",
+   "name": "Magister Lens Statue",
+   "sprite": "assets/tiles/caelora/props/cs_magister_lens_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_scholar_statue",
+   "name": "Scholar Statue",
+   "sprite": "assets/tiles/caelora/props/cs_scholar_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_founder_statue",
+   "name": "Founder Statue",
+   "sprite": "assets/tiles/dawnhaven/props/dh_founder_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_angel_statue",
+   "name": "Angel Statue",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_angel_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ab_knight_statue",
+   "name": "Knight Statue",
+   "sprite": "assets/tiles/sky/props/ab_knight_statue.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ud_statue_armless",
+   "name": "Statue Armless",
+   "sprite": "assets/tiles/underdark/props/ud_statue_armless.png",
+   "height": 3.5,
+   "solid": 0.3,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_hollow_stump_door",
+   "name": "Hollow Stump Door",
+   "sprite": "assets/tiles/ashenvale/props/ash_hollow_stump_door.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_asp_aspen_stump",
+   "name": "Aspen Stump",
+   "sprite": "assets/tiles/aspen/props/asp_aspen_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_rot_stump",
+   "name": "Rot Stump",
+   "sprite": "assets/tiles/caelora/props/cs_rot_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_shelf_stump",
+   "name": "Shelf Stump",
+   "sprite": "assets/tiles/feralas/props/fe_shelf_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_mg_owl_stump",
+   "name": "Owl Stump",
+   "sprite": "assets/tiles/moonglade/props/mg_owl_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_pl_clock_stump",
+   "name": "Clock Stump",
+   "sprite": "assets/tiles/plaguelands/props/pl_clock_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ps_bog_oak_stump",
+   "name": "Bog Oak Stump",
+   "sprite": "assets/tiles/plaguelands_secrets/props/ps_bog_oak_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_stump_fungus",
+   "name": "Stump Fungus",
+   "sprite": "assets/tiles/stranglethorn/props/stv_stump_fungus.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_lightning_stump",
+   "name": "Lightning Stump",
+   "sprite": "assets/tiles/worldtree/props/wt_lightning_stump.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_canopy_tree_cluster",
+   "name": "Canopy Tree Cluster",
+   "sprite": "assets/tiles/ashenvale/props/canopy_tree_cluster.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_large_canopy_tree",
+   "name": "Large Canopy Tree",
+   "sprite": "assets/tiles/ashenvale/props/large_canopy_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_medium_canopy_tree",
+   "name": "Medium Canopy Tree",
+   "sprite": "assets/tiles/ashenvale/props/medium_canopy_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_acacia_tree",
+   "name": "Acacia Tree",
+   "sprite": "assets/tiles/barrens/props/acacia_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dh_autumn_tree",
+   "name": "Autumn Tree",
+   "sprite": "assets/tiles/dawnhaven/props/dh_autumn_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dc_black_coral_tree",
+   "name": "Black Coral Tree",
+   "sprite": "assets/tiles/sea/props/dc_black_coral_tree.png",
+   "height": 7,
+   "solid": 0.15,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_br_hitching_trough",
+   "name": "Hitching Trough",
+   "sprite": "assets/tiles/barrens/props/br_hitching_trough.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_stone_trough",
+   "name": "Stone Trough",
+   "sprite": "assets/tiles/caelora/props/cs_stone_trough.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_na_dry_trough",
+   "name": "Dry Trough",
+   "sprite": "assets/tiles/mulgore/props/na_dry_trough.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sn_water_trough",
+   "name": "Water Trough",
+   "sprite": "assets/tiles/southern_needles/props/sn_water_trough.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_stv_trough",
+   "name": "Trough",
+   "sprite": "assets/tiles/stranglethorn/props/stv_trough.png",
+   "height": 1.2,
+   "solid": 0.6,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_black_vine",
+   "name": "Black Vine",
+   "sprite": "assets/tiles/caelora/props/cs_black_vine.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_vine_giant",
+   "name": "Vine Giant",
+   "sprite": "assets/tiles/feralas/props/fe_vine_giant.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_vine_tangle",
+   "name": "Vine Tangle",
+   "sprite": "assets/tiles/feralas/props/fe_vine_tangle.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cen_vines",
+   "name": "Vines",
+   "sprite": "assets/tiles/shimmering_flats/props/cen_vines.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sk_vine_column",
+   "name": "Vine Column",
+   "sprite": "assets/tiles/sky/props/sk_vine_column.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_wt_vine_curtain",
+   "name": "Vine Curtain",
+   "sprite": "assets/tiles/worldtree/props/wt_vine_curtain.png",
+   "height": 2,
+   "solid": 0.0,
+   "tab": "nature",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ash_moon_well",
+   "name": "Moon Well",
+   "sprite": "assets/tiles/ashenvale/props/ash_moon_well.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_moonwell_altar",
+   "name": "Moonwell Altar",
+   "sprite": "assets/tiles/ashenvale/props/moonwell_altar.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_field_wellstone",
+   "name": "Field Wellstone",
+   "sprite": "assets/tiles/caelora/props/cs_field_wellstone.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_wellstone_bright",
+   "name": "Wellstone Bright",
+   "sprite": "assets/tiles/caelora/props/cs_wellstone_bright.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_wellstone_cracked",
+   "name": "Wellstone Cracked",
+   "sprite": "assets/tiles/caelora/props/cs_wellstone_cracked.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_wellstone_dim",
+   "name": "Wellstone Dim",
+   "sprite": "assets/tiles/caelora/props/cs_wellstone_dim.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_cs_wellstone_heart",
+   "name": "Wellstone Heart",
+   "sprite": "assets/tiles/caelora/props/cs_wellstone_heart.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_dw_black_well",
+   "name": "Black Well",
+   "sprite": "assets/tiles/deadwind/props/dw_black_well.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_ek_farm_well",
+   "name": "Farm Well",
+   "sprite": "assets/tiles/eastern_kingdoms/props/ek_farm_well.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fw_purified_moonwell",
+   "name": "Purified Moonwell",
+   "sprite": "assets/tiles/felwood/props/fw_purified_moonwell.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_na_old_well",
+   "name": "Old Well",
+   "sprite": "assets/tiles/mulgore/props/na_old_well.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_sg_wellhead",
+   "name": "Wellhead",
+   "sprite": "assets/tiles/searing_gorge/props/sg_wellhead.png",
+   "height": 3,
+   "solid": 0.4,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  },
+  {
+   "id": "p_fe_woodpile",
+   "name": "Woodpile",
+   "sprite": "assets/tiles/feralas/props/fe_woodpile.png",
+   "height": 1.5,
+   "solid": 0.5,
+   "tab": "street",
+   "style": null,
+   "mirror": true
+  }
+ ]
+}
