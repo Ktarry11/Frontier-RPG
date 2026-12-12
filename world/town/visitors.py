@@ -173,6 +173,8 @@ def envoy_pay(clock, state=None):
     day = int(float(clock) // 24)
     if fid is not None:
         t.envoy_last = fid
+        if fid not in t.envoys_seen:
+            t.envoys_seen.append(fid)          # their banner is now in build mode (world/town/catalog.BANNERS)
     if fid is None or getattr(t, "envoy_day", -1) == day:
         return None
     t.envoy_day = day
@@ -272,7 +274,11 @@ def news(clock, state=None):
         if getattr(t, "envoy_week", -1) == week:
             return None
         t.envoy_week = week
-        return f"An envoy from {_mid(_faction_name(fid))} has come to visit, and they'll be in town for the next two days."
+        line = f"An envoy from {_mid(_faction_name(fid))} has come to visit, and they'll be in town for the next two days."
+        from world.town.catalog import get
+        if fid not in t.envoys_seen and get(f"banner_{fid}") is not None:
+            line += " They've brought their banner as a gift, and you'll find it under Trophies in build mode."
+        return line
     return None
 
 
