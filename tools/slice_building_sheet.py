@@ -239,6 +239,50 @@ _set("mulgore_warcamp", 6, 4, "assets/buildings", """
     mw_siege_engine_frame mw_engineer_bench mw_rift_instruments mw_sandbag_wall mw_argent_altar mw_letter_bedroll
     mw_shrouded_bier mw_mourning_totem mw_eclipse_brazier mw_risen_pyre mw_sunreach_portal_unlit mw_sunreach_portal_lit""")
 
+#: TOWN INTERIORS (claude/town_interiors_art_prompts.md, Kyle 12 Dec 2026: "Bigger building bigger space. Free build
+#: for our homes"): six furniture sheets IP1 to IP6, and the two wall kits IW1 and IW2 (back wall x3, side wall top,
+#: front wall top, doorway per style row; the floors IF1 are seamless and go through tools/slice_town_roads.py if1)
+_set("town_ip1", 6, 5, "assets/props/interiors", """
+    ip_bed_single ip_bed_double ip_bed_canopy ip_bed_bunk ip_bed_fur ip_hammock
+    ip_table_round ip_table_dining ip_table_kitchen ip_chair ip_armchair ip_settee
+    ip_stool ip_bench ip_wardrobe ip_drawers ip_chest ip_nightstand
+    ip_fireplace ip_cook_hearth ip_dresser ip_washstand ip_bathtub ip_desk
+    ip_bookcase ip_pantry ip_rug_round ip_rug_long ip_plant ip_candelabra""")
+_set("town_ip2", 6, 5, "assets/props/interiors", """
+    ip_bar_left ip_bar_mid ip_bar_right ip_back_bar ip_keg_rack ip_tap
+    ip_tavern_table ip_bar_stool ip_trestle ip_booth ip_card_table ip_dice_barrel
+    ip_great_hearth ip_bard_stage ip_lute_stand ip_notice_board ip_lantern_post ip_coat_rack
+    ip_inn_desk ip_guest_bed ip_guest_wash ip_trunk ip_stairs_up ip_stairs_down
+    ip_barrel_stack ip_crates_sacks ip_boar_head ip_antlers ip_chandelier ip_spittoon""")
+_set("town_ip3", 6, 5, "assets/props/interiors", """
+    ip_shop_counter ip_display_case ip_goods_shelf ip_goods_barrel ip_grain_sacks ip_spice_table
+    ip_weapon_rack ip_armour_stand ip_shield_wall ip_tailor_dummy ip_cloth_bolts ip_sewing_table
+    ip_potion_shelf ip_herb_rack ip_apothecary ip_book_stall ip_map_table ip_mail_wall
+    ip_teller ip_vault_door ip_strongbox ip_gold_table ip_ledger ip_deposit_chest
+    ip_feed_trough ip_saddle_stand ip_barber_chair ip_cot ip_healer_cabinet ip_school_desk""")
+_set("town_ip4", 6, 5, "assets/props/interiors", """
+    ip_forge ip_anvil ip_grindstone ip_alchemy_table ip_cauldron ip_herb_press
+    ip_loom ip_spinning_wheel ip_tanning_frame ip_leather_bench ip_carpenter_bench ip_lathe
+    ip_engineer_bench ip_contraption ip_jeweller_bench ip_gem_display ip_enchant_table ip_enchant_crystal
+    ip_rune_altar ip_rune_stones ip_cook_range ip_butcher_block ip_smoke_rack ip_fishing_gear
+    ip_skinning_table ip_pelt_rack ip_ore_cart ip_smelter ip_woodpile ip_potting_bench""")
+_set("town_ip5", 6, 5, "assets/props/interiors", """
+    ip_dragon_skull ip_weapon_mount ip_armour_display ip_trophy_cabinet ip_pelt_rug ip_mounted_fish
+    ip_bank_chest ip_wardrobe_grand ip_arrow_barrel ip_jar_shelf ip_crates ip_chest_small
+    ip_reading_nook ip_rocking_chair ip_footstool ip_tea_table ip_chess_table ip_music_box
+    ip_sconce_stand ip_hanging_plant ip_vase ip_crystal_lamp ip_brazier ip_window_box
+    ip_painting ip_statue ip_globe ip_tapestry ip_shard_case ip_pet_basket""")
+_set("town_ip6", 6, 5, "assets/props/interiors", " ".join(
+    f"ip_{s}_{p}" for s in ("adobe", "stilted", "frost", "orcish", "elven")
+    for p in ("bed", "table", "chair", "wardrobe", "hearth", "rug")))
+_set("town_iw1", 6, 6, "assets/tiles/frontier_town/interiors", " ".join(
+    f"wall_{s}_{p}" for s in ("timber", "stone", "adobe", "stilted", "frost", "orcish")
+    for p in ("back", "window", "beam", "side", "front", "door")))
+_set("town_iw2", 6, 6, "assets/tiles/frontier_town/interiors", " ".join(
+    f"wall_{s}_{p}" for s in ("elven", "unmapped", "tavern", "hall", "shop", "shrine")
+    for p in ("back", "window", "beam", "side", "front", "door")))
+
+
 def _md_names(doc, sheet_key):
     """A prompt doc's slice table for one sheet, row by row (the doc and the slicer can't drift)."""
     text = (ROOT / doc).read_text(encoding="utf-8")
@@ -656,7 +700,7 @@ def _soft_key(rgb, alpha):
 
 #: sheets drawn so tightly that even two pixels of dilation welds one row's base to the next row's finial (FB1's
 #: banners, 12 Dec 2026): label them as drawn, and let loose tassels rejoin by cell instead
-DILATE = {"town_fb1": 0}
+DILATE = {"town_fb1": 0, "town_iw1": 0, "town_iw2": 0}
 
 
 def slice_sheet(which, sheet_path, out_dir=None, preview=None):
