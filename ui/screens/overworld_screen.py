@@ -1347,17 +1347,11 @@ class OverworldScreen(BaseScreen):
             self.tab_rects[action] = rect
             y += self.tab_h + self.tab_gap
 
-        # Teleport sits apart from the main action stack (a gap below, its own colour): it is
-        # a convenience for getting around, not a screen. No hotkey, on purpose.
-        y += self.tab_gap
-        teleport_rect = pygame.Rect(self.tab_column_x, y, self.tab_w, self.tab_h)
-        self.renderer.draw_button(screen, teleport_rect, "Teleport", color=(70, 50, 110))
-        self.tab_rects["teleport"] = teleport_rect
-
-        # TEST BUTTON (Kyle): +5 levels for the whole party, so every zone can be
-        # play-tested without grinding. Flip DEBUG_LEVEL_BUTTON off before release.
+        # TEST BUTTON (Kyle): the Testing menu, which holds teleporting too (Kyle, 12 Dec 2026: "combine our
+        # testing menu... we have testing and teleport"; the old Teleport button's town list is its Travel tab).
+        # Flip DEBUG_LEVEL_BUTTON off before release.
         if DEBUG_LEVEL_BUTTON:
-            y += self.tab_h + self.tab_gap
+            y += self.tab_gap
             test_rect = pygame.Rect(self.tab_column_x, y, self.tab_w, self.tab_h)
             # the Testing menu (Kyle, 14 Nov 2026): travel, recruits, gold and levels,
             # professions, materials. +5 levels lives on in its Gold & Levels tab.
