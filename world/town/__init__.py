@@ -191,7 +191,11 @@ def tick(zone_manager=None, wallet=None):
         _prod.collect(works.now(), w)
     from world.town.intro import refresh_quests
     refresh_quests()
-    if said:
+    from world.town.events import decor as _decor
+    up = tuple(_decor(t))
+    decor_changed = up != getattr(t, "_decor_up", ())
+    t._decor_up = up
+    if said or decor_changed:
         t.news = (list(getattr(t, "news", [])) + said)[-8:]
         if zone_manager is None:
             try:

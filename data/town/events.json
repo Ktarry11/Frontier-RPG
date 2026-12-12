@@ -1,0 +1,392 @@
+{
+  "_about": "The town's calendar (world/town/events.py; Kyle, 12 Dec 2026: seasons of 30 market days, with a few events in each). Every season opens with its big festival on day 1 and has two smaller events on days 11 and 21. 'day' counts from 0 within the season. 'place' is where settlers gather that evening: 'square' (round the waystone, from 17:00) or 'inn' (their usual evening there). 'lines' are said by settlers at the gathering; 'game_lines' only once that event's mini-game exists. 'parcel' is what the town sends you by mail: 'gathered' kinds and (lo, hi) per settler, 'goods' true for a few town goods each (or a list of the goods to give), and 'dish' the best of these foods your level can eat, 'dish_n' of them. 'decor' goes up round the waystone for the day. 'merchant' brings the travelling merchant for the day.",
+  "events": {
+    "blossom_fair": {
+      "season": "spring",
+      "day": 0,
+      "big": true,
+      "place": "square",
+      "name": "the Blossom Fair",
+      "welcome": "It's the first evening of spring, and the town's throwing the Blossom Fair. Somebody's covered the waystone in flowers and somebody else has rolled a barrel up beside it, and both of them think they're in charge.",
+      "lines": [
+        "First warm night of the year, and half the town's already outside in short sleeves. The other half are inside judging them.",
+        "Somebody's tied ribbons on everything that stands still. Mabry stood still, and now he's wearing three and pretending he hasn't noticed.",
+        "Back home spring meant hay fever and a tax return. This is a big improvement on both.",
+        "I told myself I'd pace myself tonight. I told myself that an hour ago, and the barrel's half empty."
+      ],
+      "game_lines": [
+        "I've entered the footrace, which was a decision I made after my third cup. I'll be making a lot of decisions like that tonight.",
+        "Whoever wins the race gets the fair's ribbon and buys the next round. I think that's how they get people to lose on purpose."
+      ],
+      "gift": "Everybody brought something for the Blossom Fair, the way we do on the first evening of spring. There's honeyed fruit in there too, because it isn't a fair without it.",
+      "parcel": {
+        "goods": true,
+        "gathered": {
+          "herb": [
+            1,
+            2
+          ]
+        },
+        "dish": [
+          "honeyed_fruit"
+        ],
+        "dish_n": [
+          4,
+          6
+        ]
+      },
+      "decor": [
+        "p_cs_flower_arch",
+        "p_cs_flower_box",
+        "p_cs_fruit_stall",
+        "p_asp_wildflowers",
+        "p_cs_cider_barrel"
+      ],
+      "game": "race"
+    },
+    "paddys_crawl": {
+      "season": "spring",
+      "day": 10,
+      "big": false,
+      "place": "inn",
+      "name": "the Paddy's Day Crawl",
+      "welcome": "It's the Paddy's Day Crawl. The Irish in town have decided it's the seventeenth of March somewhere, so everybody's starting at the inn tonight and drinking their way round every place that'll pour them something.",
+      "lines": [
+        "Nobody can tell me what the date is back home, so the Irish have decided it's Paddy's Day, and I'm not going to argue with them.",
+        "The rule is one drink at every place in town that serves one. There aren't many, and I've been round twice.",
+        "Somebody's dyed the beer green with something from the herbalist. I've stopped asking what, and it's working.",
+        "Mabry's asked four people who Patrick was and got four different answers. He's decided he likes all of them.",
+        "I'm not Irish, but tonight everybody's Irish, and tomorrow everybody's going to regret it.",
+        "If you see somebody asleep against the well, leave them there. That's tradition now, apparently."
+      ],
+      "gift": "Somebody left a hangover breakfast on your step with a note that just says drink some water. It's good advice, and they clearly didn't take it.",
+      "parcel": {
+        "dish": [
+          "bread_and_cheese",
+          "roasted_meat"
+        ],
+        "dish_n": [
+          2,
+          3
+        ]
+      },
+      "decor": [
+        "p_cs_cider_barrel",
+        "p_barrel_group",
+        "p_stv_barrel_stack"
+      ]
+    },
+    "carnaval": {
+      "season": "spring",
+      "day": 20,
+      "big": false,
+      "place": "square",
+      "name": "Carnaval",
+      "welcome": "It's Carnaval in town tonight. The Brazilians in town have dragged out every drum they could find, and the square round the waystone is going to be loud, crowded and full of feathers until well after midnight.",
+      "lines": [
+        "I have no idea what I'm doing and I've been dancing for two hours. I'm told that's the point.",
+        "Somebody handed me a drum and told me to keep up. I haven't kept up once, and nobody's noticed.",
+        "There are more feathers on me than on most birds. I'm going to be finding them for a week.",
+        "Back home I watched this on television every year and said I'd go one day. It turns out one day was here.",
+        "The rule is you dance with whoever's next to you. I've danced with half the town and a goat.",
+        "Mabry tried to samba and threw his back out, and then he kept going anyway. I've never respected him more."
+      ],
+      "decor": [
+        "p_cs_flower_arch",
+        "p_ql_lantern_post",
+        "p_barrel_group"
+      ]
+    },
+    "midsummer_bonfire": {
+      "season": "summer",
+      "day": 0,
+      "big": true,
+      "place": "square",
+      "name": "the Midsummer Bonfire",
+      "welcome": "It's the first evening of summer, and the town's lighting the Midsummer Bonfire by the waystone. Nobody's going to bed before sunrise, and the barrels have been rolled out to make sure of it.",
+      "lines": [
+        "The bonfire's taller than the inn this year. Somebody should probably say something, and it won't be me.",
+        "Throw something on the fire for the year you've had. I threw on a letter from my ex, and it burned beautifully.",
+        "Somebody's brought out a fiddle and somebody else has brought out a drum, and they've been fighting about the tempo for an hour.",
+        "It's the shortest night of the year, so we're not wasting it. I'll sleep in the autumn."
+      ],
+      "game_lines": [
+        "I've put a mark on the archery butt so I know where I'm aiming. Three drinks in, there are two butts and I'm hitting neither.",
+        "There's a prize for the best shot at the butts tonight, and a second prize for whoever doesn't hit a spectator."
+      ],
+      "gift": "Everybody brought something to the bonfire, the way we do on the first evening of summer. There's roast meat in there too, straight off the fire.",
+      "parcel": {
+        "goods": true,
+        "gathered": {
+          "meat": [
+            1,
+            2
+          ]
+        },
+        "dish": [
+          "roasted_meat",
+          "high_table_feast"
+        ],
+        "dish_n": [
+          4,
+          6
+        ]
+      },
+      "decor": [
+        "p_ql_lantern_post",
+        "p_cs_cider_barrel",
+        "p_barrel_group",
+        "p_dh_bench",
+        "p_ql_lantern_post"
+      ],
+      "game": "archery"
+    },
+    "fishing_derby": {
+      "season": "summer",
+      "day": 10,
+      "big": false,
+      "place": "square",
+      "name": "the Fishing Derby",
+      "welcome": "It's the Fishing Derby. Everybody's been out on the water since first light with a rod, a flask and no intention of being sober for the weigh-in at the waystone this evening.",
+      "lines": [
+        "I caught one this big, and then it got away, and now it was this big. That's how fishing works, and that's how lying works.",
+        "I've been out since four and I've caught a boot, a cold and a mild sunburn. It's the best day I've had in months.",
+        "Somebody's using bread for bait and somebody else says that's cheating. They've been arguing about it for three beers.",
+        "The secret is patience. The second secret is a flask, and the third is never telling anybody your spot.",
+        "I've weighed my fish three times, and it gets a little heavier every time I tell the story.",
+        "Whatever we caught, we're cooking it at the inn tonight. The ones who caught nothing are buying."
+      ],
+      "gift": "We saved you some of the derby's catch, cleaned and ready. The biggest one isn't in there, because nobody would let it out of their sight.",
+      "parcel": {
+        "gathered": {
+          "fish": [
+            1,
+            3
+          ]
+        }
+      },
+      "decor": [
+        "p_dh_mooring_post",
+        "p_barrel_group",
+        "p_dh_stall_fish"
+      ]
+    },
+    "karaoke_night": {
+      "season": "summer",
+      "day": 20,
+      "big": false,
+      "place": "inn",
+      "name": "Karaoke Night",
+      "welcome": "It's Karaoke Night at the inn. There's no machine and nobody knows all the words, so everybody's singing whatever they remember from home, badly, at volume.",
+      "lines": [
+        "Somebody's doing a power ballad from home with no music and total commitment. I'm crying, and I'm not sure it's laughing.",
+        "I knew every word of this song for twenty years and I've forgotten the second verse. I'm making it up, and nobody's noticed.",
+        "The locals think every song from home is a war chant. To be fair, the way we're singing them, they might be right.",
+        "I've got a song picked out, and I need two more drinks before I'm brave enough, possibly three.",
+        "Somebody did a duet with themselves, both parts, two different voices. It was the best thing I've seen all year.",
+        "Mabry asked what a boy band was. Five of us tried to explain it, and now he wants to start one."
+      ]
+    },
+    "harvest_feast": {
+      "season": "autumn",
+      "day": 0,
+      "big": true,
+      "place": "square",
+      "name": "the Harvest Feast",
+      "welcome": "Autumn's in, and the town's laying the Harvest Feast round the waystone tonight. Everybody's bringing something to the long table, and everybody's leaving it a belt notch looser.",
+      "lines": [
+        "The long table's out and it's still not long enough. Somebody's already sitting on a barrel, and the barrel's losing.",
+        "Everybody brought something they caught or cooked or stole. It's not much on its own, and it's a feast all together.",
+        "This is the night you say thank you for the year. I'm saying it now, before I've had too much to drink to mean it.",
+        "Back home this was the one dinner a year everybody fought at. Nobody here's fighting yet, but there's a lot of evening left."
+      ],
+      "game_lines": [
+        "I've been made a judge for the cooking contest. I've been training for this my whole life, mostly by eating and complaining.",
+        "The cooking contest starts in an hour, and it's getting vicious. I've seen grown adults hiding spices down their shirts."
+      ],
+      "gift": "Everybody brought something to the Harvest Feast, the way we do on the first evening of autumn. There's a good hot dish in there too, from the long table.",
+      "parcel": {
+        "goods": true,
+        "gathered": {
+          "herb": [
+            1,
+            2
+          ]
+        },
+        "dish": [
+          "roasted_meat",
+          "spiced_stew",
+          "high_table_feast"
+        ],
+        "dish_n": [
+          4,
+          6
+        ]
+      },
+      "decor": [
+        "p_cs_hay_cart",
+        "p_cs_haystack",
+        "p_cs_bakery_cart",
+        "p_ek_haystack",
+        "p_cs_cider_barrel"
+      ],
+      "game": "cooking"
+    },
+    "brewfest": {
+      "season": "autumn",
+      "day": 10,
+      "big": false,
+      "place": "square",
+      "name": "Brewfest",
+      "welcome": "It's Brewfest, which the Germans in town insist is Oktoberfest. The brewers have tapped everything they've got, a trader's come in to sell to the crowd, and the steins round the waystone are bigger than anybody's sense.",
+      "lines": [
+        "I asked for a small beer and got a bucket with a handle. I'm not complaining, I'm just reporting.",
+        "Somebody's teaching the locals a drinking song in German. Nobody speaks German, and it's going beautifully.",
+        "The rule is you stand on the bench to toast. Three people have fallen off the bench, and the rule stands.",
+        "Back home I'd have paid a fortune for one of these and stood in a tent with ten thousand strangers. This is better.",
+        "I can't feel my face, and the pretzels are excellent. Those two facts might be related.",
+        "Mabry's had two steins and he's explaining the history of the valley to a fence post. The fence post is a good listener."
+      ],
+      "gift": "Somebody saved you some food from the benches to soak up whatever you drank. You'll thank them tomorrow.",
+      "parcel": {
+        "dish": [
+          "bread_and_cheese",
+          "roasted_meat",
+          "spiced_stew"
+        ],
+        "dish_n": [
+          3,
+          5
+        ]
+      },
+      "merchant": true,
+      "decor": [
+        "p_cs_cider_barrel",
+        "p_barrel_group",
+        "p_stv_barrel_stack",
+        "p_dh_bench"
+      ]
+    },
+    "night_of_masks": {
+      "season": "autumn",
+      "day": 20,
+      "big": false,
+      "place": "square",
+      "name": "the Night of Masks",
+      "welcome": "It's the Night of Masks, which is Halloween if you're from home and a mystery if you're from here. Everybody's in a mask or a costume round the waystone after dark, and nobody's allowed to say who's under which.",
+      "lines": [
+        "I'm not telling you who I am. You'll guess, you'll be wrong, and I'll never let you forget it.",
+        "I made my costume out of an old sack and two buttons. I'm either a ghost or a potato, depending on the light.",
+        "Somebody's dressed as Mabry, and the real Mabry's dressed as a tree. I've had to sit down.",
+        "The rule is anybody in a mask can say one true thing and nobody holds it against them. Three people have confessed to stealing my cheese.",
+        "Back home this was the night the dead came to visit. Here the dead actually do, so I'm leaving a light on and a drink out.",
+        "The locals keep asking what we're meant to be. I've been a vampire, a nun and a tax auditor tonight, and the auditor scared them most."
+      ],
+      "decor": [
+        "p_dh_spirit_lantern",
+        "p_cs_branch_lantern"
+      ]
+    },
+    "lantern_night": {
+      "season": "winter",
+      "day": 0,
+      "big": true,
+      "place": "square",
+      "name": "Lantern Night",
+      "welcome": "It's the first evening of winter, and it's Lantern Night. Lanterns are going up all over town, the cider's mulled and hot, and everybody's gathering at the waystone from the early evening.",
+      "lines": [
+        "Every lantern's for somebody who isn't here. I've lit three, and I'm still deciding whether the fourth one's earned it.",
+        "It's the longest stretch of dark in the year, so we light it up and stay out in it. The hot cider helps more than the lanterns.",
+        "My hands are freezing and I don't care. Look at the town, it looks like the sky came down for a drink.",
+        "Back home I'd be stuck indoors in front of a screen right now. I don't miss it, and I'll deny I said that tomorrow."
+      ],
+      "game_lines": [
+        "Somebody's hidden lanterns all over town. I found one in the well bucket and another in my boot, and I'd like to know who's been in my boot.",
+        "Find every hidden lantern before the night's out and the whole town buys you a drink. I've found two, so you're behind."
+      ],
+      "gift": "Everybody brought something for Lantern Night, the way we do on the first evening of winter. There's a hot dish in there too, to keep the cold out.",
+      "parcel": {
+        "goods": true,
+        "gathered": {
+          "herb": [
+            1,
+            2
+          ]
+        },
+        "dish": [
+          "bread_and_cheese",
+          "spiced_stew",
+          "high_table_feast"
+        ],
+        "dish_n": [
+          4,
+          6
+        ]
+      },
+      "decor": [
+        "p_ash_moon_lantern",
+        "p_cs_crystal_lantern",
+        "p_dh_spirit_lantern",
+        "p_ql_lantern_post",
+        "p_cs_branch_lantern"
+      ],
+      "game": "lanterns"
+    },
+    "conjurers_night": {
+      "season": "winter",
+      "day": 10,
+      "big": false,
+      "place": "square",
+      "name": "Conjurers' Night",
+      "welcome": "It's Conjurers' Night. The town's casters are putting on a magic show by the waystone, the kind people did back home with cards and mirrors, except here the magic's real and there's a healer standing by.",
+      "lines": [
+        "Back home a magician pulled a rabbit out of a hat. Tonight somebody pulled a fire elemental out of a bucket, and the front row's still smoking.",
+        "The disappearing act worked perfectly. Unfortunately nobody knows where he's disappeared to, so the show's on hold.",
+        "I volunteered from the audience, which was a mistake. I can still taste colours.",
+        "The locals don't understand why we're clapping. They think we should be screaming, and honestly, they've got a point.",
+        "Somebody did a card trick with no magic at all, just sleight of hand, and the mages are furious. It's the best act of the night.",
+        "Mabry's been turned into a sheep twice tonight, and he's asked for a third go. He says the grass is very good."
+      ],
+      "decor": [
+        "p_cs_crystal_lantern",
+        "p_ash_moon_lantern",
+        "p_cs_cut_crystal_lantern"
+      ]
+    },
+    "new_years_eve": {
+      "season": "winter",
+      "day": 20,
+      "big": false,
+      "place": "square",
+      "name": "New Year's Eve",
+      "welcome": "It's New Year's Eve, near enough, by everybody's best guess at a calendar from home. There's a countdown at the waystone at midnight, and everybody's making resolutions they won't keep.",
+      "lines": [
+        "My resolution is to drink less, starting tomorrow. Tonight's grandfathered in.",
+        "Nobody knows exactly when midnight is here, so we're counting down when the barrel runs out. It's a very fair system.",
+        "Somebody asked who I'm kissing at midnight. I said whoever's standing closest, and three people took a step back.",
+        "Back home I'd be on a sofa watching fireworks on a screen. Here I'm watching Mabry light a firework he made himself, from twenty paces back.",
+        "A year ago I didn't know any of these people. Now I'd lie for most of them, and I'd help a couple of them hide a body.",
+        "Everybody's singing Auld Lang Syne, and nobody knows the second verse. Nobody has ever known the second verse."
+      ],
+      "gift": "These turned up on your step after midnight with a note that says happy new year. Nobody's owning up to which of us sent what.",
+      "parcel": {
+        "goods": true,
+        "gathered": {
+          "herb": [
+            1,
+            2
+          ],
+          "ore": [
+            1,
+            2
+          ]
+        }
+      },
+      "decor": [
+        "p_ql_lantern_post",
+        "p_cs_branch_lantern",
+        "p_barrel_group"
+      ]
+    }
+  }
+}

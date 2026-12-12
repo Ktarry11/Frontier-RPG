@@ -81,6 +81,11 @@ def here(clock, state=None):
         return None
     week, day = week_of(clock)
     if day < WEEK - STAY:
+        # the Hearthfire Market brings the merchant in out of the cold for the day (world/town/events.py)
+        from world.town.events import today
+        got = today(clock, t)
+        if got and got[1].get("merchant"):
+            return merchant_for(week)
         return None
     return merchant_for(week)
 

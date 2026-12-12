@@ -1,4 +1,5 @@
-"""Rank-up celebrations (claude/unmapped_town_design.md, 3.7: festivals, "rank-up celebrations").
+"""Rank-up celebrations and the evening of every town event (claude/unmapped_town_design.md, 3.7: festivals,
+"rank-up celebrations"; the calendar of events is world/town/events.py).
 
 When the town reaches a new rank (world/town/rank.settle), it throws a party that evening. Every settler who's at
 home in town spends the evening of that market day (FROM until midnight) gathered round the waystone instead of
@@ -62,6 +63,10 @@ def on(at, state=None):
     f = t.festival
     if not f or f.get("day") is None:
         return False
+    if f.get("event"):
+        from world.town.events import get as _event
+        if (_event(f["event"]) or {}).get("place") != "square":
+            return False                   # an evening at the inn: settlers are there anyway (world/town/events.py)
     day, hour = divmod(float(at), 24.0)
     return int(day) == int(f["day"]) and hour >= FROM
 
@@ -72,33 +77,85 @@ GOODS = ("town_timber", "town_stone", "town_cloth", "town_iron")
 
 
 def gifts(clock, party, mail, rng=None):
-    """Once a party's started, send its gifts (one parcel from everyone). Returns what was sent, or None."""
+    """Once a party or an event has started, send its gifts (one parcel from everyone). Returns what was sent, or None.
+    An event sends what its 'parcel' says (data/town/events.json), and some send nothing."""
     import random
     t = get_town()
     f = t.festival
-    if mail is None or not f or f.get("gifted") or not on(clock, t) or not t.settlers:
+    if mail is None or not f or f.get("gifted") or not t.settlers:
+        return None
+    day, hour = divmod(float(clock), 24.0)
+    if f.get("day") is None or int(day) != int(f["day"]) or hour < FROM:
         return None
     from world.town.errands import _pick_gathered, _parcel
     from world.mail import Letter
     rng = rng or random.Random()
     hero = getattr(party, "player", None) or (getattr(party, "members", None) or [None])[0]
     level = int(getattr(hero, "level", 25) or 25)
-    got = {}
-    for _rid in sorted(t.settlers):
-        g = rng.choice(GOODS)
-        got[g] = got.get(g, 0) + rng.randint(*GIFT["goods"])
-        pick = _pick_gathered(rng.choice(("herb", "ore")), level, rng.randint(*GIFT["gathered"]), rng)
-        if pick:
-            got[pick[0]] = got.get(pick[0], 0) + pick[1]
-    if f.get("season"):
-        body = (f"Everybody brought something for the first evening of {f['season']}, the way we always do. "
-                f"It's all in here, from every one of us.")
+    if f.get("event"):
+        from world.town.events import get as _event
+        e = _event(f["event"]) or {}
+        spec = e.get("parcel")
+        if not spec:
+            f["gifted"] = True
+            return None
+        body = e.get("gift") or "Everybody brought something, and it's all in here."
     else:
-        from world.town.rank import name
-        body = (f"Everybody brought something to the party, the way you do when a town's done well. "
-                f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
-                f"{name(f['rank']).lower()}.")
-    mail.deliver(Letter("Your settlers", "From everyone at the party", body=body, goods=_parcel(got),
-                        kind="parcel", sent_at=clock))
+        spec = {"goods": True, "gathered": {"herb": list(GIFT["gathered"]), "ore": list(GIFT["gathered"])},
+                "one_gathered": True}
+        if f.get("rank"):
+            from world.town.rank import name
+            body = (f"Everybody brought something to the party, the way you do when a town's done well. "
+                    f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
+                    f"{name(f['rank']).lower()}.")
+        else:                              # a season's festival planned by an older save
+            body = "Everybody brought something for the first evening of the season. It's all in here, from every one of us."
+    got = {}
+    goods = spec.get("goods")
+    kinds = dict(spec.get("gathered") or {})
+    for _rid in sorted(t.settlers):
+        if goods:
+            g = rng.choice(list(goods) if isinstance(goods, list) else GOODS)
+            got[g] = got.get(g, 0) + rng.randint(*GIFT["goods"])
+        picks = [rng.choice(sorted(kinds))] if spec.get("one_gathered") and kinds else sorted(kinds)
+        for kind in picks:
+            pick = _pick_gathered(kind, level, rng.randint(*kinds[kind]), rng)
+            if pick:
+                got[pick[0]] = got.get(pick[0], 0) + pick[1]
+    parcel = _parcel(got)
+    dish = _dish(spec, level, rng)
+    if dish is not None:
+        from world.market import goods as G
+        parcel.append(G.pack(dish))
+        got[dish.consumable_id] = dish.quantity
+    if not parcel:
+        f["gifted"] = True
+        return None
+    mail.deliver(Letter("Your settlers", "From everyone at the party" if not f.get("event") else
+                        f"From everyone at {_title(f)}", body=body, goods=parcel, kind="parcel", sent_at=clock))
     f["gifted"] = True
     return got
+
+
+def _title(f):
+    from world.town.events import get as _event
+    return (_event(f.get("event")) or {}).get("name", "the party")
+
+
+def _dish(spec, level, rng):
+    """The best of the event's dishes your level can eat, as a stack, or None."""
+    ids = spec.get("dish") or []
+    if not ids:
+        return None
+    from entities.consumable_manager import get_consumable_manager
+    cm = get_consumable_manager()
+    best = None
+    for cid in ids:
+        c = cm.get_consumable(cid, 1)
+        if c is not None and int(getattr(c, "required_level", 1) or 1) <= level:
+            if best is None or c.required_level >= best.required_level:
+                best = c
+    if best is None:
+        return None
+    best.quantity = rng.randint(*(spec.get("dish_n") or [4, 6]))
+    return best

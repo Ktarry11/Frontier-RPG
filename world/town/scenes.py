@@ -57,13 +57,18 @@ def tick(dt, in_town, state=None, rng=None):
     groups = gatherings(None, t)
     if not groups:
         return None
+    import random
+    r = rng or random
+    # TODAY'S EVENT (world/town/events.py): in the evening, somebody at the gathering says one of its lines, half the
+    # time, before anybody gets on with their own conversations
+    said = _event_line(groups, t, r)
+    if said:
+        return said
     # THE FIVE IN TOWN: with the lock open and all four gathered in one place of an evening, their own story scenes
     # and small chats play there, at most once a market day (world/group_dynamics.py _the_five; world/five_lock.py)
     got = _five_evening(groups, t)
     if got:
         return got
-    import random
-    r = rng or random
     uid = r.choice(sorted(groups))
     ids = [i for i in groups[uid] if i in rel.traits]
     if len(ids) < 2:
@@ -94,4 +99,37 @@ def _five_evening(groups, t):
             if gd._the_five(ids, "rest", force=True):
                 _STATE["five_day"] = day
                 return uid
+    return None
+
+
+def _event_line(groups, t, r):
+    """Half the time on an event's evening, a settler at its gathering says one of its lines (never the same one twice
+    in a day). Returns the place uid it was said at, or None."""
+    from world.town import events
+    from world.town.works import now
+    got = events.today(None, t)
+    if not got or now() % 24 < 17 or r.random() >= 0.5:
+        return None
+    eid, e = got
+    from world.town.festival import square
+    from world.town.settlers import place_of
+    want_inn = e.get("place") == "inn"
+    for uid, ids in sorted(groups.items()):
+        rec, _why = place_of(ids[0], None, t)
+        at_square = rec is not None and rec is square()
+        if want_inn == at_square:
+            continue
+        day = int(now() // 24)
+        if _STATE.get("event_day") != day:
+            _STATE["event_day"], _STATE["event_said"] = day, set()
+        pool = [ln for ln in events.lines(eid) if ln not in _STATE["event_said"]]
+        if not pool:
+            return None
+        line = r.choice(pool)
+        rid = r.choice(sorted(ids))
+        _STATE["event_said"].add(line)
+        from world.banter_manager import get_banter_manager
+        from world.bond_manager import get_bond_manager
+        get_banter_manager().say(rid, get_bond_manager().name_of(rid), f"\"{line}\"")
+        return uid
     return None
