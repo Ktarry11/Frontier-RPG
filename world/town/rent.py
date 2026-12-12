@@ -18,11 +18,13 @@ def due(level, state=None):
     """Copper owed for one market day."""
     from world.town.rank import rank
     t = state or get_town()
-    if not t.founded or not t.settlers:
+    if not t.founded or not (t.settlers or t.folk):
         return 0
     from world.town.happiness import town_share
+    from world.town.townsfolk import FOLK_RENT
     level = max(1, int(level or 1))
-    owed = int(round(level * (PER_SETTLER * town_share(t) + PER_RANK * rank(t))))
+    share = town_share(t) if t.settlers else 0
+    owed = int(round(level * (PER_SETTLER * share + PER_RANK * rank(t) * bool(t.settlers) + FOLK_RENT * len(t.folk))))
     return min(owed, level * CAP_PER_LEVEL)
 
 
@@ -47,5 +49,5 @@ def collect(clock, wallet, level, state=None):
     owed = due(level, t)
     if owed:
         wallet.party.add_currency(owed)
-        t.news = (list(t.news) + [f"Your settlers paid {money(owed)} in rent."])[-8:]
+        t.news = (list(t.news) + [f"Your town paid {money(owed)} in rent."])[-8:]
     return owed

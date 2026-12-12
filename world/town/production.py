@@ -98,7 +98,8 @@ def made(state=None, have=None):
     `have(good)` says what's in your stores; without it, every processor is assumed to have all it can use (the
     overview's "up to" figure). Raw goods made today can be worked the same day."""
     t = state or get_town()
-    worked = set(jobs(t).values())
+    from world.town.townsfolk import jobs as folk_jobs
+    worked = set(jobs(t).values()) | set(folk_jobs(t).values())     # townsfolk work too (world/town/townsfolk.py)
     out, used = {}, {}
     for rec in workplaces(t):
         k = _kind(rec)

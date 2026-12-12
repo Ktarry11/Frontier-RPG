@@ -362,6 +362,7 @@ def findings():
     bad += _settlers()
     bad += _blueprints()
     bad += _roads()
+    bad += _townsfolk()
     return bad
 
 
@@ -451,6 +452,120 @@ def _roads():
             if edge.max() > 60:
                 bad.append("a road's edge is a hard line, not a soft one")
     town.reset_town()
+    return bad
+
+
+def _townsfolk():
+    """Townsfolk who move in (world/town/townsfolk.py): written properly, come when there's a home and a job, work
+    the job, pay a little rent, and move on when a recruit needs the home."""
+    import re
+    from world import town
+    from world.town import townsfolk as F, settlers as S, rent as Rn, production as Pr
+    from world.town.state import TownState
+    from world.town.catalog import BUILDINGS, kind_of
+    from world.bond_manager import get_bond_manager
+    bad = []
+    kinds = {kind_of(i) for i in BUILDINGS}
+    bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|flies|fly|"
+                      r"locusts?|caterpillars?|butterfl\w*|maggots?|fleas?|swarm\w*)\b", re.I)
+    if "kids" in F.data():
+        bad.append("townsfolk still have children's lines (Kyle: no kids)")
+    for trade, tr in F.trades().items():
+        missing = [k for k in tr["works"] if k not in kinds]
+        if missing:
+            bad.append(f"the {trade} works buildings that don't exist: {missing}")
+        if len(tr.get("lines") or []) != 3 or not tr.get("looking"):
+            bad.append(f"the {trade} doesn't have a looking-round line and three lines")
+        text = " ".join([tr.get("looking", "")] + list(tr.get("lines") or []))
+        low = text.lower()
+        if "\u2014" in text or "\u2013" in text or " - " in text:
+            bad.append(f"the {trade}'s lines have a dash")
+        if bugs.search(text):
+            bad.append(f"the {trade}'s lines have insects in them")
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
+        if hits:
+            bad.append(f"the {trade}'s lines use embargoed words: {hits}")
+        short = [x for x in re.split(r"(?<=[.!?])\s+", text) if x and len(x.split()) <= 2]
+        if short:
+            bad.append(f"the {trade}'s lines have one- or two-word sentences: {short[:2]}")
+
+    import world.town.rank as _RkM
+    import world.town.works as _Wk
+    real_rank, real_now = _RkM.rank, _Wk.now
+    clock = {"t": 24.0 * 4 + 10}                       # day 4 of week 0, the calling day
+    try:
+        _RkM.rank = lambda s=None: 3
+        _Wk.now = lambda: clock["t"]
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+
+        def put(item, x, y):
+            r = {"uid": t._next_uid, "item": item, "x": x, "y": y, "rot": 0, "mirror": False}
+            t._next_uid += 1
+            t.placed.append(r)
+            return r
+        if F.tick(clock["t"], t):
+            bad.append("a townsperson came with no home and no work to give them")
+        t.folk_day = -1
+        bakery = put("bakery", -8, 4)
+        cabin = put("cabin", 6, 4)
+        said = F.tick(clock["t"], t)
+        c = F.calling(4, t)
+        if not said or c is None or c["trade"] != "baker":
+            bad.append(f"no baker came to look round with an empty cabin and an idle bakery: {said}")
+        elif not any(p["npc_id"] == "town_folk_caller" for p in F.people()):
+            bad.append("the townsperson looking round isn't standing anywhere")
+        clock["t"] = 24.0 * 5 + 1
+        moved = F.tick(clock["t"], t)
+        if len(t.folk) != 1 or t.folk[0]["home"] != cabin["uid"] or not moved:
+            bad.append("a townsperson didn't move in the day after looking round")
+        elif not S.lived_in(cabin["uid"], t) or S.free_home(t) is not None:
+            bad.append("a townsperson's home still counts as empty")
+        else:
+            fid = t.folk[0]["id"]
+            if F.jobs(t).get(fid) != bakery["uid"]:
+                bad.append("the new baker isn't working the bakery")
+            clock["t"] = 24.0 * 5 + 10
+            me = next((p for p in F.people() if p["npc_id"] == f"town_folk_{fid}"), None)
+            from world.town.town_map import to_map
+            bx, by = to_map(bakery["x"], bakery["y"])
+            if me is None or abs(me["x"] - bx) > 4 or abs(me["y"] - by) > 3:
+                bad.append("the baker isn't at the bakery in working hours")
+            clock["t"] = 24.0 * 5 + 20
+            me = next((p for p in F.people() if p["npc_id"] == f"town_folk_{fid}"), None)
+            if me is None or (me["x"], me["y"]) != to_map(*S.door(cabin)):
+                bad.append("the baker isn't on their doorstep in the evening")
+            if Rn.due(40, t) != 40 * F.FOLK_RENT:
+                bad.append(f"townsfolk rent is wrong: {Rn.due(40, t)}")
+            from world.town.chimneys import smokes
+            if not smokes(cabin, 21, t) or smokes(cabin, 11, t):
+                bad.append("a townsperson's home doesn't smoke when they're in, or smokes when they're at work")
+            farm = put("farm_timber", -14, 12)
+            t.folk.append({"id": 99, "trade": "farmer", "surname": "Hatch", "adult": {"name": "Cora", "gender": "female",
+                                                                                      "look": 0}, "home": cabin["uid"]})
+            if Pr.made(t)[0].get("town_flax") != round(Pr.RAW["farm"]["town_flax"] * Pr.WORKED):
+                bad.append("a farm worked by a townsperson doesn't make more")
+            t.folk.pop()
+            t.placed.remove(farm)
+            saved = t.to_dict()
+            t2 = TownState()
+            t2.load_dict(saved)
+            if t2.folk != t.folk:
+                bad.append("townsfolk didn't survive a save")
+            # a recruit needs the home: the townsperson moves on
+            bm = get_bond_manager()
+            rid = next(r for r in S.lines() if bm.get(r) is not None)
+            b = bm.get(rid)
+            keep = b.stage
+            b.stage = 3
+            moved_in, _ = S.offer(rid)
+            b.stage = keep
+            if not moved_in or t.folk or t.settlers[rid]["home"] != cabin["uid"]:
+                bad.append("a recruit couldn't move in by having the townsperson move on")
+    finally:
+        _RkM.rank, _Wk.now = real_rank, real_now
+        town.reset_town()
     return bad
 
 
