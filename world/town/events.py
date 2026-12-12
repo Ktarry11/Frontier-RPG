@@ -21,8 +21,9 @@ year. But the holiday is the same each year ... until year 6 then it starts agai
 welcome, lines and gift note are year 1, and its 'years' hold years 2 to 7 (Kyle pushed it to seven, with fuller years). A year is 120 market days
 (four seasons), so year 8 is year 1's text again (text()).
 
-Each festival's mini-game comes in its own module; until it exists, the lines that talk about it ('game_lines') stay
-quiet, so nobody mentions a race that isn't there.
+Each big festival has its game (world/town/games.py): the footrace, archery, the cooking contest and the lantern hunt.
+The lines that talk about a game ('game_lines') only play once it's in GAMES, so nobody mentions a race that isn't
+there.
 """
 import json
 from pathlib import Path
@@ -33,8 +34,8 @@ SMALL_MOOD = 3
 #: where the day's decor stands, round the waystone (world tiles from it), nearest first; taken in order, skipping
 #: anything already standing there, any water and the ground in front of the stone
 DECOR_SPOTS = [(-3, -1), (3, -1), (-4, 2), (4, 2), (-2, 5), (2, 5), (-5, -1), (5, -1), (0, 6), (-5, 4), (5, 4)]
-#: mini-games that exist (the festival's 'game'); their lines only play once the game is in
-GAMES = set()
+#: mini-games that exist (the festival's 'game'); their lines only play once the game is in (world/town/games.py)
+GAMES = {"race", "archery", "cooking", "lanterns"}
 
 _DATA = None
 

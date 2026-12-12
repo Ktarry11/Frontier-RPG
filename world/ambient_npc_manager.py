@@ -68,6 +68,8 @@ class AmbientNPC:
         self.toggles_five = bool(data.get("toggles_five", False))
         #: A waystone to or from your town (world/town): "capital" in a great city, "home" in the town itself.
         self.town_waystone = data.get("town_waystone")
+        #: a festival game's station in your town (world/town/games.py): "race", "archery" or "cooking"
+        self.town_game = data.get("town_game")
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.
         self.plays_cutscene = data.get("plays_cutscene")

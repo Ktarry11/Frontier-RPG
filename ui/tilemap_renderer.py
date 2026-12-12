@@ -2,6 +2,7 @@
 Tilemap visualizer. Renders zones as textured grids (falling back to flat
 colors where no texture is mapped) with camera follow.
 """
+import math
 import os
 import pygame
 from world.tiles import get_tile_color
@@ -498,6 +499,117 @@ class TilemapRenderer:
                 screen.blit(art, art.get_rect(midbottom=(int(sx) + self.tile_size // 2,
                                                          int(sy) + self.tile_size + self.tile_size // 4)))
 
+    def _game_icon(self, path, size):
+        cache = self.__dict__.setdefault("_game_icons", {})
+        if (path, size) not in cache:
+            try:
+                img = pygame.image.load(path).convert_alpha()
+                cache[(path, size)] = pygame.transform.smoothscale(img, (size, size))
+            except Exception:          # noqa: BLE001
+                cache[(path, size)] = None
+        return cache[(path, size)]
+
+    def _lantern_art(self, ts):
+        cache = self.__dict__.setdefault("_game_icons", {})
+        key = ("lantern", ts)
+        if key not in cache:
+            from world.town import games as G
+            try:
+                img = pygame.image.load(G.LANTERN_ART).convert_alpha()
+                h = int(ts * 1.7)
+                cache[key] = pygame.transform.smoothscale(img, (max(1, int(img.get_width() * h / img.get_height())), h))
+            except Exception:          # noqa: BLE001
+                cache[key] = None
+        return cache[key]
+
+    def _lantern_glow(self, ts, strength):
+        """A radial glow, faint at the edge and only a wash in the middle."""
+        cache = self.__dict__.setdefault("_game_icons", {})
+        key = ("glow", ts, strength)
+        if key not in cache:
+            rad = int(ts * 1.6)
+            surf = pygame.Surface((rad * 2, rad * 2), pygame.SRCALPHA)
+            for r in range(rad, 0, -2):
+                f = 1.0 - r / rad
+                pygame.draw.circle(surf, (255, 205, 120, int(150 * strength * f ** 1.6)), (rad, rad), r)
+            cache[key] = surf
+        return cache[key]
+
+    def _draw_town_games(self, screen, camera, viewport_rect, tilemap):
+        from world.town import games as G
+        ts = self.tile_size
+        now = pygame.time.get_ticks() / 1000.0
+
+        def at(mx, my):
+            sx, sy = camera.world_to_screen(mx, my, ts)
+            return int(sx + viewport_rect.x), int(sy + viewport_rect.y)
+
+        # the station: its icon bobbing over the spot, like a quest mark
+        st = G.station()
+        if st:
+            sx, sy = at(st["x"], st["y"])
+            icon = self._game_icon(G.STATION_ICON[st["town_game"]], int(ts * 1.25))
+            if icon is not None and viewport_rect.collidepoint(sx, sy):
+                # a warm ring on the ground where you stand to play, and the game's mark bobbing over it
+                ring = pygame.Surface((ts * 2, ts), pygame.SRCALPHA)
+                pygame.draw.ellipse(ring, (255, 215, 120, 120 + int(50 * math.sin(now * 3))), ring.get_rect(), 3)
+                screen.blit(ring, (sx - ts // 2, sy + ts // 2))
+                bob = int(math.sin(now * 3) * 4)
+                if st["town_game"] == "race":
+                    # the start line: a chequered strip on the ground and a tall flag at its end
+                    sq = max(4, ts // 4)
+                    for i in range(8):
+                        for j in range(2):
+                            col = (235, 235, 230) if (i + j) % 2 == 0 else (30, 30, 34)
+                            pygame.draw.rect(screen, col, (sx - ts // 2 + i * sq, sy + ts - sq * 2 + j * sq, sq, sq))
+                    fx = sx - ts // 2 + 8 * sq
+                    pygame.draw.line(screen, (90, 70, 50), (fx, sy + ts), (fx, sy - ts), 3)
+                    wave = math.sin(now * 6) * 4
+                    pygame.draw.polygon(screen, (240, 80, 90), [(fx, sy - ts), (fx + ts * 0.8, sy - ts * 0.75 + wave),
+                                                                (fx, sy - ts * 0.45)])
+                else:
+                    screen.blit(icon, icon.get_rect(midbottom=(sx + ts // 2, sy + ts // 2 + bob)))
+        # the footrace: every ribbon still to run, the next one bright, and the start once they're done
+        v = G.race_view()
+        if v:
+            ribbons, nxt, start, _secs = v
+            marks = [(p, i == nxt) for i, p in enumerate(ribbons) if i >= nxt]
+            if nxt >= len(ribbons):
+                marks = [(start, True)]
+            for (mx, my), lit in marks:
+                sx, sy = at(mx, my)
+                if not viewport_rect.collidepoint(sx, sy):
+                    continue
+                cx, cy = sx + ts // 2, sy + ts // 2
+                pygame.draw.line(screen, (90, 70, 50), (cx, cy + ts // 2), (cx, cy - ts), 3)
+                wave = math.sin(now * 6 + mx) * 4
+                col = (240, 80, 90) if lit else (170, 120, 130)
+                pygame.draw.polygon(screen, col, [(cx, cy - ts), (cx + ts * 0.7, cy - ts * 0.8 + wave),
+                                                  (cx, cy - ts * 0.55)])
+                if lit:
+                    ring = pygame.Surface((ts * 2, ts * 2), pygame.SRCALPHA)
+                    pygame.draw.circle(ring, (255, 220, 120, 90 + int(40 * math.sin(now * 5))), (ts, ts), ts - 2, 3)
+                    screen.blit(ring, (cx - ts, cy - ts + ts // 3))
+        # the lantern hunt: a lantern's glow only shows when you're close; found ones stay lit where they were
+        lv = G.lanterns_view(tilemap)
+        if lv:
+            px, py = getattr(self, "_last_player_tile", (None, None))
+            art = self._lantern_art(ts)
+            for (mx, my), found in lv:
+                near = px is not None and abs(mx - px) <= G.LANTERN_SEEN and abs(my - py) <= G.LANTERN_SEEN
+                if not (found or near):
+                    continue
+                sx, sy = at(mx, my)
+                if not viewport_rect.collidepoint(sx, sy):
+                    continue
+                # a soft warm glow round the lantern, breathing a little while it's still to be found
+                strength = 0.55 if found else 0.8 + 0.2 * math.sin(now * 4 + mx)
+                glow = self._lantern_glow(ts, round(strength, 1))
+                cx, cy = sx + ts // 2, sy - ts // 4
+                screen.blit(glow, glow.get_rect(center=(cx, cy)))
+                if art is not None:
+                    screen.blit(art, art.get_rect(midbottom=(cx, sy + ts)))
+
     def _draw_chimney_smoke(self, screen, sx, sy, seed, dark, season_mul, season):
         """Soft grey puffs rising from a chimney top at (sx, sy) on screen, dimmed with the night and the season."""
         from world.town import chimneys as _ch
@@ -662,6 +774,7 @@ class TilemapRenderer:
                     "_default" boss icon rather than crashing if this is
                     ever omitted by a caller.
         """
+        self._last_player_tile = tuple(player_pos) if player_pos is not None else (None, None)
         if not camera or not viewport_rect:
             return
         
@@ -1035,6 +1148,11 @@ class TilemapRenderer:
         # RAIDERS waiting at the edge of your town (world/town/raids.py): the first wave stands where the fight starts
         if getattr(tilemap, "is_player_town", False):
             self._draw_town_raiders(screen, camera, viewport_rect, creature_manager)
+            # THE FESTIVAL GAMES (world/town/games.py): the station's mark, the footrace's ribbons, and lanterns close by
+            try:
+                self._draw_town_games(screen, camera, viewport_rect, tilemap)
+            except Exception:          # noqa: BLE001
+                pass
 
         # WEATHER (world/town/weather.py): your town's season (petals, seeds, leaves, snow, and what its meadows shed),
         # and a few zones of the wider world with their own, like Winterspring's snow

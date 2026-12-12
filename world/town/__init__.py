@@ -70,6 +70,10 @@ def home_npcs(state=None):
     from world.town.intro import mabry
     out.append(mabry(t))                   # the first settler (world/town/intro.py)
     out += mailboxes(t)
+    from world.town.games import station          # tonight's festival game, if there is one (world/town/games.py)
+    st = station(t)
+    if st:
+        out.append(st)
     return out
 
 

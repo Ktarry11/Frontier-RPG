@@ -378,6 +378,7 @@ def findings():
     bad += _five_town()
     bad += _town_mailbox()
     bad += _events()
+    bad += _games()
     return bad
 
 
@@ -1245,6 +1246,139 @@ def _town_mailbox():
         town.reset_town()
     return bad
 
+
+
+def _games():
+    """The festival games (world/town/games.py, ui/town_games.py): each on its festival's evening only, one go a year,
+    a place against the town's best, and a prize by mail for the first three."""
+    from world import town
+    from world.town import games as G, events as Ev, seasons as Se
+    from world.town.town_map import build, to_map
+    import world.town.works as _Wk
+    bad = []
+    real_now = _Wk.now
+
+    class _Mail:
+        def __init__(self): self.got = []
+        def deliver(self, letter): self.got.append(letter)
+    mail = _Mail()
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        for i in range(4):
+            t.place("cabin", -24 + i * 7, -8)
+        t.place("inn_timber", 12, 14)
+        t.festival = None
+        G.MAILBOX = mail
+        if Ev.GAMES != set(G.GAMES):
+            bad.append(f"the games in play aren't the four that were built: {Ev.GAMES}")
+        if not any(ln in Ev.lines("blossom_fair", 0) for ln in Ev.get("blossom_fair")["game_lines"]):
+            bad.append("the footrace exists but nobody at the Blossom Fair talks about it")
+        # THE FOOTRACE, at the Blossom Fair (spring's day 1 is market day 0)
+        Se.plan(8.0, t)
+        _Wk.now = lambda: 12.0
+        if G.game_tonight() is not None or G.station() is not None:
+            bad.append("the footrace is on before the evening")
+        _Wk.now = lambda: 19.0
+        if G.game_tonight() != "race":
+            bad.append(f"the footrace isn't on at the Blossom Fair's evening: {G.game_tonight()}")
+        st = G.station()
+        if not st or not any(r.get("town_game") == "race" for r in town.home_npcs(t)):
+            bad.append("there's no start line by the waystone for the footrace")
+        tm = build(t, _Wk.now())
+        stone = to_map(*t.waystone_at())
+        start = (stone[0], stone[1] + 2)
+        ribbons, par = G.race_course(tm, start, 0)
+        if len(ribbons) < 3 or par <= 0 or not all(tm.is_walkable(*p) for p in ribbons):
+            bad.append(f"the footrace course isn't a run you can make: {ribbons} {par}")
+        if "Get off your mount" not in G.start_race(tm, start, mounted=True):
+            bad.append("you could run the footrace on a mount")
+        G.start_race(tm, start)
+        if G.race_tick(0.1, (start[0] + 40, start[1]), False) is None or G.race_view() is not None:
+            bad.append("leaving town didn't call the race off")
+        G.start_race(tm, start)
+        said = None
+        for p in ribbons + [start]:
+            said = G.race_tick(par * 1.05 / (len(ribbons) + 1), p, True)
+        rec = G.record("race")
+        if not rec or rec.get("place") != 1 or "won the footrace" not in (said or ""):
+            bad.append(f"a fast run of the footrace didn't win it: {rec} {said!r}")
+        if len(mail.got) != 1 or not mail.got[0].copper:
+            bad.append("the footrace winner wasn't sent a prize")
+        if "already" not in G.start_race(tm, start):
+            bad.append("you could run the footrace twice in a year")
+        # ARCHERY at the Midsummer Bonfire (market day 30)
+        from ui.town_games import ArcheryGame, CookingGame
+        import pygame as _pg
+        Se.plan(24.0 * 30 + 8, t)
+        _Wk.now = lambda: 24.0 * 30 + 19
+        if G.game_tonight() != "archery" or not G.station():
+            bad.append("the butts aren't up at the Midsummer Bonfire")
+        if G.archery_score(0, 0) != 10 or G.archery_score(1.2, 0) != 0 or G.archery_score(0.35, 0) != 7:
+            bad.append("the target's rings don't score 10 in the middle down to nothing off it")
+        game = ArcheryGame(None)
+        space = _pg.event.Event(_pg.KEYDOWN, key=_pg.K_SPACE, mod=0, unicode=" ")
+        for _ in range(G.ARCHERY_ARROWS):
+            game.handle_event(space)
+            game.update(0.5)
+        rec = G.record("archery")
+        if game.result is None or not rec or not (0 <= rec["score"] <= 50) or len(game.shots) != G.ARCHERY_ARROWS:
+            bad.append(f"five arrows didn't make an archery result: {rec} {game.result!r}")
+        # THE COOKING CONTEST at the Harvest Feast (market day 60)
+        Se.plan(24.0 * 60 + 8, t)
+        _Wk.now = lambda: 24.0 * 60 + 19
+        from entities.consumable_manager import get_consumable_manager
+        dish = get_consumable_manager().get_consumable("roasted_meat", 2)
+        class _Hero:
+            level = 40
+            consumables = [dish] if dish is not None else []
+        hero = _Hero()
+        cook = CookingGame(None, hero)
+        if G.game_tonight() != "cooking" or not cook.choices:
+            bad.append("there's no cooking contest at the Harvest Feast, or your food isn't offered")
+        else:
+            cook.handle_event(_pg.event.Event(_pg.KEYDOWN, key=_pg.K_1, mod=0, unicode="1"))
+            if dish.quantity != 1:
+                bad.append("the judges didn't eat the dish you put forward")
+            for _ in G.COOK_STEPS:
+                cook.needle = 0.5
+                cook.pause = 0
+                cook.handle_event(space)
+            rec = G.record("cooking")
+            want = G.dish_points(dish, 40) + 10 * len(G.COOK_STEPS)
+            if not rec or rec["score"] != want or not cook.result:
+                bad.append(f"a perfect cook didn't score {want}: {rec}")
+        # THE LANTERN HUNT on Lantern Night (market day 90)
+        Se.plan(24.0 * 90 + 8, t)
+        _Wk.now = lambda: 24.0 * 90 + 19
+        tm = build(t, _Wk.now())
+        if G.game_tonight() != "lanterns" or G.station() is not None:
+            bad.append("the lantern hunt isn't on at Lantern Night, or it has a station it doesn't need")
+        spots = G.lanterns(tm)
+        if len(spots) < 6 or len(set(spots)) != len(spots) or not all(tm.is_walkable(*s) for s in spots):
+            bad.append(f"the lanterns aren't hidden where you can reach them: {spots}")
+        before = len(mail.got)
+        said = None
+        for s in spots:
+            said = G.lantern_tick(tm, s)
+        if "every lantern" not in (said or "") or len(mail.got) != before + 1:
+            bad.append(f"finding every lantern didn't finish the hunt with a prize: {said!r}")
+        if G.lantern_tick(tm, spots[0]) is not None:
+            bad.append("the lantern hunt kept going after every lantern was found")
+        # Carnaval has no game
+        Se.plan(24.0 * 20 + 8, t)
+        _Wk.now = lambda: 24.0 * 20 + 19
+        if G.game_tonight() is not None:
+            bad.append("Carnaval has a game it shouldn't")
+        if G.wins(t).get("race") != 1:
+            bad.append("the footrace win wasn't counted")
+    finally:
+        _Wk.now = real_now
+        G.MAILBOX = None
+        G._RUN["on"] = False
+        town.reset_town()
+    return bad
 
 def _events():
     """The town's calendar (world/town/events.py): three events a season on days 1, 11 and 21, each planned on its
