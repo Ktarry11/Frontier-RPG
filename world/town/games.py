@@ -7,7 +7,11 @@
   * ARCHERY at the Midsummer Bonfire. The butts stand by the waystone. Five arrows each, a sight that sways, and a
     wind that carries the arrow (ui/town_games.ArcheryGame).
   * the COOKING CONTEST at the Harvest Feast. The judges' table stands by the waystone. Pick a dish from your bags for
-    the judges to eat, then season, cook and plate it by timing (ui/town_games.CookingGame).
+    the judges to eat, then season, cook and plate it by timing (ui/town_games.CookingGame). A harder dish is worth
+    more and is harder to get right (dish_hardness; Kyle: "cooking is harder when we select a harder dish").
+
+Instructions stay short (Kyle: "we don't need to treat people like they eat paint"), and the town's best are good
+enough that winning takes a clean run (Kyle: "they don't need to be so easy").
   * the LANTERN HUNT on Lantern Night. Lanterns are hidden round your town, and you only see one's glow when you're
     close. Find them all before midnight.
 
@@ -29,9 +33,9 @@ GAMES = ("race", "archery", "cooking", "lanterns")
 STATION_SPOTS = [(-6, 2), (6, 2), (-6, 4), (6, 4), (-7, 0), (7, 0), (0, 8), (-3, 8), (3, 8)]
 STATION_NAMES = {"race": "Footrace Start", "archery": "The Butts", "cooking": "The Judges' Table"}
 STATION_GREET = {
-    "race": "The start line for the footrace. Step up and press Space to run the course.",
-    "archery": "The archery butts, set up for the night. Press Space to take your five arrows.",
-    "cooking": "The judges' table for the cooking contest. Press Space to put your dish forward.",
+    "race": "The footrace starts here.",
+    "archery": "The archery butts are set up for the night.",
+    "cooking": "The judges are waiting at their table.",
 }
 #: the station's floating mark (an existing icon), drawn above it like a quest mark
 STATION_ICON = {"race": "assets/icons/quest_items/qi_pennant.png", "archery": "assets/icons/coa/archery_master.png",
@@ -45,9 +49,9 @@ RIBBONS = 5
 RACE_REACH = (12, 28)
 TILE_SECONDS = 0.1
 #: the lantern hunt: how many, how far from the waystone (path tiles), and how close you see one's glow
-LANTERNS = 8
+LANTERNS = 10
 LANTERN_REACH = (6, 34)
-LANTERN_SEEN = 6
+LANTERN_SEEN = 4
 LANTERN_ART = "assets/tiles/plaguelands/props/ql_lantern_post.png"
 FALLBACK_NAMES = ["Mabry Thistlewood", "Old Wenna", "Tobias Reed", "Hester Crane", "Joss Hartley", "Pell Ambry"]
 
@@ -158,11 +162,11 @@ def entrants(game, day, state=None, n=ENTRANTS):
 
 def _rival_score(game, rng):
     if game == "race":
-        return round(rng.uniform(1.12, 1.75), 3)     # times the course's walking time
+        return round(rng.uniform(1.04, 1.45), 3)     # times the course's walking time
     if game == "archery":
-        return rng.randint(24, 44)                    # of 50
+        return rng.randint(30, 46)                    # of 50
     if game == "cooking":
-        return rng.randint(24, 43)                    # of 50
+        return rng.randint(28, 45)                    # of 50
     return 0
 
 
@@ -326,8 +330,7 @@ def start_race(tilemap, start, mounted=False):
     if len(ribbons) < 3:
         return "There isn't enough open ground in town for a course yet."
     _RUN.update(on=True, ribbons=ribbons, start=start, next=0, time=0.0, par=par)
-    return (f"You're off! Run through the {len(ribbons)} ribbons in order, then back to the start. "
-            f"The town's cheering.")
+    return f"You're off. Run the {len(ribbons)} ribbons in order and get back here."
 
 
 def race_tick(dt, player_tile, in_town, mounted=False):
@@ -437,10 +440,26 @@ def dishes(hero):
             if getattr(c, "consumable_type", None) == "food" and int(getattr(c, "quantity", 0) or 0) > 0]
 
 
-def dish_points(dish, level):
-    """Up to 20 for the dish itself: the closer it's made for your level, the better the judges think of it."""
+def dish_hardness(dish):
+    """0.1 to 1: how hard a dish is to get right, by the level it's made for (Kyle, 12 Dec 2026: "cooking is harder
+    when we select a harder dish"). A level-60 feast is as hard as it gets."""
     need = int(getattr(dish, "required_level", 1) or 1)
-    return max(4, min(20, 20 - max(0, int(level) - need) // 2))
+    return max(0.1, min(1.0, need / 60.0))
+
+
+def dish_points(dish, level=None):
+    """Up to 20 for the dish itself, by how hard it is: a simple dish done perfectly can't beat a hard one done well."""
+    return int(round(4 + 16 * dish_hardness(dish)))
+
+
+def cook_window(step, hardness):
+    """The bright window on a step's bar, as a share of it: narrower each step, and narrower for a harder dish."""
+    return COOK_STEPS[step][1] * (1.3 - 0.75 * hardness)
+
+
+def cook_speed(step, hardness):
+    """How fast the needle swings: faster each step, and faster for a harder dish."""
+    return (0.8 + 0.3 * step) * (0.8 + 0.9 * hardness)
 
 
 #: the three steps at the table: the window you're aiming for on the needle, narrower each time

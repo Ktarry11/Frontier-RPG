@@ -1,12 +1,13 @@
 """The festival games played at a table or the butts (world/town/games.py has the rules and the prizes).
 
-ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind. A green
-dot shows where the arrow will land, wind included (Kyle, 12 Dec 2026: the first instructions were "weird as shit"), so
-it's a game of timing: loose with Space or a click when the dot crosses the gold.
+ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind. The arrow
+under the target shows the wind, and reading it is the player's job (Kyle, 12 Dec 2026: "we don't need to treat
+people like they eat paint"). Space or a click shoots.
 
 CookingGame (the Harvest Feast): pick a dish from your bags, then three steps at the table, each a needle swinging
 across a bar. Stop it in the bright window: season it, cook it through, plate it. The window narrows each step.
-The judges eat the dish (one comes out of your bags) and say what they think.
+A harder dish (one made for a higher level) is worth more but has narrower windows and a faster needle (Kyle: "cooking
+is harder when we select a harder dish"). The judges eat the dish and say what they think.
 
 Both take the whole screen while they're up, like build mode, and return "exit" when you're done.
 """
@@ -95,8 +96,7 @@ class ArcheryGame:
     def render(self, screen):
         r = self.r
         box = _frame(r, screen, "Archery at the Midsummer Bonfire",
-                     "You get five arrows. The green dot shows where your arrow will land, with the wind already "
-                     "counted in. Press Space or click when the dot is over the gold.")
+                     "Five arrows, and mind the wind. Space or click to shoot.")
         cx, cy, rad = box.x + 280, box.y + 300, 190
         colours = [(240, 240, 235), (240, 240, 235), (40, 40, 44), (40, 40, 44), (70, 120, 210), (70, 120, 210),
                    (210, 70, 60), (210, 70, 60), (240, 210, 90), (240, 210, 90)]
@@ -113,10 +113,6 @@ class ArcheryGame:
             pygame.draw.circle(screen, (255, 255, 255), (px, py), 14, 2)
             pygame.draw.line(screen, (255, 255, 255), (px - 20, py), (px + 20, py), 1)
             pygame.draw.line(screen, (255, 255, 255), (px, py - 20), (px, py + 20), 1)
-            # where the arrow will land: the sight carried by this arrow's wind
-            lx, ly = int(cx + (sx + self.wind[0]) * rad), int(cy + (sy + self.wind[1]) * rad)
-            pygame.draw.circle(screen, (20, 20, 20), (lx, ly), 8)
-            pygame.draw.circle(screen, (90, 240, 120), (lx, ly), 6)
             # the wind, under the target
             wx, wy = box.x + 280, box.bottom - 40
             ex, ey = wx + self.wind[0] * 220, wy + self.wind[1] * 220 * 0.4
@@ -187,7 +183,7 @@ class CookingGame:
         stop = ((event.type == pygame.KEYDOWN and event.key in (pygame.K_SPACE, pygame.K_RETURN))
                 or (event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1))
         if stop and self.pause <= 0:
-            window = G.COOK_STEPS[self.step][1]
+            window = G.cook_window(self.step, G.dish_hardness(self.dish))
             self.points.append(G.cook_step_points(self.needle, window))
             self.step += 1
             self.pause = 0.6
@@ -214,14 +210,13 @@ class CookingGame:
         self.t += dt
         if self.pause > 0:
             self.pause -= dt
-        speed = 0.9 + 0.35 * self.step
+        speed = G.cook_speed(self.step, G.dish_hardness(self.dish)) if self.dish is not None else 1.0
         self.needle = 0.5 + 0.5 * math.sin(self.t * speed * math.pi)
 
     def render(self, screen):
         r = self.r
         box = _frame(r, screen, "The cooking contest at the Harvest Feast",
-                     "Put a dish in front of the judges, then season it, cook it through and plate it. Stop the "
-                     "needle in the bright window each time with Space or a click. The window gets narrower.")
+                     "A harder dish scores higher and is harder to get right. Space or click to stop the needle.")
         self.rects = []
         if self.dish is None:
             if not self.choices:
@@ -230,18 +225,22 @@ class CookingGame:
                 r.draw_text(screen, "Press Esc to go back to the party.", (box.x + 24, box.y + 150),
                             color=(180, 180, 185), size="small")
                 return
-            r.draw_text(screen, "Which dish goes before the judges? (It's eaten, so one comes out of your bags.)",
+            r.draw_text(screen, "Which dish goes before the judges? They'll eat it.",
                         (box.x + 24, box.y + 110), color=(236, 214, 158), size="small")
             for i, c in enumerate(self.choices):
                 rect = pygame.Rect(box.x + 24, box.y + 140 + i * 36, BOX_W - 48, 30)
                 r.draw_rect(screen, rect, (40, 40, 50))
                 r.draw_rect(screen, rect, (120, 110, 80), fill=False)
-                r.draw_text(screen, f"{i + 1}.  {c.name}  (level {getattr(c, 'required_level', 1)}, you have "
-                                    f"{c.quantity})", (rect.x + 10, rect.y + 6), color=(225, 220, 210), size="small")
+                hard = G.dish_hardness(c)
+                feel = "simple" if hard < 0.35 else ("tricky" if hard < 0.7 else "hard")
+                r.draw_text(screen, f"{i + 1}.  {c.name}  ({feel}, you have {c.quantity})", (rect.x + 10, rect.y + 6),
+                            color=(225, 220, 210), size="small")
                 self.rects.append((rect, c))
             return
         r.draw_text(screen, f"Your dish: {self.dish.name}", (box.x + 24, box.y + 110), color=(236, 214, 158))
-        for i, (name, window) in enumerate(G.COOK_STEPS):
+        hard = G.dish_hardness(self.dish)
+        for i, (name, _w) in enumerate(G.COOK_STEPS):
+            window = G.cook_window(i, hard)
             y = box.y + 160 + i * 90
             done = i < len(self.points)
             r.draw_text(screen, name + (f":  {self.points[i]} of 10" if done else ""), (box.x + 24, y),
