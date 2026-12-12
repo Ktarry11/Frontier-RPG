@@ -1,5 +1,5 @@
 {
-  "_about": "What each recruit says about moving into your town (world/town/settlers.py; claude/unmapped_town_design.md, section 4). A recruit can only move in once their lines are written here. 'ask_subject' and 'ask_body' are the letter a warm one sends you at Friend (warmth 1.0 or more); the rest wait to be asked. 'yes' is their answer when you offer, 'no_room' is what they say when there's no free cabin or house, 'move_in' is the first talk at their new home, 'home' rotates after that, and 'sworn_home' joins it at Sworn. Writing order (Kyle): the five first, then the male recruits, then the 31 female recruits.",
+  "_about": "What each recruit says about moving into your town (world/town/settlers.py; claude/unmapped_town_design.md, section 4). A recruit can only move in once their lines are written here. 'ask_subject' and 'ask_body' are the letter a warm one sends you at Friend (warmth 1.0 or more); the rest wait to be asked. 'yes' is their answer when you offer, 'no_room' is what they say when there's no free cabin or house, 'move_in' is the first talk at their new home, 'home' rotates after that, and 'sworn_home' joins it at Sworn. Writing order (Kyle): the five first, then the male recruits, then the 31 female recruits. 'errand_back' is the note in the parcel when they come home from an errand (world/town/errands.py): 'any' for most, with their own for 'clearing' and 'venture'.",
   "settlers": {
     "kourosh_mage": {
       "yes": "I'd already worked out the odds that you'd ask, and I'm pleased to say I was too pessimistic. I'll bring the notebooks and leave the crystals where they are. They don't travel well and neither do I, but I'll make an exception.",
@@ -10,7 +10,12 @@
         "The man with the pipe told me the valley wasn't here last winter. I asked him how sure he was, and he said completely, and then he offered me a rabbit. I'm still not sure which of those I believe more.",
         "Sit down, you're making the room look untidy. I've got tea and I've got a chair, and I can't offer you anything better than either of those."
       ],
-      "sworn_home": "I wrote my mother's name on the doorframe, small, down near the floor where you'd have to be looking for it. It isn't a figure and I'm not going to turn it into one. It's her name on a house she'd have called far too small for me, and she'd have been right."
+      "sworn_home": "I wrote my mother's name on the doorframe, small, down near the floor where you'd have to be looking for it. It isn't a figure and I'm not going to turn it into one. It's her name on a house she'd have called far too small for me, and she'd have been right.",
+      "errand_back": {
+        "any": "Everything's in the parcel, counted twice. I'd estimated I'd find a little less than this, so I'm in a good mood, and I'd like you to enjoy it with me.",
+        "clearing": "The stretch is clear. I kept a tally of what came down, and I won't bore you with it, except to say the stumps came out in almost exactly the order I'd predicted.",
+        "venture": "A week out there, and I've filled two notebooks with things I can't explain. The useful things are in the parcel. The rest I'll explain over tea, badly."
+      }
     },
     "kesten_the_catalogued": {
       "yes": "Yes, I'd like that. I'll need somewhere dry for the notebooks and somewhere quiet to copy them out, and I'd like a door that locks, though I don't think I'll use it. I've spent long enough sleeping where other people decided I'd sleep.",
@@ -21,7 +26,12 @@
         "I've counted the trees on the ridge from my window. Mabry says there were fewer last week, and I've decided to believe him and count them again on Friday.",
         "Come in if you like. Mind the stack by the door, it's dry now and I'd like it to stay that way."
       ],
-      "sworn_home": "I said her name out loud in this room last night, to nobody, to hear what it sounded like with my own walls round it. It sounded like it belonged here. I'm glad you built this place."
+      "sworn_home": "I said her name out loud in this room last night, to nobody, to hear what it sounded like with my own walls round it. It sounded like it belonged here. I'm glad you built this place.",
+      "errand_back": {
+        "any": "I've brought back what I found and written down where I found it, in case you want more. It's all in the parcel, wrapped against the damp.",
+        "clearing": "The stretch is clear now. I left one old stump at the edge because there was a bird's nest in it, and I hope you don't mind.",
+        "venture": "I was gone long enough that I started talking to myself, and it was quite good company. Everything's in the parcel, and I'm glad to be home."
+      }
     },
     "faris_shaman": {
       "ask_subject": "A place by the water?",
@@ -34,7 +44,12 @@
         "The water under the east side of town is running a little high. It's nothing to worry about yet, but I've told Mabry, and he looked at me as if I'd told him the sky was blue.",
         "I saw a kingfisher by the stream this morning, or something close enough that I'm calling it one. I stood there so long my tea went cold."
       ],
-      "sworn_home": "Haidar's letter is in the drawer by my bed, and I read it every night. When the boys come I'm going to take them down to the stream and teach them the names of the birds here, and we'll make up names for the ones we don't know."
+      "sworn_home": "Haidar's letter is in the drawer by my bed, and I read it every night. When the boys come I'm going to take them down to the stream and teach them the names of the birds here, and we'll make up names for the ones we don't know.",
+      "errand_back": {
+        "any": "Peace be with you, I'm home. I found good things and I've sent them on ahead, and I found a spring nobody's using, which I'll tell you about later.",
+        "clearing": "The ground's clear, and the water under it is sweet. Somebody should plant something there before the weeds get the same idea.",
+        "venture": "Seven days, my friend, and I thought about this town every night. Everything I found is in the parcel. I'm going to sit by my door for a while."
+      }
     },
     "tarek_templar": {
       "ask_subject": "The water at your place",
@@ -47,7 +62,12 @@
         "Mabry asked me what I did before. I told him water, and he said that's a good thing to have done. He didn't ask anything else, and I liked him a lot for that.",
         "There's soup on, and it's better than it looks. Sit down and have some before you go and do something dangerous."
       ],
-      "sworn_home": "I've put a stone by the well for Omar, with nothing written on it. I sit there in the evenings sometimes. It isn't sad, or it isn't only sad. It's a place where I'm allowed to think about him."
+      "sworn_home": "I've put a stone by the well for Omar, with nothing written on it. I sit there in the evenings sometimes. It isn't sad, or it isn't only sad. It's a place where I'm allowed to think about him.",
+      "errand_back": {
+        "any": "I'm back, and everything's in the parcel. I took the long way round to look at a stream, and before you ask, yes, I ate.",
+        "clearing": "It's clear, and it drains well, which you won't care about until it rains. I've marked a spot for a well on the low side.",
+        "venture": "A week's a long time to be out. The haul's in the parcel, and I've got a map of every spring between here and the ridge if you ever want it."
+      }
     },
     "rafa_guardian": {
       "ask_subject": "Have you got a stage out there?",
@@ -60,7 +80,12 @@
         "The sound out here is wonderful. There's nothing for it to hit, so it keeps going. I sang to the ridge last night and I'm almost sure it sang back.",
         "You look tired, guapo. Sit on the step with me for a minute, and I'll play you something quiet."
       ],
-      "sworn_home": "The song's finished. I played it on this step for nobody at two in the morning, and then I played it again, because it's the first one that's ever been mine and I wanted to hear it in my own house. You're still getting it first, front row."
+      "sworn_home": "The song's finished. I played it on this step for nobody at two in the morning, and then I played it again, because it's the first one that's ever been mine and I wanted to hear it in my own house. You're still getting it first, front row.",
+      "errand_back": {
+        "any": "Did you miss me? Don't answer, I know you did. The parcel's full, and I sang for my supper twice, so I've brought you the change as well.",
+        "clearing": "The land's clear, and I sang the whole time, so the trees went quietly. I think they were grateful.",
+        "venture": "A whole week, guapo, and not one audience. I've brought back everything I could carry and a new verse, and you're getting both."
+      }
     }
   }
 }
