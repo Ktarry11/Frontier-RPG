@@ -24,6 +24,14 @@
         "well": "I carry water up from the stream every morning, and I've worked out that it's cost me eleven hours so far. A well would give me those hours back, and I'd spend every one of them on tea.",
         "work": "I'd be better company with something to do in the mornings. If you built {building}, I'd be there before anyone else, mostly so I could be smug about it.",
         "small": "It's a good town. It's also a very small one, and I've met everybody in it twice. I'd like a few more faces, ideally ones who've read something."
+      },
+      "five": {
+        "home": [
+          "Tarek came over at dawn to tell me the well was fine, which I already knew, and then he stayed for breakfast, which I'd already calculated. Faris brought the tea. I've stopped pretending my table only seats two.",
+          "I've worked out that the four of us spend more nights under one roof than under four. The odds of that being an accident are poor, and I've decided not to look into it any further.",
+          "Sit down, you're letting the cold in. Kesten's asleep in my chair with a notebook on his chest, and if you wake him you're explaining why. Stay anyway, you know you're going to."
+        ],
+        "sworn_home": "My mother's name is still down by the floor, and now there are four more beside it, smaller still. Nobody's asked me why. I think they all know, and it's the first time in my life I haven't needed to explain a figure."
       }
     },
     "kesten_the_catalogued": {
@@ -49,6 +57,14 @@
         "well": "I walk to the stream for water every morning, and I don't mind the walk. I'd mind it less if there were a well and I could spend the time sitting in the east light instead.",
         "work": "My mornings are empty, and empty mornings make me restless. If there were {building} in town, I'd have somewhere to go that I'd chosen for myself.",
         "small": "I like how small this place is, most days. Some days I'd like it bigger, so I could walk somewhere I haven't already counted the trees."
+      },
+      "five": {
+        "home": [
+          "I don't lock the door any more. Somebody's always coming through it, usually Faris with too much tea, and I've found I like being interrupted by people I'd have chosen.",
+          "Tarek fell asleep on my floor last night with his boots still on, and Kourosh pretended not to notice and covered him with my good blanket. I counted the four of you in this room this morning, and then I just sat with the number for a while.",
+          "Come in, and don't mind the second cup. It's always out now, and it's usually yours."
+        ],
+        "sworn_home": "I said all your names out loud in this room last night, to hear what they sounded like with my own walls round them. They sounded like they belonged here. So do you."
       }
     },
     "faris_shaman": {
@@ -76,6 +92,14 @@
         "well": "There's good water under this town, I can feel it, and we're still carrying ours up from the stream. A well would be a gift to everyone, and it would stop me fretting about it.",
         "work": "My hands want work in the mornings, and prayer only fills so much of the day. If you built {building}, I'd be glad to give it my mornings.",
         "small": "It's a good place and a kind one, but it's quiet enough that I can hear the water under it. A few more families would do it good."
+      },
+      "five": {
+        "home": [
+          "I make too much tea, I always have, and now there's finally a family here to drink it. Tarek takes his with far too much sugar, and Kourosh pretends he doesn't. I've stopped giving the rest away.",
+          "Kesten sat with me by the stream this morning and didn't say a word for an hour, and it was the best conversation I've had all week. Come and sit with us tomorrow, habibi, and bring the others.",
+          "Ahlan, habibi, come in and sit. Somebody left a coat on my chair last night, and I've decided not to find out whose. It's warm, and it smells like all four of you."
+        ],
+        "sworn_home": "Haidar's letter is in the drawer by my bed, and I still read it every night. Then I put out the lamp and listen to the house, and it isn't quiet any more, God be praised. When the boys come, they'll meet every one of you."
       }
     },
     "tarek_templar": {
@@ -103,33 +127,49 @@
         "well": "I've been carrying water from the stream every morning, and it's driving me mad, because I know exactly where a well should go. Say the word and I'll show you the spot.",
         "work": "I'm no good with idle hands and never have been. Put up {building} and I'll be working it the next morning.",
         "small": "This is a good start, but it's still a start. I'd like to see it grow into the kind of place that needs a second well."
+      },
+      "five": {
+        "home": [
+          "There's soup on, enough for five, because I've stopped cooking for one. Faris says I fuss. Faris is right, and he still had two bowls.",
+          "I drew where everyone's house sits against the water, and then I noticed I'd drawn the four of you closer to mine than you really are. I'm not going to fix it.",
+          "Come here and sit, have you eaten? Kourosh said you'd be by tonight and gave me the odds, and I didn't need them. Stay till the fire's down."
+        ],
+        "sworn_home": "I still sit by Omar's stone in the evenings. These days one of you usually comes and sits with me, and nobody says anything, and it's the kindest thing anybody's ever done for me."
       }
     },
     "rafa_guardian": {
       "ask_subject": "Have you got a stage out there?",
-      "ask_body": "Hola, guapo.\n\nWord at the bar is that you've built a whole town out past where the maps give up, and nobody's playing in it. I think that's a crime, and I'm offering to fix it.\n\nI've told the goblins I'm taking a long holiday. They don't believe me, but they've stopped arguing. I'd need a roof, a chair facing the square and somewhere to keep the guitar out of the rain, and I promise to sing loud enough that the whole valley knows somebody lives there.\n\nCome and ask me properly. I want to hear you say it.\n\nRafa",
+      "ask_body": "Hola, amigo.\n\nWord at the bar is that you've built a whole town out past where the maps give up, and nobody's playing in it. I think that's a crime, and I'm offering to fix it.\n\nI've told the goblins I'm taking a long holiday. They don't believe me, but they've stopped arguing. I'd need a roof, a chair facing the square and somewhere to keep the guitar out of the rain, and I promise to sing loud enough that the whole valley knows somebody lives there.\n\nCome and ask me properly. I want to hear you say it.\n\nRafa",
       "yes": "Yes, obviously yes, I said yes in the letter. Give me a day to say goodbye to the tavern and steal one of their stools, and I'll see you there.",
       "no_room": "I'd come tonight, but where am I sleeping, in the square? Don't answer that. Build me a cabin and I'm all yours.",
       "move_in": "Welcome to my house, which I've never been able to say before in my life. I've hung the guitar where I can see it from the bed, and I've already sung on the step twice. Mabry clapped the second time, so I'm counting him as a fan. When there's a square I want a bench in it, facing the waystone, so I can see who's coming home.",
       "home": [
         "I'm writing a song about this place, but it keeps turning into a song about the people in it. I've decided that's allowed.",
         "The sound out here is wonderful. There's nothing for it to hit, so it keeps going. I sang to the ridge last night and I'm almost sure it sang back.",
-        "You look tired, guapo. Sit on the step with me for a minute, and I'll play you something quiet."
+        "You look tired, amigo. Sit on the step with me for a minute, and I'll play you something quiet."
       ],
       "sworn_home": "The song's finished. I played it on this step for nobody at two in the morning, and then I played it again, because it's the first one that's ever been mine and I wanted to hear it in my own house. You're still getting it first, front row.",
       "errand_back": {
         "any": "Did you miss me? Don't answer, I know you did. The parcel's full, and I sang for my supper twice, so I've brought you the change as well.",
         "clearing": "The land's clear, and I sang the whole time, so the trees went quietly. I think they were grateful.",
-        "venture": "A whole week, guapo, and not one audience. I've brought back everything I could carry and a new verse, and you're getting both."
+        "venture": "A whole week, amigo, and not one audience. I've brought back everything I could carry and a new verse, and you're getting both."
       },
       "complain": {
-        "rival": "I swear I've tried with {name}, guapo, and we just don't fit. Living this close, it's every single morning. Put a little road between us and I'll write them a nice song from a safe distance.",
+        "rival": "I swear I've tried with {name}, amigo, and we just don't fit. Living this close, it's every single morning. Put a little road between us and I'll write them a nice song from a safe distance.",
         "inn": "A town with nowhere to sing at night hasn't finished being born yet. Build an inn and I'll play every night, and nobody will ever go home on time again.",
         "home": "I love my little place, I do, but I've got a guitar, two stools and a lot of opinions, and they don't all fit. A bigger house would make a very happy man of me.",
         "market": "I want to stand in a market and argue over the price of oranges with someone who's enjoying it as much as I am. Give me a market and I'll be there every afternoon.",
-        "well": "I've carried water up from the stream every morning, and my back has started writing its own sad songs. Build us a well, guapo, and do it for the music.",
+        "well": "I've carried water up from the stream every morning, and my back has started writing its own sad songs. Build us a well, amigo, and do it for the music.",
         "work": "My mornings are too quiet, and I'm not made for quiet. If you built {building}, I'd work it and sing the whole time, and you'd love it.",
         "small": "It's a lovely town, but it's a small audience. I'd like a few more people to play to, and a few more to dance with."
+      },
+      "five": {
+        "home": [
+          "I'm writing a song about this place, guapo, and the second verse is all about the four of them. Tarek asked to hear it and went red at the chorus, so I'm keeping the chorus.",
+          "The four of them were at the inn last night, all squeezed onto one bench, and nobody else could get a seat. I played something slow, and Kesten laughed, which I'd never heard before. I'm playing it again tonight.",
+          "You look tired, guapo. Sit on the step with me for a minute, and I'll play you something quiet before your four come looking for you."
+        ],
+        "sworn_home": "The song's finished. I played it on this step at two in the morning, and four windows lit up one after the other, and then yours. You're still getting it first, front row, and they can share the second."
       }
     },
     "dan_warrior": {
