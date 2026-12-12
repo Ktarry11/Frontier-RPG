@@ -158,6 +158,56 @@ def findings():
     if fights:
         bad.append(f"{fights} random fights rolled in the town")
 
+    # build mode's rules (world/town/build.py): place, the wild, the waystone, overlap, mirror, move, copy, undo
+    from world.town.build import Builder
+    from world.town import catalog as Cat
+    b = Builder(t, on_change=lambda: None)
+    n0 = len(t.placed)
+    rec, why = b.place("cabin", 6, -4)
+    if rec is None:
+        bad.append(f"couldn't place a cabin on open land: {why}")
+    else:
+        if b.place("cabin", 6, -4)[0] is not None:
+            bad.append("two cabins stood on one spot")
+        if b.place("house", 3 * CHUNK, 3 * CHUNK)[0] is not None:
+            bad.append("a house went up in the wild")
+        if b.place("cabin", *town.WAYSTONE_AT)[0] is not None:
+            bad.append("a cabin went up on the waystone")
+        if not b.mirror(rec["uid"]) or not b.find(rec["uid"]).get("mirror"):
+            bad.append("mirroring didn't take")
+        if b.move(rec["uid"], 8, -2) is not None:
+            bad.append("couldn't move the cabin to open land")
+        got = b.copy_group([rec["uid"]], -12, 6)
+        if not isinstance(got, int):
+            bad.append(f"couldn't copy the cabin: {got}")
+        before = len(t.placed)
+        b.undo()
+        if len(t.placed) != before - 1:
+            bad.append("undo didn't take the copy back")
+        b.redo()
+        if len(t.placed) != before:
+            bad.append("redo didn't put it back")
+        tm2 = build(t)
+        if not any(str(l["sprite_key"]).endswith("#mirror") for l in tm2.landmarks):
+            bad.append("a mirrored cabin isn't drawn mirrored")
+        saved2 = t.to_dict()
+        t3 = TownState()
+        t3.load_dict(saved2)
+        if not any(p.get("mirror") for p in t3.placed):
+            bad.append("mirroring didn't survive a save")
+    # the catalogue: every picture there, nothing drawn past its own resolution, ids unique
+    from PIL import Image
+    for it in Cat.items().values():
+        path = ROOT / it["sprite"]
+        if not path.exists():
+            bad.append(f"catalogue: {it['id']} has no picture")
+            continue
+        with Image.open(path) as im:
+            if im.height < it["height"] * 30:
+                bad.append(f"catalogue: {it['id']} is drawn {it['height']} tiles tall from a {im.height}px picture")
+    if len(Cat.items()) < 300:
+        bad.append(f"the catalogue has only {len(Cat.items())} things")
+
     # a save and a new character
     saved = t.to_dict()
     t2 = TownState()

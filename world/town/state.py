@@ -34,6 +34,9 @@ class TownState:
         self._next_uid = 1
         #: where the waystone home sends you back to: (zone, x, y) of the capital you came from
         self.return_to = None
+        #: build mode's quick bar: the last things placed, and the ones starred
+        self.recent = []
+        self.favourites = []
 
     @property
     def founded(self):
@@ -70,7 +73,8 @@ class TownState:
     def to_dict(self):
         return {"deed": self.deed, "biome": self.biome, "name": self.name,
                 "chunks": sorted([list(c) for c in self.chunks]), "placed": [dict(p) for p in self.placed],
-                "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None}
+                "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None,
+                "recent": list(self.recent), "favourites": list(self.favourites)}
 
     def load_dict(self, d):
         self.reset()
@@ -83,6 +87,8 @@ class TownState:
         self._next_uid = int(d.get("next_uid") or (max((p["uid"] for p in self.placed), default=0) + 1))
         rt = d.get("return_to")
         self.return_to = tuple(rt) if rt else None
+        self.recent = list(d.get("recent") or [])
+        self.favourites = list(d.get("favourites") or [])
 
 
 _TOWN = None

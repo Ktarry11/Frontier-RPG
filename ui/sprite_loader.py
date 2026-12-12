@@ -222,6 +222,15 @@ def get_landmark_sprite(sheet_path, target_width, target_height):
     if cache_key in _sprite_cache:
         return _sprite_cache[cache_key]
 
+    # MIRRORED ("<path>#mirror"): the same picture flipped left to right. The town places things mirrored, never
+    # rotated (Kyle, 11 Dec 2026: "Mirror is fine!"), and putting the flip in the key means every place that draws a
+    # landmark gets it for free.
+    if isinstance(sheet_path, str) and sheet_path.endswith("#mirror"):
+        base = get_landmark_sprite(sheet_path[:-len("#mirror")], target_width, target_height)
+        flipped = pygame.transform.flip(base, True, False) if base is not None else None
+        _sprite_cache[cache_key] = flipped
+        return flipped
+
     sheet = _load_sheet(sheet_path)
     if sheet is None:
         _sprite_cache[cache_key] = None
