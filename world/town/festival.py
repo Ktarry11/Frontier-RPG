@@ -5,6 +5,10 @@ home in town spends the evening of that market day (FROM until midnight) gathere
 going to the inn, and the town's news tells you it's on. If the rank came too late in the day for a proper evening
 (LATE or after), the party is the next evening instead.
 
+Once the party has started, everyone gives you a small gift, and it all comes in one parcel by mail: each settler
+brings a few of one town good and a few herbs or ore for your level (GIFT). Kyle: "Parties can give small gifts.
+Crafting materials, building materials etc."
+
 Only the newest rank gets a party: two ranks in one go make one celebration, for the higher one. The first rank,
 which comes with founding, doesn't get one.
 """
@@ -56,3 +60,37 @@ def on(at, state=None):
         return False
     day, hour = divmod(float(at), 24.0)
     return int(day) == int(f["day"]) and hour >= FROM
+
+
+#: what each settler brings to the party: (lo, hi) of one town good, and (lo, hi) herbs or ore
+GIFT = {"goods": (2, 4), "gathered": (1, 3)}
+GOODS = ("town_timber", "town_stone", "town_cloth", "town_iron")
+
+
+def gifts(clock, party, mail, rng=None):
+    """Once a party's started, send its gifts (one parcel from everyone). Returns what was sent, or None."""
+    import random
+    t = get_town()
+    f = t.festival
+    if mail is None or not f or f.get("gifted") or not on(clock, t) or not t.settlers:
+        return None
+    from world.town.errands import _pick_gathered, _parcel
+    from world.mail import Letter
+    rng = rng or random.Random()
+    hero = getattr(party, "player", None) or (getattr(party, "members", None) or [None])[0]
+    level = int(getattr(hero, "level", 25) or 25)
+    got = {}
+    for _rid in sorted(t.settlers):
+        g = rng.choice(GOODS)
+        got[g] = got.get(g, 0) + rng.randint(*GIFT["goods"])
+        pick = _pick_gathered(rng.choice(("herb", "ore")), level, rng.randint(*GIFT["gathered"]), rng)
+        if pick:
+            got[pick[0]] = got.get(pick[0], 0) + pick[1]
+    from world.town.rank import name
+    body = (f"Everybody brought something to the party, the way you do when a town's done well. "
+            f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
+            f"{name(f['rank']).lower()}.")
+    mail.deliver(Letter("Your settlers", "From everyone at the party", body=body, goods=_parcel(got),
+                        kind="parcel", sent_at=clock))
+    f["gifted"] = True
+    return got

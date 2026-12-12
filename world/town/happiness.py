@@ -7,11 +7,13 @@ and lower rent." And from the Unmapped section: going deeper "never affects happ
 It isn't stored. It's worked out fresh from the town as it stands, so building the thing they're missing fixes it
 straight away, and nothing you do can leave a settler stuck unhappy.
 
-    BASE                         35
-    their home                   cabin +5, house +10
+    BASE                         45   (Kyle: starting neutral is fine, so a new settler in a cabin is content)
+    their home                   cabin +5, house +10 (bigger homes, more; the manor is yours alone)
     the inn                      +8   (they all spend their evenings there, world/town/settlers.DAY)
     a market stall               +5   (and their middays)
     a well                       +3
+    expectations                 a growing town is expected to have these: from rank 3 no inn costs -12,
+                                 from rank 4 no market -8, from rank 5 no well -5
     their favourite work         +6   if the kind of building their class likes best is standing (production.FITS)
     the town growing             +2 a rank, up to +16
     neighbours they like         +5 each living within NEAR tiles, up to +10
@@ -27,9 +29,12 @@ from pathlib import Path
 
 from world.town.state import get_town
 
-BASE = 35
+BASE = 45
 HOME = {"cabin": 5, "house": 10}
 PLACES = {"inn": 8, "market": 5, "well": 3}
+#: as the town grows, people start to expect these: from this rank on, not having one costs MISSING points
+EXPECT = {"inn": 3, "market": 4, "well": 5}
+MISSING = {"inn": 12, "market": 8, "well": 5}
 FAVOURITE = 6
 PER_RANK, RANK_CAP = 2, 16
 LIKE, LIKE_CAP = 5, 10
@@ -95,12 +100,13 @@ def parts(rid, state=None):
     if home is not None:
         out.append(("home", HOME.get(home["item"], 0)))
     standing = _kinds_standing(t)
+    r = rank(t)
     for kind, pts in PLACES.items():
-        out.append((kind, pts if kind in standing else 0))
+        out.append((kind, pts if kind in standing else -MISSING[kind] if r >= EXPECT[kind] else 0))
     likes = FITS.get(_class_of(rid) or "", [])
     if likes:
         out.append(("favourite", FAVOURITE if likes[0] in standing else 0))
-    out.append(("rank", min(RANK_CAP, PER_RANK * rank(t))))
+    out.append(("rank", min(RANK_CAP, PER_RANK * r)))
     liked, grating = _neighbours(rid, t)
     out.append(("liked", min(LIKE_CAP, LIKE * len(liked))))
     if grating:
@@ -135,16 +141,19 @@ def worst(rid, state=None):
     got = dict(parts(rid, t))
     if got.get("grating", 0) < 0:
         return "rival"
-    if got.get("inn", 0) == 0:
+    for kind in PLACES:                       # what a town this size is expected to have comes first
+        if got.get(kind, 0) < 0:
+            return kind
+    if got.get("inn", 0) <= 0:
         return "inn"
     if got.get("home", 0) < HOME["house"]:
         return "cabin"
-    if got.get("market", 0) == 0:
+    if got.get("market", 0) <= 0:
         return "market"
     if "favourite" in got and got["favourite"] == 0:
         likes = FITS.get(_class_of(rid) or "", [])
         return f"work_{likes[0]}" if likes else None
-    if got.get("well", 0) == 0:
+    if got.get("well", 0) <= 0:
         return "well"
     if got.get("rank", 0) < RANK_CAP:
         return "small"
