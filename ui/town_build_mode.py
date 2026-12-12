@@ -19,6 +19,7 @@ from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from ui.sprite_loader import get_landmark_sprite
 from world import town as T
 from world.town import catalog as C
+from world.town import economy as E, works as W
 from world.town.build import Builder, why_not
 from world.town.state import CHUNK
 from world.town.town_map import box, base_tiles, footprint, to_map, to_world, SIZE
@@ -36,7 +37,12 @@ class BuildMode:
         self.renderer = overworld.renderer
         self.zm = overworld.zone_manager
         self.state = T.get_town()
-        self.builder = Builder(self.state, on_change=self._rebuilt)
+        sm = overworld.state_manager
+        self.wallet = E.Wallet(sm.get_party(), sm.player)
+        self.builder = Builder(self.state, on_change=self._rebuilt, wallet=self.wallet, clock=W.now)
+        T.tick(self.zm, self.wallet)
+        self.clearing_tool = False
+        self.clear_rect = None
         self.zoom_i = 1
         self.cx, self.cy = float(self.zm.player_x), float(self.zm.player_y)
         self.tab = "buildings"
@@ -99,6 +105,7 @@ class BuildMode:
 
     def _pick(self, item_id):
         self.picked, self.moving, self.group, self.mirror = item_id, None, None, False
+        self.clearing_tool = False
         rec = [i for i in self.state.recent if i != item_id]
         self.state.recent = ([item_id] + rec)[:8]
 
@@ -118,8 +125,9 @@ class BuildMode:
                 self.scroll = 0
                 return None
             if event.key == pygame.K_ESCAPE:
-                if self.picked or self.moving or self.group or self.selected:
+                if self.picked or self.moving or self.group or self.selected or self.clearing_tool:
                     self.picked = self.moving = self.group = None
+                    self.clearing_tool = False
                     self.selected = set()
                 else:
                     return self._leave()
@@ -185,12 +193,20 @@ class BuildMode:
         if not self._map_rect().collidepoint(pos):
             return self._panel_click(pos)
         tile = self._screen_to_tile(pos)
+        if self.clearing_tool:
+            wx, wy = to_world(*tile)
+            why = W.begin_clearing(self.state, wx // CHUNK, wy // CHUNK, self.wallet)
+            self._say("Clearing has started. It takes a market day." if why is None else f"Can't clear: {why}.")
+            if why is None:
+                self._rebuilt()
+            return None
         if mods & pygame.KMOD_SHIFT:
             self.box_start = tile
             return None
         if self.picked:
             rec, why = self.builder.place(self.picked, *to_world(*tile), mirror=self.mirror)
-            self._say(f"Placed {C.get(self.picked)['name']}." if rec else f"Can't place: {why}.")
+            note = f" ({self.builder.last_note})" if rec and self.builder.last_note else ""
+            self._say(f"Placed {C.get(self.picked)['name']}{note}." if rec else f"Can't place: {why}.")
         elif self.moving is not None:
             why = self.builder.move(self.moving, *to_world(*tile))
             if why:
@@ -256,6 +272,10 @@ class BuildMode:
     def _panel_click(self, pos):
         if self.done_rect and self.done_rect.collidepoint(pos):
             return self._leave()
+        if self.clear_rect and self.clear_rect.collidepoint(pos):
+            self.clearing_tool = not self.clearing_tool
+            self.picked = self.moving = self.group = None
+            return None
         for rect, tab in self.tab_rects:
             if rect.collidepoint(pos):
                 self.tab, self.scroll = tab, 0
@@ -342,6 +362,41 @@ class BuildMode:
         spr = get_landmark_sprite(T.art("tb_waystone"), int(1.6 * z), int(3 * z))
         if spr is not None:
             screen.blit(spr, self._tile_to_screen(hx - 0.3, hy - 2))
+        # plans: the building they'll be, faint, over their survey stake
+        for rec in self.state.placed:
+            if rec.get("plan"):
+                it = C.get(rec["item"])
+                ax, ay, w, h = box(rec)
+                spr = get_landmark_sprite(it["sprite"], w * z, h * z) if it else None
+                if spr is not None:
+                    g = spr.copy()
+                    g.set_alpha(95)
+                    screen.blit(g, self._tile_to_screen(ax, ay))
+        # the clearing tool: the chunk under the mouse, green if it can be cleared
+        if self.clearing_tool and hover:
+            wx, wy = to_world(*hover)
+            cx, cy = wx // CHUNK, wy // CHUNK
+            ok = W.can_clear(self.state, cx, cy) is None
+            s = pygame.Surface((CHUNK * z, CHUNK * z), pygame.SRCALPHA)
+            s.fill((90, 220, 110, 70) if ok else (230, 80, 60, 60))
+            screen.blit(s, self._tile_to_screen(*to_map(cx * CHUNK, cy * CHUNK)))
+        # what's under the mouse
+        if hover_rec:
+            st = W.status(hover_rec)
+            name = C.get(hover_rec["item"])["name"]
+            line = name
+            if st == "plan":
+                line += ": planned, waiting in the queue"
+            elif st == "building":
+                left = (float(hover_rec["done_at"]) - W.now()) / 24.0
+                line += f": being built, {max(0.0, left):.1f} market days left"
+            self.renderer.draw_text(screen, line, (16, 14), color=(240, 230, 200))
+        for key, done_at in self.state.clearing.items():
+            cx, cy = map(int, key.split(","))
+            sx, sy = self._tile_to_screen(*to_map(cx * CHUNK, cy * CHUNK))
+            left = (float(done_at) - W.now()) / 24.0
+            self.renderer.draw_text(screen, f"Clearing: {max(0.0, left):.1f} days", (sx + 6, sy + 6),
+                                    color=(240, 220, 150), size="small")
         # where you're standing
         px, py = self._tile_to_screen(self.zm.player_x + 0.5, self.zm.player_y + 0.5)
         pygame.draw.circle(screen, (20, 20, 20), (px, py), max(4, z // 3) + 2)
@@ -411,6 +466,25 @@ class BuildMode:
                     (self.search_rect.x + 6, self.search_rect.y + 4), color=(220, 220, 220) if self.search else (120, 120, 120))
         self.style_rect = pygame.Rect(p.x + 216, 86, 134, 28)
         r.draw_button(screen, self.style_rect, (self.style or "any style").replace("_", " ").title()[:16])
+        # what you have
+        have = (f"{self.wallet.gold()}g   Timber {self.wallet.count('town_timber')}   Stone {self.wallet.count('town_stone')}"
+                f"   Cloth {self.wallet.count('town_cloth')}   Iron {self.wallet.count('town_iron')}")
+        r.draw_text(screen, have, (p.x + 12, SCREEN_HEIGHT - 128), color=(210, 200, 170), size="small")
+        r.draw_text(screen, f"Charted Fragments {self.wallet.count('charted_fragment')}",
+                    (p.x + 12, SCREEN_HEIGHT - 110), color=(170, 190, 230), size="small")
+        # what the thing in hand (or under the mouse) costs
+        focus = self.picked
+        for rect, iid in self.item_rects_prev if hasattr(self, "item_rects_prev") else []:
+            if rect.collidepoint(pygame.mouse.get_pos()):
+                focus = iid
+        if focus:
+            lines = r.wrap_text(self._cost_line(focus), PANEL_W - 24, size="small")[:2]
+            for j, line in enumerate(lines):
+                r.draw_text(screen, line, (p.x + 12, SCREEN_HEIGHT - 168 + j * 18), color=(240, 215, 150),
+                            size="small")
+        self.clear_rect = pygame.Rect(p.x + 10, SCREEN_HEIGHT - 40 + 4, 150, 30)
+        r.draw_button(screen, self.clear_rect, f"Clear land ({E.clear_gold(self.state)}g)",
+                      color=(60, 90, 50) if self.clearing_tool else (45, 45, 55))
         # quick bar: favourites then recent
         quick = [i for i in self.state.favourites if C.get(i)] + [i for i in self.state.recent
                                                                   if C.get(i) and i not in self.state.favourites]
@@ -424,7 +498,7 @@ class BuildMode:
         items = C.in_tab(self.tab, self.style, self.search)
         cols = 4
         top = 196
-        rows_fit = (SCREEN_HEIGHT - top - 70) // (THUMB + 22)
+        rows_fit = (SCREEN_HEIGHT - top - 170) // (THUMB + 22)
         rows = (len(items) + cols - 1) // cols
         self.scroll = max(0, min(self.scroll, max(0, rows - rows_fit)))
         for n, it in enumerate(items[self.scroll * cols:(self.scroll + rows_fit) * cols]):
@@ -439,11 +513,27 @@ class BuildMode:
         # footer
         hint = "Click to place. M mirror, Esc let go." if self.picked else \
             "Click a thing to move it. Shift-drag to select."
-        r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86), color=(170, 170, 170), size="small")
+        r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86 - 0), color=(170, 170, 170), size="small")
         r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   Wheel zoom", (p.x + 12, SCREEN_HEIGHT - 66),
                     color=(140, 140, 140), size="small")
         self.done_rect = pygame.Rect(SCREEN_WIDTH - 110, SCREEN_HEIGHT - 40 + 4, 96, 30)
         r.draw_button(screen, self.done_rect, "Done (Z)")
+        self.item_rects_prev = list(self.item_rects)
+
+    def _cost_line(self, iid):
+        it = C.get(iid)
+        if not it:
+            return ""
+        cost = E.build_cost(iid)
+        if cost is not None:
+            parts = ([f"{cost['gold']}g"] if cost.get("gold") else []) + \
+                [f"{n} {E.GOODS[g]['name'].replace(' Fittings', '')}" for g, n in (cost.get("goods") or {}).items()] + \
+                ([f"{cost['fragments']} Fragments"] if cost.get("fragments") else [])
+            days = cost.get("days", 0)
+            return f"{it['name']}: {', '.join(parts) or 'free'}" + (f", {days:g} days" if days else "")
+        if iid in self.state.unlocked:
+            return f"{it['name']}: unlocked, place freely"
+        return f"{it['name']}: {E.prop_fragments(it)} Charted Fragments to unlock"
 
     def _draw_thumb(self, screen, rect, iid, small=False):
         it = C.get(iid)

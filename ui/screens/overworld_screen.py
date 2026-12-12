@@ -2395,9 +2395,11 @@ class OverworldScreen(BaseScreen):
         from world import town
         if self.zone_manager.get_zone_by_name(town.TOWN_ZONE) is None:
             town.install(self.zone_manager)
+        town.tick(self.zone_manager)
         x, y = town.arrival_tile()
         self.zone_manager.transition_to_zone(town.TOWN_ZONE, x, y, via_portal=False)
-        self._notify("Your land. Press Z to build.", (225, 205, 150), duration=4.0)
+        news = town.take_news()
+        self._notify(" ".join(news[-2:]) if news else "Your land. Press Z to build.", (225, 205, 150), duration=5.0)
 
     def _teleport_to(self, dest):
         """Put the party in front of that town's innkeeper. A teleport, not a walk through a door

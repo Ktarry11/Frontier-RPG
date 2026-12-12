@@ -92,6 +92,10 @@ class GatheringNodeManager:
         if materials_file.exists():
             with open(materials_file, 'r', encoding="utf-8") as f:
                 self.materials = json.load(f).get("materials", {})
+        # your town's goods and the Charted Fragment live in code (world/town/economy.py), not in materials.json
+        from world.town.economy import material_records
+        for mid, rec in material_records().items():
+            self.materials.setdefault(mid, rec)
 
         pools_file = data_dir / "node_pools.json"
         if pools_file.exists():

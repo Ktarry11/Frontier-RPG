@@ -58,21 +58,60 @@ def why_not(state, rec, ignore=()):
 
 
 class Builder:
-    """Changes to the town, with undo and redo. on_change() is called after every change (rebuild the map)."""
+    """Changes to the town, with undo and redo. on_change() is called after every change (rebuild the map).
 
-    def __init__(self, state, on_change=lambda: None):
+    With a wallet (world/town/economy.Wallet) building costs: a building you can pay for starts going up; one you
+    can't is laid out as a PLAN and waits in the queue (world/town/works.py). A prop is unlocked once with Charted
+    Fragments, then free. Taking a paid building down refunds it. Without a wallet (tools, tests) nothing costs."""
+
+    def __init__(self, state, on_change=lambda: None, wallet=None, clock=None):
         self.state = state
         self.on_change = on_change
+        self.wallet = wallet
+        self.clock = clock or (lambda: 0.0)
         self.undo_stack = []
         self.redo_stack = []
+        self.last_note = ""
+
+    def _pay_for(self, rec):
+        """Settle a newly placed record: start it, or make it a plan. Sets last_note."""
+        from world.town import economy as E, works as W
+        self.last_note = ""
+        if self.wallet is None or not E.is_building(rec["item"]):
+            rec.pop("plan", None)
+            return
+        cost = E.build_cost(rec["item"])
+        if W.start(rec, self.wallet, self.clock()):
+            days = cost.get("days", 0)
+            self.last_note = f"building, {days:g} market day{'s' if days != 1 else ''}" if days else ""
+        else:
+            rec["plan"] = True
+            rec.pop("done_at", None)
+            short = self.wallet.short(cost.get("gold", 0), cost.get("goods"), cost.get("fragments", 0))
+            self.last_note = f"planned; waiting on {short}"
+
+    def unlock_cost(self, item_id):
+        """Charted Fragments still owed to place this prop (0 once unlocked, or for buildings)."""
+        from world.town import economy as E
+        it = item(item_id)
+        if not it or E.is_building(item_id) or item_id in self.state.unlocked or self.wallet is None:
+            return 0
+        return E.prop_fragments(it)
 
     # every action is ("place", rec) | ("remove", rec) | ("move", uid, (x, y), (x2, y2)) | ("mirror", uid)
     def _do(self, action, record=True):
         kind = action[0]
         if kind == "place":
-            self.state.placed.append(dict(action[1]))
-            self.state._next_uid = max(self.state._next_uid, action[1]["uid"] + 1)
+            rec = dict(action[1])
+            if not record:                      # redo, or undoing a removal: it has to be paid for again
+                self._pay_for(rec)
+            self.state.placed.append(rec)
+            self.state._next_uid = max(self.state._next_uid, rec["uid"] + 1)
         elif kind == "remove":
+            from world.town import works as W
+            rec = self.find(action[1]["uid"])
+            if rec is not None:
+                W.refund(rec, self.wallet)
             self.state.remove(action[1]["uid"])
         elif kind == "move":
             rec = self._rec(action[1])
@@ -105,14 +144,25 @@ class Builder:
 
     # ------------------------------------------------------------------ the verbs
     def place(self, item_id, wx, wy, mirror=False):
-        """Put a new thing down. Returns (record, None) or (None, reason)."""
+        """Put a new thing down. Returns (record, None) or (None, reason). A building you can't afford is laid out
+        as a plan (see last_note); a locked prop is unlocked here with Charted Fragments, or refused."""
         rec = {"uid": self.state._next_uid, "item": item_id, "x": int(wx), "y": int(wy), "rot": 0,
                "mirror": bool(mirror and (item(item_id) or {}).get("mirror", True))}
         why = why_not(self.state, rec)
         if why:
             return None, why
+        owed = self.unlock_cost(item_id)
+        if owed:
+            if not self.wallet.pay(fragments=owed):
+                return None, f"unlocking it takes {owed} Charted Fragments"
+            self.state.unlocked.append(item_id)
+        self._pay_for(rec)
         self.state._next_uid += 1
-        self._do(("place", rec))
+        self.state.placed.append(rec)
+        self.undo_stack.append(("place", dict(rec)))
+        del self.undo_stack[:-UNDO_DEPTH]
+        self.redo_stack.clear()
+        self.on_change()
         return rec, None
 
     def remove(self, uid):
@@ -156,7 +206,11 @@ class Builder:
                 return "the copies overlap"
         for n in new:
             self.state._next_uid = n["uid"] + 1
-            self._do(("place", n))
+            self._pay_for(n)
+            self.state.placed.append(n)
+            self.undo_stack.append(("place", dict(n)))
+        self.redo_stack.clear()
+        self.on_change()
         return len(new)
 
     def undo(self):
