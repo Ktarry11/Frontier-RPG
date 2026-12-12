@@ -474,6 +474,30 @@ class TilemapRenderer:
                 self._PROPS[key] = None
         return self._PROPS[key]
 
+    def _draw_town_raiders(self, screen, camera, viewport_rect, creature_manager):
+        from world.town import raids as _raids
+        from world.town.state import get_town
+        t = get_town()
+        if not _raids.armed(t):
+            return
+        from world.town.town_map import to_map
+        from ui.sprite_loader import get_creature_sprite
+        mx, my = to_map(*t.raid["at"])
+        names = list(_raids.KINDS[t.raid["kind"]]["waves"][0]) + [_raids.KINDS[t.raid["kind"]]["leader"][0]]
+        for i, name in enumerate(names):
+            dx = (i - (len(names) - 1) / 2) * 1.4
+            sx, sy = camera.world_to_screen(mx + dx, my, self.tile_size)
+            sx += viewport_rect.x
+            sy += viewport_rect.y
+            if not viewport_rect.collidepoint(sx, sy):
+                continue
+            template = ((creature_manager.creatures.get(name, {}) or {}).get("template")
+                        if creature_manager is not None else None)
+            art = get_creature_sprite(name, template, self.tile_size, i == len(names) - 1)
+            if art is not None:
+                screen.blit(art, art.get_rect(midbottom=(int(sx) + self.tile_size // 2,
+                                                         int(sy) + self.tile_size + self.tile_size // 4)))
+
     def _town_night_sprite(self, lm, sprite, w, h, dark, season_mul=(255, 255, 255)):
         """A town landmark at this darkness and season: tinted for the season and night blue, with its lit art faded
         over it if it has some."""
@@ -916,6 +940,10 @@ class TilemapRenderer:
             if sprite is not None:
                 screen.blit(sprite, (lm_screen_x, lm_screen_y))
         
+        # RAIDERS waiting at the edge of your town (world/town/raids.py): the first wave stands where the fight starts
+        if getattr(tilemap, "is_player_town", False):
+            self._draw_town_raiders(screen, camera, viewport_rect, creature_manager)
+
         # WAY-OUT MARKERS, ON TOP OF THE ART. A portal or boat tile is drawn as a purple square in
         # the per-tile pass above - and then the landmark pass just above this draws the
         # gatehouse, the cave mouth, the tree or the moored boat straight over it. 70 of the

@@ -308,7 +308,7 @@ class TestingScreen(BaseScreen):
              ("Make it midnight", lambda: TT.set_hour(party, 0))],
             [("Move 5 recruits in", lambda: TT.move_in(party, 5)), ("Bring the merchant", lambda: TT.merchant_now(party)),
              ("Throw a party tonight", lambda: TT.party_now(party))],
-            [("Reset the town", TT.reset)],
+            [("Bring raiders now", lambda: TT.raid_now(party)), ("Reset the town", TT.reset)],
         ]
         for j, row in enumerate(rows):
             for i, (label, fn) in enumerate(row):
