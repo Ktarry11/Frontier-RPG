@@ -598,6 +598,28 @@ def _settlers():
         bad.append("a lived-in home could be removed")
     if B.place("workshop", 8, 0)[0] is not None:
         bad.append("something was built on a settler's doorstep")
+    # chimney smoke (world/town/chimneys.py): only where somebody's fire is lit (Kyle, 12 Dec: not every building)
+    from world.town import chimneys as Ch
+    from world.town.catalog import get as _get_item
+    for iid, spots in Ch.CHIMNEYS.items():
+        if _get_item(iid) is None:
+            bad.append(f"a chimney is marked on {iid}, which isn't a town building")
+        if any(not (0 <= x <= 1 and 0 <= y <= 1) for x, y in spots):
+            bad.append(f"{iid}'s chimney is off its picture")
+    _mk = lambda item, uid: {"uid": uid, "item": item, "x": 0, "y": 0, "rot": 0, "mirror": False}
+    if not Ch.smokes(_mk("smithy_timber", 9001), 10, t) or Ch.smokes(_mk("smithy_timber", 9001), 21, t):
+        bad.append("a smithy's fire isn't lit in working hours only")
+    if not Ch.smokes(_mk("inn_timber", 9002), 20, t) or Ch.smokes(_mk("inn_timber", 9002), 10, t):
+        bad.append("an inn's fire isn't lit in the evening only")
+    if any(Ch.smokes(_mk("tannery", 9003), h, t) for h in range(24)):
+        bad.append("a tannery smokes (only homes, inns and the fire trades do)")
+    if any(Ch.smokes(_mk("cabin", 9004), h, t) for h in range(24)):
+        bad.append("an empty cabin smokes")
+    home_rec = S.home_of(rid, t)
+    if home_rec is not None and not Ch.smokes(home_rec, 2, t):
+        bad.append("a settler's home doesn't smoke at night with them in it")
+    if Ch.top("house", True) != (1.0 - Ch.top("house")[0], Ch.top("house")[1]):
+        bad.append("a mirrored building's chimney isn't mirrored")
     # would-be settlers come to look round while a home stands empty (world/town/guests.py)
     from world.town import guests as G
     from world.town.works import now as _now_g
