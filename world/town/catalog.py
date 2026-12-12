@@ -136,6 +136,30 @@ for _id, _label, _pic, _kind, _style, _extra in ROUND2:
     if _id in NO_MIRROR:
         BUILDINGS[_id]["mirror"] = False
 
+#: FACTION BANNERS (envoy decor, claude/town_faction_banners_fb1_prompt.md): each faction's banner shows in the Trophies
+#: tab once that faction's envoy has visited (state.envoys_seen), and unlocks free. Five were already drawn in the same
+#: style; the other twenty come from Kyle's FB1 sheet and appear as soon as their art is in.
+BANNERS = {"aetherians": "assets/buildings/ae_banner.png", "feathermoon_sentinels": "assets/buildings/fm_banner.png",
+           "cenarion_circle": "assets/buildings/mg_circle_banner.png",
+           "the_wakened": "assets/buildings/mg_wakened_banner.png", "timbermaw_hold": "assets/buildings/tm_war_banner.png"}
+FB1 = ["argent_dawn", "booty_bay_authority", "crimson_codex", "darkspear_tribe", "deepcallers",
+       "emerald_reclamation", "everlook", "highbough_tribes", "nine_banners", "oaren",
+       "orgrimmar", "pale_flame", "steamwheedle_cartel", "sunreach_conclave", "the_ashclaim",
+       "the_forsaken", "the_liquidators", "thorium_brotherhood", "thunder_bluff", "unbroken_horn"]
+for _fid in FB1:
+    BANNERS[_fid] = f"assets/buildings/fb_{_fid}.png"
+BANNER_HEIGHT = 3.2
+
+
+def _banner_name(fid):
+    try:
+        from world.faction_manager import get_faction_manager
+        name = get_faction_manager().get(fid).name
+    except Exception:          # noqa: BLE001
+        name = fid.replace("_", " ").title()
+    return f"Banner of {('the ' + name[4:]) if name.startswith('The ') else name}"
+
+
 _ITEMS = None
 
 
@@ -151,8 +175,23 @@ def items():
                 out[p["id"]] = p
         except (OSError, ValueError):
             pass
+        root = Path(__file__).resolve().parent.parent.parent
+        for fid, path in BANNERS.items():
+            if (root / path).exists():
+                out[f"banner_{fid}"] = {"id": f"banner_{fid}", "name": _banner_name(fid), "sprite": path,
+                                        "height": BANNER_HEIGHT, "solid": 0.15, "tab": "trophies", "style": None,
+                                        "mirror": True, "envoy": fid}
         _ITEMS = out
     return _ITEMS
+
+
+def earned(it, state=None):
+    """A faction banner only shows once that faction's envoy has been to town."""
+    if not it.get("envoy"):
+        return True
+    from world.town.state import get_town
+    t = state or get_town()
+    return it["envoy"] in (getattr(t, "envoys_seen", None) or [])
 
 
 def get(item_id):
@@ -168,7 +207,8 @@ def kind_of(item_id):
 def in_tab(tab, style=None, search=""):
     s = (search or "").lower().strip()
     return [it for it in items().values()
-            if it["tab"] == tab and (style is None or it.get("style") == style) and (not s or s in it["name"].lower())]
+            if it["tab"] == tab and (style is None or it.get("style") == style) and (not s or s in it["name"].lower())
+            and earned(it)]
 
 
 def what_it_does(item_id):

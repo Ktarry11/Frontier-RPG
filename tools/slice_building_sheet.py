@@ -1042,6 +1042,13 @@ _set("town_rl1", 6, 4, "assets/creatures", """
     rl_ssarvok_riptide rl_kolrah_sunscorch rl_hagga_dustmane rl_old_hoarmaw rl_rime_king rl_horned_vessir
     rl_lady_of_thorns rl_grubnash rl_maw_of_stone rl_raggah_one_ear rl_packmaster rl_stitched_captain""")
 
+#: faction banners for your town (claude/town_faction_banners_fb1_prompt.md): the envoys' gifts
+_set("town_fb1", 5, 4, "assets/buildings", """
+    fb_argent_dawn fb_booty_bay_authority fb_crimson_codex fb_darkspear_tribe fb_deepcallers
+    fb_emerald_reclamation fb_everlook fb_highbough_tribes fb_nine_banners fb_oaren
+    fb_orgrimmar fb_pale_flame fb_steamwheedle_cartel fb_sunreach_conclave fb_the_ashclaim
+    fb_the_forsaken fb_the_liquidators fb_thorium_brotherhood fb_thunder_bluff fb_unbroken_horn""")
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
