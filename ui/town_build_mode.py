@@ -705,7 +705,7 @@ class BuildMode:
 
     def _draw_cost(self, screen, p, iid):
         r = self.renderer
-        x0, y = p.x + 12, SCREEN_HEIGHT - 168
+        x0, y = p.x + 12, SCREEN_HEIGHT - 186
         x = x0
         parts = self._cost_parts(iid)
         for i, (text, ok) in enumerate(parts):
@@ -715,6 +715,9 @@ class BuildMode:
                 x, y = x0, y + 18
             r.draw_text(screen, piece, (x, y), color=(240, 215, 150) if ok else (235, 90, 80), size="small")
             x += w
+        about = C.what_it_does(iid)
+        if about and y < SCREEN_HEIGHT - 150:
+            r.draw_text(screen, r.truncate(about, p.width - 24), (x0, y + 18), color=(165, 165, 175), size="small")
 
     def _cost_line(self, iid):
         it = C.get(iid)

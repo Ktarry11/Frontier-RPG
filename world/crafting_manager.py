@@ -161,6 +161,10 @@ class CraftingManager:
         # the specialist's perk (world/specialisations.py): better gear, or now and then a second potion or bolt
         from world.specialisations import finish
         extra = finish(character, profession, r, product) if out["kind"] != "prospect" else 0
+        if not extra and out["kind"] in ("material", "consumable"):
+            # a hall for this trade in your own town (world/town/halls.py): a small chance of one more
+            from world.town.halls import extra as _hall_extra
+            extra = _hall_extra(profession)
 
         if out["kind"] == "prospect":
             for m in product:

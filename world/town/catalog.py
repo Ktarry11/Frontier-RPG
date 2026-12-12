@@ -169,3 +169,43 @@ def in_tab(tab, style=None, search=""):
     s = (search or "").lower().strip()
     return [it for it in items().values()
             if it["tab"] == tab and (style is None or it.get("style") == style) and (not s or s in it["name"].lower())]
+
+
+def what_it_does(item_id):
+    """One line on what a building is for, for the build panel."""
+    from world.town.economy import GOODS
+    it = get(item_id) or {}
+    k = it.get("kind", item_id)
+    if k == "home" or item_id in ("cabin", "house"):
+        return "A home for one settler. Bigger homes make happier settlers."
+    if item_id == "manor":
+        return "Your own house, the biggest there is. Only you live here."
+    from world.town.production import RAW, PROCESS
+    if k in RAW:
+        made = " and ".join(f"{n} {GOODS[g]['name']}" for g, n in RAW[k].items())
+        return f"Makes {made} a market day, half as much again with a settler working it."
+    if k in PROCESS:
+        src, dst, n = PROCESS[k]
+        return f"Turns up to {n} {GOODS[src]['name']} into {GOODS[dst]['name']} a market day."
+    if k in HALLS:
+        prof = HALLS[k][1].replace("_", " ")
+        return f"Crafting {prof} in your town: a 5% chance of making one more."
+    from world.town.happiness import COMFORTS
+    if k in COMFORTS:
+        return f"Makes everyone in town a little happier (+{COMFORTS[k]})."
+    return {"inn": "Where settlers spend their evenings. They want one once the town reaches rank 3.",
+            "market": "Where settlers spend their middays. Wanted from rank 4.",
+            "well": "Fresh water for everyone. Wanted from rank 5.",
+            "lighthouse": "A light for the coast. Only on coast or island land.",
+            "unmapped_outpost": "The outpost at the gate into the Unmapped.",
+            "wall_of_runs": "Where your deepest runs into the Unmapped are carved.",
+            "town_hall": "The heart of the town, and worth the most rank of any building.",
+            "first_tent": "Where you slept the first night.", "mailbox": "Your town's own mailbox.",
+            "town_board": "The town's notice board.", "unmapped_gate": "The way into the Unmapped.",
+            "cleared_marker": "Marks land being cleared."}.get(k) or _rank_line(item_id)
+
+
+def _rank_line(item_id):
+    from world.town.rank import worth
+    n = worth(item_id)
+    return f"Worth {n} rank point{'s' if n != 1 else ''} once it's built." if n else ""
