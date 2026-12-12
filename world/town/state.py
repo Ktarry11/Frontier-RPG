@@ -84,6 +84,7 @@ class TownState:
         self.roads = {}
         #: the last market day a season's festival was planned (world/town/seasons.py)
         self.season_day = -1
+        self.event_day = -1           # the last market day an event was planned for (world/town/seasons.plan)
         #: a raid waiting at the edge of town, the last day one came and was rolled for, and happiness knocks
         #: (world/town/raids.py)
         self.raid = None
@@ -146,7 +147,7 @@ class TownState:
                 "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
                 "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week,
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
-                "season_day": self.season_day, "raid": dict(self.raid) if self.raid else None,
+                "season_day": self.season_day, "event_day": self.event_day, "raid": dict(self.raid) if self.raid else None,
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
                 "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
@@ -180,6 +181,7 @@ class TownState:
         self.envoy_day = int(d.get("envoy_day", -1))
         self.roads = {str(k): str(v) for k, v in (d.get("roads") or {}).items()}
         self.season_day = int(d.get("season_day", -1))
+        self.event_day = int(d.get("event_day", -1))
         self.raid = dict(d["raid"]) if d.get("raid") else None
         self.raid_last = int(d.get("raid_last", -100))
         self.raid_rolled = int(d.get("raid_rolled", -1))
