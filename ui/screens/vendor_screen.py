@@ -453,7 +453,8 @@ class VendorScreen(BaseScreen):
                 from world.waymark_goods import codex_price
                 return codex_price(self.state_manager.player) or 0
             return int((b.get("prices") or {}).get(getattr(item, "_sells_id", None), b.get("default", 1)))
-        price = getattr(item, "vendor_price", None)
+        price = (getattr(self.vendor, "price_by_id", None) or {}).get(getattr(item, "_sells_id", None)) \
+            or getattr(item, "vendor_price", None)       # a visiting merchant names their own prices
         if not price:
             # None (a recipe scroll) or 0: six planks and a feast were on sale for nothing.
             price = max(1, int((getattr(item, "sell_price", 0) or 0) * 4))
