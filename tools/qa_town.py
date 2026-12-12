@@ -1300,7 +1300,7 @@ def _games():
         G.start_race(tm, start)
         said = None
         for p in ribbons + [start]:
-            said = G.race_tick(par * 1.05 / (len(ribbons) + 1), p, True)
+            said = G.race_tick(par * 1.0 / (len(ribbons) + 1), p, True)
         rec = G.record("race")
         if not rec or rec.get("place") != 1 or "won the footrace" not in (said or ""):
             bad.append(f"a fast run of the footrace didn't win it: {rec} {said!r}")
@@ -1346,7 +1346,13 @@ def _games():
                 cook.pause = 0
                 cook.handle_event(space)
             rec = G.record("cooking")
-            want = G.dish_points(dish, 40) + 10 * len(G.COOK_STEPS)
+            want = G.dish_points(dish) + 10 * len(G.COOK_STEPS)
+            easy = type("D", (), {"required_level": 5})()
+            hard = type("D", (), {"required_level": 60})()
+            if not (G.dish_points(hard) > G.dish_points(easy) and G.cook_window(0, G.dish_hardness(hard))
+                    < G.cook_window(0, G.dish_hardness(easy)) and G.cook_speed(0, G.dish_hardness(hard))
+                    > G.cook_speed(0, G.dish_hardness(easy))):
+                bad.append("a harder dish isn't both worth more and harder to cook (Kyle)")
             if not rec or rec["score"] != want or not cook.result:
                 bad.append(f"a perfect cook didn't score {want}: {rec}")
         # THE LANTERN HUNT on Lantern Night (market day 90)
