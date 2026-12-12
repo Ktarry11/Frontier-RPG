@@ -295,7 +295,10 @@ class BuildMode:
             self._say(f"Can't {'lay that road' if self.road else 'take that up'}: {why}.")
 
     def _pick_road(self, surface):
-        from world.town.roads import SURFACES
+        from world.town.roads import SURFACES, FANTASY, earned
+        if surface and not earned(surface, self.state):
+            self._say(f"{FANTASY[surface][0]} isn't yours yet. {FANTASY[surface][2]}")
+            return
         self.road = surface
         self.picked = self.moving = self.group = self.blueprint = None
         self.clearing_tool = False
@@ -672,24 +675,33 @@ class BuildMode:
         r.draw_text(screen, f"Roads and water (brush {self.road_w}, [ ] to change)", (p.x + 12, top - 2), color=(170, 160, 130),
                     size="small")
         y = top + 16
-        for n, surface in enumerate(R.available() + [""]):
+        shown = R.available(self.state, locked=True)
+        for n, surface in enumerate(shown + [""]):
             rect = pygame.Rect(p.x + 10 + (n % 7) * 48, y + (n // 7) * 48, 44, 44)
             sel = self.road == surface
             if surface:
                 spr = get_landmark_sprite(R.SURFACES[surface][1], 40, 40)
                 if spr is not None:
                     screen.blit(spr, (rect.x + 2, rect.y + 2))
+                if not R.earned(surface, self.state):
+                    # a fantasy meadow not earned yet: dimmed, and hovering says what earns it
+                    veil = pygame.Surface((40, 40), pygame.SRCALPHA)
+                    veil.fill((10, 10, 16, 170))
+                    screen.blit(veil, (rect.x + 2, rect.y + 2))
+                    r.draw_text(screen, "?", (rect.x + 18, rect.y + 13), color=(200, 190, 230), size="small")
             else:
                 r.draw_rect(screen, rect, (40, 34, 30))
                 r.draw_text(screen, "Up", (rect.x + 12, rect.y + 13), color=(220, 190, 160), size="small")
             r.draw_rect(screen, rect, (240, 200, 110) if sel else (80, 80, 90), fill=False)
             self.road_rects.append((rect, surface))
-        rows = (len(R.available()) + 1 + 6) // 7
+        rows = (len(shown) + 1 + 6) // 7
         end = y + rows * 48 + 8
         names = {"town_stone": "Stone", "town_timber": "Timber", "town_cloth": "Cloth", "town_iron": "Iron"}
         for rect, surface in self.road_rects:
             if rect.collidepoint(pygame.mouse.get_pos()) or (surface == self.road and surface):
-                if surface:
+                if surface and not R.earned(surface, self.state):
+                    line = f"{R.FANTASY[surface][0]}, locked: {R.FANTASY[surface][2]}"
+                elif surface:
                     name, _p, _s, cost = R.SURFACES[surface]
                     what = ", ".join(f"{n} {names.get(g, g)}" for g, n in cost.items()) or "free"
                     line = f"{name}: {what} a tile"
