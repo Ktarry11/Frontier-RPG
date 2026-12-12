@@ -151,6 +151,8 @@ class Builder:
         why = why_not(self.state, rec)
         if why:
             return None, why
+        if (item(item_id) or {}).get("unique") and any(r["item"] == item_id for r in self.state.placed):
+            return None, "you only get one of those"
         owed = self.unlock_cost(item_id)
         if owed:
             if not self.wallet.pay(fragments=owed):

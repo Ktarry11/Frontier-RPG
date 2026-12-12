@@ -29,6 +29,8 @@ BUILDINGS = {
     "mailbox": {"name": "Mailbox", "sprite": B + "tb_mailbox.png", "height": 2.5, "solid": 0.25, "style": "timber"},
     "town_board": {"name": "Town Board", "sprite": B + "tb_town_board.png", "height": 3.5, "solid": 0.3,
                    "style": "timber", "mirror": False},
+    "unmapped_gate": {"name": "The Unmapped Gate", "sprite": B + "tb_unmapped_gate.png", "height": 6, "solid": 0.35,
+                      "style": None, "unique": True},
     "cleared_marker": {"name": "Survey Stake", "sprite": B + "tb_cleared_marker.png", "height": 3, "solid": 0.2,
                        "style": None},
 }

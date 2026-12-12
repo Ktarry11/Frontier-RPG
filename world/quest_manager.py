@@ -413,6 +413,13 @@ class QuestManager:
             quest.status = QuestStatus.READY_TO_TURN_IN
         return True
 
+    def refresh_town(self):
+        """Your town changed (world/town): any active quest whose town objectives now hold is ready to turn in."""
+        for quest in self.quests.values():
+            if quest.status == QuestStatus.ACTIVE and any(o.objective_type == ObjectiveType.TOWN
+                                                          for o in quest.objectives) and quest.is_complete():
+                quest.status = QuestStatus.READY_TO_TURN_IN
+
     def abandon_quest(self, quest_id):
         """Drop an in-progress quest: back to NOT_STARTED with all objective progress
         wiped, so it can be picked up again from the giver.  Returns True on success.
@@ -496,6 +503,10 @@ class QuestManager:
         on_turn_in = (quest.grant_items or {}).get("on_turn_in")
         if on_turn_in:
             self._grant(player, on_turn_in, quest_id)
+        # your town's intro pays in town goods (world/town/intro.py)
+        if quest_id.startswith("town_"):
+            from world.town.intro import on_turn_in as _town_turn_in
+            _town_turn_in(quest_id, player, party)
 
         # RECIPE REWARD. Built here rather than in _grant because _grant makes LootItems and a
         # scroll is an Item. A full bag is not allowed to eat the reward silently - the message is
