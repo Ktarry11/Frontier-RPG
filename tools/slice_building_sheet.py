@@ -654,6 +654,11 @@ def _soft_key(rgb, alpha):
     return np.dstack([np.where(a[..., None] > 0, clean, 0.0), a * 255.0])
 
 
+#: sheets drawn so tightly that even two pixels of dilation welds one row's base to the next row's finial (FB1's
+#: banners, 12 Dec 2026): label them as drawn, and let loose tassels rejoin by cell instead
+DILATE = {"town_fb1": 0}
+
+
 def slice_sheet(which, sheet_path, out_dir=None, preview=None):
     COLS, ROWS, default_out, NAMES = SETS[which]
     from scipy import ndimage
@@ -673,7 +678,8 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
     # blob's centre lands in one cell and the other comes up empty. Found with the blood elf sheet, where the
     # grand spire (449px in a 250px row) swallowed the shop above it. Two is enough to catch a loose chimney
     # and not enough to cross the gap between two drawn buildings.
-    labels, n = ndimage.label(ndimage.binary_dilation(solid, iterations=2))
+    grow = DILATE.get(which, 2)
+    labels, n = ndimage.label(ndimage.binary_dilation(solid, iterations=grow) if grow else solid)
 
     cells, parts = {}, {}
     for lab in range(1, n + 1):
