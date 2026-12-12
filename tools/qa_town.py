@@ -1232,8 +1232,9 @@ def _town_mailbox():
         if len(got) != 1 or not got[0].get("is_mailbox") or (got[0]["x"], got[0]["y"]) != to_map(4, 5):
             bad.append(f"a finished town mailbox doesn't open the mail from in front of it: {got}")
         b = Builder(t, on_change=lambda: None)
-        if not b.move(rec, 10, 4) and (rec["x"], rec["y"]) != (10, 4):
-            rec["x"], rec["y"] = 10, 4
+        why = b.move(rec["uid"], 10, 4)
+        if why or (rec["x"], rec["y"]) != (10, 4):
+            bad.append(f"couldn't move the town mailbox for the test: {why!r}")
         got = town.mailboxes(t)
         if not got or (got[0]["x"], got[0]["y"]) != to_map(rec["x"], rec["y"] + 1):
             bad.append("the town mailbox's spot didn't follow it when it moved")
