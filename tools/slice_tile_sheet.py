@@ -314,6 +314,16 @@ _set("cold_lands", 6, 6, "tools/tile_sheets/cold_lands_tiles.png", "assets/tiles
 """, gutters=True, seam="overlap")
 
 
+# THE TOWN'S GROUND (claude/town_ground_tile_prompt.md, Kyle 11 Dec 2026): 16 tiles for the town biomes whose borrowed
+# textures repeat (tundra, swamp, Glowcap Hollow, Canopy Bough) plus autumn. 4x4 on a 1024x1024 sheet.
+_set("frontier_town", 4, 4, "tools/tile_sheets/frontier_town_ground.png", "assets/tiles/frontier_town/ground", """
+    ft_snow_powder ft_snow_wind ft_snow_soil ft_frost_grass
+    ft_bog_mud ft_peat_moss ft_marsh_grass ft_algae_mud
+    ft_cavern_loam ft_mycelium_mat ft_crystal_grit ft_glow_lichen_stone
+    ft_bark_floor ft_bark_moss ft_autumn_leaves ft_autumn_grass
+""")
+
+
 # AZSHARA (docs/archive/azshara_art_prompts.md sheet 1, Kyle 17 Nov 2026). 8x6 = 48 cells on a 1254x1254 sheet, so the
 # cells are taller than wide and are resized square. It came from the first version of the prompt, so cell 16 is a
 # snow-dusted rock and cell 40 a kelp-tangled floor (the rewrite asks for two walls there). Rows MEASURED (Kyle spotted
