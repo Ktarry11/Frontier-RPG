@@ -86,10 +86,14 @@ def gifts(clock, party, mail, rng=None):
         pick = _pick_gathered(rng.choice(("herb", "ore")), level, rng.randint(*GIFT["gathered"]), rng)
         if pick:
             got[pick[0]] = got.get(pick[0], 0) + pick[1]
-    from world.town.rank import name
-    body = (f"Everybody brought something to the party, the way you do when a town's done well. "
-            f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
-            f"{name(f['rank']).lower()}.")
+    if f.get("season"):
+        body = (f"Everybody brought something for the first evening of {f['season']}, the way we always do. "
+                f"It's all in here, from every one of us.")
+    else:
+        from world.town.rank import name
+        body = (f"Everybody brought something to the party, the way you do when a town's done well. "
+                f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
+                f"{name(f['rank']).lower()}.")
     mail.deliver(Letter("Your settlers", "From everyone at the party", body=body, goods=_parcel(got),
                         kind="parcel", sent_at=clock))
     f["gifted"] = True

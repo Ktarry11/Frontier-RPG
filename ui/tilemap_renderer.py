@@ -474,15 +474,17 @@ class TilemapRenderer:
                 self._PROPS[key] = None
         return self._PROPS[key]
 
-    def _town_night_sprite(self, lm, sprite, w, h, dark):
-        """A town landmark at this darkness: tinted night blue, with its lit art faded over it if it has some."""
+    def _town_night_sprite(self, lm, sprite, w, h, dark, season_mul=(255, 255, 255)):
+        """A town landmark at this darkness and season: tinted for the season and night blue, with its lit art faded
+        over it if it has some."""
         cache = self.__dict__.setdefault("_night_cache", {})
-        key = (lm["sprite_key"], w, h, dark)
+        key = (lm["sprite_key"], w, h, dark, season_mul)
         got = cache.get(key)
         if got is None:
             from world.town import night as _night
             got = sprite.copy()
-            got.fill(_night.multiply(dark) + (255,), special_flags=pygame.BLEND_RGBA_MULT)
+            mul = tuple(a * b // 255 for a, b in zip(_night.multiply(dark), season_mul))
+            got.fill(mul + (255,), special_flags=pygame.BLEND_RGBA_MULT)
             base, _sep, tail = str(lm["sprite_key"]).partition("#")
             lit = _night.night_art(base)
             if lit:
@@ -857,10 +859,16 @@ class TilemapRenderer:
             self._draw_contact_shadows(screen, camera, viewport_rect, tilemap,
                                        player_draw_pos or player_pos, vendors, recruits, ambient_npcs)
         # NIGHT IN YOUR TOWN (world/town/night.py): the ground goes night blue, and buildings fade to their lit art
-        _dark = 0.0
+        _dark, _mul = 0.0, (255, 255, 255)
         if getattr(tilemap, "is_player_town", False):
             from world.town import night as _night
             _dark = _night.step(_night.town_hour())
+            from world.town import seasons as _seasons
+            from world.town.works import now as _now
+            _mul, _add = _seasons.TINT[_seasons.season(_now())]
+            screen.fill(_mul, viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
+            if any(_add):
+                screen.fill(_add, viewport_rect, special_flags=pygame.BLEND_RGB_ADD)
             if _dark > 0:
                 screen.fill(_night.multiply(_dark), viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
         for lm in getattr(tilemap, "landmarks", []):
@@ -903,8 +911,8 @@ class TilemapRenderer:
                 sprite = self._matched_to_ground(screen, lm, sprite,
                                                  pygame.Rect(lm_screen_x, lm_screen_y, lm_w, lm_h),
                                                  viewport_rect)
-            if sprite is not None and _dark > 0:
-                sprite = self._town_night_sprite(lm, sprite, lm_w, lm_h, _dark)
+            if sprite is not None and getattr(tilemap, "is_player_town", False):
+                sprite = self._town_night_sprite(lm, sprite, lm_w, lm_h, _dark, _mul)
             if sprite is not None:
                 screen.blit(sprite, (lm_screen_x, lm_screen_y))
         
