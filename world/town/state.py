@@ -54,6 +54,8 @@ class TownState:
         self.rank_reached = 0
         #: the last market day rent was paid (world/town/rent.py); -1 until the town starts counting
         self.rent_day = -1
+        #: the last market day the working buildings made their goods (world/town/production.py)
+        self.made_day = -1
 
     @property
     def founded(self):
@@ -96,7 +98,7 @@ class TownState:
                 "unlocked": list(self.unlocked), "news": list(self.news),
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
                 "errands": {k: dict(v) for k, v in self.errands.items()},
-                "rank_reached": self.rank_reached, "rent_day": self.rent_day}
+                "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day}
 
     def load_dict(self, d):
         self.reset()
@@ -119,6 +121,7 @@ class TownState:
         self.errands = {k: dict(v) for k, v in (d.get("errands") or {}).items()}
         self.rank_reached = int(d.get("rank_reached") or 0)
         self.rent_day = int(d.get("rent_day", -1))
+        self.made_day = int(d.get("made_day", -1))
 
 
 _TOWN = None

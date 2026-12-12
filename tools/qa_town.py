@@ -518,6 +518,38 @@ def _settlers():
     if Rn.due(60, t) > 60 * Rn.CAP_PER_LEVEL or Rn.CAP_PER_LEVEL * 60 > 12000:
         bad.append("rent can climb past a level-60 callboard daily")
     t.settlers = {}
+    # working buildings, jobs and a settler's day (world/town/production.py, settlers.place_of)
+    from world.town import production as Pr, catalog as Ca
+    from world.town.build import why_not as _why
+    for kind in Pr.YIELD:
+        if not any(Ca.kind_of(i) == kind for i in Ca.BUILDINGS):
+            bad.append(f"no {kind} in the catalogue")
+    for iid, it in Ca.BUILDINGS.items():
+        if it.get("kind"):
+            from PIL import Image
+            h = Image.open(ROOT / it["sprite"]).size[1]
+            if h < it["height"] * 34 - 1:
+                bad.append(f"{iid} is drawn taller than its picture ({h}px for {it['height']} tiles)")
+    tp = town.reset_town()
+    tp.deed = True
+    tp.found("forest")
+    if _why(tp, {"uid": 5000, "item": "dock_timber", "x": 0, "y": 4}) != "docks only go on a coast or an island":
+        bad.append("a dock could go up inland")
+    tp.place("sawmill_timber", 6, 6)
+    tp.place("inn_timber", -6, 8)
+    if Pr.made(tp) != {"town_timber": 5}:
+        bad.append(f"an unworked sawmill made {Pr.made(tp)}")
+    tp.settlers[rid] = {"home": None, "since": 0, "met": True, "said": 0}
+    cab = tp.place("cabin", 0, -6)
+    tp.settlers[rid]["home"] = cab["uid"]
+    if Pr.made(tp) != {"town_timber": 8}:
+        bad.append(f"a worked sawmill made {Pr.made(tp)} (want half as much again)")
+    days = {h: S.place_of(rid, h, tp)[1] for h in (3, 8, 20)}
+    if days != {3: "home", 8: "work", 20: "inn"}:
+        bad.append(f"a settler's day is wrong: {days}")
+    a, b2 = S.location(rid, 8.0), S.location(rid, 3.0)
+    if a == b2:
+        bad.append("a settler at work stands on their own doorstep")
     t2 = TownState()
     t2.load_dict(t.to_dict())
     if t2.rank_reached != t.rank_reached or t2.rent_day != t.rent_day:

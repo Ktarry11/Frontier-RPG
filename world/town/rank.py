@@ -16,7 +16,8 @@ The names are working names (Kyle: "no name treated as final").
 from world.town.state import get_town
 
 #: rank points for each finished building
-POINTS = {"cabin": 1, "house": 2, "manor": 5, "workshop": 2, "mailbox": 1, "town_board": 1, "unmapped_gate": 1}
+POINTS = {"cabin": 1, "house": 2, "manor": 5, "workshop": 2, "mailbox": 1, "town_board": 1, "unmapped_gate": 1,
+          "inn": 3, "farm": 1, "sawmill": 1, "quarry": 1, "smithy": 2, "dock": 1, "market": 1, "well": 1}
 SETTLER_POINTS = 2
 #: points needed for ranks 1 to 10
 THRESHOLDS = [0, 3, 7, 12, 18, 25, 33, 42, 52, 63]
@@ -27,7 +28,8 @@ NAMES = ["Claim", "Camp", "Steading", "Hamlet", "Village", "Town", "Market Town"
 def points(state=None):
     from world.town.works import status
     t = state or get_town()
-    built = sum(POINTS.get(r["item"], 0) for r in t.placed if status(r) == "done")
+    from world.town.catalog import kind_of
+    built = sum(POINTS.get(kind_of(r["item"]), 0) for r in t.placed if status(r) == "done")
     return built + SETTLER_POINTS * len(t.settlers)
 
 

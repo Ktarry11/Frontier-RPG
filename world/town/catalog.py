@@ -35,6 +35,34 @@ BUILDINGS = {
                        "style": None},
 }
 
+#: WORKING AND PUBLIC BUILDINGS (design 3.3 and 3.7), in the styles the game's own art already covers. Kyle: "There
+#: are no biome-only buildings. Every building comes in several styles and the player picks the style per building."
+#: Each variant is its own catalogue entry ("<kind>_<style>") sharing its kind's cost, rank and yield. Sprites are
+#: existing high-res building art, each drawn no taller than its picture allows (34 px a tile).
+KIND_NAMES = {"inn": "Inn", "farm": "Farm", "sawmill": "Sawmill", "quarry": "Quarry", "smithy": "Smithy",
+              "dock": "Dock", "market": "Market Stall", "well": "Well"}
+VARIANTS = {
+    "inn": [("timber", "ek_village_inn", 6), ("stone", "forsaken_inn", 6.5), ("orcish_troll", "orc_inn", 6.8),
+            ("elven", "mg_elf_inn", 5.4), ("stilted", "gob_inn", 6.9), ("frost_hewn", "dw_inn", 5.7),
+            ("adobe", "gs_inn", 5.1)],
+    "farm": [("timber", "cs_farmhouse", 6.2), ("stone", "cs_walled_farmhouse", 5.8),
+             ("orcish_troll", "bd_seized_farmhouse", 6.4)],
+    "sawmill": [("timber", "ek_sawmill_shed", 5.1)],
+    "quarry": [("stone", "kh_quarry_blocks", 4.6)],
+    "smithy": [("timber", "ek_smithy_forge", 6), ("stone", "di_smithy", 5.6), ("elven", "be_smithy", 5.3),
+               ("frost_hewn", "dw_smithy", 4.8), ("adobe", "moj_forge", 4.6)],
+    "dock": [("timber", "bd_dock_house", 6.9), ("stilted", "gob_dock_office", 5.6)],
+    "market": [("timber", "bazaar_stall_row", 4.9), ("orcish_troll", "orc_market_stalls", 4.9),
+               ("elven", "mg_market_stall", 5.2), ("adobe", "gs_stall_spice", 5.1)],
+    "well": [("timber", "cs_wellhouse", 6.4), ("stone", "forsaken_well", 5.5), ("orcish_troll", "orc_town_well", 5),
+             ("elven", "fm_well", 5.5), ("adobe", "moj_well", 4.7)],
+}
+for _kind, _vs in VARIANTS.items():
+    for _style, _pic, _h in _vs:
+        BUILDINGS[f"{_kind}_{_style}"] = {
+            "name": f"{KIND_NAMES[_kind]} ({_style.replace('_', ' ').replace('orcish troll', 'orcish').title()})",
+            "sprite": B + _pic + ".png", "height": _h, "solid": 0.5, "style": _style, "kind": _kind}
+
 _ITEMS = None
 
 
@@ -56,6 +84,12 @@ def items():
 
 def get(item_id):
     return items().get(item_id)
+
+
+def kind_of(item_id):
+    """What a placed thing is for: a variant's kind ("inn_elven" is an inn), or the item itself."""
+    it = get(item_id) or {}
+    return it.get("kind", item_id)
 
 
 def in_tab(tab, style=None, search=""):

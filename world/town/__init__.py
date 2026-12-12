@@ -128,6 +128,8 @@ def tick(zone_manager=None, wallet=None):
     w = wallet or works.live_wallet()
     if w is not None:
         _rent.collect(works.now(), w, getattr(w.hero, "level", 1))
+        from world.town import production as _prod
+        _prod.collect(works.now(), w)
     from world.town.intro import refresh_quests
     refresh_quests()
     if said:
