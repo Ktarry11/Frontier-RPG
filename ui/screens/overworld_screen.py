@@ -399,6 +399,11 @@ class OverworldScreen(BaseScreen):
                 self._open_testing()
                 return
 
+            # Esc with nothing else open: the in-game menu (Resume, Save, Load, Quit to Title)
+            if event.key == pygame.K_ESCAPE:
+                self._open_menu()
+                return
+
             # F5 quicksave. Until now the game saved exactly once, at
             # character creation, and never again - so a recruited party,
             # every level gained and all loot found was lost on exit.
@@ -409,7 +414,7 @@ class OverworldScreen(BaseScreen):
                     # Not a failure - the game is refusing to guess which of
                     # 15 slots this character belongs in. Saying "Save
                     # failed" here would be both wrong and alarming.
-                    self._notify("No save slot chosen - pick one from the menu (ESC).",
+                    self._notify("No save slot chosen. Press Esc and pick one under Save Game.",
                                  (240, 210, 140))
                 else:
                     self._notify("Save failed.", (240, 140, 140))
@@ -1283,7 +1288,7 @@ class OverworldScreen(BaseScreen):
                 self._release_movement_keys()
                 self.state_manager.transition_to(GameState.COLLECTION)
             elif action == "menu":
-                self.state_manager.transition_to(GameState.MENU)
+                self._open_menu()
             elif action == "teleport":
                 self._release_movement_keys()
                 self.teleport_menu_open = True
@@ -1291,6 +1296,14 @@ class OverworldScreen(BaseScreen):
             elif action == "test_levels":
                 self._open_testing()
             return
+
+    def _open_menu(self):
+        """The in-game menu over the world (ui/screens/menu_screen.open_in_game): Resume, Save, Load, Quit to Title."""
+        self._release_movement_keys()
+        menu = self.state_manager.states.get(GameState.MENU)
+        if menu is not None and hasattr(menu, "open_in_game"):
+            menu.open_in_game()
+        self.state_manager.transition_to(GameState.MENU)
 
     def _render_tab_column(self, screen):
         """Right-edge vertical tab stack - see mockup Kyle provided. Menu

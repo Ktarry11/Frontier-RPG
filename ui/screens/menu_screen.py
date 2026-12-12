@@ -38,20 +38,17 @@ class MenuScreen(BaseScreen):
             ),
         }
         
-        # Save Game only appears once there's a character to save, and then it takes
-        # Quit's row and Quit drops below it: QUIT IS ALWAYS THE BOTTOM BUTTON (Kyle,
-        # 11 Dec 2026: "can we have Quit at the bottom bro? Rather than Save Game").
-        self.buttons["save_game"] = pygame.Rect(
-            SCREEN_WIDTH // 2 - BUTTON_WIDTH // 2,
-            button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 2,
-            BUTTON_WIDTH,
-            BUTTON_HEIGHT
-        )
-        self._quit_rows = (button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 2,
-                           button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 3)
-
-        # Back button (only show if not on main menu from start)
-        self.back_button = pygame.Rect(20, 20, 100, 50)
+        # THE TITLE IS NEW, LOAD AND QUIT, NOTHING ELSE (Kyle, 11 Dec 2026: "we dont need the back option on the
+        # main screen", and saving "doesnt go to the main menu"). Saving lives on the IN-GAME MENU instead: the
+        # Menu button (or Esc) in the world opens a small panel over the game, and Save Game there opens the same
+        # slot picker and comes straight back to the panel, never to the title.
+        self.in_game = False            # True while the in-game menu is up (open_in_game)
+        self.world_shot = None          # the frame the game was showing when it opened, drawn dimmed behind
+        pw, ph = 280, 56
+        px = SCREEN_WIDTH // 2 - pw // 2
+        py = SCREEN_HEIGHT // 2 - 2 * (ph + 12)
+        self.pause_buttons = {k: pygame.Rect(px, py + i * (ph + 12) + 40, pw, ph)
+                              for i, k in enumerate(("resume", "save", "load", "title"))}
 
         # Transient feedback for save/load results.
         self.message = None
@@ -142,13 +139,59 @@ class MenuScreen(BaseScreen):
         self.message_color = color
         self.message_timer = 3.0
     
-    def _place_quit(self):
-        """Quit sits under Save Game when there is one, else where Save Game would be."""
-        self.buttons["quit"].y = self._quit_rows[1 if self.state_manager.player else 0]
+    def open_in_game(self):
+        """The in-game menu: called by the world's Menu button and Esc before it switches here."""
+        self.in_game = True
+        self.slot_mode = None
+        try:
+            surf = pygame.display.get_surface()
+            self.world_shot = surf.copy() if surf is not None else None
+        except pygame.error:
+            self.world_shot = None
+
+    def _resume(self):
+        self.in_game = False
+        self.slot_mode = None
+        self.state_manager.transition_to(GameState.OVERWORLD)
+
+    def _pause_click(self, pos):
+        b = self.pause_buttons
+        if b["resume"].collidepoint(pos):
+            self._resume()
+        elif b["save"].collidepoint(pos):
+            self.slot_mode = "save"
+            self.slot_rects = self._build_slot_rects()
+        elif b["load"].collidepoint(pos):
+            self.slot_mode = "load"
+            self.slot_rects = self._build_slot_rects()
+        elif b["title"].collidepoint(pos):
+            self.in_game = False
+            self.slot_mode = None
+
+    def _render_pause(self, screen):
+        if self.world_shot is not None:
+            screen.blit(self.world_shot, (0, 0))
+        else:
+            screen.fill((10, 10, 15))
+        scrim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        scrim.fill((6, 4, 10, 170))
+        screen.blit(scrim, (0, 0))
+        b = self.pause_buttons
+        panel = b["resume"].union(b["title"]).inflate(60, 110)
+        panel.y -= 25
+        pygame.draw.rect(screen, (16, 18, 30), panel, border_radius=8)
+        pygame.draw.rect(screen, (150, 125, 70), panel, 2, border_radius=8)
+        self.renderer.draw_text(screen, "Menu", (SCREEN_WIDTH // 2, panel.y + 30), color=(240, 220, 160),
+                                size="large", center=True)
+        for key, label in (("resume", "Resume"), ("save", "Save Game"), ("load", "Load Game"),
+                           ("title", "Quit to Title")):
+            self.renderer.draw_button(screen, b[key], label)
+        if self.message:
+            self.renderer.draw_text(screen, self.message, (SCREEN_WIDTH // 2, panel.bottom + 24),
+                                    color=self.message_color, center=True)
 
     def handle_event(self, event):
         """Handle menu button clicks."""
-        self._place_quit()
         # Esc backs out one level, like the No, Close and Back buttons (Kyle, 21 Nov 2026: "when there is an option
         # to 'Back out' or 'Exit' something... we should be able to hit Esc")
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -156,8 +199,8 @@ class MenuScreen(BaseScreen):
                 self.pending_overwrite = self.pending_delete = None
             elif self.slot_mode is not None and not self.slot_required:
                 self.slot_mode = None
-            elif self.slot_mode is None and self.state_manager.player:
-                self.state_manager.transition_to(GameState.OVERWORLD)
+            elif self.slot_mode is None and self.in_game:
+                self._resume()
             return
         if event.type != pygame.MOUSEBUTTONDOWN:
             return
@@ -210,9 +253,8 @@ class MenuScreen(BaseScreen):
                     return
             return
 
-        # Back button - only active if there's a player to return to
-        if self.state_manager.player and self.back_button.collidepoint(mouse_pos):
-            self.state_manager.transition_to(GameState.OVERWORLD)
+        if self.in_game:
+            self._pause_click(mouse_pos)
             return
 
         if self.buttons["new_game"].collidepoint(mouse_pos):
@@ -227,10 +269,6 @@ class MenuScreen(BaseScreen):
         elif self.buttons["load_game"].collidepoint(mouse_pos):
             self.slot_mode = "load"
             self.slot_rects = self._build_slot_rects()
-        elif (self.state_manager.player
-              and self.buttons["save_game"].collidepoint(mouse_pos)):
-            self.slot_mode = "save"
-            self.slot_rects = self._build_slot_rects()
         elif self.buttons["quit"].collidepoint(mouse_pos):
             self.state_manager.transition_to(GameState.QUIT)
 
@@ -244,17 +282,41 @@ class MenuScreen(BaseScreen):
         """
         if alpha <= 0:
             return
-        title = "FRONTIER RPG"
-        font = self.renderer.font_large
-        shadow = font.render(title, True, (20, 8, 4))
-        body = font.render(title, True, (255, 232, 196))
-
-        layer = pygame.Surface(
-            (body.get_width() + 6, body.get_height() + 6), pygame.SRCALPHA)
-        layer.blit(shadow, (4, 4))
-        layer.blit(body, (0, 0))
+        layer = getattr(self, "_title_layer", None)
+        if layer is None:
+            layer = self._title_layer = self._build_title()
         layer.set_alpha(max(0, min(255, int(alpha))))
-        screen.blit(layer, (SCREEN_WIDTH // 2 - layer.get_width() // 2, 86))
+        screen.blit(layer, (SCREEN_WIDTH // 2 - layer.get_width() // 2, 112 - layer.get_height() // 2))
+
+    @staticmethod
+    def _build_title():
+        """MORE PRESENCE (Kyle, 11 Dec 2026: "a slightly bigger, heavier font or a soft glow would help it hold its
+        own against that sky"). Lora Bold at twice the old size, a thin dark outline so it never sinks into a bright
+        cloud, a drop shadow, and a soft warm glow behind it (a blurred copy, made by shrinking and growing it)."""
+        from ui import theme
+        title = "FRONTIER RPG"
+        font = pygame.font.Font(theme.FONT_BOLD, 66)
+        body = font.render(title, True, (255, 236, 200))
+        ink = font.render(title, True, (28, 10, 4))
+        glow_src = font.render(title, True, (255, 160, 70))
+        pad = 40
+        w, h = body.get_width() + pad * 2, body.get_height() + pad * 2
+        out = pygame.Surface((w, h), pygame.SRCALPHA)
+        # glow: the warm copy, blurred twice through a small size, laid down a few times for strength
+        g = pygame.Surface((w, h), pygame.SRCALPHA)
+        g.blit(glow_src, (pad, pad))
+        for _ in range(2):
+            g = pygame.transform.smoothscale(g, (max(1, w // 8), max(1, h // 8)))
+            g = pygame.transform.smoothscale(g, (w, h))
+        g.set_alpha(150)
+        out.blit(g, (0, 0))
+        out.blit(g, (0, 0))
+        # shadow, outline, then the letters
+        out.blit(ink, (pad + 4, pad + 5))
+        for dx, dy in ((-2, 0), (2, 0), (0, -2), (0, 2), (-1, -1), (1, 1), (-1, 1), (1, -1)):
+            out.blit(ink, (pad + dx, pad + dy))
+        out.blit(body, (pad, pad))
+        return out
 
     def _render_build_stamp(self, screen):
         """Which build this is, bottom-right, with an update verdict.
@@ -318,6 +380,7 @@ class MenuScreen(BaseScreen):
                 return
             if self.state_manager.load_game(filename):
                 self.slot_mode = None
+                self.in_game = False
                 # a character whose look is gone (its pictures deleted, or its place in the list removed) sits in
                 # the barber's chair first and picks a new face (Kyle, 20 Nov 2026)
                 barber = self.state_manager.states.get(GameState.BARBER)
@@ -385,6 +448,9 @@ class MenuScreen(BaseScreen):
         if last is not None and now - last > 1500:
             self.backdrop.reroll()
         self._last_draw = now
+        if self.in_game and self.slot_mode is None:
+            self._render_pause(screen)
+            return
         self.backdrop.draw(screen)
 
         if self.slot_mode is not None:
@@ -398,10 +464,6 @@ class MenuScreen(BaseScreen):
 
         self._render_title_text(screen, 255)
         self._render_build_stamp(screen)
-        
-        # Back button - only show if there's an active character to return to
-        if self.state_manager.player:
-            self.renderer.draw_button(screen, self.back_button, "Back")
         
         # Buttons
         self.renderer.draw_button(screen, self.buttons["new_game"], "New Game")
@@ -419,9 +481,6 @@ class MenuScreen(BaseScreen):
             color=COLOR_DARK_GRAY if has_save else (30, 30, 34),
             text_color=COLOR_WHITE if has_save else (110, 110, 118))
 
-        self._place_quit()
-        if self.state_manager.player:
-            self.renderer.draw_button(screen, self.buttons["save_game"], "Save Game")
         self.renderer.draw_button(screen, self.buttons["quit"], "Quit")
 
         if self.message:
