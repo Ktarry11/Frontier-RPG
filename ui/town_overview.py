@@ -171,8 +171,13 @@ class TownOverview:
                 _rec, why = S.place_of(rid, None, self.state)
                 where = {"home": "at home", "work": "at work", "market": "at the market",
                          "inn": "at the inn"}.get(why, "at home")
+            from world.town import happiness as Hp
+            mood = Hp.band(rid, self.state)
             r.draw_text(screen, name, (x, y), color=(235, 225, 200))
-            r.draw_text(screen, f"{home_txt}, {job_txt}, {where}.", (x + 230, y), color=(175, 175, 185),
+            r.draw_text(screen, Hp.WORDS[mood], (x + 230, y + 2), color=Hp.COLOURS[mood], size="small")
+            want = Hp.WANTS.get(Hp.worst(rid, self.state) or "") if mood in ("unhappy", "miserable") else None
+            tail = f", {want}" if want else ""
+            r.draw_text(screen, f"{home_txt}, {job_txt}, {where}{tail}.", (x + 320, y), color=(175, 175, 185),
                         size="small")
             y += per
         if len(rows) > fit:

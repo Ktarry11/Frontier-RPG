@@ -550,6 +550,33 @@ def _settlers():
     a, b2 = S.location(rid, 8.0), S.location(rid, 3.0)
     if a == b2:
         bad.append("a settler at work stands on their own doorstep")
+    # happiness (world/town/happiness.py): worked out from the town, cuts rent and hauls, hints when low
+    from world.town import happiness as Hp
+    for key, pool in Hp.mood_lines().items():
+        text = " ".join(pool)
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())]
+        short = [x for x in re.split(r"(?<=[.!?])\s+", text) if x and len(x.split()) <= 2]
+        if hits or short or "—" in text or "–" in text or " - " in text:
+            bad.append(f"the {key} mood hints break the writing rules: {hits or short or 'a dash'}")
+    for need_key in ("inn", "cabin", "market", "well", "small", "rival") + tuple(f"work_{k}" for k in Pr.YIELD):
+        if not Hp.mood_lines().get(need_key):
+            bad.append(f"no mood hint for {need_key}")
+    inn = next(r for r in tp.placed if Ca.kind_of(r["item"]) == "inn")
+    with_inn = dict(Hp.parts(rid, tp))["inn"]
+    tp.placed.remove(inn)
+    if with_inn - dict(Hp.parts(rid, tp))["inn"] != Hp.PLACES["inn"]:
+        bad.append("an inn didn't make a settler happier")
+    if Hp.band(rid, tp) not in ("unhappy", "miserable") or Hp.worst(rid, tp) != "inn":
+        bad.append(f"a settler in a cabin with no inn isn't unhappy about the inn ({Hp.score(rid, tp)})")
+    tp.settlers[rid]["said"] = 1
+    moans = [S.talk(rid) for _ in range(4)]
+    if sum(m in Hp.mood_lines()["inn"] for m in moans) != 2:
+        bad.append("an unhappy settler didn't complain every other visit")
+    if Hp.town_share(tp) >= len(tp.settlers):
+        bad.append("an unhappy settler still pays full rent")
+    tp.placed.append(inn)
+    if Hp.complaint(rid, tp) is not None and Hp.band(rid, tp) in ("content", "happy"):
+        bad.append("a content settler complained")
     # re-founding (ui/town_overview.py): costs Fragments, changes only the land
     from ui.town_overview import TownOverview, REFOUND_COST
 
