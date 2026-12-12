@@ -99,6 +99,8 @@ class OverworldScreen(BaseScreen):
         # (zone, x, y) of the dungeon being walked into while the choice is up; its buttons are built each frame.
         self.heroic_door = None
         self.heroic_door_rects = []       # [(rect, "normal" | "heroic" | None for stay)]
+        # YOUR TOWN'S FOUNDING (ui/town_founding.py): the biome choice, up the first time a waystone is used with the deed
+        self.biome_picker = None
         # THE FOOD PICKER (Kyle, 16 Nov 2026: "we need to have a way to see our food buff. Also a way to select food.
         # these should open menu to select food options"). Clicking Eat or Drink opens it ("meal" / "drink"); a pick
         # is remembered as what F / Q eat (Character.rest_choice). Built each frame while open, like the teleport menu.
@@ -174,6 +176,16 @@ class OverworldScreen(BaseScreen):
                     self.rest_picker = None
             elif event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_f, pygame.K_q):
                 self.rest_picker = None
+            return
+
+        # The founding choice takes over all input while it's up (world/town).
+        if self.biome_picker:
+            pick = self.biome_picker.handle_event(event)
+            if pick == "cancel":
+                self.biome_picker = None
+            elif pick:
+                self.biome_picker = None
+                self._found_town(pick)
             return
 
         # The heroic door takes over all input while it's up, like the teleport menu below.
@@ -463,6 +475,8 @@ class OverworldScreen(BaseScreen):
                     # the fallen piece of the mural (docs/crown_cutscene.md): the cutscene again, and you stay put
                     self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=ambient_npc.plays_cutscene,
                                                      cutscene_replay=True)
+                elif ambient_npc and getattr(ambient_npc, "town_waystone", None):
+                    self._use_waystone(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "toggles_five", False):
                     # the five's barrel (world/five_lock.py): flips the lock, and says only barrel things
                     from world.five_lock import toggle
@@ -2232,6 +2246,8 @@ class OverworldScreen(BaseScreen):
             self._render_teleport_menu(screen)
         if self.heroic_door:
             self._render_heroic_door(screen)
+        if self.biome_picker:
+            self.biome_picker.render(screen)
         if self.rest_picker:
             self._render_rest_picker(screen)
         if self.mount_picker:
@@ -2330,6 +2346,41 @@ class OverworldScreen(BaseScreen):
         self.renderer.draw_button(screen, stay, "Stay out (Esc)")
         self.heroic_door_rects.append((stay, None))
 
+    # ------------------------------------------------------------------ your town (world/town)
+    def _use_waystone(self, stone):
+        """A capital's waystone takes you to your town (founding it the first time); the town's takes you back."""
+        from world import town
+        t = town.get_town()
+        zm = self.zone_manager
+        if stone.town_waystone == "home":
+            back = t.return_to or ("Orgrimmar",) + town.CAPITAL_WAYSTONES["Orgrimmar"]
+            zone, x, y = back
+            zm.transition_to_zone(zone, x, y + 1, via_portal=False)
+            self._notify(f"The waystone takes you back to {zone}.", (225, 205, 150))
+            return
+        if not t.deed:
+            self._notify("A cold waystone. It doesn't answer you.", (180, 180, 180))
+            return
+        t.return_to = (zm.current_zone.name, stone.x, stone.y)
+        if not t.founded:
+            self.biome_picker = BiomePickerFor(self)
+            return
+        self._go_to_town()
+
+    def _found_town(self, biome_id):
+        from world import town
+        town.get_town().found(biome_id)
+        town.install(self.zone_manager)
+        self._go_to_town()
+        self._notify(f"You've claimed your land. Your first tent is up.", (225, 205, 150), duration=4.0)
+
+    def _go_to_town(self):
+        from world import town
+        if self.zone_manager.get_zone_by_name(town.TOWN_ZONE) is None:
+            town.install(self.zone_manager)
+        x, y = town.arrival_tile()
+        self.zone_manager.transition_to_zone(town.TOWN_ZONE, x, y, via_portal=False)
+
     def _teleport_to(self, dest):
         """Put the party in front of that town's innkeeper. A teleport, not a walk through a door
         (via_portal=False), and it goes through transition_to_zone's own nearest-walkable net."""
@@ -2390,3 +2441,9 @@ class OverworldScreen(BaseScreen):
         self.teleport_close_rect = pygame.Rect(0, 0, 140, 36)
         self.teleport_close_rect.midbottom = (box.centerx, box.bottom - 14)
         self.renderer.draw_button(screen, self.teleport_close_rect, "Close")
+
+
+def BiomePickerFor(screen):
+    """The founding choice, knowing how deep this character has been in the Unmapped (for the strange biomes)."""
+    from ui.town_founding import BiomePicker
+    return BiomePicker(screen.renderer, best_depth_60=0)

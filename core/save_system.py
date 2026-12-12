@@ -102,6 +102,8 @@ class SaveSystem:
         state["secrets"] = get_secrets().to_dict()
         from world.cutscenes import get_cutscenes
         state["cutscenes"] = get_cutscenes().to_dict()
+        from world.town import get_town
+        state["town"] = get_town().to_dict()            # your town (world/town)
         return state
 
     # ------------------------------------------------------------------
