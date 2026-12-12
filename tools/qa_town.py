@@ -358,6 +358,94 @@ def findings():
         bad.append("a new character still has a town")
     del zm
     gc.collect()
+    bad += _settlers()
+    return bad
+
+
+def _settlers():
+    """Recruits moving in (world/town/settlers.py, data/town/settlers.json)."""
+    import re
+    from world import town
+    from world.town.state import TownState
+    from world.town import settlers as S
+    from world.town.build import Builder
+    from world.bond_manager import get_bond_manager
+    from world.recruit_manager import get_recruit_manager
+    bad = []
+    bm = get_bond_manager()
+    need = ("yes", "no_room", "move_in", "home", "sworn_home")
+    for rid, w in S.lines().items():
+        if bm.get(rid) is None:
+            bad.append(f"settler lines for {rid}, who has no bond record")
+            continue
+        for k in need:
+            if not w.get(k):
+                bad.append(f"{rid}'s settler lines have no {k}")
+        if S.asks(rid) != bool(w.get("ask_body")) and bm.get(rid).dial("warmth") >= S.ASKS_AT:
+            bad.append(f"{rid} is warm enough to ask but has no letter")
+        text = " ".join([w.get("ask_subject", ""), w.get("ask_body", ""), w.get("yes", ""), w.get("no_room", ""),
+                         w.get("move_in", ""), w.get("sworn_home", "")] + list(w.get("home", [])))
+        low = text.lower()
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
+        if hits:
+            bad.append(f"{rid}'s settler lines use embargoed words: {hits}")
+        if "\u2014" in text or "\u2013" in text or " - " in text:
+            bad.append(f"{rid}'s settler lines have a dash")
+        # a letter's greeting and signature aren't sentences
+        letter = (w.get("ask_body") or "").split("\n\n")
+        spoken = text.replace(w.get("ask_body", ""), "\n\n".join(letter[1:-1]))
+        short = [x for x in re.split(r"(?<=[.!?])\s+", spoken) if x and len(x.split()) <= 2]
+        if short:
+            bad.append(f"{rid}'s settler lines have one- or two-word sentences: {short[:3]}")
+
+    rid = next(iter(S.lines()), None)
+    if rid is None:
+        return bad + ["no settler lines at all"]
+    b = bm.get(rid)
+    keep = (b.stage, b.stints)
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    b.stage = 2
+    if S.can_settle(rid):
+        bad.append("a Companion could move in (Friend is the gate)")
+    b.stage = 3
+    moved, said = S.offer(rid)
+    if moved or said != S.lines()[rid]["no_room"]:
+        bad.append("someone moved in with no home to go to")
+    B = Builder(t, lambda: None)
+    cabin = {"uid": t._next_uid, "item": "cabin", "x": 8, "y": -2, "rot": 0, "mirror": False}
+    t._next_uid += 1
+    t.placed.append(dict(cabin, plan=True))
+    if S.offer(rid)[0]:
+        bad.append("someone moved into a cabin that's still a plan")
+    t.placed[-1]["plan"] = False
+    moved, said = S.offer(rid)
+    if not moved or said != S.lines()[rid]["yes"]:
+        bad.append("a Friend couldn't move into a finished cabin")
+    loc = S.location(rid)
+    rm = get_recruit_manager()
+    rec = rm.recruits.get(rid)
+    if rec is not None and rm.current_location(rec) != loc:
+        bad.append("a settler isn't standing at home in town")
+    if rec is not None and loc and rm.get_recruit_at_location(*loc) is not rec:
+        bad.append("you can't talk to a settler on their doorstep")
+    if B.remove(cabin["uid"]):
+        bad.append("a lived-in home could be removed")
+    if B.place("workshop", 8, 0)[0] is not None:
+        bad.append("something was built on a settler's doorstep")
+    first = S.talk(rid)
+    if first != S.lines()[rid]["move_in"] or S.talk(rid) == first:
+        bad.append("the move-in talk doesn't come first, once")
+    saved = t.to_dict()
+    t2 = TownState()
+    t2.load_dict(saved)
+    if t2.settlers.keys() != t.settlers.keys():
+        bad.append("settlers didn't survive a save")
+    b.stage, b.stints = keep
+    town.reset_town()
+    if S.location(rid) is not None:
+        bad.append("a new character's town still has settlers")
     return bad
 
 

@@ -43,6 +43,11 @@ class TownState:
         self.unlocked = []
         #: what's happened in town since you were last there (finished buildings, cleared land)
         self.news = []
+        #: recruits living in town: {rid: {"home": uid, "since": market hour, "met": bool, "said": n}}
+        #: (world/town/settlers.py)
+        self.settlers = {}
+        #: warm recruits who've already written asking to move in
+        self.asked = []
 
     @property
     def founded(self):
@@ -81,7 +86,8 @@ class TownState:
                 "chunks": sorted([list(c) for c in self.chunks]), "placed": [dict(p) for p in self.placed],
                 "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None,
                 "recent": list(self.recent), "favourites": list(self.favourites), "clearing": dict(self.clearing),
-                "unlocked": list(self.unlocked), "news": list(self.news)}
+                "unlocked": list(self.unlocked), "news": list(self.news),
+                "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked)}
 
     def load_dict(self, d):
         self.reset()
@@ -99,6 +105,8 @@ class TownState:
         self.clearing = dict(d.get("clearing") or {})
         self.unlocked = list(d.get("unlocked") or [])
         self.news = list(d.get("news") or [])
+        self.settlers = {k: dict(v) for k, v in (d.get("settlers") or {}).items()}
+        self.asked = list(d.get("asked") or [])
 
 
 _TOWN = None
