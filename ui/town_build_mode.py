@@ -61,6 +61,8 @@ class BuildMode:
         self.item_rects, self.tab_rects = [], []
         self.style_rect = self.search_rect = self.done_rect = None
         self.done = False
+        self.overview = None          # the Town panel (ui/town_overview.py)
+        self.town_rect = None
 
     # ------------------------------------------------------------------ helpers
     @property
@@ -110,8 +112,19 @@ class BuildMode:
         self.state.recent = ([item_id] + rec)[:8]
 
     # ------------------------------------------------------------------ input
+    def _open_overview(self):
+        from ui.town_overview import TownOverview
+        self.overview = TownOverview(self.renderer, self.state, self.wallet, on_refound=self._rebuilt)
+
     def handle_event(self, event):
         """Returns "exit" when build mode should close."""
+        if self.overview is not None:
+            if self.overview.handle_event(event) == "close":
+                self.overview = None
+            return None
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_t and not self.search_focus:
+            self._open_overview()
+            return None
         mods = pygame.key.get_mods()
         ctrl = mods & pygame.KMOD_CTRL
         if event.type == pygame.KEYDOWN:
@@ -282,6 +295,9 @@ class BuildMode:
     def _panel_click(self, pos):
         if self.done_rect and self.done_rect.collidepoint(pos):
             return self._leave()
+        if self.town_rect and self.town_rect.collidepoint(pos):
+            self._open_overview()
+            return None
         if self.clear_rect and self.clear_rect.collidepoint(pos):
             self.clearing_tool = not self.clearing_tool
             self.picked = self.moving = self.group = None
@@ -312,6 +328,8 @@ class BuildMode:
         self._draw_panel(screen)
         if self.message and pygame.time.get_ticks() - self.message_t < 3500:
             self.renderer.draw_text(screen, self.message, (16, SCREEN_HEIGHT - 30), color=(240, 220, 160))
+        if self.overview is not None:
+            self.overview.render(screen)
 
     def _visible(self, mr):
         z = self.z
@@ -533,6 +551,8 @@ class BuildMode:
         r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86 - 0), color=(170, 170, 170), size="small")
         r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   Wheel zoom", (p.x + 12, SCREEN_HEIGHT - 66),
                     color=(140, 140, 140), size="small")
+        self.town_rect = pygame.Rect(self.clear_rect.right + 8, SCREEN_HEIGHT - 40 + 4, 90, 30)
+        r.draw_button(screen, self.town_rect, "Town (T)")
         self.done_rect = pygame.Rect(SCREEN_WIDTH - 110, SCREEN_HEIGHT - 40 + 4, 96, 30)
         r.draw_button(screen, self.done_rect, "Done (Z)")
         self.item_rects_prev = list(self.item_rects)
