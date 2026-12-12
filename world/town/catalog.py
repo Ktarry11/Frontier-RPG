@@ -11,7 +11,7 @@ Stage 1 has only what founding needs: the first tent. Build mode (stage 2) fills
 STYLES = ["timber", "stone", "adobe", "stilted", "frost_hewn", "orcish_troll", "elven", "unmapped"]
 
 ITEMS = {
-    "first_tent": {"name": "Your First Tent", "sprite": "assets/buildings/dw_canvas_tent.png", "height": 4,
+    "first_tent": {"name": "Your First Tent", "sprite": "assets/buildings/tb_first_tent.png", "height": 4,
                    "solid": 0.5, "tab": "buildings", "style": None},
 }
 

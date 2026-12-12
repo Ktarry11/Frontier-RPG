@@ -478,6 +478,10 @@ class GameStateManager:
             from world.secrets import get_secrets
             from world.cutscenes import get_cutscenes
             get_cutscenes().load_dict((world or {}).get("cutscenes"))
+            # your town (world/town): its map has to exist before the save can put you back in it
+            from world import town as _town
+            _town.get_town().load_dict((world or {}).get("town"))
+            _town.install(zone_manager)
             get_secrets().load_dict((world or {}).get("secrets"),
                                     {n: (e["tilemap"] if isinstance(e, dict) else e)
                                      for n, e in zone_manager.zones.items()})

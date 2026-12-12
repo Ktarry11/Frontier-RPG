@@ -863,6 +863,12 @@ class Market:
         except Exception as e:          # nor must a quest's letter
             import logging
             logging.getLogger(__name__).warning("quest letters: %s", e)
+        try:
+            from world import town
+            town.deliver_deed(self.clock, self.party, self.mail)       # the town's deed at 25 (world/town)
+        except Exception as e:          # nor the deed
+            import logging
+            logging.getLogger(__name__).warning("town deed: %s", e)
 
     def on_play_seconds(self, seconds):
         """Overworld time. Whole market hours are worked as they accrue."""
