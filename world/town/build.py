@@ -52,6 +52,7 @@ def why_not(state, rec, ignore=()):
         tiles = [(ax + w // 2, ay + h - 1)]
     taken = occupied(state, ignore) if base_tiles(rec) else {}
     reserved = _reserved(state)
+    from world.town.roads import is_water
     if rec.get("item") == "waystone":
         reserved = set()                 # the waystone may stand anywhere the ground in front of it is clear
         busy = occupied(state, ignore)
@@ -59,8 +60,8 @@ def why_not(state, rec, ignore=()):
         for dx in (-1, 0, 1):
             for dy in (1, 2, 3):
                 wx, wy = to_world(hx + dx, hy + dy)
-                if not state.is_open(wx, wy):
-                    return "keep the ground in front of the waystone on your land"
+                if not state.is_open(wx, wy) or is_water(state, wx, wy):
+                    return "keep the ground in front of the waystone on dry land"
                 if (hx + dx, hy + dy) in busy:
                     return "keep the ground in front of the waystone clear"
     # settlers' doorsteps stay clear, and a lived-in home moved somewhere keeps its own doorstep open
@@ -74,12 +75,16 @@ def why_not(state, rec, ignore=()):
         wx, wy = to_world(mx, my)
         if (wx // CHUNK, wy // CHUNK) not in state.chunks:
             return "not on your land"
+        if is_water(state, wx, wy):
+            return "that's water"
         if (mx, my) in taken:
             return "something's already there"
         if (mx, my) in reserved and base_tiles(rec):
             return "keep the waystone clear"
         if (mx, my) in steps:
             return "that's somebody's doorstep"
+    if base_tiles(rec) and is_water(state, rec["x"], rec["y"] + 1):
+        return "its door would open onto water"
     return None
 
 

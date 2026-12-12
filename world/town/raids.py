@@ -241,7 +241,8 @@ def spot(state=None):
     x = wx0
     built = [r["y"] for r in t.placed]
     y = max(built + [CHUNK + CHUNK // 2]) + 5
-    while y > wy0 + 3 and not t.is_open(x, y):
+    from world.town.roads import is_water
+    while y > wy0 + 3 and (not t.is_open(x, y) or is_water(t, x, y)):
         y -= 1
     return x, y
 
