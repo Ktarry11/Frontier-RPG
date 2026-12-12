@@ -498,6 +498,28 @@ class TilemapRenderer:
                 screen.blit(art, art.get_rect(midbottom=(int(sx) + self.tile_size // 2,
                                                          int(sy) + self.tile_size + self.tile_size // 4)))
 
+    def _draw_chimney_smoke(self, screen, sx, sy, seed, dark, season_mul, season):
+        """Soft grey puffs rising from a chimney top at (sx, sy) on screen, dimmed with the night and the season."""
+        from world.town import chimneys as _ch
+        from world.town import night as _night
+        ts = self.tile_size
+        night = _night.multiply(dark) if dark > 0 else (255, 255, 255)
+        col = tuple(int(205 * season_mul[i] / 255 * night[i] / 255) for i in range(3))
+        cache = self.__dict__.setdefault("_smoke_puffs", {})
+        for dx, dy, r, a in _ch.puffs(pygame.time.get_ticks() / 1000.0, int(seed), season):
+            rad = max(2, int(r * ts))
+            key = (rad, a // 8, col)
+            puff = cache.get(key)
+            if puff is None:
+                if len(cache) > 600:
+                    cache.clear()
+                puff = pygame.Surface((rad * 2, rad * 2), pygame.SRCALPHA)
+                for k in range(3):          # a soft edge: three rings, faint outside, fuller in the middle
+                    rr = int(rad * (1.0 - k * 0.28))
+                    pygame.draw.circle(puff, col + (int((a // 8 * 8) * (0.4 + 0.3 * k)),), (rad, rad), rr)
+                cache[key] = puff
+            screen.blit(puff, (int(sx + dx * ts - rad), int(sy + dy * ts - rad)))
+
     def _town_night_sprite(self, lm, sprite, w, h, dark, season_mul=(255, 255, 255)):
         """A town landmark at this darkness and season: tinted for the season and night blue, with its lit art faded
         over it if it has some."""
@@ -895,6 +917,11 @@ class TilemapRenderer:
                 screen.fill(_add, viewport_rect, special_flags=pygame.BLEND_RGB_ADD)
             if _dark > 0:
                 screen.fill(_night.multiply(_dark), viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
+        _smoke, _season_now = {}, None
+        if getattr(tilemap, "is_player_town", False):
+            from world.town import chimneys as _chimneys
+            _smoke = _chimneys.lit()
+            _season_now = _seasons.season(_now())
         for lm in getattr(tilemap, "landmarks", []):
             if (lm.get("cutscene_hide") or lm.get("cutscene_show")) and not _cs.shown(lm):
                 continue        # a prop a cutscene changes (the Cloudbreak's mural, whole and then broken)
@@ -939,6 +966,12 @@ class TilemapRenderer:
                 sprite = self._town_night_sprite(lm, sprite, lm_w, lm_h, _dark, _mul)
             if sprite is not None:
                 screen.blit(sprite, (lm_screen_x, lm_screen_y))
+            # CHIMNEY SMOKE (world/town/chimneys.py): only where a fire's lit, drawn right after its building so
+            # anything in front still covers it
+            if _smoke and lm.get("town_uid") in _smoke:
+                fx, fy = _smoke[lm["town_uid"]]
+                self._draw_chimney_smoke(screen, lm_screen_x + fx * lm_w, lm_screen_y + fy * lm_h,
+                                         lm["town_uid"], _dark, _mul, _season_now)
         
         # RAIDERS waiting at the edge of your town (world/town/raids.py): the first wave stands where the fight starts
         if getattr(tilemap, "is_player_town", False):
