@@ -493,9 +493,34 @@ def _settlers():
         bad.append("reaching rank 2 didn't open its four spokes of land")
     if R.settle(t):
         bad.append("a rank's land opened twice")
+    # rent (world/town/rent.py): nothing without settlers, once a market day, never above a level-60 daily
+    from world.town import rent as Rn
+    if Rn.due(60, t):
+        bad.append("a town with no settlers charged rent")
+    t.settlers["test_a"] = {"home": 900, "since": 0, "met": True, "said": 0}
+
+    class _P:
+        copper = 0
+
+        def add_currency(self, a):
+            self.copper += a
+
+    class _H:
+        level = 60
+    from world.town.economy import Wallet
+    w = Wallet(_P(), _H())
+    Rn.collect(1.0, w, 60, t)
+    paid = Rn.collect(25.0, w, 60, t) + Rn.collect(30.0, w, 60, t)
+    if paid != Rn.due(60, t) or not paid:
+        bad.append(f"rent wasn't paid exactly once for a market day ({paid})")
+    for n in range(40):
+        t.settlers[f"x{n}"] = {"home": 900, "since": 0, "met": True, "said": 0}
+    if Rn.due(60, t) > 60 * Rn.CAP_PER_LEVEL or Rn.CAP_PER_LEVEL * 60 > 12000:
+        bad.append("rent can climb past a level-60 callboard daily")
+    t.settlers = {}
     t2 = TownState()
     t2.load_dict(t.to_dict())
-    if t2.rank_reached != t.rank_reached:
+    if t2.rank_reached != t.rank_reached or t2.rent_day != t.rent_day:
         bad.append("the town's rank didn't survive a save")
     b.stage, b.stints = keep
     town.reset_town()

@@ -123,6 +123,11 @@ def tick(zone_manager=None, wallet=None):
     said = works.tick(t, wallet)
     from world.town.rank import settle as _rank_up
     said += _rank_up(t)
+    # rent, once a market day (world/town/rent.py)
+    from world.town import rent as _rent
+    w = wallet or works.live_wallet()
+    if w is not None:
+        _rent.collect(works.now(), w, getattr(w.hero, "level", 1))
     from world.town.intro import refresh_quests
     refresh_quests()
     if said:
