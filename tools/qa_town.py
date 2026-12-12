@@ -379,6 +379,7 @@ def findings():
     bad += _town_mailbox()
     bad += _events()
     bad += _games()
+    bad += _interiors()
     return bad
 
 
@@ -1247,6 +1248,90 @@ def _town_mailbox():
     return bad
 
 
+
+
+def _interiors():
+    """Inside the town's buildings (world/town/interiors.py): every enterable building builds a room from real art,
+    bigger buildings get bigger rooms, the furniture it comes with stands on the floor and clear of the door, the inn
+    and the big homes have an upstairs, your own homes are free build, and names, placing and taking away all keep."""
+    from world import town
+    from world.town import interiors as I
+    from world.town.catalog import items, kind_of
+    import os as _os
+    bad = []
+    for pid in I.props():
+        if not _os.path.exists(ROOT / I.sprite(pid)):
+            bad.append(f"furniture {pid} has no art")
+    for style in set(I.STYLE_WALLS.values()) | set(I.WALLS_OF.values()):
+        for part in ("back", "window", "beam", "side", "front", "door"):
+            if not _os.path.exists(ROOT / I.ART_WALLS / f"wall_{style}_{part}.png"):
+                bad.append(f"the {style} walls have no {part} piece")
+    for fl in set(I.STYLE_FLOOR.values()) | set(I.FLOOR_OF.values()) | set(I.UPSTAIRS_FLOOR.values()):
+        if not _os.path.exists(ROOT / I.ART_WALLS / f"{fl}.png"):
+            bad.append(f"floor {fl} has no art")
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        seen = set()
+        for iid, it in items().items():
+            if kind_of(iid) not in I.ENTERABLE or iid == "floating_shrine" or it.get("tab") != "buildings":
+                continue
+            rec = {"uid": 9000 + len(seen), "item": iid, "x": 0, "y": 0}
+            seen.add(iid)
+            for fl in range(I.floors(rec)):
+                tm = I.build(rec, t, fl)
+                W, H, x0, y0, fw, fh, dx, dw = I.frame(rec)
+                for p in I.furniture(rec, t, fl):
+                    if not (x0 <= p["x"] < x0 + fw and y0 <= p["y"] < y0 + fh):
+                        bad.append(f"{iid} floor {fl + 1}: {p['prop']} stands off the floor")
+                    if not p.get("fixed") and I.why_not(rec, dict(p), t, ignore=p.get("id"), floor=fl) == "That would block the door.":
+                        bad.append(f"{iid}: {p['prop']} blocks the door")
+                if not fl and not tm.exit_tiles:
+                    bad.append(f"{iid} has no way out")
+                if tm.arrival is None or not tm.is_walkable(*tm.arrival):
+                    bad.append(f"{iid} floor {fl + 1}: you'd arrive inside something")
+                if tm.stairs_tile and not tm.is_walkable(*tm.stairs_tile):
+                    bad.append(f"{iid} floor {fl + 1}: the stairs can't be reached")
+        if I.room_size({"item": "manor"})[0] <= I.room_size({"item": "home_stone_2"})[0] or \
+                I.room_size({"item": "home_stone_4"})[0] <= I.room_size({"item": "home_stone_1"})[0]:
+            bad.append("a bigger building doesn't get a bigger room (Kyle)")
+        if I.floors({"item": "inn_timber"}) != 2:
+            bad.append("the inn has stairs but no upstairs")
+        # your manor is free build: place, refuse what doesn't fit, take away; and its name keeps
+        t.place("manor", 0, 12)
+        man = t.placed[-1]
+        if not I.is_free_build(man, t) or [p for p in I.furniture(man, t) if not p.get("fixed")]:
+            bad.append("your manor isn't an empty room for you to furnish")
+        W, H, x0, y0, fw, fh, dx, dw = I.frame(man)
+        if I.place(man, "ip_bed_double", x0 + 3, y0 + 3, state=t) is not None:
+            bad.append("a bed couldn't be placed in the middle of your manor")
+        if I.place(man, "ip_chest", x0 + 3, y0 + 3, state=t) is None:
+            bad.append("two pieces were placed on the same spot")
+        if I.place(man, "ip_chest", dx, y0 + fh - 1, state=t) is None:
+            bad.append("a piece was placed in the doorway")
+        if I.place(man, "ip_chest", *I.stairs_tile(man), state=t) is None:
+            bad.append("a piece was placed on the stairs")
+        q = I.piece_at(man, x0 + 3, y0 + 3, t)
+        if not q or not I.remove(man, q["id"], t):
+            bad.append("a placed piece couldn't be taken away")
+        I.rename(man, "  The   Old Place  ")
+        from world.zone_levels import banner
+        if man.get("name") != "The Old Place" or "The Old Place" not in banner(I.zone_name(man["uid"])):
+            bad.append(f"a building's name didn't keep: {man.get('name')!r}")
+        if "inside" in banner(I.zone_name(man["uid"], 1)):
+            bad.append("a room's banner shows its zone name instead of the building's")
+        # it all saves
+        I.place(man, "ip_globe", x0 + 6, y0 + 6, state=t)
+        d = t.to_dict()
+        t2 = town.reset_town()
+        t2.load_dict(d)
+        if t2.interiors.get(str(man["uid"])) != t.interiors.get(str(man["uid"])) or \
+                next(r for r in t2.placed if r["uid"] == man["uid"]).get("name") != "The Old Place":
+            bad.append("furniture or a building's name didn't survive a save")
+    finally:
+        town.reset_town()
+    return bad
 
 def _games():
     """The festival games (world/town/games.py, ui/town_games.py): each on its festival's evening only, one go a year,

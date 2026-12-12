@@ -87,6 +87,8 @@ class TownState:
         self.event_day = -1           # the last market day an event was planned for (world/town/seasons.plan)
         #: the festival games (world/town/games.py): {"<market day>": {game: {"score", "place", ...}}}, and the wins
         self.games = {}
+        #: furniture you've placed inside buildings (world/town/interiors.py): {"<uid>": [{"id", "prop", "x", "y"}]}
+        self.interiors = {}
         #: a raid waiting at the edge of town, the last day one came and was rolled for, and happiness knocks
         #: (world/town/raids.py)
         self.raid = None
@@ -154,7 +156,8 @@ class TownState:
                 "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
                 "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen), "raids_won": self.raids_won, "seasons_seen": self.seasons_seen, "covers_earned": list(self.covers_earned),
-                "games": {k: dict(v) for k, v in self.games.items()}}
+                "games": {k: dict(v) for k, v in self.games.items()},
+                "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()}}
 
     def load_dict(self, d):
         self.reset()
@@ -202,6 +205,7 @@ class TownState:
         self.seasons_seen = int(d.get("seasons_seen") or 0)
         self.covers_earned = list(d.get("covers_earned") or [])
         self.games = {str(k): dict(v) for k, v in (d.get("games") or {}).items()}
+        self.interiors = {str(k): [dict(p) for p in v] for k, v in (d.get("interiors") or {}).items()}
 
 
 _TOWN = None

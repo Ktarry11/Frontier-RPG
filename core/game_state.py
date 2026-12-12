@@ -485,6 +485,12 @@ class GameStateManager:
             from world import town as _town
             _town.get_town().load_dict((world or {}).get("town"))
             _town.install(zone_manager)
+            # saved inside one of the town's buildings (world/town/interiors.py): build that room again too
+            from world.town import interiors as _rooms
+            _uid = _rooms.uid_of_zone((world or {}).get("zone"))
+            if _uid is not None and _rooms.rec_of(_uid) is not None:
+                _rooms.install(zone_manager, _rooms.rec_of(_uid),
+                               floor=_rooms.floor_of_zone((world or {}).get("zone")))
             get_secrets().load_dict((world or {}).get("secrets"),
                                     {n: (e["tilemap"] if isinstance(e, dict) else e)
                                      for n, e in zone_manager.zones.items()})

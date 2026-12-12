@@ -53,4 +53,6 @@ def banner(zone_name):
     if zone_name == TOWN_ZONE:                  # your town goes by the name you gave it
         from world.town.state import get_town
         zone_name = get_town().name or zone_name
+    from world.town.interiors import title_of           # inside one of its buildings: that building's name
+    zone_name = title_of(zone_name) or zone_name
     return f"~ {zone_name} - {lv} ~" if lv else f"~ {zone_name} ~"
