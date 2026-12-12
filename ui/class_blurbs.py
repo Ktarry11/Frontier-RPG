@@ -395,7 +395,7 @@ BLURBS.update({
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Arcane", "Physical", "Frost"],
         "summary": "Starcallers wear plate and serve the moon. They fight with mana and energy together, and many of "
                    "their attacks scatter stars that power their stronger abilities. A starcaller can guard the party, "
-                   "heal it, shoot from range or fight up close with glaives.",
+                   "heal it, shoot from range or fight up close with a glaive.",
         "lore": "Starcallers are servants of the moon, most of them trained by the night elves of Ashenvale and "
                 "Teldrassil. They watch the sky for omens, and lately the sky has been giving them a great deal to "
                 "watch.",
@@ -413,7 +413,7 @@ BLURBS.update({
              "and your bigger shots spend them. Starlight fires a beam that slows enemies, Rain of Comets bombards an area, and "
              "Moonflow heals the whole party when they need it."),
             ("Warden", "Melee damage", ["Arcane", "Physical"],
-             "Wardens fight up close with glaives. Astral Blade and Sentinel Glaive grow stronger the more mana you "
+             "Wardens fight up close with a glaive. Astral Blade and Sentinel Glaive grow stronger the more mana you "
              "carry, Halt interrupts a spell, and Vigil of the Moon reveals hidden enemies. Avatar of Vengeance "
              "transforms you and lets Astral Blade carry you straight to your target."),
         ],
@@ -536,11 +536,11 @@ BLURBS.update({
              "field and triples your threat, Spectral Warden summons a guardian from the souls you've taken, and "
              "Soulshroud and Jailer's Bargain protect you when things get bad."),
             ("Harvest", "Melee damage", ["Physical", "Shadow"],
-             "Harvest reapers finish what's already dying. Slaughter can only be used on wounded enemies and builds "
+             "Harvest reapers finish what's already dying, and they can wield a weapon in each hand from level 20. Slaughter can only be used on wounded enemies and builds "
              "a lot of souls, Cull leaps in with a spinning scythe that hits every enemy, and Harvest Time and Blood "
              "Frenzy are your big cooldowns."),
             ("Soul", "Melee damage", ["Shadow", "Frost"],
-             "Soul reapers spend souls as fast as they gather them. Deathchaser and Corporeal Flay deal lasting "
+             "Soul reapers wield a weapon in each hand from level 20 and spend souls as fast as they gather them. Deathchaser and Corporeal Flay deal lasting "
              "shadow and frost damage, Soulspear hurls a spear of souls at one enemy, and Death's Presence sharpens "
              "the whole party."),
         ],
@@ -549,7 +549,7 @@ BLURBS.update({
         "roles": "Healer or ranged damage", "schools": ["Shadow", "Nature", "Physical"],
         "summary": "Witch doctors wear leather and draw on the loa, the spirits the trolls pray to. They brew potions, "
                    "hex their enemies and call on spirits for help. A witch doctor can keep a party alive with thrown "
-                   "brews, hunt with spirit glaives, or curse enemies with voodoo.",
+                   "brews, hunt with a bow and spirit glaives, or curse enemies with voodoo.",
         "lore": "The witch doctors of the Darkspear trolls have kept their people alive through more disasters than "
                 "anyone else on Kalimdor. They treat the joining of the worlds as one more storm to wait out.",
         "specs": [
@@ -558,7 +558,7 @@ BLURBS.update({
              "healing over several turns, and ingredients like Frog Bones and Bloodthistle add protection to your "
              "brews. Master Mixologist makes your healing far stronger for a few turns."),
             ("Shadowhunting", "Ranged damage", ["Shadow", "Physical"],
-             "Shadowhunters fight with spirit glaives and the help of the loa. Spirit Glaive and Spirit Eclipse hit "
+             "Shadowhunters fight with a bow, spirit glaives and the help of the loa. Spirit Glaive and Spirit Eclipse hit "
              "several enemies with shadow, Rage of Bethekk and Hexing Strike call on the loa for heavy weapon blows, "
              "and Strike a Deal pays Bwonsamdi in blood for mana."),
             ("Voodoo", "Ranged damage", ["Shadow", "Nature"],
