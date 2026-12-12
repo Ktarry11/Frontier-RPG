@@ -474,6 +474,28 @@ class TilemapRenderer:
                 self._PROPS[key] = None
         return self._PROPS[key]
 
+    def _town_night_sprite(self, lm, sprite, w, h, dark):
+        """A town landmark at this darkness: tinted night blue, with its lit art faded over it if it has some."""
+        cache = self.__dict__.setdefault("_night_cache", {})
+        key = (lm["sprite_key"], w, h, dark)
+        got = cache.get(key)
+        if got is None:
+            from world.town import night as _night
+            got = sprite.copy()
+            got.fill(_night.multiply(dark) + (255,), special_flags=pygame.BLEND_RGBA_MULT)
+            base, _sep, tail = str(lm["sprite_key"]).partition("#")
+            lit = _night.night_art(base)
+            if lit:
+                n = get_landmark_sprite(lit + (_sep + tail if _sep else ""), w, h)
+                if n is not None:
+                    n = n.copy()
+                    n.fill((255, 255, 255, int(255 * dark)), special_flags=pygame.BLEND_RGBA_MULT)
+                    got.blit(n, (0, 0))
+            if len(cache) > 600:
+                cache.clear()
+            cache[key] = got
+        return got
+
     def render_tilemap(self, screen, tilemap, player_pos=None, camera=None, viewport_rect=None,
                         vendors=None, recruits=None, ambient_npcs=None, cave_spawns=None,
                         gathering_nodes=None,
@@ -834,6 +856,13 @@ class TilemapRenderer:
         if getattr(tilemap, "sky", None):
             self._draw_contact_shadows(screen, camera, viewport_rect, tilemap,
                                        player_draw_pos or player_pos, vendors, recruits, ambient_npcs)
+        # NIGHT IN YOUR TOWN (world/town/night.py): the ground goes night blue, and buildings fade to their lit art
+        _dark = 0.0
+        if getattr(tilemap, "is_player_town", False):
+            from world.town import night as _night
+            _dark = _night.step(_night.town_hour())
+            if _dark > 0:
+                screen.fill(_night.multiply(_dark), viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
         for lm in getattr(tilemap, "landmarks", []):
             if (lm.get("cutscene_hide") or lm.get("cutscene_show")) and not _cs.shown(lm):
                 continue        # a prop a cutscene changes (the Cloudbreak's mural, whole and then broken)
@@ -874,6 +903,8 @@ class TilemapRenderer:
                 sprite = self._matched_to_ground(screen, lm, sprite,
                                                  pygame.Rect(lm_screen_x, lm_screen_y, lm_w, lm_h),
                                                  viewport_rect)
+            if sprite is not None and _dark > 0:
+                sprite = self._town_night_sprite(lm, sprite, lm_w, lm_h, _dark)
             if sprite is not None:
                 screen.blit(sprite, (lm_screen_x, lm_screen_y))
         

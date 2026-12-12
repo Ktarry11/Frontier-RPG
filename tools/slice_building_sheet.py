@@ -1025,6 +1025,12 @@ _set("town_tb4", 6, 4, "assets/buildings", """
     tb_lighthouse tb_sparring_ring tb_festival_pavilion tb_gazebo tb_unmapped_outpost tb_wall_of_runs
     tb_um_cottage tb_um_house tb_um_hall tb_seam_tower tb_floating_shrine tb_um_inn""")
 
+#: the same three sheets lit for night (Kyle, 12 Dec 2026: windows glow at night). Same cells, "_night" names; the
+#: town draws them over the day art as the evening comes on (world/town/night.py).
+for _k in ("town_tb2", "town_tb3", "town_tb4"):
+    _c, _r, _o, _n = SETS[_k]
+    SETS[_k + "_night"] = (_c, _r, _o, [n + "_night" for n in _n])
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
