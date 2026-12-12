@@ -477,6 +477,26 @@ def _settlers():
     for k in Er.ORDER:
         if k not in Er.SUMMARY:
             bad.append(f"errand {k} has no summary")
+    # town rank (world/town/rank.py): points from finished buildings and settlers, and each rank's spokes of land
+    from world.town import rank as R
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    if R.rank(t) != 1 or R.settle(t):
+        bad.append("a new town isn't rank 1, or opened land for nothing")
+    t.placed.append({"uid": 900, "item": "house", "x": 6, "y": -3, "rot": 0, "mirror": False, "plan": True})
+    if R.points(t):
+        bad.append("a house still on the plans counted towards rank")
+    t.placed[-1]["plan"] = False
+    t.place("workshop", -8, 6)
+    if R.rank(t) != 2 or not R.settle(t) or not all(c in t.chunks for c in R.spokes(2)):
+        bad.append("reaching rank 2 didn't open its four spokes of land")
+    if R.settle(t):
+        bad.append("a rank's land opened twice")
+    t2 = TownState()
+    t2.load_dict(t.to_dict())
+    if t2.rank_reached != t.rank_reached:
+        bad.append("the town's rank didn't survive a save")
     b.stage, b.stints = keep
     town.reset_town()
     if S.location(rid) is not None:

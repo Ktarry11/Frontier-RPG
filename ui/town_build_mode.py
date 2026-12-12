@@ -482,6 +482,13 @@ class BuildMode:
         r.draw_text(screen, have, (p.x + 12, SCREEN_HEIGHT - 128), color=(210, 200, 170), size="small")
         r.draw_text(screen, f"Charted Fragments {self.wallet.count('charted_fragment')}",
                     (p.x + 12, SCREEN_HEIGHT - 110), color=(170, 190, 230), size="small")
+        # the town's rank (world/town/rank.py)
+        from world.town import rank as R
+        rk, pts = R.rank(self.state), R.points(self.state)
+        nxt = R.next_at(rk)
+        rank_line = f"Rank {rk}, {R.name(rk)}" + (f"  ({pts}/{nxt})" if nxt is not None else "")
+        r.draw_text(screen, rank_line, (p.right - 12 - r.font_small.size(rank_line)[0], SCREEN_HEIGHT - 110),
+                    color=(200, 225, 170), size="small")
         # what the thing in hand (or under the mouse) costs
         focus = self.picked
         for rect, iid in self.item_rects_prev if hasattr(self, "item_rects_prev") else []:
