@@ -260,8 +260,26 @@ def _location(rid, at):
     return TOWN_ZONE, x, y
 
 
+def five_home(state=None):
+    """True when the five's own town lines may play (Kyle, 12 Dec 2026: "Ensure my group has generic lines but also
+    special lines if I knock on the barrel in orgrimmar"): the lock is open (world/five_lock.py) AND all four of them
+    live in town, so it's still only ever all five together. Locked, the four and Rafa say only their generic lines,
+    which are written to be right for anybody's game."""
+    try:
+        from world.five_lock import unlocked
+        if not unlocked():
+            return False
+        from world.bond_manager import get_bond_manager
+        four = get_bond_manager().rel.groups.five_cast()
+    except Exception:                                   # noqa: BLE001
+        return False
+    t = state or get_town()
+    return bool(four) and all(r in t.settlers for r in four)
+
+
 def talk(rid):
-    """What they say when you visit them at home: the move-in talk once, then their home lines in turn."""
+    """What they say when you visit them at home: the move-in talk once, then their home lines in turn. With the five
+    together (five_home), the five's own lines join their pool and their Sworn line becomes the special one."""
     t = get_town()
     s = t.settlers.get(rid)
     words = lines().get(rid)
@@ -270,10 +288,12 @@ def talk(rid):
     if not s.get("met"):
         s["met"] = True
         return words["move_in"]
-    pool = list(words.get("home", []))
+    special = words.get("five") if words.get("five") and five_home(t) else None
+    pool = list((special or {}).get("home", [])) + list(words.get("home", []))
     b = _bond(rid)
-    if b is not None and b.stage >= SWORN and words.get("sworn_home"):
-        pool.append(words["sworn_home"])
+    sworn = (special or {}).get("sworn_home") or words.get("sworn_home")
+    if b is not None and b.stage >= SWORN and sworn:
+        pool.append(sworn)
     if not pool:
         return None
     s["said"] = int(s.get("said", 0)) + 1
