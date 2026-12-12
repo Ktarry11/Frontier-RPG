@@ -384,6 +384,13 @@ class CharacterCreationScreen(BaseScreen):
         if self.start_picker_open:
             self._picker_event(event)
             return
+        # the class panel scrolls when its text runs longer than the panel
+        if event.type == pygame.MOUSEWHEEL and self.INFO_RECT.collidepoint(pygame.mouse.get_pos()):
+            self.info_scroll = max(0, min(getattr(self, "_info_max", 0),
+                                          getattr(self, "info_scroll", 0) - event.y * 40))
+            return
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button in (4, 5):
+            return                      # old-style wheel clicks: the MOUSEWHEEL event above handles them
         if event.type == pygame.MOUSEBUTTONDOWN:
             mouse_pos = event.pos
             
@@ -554,41 +561,45 @@ class CharacterCreationScreen(BaseScreen):
         """No updates needed."""
         pass
     
+    def _tags(self, surf, x, y, role, schools):
+        """'(role)' in grey, then each kind of damage in its own colour. Returns the x after the last one."""
+        from ui.class_blurbs import SCHOOL_COLOURS
+        f = self.renderer.font_small
+        if role:
+            t = f.render(role, True, (165, 165, 178))
+            surf.blit(t, (x, y))
+            x += t.get_width() + 10
+        for s in schools:
+            t = f.render(s, True, SCHOOL_COLOURS.get(s, (200, 200, 200)))
+            surf.blit(t, (x, y))
+            x += t.get_width() + 8
+        return x
+
     def _draw_class_preview(self, screen, class_name):
-        """The class you've picked (ui/class_blurbs.py): its name and roles, how it plays, a little lore, each of its
-        specialisations and what it does, then its starting health and resource."""
+        """The class you've picked (ui/class_blurbs.py): name, roles and kinds of damage, how it plays, its lore, and
+        every specialisation with its role, its damage and how it plays, then its starting health and resource. The
+        text is drawn once into a tall page and shown through the panel, which scrolls with the mouse wheel."""
         from ui.class_blurbs import info
-        d = info(class_name)
         rect = self.INFO_RECT
         shade = pygame.Surface(rect.size, pygame.SRCALPHA)
-        shade.fill((12, 13, 22, 222))
+        shade.fill((12, 13, 22, 225))
         screen.blit(shade, rect.topleft)
         pygame.draw.rect(screen, (150, 125, 75), rect, 2, border_radius=4)
-        tx, tw = rect.x + 18, rect.width - 36
-        self.renderer.draw_text(screen, class_name, (tx, rect.y + 14), color=COLOR_GOLD, size="large")
-        y = rect.y + 58
-        for line in self.renderer.wrap_text(d["roles"], tw, size="small"):
-            self.renderer.draw_text(screen, line, (tx, y), color=(150, 210, 160), size="small")
-            y += 18
-        y += 8
-        for line in self.renderer.wrap_text(d["summary"], tw):
-            self.renderer.draw_text(screen, line, (tx, y), color=(232, 232, 238))
-            y += 22
-        y += 10
-        for line in self.renderer.wrap_text(d["lore"], tw, size="small"):
-            self.renderer.draw_text(screen, line, (tx, y), color=(178, 172, 160), size="small")
-            y += 17
-        y += 14
-        if d["specs"]:
-            self.renderer.draw_text(screen, "Specialisations", (tx, y), color=(220, 195, 130))
-            y += 26
-            for name, line in d["specs"]:
-                self.renderer.draw_text(screen, name, (tx, y), color=(240, 222, 170), size="small")
-                y += 18
-                for part in self.renderer.wrap_text(line, tw - 12, size="small"):
-                    self.renderer.draw_text(screen, part, (tx + 12, y), color=(200, 200, 210), size="small")
-                    y += 16
-                y += 6
+        if getattr(self, "_info_for", None) != class_name:
+            self._info_for = class_name
+            self.info_scroll = 0
+            self._info_page = self._class_page(class_name, info(class_name), rect.width - 4)
+        page = self._info_page
+        foot = 36
+        view_h = rect.height - 4 - foot
+        self._info_max = max(0, page.get_height() - view_h)
+        self.info_scroll = max(0, min(getattr(self, "info_scroll", 0), self._info_max))
+        screen.blit(page, (rect.x + 2, rect.y + 2), pygame.Rect(0, self.info_scroll, page.get_width(), view_h))
+        if self._info_max:
+            left = self.info_scroll < self._info_max
+            hint = "Scroll for more" if left else "Scroll up for the top"
+            self.renderer.draw_text(screen, hint, (rect.right - 150, rect.bottom - 28), color=(200, 180, 120),
+                                    size="small")
         temp = Character("Preview", class_name)
         try:
             from combat.abilities import get_class_resource
@@ -597,7 +608,53 @@ class CharacterCreationScreen(BaseScreen):
             res = "Mana"
         stat = f"Starts with {round(temp.health)} health"
         stat += f" and {round(temp.mana)} mana" if res == "Mana" else f", and fights with {res}"
-        self.renderer.draw_text(screen, stat, (tx, rect.bottom - 28), color=(160, 160, 175), size="small")
+        pygame.draw.line(screen, (90, 80, 60), (rect.x + 12, rect.bottom - foot), (rect.right - 12, rect.bottom - foot))
+        self.renderer.draw_text(screen, stat, (rect.x + 18, rect.bottom - 28), color=(160, 160, 175), size="small")
+
+    def _class_page(self, class_name, d, width):
+        page = pygame.Surface((width, 1600), pygame.SRCALPHA)
+        r = self.renderer
+        tx, tw = 16, width - 32
+        page.blit(r.font_large.render(class_name, True, COLOR_GOLD), (tx, 12))
+        y = 56
+        self._tags(page, tx, y, d["roles"], d["schools"])
+        y += 28
+
+        def para(text, font, colour, step, indent=0):
+            nonlocal y
+            for line in self._wrap(text, font, tw - indent):
+                page.blit(font.render(line, True, colour), (tx + indent, y))
+                y += step
+
+        para(d["summary"], r.font_normal, (232, 232, 238), 22)
+        y += 10
+        para(d["lore"], r.font_small, (182, 176, 162), 17)
+        y += 16
+        if d["specs"]:
+            page.blit(r.font_normal.render("Specialisations", True, (220, 195, 130)), (tx, y))
+            y += 28
+            for name, role, schools, text in d["specs"]:
+                t = r.font_bold.render(name, True, (240, 222, 170))
+                page.blit(t, (tx, y))
+                self._tags(page, tx + t.get_width() + 12, y + 2, role, schools)
+                y += 24
+                para(text, r.font_small, (205, 205, 214), 17, indent=10)
+                y += 12
+        return page.subsurface((0, 0, width, min(1600, y + 8))).copy()
+
+    @staticmethod
+    def _wrap(text, font, width):
+        out, line = [], ""
+        for word in text.split():
+            trial = f"{line} {word}".strip()
+            if line and font.size(trial)[0] > width:
+                out.append(line)
+                line = word
+            else:
+                line = trial
+        if line:
+            out.append(line)
+        return out
 
     def render(self, screen):
         """Draw character creation screen."""
