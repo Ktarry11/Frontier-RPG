@@ -187,6 +187,8 @@ class BuildMode:
             if spot:
                 self.zm.player_x, self.zm.player_y = spot
         self.done = True
+        from world.town.intro import refresh_quests
+        refresh_quests()
         return "exit"
 
     def _left_down(self, pos, mods):

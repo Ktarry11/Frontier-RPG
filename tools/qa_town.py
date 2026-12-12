@@ -88,6 +88,71 @@ def findings():
         hits = [w for w in ARCHIVE_WORDS if w in text]
         if hits:
             bad.append(f"the deed's words point at the sender: {hits}")
+        goods = [g for g in getattr(got[0], "goods", [])]
+        if not goods:
+            bad.append("the deed carries no quest starter")
+
+    # the intro chain (data/quests/town_intro.json, world/town/intro.py)
+    from world.town import intro
+    from world.quest_manager import QuestManager
+    from world.quest import QuestStatus
+    with contextlib.redirect_stdout(io.StringIO()):
+        qm = QuestManager()
+    chain = ["town_the_deed", "town_room_to_breathe", "town_somewhere_to_work", "town_past_the_last_map"]
+    for qid in chain:
+        if qid not in qm.quests:
+            bad.append(f"intro quest {qid} isn't loaded")
+    if not bad:
+        q = qm.quests[chain[0]]
+        if q.giver_npc_id != "item:town_deed":
+            bad.append("the first intro quest isn't started by the deed")
+        for qid in chain:
+            qq = qm.quests[qid]
+            if qq.turn_in_npc_id != "town_settler_mabry":
+                bad.append(f"{qid} isn't handed to Mabry")
+            if qid not in intro.REWARDS:
+                bad.append(f"{qid} pays no town goods")
+            text = " ".join([qq.title, qq.description or "", getattr(qq, "accept_text", "") or "",
+                             getattr(qq, "turn_in_text", "") or ""]).lower()
+            hits = [w for w in ARCHIVE_WORDS if w in text]
+            if hits:
+                bad.append(f"{qid}'s words point at the sender: {hits}")
+            if "\u2014" in text or "\u2013" in text or " - " in text:
+                bad.append(f"{qid} has a dash in its text")
+        t = town.reset_town(); t.deed = True
+        qm.accept_quest(chain[0], 25)
+        if q.status != QuestStatus.ACTIVE:
+            bad.append("the deed quest didn't stay open before the land was claimed")
+        t.found("forest"); qm.refresh_town()
+        if q.status != QuestStatus.READY_TO_TURN_IN:
+            bad.append("claiming the land didn't finish the deed quest")
+        from world.town import works as W
+        q2 = qm.quests[chain[1]]
+        q2.status = QuestStatus.NOT_STARTED
+        qm.accept_quest(chain[1], 25)
+        cx, cy = 2, 0
+        t.chunks.append((cx, cy)) if isinstance(t.chunks, list) else t.chunks.add((cx, cy))
+        qm.refresh_town()
+        if q2.status != QuestStatus.READY_TO_TURN_IN:
+            bad.append("clearing land didn't finish Room to Breathe")
+        q3 = qm.quests[chain[2]]
+        qm.accept_quest(chain[2], 25)
+        t.placed.append({"uid": 99, "item": "workshop", "x": 6, "y": 0, "rot": 0, "mirror": False,
+                         "plan": True, "done_at": None})
+        qm.refresh_town()
+        if q3.status == QuestStatus.READY_TO_TURN_IN:
+            bad.append("a workshop still on the plans finished Somewhere to Work")
+        t.placed[-1]["plan"] = False
+        qm.refresh_town()
+        if q3.status != QuestStatus.READY_TO_TURN_IN:
+            bad.append("a finished workshop didn't finish Somewhere to Work")
+        from world.town.build import Builder
+        Bd = Builder(t, lambda: None)
+        r1, _ = Bd.place("unmapped_gate", -6, 4)
+        r2, why = Bd.place("unmapped_gate", 6, 6)
+        if r1 is None or r2 is not None:
+            bad.append(f"the Unmapped gate should place once and only once ({why})")
+        town.reset_town()
 
     # the capitals' waystones, against the real maps (loaded once, then let go)
     from world.ambient_npc_manager import AmbientNPCManager

@@ -53,6 +53,8 @@ def waystones():
         out.append({"npc_id": f"town_waystone_{zone.lower().replace(' ', '_')}", "name": "Waystone", "zone": zone,
                     "x": x, "y": y, "greeting": WAYSTONE_LINES[zone], "prop": art("tb_waystone"), "town_waystone": "capital",
                     "sprite_scale": 2.0})
+    from world.town.intro import mabry
+    out.append(mabry())                    # the first settler (world/town/intro.py)
     hx, hy = to_map(*WAYSTONE_AT)
     out.append({"npc_id": "town_waystone_home", "name": "Waystone", "zone": TOWN_ZONE, "x": hx, "y": hy,
                 "greeting": WAYSTONE_LINES["home"], "prop": art("tb_waystone"), "town_waystone": "home", "sprite_scale": 2.0})
@@ -102,8 +104,10 @@ def deliver_deed(clock, party, mail):
     who = getattr(party, "player", None) or (getattr(party, "members", None) or [None])[0]
     if int(getattr(who, "level", 0) or 0) < DEED_LEVEL:
         return False
-    from world.mail import Letter
-    mail.deliver(Letter(DEED_SENDER, DEED_SUBJECT, DEED_BODY, kind="letter", sent_at=clock, sender_kind="npc"))
+    # the deed carries the starter for the town's first quest (world/town/intro.py), like every mail starter
+    from world.quest_mail import letter_for
+    from world.town.intro import DEED_ROW
+    mail.deliver(letter_for(dict(DEED_ROW, body=DEED_BODY), clock))
     town.deed = True
     return True
 
@@ -117,6 +121,8 @@ def tick(zone_manager=None, wallet=None):
         return []
     from world.town import works
     said = works.tick(t, wallet)
+    from world.town.intro import refresh_quests
+    refresh_quests()
     if said:
         t.news = (list(getattr(t, "news", [])) + said)[-8:]
         if zone_manager is None:

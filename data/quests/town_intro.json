@@ -1,0 +1,78 @@
+{
+  "_about": "Your town's first steps (claude/unmapped_town_design.md, section 1; world/town/intro.py). The deed comes by mail at 25 and starts the first; Mabry Thistlewood, the trapper already living on your land, gives the rest and takes all four. 'town' objectives read the town's own state (world/town/intro.town_done), so they can't miss anything.",
+  "quests": [
+    {
+      "quest_id": "town_the_deed",
+      "title": "A Deed and a Place to Put It",
+      "giver_npc_id": "item:town_deed",
+      "turn_in_npc_id": "town_settler_mabry",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "description": "This deed is yours. It names a stretch of ground past the edge of every map you've seen, where the land is still being made. Nobody has a claim on it, and now you do.\n\nThere's a waystone beside the mailbox in every great city. Put your hand on it and it'll take you there, and the one waiting on your land will bring you back.\n\nBuild what you like. Bring whoever you like. The ground goes further than you'll think it does.",
+      "objectives": [
+        {"type": "town", "target": "founded", "count": 1,
+         "label": "Claim your land at a waystone in Orgrimmar, the Undercity, Aurelion or Booty Bay"}
+      ],
+      "accept_text": "The deed's paper is thick and plain, and the waystone it talks about is easy enough to find.",
+      "turn_in_text": "Well, look at that. A deed, and a proper one too. I've been trapping this stretch since before anyone thought to put a name on it, and I'll tell you the truth: it wasn't here last winter. I walked out to the ridge in the spring and there was a whole valley where the ridge used to drop off into nothing. I'm Mabry. I don't need much room, and I don't mind sharing, so if you're building, I'll help you get started.",
+      "next_quest_id": "town_room_to_breathe",
+      "reward_exp": 1800,
+      "reward_gold": 5000
+    },
+    {
+      "quest_id": "town_room_to_breathe",
+      "title": "Room to Breathe",
+      "giver_npc_id": "town_settler_mabry",
+      "turn_in_npc_id": "town_settler_mabry",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "requires_quests": ["town_the_deed"],
+      "description": "This clearing's fine for a tent, but you'll want more ground than this before long. The wild comes right up to the edge, and it won't move for asking. Open your plans with Z and clear a stretch next to the land you've got. It takes a day, and whatever was standing there comes back to you as timber and stone. Don't feel bad about the trees, either. There are always more of them out there than you'd think.",
+      "objectives": [
+        {"type": "town", "target": "cleared", "count": 1,
+         "label": "Clear a stretch of wild land next to yours (build mode, Clear land)"}
+      ],
+      "accept_text": "Pick a side that gets the morning sun. You'll thank me in a month.",
+      "turn_in_text": "There, that's better already. You can see the sky from the middle of it now. Keep what it gave you, because everything you build from here eats timber faster than you'd believe.",
+      "next_quest_id": "town_somewhere_to_work",
+      "reward_exp": 1800,
+      "reward_gold": 5000
+    },
+    {
+      "quest_id": "town_somewhere_to_work",
+      "title": "Somewhere to Work",
+      "giver_npc_id": "town_settler_mabry",
+      "turn_in_npc_id": "town_settler_mabry",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "requires_quests": ["town_room_to_breathe"],
+      "description": "A town starts with a workbench, not a wall. Put up a workshop somewhere handy, with a roof over the saws and room to stack lumber, and the rest of the place will start coming together around it. It'll take a few days to raise, so lay it out, pay for it and get on with your life. It doesn't need you standing over it.",
+      "objectives": [
+        {"type": "town", "target": "built:workshop", "count": 1, "label": "Build a workshop and see it finished"}
+      ],
+      "accept_text": "Workshops are in the Buildings tab when you open your plans. You've got the timber for one now.",
+      "turn_in_text": "Now that's a proper start. I've had a look at your saws and they're good ones. Here, take these. I found them in the wild a long way past the ridge, and I couldn't tell you what they are, except that they're worth something to somebody.",
+      "next_quest_id": "town_past_the_last_map",
+      "reward_exp": 1800,
+      "reward_gold": 5000
+    },
+    {
+      "quest_id": "town_past_the_last_map",
+      "title": "Past the Last Map",
+      "giver_npc_id": "town_settler_mabry",
+      "turn_in_npc_id": "town_settler_mabry",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "requires_quests": ["town_somewhere_to_work"],
+      "description": "Those shards I gave you came from out past the ridge, where the ground stops making sense. I've seen a tree growing out of a rock that was halfway into a lake, and a stretch of sand with snow falling on it from a clear sky. Folk who go out there and come back call it the Unmapped, and some of them build a gate at the edge of their land so they can find the way again. Raise one here. Stack the stones however you like. The way through seems to know where to go.",
+      "objectives": [
+        {"type": "town", "target": "built:unmapped_gate", "count": 1, "label": "Raise the Unmapped gate on your land"}
+      ],
+      "accept_text": "The gate's in the Buildings tab. It doesn't cost a thing, which should tell you how little sense any of this makes.",
+      "turn_in_text": "Can you feel it humming under your feet? I wouldn't go through it alone if I were you. Take people you trust, and bring back whatever you find out there, because this town's going to need it.",
+      "next_quest_id": null,
+      "reward_exp": 1800,
+      "reward_gold": 5000
+    }
+  ]
+}

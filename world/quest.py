@@ -45,6 +45,8 @@ class ObjectiveType(Enum):
                               # quest's turn_in_npc_id; counted from the bag like FETCH and consumed at turn-in
     CRAFT = "craft"          # make N of a profession recipe (target = recipe id; Blacksmithing recipe id or a
                               # Smelting output id); advanced by QuestManager.record_craft
+    TOWN = "town"            # your town's state holds (target: founded | cleared | built:<item>); read live by
+                              # world/town/intro.town_done, moved to ready by QuestManager.refresh_town
     FIGHT = "fight"          # win a scripted quest fight (target = fight id in data/quests/quest_fights.json, all
                               # its waves back to back); advanced by QuestManager.record_fight_won, world/quest_fights
 
@@ -131,6 +133,11 @@ class QuestObjective:
         # are complete unconditionally, by definition.
         if self.objective_type == ObjectiveType.STORY:
             return True
+        if self.objective_type == ObjectiveType.TOWN:
+            from world.town.intro import town_done
+            done = town_done(self.target)
+            self.progress = self.count if done else 0
+            return done
         if self.objective_type == ObjectiveType.DIALOGUE:
             # Complete once every topic in `topics` has been asked at
             # least once - order doesn't gate completion, see
