@@ -195,8 +195,9 @@ class OverworldScreen(BaseScreen):
             if pick == "cancel":
                 self.biome_picker = None
             elif pick:
+                named = self.biome_picker.town_name() if hasattr(self.biome_picker, "town_name") else None
                 self.biome_picker = None
-                self._found_town(pick)
+                self._found_town(pick, named)
             return
 
         # The heroic door takes over all input while it's up, like the teleport menu below.
@@ -2397,14 +2398,17 @@ class OverworldScreen(BaseScreen):
             return
         self._go_to_town()
 
-    def _found_town(self, biome_id):
+    def _found_town(self, biome_id, name=None):
         from world import town
+        if name:
+            town.get_town().name = name
         town.get_town().found(biome_id)
         town.install(self.zone_manager)
         from world.town.intro import refresh_quests
         refresh_quests()
         self._go_to_town()
-        self._notify(f"You've claimed your land. Your first tent is up.", (225, 205, 150), duration=4.0)
+        self._notify(f"You've claimed your land and called it {town.get_town().name}. Your first tent is up.",
+                     (225, 205, 150), duration=4.0)
 
     def _go_to_town(self):
         from world import town

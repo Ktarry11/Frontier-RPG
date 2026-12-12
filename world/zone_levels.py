@@ -49,4 +49,8 @@ def level_text(zone_name):
 def banner(zone_name):
     """The overworld banner string, with the band if there is one."""
     lv = level_text(zone_name)
+    from world.town.town_map import TOWN_ZONE
+    if zone_name == TOWN_ZONE:                  # your town goes by the name you gave it
+        from world.town.state import get_town
+        zone_name = get_town().name or zone_name
     return f"~ {zone_name} - {lv} ~" if lv else f"~ {zone_name} ~"
