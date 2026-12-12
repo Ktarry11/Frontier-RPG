@@ -234,6 +234,7 @@ class GroupDynamics:
         self.topics_heard = []          # campfire topic ids, most recent last
         self.ensembles_heard = []       # written ensembles already played (each plays once)
         self.five_last = -999           # the outing count when the five last had a scene of their own
+        self.five_unlocked = False      # the five's romance, switched on by hand per character (world/five_lock.py)
         self.inn_rest_at = -999         # the outing count at the last night at an inn that ended in a scene
         self._fill = {}                 # extra placeholders for the beat being built ({topic})
         self._load()
@@ -1088,7 +1089,7 @@ class GroupDynamics:
         """The next scene of the five's story, or one of their small chats, if all four are here and it's time.
         force (a night at the inn, or a story by the fire): no waiting and no dice, if a scene is ready it plays."""
         five = self.five_cast()
-        if not five or not set(five) <= set(ids):
+        if not self.five_unlocked or not five or not set(five) <= set(ids):     # locked: world/five_lock.py
             return False
         gap = self.outings - self.five_last
         if gap < FIVE_CHAT_GAP and not force:
@@ -1114,7 +1115,7 @@ class GroupDynamics:
 
     def _five_guest(self, ids, when, force=False):
         """A chat between a guest and some of the five ("five_guest"), when exactly its cast is in the party."""
-        if not self.five_cast():
+        if not self.five_unlocked or not self.five_cast():                       # locked: world/five_lock.py
             return False
         if self.outings - self.five_last < FIVE_CHAT_GAP and not force:
             return False
@@ -1146,6 +1147,8 @@ class GroupDynamics:
         bench", "Only have his lines on bench towards the group of 5"). Anyone whose group lines carry "bench_five" and
         who's sitting on the bench while the five have a scene may chip in, half the time, never the same line twice
         running. Nobody is named here: it's whoever has the lines."""
+        if not self.five_unlocked:                                               # locked: world/five_lock.py
+            return []
         try:
             from world.bond_manager import get_bond_manager
             party = get_bond_manager().party
@@ -1433,7 +1436,7 @@ class GroupDynamics:
             into = {"gay": {"male"}, "lesbian": {"female"}, "bi": {"male", "female"},
                     "straight": {"female"} if self.rm.gender(s) == "male" else {"male"}}.get(self.orient[s], set())
             targets = [x for x in ids if x != s and self.rm.gender(x) in into and self.state(s, x) not in BAD]
-            five = self.five_cast()
+            five = self.five_cast() if self.five_unlocked else ()               # locked: normal recruits
             if s in five:
                 targets = [x for x in targets if x in five]      # the five flirt only within the five
             if not targets:
@@ -1606,7 +1609,8 @@ class GroupDynamics:
     def to_dict(self):
         return {k: getattr(self, k) for k in ("crews", "together", "drift", "arc_state", "story", "called_back",
                                               "sore", "truce", "first_down", "admired_at", "noticed", "outings",
-                                              "topics_heard", "ensembles_heard", "five_last", "inn_rest_at")} | \
+                                              "topics_heard", "ensembles_heard", "five_last", "inn_rest_at",
+                                              "five_unlocked")} | \
             {"sore_meta": {k: list(v) for k, v in getattr(self, "_sore_meta", {}).items()}}
 
     def load_state(self, d):
@@ -1619,6 +1623,7 @@ class GroupDynamics:
         self.topics_heard = list(d.get("topics_heard") or [])
         self.ensembles_heard = list(d.get("ensembles_heard") or [])
         self.five_last = int(d.get("five_last", -999))
+        self.five_unlocked = bool(d.get("five_unlocked", False))
         self.inn_rest_at = int(d.get("inn_rest_at", -999))
         self.outings = int(d.get("outings") or 0)
         self._sore_meta = {k: tuple(v) for k, v in (d.get("sore_meta") or {}).items()}

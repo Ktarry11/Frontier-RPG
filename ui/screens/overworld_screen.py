@@ -463,6 +463,10 @@ class OverworldScreen(BaseScreen):
                     # the fallen piece of the mural (docs/crown_cutscene.md): the cutscene again, and you stay put
                     self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=ambient_npc.plays_cutscene,
                                                      cutscene_replay=True)
+                elif ambient_npc and getattr(ambient_npc, "toggles_five", False):
+                    # the five's barrel (world/five_lock.py): flips the lock, and says only barrel things
+                    from world.five_lock import toggle
+                    self._notify(toggle(), color=(225, 215, 190))
                 elif ambient_npc and getattr(ambient_npc, "is_mailbox", False):
                     # a mailbox doesn't talk: it opens (world/mail.py, ui/screens/mail_screen.py)
                     self.state_manager.transition_to(GameState.MAIL)
