@@ -1,0 +1,463 @@
+"""Build mode: your town from above, and the catalogue (claude/unmapped_town_design.md, section 3.2b).
+
+Kyle chose: a hotkey anywhere in town (Z), an OVERHEAD PLAN VIEW, a tabbed catalogue with a search box, a style
+filter, recently used and favourites, and owned counts; tools to move, mirror (never rotate), pick up,
+multi-select and copy, and undo and redo.
+
+CONTROLS
+  map:   left click   place the picked thing / pick up something to move it / put a moved thing down
+         right drag   pan              wheel   zoom             shift+drag   select several
+         M            mirror           Del/X   remove           Ctrl+C       copy the selection, click to put it down
+         Ctrl+Z/Y     undo / redo      WASD    pan              Esc          let go, or leave build mode
+  panel: click a tab, a thing, the style button or the search box; F stars the thing under the mouse
+
+The view draws the same ground chunks and landmarks the town map has (world/town/town_map.py), scaled down.
+"""
+import pygame
+
+from config import SCREEN_WIDTH, SCREEN_HEIGHT
+from ui.sprite_loader import get_landmark_sprite
+from world import town as T
+from world.town import catalog as C
+from world.town.build import Builder, why_not
+from world.town.state import CHUNK
+from world.town.town_map import box, base_tiles, footprint, to_map, to_world, SIZE
+
+PANEL_W = 360
+ZOOMS = [10, 14, 20, 28]
+THUMB = 74
+TAB_LABELS = {"buildings": "Buildings", "street": "Street", "nature": "Nature", "furniture": "Furniture",
+              "trophies": "Trophies"}
+
+
+class BuildMode:
+    def __init__(self, overworld):
+        self.ow = overworld
+        self.renderer = overworld.renderer
+        self.zm = overworld.zone_manager
+        self.state = T.get_town()
+        self.builder = Builder(self.state, on_change=self._rebuilt)
+        self.zoom_i = 1
+        self.cx, self.cy = float(self.zm.player_x), float(self.zm.player_y)
+        self.tab = "buildings"
+        self.style = None
+        self.search = ""
+        self.search_focus = False
+        self.scroll = 0
+        self.picked = None            # catalogue id being placed
+        self.mirror = False           # the picked thing's mirror
+        self.moving = None            # uid of a placed thing being moved
+        self.group = None             # [uids] being copied, with its anchor
+        self.selected = set()
+        self.box_start = None
+        self.panning = None
+        self.message, self.message_t = "", 0
+        self.item_rects, self.tab_rects = [], []
+        self.style_rect = self.search_rect = self.done_rect = None
+        self.done = False
+
+    # ------------------------------------------------------------------ helpers
+    @property
+    def z(self):
+        return ZOOMS[self.zoom_i]
+
+    def _map_rect(self):
+        return pygame.Rect(0, 0, SCREEN_WIDTH - PANEL_W, SCREEN_HEIGHT)
+
+    def _screen_to_tile(self, pos):
+        r = self._map_rect()
+        return (int((pos[0] - r.centerx) / self.z + self.cx), int((pos[1] - r.centery) / self.z + self.cy))
+
+    def _tile_to_screen(self, mx, my):
+        r = self._map_rect()
+        return (int(r.centerx + (mx - self.cx) * self.z), int(r.centery + (my - self.cy) * self.z))
+
+    def _say(self, text):
+        self.message, self.message_t = text, pygame.time.get_ticks()
+
+    def _rebuilt(self):
+        T.install(self.zm)
+
+    def _rec_at(self, tile):
+        """The placed thing under a map tile: its base first, else its picture's box (topmost)."""
+        best = None
+        for rec in self.state.placed:
+            if tile in set(base_tiles(rec)):
+                return rec
+            ax, ay, w, h = box(rec)
+            if ax <= tile[0] < ax + w and ay <= tile[1] < ay + h:
+                if best is None or ay + h > box(best)[1] + box(best)[3]:
+                    best = rec
+        return best
+
+    def _trial(self, item_id, tile, mirror=False):
+        wx, wy = to_world(*tile)
+        return {"uid": -1, "item": item_id, "x": wx, "y": wy, "rot": 0, "mirror": mirror}
+
+    def _count(self, item_id):
+        return sum(1 for r in self.state.placed if r["item"] == item_id)
+
+    def _pick(self, item_id):
+        self.picked, self.moving, self.group, self.mirror = item_id, None, None, False
+        rec = [i for i in self.state.recent if i != item_id]
+        self.state.recent = ([item_id] + rec)[:8]
+
+    # ------------------------------------------------------------------ input
+    def handle_event(self, event):
+        """Returns "exit" when build mode should close."""
+        mods = pygame.key.get_mods()
+        ctrl = mods & pygame.KMOD_CTRL
+        if event.type == pygame.KEYDOWN:
+            if self.search_focus:
+                if event.key in (pygame.K_RETURN, pygame.K_ESCAPE):
+                    self.search_focus = False
+                elif event.key == pygame.K_BACKSPACE:
+                    self.search = self.search[:-1]
+                elif event.unicode and event.unicode.isprintable():
+                    self.search += event.unicode
+                self.scroll = 0
+                return None
+            if event.key == pygame.K_ESCAPE:
+                if self.picked or self.moving or self.group or self.selected:
+                    self.picked = self.moving = self.group = None
+                    self.selected = set()
+                else:
+                    return self._leave()
+            elif ctrl and event.key == pygame.K_z:
+                self._say("Undone." if self.builder.undo() else "Nothing to undo.")
+            elif ctrl and event.key == pygame.K_y:
+                self._say("Redone." if self.builder.redo() else "Nothing to redo.")
+            elif ctrl and event.key == pygame.K_c:
+                if self.selected:
+                    self.group = sorted(self.selected)
+                    self.picked = self.moving = None
+                    self._say(f"Copying {len(self.group)}. Click where the copy goes.")
+            elif event.key == pygame.K_m:
+                self._mirror_here()
+            elif event.key in (pygame.K_DELETE, pygame.K_x, pygame.K_BACKSPACE):
+                self._remove_here()
+            elif event.key == pygame.K_f:
+                self._favourite_here()
+            elif event.key in (pygame.K_z,) and not ctrl:
+                return self._leave()
+        elif event.type == pygame.MOUSEWHEEL:
+            if self._map_rect().collidepoint(pygame.mouse.get_pos()):
+                self.zoom_i = max(0, min(len(ZOOMS) - 1, self.zoom_i + (1 if event.y > 0 else -1)))
+            else:
+                self.scroll = max(0, self.scroll - event.y)
+        elif event.type == pygame.MOUSEBUTTONDOWN:
+            if event.button == 3:
+                self.panning = (event.pos, self.cx, self.cy)
+            elif event.button == 1:
+                return self._left_down(event.pos, mods)
+        elif event.type == pygame.MOUSEBUTTONUP:
+            if event.button == 3:
+                self.panning = None
+            elif event.button == 1 and self.box_start:
+                self._finish_box(event.pos)
+        elif event.type == pygame.MOUSEMOTION and self.panning:
+            (px, py), cx, cy = self.panning
+            self.cx = cx - (event.pos[0] - px) / self.z
+            self.cy = cy - (event.pos[1] - py) / self.z
+        return None
+
+    def update(self, dt):
+        keys = pygame.key.get_pressed()
+        if self.search_focus:
+            return
+        speed = 22.0 * dt * (28 / self.z)
+        self.cx += speed * ((keys[pygame.K_d] or keys[pygame.K_RIGHT]) - (keys[pygame.K_a] or keys[pygame.K_LEFT]))
+        self.cy += speed * ((keys[pygame.K_s] or keys[pygame.K_DOWN]) - (keys[pygame.K_w] or keys[pygame.K_UP]))
+        self.cx = max(0, min(SIZE, self.cx))
+        self.cy = max(0, min(SIZE, self.cy))
+
+    def _leave(self):
+        """Close build mode, nudging the hero off anything that now stands on them."""
+        z = self.zm.current_zone
+        if z is not None and not z.is_walkable(self.zm.player_x, self.zm.player_y):
+            spot = self.zm._find_nearest_walkable(z, self.zm.player_x, self.zm.player_y)
+            if spot:
+                self.zm.player_x, self.zm.player_y = spot
+        self.done = True
+        return "exit"
+
+    def _left_down(self, pos, mods):
+        if not self._map_rect().collidepoint(pos):
+            return self._panel_click(pos)
+        tile = self._screen_to_tile(pos)
+        if mods & pygame.KMOD_SHIFT:
+            self.box_start = tile
+            return None
+        if self.picked:
+            rec, why = self.builder.place(self.picked, *to_world(*tile), mirror=self.mirror)
+            self._say(f"Placed {C.get(self.picked)['name']}." if rec else f"Can't place: {why}.")
+        elif self.moving is not None:
+            why = self.builder.move(self.moving, *to_world(*tile))
+            if why:
+                self._say(f"Can't put it there: {why}.")
+            else:
+                self.moving = None
+        elif self.group:
+            first = self.builder.find(self.group[0])
+            if first:
+                fx, fy = to_world(*tile)
+                got = self.builder.copy_group(self.group, fx - first["x"], fy - first["y"])
+                self._say(f"Copied {got}." if isinstance(got, int) else f"Can't copy there: {got}.")
+        else:
+            rec = self._rec_at(tile)
+            if rec:
+                self.moving = rec["uid"]
+                self.selected = {rec["uid"]}
+                self._say(f"Moving {C.get(rec['item'])['name']}. Click where it goes; Esc to leave it.")
+            else:
+                self.selected = set()
+        return None
+
+    def _finish_box(self, pos):
+        a, b = self.box_start, self._screen_to_tile(pos)
+        self.box_start = None
+        x0, x1 = sorted((a[0], b[0]))
+        y0, y1 = sorted((a[1], b[1]))
+        self.selected = {r["uid"] for r in self.state.placed
+                         if any(x0 <= x <= x1 and y0 <= y <= y1 for x, y in (base_tiles(r) or [to_map(r["x"], r["y"])]))}
+        self._say(f"{len(self.selected)} selected. Ctrl+C to copy, Del to remove, M to mirror.")
+
+    def _targets(self):
+        if self.selected:
+            return list(self.selected)
+        rec = self._rec_at(self._screen_to_tile(pygame.mouse.get_pos()))
+        return [rec["uid"]] if rec else []
+
+    def _mirror_here(self):
+        if self.picked:
+            if (C.get(self.picked) or {}).get("mirror", True):
+                self.mirror = not self.mirror
+            return
+        n = sum(1 for u in self._targets() if self.builder.mirror(u))
+        self._say(f"Mirrored {n}." if n else "Nothing to mirror there.")
+
+    def _remove_here(self):
+        uids = self._targets()
+        n = sum(1 for u in uids if self.builder.remove(u))
+        self.selected = set()
+        self.moving = None
+        self._say(f"Removed {n}. Ctrl+Z brings it back." if n else "Nothing to remove there.")
+
+    def _favourite_here(self):
+        pos = pygame.mouse.get_pos()
+        for rect, iid in self.item_rects:
+            if rect.collidepoint(pos):
+                if iid in self.state.favourites:
+                    self.state.favourites.remove(iid)
+                else:
+                    self.state.favourites.append(iid)
+                return
+
+    def _panel_click(self, pos):
+        if self.done_rect and self.done_rect.collidepoint(pos):
+            return self._leave()
+        for rect, tab in self.tab_rects:
+            if rect.collidepoint(pos):
+                self.tab, self.scroll = tab, 0
+                return None
+        if self.style_rect and self.style_rect.collidepoint(pos):
+            order = [None] + C.STYLES
+            self.style = order[(order.index(self.style) + 1) % len(order)]
+            self.scroll = 0
+            return None
+        self.search_focus = bool(self.search_rect and self.search_rect.collidepoint(pos))
+        for rect, iid in self.item_rects:
+            if rect.collidepoint(pos):
+                self._pick(iid)
+                return None
+        return None
+
+    # ------------------------------------------------------------------ drawing
+    def render(self, screen):
+        screen.fill((12, 12, 14))
+        mr = self._map_rect()
+        screen.set_clip(mr)
+        self._draw_map(screen, mr)
+        screen.set_clip(None)
+        self._draw_panel(screen)
+        if self.message and pygame.time.get_ticks() - self.message_t < 3500:
+            self.renderer.draw_text(screen, self.message, (16, SCREEN_HEIGHT - 30), color=(240, 220, 160))
+
+    def _visible(self, mr):
+        z = self.z
+        x0 = int(self.cx - mr.width / 2 / z) - 1
+        y0 = int(self.cy - mr.height / 2 / z) - 1
+        return x0, y0, x0 + mr.width // z + 3, y0 + mr.height // z + 3
+
+    def _draw_map(self, screen, mr):
+        tm = self.zm.get_zone_by_name(T.TOWN_ZONE)
+        if tm is None:
+            return
+        z = self.z
+        x0, y0, x1, y1 = self._visible(mr)
+        for ch in tm.ground_chunks:
+            if ch["anchor_x"] + ch["width_tiles"] < x0 or ch["anchor_x"] > x1 or \
+                    ch["anchor_y"] + ch["height_tiles"] < y0 or ch["anchor_y"] > y1:
+                continue
+            spr = get_landmark_sprite(ch["sprite_key"], ch["width_tiles"] * z, ch["height_tiles"] * z)
+            if spr is not None:
+                screen.blit(spr, self._tile_to_screen(ch["anchor_x"], ch["anchor_y"]))
+        # the wild, darkened; your land, under a faint grid (light lines read on dark and bright ground alike)
+        shade = pygame.Surface((CHUNK * z, CHUNK * z), pygame.SRCALPHA)
+        shade.fill((0, 0, 0, 120))
+        grid = None
+        if z >= 14:
+            grid = pygame.Surface((CHUNK * z, CHUNK * z), pygame.SRCALPHA)
+            for i in range(CHUNK + 1):
+                pygame.draw.line(grid, (255, 255, 240, 34), (i * z, 0), (i * z, CHUNK * z), 1)
+                pygame.draw.line(grid, (255, 255, 240, 34), (0, i * z), (CHUNK * z, i * z), 1)
+        wx0, wy0 = to_world(x0, y0)
+        wx1, wy1 = to_world(x1, y1)
+        for cy in range(wy0 // CHUNK, wy1 // CHUNK + 1):
+            for cx in range(wx0 // CHUNK, wx1 // CHUNK + 1):
+                sx, sy = self._tile_to_screen(*to_map(cx * CHUNK, cy * CHUNK))
+                if (cx, cy) not in self.state.chunks:
+                    screen.blit(shade, (sx, sy))
+                elif grid is not None:
+                    screen.blit(grid, (sx, sy))
+        hover = self._screen_to_tile(pygame.mouse.get_pos()) if mr.collidepoint(pygame.mouse.get_pos()) else None
+        hover_rec = self._rec_at(hover) if hover and not (self.picked or self.moving or self.group) else None
+        for lm in sorted(tm.landmarks, key=lambda l: l["anchor_y"] + l["height_tiles"]):
+            ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
+            if ax + w < x0 or ax > x1 or ay + h < y0 or ay > y1:
+                continue
+            if self.moving is not None and lm.get("town_uid") == self.moving:
+                continue
+            spr = get_landmark_sprite(lm["sprite_key"], w * z, h * z)
+            if spr is not None:
+                screen.blit(spr, self._tile_to_screen(ax, ay))
+        # selection and hover outlines
+        for rec in self.state.placed:
+            if rec["uid"] in self.selected or (hover_rec and rec["uid"] == hover_rec["uid"]):
+                ax, ay, w, h = box(rec)
+                r = pygame.Rect(*self._tile_to_screen(ax, ay), w * z, h * z)
+                pygame.draw.rect(screen, (250, 210, 90) if rec["uid"] in self.selected else (200, 200, 200), r, 2)
+        # the waystone home (an ambient prop, not a landmark)
+        hx, hy = to_map(*T.WAYSTONE_AT)
+        spr = get_landmark_sprite(T.art("tb_waystone"), int(1.6 * z), int(3 * z))
+        if spr is not None:
+            screen.blit(spr, self._tile_to_screen(hx - 0.3, hy - 2))
+        # where you're standing
+        px, py = self._tile_to_screen(self.zm.player_x + 0.5, self.zm.player_y + 0.5)
+        pygame.draw.circle(screen, (20, 20, 20), (px, py), max(4, z // 3) + 2)
+        pygame.draw.circle(screen, (120, 220, 255), (px, py), max(4, z // 3))
+        # the ghost
+        if hover and (self.picked or self.moving is not None or self.group):
+            self._draw_ghost(screen, hover)
+        if self.box_start and hover:
+            a = self._tile_to_screen(*self.box_start)
+            b = self._tile_to_screen(*hover)
+            pygame.draw.rect(screen, (250, 210, 90), pygame.Rect(min(a[0], b[0]), min(a[1], b[1]),
+                                                                abs(a[0] - b[0]) + z, abs(a[1] - b[1]) + z), 1)
+
+    def _draw_ghost(self, screen, tile):
+        z = self.z
+        recs = []
+        if self.picked:
+            recs = [self._trial(self.picked, tile, self.mirror)]
+            ignore = ()
+        elif self.moving is not None:
+            r = self.builder.find(self.moving)
+            recs = [dict(r, **dict(zip(("x", "y"), to_world(*tile))))] if r else []
+            ignore = (self.moving,)
+        else:
+            first = self.builder.find(self.group[0])
+            if not first:
+                return
+            fx, fy = to_world(*tile)
+            recs = [dict(r, x=r["x"] + fx - first["x"], y=r["y"] + fy - first["y"])
+                    for r in (self.builder.find(u) for u in self.group) if r]
+            ignore = ()
+        for rec in recs:
+            it = C.get(rec["item"])
+            ok = why_not(self.state, rec, ignore=ignore) is None
+            for (bx, by) in base_tiles(rec) or [(box(rec)[0] + box(rec)[2] // 2, box(rec)[1] + box(rec)[3] - 1)]:
+                s = pygame.Surface((z, z), pygame.SRCALPHA)
+                s.fill((80, 220, 110, 90) if ok else (230, 70, 60, 110))
+                screen.blit(s, self._tile_to_screen(bx, by))
+            ax, ay, w, h = box(rec)
+            key = it["sprite"] + ("#mirror" if rec.get("mirror") and it.get("mirror", True) else "")
+            spr = get_landmark_sprite(key, w * z, h * z)
+            if spr is not None:
+                g = spr.copy()
+                g.set_alpha(170)
+                screen.blit(g, self._tile_to_screen(ax, ay))
+
+    def _draw_panel(self, screen):
+        r = self.renderer
+        p = pygame.Rect(SCREEN_WIDTH - PANEL_W, 0, PANEL_W, SCREEN_HEIGHT)
+        r.draw_rect(screen, p, (26, 26, 30))
+        pygame.draw.line(screen, (120, 105, 70), p.topleft, p.bottomleft, 2)
+        r.draw_text(screen, f"Building {self.state.name}", (p.x + 14, 10), color=(240, 215, 160), size="large")
+        # tabs
+        self.tab_rects = []
+        tx = p.x + 10
+        for tab in C.TABS:
+            w = 66
+            rect = pygame.Rect(tx, 50, w, 28)
+            r.draw_button(screen, rect, TAB_LABELS[tab][:9], color=(90, 70, 35) if tab == self.tab else (45, 45, 55))
+            self.tab_rects.append((rect, tab))
+            tx += w + 3
+        # search and style
+        self.search_rect = pygame.Rect(p.x + 10, 86, 200, 28)
+        r.draw_rect(screen, self.search_rect, (40, 40, 48))
+        r.draw_rect(screen, self.search_rect, (200, 170, 90) if self.search_focus else (80, 80, 90), fill=False)
+        r.draw_text(screen, (self.search + ("|" if self.search_focus else "")) or "Search...",
+                    (self.search_rect.x + 6, self.search_rect.y + 4), color=(220, 220, 220) if self.search else (120, 120, 120))
+        self.style_rect = pygame.Rect(p.x + 216, 86, 134, 28)
+        r.draw_button(screen, self.style_rect, (self.style or "any style").replace("_", " ").title()[:16])
+        # quick bar: favourites then recent
+        quick = [i for i in self.state.favourites if C.get(i)] + [i for i in self.state.recent
+                                                                  if C.get(i) and i not in self.state.favourites]
+        self.item_rects = []
+        r.draw_text(screen, "Quick", (p.x + 12, 122), color=(170, 160, 130), size="small")
+        for i, iid in enumerate(quick[:7]):
+            rect = pygame.Rect(p.x + 10 + i * 48, 140, 44, 44)
+            self._draw_thumb(screen, rect, iid, small=True)
+            self.item_rects.append((rect, iid))
+        # the list
+        items = C.in_tab(self.tab, self.style, self.search)
+        cols = 4
+        top = 196
+        rows_fit = (SCREEN_HEIGHT - top - 70) // (THUMB + 22)
+        rows = (len(items) + cols - 1) // cols
+        self.scroll = max(0, min(self.scroll, max(0, rows - rows_fit)))
+        for n, it in enumerate(items[self.scroll * cols:(self.scroll + rows_fit) * cols]):
+            rect = pygame.Rect(p.x + 10 + (n % cols) * (THUMB + 12), top + (n // cols) * (THUMB + 22), THUMB, THUMB)
+            self._draw_thumb(screen, rect, it["id"])
+            name = it["name"] if len(it["name"]) <= 11 else it["name"][:10] + "."
+            r.draw_text(screen, name, (rect.x, rect.bottom + 2), color=(200, 200, 200), size="small")
+            self.item_rects.append((rect, it["id"]))
+        if not items:
+            msg = {"furniture": "Furniture comes with interiors.", "trophies": "Trophies come from your victories."}
+            r.draw_text(screen, msg.get(self.tab, "Nothing matches."), (p.x + 14, top + 10), color=(150, 150, 150))
+        # footer
+        hint = "Click to place. M mirror, Esc let go." if self.picked else \
+            "Click a thing to move it. Shift-drag to select."
+        r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86), color=(170, 170, 170), size="small")
+        r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   Wheel zoom", (p.x + 12, SCREEN_HEIGHT - 66),
+                    color=(140, 140, 140), size="small")
+        self.done_rect = pygame.Rect(SCREEN_WIDTH - 110, SCREEN_HEIGHT - 40 + 4, 96, 30)
+        r.draw_button(screen, self.done_rect, "Done (Z)")
+
+    def _draw_thumb(self, screen, rect, iid, small=False):
+        it = C.get(iid)
+        sel = iid == self.picked
+        self.renderer.draw_rect(screen, rect, (60, 50, 30) if sel else (36, 36, 42))
+        self.renderer.draw_rect(screen, rect, (230, 190, 100) if sel else
+                                ((200, 180, 90) if iid in self.state.favourites else (70, 70, 80)), fill=False)
+        if not it:
+            return
+        w, h = footprint(it["sprite"], it["height"])
+        scale = min((rect.width - 6) / w, (rect.height - 6) / h)
+        spr = get_landmark_sprite(it["sprite"], max(1, int(w * scale)), max(1, int(h * scale)))
+        if spr is not None:
+            screen.blit(spr, (rect.centerx - spr.get_width() // 2, rect.centery - spr.get_height() // 2))
+        n = self._count(iid)
+        if n and not small:
+            self.renderer.draw_text(screen, str(n), (rect.right - 16, rect.y + 2), color=(240, 220, 150), size="small")

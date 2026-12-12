@@ -131,6 +131,17 @@ class OverworldScreen(BaseScreen):
     
     def handle_event(self, event):
         """Handle input."""
+        # BUILD MODE (ui/town_build_mode.py) takes the whole screen while it's open
+        if getattr(self, "build_mode", None):
+            if self.build_mode.handle_event(event) == "exit":
+                self.build_mode = None
+            return
+        if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
+                and self.zone_manager.current_zone is not None
+                and getattr(self.zone_manager.current_zone, "is_player_town", False)):
+            from ui.town_build_mode import BuildMode
+            self.build_mode = BuildMode(self)
+            return
         if self.talk or self.arg_modal:
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                 self._party_talk_click(event.pos)
@@ -1721,6 +1732,9 @@ class OverworldScreen(BaseScreen):
 
     def update(self, dt):
         """Update state."""
+        if getattr(self, "build_mode", None):
+            self.build_mode.update(dt)
+            return
         # Banter ticks out here because it is ambience that lives in the overworld - it has no input,
         # pauses nothing, and fades on its own.
         # Eating and drinking tick out here, where resting happens.
@@ -2087,6 +2101,9 @@ class OverworldScreen(BaseScreen):
 
     def render(self, screen):
         """Draw overworld."""
+        if getattr(self, "build_mode", None):
+            self.build_mode.render(screen)
+            return
         player = self.state_manager.player
         zone = self.zone_manager.current_zone
         player_pos = self.zone_manager.get_player_pos()
@@ -2380,6 +2397,7 @@ class OverworldScreen(BaseScreen):
             town.install(self.zone_manager)
         x, y = town.arrival_tile()
         self.zone_manager.transition_to_zone(town.TOWN_ZONE, x, y, via_portal=False)
+        self._notify("Your land. Press Z to build.", (225, 205, 150), duration=4.0)
 
     def _teleport_to(self, dest):
         """Put the party in front of that town's innkeeper. A teleport, not a walk through a door
