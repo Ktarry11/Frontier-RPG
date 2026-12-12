@@ -65,9 +65,78 @@ BUILD = {
 }
 
 
+#: ROUND 2 (sheets TB2 to TB4). Homes cost by size (1 cottage, 2 family house, 3 two-storey, 4 large house): size 2
+#: is the cabin's price and size 3 the house's. Unmapped-style pieces add Charted Fragments on top (UNMAPPED_FRAGMENTS).
+HOME_BUILD = {
+    1: {"gold": 15, "goods": {"town_timber": 25, "town_stone": 10, "town_cloth": 5, "town_iron": 3}, "days": 2},
+    2: {"gold": 25, "goods": {"town_timber": 40, "town_stone": 15, "town_cloth": 10, "town_iron": 5}, "days": 2.5},
+    3: {"gold": 100, "goods": {"town_timber": 80, "town_stone": 60, "town_cloth": 20, "town_iron": 15}, "days": 6},
+    4: {"gold": 180, "goods": {"town_timber": 130, "town_stone": 100, "town_cloth": 30, "town_iron": 25}, "days": 9},
+}
+_HALL = {"gold": 40, "goods": {"town_timber": 50, "town_stone": 30, "town_cloth": 5, "town_iron": 10}, "days": 3}
+BUILD.update({
+    # a hall for every profession
+    **{k: dict(_HALL) for k in ("alchemist_lab", "tannery", "carpenter", "engineer_shop", "jeweller",
+                                 "enchanter_tower", "rune_yard", "cookhouse", "smokehouse", "hunting_lodge",
+                                 "herb_garden")},
+    "tailor_loft": {"gold": 40, "goods": {"town_timber": 50, "town_stone": 20, "town_cloth": 20, "town_iron": 8},
+                    "days": 3},
+    "mine": {"gold": 50, "goods": {"town_timber": 40, "town_stone": 10, "town_iron": 15}, "days": 3},
+    "woodcutter": {"gold": 20, "goods": {"town_timber": 20, "town_stone": 5, "town_iron": 5}, "days": 1.5},
+    # working and comfort buildings
+    "apiary": {"gold": 15, "goods": {"town_timber": 25, "town_cloth": 5}, "days": 1.5},
+    "windmill": {"gold": 60, "goods": {"town_timber": 50, "town_stone": 60, "town_cloth": 20, "town_iron": 8},
+                 "days": 4},
+    "granary": {"gold": 30, "goods": {"town_timber": 60, "town_stone": 15, "town_iron": 5}, "days": 2.5},
+    "bakery": {"gold": 40, "goods": {"town_timber": 30, "town_stone": 50, "town_iron": 6}, "days": 3},
+    "brewery": {"gold": 45, "goods": {"town_timber": 60, "town_stone": 20, "town_iron": 15}, "days": 3},
+    "stable": {"gold": 35, "goods": {"town_timber": 70, "town_stone": 10, "town_iron": 8}, "days": 3},
+    "watermill": {"gold": 60, "goods": {"town_timber": 50, "town_stone": 50, "town_iron": 12}, "days": 4},
+    # civic
+    "town_hall": {"gold": 300, "goods": {"town_timber": 150, "town_stone": 150, "town_cloth": 40, "town_iron": 40},
+                  "days": 10},
+    "watchtower": {"gold": 40, "goods": {"town_timber": 60, "town_stone": 30, "town_iron": 8}, "days": 3},
+    "barracks": {"gold": 80, "goods": {"town_timber": 80, "town_stone": 60, "town_iron": 25}, "days": 5},
+    "gatehouse": {"gold": 70, "goods": {"town_timber": 40, "town_stone": 100, "town_iron": 20}, "days": 5},
+    "bathhouse": {"gold": 70, "goods": {"town_timber": 30, "town_stone": 90, "town_cloth": 10, "town_iron": 10},
+                  "days": 4},
+    "shrine": {"gold": 30, "goods": {"town_stone": 50, "town_cloth": 5}, "days": 2},
+    "schoolhouse": {"gold": 50, "goods": {"town_timber": 70, "town_stone": 20, "town_iron": 6}, "days": 3},
+    "healer_house": {"gold": 50, "goods": {"town_timber": 30, "town_stone": 50, "town_cloth": 15, "town_iron": 5},
+                     "days": 3},
+    "stage": {"gold": 40, "goods": {"town_timber": 70, "town_cloth": 30, "town_iron": 6}, "days": 3},
+    "bandstand": {"gold": 30, "goods": {"town_timber": 40, "town_stone": 10, "town_iron": 6}, "days": 2},
+    "warehouse": {"gold": 40, "goods": {"town_timber": 90, "town_stone": 20, "town_iron": 10}, "days": 3},
+    "strongroom": {"gold": 120, "goods": {"town_stone": 120, "town_iron": 40}, "days": 6},
+    "lighthouse": {"gold": 120, "goods": {"town_stone": 140, "town_cloth": 5, "town_iron": 20}, "days": 7},
+    "sparring_ring": {"gold": 20, "goods": {"town_timber": 40, "town_iron": 4}, "days": 1.5},
+    "festival_pavilion": {"gold": 50, "goods": {"town_timber": 40, "town_cloth": 60, "town_iron": 6}, "days": 2},
+    "gazebo": {"gold": 25, "goods": {"town_timber": 35, "town_stone": 10}, "days": 1.5},
+    "unmapped_outpost": {"gold": 60, "goods": {"town_timber": 50, "town_stone": 30, "town_iron": 15},
+                         "fragments": 25, "days": 3},
+    "wall_of_runs": {"gold": 80, "goods": {"town_stone": 120, "town_iron": 10}, "fragments": 25, "days": 4},
+    # the Unmapped style: pieces of other places, paid for with what you bring back from the deep
+    "um_hall": {"gold": 150, "goods": {"town_timber": 80, "town_stone": 100, "town_iron": 30}, "fragments": 100,
+                "days": 7},
+    "seam_tower": {"gold": 100, "goods": {"town_stone": 120, "town_iron": 20}, "fragments": 80, "days": 6},
+    "floating_shrine": {"gold": 60, "goods": {"town_stone": 60, "town_cloth": 10}, "fragments": 60, "days": 4},
+    "um_inn": {"gold": 120, "goods": {"town_timber": 120, "town_stone": 60, "town_cloth": 30, "town_iron": 10},
+               "fragments": 120, "days": 6},
+})
+UNMAPPED_FRAGMENTS = {1: 30, 2: 40, 3: 60, 4: 90}
+
+
 def build_cost(item_id):
-    from world.town.catalog import kind_of
-    return BUILD.get(item_id) or BUILD.get(kind_of(item_id))
+    from world.town.catalog import kind_of, get
+    if item_id in BUILD:
+        return BUILD[item_id]
+    it = get(item_id) or {}
+    if it.get("kind") == "home" and it.get("size") in HOME_BUILD:
+        cost = dict(HOME_BUILD[it["size"]])
+        if it.get("style") == "unmapped":
+            cost["fragments"] = UNMAPPED_FRAGMENTS[it["size"]]
+        return cost
+    return BUILD.get(kind_of(item_id))
 
 
 def is_building(item_id):
