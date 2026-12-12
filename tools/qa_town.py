@@ -727,14 +727,41 @@ def _settlers():
     from world.town import raids as Rd2
     from world import quest_fights as QF
     import random as _rnd
+    from world.creature_manager import CreatureManager as _CM, authored as _authored
+    _cm = _CM()
+    known = _cm.creatures
+    import creature_sprites as _CS
     for kind, k in Rd2.KINDS.items():
-        from world.creature_manager import CreatureManager as _CM
-        known = _CM().creatures
-        for name in [n for w in k["waves"] for n in w] + k["leader"]:
+        for name in [n for w in k["waves"] for n in w] + [k["helper"]] + [n for n, _ in k["leaders"]]:
             if name not in known:
                 bad.append(f"the {kind} raid has a creature the game doesn't know: {name}")
         if not 2 <= len(k["waves"]) <= 3:
             bad.append(f"the {kind} raid doesn't have 2 to 3 waves")
+        if len(k["leaders"]) != 2:
+            bad.append(f"the {kind} raid doesn't have two leaders")
+        for name, line in k["leaders"]:
+            sid = _CS.sprite_file(name, (known.get(name) or {}).get("template"))
+            if not sid.startswith("rl_") or not _CS.sprite_path(sid).exists():
+                bad.append(f"{name} isn't drawn with their own RL1 art")
+            if name not in line or "\u2014" in line or " - " in line:
+                bad.append(f"{name}'s arrival line doesn't name them, or has a dash")
+            if not (known.get(name) or {}).get("kit_level"):
+                bad.append(f"{name}'s kit doesn't say what level it was written for")
+    for biome, ks in Rd2.BY_BIOME.items():
+        if not ks or any(x not in Rd2.KINDS for x in ks):
+            bad.append(f"raids on {biome} land name a kind that doesn't exist: {ks}")
+    from world.town.biomes import ORDER as _BIOMES
+    if set(_BIOMES) - set(Rd2.BY_BIOME):
+        bad.append(f"no raiders for these lands: {sorted(set(_BIOMES) - set(Rd2.BY_BIOME))}")
+    if any(n in Rd2.HELD for k in Rd2.KINDS.values() for n, _ in k["leaders"]):
+        bad.append("a held raid leader (out of the Unmapped) can be sent before the Unmapped exists")
+    # a leader's kit follows the level it's fought at
+    lo, hi = _cm.spawn_creature("Mara Coldhand", level=25), _cm.spawn_creature("Mara Coldhand", level=60)
+    first = lambda m: next(a.amount for a in m.abilities if a.kind == "damage")
+    if lo is None or hi is None or not first(lo) < first(hi):
+        bad.append("a raid leader hits as hard at 25 as at 60")
+    elif abs(_authored(25) / _authored(40) - 1) < 0.1:
+        bad.append("the authored kit curve is flat")
     tr = town.reset_town()
     tr.deed = True
     tr.found("forest")

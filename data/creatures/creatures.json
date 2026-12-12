@@ -33410,6 +33410,270 @@
         "health": 1.6,
         "damage": 2.0
       }
+    },
+    "Mara Coldhand": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_mara_coldhand",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Old Dace Fennick": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_old_dace_fennick",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Tuskmother Grukka": {
+      "template": "humanoid_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_tuskmother_grukka",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Bristlechief Oggar": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_bristlechief_oggar",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Old Greyjaw": {
+      "template": "beast_large",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_old_greyjaw",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Hollowmother": {
+      "template": "beast_fast",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_hollowmother",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Skraeva Stormshriek": {
+      "template": "humanoid_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_skraeva_stormshriek",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Widow Kessra": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_widow_kessra",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Gorvul the Gate-Breaker": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_gorvul",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Mother Mogga": {
+      "template": "humanoid_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_mother_mogga",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Glurrga the Deep": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_glurrga",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Tide-Mother Sshalva": {
+      "template": "humanoid_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_tide_mother_sshalva",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Ssarvok Riptide": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_ssarvok_riptide",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Kolrah Sunscorch": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_kolrah_sunscorch",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Hagga Dustmane": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_hagga_dustmane",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Old Hoarmaw": {
+      "template": "beast_large",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_old_hoarmaw",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "The Rime King": {
+      "template": "beast_large",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_rime_king",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Horned Vessir": {
+      "template": "demon_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_horned_vessir",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "The Lady of Thorns": {
+      "template": "demon_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_lady_of_thorns",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Grubnash the Deepdigger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_grubnash",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Maw-of-Stone": {
+      "template": "humanoid_caster",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_maw_of_stone",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "Raggah One-Ear": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_raggah_one_ear",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "The Packmaster": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_packmaster",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
+    },
+    "The Stitched Captain": {
+      "template": "undead_warrior",
+      "level_range": [
+        25,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rl_stitched_captain",
+      "boss_multiplier": 1.5,
+      "kit_level": 40
     }
   }
 }

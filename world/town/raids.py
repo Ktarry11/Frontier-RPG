@@ -13,9 +13,12 @@ wait there until the end of the next market day. Walk up to them and the fight s
 runner (world/quest_fights.py, fight id FIGHT_ID): the waves back to back, then the leader. The raiders are always
 at your party's level.
 
-Raiders from the Unmapped and faction enemies come with the Unmapped and envoys' quarrels; leaders with their own
-names and art come with a sheet of their own. Until then the leader is the toughest of their kind, a little above the
-party's level.
+WHO COMES. Twelve kinds of raider, and which ones depends on the land the town is on (BY_BIOME): murlocs and naga on
+the coast, wolves and quilboar in the woods, yetis in the snow. Each kind has two named leaders of their own (Kyle's
+RL1 art, tools/build_town_raid_leaders.py), and the raid brings one of them, a little above the party's level, with
+one of their own beside them. Their kits are written for level 40 and follow the party's level up or down, and so do
+the everyday creatures in the waves (rescale_kits, world/quest_fights.py). Raiders from the Unmapped (the Stitched
+Captain, HELD) and faction enemies come with the Unmapped and envoys' quarrels.
 """
 import random
 
@@ -36,7 +39,11 @@ SPOILS = {"goods": (12, 20), "gathered": (3, 6), "copper_per_level": 60}
 KINDS = {
     "bandits": {"name": "bandits", "waves": [["Road Bandit", "Road Bandit"], ["Bandit Cutthroat", "Bandit Outrider"],
                                               ["Bandit Bombardier", "Road Bandit", "Bandit Cutthroat"]],
-                "leader": ["Syndicate Bandit", "Bandit Outrider"],
+                "helper": "Bandit Cutthroat",
+                "leaders": [("Mara Coldhand", "A woman in a red hooded coat steps out with a hooked knife in each "
+                                              "hand. That'll be Mara Coldhand."),
+                            ("Old Dace Fennick", "An old one-eyed man in a battered hat levels a crossbow the size "
+                                                 "of a door. Old Dace Fennick never misses twice.")],
                 "news": "Bandits have been seen gathering at the edge of town. They're after whatever isn't nailed "
                         "down.",
                 "intro": "The bandits see you coming and draw their knives.",
@@ -46,20 +53,179 @@ KINDS = {
                                                 ["Bristleback Battleboar", "Bristleback Raider Shaman"],
                                                 ["Bristleback Raider", "Bristleback Raider Shaman",
                                                  "Bristleback Battleboar"]],
-                 "leader": ["Bristleback Quilboar", "Bristleback Raider Shaman"],
+                 "helper": "Bristleback Battleboar",
+                 "leaders": [("Tuskmother Grukka", "A huge grey quilboar with brambles woven through her quills "
+                                                   "plants her staff. Tuskmother Grukka has come for her share."),
+                             ("Bristlechief Oggar", "A quilboar in spiked bark armour shoves to the front, one iron "
+                                                    "tusk gleaming. Bristlechief Oggar wants a fight.")],
                  "news": "A quilboar war band is massing at the edge of town, squealing and beating their shields.",
                  "intro": "The quilboar charge, tusks first.",
-                 "between": ["Another band comes crashing through the brush.", "Their war chief shoves to the front."],
+                 "between": ["Another band comes crashing through the brush.", "Their war chief's guard closes in."],
                  "won": "The war band scatters back into the wild. The town is quiet again."},
     "wolves": {"name": "wolves", "waves": [["Rabid Wolf", "Rabid Wolf"], ["Blackneedle Wolf", "Rabid Wolf"],
                                             ["Blackneedle Wolf", "Blackneedle Wolf", "Rabid Wolf"]],
-               "leader": ["Wolfguard Worg", "Blackneedle Wolf"],
+               "helper": "Blackneedle Wolf",
+               "leaders": [("Old Greyjaw", "A wolf far too big to be a wolf comes out of the dark, a broken chain "
+                                           "dragging from its collar. The pack calls him Old Greyjaw."),
+                           ("Hollowmother", "A pale she-wolf walks out with frost on her breath and her eyes like "
+                                            "cold water. The others make way for the Hollowmother.")],
                "news": "A pack of wolves has come down from the wild, hungry and bold, and it's circling the edge of "
                        "town.",
                "intro": "The wolves spread out to surround you.",
-               "between": ["More eyes shine in the dark beyond.", "The pack leader comes out to finish it."],
+               "between": ["More eyes shine in the dark beyond.", "The pack draws in tighter."],
                "won": "The pack slinks back into the wild. Nobody will be losing any livestock tonight."},
+    "harpies": {"name": "harpies", "waves": [["Harpy", "Harpy"], ["Witchwing Harpy", "Harpy Windcaller"],
+                                              ["Harpy", "Witchwing Harpy", "Harpy Windcaller"]],
+                "helper": "Harpy Windcaller",
+                "leaders": [("Skraeva Stormshriek", "Thunder cracks overhead and a harpy in a bone diadem drops out "
+                                                    "of it with sparks between her talons. Skraeva Stormshriek has "
+                                                    "arrived."),
+                            ("Widow Kessra", "A black-feathered harpy in a torn lace veil lands on the nearest roof "
+                                             "and leers down at you. Widow Kessra likes shiny things.")],
+                "news": "Harpies are circling over the edge of town, shrieking at each other. They've spotted "
+                        "something they like.",
+                "intro": "The harpies dive at you, talons first.",
+                "between": ["More of them wheel down out of the sky.", "The flock screams and closes in."],
+                "won": "The harpies scatter into the clouds, still screeching. The sky goes quiet."},
+    "ogres": {"name": "ogres", "waves": [["Ogre Maul-Hand", "Boulderfist Ogre"],
+                                          ["Boulderfist Ogre", "Dustbelch Ogre-Mage"],
+                                          ["Ogre Maul-Hand", "Boulderfist Ogre", "Dustbelch Ogre-Mage"]],
+              "helper": "Ogre Maul-Hand",
+              "leaders": [("Gorvul the Gate-Breaker", "A two-headed ogre comes stomping up with a log bound in "
+                                                       "iron. One head's furious and the other's grinning. That's "
+                                                       "Gorvul the Gate-Breaker."),
+                          ("Mother Mogga", "A fat old ogre with a cooking pot for a helmet waddles forward, a "
+                                           "burning skull on her staff. Mother Mogga is hungry.")],
+              "news": "Ogres are stamping about at the edge of town, arguing loudly about who gets to eat what.",
+              "intro": "The ogres stop arguing long enough to charge.",
+              "between": ["Two more come lumbering up behind them.", "The ground shakes as the big ones come."],
+              "won": "The ogres lumber off, still arguing about whose fault it was."},
+    "murlocs": {"name": "murlocs", "waves": [["Murloc Tidehunter", "Murloc Netcaster"],
+                                              ["Murloc Spearfisher", "Murloc Oracle"],
+                                              ["Murloc Flesheater", "Murloc Tidehunter", "Murloc Oracle"]],
+                "helper": "Murloc Spearfisher",
+                "leaders": [("Glurrga the Deep", "A huge old murloc crusted with barnacles hauls itself up with a "
+                                                 "whalebone harpoon. The rest of them call it Glurrga the Deep."),
+                            ("Tide-Mother Sshalva", "Water rises around a tall naga with four arms and a trident. "
+                                                    "The murlocs bow to the Tide-Mother Sshalva.")],
+                "news": "Murlocs have come up out of the water at the edge of town, and they're making that noise.",
+                "intro": "The murlocs gurgle and rush you.",
+                "between": ["More of them slap up out of the shallows.", "The whole tribe comes splashing in."],
+                "won": "The murlocs flee back to the water, gurgling. Someone will have to wash the road."},
+    "naga": {"name": "naga", "waves": [["Naga Warrior", "Naga Myrmidon"], ["Naga Coastguard", "Naga Siren"],
+                                        ["Naga Warrior", "Naga Tidecaller", "Naga Siren"]],
+             "helper": "Naga Warrior",
+             "leaders": [("Ssarvok Riptide", "A broad naga in coral and iron plate rises up with a glaive as long "
+                                             "as he is. Ssarvok Riptide doesn't waste words."),
+                         ("Tide-Mother Sshalva", "Water rises around a tall naga with four arms and a trident. The "
+                                                 "Tide-Mother Sshalva has come to see your town for herself.")],
+             "news": "Naga have come up from the sea and they're coiled at the edge of town, watching your settlers.",
+             "intro": "The naga raise their weapons and slither forward.",
+             "between": ["More of them glide up out of the surf.", "Their guard closes round their leader."],
+             "won": "The naga slip back into the sea. The tide goes out a little further than usual."},
+    "centaurs": {"name": "centaurs", "waves": [["Kolkar Raider", "Kolkar Outrunner"],
+                                                ["Kolkar Marauder", "Kolkar Windseer"],
+                                                ["Kolkar Raider", "Kolkar Marauder", "Kolkar Stormer"]],
+                 "helper": "Kolkar Scoutrider",
+                 "leaders": [("Kolrah Sunscorch", "A tall centaur in war paint rides up with a long spear and a "
+                                                  "shield hung with feathers. Kolrah Sunscorch has come for your "
+                                                  "horses."),
+                             ("Hagga Dustmane", "A grey-maned centaur with beads in her braids draws a bow nearly "
+                                                "as tall as she is. Hagga Dustmane is already aiming.")],
+                 "news": "Centaur raiders are riding circles at the edge of town, whooping and kicking up dust.",
+                 "intro": "The centaurs wheel round and come at you at a gallop.",
+                 "between": ["Another band rides in out of the dust.", "Their riders close round in a ring."],
+                 "won": "The centaurs gallop off into the dust. You can hear them for a long time."},
+    "yetis": {"name": "yetis", "waves": [["Mountain Yeti", "Mountain Yeti"], ["Hoarfrost Yeti", "Rimefist Yeti"],
+                                          ["Meltwater Yeti", "Hoarfrost Yeti", "Rimefist Yeti"]],
+              "helper": "Mountain Yeti",
+              "leaders": [("Old Hoarmaw", "A huge old yeti with broken tusks and icicles in his beard comes out of "
+                                          "the snow dragging a tree trunk. Old Hoarmaw is in a mood."),
+                          ("The Rime King", "A blue-white yeti in a crown of ice and a whole bear's pelt walks out "
+                                            "of the cold. The Rime King wants your stores.")],
+              "news": "Yetis have come down out of the cold to the edge of town. They can smell the food stores.",
+              "intro": "The yetis roar and come at you.",
+              "between": ["Two more shoulder out of the snow.", "The biggest ones come down last."],
+              "won": "The yetis lumber back into the cold. The snow covers their tracks before long."},
+    "satyrs": {"name": "satyrs", "waves": [["Satyr Trickster", "Satyr Cultist"], ["Satyr Ravager", "Satyr Soulstealer"],
+                                            ["Moonless Satyr", "Satyr Ravager", "Satyr Soulstealer"]],
+               "helper": "Satyr Ravager",
+               "leaders": [("Horned Vessir", "A satyr with long curling horns strolls out grinning, purple smoke "
+                                             "curling off one hand. Horned Vessir thinks this is funny."),
+                           ("The Lady of Thorns", "A satyr with antlers hung with dead flowers steps out of the "
+                                                  "trees. The Lady of Thorns doesn't smile.")],
+               "news": "Satyrs are lurking in the trees at the edge of town. You can hear them laughing.",
+               "intro": "The satyrs stop laughing and draw their blades.",
+               "between": ["More of them slip out of the shadows.", "The air smells of smoke and rot."],
+               "won": "The satyrs melt back into the trees. The laughing stops."},
+    "troggs": {"name": "troggs", "waves": [["Stonevault Trogg", "Dig Trogg"],
+                                            ["Stonevault Bonesnapper", "Stonevault Oracle"],
+                                            ["Stonevault Brute", "Stonevault Ambusher", "Stonevault Oracle"]],
+               "helper": "Stonevault Brute",
+               "leaders": [("Grubnash the Deepdigger", "A squat trogg with ore growing out of his hide comes up "
+                                                       "with a pick in each fist. Grubnash the Deepdigger has "
+                                                       "smelled your iron."),
+                           ("Maw-of-Stone", "A hunched old trogg with crystals growing from his back raises a "
+                                            "glowing staff. The others go quiet for Maw-of-Stone.")],
+               "news": "Troggs have dug their way up at the edge of town. They're after your stone and your iron.",
+               "intro": "The troggs grunt and charge you.",
+               "between": ["More of them climb up out of the ground.", "The earth cracks as the big ones come up."],
+               "won": "The troggs scramble back down their holes. Your settlers fill them in behind them."},
+    "gnolls": {"name": "gnolls", "waves": [["Mudsnout Gnoll", "Mosshide Gnoll"], ["Mosshide Gnoll", "Mudsnout Shaman"],
+                                            ["Mosshide Gnoll", "Mosshide Mystic", "Dustmane Hyena"]],
+               "helper": "Mosshide Gnoll",
+               "leaders": [("Raggah One-Ear", "A tall gnoll with one ear and a flail of chains comes up cackling. "
+                                              "Raggah One-Ear has brought a pot to carry things away in."),
+                           ("The Packmaster", "A gnoll in stolen guard armour comes up with two hyenas straining "
+                                              "on their leashes. The Packmaster lets them go.")],
+               "news": "Gnolls are yipping and cackling at the edge of town. They've come to see what they can carry.",
+               "intro": "The gnolls howl and rush you.",
+               "between": ["More of them come loping out of the brush.", "The hyenas start to howl."],
+               "won": "The gnolls scatter, yipping. Your settlers count the chickens and find none missing."},
 }
+#: out of the Unmapped (claude/town_raid_leaders_rl1_prompt.md): drawn and written, but no raid sends him until the
+#: Unmapped exists
+HELD = ("The Stitched Captain",)
+#: who raids which land: the town's biome (world/town/biomes.py) picks the kinds; any other land gets any of them
+BY_BIOME = {
+    "island": ["murlocs", "naga", "bandits"],
+    "coast": ["murlocs", "naga", "bandits"],
+    "desert": ["centaurs", "gnolls", "bandits"],
+    "forest": ["wolves", "quilboar", "gnolls", "bandits"],
+    "autumn": ["wolves", "satyrs", "gnolls", "bandits"],
+    "swamp": ["murlocs", "ogres", "bandits"],
+    "jungle": ["ogres", "satyrs", "bandits"],
+    "tundra": ["yetis", "wolves", "bandits"],
+    "mountain": ["harpies", "troggs", "ogres", "bandits"],
+    "glowcap": ["troggs", "murlocs"],
+    "moonlit": ["satyrs", "harpies", "wolves"],
+    "ashen": ["troggs", "ogres", "gnolls"],
+    "canopy": ["harpies", "satyrs"],
+    "sky_shelf": ["harpies"],
+    "seam_waste": ["bandits", "harpies"],
+}
+
+
+def kinds_for(biome):
+    return list(BY_BIOME.get(biome) or sorted(KINDS))
+
+
+def leader_of(raid):
+    """The raid's named leader (an older save's raid, from before they had one, gets its kind's first)."""
+    k = KINDS[raid["kind"]]
+    name = raid.get("leader")
+    names = [n for n, _ in k["leaders"]]
+    return name if name in names else names[0]
+
+
+def leader_wave(raid):
+    """The last wave: the leader and one of their own."""
+    return [leader_of(raid), KINDS[raid["kind"]]["helper"]]
+
+
+def _arrives(raid):
+    k = KINDS[raid["kind"]]
+    return dict(k["leaders"]).get(leader_of(raid))
 
 
 def _day(clock):
@@ -97,9 +263,9 @@ def _register(state=None):
     mx, my = to_map(*t.raid["at"])
     QF._FIGHTS[FIGHT_ID] = {"zone": TOWN_ZONE, "at": [mx, my], "radius": 3, "scales": True,
                             "level": int(t.raid.get("level") or 1),
-                            "waves": [list(w) for w in k["waves"]] + [list(k["leader"])],
-                            "intro": k["intro"], "between": list(k["between"]), "won": k["won"],
-                            "leader_levels": LEADER_LEVELS}
+                            "waves": [list(w) for w in k["waves"]] + [leader_wave(t.raid)],
+                            "intro": k["intro"], "between": list(k["between"]) + [_arrives(t.raid)], "won": k["won"],
+                            "leader_levels": LEADER_LEVELS, "rescale_kits": True}
 
 
 def roll(clock, in_town, state=None, rng=random):
@@ -118,8 +284,10 @@ def roll(clock, in_town, state=None, rng=random):
         t.raid_rolled = day
         from world.town.rank import rank
         if rank(t) >= RAID_RANK and day - int(getattr(t, "raid_last", -GAP)) >= GAP and rng.random() < CHANCE:
-            kind = rng.choice(sorted(KINDS))
-            t.raid = {"kind": kind, "day": day, "at": list(spot(t)), "state": "coming", "level": _party_level()}
+            kind = rng.choice(kinds_for(t.biome))
+            leader = rng.choice([n for n, _ in KINDS[kind]["leaders"] if n not in HELD])
+            t.raid = {"kind": kind, "leader": leader, "day": day, "at": list(spot(t)), "state": "coming",
+                      "level": _party_level()}
             t.raid_last = day
             said = KINDS[kind]["news"] + " They've gathered at the southern edge of your land."
     _register(t)

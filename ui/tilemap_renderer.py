@@ -483,7 +483,7 @@ class TilemapRenderer:
         from world.town.town_map import to_map
         from ui.sprite_loader import get_creature_sprite
         mx, my = to_map(*t.raid["at"])
-        names = list(_raids.KINDS[t.raid["kind"]]["waves"][0]) + [_raids.KINDS[t.raid["kind"]]["leader"][0]]
+        names = list(_raids.KINDS[t.raid["kind"]]["waves"][0]) + [_raids.leader_of(t.raid)]
         for i, name in enumerate(names):
             dx = (i - (len(names) - 1) / 2) * 1.4
             sx, sy = camera.world_to_screen(mx + dx, my, self.tile_size)
