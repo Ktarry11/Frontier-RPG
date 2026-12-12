@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data" / "saves" / "town_cache"
-VERSION = 3
+VERSION = 6
 TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
@@ -165,6 +165,21 @@ def _noise():
     return _NOISE
 
 
+def _weight(state, x, y, surface):
+    """How solid the road is at a tile: full along its length, fading over its last three tiles at a dead end, so a
+    road tapers out instead of stopping square (Kyle, 12 Dec 2026)."""
+    def run(dx, dy):
+        n = 0
+        for i in range(1, 4):
+            if state.roads.get(key(x + dx * i, y + dy * i)) is None:     # any road carries on
+                break
+            n += 1
+        return n
+    axes = [(run(1, 0), run(-1, 0)), (run(0, 1), run(0, -1))]
+    a, b = max(axes, key=lambda p: p[0] + p[1])      # the way the road runs
+    return int(255 * (0.3 + 0.7 * min(a, b) / 3))
+
+
 def chunk_roads(state, wx0, wy0, size, pad=2):
     """{(wx, wy): surface} of road in a square of `size` world tiles from (wx0, wy0), plus `pad` tiles round it."""
     out = {}
@@ -205,7 +220,7 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
             if s != surface:
                 continue
             sx, sy = (x - wx0) * TILE + pad, (y - wy0) * TILE + pad
-            d.rectangle([sx - 3, sy - 3, sx + TILE + 2, sy + TILE + 2], fill=255)
+            d.rectangle([sx - 3, sy - 3, sx + TILE + 2, sy + TILE + 2], fill=_weight(state, x, y, surface))
         m = m.filter(ImageFilter.GaussianBlur(10)).crop((pad, pad, pad + px, pad + px))
         a = np.asarray(m, np.float32) / 255.0
         a = np.clip((a - 0.45 + noise * 0.9) * 2.4 + 0.5, 0.0, 1.0)
