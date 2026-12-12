@@ -132,7 +132,10 @@ class BuildMode:
                 else:
                     return self._leave()
             elif ctrl and event.key == pygame.K_z:
-                self._say("Undone." if self.builder.undo() else "Nothing to undo.")
+                self.builder.last_note = ""
+                ok = self.builder.undo()
+                self._say("Undone." if ok else (f"Can't undo that: {self.builder.last_note}." if self.builder.last_note
+                                                else "Nothing to undo."))
             elif ctrl and event.key == pygame.K_y:
                 self._say("Redone." if self.builder.redo() else "Nothing to redo.")
             elif ctrl and event.key == pygame.K_c:
@@ -256,10 +259,15 @@ class BuildMode:
 
     def _remove_here(self):
         uids = self._targets()
+        self.builder.last_note = ""
         n = sum(1 for u in uids if self.builder.remove(u))
         self.selected = set()
         self.moving = None
-        self._say(f"Removed {n}. Ctrl+Z brings it back." if n else "Nothing to remove there.")
+        if n:
+            self._say(f"Removed {n}. Ctrl+Z brings it back.")
+        else:
+            self._say(f"Can't remove that: {self.builder.last_note}." if self.builder.last_note
+                      else "Nothing to remove there.")
 
     def _favourite_here(self):
         pos = pygame.mouse.get_pos()

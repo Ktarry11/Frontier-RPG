@@ -46,6 +46,13 @@ def why_not(state, rec, ignore=()):
         tiles = [(ax + w // 2, ay + h - 1)]
     taken = occupied(state, ignore) if base_tiles(rec) else {}
     reserved = _reserved()
+    # settlers' doorsteps stay clear, and a lived-in home moved somewhere keeps its own doorstep open
+    from world.town import settlers as S
+    steps = {to_map(*d) for d in S.doors(state, ignore=(rec.get("uid"),))} if base_tiles(rec) else set()
+    if rec.get("uid") is not None and S.lived_in(rec["uid"], state):
+        own = to_map(*S.door(rec))
+        if own in occupied(state, ignore=(rec["uid"],)):
+            return "their doorstep would be blocked"
     for (mx, my) in tiles:
         wx, wy = to_world(mx, my)
         if (wx // CHUNK, wy // CHUNK) not in state.chunks:
@@ -54,6 +61,8 @@ def why_not(state, rec, ignore=()):
             return "something's already there"
         if (mx, my) in reserved and base_tiles(rec):
             return "keep the waystone clear"
+        if (mx, my) in steps:
+            return "that's somebody's doorstep"
     return None
 
 
@@ -171,6 +180,10 @@ class Builder:
         rec = self.find(uid)
         if rec is None:
             return False
+        from world.town.settlers import lived_in
+        if lived_in(uid, self.state):
+            self.last_note = "somebody lives there"
+            return False
         self._do(("remove", dict(rec)))
         return True
 
@@ -217,6 +230,11 @@ class Builder:
 
     def undo(self):
         if not self.undo_stack:
+            return False
+        a = self.undo_stack[-1]
+        from world.town.settlers import lived_in
+        if a[0] == "place" and lived_in(a[1]["uid"], self.state):
+            self.last_note = "somebody lives there now"
             return False
         a = self.undo_stack.pop()
         self._do(self._inverse(a), record=False)

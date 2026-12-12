@@ -1,0 +1,66 @@
+{
+  "_about": "What each recruit says about moving into your town (world/town/settlers.py; claude/unmapped_town_design.md, section 4). A recruit can only move in once their lines are written here. 'ask_subject' and 'ask_body' are the letter a warm one sends you at Friend (warmth 1.0 or more); the rest wait to be asked. 'yes' is their answer when you offer, 'no_room' is what they say when there's no free cabin or house, 'move_in' is the first talk at their new home, 'home' rotates after that, and 'sworn_home' joins it at Sworn. Writing order (Kyle): the five first, then the male recruits, then the 31 female recruits.",
+  "settlers": {
+    "kourosh_mage": {
+      "yes": "I'd already worked out the odds that you'd ask, and I'm pleased to say I was too pessimistic. I'll bring the notebooks and leave the crystals where they are. They don't travel well and neither do I, but I'll make an exception.",
+      "no_room": "I'd love to, but you haven't got a roof for me yet. Build a cabin and ask me again. I'll still say yes, and I'll have had time to pack.",
+      "move_in": "I measured the floor before I unpacked anything. It's two fingers out of true on the east side, which I find oddly comforting after the Underdark, where nothing was ever out of true. I've put my desk by the window so I can see who comes and goes. I'm not going to give you the odds on this place lasting. I worked them out on the first night and decided I'd rather not know.",
+      "home": [
+        "I've started writing down the weather here, morning and evening. Nobody asked me to and nobody will ever read it, and it's the most relaxing thing I've done in years.",
+        "The man with the pipe told me the valley wasn't here last winter. I asked him how sure he was, and he said completely, and then he offered me a rabbit. I'm still not sure which of those I believe more.",
+        "Sit down, you're making the room look untidy. I've got tea and I've got a chair, and I can't offer you anything better than either of those."
+      ],
+      "sworn_home": "I wrote my mother's name on the doorframe, small, down near the floor where you'd have to be looking for it. It isn't a figure and I'm not going to turn it into one. It's her name on a house she'd have called far too small for me, and she'd have been right."
+    },
+    "kesten_the_catalogued": {
+      "yes": "Yes, I'd like that. I'll need somewhere dry for the notebooks and somewhere quiet to copy them out, and I'd like a door that locks, though I don't think I'll use it. I've spent long enough sleeping where other people decided I'd sleep.",
+      "no_room": "I'd come, but there isn't anywhere for me to put my things yet. A cabin would do. It doesn't have to be big, it only has to be mine.",
+      "move_in": "I've put her name above the bed, on a card, the same way it's on the first page of the notebook. It's the first wall I've had since Tallinn that nobody else gave me. I keep walking from one end of the room to the other because I can. You'll have to excuse me if I'm quiet for a few days, because I'm still getting used to it.",
+      "home": [
+        "The light comes in from the east in the mornings, so I do the copying then and the walking in the afternoon. It's the first routine I've picked for myself in a long time.",
+        "I've counted the trees on the ridge from my window. Mabry says there were fewer last week, and I've decided to believe him and count them again on Friday.",
+        "Come in if you like. Mind the stack by the door, it's dry now and I'd like it to stay that way."
+      ],
+      "sworn_home": "I said her name out loud in this room last night, to nobody, to hear what it sounded like with my own walls round it. It sounded like it belonged here. I'm glad you built this place."
+    },
+    "faris_shaman": {
+      "ask_subject": "A place by the water?",
+      "ask_body": "Peace be with you, my friend.\n\nI've heard you've cleared ground past the edge of the maps, and that it's good ground. I've been thinking about it more than I'd like to admit. The oasis is calm now and it doesn't need me every day, and I've spent so long keeping water for other people that I've forgotten what it's like to have a door of my own.\n\nIf you've got room for one more, I'd like to come. I don't need much, just a roof and somewhere I can put the date stone where it'll get the sun.\n\nAsk me the next time you see me.\n\nFaris",
+      "yes": "God be praised, yes. I'll bring the date stone and my grandfather's beads, and I'll leave the oasis with the Waterkeeper. It'll do fine without me for a while, and it'll be glad of the rest.",
+      "no_room": "I'd come tomorrow, but there's no roof for me yet. Build a cabin, and I'll plant something outside it the same day.",
+      "move_in": "Come in, come in, shlonak? The first thing I did was find out where the water runs under this ground. It's sweet and it isn't deep, so you chose well even if you didn't know you were choosing. I've put the date stone in a pot by the door, where it'll get the morning sun. It's the first thing I've planted since I came here that I didn't plant for somebody else.",
+      "home": [
+        "Sit down, sit down, I've made tea and there's too much of it. There's always too much of it. I make it the way my mother did, for a family that isn't here, and then I give it away.",
+        "The water under the east side of town is running a little high. It's nothing to worry about yet, but I've told Mabry, and he looked at me as if I'd told him the sky was blue.",
+        "I saw a kingfisher by the stream this morning, or something close enough that I'm calling it one. I stood there so long my tea went cold."
+      ],
+      "sworn_home": "Haidar's letter is in the drawer by my bed, and I read it every night. When the boys come I'm going to take them down to the stream and teach them the names of the birds here, and we'll make up names for the ones we don't know."
+    },
+    "tarek_templar": {
+      "ask_subject": "The water at your place",
+      "ask_body": "I hope you're eating properly.\n\nI've been hearing about the land you've claimed, and I've got two questions about it. The first is where the water comes from, and the second is whether you've got room for somebody who wants to find out.\n\nThe springs out here are holding, and I've trained two orcs who can keep them that way without me. I've turned down the title a third time and they've stopped asking. I'd like to live somewhere I chose for once.\n\nAsk me when you're next by, and I'll bring my own tools.\n\nTarek",
+      "yes": "Then I'm coming. I'll want a look at the ground before I unpack, and I'll probably sink a well before I've put the kettle on. Don't let me talk you into a second one.",
+      "no_room": "I'll come, but there's nowhere to sleep yet and I'm too old for a tent. Put up a cabin and I'll be there before the roof's dry.",
+      "move_in": "Come in, sit down, have you eaten? I've had a look at the ground. There's good water about twenty feet down on the north side, and I've marked the spot with a stone so nobody builds on it before I've had a chance to dig. It's a strange feeling, having a house nobody's watching. I keep leaving the door open to see that I can.",
+      "home": [
+        "I've drawn the town's water on the back of a map, where it runs now and where it'll run once you've built over it. You don't have to look at it. It helps me sleep.",
+        "Mabry asked me what I did before. I told him water, and he said that's a good thing to have done. He didn't ask anything else, and I liked him a lot for that.",
+        "There's soup on, and it's better than it looks. Sit down and have some before you go and do something dangerous."
+      ],
+      "sworn_home": "I've put a stone by the well for Omar, with nothing written on it. I sit there in the evenings sometimes. It isn't sad, or it isn't only sad. It's a place where I'm allowed to think about him."
+    },
+    "rafa_guardian": {
+      "ask_subject": "Have you got a stage out there?",
+      "ask_body": "Hola, guapo.\n\nWord at the bar is that you've built a whole town out past where the maps give up, and nobody's playing in it. I think that's a crime, and I'm offering to fix it.\n\nI've told the goblins I'm taking a long holiday. They don't believe me, but they've stopped arguing. I'd need a roof, a chair facing the square and somewhere to keep the guitar out of the rain, and I promise to sing loud enough that the whole valley knows somebody lives there.\n\nCome and ask me properly. I want to hear you say it.\n\nRafa",
+      "yes": "Yes, obviously yes, I said yes in the letter. Give me a day to say goodbye to the tavern and steal one of their stools, and I'll see you there.",
+      "no_room": "I'd come tonight, but where am I sleeping, in the square? Don't answer that. Build me a cabin and I'm all yours.",
+      "move_in": "Welcome to my house, which I've never been able to say before in my life. I've hung the guitar where I can see it from the bed, and I've already sung on the step twice. Mabry clapped the second time, so I'm counting him as a fan. When there's a square I want a bench in it, facing the waystone, so I can see who's coming home.",
+      "home": [
+        "I'm writing a song about this place, but it keeps turning into a song about the people in it. I've decided that's allowed.",
+        "The sound out here is wonderful. There's nothing for it to hit, so it keeps going. I sang to the ridge last night and I'm almost sure it sang back.",
+        "You look tired, guapo. Sit on the step with me for a minute, and I'll play you something quiet."
+      ],
+      "sworn_home": "The song's finished. I played it on this step for nobody at two in the morning, and then I played it again, because it's the first one that's ever been mine and I wanted to hear it in my own house. You're still getting it first, front row."
+    }
+  }
+}

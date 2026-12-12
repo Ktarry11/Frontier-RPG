@@ -45,6 +45,18 @@ class RecruitDialogScreen(BaseScreen):
         self.reply = None               # what they said back to your last choice
         self.option_rects = []          # [(moment_id, index, rect)]
         self.stay_button = pygame.Rect(SCREEN_WIDTH // 2 - 100, SCREEN_HEIGHT - 90, 200, 50)
+        # YOUR TOWN (world/town/settlers.py): a Friend can be offered a home, and a settler at home talks about it
+        self.home_button = pygame.Rect(SCREEN_WIDTH // 2 - 120, SCREEN_HEIGHT - 148, 240, 44)
+        self.home_line = None
+        try:
+            from world.town import settlers as _S
+            from world.town.town_map import TOWN_ZONE
+            zm = getattr(state_manager, "zone_manager", None)
+            here = zm.current_zone.name if zm and zm.current_zone else None
+            if here == TOWN_ZONE and _S.settled(recruit.recruit_id) and self.bond is not None:
+                self.home_line = _S.talk(recruit.recruit_id)
+        except Exception:      # noqa: BLE001 - the town never stops a conversation
+            self.home_line = None
 
     @property
     def _player_level(self):
@@ -121,11 +133,33 @@ class RecruitDialogScreen(BaseScreen):
                     self._do_recruit()
                     self.result_message = f"\"{reply}\"  {self.result_message or ''}".strip()
                 return True
+        if not self.in_party and self._can_offer_home() and self.home_button.collidepoint(pos):
+            from world.town import settlers as _S
+            from world.market.market import market_of
+            party = self.state_manager.get_party()
+            try:
+                clock = market_of(party).clock
+            except Exception:  # noqa: BLE001
+                clock = 0.0
+            moved, said = _S.offer(rid, clock)
+            self.reply = said
+            if moved:
+                self.result_message = f"{self.recruit.name} is moving into your town."
+            return True
         if self.in_party and self.stay_button.collidepoint(pos) and self._can_ask_to_stay():
             self.bonds.ask_to_stay(rid)
             self.reply = self.bonds.line(rid, "asked_to_stay")
             return True
         return False
+
+    def _can_offer_home(self):
+        if self.reply is not None:
+            return False
+        try:
+            from world.town.settlers import can_settle
+            return can_settle(self.recruit.recruit_id)
+        except Exception:      # noqa: BLE001
+            return False
 
     def _can_ask_to_stay(self):
         b = self.bond
@@ -278,6 +312,8 @@ class RecruitDialogScreen(BaseScreen):
                                         "done something.", (40, y), max_width=text_w)
         elif talk:
             y = self._draw_wrapped_text(screen, f"\"{talk}\"", (40, y), max_width=text_w)
+        elif self.home_line:
+            y = self._draw_wrapped_text(screen, f"\"{self.home_line}\"", (40, y), max_width=text_w)
         else:
             learned = self.bonds.learned(rid)
             # earlier stages in grey, the newest in white: you learn more as you go
@@ -311,6 +347,11 @@ class RecruitDialogScreen(BaseScreen):
             if self._can_ask_to_stay() and self.reply is None:
                 self.renderer.draw_button(screen, self.stay_button, "Ask them to stay")
             return
+        if moment is None and self._can_offer_home():
+            self.renderer.draw_button(screen, self.home_button, "Offer a home in town")
+        if self.reply is not None and self.result_message and not self.joined:
+            self._draw_wrapped_text(screen, self.result_message, (40, SCREEN_HEIGHT - 150),
+                                    max_width=SCREEN_WIDTH - 80, color=(120, 240, 140))
         if moment is None and ok:
             reason = self.block_reason
             if reason:
