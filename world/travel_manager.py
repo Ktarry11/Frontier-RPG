@@ -64,6 +64,8 @@ class TravelManager:
         # cooldown, each portable service's last use in market hours, and the form the leader walks in.
         self.bind2 = None
         self.hearth2_steps_left = 0
+        #: the recall stone to your own town (world/town): its own cooldown, separate from either hearthstone
+        self.town_steps_left = 0
         self.collection_used = {}
         self.active_form = None
         # {class form id: Collection look id}: how Bear Form and friends look on the map (world/collection.py)
@@ -145,12 +147,31 @@ class TravelManager:
         _hearth_eases_breaks()
         return dict(self.bind2)
 
+    # the town recall stone (Kyle, 12 Dec 2026: "a recall stone to our town thats seperate from hearth stone")
+    def town_recall_block_reason(self, current_zone=None):
+        from world.town import get_town, TOWN_ZONE
+        t = get_town()
+        if not t.founded:
+            return "You don't have a town to go home to yet."
+        if current_zone == TOWN_ZONE:
+            return f"You're already in {t.name}."
+        if self.town_steps_left > 0:
+            return f"Your recall stone is recharging ({self.town_steps_left} steps)."
+        return None
+
+    def use_town_recall(self):
+        self.town_steps_left = self.hearth_cooldown()
+        self.mounted = False
+        return True
+
     def on_step(self):
         """Called once per successful overworld tile step."""
         if self.hearth_steps_left > 0:
             self.hearth_steps_left -= 1
         if self.hearth2_steps_left > 0:
             self.hearth2_steps_left -= 1
+        if self.town_steps_left > 0:
+            self.town_steps_left -= 1
 
     # ------------------------------------------------------------------ riding / mounts
     @staticmethod
@@ -432,6 +453,7 @@ class TravelManager:
             "mounted": self.mounted,
             "bind2": dict(self.bind2) if self.bind2 else None,
             "hearth2_steps_left": self.hearth2_steps_left,
+            "town_steps_left": self.town_steps_left,
             "collection_used": dict(self.collection_used),
             "active_form": self.active_form,
             "form_looks": dict(self.form_looks),
@@ -485,6 +507,7 @@ class TravelManager:
         self.bind2 = ({"zone": b2["zone"], "x": int(b2.get("x", 0)), "y": int(b2.get("y", 0)),
                        "name": b2.get("name", b2["zone"])} if b2 and b2.get("zone") else None)
         self.hearth2_steps_left = max(0, int(data.get("hearth2_steps_left", 0)))
+        self.town_steps_left = max(0, int(data.get("town_steps_left", 0)))
         self.collection_used = {k: float(v) for k, v in (data.get("collection_used") or {}).items()}
         self.active_form = data.get("active_form")
         self.form_looks = {k: v for k, v in (data.get("form_looks") or {}).items() if isinstance(v, str)}
