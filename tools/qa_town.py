@@ -367,6 +367,7 @@ def findings():
     bad += _envoy_requests()
     bad += _everything_moves()
     bad += _water()
+    bad += _scenes()
     return bad
 
 
@@ -919,6 +920,70 @@ def _water():
     if not R.is_water(t, 8, -6):
         bad.append("undoing the fill didn't bring the pond back")
     town.reset_town()
+    return bad
+
+
+def _scenes():
+    """Settlers talking to each other where they gather (world/town/scenes.py)."""
+    import copy
+    from world import town
+    from world.town import scenes as Sc, settlers as S
+    from world.bond_manager import get_bond_manager
+    import world.town.works as _Wk
+    bad = []
+    bm = get_bond_manager()
+    rel = bm.rel
+    keep_rels, keep_queue, keep_log = copy.deepcopy(rel.rels), list(rel.queue), list(rel.log)
+    real_now = _Wk.now
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        x = -20
+        for y in (-8, 6):
+            for dx in range(0, 30, 7):
+                t.place("cabin", x + dx, y)
+        t.place("inn_timber", 12, 14)
+        rids = [r for r in S.lines() if bm.get(r) is not None and r in rel.traits and not bm.get(r).in_party][:3]
+        for r in rids:
+            bm.get(r).stage = max(bm.get(r).stage, S.FRIEND)
+            S.offer(r)
+        _Wk.now = lambda: 24.0 * 3 + 20.0          # evening: everyone's at the inn
+        groups = Sc.gatherings(None, t)
+        if not groups or sorted(next(iter(groups.values()))) != sorted(r for r in rids if r in t.settlers):
+            bad.append(f"settlers at the inn of an evening aren't counted as gathered together: {groups}")
+        for a in rids:
+            for b in rids:
+                if a < b:
+                    rel.rel(a, b).met_said = False
+        rel.queue = []
+        if Sc.tick(Sc.EVERY + 1, False, t) is not None or rel.queue:
+            bad.append("settlers talked while you weren't in town")
+        if Sc.tick(Sc.EVERY + 1, True, t) is None or not rel.queue:
+            bad.append("settlers gathered at the inn didn't introduce themselves")
+        rel.queue = []
+        for a in rids:
+            for b in rids:
+                if a < b:
+                    rel.rel(a, b).met_said = True
+        got = 0
+        for _ in range(6):
+            rel.queue = []
+            if Sc.tick(Sc.EVERY + 1, True, t) is not None and rel.queue:
+                got += 1
+        if got < 4:
+            bad.append(f"settlers gathered together rarely talk ({got} beats in 6 tries)")
+        rel.queue = [(1, 0, [("x", "y")])]
+        if Sc.tick(Sc.EVERY + 1, True, t) is not None:
+            bad.append("a town scene was set up while a beat was already waiting")
+        _Wk.now = lambda: 24.0 * 3 + 3.0           # the middle of the night: everyone's home
+        rel.queue = []
+        if Sc.gatherings(None, t):
+            bad.append("settlers asleep at home were counted as gathered together")
+    finally:
+        _Wk.now = real_now
+        rel.rels, rel.queue, rel.log = keep_rels, keep_queue, keep_log
+        town.reset_town()
     return bad
 
 

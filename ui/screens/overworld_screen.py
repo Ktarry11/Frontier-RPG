@@ -1792,6 +1792,14 @@ class OverworldScreen(BaseScreen):
 
         from world.banter_manager import get_banter_manager
         get_banter_manager().update(dt)
+        # SETTLERS TALK TO EACH OTHER in your town (world/town/scenes.py): a beat now and then where they gather
+        try:
+            from world.town import scenes as _scenes
+            from world.town.town_map import TOWN_ZONE as _TZ
+            _z = self.zone_manager.current_zone
+            _scenes.tick(dt, _z is not None and _z.name == _TZ)
+        except Exception:      # noqa: BLE001
+            pass
         # ZoneManager does not own the party, so hand it the live one - arrivals fire from inside the
         # transition and need it there before the player walks through a door.
         self.zone_manager.set_banter_party(self.state_manager.get_party())
