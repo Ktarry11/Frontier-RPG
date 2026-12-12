@@ -27,9 +27,11 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
-# Kyle, 12 Dec 2026: "people can wish". The embargo is on the wish as lore, not on the everyday word, so "wish" isn't
-# in this list.
-ARCHIVE_WORDS = ("archive", "catalog", "record", "ledger", "library", "shelf", "index", "theodoric", "primordial")
+# THE LORE EMBARGO (Kyle, 12 Dec 2026: "Only lore about Theodoric and the wish", "Library, ledger, shelf. None of these
+# should be banned", "people can wish"). Ordinary words are fine in town writing. What stays secret is the lore itself,
+# so the check is only for the names that would give it away. The wish can't be caught by a word, because the word is
+# everyday speech, so that part is kept out by hand.
+ARCHIVE_WORDS = ("theodoric", "primordial")
 
 
 def _reach(walk, start):
