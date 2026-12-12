@@ -16,6 +16,7 @@ import contextlib
 import gc
 import io
 import json
+import re
 import os
 import sys
 from pathlib import Path
@@ -370,6 +371,7 @@ def findings():
     bad += _scenes()
     bad += _own_complaints()
     bad += _fantasy_meadows()
+    bad += _weather()
     return bad
 
 
@@ -497,8 +499,8 @@ def _townsfolk():
         low = text.lower()
         if "\u2014" in text or "\u2013" in text or " - " in text:
             bad.append(f"the {trade}'s lines have a dash")
-        if bugs.search(text):
-            bad.append(f"the {trade}'s lines have insects in them")
+        if len(bugs.findall(text)) > 1:
+            bad.append(f"the {trade}'s lines lean on insects (Kyle: in moderation)")
         hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
         if hits:
             bad.append(f"the {trade}'s lines use embargoed words: {hits}")
@@ -1011,6 +1013,100 @@ def _fantasy_meadows():
     return bad
 
 
+def _flat_lines(v):
+    """Every string in a settler's lines, however nested."""
+    if isinstance(v, str):
+        return [v]
+    if isinstance(v, dict):
+        return [x for k, y in v.items() for x in _flat_lines(y)]
+    if isinstance(v, list):
+        return [x for y in v for x in _flat_lines(y)]
+    return []
+
+
+def _weather():
+    """Seasonal weather (world/town/weather.py): every set has art, each season drifts its own pieces at its own
+    density, and meadows shed theirs."""
+    import random as _r
+    from world.town import weather as Wt, roads as R
+    bad = []
+    used = ({row[0] for rows in Wt.SEASONS.values() for row in rows} | {v[0] for v in Wt.SHEDS.values()}
+            | {row[0] for rows in Wt.ZONE_TABLES.values() for row in rows})
+    levels = json.loads((ROOT / "data" / "zones" / "zone_levels.json").read_text(encoding="utf-8"))
+    levels = levels.get("zones", levels)
+    for zone, (key, dens) in Wt.ZONES.items():
+        if zone not in levels:
+            bad.append(f"weather is set for {zone}, which isn't a zone")
+        if key not in Wt.ZONE_TABLES or not (0 < dens <= 0.06):
+            bad.append(f"{zone}'s weather ({key}, {dens}) isn't a table or is too heavy")
+    if Wt.for_zone("Orgrimmar") is not None:
+        bad.append("Orgrimmar has weather nobody asked for")
+    w = Wt.Weather(_r.Random(8))
+    key, dens = Wt.for_zone("Winterspring East")
+    for _ in range(200):
+        w.step(0.1, (0, 0, 30, 20), key, 0.0, (), dens)
+    if len(w.pieces) < 15 or any(not any(n in p.file for n in ("snow", "ice", "frost", "crystal", "star_snow", "mist"))
+                                 for p in w.pieces):
+        bad.append(f"Winterspring East didn't snow ({len(w.pieces)} pieces)")
+    # Kyle, 12 Dec: "roughly 5-15% visual intensity in most areas, with occasional stronger particles"
+    rng = _r.Random(9)
+    ps = [Wt.Piece(Wt.files("soft_snow")[0], "fall", 0, 0, rng) for _ in range(400)]
+    strong = sum(p.strength > 0.8 for p in ps) / len(ps)
+    if not (0.05 <= strong <= 0.2) or max(p.strength for p in ps) > 1.0:
+        bad.append(f"weather pieces aren't mostly soft with a few stronger ones ({strong:.0%} strong)")
+    if any(Wt.Piece(Wt.files("snow_mist")[0], "wisp", 0, 0, rng).strength > 0.25 for _ in range(50)):
+        bad.append("a big weather overlay is stronger than a faint wash")
+    for name in sorted(used):
+        if not Wt.files(name):
+            bad.append(f"weather set {name} has no art")
+    for k in R.FANTASY:
+        if k not in Wt.SHEDS:
+            bad.append(f"the fantasy meadow {k} sheds nothing")
+    for k in Wt.SHEDS:
+        if k not in R.SURFACES:
+            bad.append(f"weather sheds from {k}, which isn't a ground surface")
+    view = (0, 0, 30, 20)
+    for season in Wt.SEASONS:
+        w = Wt.Weather(_r.Random(3))
+        for _ in range(200):
+            w.step(0.1, view, season, 0.0)
+        names = {re.sub(r"_\d+$", "", Path(p.file).stem) for p in w.pieces}
+        own = {row[0] for row in Wt.SEASONS[season]}
+        stray = names - own
+        if stray:
+            bad.append(f"{season} drifted pieces from another season: {sorted(stray)}")
+        want = int(600 * Wt.DENSITY[season])
+        if not (want * 0.6 <= len(w.pieces) <= want + Wt.MAX_WISPS + 2):
+            bad.append(f"{season} weather kept {len(w.pieces)} pieces, expected about {want}")
+        if any(not (-12 <= p.x <= 33 and -12 <= p.y <= 23) for p in w.pieces):
+            bad.append(f"{season} weather pieces wandered far out of view without being dropped")
+        if sum(p.kind == "wisp" for p in w.pieces) > Wt.MAX_WISPS:
+            bad.append(f"{season} weather has more than {Wt.MAX_WISPS} big overlays at once")
+    w = Wt.Weather(_r.Random(4))
+    for _ in range(300):
+        w.step(0.1, view, "summer", 0.0)
+    if any(p.kind == "glow" for p in w.pieces):
+        bad.append("night motes drifted in the middle of a summer day")
+    w2 = Wt.Weather(_r.Random(5))
+    for _ in range(300):
+        w2.step(0.1, view, "summer", 1.0)
+    if any(p.kind == "flutter" for p in w2.pieces):
+        bad.append("butterflies were out after dark")
+    sheds = [("f_bloodrose", x, y) for x in range(5, 12) for y in range(5, 9)]
+    w3 = Wt.Weather(_r.Random(6))
+    for _ in range(100):
+        w3.step(0.1, view, "winter", 0.0, sheds)
+    shed = [p for p in w3.pieces if p.shed]
+    if not shed or any("red_petals" not in p.file for p in shed):
+        bad.append("a Bloodrose meadow didn't shed red petals")
+    if shed and any(abs(p.x - 8) > 12 or abs(p.y - 7) > 12 for p in shed):
+        bad.append("a meadow's petals blew far from it")
+    p = Wt.Piece(Wt.files("cherry_petals")[0], "fall", 0, 0, _r.Random(1))
+    if p.alpha() > 0.05:
+        bad.append("a weather piece popped in at full strength instead of fading in")
+    return bad
+
+
 def _scenes():
     """Settlers talking to each other where they gather (world/town/scenes.py)."""
     import copy
@@ -1148,17 +1244,21 @@ def _settlers():
     bm = get_bond_manager()
     need = ("yes", "no_room", "move_in", "home", "sworn_home", "errand_back")
     COMPLAIN_KEYS = ("rival", "inn", "home", "market", "well", "work", "small")
-    # Kyle, 12 Dec: no insects in town writing. Álvaro keeps his bee colony; Diego's tin beetle is his keepsake toy.
     bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|mosquito\w*|"
                       r"locusts?|termites?|caterpillars?|butterfl\w*|grasshoppers?|maggots?|fleas?|swarm\w*)\b", re.I)
+    # Kyle, 12 Dec: insects are fine "IN MODERATION". A settler may mention one now and then (no more than two lines
+    # each), and no more than one settler in ten leans on them. Álvaro's bee colony is his own, so he isn't counted.
+    buggy = []
     for rid, w in S.lines().items():
         if rid in ("alvaro_venomancer",):
             continue
-        found = set(m.lower() for m in bugs.findall(json.dumps(w, ensure_ascii=False)))
-        if rid == "diego_tinker":
-            found -= {"beetle"}
-        if found:
-            bad.append(f"{rid}'s town lines have insects in them: {sorted(found)}")
+        said = [x for x in _flat_lines(w) if bugs.search(x)]
+        if len(said) > 2:
+            bad.append(f"{rid}'s town lines lean on insects ({len(said)} lines; Kyle: in moderation)")
+        if said:
+            buggy.append(rid)
+    if len(buggy) > max(3, len(S.lines()) // 10):
+        bad.append(f"too many settlers talk about insects ({len(buggy)}; Kyle: in moderation)")
     for rid, w in S.lines().items():
         if bm.get(rid) is None:
             bad.append(f"settler lines for {rid}, who has no bond record")
