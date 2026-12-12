@@ -122,6 +122,9 @@ def status(bonds, rm, b, recruit, now, player_level=None):
         if inv.get("state") == "silent" and now < inv.get("retry_at", 0):
             hours = max(1, int(inv["retry_at"] - now + 0.999))
             return f"Hasn't written back. You can try again in about {hours} hours.", False
+    from world.town.errands import away as _on_errand
+    if _on_errand(b.rid):
+        return "Out on an errand for your town.", False
     block = rm.block_reason(recruit, player_level) if player_level is not None else None
     if block:
         return f"Level {rm.join_level(recruit, player_level)}, too far above you to come yet.", False

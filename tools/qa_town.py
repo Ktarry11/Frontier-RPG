@@ -373,7 +373,7 @@ def _settlers():
     from world.recruit_manager import get_recruit_manager
     bad = []
     bm = get_bond_manager()
-    need = ("yes", "no_room", "move_in", "home", "sworn_home")
+    need = ("yes", "no_room", "move_in", "home", "sworn_home", "errand_back")
     for rid, w in S.lines().items():
         if bm.get(rid) is None:
             bad.append(f"settler lines for {rid}, who has no bond record")
@@ -384,7 +384,8 @@ def _settlers():
         if S.asks(rid) != bool(w.get("ask_body")) and bm.get(rid).dial("warmth") >= S.ASKS_AT:
             bad.append(f"{rid} is warm enough to ask but has no letter")
         text = " ".join([w.get("ask_subject", ""), w.get("ask_body", ""), w.get("yes", ""), w.get("no_room", ""),
-                         w.get("move_in", ""), w.get("sworn_home", "")] + list(w.get("home", [])))
+                         w.get("move_in", ""), w.get("sworn_home", "")] + list(w.get("home", []))
+                        + list((w.get("errand_back") or {}).values()))
         low = text.lower()
         hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
         if hits:
@@ -442,6 +443,40 @@ def _settlers():
     t2.load_dict(saved)
     if t2.settlers.keys() != t.settlers.keys():
         bad.append("settlers didn't survive a save")
+    # errands (world/town/errands.py)
+    from world.town import errands as Er
+    if Er.send(rid, "venture", 0.0) is not None:
+        bad.append("a settler at home couldn't be sent on an errand")
+    if S.location(rid) is not None or (rec is not None and rm.current_location(rec) is not None):
+        bad.append("a settler out on an errand is still standing at home")
+    if Er.send(rid, "gather", 0.0) is None:
+        bad.append("a settler was sent on two errands at once")
+
+    class _Mail:
+        def __init__(self):
+            self.got = []
+
+        def deliver(self, letter):
+            self.got.append(letter)
+
+    class _Hero:
+        level = 40
+
+    class _Party:
+        player = _Hero()
+    mail = _Mail()
+    if Er.process(100.0, _Party(), mail):
+        bad.append("a week's venture came home after four days")
+    Er.process(168.0, _Party(), mail)
+    if len(mail.got) != 1 or not mail.got[0].goods or not mail.got[0].copper:
+        bad.append("a venture came home without a parcel of goods and gold")
+    elif mail.got[0].body != S.lines()[rid]["errand_back"].get("venture", S.lines()[rid]["errand_back"].get("any")):
+        bad.append("the parcel's note isn't the settler's own")
+    if S.location(rid) != loc:
+        bad.append("a settler back from an errand isn't home again")
+    for k in Er.ORDER:
+        if k not in Er.SUMMARY:
+            bad.append(f"errand {k} has no summary")
     b.stage, b.stints = keep
     town.reset_town()
     if S.location(rid) is not None:

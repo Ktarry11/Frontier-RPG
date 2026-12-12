@@ -118,11 +118,18 @@ def offer(rid, clock=0.0):
 
 def leave(rid):
     """They move out (a test hook for now; nobody leaves on their own)."""
+    get_town().errands.pop(rid, None)
     return get_town().settlers.pop(rid, None) is not None
 
 
+def out_on_errand(rid):
+    return rid in get_town().errands
+
+
 def location(rid):
-    """(zone, x, y) on the town map, or None if they don't live in town."""
+    """(zone, x, y) on the town map, or None if they don't live in town or are out on an errand."""
+    if rid in get_town().errands:
+        return None
     home = home_of(rid)
     if home is None:
         return None
