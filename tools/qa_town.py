@@ -685,13 +685,21 @@ def _settlers():
         bad.append("a dock could go up inland")
     tp.place("sawmill_timber", 6, 6)
     tp.place("inn_timber", -6, 8)
-    if Pr.made(tp) != {"town_timber": 5}:
-        bad.append(f"an unworked sawmill made {Pr.made(tp)}")
+    none, lots = (lambda g: 0), (lambda g: 999)
+    if Pr.made(tp, none) != ({}, {}):
+        bad.append(f"a sawmill with no logs made something {Pr.made(tp, none)}")
+    if Pr.made(tp, lots) != ({"town_timber": 6}, {"town_logs": 6}):
+        bad.append(f"an unworked sawmill with logs made {Pr.made(tp, lots)}")
     tp.settlers[rid] = {"home": None, "since": 0, "met": True, "said": 0}
     cab = tp.place("cabin", 0, -6)
     tp.settlers[rid]["home"] = cab["uid"]
-    if Pr.made(tp) != {"town_timber": 8}:
-        bad.append(f"a worked sawmill made {Pr.made(tp)} (want half as much again)")
+    if Pr.made(tp, lots) != ({"town_timber": 9}, {"town_logs": 9}):
+        bad.append(f"a worked sawmill made {Pr.made(tp, lots)} (want half as much again)")
+    wc = tp.place("woodcutter", -12, 2)
+    got, used = Pr.made(tp, none)
+    if got.get("town_logs") != 6 or got.get("town_timber") != 6 or used.get("town_logs") != 6:
+        bad.append(f"the woodcutter's logs didn't go through the sawmill the same day ({got}, {used})")
+    tp.remove(wc["uid"])
     days = {h: S.place_of(rid, h, tp)[1] for h in (3, 8, 20)}
     if days != {3: "home", 8: "work", 20: "inn"}:
         bad.append(f"a settler's day is wrong: {days}")

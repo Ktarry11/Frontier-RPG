@@ -13,15 +13,29 @@ suits their class best (FITS), then the oldest open one. Where they work also se
 """
 from world.town.state import get_town
 
-YIELD = {
-    "sawmill": {"town_timber": 5},
-    "quarry": {"town_stone": 5},
-    "farm": {"town_cloth": 4},
-    "smithy": {"town_iron": 3},
-    "dock": {"town_cloth": 2, "town_iron": 2},
-    "mine": {"town_iron": 3, "town_stone": 2},
-    "woodcutter": {"town_timber": 4},
+#: PRODUCTION CHAINS (Kyle, 12 Dec 2026: two-step chains). Raw buildings make raw goods from the land; processing
+#: buildings turn raw goods into the four building goods, up to so many a day, and sit idle with nothing to work.
+#:   woodcutter's yard -> Logs        -> sawmill  -> Timber
+#:   quarry, mine      -> Rough Stone -> workshop -> Stone   (the workshop dresses stone)
+#:   mine, dock        -> Ore         -> smithy   -> Iron Fittings
+#:   farm, dock        -> Flax        -> tailor's loft -> Cloth
+#: Clearing land still pays finished goods (trees to Timber, rocks to Stone), so a new town isn't stuck.
+RAW = {
+    "woodcutter": {"town_logs": 6},
+    "quarry": {"town_rough_stone": 6},
+    "mine": {"town_ore": 4, "town_rough_stone": 2},
+    "farm": {"town_flax": 5},
+    "dock": {"town_flax": 2, "town_ore": 2},
 }
+#: kind -> (raw good in, building good out, most it can work in a day); one in makes one out
+PROCESS = {
+    "sawmill": ("town_logs", "town_timber", 6),
+    "workshop": ("town_rough_stone", "town_stone", 6),
+    "smithy": ("town_ore", "town_iron", 4),
+    "tailor_loft": ("town_flax", "town_cloth", 5),
+}
+#: every working building and what it makes at most (for the overview, the jobs and the mood hints)
+YIELD = dict(RAW, **{k: {out: n} for k, (_in, out, n) in PROCESS.items()})
 WORKED = 1.5
 #: which kinds of work each class leans towards, best first (anything else takes whatever's left)
 FITS = {
@@ -79,16 +93,35 @@ def job_of(rid, state=None):
     return next((r for r in t.placed if r["uid"] == uid), None) if uid is not None else None
 
 
-def made(state=None):
-    """{good: n} the town makes in one market day."""
+def made(state=None, have=None):
+    """(made, used): {good: n} the town makes in one market day, and {raw good: n} the processing uses up.
+    `have(good)` says what's in your stores; without it, every processor is assumed to have all it can use (the
+    overview's "up to" figure). Raw goods made today can be worked the same day."""
     t = state or get_town()
     worked = set(jobs(t).values())
-    out = {}
+    out, used = {}, {}
     for rec in workplaces(t):
+        k = _kind(rec)
+        if k in RAW:
+            mult = WORKED if rec["uid"] in worked else 1.0
+            for g, n in RAW[k].items():
+                out[g] = out.get(g, 0) + int(round(n * mult))
+    for rec in workplaces(t):
+        k = _kind(rec)
+        if k not in PROCESS:
+            continue
         mult = WORKED if rec["uid"] in worked else 1.0
-        for g, n in YIELD[_kind(rec)].items():
-            out[g] = out.get(g, 0) + int(round(n * mult))
-    return out
+        src, dst, cap = PROCESS[k]
+        cap = int(round(cap * mult))
+        if have is None:
+            n = cap
+        else:
+            n = min(cap, int(have(src)) + out.get(src, 0) - used.get(src, 0))
+        if n <= 0:
+            continue
+        used[src] = used.get(src, 0) + n
+        out[dst] = out.get(dst, 0) + n
+    return out, used
 
 
 def collect(clock, wallet, state=None):
@@ -101,10 +134,16 @@ def collect(clock, wallet, state=None):
     t.made_day = day
     if first:
         return {}
-    goods = made(t)
+    goods, used = made(t, wallet.count)
     if goods:
         wallet.give(goods)
+    spend = {g: n for g, n in used.items() if n}
+    if spend:
+        wallet.pay(goods=spend)
+    net = {g: goods.get(g, 0) - used.get(g, 0) for g in set(goods) | set(used)}
+    net = {g: n for g, n in net.items() if n > 0}
+    if net:
         from world.town.economy import GOODS
-        said = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in goods.items())
+        said = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in net.items())
         t.news = (list(t.news) + [f"Your town's workers made {said}."])[-8:]
-    return goods
+    return net
