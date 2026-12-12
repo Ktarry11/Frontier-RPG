@@ -12,6 +12,9 @@ from world.town import biomes as B
 CARD_W, CARD_H, GAP = 210, 150, 12
 
 
+NAME_MAX = 28
+
+
 class BiomePicker:
     def __init__(self, renderer, best_depth_60=0, town_rank=0, exclude=None):
         self.renderer = renderer
@@ -23,6 +26,9 @@ class BiomePicker:
         self.found_rect = None
         self.cancel_rect = None
         self._thumbs = {}
+        #: the town's name, typed at founding (not when moving: the overview renames)
+        self.name = "" if exclude is None else None
+        self.name_rect = None
 
     def _thumb(self, biome_id):
         if biome_id not in self._thumbs:
@@ -44,6 +50,12 @@ class BiomePicker:
                 return "cancel"
             if event.key in (pygame.K_RETURN, pygame.K_KP_ENTER) and self.chosen:
                 return self.chosen
+            if self.name is not None:           # typing names the town
+                if event.key == pygame.K_BACKSPACE:
+                    self.name = self.name[:-1]
+                elif event.unicode and event.unicode.isprintable() and len(self.name) < NAME_MAX:
+                    self.name += event.unicode
+                return None
         if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
             for rect, bid in self.card_rects:
                 if rect.collidepoint(event.pos) and self._open(bid):
@@ -104,3 +116,18 @@ class BiomePicker:
         label = f"{verb} ({B.BIOMES[self.chosen]['name']})" if self.chosen else "Pick a place first"
         r.draw_button(screen, self.found_rect, label, color=(90, 70, 30) if self.chosen else (50, 50, 55))
         r.draw_button(screen, self.cancel_rect, "Not yet (Esc)")
+        if self.name is not None:
+            self.name_rect = pygame.Rect(self.cancel_rect.right + 24, self.cancel_rect.y, 360, 40)
+            r.draw_rect(screen, self.name_rect, (40, 40, 48))
+            r.draw_rect(screen, self.name_rect, (200, 170, 90), fill=False)
+            shown = self.name + ("|" if (pygame.time.get_ticks() // 500) % 2 else "")
+            r.draw_text(screen, shown if self.name else "Type a name for your town",
+                        (self.name_rect.x + 10, self.name_rect.y + 9),
+                        color=(240, 225, 190) if self.name else (130, 130, 130))
+            r.draw_text(screen, "You can rename it any time from the Town panel.",
+                        (self.name_rect.x, self.name_rect.y - 22), color=(150, 150, 150), size="small")
+
+    def town_name(self):
+        """The typed name, tidied, or None to keep the default."""
+        name = " ".join((self.name or "").split())
+        return name or None

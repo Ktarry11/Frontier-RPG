@@ -416,6 +416,10 @@ def _roads():
     if t2.roads != t.roads:
         bad.append("roads didn't survive a save")
     from world.town.town_map import build, GROUND_CHUNK, to_world
+    from world.zone_levels import banner
+    t.name = "Brightwater"
+    if "Brightwater" not in banner("Frontier Claim"):
+        bad.append("the town's banner doesn't show the name you gave it")
     tm = build(t)
     baked = [c for c in tm.ground_chunks if "town_cache" in str(c["sprite_key"])]
     if not baked:
