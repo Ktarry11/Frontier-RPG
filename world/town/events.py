@@ -18,8 +18,8 @@ A rank-up party on the same evening wins, as before.
 
 YEARS (Kyle, 12 Dec 2026: "For each event we should have about 4 to 5 different lines ... so it's not the same one each
 year. But the holiday is the same each year ... until year 6 then it starts again with year 1 text"): an event's
-welcome, lines and gift note are year 1, and its 'years' hold years 2 to 5. A year is 120 market days (four seasons),
-so year 6 is year 1's text again (text()).
+welcome, lines and gift note are year 1, and its 'years' hold years 2 to 7 (Kyle pushed it to seven, with fuller years). A year is 120 market days
+(four seasons), so year 8 is year 1's text again (text()).
 
 Each festival's mini-game comes in its own module; until it exists, the lines that talk about it ('game_lines') stay
 quiet, so nobody mentions a race that isn't there.
@@ -76,7 +76,7 @@ def today(at=None, state=None):
 
 
 #: years of text before it comes round again
-CYCLE = 5
+CYCLE = 7
 
 
 def year_of(day):
