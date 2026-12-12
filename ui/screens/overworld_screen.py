@@ -131,6 +131,14 @@ class OverworldScreen(BaseScreen):
     
     def handle_event(self, event):
         """Handle input."""
+        # A FESTIVAL GAME at a table or the butts (ui/town_games.py) takes the whole screen while it's up
+        if getattr(self, "town_game", None):
+            if self.town_game.handle_event(event) == "exit":
+                said = getattr(self.town_game, "result", None)
+                self.town_game = None
+                if said:
+                    self._notify(said, color=(240, 215, 160), duration=6.0)
+            return
         # BUILD MODE (ui/town_build_mode.py) takes the whole screen while it's open
         if getattr(self, "build_mode", None):
             if self.build_mode.handle_event(event) == "exit":
@@ -495,6 +503,8 @@ class OverworldScreen(BaseScreen):
                     # the fallen piece of the mural (docs/crown_cutscene.md): the cutscene again, and you stay put
                     self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=ambient_npc.plays_cutscene,
                                                      cutscene_replay=True)
+                elif ambient_npc and getattr(ambient_npc, "town_game", None):
+                    self._start_town_game(ambient_npc.town_game)
                 elif ambient_npc and getattr(ambient_npc, "town_waystone", None):
                     self._use_waystone(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "toggles_five", False):
@@ -1782,6 +1792,10 @@ class OverworldScreen(BaseScreen):
         if getattr(self, "build_mode", None):
             self.build_mode.update(dt)
             return
+        if getattr(self, "town_game", None):
+            self.town_game.update(dt)
+            return
+        self._tick_town_games(dt)
         # Banter ticks out here because it is ambience that lives in the overworld - it has no input,
         # pauses nothing, and fades on its own.
         # Eating and drinking tick out here, where resting happens.
@@ -2159,6 +2173,12 @@ class OverworldScreen(BaseScreen):
         if getattr(self, "build_mode", None):
             self.build_mode.render(screen)
             return
+        self._render_world(screen)
+        self._render_race_clock(screen)
+        if getattr(self, "town_game", None):
+            self.town_game.render(screen)
+
+    def _render_world(self, screen):
         player = self.state_manager.player
         zone = self.zone_manager.current_zone
         player_pos = self.zone_manager.get_player_pos()
@@ -2417,6 +2437,62 @@ class OverworldScreen(BaseScreen):
         stay.midbottom = (box.centerx, box.bottom - 14)
         self.renderer.draw_button(screen, stay, "Stay out (Esc)")
         self.heroic_door_rects.append((stay, None))
+
+    # ------------------------------------------------------------------ the festival games (world/town/games.py)
+    def _in_my_town(self):
+        z = self.zone_manager.current_zone
+        return z is not None and getattr(z, "is_player_town", False)
+
+    def _start_town_game(self, game):
+        from world.town import games as G
+        if G.game_tonight() != game:
+            self._notify("The game's packed up for the night.", color=(225, 215, 190))
+            return
+        if G.record(game):
+            self._notify("You've had your go at this one this year. Come back next year and try again.",
+                         color=(225, 215, 190), duration=4.0)
+            return
+        self._release_movement_keys()
+        if game == "race":
+            from world.travel_manager import get_travel_manager
+            start = self.zone_manager.get_player_pos()
+            self._notify(G.start_race(self.zone_manager.current_zone, tuple(start),
+                                      mounted=bool(get_travel_manager().mounted)), color=(240, 215, 160),
+                         duration=4.0)
+            return
+        from ui.town_games import ArcheryGame, CookingGame
+        hero = self.state_manager.player
+        self.town_game = (ArcheryGame if game == "archery" else CookingGame)(self.renderer, hero)
+
+    def _tick_town_games(self, dt):
+        """The footrace's clock and ribbons, and picking up lanterns on Lantern Night."""
+        try:
+            from world.town import games as G
+            here = self._in_my_town()
+            pos = tuple(self.zone_manager.get_player_pos())
+            from world.travel_manager import get_travel_manager
+            said = G.race_tick(dt, pos, here, mounted=bool(get_travel_manager().mounted))
+            if not said and here:
+                said = G.lantern_tick(self.zone_manager.current_zone, pos)
+            if said:
+                self._notify(said, color=(240, 215, 160), duration=5.0)
+        except Exception:          # noqa: BLE001 - a game never stops the overworld
+            pass
+
+    def _render_race_clock(self, screen):
+        from world.town import games as G
+        v = G.race_view()
+        if not v:
+            return
+        ribbons, nxt, _start, secs = v
+        left = len(ribbons) - nxt
+        text = (f"Footrace: {secs:0.1f}s   " +
+                (f"Ribbon {nxt + 1} of {len(ribbons)}" if left > 0 else "Back to the start!"))
+        w = 360
+        rect = pygame.Rect(420 - w // 2, 82, w, 34)       # under the zone's name, over the middle of the view
+        self.renderer.draw_rect(screen, rect, (24, 24, 30))
+        self.renderer.draw_rect(screen, rect, (200, 170, 100), fill=False)
+        self.renderer.draw_text(screen, text, (rect.x + 14, rect.y + 7), color=(240, 215, 160))
 
     # ------------------------------------------------------------------ your town (world/town)
     def _use_waystone(self, stone):
