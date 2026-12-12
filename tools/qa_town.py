@@ -56,9 +56,12 @@ def findings():
     for bid in B.ORDER:
         if not (ROOT / B.baked_dir(bid) / "ground_0_0.webp").exists():
             bad.append(f"{bid}: no baked ground")
-        for path, _h in B.BIOMES[bid]["wilds"]:
-            if not (ROOT / path).exists():
-                bad.append(f"{bid}: missing wild prop {path}")
+        for kind in ("trees", "rocks", "debris"):
+            if not B.BIOMES[bid].get(kind):
+                bad.append(f"{bid}: no {kind} of its own to clear")
+            for path, _h in B.BIOMES[bid].get(kind, []):
+                if not (ROOT / path).exists():
+                    bad.append(f"{bid}: missing {kind} prop {path}")
 
     # the deed
     t = town.reset_town()

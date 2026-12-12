@@ -9,7 +9,7 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
 from world.town import biomes as B
 
-CARD_W, CARD_H, GAP = 210, 200, 16
+CARD_W, CARD_H, GAP = 210, 150, 12
 
 
 class BiomePicker:
@@ -26,7 +26,7 @@ class BiomePicker:
         if biome_id not in self._thumbs:
             try:
                 img = pygame.image.load(f"{B.baked_dir(biome_id)}/ground_0_0.webp")
-                img = pygame.transform.smoothscale(img, (CARD_W - 20, 110))
+                img = pygame.transform.smoothscale(img, (CARD_W - 20, 64))
             except (pygame.error, FileNotFoundError):
                 img = None
             self._thumbs[biome_id] = img
@@ -56,8 +56,9 @@ class BiomePicker:
         shade.fill((0, 0, 0, 200))
         screen.blit(shade, (0, 0))
         cols = 5
+        rows = (len(B.ORDER) + cols - 1) // cols
         box_w = cols * CARD_W + (cols + 1) * GAP
-        box_h = 2 * CARD_H + 3 * GAP + 150
+        box_h = rows * CARD_H + (rows + 1) * GAP + 140
         box = pygame.Rect((SCREEN_WIDTH - box_w) // 2, (SCREEN_HEIGHT - box_h) // 2, box_w, box_h)
         r.draw_rect(screen, box, (24, 24, 28))
         r.draw_rect(screen, box, (200, 170, 100), fill=False)
@@ -68,7 +69,7 @@ class BiomePicker:
         for i, bid in enumerate(B.ORDER):
             b = B.BIOMES[bid]
             rect = pygame.Rect(box.x + GAP + (i % cols) * (CARD_W + GAP),
-                               box.y + 86 + (i // cols) * (CARD_H + GAP), CARD_W, CARD_H)
+                               box.y + 80 + (i // cols) * (CARD_H + GAP), CARD_W, CARD_H)
             is_open = B.open_to(bid, self.best)
             picked = bid == self.chosen
             r.draw_rect(screen, rect, (55, 50, 35) if picked else (34, 34, 40))
@@ -78,12 +79,12 @@ class BiomePicker:
                 t = thumb.copy()
                 if not is_open:
                     t.fill((70, 70, 70), special_flags=pygame.BLEND_RGB_MULT)
-                screen.blit(t, (rect.x + 10, rect.y + 10))
-            r.draw_text(screen, b["name"], (rect.x + 10, rect.y + 126),
+                screen.blit(t, (rect.x + 10, rect.y + 8))
+            r.draw_text(screen, b["name"], (rect.x + 10, rect.y + 76),
                         color=(235, 225, 200) if is_open else (130, 130, 130))
-            line = b["blurb"] if is_open else f"Opens at depth {b.get('opens_at')} in the Unmapped."
+            line = b["blurb"] if is_open else B.unlock_line(bid)
             for j, part in enumerate(r.wrap_text(line, CARD_W - 20, size="small")[:2]):
-                r.draw_text(screen, part, (rect.x + 10, rect.y + 150 + j * 20),
+                r.draw_text(screen, part, (rect.x + 10, rect.y + 100 + j * 20),
                             color=(170, 170, 170) if is_open else (110, 110, 110), size="small")
             self.card_rects.append((rect, bid))
         self.found_rect = pygame.Rect(0, 0, 220, 40)
