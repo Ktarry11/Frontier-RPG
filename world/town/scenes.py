@@ -57,6 +57,11 @@ def tick(dt, in_town, state=None, rng=None):
     groups = gatherings(None, t)
     if not groups:
         return None
+    # THE FIVE IN TOWN: with the lock open and all four gathered in one place of an evening, their own story scenes
+    # and small chats play there, at most once a market day (world/group_dynamics.py _the_five; world/five_lock.py)
+    got = _five_evening(groups, t)
+    if got:
+        return got
     import random
     r = rng or random
     uid = r.choice(sorted(groups))
@@ -70,3 +75,23 @@ def tick(dt, in_town, state=None, rng=None):
             return uid
     rel._sig_or_ambient(ids, 1.0)
     return uid if len(rel.queue) > before else None
+
+
+def _five_evening(groups, t):
+    from world.town.settlers import five_home
+    from world.town.works import now
+    if not five_home(t):
+        return None
+    hour = now() % 24
+    day = int(now() // 24)
+    if not (17 <= hour < 24) or _STATE.get("five_day") == day:
+        return None
+    from world.bond_manager import get_bond_manager
+    gd = get_bond_manager().rel.groups
+    four = set(gd.five_cast())
+    for uid, ids in sorted(groups.items()):
+        if four <= set(ids):
+            if gd._the_five(ids, "rest", force=True):
+                _STATE["five_day"] = day
+                return uid
+    return None

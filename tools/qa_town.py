@@ -372,6 +372,7 @@ def findings():
     bad += _own_complaints()
     bad += _fantasy_meadows()
     bad += _weather()
+    bad += _five_town()
     return bad
 
 
@@ -1111,6 +1112,98 @@ def _weather():
     p = Wt.Piece(Wt.files("cherry_petals")[0], "fall", 0, 0, _r.Random(1))
     if p.alpha() > 0.05:
         bad.append("a weather piece popped in at full strength instead of fading in")
+    return bad
+
+
+def _five_town():
+    """The five in town (world/town/settlers.py five_home): generic lines unless the barrel's lock is open AND all
+    four live in town; their own lines and evening scenes only then."""
+    import copy
+    from world import town
+    from world.town import settlers as S, scenes as Sc
+    from world.bond_manager import get_bond_manager
+    import world.town.works as _Wk
+    bad = []
+    bm = get_bond_manager()
+    gd = bm.rel.groups
+    four = list(gd.five_cast())
+    if len(four) != 4:
+        return [f"the five's cast isn't four recruits: {four}"]
+    who = four + ["rafa_guardian"]
+    words = S.lines()
+    flirt = re.compile(r"\b(guapo|habibi)\b", re.I)
+    for rid in who:
+        w = words.get(rid) or {}
+        f = w.get("five") or {}
+        if len(f.get("home") or []) != 3 or not f.get("sworn_home"):
+            bad.append(f"{rid} hasn't got three special home lines and a special Sworn line")
+        generic = json.dumps({k: v for k, v in w.items() if k != "five"}, ensure_ascii=False)
+        if flirt.search(generic):
+            bad.append(f"{rid}'s generic town lines flirt, so anybody's game would hear it")
+        text = " ".join(list(f.get("home") or []) + [f.get("sworn_home", "")])
+        short = [x for x in re.split(r"(?<=[.!?])\s+", text) if x and len(x.split()) <= 2]
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())]
+        if short or hits or "\u2014" in text or "\u2013" in text or " - " in text:
+            bad.append(f"{rid}'s special lines break the writing rules: {short or hits or 'a dash'}")
+    keep = (bool(getattr(gd, "five_unlocked", False)), copy.deepcopy(bm.rel.rels), list(bm.rel.queue),
+            {r: (bm.get(r).stage, bm.get(r).in_party) for r in who if bm.get(r)}, dict(Sc._STATE))
+    real_now = _Wk.now
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        for i in range(8):
+            t.place("cabin", -24 + (i % 4) * 7, -8 + (i // 4) * 14)
+        t.place("inn_timber", 12, 14)
+        for r in who:
+            b = bm.get(r)
+            b.in_party = False
+            b.stage = max(b.stage, S.FRIEND)
+        special = {r: set((words[r].get("five") or {}).get("home", [])) for r in who}
+        def heard(rid, n=8):
+            S_ = t.settlers[rid]
+            S_["met"] = True
+            out = set()
+            for _ in range(n):
+                out.add(S.talk(rid))
+            return out
+        for r in four[:3] + ["rafa_guardian"]:
+            S.offer(r)
+        gd.five_unlocked = True
+        if S.five_home(t) or any(heard(r) & special[r] for r in four[:3] + ["rafa_guardian"] if r in t.settlers):
+            bad.append("the five's special lines played with only three of the four in town")
+        S.offer(four[3])
+        if not all(r in t.settlers for r in who):
+            bad.append(f"couldn't settle the five for the test: {[r for r in who if r not in t.settlers]}")
+        elif not S.five_home(t):
+            bad.append("all four in town with the lock open, and the five's lines are still off")
+        else:
+            for r in who:
+                if not heard(r) & special[r]:
+                    bad.append(f"{r} never said a special line with the five together and the lock open")
+        gd.five_unlocked = False
+        if S.five_home(t) or any(heard(r) & special[r] for r in who if r in t.settlers):
+            bad.append("the five's special lines played with the barrel's lock closed")
+        # evening scenes at the inn: only unlocked, only once a market day
+        _Wk.now = lambda: 24.0 * 5 + 20.0
+        Sc._STATE.pop("five_day", None)
+        groups = Sc.gatherings(None, t)
+        if Sc._five_evening(groups, t) is not None:
+            bad.append("the five had an evening scene in town with the lock closed")
+        gd.five_unlocked = True
+        bm.rel.queue = []
+        first = Sc._five_evening(groups, t)
+        if first is None:
+            bad.append("the five, gathered at the inn of an evening with the lock open, had no scene")
+        elif Sc._five_evening(groups, t) is not None:
+            bad.append("the five had two evening scenes in town on one market day")
+    finally:
+        _Wk.now = real_now
+        gd.five_unlocked, bm.rel.rels, bm.rel.queue, stages, sc = keep
+        Sc._STATE.clear(); Sc._STATE.update(sc)
+        for r, (st, ip) in stages.items():
+            bm.get(r).stage, bm.get(r).in_party = st, ip
+        town.reset_town()
     return bad
 
 
