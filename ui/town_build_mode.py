@@ -616,10 +616,7 @@ class BuildMode:
             if rect.collidepoint(pygame.mouse.get_pos()):
                 focus = iid
         if focus:
-            lines = r.wrap_text(self._cost_line(focus), PANEL_W - 24, size="small")[:2]
-            for j, line in enumerate(lines):
-                r.draw_text(screen, line, (p.x + 12, SCREEN_HEIGHT - 168 + j * 18), color=(240, 215, 150),
-                            size="small")
+            self._draw_cost(screen, p, focus)
         self.clear_rect = pygame.Rect(p.x + 10, SCREEN_HEIGHT - 40 + 4, 150, 30)
         r.draw_button(screen, self.clear_rect, f"Clear land ({E.clear_gold(self.state)}g)",
                       color=(60, 90, 50) if self.clearing_tool else (45, 45, 55))
@@ -685,6 +682,39 @@ class BuildMode:
             self.road_rects.append((rect, surface))
         rows = (len(R.available()) + 1 + 6) // 7
         return y + rows * 48 + 8
+
+    def _cost_parts(self, iid):
+        """[(text, have it)] for a thing's cost: what you can't pay is drawn red (Kyle, 12 Dec 2026)."""
+        it = C.get(iid)
+        cost = E.build_cost(iid)
+        if not it or cost is None:
+            return [(self._cost_line(iid), True)]
+        w = self.wallet
+        out = [(f"{it['name']}:", True)]
+        if cost.get("gold"):
+            out.append((f"{cost['gold']}g", w.gold() >= cost["gold"]))
+        for g, n in (cost.get("goods") or {}).items():
+            out.append((f"{n} {E.GOODS[g]['name'].replace(' Fittings', '')}", w.count(g) >= n))
+        if cost.get("fragments"):
+            out.append((f"{cost['fragments']} Fragments", w.count("charted_fragment") >= cost["fragments"]))
+        if len(out) == 1:
+            out.append(("free", True))
+        if cost.get("days"):
+            out.append((f"{cost['days']:g} days", True))
+        return out
+
+    def _draw_cost(self, screen, p, iid):
+        r = self.renderer
+        x0, y = p.x + 12, SCREEN_HEIGHT - 168
+        x = x0
+        parts = self._cost_parts(iid)
+        for i, (text, ok) in enumerate(parts):
+            piece = text + ("," if 0 < i < len(parts) - 1 else "") + " "
+            w = r.font_small.size(piece)[0]
+            if x + w > p.right - 10 and x > x0:
+                x, y = x0, y + 18
+            r.draw_text(screen, piece, (x, y), color=(240, 215, 150) if ok else (235, 90, 80), size="small")
+            x += w
 
     def _cost_line(self, iid):
         it = C.get(iid)

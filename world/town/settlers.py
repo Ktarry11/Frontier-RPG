@@ -20,6 +20,15 @@ from world.town.state import get_town
 DATA = Path(__file__).resolve().parents[2] / "data" / "town" / "settlers.json"
 #: buildings a settler can live in, one each
 HOMES = ("cabin", "house")
+
+
+def is_home(item_id):
+    """A home a settler can live in: the cabin, the house, and every home of round 2 (any style, any size). The manor
+    is the biggest and it's yours alone (Kyle, 12 Dec 2026)."""
+    if item_id in HOMES:
+        return True
+    from world.town.catalog import get
+    return (get(item_id) or {}).get("kind") == "home"
 #: warmth at or above this and they ask you themselves, by letter
 ASKS_AT = 1.0
 FRIEND = 3                          # bond stage index (world/bond_manager.STAGES)
@@ -52,7 +61,7 @@ def _status(rec):
 def homes(state=None):
     """Finished cabins and houses, oldest first."""
     t = state or get_town()
-    return sorted((r for r in t.placed if r["item"] in HOMES and _status(r) == "done"), key=lambda r: r["uid"])
+    return sorted((r for r in t.placed if is_home(r["item"]) and _status(r) == "done"), key=lambda r: r["uid"])
 
 
 def home_of(rid, state=None):

@@ -19,17 +19,19 @@ YIELD = {
     "farm": {"town_cloth": 4},
     "smithy": {"town_iron": 3},
     "dock": {"town_cloth": 2, "town_iron": 2},
+    "mine": {"town_iron": 3, "town_stone": 2},
+    "woodcutter": {"town_timber": 4},
 }
 WORKED = 1.5
 #: which kinds of work each class leans towards, best first (anything else takes whatever's left)
 FITS = {
-    "Warrior": ["smithy", "quarry"], "Paladin": ["smithy"], "Guardian": ["smithy", "quarry"],
-    "Templar": ["smithy"], "Knight of Xoroth": ["smithy"], "Barbarian": ["quarry", "sawmill"],
-    "Primalist": ["quarry", "farm"], "Shaman": ["farm", "dock"], "Druid": ["farm"], "Hunter": ["sawmill", "farm"],
-    "Ranger": ["sawmill"], "Rogue": ["dock"], "Tinker": ["smithy", "sawmill"], "Stormbringer": ["dock"],
-    "Witch Doctor": ["farm"], "Venomancer": ["farm"], "Witch Hunter": ["sawmill"], "Runemaster": ["smithy"],
-    "Starcaller": ["farm", "dock"], "Sun Cleric": ["farm"], "Reaper": ["quarry"], "Felsworn": ["smithy"],
-    "Priest": ["farm"], "Mage": ["smithy"], "Warlock": ["quarry"], "Pyromancer": ["smithy"],
+    "Warrior": ["smithy", "quarry", "mine"], "Paladin": ["smithy"], "Guardian": ["smithy", "quarry", "mine"],
+    "Templar": ["smithy"], "Knight of Xoroth": ["smithy"], "Barbarian": ["quarry", "sawmill", "woodcutter"],
+    "Primalist": ["quarry", "farm", "mine"], "Shaman": ["farm", "dock"], "Druid": ["farm"], "Hunter": ["sawmill", "farm", "woodcutter"],
+    "Ranger": ["sawmill", "woodcutter"], "Rogue": ["dock"], "Tinker": ["smithy", "sawmill"], "Stormbringer": ["dock"],
+    "Witch Doctor": ["farm"], "Venomancer": ["farm"], "Witch Hunter": ["sawmill", "woodcutter"], "Runemaster": ["smithy"],
+    "Starcaller": ["farm", "dock"], "Sun Cleric": ["farm"], "Reaper": ["quarry", "mine"], "Felsworn": ["smithy"],
+    "Priest": ["farm"], "Mage": ["smithy"], "Warlock": ["quarry", "mine"], "Pyromancer": ["smithy"],
     "Necromancer": ["quarry"], "Cultist": ["quarry"], "Chronomancer": ["smithy"], "Bloodmage": ["farm"],
 }
 
