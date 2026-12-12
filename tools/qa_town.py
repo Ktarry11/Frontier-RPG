@@ -1273,9 +1273,10 @@ def _events():
         if years and len(years) != Ev.CYCLE - 1:
             bad.append(f"{eid} has {len(years) + 1} years of text, not {Ev.CYCLE}")
         for n, y in enumerate([e] + years, 1):
-            if not y.get("welcome") or len(y.get("lines") or []) < 4:
-                bad.append(f"{eid}'s year {n} needs a welcome and at least four lines")
-            if e.get("game") and len(y.get("game_lines") or []) < 2:
+            # Kyle reads everything, so no year is barebones: six lines at least, three about a festival's game
+            if not y.get("welcome") or len(y.get("lines") or []) < 6:
+                bad.append(f"{eid}'s year {n} needs a welcome and at least six lines")
+            if e.get("game") and len(y.get("game_lines") or []) < 3:
                 bad.append(f"{eid}'s year {n} needs lines about its {e['game']}")
             if e.get("parcel") and not y.get("gift"):
                 bad.append(f"{eid}'s year {n} has no note for its parcel")
