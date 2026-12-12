@@ -1,5 +1,5 @@
 {
-  "_about": "The town's calendar (world/town/events.py; Kyle, 12 Dec 2026: seasons of 30 market days, with a few events in each). Every season opens with its big festival on day 1 and has two smaller events on days 11 and 21. 'day' counts from 0 within the season. 'place' is where settlers gather that evening: 'square' (round the waystone, from 17:00) or 'inn' (their usual evening there). 'lines' are said by settlers at the gathering; 'game_lines' only once that event's mini-game exists. 'parcel' is what the town sends you by mail: 'gathered' kinds and (lo, hi) per settler, 'goods' true for a few town goods each (or a list of the goods to give), and 'dish' the best of these foods your level can eat, 'dish_n' of them. 'decor' goes up round the waystone for the day. 'merchant' brings the travelling merchant for the day.",
+  "_about": "The town's calendar (world/town/events.py; Kyle, 12 Dec 2026: seasons of 30 market days, with a few events in each). Every season opens with its big festival on day 1 and has two smaller events on days 11 and 21. 'day' counts from 0 within the season. 'place' is where settlers gather that evening: 'square' (round the waystone, from 17:00) or 'inn' (their usual evening there). 'lines' are said by settlers at the gathering; 'game_lines' only once that event's mini-game exists. 'parcel' is what the town sends you by mail: 'gathered' kinds and (lo, hi) per settler, 'goods' true for a few town goods each (or a list of the goods to give), and 'dish' the best of these foods your level can eat, 'dish_n' of them. 'decor' goes up round the waystone for the day. 'merchant' brings the travelling merchant for the day. 'years' holds the event's words for years 2 to 5 (welcome, lines, game_lines and gift); year 6 starts again from year 1.",
   "events": {
     "blossom_fair": {
       "season": "spring",
@@ -42,7 +42,65 @@
         "p_asp_wildflowers",
         "p_cs_cider_barrel"
       ],
-      "game": "race"
+      "game": "race",
+      "years": [
+        {
+          "welcome": "The Blossom Fair's on tonight to see the spring in. There's a barrel by the waystone, flowers on anything that'll hold still, and a lot of people who've been indoors all winter remembering how to talk to each other.",
+          "lines": [
+            "I've spent the whole winter talking to my own walls. I've forgotten how a conversation works, so I'm just going to stand near people and drink.",
+            "Somebody's made flower crowns for everybody. Mine's mostly weeds, and I've decided I'm fine with that.",
+            "Back home the first warm day meant the whole office ate lunch outside and got sunburnt. Some traditions travel.",
+            "Mabry's wearing a flower crown and refusing to admit it. He's been asked about it twelve times and denied it twelve times."
+          ],
+          "game_lines": [
+            "The footrace goes right past the inn, which is either terrible planning or brilliant planning.",
+            "I came second in a race once and I've thought about it every day since. Tonight I settle it."
+          ],
+          "gift": "Everybody chipped in for the Blossom Fair, the way we always do. There's honeyed fruit in there, and a few things people found while they were pretending to pick flowers."
+        },
+        {
+          "welcome": "It's the Blossom Fair, and the town's gone overboard. There are ribbons on the waystone, garlands on the inn and a barrel on every corner, which is either festive or a fire hazard.",
+          "lines": [
+            "I'm not saying there are too many flowers, but I sneezed for an hour this morning and I've only just stopped.",
+            "Somebody's set up a kissing booth by the well and nobody's sure who's running it. Business is good anyway.",
+            "This is the night the whole town decides winter's officially over, whatever the weather thinks about it.",
+            "The locals see the spring in by thanking the land. We see it in by drinking outside. Tonight we're doing both, to be safe."
+          ],
+          "game_lines": [
+            "I've put money on the footrace with three different people. If I win I'm rich, and if I lose I'm moving.",
+            "Somebody's greased the corner by the inn. I don't know who, but the footrace is going to be very entertaining."
+          ],
+          "gift": "There's a bit of everything from everybody in here, and honeyed fruit from the fair. Somebody also put in a ribbon, and nobody will say why."
+        },
+        {
+          "welcome": "The Blossom Fair's on, the trees are out and so is everybody else. There's music by the waystone tonight and a barrel that won't last till midnight.",
+          "lines": [
+            "I've got blossom in my hair, in my drink and somehow in my boots. I'm choosing to call that lucky.",
+            "Back home spring was when everybody started a diet. Here it's when everybody finishes the winter's cider, which is a much better tradition.",
+            "Somebody's brought a lute and only knows love songs. Three couples have formed already, and it isn't even dark.",
+            "Mabry's been asked to judge the best flower crown, and he's taking it more seriously than anything I've ever seen him do."
+          ],
+          "game_lines": [
+            "The footrace has rules this year. There are eleven of them, and everybody's already broken at least four.",
+            "I'm not running in the race, I'm standing at the finish with a drink for whoever wins. That's the important job."
+          ],
+          "gift": "Everybody brought something to the fair for you, and somebody's wrapped the honeyed fruit in an actual bow. We think it was Mabry."
+        },
+        {
+          "welcome": "It's the Blossom Fair tonight. The waystone's buried in flowers again, there's food on every table, and somebody's already asleep under the blossom by the inn.",
+          "lines": [
+            "The best thing about spring is that nobody's cold, and the second best thing is that nobody's sober.",
+            "I sat down under the blossom an hour ago and I'm not getting up. If you want me, bring the drinks over.",
+            "Back home the cherry blossom made the news every year. Here it makes everybody sentimental, which is worse, and I love it.",
+            "Somebody taught the locals what a toast is, and now they toast everything. We've toasted the barrel, the well and a passing cat."
+          ],
+          "game_lines": [
+            "I've been training for the footrace by running away from my responsibilities. I'm in excellent shape.",
+            "The race is three times round the waystone and nobody can count, so really it's however long you can keep going."
+          ],
+          "gift": "This year's fair parcel has a bit of everything in it, from everybody, with honeyed fruit on top. Eat that first, because it doesn't keep."
+        }
+      ]
     },
     "paddys_crawl": {
       "season": "spring",
@@ -74,6 +132,56 @@
         "p_cs_cider_barrel",
         "p_barrel_group",
         "p_stv_barrel_stack"
+      ],
+      "years": [
+        {
+          "welcome": "It's the Paddy's Day Crawl again. The Irish have announced it's the seventeenth of March, nobody's checking, and the first round's at the inn tonight.",
+          "lines": [
+            "The last crawl I did, I woke up on a roof. I've been told that counts as a good result.",
+            "Somebody's teaching the locals to say sláinte. They can't say it, and they're shouting it anyway.",
+            "Green beer, green cider, and something green in a jar I'm not touching. The Irish say it's tradition, and I don't believe them.",
+            "Mabry's decided Patrick is a real person who lives somewhere east of here. Nobody's had the heart to correct him.",
+            "One drink at every place in town that pours one. The trick is to pace yourself, and the other trick is to ignore the first trick.",
+            "There's a fiddler, a tin whistle and a man with a drum who isn't in the same song as either of them, and somehow it's perfect."
+          ],
+          "gift": "A hangover breakfast turned up on your step this morning, with a note in terrible handwriting that says water first, then this."
+        },
+        {
+          "welcome": "The Paddy's Day Crawl is on tonight. Everybody's wearing something green, the inn's pouring from early evening, and the Irish are already singing.",
+          "lines": [
+            "I didn't own anything green, so I painted my face. In hindsight that was a mistake, and it won't come off.",
+            "Somebody tried to explain Patrick and the snakes to the locals, and now they think he was a warlock. They might not be wrong.",
+            "The Irish keep saying it's a crawl, but nobody's crawling yet. Give it two hours.",
+            "Back home I'd be in a packed pub fighting for the bar. Here I know the barman, and he's already pouring mine.",
+            "I've lost a shoe somewhere between the inn and the well. I'm not going back for it, because I'm committed now.",
+            "Mabry's had one green beer and he's telling everybody he's a quarter Irish. He doesn't know what Irish is."
+          ],
+          "gift": "Somebody left a hangover breakfast on your step this morning. There's no note, just a drawing of a shamrock and an apology."
+        },
+        {
+          "welcome": "It's the Paddy's Day Crawl, and the town's ready for it. The Irish have made a map of every place that'll pour a drink, and the first stop is the inn tonight.",
+          "lines": [
+            "Somebody's drawn a map of the crawl, with a cross at every stop and a skull at the end. I've decided not to ask about the skull.",
+            "The locals have started their own version where you drink at every tree. It's a lot of trees, and they're very committed.",
+            "Everybody gets a pint of the green stuff at the first stop, and after that you're on your own.",
+            "Mabry's learned a whole Irish drinking song by ear. He doesn't know what a word of it means, and he sings it better than the Irish.",
+            "This is the one night a year the healers set up at the inn instead of the infirmary. They've seen it all before.",
+            "Back home Paddy's Day was a parade and a hangover. Here there's no parade, so we've just doubled the hangover."
+          ],
+          "gift": "Hangover breakfast's on your step, with a cup of something green the herbalist swears will help. She looked worse than you, so take that as you will."
+        },
+        {
+          "welcome": "The Paddy's Day Crawl's on. The Irish have their green on, the inn's got its taps open, and the town's got the whole evening to make bad decisions.",
+          "lines": [
+            "I've done enough of these crawls to know the secret. Eat before you start, and never accept the Irish's second round.",
+            "Somebody's convinced the locals that leprechauns are real. Three of them are out searching the woods with lanterns.",
+            "The green beer's been replaced by green spirits this year, and I'm not sure that was a step in the right direction.",
+            "Back home I'd be texting everybody where I was. Here everybody can see exactly where I am, because I'm on the table.",
+            "Mabry tried to dance a jig and took out a bench. The bench was fine, and Mabry was finer.",
+            "Every place in town is pouring tonight, even the ones that don't usually pour. Even the smithy's got a barrel."
+          ],
+          "gift": "Somebody left you a hangover breakfast with a green ribbon round it. We can't tell you who, but they were singing when they left it, badly."
+        }
       ]
     },
     "carnaval": {
@@ -95,6 +203,52 @@
         "p_cs_flower_arch",
         "p_ql_lantern_post",
         "p_barrel_group"
+      ],
+      "years": [
+        {
+          "welcome": "It's Carnaval again, and the Brazilians have outdone themselves. There are drums, costumes and feathers all round the waystone, and nobody's sitting down until the sun comes up.",
+          "lines": [
+            "I've got glitter in places I didn't know I had. I'm going to be shedding it for a month.",
+            "The drums started at dusk and haven't stopped once. I think they're keeping my heart going at this point.",
+            "Somebody's built a float out of a cart and a lot of fabric. It's going round the waystone very slowly, and people keep climbing on.",
+            "Back home you needed tickets and a passport for this. Here you just need to not mind being covered in feathers.",
+            "The locals have joined in, and they've brought their own drums. Nobody's in the same rhythm, and it's wonderful.",
+            "Mabry's in a sequinned jacket somebody made him, and he hasn't taken it off for anybody. He's going to be buried in it."
+          ]
+        },
+        {
+          "welcome": "Carnaval's in the square tonight. Everybody's in costume, the drums are already going, and the Brazilians have promised it'll be the loudest night of the year.",
+          "lines": [
+            "Somebody told me Carnaval is about letting go before the hard times. Here it's hard times every day, so we're just letting go harder.",
+            "I've been dancing for three hours and I've lost my shoes, my hat and most of my dignity. I've never been happier.",
+            "The drum line's got a horn now, and nobody knows who's playing it. It's either a settler or a very confused elk.",
+            "Back home I'd have watched this on a screen and said maybe one day. One day turned out to be a long way from home.",
+            "There's a costume contest. I came as a cloud, and I've already been rained on twice, which I think helps my chances.",
+            "Mabry's leading a conga line round the waystone, and it's forty people long. He doesn't know what a conga is."
+          ]
+        },
+        {
+          "welcome": "It's Carnaval, and the square round the waystone has turned into a street party. There's music, there's food, and there are more feathers than any one town should own.",
+          "lines": [
+            "The rule tonight is simple. If you're standing still, somebody hands you a drum.",
+            "I came as a parrot, and three people have tried to teach me words. I've learned two, and they're both rude.",
+            "The locals have started calling it Feather Night. The Brazilians keep correcting them, and they keep not listening.",
+            "My feet are done, my voice is done and my drink is done. I'm not done.",
+            "Back home the samba schools practise all year for this. Here we practised for one afternoon, and honestly it shows.",
+            "Mabry's been crowned King of Carnaval, and he's wearing a crown made out of a pot. He's never looked more royal."
+          ]
+        },
+        {
+          "welcome": "Carnaval's back in the square tonight. The drummers have been practising for weeks, the costumes have been hidden for longer, and the whole town's turning out in feathers.",
+          "lines": [
+            "I've been planning this costume for months. I'm a sunset, and if you can't tell, that's your problem.",
+            "The drums are so loud I can feel them in my teeth. My teeth are dancing better than I am.",
+            "Somebody's brought a whole roast to the square and everybody's eating it with their hands. It's beautiful and disgusting.",
+            "Back home the parade went past and you watched it. Here the parade is everybody, so you can't watch, you have to join in.",
+            "A local asked me what we're celebrating. I said being alive, and she said that's a good one and started dancing.",
+            "Mabry's danced every dance since dusk. He's going to be in bed for a week, and he says it's worth it."
+          ]
+        }
       ]
     },
     "midsummer_bonfire": {

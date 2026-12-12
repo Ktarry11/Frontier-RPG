@@ -122,7 +122,7 @@ def _event_line(groups, t, r):
         day = int(now() // 24)
         if _STATE.get("event_day") != day:
             _STATE["event_day"], _STATE["event_said"] = day, set()
-        pool = [ln for ln in events.lines(eid) if ln not in _STATE["event_said"]]
+        pool = [ln for ln in events.lines(eid, day) if ln not in _STATE["event_said"]]
         if not pool:
             return None
         line = r.choice(pool)

@@ -16,6 +16,11 @@ On an event's day (world/town/seasons.plan sets the town's festival record for i
   - the Hearthfire Market brings the travelling merchant for the day (world/town/visitors.here).
 A rank-up party on the same evening wins, as before.
 
+YEARS (Kyle, 12 Dec 2026: "For each event we should have about 4 to 5 different lines ... so it's not the same one each
+year. But the holiday is the same each year ... until year 6 then it starts again with year 1 text"): an event's
+welcome, lines and gift note are year 1, and its 'years' hold years 2 to 5. A year is 120 market days (four seasons),
+so year 6 is year 1's text again (text()).
+
 Each festival's mini-game comes in its own module; until it exists, the lines that talk about it ('game_lines') stay
 quiet, so nobody mentions a race that isn't there.
 """
@@ -70,9 +75,29 @@ def today(at=None, state=None):
     return (f["event"], e) if e else None
 
 
-def lines(eid):
+#: years of text before it comes round again
+CYCLE = 5
+
+
+def year_of(day):
+    """0 to CYCLE - 1: which year's text a market day uses."""
+    from world.town.seasons import LENGTH
+    return (int(day) // (LENGTH * 4)) % CYCLE
+
+
+def text(eid, day):
+    """The event's words for the year this market day falls in: welcome, lines, game_lines and gift, each falling back
+    to year 1's if that year doesn't give its own."""
     e = get(eid) or {}
-    return list(e.get("lines") or []) + (list(e.get("game_lines") or []) if e.get("game") in GAMES else [])
+    years = [e] + list(e.get("years") or [])
+    y = years[year_of(day) % len(years)]
+    return {k: y.get(k, e.get(k)) for k in ("welcome", "lines", "game_lines", "gift")}
+
+
+def lines(eid, day=0):
+    e = get(eid) or {}
+    t = text(eid, day)
+    return list(t.get("lines") or []) + (list(t.get("game_lines") or []) if e.get("game") in GAMES else [])
 
 
 def mood(state=None, at=None):
