@@ -1286,8 +1286,8 @@ def _events():
                 seen.setdefault(ln, (eid, n))
     if Ev.text("carnaval", 0)["welcome"] == Ev.text("carnaval", 120)["welcome"]:
         bad.append("Carnaval's second year says the same as its first")
-    if Ev.text("carnaval", 0) != Ev.text("carnaval", 600):
-        bad.append("year 6 doesn't start again from year 1's text")
+    if Ev.text("carnaval", 0) != Ev.text("carnaval", 840):
+        bad.append("year 8 doesn't start again from year 1's text")
     for eid, e in Ev.data().items():
         ys = [e] + list(e.get("years") or [])
         text = " ".join(x for y in ys for x in [y.get("welcome", ""), y.get("gift", "")] + list(y.get("lines") or [])
