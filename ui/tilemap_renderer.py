@@ -1239,6 +1239,8 @@ class TilemapRenderer:
                 tile_h = int(self.tile_size * self.npc_sprite_scale
                              * float(getattr(npc, "sprite_scale", 1.0) or 1.0))
                 sprite = None
+                if getattr(npc, "invisible", False):
+                    continue        # your town's board: the board you built is the picture
                 prop = getattr(npc, "prop", None)
                 if prop:
                     # a thing, not a person (a mailbox): its own image, about a tile and a half tall

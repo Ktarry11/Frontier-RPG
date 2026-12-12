@@ -261,6 +261,26 @@ def _spot(t, rec, ring, taken):
     return None
 
 
+BOARD_GREETING = ("The town board, with a sheet for news and a sheet for requests. When a faction's envoy is in town, "
+                  "their requests are pinned on the right.")
+
+
+def town_board(state=None):
+    """Your town's board (world/callboard.TOWN_BOARD) as an ambient-NPC record: no picture of its own (the board you
+    built is the picture), standing on the doorstep of the first town board you finished, where you step to read it."""
+    t = state or get_town()
+    from world.town.works import status
+    boards = sorted((r for r in t.placed if r["item"] == "town_board" and status(r) == "done"), key=lambda r: r["uid"])
+    if not boards:
+        return None
+    from world.callboard import TOWN_BOARD
+    from world.town.settlers import door
+    from world.town.town_map import TOWN_ZONE, to_map
+    x, y = to_map(*door(boards[0]))
+    return {"npc_id": TOWN_BOARD, "name": "Town Board", "zone": TOWN_ZONE, "x": x, "y": y, "facing": "down",
+            "greeting": BOARD_GREETING, "invisible": True}
+
+
 def _npc(nid, name, x, y, greeting, gender, look):
     from world.town.town_map import TOWN_ZONE
     return {"npc_id": nid, "name": name, "zone": TOWN_ZONE, "x": x, "y": y, "facing": "down", "greeting": greeting,
@@ -297,6 +317,9 @@ def _people(t, when):
             out.append(rec)
     from world.town.trainers import people as trainer_people        # trainers come with rank (world/town/trainers.py)
     out += trainer_people(taken)
+    board = town_board(t)
+    if board is not None:
+        out.append(board)
     c = calling(day, t)
     if c and ARRIVE <= hour < LEAVE:
         host = _host(t)
