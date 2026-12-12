@@ -29,7 +29,9 @@ SHEETS = {
     "mf1": (4, 4, ["cover_poppies", "cover_lupines", "cover_cornflowers", "cover_forget_me_nots",
                    "cover_tulips", "cover_pansies", "cover_dandelions", "cover_fireweed",
                    "cover_blossom_petals", "cover_marigolds", "cover_wild_roses", "cover_edelweiss",
-                   "cover_moonflowers", "cover_frost_flowers", "cover_desert_bloom", "cover_crocus"]),
+                   "cover_moonflowers", "cover_frost_flowers", "cover_desert_bloom", "cover_crocus"]),    # MF2 (Kyle, 12 Dec 2026: "I wanted fantasy ones that can be unlocked"): sixteen fantasy meadows, each earned
+    # (world/town/roads.py FANTASY)
+    "mf2": (4, 4, ["cover_starlily", "cover_twilight_lily", "cover_sunfire_lily", "cover_starlight_lily", "cover_bloodrose", "cover_glowcap", "cover_pearl_lily", "cover_arcane_wisp", "cover_moonbell", "cover_flame_lily", "cover_storm_iris", "cover_fey_plume", "cover_emberbud", "cover_silverfrost_lily", "cover_duskheart", "cover_sky_lotus"]),
 }
 INSET = 6
 
