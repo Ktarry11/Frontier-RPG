@@ -145,6 +145,10 @@ class OverworldScreen(BaseScreen):
                 self.build_mode = None
             return
         if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
+                and getattr(self.zone_manager.current_zone, "is_town_interior", False)):
+            self._open_interior_build()
+            return
+        if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
                 and self.zone_manager.current_zone is not None
                 and getattr(self.zone_manager.current_zone, "is_player_town", False)):
             from ui.town_build_mode import BuildMode
@@ -1886,7 +1890,11 @@ class OverworldScreen(BaseScreen):
             if self.keys_pressed['W']:
                 if self.zone_manager.move_player(0, -1):
                     moved = True
+                elif self._try_enter_building():
+                    return
             elif self.keys_pressed['S']:
+                if self._try_leave_building():
+                    return
                 if self.zone_manager.move_player(0, 1):
                     moved = True
             elif self.keys_pressed['A']:
@@ -1896,6 +1904,8 @@ class OverworldScreen(BaseScreen):
                 if self.zone_manager.move_player(1, 0):
                     moved = True
             
+            if moved and self._take_stairs():
+                return
             if moved:
                 from world.travel_manager import get_travel_manager
                 self.movement_cooldown = 0.1 / get_travel_manager().speed_mult()  # 100ms/tile on foot, faster mounted
@@ -2437,6 +2447,69 @@ class OverworldScreen(BaseScreen):
         stay.midbottom = (box.centerx, box.bottom - 14)
         self.renderer.draw_button(screen, stay, "Stay out (Esc)")
         self.heroic_door_rects.append((stay, None))
+
+    # ------------------------------------------------------------------ inside your town's buildings (world/town/interiors.py)
+    def _try_enter_building(self):
+        """Walking up into a finished building's door from its doorstep takes you inside."""
+        if not self._in_my_town():
+            return False
+        from world.town import interiors as I
+        from world.town.town_map import to_world
+        from world import town
+        t = town.get_town()
+        rec = I.door_rec(t, *to_world(*self.zone_manager.get_player_pos()))
+        if rec is None:
+            return False
+        tm = I.install(self.zone_manager, rec, t)
+        self._release_movement_keys()
+        self.zone_manager.transition_to_zone(tm.name, *tm.arrival, via_portal=False)
+        return True
+
+    def _try_leave_building(self):
+        """Walking down through the doorway takes you back out onto the doorstep."""
+        z = self.zone_manager.current_zone
+        if not getattr(z, "is_town_interior", False):
+            return False
+        x, y = self.zone_manager.get_player_pos()
+        if (x, y + 1) not in z.exit_tiles and (x, y) not in z.exit_tiles:
+            return False
+        from world import town
+        from world.town import interiors as I
+        from world.town.settlers import door
+        from world.town.town_map import to_map
+        rec = I.rec_of(z.interior_uid)
+        if self.zone_manager.get_zone_by_name(town.TOWN_ZONE) is None:
+            town.install(self.zone_manager)
+        wx, wy = door(rec) if rec else town.get_town().waystone_at()
+        self._release_movement_keys()
+        self.zone_manager.transition_to_zone(town.TOWN_ZONE, *to_map(wx, wy), via_portal=False)
+        return True
+
+    def _take_stairs(self):
+        """Stepping onto the tile in front of the stairs takes you up, or back down."""
+        z = self.zone_manager.current_zone
+        if not getattr(z, "is_town_interior", False) or not getattr(z, "stairs_tile", None):
+            return False
+        if tuple(self.zone_manager.get_player_pos()) != tuple(z.stairs_tile):
+            return False
+        from world.town import interiors as I
+        rec = I.rec_of(z.interior_uid)
+        if rec is None:
+            return False
+        to = 0 if getattr(z, "floor", 0) else 1
+        tm = I.install(self.zone_manager, rec, floor=to)
+        self._release_movement_keys()
+        self.zone_manager.transition_to_zone(tm.name, *I.stairs_arrival(rec, to), via_portal=False)
+        return True
+
+    def _open_interior_build(self):
+        z = self.zone_manager.current_zone
+        from world.town import interiors as I
+        rec = I.rec_of(getattr(z, "interior_uid", None))
+        if rec is None:
+            return
+        from ui.town_interior_build import InteriorBuild
+        self.build_mode = InteriorBuild(self, rec, getattr(z, "floor", 0))
 
     # ------------------------------------------------------------------ the festival games (world/town/games.py)
     def _in_my_town(self):
