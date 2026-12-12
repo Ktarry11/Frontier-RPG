@@ -1,7 +1,8 @@
 """The festival games played at a table or the butts (world/town/games.py has the rules and the prizes).
 
-ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind, shown
-by the arrow under the target: the shot lands where the sight is, carried by the wind. Space or a click looses.
+ArcheryGame (the Midsummer Bonfire): five arrows at a target. The sight sways, and each arrow has its own wind. A red
+dot shows where the arrow will land, wind included (Kyle, 12 Dec 2026: the first instructions were "weird as shit"), so
+it's a game of timing: loose with Space or a click when the dot crosses the gold.
 
 CookingGame (the Harvest Feast): pick a dish from your bags, then three steps at the table, each a needle swinging
 across a bar. Stop it in the bright window: season it, cook it through, plate it. The window narrows each step.
@@ -94,8 +95,8 @@ class ArcheryGame:
     def render(self, screen):
         r = self.r
         box = _frame(r, screen, "Archery at the Midsummer Bonfire",
-                     "Five arrows. The sight sways, and the wind carries every arrow the way the blue arrow points. "
-                     "Press Space or click to loose when the sight is upwind of the centre.")
+                     "You get five arrows. The red dot shows where your arrow will land, with the wind already "
+                     "counted in. Press Space or click when the dot is over the gold.")
         cx, cy, rad = box.x + 280, box.y + 300, 190
         colours = [(240, 240, 235), (240, 240, 235), (40, 40, 44), (40, 40, 44), (70, 120, 210), (70, 120, 210),
                    (210, 70, 60), (210, 70, 60), (240, 210, 90), (240, 210, 90)]
@@ -112,6 +113,10 @@ class ArcheryGame:
             pygame.draw.circle(screen, (255, 255, 255), (px, py), 14, 2)
             pygame.draw.line(screen, (255, 255, 255), (px - 20, py), (px + 20, py), 1)
             pygame.draw.line(screen, (255, 255, 255), (px, py - 20), (px, py + 20), 1)
+            # where the arrow will land: the sight carried by this arrow's wind
+            lx, ly = int(cx + (sx + self.wind[0]) * rad), int(cy + (sy + self.wind[1]) * rad)
+            pygame.draw.circle(screen, (20, 20, 20), (lx, ly), 8)
+            pygame.draw.circle(screen, (235, 60, 60), (lx, ly), 6)
             # the wind, under the target
             wx, wy = box.x + 280, box.bottom - 40
             ex, ey = wx + self.wind[0] * 220, wy + self.wind[1] * 220 * 0.4
