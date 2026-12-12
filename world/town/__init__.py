@@ -127,6 +127,11 @@ def tick(zone_manager=None, wallet=None):
     party_news = _party(works.now(), t)
     if party_news:
         said.append(party_news)
+    from world.town.raids import roll as _raid
+    from world.town.halls import _in_town
+    raid_news = _raid(works.now(), _in_town(), t)
+    if raid_news:
+        said.append(raid_news)
     from world.town.seasons import plan as _season
     season_news = _season(works.now(), t)
     if season_news:

@@ -693,6 +693,55 @@ def _settlers():
             h = Image.open(ROOT / it["sprite"]).size[1]
             if h < it["height"] * 34 - 1:
                 bad.append(f"{iid} is drawn taller than its picture ({h}px for {it['height']} tiles)")
+    # raids (world/town/raids.py): only in town, from rank 3, every few days; waves then a leader; won, lost, ignored
+    from world.town import raids as Rd2
+    from world import quest_fights as QF
+    import random as _rnd
+    for kind, k in Rd2.KINDS.items():
+        from world.creature_manager import CreatureManager as _CM
+        known = _CM().creatures
+        for name in [n for w in k["waves"] for n in w] + k["leader"]:
+            if name not in known:
+                bad.append(f"the {kind} raid has a creature the game doesn't know: {name}")
+        if not 2 <= len(k["waves"]) <= 3:
+            bad.append(f"the {kind} raid doesn't have 2 to 3 waves")
+    tr = town.reset_town()
+    tr.deed = True
+    tr.found("forest")
+    always = type("R", (), {"random": staticmethod(lambda: 0.0), "choice": staticmethod(lambda xs: xs[0])})
+    import world.town.rank as _RkM
+    _real_rank = _RkM.rank
+    try:
+        _RkM.rank = lambda s=None: 1
+        if Rd2.roll(24 * 10, True, tr, always):
+            bad.append("a raid came to a town below rank 3")
+        _RkM.rank = lambda s=None: 5
+        tr.raid_rolled = -1
+        if Rd2.roll(24 * 11, False, tr, always):
+            bad.append("a raid came while you were away")
+        said = Rd2.roll(24 * 11 + 1, True, tr, always)
+        if not said or not Rd2.armed(tr) or Rd2.FIGHT_ID not in QF.fights():
+            bad.append("a raid didn't come, or isn't waiting to be fought")
+        elif not tr.is_open(*tr.raid["at"]):
+            bad.append("raiders gathered off your land")
+        if Rd2.roll(24 * 12, True, tr, always) and tr.raid and tr.raid["day"] != 11:
+            bad.append("a second raid came while one was waiting")
+        Rd2.roll(24 * 13 + 1, True, tr, always)
+        if tr.raid is not None or Rd2.FIGHT_ID in QF.fights() or not tr.mood_hits:
+            bad.append("an ignored raid wasn't driven off by the settlers")
+        tr.raid_last, tr.raid_rolled = -100, -1
+        Rd2.roll(24 * 20, True, tr, always)
+        tr.rent_day = tr.made_day = 20
+        Rd2.lost(24 * 20 + 3)
+        if tr.raid is not None or tr.rent_day != 21 or tr.made_day != 21:
+            bad.append("a lost raid didn't cost the day's rent and goods")
+        t3 = TownState()
+        t3.load_dict(tr.to_dict())
+        if t3.mood_hits != tr.mood_hits:
+            bad.append("raid knocks to happiness didn't survive a save")
+    finally:
+        _RkM.rank = _real_rank
+        QF.fights().pop(Rd2.FIGHT_ID, None)
     # seasons (world/town/seasons.py): four in turn, a festival the first evening of each, once
     from world.town import seasons as Se
     if [Se.season(d * 24 * Se.LENGTH) for d in range(5)] != ["spring", "summer", "autumn", "winter", "spring"]:

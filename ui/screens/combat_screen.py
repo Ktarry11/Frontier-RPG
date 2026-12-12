@@ -618,8 +618,14 @@ class CombatScreen(BaseScreen):
                         next_wave = _fights().won_wave(zm.creature_manager) if zm is not None else None
                         if next_wave is None and not _fights().active:
                             self._fight_won_line = _fights().won_text(fid)
+                            if getattr(_fights(), "raid_won", False):
+                                # a raid on your town, beaten: the spoils come by mail (world/town/raids.py)
+                                _fights().raid_won = False
+                                from world.town.raids import won as _raid_won
+                                from world.town.works import now as _now
+                                _raid_won(_now(), party, getattr(party, "mail", None))
                     else:
-                        _fights().lost()
+                        _fights().lost(fled=bool(getattr(engine, "fled", False)))
                 wiped = not engine.victory and not getattr(engine, "fled", False) and party.is_wiped()
                 if wiped:
                     self.state_manager.resolve_wipe()
