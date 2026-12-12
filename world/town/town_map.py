@@ -117,13 +117,17 @@ def wild_chunks(state):
 
 def _wilds(tm, state, biome):
     """Trees and rocks on the wild land, the same every time for a given chunk and biome."""
-    wilds = biome.get("wilds") or []
+    # trees are most of it, then rocks, then the odd bit of debris (world/town/biomes.py keeps them apart, so
+    # clearing a chunk can pay by what stood on it)
+    weight = {"tree": 5, "rock": 2, "debris": 2}
+    wilds = B.wilds(biome)
     if not wilds:
         return
+    pool = [w for w in wilds for _ in range(weight[w[2]])]
     for (cx, cy) in sorted(wild_chunks(state)):
         rng = random.Random(f"{state.biome}:{cx}:{cy}")
         for _ in range(rng.randint(*WILD_PER_CHUNK)):
-            path, h = rng.choice(wilds)
+            path, h, _kind = rng.choice(pool)
             w, h = footprint(path, h)
             bx = cx * CHUNK + rng.randint(0, CHUNK - 1)
             by = cy * CHUNK + rng.randint(0, CHUNK - 1)
