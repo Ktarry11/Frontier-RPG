@@ -52,6 +52,7 @@ BUILD = {
     "mailbox": {"gold": 5, "goods": {"town_timber": 10, "town_iron": 2}, "days": 1},
     "town_board": {"gold": 10, "goods": {"town_timber": 20, "town_cloth": 5}, "days": 1},
     "cleared_marker": {"gold": 0, "goods": {"town_timber": 5}, "days": 0.5},
+    "unmapped_gate": {"gold": 0, "goods": {}, "days": 0},
 }
 
 

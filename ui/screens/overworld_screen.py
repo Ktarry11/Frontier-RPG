@@ -2388,6 +2388,8 @@ class OverworldScreen(BaseScreen):
         from world import town
         town.get_town().found(biome_id)
         town.install(self.zone_manager)
+        from world.town.intro import refresh_quests
+        refresh_quests()
         self._go_to_town()
         self._notify(f"You've claimed your land. Your first tent is up.", (225, 205, 150), duration=4.0)
 
