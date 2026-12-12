@@ -1,0 +1,101 @@
+"""Your town's state, saved with the character (claude/unmapped_town_design.md).
+
+One town per character, held here and written into the save's "world" block beside the secrets and cutscenes
+(core/save_system.py). Nothing here draws anything: world/town/town_map.py turns this into a map.
+
+LAND is in chunks of CHUNK x CHUNK tiles, keyed by chunk coordinates that can go negative, because the land grows
+outward in every direction and never stops (Kyle: "No limit"). The first clearing is the 3 x 3 chunks round (0, 0).
+Everything placed is kept in WORLD tiles (chunk * CHUNK + offset), so the map can grow without anything moving.
+"""
+
+CHUNK = 12
+#: The first clearing: 3 x 3 chunks round the middle.
+START_CHUNKS = [(cx, cy) for cy in (-1, 0, 1) for cx in (-1, 0, 1)]
+#: Where the first tent goes, and the waystone home (world tiles).
+TENT_AT = (-3, -4)
+WAYSTONE_AT = (2, 2)
+
+
+class TownState:
+    def __init__(self):
+        self.reset()
+
+    def reset(self):
+        #: the deed has come (the level 25 letter); until then the capitals' waystones are cold
+        self.deed = False
+        #: the biome chosen at founding (world/town/biomes.py), None until founded
+        self.biome = None
+        #: what the town is called (the player can rename it later)
+        self.name = "The Claim"
+        #: open land, as a set of chunk coordinates
+        self.chunks = set()
+        #: everything placed, in world tiles: [{"uid", "item", "x", "y", "rot"}]
+        self.placed = []
+        self._next_uid = 1
+        #: where the waystone home sends you back to: (zone, x, y) of the capital you came from
+        self.return_to = None
+
+    @property
+    def founded(self):
+        return self.biome is not None
+
+    def found(self, biome_id):
+        """Found the town: the first clearing opens and the first tent goes up."""
+        self.biome = biome_id
+        self.chunks = set(START_CHUNKS)
+        if not any(p["item"] == "first_tent" for p in self.placed):
+            self.place("first_tent", *TENT_AT)
+
+    def place(self, item_id, x, y, rot=0):
+        rec = {"uid": self._next_uid, "item": item_id, "x": int(x), "y": int(y), "rot": int(rot) % 4}
+        self._next_uid += 1
+        self.placed.append(rec)
+        return rec
+
+    def remove(self, uid):
+        before = len(self.placed)
+        self.placed = [p for p in self.placed if p["uid"] != uid]
+        return len(self.placed) != before
+
+    def is_open(self, wx, wy):
+        return (wx // CHUNK, wy // CHUNK) in self.chunks
+
+    def bounds(self):
+        """(min_cx, min_cy, max_cx, max_cy) of the open land."""
+        xs = [c[0] for c in self.chunks] or [0]
+        ys = [c[1] for c in self.chunks] or [0]
+        return min(xs), min(ys), max(xs), max(ys)
+
+    # ------------------------------------------------------------------ save
+    def to_dict(self):
+        return {"deed": self.deed, "biome": self.biome, "name": self.name,
+                "chunks": sorted([list(c) for c in self.chunks]), "placed": [dict(p) for p in self.placed],
+                "next_uid": self._next_uid, "return_to": list(self.return_to) if self.return_to else None}
+
+    def load_dict(self, d):
+        self.reset()
+        d = d or {}
+        self.deed = bool(d.get("deed", False))
+        self.biome = d.get("biome")
+        self.name = d.get("name") or "The Claim"
+        self.chunks = {tuple(c) for c in d.get("chunks") or []}
+        self.placed = [dict(p) for p in d.get("placed") or []]
+        self._next_uid = int(d.get("next_uid") or (max((p["uid"] for p in self.placed), default=0) + 1))
+        rt = d.get("return_to")
+        self.return_to = tuple(rt) if rt else None
+
+
+_TOWN = None
+
+
+def get_town():
+    global _TOWN
+    if _TOWN is None:
+        _TOWN = TownState()
+    return _TOWN
+
+
+def reset_town():
+    """A new character starts with no town."""
+    get_town().reset()
+    return get_town()
