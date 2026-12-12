@@ -132,8 +132,13 @@ class TownOverview:
         r.draw_text(screen, line, (x, y), color=(200, 225, 170))
         y += 30
         hero = getattr(self.wallet, "hero", None)
-        made = P.made(self.state)
-        made_txt = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in made.items()) or "nothing yet"
+        made, used = P.made(self.state, self.wallet.count)
+        net = {g: made.get(g, 0) - used.get(g, 0) for g in made}
+        made_txt = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in net.items() if n > 0) or "nothing yet"
+        idle = [P.PROCESS[k][0] for k in P.PROCESS
+                if any(P._kind(r) == k for r in P.workplaces(self.state)) and not made.get(P.PROCESS[k][1])]
+        if idle:
+            made_txt += " (" + ", ".join(sorted({f"waiting on {GOODS[g]['name']}" for g in idle})) + ")"
         rent = Rn.due(getattr(hero, "level", 1), self.state)
         r.draw_text(screen, f"Each market day your town makes {made_txt}, and your settlers pay "
                             f"{Rn.money(rent) if rent else 'no'} rent.", (x, y), color=(215, 210, 190))
