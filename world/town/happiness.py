@@ -189,18 +189,50 @@ def complaint(rid, state=None):
     if band(rid, t) not in ("unhappy", "miserable"):
         return None
     key = worst(rid, t)
-    pool = mood_lines().get(key or "", [])
+    if not key:
+        return None
+    own = _own_line(rid, key, t)
+    if own:
+        return own
+    pool = mood_lines().get(key, [])
     if not pool:
         return None
     s = t.settlers.get(rid) or {}
     return pool[int(s.get("said", 0)) % len(pool)]
 
 
+#: the settler's own complaint for a hint key, in data/town/settlers.json "complain" (their own voice)
+OWN_KEY = {"cabin": "home"}
+
+
+def _own_line(rid, key, t):
+    """This settler's own complaint, in their own voice, or None if theirs isn't written yet. The rival line names
+    the neighbour who grates, and the work line names the building they'd like."""
+    from world.town.settlers import lines
+    own = (lines().get(rid) or {}).get("complain") or {}
+    if key.startswith("work_"):
+        text = own.get("work")
+        what = WANTS.get(key, "").replace("wants ", "", 1)
+        return text.replace("{building}", what) if text and what else None
+    text = own.get(OWN_KEY.get(key, key))
+    if not text:
+        return None
+    if "{name}" in text:
+        _liked, grating = _neighbours(rid, t)
+        if not grating:
+            return None
+        from world.bond_manager import get_bond_manager
+        who = get_bond_manager().name_of(sorted(grating)[0]) or "them"
+        text = text.replace("{name}", who.split()[0])
+    return text
+
+
 #: what the overview says an unhappy settler is missing (the same order as worst())
 WANTS = {"rival": "a neighbour grates", "inn": "wants an inn", "cabin": "wants a house", "market": "wants a market",
          "well": "wants a well", "small": "wants the town to grow", "work_sawmill": "wants a sawmill",
          "work_quarry": "wants a quarry", "work_farm": "wants a farm", "work_smithy": "wants a smithy",
-         "work_dock": "wants a dock"}
+         "work_dock": "wants a dock", "work_mine": "wants a mine", "work_woodcutter": "wants a woodcutter's yard",
+         "work_workshop": "wants a workshop", "work_tailor_loft": "wants a tailor's loft"}
 
 WORDS = {"miserable": "miserable", "unhappy": "unhappy", "content": "content", "happy": "happy"}
 COLOURS = {"miserable": (220, 110, 100), "unhappy": (225, 170, 110), "content": (190, 200, 170),
