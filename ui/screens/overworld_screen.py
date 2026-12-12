@@ -388,6 +388,9 @@ class OverworldScreen(BaseScreen):
             if event.key == pygame.K_h:
                 self._use_hearth()
                 return
+            if event.key == pygame.K_y:
+                self._use_town_recall()
+                return
             if event.key == pygame.K_f:
                 self._rest("meal")
                 return
@@ -574,6 +577,9 @@ class OverworldScreen(BaseScreen):
             if getattr(self, "hearth_button_rect", None) and self.hearth_button_rect.collidepoint(mouse_pos):
                 self._use_hearth()
                 return
+            if getattr(self, "town_button_rect", None) and self.town_button_rect.collidepoint(mouse_pos):
+                self._use_town_recall()
+                return
             if getattr(self, "eat_button_rect", None) and self.eat_button_rect.collidepoint(mouse_pos):
                 self._open_rest_picker("meal")
                 return
@@ -682,6 +688,27 @@ class OverworldScreen(BaseScreen):
             self._notify("Your hearth bind no longer exists. Visit an innkeeper.", (240, 140, 140))
             return
         self._notify(f"You return to {bind['name']}.", (140, 220, 160))
+
+    def _use_town_recall(self):
+        """The recall stone home to your town: its own cooldown, separate from the hearth, and it works anywhere the
+        hearth does. The town's waystone then takes you back to where you used it."""
+        from world.travel_manager import get_travel_manager
+        from world import town
+        travel = get_travel_manager()
+        zm = self.zone_manager
+        here = zm.current_zone.name if zm.current_zone is not None else None
+        reason = travel.town_recall_block_reason(here)
+        if reason:
+            self._notify(reason, (240, 140, 140))
+            return
+        travel.use_town_recall()
+        if here:
+            # the town's waystone puts you one tile below where it was used
+            town.get_town().return_to = (here, int(zm.player_x), int(zm.player_y) - 1)
+        from world.market.market import on_hearth
+        on_hearth(self.state_manager.get_party())
+        self._release_movement_keys()
+        self._go_to_town()
 
     def use_second_hearth(self):
         """The Collection's Hearthstone of the Second Home: the same trip to its own bind. Returns (ok, message)."""
@@ -1176,6 +1203,18 @@ class OverworldScreen(BaseScreen):
             hlabel, hcolor = f"Hearth (H): {travel.hearth_steps_left} steps", (50, 50, 56)
         self.hearth_button_rect = pygame.Rect(265, 630, 235, 28)
         self.renderer.draw_button(screen, self.hearth_button_rect, hlabel, color=hcolor)
+
+        # the recall stone home (world/town), once there's a town to go home to
+        from world.town import get_town
+        if get_town().founded:
+            if travel.town_steps_left > 0:
+                tlabel, tcolor = f"Home (Y): {travel.town_steps_left} steps", (50, 50, 56)
+            else:
+                tlabel, tcolor = "Home (Y)", (110, 85, 40)
+            self.town_button_rect = pygame.Rect(826, 630, 150, 28)
+            self.renderer.draw_button(screen, self.town_button_rect, tlabel, color=tcolor)
+        else:
+            self.town_button_rect = None
 
         # Eat / Drink: how many are in the bags, lit when someone needs it.
         party = self._rest_party()

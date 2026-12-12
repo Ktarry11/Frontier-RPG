@@ -207,7 +207,7 @@ def people(at=None):
     if not t.founded:
         return []
     when = _now(at)
-    key = (round(when, 1), id(t), t._next_uid, len(t.placed), len(t.folk), str(t.folk_caller and t.folk_caller["day"]),
+    key = (round(when, 1), id(t), t._next_uid, len(t.placed), len(t.folk), len(t.settlers), str(t.folk_caller and t.folk_caller["day"]),
            tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
            tuple((r["uid"], r["x"], r["y"]) for r in t.placed))
     if _CACHE["key"] != key:
@@ -295,6 +295,8 @@ def _people(t, when):
             if place is not None and tr.get("sells"):
                 rec["shop"] = list(tr["sells"])         # open for business while they're at work
             out.append(rec)
+    from world.town.trainers import people as trainer_people        # trainers come with rank (world/town/trainers.py)
+    out += trainer_people(taken)
     c = calling(day, t)
     if c and ARRIVE <= hour < LEAVE:
         host = _host(t)

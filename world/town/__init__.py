@@ -146,6 +146,8 @@ def tick(zone_manager=None, wallet=None):
         said.append(looking)
     from world.town.townsfolk import tick as _folk
     said += _folk(works.now(), t)
+    from world.town.trainers import news as _trainers
+    said += _trainers(t)
     from world.town.visitors import envoy_pay as _envoy_pay
     _envoy_pay(works.now(), t)
     # rent, once a market day (world/town/rent.py)

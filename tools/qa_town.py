@@ -363,6 +363,7 @@ def findings():
     bad += _blueprints()
     bad += _roads()
     bad += _townsfolk()
+    bad += _trainers_and_recall()
     return bad
 
 
@@ -586,6 +587,98 @@ def _townsfolk():
     finally:
         _RkM.rank, _Wk.now = real_rank, real_now
         town.reset_town()
+    return bad
+
+
+def _trainers_and_recall():
+    """Trainers who come with rank (world/town/trainers.py), and the recall stone home (world/travel_manager)."""
+    import re
+    from world import town
+    from world.town import trainers as Tr
+    from world.town import townsfolk as F
+    from world.training_manager import class_for_trainer
+    from world.profession_manager import professions_for_trainer
+    bad = []
+    for prof, (_r, name, _g, greet) in Tr.PROFESSIONS.items():
+        if professions_for_trainer(f"town_trainer_{prof}") != [prof]:
+            bad.append(f"the town's {prof} trainer isn't registered to teach it")
+    if class_for_trainer("town_trainer_class") != "*":
+        bad.append("the town's class trainer isn't registered")
+    from world.profession_manager import data as _pdata
+    _profs = _pdata().get("professions", {})
+    if set(Tr.PROFESSIONS) != set(_profs):
+        bad.append(f"the town's trainers don't cover every profession: {sorted(set(_profs) ^ set(Tr.PROFESSIONS))}")
+    for _r, name, _g, greet in list(Tr.PROFESSIONS.values()) + [(0,) + Tr.CLASS_TRAINER]:
+        if "\u2014" in greet or " - " in greet:
+            bad.append(f"{name}'s greeting has a dash")
+        short = [x for x in re.split(r"(?<=[.!?])\s+", greet) if x and len(x.split()) <= 2]
+        if short:
+            bad.append(f"{name}'s greeting has a one- or two-word sentence")
+    import world.town.rank as _RkM
+    real = _RkM.rank
+    lvl = {"r": 2}
+    try:
+        _RkM.rank = lambda s=None: lvl["r"]
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+
+        def put(item, x, y):
+            r = {"uid": t._next_uid, "item": item, "x": x, "y": y, "rot": 0, "mirror": False}
+            t._next_uid += 1
+            t.placed.append(r)
+            return r
+        put("mine", -10, 6)
+        put("smithy_timber", 8, 6)
+        ids = lambda: {n[0] for n in Tr.here(t)}       # noqa: E731
+        if ids():
+            bad.append("a trainer came to a rank 2 town")
+        lvl["r"] = 3
+        if ids() != {"town_trainer_class"}:
+            bad.append(f"rank 3 didn't bring only the class trainer: {ids()}")
+        lvl["r"] = 4
+        if ids() != {"town_trainer_class", "town_trainer_mining"}:
+            bad.append(f"rank 4 with a mine and a smithy brought the wrong trainers: {ids()}")
+        lvl["r"] = 5
+        if "town_trainer_blacksmithing" not in ids() or "town_trainer_herbalism" in ids():
+            bad.append("rank 5 didn't bring the smith's trainer, or brought one with no hall")
+        said = Tr.news(t)
+        if len(said) != len(ids()) or Tr.news(t):
+            bad.append("the town wasn't told about each new trainer exactly once")
+        from world.ambient_npc_manager import AmbientNPCManager
+        from world.town.town_map import TOWN_ZONE
+        F._CACHE["key"] = None
+        npcs = {n.npc_id: n for n in AmbientNPCManager().get_npcs_in_zone(TOWN_ZONE)}
+        if not {"town_trainer_class", "town_trainer_mining", "town_trainer_blacksmithing"} <= set(npcs):
+            bad.append("the town's trainers aren't standing in town")
+        elif npcs["town_trainer_class"].trains_class != "*":
+            bad.append("the town's class trainer doesn't train")
+    finally:
+        _RkM.rank = real
+
+    # the recall stone: its own cooldown, separate from the hearth
+    from world.travel_manager import TravelManager
+    from world.town.town_map import TOWN_ZONE
+    tm = TravelManager()
+    if tm.town_recall_block_reason("Orgrimmar") is not None:
+        bad.append("the recall stone won't work with a town founded and no cooldown")
+    if tm.town_recall_block_reason(TOWN_ZONE) is None:
+        bad.append("the recall stone works from inside the town")
+    h = tm.hearth_steps_left
+    tm.use_town_recall()
+    if tm.town_steps_left <= 0 or tm.hearth_steps_left != h or tm.town_recall_block_reason("Orgrimmar") is None:
+        bad.append("the recall stone doesn't have its own cooldown, separate from the hearth")
+    left = tm.town_steps_left
+    tm.on_step()
+    if tm.town_steps_left != left - 1:
+        bad.append("the recall stone doesn't recharge as you walk")
+    tm2 = TravelManager()
+    tm2.load_from_dict(tm.to_dict())
+    if tm2.town_steps_left != tm.town_steps_left:
+        bad.append("the recall stone's cooldown didn't survive a save")
+    town.reset_town()
+    if TravelManager().town_recall_block_reason("Orgrimmar") is None:
+        bad.append("the recall stone works with no town")
     return bad
 
 
