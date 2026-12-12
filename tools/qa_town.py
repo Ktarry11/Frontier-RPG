@@ -550,6 +550,28 @@ def _settlers():
     a, b2 = S.location(rid, 8.0), S.location(rid, 3.0)
     if a == b2:
         bad.append("a settler at work stands on their own doorstep")
+    # re-founding (ui/town_overview.py): costs Fragments, changes only the land
+    from ui.town_overview import TownOverview, REFOUND_COST
+
+    class _W:
+        hero = None
+        paid = 0
+
+        def count(self, g):
+            return 500
+
+        def pay(self, fragments=0, **k):
+            _W.paid += fragments
+            return True
+    tr = town.reset_town()
+    tr.deed = True
+    tr.found("forest")
+    tr.place("cabin", 6, -3)
+    before = len(tr.placed)
+    ov = TownOverview(None, tr, _W(), on_refound=lambda: None)
+    ov._refound("tundra")
+    if tr.biome != "tundra" or _W.paid != REFOUND_COST or len(tr.placed) != before:
+        bad.append("re-founding didn't move the town to the new land, for its price, with everything in it")
     t2 = TownState()
     t2.load_dict(t.to_dict())
     if t2.rank_reached != t.rank_reached or t2.rent_day != t.rent_day:
