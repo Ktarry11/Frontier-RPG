@@ -38,14 +38,17 @@ class MenuScreen(BaseScreen):
             ),
         }
         
-        # Save Game sits below Quit and only appears once there's a character
-        # to save. It shares the column so the menu stays a single stack.
+        # Save Game only appears once there's a character to save, and then it takes
+        # Quit's row and Quit drops below it: QUIT IS ALWAYS THE BOTTOM BUTTON (Kyle,
+        # 11 Dec 2026: "can we have Quit at the bottom bro? Rather than Save Game").
         self.buttons["save_game"] = pygame.Rect(
             SCREEN_WIDTH // 2 - BUTTON_WIDTH // 2,
-            button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 3,
+            button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 2,
             BUTTON_WIDTH,
             BUTTON_HEIGHT
         )
+        self._quit_rows = (button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 2,
+                           button_y_start + (BUTTON_HEIGHT + BUTTON_PADDING) * 3)
 
         # Back button (only show if not on main menu from start)
         self.back_button = pygame.Rect(20, 20, 100, 50)
@@ -139,8 +142,13 @@ class MenuScreen(BaseScreen):
         self.message_color = color
         self.message_timer = 3.0
     
+    def _place_quit(self):
+        """Quit sits under Save Game when there is one, else where Save Game would be."""
+        self.buttons["quit"].y = self._quit_rows[1 if self.state_manager.player else 0]
+
     def handle_event(self, event):
         """Handle menu button clicks."""
+        self._place_quit()
         # Esc backs out one level, like the No, Close and Back buttons (Kyle, 21 Nov 2026: "when there is an option
         # to 'Back out' or 'Exit' something... we should be able to hit Esc")
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -411,10 +419,10 @@ class MenuScreen(BaseScreen):
             color=COLOR_DARK_GRAY if has_save else (30, 30, 34),
             text_color=COLOR_WHITE if has_save else (110, 110, 118))
 
-        self.renderer.draw_button(screen, self.buttons["quit"], "Quit")
-
+        self._place_quit()
         if self.state_manager.player:
             self.renderer.draw_button(screen, self.buttons["save_game"], "Save Game")
+        self.renderer.draw_button(screen, self.buttons["quit"], "Quit")
 
         if self.message:
             self.renderer.draw_text(
