@@ -251,10 +251,10 @@ class Secrets:
         rarity = "epic" if random.random() < CACHE_EPIC_CHANCE else "rare"
         cls = char_class or random.choice(["Warrior", "Rogue", "Priest", "Shaman"])
         try:
-            return gen.generate_item_for_class(cls, max(1, level + 2), rarity=rarity,
-                                               player_level=player_level)
+            # the cache's own level, not the finder's (a low-level finder was capped to their own level)
+            return gen.generate_item_for_class(cls, max(1, level + 2), rarity=rarity, player_level=level + 2)
         except Exception:
-            return gen.generate_boss_loot(creature_level=level, player_level=player_level)
+            return gen.generate_boss_loot(creature_level=level, player_level=level)
 
     # ------------------------------------------------------------------ save
     def to_dict(self):
