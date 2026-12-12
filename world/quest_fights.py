@@ -96,6 +96,12 @@ class QuestFightRunner:
         out = []
         for name in f["waves"][self.wave]:
             m = creature_manager.spawn_creature(name, level=level, zone_name=zone)
+            if m is not None and f.get("rescale_kits"):
+                # a raid's waves are everyday creatures fought at your level: their kits follow (creature_manager)
+                d = creature_manager.creatures.get(name, {}) if hasattr(creature_manager, "creatures") else {}
+                if not d.get("kit_level") and d.get("level_range"):
+                    from world.creature_manager import rescale_kit
+                    rescale_kit(m, sum(d["level_range"]) / 2.0)
             if m is not None:
                 m.location_type = "open"
                 out.append(m)

@@ -493,6 +493,10 @@ class CreatureManager:
         
         # Create Monster using template + ability kit
         monster = Monster(creature_name, template_name, level, kit=ability_kit)
+        # A KIT WRITTEN FOR ONE LEVEL, FOUGHT AT ANY (the town's raid leaders, world/town/raids.py): "kit_level" says
+        # what level its amounts were written for, and they follow the authored curve up or down to this one
+        if creature_def.get("kit_level"):
+            rescale_kit(monster, creature_def["kit_level"])
         monster._heroic = is_heroic          # elite on top of its own row (world/difficulty.factor)
         # a timewalking run keeps the dungeon's own level, with a bump (world/timewalking.MONSTER_BUMP)
         try:
@@ -663,3 +667,30 @@ class CreatureManager:
         if zone_name not in self.encounters:
             return []
         return list(self.encounters[zone_name].get("caves", {}).keys())
+
+
+#: median authored kit damage by level, read off the kits (entities/monster.py, the note on kit_mult)
+AUTHORED = [(1, 12), (2, 14), (20, 36), (42, 124), (52, 205), (60, 260)]
+
+
+def authored(level):
+    """What a kit written for this level hits for, on the median."""
+    lv = float(level)
+    if lv <= AUTHORED[0][0]:
+        return float(AUTHORED[0][1])
+    for (a, va), (b, vb) in zip(AUTHORED, AUTHORED[1:]):
+        if lv <= b:
+            return va + (vb - va) * (lv - a) / (b - a)
+    return float(AUTHORED[-1][1])
+
+
+def rescale_kit(monster, written_for):
+    """Move a kit's damage, heals and dots from the level it was written for to the monster's own level. Buffs and
+    debuffs carry percentages and stat changes, and are left alone."""
+    ratio = authored(getattr(monster, "level", written_for)) / authored(written_for)
+    if abs(ratio - 1.0) < 1e-6:
+        return monster
+    for ab in getattr(monster, "abilities", []) or []:
+        if getattr(ab, "kind", "damage") in ("damage", "heal", "dot") and isinstance(ab.amount, (int, float)):
+            ab.amount = max(1, int(round(ab.amount * ratio)))
+    return monster

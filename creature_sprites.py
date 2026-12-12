@@ -37,6 +37,8 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 #: gave one fewer syndicate rogue, boar and skeleton archer than asked, and one extra felhound
 #: and two extra spore caps. Asking for a count does not get you that count.
 SHEETS = {
+    # ---- the town's raid leaders (claude/town_raid_leaders_rl1_prompt.md, RL1, Kyle's art 12 Dec 2026)
+    'town_rl1': ['rl_mara_coldhand', 'rl_old_dace_fennick', 'rl_tuskmother_grukka', 'rl_bristlechief_oggar', 'rl_old_greyjaw', 'rl_hollowmother', 'rl_skraeva_stormshriek', 'rl_widow_kessra', 'rl_gorvul', 'rl_mother_mogga', 'rl_glurrga', 'rl_tide_mother_sshalva', 'rl_ssarvok_riptide', 'rl_kolrah_sunscorch', 'rl_hagga_dustmane', 'rl_old_hoarmaw', 'rl_rime_king', 'rl_horned_vessir', 'rl_lady_of_thorns', 'rl_grubnash', 'rl_maw_of_stone', 'rl_raggah_one_ear', 'rl_packmaster', 'rl_stitched_captain'],
     # ---- the Searing Gorge's cave bosses and the slag crawler (claude/ek_zones_art_prompts.md, SG1, 8 Dec 2026)
     'gorge_sg1': ['sg_chainmistress', 'sg_overseer_maltorius', 'sg_lathoric', 'sg_emberwyrm', 'sg_obsidion',
                   'sg_slag_crawler'],
@@ -345,6 +347,31 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
+    # THE TOWN'S RAID LEADERS (tools/build_town_raid_leaders.py, Kyle's RL1)
+    (r"^mara\ coldhand$", "rl_mara_coldhand"),
+    (r"^old\ dace\ fennick$", "rl_old_dace_fennick"),
+    (r"^tuskmother\ grukka$", "rl_tuskmother_grukka"),
+    (r"^bristlechief\ oggar$", "rl_bristlechief_oggar"),
+    (r"^old\ greyjaw$", "rl_old_greyjaw"),
+    (r"^hollowmother$", "rl_hollowmother"),
+    (r"^skraeva\ stormshriek$", "rl_skraeva_stormshriek"),
+    (r"^widow\ kessra$", "rl_widow_kessra"),
+    (r"^gorvul\ the\ gate\-breaker$", "rl_gorvul"),
+    (r"^mother\ mogga$", "rl_mother_mogga"),
+    (r"^glurrga\ the\ deep$", "rl_glurrga"),
+    (r"^tide\-mother\ sshalva$", "rl_tide_mother_sshalva"),
+    (r"^ssarvok\ riptide$", "rl_ssarvok_riptide"),
+    (r"^kolrah\ sunscorch$", "rl_kolrah_sunscorch"),
+    (r"^hagga\ dustmane$", "rl_hagga_dustmane"),
+    (r"^old\ hoarmaw$", "rl_old_hoarmaw"),
+    (r"^the\ rime\ king$", "rl_rime_king"),
+    (r"^horned\ vessir$", "rl_horned_vessir"),
+    (r"^the\ lady\ of\ thorns$", "rl_lady_of_thorns"),
+    (r"^grubnash\ the\ deepdigger$", "rl_grubnash"),
+    (r"^maw\-of\-stone$", "rl_maw_of_stone"),
+    (r"^raggah\ one\-ear$", "rl_raggah_one_ear"),
+    (r"^the\ packmaster$", "rl_packmaster"),
+    (r"^the\ stitched\ captain$", "rl_stitched_captain"),
     (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),
     # MULGORE, THE WEST (tools/build_west_mulgore_creatures.py; Act 6). Two bosses of Kyle's own (WM3, WM4); the harpies,
     # the Paid and Gazzik's crew wear sprites we already have (reuse first)

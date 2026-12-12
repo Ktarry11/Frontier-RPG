@@ -1035,6 +1035,13 @@ _set("town_tb1_night", 4, 3, "assets/buildings", """
     tb_waystone_night tb_unmapped_gate_night tb_workshop_night tb_mailbox_night
     tb_town_board_night tb_scaffold_small_night tb_scaffold_large_night tb_cleared_marker_night""")
 
+#: the town's raid leaders (claude/town_raid_leaders_rl1_prompt.md): two for each of twelve kinds of raider
+_set("town_rl1", 6, 4, "assets/creatures", """
+    rl_mara_coldhand rl_old_dace_fennick rl_tuskmother_grukka rl_bristlechief_oggar rl_old_greyjaw rl_hollowmother
+    rl_skraeva_stormshriek rl_widow_kessra rl_gorvul rl_mother_mogga rl_glurrga rl_tide_mother_sshalva
+    rl_ssarvok_riptide rl_kolrah_sunscorch rl_hagga_dustmane rl_old_hoarmaw rl_rime_king rl_horned_vessir
+    rl_lady_of_thorns rl_grubnash rl_maw_of_stone rl_raggah_one_ear rl_packmaster rl_stitched_captain""")
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
