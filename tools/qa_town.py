@@ -1135,8 +1135,8 @@ def _five_town():
     for rid in who:
         w = words.get(rid) or {}
         f = w.get("five") or {}
-        if len(f.get("home") or []) != 3 or not f.get("sworn_home"):
-            bad.append(f"{rid} hasn't got three special home lines and a special Sworn line")
+        if len(f.get("home") or []) < 3 or not f.get("sworn_home"):
+            bad.append(f"{rid} hasn't got at least three special home lines and a special Sworn line")
         generic = json.dumps({k: v for k, v in w.items() if k != "five"}, ensure_ascii=False)
         if flirt.search(generic):
             bad.append(f"{rid}'s generic town lines flirt, so anybody's game would hear it")
