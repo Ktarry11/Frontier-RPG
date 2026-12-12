@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data" / "saves" / "town_cache"
-VERSION = 6
+VERSION = 7
 TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
@@ -146,7 +146,8 @@ def _texture(surface):
     if surface not in _TEX:
         _name, path, size, _c = SURFACES[surface]
         with Image.open(ROOT / path) as im:
-            _TEX[surface] = np.asarray(im.convert("RGB").resize((size, size), Image.LANCZOS), dtype=np.float32)
+            h = max(1, round(size * im.height / im.width))        # keep the picture's shape (RD1 cells are tall)
+            _TEX[surface] = np.asarray(im.convert("RGB").resize((size, h), Image.LANCZOS), dtype=np.float32)
     return _TEX[surface]
 
 

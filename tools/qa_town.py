@@ -393,6 +393,9 @@ def _roads():
         def count(self, g): return self.goods.get(g, 0)
     w = _W()
     b = Builder(t, on_change=lambda: None, wallet=w)
+    missing = [k for k in R.SURFACES if k not in R.available()]
+    if missing:
+        bad.append(f"road surfaces with no texture: {missing}")
     if min(len(R.brush(0, 0, n)) for n in R.BRUSHES) < 4 or R.BRUSHES[0] < 2:
         bad.append("a road brush can be one tile wide")
     line = R.stroke((-6, 0), (6, 0), 2)
