@@ -46,7 +46,7 @@ LOCAL_TABS = {"callboard_bloodhoof_approach": (("bounty", "Horn Bounties"),),
 BOUNTY_SHOWN = 4
 #: daily repeats where a tab differs from REPEATS
 #: a heroic or timewalking run can only be entered once a market day, so its daily can only be done once
-REPEATS_BY_TAB = {"bounty": 1, "guild": 1, "dungeon": 1, "timewalk": 1}
+REPEATS_BY_TAB = {"bounty": 1, "guild": 1, "dungeon": 1, "timewalk": 1, "envoy": 1}
 
 
 #: THE CRAFTERS' GUILD (Kyle, 7 Dec 2026: "crafting should be on par with raids", "we can have entire crafter paths for
@@ -67,6 +67,14 @@ WEEK_CAP = 75
 REP_PER_COMMENDATION = 75
 
 
+#: YOUR TOWN'S BOARD (world/town): it shows only the envoy's requests, ENVOY_SHOWN a day while a faction's envoy is in
+#: town (world/town/visitors.envoy_here), each once a day; they pay a little gold and the envoy's faction's standing,
+#: up to Revered (world/town/visitors.reward_envoy). data/quests/callboard_town.json.
+TOWN_BOARD = "callboard_town"
+TOWN_TABS = (("envoy", "Envoy Requests"),)
+ENVOY_SHOWN = 2
+
+
 def is_guild(npc_id):
     return isinstance(npc_id, str) and npc_id.startswith(GUILD_PREFIX)
 
@@ -75,6 +83,8 @@ def tabs_for(npc_id):
     """The tabs a board shows: the shared five, and its own. A guild desk shows only the guild's."""
     if is_guild(npc_id):
         return GUILD_TABS
+    if npc_id == TOWN_BOARD:
+        return TOWN_TABS
     return tuple(TABS) + tuple(LOCAL_TABS.get(npc_id, ()))
 
 
@@ -83,7 +93,10 @@ def posts_here(npc_id, quest):
     every other board everything but them."""
     if not is_board(npc_id) or npc_id == GIVER:
         return True
-    return (info(quest).get("tab") == "guild") == is_guild(npc_id)
+    tab = info(quest).get("tab")
+    if (tab == "envoy") != (npc_id == TOWN_BOARD):
+        return False            # the envoy's requests only on your town's board, and that board shows nothing else
+    return (tab == "guild") == is_guild(npc_id)
 
 
 def repeats(tab):
@@ -211,6 +224,15 @@ def today(on_day=None):
                                                                                 min(BOUNTY_SHOWN, len(bounties))))
     dungeon = [q["quest_id"] for q in _by("dungeon")]
     out.update(rng.sample(dungeon, min(DUNGEON_SHOWN, len(dungeon))))
+    # YOUR TOWN'S BOARD: the envoy's requests, only while an envoy's in town
+    try:
+        from world.town.visitors import envoy_here
+        if envoy_here(d * DAY_HOURS + 12.0) is not None:
+            asks = sorted(q["quest_id"] for q in _by("envoy"))
+            out.update(random.Random(zlib.crc32(f"envoy:{d}".encode("utf-8"))).sample(asks,
+                                                                                    min(ENVOY_SHOWN, len(asks))))
+    except Exception:                                   # noqa: BLE001 - a board must open whatever the town does
+        pass
     # TIMEWALKING: the day's two or three runs (world/timewalking.todays), the same ones every door offers
     try:
         from world.timewalking import todays
@@ -284,6 +306,9 @@ def on_turned_in(qm, quest, player):
         if mat is not None and hasattr(player, "add_material"):
             player.add_material(mat)
     c = pay_commendations(qm, int(cb.get("commendations", 0)), player, d)
+    if cb.get("tab") == "envoy":
+        from world.town.visitors import reward_envoy
+        reward_envoy(clock())
     return n or c
 
 

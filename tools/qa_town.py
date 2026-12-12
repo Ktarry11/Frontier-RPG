@@ -364,6 +364,7 @@ def findings():
     bad += _roads()
     bad += _townsfolk()
     bad += _trainers_and_recall()
+    bad += _envoy_requests()
     return bad
 
 
@@ -679,6 +680,78 @@ def _trainers_and_recall():
     town.reset_town()
     if TravelManager().town_recall_block_reason("Orgrimmar") is None:
         bad.append("the recall stone works with no town")
+    return bad
+
+
+def _envoy_requests():
+    """The envoy's requests on your town's board (world/callboard.py TOWN_BOARD, data/quests/callboard_town.json)."""
+    import re
+    from world import town, callboard as CB
+    from world.town import visitors as V, townsfolk as F
+    from world.town.economy import GOODS
+    from world.faction_manager import get_faction_manager
+    bad = []
+    asks = CB._by("envoy")
+    if len(asks) < CB.ENVOY_SHOWN + 2:
+        bad.append(f"only {len(asks)} envoy requests written")
+    for q in asks:
+        for o in q["objectives"]:
+            if o["type"] != "fetch" or o["target"].partition(":")[2] not in GOODS:
+                bad.append(f"{q['quest_id']} asks for something that isn't a town good: {o['target']}")
+        text = " ".join([q["title"], q["description"], q["accept_text"], q["turn_in_text"]])
+        if "\u2014" in text or " - " in text:
+            bad.append(f"{q['quest_id']} has a dash")
+        short = [x for x in re.split(r"(?<=[.!?\"])\s+", text) if x and len(x.strip('"').split()) <= 2]
+        if short:
+            bad.append(f"{q['quest_id']} has a one- or two-word sentence: {short[:2]}")
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())]
+        if hits:
+            bad.append(f"{q['quest_id']} uses embargoed words: {hits}")
+    fm = get_faction_manager()
+    fid = next(k for k, f in sorted(fm.factions.items()) if not f.secret and f.home_zone)
+    import world.town.rank as _RkM
+    real_rank, real_possible = _RkM.rank, V.envoys_possible
+    try:
+        _RkM.rank = lambda s=None: 4
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        V.envoys_possible = lambda: []
+        day = 7 * 3 + V.ENVOY_DAYS[0]
+        mine = {x["quest_id"] for x in asks}
+        if CB.today(day) & mine:
+            bad.append("envoy requests are up with no envoy in town")
+        V.envoys_possible = lambda: [fid]
+        up = CB.today(day) & mine
+        if len(up) != CB.ENVOY_SHOWN:
+            bad.append(f"an envoy's in town but the board shows {len(up)} requests")
+        q = next(x for x in asks)
+        from types import SimpleNamespace
+        quest = SimpleNamespace(callboard=q["callboard"], quest_id=q["quest_id"])
+        if not CB.posts_here(CB.TOWN_BOARD, quest) or CB.posts_here("callboard_orgrimmar", quest):
+            bad.append("envoy requests aren't on the town board alone")
+        other = SimpleNamespace(callboard={"tab": "zone"}, quest_id="x")
+        if CB.posts_here(CB.TOWN_BOARD, other):
+            bad.append("the town board shows the level 60 dailies")
+        if CB.tabs_for(CB.TOWN_BOARD) != CB.TOWN_TABS:
+            bad.append("the town board has the wrong tabs")
+        f = fm.get(fid)
+        before = f.standing
+        V.envoy_pay(day * 24 + 10, t)
+        got = V.reward_envoy(day * 24 + 30 + 24 * 5, t)        # handed in after they've gone home
+        if got is None or got[0] != fid or f.standing <= before + V.ENVOY_REP:
+            bad.append("an envoy's request didn't raise their faction's standing")
+        f.standing = before
+        if F.town_board(t) is not None:
+            bad.append("there's a town board with none built")
+        t.placed.append({"uid": t._next_uid, "item": "town_board", "x": 3, "y": 6, "rot": 0, "mirror": False})
+        t._next_uid += 1
+        b = F.town_board(t)
+        if b is None or b["npc_id"] != CB.TOWN_BOARD or not b.get("invisible"):
+            bad.append("the town board you built isn't a board you can read")
+    finally:
+        _RkM.rank, V.envoys_possible = real_rank, real_possible
+        town.reset_town()
     return bad
 
 

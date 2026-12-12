@@ -70,6 +70,8 @@ class TownState:
         self.folk_day = -1
         #: trainers the town has already been told about (world/town/trainers.py)
         self.trainers_told = []
+        #: the last faction whose envoy was in town (world/town/visitors.last_envoy)
+        self.envoy_last = None
         #: the last week an envoy was announced, and the last day their faction's standing was raised
         self.envoy_week = -1
         self.envoy_day = -1
@@ -132,7 +134,7 @@ class TownState:
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
                 "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
-                "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told)}
+                "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last}
 
     def load_dict(self, d):
         self.reset()
@@ -172,6 +174,7 @@ class TownState:
         self.folk_caller = dict(d["folk_caller"]) if d.get("folk_caller") else None
         self.folk_day = int(d.get("folk_day", -1))
         self.trainers_told = list(d.get("trainers_told") or [])
+        self.envoy_last = d.get("envoy_last")
 
 
 _TOWN = None

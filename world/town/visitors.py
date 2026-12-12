@@ -55,6 +55,8 @@ ENVOY_DAYS = (2, 3)
 ENVOY_SHELF = 8
 ENVOY_REP = 100
 ENVOY_CAP = "revered"
+#: standing an envoy's request pays on the town board (world/callboard.py), up to ENVOY_CAP
+ENVOY_QUEST_REP = 150
 SUPPLY_TYPES = ("meal", "food", "drink", "health_potion", "mana_potion", "elixir", "cure", "status_potion")
 
 _CACHE = {}
@@ -141,12 +143,36 @@ def envoy_greeting(faction_id):
             f"things about this place when I get back.")
 
 
+def last_envoy(clock, state=None):
+    """The envoy in town now, or the last one who was (so a request handed in after they've left still counts)."""
+    t = state or get_town()
+    return envoy_here(clock, t) or getattr(t, "envoy_last", None)
+
+
+def reward_envoy(clock, state=None):
+    """An envoy's request handed in on the town board: their faction's standing rises, up to Revered.
+    Returns (faction id, gained) or None."""
+    t = state or get_town()
+    fid = last_envoy(clock, t)
+    if fid is None:
+        return None
+    from world.faction_manager import get_faction_manager
+    fm = get_faction_manager()
+    f = fm.get(fid)
+    if f is None or f.at_least(ENVOY_CAP):
+        return fid, 0
+    gained, _up = fm.award(fid, ENVOY_QUEST_REP, reason="town envoy request")
+    return fid, gained
+
+
 def envoy_pay(clock, state=None):
     """Once a market day while an envoy's in town, their faction's standing rises a little, up to Revered.
     Returns (faction id, gained) or None."""
     t = state or get_town()
     fid = envoy_here(clock, t)
     day = int(float(clock) // 24)
+    if fid is not None:
+        t.envoy_last = fid
     if fid is None or getattr(t, "envoy_day", -1) == day:
         return None
     t.envoy_day = day
