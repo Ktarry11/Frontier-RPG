@@ -194,6 +194,15 @@ SHARED_HOARD = {
 }
 
 
+# RAIDS (world/raid.py; Kyle, 13 Dec 2026: "3 items a boss"): every raid boss drops three from its pool
+try:
+    _RAIDS = _json.loads((_Path(__file__).resolve().parent.parent / "data/raids/raids.json").read_text(encoding="utf-8"))
+    for _r in (_RAIDS.get("raids") or {}).values():
+        MULTI_DROP.update({b: 3 for b in (_r.get("bosses") or [])})
+except (OSError, ValueError):
+    pass
+
+
 def _hidden_multi_drop():
     """Bosses of the hidden zones drop more than one piece (world/hidden_zones.py, "multi_drop").
     Kyle, 14 Nov 2026: "I WANT to be rewarded for exploring." """
