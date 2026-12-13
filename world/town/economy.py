@@ -158,7 +158,7 @@ def is_building(item_id):
 def prop_fragments(item):
     """Charted Fragments to unlock a prop, by how big it's drawn. Once unlocked it's placed freely."""
     h = float(item.get("height", 1))
-    return 5 if h <= 1.5 else 10 if h <= 2.5 else 20 if h <= 4 else 30
+    return 5 if h <= 1.5 else 10 if h <= 2.5 else 20 if h <= 4 else 30 if h <= 7 else 50
 
 
 # ---------------------------------------------------------------------- clearing

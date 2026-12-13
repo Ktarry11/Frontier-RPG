@@ -2889,6 +2889,11 @@ def _sea_dungeon_sprites():
 
 #: the Unmapped's own creatures that aren't a world creature's look (world/unmapped)
 _UNMAPPED_SPRITES = {"Hollow Chest": "um_hollow_chest"}
+try:
+    from world.unmapped.originals import SPRITES as _UM_ORIGINALS
+    _UNMAPPED_SPRITES.update(_UM_ORIGINALS)        # the twenty originals and the Lost Light
+except Exception:                                  # noqa: BLE001
+    pass
 
 
 def _sprite_for(name, template=None):
