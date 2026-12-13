@@ -57,10 +57,14 @@ def load(rel):
 
 
 def all_recipes():
+    """{profession: {recipe_id: recipe}} for EVERY recipe file (world/crafting_sources.py). It used to read seven
+    professions only, so cooking, enchanting, jewelcrafting and runecrafting were never checked, and the settings and
+    kits jewelcrafting makes and uses showed up as dead ends and uncraftable (Kyle, 12 Dec 2026: "fix crafting
+    properly")."""
+    from world.crafting_sources import all_recipes as every
     out = {}
-    for prof, (path, nest) in RECIPE_SOURCES.items():
-        doc = load(path)
-        out[prof] = doc["recipes"] if nest is None else doc["professions"][nest]["recipes"]
+    for prof, rid, r in every():
+        out.setdefault(prof, {})[rid] = r
     return out
 
 
@@ -163,7 +167,8 @@ def main():
     for boss, defs in _load_boss_loot_tables().items():
         for d in defs:
             first = (d.get("name") or " ").split()[0]
-            if first in rarity_prefixes:
+            # a boss's own name on its loot is its name, not a prefix (The Masterwork's Masterwork Spanner)
+            if first in rarity_prefixes and first.lower() not in boss.lower():
                 fail("name-uses-loot-prefix", f"boss {boss}: {d['name']!r}")
 
     # ── 5. crafted gear must have an upgrade kit that matches its tier ────
@@ -208,7 +213,11 @@ def main():
     # with no recipe, no node and no drop, which made the Mageweave Upgrade
     # Kit uncraftable through an input that looked perfectly valid. This asks
     # the harder question: can a player ever actually hold one?
-    obtainable = set(produced)                      # crafted or smelted
+    # ONE ANSWER (world/crafting_sources.py): every source the game hands a material out from, hidden places
+    # included, worked through every recipe. This check used to keep its own list and missed creature parts, the
+    # sea, Mulgore, eggs and gem drops, so it reported 563 recipes broken that weren't.
+    from world.crafting_sources import obtainable as _every_source
+    obtainable = set(produced) | set(_every_source(True))
     for zone in load("data/gathering/node_pools.json")["zones"].values():
         obtainable |= set(zone.get("table", {}))    # gathered from a node
     for v in load("data/npcs/vendors.json")["vendors"]:

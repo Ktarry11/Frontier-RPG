@@ -384,7 +384,21 @@ def findings():
     bad += _gem_patterns()
     bad += _hidden_looks()
     bad += _staged_below_cap()
+    bad += _recipe_routes()
     return bad
+
+
+def _recipe_routes():
+    """Every recipe has a way to a player: a trainer, a shelf, a drop pool, a quest or a heroic boss (tools/qa_recipe_sources.py,
+    which wasn't part of any gate, so a pattern nothing teaches could slip in unseen). Kyle, 12 Dec 2026: "fix crafting
+    properly"."""
+    import subprocess
+    env = dict(os.environ, PYTHONPATH=str(ROOT), SDL_VIDEODRIVER="dummy")
+    out = subprocess.run([sys.executable, str(ROOT / "tools/qa_recipe_sources.py")], cwd=ROOT, env=env,
+                         capture_output=True, text=True, timeout=600)
+    if "PASS - every recipe has a route to a player" in out.stdout:
+        return []
+    return [ln.strip() for ln in out.stdout.splitlines() if ln.strip().startswith("- ")][:10] or ["recipe routes: QA failed"]
 
 
 def _staged_below_cap():
