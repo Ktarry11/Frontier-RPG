@@ -237,6 +237,11 @@ def _send_prize(game, p, wallet=None, mail=None, at=None):
         parcel = _parcel(goods)
         title = PRIZE_TITLES.get(game, "the festival")
         body = PRIZE_NOTES.get((game, p)) or PRIZE_NOTES[(game, 1)]
+        from world.town import prizes as _trophies
+        tid = _trophies.prize_for(game, p)
+        if tid:
+            body += (f" There's a {_trophies.PRIZES[tid][0]} for the town in here too, and it's under Trophies in build "
+                     f"mode whenever you want to put it up.")
         mail.deliver(Letter("Your settlers", f"Your prize from {title}", body=body, copper=per_level * level,
                             goods=parcel, kind="parcel", sent_at=now() if at is None else at))
         return True

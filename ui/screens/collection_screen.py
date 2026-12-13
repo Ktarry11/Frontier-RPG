@@ -185,6 +185,9 @@ class CollectionScreen(BaseScreen):
             from world import collection as C
             gives.append("you'd be " + C.titled_name(self.state_manager.player.name, None).strip() +
                          (" " if a["title"].startswith("the ") else ", ") + a["title"])
+        m = A.mount_of(a["id"])
+        if m is not None:
+            gives.append(f"the {m['effect']['mount_name']}")
         reward = (" Reward: " + " and ".join(gives) + ".") if gives else ""
         if A.done(a["id"]):
             import time as _t

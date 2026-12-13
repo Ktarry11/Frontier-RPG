@@ -39,6 +39,8 @@ def plan(clock, state=None):
     if eid is None or getattr(t, "event_day", -1) == day:
         return None
     t.event_day = day
+    if eid not in (getattr(t, "events_seen", None) or []):
+        t.events_seen = list(getattr(t, "events_seen", None) or []) + [eid]      # festival decor (world/town/prizes)
     f = t.festival
     if f and f.get("rank") and f.get("day") in (None, day):
         return None
