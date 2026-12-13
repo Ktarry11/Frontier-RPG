@@ -35,7 +35,7 @@ CACHE = ROOT / "data" / "saves" / "town_cache"
 ZONE_PREFIX = "Frontier Claim: inside "
 #: pixels per tile in the baked room picture (it's drawn at the game's tile size, so this is detail, not scale)
 PX = 64
-VERSION = 3
+VERSION = 5
 
 #: which buildings have an inside
 ENTERABLE = {"home", "house", "cabin", "manor", "inn", "first_tent",
@@ -44,10 +44,10 @@ ENTERABLE = {"home", "house", "cabin", "manor", "inn", "first_tent",
              "town_hall", "barracks", "bathhouse", "shrine", "schoolhouse", "healer_house", "warehouse", "strongroom",
              "um_hall", "seam_tower"}
 #: (floor tiles wide, floor tiles deep): bigger building, bigger room
-SIZE_OF = {"first_tent": (7, 5), "cabin": (9, 6), "house": (13, 8), "manor": (22, 14), "inn": (18, 12),
+SIZE_OF = {"first_tent": (7, 5), "cabin": (9, 6), "house": (12, 8), "manor": (22, 14), "inn": (18, 12),
            "town_hall": (20, 13), "barracks": (16, 10), "warehouse": (16, 10), "bathhouse": (14, 10),
            "strongroom": (10, 7), "shrine": (10, 8), "um_hall": (16, 11), "seam_tower": (10, 9),
-           "enchanter_tower": (10, 9), "schoolhouse": (13, 9), "healer_house": (12, 9)}
+           "schoolhouse": (13, 9), "healer_house": (12, 9)}
 HOME_SIZES = {1: (9, 6), 2: (12, 8), 3: (14, 9), 4: (17, 11)}
 HALL_SIZE = (12, 9)
 
@@ -506,100 +506,288 @@ def furniture(rec, state=None, floor=0):
     return fixed + layout(rec, floor)
 
 
-def layout(rec, floor=0):
-    """The furniture a room comes with, by its trade (or its style, for a settler's home)."""
+# Each room's furniture is set out by hand, tile by tile (Kyle: "Put a bit more creative effort into pre-made
+# layouts"). A piece is (prop, x, y) in floor tiles from the room's top-left, at its bottom-centre, and a wall is
+# ("WALL", x1, y1, x2, y2), a straight run with any gaps written as separate runs. "S_" pieces take the building's own
+# style (IP6) where it has one, and plain furniture otherwise (_STYLE_PLAIN). tools/qa_town.py checks that every piece
+# stands on the floor without overlapping another, and that the door and the stairs can still be walked to.
+_STYLE_PLAIN = {"bed": "ip_bed_double", "table": "ip_table_round", "chair": "ip_chair", "wardrobe": "ip_wardrobe",
+                "hearth": "ip_fireplace", "rug": "ip_rug_long"}
+L = {}
+
+# THE INN (18 x 12; the door is x 8 to 9 on the bottom row, the stairs stand at the back right): a long bar down the
+# left with its back bar and kegs, the cellar steps behind it; the great hearth in the middle of the back wall with two
+# armchairs and a pelt rug in front of it; the innkeeper's desk at the foot of the stairs; tables with stools in the
+# middle of the floor; the bard's corner bottom left; cards and a booth on the right; trophies on the walls.
+L["inn"] = [
+    ("ip_back_bar", 2, 1), ("ip_keg_rack", 5, 1), ("ip_tap", 7, 1), ("ip_boar_head", 0, 0),
+    ("ip_stairs_down", 1, 2),
+    ("ip_bar_left", 1, 4), ("ip_bar_mid", 3, 4), ("ip_bar_mid", 6, 4), ("ip_bar_right", 9, 4),
+    ("ip_bar_stool", 1, 5), ("ip_bar_stool", 3, 5), ("ip_bar_stool", 5, 5), ("ip_bar_stool", 7, 5),
+    ("ip_spittoon", 10, 4),
+    ("ip_great_hearth", 12, 2), ("ip_antlers", 15, 0), ("ip_armchair", 10, 5), ("ip_pelt_rug", 12, 5),
+    ("ip_armchair", 14, 5), ("ip_footstool", 12, 4),
+    ("ip_inn_desk", 17, 6), ("ip_candelabra", 13, 7),
+    ("ip_tavern_table", 4, 8), ("ip_bar_stool", 2, 8), ("ip_bar_stool", 5, 8),
+    ("ip_tavern_table", 11, 8), ("ip_bar_stool", 9, 8), ("ip_bar_stool", 12, 8),
+    ("ip_bard_stage", 2, 11), ("ip_lute_stand", 1, 10), ("ip_bar_stool", 3, 10), ("ip_candelabra", 0, 11),
+    ("ip_dice_barrel", 6, 10), ("ip_coat_rack", 7, 11), ("ip_notice_board", 11, 11),
+    ("ip_card_table", 15, 9), ("ip_bar_stool", 13, 9), ("ip_booth", 16, 11), ("ip_plant", 14, 11),
+]
+# UPSTAIRS AT THE INN: a landing along the back, then six guest rooms walled off from each other, three on each side of
+# a corridor, each with its bed, a washstand and a trunk or a lamp; the corridor has a rug and a plant at its end.
+L["inn/2"] = [
+    ("WALL", 0, 4, 5, 4), ("WALL", 8, 4, 13, 4),
+    ("WALL", 5, 5, 5, 5), ("WALL", 5, 7, 5, 9), ("WALL", 5, 11, 5, 11),
+    ("WALL", 8, 5, 8, 5), ("WALL", 8, 7, 8, 9), ("WALL", 8, 11, 8, 11),
+    ("WALL", 0, 8, 4, 8), ("WALL", 9, 8, 13, 8), ("WALL", 13, 5, 13, 11),
+    ("ip_bench", 3, 1), ("ip_plant", 7, 1), ("ip_painting", 10, 1), ("ip_sconce_stand", 12, 2),
+    ("ip_guest_bed", 1, 6), ("ip_guest_wash", 3, 6), ("ip_trunk", 1, 7),
+    ("ip_guest_bed", 1, 10), ("ip_guest_wash", 3, 10), ("ip_sconce_stand", 4, 11),
+    ("ip_guest_bed", 12, 6), ("ip_guest_wash", 10, 7), ("ip_chest_small", 9, 5),
+    ("ip_guest_bed", 12, 10), ("ip_guest_wash", 10, 11), ("ip_chest_small", 9, 9),
+    ("ip_rug_long", 6, 8), ("ip_plant", 7, 11),
+    ("ip_guest_bed", 15, 7), ("ip_guest_wash", 17, 7), ("ip_trunk", 15, 9), ("ip_crystal_lamp", 17, 10),
+    ("ip_guest_bed", 15, 11),
+]
+
+# THE TOWN HALL (20 x 13): a council table under the tapestries, the town's ledger and its trophy cabinet, benches for
+# the public in rows facing the front, and a clerk's desk by the door.
+L["town_hall"] = [
+    ("ip_tapestry", 4, 1), ("ip_statue", 9, 1), ("ip_statue", 11, 1), ("ip_tapestry", 15, 1),
+    ("ip_candelabra", 1, 1), ("ip_candelabra", 13, 1),
+    ("ip_map_table", 10, 4), ("ip_chair", 8, 4), ("ip_chair", 12, 4), ("ip_rug_long", 10, 5),
+    ("ip_ledger", 2, 4), ("ip_trophy_cabinet", 4, 4), ("ip_globe", 15, 4),
+    ("ip_bench", 4, 7), ("ip_bench", 8, 7), ("ip_bench", 12, 7), ("ip_bench", 16, 7),
+    ("ip_bench", 4, 9), ("ip_bench", 8, 9), ("ip_bench", 12, 9), ("ip_bench", 16, 9),
+    ("ip_desk", 14, 12), ("ip_chair", 16, 12), ("ip_plant", 1, 12), ("ip_plant", 6, 12),
+]
+L["town_hall/2"] = [
+    ("ip_bookcase", 1, 1), ("ip_bookcase", 3, 1), ("ip_bookcase", 5, 1), ("ip_globe", 7, 1),
+    ("ip_desk", 10, 3), ("ip_chair", 10, 4), ("ip_armchair", 3, 6), ("ip_tea_table", 5, 6), ("ip_armchair", 7, 6),
+    ("ip_rug_round", 5, 7), ("ip_chess_table", 13, 8), ("ip_reading_nook", 17, 9), ("ip_painting", 13, 1),
+    ("ip_plant", 1, 11), ("ip_music_box", 9, 10), ("ip_vase", 15, 11),
+]
+
+# A SETTLER'S HOME, by size. Cottage (9 x 6, door x 3 to 4): one room with the bed in the corner, the hearth on the back
+# wall, a table by the hearth and a rug by the bed.
+L["home/1"] = [
+    ("S_bed", 1, 2), ("ip_nightstand", 2, 1), ("S_hearth", 4, 1), ("S_wardrobe", 7, 1), ("ip_chest_small", 8, 2),
+    ("S_table", 6, 3), ("S_chair", 7, 3), ("S_chair", 4, 3), ("S_rug", 1, 4), ("ip_candelabra", 0, 5),
+    ("ip_plant", 8, 5),
+]
+# Family house (12 x 8, door x 5 to 6): a sitting room round the hearth, the bed and washstand on the left, the kitchen
+# and its table on the right.
+L["home/2"] = [
+    ("S_bed", 1, 2), ("ip_nightstand", 2, 2), ("ip_washstand", 3, 1), ("S_hearth", 6, 1), ("S_wardrobe", 10, 1),
+    ("ip_drawers", 11, 2),
+    ("ip_armchair", 4, 4), ("S_rug", 6, 4), ("ip_armchair", 8, 4), ("ip_footstool", 6, 3),
+    ("ip_dresser", 11, 5), ("S_table", 9, 6), ("S_chair", 8, 6), ("S_chair", 10, 6),
+    ("ip_chest", 1, 5), ("ip_plant", 1, 7), ("ip_candelabra", 11, 7), ("ip_coat_rack", 3, 7),
+]
+# Two-storey house (14 x 9, door x 6 to 7, stairs at the back right): downstairs is the kitchen and the parlour, split by
+# a short wall; upstairs is two bedrooms either side of a wall.
+L["home/3"] = [
+    ("WALL", 5, 0, 5, 3),
+    ("ip_pantry", 1, 1), ("ip_cook_hearth", 4, 1), ("ip_table_kitchen", 2, 4), ("ip_stool", 0, 4), ("ip_stool", 3, 5),
+    ("ip_barrel_stack", 1, 7),
+    ("S_hearth", 8, 1), ("ip_armchair", 7, 4), ("S_rug", 9, 4), ("ip_settee", 10, 6), ("ip_tea_table", 9, 5),
+    ("ip_bookcase", 13, 6), ("ip_plant", 13, 8), ("ip_coat_rack", 4, 8), ("ip_candelabra", 9, 8),
+]
+L["home/3/2"] = [
+    ("WALL", 6, 0, 6, 4), ("WALL", 6, 7, 6, 8),
+    ("S_bed", 2, 2), ("ip_nightstand", 4, 1), ("S_wardrobe", 1, 5), ("S_rug", 3, 5), ("ip_washstand", 4, 7),
+    ("ip_chest", 1, 8),
+    ("ip_bed_single", 8, 2), ("ip_bed_single", 10, 2), ("S_rug", 9, 5), ("ip_chest_small", 8, 7),
+    ("ip_drawers", 13, 6), ("ip_plant", 12, 8),
+]
+# Large house (17 x 11, door x 7 to 8, stairs at the back right): a front hall with the kitchen walled off on the left
+# and a dining room on the right; upstairs a main bedroom with a bath, and the children's room with bunks.
+L["home/4"] = [
+    ("WALL", 5, 0, 5, 3), ("WALL", 5, 6, 5, 10), ("WALL", 11, 6, 11, 10),
+    ("ip_pantry", 1, 1), ("ip_cook_hearth", 4, 1), ("ip_table_kitchen", 2, 5), ("ip_stool", 0, 5),
+    ("ip_dresser", 1, 8), ("ip_barrel_stack", 3, 10),
+    ("S_hearth", 8, 1), ("ip_armchair", 7, 4), ("ip_armchair", 10, 4), ("S_rug", 8, 4), ("ip_painting", 11, 1),
+    ("ip_coat_rack", 6, 10), ("ip_plant", 10, 10),
+    ("S_table", 14, 7), ("S_chair", 13, 7), ("S_chair", 15, 7), ("ip_dresser", 16, 10), ("ip_candelabra", 12, 10),
+]
+L["home/4/2"] = [
+    ("WALL", 8, 0, 8, 4), ("WALL", 8, 7, 8, 10),
+    ("S_bed", 2, 2), ("ip_nightstand", 4, 1), ("S_wardrobe", 6, 1), ("S_rug", 3, 5), ("ip_bathtub", 2, 8),
+    ("ip_washstand", 5, 8), ("ip_drawers", 7, 10),
+    ("ip_bed_bunk", 11, 2), ("ip_bed_single", 14, 7), ("S_rug", 11, 6), ("ip_chest", 10, 10), ("ip_pet_basket", 16, 10),
+]
+L["first_tent"] = [("ip_bed_fur", 1, 2), ("ip_chest_small", 3, 1), ("ip_brazier", 5, 2), ("ip_rug_round", 3, 4)]
+
+# THE STRONGROOM (10 x 7): the vault in the back wall behind a teller's counter, chests and strongboxes either side.
+L["strongroom"] = [
+    ("ip_vault_door", 5, 2), ("ip_deposit_chest", 1, 1), ("ip_strongbox", 8, 1), ("ip_bank_chest", 8, 3),
+    ("ip_teller", 3, 4), ("ip_teller", 6, 4), ("ip_gold_table", 1, 4), ("ip_ledger", 8, 5), ("ip_candelabra", 0, 6),
+]
+# THE SHRINE (10 x 8): the statue between candles, flowers either side, a bench to sit with your thoughts.
+L["shrine"] = [
+    ("ip_statue", 5, 1), ("ip_candelabra", 3, 1), ("ip_candelabra", 7, 1), ("ip_vase", 1, 2), ("ip_vase", 9, 2),
+    ("ip_rug_round", 5, 3), ("ip_bench", 3, 5), ("ip_bench", 7, 5), ("ip_sconce_stand", 0, 7), ("ip_plant", 9, 7),
+]
+# THE HEALER'S HOUSE (12 x 9): two cots behind a screen of herbs, the healer's cabinet and counter, a bath for fevers.
+L["healer_house"] = [
+    ("WALL", 4, 0, 4, 5),
+    ("ip_cot", 1, 2), ("ip_cot", 1, 5), ("ip_nightstand", 3, 1),
+    ("ip_healer_cabinet", 6, 1), ("ip_herb_rack", 8, 1), ("ip_potion_shelf", 10, 1),
+    ("ip_apothecary", 8, 4), ("ip_chair", 10, 4), ("ip_bathtub", 2, 8), ("ip_washstand", 11, 7),
+    ("ip_bench", 8, 8), ("ip_plant", 11, 8),
+]
+L["schoolhouse"] = [
+    ("ip_bookcase", 1, 1), ("ip_globe", 3, 1), ("ip_desk", 6, 2), ("ip_chair", 8, 2), ("ip_map_table", 10, 1),
+    ("ip_school_desk", 3, 5), ("ip_school_desk", 5, 5), ("ip_school_desk", 7, 5), ("ip_school_desk", 9, 5),
+    ("ip_school_desk", 3, 7), ("ip_school_desk", 5, 7), ("ip_school_desk", 9, 7),
+    ("ip_coat_rack", 12, 8), ("ip_plant", 0, 8), ("ip_rug_round", 11, 4),
+]
+L["barracks"] = [
+    ("ip_weapon_rack", 2, 1), ("ip_armour_stand", 4, 1), ("ip_shield_wall", 6, 1), ("ip_armour_stand", 8, 1),
+    ("ip_weapon_rack", 10, 1), ("ip_arrow_barrel", 12, 1), ("ip_grindstone", 14, 1),
+    ("ip_bed_bunk", 1, 5), ("ip_bed_bunk", 1, 9), ("ip_trunk", 4, 6), ("ip_trunk", 4, 9),
+    ("ip_bed_bunk", 14, 5), ("ip_bed_bunk", 14, 9), ("ip_trunk", 12, 6), ("ip_trunk", 12, 9),
+    ("ip_trestle", 8, 6), ("ip_bench", 8, 7), ("ip_card_table", 11, 8), ("ip_brazier", 5, 9),
+]
+L["warehouse"] = [
+    ("ip_goods_shelf", 1, 1), ("ip_goods_shelf", 4, 1), ("ip_barrel_stack", 7, 1), ("ip_crates", 9, 1),
+    ("ip_crates_sacks", 11, 1), ("ip_grain_sacks", 14, 1),
+    ("ip_crates", 1, 5), ("ip_crates", 3, 5), ("ip_barrel_stack", 1, 8), ("ip_crates_sacks", 4, 8),
+    ("ip_ore_cart", 10, 5), ("ip_grain_sacks", 13, 5), ("ip_barrel_stack", 14, 8), ("ip_crates", 12, 9),
+    ("ip_ledger", 10, 9), ("ip_lantern_post", 5, 9),
+]
+L["bathhouse"] = [
+    ("WALL", 5, 0, 5, 3), ("WALL", 9, 0, 9, 3),
+    ("ip_bathtub", 2, 2), ("ip_bathtub", 7, 2), ("ip_bathtub", 12, 2),
+    ("ip_washstand", 3, 5), ("ip_brazier", 7, 5), ("ip_washstand", 11, 5),
+    ("ip_bench", 3, 8), ("ip_bench", 11, 8), ("ip_plant", 0, 9), ("ip_plant", 13, 9), ("ip_rug_long", 7, 8),
+]
+for _k in ("um_hall", "seam_tower"):
+    L[_k] = [("ip_shard_case", 2, 1), ("ip_enchant_crystal", 5, 1), ("ip_crystal_lamp", 8, 1),
+             ("ip_map_table", 5, 4), ("ip_chair", 3, 4), ("ip_chair", 7, 4), ("ip_rug_round", 5, 6),
+             ("ip_bookcase", 1, 6), ("ip_globe", 9, 6), ("ip_shard_case", 8, 8)]
+# THE CRAFTING HALLS (12 x 9, door x 5 to 6): the trade's two main stations against the back wall, its third and fourth
+# along the sides, a worker's stool and storage, and the trade's own clutter.
+_HALL = {
+    "smithy": ["ip_forge", "ip_anvil", "ip_smelter", "ip_grindstone", "ip_weapon_rack", "ip_ore_cart"],
+    "alchemist_lab": ["ip_alchemy_table", "ip_cauldron", "ip_potion_shelf", "ip_herb_press", "ip_herb_rack",
+                      "ip_jar_shelf"],
+    "tailor_loft": ["ip_loom", "ip_spinning_wheel", "ip_cloth_bolts", "ip_sewing_table", "ip_tailor_dummy",
+                    "ip_chest"],
+    "tannery": ["ip_tanning_frame", "ip_leather_bench", "ip_pelt_rack", "ip_skinning_table", "ip_pelt_rug",
+                "ip_barrel_stack"],
+    "carpenter": ["ip_carpenter_bench", "ip_lathe", "ip_woodpile", "ip_grindstone", "ip_crates", "ip_chair"],
+    "engineer_shop": ["ip_engineer_bench", "ip_contraption", "ip_ore_cart", "ip_grindstone", "ip_crates",
+                      "ip_crystal_lamp"],
+    "jeweller": ["ip_jeweller_bench", "ip_gem_display", "ip_display_case", "ip_grindstone", "ip_strongbox",
+                 "ip_crystal_lamp"],
+    "enchanter_tower": ["ip_enchant_table", "ip_enchant_crystal", "ip_bookcase", "ip_book_stall", "ip_crystal_lamp",
+                        "ip_shard_case"],
+    "rune_yard": ["ip_rune_altar", "ip_rune_stones", "ip_crates", "ip_grindstone", "ip_brazier", "ip_chest"],
+    "cookhouse": ["ip_cook_range", "ip_cook_hearth", "ip_pantry", "ip_butcher_block", "ip_table_kitchen",
+                  "ip_spice_table"],
+    "bakery": ["ip_cook_hearth", "ip_cook_range", "ip_pantry", "ip_grain_sacks", "ip_table_kitchen",
+               "ip_goods_barrel"],
+    "brewery": ["ip_keg_rack", "ip_back_bar", "ip_barrel_stack", "ip_tap", "ip_grain_sacks", "ip_dice_barrel"],
+    "smokehouse": ["ip_smoke_rack", "ip_butcher_block", "ip_fishing_gear", "ip_barrel_stack", "ip_mounted_fish",
+                   "ip_goods_barrel"],
+    "hunting_lodge": ["ip_pelt_rack", "ip_skinning_table", "ip_arrow_barrel", "ip_weapon_rack", "ip_pelt_rug",
+                      "ip_antlers"],
+    "workshop": ["ip_carpenter_bench", "ip_grindstone", "ip_woodpile", "ip_crates", "ip_engineer_bench",
+                 "ip_chest"],
+}
+for _k, (_a, _b, _c, _d, _e, _f) in _HALL.items():
+    L[_k] = [(_a, 3, 1), (_b, 8, 1), ("ip_barrel_stack", 11, 1), ("ip_jar_shelf", 5, 0) if _a != "ip_jar_shelf"
+             else ("ip_sconce_stand", 5, 0), ("ip_crates", 1, 3), ("ip_goods_barrel", 11, 3),
+             (_c, 1, 5), ("ip_stool", 4, 4), ("ip_stool", 7, 4), (_d, 10, 5), ("ip_rug_round", 6, 5),
+             (_e, 2, 8), ("ip_plant", 4, 8), ("ip_lantern_post", 8, 8), (_f, 10, 8),
+             ("ip_chest_small", 0, 8), ("ip_candelabra", 11, 7)]
+LAYOUTS = L
+
+
+def _layout_key(rec, floor):
     from world.town.catalog import kind_of, get as item
-    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
     k = kind_of(rec["item"])
+    if k == "home":
+        k = f"home/{int((item(rec['item']) or {}).get('size', 1))}"
+    elif k in ("house",):
+        k = "home/2"
+    elif k == "cabin":
+        k = "home/1"
+    return k + (f"/{floor + 1}" if floor else "")
+
+
+def layout(rec, floor=0):
+    """The furniture a room comes with, by its trade (or its style, for a settler's home). Walls are left out
+    (layout_walls)."""
+    from world.town.catalog import get as item
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
     style = STYLE_WALLS.get((item(rec["item"]) or {}).get("style") or "timber", "timber")
-    if floor:
-        pieces = UPSTAIRS.get(k, UPSTAIRS_HOME)
-    else:
-        pieces = LAYOUTS.get(k) or HOME_LAYOUT
     out = []
-    for i, (pid, fx, fy) in enumerate(pieces):
-        if pid.startswith("ip_STYLE_"):
-            pid = (f"ip_{style}_" + pid[len("ip_STYLE_"):]) if style in _STYLE_NAMES else \
-                {"bed": "ip_bed_double", "table": "ip_table_round", "chair": "ip_chair", "wardrobe": "ip_wardrobe",
-                 "hearth": "ip_fireplace", "rug": "ip_rug_round"}[pid[len("ip_STYLE_"):]]
-        x = x0 + int(round(fx * (fw - 1)))
-        y = y0 + int(round(fy * (fh - 1)))
-        out.append({"id": i + 1, "prop": pid, "x": x, "y": y})
+    for i, e in enumerate(LAYOUTS.get(_layout_key(rec, floor), [])):
+        if e[0] == "WALL":
+            continue
+        pid, x, y = e
+        if pid.startswith("S_"):
+            part = pid[2:]
+            pid = f"ip_{style}_{part}" if style in _STYLE_NAMES else _STYLE_PLAIN[part]
+        out.append({"id": i + 1, "prop": pid, "x": x0 + x, "y": y0 + y})
     return out
 
 
-#: (prop, share across the floor 0..1, share down it 0..1), bottom-centre of each piece; the back row sits at 0.1
-HOME_LAYOUT = [("ip_STYLE_hearth", 0.5, 0.12), ("ip_STYLE_bed", 0.15, 0.3), ("ip_STYLE_wardrobe", 0.88, 0.12),
-               ("ip_STYLE_table", 0.62, 0.6), ("ip_STYLE_chair", 0.75, 0.6), ("ip_STYLE_rug", 0.4, 0.62),
-               ("ip_chest", 0.12, 0.75)]
-LAYOUTS = {
-    "inn": [("ip_back_bar", 0.18, 0.1), ("ip_keg_rack", 0.33, 0.1), ("ip_great_hearth", 0.65, 0.12),
-            ("ip_notice_board", 0.9, 0.12), ("ip_bar_left", 0.12, 0.35), ("ip_bar_mid", 0.24, 0.35),
-            ("ip_bar_right", 0.36, 0.35), ("ip_bar_stool", 0.14, 0.48), ("ip_bar_stool", 0.26, 0.48),
-            ("ip_bar_stool", 0.36, 0.48), ("ip_tavern_table", 0.58, 0.48), ("ip_tavern_table", 0.8, 0.5),
-            ("ip_booth", 0.9, 0.8), ("ip_trestle", 0.55, 0.82), ("ip_bard_stage", 0.2, 0.82),
-            ("ip_inn_desk", 0.72, 0.25), ("ip_chandelier", 0.5, 0.62),
-            ("ip_dice_barrel", 0.34, 0.75), ("ip_coat_rack", 0.04, 0.92)],
-    "manor": [],
-    "town_hall": [("ip_tapestry", 0.25, 0.1), ("ip_tapestry", 0.75, 0.1), ("ip_statue", 0.5, 0.12),
-                  ("ip_map_table", 0.5, 0.45), ("ip_chair", 0.4, 0.48), ("ip_chair", 0.6, 0.48),
-                  ("ip_ledger", 0.15, 0.4), ("ip_bench", 0.2, 0.8), ("ip_bench", 0.8, 0.8),
-                  ("ip_candelabra", 0.05, 0.15), ("ip_candelabra", 0.95, 0.15), ("ip_trophy_cabinet", 0.88, 0.4)],
-    "strongroom": [("ip_vault_door", 0.5, 0.1), ("ip_teller", 0.5, 0.55), ("ip_deposit_chest", 0.15, 0.25),
-                   ("ip_strongbox", 0.85, 0.25), ("ip_gold_table", 0.15, 0.8), ("ip_bank_chest", 0.85, 0.8)],
-    "shrine": [("ip_statue", 0.5, 0.12), ("ip_candelabra", 0.3, 0.15), ("ip_candelabra", 0.7, 0.15),
-               ("ip_vase", 0.2, 0.5), ("ip_vase", 0.8, 0.5), ("ip_bench", 0.5, 0.8)],
-    "healer_house": [("ip_healer_cabinet", 0.2, 0.1), ("ip_herb_rack", 0.5, 0.1), ("ip_cot", 0.15, 0.55),
-                     ("ip_cot", 0.15, 0.85), ("ip_apothecary", 0.7, 0.5), ("ip_washstand", 0.85, 0.12),
-                     ("ip_chair", 0.7, 0.8)],
-    "schoolhouse": [("ip_bookcase", 0.15, 0.1), ("ip_globe", 0.85, 0.15), ("ip_desk", 0.5, 0.25),
-                    ("ip_school_desk", 0.3, 0.55), ("ip_school_desk", 0.5, 0.55), ("ip_school_desk", 0.7, 0.55),
-                    ("ip_school_desk", 0.3, 0.85), ("ip_school_desk", 0.5, 0.85), ("ip_school_desk", 0.7, 0.85)],
-    "barracks": [("ip_weapon_rack", 0.2, 0.1), ("ip_armour_stand", 0.4, 0.1), ("ip_shield_wall", 0.6, 0.1),
-                 ("ip_bed_bunk", 0.1, 0.55), ("ip_bed_bunk", 0.1, 0.9), ("ip_bed_bunk", 0.9, 0.55),
-                 ("ip_bed_bunk", 0.9, 0.9), ("ip_trestle", 0.5, 0.6), ("ip_arrow_barrel", 0.8, 0.12)],
-    "warehouse": [("ip_crates", 0.1, 0.15), ("ip_barrel_stack", 0.3, 0.15), ("ip_crates_sacks", 0.55, 0.15),
-                  ("ip_grain_sacks", 0.8, 0.15), ("ip_crates", 0.15, 0.7), ("ip_barrel_stack", 0.85, 0.7),
-                  ("ip_goods_shelf", 0.5, 0.55)],
-    "bathhouse": [("ip_bathtub", 0.25, 0.4), ("ip_bathtub", 0.5, 0.4), ("ip_bathtub", 0.75, 0.4),
-                  ("ip_washstand", 0.1, 0.12), ("ip_brazier", 0.9, 0.15), ("ip_bench", 0.5, 0.85),
-                  ("ip_plant", 0.05, 0.85)],
-    "first_tent": [("ip_bed_fur", 0.2, 0.3), ("ip_chest_small", 0.8, 0.3), ("ip_brazier", 0.5, 0.8)],
-}
-#: upstairs: the inn's guest rooms, a hall's gallery, and a home's bedroom
-UPSTAIRS = {
-    "inn": [("ip_guest_bed", 0.08, 0.15), ("ip_guest_wash", 0.2, 0.12), ("ip_guest_bed", 0.32, 0.15),
-            ("ip_guest_wash", 0.44, 0.12), ("ip_guest_bed", 0.56, 0.15), ("ip_guest_wash", 0.68, 0.12),
-            ("ip_guest_bed", 0.1, 0.75), ("ip_trunk", 0.25, 0.8), ("ip_guest_bed", 0.4, 0.75),
-            ("ip_trunk", 0.55, 0.8), ("ip_guest_bed", 0.7, 0.75), ("ip_plant", 0.85, 0.85),
-            ("ip_sconce_stand", 0.8, 0.45)],
-    "town_hall": [("ip_bookcase", 0.15, 0.1), ("ip_bookcase", 0.3, 0.1), ("ip_desk", 0.5, 0.4),
-                  ("ip_armchair", 0.2, 0.7), ("ip_tea_table", 0.32, 0.72), ("ip_globe", 0.7, 0.75)],
-    "manor": [],
-}
-UPSTAIRS_HOME = [("ip_STYLE_bed", 0.2, 0.25), ("ip_STYLE_wardrobe", 0.45, 0.12), ("ip_nightstand", 0.05, 0.25),
-                 ("ip_STYLE_rug", 0.3, 0.65), ("ip_washstand", 0.7, 0.12), ("ip_chest", 0.15, 0.85)]
-#: the crafting halls: their trade's stations along the back, a workbench and storage
-_HALL = {"smithy": ["ip_forge", "ip_anvil", "ip_grindstone", "ip_smelter"],
-         "alchemist_lab": ["ip_alchemy_table", "ip_cauldron", "ip_herb_press", "ip_potion_shelf"],
-         "tailor_loft": ["ip_loom", "ip_spinning_wheel", "ip_sewing_table", "ip_cloth_bolts"],
-         "tannery": ["ip_tanning_frame", "ip_leather_bench", "ip_pelt_rack", "ip_skinning_table"],
-         "carpenter": ["ip_carpenter_bench", "ip_lathe", "ip_woodpile", "ip_crates"],
-         "engineer_shop": ["ip_engineer_bench", "ip_contraption", "ip_ore_cart", "ip_crates"],
-         "jeweller": ["ip_jeweller_bench", "ip_gem_display", "ip_display_case", "ip_strongbox"],
-         "enchanter_tower": ["ip_enchant_table", "ip_enchant_crystal", "ip_bookcase", "ip_crystal_lamp"],
-         "rune_yard": ["ip_rune_altar", "ip_rune_stones", "ip_crates", "ip_brazier"],
-         "um_hall": ["ip_shard_case", "ip_map_table", "ip_enchant_crystal", "ip_crystal_lamp"],
-         "seam_tower": ["ip_shard_case", "ip_enchant_crystal", "ip_crystal_lamp", "ip_bookcase"],
-         "cookhouse": ["ip_cook_range", "ip_butcher_block", "ip_pantry", "ip_table_kitchen"],
-         "bakery": ["ip_cook_hearth", "ip_grain_sacks", "ip_pantry", "ip_table_kitchen"],
-         "brewery": ["ip_keg_rack", "ip_tap", "ip_barrel_stack", "ip_back_bar"],
-         "smokehouse": ["ip_smoke_rack", "ip_fishing_gear", "ip_butcher_block", "ip_barrel_stack"],
-         "hunting_lodge": ["ip_pelt_rack", "ip_skinning_table", "ip_antlers", "ip_arrow_barrel"],
-         "workshop": ["ip_carpenter_bench", "ip_grindstone", "ip_crates", "ip_woodpile"]}
-for _k, (_a, _b, _c, _d) in _HALL.items():
-    LAYOUTS[_k] = [(_a, 0.2, 0.12), (_b, 0.5, 0.12), (_c, 0.8, 0.12), (_d, 0.15, 0.75),
-                   ("ip_stool", 0.5, 0.55), ("ip_lantern_post", 0.9, 0.75), ("ip_chest", 0.65, 0.85)]
+def layout_walls(rec, floor=0):
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    out = []
+    for e in LAYOUTS.get(_layout_key(rec, floor), []):
+        if e[0] != "WALL":
+            continue
+        _w, xa, ya, xb, yb = e
+        for x in range(min(xa, xb), max(xa, xb) + 1):
+            for y in range(min(ya, yb), max(ya, yb) + 1):
+                out.append([x0 + x, y0 + y])
+    return out
+
+
+def check(rec, state=None, floor=0):
+    """What's wrong with a room as it comes: pieces off the floor or overlapping each other or a wall, and a door or
+    stairs you can't walk to from where you arrive. [] if it's all good (tools/qa_town.py runs it on every room)."""
+    from collections import deque
+    t = state or get_town()
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    bad, taken = [], {}
+    ws = walls(rec, t, floor)
+    for p in furniture(rec, t, floor):
+        ax, ay, w, h = prop_box(p)
+        if not (x0 <= p["x"] < x0 + fw and y0 <= p["y"] < y0 + fh) or ax < x0 - 1 or ax + w > x0 + fw + 1 or ay < y0 - 2:
+            bad.append(f"{p['prop']} at {p['x'] - x0},{p['y'] - y0} is off the floor")
+        for tile in prop_base(p):
+            if tile in taken:
+                bad.append(f"{p['prop']} at {p['x'] - x0},{p['y'] - y0} overlaps {taken[tile]}")
+                break
+            if tile in ws:
+                bad.append(f"{p['prop']} at {p['x'] - x0},{p['y'] - y0} stands in a wall")
+                break
+            taken[tile] = p["prop"]
+    tm = build(rec, t, floor)
+    start = tm.arrival
+    if start is None or not tm.is_walkable(*start):
+        return bad + ["you'd arrive inside something"]
+    seen = {start}
+    q = deque([start])
+    while q:
+        x, y = q.popleft()
+        for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if (nx, ny) not in seen and tm.is_walkable(nx, ny):
+                seen.add((nx, ny))
+                q.append((nx, ny))
+    for goal in list(tm.exit_tiles) + ([tm.stairs_tile] if tm.stairs_tile else []):
+        if goal not in seen:
+            bad.append(f"the way out at {goal[0] - x0},{goal[1] - y0} can't be reached")
+    open_floor = sum(1 for x in range(x0, x0 + fw) for y in range(y0, y0 + fh) if tm.is_walkable(x, y))
+    if len(seen) < open_floor * 0.85:
+        bad.append(f"part of the room is shut off ({len(seen)} of {open_floor} tiles can be walked to)")
+    return bad
 
 
 # ---------------------------------------------------------------------- free build (ui/town_interior_build.py)
@@ -699,9 +887,15 @@ def wall_cost(rec):
 
 
 def walls(rec, state=None, floor=0):
-    """The wall tiles you've built on this floor, as a set."""
+    """The walls on this floor, as a set of tiles: the ones you've built, or the room's own if it comes furnished and
+    you haven't changed them."""
     t = state or get_town()
-    return {tuple(w) for w in t.interior_walls.get(room_key(rec, floor), [])}
+    key = room_key(rec, floor)
+    if key in t.interior_walls:
+        return {tuple(w) for w in t.interior_walls[key]}
+    if is_free_build(rec, t):
+        return set()
+    return {tuple(w) for w in layout_walls(rec, floor)}
 
 
 def wall_why_not(rec, x, y, state=None, floor=0):
@@ -734,13 +928,19 @@ def build_wall(rec, x, y, state=None, wallet=None, floor=0):
         if short:
             return f"You need {short}."
         wallet.pay(goods=need)
-    t.interior_walls.setdefault(room_key(rec, floor), []).append([int(x), int(y)])
+    key = room_key(rec, floor)
+    if key not in t.interior_walls:
+        t.interior_walls[key] = [list(w) for w in walls(rec, t, floor)]
+    t.interior_walls[key].append([int(x), int(y)])
     return None
 
 
 def take_down_wall(rec, x, y, state=None, wallet=None, floor=0):
     t = state or get_town()
-    lst = t.interior_walls.get(room_key(rec, floor), [])
+    key = room_key(rec, floor)
+    if key not in t.interior_walls:
+        t.interior_walls[key] = [list(w) for w in walls(rec, t, floor)]
+    lst = t.interior_walls[key]
     if [x, y] in lst:
         lst.remove([x, y])
         if wallet is not None:
@@ -761,14 +961,15 @@ def wall_art(rec):
     from PIL import Image
     CACHE.mkdir(parents=True, exist_ok=True)
     face = Image.open(ROOT / ART_WALLS / f"wall_{style}_back.png").convert("RGBA")
-    # one tile's width out of the middle of the face, with its top edge, a tile and a half tall
+    # one tile's width out of the middle of the face, its full height: the same wall the room's back wall is, which is
+    # drawn two tiles wide and two tall, so a tile of it is a column half its width (never stretched)
     w = face.width // 2
-    face = face.crop((face.width // 4, 0, face.width // 4 + w, face.height)).resize((PX, int(PX * 1.5)))
+    face = face.crop((face.width // 4, 0, face.width // 4 + w, face.height)).resize((PX, 2 * PX))
     face.save(out_h)
     side = Image.open(ROOT / ART_WALLS / f"wall_{style}_side.png").convert("RGBA")
-    tile = Image.new("RGBA", (PX, int(PX * 1.5)), (0, 0, 0, 0))
+    tile = Image.new("RGBA", (PX, 2 * PX), (0, 0, 0, 0))
     sw = int(PX * 0.7)
-    strip = side.resize((sw, int(PX * 1.5)))
+    strip = side.resize((sw, 2 * PX))
     tile.alpha_composite(strip, ((PX - sw) // 2, 0))
     tile.save(out_v)
     return out_h, out_v
