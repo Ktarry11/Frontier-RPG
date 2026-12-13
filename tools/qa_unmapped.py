@@ -367,10 +367,10 @@ def _run():
     check(LO.owned()["whetstone_oil"] == 2 and wallet.count("charted_fragment") == have + 4000 - 80 - 32,
           "rank 2 didn't cost 32")
     for bid in ("surveyors_satchel", "hidden_passage", "pathfinders_knot", "treasure_nose", "lucky_pin",
-                "merchants_whistle", "affix_ward", "campfire_stories", "scavengers_eye"):
+                "merchants_whistle", "campfire_stories", "scavengers_eye", "fat_purse"):
         LO.owned()[bid] = 10
     for bid in ["whetstone_oil", "surveyors_satchel", "hidden_passage", "pathfinders_knot", "treasure_nose",
-                "lucky_pin", "merchants_whistle", "affix_ward", "campfire_stories"]:
+                "lucky_pin", "merchants_whistle", "campfire_stories", "fat_purse"]:
         LO.load(bid)
     check(len(LO.loaded()) == 8 and "full" in LO.load("scavengers_eye"), "more than 8 blessings would load")
     run = R.start(zm, hero, 1, rng=random.Random(40), affixes=["fortified"], party=party)
@@ -378,7 +378,6 @@ def _run():
                                                                                  "run")
     LO.unload("lucky_pin")
     check("lucky_pin" in run.loadout, "the loadout changed inside a run")
-    check(run.warded == "fortified", "Affix Ward didn't pick the run's affix")
     got = run.add_fragments(100)
     check(got == 140, f"Surveyor's Satchel at rank 10 paid {got} of 100")
     n = run.add_goods("town_timber", 10)

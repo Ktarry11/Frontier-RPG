@@ -46,7 +46,6 @@ FORCE = None
 FORCE_CURSES = None
 FORCE_BLESSINGS = None
 FORCE_LOADOUT = None            # {blessing id: rank} for a test
-FORCE_WARDED = None
 RED_THREAD_EXTRA = 0.20
 SLOW_HANDS = 2
 NO_QUARTER = -15
@@ -138,8 +137,6 @@ class UnmappedRule(Encounter):
         self.throne = None           # the affix the Empty Throne added to this boss fight
         self.breathed = False
         self.lo = loadout_for(engine)            # world/unmapped/loadout.py: {id: rank}
-        run = _run()
-        self.warded = FORCE_WARDED if FORCE_WARDED is not None else (run.warded if run is not None else None)
         self.opened = set()                      # Opening Volley: who has had their first hit
         self.rallied = False
         self.reserves = set()
@@ -207,11 +204,8 @@ class UnmappedRule(Encounter):
         return LO.value(bid, r)
 
     def k(self, *aids):
-        """How strong an affix hits, after Affix Ward and the wards made for it (1.0 is full)."""
+        """How strong an affix hits, after the blessings made against it (1.0 is full)."""
         f = 1.0
-        for aid in aids:
-            if aid == self.warded:
-                f *= 1 - self.L("affix_ward") / 100
         if any(a == "bursting" for a in aids):
             f *= 1 - self.L("burst_ward") / 100
         if any(a in ("reprisal", "mimicry") for a in aids):

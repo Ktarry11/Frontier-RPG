@@ -149,7 +149,6 @@ class Run:
         self.prev_boss = None
         self.party = None
         self.loadout = {}               # world/unmapped/loadout.py: {id: rank}, frozen when the run starts
-        self.warded = None              # Affix Ward's affix for this run
         self.gilded = False             # this depth is behind a gilded door (Hidden Passage)
         self.merchants = 0              # Merchant's Whistle: merchants met so far this run
         self.wind_window = None         # Second Wind: the 5-depth stretch it was last used in
@@ -547,13 +546,6 @@ class Run:
                                                                                                self.depth)))
         return cut
 
-    def pick_ward(self, rng=random):
-        """Affix Ward: one of the run's affixes, picked at random, is weaker (the first one, if it has none yet)."""
-        if self.lv("affix_ward") and self.warded is None and self.affixes:
-            self.warded = rng.choice(self.affixes)
-            from world.unmapped import affixes as A
-            _NOTICES.append(f"Affix Ward: {A.name(self.warded)} is weaker on this run.")
-
     def lv(self, bid):
         """A loadout blessing's rank on this run, or 0."""
         return int(self.loadout.get(bid, 0) or 0)
@@ -848,7 +840,6 @@ def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None, l
     run.party = party
     from world.unmapped import loadout as _L
     run.loadout = dict(loadout) if loadout is not None else _L.ranks_for_run(state)
-    run.pick_ward(rng)
     _RUN = run
     doors = run.roll_doors(rng)
     if not doors or not run.enter(zm, doors[0], rng):
@@ -869,7 +860,6 @@ def go_on(zm, door_index, rng=random):
         from world.unmapped import affixes as _A
         run.affixes.append(door["affix"])
         _NOTICES.append(f"A new affix holds from here on: {_A.name(door['affix'])}. {_A.text(door['affix'])}")
-        run.pick_ward(rng)
     return run.enter(zm, door, rng)
 
 
@@ -950,11 +940,7 @@ def dress(monster, info):
     big = getattr(monster, "is_boss", False) or getattr(monster, "unmapped_elite", False)
     hp, dmg = 1.0, 1.0
     if ("tyrannical" in on and big) or ("fortified" in on and not big):
-        ward = 1.0
-        if _RUN is not None and _RUN.warded in ("tyrannical", "fortified") and \
-                _RUN.warded == ("tyrannical" if big else "fortified"):
-            ward = 1 - _RUN.lval("affix_ward") / 100
-        hp, dmg = 1 + (HARDER_HEALTH - 1) * ward, 1 + (HARDER_DAMAGE - 1) * ward
+        hp, dmg = HARDER_HEALTH, HARDER_DAMAGE
     if getattr(monster, "_unmapped_echo", False):
         hp *= ECHO_HEALTH
     if hp != 1.0 or dmg != 1.0:
