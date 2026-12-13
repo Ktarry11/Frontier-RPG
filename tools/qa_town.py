@@ -381,6 +381,35 @@ def findings():
     bad += _games()
     bad += _interiors()
     bad += _achievements()
+    bad += _gem_patterns()
+    return bad
+
+
+def _gem_patterns():
+    """Kyle, 12 Dec 2026: "Everything should be craftable." Every cut of a stone whose ore is mined somewhere has a
+    pattern that teaches it, and the patterns tools/build_late_gem_patterns.py adds are still taught and still sold."""
+    import json
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_late_gem_patterns as LG
+    bad = []
+    gems = json.loads((ROOT / "data/jewelcrafting/gems.json").read_text(encoding="utf-8"))
+    recipes = json.loads((ROOT / "data/jewelcrafting/recipes.json").read_text(encoding="utf-8"))["recipes"]
+    pools = json.loads((ROOT / "data/gathering/node_pools.json").read_text(encoding="utf-8"))["zones"]
+    mined = {m for z in pools.values() for m in (z.get("table") or {})}
+    taught = {(r.get("output") or {}).get("material_id") for r in recipes.values()}
+    for cid, c in gems["cut_gems"].items():
+        if gems["raw_gems"][c["raw"]]["ore"] in mined and cid not in taught:
+            bad.append(f"nothing teaches {cid}, though its stone is mined")
+    vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
+    sells = {v["vendor_id"]: set(v.get("sells") or []) for v in vendors}
+    for cut, how in LG.SOURCES.items():
+        rid = LG.recipe_id(cut)
+        if rid not in recipes:
+            bad.append(f"{rid} is gone (rerun tools/build_late_gem_patterns.py)")
+            continue
+        where = {"gold": [LG.GOLD_SELLER], "hidden": [LG.HIDDEN_SELLER], "marks": list(LG.MARK_SELLERS)}.get(how, [])
+        bad += [f"{w} no longer sells {rid} (rerun tools/build_late_gem_patterns.py)" for w in where
+                if rid not in sells.get(w, ())]
     return bad
 
 
@@ -1267,18 +1296,18 @@ def _achievements():
     for a in A.all_achievements():
         p = A.points(a)
         if p % 10 or not 10 <= p <= 50:
-            return f"achievement {a['id']} is worth {p}"
+            return [f"achievement {a['id']} is worth {p}"]
     got, of = A.score()
     if of != sum(A.points(a) for a in A.all_achievements()) or got > of:
-        return "achievement score doesn't add up"
+        return ["achievement score doesn't add up"]
     secret = [e for e in A.entries() if e.get("secret")]
     if len(secret) < 50 or any(e["name"] != "???" or "???" in e["blurb"] for e in secret):
-        return "hidden feats aren't hidden"
+        return ["hidden feats aren't hidden"]
     if any(A.get(e["ach"]).get("title") for e in secret):
-        return "a hidden feat gives a title that would name it"
+        return ["a hidden feat gives a title that would name it"]
     for cat in ("Callboards", "Secrets", "Exploring"):
         if not any(a["cat"] == cat for a in A.all_achievements()):
-            return f"no {cat} achievements"
+            return [f"no {cat} achievements"]
     from entities import account_collection as AC
     from world.hidden_zones import registry
     bad = []

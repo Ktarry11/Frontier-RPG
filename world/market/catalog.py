@@ -226,12 +226,27 @@ def _raw_sources():
     # THE SEA (claude/underwater_zone_brief.md): its cloth and leather by depth, and what its great beasts drop
     ok.update((_load("data/creatures/sea_mob_materials.json").get("materials") or {}).keys())
     try:
-        from entities.material_tiers import SEA_POOLS
-        for pools in SEA_POOLS.values():
+        from entities.material_tiers import SEA_POOLS, MULGORE_POOLS
+        for pools in list(SEA_POOLS.values()) + [MULGORE_POOLS]:
             for table in pools.values():
                 ok.update(table.keys())
     except Exception:
         pass
+    # handed out in code, not in a table this file reads: eggs from anything that lays them, the arcane crystal in
+    # thorium, the level 66 gear's disenchants, and the drops a creature always carries (data/creatures/quest_drops)
+    try:
+        from entities.meat_drops import EGG_BANDS
+        for _lo, _hi, table in EGG_BANDS:
+            ok.update(table.keys())
+    except Exception:
+        pass
+    try:
+        from world.gathering_manager import GatheringNodeManager
+        ok.update(mid for mid, _c in GatheringNodeManager.CRYSTAL_FROM_MATERIAL.values())
+    except Exception:
+        pass
+    t1 = _load("data/enchanting/enchants.json").get("disenchant_t1") or {}
+    ok.update(t1.get(k) for k in ("dust", "essence", "shard", "crystal") if t1.get(k))
     # DISENCHANTING (world/enchanting.py): green, blue and purple gear breaks into dust, essences and shards, and
     # at the top a Nexus Crystal. Left out, nothing an enchanter or a runecrafter makes was "obtainable", so the
     # auction house carried no enchanting materials, no rune inks, no runes and no enchant scrolls at all.

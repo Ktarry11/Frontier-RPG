@@ -221,6 +221,9 @@ class VendorScreen(BaseScreen):
         if by_id:
             return by_id.get(getattr(item, "_sells_id", None), "other")
         slot = getattr(item, "slot", None)
+        # a pattern on a gear shelf (the Frontier Quartermasters' gem cuts) sits on its own Patterns tab
+        if getattr(item, "recipe_id", None) and any(t[0] == "recipe" for t in (getattr(self.vendor, "tabs", None) or ())):
+            return "recipe"
         if slot in ("neck", "ring", "back", "trinket"):
             return "jewelry"
         if slot in ("main_hand", "off_hand", "ranged"):
