@@ -519,6 +519,18 @@ def _unmapped(out):
             "Clear a depth behind a gilded door." if n == 1 else f"Clear {n} depths behind gilded doors.", gsteps, n,
             ("um_stat", "gilded"), "the Gilded" if n == 100 else None)
 
+    # warped bosses and the Nemesis (U5)
+    wsteps = [1, 10, 25, 50, 100]
+    for n in wsteps:
+        add(f"um_warped_{n}", "Something Wrong with It" if n == 1 else f"{n} Warped Bosses Beaten",
+            "Beat a warped boss." if n == 1 else f"Beat {n} warped bosses.", wsteps, n, ("um_stat", "warped"),
+            "the Unwarped" if n == 100 else None)
+    nsteps = [1, 5, 10, 25, 50]
+    for n in nsteps:
+        add(f"um_nemesis_{n}", "Settled It" if n == 1 else f"{n} Nemeses Put Down",
+            "Beat a Nemesis." if n == 1 else f"Beat {n} Nemeses.", nsteps, n, ("um_stat", "nemeses"),
+            "Who Holds No Grudges" if n == 50 else None)
+
     # the Outpost
     every = len(LO.BLESSINGS)
     osteps = sorted({1, 5, 10, 25, 50, every})
