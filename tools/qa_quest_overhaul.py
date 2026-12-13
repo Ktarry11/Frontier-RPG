@@ -180,6 +180,9 @@ def main():
     # Reworking found gear: research, two reworks, the reroll (Kyle, 2 Dec 2026; tools/qa_rework.py)
     from qa_rework import findings as rework_findings
     bad += [f"rework: {x}" for x in rework_findings()]
+    # Threat as a percentage, WoW's way (Kyle, 13 Dec 2026; tools/qa_threat_pct.py)
+    from qa_threat_pct import findings as threat_findings
+    bad += [f"threat: {x}" for x in threat_findings()]
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]

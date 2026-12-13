@@ -364,6 +364,48 @@ class CombatEngine:
                 near = True
         return holding, len(living), near
 
+    # THREAT AS A PERCENTAGE (Kyle, 13 Dec 2026: "Can we turn aggro into %? So we can see? Like how does wow do
+    # it?"): WoW's number. 100% is the point the enemy turns to you: your threat over its current target's, with the
+    # 110% (front row) or 130% (back row) it takes to pull it off. Whoever it's on is at 100%.
+    def threat_pct(self, enemy, ally):
+        """This ally's threat on this enemy as a share of what would pull it, or None if it isn't on anyone yet."""
+        from combat import rows as _rows
+        holder = self.aggro_target(enemy)
+        if holder is None:
+            return None
+        if holder is ally:
+            return 100
+        table = self.threat_tables.get(enemy) or {}
+        mine = float(table.get(ally, 0.0))
+        bar = float(table.get(holder, 0.0)) * (self.STICKY_FRONT if _rows.row_of(ally) == _rows.FRONT_ROW
+                                               else self.STICKY_BACK)
+        if bar <= 0:
+            return 100 if mine > 0 else 0
+        return int(min(999, mine / bar * 100))
+
+    def threat_list(self, enemy):
+        """[(ally, percent, holds it)] for every living ally and pet on this enemy, highest first."""
+        holder = self.aggro_target(enemy)
+        rows = []
+        for a in [x for x in list(self.allies) + list(self.pets) if x.is_alive()]:
+            pct = self.threat_pct(enemy, a)
+            if pct is None:
+                pct = 0
+            rows.append((a, pct, a is holder))
+        rows.sort(key=lambda r: (not r[2], -r[1]))
+        return rows
+
+    def highest_threat_pct(self, ally):
+        """The highest threat % this ally has on any living enemy it isn't holding (0 if none)."""
+        best = 0
+        for enemy in self.living_enemies():
+            if self.aggro_target(enemy) is ally:
+                continue
+            pct = self.threat_pct(enemy, ally)
+            if pct:
+                best = max(best, pct)
+        return best
+
     def highest_threat_target(self, enemy):
         """Living ally with the most threat on `enemy`'s table, or None if
         that enemy has no threat table yet (nobody's generated any threat

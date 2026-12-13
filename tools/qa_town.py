@@ -1414,6 +1414,9 @@ def _achievements():
                 bad.append(f"{a['id']} wants {a['need']} of {n} quests, not 80% (Kyle)")
     # earning: a footrace win earns its achievement; the stories one gives the set piece and shows it in the town
     old = AC.use_path(tempfile.mktemp(suffix=".json"))
+    from world import atlas as _atlas
+    old_atlas = _atlas.PATH
+    _atlas.use_path(tempfile.mktemp(suffix=".json"))     # a clean record, whatever this machine holds
     try:
         from world import town
         t = town.reset_town()
@@ -1440,6 +1443,7 @@ def _achievements():
             bad.append("achievements aren't on the Collection's Achievements tab")
     finally:
         AC.use_path(old)
+        _atlas.use_path(old_atlas)
         town.reset_town()
     return bad
 
