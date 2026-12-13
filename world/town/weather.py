@@ -13,7 +13,8 @@ Each piece moves by its kind (KINDS): it falls and sways, floats, rises, flutter
 twinkles in place, and the big soft overlays (a gust of wind, a drift of mist) slide slowly across. Everything fades in
 and out over its life, so nothing pops. Some only come by day or after dark (WHEN).
 
-Insects are fine in moderation (Kyle, 12 Dec 2026), so the butterflies are in, kept rare and summer days only.
+Drawn insects stay rare (Kyle, 12 Dec 2026: "dont flood the town with visual insects"), so the butterflies are in, kept
+rare and summer days only. Writing can mention insects as much as it likes.
 """
 import math
 import random

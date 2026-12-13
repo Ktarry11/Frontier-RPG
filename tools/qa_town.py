@@ -580,8 +580,6 @@ def _townsfolk():
     from world.bond_manager import get_bond_manager
     bad = []
     kinds = {kind_of(i) for i in BUILDINGS}
-    bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|flies|fly|"
-                      r"locusts?|caterpillars?|butterfl\w*|maggots?|fleas?|swarm\w*)\b", re.I)
     from world.town.townsfolk import trades as _tr
     _mats = json.loads((ROOT / "data" / "gathering" / "materials.json").read_text(encoding="utf-8"))["materials"]
     for trade, tr in _tr().items():
@@ -603,8 +601,6 @@ def _townsfolk():
         low = text.lower()
         if "\u2014" in text or "\u2013" in text or " - " in text:
             bad.append(f"the {trade}'s lines have a dash")
-        if len(bugs.findall(text)) > 1:
-            bad.append(f"the {trade}'s lines lean on insects (Kyle: in moderation)")
         hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
         if hits:
             bad.append(f"the {trade}'s lines use embargoed words: {hits}")
@@ -1138,6 +1134,19 @@ def _weather():
     import random as _r
     from world.town import weather as Wt, roads as R
     bad = []
+    # DRAWN INSECTS STAY RARE (Kyle, 12 Dec: "dont flood the town with visual insects"): butterflies only, on summer
+    # days, and no more than about one piece in twelve of the summer's daytime pieces (as it stands, 6%)
+    bugs_drawn = ("butterfl", "bee", "moth", "firefl", "beetle", "insect", "dragonfl")
+    for season, rows in Wt.SEASONS.items():
+        day = [r for r in rows if r[3] in (None, "day") and r[1] != "wisp"]
+        drawn = [r for r in day if any(x in r[0] for x in bugs_drawn)]
+        share = sum(r[2] for r in drawn) / max(1e-9, sum(r[2] for r in day))
+        if drawn and (season != "summer" or share > 0.08):
+            bad.append(f"{season}'s weather has too many insects ({share:.0%}; Kyle: don't flood the town with them)")
+    for rows in Wt.ZONE_TABLES.values():
+        if any(any(x in r[0] for x in bugs_drawn) for r in rows):
+            bad.append("a zone's weather draws insects (Kyle: don't flood the town with them)")
+            break
     used = ({row[0] for rows in Wt.SEASONS.values() for row in rows} | {v[0] for v in Wt.SHEDS.values()}
             | {row[0] for rows in Wt.ZONE_TABLES.values() for row in rows})
     levels = json.loads((ROOT / "data" / "zones" / "zone_levels.json").read_text(encoding="utf-8"))
@@ -1979,21 +1988,8 @@ def _settlers():
     bm = get_bond_manager()
     need = ("yes", "no_room", "move_in", "home", "sworn_home", "errand_back")
     COMPLAIN_KEYS = ("rival", "inn", "home", "market", "well", "work", "small")
-    bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|mosquito\w*|"
-                      r"locusts?|termites?|caterpillars?|butterfl\w*|grasshoppers?|maggots?|fleas?|swarm\w*)\b", re.I)
-    # Kyle, 12 Dec: insects are fine "IN MODERATION". A settler may mention one now and then (no more than two lines
-    # each), and no more than one settler in ten leans on them. Álvaro's bee colony is his own, so he isn't counted.
-    buggy = []
-    for rid, w in S.lines().items():
-        if rid in ("alvaro_venomancer",):
-            continue
-        said = [x for x in _flat_lines(w) if bugs.search(x)]
-        if len(said) > 2:
-            bad.append(f"{rid}'s town lines lean on insects ({len(said)} lines; Kyle: in moderation)")
-        if said:
-            buggy.append(rid)
-    if len(buggy) > max(3, len(S.lines()) // 10):
-        bad.append(f"too many settlers talk about insects ({len(buggy)}; Kyle: in moderation)")
+    # Kyle, 12 Dec: "you can talk about bugs as much as wanted. i mean dont flood the town with visual insects". So
+    # writing is free to mention insects; only the drawn ones are kept rare (world/town/weather.py, butterflies).
     for rid, w in S.lines().items():
         if bm.get(rid) is None:
             bad.append(f"settler lines for {rid}, who has no bond record")
