@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Fourteen tailoring pieces that finish cloth sets: one more slot for a look that had only two.
 
-    PYTHONPATH=. python3 tools/build_cloth_set_pieces.py && PYTHONPATH=. python3 tools/build_crafted_sets.py
+    PYTHONPATH=. python3 tools/build_cloth_set_pieces.py && PYTHONPATH=. python3 tools/build_crafted_sets.py \
+        && PYTHONPATH=. python3 tools/curve_pass.py
+
+(The curve pass matters: author() writes stats a little above the item-level line, and the full QA fails anything off
+it. Rerunning this without it put twenty pieces back above the curve on 12 Dec 2026.)
 
 Kyle, 11 Dec 2026, on cloth having the fewest crafted sets: "We don't [need more cloth], we can use current cloth and
 just make more items at that level". So no new material and no new art: each piece is cut from the same bolt, at the
