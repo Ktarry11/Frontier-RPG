@@ -1288,15 +1288,25 @@ def _drop_landmark(zm, art, x, y):
 
 
 def _gear(engine, run, rng):
+    """A piece of gear from the game itself (world/unmapped/gear.py): a real item, rebuilt at the depth's item level
+    on the level-60 track, near the party's level while levelling. The generator's random roll is only a fallback for
+    a level the world's own items don't reach."""
+    from world.unmapped import gear as _G
     lg = engine.loot_generator
     cls = lg._roll_target_class(engine.player.char_class)
     if run.track == "60":
         rarity = "epic" if rng.random() < EPIC_AT_60 else "rare"
+        it = _G.pick(cls, ilvl_at(run.depth), rarity, rng=rng)
+        if it is not None:
+            return it
         it = lg.generate_item_for_class(cls, ilvl_at(run.depth), rarity=rarity, player_level=60)
         if it is not None and (getattr(it, "required_level", 0) or 0) > 60:
             it.required_level = 60
         return it
     rarity = "epic" if rng.random() < EPIC_WHILE_LEVELLING else "rare"
+    it = _G.pick(cls, run.level, rarity, levelling=True, rng=rng)
+    if it is not None:
+        return it
     return lg.generate_item_for_class(cls, run.level, rarity=rarity, player_level=run.level)
 
 
