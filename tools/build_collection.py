@@ -124,17 +124,20 @@ def _jitter(key, lo, hi):
 
 def creature_forms():
     """One form per creature picture used in the open world: named for the earliest ordinary creature that wears it
-    (a boss's name only when nothing else does), priced and graded by that creature's level. Nothing that lives in a
-    hidden place is ever a form, and nothing above 60."""
+    (a boss's name only when nothing else does), priced and graded by that creature's level. A look only a hidden place's
+    creatures wear is found only and secret (see below)."""
     import creature_sprites as CS
     from world.hidden_zones import creature_kinds
     hidden = set(creature_kinds()) | set(CS._hidden_sprites())
+    # Kyle, 12 Dec 2026: "Hidden can drop. AH won't sell them though. Some hidden things are cool..and yes this applies to
+    # rares and bosses." So a hidden place's creatures have their looks too, found only (the auction house never lists
+    # them) and secret (the Collection shows ??? until one's learned, so the tab never says who lives where).
     raw = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))
     creatures = raw.get("creatures", raw)
     used = {sprite.split("/")[-1][:-4] for *_x, sprite in CURATED_FORMS}
     by, wearers = {}, {}
     for name, c in creatures.items():
-        if name in hidden or not isinstance(c, dict):
+        if not isinstance(c, dict):
             continue
         lo, hi = (c.get("level_range") or [1, 1])[:2]
         sid = CS.sprite_file(name, c.get("template"))
@@ -147,14 +150,15 @@ def creature_forms():
         # stand-in, like a dungeon's trash before its own art, keeps its owner's name on the charm
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower().replace("the ", "")).strip("_")
         owns = -len(slug) if slug in sid else 0             # the closest match wins: Brine Court Tidecaller over
-        by.setdefault(sid, []).append((bool(c.get("is_boss")), owns, lo, len(name), name))   # Court Tidecaller
+        by.setdefault(sid, []).append((name in hidden, bool(c.get("is_boss")), owns, lo, len(name), name))   # Court Tidecaller
         wearers.setdefault(sid, []).append(name)
     taken = {e["name"] for e in ITEMS}
     out = []
     for sid in sorted(by):
-        rows = sorted(by[sid])
-        boss_only = all(r[0] for r in rows)
-        for boss, _lent, lo, _n, name in rows:
+        rows = sorted(by[sid])               # a creature out in the open names the charm before a hidden one
+        secret = all(r[0] for r in rows)
+        boss_only = all(r[1] for r in rows)
+        for _hid, boss, _lent, lo, _n, name in rows:
             if f"Charm of the {name}" not in taken:
                 break
         else:
@@ -172,17 +176,22 @@ def creature_forms():
             top, rar, a, b = next(x for x in bands if lo <= x[0])
             gold = _jitter(sid, a, b)
             blurb = f"Walk the map as {'an' if name[0] in 'AEIOU' else 'a'} {name}."
+        if secret:
+            blurb = f"Walk the map as {name}. Nobody sells this one."
         out.append((f"form_{sid}", name, label, max(2, int(round(gold))), rar, blurb, f"assets/creatures/{sid}.png",
-                    sorted(wearers[sid])))
+                    sorted(wearers[sid]), secret))
     return out
 
 
 curated_wearers = {}
 # every creature that wears the picture drops its charm, one kill in a thousand (Kyle, 12 Dec 2026: "each enemy has a
 # 0.1% chance to drop the collectable that let's you look like them")
-for cid, name, label, gold, rar, blurb, sprite, worn_by in creature_forms():
+for cid, name, label, gold, rar, blurb, sprite, worn_by, secret in creature_forms():
     add(cid, label, "form", gold, rar, blurb, {"form_id": cid, "form_name": name, "sprite": sprite, "worn_by": worn_by},
         "qi_totem")
+    if secret:
+        ITEMS[-1]["found_only"] = True
+        ITEMS[-1]["secret"] = True
 for _i in ITEMS:
     _sp = (_i["effect"].get("sprite") or "").split("/")[-1][:-4]
     if _i["kind"] == "form" and _sp in curated_wearers:
