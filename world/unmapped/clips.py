@@ -89,7 +89,10 @@ def _make_weird(tm, clip, zm, depth, weird, rng):
     need = W.reached(tm, clip)          # what you can walk to in the clean clip stays walkable to
     if weird.get("stitch"):
         other = _cut(weird["stitch"], zm, depth)
-        if other is not None and (other.width, other.height) == (tm.width, tm.height):
+        # a map that floats over a sky is see-through where its land ends, and one drawn tile by tile needs its
+        # own zone's textures: neither can be the other half
+        if other is not None and not getattr(other, "sky", None) and _painted(other) \
+                and (other.width, other.height) == (tm.width, tm.height):
             keep = W.keep_tiles(clip, tm.width, tm.height)
             saved = _snapshot(tm)
             W.stitch(tm, other, weird.get("stitch_side", "right"), rng, keep=keep)
@@ -124,6 +127,14 @@ def _make_weird(tm, clip, zm, depth, weird, rng):
     if weird.get("unsure"):
         tm.description = W.depth_line(depth, place_name(clip), unsure=True, rng=rng)
     tm.weird = {k: v for k, v in weird.items() if k not in ("stitch",)}
+
+
+def _painted(tm):
+    """True if a cut's ground is painted (baked chunks under nearly every tile). The other half of a stitch is laid
+    over as a picture, and a place drawn tile by tile from its zone's own textures can't be: out of its zone it'd
+    come out as plain grid."""
+    lookup = getattr(tm, "_ground_chunk_lookup", {}) or {}
+    return len(lookup) >= 0.9 * tm.width * tm.height
 
 
 def _snapshot(tm):

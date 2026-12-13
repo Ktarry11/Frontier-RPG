@@ -124,7 +124,7 @@ BLESSINGS = {
     "treasure_nose": ("Treasure Nose", "Run rewards", 2, 10, 60, "Chests hold {v}% more."),
     "curse_eater": ("Curse-Eater", "Run rewards", 2, 5, 40, "Curses pay {v}% more."),
     "hidden_passage": ("Hidden Passage", "Run rewards", 3, 3, 25, "{v}% chance of a gilded door among the doors. "
-                                                                  "Every pull behind it is elite, and it pays double "
+                                                                  "Every enemy behind it is elite, and it pays double "
                                                                   "Charted Fragments with a much better chest."),
     "pathfinders_knot": ("Pathfinder's Knot", "Run rewards", 1, 1, 3, "Doors show more of what's behind them: "
                                                                       "{knot}"),
@@ -213,7 +213,7 @@ def show(v):
 
 KNOT = {1: "whether there's a shrine or event on the way.", 2: "whether there's a shrine or event on the way, and "
                                                                "which one.",
-        3: "which shrine or event is on the way, and how many of its pulls are elite."}
+        3: "which shrine or event is on the way, and how many of its groups of enemies are elite."}
 
 
 def knot_level(rank):
