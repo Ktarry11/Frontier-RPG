@@ -596,7 +596,10 @@ class MapScreen(BaseScreen):
                     px, py = self._tile_to_screen(tilemap, rect, x, y)
                     medal = POI_MEDALLION.get(kind, "")
                     self._seen.add({"npc": "npc", "quest_marker": "poi"}.get(kind, kind))
-                    if kind == "portal" and self._leads_to_dungeon(zm, tilemap.name, x, y):
+                    if kind == "portal" and self._leads_to_raid(zm, tilemap.name, x, y):
+                        medal = "raid"
+                        self._seen.add("raid")
+                    elif kind == "portal" and self._leads_to_dungeon(zm, tilemap.name, x, y):
                         medal = "dungeon"
                         self._seen.add("dungeon")
                     elif kind == "portal" and self._leads_to_town(zm, tilemap.name, x, y):
@@ -863,6 +866,7 @@ class MapScreen(BaseScreen):
                 ("portal", "dot", poi_colors["portal"], "Portal / cave entrance"),
                 ("boat", "dot", poi_colors["boat"], "Boat"),
                 ("dungeon", "dot", (170, 30, 40), "Dungeon entrance"),
+                ("raid", "dot", (220, 130, 40), "Raid entrance"),
                 ("boss", "boss", None, "Boss"),
                 ("enemies", "dot", (230, 110, 60), "Enemies"),
                                 ("um_event", "dot", (120, 220, 200), "Shrine or event"),
@@ -1005,7 +1009,8 @@ class MapScreen(BaseScreen):
     #: prompt for all the map icons bro." Every glyph has its painted medallion in assets/icons/map/<name>.png; the
     #: drawn ones below stay as the fallback if a file's missing. Size is the diameter at scale 1.
     MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,
-                      "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20}
+                      "ore": 16, "herb": 16, "wood": 16, "fish": 16, "dungeon": 20, "leader": 24, "bank": 20,
+                      "raid": 24}
 
     def _draw_turn_in_mark(self, screen, cx, cy, radius=9, glyph="?", color=None):
         """A gold "?" (ready to turn in) or "!" (a quest to take) on a dark disc with a gold ring: the overhead
@@ -1093,6 +1098,17 @@ class MapScreen(BaseScreen):
         from world.zone_classification import is_dungeon
         # and never a door standing on secret ground nobody has found yet: that stays a plain portal too
         return is_dungeon(dest[0]) and not is_hidden(dest[0]) and not get_secrets().is_hidden_tile(zone, x, y)
+
+    @staticmethod
+    def _leads_to_raid(zm, zone, x, y):
+        """Is the portal at (x, y) the way into a raid (world/raid.py)? Not its doors between its own maps, nor its way
+        back out: only the door you go in by gets the raid's medallion (sheet MI3, Kyle, 13 Dec 2026)."""
+        pm = getattr(zm, "portal_manager", None)
+        dest = pm.get_destination(zone, x, y) if pm is not None else None
+        if not dest:
+            return False
+        from world.raid import raid_of_zone
+        return raid_of_zone(dest[0]) is not None and raid_of_zone(zone) is None
     _medallions = {}
 
     def _medallion(self, screen, name, cx, cy, scale=1.0):
