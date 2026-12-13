@@ -1608,6 +1608,15 @@ class CombatEngine:
             # mechanic into a farm. Same reasoning in _calculate_exp_reward.
             if getattr(enemy, "is_summoned", False):
                 continue
+            # THE UNMAPPED (world/unmapped/run.loot): Fragments, gear on the ladder and town goods, all carried until a
+            # checkpoint banks them; nothing from the normal tables
+            if getattr(enemy, "_unmapped", None) is not None:
+                try:
+                    from world.unmapped.run import loot as _um_loot
+                    self.combat_log.extend(_um_loot(enemy, self))
+                except Exception as exc:  # never let it break victory
+                    print(f"WARNING: unmapped loot failed: {exc}")
+                continue
             # HIDDEN ZONES LIFT THE LOOT. Kyle, 14 Nov: in a hidden level "they drop at 4 to 5 ilvl",
             # and "I WANT to be rewarded for exploring". world/difficulty.apply_health sets the lift;
             # it raises both the creature's level and the player-level cap the item is held to, and
@@ -1849,7 +1858,8 @@ class CombatEngine:
             dropped = {getattr(x, "name", None) for x in self.loot_gained} | set(self.loot_missed)
             diff = "heroic" if _atlas._heroic(self) else "normal"
             for enemy in self.enemies:
-                if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False):
+                if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False) \
+                        and getattr(enemy, "_unmapped", None) is None:     # the Atlas is for where they live
                     if True:                       # every boss beaten, for the dungeon clears and hidden feats
                         side = [self.player] + list(getattr(self.party, "members", []) or [])
                         side = [m for m in side if m is not None]

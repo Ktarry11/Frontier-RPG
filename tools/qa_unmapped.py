@@ -1,0 +1,190 @@
+"""QA for THE UNMAPPED (world/unmapped): the clips, a depth's map, its pulls and boss, loot, banking, wipes,
+records, and the gate in town. Prints "unmapped: OK" when everything holds.
+
+    SDL_VIDEODRIVER=dummy python3 tools/qa_unmapped.py
+"""
+import os
+import random
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+
+FAILS = []
+
+
+def check(ok, what):
+    if not ok:
+        FAILS.append(what)
+        print("FAIL", what)
+
+
+def _run():
+    import pygame
+    pygame.init()
+    if pygame.display.get_surface() is None:
+        pygame.display.set_mode((1280, 720))
+    from world.zone_manager import ZoneManager
+    from world import town
+    from world.town.town_map import TOWN_ZONE
+    from world.unmapped import UNMAPPED_ZONE, clips as C, bosses as B, run as R
+    from entities.character import Character
+    from entities.item import Item
+
+    # ---- the clips and the boss pool
+    cl = C.clips()
+    check(len(cl) >= 800, f"only {len(cl)} clips")
+    check(all(c.get("trash") for c in cl), "a clip with no trash")
+    hidden = [c for c in cl if c.get("hidden")]
+    check(hidden, "no hidden clips recorded (the filter would never be tested)")
+    usable = C.usable()
+    check(not any(c.get("hidden") and not C.found(c["zone"]) and not C.found(c.get("table_zone")) for c in usable), "an undiscovered hidden place is usable")
+    pool = B.pool()
+    check(len(pool) >= 300, f"only {len(pool)} bosses in the pool")
+    cands = B.candidates()
+    check(any(h for _, h, _ in cands), "no hidden bosses recorded (the filter would never be tested)")
+    in_pool = {n for n, _ in pool}
+    check(not any(h and n in in_pool and not B.beaten(n) for n, h, _ in cands),
+          "a hidden boss you haven't killed can turn up")
+
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    zm = ZoneManager()
+    town.install(zm)
+    hero = Character("Tester", "Warrior")
+    hero.level = 60
+
+    # ---- the gate in town
+    rec = t.place("unmapped_gate", 290, 300)
+    from world.town import works
+    if works.status(rec) == "done":
+        check([n for n in town.home_npcs(t) if n.get("unmapped_gate")], "no way into the Unmapped beside a built gate")
+
+    # ---- a depth
+    run = R.start(zm, hero, 1, rng=random.Random(3))
+    check(run is not None, "the run didn't start")
+    if run is None:
+        return
+    check(zm.current_zone.name == UNMAPPED_ZONE, "start didn't take you into the Unmapped")
+    tm = zm.current_zone
+    check(tm.is_walkable(zm.player_x, zm.player_y), "you start on an unwalkable tile")
+    sp = zm.cave_spawns.spawns
+    bosses = [s for s in sp if s.is_boss]
+    check(len(bosses) == 1, f"a depth has {len(bosses)} bosses, not one")
+    check(3 <= len(sp) - len(bosses) <= 4, f"a depth has {len(sp) - len(bosses)} pulls")
+    check(all(tm.is_walkable(s.x, s.y) for s in sp), "a pull stands on an unwalkable tile")
+    m = zm.cave_spawns.build_monsters(sp[0])[0]
+    check(getattr(m, "_unmapped", None) == 1.0, "depth 1's monsters aren't at the base power")
+    check(m.level == 60, f"a 60 track trash mob is level {m.level}")
+    from world.difficulty import factor, kind_of
+    b = zm.cave_spawns.build_monsters(bosses[0])[0]
+    check(kind_of(b) == "boss", "the depth's boss isn't scaled as a boss")
+    way = R.way_on_npc(UNMAPPED_ZONE)
+    check(way and way[0].get("unmapped_way"), "no way on at the end of the depth")
+    check(zm.respawn_point()[0] == TOWN_ZONE, "dying in the Unmapped doesn't send you home")
+
+    # ---- the boss holds the gate shut, and clearing opens the doors
+    check(run.boss_alive(zm), "the boss counts as dead before it's fought")
+    for s in sp:
+        zm.cave_spawns.consume(s)
+    check(not run.boss_alive(zm), "the boss counts as alive after it's down")
+    run.clear()
+    check(R.records()["best"].get("60") == 1, "the deepest depth wasn't recorded")
+    run.roll_doors(random.Random(1))
+    check(2 <= len(run.doors) <= 3, f"{len(run.doors)} doors")
+    check(len({d["clip"]["zone"] + str(d["clip"].get("x")) for d in run.doors}) == len(run.doors), "two doors go to the same place")
+    check(all(d.get("boss") for d in run.doors), "a door doesn't show its boss")
+
+    # ---- deeper is stronger, and carried gear isn't yours until a checkpoint
+    check(R.go_on(zm, 0, random.Random(2)) and run.depth == 2, "a door didn't take you to depth 2")
+    m2 = zm.cave_spawns.build_monsters(zm.cave_spawns.spawns[0])[0]
+    check(abs(m2._unmapped - (1 + R.POWER_PER_DEPTH)) < 1e-6 or getattr(m2, "unmapped_elite", False),
+          "depth 2 isn't 1% stronger")
+    it = Item("um_test_blade", "Test Blade", "main_hand", 70, "rare")
+    run.add_item(it)
+    run.add_fragments(5)
+    check(run.carried_count() == 2, "carried things aren't counted")
+    before = len([x for x in hero.inventory if x])
+    zm.transition_to_zone(TOWN_ZONE, *town.arrival_tile(), via_portal=False)      # a wipe
+    check(R.current() is None, "leaving the Unmapped by a wipe didn't end the run")
+    check(len([x for x in hero.inventory if x]) == before, "a wipe kept what was carried")
+    said = R.pop_notice() or ""
+    check("stayed behind" in said, "a wipe didn't say what was lost")
+
+    # ---- a boss kill leaves Fragments, goods and (here, forced) gear on the ladder, all carried
+    from entities.loot_generator import LootGenerator
+
+    class _Eng:
+        loot_generator = LootGenerator()
+        player = hero
+
+    class _Lucky(random.Random):
+        def random(self):
+            return 0.0
+    run = R.start(zm, hero, 1, rng=random.Random(9))
+    boss = zm.cave_spawns.build_monsters([s for s in zm.cave_spawns.spawns if s.is_boss][0])[0]
+    said = R.loot(boss, _Eng(), rng=_Lucky(4))
+    c = run.carried
+    check(c["fragments"] >= R.FRAGMENTS["boss"], "a boss left no Fragments")
+    check(c["goods"], "a boss left no goods for the town")
+    check(c["items"] and c["items"][0].item_level == R.ilvl_at(1), "a boss's gear isn't on the item level ladder")
+    check(said and "checkpoint" in said[0], "the loot line doesn't say it's only yours at a checkpoint")
+    R.leave(zm)
+    R.pop_notice()
+
+    # ---- a checkpoint banks
+    run = R.start(zm, hero, 1, rng=random.Random(5))
+    run.depth = R.CHECKPOINT
+    run.add_item(Item("um_test_ring", "Test Ring", "finger", 70, "rare"))
+    for s in zm.cave_spawns.spawns:
+        zm.cave_spawns.consume(s)
+    run.clear()
+    check(any(getattr(x, "name", "") == "Test Ring" for x in hero.inventory if x), "a checkpoint didn't bank the gear")
+    check(run.carried_count() == 0, "banked things are still counted as carried")
+    check(R.CHECKPOINT in R.starts("60"), "a reached checkpoint isn't offered as a start")
+    R.leave(zm)
+    check(zm.current_zone.name == TOWN_ZONE, "leaving didn't bring you home")
+
+    # ---- the ladder
+    check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
+
+    # ---- the screens draw
+    from ui.unmapped_panel import GatePanel, DoorsPanel
+    from ui.renderer import Renderer
+    screen = pygame.display.get_surface()
+    r = Renderer()
+    try:
+        GatePanel(r, hero, None).render(screen)
+        run = R.start(zm, hero, 1, rng=random.Random(7))
+        run.roll_doors(random.Random(3))
+        DoorsPanel(r, run, ["A line."]).render(screen)
+        R.leave(zm)
+    except Exception as e:                  # noqa: BLE001
+        import traceback
+        traceback.print_exc()
+        check(False, f"an Unmapped screen didn't draw: {e}")
+
+
+
+def findings():
+    """For the full gate (tools/qa_quest_overhaul.py): what's wrong, as lines."""
+    FAILS.clear()
+    try:
+        _run()
+    except Exception as e:                  # noqa: BLE001
+        import traceback
+        traceback.print_exc()
+        FAILS.append(f"the Unmapped QA crashed: {e}")
+    finally:
+        try:
+            from world.town import reset_town
+            reset_town()
+        except Exception:                   # noqa: BLE001
+            pass
+    return list(FAILS)
+
+
+if __name__ == "__main__":
+    bad = findings()
+    print("unmapped: OK" if not bad else f"unmapped: {len(bad)} FAILED")

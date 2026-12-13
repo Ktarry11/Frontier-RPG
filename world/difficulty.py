@@ -79,6 +79,10 @@ def dungeon_bosses():
 
 
 def kind_of(monster):
+    # THE UNMAPPED (world/unmapped/run.py): a creature pulled out of its place is a dungeon's trash or boss there,
+    # whatever it is at home
+    if getattr(monster, "_unmapped", None) is not None:
+        return "boss" if getattr(monster, "is_boss", False) else "cave"
     from world.hidden_zones import creature_kinds
     hidden = creature_kinds().get(getattr(monster, "name", None))
     if hidden:
@@ -222,6 +226,8 @@ def rare_tune(name):
 
 def factor(monster, what):
     f = float((table().get(kind_of(monster)) or {}).get(what, 1.0))
+    # a depth of the Unmapped: 1% stronger a depth, more for an elite (world/unmapped/run.dress)
+    f *= float(getattr(monster, "_unmapped", None) or 1.0)
     if what == "damage" and kind_of(monster) == "rare":
         f *= rare_tune(getattr(monster, "name", None))
     # Hidden places keep their own rows (qa_hidden_zones holds them to it): they are brutal on purpose, so only the

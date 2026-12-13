@@ -72,6 +72,9 @@ class AmbientNPC:
         self.town_game = data.get("town_game")
         #: a room in your own house (world/town/house.py): "bedroom", "cellar", "workshop" and the rest
         self.house_room = data.get("house_room")
+        #: the Unmapped: its gate in town (world/town home_npcs) and the way on at the end of a depth
+        self.unmapped_gate = bool(data.get("unmapped_gate", False))
+        self.unmapped_way = bool(data.get("unmapped_way", False))
         self.house_piece = data.get("house_piece")
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.
@@ -158,12 +161,23 @@ class AmbientNPCManager:
     def get_npcs_in_zone(self, zone):
         """All ambient NPCs in a zone (accepts display name or slug). Trainers of other classes are not listed."""
         npcs = self.npcs_by_zone.get(self._zone_key(zone), [])
-        npcs = npcs + self._townsfolk(zone)
+        npcs = npcs + self._townsfolk(zone) + self._unmapped(zone)
         viewer = getattr(self, "viewer_class", None)
         # "*" is a UNIVERSAL class trainer - one per town, teaches everybody - so it is always shown.
         # The per-class records this filter was written for are gone; it stays for older save data.
         return [n for n in npcs
                 if (not n.trains_class or n.trains_class == "*" or n.trains_class == viewer) and self._arrived(n)]
+
+    def _unmapped(self, zone):
+        """The way on at the end of a depth of the Unmapped (world/unmapped/run.py)."""
+        try:
+            from world.unmapped import UNMAPPED_ZONE
+            if zone != UNMAPPED_ZONE:
+                return []
+            from world.unmapped.run import way_on_npc
+            return [AmbientNPC(r) for r in way_on_npc(zone)]
+        except Exception:          # noqa: BLE001
+            return []
 
     def _townsfolk(self, zone):
         """The townsfolk living in your town (world/town/townsfolk.py): where they stand follows the market clock, so
