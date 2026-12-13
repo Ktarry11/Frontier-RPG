@@ -236,6 +236,7 @@ ZONE_BACKGROUND = {
     "The Upper Boughs": "jungle",                 # the top of the tree, over the cloud tops
     "The Stormsplit": "jungle",                   # the lightning split in the trunk
     "The Golem Vault": "crystal",                 # the Kharad's vault under the Golem Fields
+    "Gallery Zero": "crystal",                    # the Underdark raid: the dig, then the ancient halls
     "The Storm-Well": "crystal",                  # the vault's second floor, the bound storm
     "The Keel": "crystal",                        # the third anchor's cracking keel
     "The Hearthdeep": "fire_dungeon",             # the Threefold Forge's roots: the flues and the deep anvil
@@ -602,6 +603,7 @@ ZONE_BACKGROUND.update({
     # --- crystal and arcane -----------------------------------------------------------------
     "The Crystalline Underdark": "crystal",              # "IT MUST NOT READ AS A CAVE"
     "The Hollow Geode": "crystal",                       # the druse gallery
+    "Gallery Zero": "crystal",                           # the Underdark raid under Kael's Bastion
     "The Mother Vein": "crystal",                        # walking inside the ore shoot
     "The Frostward Descent": "crystal",                  # ice into seam into arcane
 

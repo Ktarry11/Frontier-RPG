@@ -194,11 +194,12 @@ SHARED_HOARD = {
 }
 
 
-# RAIDS (world/raid.py; Kyle, 13 Dec 2026: "3 items a boss"): every raid boss drops three from its pool
+# RAIDS (world/raid.py; Kyle, 13 Dec 2026: "3 items a boss"): every raid boss drops two from its pool of about twelve,
+# and a guaranteed T1 set token beside them (world/set_tokens.py), three items a kill
 try:
     _RAIDS = _json.loads((_Path(__file__).resolve().parent.parent / "data/raids/raids.json").read_text(encoding="utf-8"))
     for _r in (_RAIDS.get("raids") or {}).values():
-        MULTI_DROP.update({b: 3 for b in (_r.get("bosses") or [])})
+        MULTI_DROP.update({b: 2 for b in (_r.get("bosses") or [])})
 except (OSError, ValueError):
     pass
 

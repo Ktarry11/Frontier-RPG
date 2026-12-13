@@ -8,7 +8,8 @@ and his calls on how a raid works:
     (and pays nothing again) until the reset;
   * A WIPE KEEPS PROGRESS: back to the raid's entrance, with everything already killed still dead, and the boss you died
     to back to full (world/cave_spawns.restore does that part);
-  * THREE ITEMS A BOSS, item level 75 (entities/boss_loot reads each raid's loot file);
+  * THREE ITEMS A BOSS, item level 75: two from the boss's own pool of about twelve (entities/boss_loot reads each
+    raid's loot file) and a T1 set token every kill (world/set_tokens.py);
   * TRASH WITH ITS OWN DROPS: "where groups not strong enough to kill raid bosses would farm trash for epics";
   * THE KEY: the final boss drops the raid's key "100% first time he's killed. I don't want to punish alts". Using it
     unlocks the raid for whoever uses it, so another character skips the unlock chain.
@@ -42,7 +43,7 @@ DATA = ROOT / "data" / "raids" / "raids.json"
 LEVEL = 60
 #: raid loot (claude/raid_tier1_design.md)
 ITEM_LEVEL = 75
-DROPS_PER_BOSS = 3
+DROPS_PER_BOSS = 3          # two from the pool and the T1 token
 
 _EXTRA = {}         # raids added at run time (the QA's test raid)
 
@@ -280,7 +281,7 @@ def trash_drops(enemy, zone_name, rng=random):
         from entities.loot_item import LootItem
         out.append(LootItem(mat["item_id"], mat.get("name", mat["item_id"]), category="material",
                             rarity=mat.get("rarity", "rare"), description=mat.get("description", ""),
-                            sell_price=int(mat.get("sell_price", 0))))
+                            sell_price=int(mat.get("sell_price", 0)), icon_id=mat.get("icon_id")))
     return out
 
 

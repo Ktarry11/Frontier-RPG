@@ -34110,6 +34110,304 @@
       "ability_kit": "rl_first_who_followed",
       "boss_multiplier": 1.5,
       "kit_level": 40
+    },
+    "Overseer Sannoreth": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "gz_overseer_sannoreth",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "boss",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 9.9
+      }
+    },
+    "The Counterpart": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "gz_the_counterpart",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "boss",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.3,
+        "damage": 11.7
+      }
+    },
+    "The Hinge": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "gz_the_hinge",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "boss",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.2,
+        "damage": 36.0
+      }
+    },
+    "Doorwatch Colossus": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_doorwatch_colossus",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "threshold",
+      "raid_elite": true,
+      "tune": {
+        "health": 11.0,
+        "damage": 24.0
+      }
+    },
+    "Hollowed Digger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_hollowed_digger",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "dig",
+      "tune": {
+        "health": 2.4,
+        "damage": 10.8
+      }
+    },
+    "Survey-Golem": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_survey_golem",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "dig",
+      "tune": {
+        "health": 2.2,
+        "damage": 10.8
+      }
+    },
+    "Shaft Crawler": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_shaft_crawler",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "dig",
+      "tune": {
+        "health": 2.0,
+        "damage": 11.7
+      }
+    },
+    "Foreman Remnant": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_foreman_remnant",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "dig",
+      "raid_elite": true,
+      "tune": {
+        "health": 4.0,
+        "damage": 11.7
+      }
+    },
+    "Lattice Warden": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_lattice_warden",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "halls",
+      "raid_elite": true,
+      "tune": {
+        "health": 4.0,
+        "damage": 11.7
+      }
+    },
+    "Echo Shard": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_echo_shard",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 2.2,
+        "damage": 10.8
+      }
+    },
+    "Mosaic Sentinel": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_mosaic_sentinel",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "halls",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11.7
+      }
+    },
+    "Glass Flutter": {
+      "template": "vermin_swarm",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_glass_flutter",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 1.8,
+        "damage": 20.0
+      }
+    },
+    "Antechamber Keeper": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_antechamber_keeper",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "halls",
+      "tune": {
+        "health": 3.4,
+        "damage": 22.0
+      }
+    },
+    "Door-Kept": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_door_kept",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "threshold",
+      "tune": {
+        "health": 2.4,
+        "damage": 10.0
+      }
+    },
+    "Unfinished Thing": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_unfinished_thing",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "threshold",
+      "tune": {
+        "health": 2.8,
+        "damage": 9.0
+      }
+    },
+    "Breach Hound": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_breach_hound",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "threshold",
+      "tune": {
+        "health": 2.2,
+        "damage": 9.0
+      }
+    },
+    "Grown Copy": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_grown_copy",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
+    },
+    "Crystal Seal": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "gz_crystal_seal",
+      "raid": "gallery_zero",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1.0,
+        "damage": 1.0
+      }
     }
   }
 }
