@@ -4,7 +4,8 @@ Kyle, 18 Nov 2026: "This will need a new system tab that's account-wide", and "W
 from character. So anywhere. Not bank. Otherwise it defeats the purpose." So it opens from the overworld's tab column
 (and U), wherever you are.
 
-Six tabs: Mounts, Forms, Titles, Travel (feathers, hearths and the tomes), Services and Heirlooms. There are hundreds
+Tabs: Mounts, Forms, Titles, Travel (feathers, hearths and the tomes), Services, Heirlooms, Keepsakes, and Achievements
+(world/achievements.py, Kyle 12 Dec 2026: "Achievement can be under collection tab"). There are hundreds
 (Kyle: "I'd want 100s to 1000s of fun collection stuff"), so each tab has a filter (all, learned, missing) and a
 search you type into. A card for every
 collectable: learned ones in their rarity colour with what you can do with them, the rest greyed with their name, so
@@ -55,6 +56,8 @@ class CollectionScreen(BaseScreen):
         self.buttons = []           # (rect, cid, action)
         self.cards = []             # (rect, entry)
         self._pics = {}
+        self.cat = "All"            # the Achievements tab's category (world/achievements.CATS)
+        self.cat_rects = []
 
     # ------------------------------------------------------------ helpers
     def _travel(self):
@@ -89,6 +92,19 @@ class CollectionScreen(BaseScreen):
             q = self.search.lower()
             rows = [e for e in rows if (q in e["name"].lower() or q in e["blurb"].lower())
                     and not (e["kind"] == "keepsake" and not C.learned(e["id"]))]     # an ungiven keepsake stays hidden
+        if self.tab == "achievement":
+            # earned first, newest at the top; then the rest, nearest to done first
+            from world import achievements as A
+            if self.cat != "All":
+                rows = [e for e in rows if e["cat"] == self.cat]
+            player, party = self.state_manager.player, self.state_manager.get_party()
+
+            def key(e):
+                a = A.get(e["ach"])
+                if A.done(a["id"]):
+                    return (0, -(A.done_at(a["id"]) or 0), e["name"])
+                return (1, -min(1.0, A.progress(a, player, party) / max(1, a["need"])), e["name"])
+            return sorted(rows, key=key)
         # learned first, then by rarity (the rarest last), then by name
         order = {"common": 0, "uncommon": 1, "rare": 2, "epic": 3}
         return sorted(rows, key=lambda e: (not C.learned(e["id"]), order.get(e["rarity"], 0), e["name"]))
@@ -98,6 +114,8 @@ class CollectionScreen(BaseScreen):
         """(line, colour, [(label, action)]) for one card."""
         from world import collection as C
         cid, kind = e["id"], e["kind"]
+        if kind == "achievement":
+            return self._ach_status(e)
         if kind == "keepsake" and e["effect"].get("cutscene"):
             if not C.learned(cid):
                 return "You'll find it at the top of the World Tree.", DIM, []
@@ -154,6 +172,26 @@ class CollectionScreen(BaseScreen):
             ok, why = C.can_take_heirloom(cid, self.state_manager.player, self.state_manager.get_party())
             return ("Learned." if ok else f"Learned. {why}"), GREEN, ([("Take a copy", "heirloom")] if ok else [])
         return "Learned. It works on every character.", GREEN, []
+
+    def _ach_status(self, e):
+        """An achievement's line: what it gives, and how far along you are or when it was earned."""
+        from world import achievements as A
+        a = A.get(e["ach"])
+        gives = []
+        if a.get("piece"):
+            gives.append(f"{a['piece']['name']} for your town")
+        if a.get("title"):
+            from world import collection as C
+            gives.append("you'd be " + C.titled_name(self.state_manager.player.name, None).strip() +
+                         (" " if a["title"].startswith("the ") else ", ") + a["title"])
+        reward = (" Reward: " + " and ".join(gives) + ".") if gives else ""
+        if A.done(a["id"]):
+            import time as _t
+            when = A.done_at(a["id"])
+            day = _t.strftime("%d %b %Y", _t.localtime(when)) if when else ""
+            return f"Earned{(' on ' + day) if day else ''}.{reward}", GREEN, []
+        have = min(a["need"], A.progress(a, self.state_manager.player, self.state_manager.get_party()))
+        return f"{have} of {a['need']}.{reward}", GOLD if have else DIM, []
 
     def _do(self, cid, action):
         from world import collection as C
@@ -281,6 +319,10 @@ class CollectionScreen(BaseScreen):
             if rect.collidepoint(event.pos):
                 self.filter, self.scroll = key, 0
                 return
+        for rect, cat in self.cat_rects:
+            if rect.collidepoint(event.pos):
+                self.cat, self.scroll = cat, 0
+                return
         for rect, cid, action in self.buttons:
             if rect.collidepoint(event.pos):
                 self._do(cid, action)
@@ -294,7 +336,13 @@ class CollectionScreen(BaseScreen):
             return self._pics[key]
         pic = None
         try:
-            if e["kind"] == "form" and e["effect"].get("sprite"):
+            if e["kind"] == "achievement":
+                # an achievement shows what it gives: its set piece, else a trophy from the town's art
+                from world import achievements as A
+                a = A.get(e["ach"])
+                path = A.art_of(a)
+                src = pygame.image.load(path).convert_alpha()
+            elif e["kind"] == "form" and e["effect"].get("sprite"):
                 src = pygame.image.load(e["effect"]["sprite"]).convert_alpha()
             elif e["kind"] == "mount":
                 from ui.sprite_loader import _mount_sheet
@@ -356,19 +404,32 @@ class CollectionScreen(BaseScreen):
             self.tab_rects.append((rect, tab))
             x += tab_w + 6
 
+        top = TOP
+        self.cat_rects = []
+        if self.tab == "achievement":
+            # the categories, a row of small buttons under the tabs
+            from world import achievements as A
+            cx = LEFT
+            for cat in ["All"] + A.CATS:
+                w = self.renderer._get_font(font_size=14).size(cat)[0] + 22
+                r = pygame.Rect(cx, TOP - 2, w, 26)
+                self.renderer.draw_button(screen, r, cat, color=(70, 90, 130) if cat == self.cat else (30, 34, 46))
+                self.cat_rects.append((r, cat))
+                cx += w + 6
+            top = TOP + 32
         rows = self._rows()
-        per_page = ((SCREEN_HEIGHT - 60 - TOP) // (CARD_H + CARD_GAP)) * COLS
+        per_page = ((SCREEN_HEIGHT - 60 - top) // (CARD_H + CARD_GAP)) * COLS
         lines = (len(rows) + COLS - 1) // COLS
         visible_lines = per_page // COLS
         self.scroll = max(0, min(self.scroll, max(0, lines - visible_lines)))
-        self.bar.draw(screen, ScrollBar.track_for(pygame.Rect(LEFT, TOP, COLS * (CARD_W + CARD_GAP),
+        self.bar.draw(screen, ScrollBar.track_for(pygame.Rect(LEFT, top, COLS * (CARD_W + CARD_GAP),
                                                                visible_lines * (CARD_H + CARD_GAP) - CARD_GAP)),
                       self.scroll, max(0, lines - visible_lines), visible_lines)
         self.buttons, self.cards = [], []
         start = self.scroll * COLS
         for k, e in enumerate(rows[start:start + per_page]):
             c, r = k % COLS, k // COLS
-            rect = pygame.Rect(LEFT + c * (CARD_W + CARD_GAP), TOP + r * (CARD_H + CARD_GAP), CARD_W - GUTTER // 2,
+            rect = pygame.Rect(LEFT + c * (CARD_W + CARD_GAP), top + r * (CARD_H + CARD_GAP), CARD_W - GUTTER // 2,
                                CARD_H)
             self._card(screen, rect, e)
         self._hover_text(screen)

@@ -1800,6 +1800,7 @@ class OverworldScreen(BaseScreen):
             self.town_game.update(dt)
             return
         self._tick_town_games(dt)
+        self._tick_achievements(dt)
         # Banter ticks out here because it is ambience that lives in the overworld - it has no input,
         # pauses nothing, and fades on its own.
         # Eating and drinking tick out here, where resting happens.
@@ -2550,6 +2551,22 @@ class OverworldScreen(BaseScreen):
             if said:
                 self._notify(said, color=(240, 215, 160), duration=5.0)
         except Exception:          # noqa: BLE001 - a game never stops the overworld
+            pass
+
+    def _tick_achievements(self, dt):
+        """Every few seconds, earn any achievement that's now done (world/achievements.py), and say so."""
+        self._ach_t = getattr(self, "_ach_t", 0.0) + dt
+        if self._ach_t < 4.0:
+            return
+        self._ach_t = 0.0
+        try:
+            from world import achievements as A
+            new = A.check(self.state_manager.player, self.state_manager.get_party())
+            if new:
+                self._notify(" ".join(A.earned_line(a) for a in new[:2]) +
+                             (f" And {len(new) - 2} more." if len(new) > 2 else ""), color=(240, 215, 160),
+                             duration=6.0)
+        except Exception:          # noqa: BLE001 - achievements never stop the game
             pass
 
     def _render_race_clock(self, screen):

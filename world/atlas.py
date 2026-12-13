@@ -46,6 +46,8 @@ class AtlasRecord:
         self.abilities = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("abilities") or {}).items()}
         self.drops = {k: {x: list(y) for x, y in v.items()} for k, v in (d.get("drops") or {}).items()}
         self.rules = {k: list(v) for k, v in (d.get("rules") or {}).items()}
+        #: boss -> {"normal": time, "heroic": time} the first time it was beaten (world/achievements.py dungeon clears)
+        self.killed = {k: dict(v) for k, v in (d.get("killed") or {}).items()}
 
     # ------------------------------------------------------------------ learning (each saves only when it's new)
     def _add(self, table, key, diff, value):
@@ -97,9 +99,20 @@ class AtlasRecord:
         return list((self.drops.get(boss) or {}).get(diff) or [])
 
     # ------------------------------------------------------------------ the file
+    def note_killed(self, boss, heroic=False):
+        diff = "heroic" if heroic else "normal"
+        if diff in self.killed.get(boss, {}):
+            return False
+        self.killed.setdefault(boss, {})[diff] = int(time.time())
+        self.save()
+        return True
+
+    def has_killed(self, boss, diff="normal"):
+        return diff in self.killed.get(boss, {})
+
     def to_dict(self):
         return {"discovered": sorted(self.discovered), "fought": self.fought, "abilities": self.abilities,
-                "drops": self.drops, "rules": self.rules}
+                "drops": self.drops, "rules": self.rules, "killed": self.killed}
 
     def save(self):
         try:

@@ -1832,6 +1832,8 @@ class CombatEngine:
             diff = "heroic" if _atlas._heroic(self) else "normal"
             for enemy in self.enemies:
                 if getattr(enemy, "is_boss", False) and not getattr(enemy, "is_summoned", False):
+                    if _atlas.run_of_boss(enemy.name):                   # beaten, for the dungeon clears
+                        _atlas.record().note_killed(enemy.name, diff == "heroic")
                     owner = _atlas.hoard_of(enemy.name) or enemy.name     # a shared hoard counts on its owner's page
                     for n in _atlas.possible_drops(owner, diff):
                         if n in dropped:
