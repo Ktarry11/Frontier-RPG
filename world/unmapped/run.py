@@ -1284,7 +1284,7 @@ def way_on_npc(zone):
     if run is None or zone != UNMAPPED_ZONE or run.way_on is None:
         return []
     x, y = run.way_on
-    out = [{"npc_id": "unmapped_way_on", "name": "The Way On", "zone": UNMAPPED_ZONE, "x": x, "y": y,
+    out = [{"npc_id": "unmapped_way_on", "name": "The Gate", "zone": UNMAPPED_ZONE, "x": x, "y": y,
             "greeting": "The gate stands open onto somewhere else.", "unmapped_way": True, "invisible": True}]
     ev = run.event_spot()
     if ev:

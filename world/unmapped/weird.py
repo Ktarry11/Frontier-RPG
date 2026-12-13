@@ -328,6 +328,17 @@ def stitch(tm, other, side, rng, keep=()):
             roads.append(r)
     tm.road_segments = roads
     other_roads = [r for r in other.road_segments if (r["x0"], r["y0"]) in theirs and (r["x1"], r["y1"]) in theirs]
+    # the other place's tiles are covered by its own picture (the stitch overlay), so the tile-by-tile pass mustn't
+    # draw them again from this zone's textures: point those tiles at the other place's chunks
+    for lookup in ("_ground_chunk_lookup", "_water_chunk_lookup", "_obstacle_chunk_lookup"):
+        mine_t, theirs_t = getattr(tm, lookup, None), getattr(other, lookup, None)
+        if mine_t is None or theirs_t is None:
+            continue
+        for xy in theirs:
+            if xy in theirs_t:
+                mine_t[xy] = theirs_t[xy]
+            else:
+                mine_t.pop(xy, None)
     tm.stitched_line = (side, line)
     tm.stitch = {"side": side, "curve": tear_curve(side, line, seed=rng.random() * 6.28),
                  "ground": list(other.ground_chunks), "water": list(other.water_chunks),

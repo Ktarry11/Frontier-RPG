@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1167,6 +1167,12 @@ _set("town_fb1", 5, 4, "assets/buildings", """
     fb_emerald_reclamation fb_everlook fb_highbough_tribes fb_nine_banners fb_oaren
     fb_orgrimmar fb_pale_flame fb_steamwheedle_cartel fb_sunreach_conclave fb_the_ashclaim
     fb_the_forsaken fb_the_liquidators fb_thorium_brotherhood fb_thunder_bluff fb_unbroken_horn""")
+
+#: THE SEAMS of the deep Unmapped (world/unmapped/weird.py; Kyle's sheet, 13 Dec 2026): faint violet cracks laid over
+#: the ground from depth 25. Violet on magenta, so the tight key.
+_set("um_seams", 3, 2, "assets/effects/ground", """
+    um_seam_1 um_seam_2 um_seam_3
+    um_seam_4 um_seam_5 um_seam_6""")
 
 #: the town's style-variant buildings lit for night (claude/town_variant_night_vn1_prompt.md): they reuse zone art, so
 #: their night art is a relit copy of a reference sheet laid out from the day pictures, in this order

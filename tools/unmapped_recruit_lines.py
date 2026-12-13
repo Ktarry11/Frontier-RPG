@@ -22,7 +22,7 @@ LINES = {
         "first": "I don't like a floor that used to belong to somewhere else. Stay close, and I'll keep in front of you.",
         "deep": "This is further than we've ever gone. I'll hold the line, but let's not get careless now.",
         "wipe": "Everyone dies down there in the end. We gave it a good go, and I'd follow you back in tomorrow.",
-        "remember": "Depth {depth}, that was us. I still think about how close we were on the last pull.",
+        "remember": "Depth {depth}, that was us. I still think about how close we came in that last fight.",
     },
     "tarek_templar": {
         "first": "It smells like three different places at once in here. I'll be honest, it makes the back of my neck itch.",

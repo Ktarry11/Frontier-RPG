@@ -1715,6 +1715,20 @@ class TilemapRenderer:
         sx, sy = camera.world_to_screen(0, 0, ts)
         screen.blit(surf, (sx + viewport_rect.x, sy + viewport_rect.y))
 
+    _aspects = {}
+
+    def _seam_aspect(self, path):
+        """A seam decal's width over its height, so it's drawn unstretched."""
+        a = self._aspects.get(path)
+        if a is None:
+            try:
+                w, h = pygame.image.load(path).get_size()
+                a = w / float(h)
+            except (pygame.error, FileNotFoundError):
+                a = 1.0
+            self._aspects[path] = a
+        return a
+
     def _paint_strange_ground(self, tilemap, ts):
         import math
         from world.unmapped.weird import blob_radius
@@ -1722,9 +1736,11 @@ class TilemapRenderer:
         out = pygame.Surface((W, H), pygame.SRCALPHA)
         for sm in getattr(tilemap, "seams", None) or ():
             n = sm.get("size", 2)
-            img = get_landmark_sprite(sm["art"] + ("#mirror" if sm.get("mirror") else ""), ts * n, ts * n)
+            aspect = self._seam_aspect(sm["art"])
+            w, h = (ts * n, max(1, int(ts * n / aspect))) if aspect >= 1 else (max(1, int(ts * n * aspect)), ts * n)
+            img = get_landmark_sprite(sm["art"] + ("#mirror" if sm.get("mirror") else ""), w, h)
             if img is not None:
-                out.blit(img, (sm["x"] * ts, sm["y"] * ts))
+                out.blit(img, (sm["x"] * ts + (ts * n - w) // 2, sm["y"] * ts + (ts * n - h) // 2))
         void = getattr(tilemap, "void", None) or {}
         blobs = void.get("blobs") or ()
         if blobs:
@@ -1748,8 +1764,9 @@ class TilemapRenderer:
             small = pygame.transform.smoothscale(mask, (max(1, W // 2), max(1, H // 2)))
             mask = pygame.transform.smoothscale(small, (W, H))
             hole.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
-            out.blit(hole, (0, 0))
+            # the rims first and the dark over them, so where two holes run together only the outer edge shows
             out.blit(lip, (0, 0))
+            out.blit(hole, (0, 0))
         return out
 
     # ------------------------------------------------------------------ the sky

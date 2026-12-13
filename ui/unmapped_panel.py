@@ -171,11 +171,11 @@ class GatePanel:
         y += 10
         r.draw_text(screen, "How it goes", (x, y), color=GOLD, size="small")
         y += 24
-        for line in ("Every depth is a stretch of somewhere you know, torn loose: three or four pulls, then a boss "
+        for line in ("Every depth is a stretch of somewhere you know, torn loose: three or four groups of enemies, then a boss "
                      "from anywhere in the world.",
                      "Beat the boss and the gate behind it opens on two or three doors. Each shows where it goes and "
                      "who's waiting.",
-                     "Everything's 1% stronger every depth, and more of the pulls are elites as you go down.",
+                     "Everything's 1% stronger every depth, and more of the enemies are elites as you go down.",
                      "What you find is only yours once you reach a checkpoint, every 5th depth. If you fall, or "
                      "leave between checkpoints, what you were carrying since the last one stays behind."):
             for i, part in enumerate(_wrap(r.font_small, line, left.w - 50)):
@@ -386,7 +386,7 @@ class DoorsPanel:
             # what Hidden Passage and Pathfinder's Knot tell you about the depth behind it
             notes = []
             if door.get("gilded"):
-                notes.append("Every pull is elite. It pays double Charted Fragments, with a much better chest.")
+                notes.append("Every enemy is elite. It pays double Charted Fragments, with a much better chest.")
             if door.get("nemesis"):
                 notes.append(f"Nemesis: {door['boss']} is back. It's tougher, it carries a grudge, and it pays "
                              "double.")
@@ -411,7 +411,7 @@ class DoorsPanel:
                     notes.append(f"Pathfinder's Knot: {_EV.EVENTS[ev]['title']} is on the way.")
                 if lvl == 3:
                     el = sum(1 for x in plan.get("elites", []) if x)
-                    notes.append(f"{el} of its {len(plan.get('elites', []))} pulls are elite.")
+                    notes.append(f"{el} of its {len(plan.get('elites', []))} groups of enemies are elite.")
             ny = rect.y + 42
             for part in _wrap(r.font_small, f"A piece of {place}, torn loose.", rect.w - 32):
                 r.draw_text(screen, part, (rect.x + 16, ny), color=TEXT, size="small")

@@ -131,6 +131,10 @@ class MapScreen(BaseScreen):
 
     def _build_terrain_surface(self, tilemap):
         """Render the whole map to a 1px-per-tile surface, once."""
+        if getattr(tilemap, "is_unmapped", False):
+            pic = self._unmapped_picture(tilemap)
+            if pic is not None:
+                return pic
         surf = pygame.Surface((tilemap.width, tilemap.height))
         # THE MAP LIES (world/secrets.py). A hidden path and the ground behind it are drawn as
         # whatever they pretend to be until the player has stood on them.
@@ -149,6 +153,59 @@ class MapScreen(BaseScreen):
                     color = self.TERRAIN_COLORS.get(row_base[x], self.UNKNOWN)
                 surf.set_at((x, y), color)
         return surf
+
+    #: pixels per tile in the Unmapped's map picture (a depth is 40 by 30, so this is 640 by 480)
+    UM_TILE = 16
+
+    def _unmapped_picture(self, tilemap):
+        """A depth of the Unmapped is small and made of painted pieces, so its map is the depth itself, painted
+        small: the ground, any tear and the other place sewn in, the holes and seams, the violet cast, and its props
+        and the gate. Built once per depth."""
+        from world.unmapped.clips import _painted
+        if not _painted(tilemap):
+            return None                     # a cave drawn tile by tile keeps the plain map
+        try:
+            from ui.sprite_loader import get_landmark_sprite
+            from ui.tilemap_renderer import TilemapRenderer, WATER_BASE_TILES
+            ts = self.UM_TILE
+            W, H = tilemap.width * ts, tilemap.height * ts
+            surf = pygame.Surface((W, H))
+            surf.fill((24, 20, 30))
+            for c in tilemap.ground_chunks:
+                img = get_landmark_sprite(c["sprite_key"], c["width_tiles"] * ts, c["height_tiles"] * ts)
+                if img is not None:
+                    surf.blit(img, (c["anchor_x"] * ts, c["anchor_y"] * ts))
+            for chunks, layer, ok in ((tilemap.water_chunks, tilemap.base_layer, WATER_BASE_TILES),
+                                      (getattr(tilemap, "obstacle_chunks", []) or [], tilemap.collision_layer,
+                                       {"cliff", "wall", "rock"})):
+                for c in chunks:
+                    img = get_landmark_sprite(c["sprite_key"], c["width_tiles"] * ts, c["height_tiles"] * ts)
+                    if img is None:
+                        continue
+                    for ty in range(max(0, c["anchor_y"]), min(tilemap.height, c["anchor_y"] + c["height_tiles"])):
+                        for tx in range(max(0, c["anchor_x"]), min(tilemap.width, c["anchor_x"] + c["width_tiles"])):
+                            if layer[ty][tx] in ok:
+                                surf.blit(img, (tx * ts, ty * ts), area=pygame.Rect(
+                                    (tx - c["anchor_x"]) * ts, (ty - c["anchor_y"]) * ts, ts, ts))
+            stub = TilemapRenderer.__new__(TilemapRenderer)
+            stub.tile_size = ts
+            if getattr(tilemap, "stitch", None):
+                surf.blit(TilemapRenderer._paint_stitch(stub, tilemap, ts), (0, 0))
+            if getattr(tilemap, "void", None) or getattr(tilemap, "seams", None):
+                surf.blit(TilemapRenderer._paint_strange_ground(stub, tilemap, ts), (0, 0))
+            for lm in sorted(tilemap.landmarks, key=lambda l: l["anchor_y"] + l["height_tiles"]):
+                if lm.get("rotation"):
+                    continue
+                img = get_landmark_sprite(lm["sprite_key"], lm["width_tiles"] * ts, lm["height_tiles"] * ts)
+                if img is not None:
+                    surf.blit(img, (lm["anchor_x"] * ts, lm["anchor_y"] * ts))
+            tint = getattr(tilemap, "tint", None)
+            if tint:
+                surf.fill(tint, special_flags=pygame.BLEND_RGB_MULT)
+            return surf
+        except Exception as exc:                            # noqa: BLE001  a picture must never cost the map
+            print(f"[Map] Unmapped picture: {exc}")
+            return None
 
     def _map_rect(self, tilemap):
         """Where the scaled map is drawn, preserving aspect ratio.
@@ -389,6 +446,8 @@ class MapScreen(BaseScreen):
         self.renderer.draw_text(screen, title, (30, 22), size="large",
                                 color=(220, 200, 120))
         sub = location if location != tilemap.name else (tilemap.region or "")
+        if getattr(tilemap, "is_unmapped", False):
+            sub = tilemap.description           # "Depth 170 of the Unmapped. It was part of Feralas once."
         if sub:
             self.renderer.draw_text(screen, sub, (30, 56), color=(170, 170, 190))
 
@@ -406,8 +465,8 @@ class MapScreen(BaseScreen):
             self._cached_zone = key
 
         rect = self._map_rect(tilemap)
-        screen.blit(pygame.transform.scale(self._cached_surface, (rect.width, rect.height)),
-                    (rect.x, rect.y))
+        _scale = pygame.transform.smoothscale if getattr(tilemap, "is_unmapped", False) else pygame.transform.scale
+        screen.blit(_scale(self._cached_surface, (rect.width, rect.height)), (rect.x, rect.y))
         pygame.draw.rect(screen, (120, 110, 90), rect, 2)
 
         # Subzone region outlines + labels. Every subzone gets a visible
@@ -609,6 +668,34 @@ class MapScreen(BaseScreen):
                     pygame.draw.circle(screen, (255, 0, 0), (px, py), 6)
                     pygame.draw.circle(screen, (20, 20, 20), (px, py), 6, 1)
 
+        # THE UNMAPPED: the pulls still standing, the chest, the shrine or event on the way, and the way on
+        if getattr(tilemap, "is_unmapped", False):
+            if cave_spawns:
+                for spawn in cave_spawns.spawns:
+                    if spawn.is_boss or spawn.defeated:
+                        continue
+                    self._seen.add("enemies")
+                    px, py = self._tile_to_screen(tilemap, rect, spawn.x + 0.5, spawn.y + 0.5)
+                    pygame.draw.circle(screen, (20, 12, 16), (px, py), 8)
+                    pygame.draw.circle(screen, (230, 110, 60), (px, py), 6)
+            try:
+                from world.unmapped import run as _UR
+                run = _UR.current()
+            except Exception:                   # noqa: BLE001
+                run = None
+            if run is not None:
+                for key, spot, colour in (("chest", run.chest_spot(), poi_colors["chest"]),
+                                          ("um_event", run.event_spot(), (120, 220, 200)),
+                                          ("um_gate", getattr(run, "way_on", None), (180, 130, 255))):
+                    if not spot:
+                        continue
+                    self._seen.add(key)
+                    px, py = self._tile_to_screen(tilemap, rect, spot[0] + 0.5, spot[1] + 0.5)
+                    if key == "chest" and self._medallion(screen, "chest", px, py, 1.0):
+                        continue
+                    pygame.draw.circle(screen, (20, 12, 16), (px, py), 8)
+                    pygame.draw.circle(screen, colour, (px, py), 6)
+
         # Travel services: inns, riding trainers / mount vendors and flight masters. These NPCs live in two
         # places (ambient NPCs and vendors), so both are scanned. Flight masters go on top.
         from world.ambient_npc_manager import get_ambient_npc_manager
@@ -777,6 +864,9 @@ class MapScreen(BaseScreen):
                 ("boat", "dot", poi_colors["boat"], "Boat"),
                 ("dungeon", "dot", (170, 30, 40), "Dungeon entrance"),
                 ("boss", "boss", None, "Boss"),
+                ("enemies", "dot", (230, 110, 60), "Enemies"),
+                                ("um_event", "dot", (120, 220, 200), "Shrine or event"),
+                ("um_gate", "dot", (180, 130, 255), "Gate to the next depth"),
                 ("chest", "dot", poi_colors["chest"], "Treasure"),
                 ("poi", "dot", poi_colors["quest_marker"], "Point of interest"),
                 ("quest", "quest", None, "Quest available"),
@@ -866,6 +956,8 @@ class MapScreen(BaseScreen):
                                         color=(230, 200, 120) if got < total else (150, 230, 120))
 
         footer = "Click an arrow: next zone   M or ESC: close map"
+        if getattr(tilemap, "is_unmapped", False):
+            footer = "M or ESC: close map"
         fw = self.renderer.font_normal.size(footer)[0]
         self.renderer.draw_text(screen, footer,
                                 (SCREEN_WIDTH // 2 - fw // 2, SCREEN_HEIGHT - 34),
