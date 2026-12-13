@@ -627,6 +627,13 @@ class CombatEngine:
             return False, f"{target.name} is out of reach."
         if isinstance(target, (list, tuple)):
             target = [t for t in target if not (self.is_ally(t) and is_removed(t))] or target
+        # PHASING (the Unmapped): a phased enemy can't be picked for a single-target attack; area attacks still land
+        if target is not None and not isinstance(target, (list, tuple)) and not self.is_ally(target) \
+                and any(getattr(e, "effect_id", None) == "um_phased" for e in getattr(target, "active_effects", []) or []):
+            _book = getattr(actor, "ability_book", None)
+            _ab = _book.get_ability(ability_id) if _book is not None else None
+            if _ab is not None and getattr(_ab, "target_type", None) != "enemy_aoe":
+                return False, f"{target.name} is phased out. Single-target attacks can't hit it until its next turn."
         result = self._execute_ability_core(actor, ability_id, target)
         if self.is_ally(actor):
             try:

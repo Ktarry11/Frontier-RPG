@@ -13,74 +13,55 @@ import random
 MILD, NASTY, VICIOUS, SEAM = "mild", "nasty", "vicious", "seam"
 TIER_NAMES = {MILD: "Mild", NASTY: "Nasty", VICIOUS: "Vicious", SEAM: "Seam-touched"}
 
-#: id -> (name, tier, what it does, the answer). The text is what the player reads, on the doors, the gate and in fights.
+#: id -> (name, tier, what it does). Plain words: what happens, never how to beat it (Kyle, 13 Dec 2026: "stop being
+#: clever with affix messages... Use plain language").
 AFFIXES = {
     # ---- Mild
-    "fortified": ("Fortified", MILD, "Trash has 30% more health and hits 15% harder.",
-                  "Crowd control, area damage and interrupts."),
-    "tyrannical": ("Tyrannical", MILD, "Bosses and elites have 30% more health and hit 15% harder.",
-                   "Save your cooldowns for the end."),
-    "overgrowth": ("Overgrowth", MILD, "Every 3 rounds, the healthiest enemy regrows 5% of its health.",
-                   "Focus fire, and healing reduction cuts the regrowth."),
+    "fortified": ("Fortified", MILD, "Normal enemies have 30% more health and deal 15% more damage."),
+    "tyrannical": ("Tyrannical", MILD, "Bosses and elites have 30% more health and deal 15% more damage."),
+    "overgrowth": ("Overgrowth", MILD, "Every 3 rounds, the enemy with the most health heals 5% of its health."),
     "predators_instinct": ("Predator's Instinct", MILD,
-                           "Enemies deal 20% more to whoever has the most health right now.",
-                           "Rotate defensives, and let the tank carry it."),
+                           "Enemies deal 20% more damage to whoever in your party has the most health."),
     "desperate_measures": ("Desperate Measures", MILD,
-                           "An enemy under 30% health deals 25% more and fills its turn meter 15% faster.",
-                           "Finish them quickly, or stun them."),
+                           "Enemies below 30% health deal 25% more damage and take their turns 15% faster."),
     "hollow_chests": ("Hollow Chests", MILD,
-                      "Some chests at the end of a depth are mimics: an elite fight that pays double.",
-                      "Look a chest over before you open it."),
+                      "Some chests at the end of a depth are mimics. A mimic is an elite fight that drops double "
+                      "loot."),
     # ---- Nasty
-    "bursting": ("Bursting", NASTY,
-                 "Every trash death bursts on the party: 3% of health a turn for 3 turns, stacking.",
-                 "Spread the kills out, and keep heals over time rolling."),
-    "sanguine_rot": ("Sanguine Rot", NASTY,
-                     "Dying trash leaves a rot for 3 rounds: enemies heal 5% a round in it, and the party loses 2%.",
-                     "Kill the last ones fast, and cleanse the rot off the party."),
-    "sea_pressure": ("Sea-Pressure", NASTY, "Each of you pays 25% more for your most expensive ability.",
-                     "Regeneration, cheaper rotations and drinks."),
-    "mulgore_dark": ("Mulgore Dark", NASTY, "A killed enemy has a 20% chance to stand back up once, at 30% health.",
-                     "Holy or shadow finishers keep them down, and area damage cleans up."),
-    "mimicry": ("Mimicry", NASTY, "One marked enemy a pull turns the last ability used on it back, at half strength.",
-                "Vary the opener, and kill or control the marked one first."),
-    "last_laugh": ("The Last Laugh", NASTY, "The last enemy standing in a trash pull deals 50% more.",
-                   "Save a stun or an interrupt for it."),
-    "reprisal": ("Reprisal", NASTY, "Each enemy hits back once, for 20% of the first ability used on it.",
-                 "Open with damage over time, pets or a defensive up."),
-    "blood_price": ("Blood Price", NASTY, "Every ability that costs mana or energy also costs 2% of your health.",
-                    "Efficient rotations, and healing to cover it."),
+    "bursting": ("Bursting", NASTY, "When a normal enemy dies, everyone in your party loses 3% of their health each "
+                                    "turn for 3 turns. Each death adds another stack."),
+    "sanguine_rot": ("Sanguine Rot", NASTY, "When a normal enemy dies, it leaves a rot for 3 rounds. Enemies heal 5% "
+                                            "each round, and your party loses 2% each turn from a magic effect."),
+    "sea_pressure": ("Sea-Pressure", NASTY, "Each party member's most expensive ability costs 25% more."),
+    "mulgore_dark": ("Mulgore Dark", NASTY,
+                     "Each enemy that dies has a 20% chance to come back once with 30% health."),
+    "mimicry": ("Mimicry", NASTY, "One enemy in each fight is marked. On its turn, it uses the last ability you "
+                                  "used on it back at you, at half strength."),
+    "last_laugh": ("The Last Laugh", NASTY, "In fights without a boss, the last enemy alive deals 50% more damage."),
+    "reprisal": ("Reprisal", NASTY, "The first time you damage each enemy, it deals 20% of that damage back to you."),
+    "blood_price": ("Blood Price", NASTY, "Abilities that cost mana or energy also cost 2% of your health."),
     # ---- Vicious
-    "parasites": ("Parasites", VICIOUS,
-                  "Someone starts each fight infected. Three turns later it bursts for 15% of their health and "
-                  "jumps to someone else.",
-                  "Cleanse the disease, or end the fight first."),
-    "collector": ("The Collector", VICIOUS, "Every enemy death gives the survivors 5% more damage, up to 5 times.",
-                  "Kill the dangerous ones first."),
-    "gravebound": ("Gravebound", VICIOUS,
-                   "The first enemy killed in a fight gives 15% of its health to the strongest one left.",
-                   "Mind the kill order, and keep execute effects for the strong one."),
-    "soulbound": ("Soulbound", VICIOUS, "The two strongest enemies share 25% of the damage either of them takes.",
-                  "Hit them together."),
-    "witness": ("The Witness", VICIOUS,
-                "The first ability each of you uses in a fight is remembered, and an enemy throws it back later at "
-                "half strength.",
-                "Lead with something harmless."),
-    "dread": ("Dread", VICIOUS, "When one of you dies, every enemy recovers 10% of its health.",
-              "Keep everyone up, or bring them back fast."),
+    "parasites": ("Parasites", VICIOUS, "One party member starts each fight with a parasite, a disease effect. "
+                                        "After 3 of their turns, it deals 15% of their health and moves to "
+                                        "someone else."),
+    "collector": ("The Collector", VICIOUS,
+                  "Each time an enemy dies, the others deal 5% more damage, up to 25% more."),
+    "gravebound": ("Gravebound", VICIOUS, "The first enemy to die in each fight gives 15% of its maximum health to "
+                                          "the enemy with the most health."),
+    "soulbound": ("Soulbound", VICIOUS, "The two enemies with the most health share 25% of the damage either of "
+                                        "them takes."),
+    "witness": ("The Witness", VICIOUS, "The first ability each party member uses in a fight is copied. Later, an "
+                                        "enemy uses it on that party member at half strength."),
+    "dread": ("Dread", VICIOUS, "When a party member dies, every enemy heals 10% of its health."),
     # ---- Seam-touched (the 5th slot only)
-    "phasing": ("Phasing", SEAM, "Each round, one enemy slips half out of the world and can't be hurt until its "
-                                 "next turn.",
-                "Damage over time keeps ticking through it, and area damage finds the rest."),
-    "time_skip": ("Time Skip", SEAM, "Every 5th round, every cooldown on both sides jumps a turn forward.",
-                  "Expect the enemy's big moves early."),
-    "unending": ("The Unending", SEAM, "Every 5 rounds, the most wounded enemy restores 10% of its health.",
-                 "Commit to kills instead of spreading damage."),
-    "fractured_time": ("Fractured Time", SEAM, "Every 4th round, everyone's turn meter is shuffled.",
-                       "Don't build a plan that needs a fixed order."),
-    "unstable_magic": ("Unstable Magic", SEAM, "Every 3rd spell cast by either side sets off a surge: a burst of "
-                                               "damage, healing or power.",
-                       "Ride it. Some surges help."),
+    "phasing": ("Phasing", SEAM, "Each round, one enemy is phased out until its next turn. Single-target attacks "
+                                 "can't hit it, but damage over time and area attacks still do."),
+    "time_skip": ("Time Skip", SEAM, "Every 5 rounds, every cooldown on both sides goes down by 1 turn."),
+    "unending": ("The Unending", SEAM, "Every 5 rounds, the enemy with the lowest health heals 10% of its health."),
+    "fractured_time": ("Fractured Time", SEAM, "Every 4 rounds, the turn order is shuffled."),
+    "unstable_magic": ("Unstable Magic", SEAM, "Every 3rd spell cast by anyone causes a random surge: damage to one "
+                                               "of the caster's enemies, healing for one of the caster's allies, or "
+                                               "mana or energy for the caster."),
 }
 
 #: pairs that undo or repeat each other never roll together
@@ -105,10 +86,6 @@ def text(aid):
     return AFFIXES[aid][2]
 
 
-def answer(aid):
-    return AFFIXES[aid][3]
-
-
 def slots_open(track, depth):
     """How many slots are open at this depth."""
     return sum(1 for d, _ in SLOTS.get(track, SLOTS["60"]) if depth >= d)
@@ -126,7 +103,7 @@ def candidates(track, slot, have):
     """Affixes that could fill `slot` alongside the ones a run already has."""
     tiers = SLOTS.get(track, SLOTS["60"])[slot][1]
     out = []
-    for aid, (_n, t, _w, _a) in AFFIXES.items():
+    for aid, (_n, t, _w) in AFFIXES.items():
         if t not in tiers or aid in have:
             continue
         if any(frozenset((aid, h)) in CLASHES for h in have):
