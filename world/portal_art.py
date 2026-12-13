@@ -26,7 +26,9 @@ _ENTRANCE = re.compile(
     # Jaedenar's gatehouse in North Felwood's west wall: the dungeon door stands in it
     r"fw_jaedenar_gatehouse|"
     # the Scarlet Monastery's cemetery gate in Eastern Tirisfal, and the Plaguelands' dungeon fronts
-    r"ek_cemetery_gate|sm_facade|strat_gates|scholo_entrance|hearthglen_gatehouse|hearthglen_keep_gate)"
+    r"ek_cemetery_gate|sm_facade|strat_gates|scholo_entrance|hearthglen_gatehouse|hearthglen_keep_gate|"
+    # Gallery Zero's shaft: the Breach Seal over it in Kael's Bastion, the headframe at its foot in the raid
+    r"gz_breach_seal|gz_shaft_winch)"
 )
 
 
