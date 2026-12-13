@@ -49,6 +49,13 @@ def data():
             _DATA["collectables"] += [t for t in titles() if t["id"] not in have]
         except Exception:          # noqa: BLE001
             pass
+        # the Unmapped Outpost's titles, forms and mounts (world/unmapped/curios.py), bought with Charted Fragments
+        try:
+            from world.unmapped.curios import collectables
+            have = {e["id"] for e in _DATA["collectables"]}
+            _DATA["collectables"] += [c for c in collectables() if c["id"] not in have]
+        except Exception:          # noqa: BLE001
+            pass
     return _DATA
 
 

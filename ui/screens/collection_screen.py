@@ -425,14 +425,17 @@ class CollectionScreen(BaseScreen):
         if self.tab == "achievement":
             # the categories, a row of small buttons under the tabs
             from world import achievements as A
-            cx = LEFT
+            # two rows when they don't fit on one, so no category runs off the screen
+            cx, cy = LEFT, TOP - 2
             for cat in ["All"] + A.CATS:
                 w = self.renderer._get_font(font_size=14).size(cat)[0] + 22
-                r = pygame.Rect(cx, TOP - 2, w, 26)
+                if cx + w > SCREEN_WIDTH - LEFT:
+                    cx, cy = LEFT, cy + 30
+                r = pygame.Rect(cx, cy, w, 26)
                 self.renderer.draw_button(screen, r, cat, color=(70, 90, 130) if cat == self.cat else (30, 34, 46))
                 self.cat_rects.append((r, cat))
                 cx += w + 6
-            top = TOP + 32
+            top = cy + 34
         rows = self._rows()
         per_page = ((SCREEN_HEIGHT - 60 - top) // (CARD_H + CARD_GAP)) * COLS
         lines = (len(rows) + COLS - 1) // COLS
