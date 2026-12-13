@@ -702,6 +702,38 @@ def _run():
     _weird_checks(zm)
     _jargon_checks()
     _standing_checks(zm)
+    _found_gear_checks()
+
+
+def _found_gear_checks():
+    """The Unmapped's gear is the game's own (Kyle, 13 Dec 2026: "drops stuff that is found in game, nothing new"):
+    real hand-made items, rebuilt at the depth's item level, never from a hidden place, never a set piece."""
+    import random
+    from world.unmapped import gear as G
+    from world.unmapped.run import ilvl_at
+    p = G.pool()
+    check(len(p) >= 1000, f"found gear: only {len(p)} items in the Unmapped's pool")
+    hidden = G._hidden_bosses()
+    check(not any(b in hidden for b, _d in p), "found gear: a hidden place's item can drop in the Unmapped")
+    check(not any(d.get("set_id") for _b, d in p), "found gear: a set piece can drop in the Unmapped")
+    rng = random.Random(4)
+    names = set()
+    for i in range(120):
+        cls = rng.choice(["Warrior", "Mage", "Shaman", "Rogue", "Priest", "Druid", "Hunter", "Paladin"])
+        depth = rng.choice([1, 40, 120, 200])
+        it = G.pick(cls, ilvl_at(depth), rng.choice(["rare", "epic"]), rng=rng)
+        if it is None:
+            check(False, f"found gear: nothing for a {cls} at depth {depth}")
+            continue
+        names.add(it.name)
+        if it.item_level != ilvl_at(depth):
+            check(False, f"found gear: {it.name} came at {it.item_level}, not depth {depth}'s {ilvl_at(depth)}")
+        if (it.required_level or 0) > 60:
+            check(False, f"found gear: {it.name} needs level {it.required_level}")
+    check(len(names) >= 90, f"found gear: only {len(names)} different pieces in 120 drops")
+    for lv in (25, 40, 59):
+        it = G.pick("Mage", lv, "rare", levelling=True, rng=rng)
+        check(it is not None and abs(it.item_level - lv) <= 4, f"found gear: levelling at {lv} gave {it and it.item_level}")
 
 
 def _standing_checks(zm):
