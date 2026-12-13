@@ -189,11 +189,68 @@ def amount_for(item, stat):
     return amt if amt >= 1 else 0
 
 
+#: ONLY ITS KIND'S STATS (Kyle, 12 Dec 2026, replacing 2 Dec's "Anything can be added within cost"): "An agility
+#: leather chest can take hit or crit, never intellect". A piece's kind is read off the stats it already carries;
+#: whatever it is, stamina is always welcome, and nothing its armour type can't carry is ever offered.
+SCHOOLS = {"fire_spell_power", "frost_spell_power", "arcane_spell_power", "shadow_spell_power", "nature_spell_power",
+           "holy_spell_power"}
+KINDS = {
+    "physical": {"strength", "agility", "attack_power", "crit_chance_physical", "hit_rating", "haste"},
+    "caster": {"intellect", "spell_power", "crit_chance_spell", "spell_hit_rating", "haste", "mp5"} | SCHOOLS,
+    "healer": {"intellect", "spirit", "healing_power", "crit_chance_spell", "mp5", "haste"},
+    "tank": {"strength", "defense_rating", "dodge_rating", "parry_rating", "block_rating", "block_value", "hit_rating"},
+}
+#: the stats that say a piece is of a kind (a shared one like haste or intellect says nothing on its own)
+MARKS = {
+    "physical": {"strength", "agility", "attack_power", "crit_chance_physical"},
+    "caster": {"spell_power", "spell_hit_rating"} | SCHOOLS,
+    "healer": {"healing_power", "spirit"},
+    "tank": {"defense_rating", "dodge_rating", "parry_rating", "block_rating", "block_value"},
+}
+#: what each armour type may carry at all (the same sets crafted gear is held to, tools/build_crafted_gear.ALLOWED)
+_CASTER_ALL = {"spell_power", "healing_power", "mp5", "crit_chance_spell", "spell_hit_rating"} | SCHOOLS
+ARMOUR_ALLOWS = {
+    "cloth": {"intellect", "spirit", "stamina", "hit_rating", "haste"} | _CASTER_ALL,
+    "leather": {"strength", "agility", "intellect", "spirit", "stamina", "attack_power", "crit_chance_physical",
+                "hit_rating", "haste", "dodge_rating"} | _CASTER_ALL,
+    "mail": {"strength", "agility", "intellect", "spirit", "stamina", "attack_power", "crit_chance_physical",
+             "hit_rating", "haste", "dodge_rating", "defense_rating"} | _CASTER_ALL,
+}
+
+
+def kinds_of(item):
+    """The kinds a piece is (one or two), read off its own stats; a piece with none of the marks (a plain stamina
+    ring) takes the kind its stats lean nearest, else physical."""
+    have = set(_stats(item)["primary_stats"]) | set(_stats(item)["secondary_stats"])
+    got = [k for k, marks in MARKS.items() if have & marks]
+    if not got:
+        if have & {"intellect"}:
+            got = ["caster"]
+        else:
+            got = ["physical"]
+    return got
+
+
+def allowed_stats(item):
+    """Every stat a rework may add to this piece: its own stats, and its kind's."""
+    have = set(_stats(item)["primary_stats"]) | set(_stats(item)["secondary_stats"])
+    ok = {"stamina"} | have
+    for k in kinds_of(item):
+        ok |= KINDS[k]
+    armour = (getattr(item, "armor_type", None) or "").lower()
+    if armour in ARMOUR_ALLOWS and getattr(item, "slot", None) != "back":
+        ok = {s for s in ok if s in ARMOUR_ALLOWS[armour] or s in have}
+    return ok - NOT_FOR_SALE
+
+
 def choices(item):
     """[(stat, amount, already_has)] every stat one rework could buy, the piece's own stats first."""
     have = set(_stats(item)["primary_stats"]) | set(_stats(item)["secondary_stats"])
+    allowed = allowed_stats(item)
     out = []
     for stat in STAT_MOD:
+        if stat not in allowed:
+            continue
         amt = amount_for(item, stat)
         if amt:
             out.append((stat, amt, stat in have))
@@ -269,6 +326,16 @@ def _pay(character, party, item):
         party.remove_currency(cu)
 
 
+def at_hall(trade):
+    """Are you in your town, with that trade's hall finished? Kyle, 12 Dec 2026: reworking is done at your town's
+    hall, which gives the halls their job. Returns (ok, why not)."""
+    try:
+        from world.town.halls import has_hall
+        return has_hall(trade)
+    except Exception:          # noqa: BLE001
+        return False, "Reworking is done at a crafting hall in your own town."
+
+
 def can_rework(character, item):
     if not eligible(item):
         return False, "That can't be reworked."
@@ -279,6 +346,9 @@ def can_rework(character, item):
         return False, f"Reworking this takes {trade.title()} {skill_for(item)}."
     if getattr(item, "rework_count", 0) >= MAX_REWORKS:
         return False, "It's been reworked as far as it goes."
+    ok, why = at_hall(trade)
+    if not ok:
+        return False, why
     return True, ""
 
 

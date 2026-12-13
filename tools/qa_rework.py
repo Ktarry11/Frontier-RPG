@@ -82,6 +82,18 @@ def findings(shot=None):
     purse = Purse(cu * 10)
     before = budget_ratio(d(it))
     lvl0 = it.item_level
+    # ONLY ITS KIND'S STATS (Kyle, 12 Dec 2026): an agility leather chest takes hit or crit, never intellect
+    offered = {s for s, _a, _h in RW.choices(it)}
+    caster_only = offered & {"intellect", "spell_power", "healing_power", "spirit", "mp5"}
+    if caster_only:
+        bad.append(f"an agility leather chest is offered caster stats: {sorted(caster_only)}")
+    if not offered & {"hit_rating", "crit_chance_physical", "agility"}:
+        bad.append("an agility leather chest isn't offered hit, crit or agility")
+    # AT YOUR TOWN'S HALL (Kyle, 12 Dec 2026): away from it, nothing happens
+    ok0, why0 = RW.can_rework(player, it)
+    if ok0 or "hall" not in why0.lower():
+        bad.append(f"a rework was allowed away from a town hall ({why0!r})")
+    RW.at_hall = lambda trade: (True, "")                     # the rest is tested as if standing in the Tannery
     own = next((s for s, a, has in RW.choices(it) if has), None)
     new = next((s for s, a, has in RW.choices(it) if not has), None)
     if own is None or new is None:
