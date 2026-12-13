@@ -380,6 +380,7 @@ def findings():
     bad += _events()
     bad += _games()
     bad += _interiors()
+    bad += _achievements()
     return bad
 
 
@@ -1253,6 +1254,73 @@ def _town_mailbox():
 
 
 
+
+
+def _achievements():
+    """Achievements in the Collection (world/achievements.py): hundreds of them, each written properly; every zone's
+    set piece is real art earned at 80% of its quests; earning one gives its title and its set piece; hidden zones are
+    never named."""
+    import tempfile
+    from world import achievements as A, collection as C
+    from world.town import catalog as Cat
+    from entities import account_collection as AC
+    from world.hidden_zones import registry
+    bad = []
+    L = A.all_achievements()
+    if len(L) < 400:
+        bad.append(f"only {len(L)} achievements (Kyle: \"a wild amount\")")
+    if len({a["id"] for a in L}) != len(L):
+        bad.append("two achievements share an id")
+    for a in L:
+        text = a["name"] + ". " + a["blurb"]
+        if "\u2014" in text or "\u2013" in text or " - " in text:
+            bad.append(f"{a['id']} has a dash")
+        if any(len(x.split()) <= 2 for x in re.split(r"(?<=[.!?])\s+", a["blurb"]) if x):
+            bad.append(f"{a['id']}'s description has a sentence too short: {a['blurb']}")
+    hidden = {k.lower() for k in registry()}
+    for slug, name in A.zone_data().get("zones", {}).items():
+        if name.lower() in hidden:
+            bad.append(f"a hidden zone is named by an achievement: it's in data/achievements/zones.json")
+    for p in A.setpieces():
+        if not (ROOT / p["sprite"]).exists():
+            bad.append(f"set piece {p['id']} has no art")
+        a = A.get(p["achievement"])
+        if a is None or (a["piece"] or {}).get("id") != p["id"]:
+            bad.append(f"set piece {p['id']} has no achievement that gives it")
+        elif p["achievement"].startswith("zone_") and not p["achievement"].startswith("zone_all_"):
+            n = A._zone_counts().get(p["achievement"][5:], 0)
+            if a["need"] != -(-n * 8 // 10):
+                bad.append(f"{a['id']} wants {a['need']} of {n} quests, not 80% (Kyle)")
+    # earning: a footrace win earns its achievement; the stories one gives the set piece and shows it in the town
+    old = AC.use_path(tempfile.mktemp(suffix=".json"))
+    try:
+        from world import town
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        t.games = {"5": {"race": {"place": 1, "score": 30}}}
+        new = {a["id"] for a in A.check()}
+        if "game_race_1" not in new or not A.done("game_race_1"):
+            bad.append("winning the footrace didn't earn its achievement")
+        if A.check():
+            bad.append("an achievement was earned twice")
+        piece = next(iter(A.setpieces()))
+        it = Cat.get(piece["id"])
+        if it is None or Cat.earned(it) or it in Cat.in_tab("trophies"):
+            bad.append("a set piece shows in the town before its achievement is earned")
+        AC.get_collection().learned[A.PREFIX + piece["achievement"]] = 1
+        if it is None or not Cat.earned(it) or it not in Cat.in_tab("trophies"):
+            bad.append("an earned set piece doesn't show under Trophies")
+        titled = next(a for a in L if a["title"] and a["title"].startswith("the "))
+        AC.get_collection().learned[A.title_id(titled["id"])] = 1
+        if C.titled_name("Kyle", A.title_id(titled["id"])) != f"Kyle {titled['title']}":
+            bad.append("an achievement's title doesn't show with your name")
+        if not any(e["id"] == A.PREFIX + titled["id"] for e in C.by_tab("achievement")):
+            bad.append("achievements aren't on the Collection's Achievements tab")
+    finally:
+        AC.use_path(old)
+        town.reset_town()
+    return bad
 
 def _interiors():
     """Inside the town's buildings (world/town/interiors.py): every enterable building builds a room from real art,

@@ -1,0 +1,940 @@
+{
+ "_about": "Written by tools/build_legendary_setpieces.py.",
+ "zones": {
+  "valley_of_trials": "Valley of Trials",
+  "durotar": "Durotar",
+  "razor_hill": "Razor Hill",
+  "echo_isles": "Echo Isles",
+  "ratchet": "Ratchet",
+  "orgrimmar": "Orgrimmar",
+  "deathknell": "Deathknell",
+  "eastern_tirisfal": "Eastern Tirisfal",
+  "western_tirisfal": "Western Tirisfal",
+  "undercity": "Undercity",
+  "northern_barrens": "Northern Barrens",
+  "central_barrens": "Central Barrens",
+  "crossroads": "Crossroads",
+  "southern_barrens": "Southern Barrens",
+  "camp_taurajo": "Camp Taurajo",
+  "ashenvale_west": "Ashenvale West",
+  "ashenvale_east": "Ashenvale East",
+  "astranaar": "Astranaar",
+  "zoram_strand": "Zoram Strand",
+  "splintertree_post": "Splintertree Post",
+  "south_felwood": "South Felwood",
+  "stonetalon_east": "Stonetalon East",
+  "sun_rock_retreat": "Sun Rock Retreat",
+  "stonetalon_west": "Stonetalon West",
+  "emerald_sanctuary": "Emerald Sanctuary",
+  "north_felwood": "North Felwood",
+  "jaedenar": "Jaedenar",
+  "silverpine_north": "Silverpine North",
+  "silverpine_south": "Silverpine South",
+  "sepulcher": "The Sepulcher",
+  "brill": "Brill",
+  "fenris_isle": "Fenris Isle",
+  "eastern_hillsbrad": "Eastern Hillsbrad",
+  "western_hillsbrad": "Western Hillsbrad",
+  "tarren_mill": "Tarren Mill",
+  "southshore": "Southshore",
+  "timbermaw_tunnel": "Timbermaw Tunnel",
+  "west_azshara": "West Azshara",
+  "talrendis_landing": "Talrendis Landing",
+  "timbermaw_hold": "Timbermaw Hold",
+  "central_azshara": "Central Azshara",
+  "east_azshara": "East Azshara",
+  "amberleaf_glade": "Amberleaf Glade",
+  "duskfall_woods": "Duskfall Woods",
+  "firstlight_spire": "Firstlight Spire",
+  "deadwind_west": "Deadwind West",
+  "deadwind_east": "Deadwind East",
+  "aridens_watch": "Ariden's Watch",
+  "wetlands_north": "Wetlands North",
+  "menethil_harbor": "Menethil Harbor",
+  "wetlands_south": "Wetlands South",
+  "badlands_north": "Badlands North",
+  "kargath": "Kargath",
+  "thorium_point": "Thorium Point",
+  "pearlwatch": "Pearlwatch",
+  "pearl_lagoon": "The Pearl Lagoon",
+  "outer_reef": "The Outer Reef",
+  "sunlit_canopy": "The Sunlit Canopy",
+  "kelp_halls": "The Kelp Halls",
+  "holdfasts": "The Holdfasts",
+  "reef_wall": "The Reef Wall",
+  "coral_gardens": "The Coral Gardens",
+  "brine_marches": "The Brine Marches",
+  "glow_plains": "The Glow Plains",
+  "lantern_trench": "The Lantern Trench",
+  "tidelight": "Tidelight",
+  "lastglow": "Lastglow",
+  "gorge_rim": "The Gorge Rim",
+  "east_steppes": "The East Steppes",
+  "flame_crest": "Flame Crest",
+  "west_steppes": "The West Steppes",
+  "scorch": "The Scorch",
+  "cauldron": "The Cauldron",
+  "badlands_south": "Badlands South",
+  "winterspring_west": "Winterspring West",
+  "winterspring_east": "Winterspring East",
+  "winterspring_north": "Winterspring North",
+  "winterspring_south": "Winterspring South",
+  "everlook": "Everlook",
+  "moonglade": "Moonglade",
+  "rootwater_isle": "Rootwater Isle",
+  "lower_boughs": "The Lower Boughs",
+  "knothollow": "The Knothollow",
+  "great_settlement": "The Great Settlement",
+  "middle_boughs": "The Middle Boughs",
+  "upper_boughs": "The Upper Boughs",
+  "stormsplit": "The Stormsplit",
+  "keel": "The Keel",
+  "sunward_crown": "The Sunward Crown",
+  "lenswatch": "Lenswatch",
+  "highrest": "Highrest",
+  "celestial_expanse": "The Celestial Expanse",
+  "halcyon_rest": "Halcyon Rest",
+  "white_expanse": "The White Expanse",
+  "lumen_reach": "Lumen Reach",
+  "shattered_reaches": "The Shattered Reaches",
+  "anchorhold": "Anchorhold",
+  "gilded_canopy": "The Gilded Canopy",
+  "loftwood": "Loftwood",
+  "lowstair": "Lowstair",
+  "lenswold": "The Lenswold",
+  "coffer_ring": "The Coffer Ring",
+  "north_shardcut": "The North Shardcut",
+  "low_hoist": "Low Hoist",
+  "south_shardcut": "The South Shardcut",
+  "crownlands": "The Crownlands",
+  "ardenhall": "Ardenhall",
+  "keelstone": "Keelstone",
+  "lastlight": "Lastlight",
+  "anchorfields": "The Anchorfields",
+  "ascendant_bastions": "The Ascendant Bastions",
+  "fading_firmament": "The Fading Firmament",
+  "aurelion": "Aurelion",
+  "high_wilderness": "The High Wilderness",
+  "forgotten_coast": "The Forgotten Coast",
+  "twin_colossals": "The Twin Colossals",
+  "camp_mojache": "Camp Mojache",
+  "eclipsed_taurajo": "Eclipsed Taurajo",
+  "quillboar_ground": "The Quillboar Ground",
+  "narache": "Narache",
+  "bloodhoof_approach": "The Bloodhoof Approach",
+  "western_mulgore": "Western Mulgore",
+  "feathermoon_stronghold": "Feathermoon Stronghold",
+  "hammerfall": "Hammerfall",
+  "saltspur_landing": "Saltspur Landing",
+  "tempest_shallows": "Tempest Shallows",
+  "ashen_reach": "The Ashen Reach",
+  "cinderwharf": "Cinderwharf",
+  "khaz_varun,_the_black_hollow": "Khaz Varun, the Black Hollow",
+  "emberdeep": "The Emberdeep",
+  "frostward_descent": "The Frostward Descent",
+  "crystalline_underdark": "The Crystalline Underdark",
+  "kaels_bastion": "Kael's Bastion",
+  "deep_bloom": "The Deep Bloom",
+  "aspen_wilderness": "The Aspen Wilderness",
+  "rocky_pass": "Rocky Pass",
+  "shimmering_flats": "The Shimmering Flats",
+  "southern_thousand_needles": "Southern Thousand Needles",
+  "freewind_post": "Freewind Post",
+  "saltwheel": "Saltwheel",
+  "northern_tanaris": "Northern Tanaris",
+  "steamwheedle_port": "Steamwheedle Port",
+  "fourth_peg": "Fourth Peg",
+  "western_plaguelands_south": "Western Plaguelands South",
+  "western_plaguelands_north": "Western Plaguelands North",
+  "eastern_plaguelands_west": "Eastern Plaguelands West",
+  "eastern_plaguelands_east": "Eastern Plaguelands East",
+  "bulwark": "The Bulwark",
+  "pale_watch": "The Pale Watch",
+  "lights_hope_chapel": "Light's Hope Chapel",
+  "scholomance": "Scholomance",
+  "stratholme": "Stratholme",
+  "stratholme:_service_entrance": "Stratholme: Service Entrance",
+  "hearthglen": "Hearthglen",
+  "scarlet_monastery_grounds": "Scarlet Monastery Grounds",
+  "scarlet_monastery:_graveyard": "Scarlet Monastery: Graveyard",
+  "scarlet_monastery:_library": "Scarlet Monastery: Library",
+  "scarlet_monastery:_armory": "Scarlet Monastery: Armory",
+  "scarlet_monastery:_cathedral": "Scarlet Monastery: Cathedral",
+  "black_strand": "The Black Strand",
+  "royal_hive": "The Royal Hive",
+  "onyxhollow": "Onyxhollow",
+  "glittervein": "Glittervein",
+  "mother_vein": "The Mother Vein",
+  "lashings": "The Lashings",
+  "abyssal_sands": "The Abyssal Sands",
+  "durnholde_keep": "Durnholde Keep",
+  "ragefire_chasm": "Ragefire Chasm",
+  "plague_depths": "Plague Depths",
+  "blackfathom_deeps": "Blackfathom Deeps",
+  "widows_lair": "Widow's Lair",
+  "shadowfang_keep": "Shadowfang Keep",
+  "ambermill_tower": "Ambermill Tower",
+  "shadowpine_altar": "Shadowpine Altar",
+  "crossing": "The Crossing",
+  "bloodsail_raider": "The Bloodsail Raider",
+  "galleons_weather_deck": "The Galleon's Weather Deck",
+  "arathi_west": "Arathi West",
+  "arathi_central": "Arathi Central",
+  "arathi_east": "Arathi East",
+  "stromgarde_keep": "Stromgarde Keep",
+  "boulder_lode_mine": "Boulder Lode Mine",
+  "hanging_deep": "The Hanging Deep",
+  "specimen_vaults": "The Specimen Vaults",
+  "old_workings": "The Old Workings",
+  "uldaman": "Uldaman",
+  "black_ordu": "The Black Ordu",
+  "drowned_fleet": "The Drowned Fleet",
+  "tide-spire": "The Tide-Spire",
+  "coral_throne": "The Coral Throne",
+  "black_chimneys": "The Black Chimneys",
+  "drowned_lantern": "The Drowned Lantern",
+  "meridian_athenaeum": "The Meridian Athenaeum",
+  "rotroot_deeps": "The Rotroot Deeps",
+  "drowned_palace": "The Drowned Palace",
+  "mazthoril": "Mazthoril",
+  "mazthoril:_the_deep_lair": "Mazthoril: The Deep Lair",
+  "darkwhisper_gorge": "Darkwhisper Gorge",
+  "darkwhisper_gorge:_the_rift": "Darkwhisper Gorge: The Rift",
+  "gravity_foundry": "The Gravity Foundry",
+  "ascendant_spire": "The Ascendant Spire",
+  "exclusion_zone": "The Exclusion Zone",
+  "eldest_sequoia": "The Eldest Sequoia",
+  "groms_rest": "Grom's Rest",
+  "northern_stranglethorn": "Northern Stranglethorn",
+  "central_stranglethorn": "Central Stranglethorn",
+  "southern_stranglethorn": "Southern Stranglethorn",
+  "gromgol": "Grom'gol",
+  "booty_bay": "Booty Bay",
+  "veilfall_cave": "Veilfall Cave",
+  "gurbashi_arena": "Gurbashi Arena",
+  "sunken_grotto_of_the_deep": "Sunken Grotto of the Deep",
+  "wailing_caverns": "Wailing Caverns",
+  "razorfen_kraul": "Razorfen Kraul",
+  "broodspiral": "The Broodspiral"
+ },
+ "setpieces": {
+  "moonglade": [
+   {
+    "id": "lg_mg_blossom_tree",
+    "name": "Moonglade Blossom Tree",
+    "sprite": "assets/tiles/moonglade/props/mg_blossom_tree.png",
+    "height": 4.9,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_dreaming_arch",
+    "name": "The Dreaming Arch",
+    "sprite": "assets/buildings/mg_dreaming_arch.png",
+    "height": 10.0,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_twisted_tree",
+    "name": "Twisted Tree",
+    "sprite": "assets/tiles/moonglade/props/mg_twisted_tree.png",
+    "height": 6.5,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_moonstone_ring",
+    "name": "Moonstone Ring",
+    "sprite": "assets/tiles/moonglade/props/mg_moonstone_ring.png",
+    "height": 4.0,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_moonstone",
+    "name": "Moonstone",
+    "sprite": "assets/tiles/moonglade/props/mg_moonstone.png",
+    "height": 5.1,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_sunken_stone",
+    "name": "Sunken Stone",
+    "sprite": "assets/tiles/moonglade/props/mg_sunken_stone.png",
+    "height": 4.8,
+    "from": "Moonglade"
+   },
+   {
+    "id": "lg_mg_shrine_of_remulos",
+    "name": "Shrine of the Dreamer",
+    "sprite": "assets/buildings/mg_shrine_of_remulos.png",
+    "height": 11.3,
+    "from": "Moonglade"
+   }
+  ],
+  "amberleaf_glade": [
+   {
+    "id": "lg_dh_wardstone_lit",
+    "name": "Wardstone Lit",
+    "sprite": "assets/tiles/dawnhaven/props/dh_wardstone_lit.png",
+    "height": 5.0,
+    "from": "Amberleaf Glade"
+   }
+  ],
+  "ashenvale_east": [
+   {
+    "id": "lg_ashx_shattered_orc_statue",
+    "name": "Shattered Orc Statue",
+    "sprite": "assets/tiles/ashenvale_corruption/props/ashx_shattered_orc_statue.png",
+    "height": 5.9,
+    "from": "Ashenvale East"
+   },
+   {
+    "id": "lg_ashx_twilight_stone",
+    "name": "Twilight Stone",
+    "sprite": "assets/tiles/ashenvale_corruption/props/ashx_twilight_stone.png",
+    "height": 5.6,
+    "from": "Ashenvale East"
+   }
+  ],
+  "ashenvale_west": [
+   {
+    "id": "lg_stone_archway",
+    "name": "Stone Archway",
+    "sprite": "assets/tiles/ashenvale/props/stone_archway.png",
+    "height": 7.0,
+    "from": "Ashenvale West"
+   }
+  ],
+  "astranaar": [
+   {
+    "id": "lg_ash_sleeping_nightsaber",
+    "name": "The Sleeping Nightsaber",
+    "sprite": "assets/tiles/ashenvale/props/ash_sleeping_nightsaber.png",
+    "height": 3.7,
+    "from": "Astranaar"
+   }
+  ],
+  "aurelion": [
+   {
+    "id": "lg_ae_crystal_tree",
+    "name": "Crystal Tree",
+    "sprite": "assets/buildings/ae_crystal_tree.png",
+    "height": 5.0,
+    "from": "Aurelion"
+   },
+   {
+    "id": "lg_ae_colossus",
+    "name": "The Colossus",
+    "sprite": "assets/buildings/ae_colossus.png",
+    "height": 6.0,
+    "from": "Aurelion"
+   },
+   {
+    "id": "lg_ae_crystal_memorial",
+    "name": "Crystal Memorial",
+    "sprite": "assets/buildings/ae_crystal_memorial.png",
+    "height": 5.1,
+    "from": "Aurelion"
+   }
+  ],
+  "badlands_south": [
+   {
+    "id": "lg_dino_skeleton",
+    "name": "Ancient Beast Skeleton",
+    "sprite": "assets/tiles/cave_landmarks/dino_skeleton.png",
+    "height": 7.0,
+    "from": "Badlands South"
+   }
+  ],
+  "central_barrens": [
+   {
+    "id": "lg_den_sword_stone",
+    "name": "The Sword in the Stone",
+    "sprite": "assets/tiles/dungeon_props/den_sword_stone.png",
+    "height": 4.0,
+    "from": "Central Barrens"
+   }
+  ],
+  "deadwind_east": [
+   {
+    "id": "lg_dw_elder_tree",
+    "name": "Elder Tree",
+    "sprite": "assets/buildings/dw_elder_tree.png",
+    "height": 13.8,
+    "from": "Deadwind East"
+   },
+   {
+    "id": "lg_dw_sundial",
+    "name": "Sundial",
+    "sprite": "assets/tiles/deadwind/props/dw_sundial.png",
+    "height": 4.0,
+    "from": "Deadwind East"
+   },
+   {
+    "id": "lg_dw_ferris_wheel",
+    "name": "The Stopped Wheel",
+    "sprite": "assets/buildings/dw_ferris_wheel.png",
+    "height": 11.8,
+    "from": "Deadwind East"
+   }
+  ],
+  "duskfall_woods": [
+   {
+    "id": "lg_dh_lightwell_lit",
+    "name": "Lightwell Lit",
+    "sprite": "assets/tiles/dawnhaven/props/dh_lightwell_lit.png",
+    "height": 5.8,
+    "from": "Duskfall Woods"
+   },
+   {
+    "id": "lg_dh_rune_circle",
+    "name": "Rune Circle",
+    "sprite": "assets/tiles/dawnhaven/props/dh_rune_circle.png",
+    "height": 3.0,
+    "from": "Duskfall Woods"
+   }
+  ],
+  "echo_isles": [
+   {
+    "id": "lg_jungle_idol",
+    "name": "Jungle Idol",
+    "sprite": "assets/tiles/echo_isles/props/jungle_idol.png",
+    "height": 5.0,
+    "from": "Echo Isles"
+   },
+   {
+    "id": "lg_sunken_totem",
+    "name": "Sunken Totem",
+    "sprite": "assets/tiles/coastal_props/sunken_totem.png",
+    "height": 5.0,
+    "from": "Echo Isles"
+   },
+   {
+    "id": "lg_overgrown_ruin",
+    "name": "Overgrown Ruin",
+    "sprite": "assets/tiles/echo_isles/props/overgrown_ruin.png",
+    "height": 6.0,
+    "from": "Echo Isles"
+   }
+  ],
+  "feathermoon_stronghold": [
+   {
+    "id": "lg_fm_huntress_statue",
+    "name": "Huntress Statue",
+    "sprite": "assets/buildings/fm_huntress_statue.png",
+    "height": 5.3,
+    "from": "Feathermoon Stronghold"
+   },
+   {
+    "id": "lg_fe_bigleaf_maple",
+    "name": "Bigleaf Maple",
+    "sprite": "assets/tiles/feralas/props/fe_bigleaf_maple.png",
+    "height": 5.9,
+    "from": "Feathermoon Stronghold"
+   },
+   {
+    "id": "lg_fm_moon_garden",
+    "name": "Moon Garden",
+    "sprite": "assets/buildings/fm_moon_garden.png",
+    "height": 4.0,
+    "from": "Feathermoon Stronghold"
+   },
+   {
+    "id": "lg_fm_owl_pillar",
+    "name": "Owl Pillar",
+    "sprite": "assets/buildings/fm_owl_pillar.png",
+    "height": 5.0,
+    "from": "Feathermoon Stronghold"
+   }
+  ],
+  "firstlight_spire": [
+   {
+    "id": "lg_dh_runed_obelisk",
+    "name": "Runed Obelisk",
+    "sprite": "assets/tiles/dawnhaven/props/dh_runed_obelisk.png",
+    "height": 5.0,
+    "from": "Firstlight Spire"
+   },
+   {
+    "id": "lg_dh_garden_arch",
+    "name": "Garden Arch",
+    "sprite": "assets/tiles/dawnhaven/props/dh_garden_arch.png",
+    "height": 5.0,
+    "from": "Firstlight Spire"
+   }
+  ],
+  "groms_rest": [
+   {
+    "id": "lg_ashx_corrupt_ancient_tree",
+    "name": "Corrupt Ancient Tree",
+    "sprite": "assets/tiles/ashenvale_corruption/props/ashx_corrupt_ancient_tree.png",
+    "height": 5.7,
+    "from": "Grom's Rest"
+   }
+  ],
+  "hearthglen": [
+   {
+    "id": "lg_strat_fountain",
+    "name": "Old Fountain",
+    "sprite": "assets/tiles/plaguelands/dungeon_props/strat_fountain.png",
+    "height": 4.0,
+    "from": "Hearthglen"
+   },
+   {
+    "id": "lg_hg_organ",
+    "name": "The Chapel Organ",
+    "sprite": "assets/tiles/plaguelands/dungeon_props/hg_organ.png",
+    "height": 4.0,
+    "from": "Hearthglen"
+   }
+  ],
+  "kaels_bastion": [
+   {
+    "id": "lg_bud_obelisk",
+    "name": "Obelisk",
+    "sprite": "assets/buildings/bud_obelisk.png",
+    "height": 6.1,
+    "from": "Kael's Bastion"
+   }
+  ],
+  "lastlight": [
+   {
+    "id": "lg_ff_lit_shrine",
+    "name": "Lit Shrine",
+    "sprite": "assets/tiles/sky/props/ff_lit_shrine.png",
+    "height": 5.5,
+    "from": "Lastlight"
+   }
+  ],
+  "loftwood": [
+   {
+    "id": "lg_cs_bough_swing",
+    "name": "Bough Swing",
+    "sprite": "assets/tiles/caelora/props/cs_bough_swing.png",
+    "height": 4.0,
+    "from": "Loftwood"
+   },
+   {
+    "id": "lg_cs_leaf_chimes",
+    "name": "Leaf Chimes",
+    "sprite": "assets/tiles/caelora/props/cs_leaf_chimes.png",
+    "height": 3.0,
+    "from": "Loftwood"
+   },
+   {
+    "id": "lg_cs_branch_shrine",
+    "name": "Branch Shrine",
+    "sprite": "assets/tiles/caelora/props/cs_branch_shrine.png",
+    "height": 4.0,
+    "from": "Loftwood"
+   }
+  ],
+  "lumen_reach": [
+   {
+    "id": "lg_cs_spell_pedestal",
+    "name": "Spell Pedestal",
+    "sprite": "assets/tiles/caelora/props/cs_spell_pedestal.png",
+    "height": 3.0,
+    "from": "Lumen Reach"
+   },
+   {
+    "id": "lg_cs_spiral_topiary",
+    "name": "Spiral Topiary",
+    "sprite": "assets/tiles/caelora/props/cs_spiral_topiary.png",
+    "height": 3.0,
+    "from": "Lumen Reach"
+   },
+   {
+    "id": "lg_cs_tub_tree",
+    "name": "Tub Tree",
+    "sprite": "assets/tiles/caelora/props/cs_tub_tree.png",
+    "height": 3.0,
+    "from": "Lumen Reach"
+   },
+   {
+    "id": "lg_cs_earthborn_garden",
+    "name": "Earthborn Garden",
+    "sprite": "assets/tiles/caelora/props/cs_earthborn_garden.png",
+    "height": 3.0,
+    "from": "Lumen Reach"
+   }
+  ],
+  "narache": [
+   {
+    "id": "lg_na_orchard_heart",
+    "name": "Orchard Heart",
+    "sprite": "assets/tiles/mulgore/landmarks/na_orchard_heart.png",
+    "height": 10.0,
+    "from": "Narache"
+   },
+   {
+    "id": "lg_mu_floating_stones",
+    "name": "Floating Stones",
+    "sprite": "assets/tiles/mulgore/props/mu_floating_stones.png",
+    "height": 5.9,
+    "from": "Narache"
+   }
+  ],
+  "gilded_canopy": [
+   {
+    "id": "lg_cs_root_heart",
+    "name": "Root Heart",
+    "sprite": "assets/tiles/caelora/props/cs_root_heart.png",
+    "height": 5.5,
+    "from": "Rootmother's Hollow"
+   },
+   {
+    "id": "lg_cs_root_arch",
+    "name": "Root Arch",
+    "sprite": "assets/tiles/caelora/props/cs_root_arch.png",
+    "height": 5.0,
+    "from": "Rootmother's Hollow"
+   },
+   {
+    "id": "lg_cs_amber_sap_pool",
+    "name": "Amber Sap Pool",
+    "sprite": "assets/tiles/caelora/props/cs_amber_sap_pool.png",
+    "height": 3.0,
+    "from": "Rootmother's Hollow"
+   },
+   {
+    "id": "lg_cs_tree_shrine",
+    "name": "Tree Shrine",
+    "sprite": "assets/tiles/caelora/props/cs_tree_shrine.png",
+    "height": 4.0,
+    "from": "The Gilded Canopy"
+   },
+   {
+    "id": "lg_cs_stone_ring",
+    "name": "Stone Ring",
+    "sprite": "assets/tiles/caelora/props/cs_stone_ring.png",
+    "height": 3.0,
+    "from": "The Gilded Canopy"
+   },
+   {
+    "id": "lg_cs_sap_column",
+    "name": "Sap Column",
+    "sprite": "assets/tiles/caelora/props/cs_sap_column.png",
+    "height": 5.0,
+    "from": "The Glimmerpools"
+   },
+   {
+    "id": "lg_cs_glow_moss_curtain",
+    "name": "Glow Moss Curtain",
+    "sprite": "assets/tiles/caelora/props/cs_glow_moss_curtain.png",
+    "height": 4.0,
+    "from": "The Glimmerpools"
+   }
+  ],
+  "rootwater_isle": [
+   {
+    "id": "lg_wt_root_arch",
+    "name": "Root Arch",
+    "sprite": "assets/tiles/worldtree/props/wt_root_arch.png",
+    "height": 5.4,
+    "from": "Rootwater Isle"
+   },
+   {
+    "id": "lg_wt_root_coral",
+    "name": "Root Coral",
+    "sprite": "assets/tiles/worldtree/props/wt_root_coral.png",
+    "height": 4.0,
+    "from": "Rootwater Isle"
+   }
+  ],
+  "stonetalon_east": [
+   {
+    "id": "lg_st_wind_spire",
+    "name": "Wind Spire",
+    "sprite": "assets/tiles/stonetalon/props/st_wind_spire.png",
+    "height": 5.0,
+    "from": "Stonetalon East"
+   },
+   {
+    "id": "lg_st_sequoia_rootplate",
+    "name": "Sequoia Rootplate",
+    "sprite": "assets/tiles/stonetalon/props/st_sequoia_rootplate.png",
+    "height": 6.0,
+    "from": "Stonetalon East"
+   },
+   {
+    "id": "lg_st_rim_cairn",
+    "name": "Rim Cairn",
+    "sprite": "assets/tiles/stonetalon/props/st_rim_cairn.png",
+    "height": 3.0,
+    "from": "Stonetalon East"
+   }
+  ],
+  "celestial_expanse": [
+   {
+    "id": "lg_sk_giant_sword",
+    "name": "The Fallen Blade",
+    "sprite": "assets/tiles/sky/props/sk_giant_sword.png",
+    "height": 5.5,
+    "from": "The Celestial Expanse"
+   },
+   {
+    "id": "lg_kh_earth_core",
+    "name": "Earth Core",
+    "sprite": "assets/buildings/kh_earth_core.png",
+    "height": 5.1,
+    "from": "The Celestial Expanse"
+   },
+   {
+    "id": "lg_sk_float_ruin",
+    "name": "Float Ruin",
+    "sprite": "assets/tiles/sky/props/sk_float_ruin.png",
+    "height": 5.0,
+    "from": "The Celestial Expanse"
+   },
+   {
+    "id": "lg_kh_ancestor_statue",
+    "name": "Ancestor Statue",
+    "sprite": "assets/buildings/kh_ancestor_statue.png",
+    "height": 5.6,
+    "from": "The Golem Vault"
+   }
+  ],
+  "fading_firmament": [
+   {
+    "id": "lg_ff_giant_hand",
+    "name": "The Giant's Hand",
+    "sprite": "assets/tiles/sky/props/ff_giant_hand.png",
+    "height": 4.6,
+    "from": "The Fading Firmament"
+   },
+   {
+    "id": "lg_ff_last_tree",
+    "name": "Last Tree",
+    "sprite": "assets/tiles/sky/props/ff_last_tree.png",
+    "height": 5.0,
+    "from": "The Fading Firmament"
+   },
+   {
+    "id": "lg_ff_toy_bird",
+    "name": "Toy Bird",
+    "sprite": "assets/tiles/sky/props/ff_toy_bird.png",
+    "height": 2.0,
+    "from": "The Fading Firmament"
+   },
+   {
+    "id": "lg_vy_storm_altar",
+    "name": "Storm Altar",
+    "sprite": "assets/buildings/vy_storm_altar.png",
+    "height": 4.0,
+    "from": "The Hearthdeep"
+   }
+  ],
+  "forgotten_coast": [
+   {
+    "id": "lg_fe_sea_stack",
+    "name": "Sea Stack",
+    "sprite": "assets/tiles/feralas/props/fe_sea_stack.png",
+    "height": 4.9,
+    "from": "The Forgotten Coast"
+   },
+   {
+    "id": "lg_fe_fallen_column",
+    "name": "Fallen Column",
+    "sprite": "assets/tiles/feralas/props/fe_fallen_column.png",
+    "height": 3.0,
+    "from": "The Forgotten Coast"
+   }
+  ],
+  "high_wilderness": [
+   {
+    "id": "lg_fe_resin_tree",
+    "name": "Resin Tree",
+    "sprite": "assets/tiles/feralas/props/fe_resin_tree.png",
+    "height": 5.9,
+    "from": "The High Wilderness"
+   },
+   {
+    "id": "lg_fe_resin_spire",
+    "name": "Resin Spire",
+    "sprite": "assets/tiles/feralas/props/fe_resin_spire.png",
+    "height": 5.0,
+    "from": "The High Wilderness"
+   },
+   {
+    "id": "lg_st_grim_stone_circle",
+    "name": "Grim Stone Circle",
+    "sprite": "assets/tiles/stonetalon/props/st_grim_stone_circle.png",
+    "height": 3.6,
+    "from": "The High Wilderness"
+   }
+  ],
+  "quillboar_ground": [
+   {
+    "id": "lg_mu_red_rocks_spire",
+    "name": "Red Rocks Spire",
+    "sprite": "assets/tiles/mulgore/landmarks/mu_red_rocks_spire.png",
+    "height": 11.0,
+    "from": "The Quillboar Ground"
+   },
+   {
+    "id": "lg_mu_palemane_rock",
+    "name": "Palemane Rock",
+    "sprite": "assets/tiles/mulgore/landmarks/mu_palemane_rock.png",
+    "height": 10.5,
+    "from": "The Quillboar Ground"
+   },
+   {
+    "id": "lg_mu_rising_kodo",
+    "name": "Rising Kodo",
+    "sprite": "assets/tiles/mulgore/landmarks/mu_rising_kodo.png",
+    "height": 8.0,
+    "from": "The Quillboar Ground"
+   },
+   {
+    "id": "lg_mu_great_bramble",
+    "name": "Great Bramble",
+    "sprite": "assets/tiles/mulgore/landmarks/mu_great_bramble.png",
+    "height": 10.0,
+    "from": "The Quillboar Ground"
+   }
+  ],
+  "old_workings": [
+   {
+    "id": "lg_cs_gem_aquamarine_blades",
+    "name": "Gem Aquamarine Blades",
+    "sprite": "assets/tiles/caelora/gems/cs_gem_aquamarine_blades.png",
+    "height": 3.0,
+    "from": "The Old Workings"
+   }
+  ],
+  "south_shardcut": [
+   {
+    "id": "lg_cs_gem_sapphire_pillar",
+    "name": "Gem Sapphire Pillar",
+    "sprite": "assets/tiles/caelora/gems/cs_gem_sapphire_pillar.png",
+    "height": 4.0,
+    "from": "The Seam Heart"
+   },
+   {
+    "id": "lg_cs_gem_violet_burst",
+    "name": "Gem Violet Burst",
+    "sprite": "assets/tiles/caelora/gems/cs_gem_violet_burst.png",
+    "height": 3.0,
+    "from": "The Seam Heart"
+   },
+   {
+    "id": "lg_cs_gem_amethyst_blades",
+    "name": "Gem Amethyst Blades",
+    "sprite": "assets/tiles/caelora/gems/cs_gem_amethyst_blades.png",
+    "height": 3.0,
+    "from": "The Seam Heart"
+   }
+  ],
+  "sunward_crown": [
+   {
+    "id": "lg_sk_wellspring",
+    "name": "Wellspring",
+    "sprite": "assets/buildings/sk_wellspring.png",
+    "height": 5.0,
+    "from": "The Sunward Crown"
+   },
+   {
+    "id": "lg_vy_lightning_spire",
+    "name": "Lightning Spire",
+    "sprite": "assets/tiles/sky/props/vy_lightning_spire.png",
+    "height": 5.4,
+    "from": "The Sunward Crown"
+   },
+   {
+    "id": "lg_sk_rune_ring",
+    "name": "Rune Ring",
+    "sprite": "assets/tiles/sky/props/sk_rune_ring.png",
+    "height": 3.0,
+    "from": "The Sunward Crown"
+   },
+   {
+    "id": "lg_ae_dais",
+    "name": "Dais",
+    "sprite": "assets/buildings/ae_dais.png",
+    "height": 5.0,
+    "from": "The Sunward Crown"
+   }
+  ],
+  "twin_colossals": [
+   {
+    "id": "lg_fe_dream_sapling",
+    "name": "Dream Sapling",
+    "sprite": "assets/tiles/feralas/props/fe_dream_sapling.png",
+    "height": 5.0,
+    "from": "The Twin Colossals"
+   },
+   {
+    "id": "lg_fe_dream_bough",
+    "name": "The Dream Bough",
+    "sprite": "assets/buildings/fe_dream_bough.png",
+    "height": 10.0,
+    "from": "The Twin Colossals"
+   }
+  ],
+  "white_expanse": [
+   {
+    "id": "lg_sk_ancient_arch",
+    "name": "Ancient Arch",
+    "sprite": "assets/tiles/sky/props/sk_ancient_arch.png",
+    "height": 5.2,
+    "from": "The White Expanse"
+   },
+   {
+    "id": "lg_cs_open_shrine",
+    "name": "Open Shrine",
+    "sprite": "assets/tiles/caelora/props/cs_open_shrine.png",
+    "height": 5.0,
+    "from": "The White Expanse"
+   },
+   {
+    "id": "lg_cs_wayside_altar",
+    "name": "Wayside Altar",
+    "sprite": "assets/tiles/caelora/props/cs_wayside_altar.png",
+    "height": 4.0,
+    "from": "The White Expanse"
+   }
+  ],
+  "timbermaw_hold": [
+   {
+    "id": "lg_tm_hive_tree",
+    "name": "The Honey Tree",
+    "sprite": "assets/buildings/tm_hive_tree.png",
+    "height": 5.8,
+    "from": "Timbermaw Hold"
+   },
+   {
+    "id": "lg_tm_ancestor_shrine",
+    "name": "Ancestor Shrine",
+    "sprite": "assets/buildings/tm_ancestor_shrine.png",
+    "height": 4.9,
+    "from": "Timbermaw Hold"
+   }
+  ],
+  "timbermaw_tunnel": [
+   {
+    "id": "lg_ash_mossy_spire",
+    "name": "Mossy Spire",
+    "sprite": "assets/tiles/ashenvale/props/ash_mossy_spire.png",
+    "height": 5.5,
+    "from": "Timbermaw Tunnel"
+   }
+  ],
+  "western_mulgore": [
+   {
+    "id": "lg_wm_kodo_rock",
+    "name": "Kodo Rock",
+    "sprite": "assets/tiles/mulgore/props/wm_kodo_rock.png",
+    "height": 6.0,
+    "from": "Western Mulgore"
+   }
+  ],
+  "winterspring_north": [
+   {
+    "id": "lg_ps_frozen_dead_tree",
+    "name": "Frozen Dead Tree",
+    "sprite": "assets/tiles/plaguelands_secrets/props/ps_frozen_dead_tree.png",
+    "height": 5.4,
+    "from": "Winterspring North"
+   }
+  ]
+ }
+}

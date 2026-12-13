@@ -185,12 +185,28 @@ def items():
                 out[f"banner_{fid}"] = {"id": f"banner_{fid}", "name": _banner_name(fid), "sprite": path,
                                         "height": BANNER_HEIGHT, "solid": 0.15, "tab": "trophies", "style": None,
                                         "mirror": True, "envoy": fid}
+        # LEGENDARY SET PIECES (world/achievements.py): one-off landmarks from the world, each earned by finishing a
+        # zone's quests (Kyle: "set pieces (one per zone)", "only 80 need to be done for set piece"). They show under
+        # Trophies once earned, and they're free.
+        try:
+            from world.achievements import setpieces
+            for p in setpieces():
+                if (root / p["sprite"]).exists():
+                    out[p["id"]] = {"id": p["id"], "name": p["name"], "sprite": p["sprite"], "height": p["height"],
+                                    "solid": 0.3, "tab": "trophies", "style": None, "mirror": True,
+                                    "legendary": True, "achievement": p["achievement"]}
+        except Exception:          # noqa: BLE001
+            pass
         _ITEMS = out
     return _ITEMS
 
 
 def earned(it, state=None):
-    """A faction banner only shows once that faction's envoy has been to town."""
+    """A faction banner only shows once that faction's envoy has been to town, and a legendary set piece once its
+    achievement is earned."""
+    if it.get("legendary"):
+        from world.achievements import done
+        return done(it["achievement"])
     if not it.get("envoy"):
         return True
     from world.town.state import get_town
