@@ -239,6 +239,12 @@ _set("mulgore_warcamp", 6, 4, "assets/buildings", """
     mw_siege_engine_frame mw_engineer_bench mw_rift_instruments mw_sandbag_wall mw_argent_altar mw_letter_bedroll
     mw_shrouded_bier mw_mourning_totem mw_eclipse_brazier mw_risen_pyre mw_sunreach_portal_unlit mw_sunreach_portal_lit""")
 
+#: THE UNMAPPED OUTPOST'S DECOR (claude/unmapped_curios_art_prompts.md sheet UM4, Kyle 13 Dec 2026): curios bought with
+#: Charted Fragments. world/unmapped/curios.py sells each one once its picture is here.
+_set("town_um4", 6, 2, "assets/props/town", """
+    um_decor_gate_glass_lamp um_decor_floating_stones um_decor_torn_map_table um_decor_compass_stone um_decor_stitched_banner um_decor_door_in_nothing
+    um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
+
 #: FESTIVAL PRIZES AND DECOR (claude/achievement_mounts_festival_prizes_prompts.md sheet FP1, Kyle 12 Dec 2026: "give me
 #: art for 1 and 2"): gold, silver and bronze for each festival game, a monument for five wins, and festival decor.
 #: world/town/prizes.py says what earns each one.
