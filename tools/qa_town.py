@@ -2224,8 +2224,8 @@ def _settlers():
                 bad.append(f"the {kind} raid has a creature the game doesn't know: {name}")
         if not 2 <= len(k["waves"]) <= 3:
             bad.append(f"the {kind} raid doesn't have 2 to 3 waves")
-        if len(k["leaders"]) != (1 if kind == "unmapped" else 2):
-            bad.append(f"the {kind} raid doesn't have its leaders (two each, the Stitched Captain alone)")
+        if len(k["leaders"]) != (17 if kind == "unmapped" else 2):
+            bad.append(f"the {kind} raid doesn't have its leaders (two each, seventeen out of the Unmapped)")
         for name, line in k["leaders"]:
             sid = _CS.sprite_file(name, (known.get(name) or {}).get("template"))
             if not sid.startswith("rl_") or not _CS.sprite_path(sid).exists():

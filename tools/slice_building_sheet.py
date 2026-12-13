@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
