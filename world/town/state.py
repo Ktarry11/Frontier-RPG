@@ -96,6 +96,8 @@ class TownState:
         #: (world/town/raids.py)
         #: YOUR HOUSE (world/town/house.py): which placed building it is, its cellar (a Bank's save), and the last
         #: market day the party slept in it
+        #: THE UNMAPPED (world/unmapped/run.py): deepest depth per track, runs, the gate's waiting things, recent runs
+        self.unmapped = {}
         self.house_uid = None
         self.cellar = None
         self.slept_day = -1
@@ -168,7 +170,7 @@ class TownState:
                 "events_seen": list(self.events_seen),
                 "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()},
                 "interior_walls": {k: [list(w) for w in v] for k, v in self.interior_walls.items()},
-                "house_uid": self.house_uid, "cellar": self.cellar, "slept_day": self.slept_day}
+                "house_uid": self.house_uid, "unmapped": dict(self.unmapped), "cellar": self.cellar, "slept_day": self.slept_day}
 
     def load_dict(self, d):
         self.reset()
@@ -220,6 +222,7 @@ class TownState:
         self.interiors = {str(k): [dict(p) for p in v] for k, v in (d.get("interiors") or {}).items()}
         self.interior_walls = {str(k): [list(w) for w in v] for k, v in (d.get("interior_walls") or {}).items()}
         self.house_uid = d.get("house_uid")
+        self.unmapped = dict(d.get("unmapped") or {})
         self.cellar = d.get("cellar")
         self.slept_day = int(d.get("slept_day", -1))
 

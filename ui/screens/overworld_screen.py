@@ -131,6 +131,12 @@ class OverworldScreen(BaseScreen):
     
     def handle_event(self, event):
         """Handle input."""
+        # THE UNMAPPED's gate and doors (ui/unmapped_panel.py) take the whole screen while they're up
+        if getattr(self, "unmapped_panel", None):
+            if self.unmapped_panel.handle_event(event) == "close":
+                self._unmapped_choice(self.unmapped_panel)
+                self.unmapped_panel = None
+            return
         # A FESTIVAL GAME at a table or the butts (ui/town_games.py) takes the whole screen while it's up
         if getattr(self, "town_game", None):
             if self.town_game.handle_event(event) == "exit":
@@ -507,6 +513,12 @@ class OverworldScreen(BaseScreen):
                     # the fallen piece of the mural (docs/crown_cutscene.md): the cutscene again, and you stay put
                     self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=ambient_npc.plays_cutscene,
                                                      cutscene_replay=True)
+                elif ambient_npc and getattr(ambient_npc, "unmapped_gate", False):
+                    from ui.unmapped_panel import GatePanel
+                    self.unmapped_panel = GatePanel(self.renderer, self.state_manager.player,
+                                                    self.state_manager.get_party())
+                elif ambient_npc and getattr(ambient_npc, "unmapped_way", False):
+                    self._unmapped_way_on()
                 elif ambient_npc and getattr(ambient_npc, "house_room", None):
                     self._use_house_room(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "town_game", None):
@@ -1795,6 +1807,15 @@ class OverworldScreen(BaseScreen):
 
     def update(self, dt):
         """Update state."""
+        try:
+            from world.unmapped.run import pop_notice
+            said = pop_notice()
+            if said:
+                self._notify(said, color=(210, 190, 255), duration=6.0)
+        except Exception:                   # noqa: BLE001
+            pass
+        if getattr(self, "unmapped_panel", None):
+            return
         if getattr(self, "build_mode", None):
             self.build_mode.update(dt)
             return
@@ -2186,6 +2207,9 @@ class OverworldScreen(BaseScreen):
         if getattr(self, "build_mode", None):
             self.build_mode.render(screen)
             return
+        if getattr(self, "unmapped_panel", None):
+            self.unmapped_panel.render(screen)
+            return
         self._render_world(screen)
         self._render_race_clock(screen)
         if getattr(self, "town_game", None):
@@ -2518,6 +2542,43 @@ class OverworldScreen(BaseScreen):
     def _in_my_town(self):
         z = self.zone_manager.current_zone
         return z is not None and getattr(z, "is_player_town", False)
+
+    def _unmapped_way_on(self):
+        """The gate at the end of a depth: shut while its boss stands, the doors on once it's down."""
+        from world.unmapped import run as R
+        run = R.current()
+        if run is None:
+            return
+        if run.boss_alive(self.zone_manager):
+            self._notify(f"The gate won't open while {run.boss} still stands.", color=(220, 180, 160))
+            return
+        said = run.clear()
+        if not run.doors:
+            run.roll_doors()
+        from ui.unmapped_panel import DoorsPanel
+        self.unmapped_panel = DoorsPanel(self.renderer, run, said)
+
+    def _unmapped_choice(self, panel):
+        """What was picked on the gate's screen or the doors."""
+        from world.unmapped import run as R
+        from world.unmapped.clips import place_name as _um_place
+        from ui.unmapped_panel import GatePanel
+        if isinstance(panel, GatePanel):
+            if panel.choice is not None:
+                got = R.start(self.zone_manager, self.state_manager.player, panel.choice)
+                if got is None:
+                    self._notify("The gate won't open. There's nowhere for it to go.", color=(220, 180, 160))
+                else:
+                    self._notify(f"Depth {got.depth}. This was part of {_um_place(got.clip)} once.",
+                                 color=(210, 190, 255), duration=4.0)
+            return
+        if panel.choice == "leave":
+            R.leave(self.zone_manager)
+        elif isinstance(panel.choice, int):
+            run = R.current()
+            if R.go_on(self.zone_manager, panel.choice):
+                self._notify(f"Depth {run.depth}. This was part of {_um_place(run.clip)} once.",
+                             color=(210, 190, 255), duration=4.0)
 
     def _use_house_room(self, npc):
         """A room in your own house (world/town/house.py): stand in front of its piece and press Space."""

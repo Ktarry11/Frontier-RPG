@@ -70,12 +70,28 @@ def home_npcs(state=None):
     from world.town.intro import mabry
     out.append(mabry(t))                   # the first settler (world/town/intro.py)
     out += mailboxes(t)
+    out += gates(t)
     from world.town.games import station          # tonight's festival game, if there is one (world/town/games.py)
     st = station(t)
     if st:
         out.append(st)
     from world.town.house import npcs as house_npcs     # your house's rooms (world/town/house.py)
     out += house_npcs(t)
+    return out
+
+
+def gates(state=None):
+    """The Unmapped gate (world/unmapped): stand in front of it and press Space to start a run."""
+    t = state or get_town()
+    from world.town.works import status
+    out = []
+    for rec in t.placed:
+        if rec["item"] != "unmapped_gate" or status(rec) != "done":
+            continue
+        gx, gy = to_map(rec["x"], rec["y"] + 1)
+        out.append({"npc_id": f"town_unmapped_gate_{rec['uid']}", "name": "The Unmapped Gate", "zone": TOWN_ZONE,
+                    "x": gx, "y": gy, "greeting": "The way into the Unmapped.", "unmapped_gate": True,
+                    "invisible": True})
     return out
 
 

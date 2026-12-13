@@ -618,6 +618,11 @@ class ZoneManager:
         leaving = self.current_zone          # the zone being left, for the banter hook below
         new_zone = self.get_zone_by_name(zone_name)
         if new_zone:
+            try:                             # leaving the Unmapped any way but its gate ends the run
+                from world.unmapped.run import on_zone_change as _um_zone
+                _um_zone(getattr(leaving, "name", None), zone_name)
+            except Exception as exc:         # noqa: BLE001
+                print(f"WARNING: unmapped zone hook failed: {exc}")
             # Cave exits register their arrival point as the exact overworld
             # entrance tile (portal_manager.py's coordinate for "walk out of
             # the cave" and "walk into the cave" is the same tile, since it's
@@ -837,6 +842,11 @@ class ZoneManager:
         zone = self.current_zone
         name = zone.name
         px, py = self.player_x, self.player_y
+
+        from world.unmapped import UNMAPPED_ZONE
+        if name == UNMAPPED_ZONE:
+            from world.unmapped.run import respawn as _unmapped_respawn
+            return _unmapped_respawn()      # a party that falls in the Unmapped wakes in its own town
 
         if name in self.cave_names:
             entry = getattr(self, "dungeon_entry", None)

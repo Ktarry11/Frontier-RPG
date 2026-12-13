@@ -36,6 +36,9 @@ def main():
     # Your town (tools/qa_town.py): early too, for the same reason (it loads the world and lets it go)
     from qa_town import findings as town_findings
     early += [f"town: {x}" for x in town_findings()]
+    # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
+    from qa_unmapped import findings as unmapped_findings
+    early += [f"unmapped: {x}" for x in unmapped_findings()]
     world = A.World()
     bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))

@@ -102,6 +102,11 @@ class CaveSpawnManager:
         """
         self.clear()
         self.cave_name = cave_map.name
+        # A DEPTH OF THE UNMAPPED (world/unmapped/run.py) comes with its pulls and its boss already laid out
+        preset = getattr(cave_map, "unmapped_spawns", None)
+        if preset is not None:
+            self.spawns = list(preset)
+            return
 
         table = self.creature_manager.get_encounter_table(
             parent_zone, "cave", cave_map.name)
@@ -329,6 +334,9 @@ class CaveSpawnManager:
             if m:
                 m.location_type = "cave"
                 m.spawn_zone = self.cave_name      # a zone row's "includes" can name the cave
+                if getattr(spawn_point, "unmapped", None) is not None:
+                    from world.unmapped.run import dress
+                    dress(m, spawn_point.unmapped)
                 from world.difficulty import apply_health
                 apply_health(m)
                 out.append(m)
@@ -341,6 +349,9 @@ class CaveSpawnManager:
         if monster:
             monster.location_type = "cave"
             monster.spawn_zone = self.cave_name      # a zone row's "includes" can name the cave
+            if getattr(spawn_point, "unmapped", None) is not None:
+                from world.unmapped.run import dress
+                dress(monster, spawn_point.unmapped)
             from world.difficulty import apply_health
             apply_health(monster)
         return monster
