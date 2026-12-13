@@ -784,6 +784,9 @@ class OutpostPanel:
         from world.unmapped import loadout as LO
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             return "close"
+        if event.type == pygame.MOUSEWHEEL and self.group == "Curios":
+            self.cscroll = max(0, min(getattr(self, "cmax", 0), getattr(self, "cscroll", 0) - event.y))
+            return None
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
             for key, rect in list(self.rects.items()):
                 if not rect.collidepoint(event.pos):
@@ -792,6 +795,8 @@ class OutpostPanel:
                     return "close"
                 if key.startswith("group:"):
                     self.group = key[6:]
+                elif key.startswith("ckind:"):
+                    self.ckind, self.cscroll = key[6:], 0
                 elif key.startswith("pick:"):
                     self.sel = key[5:]
                 elif key == "buy_curio" and self.sel:
@@ -944,31 +949,80 @@ class OutpostPanel:
             r.draw_text(screen, self.note, (slots.x + 18, slots.bottom - 28), color=(240, 215, 150), size="small")
 
 
+CURIO_KINDS = (("title", "Titles"), ("form", "Forms"), ("mount", "Mounts"), ("decor", "Decor"), ("seal", "Insurance"))
+CURIO_ROW = 26
+
+
 def _curio_list(self, screen, r, left, y, mouse):
+    """The Curios tab: a row of kinds, then that kind's list, scrolled with the wheel when it's longer than the box."""
     from world.unmapped import curios as CU
+    kind = getattr(self, "ckind", "title")
+    x = left.x + 12
+    for k, label in CURIO_KINDS:
+        w = r.font_small.size(label)[0] + 20
+        rect = pygame.Rect(x, y, w, 26)
+        self.rects["ckind:" + k] = rect
+        on = k == kind
+        pygame.draw.rect(screen, (60, 48, 90) if on else (28, 24, 40), rect, border_radius=5)
+        pygame.draw.rect(screen, (200, 170, 230) if on else (90, 80, 110), rect, 1, border_radius=5)
+        r.draw_text(screen, label, (rect.x + 10, rect.y + 4), color=TEXT if on else DIM, size="small")
+        x += w + 6
+    y += 36
     deep = CU.deepest()
-    kinds = {"title": "Titles", "form": "Forms", "mount": "Mounts", "decor": "Town decor", "seal": "Insurance"}
-    last = None
-    for c in CU.on_sale():
-        if c["kind"] != last:
-            last = c["kind"]
-            r.draw_text(screen, kinds[c["kind"]], (left.x + 14, y + 2), color=(235, 190, 150), size="small")
-            y += 22
-        rect = pygame.Rect(left.x + 12, y, left.w - 24, 24)
-        if y + 24 > left.bottom - 8:
-            r.draw_text(screen, "and more below...", (left.x + 14, y), color=DIM, size="small")
-            break
+    items = sorted((c for c in CU.on_sale() if c["kind"] == kind), key=lambda c: (c["depth"], c["price"]))
+    box = pygame.Rect(left.x + 8, y, left.w - 16, left.bottom - 10 - y)
+    fits = max(1, box.h // CURIO_ROW)
+    self.cmax = max(0, len(items) - fits)
+    self.cscroll = max(0, min(getattr(self, "cscroll", 0), self.cmax))
+    self.cbox = box
+    for n, c in enumerate(items[self.cscroll:self.cscroll + fits]):
+        rect = pygame.Rect(left.x + 12, y + n * CURIO_ROW, left.w - 24 - (12 if self.cmax else 0), CURIO_ROW - 2)
         self.rects["pick:" + c["id"]] = rect
         if c["id"] == self.sel or rect.collidepoint(mouse):
             pygame.draw.rect(screen, (50, 40, 76) if c["id"] == self.sel else (32, 28, 48), rect, border_radius=4)
         have = CU.owned(c["id"])
         locked = deep < c["depth"]
         r.draw_text(screen, c["name"].replace("Title: ", "").replace("Reins of the ", "").replace("Charm of ", ""),
-                    (rect.x + 10, rect.y + 3), color=DIM if locked else TEXT, size="small")
+                    (rect.x + 10, rect.y + 4), color=DIM if locked else TEXT, size="small")
         tag = "Yours" if have else (f"Depth {c['depth']}" if locked else f"{c['price']:,}")
-        r.draw_text(screen, tag, (rect.right - 10 - r.font_small.size(tag)[0], rect.y + 3),
+        r.draw_text(screen, tag, (rect.right - 10 - r.font_small.size(tag)[0], rect.y + 4),
                     color=(170, 220, 160) if have else DIM if locked else (235, 210, 150), size="small")
-        y += 25
+    if self.cmax:
+        # a thin scroll bar down the right edge, so it's plain there's more
+        track = pygame.Rect(box.right - 8, box.y, 5, fits * CURIO_ROW)
+        pygame.draw.rect(screen, (40, 34, 56), track, border_radius=3)
+        th = max(20, int(track.h * fits / len(items)))
+        ty = track.y + int((track.h - th) * self.cscroll / self.cmax)
+        pygame.draw.rect(screen, (170, 150, 210), (track.x, ty, track.w, th), border_radius=3)
+
+
+_CURIO_PICS = {}
+
+
+def _curio_picture(c, size):
+    """The picture for a curio's card: a mount facing you, a decor piece, a form's own sprite; None for the rest."""
+    key = (c["id"], size)
+    if key not in _CURIO_PICS:
+        path = None
+        if c["kind"] == "mount":
+            path = f"assets/mounts/{c['id']}_down.png"
+        elif c["kind"] == "decor":
+            path = f"assets/props/town/{c['id']}.png"
+        elif c["kind"] == "form":
+            from world.unmapped import curios as CU
+            e = next((x for x in CU.collectables() if x["id"] == c["id"]), None)
+            path = e and e["effect"]["sprite"]
+        img = None
+        if path:
+            try:
+                img = pygame.image.load(path).convert_alpha()
+                k = min(size / img.get_width(), size / img.get_height())
+                img = pygame.transform.smoothscale(img, (max(1, int(img.get_width() * k)),
+                                                         max(1, int(img.get_height() * k))))
+            except Exception:                   # noqa: BLE001
+                img = None
+        _CURIO_PICS[key] = img
+    return _CURIO_PICS[key]
 
 
 def _curio_card(self, screen, r, right, x, y):
@@ -976,16 +1030,22 @@ def _curio_card(self, screen, r, right, x, y):
     c = CU.get(self.sel)
     r.draw_text(screen, c["name"], (x, y), color=GOLD, size="large")
     y += 44
-    for part in _wrap(r.font_normal, c["blurb"], right.w - 36):
+    pic = _curio_picture(c, 150)
+    text_w = right.w - 36 - (170 if pic else 0)
+    for part in _wrap(r.font_normal, c["blurb"], text_w):
         r.draw_text(screen, part, (x, y), color=TEXT)
         y += 24
     y += 8
     deep = CU.deepest()
     if c["depth"]:
-        r.draw_text(screen, f"Sold to those who've reached depth {c['depth']}. You've reached {deep}.", (x, y),
-                    color=DIM, size="small")
+        for part in _wrap(r.font_small, f"Sold to those who've reached depth {c['depth']}. You've reached {deep}.",
+                          text_w):
+            r.draw_text(screen, part, (x, y), color=DIM, size="small")
+            y += 20
     if c["kind"] == "seal":
-        r.draw_text(screen, f"Seals carried: {CU.seals()} of {CU.SEAL_MAX}.", (x, y + 20), color=DIM, size="small")
+        r.draw_text(screen, f"Seals carried: {CU.seals()} of {CU.SEAL_MAX}.", (x, y), color=DIM, size="small")
+    if pic:
+        screen.blit(pic, (right.right - 20 - pic.get_width(), right.y + 56 + (150 - pic.get_height()) // 2))
     by = right.bottom - 52
     if CU.owned(c["id"]):
         r.draw_text(screen, "Yours." if c["kind"] != "seal" else "You're carrying one.", (x, by + 8),

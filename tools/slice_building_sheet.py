@@ -245,6 +245,26 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_gate_glass_lamp um_decor_floating_stones um_decor_torn_map_table um_decor_compass_stone um_decor_stitched_banner um_decor_door_in_nothing
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
+#: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
+TIGHT = {"town_trees1", "town_water1"}
+
+#: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
+#: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
+#: NATURE_EXTRA says how big each one stands.
+_set("town_trees1", 4, 3, "assets/props/town", """
+    tn_glass_willow tn_golden_oak tn_crimson_elder tn_azure_crystal_oak
+    tn_blue_willow tn_lilac_storm_tree tn_crimson_maple tn_violet_rune_oak
+    tn_olive_oak tn_silverleaf_pine tn_lantern_maple tn_plum_willow""")
+_set("town_water1", 4, 3, "assets/props/town", """
+    tw_crystal_lily_pond tw_waterfall_pond tw_gate_glass_spring tw_stepped_falls
+    tw_willow_dock_pond tw_blossom_island_pond tw_reed_marsh tw_cliff_falls
+    tw_hot_spring tw_frozen_pond tw_twilight_bridge_pond tw_starfall_pool""")
+
+#: MORE OUTPOST DECOR (sheet UM5, Kyle's own extra sheet, 13 Dec 2026: "I took the liberty to add more curios")
+_set("town_um5", 6, 2, "assets/props/town", """
+    um_decor_armillary um_decor_broken_ring um_decor_hooded_statue um_decor_violet_hourglass um_decor_bound_shard um_decor_night_globe
+    um_decor_telescope um_decor_caged_glass um_decor_glass_strongbox um_decor_wellspring um_decor_glass_bonsai um_decor_hanging_lantern""")
+
 #: FESTIVAL PRIZES AND DECOR (claude/achievement_mounts_festival_prizes_prompts.md sheet FP1, Kyle 12 Dec 2026: "give me
 #: art for 1 and 2"): gold, silver and bronze for each festival game, a monument for five wins, and festival decor.
 #: world/town/prizes.py says what earns each one.
@@ -718,6 +738,28 @@ def _soft_key(rgb, alpha):
 DILATE = {"town_fb1": 0, "town_iw1": 0, "town_iw2": 0}
 
 
+def _unmix_shadows(rgb, rgba):
+    """With the tight key, a contact shadow or a wisp of smoke painted over the magenta stays as a magenta smear.
+    Near the background, a pixel whose red and blue match and sit above its green is grey mixed with magenta: keep the
+    grey and make the magenta share see-through (a shadow comes out dark and half clear, smoke comes out grey)."""
+    from scipy import ndimage
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    mag = np.minimum(r, b) - g
+    lo = np.minimum(r, b)
+    # a shadow over the key has almost no green; light smoke over it is pale. A purple cloth or a violet glow is
+    # neither, and keeps its colour.
+    hued = (mag > 12) & (((np.abs(r - b) < 45) & (g < 0.25 * lo)) | ((np.abs(r - b) < 30) & (lo > 150)))
+    near = ndimage.binary_dilation(rgba[..., 3] < 10, iterations=80)
+    m = hued & near
+    out = rgba.copy()
+    a = np.clip(1.0 - mag / 255.0, 0.0, 1.0)
+    out[..., 0] = np.where(m, g, out[..., 0])
+    out[..., 1] = np.where(m, g, out[..., 1])
+    out[..., 2] = np.where(m, g, out[..., 2])
+    out[..., 3] = np.where(m, a * 255.0 * (mag < 200), out[..., 3])
+    return out
+
+
 def slice_sheet(which, sheet_path, out_dir=None, preview=None):
     COLS, ROWS, default_out, NAMES = SETS[which]
     from scipy import ndimage
@@ -726,7 +768,11 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
 
     im = Image.open(sheet_path).convert("RGB")
     W, H = im.size
-    rgba = key_magenta(np.asarray(im).astype(np.float64))
+    # the Unmapped's violet glass sits close to the key colour: a tight ramp keeps it solid and violet
+    tight = which.startswith("town_um") or which in TIGHT
+    rgba = key_magenta(np.asarray(im).astype(np.float64), *((35.0, 40.0) if tight else ()))
+    if tight:
+        rgba = _unmix_shadows(np.asarray(im).astype(np.float64), rgba)
     cw, ch = W / COLS, H / ROWS
 
     solid = rgba[..., 3] > 24

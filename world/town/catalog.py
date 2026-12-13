@@ -167,6 +167,26 @@ def _banner_name(fid):
 _ITEMS = None
 
 
+#: Kyle's placeable trees and ready-made water (tools/slice_building_sheet.py town_trees1 and town_water1): id ->
+#: (name, tiles tall, solid share). Bigger than the world's own trees on purpose; each is drawn no taller than its
+#: picture allows (34 px a tile). Water blocks walking across most of its footprint.
+NATURE_EXTRA = {
+    "tn_glass_willow": ("Gate-Glass Willow", 9, 0.12), "tn_golden_oak": ("Golden Oak", 9, 0.12),
+    "tn_crimson_elder": ("Crimson Elder", 9, 0.12), "tn_azure_crystal_oak": ("Azure Crystal Oak", 9, 0.12),
+    "tn_blue_willow": ("Blue Weeping Willow", 9, 0.12), "tn_lilac_storm_tree": ("Lilac Storm Tree", 9, 0.12),
+    "tn_crimson_maple": ("Crimson Maple", 9, 0.12), "tn_violet_rune_oak": ("Violet Rune Oak", 9, 0.12),
+    "tn_olive_oak": ("Olive Oak", 9, 0.12), "tn_silverleaf_pine": ("Silverleaf Pine", 9, 0.12),
+    "tn_lantern_maple": ("Lantern Maple", 9, 0.12), "tn_plum_willow": ("Plum Weeping Willow", 9, 0.12),
+    "tw_crystal_lily_pond": ("Crystal Lily Pond", 7, 0.6), "tw_waterfall_pond": ("Waterfall Pond", 8.5, 0.55),
+    "tw_gate_glass_spring": ("Gate-Glass Spring", 8.4, 0.5), "tw_stepped_falls": ("Stepped Falls", 8.5, 0.6),
+    "tw_willow_dock_pond": ("Willow Pond with a Jetty", 10, 0.5), "tw_blossom_island_pond":
+        ("Blossom Island Pond", 8.9, 0.45), "tw_reed_marsh": ("Reed Marsh", 8.4, 0.55),
+    "tw_cliff_falls": ("Cliff Waterfall", 9.6, 0.5), "tw_hot_spring": ("Hot Spring", 8.3, 0.6),
+    "tw_frozen_pond": ("Frozen Pond", 8.7, 0.6), "tw_twilight_bridge_pond": ("Twilight Pond", 8.8, 0.55),
+    "tw_starfall_pool": ("Starfall Pool", 8, 0.6),
+}
+
+
 def items():
     global _ITEMS
     if _ITEMS is None:
@@ -202,6 +222,12 @@ def items():
         for pid, it in prizes.items().items():
             if (root / it["sprite"]).exists():
                 out[pid] = it
+        # BIG TREES AND WATER (Kyle's sheets, 13 Dec 2026: "These ones (trees and water) can be larger")
+        for pid, (name, h, solid) in NATURE_EXTRA.items():
+            path = f"assets/props/town/{pid}.png"
+            if (root / path).exists():
+                out[pid] = {"id": pid, "name": name, "sprite": path, "height": h, "solid": solid, "tab": "nature",
+                            "style": None, "mirror": True}
         # THE UNMAPPED OUTPOST's decor (world/unmapped/curios.py): bought with Charted Fragments, then free to place
         try:
             from world.unmapped.curios import decor_items

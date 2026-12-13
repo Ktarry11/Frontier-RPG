@@ -54,6 +54,19 @@ _M = [
      "A black horse with a mane of torn map paper that blows in a wind nobody else feels."),
     ("um_mount_cartographers_kodo", "Cartographer's Kodo", 10000, 200,
      "An old kodo hung with compasses that all point somewhere different, and maps that are never finished."),
+    # Kyle's own extra sheet (UM6, 13 Dec 2026: "I took the liberty to add more curios and more mounts for fun")
+    ("um_mount_seamlit_hart", "Seamlit Hart", 5500, 30,
+     "A hart made of the same violet glass as the gate. You can see the light moving inside it."),
+    ("um_mount_fault_veined_bear", "Fault-Veined Bear", 6500, 60,
+     "A great bear of stone with violet light in the cracks. Crystals grow out of its back."),
+    ("um_mount_far_sky_gryphon", "Far-Sky Gryphon", 7500, 90,
+     "A gryphon whose wing feathers are the colour of a sky somewhere else."),
+    ("um_mount_driftwater_steed", "Driftwater Steed", 8500, 125,
+     "A black horse whose mane and tail move like water that's falling upward."),
+    ("um_mount_starwing_drake", "Starwing Drake", 9500, 175,
+     "A dark drake whose wings hold a night sky full of stars, even at noon."),
+    ("um_mount_little_kettleback", "Little Kettleback", 10000, 250,
+     "A tortoise with violet crystals and a lantern on its shell. It looks a lot like something you've met."),
 ]
 #: town decor (sheet UM4): (id, name, price, depth, height in tiles)
 _D = [
@@ -69,6 +82,19 @@ _D = [
     ("um_decor_lost_lights", "Jar of Lost Lights", 600, 15, 1.2),
     ("um_decor_upside_tree", "The Upside-Down Tree", 1200, 60, 3.5),
     ("um_decor_two_sky_window", "Window onto Another Sky", 1500, 80, 3.0),
+    # Kyle's own extra sheet (UM5, 13 Dec 2026)
+    ("um_decor_armillary", "Turning Armillary", 700, 20, 2.5),
+    ("um_decor_broken_ring", "Ring of Broken Stones", 1400, 70, 3.0),
+    ("um_decor_hooded_statue", "Statue of a Stranger", 1100, 50, 3.0),
+    ("um_decor_violet_hourglass", "Hourglass of Violet Sand", 800, 25, 2.5),
+    ("um_decor_bound_shard", "The Bound Shard", 1300, 60, 3.0),
+    ("um_decor_night_globe", "Globe of the Other Night", 900, 35, 2.5),
+    ("um_decor_telescope", "Telescope Pointed Elsewhere", 600, 15, 2.0),
+    ("um_decor_caged_glass", "Caged Gate-Glass", 800, 30, 2.5),
+    ("um_decor_glass_strongbox", "Gate-Glass Strongbox", 500, 10, 1.3),
+    ("um_decor_wellspring", "Wellspring of Elsewhere", 1500, 90, 2.5),
+    ("um_decor_glass_bonsai", "Glass-Leaf Bonsai", 600, 15, 2.0),
+    ("um_decor_hanging_lantern", "Hanging Gate-Glass Lantern", 500, 5, 2.5),
 ]
 
 SEAL_ID = "um_waymakers_seal"

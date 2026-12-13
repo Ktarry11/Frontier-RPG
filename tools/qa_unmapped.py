@@ -3,6 +3,8 @@ records, and the gate in town. Prints "unmapped: OK" when everything holds.
 
     SDL_VIDEODRIVER=dummy python3 tools/qa_unmapped.py
 """
+import contextlib
+import io
 import os
 import random
 import sys
@@ -532,6 +534,41 @@ def _run():
     R._RUN = None
     st.clear()
     st.update(keep)
+
+    # ---- U5: the twenty originals (world/unmapped/originals.py, combat/encounters/unmapped_originals.py)
+    from world.unmapped import originals as OR
+    from world.unmapped import bosses as UB
+    from combat import encounters as ENC
+    ENC._load()
+    import json as _json
+    cr = _json.loads(open("data/creatures/creatures.json", encoding="utf-8").read())["creatures"]
+    kits = _json.loads(open("data/creatures/ability_kits.json", encoding="utf-8").read())["kits"]
+    check(len(OR.NAMES) == 20, f"{len(OR.NAMES)} originals, not 20")
+    for name in OR.NAMES:
+        c = cr.get(name) or {}
+        check(c.get("unmapped_original") and c.get("is_boss") and c.get("quest_only"),
+              f"{name} isn't an Unmapped-only boss in the creature data (run tools/build_unmapped_originals.py)")
+        check(c.get("ability_kit") in kits, f"{name} has no kit")
+        check(name in ENC.BOSSES, f"{name} has no script")
+        check(os.path.exists(f"assets/creatures/{OR.SPRITES[name]}.png"), f"{name} has no art")
+        for w in ("Theodoric", "Primordial", "archive", "Archive", "catalogue", "wish"):
+            check(w not in OR.BLURBS[name], f"{name}'s blurb hints at what it mustn't")
+    check(sum(1 for _n, _h, o in UB.candidates() if o) == 20, "the originals aren't all in the boss pool")
+    # every original can be beaten, and its script doesn't stall the fight (the standard five, fresh blues, depth 1)
+    try:
+        sys.path.insert(0, "tools")
+        import sim_unmapped_originals as SO
+        from world.creature_manager import CreatureManager
+        from entities.loot_generator import LootGenerator
+        with contextlib.redirect_stdout(io.StringIO()):
+            cm_, gen_ = CreatureManager(), LootGenerator()
+            res = {n: SO.one(cm_, gen_, n, 1, "fresh_buffed", 0) for n in OR.NAMES}
+        for n, (won, _d, turns) in res.items():
+            check(won and turns < 120, f"{n}: {'won' if won else 'lost'} in {turns} turns at depth 1")
+    except Exception as e:                  # noqa: BLE001
+        import traceback
+        traceback.print_exc()
+        check(False, f"the originals' fights crashed: {e}")
 
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
