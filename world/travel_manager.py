@@ -75,6 +75,11 @@ class TravelManager:
         self.heroic_run = None
         self.heroic_outer = None        # a dungeon's heroic run waiting outside a hidden place's (world/heroic.py)
         self.heroic_locks = {}
+        # raids (world/raid.py): which raids this character has unlocked, this week's kills in each, and the final
+        # bosses they've killed at least once (whose first kill drops the account key)
+        self.raid_unlocks = set()
+        self.raid_saves = {}
+        self.raid_first_kills = set()
         # timewalking (world/timewalking.py): the run in progress and the market day each run was last entered
         self.timewalk_run = None
         self.timewalk_locks = {}
@@ -460,6 +465,10 @@ class TravelManager:
             "heroic_run": self.heroic_run,
             "heroic_locks": dict(self.heroic_locks),
             "heroic_outer": getattr(self, "heroic_outer", None),
+            "raid_unlocks": sorted(getattr(self, "raid_unlocks", set()) or ()),
+            "raid_saves": {k: {"week": int(v.get("week", -1)), "killed": list(v.get("killed", []))}
+                           for k, v in (getattr(self, "raid_saves", {}) or {}).items()},
+            "raid_first_kills": sorted(getattr(self, "raid_first_kills", set()) or ()),
             "timewalk_run": getattr(self, "timewalk_run", None),
             "timewalk_locks": dict(getattr(self, "timewalk_locks", {}) or {}),
             "active_title": self.active_title,
@@ -515,6 +524,10 @@ class TravelManager:
         self.heroic_locks = {k: int(v) for k, v in (data.get("heroic_locks") or {}).items()
                              if isinstance(v, (int, float))}
         self.heroic_outer = data.get("heroic_outer") if isinstance(data.get("heroic_outer"), str) else None
+        self.raid_unlocks = {str(x) for x in (data.get("raid_unlocks") or [])}
+        self.raid_saves = {str(k): {"week": int(v.get("week", -1)), "killed": [str(x) for x in v.get("killed", [])]}
+                           for k, v in (data.get("raid_saves") or {}).items() if isinstance(v, dict)}
+        self.raid_first_kills = {str(x) for x in (data.get("raid_first_kills") or [])}
         self.timewalk_run = data.get("timewalk_run") if isinstance(data.get("timewalk_run"), str) else None
         self.timewalk_locks = {k: int(v) for k, v in (data.get("timewalk_locks") or {}).items()
                                if isinstance(v, (int, float))}

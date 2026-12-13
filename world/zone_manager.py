@@ -793,6 +793,12 @@ class ZoneManager:
                     boss_positions=getattr(new_zone, "boss_positions", None),
                     place_trash=self.has_fixed_spawns(),
                 )
+                # A RAID keeps the week's kills (world/raid.py): what's dead stays dead until the reset
+                try:
+                    from world.raid import on_enter as _raid_enter
+                    _raid_enter(self)
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: raid save not applied: {exc}")
             else:
                 self.cave_spawns.clear()
 

@@ -742,6 +742,18 @@ class InventoryScreen(BaseScreen):
                         return
 
                     if not getattr(item, "is_gear", True):
+                        # A RAID'S KEY (world/raid.py): opens that raid to this character
+                        from world.raid import key_raid, use_key
+                        if key_raid(item):
+                            used, msg = use_key(item)
+                            if used:
+                                try:
+                                    bag.inventory.remove(item)
+                                except ValueError:
+                                    pass
+                            self.equip_error = msg
+                            self.equip_error_timer = 3.0
+                            return
                         # A collectable (docs/collection_design.md): learn it for every character.
                         if getattr(item, "collection_id", None):
                             from entities.account_collection import get_collection

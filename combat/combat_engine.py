@@ -1706,6 +1706,13 @@ class CombatEngine:
                     drops.append(self.loot_generator.generate_item_for_class(
                         self.loot_generator._roll_target_class(self.player.char_class),
                         min(enemy.level, self.player.level + 2) + lift, rarity="epic"))
+            if not getattr(enemy, "is_boss", False):
+                # A RAID'S TRASH has its own drops (world/raid.py): now and then a trash-only epic, and its material
+                try:
+                    from world.raid import trash_drops as _raid_trash
+                    drops = list(drops) + _raid_trash(enemy, getattr(self.zone, "name", self.zone))
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: raid trash loot failed: {exc}")
             if self.heroic and (getattr(enemy, "is_boss", False) or getattr(enemy, "_heroic", False)):
                 # heroic loot is worn at 60 whatever its level (world/heroic.WORN_AT)
                 from world.heroic import WORN_AT as _HEROIC_WORN
