@@ -34,6 +34,7 @@ class _Ab:
                               "rage": ResourceType.RAGE}[rt]
         self.effect_type = "damage"
         self._cost = cost
+        self.turns_remaining, self.cooldown = 0, 0
 
     def talented_cost(self, caster):
         return self._cost
@@ -49,7 +50,8 @@ class _Rng(random.Random):
         return self.value
 
 
-def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None):
+def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None, loadout=None, warded=None,
+           recruit=False):
     """A fight inside a depth: a 60 party of three against Unmapped trash (or a boss)."""
     from combat.encounters import unmapped as U
     from combat.combat_engine import CombatEngine
@@ -60,10 +62,15 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=No
     U.FORCE = list(affixes)
     U.FORCE_CURSES = list(curses or [])
     U.FORCE_BLESSINGS = list(blessings or [])
+    U.FORCE_LOADOUT = dict(loadout or {})
+    U.FORCE_WARDED = warded
     hero = Character("Hero", "Warrior", level=60)
     party = Party(hero)
     for name, cls in (("Ilsa", "Priest"), ("Orrin", "Mage")):
-        party.add_member(Character(name, cls, level=60))
+        c = Character(name, cls, level=60)
+        if recruit:
+            c.recruit_id = "qa_" + name.lower()
+        party.add_member(c)
     for m in party.members:
         m.current_health = mx(m)
         if getattr(m, "mana", 0):
@@ -86,6 +93,8 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=No
     U.FORCE = None
     U.FORCE_CURSES = None
     U.FORCE_BLESSINGS = None
+    U.FORCE_LOADOUT = None
+    U.FORCE_WARDED = None
     return eng, rule, party.members, foes
 
 
@@ -437,8 +446,8 @@ def _curse_and_blessing_fights():
     check(e is not None and e.stat_mods.get("damage_dealt_pct") == 8 and e.stat_mods.get("damage_taken_pct") == -0.08,
           "Borrowed Edge or Iron Skin isn't on the party")
     # Head Start
-    eng, rule, allies, foes = _fight([], blessings=["head_start"])
-    check(all(getattr(a, "turn_meter", 0) >= 25 for a in allies), "Head Start didn't put the party ahead")
+    eng, rule, allies, foes = _fight([], blessings=["running_start"])
+    check(all(getattr(a, "turn_meter", 0) >= 25 for a in allies), "Running Start didn't put the party ahead")
     # Mute Steel, the Broken Oath, Empty Pockets
     eng, rule, allies, foes = _fight([], curses=["mute_steel", "broken_oath", "empty_pockets"])
     check(all(a._procs_muted for a in allies), "Mute Steel didn't mute the party's procs")
@@ -494,6 +503,167 @@ def _curse_and_blessing_fights():
     check(allies[0].current_health - hp == int(mx(allies[0]) * 0.03), "Bloodwarm didn't heal 3% on a kill")
 
 
+def _loadout_fights():
+    """U4: the Outpost blessings in a fight (world/unmapped/loadout.py, combat/encounters/unmapped.py)."""
+    from world.unmapped import loadout as LO
+    check(len(LO.BLESSINGS) >= 75, f"only {len(LO.BLESSINGS)} Outpost blessings")
+    import re
+    for bid in LO.BLESSINGS:
+        for rank in (1, 10):
+            t = LO.text(bid, rank)
+            check("{" not in t, f"{bid}: its text didn't fill in")
+            for sent in re.split(r"(?<=[.!?:])\s+", t):
+                check(len(sent.split()) >= 2, f"{bid}: a short sentence, '{sent}'")
+    check(abs(LO.value("whetstone_oil", 1) - 2) < 1e-9 and abs(LO.value("whetstone_oil", 10) - 12) < 1e-9,
+          "rank 1 and rank 10 aren't the blessing's two ends")
+    # stats on every party member, at the rank's value
+    eng, rule, allies, foes = _fight([], loadout={"whetstone_oil": 10, "prism_cloak": 1, "stubborn_hide": 10,
+                                                 "quick_feet": 10})
+    e = rule.effect(allies[1], "um_loadout")
+    check(e is not None and abs(e.stat_mods.get("attack_power_pct", 0) - 12) < 1e-6, "Whetstone Oil isn't +12% at "
+                                                                                      "rank 10")
+    check(e is not None and e.stat_mods.get("shadow_resistance") == 2, "Prism Cloak didn't add to every resistance")
+    check(e is not None and abs(e.stat_mods.get("damage_taken_pct", 0) + 0.06) < 1e-9, "Stubborn Hide isn't 6% at "
+                                                                                        "rank 10")
+    check(e is not None and abs(e.stat_mods.get("dodge", 0) - 10) < 1e-9, "Quick Feet isn't +10% dodge at rank 10")
+    rule.end(True)
+    check(rule.effect(allies[1], "um_loadout") is None, "the Outpost blessings outlasted the fight")
+    # Keen Edge reaches the crit damage
+    eng, rule, allies, foes = _fight([], loadout={"keen_edge": 10})
+    ab = next(iter(allies[0].ability_book.abilities.values()))
+    check(abs(ab._crit_damage_bonus(allies[0], "physical") - 0.30) < 1e-6, "Keen Edge didn't add 30% crit damage")
+    # Opening Volley, Giant's Bane, Chaff Cutter, Executioner's Mark, Wildfire Oil
+    eng, rule, allies, foes = _fight([], boss=True, loadout={"opening_volley": 10, "giants_bane": 10,
+                                                              "chaff_cutter": 10, "executioners_mark": 10})
+    rule._snap()
+    hp = foes[0].current_health
+    foes[0].current_health -= 1000
+    rule.on_ability(allies[0], _Ab("Strike", "rage", 0), foes[0], True)
+    check(hp - foes[0].current_health == 1000 + 600 + 150, "Opening Volley and Giant's Bane didn't add up on a boss")
+    rule._snap()
+    hp = foes[1].current_health
+    foes[1].current_health -= 1000
+    rule.on_ability(allies[0], _Ab("Strike", "rage", 0), foes[1], True)
+    check(hp - foes[1].current_health == 1200, "Chaff Cutter didn't add 20% on normal enemies, or Opening Volley "
+                                               "came twice")
+    foes[2].current_health = int(mx(foes[2]) * 0.2)
+    rule._snap()
+    hp = foes[2].current_health
+    foes[2].current_health -= 100
+    rule.on_ability(allies[0], _Ab("Strike", "rage", 0), foes[2], True)
+    check(hp - foes[2].current_health == 100 + 25 + 20, "Executioner's Mark didn't add 25% below 25% health")
+    # Festering Ink and Slow Bloom strengthen what you put on, once
+    from combat.status_effects import StatusEffect, EffectType
+    eng, rule, allies, foes = _fight([], loadout={"festering_ink": 10, "slow_bloom": 10})
+    rule._snap()
+    foes[0].apply_status_effect(StatusEffect("qa_dot", "QA Dot", EffectType.DOT, 3, potency=100,
+                                             source_name=allies[2].name, real_time_seconds=None))
+    allies[0].apply_status_effect(StatusEffect("qa_hot", "QA Hot", EffectType.HOT, 3, potency=100,
+                                               source_name=allies[2].name, real_time_seconds=None))
+    rule.on_ability(allies[2], _Ab("Corruption"), foes[0], True)
+    rule.on_ability(allies[2], _Ab("Corruption"), foes[0], True)
+    dot = rule.effect(foes[0], "qa_dot")
+    hot = rule.effect(allies[0], "qa_hot")
+    check(dot is not None and dot.potency == 120, f"Festering Ink made the dot {getattr(dot, 'potency', None)}, not "
+                                                  f"120 once")
+    check(hot is not None and hot.potency == 120, "Slow Bloom didn't strengthen the heal over time")
+    # Last Light
+    eng, rule, allies, foes = _fight([], loadout={"last_light": 10})
+    allies[0].current_health = int(mx(allies[0]) * 0.2)
+    rule._snap()
+    hp = allies[0].current_health
+    allies[0].current_health += 200
+    rule.on_ability(allies[1], _Ab("Heal"), allies[0], True)
+    check(allies[0].current_health - hp == 300, "Last Light didn't make a low heal 50% bigger")
+    # Quickstep Tincture, Head Start
+    eng, rule, allies, foes = _fight([], loadout={"quickstep_tincture": 10})
+    check(all(getattr(a, "turn_meter", 0) >= 50 for a in allies), "Quickstep Tincture didn't put the party ahead")
+    # Short Fuse and Echo Strike, forced
+    eng, rule, allies, foes = _fight([], loadout={"short_fuse": 10, "echo_strike": 10}, rng=_Rng(0.0))
+    ab = _Ab("Mortal Strike", "rage", 0)
+    ab.turns_remaining, ab.cooldown = 5, 5
+    rule._snap()
+    rule.on_ability(allies[0], ab, foes[0], True)
+    check(ab.turns_remaining == 4, "Short Fuse didn't bring a cooldown back a turn early")
+    ab2 = _Ab("Heroic Strike", "rage", 0)
+    ab2.turns_remaining, ab2.cooldown = 0, 0
+    rule._snap()
+    hp = foes[0].current_health
+    foes[0].current_health -= 400
+    rule.on_ability(allies[0], ab2, foes[0], True)
+    check(hp - foes[0].current_health == 600, "Echo Strike didn't hit again at half strength")
+    # Last Stand, Rallying Cry, Shared Burden
+    eng, rule, allies, foes = _fight([], loadout={"last_stand": 10, "rallying_cry": 10, "shared_burden": 10})
+    for a in allies:
+        a.current_health = int(mx(a) * 0.15)
+    rule.after_turn(foes[0])
+    check(rule.effect(allies[0], "um_last_stand") is not None, "Last Stand didn't come on below 20%")
+    check(rule.effect(allies[0], "um_rally") is not None, "Rallying Cry didn't come on below half")
+    check(sum(1 for a in allies if rule.effect(a, "um_burden") is not None) == 1, "Shared Burden isn't on just one")
+    # Deep Reserves
+    eng, rule, allies, foes = _fight([], loadout={"deep_reserves": 10})
+    allies[1].current_mana = 1
+    rule.after_turn(foes[0])
+    check(allies[1].current_mana >= int(allies[1].mana * 0.40), "Deep Reserves didn't refill a low caster")
+    # Guardian Spirit, Second Wind, Called Back
+    eng, rule, allies, foes = _fight([], loadout={"guardian_spirit": 10}, rng=_Rng(0.0))
+    allies[2].current_health = 0
+    rule.after_turn(foes[0])
+    check(allies[2].current_health == 1, "Guardian Spirit didn't leave them at 1 health")
+    eng, rule, allies, foes = _fight([], loadout={"second_wind": 10})
+    allies[2].current_health = 0
+    rule.after_turn(foes[0])
+    check(allies[2].current_health == int(mx(allies[2]) * 0.50), "Second Wind didn't revive at 50%")
+    allies[1].current_health = 0
+    rule.after_turn(foes[0])
+    check(allies[1].current_health == 0, "Second Wind worked twice")
+    eng, rule, allies, foes = _fight([], loadout={"called_back": 10}, recruit=True)
+    allies[2].current_health = 0
+    rule.end(True)
+    check(allies[2].current_health == int(mx(allies[2]) * 0.40), "Called Back didn't bring a recruit back")
+    # Bloodless Clearing and Field Dressing
+    eng, rule, allies, foes = _fight([], loadout={"bloodless_clearing": 10, "field_dressing": 10})
+    allies[0].current_health = 10
+    rule.end(True)
+    check(allies[0].current_health == 10 + int(mx(allies[0]) * 0.32), "winning didn't restore 32% with both")
+    # Grave Keeper's Seal
+    eng, rule, allies, foes = _fight(["mulgore_dark"], loadout={"grave_keepers_seal": 10}, rng=_Rng(0.0))
+    _kill(eng, rule, foes[0])
+    check(foes[0].current_health == max(1, int(mx(foes[0]) * 0.30 * 0.40)), "Grave Keeper's Seal didn't weaken the "
+                                                                            "rise")
+    # the wards
+    eng, rule, allies, foes = _fight(["bursting"], loadout={"burst_ward": 10})
+    _kill(eng, rule, foes[0])
+    b = rule.effect(allies[0], "um_burst")
+    check(b is not None and b.potency == max(1, int(mx(allies[0]) * 0.03 * 0.40)), "Burst Ward didn't cut Bursting")
+    eng, rule, allies, foes = _fight(["reprisal"], loadout={"thornless_grip": 10})
+    rule._snap()
+    foes[0].current_health -= 1000
+    hp = allies[0].current_health
+    rule.on_ability(allies[0], _Ab("Strike", "rage", 0), foes[0], True)
+    check(hp - allies[0].current_health == 80, "Thornless Grip didn't cut Reprisal")
+    eng, rule, allies, foes = _fight(["overgrowth"], loadout={"affix_ward": 10}, warded="overgrowth")
+    for f in foes:
+        f.current_health = mx(f) // 2
+    top = max(foes, key=lambda f: f.current_health)
+    before = top.current_health
+    for _ in range(3):
+        rule._new_round()
+    check(top.current_health - before == int(mx(top) * 0.05 * 0.55), "Affix Ward didn't weaken the warded affix")
+    # recruits: Shoulder to Shoulder, Steady Company
+    eng, rule, allies, foes = _fight([], loadout={"shoulder_to_shoulder": 10, "steady_company": 10}, recruit=True)
+    e = rule.effect(allies[0], "um_loadout")
+    check(e is not None and abs(e.stat_mods.get("damage_dealt_pct", 0) - 6) < 1e-6, "Shoulder to Shoulder didn't "
+                                                                                      "count two recruits")
+    e2 = rule.effect(allies[1], "um_loadout")
+    check(e2 is not None and abs(e2.stat_mods.get("damage_taken_pct", 0) + 0.08) < 1e-9, "Steady Company didn't "
+                                                                                          "cover a recruit")
+    check(abs(e.stat_mods.get("damage_taken_pct", 0)) < 1e-9, "Steady Company covered someone who isn't a recruit")
+    # Fat Purse
+    eng, rule, allies, foes = _fight([], loadout={"fat_purse": 10})
+    check(abs(eng.coin_find_multiplier() - 1.40) < 1e-6, "Fat Purse didn't add 40% gold")
+
+
 def findings():
     """For the full gate (tools/qa_quest_overhaul.py)."""
     return _findings_here()
@@ -510,6 +680,7 @@ def _findings_here():
         _doors()
         _affix_fights()
         _curse_and_blessing_fights()
+        _loadout_fights()
     except Exception as e:                  # noqa: BLE001
         import traceback
         traceback.print_exc()

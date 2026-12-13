@@ -310,17 +310,23 @@ class TestingScreen(BaseScreen):
              ("Throw a party tonight", lambda: TT.party_now(party))],
             [("Bring raiders now", lambda: TT.raid_now(party)), ("Bring a townsperson",
                                                                  lambda: TT.townsperson_now(party)),
-             ("Reset the town", TT.reset)],
+             ("Clear everything built", TT.clear_built)],
+            [("Reset the town", TT.reset)],
         ]
         for j, row in enumerate(rows):
             for i, (label, fn) in enumerate(row):
-                colour = (120, 50, 50) if label.startswith("Reset") else BTN
+                colour = (120, 50, 50) if label.startswith(("Reset", "Clear everything")) else BTN
                 self._button(screen, pygame.Rect(20 + i * 320, TOP + 36 + j * 52, 300, 42), label,
                              lambda f=fn: self._do(f), colour)
         y = TOP + 36 + len(rows) * 52 + 20
         self.renderer.draw_text(screen, "The Unmapped", (20, y), color=(220, 195, 130), size="large")
-        self.renderer.draw_text(screen, "Run tools (start at a depth, skip a depth, bank, force a wipe) arrive with "
-                                        "the Unmapped itself.", (20, y + 34), color=(170, 170, 185))
+        um = [("Add 5,000 Fragments", lambda: TT.um_fragments(party, hero)),
+              ("Every blessing at rank 5", TT.um_all_blessings),
+              ("Deepest depth 100", TT.um_set_depth),
+              ("Clear Unmapped records", TT.um_reset)]
+        for i, (label, fn) in enumerate(um):
+            colour = (120, 50, 50) if label.startswith("Clear") else BTN
+            self._button(screen, pygame.Rect(20 + i * 312, y + 40, 296, 42), label, lambda f=fn: self._do(f), colour)
 
     def _tab_collection(self, screen):
         from world import testing as T

@@ -2385,6 +2385,8 @@ class Ability:
         this engine does.
         """
         bonus = self._talent(caster, "crit_damage_pct")
+        if hasattr(caster, "get_status_stat_mod"):
+            bonus += caster.get_status_stat_mod("um_crit_damage") or 0.0      # Keen Edge (the Unmapped)
         bonus += self._talent(
             caster, "crit_damage_physical" if school == "physical" else "crit_damage_spell")
         bonus += self._talent(caster, f"ability_{self.ability_id}_crit_damage")

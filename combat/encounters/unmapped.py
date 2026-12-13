@@ -45,6 +45,8 @@ DREAD_PCT = 0.10
 FORCE = None
 FORCE_CURSES = None
 FORCE_BLESSINGS = None
+FORCE_LOADOUT = None            # {blessing id: rank} for a test
+FORCE_WARDED = None
 RED_THREAD_EXTRA = 0.20
 SLOW_HANDS = 2
 NO_QUARTER = -15
@@ -68,6 +70,13 @@ def blessings_for(engine):
         return list(FORCE_BLESSINGS)
     run = _run()
     return [b for b in run.blessings if run.blessing_on(b)] if run is not None else []
+
+
+def loadout_for(engine):
+    if FORCE_LOADOUT is not None:
+        return dict(FORCE_LOADOUT)
+    run = _run()
+    return dict(run.loadout) if run is not None else {}
 
 
 def health_cut(curses):
@@ -128,6 +137,16 @@ class UnmappedRule(Encounter):
         self.thread = None
         self.throne = None           # the affix the Empty Throne added to this boss fight
         self.breathed = False
+        self.lo = loadout_for(engine)            # world/unmapped/loadout.py: {id: rank}
+        run = _run()
+        self.warded = FORCE_WARDED if FORCE_WARDED is not None else (run.warded if run is not None else None)
+        self.opened = set()                      # Opening Volley: who has had their first hit
+        self.rallied = False
+        self.reserves = set()
+        self.guarded = False
+        self.shouted = False
+        self.steadied = set()
+        self.scaled = set()                      # damage and heals over time already strengthened
 
     # the Atlas files dungeons and bosses: a depth's rule isn't one of them
     def _atlas(self, text):
@@ -179,6 +198,28 @@ class UnmappedRule(Encounter):
         self._alive_a = {a for a in self.engine.allies if a.is_alive()}
 
     # ------------------------------------------------------------------ the fight starts
+    def L(self, bid):
+        """A loadout blessing's value (its number at its rank), or 0."""
+        r = self.lo.get(bid)
+        if not r:
+            return 0.0
+        from world.unmapped import loadout as LO
+        return LO.value(bid, r)
+
+    def k(self, *aids):
+        """How strong an affix hits, after Affix Ward and the wards made for it (1.0 is full)."""
+        f = 1.0
+        for aid in aids:
+            if aid == self.warded:
+                f *= 1 - self.L("affix_ward") / 100
+        if any(a == "bursting" for a in aids):
+            f *= 1 - self.L("burst_ward") / 100
+        if any(a in ("reprisal", "mimicry") for a in aids):
+            f *= 1 - self.L("thornless_grip") / 100
+        if any(a in ("parasites", "sanguine_rot") for a in aids):
+            f *= 1 - self.L("clean_blood") / 100
+        return max(0.0, f)
+
     def cursed(self, cid):
         return cid in self.curses
 
@@ -195,9 +236,9 @@ class UnmappedRule(Encounter):
         if self.has("soulbound") and len(live) >= 2:
             a, b = sorted(live, key=lambda e: -mx(e))[:2]
             self.badge(a, "um_soulbound", "Soulbound", 999, kind="buff", damage_share_to=b,
-                       damage_share_pct=SOULBOUND_PCT)
+                       damage_share_pct=SOULBOUND_PCT * self.k("soulbound"))
             self.badge(b, "um_soulbound", "Soulbound", 999, kind="buff", damage_share_to=a,
-                       damage_share_pct=SOULBOUND_PCT)
+                       damage_share_pct=SOULBOUND_PCT * self.k("soulbound"))
             self.say(f"Soulbound: {a.name} and {b.name} share 25% of the damage either takes.")
         if self.has("mimicry") and live:
             pool = [e for e in live if not getattr(e, "is_boss", False)] or live
@@ -208,7 +249,7 @@ class UnmappedRule(Encounter):
             for a in allies:
                 pricey = self._priciest(a)
                 if pricey is not None:
-                    a._unmapped_cost_up = {pricey.ability_id: SEA_PRESSURE}
+                    a._unmapped_cost_up = {pricey.ability_id: SEA_PRESSURE * self.k("sea_pressure")}
         if self.has("predators_instinct"):
             self._hunt()
 
@@ -238,8 +279,9 @@ class UnmappedRule(Encounter):
                 a._procs_muted = True
             if self.cursed("broken_oath"):
                 a._oath_broken = True
-            if self.blessed_with("head_start"):
+            if self.blessed_with("running_start"):
                 a.turn_meter = getattr(a, "turn_meter", 0.0) + B.HEAD_START
+        self._start_loadout(allies)
         if self.cursed("empty_pockets"):
             self.engine._unmapped_no_consumables = True
         if self.cursed("hollow_party") and allies:
@@ -265,6 +307,40 @@ class UnmappedRule(Encounter):
                 self.say(f"Curse of the Empty Throne: this fight also has {A.name(self.throne)}. "
                          f"{A.text(self.throne)}")
 
+    def _start_loadout(self, allies):
+        """The loadout blessings that are stats go on every party member; the start-of-fight ones happen now."""
+        from world.unmapped import loadout as LO
+        if not self.lo:
+            return
+        mods = {}
+        for bid, rank in self.lo.items():
+            for key, scale in LO.STATS.get(bid, []):
+                mods[key] = mods.get(key, 0) + LO.value(bid, rank) * scale
+        recruits = [a for a in allies if getattr(a, "recruit_id", None)]
+        sts = self.L("shoulder_to_shoulder") * len(recruits)
+        if sts:
+            mods["damage_dealt_pct"] = mods.get("damage_dealt_pct", 0) + sts
+            mods["healing_power_pct"] = mods.get("healing_power_pct", 0) + sts
+        for a in allies:
+            own = dict(mods)
+            if getattr(a, "recruit_id", None) and self.L("steady_company"):
+                own["damage_taken_pct"] = own.get("damage_taken_pct", 0) - self.L("steady_company") / 100
+            if own:
+                was = a.current_health >= mx(a)
+                self.badge(a, "um_loadout", "Outpost Blessings", 999, kind="buff", stat_mods=own)
+                if hasattr(a, "_recalculate_derived_stats"):
+                    a._recalculate_derived_stats()
+                a.current_health = mx(a) if was else min(a.current_health, mx(a))
+            if self.L("quickstep_tincture"):
+                a.turn_meter = getattr(a, "turn_meter", 0.0) + self.L("quickstep_tincture")
+            n = int(round(self.L("head_start")))
+            if n:
+                book = getattr(getattr(a, "ability_book", None), "abilities", {}) or {}
+                running = sorted([ab for ab in book.values() if (ab.turns_remaining or 0) > 0],
+                                 key=lambda ab: -ab.turns_remaining)
+                for ab in running[:n]:
+                    ab.turns_remaining -= 1
+
     @staticmethod
     def _priciest(ally):
         book = getattr(ally, "ability_book", None)
@@ -288,7 +364,7 @@ class UnmappedRule(Encounter):
             name, dealt, user = self.mimic_store
             self.mimic_store = None
             if user.is_alive() and dealt > 0:
-                hit = self.lose(user, dealt * MIMIC_PCT)
+                hit = self.lose(user, dealt * MIMIC_PCT * self.k("mimicry"))
                 self.say(f"Mimicry: {monster.name} uses {name} on {user.name} for {hit}.")
                 return True
         # THE WITNESS: an enemy throws back the first thing one of you did
@@ -298,7 +374,7 @@ class UnmappedRule(Encounter):
                     continue
                 rec[2] = True
                 if rec[1] > 0:
-                    hit = self.lose(ally, rec[1] * WITNESS_PCT)
+                    hit = self.lose(ally, rec[1] * WITNESS_PCT * self.k("witness"))
                     self.say(f"The Witness: {monster.name} uses {ally.name}'s {rec[0]} on them for {hit}.")
                 else:
                     self.say(f"The Witness: {monster.name} copies {ally.name}'s {rec[0]}, and it does nothing.")
@@ -318,7 +394,7 @@ class UnmappedRule(Encounter):
             for e in targets:
                 if e in self.engine.enemies and e not in self.reprised and dealt_to.get(e, 0) > 0:
                     self.reprised.add(e)
-                    back = self.lose(actor, dealt_to[e] * REPRISAL_PCT)
+                    back = self.lose(actor, dealt_to[e] * REPRISAL_PCT * self.k("reprisal"))
                     if back:
                         self.say(f"Reprisal: {e.name} deals {back} back to {actor.name}.")
         # MIMICRY: remember the last thing used on the marked one
@@ -335,12 +411,14 @@ class UnmappedRule(Encounter):
             except Exception:                       # noqa: BLE001
                 cost = 0
             if rt in ("mana", "energy") and cost > 0 and actor.is_alive():
-                take = min(int(mx(actor) * BLOOD_PRICE_PCT), max(0, actor.current_health - 1))
+                take = min(int(mx(actor) * BLOOD_PRICE_PCT * self.k("blood_price")), max(0, actor.current_health - 1))
                 if take > 0:
                     actor.current_health -= take
         # UNSTABLE MAGIC: every 3rd spell from either side
         if self.has("unstable_magic") and is_spell(ability):
             self._spell_cast(actor)
+        if self.lo:
+            self._loadout_on_ability(actor, ability, targets, dealt_to)
         # CURSE OF SLOW HANDS: every cooldown lasts 2 turns longer
         if self.cursed("slow_hands") and (getattr(ability, "turns_remaining", 0) or 0) > 0:
             ability.turns_remaining += SLOW_HANDS
@@ -355,6 +433,61 @@ class UnmappedRule(Encounter):
                 self.badge(top, "um_red_thread", "The Red Thread", 999)
         self._snap()
 
+    def _loadout_on_ability(self, actor, ability, targets, dealt_to):
+        """The loadout blessings that act on what an ability just did."""
+        aoe = getattr(ability, "target_type", None) == "enemy_aoe" or len([t for t in targets if t in
+                                                                           self.engine.enemies]) > 1
+        first = actor not in self.opened and any(v > 0 for v in dealt_to.values())
+        for e, dealt in dealt_to.items():
+            if dealt <= 0 or not e.is_alive():
+                continue
+            bonus = 0.0
+            if first:
+                bonus += self.L("opening_volley")
+            before = self._hp.get(e, e.current_health + dealt)
+            if before < mx(e) * 0.25:
+                bonus += self.L("executioners_mark")
+            big = getattr(e, "is_boss", False) or getattr(e, "unmapped_elite", False)
+            bonus += self.L("giants_bane") if big else self.L("chaff_cutter")
+            if aoe:
+                bonus += self.L("wildfire_oil")
+            if bonus:
+                self.lose(e, dealt * bonus / 100)
+        if first:
+            self.opened.add(actor)
+        # Festering Ink and Slow Bloom: damage and heals over time put on just now are stronger
+        for who, kind, bid in ((self.engine.enemies, "dot", "festering_ink"), (self.engine.allies, "hot", "slow_bloom")):
+            pct = self.L(bid)
+            if not pct:
+                continue
+            for c in who:
+                for eff in getattr(c, "active_effects", []) or []:
+                    et = getattr(getattr(eff, "effect_type", None), "value", str(getattr(eff, "effect_type", "")))
+                    if id(eff) in self.scaled or kind not in str(et).lower() or \
+                            getattr(eff, "source_name", None) != getattr(actor, "name", None):
+                        continue
+                    eff.potency = int(round((eff.potency or 0) * (1 + pct / 100)))
+                    self.scaled.add(id(eff))
+        # Last Light: a heal on someone below 30% is bigger
+        if self.L("last_light"):
+            for a in self.engine.allies:
+                before = self._hp.get(a, a.current_health)
+                gain = a.current_health - before
+                if gain > 0 and before < mx(a) * 0.30 and a.is_alive():
+                    self.mend(a, gain * self.L("last_light") / 100)
+        # Short Fuse, Echo Strike, Old Friends' Rhythm
+        if (getattr(ability, "turns_remaining", 0) or 0) > 0 and self.L("short_fuse") and \
+                self.rng.random() < self.L("short_fuse") / 100:
+            ability.turns_remaining -= 1
+        if not (getattr(ability, "cooldown", 0) or 0) and self.L("echo_strike") and len(targets) == 1 and \
+                targets[0] in dealt_to and dealt_to[targets[0]] > 0 and targets[0].is_alive() and \
+                self.rng.random() < self.L("echo_strike") / 100:
+            hit = self.lose(targets[0], dealt_to[targets[0]] * 0.5)
+            self.say(f"Echo Strike: {ability.name} hits {targets[0].name} again for {hit}.")
+        if str(getattr(ability, "ability_id", "")).startswith("personal_") and self.L("old_friends_rhythm"):
+            ability.turns_remaining = max(0, (getattr(ability, "turns_remaining", 0) or 0)
+                                          - int(round(self.L("old_friends_rhythm"))))
+
     # ------------------------------------------------------------------ after anyone's turn
     def after_turn(self, actor):
         super().after_turn(actor)
@@ -367,13 +500,88 @@ class UnmappedRule(Encounter):
             for e in self.enemies():
                 if e.current_health < mx(e) * DESPERATE_AT and self.effect(e, "um_desperate") is None:
                     self.badge(e, "um_desperate", "Desperate", 999, kind="buff",
-                               stat_mods={"damage_dealt_pct": DESPERATE_DMG, "haste": DESPERATE_HASTE})
+                               stat_mods={"damage_dealt_pct": DESPERATE_DMG * self.k("desperate_measures"),
+                                          "haste": DESPERATE_HASTE * self.k("desperate_measures")})
                     self.say(f"Desperate Measures: {e.name} deals more damage and acts faster.")
         if self.has("predators_instinct"):
             self._hunt()
+        if self.lo:
+            self._loadout_after_turn(actor)
         if actor is self.lead() or (self.lead() is None):
             self._new_round()
         self._snap()
+
+    def _loadout_after_turn(self, actor):
+        allies = [a for a in self.engine.allies if a.is_alive()]
+        # Last Stand: below 20% health, less damage taken
+        if self.L("last_stand"):
+            for a in allies:
+                low = a.current_health < mx(a) * 0.20
+                has = self.effect(a, "um_last_stand") is not None
+                if low and not has:
+                    self.badge(a, "um_last_stand", "Last Stand", 999, kind="buff",
+                               stat_mods={"damage_taken_pct": -self.L("last_stand") / 100})
+                elif has and not low:
+                    self._strip(a, "um_last_stand")
+        # Rallying Cry: once, when the party drops below half its health
+        if self.L("rallying_cry") and not self.rallied and allies:
+            if sum(a.current_health for a in allies) < 0.5 * sum(mx(a) for a in self.engine.allies):
+                self.rallied = True
+                for a in allies:
+                    self.badge(a, "um_rally", "Rallying Cry", 2, kind="buff",
+                               stat_mods={"damage_taken_pct": -self.L("rallying_cry") / 100})
+                self.say("Rallying Cry: the party takes less damage for 2 turns.")
+        # Shared Burden: whoever has the least health shares their damage
+        if self.L("shared_burden") and len(allies) > 1:
+            low = min(allies, key=lambda a: a.current_health / max(1, mx(a)))
+            for a in allies:
+                if a is not low:
+                    self._strip(a, "um_burden")
+            self.badge(low, "um_burden", "Shared Burden", 999, kind="buff", damage_spread_pct=self.L("shared_burden"),
+                       damage_spread_party=[a for a in allies if a is not low])
+        # Deep Reserves: once a fight each, a refill when low
+        if self.L("deep_reserves"):
+            for a in allies:
+                if a in self.reserves:
+                    continue
+                mana = getattr(a, "mana", 0) or 0
+                if mana and a.current_mana < mana * 0.20:
+                    a.current_mana = min(mana, a.current_mana + int(mana * self.L("deep_reserves") / 100))
+                    self.reserves.add(a)
+                elif getattr(a, "current_energy", 100) < 20 and getattr(a, "_uses_energy", False):
+                    a.current_energy = min(100, a.current_energy + int(100 * self.L("deep_reserves") / 100))
+                    self.reserves.add(a)
+        # Runner's Breath: more energy and rage on each of your turns
+        if self.L("runners_breath") and self.engine.is_ally(actor):
+            from combat.abilities import get_class_resource, ResourceType
+            res = get_class_resource(actor.char_class, actor) if hasattr(actor, "char_class") else None
+            if res == ResourceType.ENERGY:
+                actor.current_energy = min(getattr(actor, "max_energy", 100),
+                                           actor.current_energy + int(round(25 * self.L("runners_breath") / 100)))
+            elif res == ResourceType.RAGE:
+                actor.current_rage = min(100, actor.current_rage + int(round(10 * self.L("runners_breath") / 100)))
+        # Interrupting Shout: the first wind-up in a fight
+        if self.L("interrupting_shout") and not self.shouted:
+            for e in self.enemies():
+                held = getattr(e, "_windup", None)
+                if held and held.get("kind", "windup") == "windup":
+                    self.shouted = True
+                    if self.rng.random() < self.L("interrupting_shout") / 100:
+                        e._windup = None
+                        self.say(f"Interrupting Shout: {e.name}'s {held.get('name', 'spell')} is interrupted.")
+                    break
+        # Steady Footing: each of you may shrug off your first stun
+        if self.L("steady_footing"):
+            for a in allies:
+                if a in self.steadied:
+                    continue
+                stun = next((x for x in getattr(a, "active_effects", []) or [] if getattr(x, "is_stun", False)
+                             and not str(getattr(x, "effect_id", "")).startswith("um_")), None)
+                if stun is not None:
+                    self.steadied.add(a)
+                    if self.rng.random() < self.L("steady_footing") / 100:
+                        self._strip(a, stun.effect_id)
+                        self.say(f"Steady Footing: {a.name} shrugs off {stun.name}.")
 
     def _ally_turn(self, actor):
         p = self.parasite
@@ -384,7 +592,7 @@ class UnmappedRule(Encounter):
                 return
             p["turns"] += 1
             if p["turns"] >= PARASITE_TURNS:
-                hit = self.lose(actor, mx(actor) * PARASITE_PCT)
+                hit = self.lose(actor, mx(actor) * PARASITE_PCT * self.k("parasites"))
                 self._strip(actor, "um_parasite")
                 others = [a for a in self.engine.allies if a.is_alive() and a is not actor]
                 self.say(f"Parasites: the parasite deals {hit} to {actor.name}.")
@@ -404,7 +612,7 @@ class UnmappedRule(Encounter):
             top = max(self._pre, key=lambda a: self._pre[a])
             lost = self._pre[top] - top.current_health
             if lost > 0 and top.is_alive():
-                self.lose(top, lost * PREDATOR_EXTRA)
+                self.lose(top, lost * PREDATOR_EXTRA * self.k("predators_instinct"))
         if self.cursed("red_thread") and self._pre and self.thread in self._pre:
             lost = self._pre[self.thread] - self.thread.current_health
             if lost > 0 and self.thread.is_alive():
@@ -437,6 +645,17 @@ class UnmappedRule(Encounter):
             self._enemy_died(e)
         now_a = {a for a in self.engine.allies if a.is_alive()}
         dead_a = [a for a in self._alive_a if a not in now_a]
+        if dead_a and self.L("guardian_spirit") and not self.guarded:
+            self.guarded = True
+            if self.rng.random() < self.L("guardian_spirit") / 100:
+                back = dead_a.pop(0)
+                back.current_health = 1
+                self.say(f"Guardian Spirit: {back.name} is left at 1 health instead.")
+        if dead_a and self.L("second_wind") and self._wind_free():
+            back = dead_a.pop(0)
+            back.current_health = max(1, int(mx(back) * self.L("second_wind") / 100))
+            self._use_wind()
+            self.say(f"Second Wind: {back.name} comes back with {int(round(self.L('second_wind')))}% health.")
         if dead_a and self.blessed_with("second_breath") and not self._breath_used():
             from world.unmapped import blessings as B
             back = dead_a.pop(0)
@@ -445,15 +664,27 @@ class UnmappedRule(Encounter):
             self.say(f"Second Breath: {back.name} comes back with 30% health.")
         if dead_a and self.has("dread"):
             for e in self.enemies():
-                self.mend(e, mx(e) * DREAD_PCT * len(dead_a))
+                self.mend(e, mx(e) * DREAD_PCT * len(dead_a) * self.k("dread"))
             self.say("Dread: every enemy heals 10% of its health.")
         if self.has("last_laugh") and self.trash_pull() and not self.laughed:
             live = self.enemies()
             if len(live) == 1 and len(self.engine.enemies) > 1:
                 self.laughed = True
                 self.badge(live[0], "um_last_laugh", "The Last Laugh", 999, kind="buff",
-                           stat_mods={"damage_dealt_pct": LAST_LAUGH_DMG})
+                           stat_mods={"damage_dealt_pct": LAST_LAUGH_DMG * self.k("last_laugh")})
                 self.say(f"The Last Laugh: {live[0].name} deals 50% more damage.")
+
+    def _wind_free(self):
+        run = _run()
+        if run is not None and FORCE_LOADOUT is None:
+            return run.wind_window != run.depth // 5
+        return not getattr(self, "_winded", False)
+
+    def _use_wind(self):
+        run = _run()
+        if run is not None and FORCE_LOADOUT is None:
+            run.wind_window = run.depth // 5
+        self._winded = True
 
     def _breath_used(self):
         run = _run()
@@ -473,7 +704,7 @@ class UnmappedRule(Encounter):
         self.risen.add(e)
         if self.rng.random() >= RISE_CHANCE:
             return False
-        e.current_health = max(1, int(mx(e) * RISE_AT))
+        e.current_health = max(1, int(mx(e) * RISE_AT * (1 - self.L("grave_keepers_seal") / 100)))
         self.say(f"Mulgore Dark: {e.name} comes back with 30% health.")
         return True
 
@@ -488,7 +719,7 @@ class UnmappedRule(Encounter):
                 old = self.effect(a, "um_burst")
                 stacks = (getattr(old, "_stacks", 0) if old is not None else 0) + 1
                 new = self.badge(a, "um_burst", f"Burst x{stacks}", BURST_TURNS, kind="dot",
-                                 potency=max(1, int(mx(a) * BURST_PCT * stacks)))
+                                 potency=max(1, int(mx(a) * BURST_PCT * stacks * self.k("bursting"))))
                 if new is not None:
                     new._stacks = stacks
             self.say(f"Bursting: {e.name} dies and the party takes Burst.")
@@ -496,18 +727,18 @@ class UnmappedRule(Encounter):
             self.rot = ROT_ROUNDS
             for a in [a for a in self.engine.allies if a.is_alive()]:
                 self.badge(a, "um_rot", "Sanguine Rot", ROT_ROUNDS, kind="dot", dispel="magic",
-                           potency=max(1, int(mx(a) * ROT_PARTY_PCT)))
+                           potency=max(1, int(mx(a) * ROT_PARTY_PCT * self.k("sanguine_rot"))))
             self.say(f"Sanguine Rot: {e.name} leaves a rot for 3 rounds.")
         if self.has("collector"):
             for s in self.enemies():
                 n = self.stack_on(s, "um_collector", "Collected", COLLECTOR_CAP, 999, stat="damage_dealt_pct",
-                                  per_stat=COLLECTOR_STEP, kind="buff")
+                                  per_stat=COLLECTOR_STEP * self.k("collector"), kind="buff")
                 s._collected = n
         if self.has("gravebound") and self.first_death:
             live = self.enemies()
             if live:
                 strong = max(live, key=lambda x: x.current_health)
-                add = int(mx(e) * GRAVEBOUND_PCT)
+                add = int(mx(e) * GRAVEBOUND_PCT * self.k("gravebound"))
                 strong.max_health += add
                 strong.current_health += add
                 self.say(f"Gravebound: {strong.name} gains {add} maximum health.")
@@ -517,19 +748,30 @@ class UnmappedRule(Encounter):
     def _new_round(self):
         self.round += 1
         r = self.round
+        n = int(round(self.L("cleansing_bell"))) if self.lo else 0
+        if n and r % n == 0:
+            gone = 0
+            for a in [a for a in self.engine.allies if a.is_alive()]:
+                for kind in ("magic", "curse", "poison", "disease"):
+                    if a.has_dispellable_effect(kind):
+                        a.dispel_effect(kind)
+                        gone += 1
+                        break
+            if gone:
+                self.say("Cleansing Bell: a harmful effect comes off each of you.")
         live = self.enemies()
         if self.rot > 0:
             for e in live:
-                self.mend(e, mx(e) * ROT_ENEMY_HEAL)
+                self.mend(e, mx(e) * ROT_ENEMY_HEAL * self.k("sanguine_rot"))
             self.rot -= 1
         if self.has("overgrowth") and r % OVERGROWTH_EVERY == 0 and live:
             e = max(live, key=lambda x: x.current_health)
-            got = self.mend(e, mx(e) * OVERGROWTH_PCT)
+            got = self.mend(e, mx(e) * OVERGROWTH_PCT * self.k("overgrowth"))
             if got > 0:
                 self.say(f"Overgrowth: {e.name} heals {got}.")
         if self.has("unending") and r % UNENDING_EVERY == 0 and live:
             e = min(live, key=lambda x: x.current_health / max(1, mx(x)))
-            got = self.mend(e, mx(e) * UNENDING_PCT)
+            got = self.mend(e, mx(e) * UNENDING_PCT * self.k("unending"))
             if got > 0:
                 self.say(f"The Unending: {e.name} heals {got}.")
         if self.has("time_skip") and r % TIME_SKIP_EVERY == 0:
@@ -585,6 +827,17 @@ class UnmappedRule(Encounter):
 
     # ------------------------------------------------------------------ the fight ends
     def end(self, victory):
+        if victory and self.lo:
+            for a in self.engine.allies:
+                if not a.is_alive() and getattr(a, "recruit_id", None) and self.L("called_back"):
+                    a.current_health = max(1, int(mx(a) * self.L("called_back") / 100))
+                    self.engine.combat_log.append(f"Called Back: {a.name} is back on their feet.")
+                if a.is_alive():
+                    pct = (self.L("bloodless_clearing") + self.L("field_dressing")) / 100
+                    if pct:
+                        a.current_health = min(mx(a), a.current_health + int(mx(a) * pct))
+                    if self.L("bloodless_clearing") and getattr(a, "mana", 0):
+                        a.current_mana = min(a.mana, a.current_mana + int(a.mana * self.L("bloodless_clearing") / 100))
         for a in self.engine.allies:
             if hasattr(a, "_unmapped_cost_up"):
                 a._unmapped_cost_up = None
@@ -592,7 +845,8 @@ class UnmappedRule(Encounter):
             a._oath_broken = False
         self.engine._unmapped_no_consumables = False
         for c in list(self.engine.allies):
-            for eid in ("um_hunted", "um_parasite", "um_burst", "um_rot", "um_red_thread", "um_run"):
+            for eid in ("um_hunted", "um_parasite", "um_burst", "um_rot", "um_red_thread", "um_run", "um_loadout",
+                        "um_last_stand", "um_rally", "um_burden"):
                 self._strip(c, eid)
             if hasattr(c, "_recalculate_derived_stats"):
                 c._recalculate_derived_stats()

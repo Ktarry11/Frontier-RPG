@@ -4437,7 +4437,9 @@ class Character(StatusEffectMixin):
             from combat.status_effects import StatusEffect, EffectType
             cap = int(self.health * self.OVERHEAL_SHIELD_CAP)
             old = next((e for e in self._effects() if e.effect_id == "overheal_shield"), None)
-            total = min(cap, int(spare) + (old.absorb if old else 0))
+            # a share under 1 (Arcane Reservoir, the Unmapped) keeps that much of the spare; 1 or more keeps it all
+            share = min(1.0, self.get_status_stat_mod("overheal_to_shield"))
+            total = min(cap, int(spare * share) + (old.absorb if old else 0))
             if old:
                 self._effects().remove(old)
             self.apply_status_effect(StatusEffect("overheal_shield", "Held Breath", EffectType.BUFF, 4,

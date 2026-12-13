@@ -340,6 +340,114 @@ def _run():
     R.leave(zm)
     R.pop_notice()
 
+    # ---- U4: the Outpost (world/unmapped/loadout.py)
+    from world.unmapped import loadout as LO
+    from world.town.economy import Wallet
+    from entities.party import Party
+    party = Party(hero)
+    wallet = Wallet(party, hero)
+    R.records()["best"] = {"levelling": 0, "60": 0}
+    check(LO.slots() == 4, f"{LO.slots()} slots at the start, not 4")
+    R.records()["best"]["levelling"] = 45
+    check(LO.slots() == 6, "slots don't open at depths 20 and 40 on the levelling track")
+    R.records()["best"]["60"] = 100
+    check(LO.slots() == 8, "you don't reach 8 slots at depth 100")
+    check(LO.upgrade_cost(10) == 800 and sum(LO.upgrade_cost(n) for n in range(2, 11)) == 3072,
+          "upgrading doesn't cost 8 x rank squared")
+    if wallet.count("charted_fragment"):
+        hero.consume_material("charted_fragment", wallet.count("charted_fragment"))
+    have = 0
+    line = LO.buy("whetstone_oil", wallet)
+    check("costs" in line and "whetstone_oil" not in LO.owned(), "a blessing was bought without the Fragments")
+    wallet.give({"charted_fragment": 4000})
+    LO.buy("whetstone_oil", wallet)
+    check(LO.owned().get("whetstone_oil") == 1 and wallet.count("charted_fragment") == have + 4000 - 80,
+          "buying Whetstone Oil didn't cost 80")
+    LO.upgrade("whetstone_oil", wallet)
+    check(LO.owned()["whetstone_oil"] == 2 and wallet.count("charted_fragment") == have + 4000 - 80 - 32,
+          "rank 2 didn't cost 32")
+    for bid in ("surveyors_satchel", "hidden_passage", "pathfinders_knot", "treasure_nose", "lucky_pin",
+                "merchants_whistle", "affix_ward", "campfire_stories", "scavengers_eye"):
+        LO.owned()[bid] = 10
+    for bid in ["whetstone_oil", "surveyors_satchel", "hidden_passage", "pathfinders_knot", "treasure_nose",
+                "lucky_pin", "merchants_whistle", "affix_ward", "campfire_stories"]:
+        LO.load(bid)
+    check(len(LO.loaded()) == 8 and "full" in LO.load("scavengers_eye"), "more than 8 blessings would load")
+    run = R.start(zm, hero, 1, rng=random.Random(40), affixes=["fortified"], party=party)
+    check(run.loadout.get("surveyors_satchel") == 10 and len(run.loadout) == 8, "the loadout didn't go in with the "
+                                                                                 "run")
+    LO.unload("lucky_pin")
+    check("lucky_pin" in run.loadout, "the loadout changed inside a run")
+    check(run.warded == "fortified", "Affix Ward didn't pick the run's affix")
+    got = run.add_fragments(100)
+    check(got == 140, f"Surveyor's Satchel at rank 10 paid {got} of 100")
+    n = run.add_goods("town_timber", 10)
+    check(n == 10, "Scavenger's Eye counted while it wasn't loaded")
+    # Hidden Passage: a gilded door, and what's behind it
+    gilded = None
+    for seed in range(200):
+        run.cleared = True
+        doors = run.roll_doors(random.Random(seed))
+        g = [d for d in doors if d.get("gilded")]
+        if g:
+            gilded = g[0]
+            break
+    check(gilded is not None, "Hidden Passage at rank 10 never opened a gilded door in 200 tries")
+    if gilded:
+        check(all(gilded["plan"]["elites"]), "a gilded door's pulls aren't all elite")
+        R.go_on(zm, run.doors.index(gilded), random.Random(1))
+        check(run.gilded, "going through a gilded door didn't make a gilded depth")
+        check(all(s.unmapped.get("elite") for s in zm.cave_spawns.spawns if not s.is_boss),
+              "a gilded depth has a pull that isn't elite")
+        check(run.add_fragments(10) == 28, "a gilded depth didn't pay double Fragments")
+    # Pathfinder's Knot: the door's plan is what you get
+    run.cleared = True
+    doors = run.roll_doors(random.Random(77))
+    d0 = doors[0]
+    planned = d0["plan"]["event"]
+    R.go_on(zm, 0, random.Random(5))
+    check((run.event["id"] if run.event else None) == planned or (planned and run.event is None),
+          "the depth didn't keep the shrine its door promised")
+    # Merchant's Whistle: a merchant at the first checkpoints
+    run.depth = 4
+    run.cleared = True
+    run.merchants = 0
+    doors = run.roll_doors(random.Random(3))
+    check(all(d["plan"]["event"] == "merchant" for d in doors), "no merchant waits at the next checkpoint")
+    run.event = {"id": "merchant", "x": 0, "y": 0, "sx": 0, "sy": 0, "done": False}
+    run.carried["fragments"] = 50
+    run.resolve_event("patch", random.Random(1))
+    check(run.carried["fragments"] == 35, "the merchant's patch-up didn't cost 15 Fragments")
+    # depth exp, while levelling only
+    low = Character("Lowbie", "Warrior")
+    low.level = 40
+    lp = Party(low)
+    run2 = R.Run("levelling", 3, 40, low)
+    run2.party = lp
+    run2.clip = run.clip
+    before = low.experience
+    said = run2._depth_exp()
+    check(low.experience > before and said and "experience" in said[0], "a cleared depth paid no exp while levelling")
+    run.level = 60
+    check(run._depth_exp() == [], "a cleared depth paid exp at 60")
+    R.leave(zm)
+    R.pop_notice()
+    # the pace against questing (tools/measure_unmapped_pace.py)
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+        import io
+        import contextlib
+        import measure_unmapped_pace as MP
+        with contextlib.redirect_stdout(io.StringIO()):
+            rows = MP.main()
+        for lo, hi, open_rate, dungeon_rate, um_rate, _need in rows:
+            ratio = um_rate / max(1, open_rate)
+            check(0.75 <= ratio <= 0.95, f"levels {lo} to {hi}: the Unmapped levels at {ratio:.0%} of questing")
+            check(um_rate < dungeon_rate, f"levels {lo} to {hi}: the Unmapped levels faster than dungeons")
+    except Exception as e:                  # noqa: BLE001
+        check(False, f"the pace measure crashed: {e}")
+    R.records().pop("loadout", None)
+
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
 

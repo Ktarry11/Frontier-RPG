@@ -130,6 +130,9 @@ def parts(rid, state=None):
     knocks = sum(int(h["points"]) for h in getattr(t, "mood_hits", []) if int(h["until"]) >= today)
     if knocks:
         out.append(("raid", knocks))           # shaken or unsettled by a raid (world/town/raids.py)
+    charm = (getattr(t, "mood_lifts", None) or {}).get(rid)
+    if charm and int(charm.get("until", -1)) >= today:
+        out.append(("charm", int(charm["points"])))   # Settler's Charm: back from the Unmapped (world/unmapped)
     from world.town.events import mood as _event_mood
     lift = _event_mood(t)
     if lift:

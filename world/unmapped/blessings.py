@@ -16,7 +16,7 @@ BLESSINGS = {
     "keen_eye": ("Keen Eye", "Bosses, elites and chests have a 3% better chance of gear.", None),
     "second_breath": ("Second Breath", "The first party member to die in each depth comes back at 30% health.", None),
     "bloodwarm": ("Bloodwarm", "Every enemy death heals your party for 3% of their health.", None),
-    "head_start": ("Head Start", "Every fight starts with your party a quarter of a turn ahead.", None),
+    "running_start": ("Running Start", "Every fight starts with your party a quarter of a turn ahead.", None),
 }
 
 LUCKY_FIND = 0.25

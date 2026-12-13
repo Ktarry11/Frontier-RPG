@@ -39,6 +39,12 @@ LADDER_FROM, LADDER_TO, LADDER_STEP = 63, 75, 15
 #: With Hollow Chests on, MIMIC_CHANCE of them are mimics, an elite fight that pays double.
 CHEST_ART = "assets/tiles/stranglethorn/props/stv_strongbox.png"
 CHEST_FRAGMENTS = 2
+#: A GILDED DOOR (the Hidden Passage blessing, Kyle 13 Dec 2026 "Gilded doors sound great!"): every pull behind it is
+#: elite, the depth pays double Charted Fragments, and its chest has a much better chance of gear
+GILDED_FRAGMENTS = 2.0
+CHARM_DAYS = 3                      # Settler's Charm: market days the happiness lasts
+DEPTH_TRUST = 2                     # trust each recruit gains for a cleared depth (a dungeon is 8)
+GILDED_CHEST_GEAR = 0.35
 CHEST_GEAR = 0.05
 MIMIC_CHANCE = 0.35
 MIMIC = "Hollow Chest"
@@ -56,6 +62,10 @@ CHEST_LOOKS = (
 )
 #: Fortified (trash) and Tyrannical (bosses and elites)
 HARDER_HEALTH, HARDER_DAMAGE = 1.30, 1.15
+#: EXP FOR A CLEARED DEPTH, on top of the kills (Kyle, 13 Dec 2026: a viable way to level, "SLIGHT SLOWER SPEED TO OPEN
+#: WORLD QUESTS... Open world + dungeons should still be faster"). Measured by tools/measure_unmapped_pace.py, which
+#: puts the Unmapped at about 85% of questing's exp for the time spent at every level band, with this.
+DEPTH_EXP_KILLS, DEPTH_EXP_FROM, DEPTH_EXP_STEP = 2.0, 35, 0.18
 ECHO_HEALTH = 0.5                   # Curse of Echoes: the last boss comes back at half health
 
 _RUN = None
@@ -63,6 +73,13 @@ _NOTICES = []
 
 
 # ---------------------------------------------------------------------- records (kept with the town, per character)
+def depth_exp(level, kill):
+    """The exp a cleared depth pays at this level: some kills' worth of a same-level kill (`kill`)."""
+    if int(level) >= 60:
+        return 0
+    return int(kill * (DEPTH_EXP_KILLS + max(0, int(level) - DEPTH_EXP_FROM) * DEPTH_EXP_STEP))
+
+
 def records(state=None):
     from world.town.state import get_town
     t = state or get_town()
@@ -131,6 +148,11 @@ class Run:
         self.prev_boss_kit = None       # an ability the last boss had (Inheritance), and the last boss (Echoes)
         self.prev_boss = None
         self.party = None
+        self.loadout = {}               # world/unmapped/loadout.py: {id: rank}, frozen when the run starts
+        self.warded = None              # Affix Ward's affix for this run
+        self.gilded = False             # this depth is behind a gilded door (Hidden Passage)
+        self.merchants = 0              # Merchant's Whistle: merchants met so far this run
+        self.wind_window = None         # Second Wind: the 5-depth stretch it was last used in
 
     # ------------------------------------------------------------------ doors
     def roll_doors(self, rng=random):
@@ -143,6 +165,15 @@ class Run:
             boss = B.pick(rng, avoid=[d["boss"] for d in out] + ([self.boss] if self.boss else []))
             if boss:
                 out.append({"clip": clip, "boss": boss})
+        # HIDDEN PASSAGE: now and then, one more door, gilded
+        if self.lval("hidden_passage") and rng.random() < self.lval("hidden_passage") / 100:
+            extra = C.pick(1, rng, avoid=here + [d["clip"]["zone"] for d in out])
+            boss = B.pick(rng, avoid=[d["boss"] for d in out])
+            if extra and boss:
+                out.append({"clip": extra[0], "boss": boss, "gilded": True})
+        # what's behind each door is decided now, so Pathfinder's Knot can show it truthfully
+        for d in out:
+            d["plan"] = self._plan(d, rng)
         # A SLOT OPENS behind these doors: each one offers a different affix for it
         from world.unmapped import affixes as A
         slot = A.slot_opening_at(self.track, self.depth + 1)
@@ -152,6 +183,18 @@ class Run:
                 door["affix"] = aid
         self.doors = out
         return out
+
+    def _plan(self, door, rng):
+        """The depth behind a door, decided when the door appears: which pulls are elite, and its shrine or event."""
+        from world.unmapped import events as E
+        n = len(door["clip"].get("pulls", []))
+        elites = [True] * n if door.get("gilded") else [rng.random() < elite_chance(self.depth + 1) for _ in range(n)]
+        event = None
+        if rng.random() < E.EVENT_CHANCE + self.lval("shrine_sense") / 100:
+            event = E.pick(rng, avoid=self.events_seen[-4:])
+        if (self.depth + 1) % CHECKPOINT == 0 and self.merchants < round(self.lval("merchants_whistle")):
+            event = "merchant"
+        return {"elites": elites, "event": event}
 
     # ------------------------------------------------------------------ a depth
     def enter(self, zm, door, rng=random):
@@ -179,8 +222,9 @@ class Run:
                 trash = other[0]["trash"]
         names, weights = zip(*trash.items())
         spawns = []
-        for px, py in clip["pulls"]:
-            elite = rng.random() < elite_chance(self.depth)
+        plan_e = (door.get("plan") or {}).get("elites")
+        for idx, (px, py) in enumerate(clip["pulls"]):
+            elite = plan_e[idx] if plan_e and idx < len(plan_e) else rng.random() < elite_chance(self.depth)
             size = rng.choice((3, 3, 4))
             spots = [(px, py)] + [(px + dx, py + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1),
                                                                      (-1, -1), (1, -1), (-1, 1))
@@ -204,7 +248,11 @@ class Run:
         spawns.append(bp)
         tm.unmapped_spawns = spawns
         self.chest = self._place_chest(tm, ax, ay, rng)
-        self.event = self._place_event(tm, clip, rng)
+        self.gilded = bool(door.get("gilded"))
+        plan = door.get("plan")
+        self.event = self._place_event(tm, clip, rng, eid=(plan or {}).get("event") if plan else "roll")
+        if self.event and self.event["id"] == "merchant":
+            self.merchants += 1
         # CURSE OF FRAYING: one blessing found on this run is switched off for this depth
         self.frayed = rng.choice(self.blessings) if ("fraying" in self.curses and self.blessings) else None
         if self.frayed:
@@ -233,13 +281,15 @@ class Run:
                 ab.turns_remaining = 0
                 ab._cooldown_seconds = 0.0
 
-    def _place_event(self, tm, clip, rng):
-        """About two depths in five, a shrine or event partway along the walk to the boss."""
+    def _place_event(self, tm, clip, rng, eid="roll"):
+        """About two depths in five, a shrine or event partway along the walk to the boss. `eid`: what the door's
+        plan says (None for nothing), or "roll" to roll here."""
         from world.unmapped import events as E
         from world.town.town_map import footprint
-        if rng.random() >= E.EVENT_CHANCE:
-            return None
-        eid = E.pick(rng, avoid=self.events_seen[-4:])
+        if eid == "roll":
+            if rng.random() >= E.EVENT_CHANCE + self.lval("shrine_sense") / 100:
+                return None
+            eid = E.pick(rng, avoid=self.events_seen[-4:])
         if eid is None:
             return None
         art = E.EVENTS[eid]["art"]
@@ -326,7 +376,7 @@ class Run:
                 return ["You aren't carrying 25 Charted Fragments."], None
             bless()
         elif eid == "echo_wagon" and choice == "sell":
-            got = self.add_fragments(30)
+            got = self.add_fragments(self._generous(30))
             lines.append(f"You take {got} Charted Fragments.")
             curse()
         elif eid == "skull_totem" and choice == "bleed":
@@ -379,7 +429,7 @@ class Run:
             lines.append("The run pays 25% more Charted Fragments.")
         elif eid == "grinning_idol" and choice == "reach":
             if rng.random() < 0.6:
-                got = self.add_fragments(rng.randint(10, 20))
+                got = self.add_fragments(self._generous(rng.randint(10, 20)))
                 lines.append(f"You pull out {got} Charted Fragments.")
             else:
                 who = self._random_member(rng)
@@ -393,19 +443,37 @@ class Run:
             self._heal_party(1.0)
             lines.append("It's good stew. Your party is fully healed.")
         elif eid == "travellers_pot" and choice == "rummage":
-            got = self.add_fragments(rng.randint(8, 15))
+            got = self.add_fragments(self._generous(rng.randint(8, 15)))
             lines.append(f"You find {got} Charted Fragments.")
             if rng.random() < 1 / 3:
                 fight = self._event_fight(rng)
                 lines.append("Its owner wants it back.")
+        elif eid == "merchant" and choice == "blessing":
+            if not pay(30):
+                return ["You aren't carrying 30 Charted Fragments."], None
+            bless()
+        elif eid == "merchant" and choice == "patch":
+            if not pay(15):
+                return ["You aren't carrying 15 Charted Fragments."], None
+            self._heal_party(1.0, mana=True)
+            lines.append("Your party is fully healed and its mana restored.")
+        elif eid == "merchant" and choice == "sell":
+            if not self.carried["items"]:
+                return ["You aren't carrying any gear you haven't banked."], None
+            item = self.carried["items"].pop(rng.randrange(len(self.carried["items"])))
+            got = self.add_fragments(40)
+            lines.append(f"She takes {item.name} and pays you {got} Charted Fragments.")
         elif eid == "painted_totem" and choice == "offer":
             if not pay(10):
                 return ["You aren't carrying 10 Charted Fragments."], None
-            bless("head_start")
+            bless("running_start")
         else:
             return [], None
         ev["done"] = True
         return lines, fight
+
+    def _generous(self, n):
+        return int(round(n * (1 + self.lval("generous_shrines") / 100)))
 
     def _members(self):
         party = self.party
@@ -479,6 +547,25 @@ class Run:
                                                                                                self.depth)))
         return cut
 
+    def pick_ward(self, rng=random):
+        """Affix Ward: one of the run's affixes, picked at random, is weaker (the first one, if it has none yet)."""
+        if self.lv("affix_ward") and self.warded is None and self.affixes:
+            self.warded = rng.choice(self.affixes)
+            from world.unmapped import affixes as A
+            _NOTICES.append(f"Affix Ward: {A.name(self.warded)} is weaker on this run.")
+
+    def lv(self, bid):
+        """A loadout blessing's rank on this run, or 0."""
+        return int(self.loadout.get(bid, 0) or 0)
+
+    def lval(self, bid):
+        """A loadout blessing's value on this run (its number at its rank), or 0."""
+        r = self.lv(bid)
+        if not r:
+            return 0.0
+        from world.unmapped import loadout as L
+        return L.value(bid, r)
+
     def blessing_on(self, bid):
         return bid in self.blessings and bid != self.frayed
 
@@ -530,17 +617,18 @@ class Run:
         return "loot", self._chest_loot(rng)
 
     def _chest_loot(self, rng, times=1):
+        nose = 1 + self.lval("treasure_nose") / 100
         frag = (CHEST_FRAGMENTS + self.depth // 10) * times
         if self.track == "levelling":
             frag = (frag + 1) // 2
-        frag = self.add_fragments(frag)
+        frag = self.add_fragments(int(round(frag * nose)))
         from world.town.economy import GOODS
         g = rng.choice([k for k in GOODS if k.startswith("town_")] or ["town_timber"])
-        n = rng.randint(2, 4) * times
-        self.add_goods(g, n)
+        n = self.add_goods(g, int(round(rng.randint(2, 4) * times * nose)))
         lines = [f"Inside: {frag} Charted Fragments and {n} {_good_name(g)}."]
+        chance = (GILDED_CHEST_GEAR if self.gilded else CHEST_GEAR) + self.gear_bonus()
         for _ in range(times):
-            if rng.random() < CHEST_GEAR + self.gear_bonus():
+            if rng.random() < chance:
                 item = _gear_plain(self, rng)
                 if item is not None:
                     self.add_item(item)
@@ -575,9 +663,44 @@ class Run:
                         self.add_item(item)
                         said.append(f"Curse of Inheritance pays out: {item.name}.")
                 said += self.bank(state)
+        said += self._depth_exp()
+        self._depth_bond()
         from world.unmapped import curses as K
         self.curse_offer = K.offer(self.curses) if K.offer_due(self.depth, CHECKPOINT) else None
         return said
+
+    def _depth_bond(self):
+        """A cleared depth is an outing for the recruits with you; Campfire Stories adds to it."""
+        if self.party is None:
+            return
+        try:
+            from world.bond_manager import get_bond_manager
+            bm = get_bond_manager()
+            here = bm._in(self.party)
+            extra = self.lval("campfire_stories") / 100
+            for b in here:
+                bm._trust(b, DEPTH_TRUST * (1 + extra))
+        except Exception:                   # noqa: BLE001
+            pass
+
+    def _depth_exp(self):
+        """A cleared depth pays exp to a party still levelling."""
+        party = self.party
+        if party is None or self.level >= 60 or not self.clip:
+            return []
+        try:
+            from config import KILL_EXP_MULTIPLIER
+            from world.xp_rate import current as xp_rate
+            name = next(iter(self.clip["trash"]))
+            m = _CM().spawn_creature(name, self.level)
+            kill = m.get_exp_reward() * KILL_EXP_MULTIPLIER * xp_rate() if m is not None else 0
+            n = depth_exp(self.level, kill)
+            if n <= 0:
+                return []
+            party.award_experience(n)
+            return [f"Depth {self.depth} cleared: {n} experience."]
+        except Exception:                   # noqa: BLE001
+            return []
 
     # ------------------------------------------------------------------ loot
     def add_item(self, item):
@@ -586,19 +709,25 @@ class Run:
     def add_fragments(self, n):
         """Charted Fragments found, with what curses, blessings and the Green Spire add. Returns how many."""
         from world.unmapped import blessings as B, curses as K
-        mult = 1.0 + K.fragment_bonus(self.curses) + self.extra_frag
+        mult = 1.0 + K.fragment_bonus(self.curses) * (1 + self.lval("curse_eater") / 100) + self.extra_frag
         if self.blessing_on("lucky_find"):
             mult += B.LUCKY_FIND
+        mult += self.lval("surveyors_satchel") / 100
+        if self.gilded:
+            mult *= GILDED_FRAGMENTS
         got = int(round(int(n) * mult))
         self.carried["fragments"] += got
         return got
 
     def gear_bonus(self):
         from world.unmapped import blessings as B, curses as K
-        return K.gear_bonus(self.curses) + (B.KEEN_EYE if self.blessing_on("keen_eye") else 0.0)
+        return (K.gear_bonus(self.curses) * (1 + self.lval("curse_eater") / 100)
+                + (B.KEEN_EYE if self.blessing_on("keen_eye") else 0.0) + self.lval("lucky_pin") / 100)
 
     def add_goods(self, good, n):
-        self.carried["goods"][good] = self.carried["goods"].get(good, 0) + int(n)
+        n = int(round(int(n) * (1 + self.lval("scavengers_eye") / 100)))
+        self.carried["goods"][good] = self.carried["goods"].get(good, 0) + n
+        return n
 
     def carried_count(self):
         return len(self.carried["items"]) + (1 if self.carried["fragments"] else 0) + len(self.carried["goods"])
@@ -658,7 +787,27 @@ class Run:
         if lost:
             line += " Everything you were carrying since the last checkpoint stayed behind."
         _NOTICES.append(line)
+        self._settlers_charm(state)
         _RUN = None
+
+    def _settlers_charm(self, state=None):
+        """SETTLER'S CHARM: settlers who came on the run are happier for a few market days."""
+        pts = int(round(self.lval("settlers_charm")))
+        if not pts:
+            return
+        try:
+            from world.town.state import get_town
+            from world.town.settlers import home_of
+            from world.town.works import now as _now
+            t = state or get_town()
+            until = int(float(_now()) // 24) + CHARM_DAYS
+            lifts = t.__dict__.setdefault("mood_lifts", {})
+            for m in self._members():
+                rid = getattr(m, "recruit_id", None)
+                if rid and home_of(rid, t) is not None:
+                    lifts[rid] = {"points": pts, "until": until}
+        except Exception:                   # noqa: BLE001
+            pass
 
 
 def _hero():
@@ -684,7 +833,7 @@ def current():
     return _RUN
 
 
-def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None):
+def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None, loadout=None):
     """Start a run at `depth` and walk in through the first door. Returns the Run, or None."""
     from world.unmapped import clips as _C
     _C.ZM = zm
@@ -697,6 +846,9 @@ def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None):
     from world.unmapped import affixes as _A
     run.affixes = list(affixes) if affixes is not None else _A.roll_open(track, depth, rng)
     run.party = party
+    from world.unmapped import loadout as _L
+    run.loadout = dict(loadout) if loadout is not None else _L.ranks_for_run(state)
+    run.pick_ward(rng)
     _RUN = run
     doors = run.roll_doors(rng)
     if not doors or not run.enter(zm, doors[0], rng):
@@ -717,6 +869,7 @@ def go_on(zm, door_index, rng=random):
         from world.unmapped import affixes as _A
         run.affixes.append(door["affix"])
         _NOTICES.append(f"A new affix holds from here on: {_A.name(door['affix'])}. {_A.text(door['affix'])}")
+        run.pick_ward(rng)
     return run.enter(zm, door, rng)
 
 
@@ -797,7 +950,11 @@ def dress(monster, info):
     big = getattr(monster, "is_boss", False) or getattr(monster, "unmapped_elite", False)
     hp, dmg = 1.0, 1.0
     if ("tyrannical" in on and big) or ("fortified" in on and not big):
-        hp, dmg = HARDER_HEALTH, HARDER_DAMAGE
+        ward = 1.0
+        if _RUN is not None and _RUN.warded in ("tyrannical", "fortified") and \
+                _RUN.warded == ("tyrannical" if big else "fortified"):
+            ward = 1 - _RUN.lval("affix_ward") / 100
+        hp, dmg = 1 + (HARDER_HEALTH - 1) * ward, 1 + (HARDER_DAMAGE - 1) * ward
     if getattr(monster, "_unmapped_echo", False):
         hp *= ECHO_HEALTH
     if hp != 1.0 or dmg != 1.0:
