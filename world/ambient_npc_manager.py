@@ -167,7 +167,8 @@ class AmbientNPCManager:
         they're made fresh from the town whenever it moves on, not loaded with everyone else."""
         try:
             from world.town.town_map import TOWN_ZONE
-            if self._zone_key(zone) != self._zone_key(TOWN_ZONE):
+            from world.town.interiors import uid_of_zone
+            if self._zone_key(zone) != self._zone_key(TOWN_ZONE) and uid_of_zone(zone) is None:
                 return []
             from world.town.townsfolk import people
             recs = people()
@@ -176,7 +177,9 @@ class AmbientNPCManager:
         cache = self.__dict__.setdefault("_folk_cache", {"src": None, "npcs": []})
         if cache["src"] is not recs:
             cache["src"], cache["npcs"] = recs, [AmbientNPC(r) for r in recs]
-        return cache["npcs"]
+        # inside a building (world/town/interiors.py) only the people in there; in town only the people outside
+        want = self._zone_key(zone)
+        return [n for n in cache["npcs"] if self._zone_key(n.zone) == want]
 
     @staticmethod
     def _arrived(npc):

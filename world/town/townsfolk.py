@@ -35,6 +35,8 @@ WORK = (6, 17)
 #: copper per hero level a day, per family
 FOLK_RENT = 3
 #: around a workplace or a home, relative to the middle of the base; the doorstep is (0, 1)
+#: the innkeeper keeps the inn open into the night, when the town's in it
+INN_HOURS = (10, 24)
 WORK_SPOTS = [(1, 1), (-1, 1), (2, 1), (-2, 1), (0, 2), (2, 2), (-2, 2), (3, 1), (-3, 1)]
 CALL_SPOTS = [(5, 2), (-5, 2), (5, 3), (-5, 3), (6, 1), (-6, 1)]
 
@@ -303,10 +305,21 @@ def _people(t, when):
             continue
         lines = tr.get("lines") or [""]
         greet = lines[(day + f["id"]) % len(lines)]
-        place = _rec(t, work.get(f["id"])) if WORK[0] <= hour < WORK[1] and f["id"] in work else None
+        hours = INN_HOURS if "inn" in tr.get("works", []) else WORK
+        place = _rec(t, work.get(f["id"])) if hours[0] <= hour < hours[1] and f["id"] in work else None
         from world.town.settlers import door
         from world.town.town_map import to_map
-        if place is not None:
+        from world.town import interiors as _rooms
+        inside = None
+        if place is not None and _rooms.enterable(place):
+            # they work INSIDE their building (world/town/interiors.py), at its counter or station
+            spots = _rooms.people_spots(place, t)
+            if spots:
+                inside = _rooms.zone_name(place["uid"])
+                spot = spots[0]
+        if inside:
+            pass
+        elif place is not None:
             spot = _spot(t, place, WORK_SPOTS, taken)
         else:
             spot = to_map(*door(home)) if to_map(*door(home)) not in taken else _spot(t, home, WORK_SPOTS, taken)
@@ -315,6 +328,8 @@ def _people(t, when):
         if spot is not None:
             rec = _npc(f"town_folk_{f['id']}", full_name(f), spot[0], spot[1], greet, f["adult"]["gender"],
                        f["adult"]["look"])
+            if inside:
+                rec["zone"] = inside
             if place is not None and tr.get("sells"):
                 rec["shop"] = list(tr["sells"])         # open for business while they're at work
             out.append(rec)
