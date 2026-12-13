@@ -93,6 +93,26 @@ def records(state=None):
     return r
 
 
+def stats(state=None):
+    """Lifetime counts for the Unmapped's achievements (world/achievements.py, "The Unmapped"). Sets are kept as
+    sorted lists so they save as plain JSON."""
+    r = records(state)
+    st = r.setdefault("stats", {})
+    for k in ("depths", "checkpoints", "chests", "mimics", "gilded", "fragments", "most_affixes", "most_curses",
+              "merchants", "events"):
+        st.setdefault(k, 0)
+    for k in ("affixes", "curses", "event_kinds", "originals"):
+        st.setdefault(k, [])
+    return st
+
+
+def _note(key, value, state=None):
+    """Add value to a counted set in stats()."""
+    st = stats(state)
+    if value not in st[key]:
+        st[key] = sorted(st[key] + [value])
+
+
 def track_for(level):
     return "60" if int(level or 1) >= 60 else "levelling"
 
@@ -330,6 +350,10 @@ class Run:
         if not ev or ev["done"] or choice == "leave":
             return [], None
         eid = ev["id"]
+        st = stats()
+        st["merchants" if eid == "merchant" else "events"] += 1
+        if eid != "merchant":
+            _note("event_kinds", eid)
         lines, fight = [], None
 
         def bless(bid=None):
@@ -524,6 +548,7 @@ class Run:
             return
         self.curses.append(cid)
         self.taken_at[cid] = self.depth
+        _note("curses", cid)
         if cid == "unbanked":
             self.skip_bank = True
         if cid == "inheritance":
@@ -596,6 +621,7 @@ class Run:
         if not c or c["opened"]:
             return "none", []
         c["opened"] = True
+        stats()["chests"] += 1
         _drop_landmark(zm, CHEST_ART, c["x"], c["y"])
         if c["mimic"]:
             m = zm.creature_manager.spawn_creature(MIMIC, self.level)
@@ -639,6 +665,13 @@ class Run:
             return []
         self.cleared = True
         r = records(state)
+        st = stats(state)
+        st["depths"] += 1
+        st["most_affixes"] = max(st["most_affixes"], len(self.affixes))
+        st["most_curses"] = max(st["most_curses"], len(self.curses))
+        st["gilded"] += 1 if self.gilded else 0
+        for a in self.affixes:
+            _note("affixes", a, state)
         said = []
         if self.depth > r["best"].get(self.track, 0):
             r["best"][self.track] = self.depth
@@ -753,6 +786,9 @@ class Run:
             goods["charted_fragment"] = goods.get("charted_fragment", 0) + self.carried["fragments"]
         _give(hero, goods)
         frag = self.carried["fragments"]
+        st = stats(t)
+        st["fragments"] += int(frag)
+        st["checkpoints"] += 1
         self.banked_count += n_items
         self.carried = {"items": [], "fragments": 0, "goods": {}}
         bits = [f"Checkpoint. Everything you've found is safe now: {n_items} piece{'s' if n_items != 1 else ''} of "
@@ -776,11 +812,30 @@ class Run:
             line = "You step back through the gate into your town."
         else:
             line = "The Unmapped lets go of you, and you wake at your town's waystone."
-        if lost:
+        saved = self._use_seal(state) if lost and why != "cleared" else None
+        if saved:
+            line += (f" Your Waymaker's Seal crumbles, and {saved} comes through with you. The gate is holding it for "
+                     f"you. Everything else you were carrying since the last checkpoint stayed behind.")
+        elif lost:
             line += " Everything you were carrying since the last checkpoint stayed behind."
         _NOTICES.append(line)
         self._settlers_charm(state)
         _RUN = None
+
+    def _use_seal(self, state=None):
+        """THE WAYMAKER'S SEAL (world/unmapped/curios.py): the best piece you were carrying is saved, once."""
+        items = list(self.carried["items"])
+        if not items:
+            return None
+        from world.unmapped import curios as CU
+        if not CU.use_seal(state):
+            return None
+        best = max(items, key=lambda it: (getattr(it, "item_level", 0) or 0,
+                                          {"epic": 3, "rare": 2}.get(getattr(it, "rarity", ""), 1)))
+        self.carried["items"].remove(best)
+        r = records(state)
+        r["waiting"].append(best.to_dict() if hasattr(best, "to_dict") else best)
+        return getattr(best, "name", "a piece of gear")
 
     def _settlers_charm(self, state=None):
         """SETTLER'S CHARM: settlers who came on the run are happier for a few market days."""
@@ -949,6 +1004,15 @@ def dress(monster, info):
     return monster
 
 
+def ORIGINALS():
+    """The Unmapped's own originals, by creature name (world/unmapped/bosses.py)."""
+    try:
+        from world.unmapped.bosses import candidates
+        return {n for n, _h, o in candidates() if o}
+    except Exception:                       # noqa: BLE001
+        return set()
+
+
 def loot(enemy, engine, rng=random):
     """What an Unmapped kill leaves: carried, not kept, until a checkpoint. Returns log lines."""
     run = _RUN
@@ -959,12 +1023,15 @@ def loot(enemy, engine, rng=random):
     lines = []
     if getattr(enemy, "_unmapped_mimic", False):
         # a mimic pays double: twice an elite's share, and the chest it was pretending to be, twice over
+        stats()["mimics"] += 1
         lines += run._chest_loot(rng, times=2)
         for _ in range(2):
             lines += _kill_loot(enemy, engine, run, "elite", rng)
         return lines
     if getattr(enemy, "_unmapped_pays", 1) > 1:
         lines += _kill_loot(enemy, engine, run, kind, rng)          # the Skull Totem's keepers pay double
+    if kind == "boss" and getattr(enemy, "name", None) in ORIGINALS():
+        _note("originals", enemy.name)
     if kind == "boss" and getattr(enemy, "name", None) == run.boss:
         # remembered for Echoes and Inheritance
         run.prev_boss = enemy.name

@@ -447,6 +447,92 @@ def _run():
         check(False, f"the pace measure crashed: {e}")
     R.records().pop("loadout", None)
 
+    # ---- U4: the Outpost's curios (world/unmapped/curios.py)
+    from world.unmapped import curios as CU
+    from world import collection as COL
+    ids = [c["id"] for c in CU.shelf()]
+    check(len(ids) == len(set(ids)), "two curios share an id")
+    check(not any(c["kind"] in ("gear", "item") for c in CU.shelf()), "the Outpost sells gear")
+    for c in CU.shelf():
+        check(c["kind"] == "seal" or c["kind"] != "title" or 500 <= c["price"] <= 2000, f"{c['id']}: title price")
+        check(c["kind"] != "mount" or 5000 <= c["price"] <= 10000, f"{c['id']}: mount price")
+        check(c["kind"] not in ("title", "form", "mount") or COL.get_entry(c["id"]) is not None,
+              f"{c['id']} isn't in the Collection")
+        for bit in (c["name"], c["blurb"]):
+            check(not any(w in bit for w in ("Theodoric", "Primordial")), f"{c['id']}: a banned word")
+    check(any(c["depth"] >= 100 for c in CU.shelf()), "nothing on the curio shelf is gated deep")
+    for c in CU.shelf():
+        if not CU.art_ready(c):
+            check(c not in CU.on_sale(), f"{c['id']} is on sale without its art")
+    rec = R.records()
+    keep = (dict(rec["best"]), rec.get("seals", 0), list(rec.get("curios", [])))
+
+    class _W:
+        def __init__(self, n):
+            self.n = n
+
+        def pay(self, fragments=0):
+            if self.n < fragments:
+                return False
+            self.n -= fragments
+            return True
+
+        def count(self, _):
+            return self.n
+    rec["best"] = {"levelling": 0, "60": 0}
+    rec["seals"] = 0
+    deep = next(c for c in CU.on_sale() if c["depth"] >= 100)
+    w = _W(10 ** 6)
+    check("depth" in CU.buy(deep["id"], w) and w.n == 10 ** 6, "a depth-gated curio sold too shallow")
+    w = _W(10)
+    check("costs" in CU.buy(CU.SEAL_ID, _W(10)) or CU.seals() == 0, "the seal sold without the Fragments")
+    rec["best"]["60"] = 20
+    w = _W(10 ** 6)
+    CU.buy(CU.SEAL_ID, w)
+    check(CU.seals() == 1 and "one seal" in CU.buy(CU.SEAL_ID, w), "you can carry two Waymaker's Seals")
+    # the seal saves the best carried piece on a run that ends without banking it
+    run = R.start(zm, hero, 1, rng=random.Random(5))
+    from entities.item import Item
+    run.carried["items"] = [Item("qa_r1", "Plain Ring", "finger1", 10, "common"), Item("qa_r2", "Fine Ring", "finger1", 20, "rare")]
+    before = len(rec["waiting"])
+    run.end("wiped")
+    check(len(rec["waiting"]) == before + 1 and CU.seals() == 0, "the Waymaker's Seal didn't save a piece")
+    check("Fine Ring" in str(rec["waiting"][-1]), "the seal saved the worse piece")
+    rec["waiting"] = rec["waiting"][:before]
+    rec["best"], rec["seals"], rec["curios"] = keep
+    R._RUN = None
+
+    # ---- the Unmapped's achievements (world/achievements.py, "The Unmapped")
+    from world import achievements as ACH
+    um = [a for a in ACH.all_achievements() if a["cat"] == "The Unmapped"]
+    check(len(um) >= 100, f"only {len(um)} Unmapped achievements")
+    check("The Unmapped" in ACH.CATS, "the Unmapped has no achievement tab")
+    ours = [a["title"] for a in um if a["title"]] + \
+        [c["name"].replace("Title: ", "") for c in CU.shelf() if c["kind"] == "title"]
+    others = {a["title"] for a in ACH.all_achievements() if a["title"] and a["cat"] != "The Unmapped"}
+    check(len(ours) == len(set(ours)) and not set(ours) & others, "an Unmapped title shares a name with another")
+    check(any(a["title"] == "the Unmapped" and a["need"] == 100 and a["measure"] == ("um_best", "60") for a in um),
+          "'the Unmapped' isn't the depth 100 title")
+    check(all(a.get("hidden") for a in um if a["measure"] == ("um_stat", "mimics")),
+          "the Hollow Chest achievements aren't hidden")
+    for a in um:
+        for w in ("Theodoric", "Primordial"):
+            check(w not in a["name"] + a["blurb"], f"{a['id']}: a banned word")
+    st = R.stats()
+    keep = {k: (list(v) if isinstance(v, list) else v) for k, v in st.items()}
+    run = R.start(zm, hero, 1, rng=random.Random(9), affixes=["fortified"])
+    run.take_curse("thin_air")
+    d0 = st["depths"]
+    run.clear()
+    check(st["depths"] == d0 + 1 and "fortified" in st["affixes"] and "thin_air" in st["curses"],
+          "a cleared depth isn't counted for the achievements")
+    check(ACH.progress(next(a for a in um if a["id"] == "um_affixes_at_once_1")) >= 1,
+          "achievement progress doesn't read the Unmapped's counts")
+    run.end("left")
+    R._RUN = None
+    st.clear()
+    st.update(keep)
+
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
 
