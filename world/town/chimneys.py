@@ -105,8 +105,9 @@ def smokes(rec, hour, state=None):
         return False
     from world.town.catalog import kind_of
     kind = kind_of(item)
-    if item == "manor":
-        return _within(hour, EVENING)
+    from world.town.house import is_house
+    if item == "manor" or is_house(rec, state):
+        return _within(hour, EVENING)          # your own house, the manor or not, has its fire lit of an evening
     from world.town.settlers import is_home
     if is_home(item):
         from world.town.state import get_town

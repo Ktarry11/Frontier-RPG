@@ -74,6 +74,8 @@ def home_npcs(state=None):
     st = station(t)
     if st:
         out.append(st)
+    from world.town.house import npcs as house_npcs     # your house's rooms (world/town/house.py)
+    out += house_npcs(t)
     return out
 
 

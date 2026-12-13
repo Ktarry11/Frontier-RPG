@@ -122,15 +122,36 @@ class BankScreen(BaseScreen):
         """The store the click paths act on - the party bank, or the guild bank on its tab."""
         party = self.state_manager.get_party() if hasattr(self.state_manager, "get_party") \
             else getattr(self.state_manager, "party", None)
+        if self._cellar():
+            return (self._cellar(), party)
         if self.active_tab == GUILD_TAB:
             return (_GuildAsTab(get_guild_bank()), party)
         return (getattr(party, "bank", None), party)
 
     def _real_bank(self):
-        """The party bank itself, for the tab strip and its prices."""
+        """The party bank itself, for the tab strip and its prices (your cellar's tabs, at home)."""
+        if self._cellar():
+            return self._cellar()
         party = self.state_manager.get_party() if hasattr(self.state_manager, "get_party") \
             else getattr(self.state_manager, "party", None)
         return getattr(party, "bank", None)
+
+    def _cellar(self):
+        """Your house's cellar (world/town/house.py), when the bank screen was opened from it; else None. It's loaded
+        once per visit and written back to the town after every move."""
+        if not getattr(self.banker, "cellar", False):
+            return None
+        if getattr(self, "_cellar_bank", None) is None:
+            from world.town.house import cellar
+            self._cellar_bank = cellar()
+            if self.active_tab == GUILD_TAB:
+                self.active_tab = 0
+        return self._cellar_bank
+
+    def _save_cellar(self):
+        if getattr(self, "_cellar_bank", None) is not None:
+            from world.town.house import save_cellar
+            save_cellar(self._cellar_bank)
 
     def _slots_shown(self):
         """24 on the guild tab, 48 on a bank tab - so nothing draws or clicks a cell that is not there."""
@@ -190,6 +211,11 @@ class BankScreen(BaseScreen):
 
     # ------------------------------------------------------------------ input
     def handle_event(self, event):
+        self._handle(event)
+        if event.type == pygame.MOUSEBUTTONDOWN and self._cellar() is not None:
+            self._save_cellar()                 # your cellar lives with the town (world/town/house.py)
+
+    def _handle(self, event):
         bank, party = self._bank()
         player = self.state_manager.player
         if bank is None or player is None:
@@ -227,6 +253,8 @@ class BankScreen(BaseScreen):
         for i, r in enumerate(self.tab_rects):
             if not r.collidepoint(pos):
                 continue
+            if self._cellar() is not None and (i == GUILD_RECT or i >= self._cellar().tabs_owned):
+                return                          # at home it's only your cellar's own tabs
             if i == GUILD_RECT:
                 # Always available and never bought - it is not the bank's to sell.
                 self.active_tab = GUILD_TAB
@@ -382,6 +410,11 @@ class BankScreen(BaseScreen):
         # --- tab strip
         real = self._real_bank()
         for i, r in enumerate(self.tab_rects):
+            if self._cellar() is not None:
+                if i < real.tabs_owned:
+                    col = (70, 110, 70) if i == self.active_tab else COLOR_DARK_GRAY
+                    self.renderer.draw_button(screen, r, real.tab_name(i), color=col)
+                continue
             if i == GUILD_RECT:
                 # Always there, never for sale - it is not the bank's to sell.
                 col = (70, 90, 130) if self.active_tab == GUILD_TAB else (40, 50, 72)

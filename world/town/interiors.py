@@ -227,6 +227,9 @@ def is_free_build(rec, state=None):
     k = kind_of(rec["item"])
     if k == "manor":
         return True
+    from world.town.house import is_house          # your house (world/town/house.py) is yours to furnish
+    if is_house(rec, t):
+        return True
     if k in ("home", "house", "cabin"):
         lived = {s["home"] for s in t.settlers.values()} | {f["home"] for f in t.folk}
         return rec["uid"] not in lived
@@ -501,9 +504,10 @@ def furniture(rec, state=None, floor=0):
     placed = t.interiors.get(room_key(rec, floor))
     if placed is not None:
         return fixed + list(placed)
-    if is_free_build(rec, t):
+    from world.town.house import is_house
+    if is_free_build(rec, t) and not is_house(rec, t):
         return fixed
-    return fixed + layout(rec, floor)
+    return fixed + layout(rec, floor)          # your house starts from what it came with, until you change it
 
 
 # Each room's furniture is set out by hand, tile by tile (Kyle: "Put a bit more creative effort into pre-made

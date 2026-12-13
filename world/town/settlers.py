@@ -61,7 +61,9 @@ def _status(rec):
 def homes(state=None):
     """Finished cabins and houses, oldest first."""
     t = state or get_town()
-    return sorted((r for r in t.placed if is_home(r["item"]) and _status(r) == "done"), key=lambda r: r["uid"])
+    from world.town.house import is_house          # your own house is never offered to anybody
+    return sorted((r for r in t.placed if is_home(r["item"]) and _status(r) == "done" and not is_house(r, t)),
+                  key=lambda r: r["uid"])
 
 
 def home_of(rid, state=None):
