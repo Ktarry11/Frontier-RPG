@@ -98,6 +98,13 @@ def settle(state=None):
             t.clearing.pop(f"{c[0]},{c[1]}", None)
         said.append(f"Your town is now rank {r}, a {name(r).lower()}. New land has opened to the north, south, "
                     f"east and west.")
+        # word of the town spreads further, and raiders from further off can come (world/town/raids.py)
+        from world.town.raids import opened_at, KINDS as _RK
+        new = [_RK[k]["name"].lower() for k in opened_at(t.biome, r)]
+        if new:
+            who = new[0] if len(new) == 1 else ", ".join(new[:-1]) + " and " + new[-1]
+            said.append(f"Word of the town has travelled further than it used to, and {who} from beyond your own "
+                        f"land might come raiding now.")
     if said:
         t.news = (list(t.news) + said)[-8:]
         from world.town.festival import announce
