@@ -155,15 +155,15 @@ def _run():
         check(tm.is_walkable(*run.chest_spot()), "you can't stand where the chest is used from")
         check(any(n.get("unmapped_chest") for n in R.way_on_npc(UNMAPPED_ZONE)), "the chest can't be used")
         c["mimic"] = False
-        look = run.look_at_chest()
-        check("ordinary" in look, "looking over a real chest doesn't say so")
+        from world.unmapped.run import CHEST_LOOKS
+        check(run.look_at_chest() in CHEST_LOOKS, "looking over a chest said something of its own")
         what, said = run.open_chest(zm, random.Random(1))
         check(what == "loot" and run.carried["fragments"] > 0 and said, "an ordinary chest gave nothing")
         check(not any(n.get("unmapped_chest") for n in R.way_on_npc(UNMAPPED_ZONE)), "an opened chest can still "
                                                                                        "be opened")
         check(not any(lm.get("sprite_key") == R.CHEST_ART for lm in tm.landmarks), "an opened chest is still drawn")
-        run.chest.update({"opened": False, "mimic": True, "looked": False})
-        check("isn't a chest" in run.look_at_chest(), "looking over a mimic doesn't give it away")
+        run.chest.update({"opened": False, "mimic": True, "looked": False, "look": None})
+        check(run.look_at_chest() in CHEST_LOOKS, "looking over a mimic gave it away")
         what, got = run.open_chest(zm, random.Random(1))
         m = got[0] if got else None
         check(what == "mimic" and m is not None and m.name == R.MIMIC, "opening a mimic didn't start a fight")
