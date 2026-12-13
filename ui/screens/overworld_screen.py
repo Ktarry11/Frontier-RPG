@@ -1815,7 +1815,7 @@ class OverworldScreen(BaseScreen):
             from world.town import scenes as _scenes
             from world.town.town_map import TOWN_ZONE as _TZ
             _z = self.zone_manager.current_zone
-            _scenes.tick(dt, _z is not None and _z.name == _TZ)
+            _scenes.tick(dt, _z is not None and (_z.name == _TZ or getattr(_z, "is_town_interior", False)))
         except Exception:      # noqa: BLE001
             pass
         # ZoneManager does not own the party, so hand it the live one - arrivals fire from inside the

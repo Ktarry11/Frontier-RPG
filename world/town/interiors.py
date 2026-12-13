@@ -991,6 +991,60 @@ def _place_walls(tm, rec, t, floor):
         tm.collision_layer[y][x] = "landmark"
 
 
+# ---------------------------------------------------------------------- people inside (Kyle: "And we can have NPCs
+# inside the inn and tavern too?")
+#: settlers spend their evening inside the inn and their working morning inside their hall, and townsfolk work inside
+#: their building (world/town/settlers._location, world/town/townsfolk._people). Where each one stands comes from here:
+#: the worker's spot by the room's main counter or station first, then seats (the tiles beside stools, chairs, benches
+#: and tables), then the rest of the open floor, nearest the middle.
+SEATS = ("stool", "chair", "bench", "booth", "settee", "armchair", "table", "trestle", "card_table", "dice_barrel")
+#: the piece a room's worker stands by (the innkeeper at the desk), else the first piece set out
+WORKER_AT = {"inn": "ip_inn_desk", "strongroom": "ip_teller", "healer_house": "ip_apothecary"}
+_SPOTS = {}
+
+
+def people_spots(rec, state=None, floor=0):
+    """Map tiles people can stand on in this room, best first: the worker's spot, then seats, then the open floor."""
+    t = state or get_town()
+    pieces = furniture(rec, t, floor)
+    key = (rec["uid"], floor, rec["item"], repr(pieces), repr(sorted(walls(rec, t, floor))))
+    if _SPOTS.get(rec["uid"], (None,))[0] == key:
+        return _SPOTS[rec["uid"]][1]
+    tm = build(rec, t, floor)
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    keep_clear = {tm.arrival} | set(tm.exit_tiles)
+    if tm.stairs_tile:
+        keep_clear |= {tm.stairs_tile, (tm.stairs_tile[0] - 1, tm.stairs_tile[1])}
+    keep_clear |= {(x, y0 + fh - 1) for x in range(dx - 1, dx + dw + 1)}      # the way in from the door
+
+    def ok(xy):
+        return xy not in keep_clear and tm.is_walkable(*xy) and x0 <= xy[0] < x0 + fw and y0 <= xy[1] < y0 + fh
+
+    from world.town.catalog import kind_of
+    out = []
+    want = WORKER_AT.get(kind_of(rec["item"]))
+    first = next((p for p in pieces if p["prop"] == want), None) or next((p for p in pieces if not p.get("fixed")), None)
+    if first is not None:
+        ax, ay, w, h = prop_box(first)
+        for xy in [(first["x"], first["y"] + 1), (ax - 1, first["y"]), (ax + w, first["y"]), (first["x"] + 1, first["y"] + 1)]:
+            if ok(xy):
+                out.append(xy)
+                break
+    for p in pieces:
+        if not any(s in p["prop"] for s in SEATS):
+            continue
+        ax, ay, w, h = prop_box(p)
+        for xy in [(p["x"], p["y"] + 1), (ax - 1, p["y"]), (ax + w, p["y"])]:
+            if ok(xy) and xy not in out:
+                out.append(xy)
+    cx, cy = x0 + fw / 2, y0 + fh / 2
+    rest = sorted(((x, y) for x in range(x0, x0 + fw) for y in range(y0, y0 + fh) if ok((x, y)) and (x, y) not in out),
+                  key=lambda xy: ((xy[0] - cx) ** 2 + (xy[1] - cy) ** 2, xy))
+    out += rest
+    _SPOTS[rec["uid"]] = (key, out)
+    return out
+
+
 # ---------------------------------------------------------------------- the town's side
 def door_rec(state, wx, wy):
     """The enterable building whose doorstep is world tile (wx, wy), or None."""

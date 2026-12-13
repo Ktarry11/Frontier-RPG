@@ -275,11 +275,13 @@ class VendorManager:
         has taken away (appears_after / gone_after, read the same way as world/ambient_npc_manager's)."""
         out = self.vendors_by_zone.get(self._zone_key(zone), [])
         from world.town.town_map import TOWN_ZONE
+        from world.town.interiors import uid_of_zone
         if self._zone_key(zone) == self._zone_key(TOWN_ZONE):
             from world.town.visitors import vendors as _visitors      # a travelling merchant's week in your town
             out = list(out) + _visitors()
-            from world.town.townsfolk import vendors as _shops          # townsfolk keeping a shop while they work
-            out = out + _shops()
+        if self._zone_key(zone) == self._zone_key(TOWN_ZONE) or uid_of_zone(zone) is not None:
+            from world.town.townsfolk import vendors as _shops          # townsfolk keeping a shop while they work,
+            out = list(out) + [v for v in _shops() if self._zone_key(v.zone) == self._zone_key(zone)]  # inside or out
         if not any(getattr(v, "appears_after", None) or getattr(v, "gone_after", None) for v in out):
             return out
         from world.ambient_npc_manager import AmbientNPCManager
