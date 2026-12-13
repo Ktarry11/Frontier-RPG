@@ -185,7 +185,7 @@ TRASH_EPICS = [
 ]
 
 MATERIAL = {"item_id": "zero_glass", "name": "Zero-Glass", "rarity": "rare", "sell_price": 1200,
-            "icon_id": "inv_enchant_shardnexuslarge",      # until its own icon is drawn
+            "icon_id": "zero_glass",                       # sheet RM1 (claude/raid_materials_icon_prompt.md)
             "description": "Violet glass prised from the antechamber's walls. It's older than the Underdark around it, "
                            "and it's still warm."}
 
