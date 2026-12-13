@@ -507,6 +507,8 @@ class OverworldScreen(BaseScreen):
                     # the fallen piece of the mural (docs/crown_cutscene.md): the cutscene again, and you stay put
                     self.state_manager.transition_to(GameState.CUTSCENE, current_cutscene=ambient_npc.plays_cutscene,
                                                      cutscene_replay=True)
+                elif ambient_npc and getattr(ambient_npc, "house_room", None):
+                    self._use_house_room(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "town_game", None):
                     self._start_town_game(ambient_npc.town_game)
                 elif ambient_npc and getattr(ambient_npc, "town_waystone", None):
@@ -2517,6 +2519,35 @@ class OverworldScreen(BaseScreen):
         z = self.zone_manager.current_zone
         return z is not None and getattr(z, "is_player_town", False)
 
+    def _use_house_room(self, npc):
+        """A room in your own house (world/town/house.py): stand in front of its piece and press Space."""
+        from world.town import house as Hs
+        role, piece = npc.house_room, npc.house_piece
+        sm = self.state_manager
+        if role == "bedroom":
+            self._notify(Hs.sleep(sm.get_party(), extra=[sm.player]), color=(220, 210, 170), duration=4.0)
+        elif role == "cellar":
+            sm.transition_to(GameState.BANK, current_banker=_CellarKeeper())
+        elif role in ("kitchen", "workshop"):
+            prof = sm.states.get(GameState.PROFESSIONS)
+            if prof is not None:
+                prof.set_subject(None, return_state=GameState.OVERWORLD)
+                tab = ("cooking" if role == "kitchen" else "smelting" if piece in Hs.FORGE
+                       else "sawmill" if piece in Hs.SAWMILL else Hs.TRADE_TAB.get(piece))
+                if tab:
+                    prof.active_tab = tab
+            sm.transition_to(GameState.PROFESSIONS)
+        elif role in ("trophy hall", "wardrobe", "stable yard"):
+            col = sm.states.get(GameState.COLLECTION)
+            if col is not None:
+                col.tab = {"trophy hall": "achievement", "wardrobe": "form", "stable yard": "mount"}[role]
+                col.scroll = 0
+            sm.transition_to(GameState.COLLECTION)
+        elif role == "study":
+            sm.transition_to(GameState.MAIL)
+        elif role == "library":
+            sm.transition_to(GameState.ATLAS)
+
     def _start_town_game(self, game):
         from world.town import games as G
         if G.game_tonight() != game:
@@ -2693,3 +2724,10 @@ def BiomePickerFor(screen):
     """The founding choice, knowing how deep this character has been in the Unmapped (for the strange biomes)."""
     from ui.town_founding import BiomePicker
     return BiomePicker(screen.renderer, best_depth_60=0)
+
+
+class _CellarKeeper:
+    """Who the bank screen is opened by when it's your own cellar (world/town/house.py): it shows the cellar's tabs."""
+    name = "Your Cellar"
+    greeting = "Your cellar, where your things keep safe at home."
+    cellar = True

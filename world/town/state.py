@@ -94,6 +94,11 @@ class TownState:
         self.interior_walls = {}
         #: a raid waiting at the edge of town, the last day one came and was rolled for, and happiness knocks
         #: (world/town/raids.py)
+        #: YOUR HOUSE (world/town/house.py): which placed building it is, its cellar (a Bank's save), and the last
+        #: market day the party slept in it
+        self.house_uid = None
+        self.cellar = None
+        self.slept_day = -1
         self.raid = None
         self.raid_last = -100
         self.raid_rolled = -1
@@ -162,7 +167,8 @@ class TownState:
                 "games": {k: dict(v) for k, v in self.games.items()},
                 "events_seen": list(self.events_seen),
                 "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()},
-                "interior_walls": {k: [list(w) for w in v] for k, v in self.interior_walls.items()}}
+                "interior_walls": {k: [list(w) for w in v] for k, v in self.interior_walls.items()},
+                "house_uid": self.house_uid, "cellar": self.cellar, "slept_day": self.slept_day}
 
     def load_dict(self, d):
         self.reset()
@@ -213,6 +219,9 @@ class TownState:
         self.events_seen = list(d.get("events_seen") or [])
         self.interiors = {str(k): [dict(p) for p in v] for k, v in (d.get("interiors") or {}).items()}
         self.interior_walls = {str(k): [list(w) for w in v] for k, v in (d.get("interior_walls") or {}).items()}
+        self.house_uid = d.get("house_uid")
+        self.cellar = d.get("cellar")
+        self.slept_day = int(d.get("slept_day", -1))
 
 
 _TOWN = None
