@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1", "raid_sc1", "raid_sc2"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1181,6 +1181,17 @@ _set("raid_gz1", 4, 4, "assets/creatures", """
     gz_hollowed_digger gz_survey_golem gz_shaft_crawler gz_foreman_remnant
     gz_lattice_warden gz_echo_shard gz_mosaic_sentinel gz_glass_flutter
     gz_antechamber_keeper gz_door_kept gz_unfinished_thing gz_breach_hound""")
+
+#: THE SUNLESS CALL, the Tempest raid (claude/raid_sunless_call_creatures_prompts.md; Kyle's sheets SC1 and SC2,
+#: 13 Dec 2026): its four great bosses, then the Chorus of Nine's three voices and fifteen kinds of trash. "sun_", since
+#: "sc_" is already the Stonetalon caves'. Blue and violet on magenta, so the tight key.
+_set("raid_sc1", 2, 2, "assets/creatures", """
+    sun_shadow_of_tethys sun_drowning_hand
+    sun_ysandra sun_ssarath""")
+_set("raid_sc2", 6, 3, "assets/creatures", """
+    sun_siren_low sun_siren_high sun_siren_broken sun_myrmidon sun_wavecaller sun_tide_hound
+    sun_breakwater_golem sun_deckhand sun_spume_elemental sun_deepwater_lurker sun_glassfin_shoal sun_angler
+    sun_crushed_wraith sun_wreck_crab sun_acolyte sun_pearl_warden sun_spawn_of_shadow sun_hushed_drowner""")
 
 #: GALLERY ZERO'S OWN PROPS (claude/raid_gallery_zero_props_prompt.md; Kyle's sheet GZP1, 13 Dec 2026): the Codex's dead
 #: dig, the Breach Seal, and the ancient antechamber. Violet on magenta, so the tight key.
