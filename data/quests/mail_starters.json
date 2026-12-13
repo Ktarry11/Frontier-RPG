@@ -85,6 +85,23 @@
         "icon": "qi_letter"
       },
       "delay_hours": 0
+    },
+    {
+      "id": "gallery_zero_invite",
+      "quest_id": "gz_word_from_the_bastion",
+      "trigger": {
+        "level": 60
+      },
+      "sender": "Codex-Master Ilarien Duskwaking",
+      "subject": "A gallery the Bastion doesn't talk about",
+      "body": "The Codex keeps a line in its index for everyone who has grown strong enough to matter. Yours has been amended more often than anyone's, and the Archive has started to complain about the ink. I'm writing because I need someone the Codex has never sent, and who doesn't owe us anything. Eight months ago one of our digs under Kael's Bastion broke into something older than the Underdark, and the crew didn't come back up. I had it sealed. Come to the Bastion and bring this letter, so I know it reached the right hands. I'll tell you the rest in person, because the rest isn't the kind of thing I'll put on paper we're rationing.",
+      "item": {
+        "id": "gz_duskwaking_letter",
+        "name": "Duskwaking's Letter",
+        "description": "A letter on pressed frostpine paper, sealed in crimson wax with the Codex's mark. The paper's been rationed down to the last inch.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
     }
   ]
 }

@@ -1,0 +1,156 @@
+{
+  "quests": [
+    {
+      "quest_id": "gz_word_from_the_bastion",
+      "title": "Word From Under the Bastion",
+      "giver_npc_id": "item:gz_duskwaking_letter",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crimson Codex keeps a line in its index for everyone who's grown strong enough to matter, and yours has been amended so often the Archive has started to complain about the ink. Codex-Master Ilarien Duskwaking has written to ask for you by name. Kael's Bastion is in the Crystalline Underdark, under the Alterac foothills, and the letter says only that it concerns a gallery the town doesn't talk about.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "gz_duskwaking_letter",
+          "count": 1,
+          "label": "Duskwaking's Letter handed to Codex-Master Ilarien Duskwaking"
+        }
+      ],
+      "accept_text": "Bring the letter with you. She'll want to see that it reached the right hands.",
+      "turn_in_text": "You came. I'd hoped you would, and I'd written two other letters in case you didn't.\n\nYou know the Bastion has four galleries, numbered, because we ran out of names in the first year and refused to invent more. There was a fifth. This cavern wasn't here three years ago, and we dug under Gallery One to find out what it was sitting on before it was here. We called it Gallery Zero because it went below everything else. Overseer Sannoreth took her crew down for the last shift eight months ago. They broke through the floor of the dig into a room somebody had built, and they stopped answering. I had the shaft sealed that night, and I stood and watched it done. I'd like you to help me open it.",
+      "next_quest_id": "gz_what_climbed_out",
+      "reward_exp": 5800,
+      "reward_gold": 12000,
+      "turn_in_npc_id": "kb_codex_master"
+    },
+    {
+      "quest_id": "gz_what_climbed_out",
+      "title": "What Climbed Out",
+      "giver_npc_id": "kb_hall_sentinel",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Not everyone on the last shift stayed down. Before Codex-Master Duskwaking sealed the shaft, some of the crew climbed out on their own and walked into the Underdark without a word to anyone. Hall-Sentinel Durannis has been tracking them for eight months. They don't eat, they don't sleep, and the crystal growing out of them has never stopped growing.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollowed Digger",
+          "count": 5,
+          "zone": "the_crystalline_underdark"
+        },
+        {
+          "type": "fetch",
+          "target": "gz_dig_tag",
+          "count": 5
+        }
+      ],
+      "accept_text": "Five of them. They'll be out past the Bastion's light, digging at nothing in the open ground, and they'll stop digging when they see you.\n\nEvery digger on that shift wore a brass tag with their shift number on it, because the Codex counts everything, people included. Bring me five tags. I want to know which of them came up, and the Archivist wants to cross them off a list she hasn't been able to close.",
+      "turn_in_text": "Five tags, and every number on them is from the last shift.\n\nI've stood in that Hall for three years and nothing this cavern did ever got to me. This did. I'll tell you what the Codex won't. Those were good people, and whatever walked out of that shaft wearing them wasn't. It knew the way up, though, and it remembered to go quietly. That's what keeps me awake. Go and see Magister Saeltheris. He drew the seal's pattern the night we set it, and he's been worrying at it ever since.",
+      "next_quest_id": "gz_the_watchers_way",
+      "reward_exp": 5800,
+      "reward_gold": 24000
+    },
+    {
+      "quest_id": "gz_the_watchers_way",
+      "title": "The Watchers' Way",
+      "giver_npc_id": "kb_magister",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Breach Seal was raised in one night by every enchanter the Codex had, to a pattern Magister Saeltheris drew on the back of a supply list. He's the only one of them who still thinks it was well made. He also thinks it's failing. The ambient arcane under the Bastion has been pressing on it for eight months, and he wants to know how a seal can be built to last for ten thousand years instead of one.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gz_watcher_seal_link",
+          "count": 6
+        }
+      ],
+      "accept_text": "The night elves' Watchers sealed something under Darkwhisper Gorge in Winterspring, and their seal held until a doom lord broke it. Their knotwork's still down there, in the links of the old seal. The Watchers who fell guarding it carry pieces of it into every fight.\n\nSix links, from the Rift at the bottom of the gorge. I need to see how they tied a ward that kept its shape after everyone who made it was gone, because ours won't, and I drew ours. We're cataloguers, not wardens. I'd simply prefer not to be a cataloguer who was wrong about a door.",
+      "turn_in_text": "Look at this. Every knot's tied back through the one before it, so the seal pulls itself tight under pressure instead of tearing.\n\nWe built ours like a wall. They built theirs like a net. I could weep, honestly, and I'm not going to, because there's one more thing I need from that gorge.",
+      "next_quest_id": "gz_the_chain_that_held",
+      "reward_exp": 5800,
+      "reward_gold": 24000
+    },
+    {
+      "quest_id": "gz_the_chain_that_held",
+      "title": "The Chain That Held",
+      "giver_npc_id": "kb_magister",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A net needs something to hang from. The Watchers' seal hung from a single Watcher, sent into the Rift to hold it from the inside, and when it broke its chains fused into her arms. Saeltheris wants a length of that chain to anchor the Codex's new ward, because nothing else he knows of has held a seal that long.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bound Watcher",
+          "count": 1,
+          "zone": "darkwhisper_gorge:_the_rift"
+        },
+        {
+          "type": "fetch",
+          "target": "gz_bound_watcher_chain",
+          "count": 1
+        }
+      ],
+      "accept_text": "The Watchers in Everlook will tell you she's been set free, and they're right, and she's still down there. Whatever's at the bottom of that Rift keeps raising her to fight for it.\n\nWhen she falls, the chain comes away from her arm. Bring it back here, and Enchanter Vaelios will tie our new ward to it. We'll treat it gently, and if the Watchers ever ask for it back, they can have it the day our seal doesn't need it.",
+      "turn_in_text": "Ten thousand years on one Watcher's arm, and not a link out of true.\n\nThis is what our seal hangs from now. The rest of the net needs setting in something that'll hold a pattern while Vaelios ties it, and nothing down here will. Ask Orienne why. She's been waiting three years for someone to.",
+      "next_quest_id": "gz_glass_that_remembers",
+      "reward_exp": 5800,
+      "reward_gold": 24000
+    },
+    {
+      "quest_id": "gz_glass_that_remembers",
+      "title": "Glass That Remembers",
+      "giver_npc_id": "kb_naturalist",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Naturalist Orienne has spent three years being told the Underdark is scenery, and she's the only person in the Bastion who can explain why its crystal won't hold a ward. It grows, the way the fungus grows, back toward a shape of its own. The blue dragonflight grows crystal under Mazthoril that does the opposite, and the guardians in its halls are made of it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gz_mazthoril_ward_crystal",
+          "count": 5
+        }
+      ],
+      "accept_text": "Five pieces, cut from Mazthoril's crystal guardians. You'll find them in the ice halls on the first floor, guarding things the flight won't explain.\n\nThe flight teaches its crystal a shape and the crystal keeps it, the way a good student does. Ours is alive, or near enough that the difference is academic. Carve it into a pattern and it grows back into its own, slowly, the way a cut heals. I've written that up four times and the Codex filed it four times. Now they need it, and I'd like it noted that I'm not saying anything.",
+      "turn_in_text": "Blue and cold, and when Vaelios tied the first knot into it, it held without a fight. He laughed out loud. I've never heard him do that.\n\nThat's the last piece. Go and tell the Codex-Master you're ready. She's in the Hall, pretending she hasn't been waiting for you since the day you left.",
+      "next_quest_id": "gz_the_breach_seal",
+      "reward_exp": 5800,
+      "reward_gold": 24000
+    },
+    {
+      "quest_id": "gz_the_breach_seal",
+      "title": "The Breach Seal",
+      "giver_npc_id": "kb_codex_master",
+      "zone": "kaels_bastion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Codex-Master Ilarien Duskwaking ordered the Breach Seal raised, and she's the only one in the Bastion with the right to lift it. With the Watchers' chain to hang from and Mazthoril's crystal to hold the pattern, Vaelios can tie a new ward over the shaft that lets the Codex's chosen through and keeps everything else down. All it needs now is someone standing on the far side of it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kaels_bastion",
+          "target_x": 82,
+          "target_y": 70,
+          "radius": 3,
+          "label": "Stand at the Breach Seal while the ward is tied"
+        }
+      ],
+      "accept_text": "Go to the dig scaffold at the end of Gallery One and stand on the seal while Vaelios ties the new ward over it. It has to learn someone, and I'd like it to be you. Then come back and tell me it held, because I can't watch it being done twice.\n\nWhen it's finished, the ward will know you. It'll let you down the shaft, and it'll let anyone you bring with you, and it'll close behind you. I can't tell you what's waiting below the Cave-In. Sannoreth's last report stopped halfway through a sentence about a door.",
+      "turn_in_text": "It held, then. It's open to you now.\n\nI've written your name above the shaft, in the index and on the scaffold, which is two more places than the Codex has ever written anyone's. If you find Sannoreth, she was my friend before she was my overseer. Bring back what you can of her, and of the others. I don't need to know everything that's down there. I just need to stop counting the days since anyone came up.",
+      "next_quest_id": null,
+      "reward_exp": 5800,
+      "reward_gold": 36000,
+      "requires_quests": [
+        "gz_glass_that_remembers"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "item_id": "gz_duskwaking_letter",
+      "name": "Duskwaking's Letter"
+    }
+  ]
+}
