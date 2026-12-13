@@ -2288,6 +2288,9 @@ class StatusEffectMixin:
             proc = getattr(effect, "proc", None)
             if not proc:
                 continue
+            # CURSE OF MUTE STEEL (the Unmapped): weapon and trinket procs don't fire
+            if getattr(self, "_procs_muted", False) and str(getattr(effect, "effect_id", "")).startswith("item_proc_"):
+                continue
 
             proc_trigger = proc.get("trigger")
             matches = (

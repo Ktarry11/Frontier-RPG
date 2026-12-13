@@ -19,6 +19,11 @@ def check(ok, what):
         print("FAIL", what)
 
 
+def A_tier(aid):
+    from world.unmapped import affixes as A
+    return A.tier(aid)
+
+
 def _run():
     import pygame
     pygame.init()
@@ -192,6 +197,148 @@ def _run():
         w, h = footprint(C.GATE_ART, 3.4)
         gate_top_ok += (ay - h + 1) >= 0
     check(gate_top_ok == 200, f"{200 - gate_top_ok} of 200 gates would stand partly off the top of their map")
+
+    # ---- U3: curses on the run
+    from world.unmapped import curses as K, events as EV, blessings as BL
+    check(len(K.CURSES) == 20, f"{len(K.CURSES)} curses, not 20")
+    check(K.offer_due(3, 5) and not K.offer_due(5, 5) and not K.offer_due(4, 5) and not K.offer_due(15, 5),
+          "curses are offered on the wrong depths")
+    import re as _re
+    for table, what in ((K.CURSES, "curse"), (BL.BLESSINGS, "blessing")):
+        for key, row in table.items():
+            for sent in _re.split(r"(?<=[.!?])\s+", row[1]):
+                check(len(sent.split()) >= 3, f"{what} {key}: a short sentence, '{sent}'")
+    run = R.start(zm, hero, 1, rng=random.Random(21), affixes=[])
+    run.take_curse("old_blood")
+    run.take_curse("unwelcome_guest")
+    run.take_curse("strangers_face")
+    run.enter(zm, {"clip": run.clip, "boss": run.boss}, random.Random(3))
+    sps = zm.cave_spawns.spawns
+    check(all(m[3] == hero.level + 1 for s in sps for m in s.members), "Old Blood didn't raise every enemy a level")
+    bsp = [s for s in sps if s.is_boss][0]
+    check(len(bsp.members) >= 2, "the Unwelcome Guest didn't join the boss")
+    bm = zm.cave_spawns.build_monsters(bsp)
+    check(any(getattr(m, "unmapped_elite", False) and not getattr(m, "is_boss", False) for m in bm),
+          "the Unwelcome Guest isn't an elite")
+    trash_names = {m[2] for s in sps if not s.is_boss for m in s.members}
+    check(not trash_names <= set(run.clip["trash"]), "the Stranger's Face pulls came from the depth's own place")
+    got = run.add_fragments(100)
+    check(got == round(100 * (1 + K.fragment_bonus(run.curses))), f"curses paid {got} of 100 Fragments")
+    # Echoes: the last boss stands beside the next at half health, and pays nothing of its own
+    run.take_curse("echoes")
+    run.prev_boss = run.boss
+    door = {"clip": run.clip, "boss": [d for d in [run.boss] if d][0]}
+    old = run.boss
+    from world.unmapped import bosses as Bo
+    other = Bo.pick(random.Random(5), avoid=[old])
+    run.enter(zm, {"clip": run.clip, "boss": other}, random.Random(4))
+    bsp = [s for s in zm.cave_spawns.spawns if s.is_boss][0]
+    ms = zm.cave_spawns.build_monsters(bsp)
+    echo = [m for m in ms if getattr(m, "_unmapped_echo", False)]
+    check(len(echo) == 1 and echo[0].name == old, "the Curse of Echoes didn't bring the last boss back")
+    if echo:
+        from world.difficulty import factor
+        check(abs(getattr(echo[0], "_unmapped_health", 1) - 0.5) < 1e-6, "the echo isn't at half health")
+        before = run.carried["fragments"]
+        R.loot(echo[0], _Eng(), rng=random.Random(1))
+        check(run.carried["fragments"] == before, "an echo paid out like a boss")
+    # Twin Affix, the Unbanked and Inheritance
+    run.affixes = []
+    run.take_curse("twin_affix")
+    check(len(run.affixes) == 1 and A_tier(run.affixes[0]) in ("mild", "nasty"), "the Twin Affix didn't open a slot")
+    run.take_curse("unbanked")
+    run.take_curse("inheritance")
+    run.add_item(Item("um_test_unbanked", "Unbanked Ring", "finger", 70, "rare"))
+    run.depth, run.cleared = 5, False
+    for s in zm.cave_spawns.spawns:
+        zm.cave_spawns.consume(s)
+    said = run.clear()
+    check(run.carried_count() > 0 and any("doesn't bank" in x for x in said), "the Unbanked didn't stop a bank")
+    run.depth, run.cleared = 10, False
+    said = run.clear()
+    check(run.carried_count() == 0, "the checkpoint after the Unbanked didn't bank")
+    check(any("Inheritance pays out" in x for x in said), "Inheritance didn't pay its piece of gear")
+    # Withering grows with depth, to its cap
+    run.curses, run.taken_at = ["withering"], {"withering": 10}
+    run.depth = 14
+    check(abs(run.health_cut() - 0.08) < 1e-9, "Withering didn't take 2% a depth")
+    run.depth = 100
+    check(abs(run.health_cut() - 0.20) < 1e-9, "Withering went past 20%")
+    run.curses = []
+    # the curse offer comes after depth 3
+    run.depth, run.cleared = 3, False
+    run.clear()
+    check(run.curse_offer and len(run.curse_offer) == 2, "no curse was offered after depth 3")
+    # cooldowns come back each depth
+    ab = next(iter(hero.ability_book.abilities.values()))
+    ab.turns_remaining = 4
+    run.enter(zm, {"clip": run.clip, "boss": run.boss}, random.Random(6))
+    check(ab.turns_remaining == 0, "cooldowns didn't come back at the start of a depth")
+    R.leave(zm)
+    R.pop_notice()
+
+    # ---- U3: shrines and events
+    check(len(EV.EVENTS) >= 10, "fewer than ten shrines and events")
+    for eid, ev in EV.EVENTS.items():
+        for sent in _re.split(r"(?<=[.!?])\s+", ev["text"]):
+            check(len(sent.split()) >= 3, f"{eid}: a short sentence, '{sent}'")
+        check(" - " not in ev["text"] and "\u2014" not in ev["text"], f"{eid}: a dash in its writing")
+        check(any(c == "leave" for c, _ in ev["choices"]), f"{eid}: no way to walk on by")
+        import os as _os
+        check(_os.path.exists(ev["art"]), f"{eid}: its art is missing")
+    run = R.start(zm, hero, 1, rng=random.Random(30), affixes=[], party=None)
+    placed = 0
+    for seed in range(60):
+        run.event = None
+        ev = run._place_event(zm.current_zone, run.clip, random.Random(seed))
+        if ev:
+            placed += 1
+            check(zm.current_zone.is_walkable(ev["sx"], ev["sy"]), f"{ev['id']}: you can't stand where it's used")
+    check(10 <= placed <= 40, f"an event turned up on {placed} of 60 depths")
+
+    def try_event(eid, choice, seed=1):
+        run.event = {"id": eid, "x": 0, "y": 0, "sx": 0, "sy": 0, "done": False}
+        return run.resolve_event(choice, random.Random(seed))
+    hero.current_health = 10
+    try_event("moon_well", "drink")
+    check(hero.current_health == hero.health, "the Moonwell didn't heal")
+    run.carried["fragments"] = 5
+    lines, _f = try_event("black_well", "throw")
+    check(not run.event["done"] and "aren't carrying" in lines[0], "the Bottomless Well took Fragments you don't have")
+    run.carried["fragments"] = 40
+    n_bless = len(run.blessings)
+    try_event("black_well", "throw")
+    check(run.carried["fragments"] == 20 and len(run.blessings) == n_bless + 1, "the Bottomless Well didn't trade")
+    n_curse = len(run.curses)
+    try_event("echo_wagon", "sell")
+    check(len(run.curses) == n_curse + 1, "the Echo Wagon didn't give a curse for its Fragments")
+    lines, fight = try_event("skull_totem", "smash")
+    check(fight and all(getattr(m, "unmapped_elite", False) for m in fight), "knocking down the totem didn't "
+                                                                             "start an elite fight")
+    try_event("antlered_altar", "pray")
+    check(len(run.curses) == n_curse, "the Antlered Altar didn't lift the last curse")
+    run.affixes = ["fortified"]
+    lines, _f = try_event("hungry_brazier", "feed")
+    check(not run.event["done"], "the Hungry Brazier fed on nothing")
+    run.add_item(Item("um_test_fuel", "Fuel", "finger", 70, "rare"))
+    try_event("hungry_brazier", "feed")
+    check(run.affixes == [] and not run.carried["items"], "the Hungry Brazier didn't trade gear for an affix")
+    try_event("green_spire", "touch")
+    check(len(run.affixes) == 1 and run.extra_frag == 0.25, "the Green Spire didn't add an affix and its pay")
+    try_event("runed_block", "strike")
+    n = len(run.roll_doors(random.Random(1)))
+    check(n >= 3, "the Runed Block's extra door didn't appear")
+    for eid, ev in EV.EVENTS.items():
+        for cid, _label in ev["choices"]:
+            run.carried["fragments"] = 100
+            run.add_item(Item("um_test_any", "Any", "finger", 70, "rare"))
+            run.affixes = run.affixes or ["fortified"]
+            try:
+                try_event(eid, cid, seed=7)
+            except Exception as e:      # noqa: BLE001
+                check(False, f"{eid} / {cid} crashed: {e}")
+    R.leave(zm)
+    R.pop_notice()
 
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
