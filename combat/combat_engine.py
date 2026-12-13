@@ -2127,7 +2127,12 @@ class CombatEngine:
         """gold_find_pct (Silas reads a dock): the best one in the party counts, not the sum."""
         find = max([m.get_talent_effect("gold_find_pct", 0.0) or 0.0
                     for m in self.party.members if hasattr(m, "get_talent_effect")] or [0.0])
-        return 1.0 + max(0.0, find)
+        purse = 0.0
+        if any(type(s).__name__ == "UnmappedRule" for s in getattr(self, "_encounters", []) or []):
+            from combat.encounters.unmapped import UnmappedRule
+            rule = next(s for s in self._encounters if isinstance(s, UnmappedRule))
+            purse = rule.L("fat_purse") / 100                       # Fat Purse (the Unmapped)
+        return (1.0 + max(0.0, find)) * (1.0 + purse)
 
     def _format_level_gains(self):
         """Turn the player's aggregated level-up gains into combat log lines."""

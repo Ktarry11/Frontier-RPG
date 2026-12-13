@@ -81,17 +81,23 @@ def home_npcs(state=None):
 
 
 def gates(state=None):
-    """The Unmapped gate (world/unmapped): stand in front of it and press Space to start a run."""
+    """The Unmapped gate (world/unmapped): stand in front of it and press Space to start a run. The Unmapped Outpost
+    likewise: its shop (world/unmapped/loadout.py)."""
     t = state or get_town()
     from world.town.works import status
     out = []
     for rec in t.placed:
-        if rec["item"] != "unmapped_gate" or status(rec) != "done":
+        if rec["item"] not in ("unmapped_gate", "unmapped_outpost") or status(rec) != "done":
             continue
         gx, gy = to_map(rec["x"], rec["y"] + 1)
-        out.append({"npc_id": f"town_unmapped_gate_{rec['uid']}", "name": "The Unmapped Gate", "zone": TOWN_ZONE,
-                    "x": gx, "y": gy, "greeting": "The way into the Unmapped.", "unmapped_gate": True,
-                    "invisible": True})
+        if rec["item"] == "unmapped_gate":
+            out.append({"npc_id": f"town_unmapped_gate_{rec['uid']}", "name": "The Unmapped Gate", "zone": TOWN_ZONE,
+                        "x": gx, "y": gy, "greeting": "The way into the Unmapped.", "unmapped_gate": True,
+                        "invisible": True})
+        else:
+            out.append({"npc_id": f"town_unmapped_outpost_{rec['uid']}", "name": "The Unmapped Outpost",
+                        "zone": TOWN_ZONE, "x": gx, "y": gy, "greeting": "Blessings for the Unmapped.",
+                        "unmapped_outpost": True, "invisible": True})
     return out
 
 

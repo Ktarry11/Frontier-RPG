@@ -160,6 +160,54 @@ def townsperson_now(party):
     return f"{F.full_name(fam)}, a {F.trades()[fam['trade']]['title']}, is looking round. Skip a day to see them move in."
 
 
+def um_fragments(party, hero, n=5000):
+    from world.town.economy import Wallet
+    Wallet(party, hero).give({"charted_fragment": n})
+    return f"Added {n:,} Charted Fragments."
+
+
+def um_all_blessings(rank=5):
+    from world.unmapped import loadout as LO
+    o = LO.owned()
+    for bid in LO.BLESSINGS:
+        o[bid] = max(o.get(bid, 0), rank)
+    return f"Every Outpost blessing is at rank {rank} or better."
+
+
+def um_set_depth(depth=100):
+    from world.unmapped.run import records
+    r = records()
+    for k in ("levelling", "60"):
+        r["best"][k] = max(r["best"].get(k, 0), depth)
+    return f"Your deepest depth is now {depth} on both tracks, so every checkpoint and slot to there is open."
+
+
+def um_reset():
+    t = get_town()
+    t.unmapped = {}
+    return "The Unmapped records, blessings and loadout are cleared."
+
+
+def clear_built():
+    """Everything built or placed goes, so a force-built town can be wiped quickly (Kyle, 13 Dec 2026). The town stays
+    founded on its land, with its waystone and starting tent; its settlers, goods and Unmapped records stay too."""
+    t = get_town()
+    if not t.founded:
+        return "Found the town first."
+    keep = {"waystone", "first_tent"}
+    gone = [p for p in t.placed if p["item"] not in keep]
+    t.placed = [p for p in t.placed if p["item"] in keep]
+    for attr in ("interiors", "interior_walls", "roads"):
+        if isinstance(getattr(t, attr, None), dict):
+            setattr(t, attr, {})
+        elif isinstance(getattr(t, attr, None), list):
+            setattr(t, attr, [])
+    from world.town.rank import settle
+    settle(t)
+    _install()
+    return f"Cleared {len(gone)} thing{'s' if len(gone) != 1 else ''}. The waystone and your tent are still standing."
+
+
 def reset():
     from world import town
     town.reset_town()

@@ -125,13 +125,30 @@ EVENTS = {
         "title": "The Painted Totem",
         "text": "A tauren totem stands here alone, painted with red circles and crowned with horns. The paint is "
                 "still wet. Whoever looks after it can't be far away.",
-        "choices": [("offer", "Leave 10 of the Charted Fragments you're carrying. You get Head Start: every fight "
+        "choices": [("offer", "Leave 10 of the Charted Fragments you're carrying. You get Running Start: every fight "
                               "starts with your party a quarter of a turn ahead."),
                     ("leave", "Leave it.")],
     },
 }
 
 
+#: only through Merchant's Whistle (world/unmapped/loadout.py), at a checkpoint depth, never rolled
+SPECIAL = {"merchant"}
+
+EVENTS["merchant"] = {
+    "art": "assets/tiles/goblin_shared/props/gob_payroll_cart.png",
+    "title": "A Travelling Merchant",
+    "text": "A covered wagon has pulled up beside the path as if this were any road in the world. The merchant is a "
+            "short woman in three coats who doesn't ask how you got here, and you get the feeling she's stopped "
+            "asking anyone. She's selling, and she's buying, and she isn't in a hurry.",
+    "choices": [("blessing", "Buy a random blessing for 30 of the Charted Fragments you're carrying."),
+                ("patch", "Pay 15 of the Charted Fragments you're carrying to have your party fully healed and its "
+                          "mana restored."),
+                ("sell", "Sell her one piece of gear you haven't banked yet for 40 Charted Fragments."),
+                ("leave", "Leave her to it.")],
+}
+
+
 def pick(rng=random, avoid=()):
-    pool = [e for e in EVENTS if e not in avoid]
+    pool = [e for e in EVENTS if e not in avoid and e not in SPECIAL]
     return rng.choice(pool) if pool else None
