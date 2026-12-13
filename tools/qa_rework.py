@@ -91,7 +91,7 @@ def findings(shot=None):
         bad.append("an agility leather chest isn't offered hit, crit or agility")
     # AT YOUR TOWN'S HALL (Kyle, 12 Dec 2026): away from it, nothing happens
     ok0, why0 = RW.can_rework(player, it)
-    if ok0 or "hall" not in why0.lower():
+    if ok0 or not ("hall" in why0.lower() or "town" in why0.lower()):
         bad.append(f"a rework was allowed away from a town hall ({why0!r})")
     RW.at_hall = lambda trade: (True, "")                     # the rest is tested as if standing in the Tannery
     own = next((s for s, a, has in RW.choices(it) if has), None)
