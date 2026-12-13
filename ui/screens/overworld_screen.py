@@ -522,6 +522,10 @@ class OverworldScreen(BaseScreen):
                     from ui.unmapped_panel import OutpostPanel
                     self.unmapped_panel = OutpostPanel(self.renderer, self.state_manager.player,
                                                        self.state_manager.get_party())
+                elif ambient_npc and getattr(ambient_npc, "unmapped_wall", False):
+                    from ui.unmapped_panel import WallPanel
+                    self.unmapped_panel = WallPanel(self.renderer, self.state_manager.player,
+                                                    self.state_manager.get_party())
                 elif ambient_npc and getattr(ambient_npc, "unmapped_way", False):
                     self._unmapped_way_on()
                 elif ambient_npc and getattr(ambient_npc, "unmapped_chest", False):
@@ -2871,7 +2875,12 @@ class OverworldScreen(BaseScreen):
 def BiomePickerFor(screen):
     """The founding choice, knowing how deep this character has been in the Unmapped (for the strange biomes)."""
     from ui.town_founding import BiomePicker
-    return BiomePicker(screen.renderer, best_depth_60=0)
+    try:
+        from world.unmapped.run import records as _um
+        best = int(_um()["best"].get("60", 0))
+    except Exception:          # noqa: BLE001
+        best = 0
+    return BiomePicker(screen.renderer, best_depth_60=best)
 
 
 class _CellarKeeper:

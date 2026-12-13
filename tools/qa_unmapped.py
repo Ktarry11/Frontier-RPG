@@ -513,6 +513,9 @@ def _run():
         [c["name"].replace("Title: ", "") for c in CU.shelf() if c["kind"] == "title"]
     others = {a["title"] for a in ACH.all_achievements() if a["title"] and a["cat"] != "The Unmapped"}
     check(len(ours) == len(set(ours)) and not set(ours) & others, "an Unmapped title shares a name with another")
+    every_title = [a["title"] for a in ACH.all_achievements() if a["title"]]
+    dup = sorted({t for t in every_title if every_title.count(t) > 1})
+    check(not dup, f"two achievements give the same title: {dup}")
     check(any(a["title"] == "the Unmapped" and a["need"] == 100 and a["measure"] == ("um_best", "60") for a in um),
           "'the Unmapped' isn't the depth 100 title")
     check(all(a.get("hidden") for a in um if a["measure"] == ("um_stat", "mimics")),
@@ -584,6 +587,80 @@ def _run():
         R.leave(zm)
     R.records()["best"] = keep_best
     check(R.strange_chance(10) == 0 and 0 < mixed < total, f"{mixed} of {total} deep pulls carry a stranger")
+
+    # ---- U6: the Unmapped and the rest of the game
+    from world.unmapped import plots as PL, voices as VO
+    from world.town.state import get_town as _gt
+    t6 = _gt()
+    rec6 = R.records()
+    keep6 = {k: (dict(v) if isinstance(v, dict) else list(v) if isinstance(v, list) else v) for k, v in rec6.items()}
+    # strange plots: one every 15 level-60 depths, each touching the land, never twice
+    if t6.founded:
+        chunks0 = set(t6.chunks)
+        rec6["best"]["60"] = 47
+        said = PL.settle(t6)
+        new = set(t6.chunks) - chunks0
+        check(len(PL.plots(t6)) == 3 and len(new) == 3 and len(said) == 3, f"depth 47 opened {len(new)} plots, not 3")
+        for c in new:
+            check(any((c[0] + dx, c[1] + dy) in chunks0 | (new - {c}) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))),
+                  f"strange plot {c} doesn't touch the town's land")
+        check(PL.settle(t6) == [], "strange plots opened twice")
+        check(all(os.path.exists(p) for p, _h, _x, _y in PL.corner_props(t6)), "a strange plot's corner art is missing")
+        t6.chunks = chunks0
+        rec6["plots"] = {}
+    # the depth-locked biomes read the real record
+    from world.town import biomes as BI
+    check(not BI.open_to("glowcap", 24) and BI.open_to("glowcap", 25), "Glowcap Hollow doesn't open at depth 25")
+    import inspect
+    import ui.town_overview as _TO
+    check("best_depth_60=0" not in inspect.getsource(_TO), "the town's re-founding picker ignores the Unmapped record")
+    # gentler walkouts: a wipe in the Unmapped never counts toward walking out
+    from world.bond_manager import get_bond_manager
+    bm = get_bond_manager()
+    from entities.party import Party
+    from entities.character import Character
+    rid = next(iter(bm.bonds))
+    pc = Character("Hero", "Warrior", level=60)
+    party6 = Party(pc)
+    mate = Character("Mate", "Priest", level=60)
+    mate.recruit_id = rid
+    party6.add_member(mate)
+    b = bm.bonds[rid]
+    was_in, was_w = b.in_party, b.wipes
+    b.in_party = True
+    bm.on_wipe(party6, unmapped=True)
+    check(b.wipes == was_w, "a wipe in the Unmapped counted toward walking out")
+    bm.on_wipe(party6, unmapped=False)
+    check(b.wipes > was_w, "an ordinary wipe stopped counting")
+    b.wipes, b.in_party = was_w, was_in
+    # recruits speak: first time through, then remembering a deep run
+    check(len(VO.lines()) >= len(bm.bonds), "some recruits have nothing to say about the Unmapped")
+    r6 = {"best": {"60": 0, "levelling": 0}}
+    got = VO.on_start(party6, r6, random.Random(1))
+    check(got == (rid, "first") and rid in r6["heard_first"], f"no first line on a first run ({got})")
+    r6["with"] = {rid: {"name": "Mate", "reached": 30, "track": "60"}}
+    rem = [VO.on_start(party6, r6, random.Random(i)) for i in range(10)]
+    check((rid, "remember") in rem, "nobody ever remembers a deep run")
+    check("{depth}" not in VO.line(rid, "remember", depth=30) and "30" in VO.line(rid, "remember", depth=30),
+          "the remember line doesn't say the depth")
+    # the Wall of Runs: deepest runs per track, who came, and the screen draws
+    rec6.update({"deepest": [], "recent": [], "with": {}})
+    run6 = R.start(zm, hero, 1, rng=random.Random(4), party=party6)
+    run6.cleared = True
+    run6.end("left")
+    R._RUN = None
+    check(rec6["recent"] and rec6["recent"][-1]["with"] == ["Mate"] and rid in rec6["with"],
+          "the Wall of Runs doesn't record who came")
+    check(rec6["deepest"] and rec6["deepest"][0]["track"] == run6.track, "the Wall of Runs has no deepest run")
+    try:
+        from ui.unmapped_panel import WallPanel
+        from ui.renderer import Renderer
+        WallPanel(Renderer(), hero, None).render(pygame.display.get_surface())
+    except Exception as e:                  # noqa: BLE001
+        check(False, f"the Wall of Runs didn't draw: {e}")
+    from world.town import gates as _gates
+    rec6.clear()
+    rec6.update(keep6)
 
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")

@@ -336,7 +336,7 @@ def _more(out):
             ("zone", "Zone Work", (10, 50, 150), {150: "the Roadwarden"}),
             ("craft", "Craft Orders", (10, 50, 150), {150: "Maker of Orders"}),
             ("gather", "Gathering Orders", (10, 50, 150), {150: "the Forager"}),
-            ("dungeon", "Dungeon Notices", (5, 25, 75), {75: "the Delver"}),
+            ("dungeon", "Dungeon Notices", (5, 25, 75), {75: "Who Answers Every Notice"}),
             ("timewalk", "Timewalking Notices", (5, 25, 75), {75: "Walker Out of Time"}),
             ("bounty", "Bounties", (5, 25, 75), {75: "the Bounty Hunter"}),
             ("guild", "Guild Notices", (10, 50, 150), {150: "Friend of the Guilds"}),
@@ -386,7 +386,7 @@ def _more(out):
             ("mp5", "Mana a Tick", (5, 15, 30, 50), False, None),
             ("crit_chance_physical", "Physical Crit", (10, 20, 30, 40), True, None),
             ("crit_chance_spell", "Spell Crit", (10, 20, 30, 40), True, None),
-            ("dodge", "Dodge", (10, 25, 40, 55), True, "the Untouchable"),
+            ("dodge", "Dodge", (10, 25, 40, 55), True, "Who Was Never There"),
             ("haste", "Haste", (5, 15, 25, 40), True, None)):
         for i, n in enumerate(steps):
             shown = f"{n}%" if pct else f"{n:,}"

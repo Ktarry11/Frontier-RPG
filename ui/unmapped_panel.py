@@ -1085,3 +1085,116 @@ def _outpost_picture(height):
         except Exception:                   # noqa: BLE001
             _OUTPOST[height] = None
     return _OUTPOST[height]
+
+
+# ====================================================================== the Wall of Runs
+class WallPanel:
+    """The Wall of Runs in town (claude/unmapped_town_design.md 3.7): your deepest runs, your last ten, each settler's
+    deepest run with you, and the strangest things you've beaten down there. Full screen on the gate painting."""
+
+    def __init__(self, renderer, hero=None, party=None):
+        self.renderer, self.hero, self.party = renderer, hero, party
+        self.rects = {}
+
+    def handle_event(self, event):
+        if event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_SPACE):
+            return "close"
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            if self.rects.get("close") and self.rects["close"].collidepoint(event.pos):
+                return "close"
+        return None
+
+    @staticmethod
+    def _run_line(e):
+        track = "level 60" if e.get("track") == "60" else "levelling"
+        end = {"left": "came home", "wiped": "fell", "cleared": "came home"}.get(e.get("why"), "came home")
+        who = e.get("with") or []
+        line = f"Depth {e.get('reached', 0)} ({track}), {end}"
+        if who:
+            line += " with " + (", ".join(who[:-1]) + " and " + who[-1] if len(who) > 1 else who[0])
+        return line + "."
+
+    def render(self, screen):
+        from ui import backdrops as _bd
+        from world.unmapped import run as R
+        _bd.fill(screen, "menu_unmapped", (10, 10, 18))
+        r = self.renderer
+        self.rects = {}
+        W, H = SCREEN_WIDTH, SCREEN_HEIGHT
+        rec = R.records()
+        st = R.stats()
+        r.draw_text(screen, "The Wall of Runs", (40, 24), color=(225, 205, 255), size="large")
+        r.draw_text(screen, f"{rec.get('runs', 0)} runs through the gate. Deepest at level 60: depth "
+                            f"{rec['best'].get('60', 0)}. Deepest while levelling: depth "
+                            f"{rec['best'].get('levelling', 0)}.", (40, 66), color=DIM, size="small")
+        self.rects["close"] = pygame.Rect(W - 140, 24, 100, 34)
+        r.draw_button(screen, self.rects["close"], "Close")
+        colw = (W - 80 - 40) // 3
+        top = 100
+        cards = [pygame.Rect(40 + i * (colw + 20), top, colw, H - top - 24) for i in range(3)]
+        for c in cards:
+            _card(screen, c)
+
+        def head(card, y, text):
+            r.draw_text(screen, text, (card.x + 16, y), color=GOLD)
+            return y + 30
+
+        def lines(card, y, items, limit_y, empty):
+            if not items:
+                for part in _wrap(r.font_small, empty, card.w - 32):
+                    r.draw_text(screen, part, (card.x + 16, y), color=DIM, size="small")
+                    y += 19
+                return y + 8
+            for it in items:
+                parts = _wrap(r.font_small, it, card.w - 32)
+                if y + 19 * len(parts) > limit_y:
+                    break
+                for part in parts:
+                    r.draw_text(screen, part, (card.x + 16, y), color=TEXT, size="small")
+                    y += 19
+                y += 6
+            return y + 6
+
+        # ---- the deepest runs, each track
+        c = cards[0]
+        y = head(c, c.y + 14, "The deepest runs")
+        deep = rec.get("deepest", [])
+        half = c.y + (c.h // 2)
+        r.draw_text(screen, "At level 60", (c.x + 16, y), color=(235, 190, 150), size="small")
+        y = lines(c, y + 22, [self._run_line(e) for e in deep if e.get("track") == "60"], half,
+                  "Nothing carved here yet.")
+        y = max(y, half)
+        r.draw_text(screen, "While levelling", (c.x + 16, y), color=(235, 190, 150), size="small")
+        lines(c, y + 22, [self._run_line(e) for e in deep if e.get("track") != "60"], c.bottom - 12,
+              "Nothing carved here yet.")
+        # ---- the last ten
+        c = cards[1]
+        y = head(c, c.y + 14, "The last ten runs")
+        lines(c, y, [f"Run {e.get('run', '?')}: " + self._run_line(e) for e in reversed(rec.get("recent", []))],
+              c.bottom - 12, "No runs yet. The wall is waiting.")
+        # ---- who's been down with you, and the strangest things beaten
+        c = cards[2]
+        y = head(c, c.y + 14, "Deepest with you")
+        withs = sorted(rec.get("with", {}).values(), key=lambda v: -int(v.get("reached", 0)))
+        shown = withs[:6]
+        items = [f"{v['name']}: depth {v['reached']}" + (" while levelling" if v.get("track") != "60" else "")
+                 for v in shown]
+        if len(withs) > len(shown):
+            items.append(f"{len(withs) - len(shown)} more have been down there with you.")
+        y = lines(c, y, items, c.y + c.h // 2 + 20, "No one has been down there with you yet.")
+        y = max(y, c.y + c.h // 2 + 24)
+        y = head(c, y, "The strangest things")
+        odd = []
+        n_orig = len(st.get("originals", []))
+        if n_orig:
+            from world.unmapped.originals import NAMES
+            odd.append(f"{n_orig} of the Unmapped's {len(NAMES)} originals beaten.")
+        if st.get("warped"):
+            odd.append(f"{st['warped']} warped {'boss' if st['warped'] == 1 else 'bosses'} put down.")
+        if st.get("nemeses"):
+            odd.append(f"{st['nemeses']} {'Nemesis' if st['nemeses'] == 1 else 'Nemeses'} settled.")
+        if st.get("mimics"):
+            odd.append(f"{st['mimics']} {'chest' if st['mimics'] == 1 else 'chests'} that bit back.")
+        if st.get("most_curses"):
+            odd.append(f"{st['most_curses']} curses carried at once.")
+        lines(c, y, odd, c.bottom - 12, "Nothing strange beaten yet.")

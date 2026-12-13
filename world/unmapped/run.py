@@ -762,6 +762,8 @@ class Run:
         if self.depth > r["best"].get(self.track, 0):
             r["best"][self.track] = self.depth
             said.append(f"That's the deepest you've been on this track: depth {self.depth}.")
+            from world.unmapped import voices as _V
+            _V.on_deepest(self.party)
         if self.depth % CHECKPOINT == 0:
             if self.skip_bank:
                 self.skip_bank = False
@@ -892,9 +894,22 @@ class Run:
         r = records(state)
         lost = self.carried_count()
         r["runs"] = int(r.get("runs", 0)) + 1
-        r["recent"] = (list(r.get("recent", [])) + [{"track": self.track, "from": self.start_depth,
-                                                      "reached": self.depth if self.cleared else self.depth - 1,
-                                                      "why": why}])[-10:]
+        reached = self.depth if self.cleared else self.depth - 1
+        who = self._who()
+        entry = {"track": self.track, "from": self.start_depth, "reached": reached, "why": why, "run": r["runs"],
+                 "with": [n for _rid, n in who]}
+        r["recent"] = (list(r.get("recent", [])) + [entry])[-10:]
+        # THE WALL OF RUNS (ui/unmapped_panel.WallPanel): the deepest runs on each track, and each settler's deepest
+        # run with you
+        deep = [e for e in r.setdefault("deepest", []) if e.get("track") != self.track] + \
+            sorted([e for e in r["deepest"] if e.get("track") == self.track] + [entry],
+                   key=lambda e: -int(e.get("reached", 0)))[:5]
+        r["deepest"] = deep
+        best_with = r.setdefault("with", {})
+        for rid, name in who:
+            old = best_with.get(rid) or {}
+            if reached > int(old.get("reached", 0)):
+                best_with[rid] = {"name": name, "reached": reached, "track": self.track}
         if why == "left":
             line = "You step back through the gate into your town."
         else:
@@ -908,6 +923,16 @@ class Run:
         _NOTICES.append(line)
         self._settlers_charm(state)
         _RUN = None
+
+    def _who(self):
+        """[(recruit id, name)] for the recruits on this run."""
+        party = self.party
+        out = []
+        for m in (list(getattr(party, "members", []) or []) if party is not None else []):
+            rid = getattr(m, "recruit_id", None)
+            if rid:
+                out.append((rid, getattr(m, "name", rid)))
+        return out
 
     def _use_seal(self, state=None):
         """THE WAYMAKER'S SEAL (world/unmapped/curios.py): the best piece you were carrying is saved, once."""
@@ -987,6 +1012,8 @@ def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None, l
     if not doors or not run.enter(zm, doors[0], rng):
         _RUN = None
         return None
+    from world.unmapped import voices as _V
+    _V.on_start(party, records(state), rng)
     return run
 
 

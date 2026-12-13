@@ -205,6 +205,7 @@ class GameStateManager:
         party = self.get_party()
         lost = party.wipe_penalty()
         zm = self._live_zone_manager()
+        fell_in = getattr(getattr(zm, "current_zone", None), "name", "") if zm else ""
         where = zm.send_to_respawn() if zm else "safety"
         total = sum(n for _m, n in lost)
         self.last_wipe = {"where": where, "xp_lost": total, "pct": int(party.WIPE_XP_LOSS * 100),
@@ -217,7 +218,10 @@ class GameStateManager:
         from world.bond_manager import get_bond_manager
         from world.zone_classification import is_dungeon
         here = getattr(getattr(zm, "current_zone", None), "name", "") if zm else ""
-        get_bond_manager().on_wipe(party, at_dungeon_door=bool(here and is_dungeon(here)))
+        # THE UNMAPPED: runs are expected to end in death, so a wipe down there never counts toward walking out
+        from world.unmapped.run import UNMAPPED_ZONE
+        get_bond_manager().on_wipe(party, at_dungeon_door=bool(here and is_dungeon(here)),
+                                   unmapped=fell_in == UNMAPPED_ZONE)
         # the combat screen goes to the spirit healer's screen (ui/screens/spirit_rest_screen.py) with these
         # numbers, so there's no overworld toast saying the same thing a second time
         return self.last_wipe["lines"]
