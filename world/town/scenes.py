@@ -61,7 +61,7 @@ def tick(dt, in_town, state=None, rng=None):
     r = rng or random
     # TODAY'S EVENT (world/town/events.py): in the evening, somebody at the gathering says one of its lines, half the
     # time, before anybody gets on with their own conversations
-    said = _event_line(groups, t, r)
+    said = _host_line(groups, t, r) or _event_line(groups, t, r)
     if said:
         return said
     # THE FIVE IN TOWN: with the lock open and all four gathered in one place of an evening, their own story scenes
@@ -99,6 +99,45 @@ def _five_evening(groups, t):
             if gd._the_five(ids, "rest", force=True):
                 _STATE["five_day"] = day
                 return uid
+    return None
+
+
+def _host_line(groups, t, r):
+    """A settler's own party (world/town/hosted.py): once it's started, the host gives their toast, first; after that,
+    half the time, a guest says one of the party's lines about them (never the same one twice). Returns the place uid,
+    or None."""
+    from world.town import festival, hosted
+    from world.town.works import now
+    f = t.festival
+    if not f or not f.get("host") or not festival.on(now(), t):
+        return None
+    host, kind = f["host"], f["kind"]
+    sq = festival.square()
+    from world.town.settlers import place_of
+    from world.banter_manager import get_banter_manager
+    from world.bond_manager import get_bond_manager
+    names = get_bond_manager().name_of
+    for uid, ids in sorted(groups.items()):
+        rec, _why = place_of(ids[0], None, t)
+        if rec is not sq:
+            continue
+        key = (int(f["day"]), host, kind)
+        if _STATE.get("host_party") != key:
+            _STATE["host_party"], _STATE["host_said"] = key, set()
+            get_banter_manager().say(host, names(host), f"\"{hosted.toast(host, kind)}\"")
+            return uid
+        if r.random() >= 0.5:
+            return None
+        first = (names(host) or "").split()[0] or "our host"
+        pool = [ln for ln in hosted.guest_lines(kind) if ln not in _STATE["host_said"]]
+        guests = [i for i in ids if i != host]
+        if not pool or not guests:
+            return None
+        line = r.choice(pool)
+        _STATE["host_said"].add(line)
+        rid = r.choice(sorted(guests))
+        get_banter_manager().say(rid, names(rid), f"\"{line.replace('{host}', first)}\"")
+        return uid
     return None
 
 
