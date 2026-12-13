@@ -293,6 +293,37 @@ def _more(out):
     for n, title in ((25, None), (50, None), (100, None), (250, "the Artisan"), (500, "Master of Every Craft")):
         _a(out, f"recipes_{n}", "Professions", f"{n} Recipes Known", f"Know {n} recipes across your professions.",
            "uncommon" if n < 100 else "rare" if n < 500 else "epic", n, ("recipes",), title)
+    # THE LONG QUEST CHAINS (Kyle: "achievement for long quest chain too...forgot about them"): each of the world chains
+    # that leave their zone, named for its first quest so nothing about the ending is given away, and earned by
+    # finishing its last; then chains by count
+    try:
+        import json as _json
+        doc = _json.loads((ROOT / "data/quests/world_chains.json").read_text(encoding="utf-8"))
+        chains = {}
+        for q in doc.get("quests") or []:
+            chains.setdefault(q.get("world_chain"), []).append(q)
+        ids = {q["quest_id"] for qs in chains.values() for q in qs}
+        for cid, qs in sorted(chains.items()):
+            if not cid:
+                continue
+            pointed = {q.get("next_quest_id") for q in qs}
+            first = next((q for q in qs if q["quest_id"] not in pointed), qs[0])
+            last = next((q for q in qs if not q.get("next_quest_id") or q.get("next_quest_id") not in ids), qs[-1])
+            top = max(int(q.get("level_max") or q.get("level_min") or 1) for q in qs)
+            _a(out, f"chain_{cid}", "Quest Chains", first["title"],
+               f"See the story that starts with {first['title']} through to its end, {len(qs)} quests long.",
+               "epic" if len(qs) >= 6 or top >= 50 else "rare", 1, ("quest_done", last["quest_id"]))
+        n_chains = len([c for c in chains if c])
+        for n, title in ((1, None), (5, "the Long Road Walker"), (10, None), (20, "Who Followed Every Thread"),
+                         (n_chains, "the World's Storyteller")):
+            every = n == n_chains
+            _a(out, f"chains_{'all' if every else n}", "Quest Chains",
+               "Every Long Road" if every else f"{n} {'Long Road' if n == 1 else 'Long Roads'}",
+               ("Finish the long quest chain that crosses the world." if n == 1 else
+                f"Finish {'every one of the' if every else n} long quest chains that cross the world."), "common" if n == 1 else "rare" if n < 10 else "epic" if not every else "legendary", n,
+               ("chains_done",), title)
+    except Exception:          # noqa: BLE001
+        pass
     # THE CALLBOARDS (Kyle: "Callboards, heroic Dungeons, crafting, timewalking .... so many achievements")
     for n, title in ((1, None), (10, None), (50, None), (100, "the Dependable"), (250, None), (500, "Pillar of the Board"),
                      (1000, "Who Read Every Notice")):
@@ -533,6 +564,13 @@ def progress(a, player=None, party=None):
         if k == "stat":
             side = [player] + list(getattr(party, "members", []) or [])
             return int(max(float(getattr(c, m[1], 0) or 0) for c in side if c is not None))
+        if k == "quest_done":
+            from world.quest_manager import get_quest_manager
+            from world.quest import QuestStatus
+            q = get_quest_manager().quests.get(m[1])
+            return 1 if q is not None and q.status == QuestStatus.COMPLETED else 0
+        if k == "chains_done":
+            return sum(1 for x in all_achievements() if x["id"].startswith("chain_") and done(x["id"]))
         if k == "tally":
             from world.atlas import record
             return record().count(m[1])
@@ -661,7 +699,8 @@ ART = {"zone": "ip_map_table", "stories": "ip_book_stall", "level": "ip_armour_d
        "perfect_year": "ip_trophy_cabinet", "visited": "ip_map_table", "secrets": "ip_chest_small",
        "found": "ip_shard_case", "killed": "ip_dragon_skull", "sworn_one": "ip_tea_table", "recipes": "ip_book_stall",
        "gold": "ip_gold_table", "tally": "ip_notice_board", "bosses": "ip_weapon_rack",
-       "stat": "ip_armour_stand"}
+       "stat": "ip_armour_stand",
+       "quest_done": "ip_map_table", "chains_done": "ip_map_table"}
 GAME_ART = {"race": "assets/icons/quest_items/qi_pennant.png", "archery": "assets/icons/coa/archery_master.png",
             "cooking": "assets/icons/consumables/high_table_feast.png", "lanterns": "assets/props/interiors/ip_crystal_lamp.png"}
 PROF_ART = {"alchemy": "ip_alchemy_table", "blacksmithing": "ip_anvil", "enchanting": "ip_enchant_table",
@@ -687,7 +726,7 @@ def art_of(a):
 
 
 # ---------------------------------------------------------------------- for the Collection's tab
-CATS = ["Zones", "Dungeons", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
+CATS = ["Zones", "Quest Chains", "Dungeons", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
         "Mounts", "Collection", "Your Town"]
 
 
