@@ -197,6 +197,11 @@ def items():
                                     "legendary": True, "achievement": p["achievement"]}
         except Exception:          # noqa: BLE001
             pass
+        # FESTIVAL PRIZES AND DECOR (world/town/prizes.py, sheet FP1): earned at the town's festivals, free once earned
+        from world.town import prizes
+        for pid, it in prizes.items().items():
+            if (root / it["sprite"]).exists():
+                out[pid] = it
         _ITEMS = out
     return _ITEMS
 
@@ -207,6 +212,10 @@ def earned(it, state=None):
     if it.get("legendary"):
         from world.achievements import done
         return done(it["achievement"])
+    if it.get("prize"):
+        from world.town import prizes
+        from world.town.state import get_town
+        return prizes.earned(it["id"], state or get_town())
     if not it.get("envoy"):
         return True
     from world.town.state import get_town

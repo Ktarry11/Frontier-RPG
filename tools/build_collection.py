@@ -596,6 +596,40 @@ for cid, name, boss, blurb in DUNGEON_MOUNTS:
         needs_art=True)
     ITEMS[-1].update(found_only=True, source=f"boss:{boss}")
 
+# ---------------------------------------------------------------- achievement mounts (sheets AM1 and AM2, 12 Dec 2026)
+# Kyle: "unique mounts as rewards for the hardest achievements", then "give me art for 1 and 2". Each comes with its
+# achievement (world/achievements.MOUNTS) and nowhere else, so it's FOUND ONLY and never on the auction house.
+ACHIEVEMENT_MOUNTS = (
+    ("frontier_twinskull", "Frontier Twinskull", "found_frontier_10",
+     "A gaunt black warhorse wearing two skulls, one for each place it was never meant to come back from."),
+    ("bone_crowned_nightmare", "Bone-Crowned Nightmare", "found_skull_32",
+     "A ghost-grey steed crowned in bone, trailing cold blue smoke from every hoof."),
+    ("deepdelver_burrower", "Deepdelver Burrower", "found_layer_7",
+     "A mole-beast the size of a kodo, with amber crystals growing out of its stone shell."),
+    ("long_road_elk", "Long Road Elk", "chains_all",
+     "A great travelling elk with lanterns in its antlers and maps stuffed in every saddlebag."),
+    ("concord_warstrider", "Concord Warstrider", "exalted_25",
+     "A tall strider draped in a blanket sewn from every colour of every hall that ever welcomed you."),
+    ("unscarred_warhorse", "Unscarred Warhorse", "flawless_runs_10",
+     "A white warhorse in silver plate without a single dent, which is the whole point."),
+    ("heroic_bonebreaker", "Heroic Bonebreaker", "heroic_bosses_150",
+     "A battle rhino scarred by a hundred and fifty fights, its horn capped in dark iron."),
+    ("lone_wolf_of_the_wastes", "Lone Wolf of the Wastes", "solo_60",
+     "One enormous grey wolf with a torn ear and a single bedroll. It doesn't need a pack."),
+    ("thousand_face_chimera", "Thousand-Face Chimera", "col_form_1000",
+     "A great cat whose coat can't decide what animal it is, and wears all of them."),
+    ("festival_carnival_strider", "Festival Carnival Strider", "perfect_year",
+     "A strider in ribbons, bells and paper flowers, still dressed for the last festival."),
+    ("inkbound_owlbear", "Inkbound Owlbear", "every_tale_50",
+     "A midnight-blue owlbear written all over in silver lines nobody can read, with books strapped to its saddle."),
+    ("menagerie_tortoise", "Menagerie Tortoise", "col_mount_150",
+     "A stately tortoise carrying a little gilded pavilion, its shell inlaid with every animal you've ever ridden."),
+)
+for cid, name, ach, blurb in ACHIEVEMENT_MOUNTS:
+    add(cid, f"Reins of the {name}", "mount", 750, "epic", blurb,
+        {"mount_id": cid, "mount_name": name, "tier": 1, "achievement": ach}, "qi_trophy_cord", needs_art=True)
+    ITEMS[-1].update(found_only=True, source=f"achievement:{ach}")
+
 # ---------------------------------------------------------------- Exalted mounts (sheets H11 to H13, 19 Nov 2026)
 # One per faction, sold by its quartermaster once you're Exalted (world/faction_manager.vendor_unlocks puts it on the
 # shelf; world/rep_items keeps it off the auction house and out of the mail). FOUND ONLY: no trader lists them.
@@ -790,7 +824,15 @@ add("keepsake_unbroken_horn", "The Unbroken Horn", "keepsake", 0, "epic",
 ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake_unbroken_horn")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
-UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
+UNIQUE_REINS = {
+                # the achievement mounts borrow the nearest reins until they have their own (sheets AM1 and AM2)
+                "frontier_twinskull": "gilded_bone_steed", "bone_crowned_nightmare": "nightmare",
+                "deepdelver_burrower": "timbermaw_great_badger", "long_road_elk": "jadehorn_elk",
+                "concord_warstrider": "silkwind_strider", "unscarred_warhorse": "argent_charger",
+                "heroic_bonebreaker": "obsidian_rhino", "lone_wolf_of_the_wastes": "platinum_direwolf",
+                "thousand_face_chimera": "velvet_saber", "festival_carnival_strider": "plainstrider_matriarch",
+                "inkbound_owlbear": "crowned_grizzly", "menagerie_tortoise": "ledger_tortoise",
+                "bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
                 "dread_elk_of_felwood": "elk", "sunreach_hawkstrider": "hawkstrider", "ashen_nightmare": "nightmare",
                 # the fishing mounts' reins, on the harvest finds sheet H1 (docs/archive/harvest_fishing_art_prompts.md)
                 "brine_crab": "brine_crab", "river_otter": "river_otter", "glimmer_frog": "glimmer_frog",

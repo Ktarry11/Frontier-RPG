@@ -383,6 +383,7 @@ def findings():
     bad += _achievements()
     bad += _gem_patterns()
     bad += _hidden_looks()
+    bad += _mounts_and_prizes()
     bad += _staged_below_cap()
     bad += _recipe_routes()
     bad += _content_invariants()
@@ -2551,9 +2552,52 @@ def _settlers():
     return bad
 
 
+
+def _mounts_and_prizes():
+    """Sheets AM1, AM2 and FP1 (claude/achievement_mounts_festival_prizes_prompts.md): twelve achievement mounts, each
+    drawn four ways, given by a real achievement and never sold; and the festival prizes, earned from the town's games
+    and festivals and free under Trophies."""
+    from world import achievements as A, collection as C
+    from world.town import prizes as P, catalog as Cat
+    from world.town.state import TownState
+    bad = []
+    ids = {a["id"] for a in A.all_achievements()}
+    ms = [e for e in C.entries() if e["kind"] == "mount" and (e.get("effect") or {}).get("achievement")]
+    if len(ms) != 12:
+        bad.append(f"{len(ms)} achievement mounts, wanted 12")
+    for e in ms:
+        aid = e["effect"]["achievement"]
+        if aid not in ids:
+            bad.append(f"{e['id']} is given by {aid}, which isn't an achievement")
+        if not C.art_ready(e["id"]):
+            bad.append(f"{e['id']} has no art")
+        if not e.get("found_only"):
+            bad.append(f"{e['id']} could turn up on the auction house")
+        if A.mount_of(aid) is None:
+            bad.append(f"{aid} doesn't give its mount")
+    for pid in P.PRIZES:
+        it = Cat.get(pid)
+        if it is None:
+            bad.append(f"{pid} isn't in the Trophies tab (no art?)")
+    t = TownState()
+    if any(P.earned(pid, t) for pid in P.PRIZES):
+        bad.append("a festival prize is earned by a town that's done nothing")
+    t.games = {"30": {"archery": {"place": 2}}, "390": {"lanterns": {"found": [[0, 0]] * 7}}}
+    t.events_seen = ["carnaval"]
+    want = {"fp_archery_silver", "fp_archery_bronze", "fp_lantern_silver", "fp_lantern_bronze", "fp_mask_stand"}
+    got = {pid for pid in P.PRIZES if P.earned(pid, t)}
+    if got != want:
+        bad.append(f"festival prizes earned wrongly: {sorted(got ^ want)}")
+    t.games.update({str(d): {"race": {"place": 1}} for d in range(1000, 1005)})
+    if not P.earned("fp_footrace_monument", t) or P.earned("fp_champion_statue", t):
+        bad.append("the footrace monument or the champion's pedestal is earned wrongly")
+    return bad
+
+
 if __name__ == "__main__":
     out = findings()
     for line in out:
         print("FAIL", line)
     print("town: OK" if not out else f"town: {len(out)} problem(s)")
     sys.exit(1 if out else 0)
+

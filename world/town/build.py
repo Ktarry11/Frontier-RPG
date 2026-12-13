@@ -127,7 +127,7 @@ class Builder:
         it = item(item_id)
         if not it or E.is_building(item_id) or item_id in self.state.unlocked or self.wallet is None:
             return 0
-        if it.get("envoy") or it.get("legendary"):
+        if it.get("envoy") or it.get("legendary") or it.get("prize"):
             return 0                # a faction's banner is the envoy's gift, a set piece the achievement's
         return E.prop_fragments(it)
 

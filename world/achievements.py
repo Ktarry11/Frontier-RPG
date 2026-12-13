@@ -657,6 +657,16 @@ def _bonds(bm):
     return []
 
 
+def mount_of(aid):
+    """The Collection mount an achievement gives (tools/build_collection.ACHIEVEMENT_MOUNTS, sheets AM1 and AM2), or
+    None. Kyle, 12 Dec 2026: unique mounts as rewards for the hardest achievements."""
+    from world import collection as C
+    for e in C.entries():
+        if e["kind"] == "mount" and (e.get("effect") or {}).get("achievement") == aid:
+            return e
+    return None
+
+
 def check(player=None, party=None):
     """Earn every achievement that's now complete. Returns [achievement] newly earned (with its rewards given)."""
     new = []
@@ -669,6 +679,9 @@ def check(player=None, party=None):
             col.learned[PREFIX + a["id"]] = int(time.time())
             if a["title"]:
                 col.learned[title_id(a["id"])] = int(time.time())
+            m = mount_of(a["id"])
+            if m is not None:
+                col.learned[m["id"]] = int(time.time())
             new.append(a)
             changed = True
     if changed:
@@ -683,6 +696,9 @@ def earned_line(a):
         bits.append(f"{a['piece']['name']} can stand in your town now.")
     if a.get("title"):
         bits.append(f"You've earned a title: {a['title']}.")
+    m = mount_of(a["id"])
+    if m is not None:
+        bits.append(f"A new mount is yours: the {m['effect']['mount_name']}.")
     return " ".join(bits)
 
 
