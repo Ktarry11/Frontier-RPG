@@ -39,6 +39,7 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 SHEETS = {
     # ---- the town's raid leaders (claude/town_raid_leaders_rl1_prompt.md, RL1, Kyle's art 12 Dec 2026)
     'town_rl1': ['rl_mara_coldhand', 'rl_old_dace_fennick', 'rl_tuskmother_grukka', 'rl_bristlechief_oggar', 'rl_old_greyjaw', 'rl_hollowmother', 'rl_skraeva_stormshriek', 'rl_widow_kessra', 'rl_gorvul', 'rl_mother_mogga', 'rl_glurrga', 'rl_tide_mother_sshalva', 'rl_ssarvok_riptide', 'rl_kolrah_sunscorch', 'rl_hagga_dustmane', 'rl_old_hoarmaw', 'rl_rime_king', 'rl_horned_vessir', 'rl_lady_of_thorns', 'rl_grubnash', 'rl_maw_of_stone', 'rl_raggah_one_ear', 'rl_packmaster', 'rl_stitched_captain'],
+    'raid_gz1': ['gz_sannoreth', 'gz_counterpart', 'gz_hinge', 'gz_doorwatch_colossus', 'gz_hollowed_digger', 'gz_survey_golem', 'gz_shaft_crawler', 'gz_foreman_remnant', 'gz_lattice_warden', 'gz_echo_shard', 'gz_mosaic_sentinel', 'gz_glass_flutter', 'gz_antechamber_keeper', 'gz_door_kept', 'gz_unfinished_thing', 'gz_breach_hound'],
     'town_rl2': ['rl_gatekeeper_of_nowhere', 'rl_mirelle_two_tides', 'rl_compass_eater', 'rl_old_stitchwife', 'rl_borrowed_bear', 'rl_empty_helm', 'rl_lamplighter', 'rl_wandering_isle', 'rl_seam_hound', 'rl_tollkeeper', 'rl_bramble_and_bone', 'rl_hourglass_warden', 'rl_king_of_no_kingdom', 'rl_gilded_golem', 'rl_weathervane', 'rl_first_who_followed'],
     # ---- the Searing Gorge's cave bosses and the slag crawler (claude/ek_zones_art_prompts.md, SG1, 8 Dec 2026)
     'gorge_sg1': ['sg_chainmistress', 'sg_overseer_maltorius', 'sg_lathoric', 'sg_emberwyrm', 'sg_obsidion',
@@ -2914,9 +2915,32 @@ except Exception:                                  # noqa: BLE001
     pass
 
 
+_RAID_SPRITES = None
+
+
+def _raid_sprites():
+    """The raids' creatures (data/raids/raid_sprites.json, written by each raid's builder)."""
+    global _RAID_SPRITES
+    if _RAID_SPRITES is None:
+        import json
+        try:
+            _RAID_SPRITES = json.loads((Path(__file__).resolve().parent / "data/raids/raid_sprites.json")
+                                       .read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _RAID_SPRITES = {}
+    return _RAID_SPRITES
+
+
 def _sprite_for(name, template=None):
     if name in _UNMAPPED_SPRITES:
         return _UNMAPPED_SPRITES[name]
+    if name in _raid_sprites():
+        return _raid_sprites()[name]
+    # Gallery Zero's grown copies and crystal seals are named for the one they copy or hold
+    if (name or "").startswith("Copy of "):
+        return "gz_counterpart"
+    if (name or "").startswith("Crystal round "):
+        return "gz_echo_shard"
     if name in _hidden_sprites():
         return _hidden_sprites()[name]
     if name in _sea_dungeon_sprites():

@@ -1,4 +1,24 @@
 {
   "_notes": "Raids (world/raid.py, claude/raid_tier1_design.md). Each raid: name, maps, bosses in order (the last is the final boss), unlock_quest, sealed, key_name, key_text, key_icon, loot, trash_epic_chance, material_chance.",
-  "raids": {}
+  "raids": {
+    "gallery_zero": {
+      "name": "Gallery Zero",
+      "maps": [
+        "Gallery Zero"
+      ],
+      "bosses": [
+        "Overseer Sannoreth",
+        "The Counterpart",
+        "The Hinge"
+      ],
+      "unlock_quest": "gz_the_breach_seal",
+      "sealed": "The Breach Seal holds the shaft shut. The Codex won't lift it for anyone they haven't sent down themselves.",
+      "key_name": "Breach Seal Sigil",
+      "key_text": "A sigil of the Breach Seal, found in the Hinge's hand when it fell. Use it and the seal will let you down the shaft, whoever you are.",
+      "key_icon": "qi_key_brass",
+      "loot": "data/loot/raid_gallery_zero_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15
+    }
+  }
 }

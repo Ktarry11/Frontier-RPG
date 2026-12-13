@@ -1,0 +1,945 @@
+{
+  "_notes": "Gallery Zero, the Underdark raid (tools/build_gallery_zero_loot.py). Each boss drops two of its twelve and a guaranteed T1 token a kill; the trash has its own three epics and Zero-Glass.",
+  "Overseer Sannoreth": [
+    {
+      "name": "Overseer's Surveying Sash",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 49,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "spell_power": 49,
+        "hit_rating": 16
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every tool loop is still full. She never put anything back where it didn't belong.",
+      "identity": "caster_hit"
+    },
+    {
+      "name": "First-Down Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 37,
+        "intellect": 37,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Crusted at the cuffs with the crystal that took her. It's warm, and it shouldn't be.",
+      "identity": "paladin_dps"
+    },
+    {
+      "name": "Shaftrunner's Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "haste": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn by the runners who carried word up the shaft. The last one never made it to the top.",
+      "identity": "agility_haste"
+    },
+    {
+      "name": "Codex Excavator's Cord",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Red cord, gold thread, and a little brass tag with a number where a name should be.",
+      "identity": "mail_caster"
+    },
+    {
+      "name": "Foreman's Grip-Wraps",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 52,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 17
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Wrapped so tight the knuckles never split. The foreman swung a sledge for nine hours a shift in these.",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Cloak of the Lost Shift",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "hit_rating": 16
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every digger's name is stitched inside the hem. Somebody went back and stitched a cross beside each one.",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Dig-Lamp Pendant",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A little brass dig lamp on a chain. It lights itself when somebody near it is hurt.",
+      "identity": "healer"
+    },
+    {
+      "name": "Sannoreth's Pick",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 134,
+        "stamina": 67
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 67,
+        "attack_power": 33
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Sold to the Codex as a surveyor's pick. It's been used for something else since.",
+      "identity": "strength_crit",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.5
+    },
+    {
+      "name": "Rubble-Cutter",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 70
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "hit_rating": 23
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A chisel ground down to an edge. The crew carried them to cut each other free of the crystal.",
+      "identity": "agility_hit",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Codex Survey Rod",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 43
+      },
+      "secondary_stats": {
+        "spell_power": 65,
+        "spell_penetration": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Graduated in Codex units nobody outside the Bastion uses. It still measures true.",
+      "identity": "caster",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.1
+    },
+    {
+      "name": "The Tally of the Missing",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 74,
+        "hit_rating": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A string of brass dig tags, one for every digger who went down. Rubbing them is a habit you won't remember starting.",
+      "identity": "physical",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "gz_tally",
+          "name": "Count Them Off",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 120
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to make you Count Them Off: 120 Attack Power for 3 turns."
+      }
+    },
+    {
+      "name": "Seam-Bitten Signet",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 32,
+        "block_value": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A Codex officer's seal ring with a seam of violet running through the stone. The seal no longer prints.",
+      "identity": "tank"
+    }
+  ],
+  "The Counterpart": [
+    {
+      "name": "Mirrorface Bindings",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 57
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You can see your own wrists in them, a moment late.",
+      "identity": "healer"
+    },
+    {
+      "name": "Facet-Cut Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every plate is cut like a gemstone. It throws light onto whoever the wearer is healing.",
+      "identity": "plate_healer"
+    },
+    {
+      "name": "Bracers of the Second Self",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 52,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They don't match, and they're not meant to. Each is the other's copy, almost.",
+      "identity": "agility_crit"
+    },
+    {
+      "name": "Symmetry Cord",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 41,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "spell_power": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two halves that meet exactly in the middle. Nobody ever finds the seam.",
+      "identity": "hybrid"
+    },
+    {
+      "name": "Lattice-Grown Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 60,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "haste": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Lattice crystal grown along tanned leather like frost on a window.",
+      "identity": "druid_caster"
+    },
+    {
+      "name": "Shawl of Reflections",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 52
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It reflects whatever's in front of it, so its owner always looks a little like their enemy.",
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Choker of the Copy",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 58
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "haste": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A clear crystal on a black cord. Look into it and somebody very like you looks back.",
+      "identity": "agility_haste"
+    },
+    {
+      "name": "Blank-Faced Band",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 58
+      },
+      "secondary_stats": {
+        "spell_power": 39,
+        "haste": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Polished so smooth it has no reflection at all. Spells leave it faster.",
+      "identity": "haste_caster"
+    },
+    {
+      "name": "Splitting Staff",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 154,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "spell_power": 115,
+        "crit_chance_spell": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It forks at the head into two crystals that are slowly growing apart.",
+      "identity": "caster_crit",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "The Second Edge",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 162,
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A glaive with two blades, each a perfect copy of the other. Neither is the first.",
+      "identity": "agility_crit",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "Mirror-Ward",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "block_value": 31,
+        "defense_rating": 16
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A shield of polished lattice. Whoever strikes it sees themselves strike back.",
+      "identity": "shield_tank",
+      "block_value": 221
+    },
+    {
+      "name": "Shard of the Self",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 100,
+        "spell_penetration": 33
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A splinter of the Counterpart that never stopped copying. It copies you now.",
+      "identity": "caster",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "gz_self_shard",
+          "name": "Twice Over",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 110
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to make you cast Twice Over: 110 Spell Power for 3 turns."
+      }
+    }
+  ],
+  "The Hinge": [
+    {
+      "name": "Hingepin Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 58,
+        "strength": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 39,
+        "parry_rating": 19
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Forged around a length of the Hinge's own bronze pin. It never quite stops turning.",
+      "identity": "tank"
+    },
+    {
+      "name": "Doorwarden's Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "hit_rating": 18,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Bronze guards from the antechamber's old wardens. The tiles on them are a pattern nobody's finished reading.",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Mosaic-Tiled Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 36,
+        "hit_rating": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Small tiles of teal and ochre on mail links. Two are missing, and they were missing when you found it.",
+      "identity": "agility_hit"
+    },
+    {
+      "name": "Threshold Cuffs",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 24,
+        "intellect": 24,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "mp5": 12
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn by whoever stood at the inner door before the door started keeping people.",
+      "identity": "hunter"
+    },
+    {
+      "name": "Wraps of the Door-Kept",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 66
+      },
+      "secondary_stats": {
+        "spell_power": 44,
+        "haste": 22
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Grey wrappings that came off one of the kept when it pulled free. They're cold, whatever you do.",
+      "identity": "haste_caster"
+    },
+    {
+      "name": "Mantle-Weight Cloak",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "dodge_rating": 18,
+        "attack_power": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Heavy as a door curtain and almost as old. Blows sink into it and stay there.",
+      "identity": "bear"
+    },
+    {
+      "name": "Bronze Knuckle-Ring",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 42,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A knuckle-plate off the Hinge's own fist, cut down small enough to wear.",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Band of the Last Breath",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You'll swear it breathes when it's quiet. It's quietest when someone near you is dying.",
+      "identity": "healer"
+    },
+    {
+      "name": "The Hinge's Ruling",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 129,
+        "intellect": 86,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "spell_power": 43,
+        "crit_chance_physical": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A bronze greatsword pulled from the doorframe it was set into. The frame didn't close after.",
+      "identity": "paladin_dps",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.4
+    },
+    {
+      "name": "Keeper's Lantern Mace",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 60,
+        "spirit": 40
+      },
+      "secondary_stats": {
+        "healing_power": 60
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A caged violet lantern on a bronze haft. It lights the way back out, which is more than the Keeper did.",
+      "identity": "healer",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "Tome of the Unread Mosaic",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 60,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "crit_chance_spell": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Tiles pried off the antechamber wall and bound between bronze boards. Every caster reads them differently.",
+      "identity": "caster_crit"
+    },
+    {
+      "name": "The Door's Patience",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A shard of the inner door. It's waited a very long time, and it teaches you how.",
+      "identity": "tank",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "gz_door_patience",
+          "name": "Hold the Door",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 900
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to Hold the Door: 900 Armor for 3 turns."
+      }
+    }
+  ],
+  "_trash_epics": [
+    {
+      "name": "Crawler-Tooth Glaive",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "thrown",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 50
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Shaft Crawler teeth set in a throwing haft. They come back to the hand that threw them, mostly.",
+      "identity": "thrower",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 1.9
+    },
+    {
+      "name": "Echoing Locket",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 36,
+        "intellect": 36,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "attack_power": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A sliver of Echo Shard in a bronze locket. It repeats the last thing you said, a heartbeat late.",
+      "identity": "paladin_dps"
+    },
+    {
+      "name": "Rag of the Hollowed Crew",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 42,
+        "mp5": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A crimson work rag, stiff with crystal dust. The crew tied them on each other's wounds.",
+      "identity": "healer",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "gz_crew_rag",
+          "name": "Patched Up",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 110
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to leave you Patched Up: 110 Healing Power for 3 turns."
+      }
+    }
+  ],
+  "_material": {
+    "item_id": "zero_glass",
+    "name": "Zero-Glass",
+    "rarity": "rare",
+    "sell_price": 1200,
+    "icon_id": "inv_enchant_shardnexuslarge",
+    "description": "Violet glass prised from the antechamber's walls. It's older than the Underdark around it, and it's still warm."
+  }
+}

@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1174,6 +1174,14 @@ _set("um_seams", 3, 2, "assets/effects/ground", """
     um_seam_1 um_seam_2 um_seam_3
     um_seam_4 um_seam_5 um_seam_6""")
 
+#: GALLERY ZERO, the Underdark raid (claude/raid_gallery_zero_creatures_prompt.md; Kyle's sheet GZ1, 13 Dec 2026):
+#: its three bosses, the Doorwatch Colossus and twelve kinds of trash. Violet on magenta, so the tight key.
+_set("raid_gz1", 4, 4, "assets/creatures", """
+    gz_sannoreth gz_counterpart gz_hinge gz_doorwatch_colossus
+    gz_hollowed_digger gz_survey_golem gz_shaft_crawler gz_foreman_remnant
+    gz_lattice_warden gz_echo_shard gz_mosaic_sentinel gz_glass_flutter
+    gz_antechamber_keeper gz_door_kept gz_unfinished_thing gz_breach_hound""")
+
 #: the town's style-variant buildings lit for night (claude/town_variant_night_vn1_prompt.md): they reuse zone art, so
 #: their night art is a relit copy of a reference sheet laid out from the day pictures, in this order
 VN1_DAY = ["ek_village_inn", "forsaken_inn", "orc_inn", "mg_elf_inn", "gob_inn", "dw_inn", "gs_inn",
@@ -1193,6 +1201,44 @@ def fit_night_to_day(names, out_dir="assets/buildings"):
             d = Image.open(day)
             Image.open(night).convert("RGBA").resize(d.size, Image.LANCZOS).save(night)
 
+def echo_ghost(sheet, out_path="assets/creatures/gz_echo_shard.png", cell=(1, 2), cols=4, rows=4):
+    """GALLERY ZERO's Echo Shard trails see-through copies of itself, violet over magenta, so the key throws them
+    away with the background. Rebuild them as their own pale lilac layer, the transparency read from how far each
+    pixel sits from pure magenta, strip the stray violet splinters the key left on them, and lay the clean shard
+    back on top."""
+    import numpy as np
+    from scipy import ndimage
+    shard = Image.open(ROOT / out_path).convert("RGBA")
+    sl = np.asarray(shard).copy()
+    r, g, b, al = [sl[..., i].astype(int) for i in range(4)]
+    solid = al > 200
+    lab, n = ndimage.label(solid)
+    if n:
+        sizes = ndimage.sum(solid, lab, range(1, n + 1))
+        main = lab == (1 + int(np.argmax(sizes)))
+        main = ndimage.binary_dilation(ndimage.binary_fill_holes(ndimage.binary_closing(main, iterations=4)),
+                                       iterations=2)
+        sl[(r > 120) & (b > 180) & (g < 70) & (r > b * 0.55) & ~main, 3] = 0
+    src = Image.open(sheet).convert("RGB")
+    w, h = src.size
+    cx, cy = cell
+    box = (cx * w // cols, cy * h // rows, (cx + 1) * w // cols, (cy + 1) * h // rows)
+    c = np.asarray(src.crop(box)).astype(float)
+    mag, lilac = np.array([255, 0, 255.]), np.array([205, 185, 245.])
+    v = lilac - mag
+    a = np.clip(((c - mag) @ v) / (v @ v), 0, 1)
+    a[a < 0.08] = 0
+    col = np.clip(lilac[None, None, :] * (0.75 + 0.35 * (c.mean(-1) / 255.0)[..., None]), 0, 255)
+    ghost = Image.fromarray(np.dstack([col.astype(np.uint8), (a * 200).astype(np.uint8)]), "RGBA")
+    # where the clean shard sits in the cell: line up the centres of the solid part and the non-magenta part
+    ys, xs = np.nonzero(solid)
+    nm = ~((c[..., 0] > 200) & (c[..., 2] > 200) & (c[..., 1] < 120))
+    ys2, xs2 = np.nonzero(nm)
+    off = (int(round(xs2.mean() - xs.mean())), int(round(ys2.mean() - ys.mean())))
+    ghost.alpha_composite(Image.fromarray(sl, "RGBA"), off)
+    ghost.crop(ghost.getbbox()).save(ROOT / out_path)
+
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
@@ -1203,3 +1249,5 @@ if __name__ == "__main__":
         fit_night_to_day(VN1_DAY)
     if args[0] == "caelora_lk1":
         mirror_link_ribbons(args[1])
+    if args[0] == "raid_gz1":
+        echo_ghost(args[1])

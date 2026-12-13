@@ -6496,6 +6496,8 @@ def _build_all_zones():
     from tools import handbuilt_drowned_palace as dpal         # Azshara's last dungeon, 59-60, two floors
     for _floor in dpal.FLOORS:
         zones[_floor] = dpal.generate_floor(_floor)
+    from tools import handbuilt_gallery_zero as dgz          # the Underdark raid under Kael's Bastion (world/raid.py)
+    zones[dgz.NAME] = dgz.generate_floor()
     from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
     for _floor in dwsd.FLOORS:
         zones[_floor] = dwsd.generate_floor(_floor)

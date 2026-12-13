@@ -405,7 +405,7 @@ CAVES = [
     (HIVE, ("The Royal Hive", "The Undercrust", "The Dry Deep")),
     (ICE, ("The Frostward Descent", "The Weeping Ice", "Howling Barrows", "The Ice Thistle Caves",
            "The Winterfall Deeps", "Mazthoril", "Mazthoril: The Deep Lair")),
-    (CRYSTAL, ("The Mother Vein", "The Cistern", "The Severed Vein")),
+    (CRYSTAL, ("The Mother Vein", "The Cistern", "The Severed Vein", "Gallery Zero")),
     (GREEN, ("Wailing Caverns", "Rotvine Hollow", "Veilfall Cave", "The Knothollow", "The World-Root Hollow")),
     (MOONWELL, ("Moonwell Hollow",)),
     (SHIP, ("The Bloodsail Raider", "The Raider's Hold", "The Galleon's Hold", "The Captain's Cabin")),

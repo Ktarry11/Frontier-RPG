@@ -1548,12 +1548,12 @@ class TilemapRenderer:
                 # before its art is a portrait or a red box rather than nothing at all.
                 creature_art = None
                 if creature_name:
-                    template = None
+                    template, elite = None, False
                     if creature_manager is not None:
-                        template = (creature_manager.creatures.get(creature_name, {})
-                                    or {}).get("template")
+                        cdef = creature_manager.creatures.get(creature_name, {}) or {}
+                        template, elite = cdef.get("template"), bool(cdef.get("raid_elite"))
                     creature_art = get_creature_sprite(creature_name, template,
-                                                       self.tile_size, bool(is_boss))
+                                                       self.tile_size, bool(is_boss), elite=elite)
                 if creature_art is not None:
                     # Standing ON the spawn tile: feet at its bottom edge, centred across it.
                     art_rect = creature_art.get_rect(midbottom=(

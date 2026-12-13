@@ -187,6 +187,9 @@ def main():
     # Threat as a percentage, WoW's way (Kyle, 13 Dec 2026; tools/qa_threat_pct.py)
     from qa_threat_pct import findings as threat_findings
     bad += [f"threat: {x}" for x in threat_findings()]
+    # Raid loot: about twelve a boss, every niche, on the curve, T1 tokens (Kyle, 13 Dec 2026; tools/qa_raid_loot.py)
+    from qa_raid_loot import findings as raid_loot_findings
+    bad += [f"raid loot: {x}" for x in raid_loot_findings()]
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
