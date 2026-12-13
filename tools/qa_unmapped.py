@@ -570,6 +570,21 @@ def _run():
         traceback.print_exc()
         check(False, f"the originals' fights crashed: {e}")
 
+    # ---- stranger enemies deeper down: deep pulls carry creatures from other places
+    keep_best = dict(R.records()["best"])
+    R.records()["best"]["60"] = max(keep_best.get("60", 0), 120)
+    mixed = total = 0
+    for seed in range(4):
+        run = R.start(zm, hero, 120, rng=random.Random(seed))
+        tm_ = zm.zones[R.UNMAPPED_ZONE]["tilemap"]
+        trash = set(run.clip["trash"])
+        for sp in tm_.unmapped_spawns[:-1]:
+            total += 1
+            mixed += any(m[2] not in trash for m in sp.members)
+        R.leave(zm)
+    R.records()["best"] = keep_best
+    check(R.strange_chance(10) == 0 and 0 < mixed < total, f"{mixed} of {total} deep pulls carry a stranger")
+
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
 

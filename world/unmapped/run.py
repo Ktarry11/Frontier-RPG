@@ -93,13 +93,70 @@ def records(state=None):
     return r
 
 
+# WARPED BOSSES (the design's "echoes of world bosses, warped versions with a twist"; called Warped because the Curse
+# of Echoes already has the name). From depth WARP_FROM a world boss behind a door can come warped: one twist, said
+# plainly on the door and when the fight starts. The Unmapped's own originals are never warped.
+WARP_FROM = 10
+WARP_BASE, WARP_STEP, WARP_CAP = 0.15, 0.01, 0.45
+WARP_FRAGMENTS = 1.5            # a warped boss's Fragments
+WARP_GEAR = 0.05                # and a little more gear chance
+#: id -> (name, plain text)
+WARPS = {
+    "doubled": ("Doubled", "A second one stands beside it at half health."),
+    "hollowed": ("Hollowed", "It has half its health and deals 50% more damage."),
+    "swollen": ("Swollen", "It has 50% more health and deals 10% less damage."),
+    "mirrored": ("Mirrored", "Spells that hit it hurt the caster too."),
+    "restless": ("Restless", "It heals 3% of its health at the end of each of its turns."),
+    "quickened": ("Quickened", "It takes its turns faster."),
+}
+WARP_HEALTH = {"hollowed": 0.5, "swollen": 1.5}
+WARP_DAMAGE = {"hollowed": 1.5, "swollen": 0.9}
+# THE NEMESIS (design D): at each checkpoint depth, one of the doors leads to a boss you've already beaten on this run,
+# back for more. It's tougher, carries a grudge (combat/encounters/unmapped.py) and pays double.
+NEMESIS_HEALTH = 1.25
+NEMESIS_DAMAGE = 1.15
+
+
+CONVERGE_EVERY = 50
+#: affixes that can converge: the ones the fight rule scales (combat/encounters/unmapped.py k()), and the two made at
+#: the depth
+CONVERGEABLE = {"blood_price", "bursting", "collector", "desperate_measures", "dread", "gravebound", "last_laugh",
+                "mimicry", "overgrowth", "parasites", "predators_instinct", "reprisal", "sanguine_rot", "sea_pressure",
+                "soulbound", "unending", "witness", "fortified", "tyrannical"}
+
+
+def converge_pair(affixes, depth, rng=random):
+    """The two affixes that converge at this depth, or [] (not a Convergence depth, or fewer than two can)."""
+    if depth <= 0 or depth % CONVERGE_EVERY:
+        return []
+    pool = sorted(a for a in affixes if a in CONVERGEABLE)
+    return rng.sample(pool, 2) if len(pool) >= 2 else []
+
+
+# STRANGER ENEMIES DEEPER DOWN (the design: "corrupted, mixed-up mobs from other zones"): from STRANGE_FROM a pull
+# can carry one creature from another place, more often the deeper you go
+STRANGE_FROM, STRANGE_STEP, STRANGE_CAP = 25, 0.005, 0.5
+
+
+def strange_chance(depth):
+    if depth < STRANGE_FROM:
+        return 0.0
+    return min(STRANGE_CAP, 0.1 + STRANGE_STEP * (depth - STRANGE_FROM))
+
+
+def warp_chance(depth):
+    if depth < WARP_FROM:
+        return 0.0
+    return min(WARP_CAP, WARP_BASE + WARP_STEP * (depth - WARP_FROM))
+
+
 def stats(state=None):
     """Lifetime counts for the Unmapped's achievements (world/achievements.py, "The Unmapped"). Sets are kept as
     sorted lists so they save as plain JSON."""
     r = records(state)
     st = r.setdefault("stats", {})
     for k in ("depths", "checkpoints", "chests", "mimics", "gilded", "fragments", "most_affixes", "most_curses",
-              "merchants", "events"):
+              "merchants", "events", "warped", "nemeses"):
         st.setdefault(k, 0)
     for k in ("affixes", "curses", "event_kinds", "originals"):
         st.setdefault(k, [])
@@ -167,6 +224,10 @@ class Run:
         self.owed_gear = False          # the Curse of Inheritance: a guaranteed piece at the next checkpoint
         self.prev_boss_kit = None       # an ability the last boss had (Inheritance), and the last boss (Echoes)
         self.prev_boss = None
+        self.beaten = []                # bosses beaten on this run, for the Nemesis
+        self.converged = []             # this depth's Convergence pair, if it's a Convergence depth
+        self.warp = None                # this depth's boss twist (WARPS), if any
+        self.nemesis = False            # this depth's boss is a Nemesis
         self.party = None
         self.loadout = {}               # world/unmapped/loadout.py: {id: rank}, frozen when the run starts
         self.gilded = False             # this depth is behind a gilded door (Hidden Passage)
@@ -184,6 +245,16 @@ class Run:
             boss = B.pick(rng, avoid=[d["boss"] for d in out] + ([self.boss] if self.boss else []))
             if boss:
                 out.append({"clip": clip, "boss": boss})
+        # THE NEMESIS: at a checkpoint depth, one door leads back to a boss already beaten on this run
+        beaten = [b for b in dict.fromkeys(getattr(self, "beaten", [])) if b != self.boss]
+        if (self.depth + 1) % CHECKPOINT == 0 and beaten and out:
+            out[rng.randrange(len(out))].update(boss=rng.choice(beaten), nemesis=True)
+        # WARPED: a world boss behind a door can come with a twist
+        from world.unmapped.bosses import candidates as _cands
+        originals = {n for n, _h, o in _cands() if o}
+        for d in out:
+            if d["boss"] not in originals and rng.random() < warp_chance(self.depth + 1):
+                d["warp"] = rng.choice(sorted(WARPS))
         # HIDDEN PASSAGE: now and then, one more door, gilded
         if self.lval("hidden_passage") and rng.random() < self.lval("hidden_passage") / 100:
             extra = C.pick(1, rng, avoid=here + [d["clip"]["zone"] for d in out])
@@ -251,6 +322,13 @@ class Run:
             members = []
             for i, (mx, my) in enumerate(spots[:size]):
                 members.append((mx, my, rng.choices(names, weights=weights, k=1)[0], level))
+            # STRANGER DEEPER DOWN: a pull can carry a creature torn loose from somewhere else entirely
+            if len(members) > 1 and rng.random() < strange_chance(self.depth):
+                far = C.pick(1, rng, avoid=[clip["zone"]])
+                if far and far[0].get("trash"):
+                    fn, fw = zip(*far[0]["trash"].items())
+                    mx_, my_, _n, lv = members[-1]
+                    members[-1] = (mx_, my_, rng.choices(fn, weights=fw, k=1)[0], lv)
             sp = SpawnPoint(px, py, members[0][2], False, level, members)
             sp.unmapped = {"power": power, "elite": 0 if not elite else 1}
             spawns.append(sp)
@@ -262,8 +340,10 @@ class Run:
         if "unwelcome_guest" in self.curses and tm.is_walkable(ax + 1, ay):
             members.append((ax + 1, ay, rng.choices(names, weights=weights, k=1)[0], level))
         bp = SpawnPoint(ax, ay, boss, True, level, members)
+        self.warp, self.nemesis = door.get("warp"), bool(door.get("nemesis"))
         bp.unmapped = {"power": power, "elite": 0, "echo": self.prev_boss if "echoes" in self.curses else None,
-                       "guest": "unwelcome_guest" in self.curses}
+                       "guest": "unwelcome_guest" in self.curses, "boss": boss, "warp": self.warp,
+                       "nemesis": self.nemesis}
         spawns.append(bp)
         tm.unmapped_spawns = spawns
         self.chest = self._place_chest(tm, ax, ay, rng)
@@ -278,6 +358,12 @@ class Run:
             from world.unmapped import blessings as _B
             _NOTICES.append(f"Curse of Fraying: {_B.name(self.frayed)} is switched off for this depth.")
         self._reset_cooldowns()
+        # CONVERGENCE at depths 50, 100, 150 and on
+        self.converged = converge_pair(self.affixes, self.depth, rng)
+        if self.converged:
+            from world.unmapped import affixes as _A
+            a, b = (_A.name(x) for x in self.converged)
+            _NOTICES.append(f"Convergence. On this depth {a} and {b} run together, and both hit 75% harder.")
         self.clip, self.boss, self.cleared, self.doors = clip, boss, False, []
         zm.zones[UNMAPPED_ZONE] = {"tilemap": tm}
         zm.cave_names.add(UNMAPPED_ZONE)
@@ -747,7 +833,8 @@ class Run:
     def gear_bonus(self):
         from world.unmapped import blessings as B, curses as K
         return (K.gear_bonus(self.curses) * (1 + self.lval("curse_eater") / 100)
-                + (B.KEEN_EYE if self.blessing_on("keen_eye") else 0.0) + self.lval("lucky_pin") / 100)
+                + (B.KEEN_EYE if self.blessing_on("keen_eye") else 0.0) + self.lval("lucky_pin") / 100
+                + (WARP_GEAR if getattr(self, "warp", None) else 0.0))
 
     def add_goods(self, good, n):
         n = int(round(int(n) * (1 + self.lval("scavengers_eye") / 100)))
@@ -996,8 +1083,24 @@ def dress(monster, info):
     hp, dmg = 1.0, 1.0
     if ("tyrannical" in on and big) or ("fortified" in on and not big):
         hp, dmg = HARDER_HEALTH, HARDER_DAMAGE
+        conv = set(getattr(_RUN, "converged", None) or []) if _RUN is not None else set()
+        if ("tyrannical" in conv and big) or ("fortified" in conv and not big):
+            from combat.encounters.unmapped import CONVERGE
+            hp, dmg = 1 + (hp - 1) * CONVERGE, 1 + (dmg - 1) * CONVERGE
     if getattr(monster, "_unmapped_echo", False):
         hp *= ECHO_HEALTH
+    # WARPED and the NEMESIS ride on the depth's own boss (a Doubled boss's second self comes at half health)
+    if getattr(monster, "is_boss", False) and info.get("boss") == monster.name \
+            and not getattr(monster, "_unmapped_echo", False):
+        w = info.get("warp")
+        if w:
+            monster._warp = w
+        hp *= WARP_HEALTH.get(w, 1.0)
+        dmg *= WARP_DAMAGE.get(w, 1.0)
+        if info.get("nemesis") and not getattr(monster, "_warp_copy", False):
+            monster._nemesis = True
+            hp *= NEMESIS_HEALTH
+            dmg *= NEMESIS_DAMAGE
     if hp != 1.0 or dmg != 1.0:
         monster._unmapped_health = hp
         monster._unmapped_damage = dmg
@@ -1032,6 +1135,19 @@ def loot(enemy, engine, rng=random):
         lines += _kill_loot(enemy, engine, run, kind, rng)          # the Skull Totem's keepers pay double
     if kind == "boss" and getattr(enemy, "name", None) in ORIGINALS():
         _note("originals", enemy.name)
+    if kind == "boss" and getattr(enemy, "name", None) == run.boss and not getattr(enemy, "_warp_copy", False):
+        if enemy.name not in run.beaten:
+            run.beaten.append(enemy.name)
+        st = stats()
+        if getattr(enemy, "_warp", None):
+            st["warped"] = st.get("warped", 0) + 1
+            run.add_fragments(int(FRAGMENTS["boss"] * (WARP_FRAGMENTS - 1)) + 1)
+        if getattr(enemy, "_nemesis", False):
+            st["nemeses"] = st.get("nemeses", 0) + 1
+            lines += _kill_loot(enemy, engine, run, "boss", rng)       # a Nemesis pays double
+            lines.append(f"The Nemesis falls. {enemy.name} won't be back this run.")
+            if enemy.name in run.beaten:
+                run.beaten.remove(enemy.name)
     if kind == "boss" and getattr(enemy, "name", None) == run.boss:
         # remembered for Echoes and Inheritance
         run.prev_boss = enemy.name

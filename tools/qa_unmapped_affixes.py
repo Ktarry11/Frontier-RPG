@@ -50,7 +50,8 @@ class _Rng(random.Random):
         return self.value
 
 
-def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None, loadout=None, recruit=False):
+def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None, loadout=None, recruit=False,
+           prep=None):
     """A fight inside a depth: a 60 party of three against Unmapped trash (or a boss)."""
     from combat.encounters import unmapped as U
     from combat.combat_engine import CombatEngine
@@ -84,6 +85,8 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=No
         from world.difficulty import apply_health
         apply_health(m)
         foes.append(m)
+    if prep is not None:
+        prep(foes)
     eng = CombatEngine(hero, foes[0], party=party, enemies=foes)
     rule = next(s for s in eng._encounters if isinstance(s, U.UnmappedRule))
     if rng is not None:
@@ -500,6 +503,83 @@ def _curse_and_blessing_fights():
     check(allies[0].current_health - hp == int(mx(allies[0]) * 0.03), "Bloodwarm didn't heal 3% on a kill")
 
 
+def _twist_fights():
+    """U5: warped bosses and the Nemesis (world/unmapped/run.py WARPS, combat/encounters/unmapped.py)."""
+    import random as _r
+    from world.unmapped import run as R
+
+    def warp(w, nemesis=False):
+        def prep(foes):
+            foes[0]._warp = w
+            foes[0]._nemesis = nemesis
+        return _fight([], n_enemies=1, boss=True, prep=prep)
+
+    for w in R.WARPS:
+        for line in (R.WARPS[w][1],):
+            check(line.endswith(".") and len(line.split()) > 3, f"warp {w}: its text isn't a plain sentence")
+    eng, rule, allies, foes = warp("doubled")
+    copies = [e for e in eng.enemies if getattr(e, "_warp_copy", False)]
+    check(len(copies) == 1 and copies[0].max_health == foes[0].max_health // 2,
+          "Doubled didn't bring a second one at half health")
+    eng, rule, allies, foes = warp("quickened")
+    check(rule.effect(foes[0], "um_warp_quick") is not None, "Quickened didn't speed the boss up")
+    eng, rule, allies, foes = warp("restless")
+    b = foes[0]
+    b.current_health = mx(b) // 2
+    before = b.current_health
+    rule.after_turn(b)
+    check(b.current_health - before == int(mx(b) * 0.03), "Restless didn't heal 3% after its turn")
+    eng, rule, allies, foes = warp("mirrored")
+    mage = allies[2]
+    from types import SimpleNamespace as _NS
+    spell = _NS(name="Fireball", resource_type=_NS(value="mana"), effect_type="spell_damage", ability_id="qa_fb",
+                stat_mods={}, is_stun=False)
+    rule._snap()
+    foes[0].current_health -= 500
+    hp0 = mage.current_health
+    rule.on_ability(mage, spell, foes[0], True)
+    check(hp0 - mage.current_health == 100, f"Mirrored sent back {hp0 - mage.current_health}, not a fifth of 500")
+    eng, rule, allies, foes = warp(None, nemesis=True)
+    check(rule.effect(foes[0], "um_nemesis") is not None, "the Nemesis carries no tag")
+    for _ in range(3):
+        rule.after_turn(foes[0])
+    t = rule.grudge
+    check(t is not None, "the Nemesis never picked a grudge")
+    if t is not None:
+        before = t.current_health
+        rule.after_turn(foes[0])
+        check(before - t.current_health > 0 and rule.grudge is None, "the grudge never landed")
+    # doors: a checkpoint brings a Nemesis back, and only world bosses come warped
+    from world.unmapped.bosses import candidates
+    originals = {n for n, _h, o in candidates() if o}
+    run = R.Run("60", 9, 60)
+    run.beaten = ["Skul"]
+    doors = run.roll_doors(_r.Random(4))
+    check(sum(1 for d in doors if d.get("nemesis") and d["boss"] == "Skul") == 1, "no Nemesis door at a checkpoint")
+    warped, orig_warped = 0, 0
+    run.depth = 60
+    for i in range(80):
+        for d in run.roll_doors(_r.Random(i)):
+            if d.get("warp"):
+                warped += 1
+                orig_warped += d["boss"] in originals
+    check(warped > 20 and not orig_warped, f"{warped} warped doors in 80 rolls, {orig_warped} of them originals")
+    # Convergence: two scalable affixes at every 50th depth, both harder
+    check(R.converge_pair(["bursting", "fortified", "phasing"], 49) == [], "a Convergence away from a 50th depth")
+    pair = R.converge_pair(["bursting", "fortified", "phasing"], 50, _r.Random(1))
+    check(sorted(pair) == ["bursting", "fortified"], f"Convergence picked {pair}")
+    check(R.converge_pair(["phasing", "bursting"], 100) == [], "Convergence with only one affix that can converge")
+    from combat.encounters import unmapped as U
+    U.FORCE_CONVERGED = ["bursting", "overgrowth"]
+    eng, rule, allies, foes = _fight(["bursting", "overgrowth"])
+    U.FORCE_CONVERGED = None
+    check(abs(rule.k("bursting") - U.CONVERGE) < 1e-9 and rule.k("collector") == 1.0,
+          "a converged affix doesn't hit harder, or an unconverged one does")
+    check(any("Convergence" in line for line in eng.combat_log), "the fight never says it's a Convergence")
+    check(R.warp_chance(5) == 0 and R.warp_chance(10) == R.WARP_BASE and R.warp_chance(500) == R.WARP_CAP,
+          "the warp chance isn't 0 before depth 10, rising to a cap")
+
+
 def _loadout_fights():
     """U4: the Outpost blessings in a fight (world/unmapped/loadout.py, combat/encounters/unmapped.py)."""
     from world.unmapped import loadout as LO
@@ -670,6 +750,7 @@ def _findings_here():
         _affix_fights()
         _curse_and_blessing_fights()
         _loadout_fights()
+        _twist_fights()
     except Exception as e:                  # noqa: BLE001
         import traceback
         traceback.print_exc()
