@@ -2887,7 +2887,13 @@ def _sea_dungeon_sprites():
     return _SEA_DG
 
 
+#: the Unmapped's own creatures that aren't a world creature's look (world/unmapped)
+_UNMAPPED_SPRITES = {"Hollow Chest": "um_hollow_chest"}
+
+
 def _sprite_for(name, template=None):
+    if name in _UNMAPPED_SPRITES:
+        return _UNMAPPED_SPRITES[name]
     if name in _hidden_sprites():
         return _hidden_sprites()[name]
     if name in _sea_dungeon_sprites():

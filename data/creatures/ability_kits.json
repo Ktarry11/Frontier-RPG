@@ -146290,6 +146290,34 @@
           "attack_power": -40
         }
       }
+    ],
+    "um_hollow_chest": [
+      {
+        "name": "Snapping Lid",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mouthful of Teeth",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Spill of Coins",
+        "kind": "damage",
+        "amount": 110,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
     ]
   }
 }

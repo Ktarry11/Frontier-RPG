@@ -35,6 +35,15 @@ CHECKPOINT = 5
 DOORS = (2, 3)
 FRAGMENTS = {"trash": 1, "elite": 3, "boss": 6}
 LADDER_FROM, LADDER_TO, LADDER_STEP = 63, 75, 15
+#: THE CHEST at the end of every depth (Kyle, 13 Dec 2026, "option 1 for chests"): it opens once the boss is down.
+#: With Hollow Chests on, MIMIC_CHANCE of them are mimics, an elite fight that pays double.
+CHEST_ART = "assets/tiles/stranglethorn/props/stv_strongbox.png"
+CHEST_FRAGMENTS = 2
+CHEST_GEAR = 0.05
+MIMIC_CHANCE = 0.35
+MIMIC = "Hollow Chest"
+#: Fortified (trash) and Tyrannical (bosses and elites)
+HARDER_HEALTH, HARDER_DAMAGE = 1.30, 1.15
 
 _RUN = None
 _NOTICES = []
@@ -93,6 +102,8 @@ class Run:
         self.banked_count = 0
         self.moving = False
         self.way_on = None
+        self.affixes = []               # world/unmapped/affixes.py: rolled for this run, kept to the end
+        self.chest = None               # {"x", "y", "mimic", "looked", "opened"}
 
     # ------------------------------------------------------------------ doors
     def roll_doors(self, rng=random):
@@ -104,6 +115,13 @@ class Run:
             boss = B.pick(rng, avoid=[d["boss"] for d in out] + ([self.boss] if self.boss else []))
             if boss:
                 out.append({"clip": clip, "boss": boss})
+        # A SLOT OPENS behind these doors: each one offers a different affix for it
+        from world.unmapped import affixes as A
+        slot = A.slot_opening_at(self.track, self.depth + 1)
+        if slot is not None and slot >= len(self.affixes):
+            offers = A.roll(self.track, slot, self.affixes, rng, n=len(out))
+            for door, aid in zip(out, offers):
+                door["affix"] = aid
         self.doors = out
         return out
 
@@ -116,9 +134,12 @@ class Run:
         tm = C.build(clip, zm, self.depth)
         if tm is None:
             return False
+        # THE ARENA is 5 by 5 of open ground round (ax, ay): the gate stands on its middle row with its top against
+        # whatever's behind, the boss two rows in front of it, and the chest beside the boss. The gate used to stand
+        # three rows above the arena, and two clips in three have their arena near the top edge, so it was cut off.
         ax, ay = clip["arena"]
-        gate_foot = (ax, max(1, ay - 3))
-        self.way_on = C.add_gate(tm, *gate_foot)
+        self.way_on = C.add_gate(tm, ax, ay)
+        ay = ay + 2
         level = self.level
         power = power_at(self.depth)
         trash = clip["trash"]
@@ -140,6 +161,7 @@ class Run:
         bp.unmapped = {"power": power, "elite": 0}
         spawns.append(bp)
         tm.unmapped_spawns = spawns
+        self.chest = self._place_chest(tm, ax, ay, rng)
         self.clip, self.boss, self.cleared, self.doors = clip, boss, False, []
         zm.zones[UNMAPPED_ZONE] = {"tilemap": tm}
         zm.cave_names.add(UNMAPPED_ZONE)
@@ -150,6 +172,71 @@ class Run:
         finally:
             self.moving = False
         return True
+
+    def _place_chest(self, tm, ax, ay, rng):
+        """The chest beside where the boss stands, two tiles to one side, and a tile beside it to use it from."""
+        for dx, dy in ((2, 0), (-2, 0), (2, -1), (-2, -1), (1, -1), (-1, -1)):
+            x, y = ax + dx, ay + dy
+            if not (0 < x < tm.width - 1 and 0 < y < tm.height - 1 and tm.is_walkable(x, y)):
+                continue
+            side = 1 if dx > 0 else -1
+            for sx, sy in ((x, y + 1), (x - side, y), (x + side, y), (x, y - 1)):
+                if (sx, sy) != (ax, ay) and tm.is_walkable(sx, sy):
+                    tm.add_landmark(CHEST_ART, x, y, 1, 1, solid=True)
+                    mimic = "hollow_chests" in self.affixes and rng.random() < MIMIC_CHANCE
+                    return {"x": x, "y": y, "sx": sx, "sy": sy, "mimic": mimic, "looked": False, "opened": False}
+        return None
+
+    def chest_spot(self):
+        """Where you stand to use the chest."""
+        return None if not self.chest else (self.chest["sx"], self.chest["sy"])
+
+    def look_at_chest(self):
+        """Look the chest over first. Returns what you see."""
+        c = self.chest
+        if not c or c["opened"]:
+            return ""
+        c["looked"] = True
+        if c["mimic"]:
+            return ("The wood is warm, and the lock breathes. When you lean close, the seam along the lid twitches "
+                    "shut. This isn't a chest.")
+        return "It's an ordinary chest: cold iron, old wood and a lock that's already been broken."
+
+    def open_chest(self, zm, rng=random):
+        """Open it. Returns ("loot", lines) or ("mimic", [monster]) for a fight."""
+        c = self.chest
+        if not c or c["opened"]:
+            return "none", []
+        c["opened"] = True
+        _drop_landmark(zm, CHEST_ART, c["x"], c["y"])
+        if c["mimic"]:
+            m = zm.creature_manager.spawn_creature(MIMIC, self.level)
+            if m is None:
+                return "loot", self._chest_loot(rng)
+            dress(m, {"power": power_at(self.depth), "elite": 1})
+            m._unmapped_mimic = True
+            from world.difficulty import apply_health
+            apply_health(m)
+            return "mimic", [m]
+        return "loot", self._chest_loot(rng)
+
+    def _chest_loot(self, rng, times=1):
+        frag = (CHEST_FRAGMENTS + self.depth // 10) * times
+        if self.track == "levelling":
+            frag = (frag + 1) // 2
+        self.add_fragments(frag)
+        from world.town.economy import GOODS
+        g = rng.choice([k for k in GOODS if k.startswith("town_")] or ["town_timber"])
+        n = rng.randint(2, 4) * times
+        self.add_goods(g, n)
+        lines = [f"Inside: {frag} Charted Fragments and {n} {_good_name(g)}."]
+        for _ in range(times):
+            if rng.random() < CHEST_GEAR:
+                item = _gear_plain(self, rng)
+                if item is not None:
+                    self.add_item(item)
+                    lines.append(f"Under them, {item.name}. It's yours if you reach a checkpoint.")
+        return lines
 
     def boss_alive(self, zm):
         try:
@@ -265,7 +352,7 @@ def current():
     return _RUN
 
 
-def start(zm, hero, depth=1, rng=random, state=None):
+def start(zm, hero, depth=1, rng=random, state=None, affixes=None):
     """Start a run at `depth` and walk in through the first door. Returns the Run, or None."""
     from world.unmapped import clips as _C
     _C.ZM = zm
@@ -275,6 +362,8 @@ def start(zm, hero, depth=1, rng=random, state=None):
     if depth not in starts(track, state):
         depth = 1
     run = Run(track, depth, level, hero)
+    from world.unmapped import affixes as _A
+    run.affixes = list(affixes) if affixes is not None else _A.roll_open(track, depth, rng)
     _RUN = run
     doors = run.roll_doors(rng)
     if not doors or not run.enter(zm, doors[0], rng):
@@ -288,9 +377,14 @@ def go_on(zm, door_index, rng=random):
     run = _RUN
     if run is None or not run.cleared or not (0 <= door_index < len(run.doors)):
         return False
+    door = run.doors[door_index]
     run.depth += 1
     run.level = _hero_level(run.level)
-    return run.enter(zm, run.doors[door_index], rng)
+    if door.get("affix") and door["affix"] not in run.affixes:
+        from world.unmapped import affixes as _A
+        run.affixes.append(door["affix"])
+        _NOTICES.append(f"A new affix holds from here on: {_A.name(door['affix'])}. {_A.text(door['affix'])}")
+    return run.enter(zm, door, rng)
 
 
 def leave(zm, state=None):
@@ -350,6 +444,12 @@ def dress(monster, info):
         p *= ELITE_POWER
         monster.unmapped_elite = True
     monster._unmapped = p
+    # FORTIFIED and TYRANNICAL (world/unmapped/affixes.py): read by world/difficulty.factor
+    on = set(info.get("affixes") if info.get("affixes") is not None else (_RUN.affixes if _RUN else []))
+    big = getattr(monster, "is_boss", False) or getattr(monster, "unmapped_elite", False)
+    if ("tyrannical" in on and big) or ("fortified" in on and not big):
+        monster._unmapped_health = HARDER_HEALTH
+        monster._unmapped_damage = HARDER_DAMAGE
     return monster
 
 
@@ -360,6 +460,17 @@ def loot(enemy, engine, rng=random):
         return []
     kind = "boss" if getattr(enemy, "is_boss", False) else "elite" if getattr(enemy, "unmapped_elite", False) \
         else "trash"
+    lines = []
+    if getattr(enemy, "_unmapped_mimic", False):
+        # a mimic pays double: twice an elite's share, and the chest it was pretending to be, twice over
+        lines += run._chest_loot(rng, times=2)
+        for _ in range(2):
+            lines += _kill_loot(enemy, engine, run, "elite", rng)
+        return lines
+    return lines + _kill_loot(enemy, engine, run, kind, rng)
+
+
+def _kill_loot(enemy, engine, run, kind, rng):
     lines = []
     frag = FRAGMENTS[kind] + (run.depth // 10 if kind == "boss" else 0)
     if run.track == "levelling":
@@ -382,6 +493,38 @@ def loot(enemy, engine, rng=random):
     return lines
 
 
+def _gear_plain(run, rng):
+    """Gear with no fight behind it (a chest): the same rules, for the run's own hero."""
+    from entities.loot_generator import LootGenerator
+
+    class _E:
+        loot_generator = LootGenerator()
+        player = run.hero
+    if run.hero is None:
+        return None
+    return _gear(_E, run, rng)
+
+
+def _good_name(g):
+    try:
+        from world.town.economy import GOODS
+        n = GOODS[g]
+        return (n.get("name") if isinstance(n, dict) else str(n)).lower()
+    except Exception:                       # noqa: BLE001
+        return g.replace("town_", "").replace("_", " ")
+
+
+def _drop_landmark(zm, art, x, y):
+    try:
+        tm = zm.zones[UNMAPPED_ZONE]["tilemap"]
+    except Exception:                       # noqa: BLE001
+        return
+    tm.landmarks = [lm for lm in tm.landmarks if not (lm.get("sprite_key") == art and lm.get("anchor_x") == x
+                                                      and lm.get("anchor_y") == y)]
+    if 0 <= y < tm.height and 0 <= x < tm.width and tm.collision_layer[y][x] == "landmark":
+        tm.collision_layer[y][x] = None
+
+
 def _gear(engine, run, rng):
     lg = engine.loot_generator
     cls = lg._roll_target_class(engine.player.char_class)
@@ -401,5 +544,10 @@ def way_on_npc(zone):
     if run is None or zone != UNMAPPED_ZONE or run.way_on is None:
         return []
     x, y = run.way_on
-    return [{"npc_id": "unmapped_way_on", "name": "The Way On", "zone": UNMAPPED_ZONE, "x": x, "y": y,
-             "greeting": "The gate stands open onto somewhere else.", "unmapped_way": True, "invisible": True}]
+    out = [{"npc_id": "unmapped_way_on", "name": "The Way On", "zone": UNMAPPED_ZONE, "x": x, "y": y,
+            "greeting": "The gate stands open onto somewhere else.", "unmapped_way": True, "invisible": True}]
+    spot = run.chest_spot()
+    if spot and not run.chest["opened"]:
+        out.append({"npc_id": "unmapped_chest", "name": "A Chest", "zone": UNMAPPED_ZONE, "x": spot[0],
+                    "y": spot[1], "greeting": "A chest.", "unmapped_chest": True, "invisible": True})
+    return out

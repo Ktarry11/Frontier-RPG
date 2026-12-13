@@ -99,6 +99,11 @@ def attach(engine):
         if d and d not in seen_rule:
             seen_rule.add(d)
             scripts.append(RULES[d](engine, e))
+    # THE UNMAPPED's affixes (combat/encounters/unmapped.py): first, so it sees every monster turn before a boss
+    # script takes one
+    from combat.encounters.unmapped import UnmappedRule, in_unmapped
+    if in_unmapped(engine) and engine.enemies:
+        scripts.insert(0, UnmappedRule(engine, engine.enemies[0]))
     engine._encounters = scripts
     for s in scripts:
         s.claim_kit()

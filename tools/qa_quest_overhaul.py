@@ -39,6 +39,9 @@ def main():
     # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
     from qa_unmapped import findings as unmapped_findings
     early += [f"unmapped: {x}" for x in unmapped_findings()]
+    # its affixes (tools/qa_unmapped_affixes.py): the rolling rules, and every affix staged in a real fight
+    from qa_unmapped_affixes import findings as affix_findings
+    early += [f"unmapped affixes: {x}" for x in affix_findings()]
     world = A.World()
     bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))

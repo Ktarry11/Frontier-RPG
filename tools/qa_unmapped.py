@@ -146,6 +146,53 @@ def _run():
     R.leave(zm)
     check(zm.current_zone.name == TOWN_ZONE, "leaving didn't bring you home")
 
+    # ---- the chest at the end of a depth, and Hollow Chests' mimics
+    run = R.start(zm, hero, 1, rng=random.Random(11), affixes=["hollow_chests"])
+    c = run.chest
+    check(c is not None, "a depth has no chest")
+    if c:
+        tm = zm.current_zone
+        check(tm.is_walkable(*run.chest_spot()), "you can't stand where the chest is used from")
+        check(any(n.get("unmapped_chest") for n in R.way_on_npc(UNMAPPED_ZONE)), "the chest can't be used")
+        c["mimic"] = False
+        look = run.look_at_chest()
+        check("ordinary" in look, "looking over a real chest doesn't say so")
+        what, said = run.open_chest(zm, random.Random(1))
+        check(what == "loot" and run.carried["fragments"] > 0 and said, "an ordinary chest gave nothing")
+        check(not any(n.get("unmapped_chest") for n in R.way_on_npc(UNMAPPED_ZONE)), "an opened chest can still "
+                                                                                       "be opened")
+        check(not any(lm.get("sprite_key") == R.CHEST_ART for lm in tm.landmarks), "an opened chest is still drawn")
+        run.chest.update({"opened": False, "mimic": True, "looked": False})
+        check("isn't a chest" in run.look_at_chest(), "looking over a mimic doesn't give it away")
+        what, got = run.open_chest(zm, random.Random(1))
+        m = got[0] if got else None
+        check(what == "mimic" and m is not None and m.name == R.MIMIC, "opening a mimic didn't start a fight")
+        if m is not None:
+            check(getattr(m, "unmapped_elite", False) and getattr(m, "_unmapped_mimic", False),
+                  "the mimic isn't an elite")
+            before = run.carried["fragments"]
+            R.loot(m, _Eng(), rng=random.Random(2))
+            check(run.carried["fragments"] - before >= 2 * R.FRAGMENTS["elite"], "a mimic didn't pay double")
+    R.leave(zm)
+    R.pop_notice()
+    run = R.start(zm, hero, 1, rng=random.Random(11), affixes=[])
+    for _ in range(40):
+        if run.chest:
+            check(not run.chest["mimic"], "a chest was a mimic without Hollow Chests")
+        run.chest = run._place_chest(zm.current_zone, *run.clip["arena"], random.Random(_))
+    R.leave(zm)
+    R.pop_notice()
+
+    # ---- the gate stands inside the arena, on the map, with the boss in front of it
+    from world.unmapped import clips as C
+    gate_top_ok = 0
+    for clip in C.clips()[:200]:
+        ax, ay = clip["arena"]
+        from world.town.town_map import footprint
+        w, h = footprint(C.GATE_ART, 3.4)
+        gate_top_ok += (ay - h + 1) >= 0
+    check(gate_top_ok == 200, f"{200 - gate_top_ok} of 200 gates would stand partly off the top of their map")
+
     # ---- the ladder
     check(R.ilvl_at(1) == R.LADDER_FROM and R.ilvl_at(10000) == 75, "the item level ladder is off")
 
@@ -159,6 +206,9 @@ def _run():
         run = R.start(zm, hero, 1, rng=random.Random(7))
         run.roll_doors(random.Random(3))
         DoorsPanel(r, run, ["A line."]).render(screen)
+        from ui.unmapped_panel import ChestPanel
+        if run.chest:
+            ChestPanel(r, run).render(screen)
         R.leave(zm)
     except Exception as e:                  # noqa: BLE001
         import traceback

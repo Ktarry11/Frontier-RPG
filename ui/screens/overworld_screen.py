@@ -519,6 +519,8 @@ class OverworldScreen(BaseScreen):
                                                     self.state_manager.get_party())
                 elif ambient_npc and getattr(ambient_npc, "unmapped_way", False):
                     self._unmapped_way_on()
+                elif ambient_npc and getattr(ambient_npc, "unmapped_chest", False):
+                    self._unmapped_chest()
                 elif ambient_npc and getattr(ambient_npc, "house_room", None):
                     self._use_house_room(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "town_game", None):
@@ -2208,6 +2210,8 @@ class OverworldScreen(BaseScreen):
             self.build_mode.render(screen)
             return
         if getattr(self, "unmapped_panel", None):
+            if getattr(self.unmapped_panel, "over_world", False):
+                self._render_world(screen)
             self.unmapped_panel.render(screen)
             return
         self._render_world(screen)
@@ -2564,14 +2568,39 @@ class OverworldScreen(BaseScreen):
         from ui.unmapped_panel import DoorsPanel
         self.unmapped_panel = DoorsPanel(self.renderer, run, said)
 
-    def _unmapped_choice(self, panel):
-        """What was picked on the gate's screen or the doors."""
+    def _unmapped_chest(self):
+        """The chest at the end of a depth: shut while the boss stands, then open, look first, or leave it."""
         from world.unmapped import run as R
+        run = R.current()
+        if run is None or not run.chest or run.chest["opened"]:
+            return
+        if run.boss_alive(self.zone_manager):
+            self._notify(f"The lid won't lift while {run.boss} still stands.", color=(220, 180, 160))
+            return
+        from ui.unmapped_panel import ChestPanel
+        self.unmapped_panel = ChestPanel(self.renderer, run)
+
+    def _unmapped_choice(self, panel):
+        """What was picked on the gate's screen, the doors or a chest."""
+        from world.unmapped import run as R
+        from ui.unmapped_panel import ChestPanel
+        if isinstance(panel, ChestPanel):
+            if panel.choice == "open":
+                what, got = panel.run.open_chest(self.zone_manager)
+                if what == "mimic":
+                    self._notify("The chest opens its mouth.", color=(235, 150, 130), duration=3.0)
+                    self.state_manager.current_enemy = got[0]
+                    self.state_manager.current_enemies = got
+                    self.state_manager.transition_to(GameState.COMBAT)
+                elif got:
+                    self._notify(" ".join(got), color=(240, 215, 150), duration=6.0)
+            return
         from world.unmapped.clips import place_name as _um_place
         from ui.unmapped_panel import GatePanel
         if isinstance(panel, GatePanel):
             if panel.choice is not None:
-                got = R.start(self.zone_manager, self.state_manager.player, panel.choice)
+                got = R.start(self.zone_manager, self.state_manager.player, panel.choice,
+                              affixes=getattr(panel, "affixes", None))
                 if got is None:
                     self._notify("The gate won't open. There's nowhere for it to go.", color=(220, 180, 160))
                 else:

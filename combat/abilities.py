@@ -2011,6 +2011,10 @@ class Ability:
         # Clamped so a stack of reductions discounts rather than inverts.
         pct = min(0.90, max(-0.90, pct))
         cost = cost * (1.0 - pct)
+        # SEA-PRESSURE (the Unmapped, combat/encounters/unmapped.py): your most expensive ability costs more in this fight
+        _up = getattr(caster, "_unmapped_cost_up", None)
+        if _up and self.ability_id in _up:
+            cost = cost * (1.0 + float(_up[self.ability_id]))
         # THE SPEC'S OWN MANA FACTOR (combat/mana_economy.spec_factor, 27 Nov 2026): the cost table is per class, so a
         # spec whose rotation spends much more or less than its class-mates (Fire against Arcane Mage) is evened here
         if getattr(getattr(self, "resource_type", None), "value", None) == "mana" and caster is not None:
