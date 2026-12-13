@@ -28,6 +28,9 @@ SHEETS = {
                                  "class_elements"),
     "ui_class_backgrounds_2.png": ("class_fel", "class_blood", "class_stars", "class_fire", "class_lodge",
                                    "class_hex"),
+    # Kyle, 12 Dec 2026: "I don't like incomplete screens" (claude/town_ui_background_prompt.md)
+    "ui_town_backgrounds.png": ("menu_town", "menu_house", "menu_unmapped", "menu_founding", "menu_festival",
+                                "menu_build"),
 }
 TRIM = 6
 

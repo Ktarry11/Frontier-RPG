@@ -28,7 +28,7 @@ FALLBACK = {
     "shop_orc": "menu_shop", "shop_forsaken": "menu_shop", "shop_tribal": "menu_shop", "shop_goblin": "menu_shop",
     "shop_dwarf": "menu_shop", "shop_aetherian": "menu_shop",
     "craft_forge": "menu_workshop", "craft_loom": "menu_workshop", "craft_still": "menu_workshop",
-    "craft_arcane": "menu_workshop", "wilds": "menu_camp", "tavern": "menu_desk",
+    "craft_arcane": "menu_workshop", "wilds": "menu_camp", "tavern": "menu_desk", "menu_town": "menu_desk", "menu_house": "inn_room",
     "cb_craft": "cb_world", "cb_gather": "cb_world", "cb_heroic": "cb_world", "cb_timewalk": "cb_world",
     "cb_quartermaster": "menu_shop",
     "shop_druid": "menu_shop", "shop_furbolg": "shop_tribal", "shop_troll": "shop_tribal", "shop_argent": "menu_shop",

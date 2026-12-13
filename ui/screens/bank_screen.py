@@ -390,7 +390,7 @@ class BankScreen(BaseScreen):
         self.renderer.draw_button(screen, self.sort_rect, "Sort", color=(60, 80, 60))
 
     def render(self, screen):
-        _bd.fill(screen, "menu_shop", (16, 16, 20))
+        _bd.fill(screen, "menu_house" if self._cellar() is not None else "menu_shop", (16, 16, 20))
         bank, party = self._bank()
         player = self.state_manager.player
         if bank is None or player is None:
