@@ -95,13 +95,15 @@ NAMES = {
 }
 
 
-def key_magenta(rgb):
+def key_magenta(rgb, lo=80.0, span=100.0):
     """-> RGBA float array. Soft alpha from distance to #FF00FF, un-mix the magenta from edge pixels, then strip the
-    remaining magenta spill from pixels touching the background (fur / feather tips pick up a purple fringe)."""
+    remaining magenta spill from pixels touching the background (fur / feather tips pick up a purple fringe).
+    lo, span: where the alpha ramp starts and how wide it is. Art full of bright violet glow (the Unmapped's gate-glass)
+    sits close to the key colour, and the default ramp turned that glow see-through and green; a tighter ramp keeps it."""
     from scipy import ndimage
     mag = np.array([255.0, 0.0, 255.0])
     dist = np.sqrt(((rgb - mag) ** 2).sum(axis=2))
-    alpha = np.clip((dist - 80.0) / 100.0, 0.0, 1.0)
+    alpha = np.clip((dist - lo) / span, 0.0, 1.0)
     a = alpha[..., None]
     safe = np.maximum(a, 1e-3)
     clean = np.clip((rgb - (1.0 - a) * mag) / safe, 0, 255)
