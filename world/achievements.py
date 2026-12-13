@@ -333,32 +333,35 @@ def _more(out):
            f"Make {n:,} {'thing' if n == 1 else 'things'} with your professions.",
            "common" if n < 250 else "uncommon" if n < 1000 else "rare" if n < 5000 else "epic", n, ("tally", "crafted"),
            title)
-    # STAT THRESHOLDS: anyone in the party reaching a number (Kyle: "party member goes over x stat"). Three ranks each,
-    # set against what a level 60 in epic gear five levels up actually reaches (measured with tools/sim_matrix.build,
-    # 12 Dec 2026): the first is good gear, the second the best of it, the third needs gems, enchants and buffs on top.
+    # STAT THRESHOLDS: anyone in the party reaching a number (Kyle: "party member goes over x stat", and "We can have a
+    # few ranks. So that way it's fresh, geared, etc"). Four ranks each, set against what a level 60 actually has
+    # (tools/sim_matrix.build, measured 12 Dec 2026): FRESH is a new 60 in quest gear, GEARED is a good set of blues,
+    # DECKED OUT is the best epics there are, and BEYOND needs gems, enchants and buffs on top of that.
+    RANKS = (("Fresh", "uncommon"), ("Geared", "rare"), ("Decked Out", "epic"), ("Beyond", "legendary"))
     for attr, label, steps, pct, title in (
-            ("effective_stamina", "Stamina", (250, 500, 750), False, "the Unbreakable"),
-            ("effective_strength", "Strength", (100, 200, 300), False, "the Mighty"),
-            ("effective_agility", "Agility", (100, 200, 300), False, "the Quick"),
-            ("effective_intellect", "Intellect", (250, 500, 750), False, "the Brilliant"),
-            ("effective_spirit", "Spirit", (75, 120, 175), False, "the Serene"),
-            ("attack_power", "Attack Power", (1000, 2000, 3000), False, None),
-            ("spell_power", "Spell Power", (500, 1000, 1500), False, "the Arcane"),
-            ("healing_power", "Healing Power", (150, 300, 450), False, "the Lifegiver"),
-            ("health", "Health", (5000, 10000, 15000), False, None),
-            ("mana", "Mana", (10000, 20000, 30000), False, None),
-            ("armor", "Armour", (5000, 10000, 20000), False, "the Bulwark"),
-            ("block_value", "Block Value", (150, 300, 450), False, None),
-            ("mp5", "Mana a Tick", (15, 30, 50), False, None),
-            ("crit_chance_physical", "Physical Crit", (20, 30, 40), True, None),
-            ("crit_chance_spell", "Spell Crit", (20, 30, 40), True, None),
-            ("dodge", "Dodge", (25, 40, 55), True, "the Untouchable"),
-            ("haste", "Haste", (15, 25, 40), True, None)):
+            ("effective_stamina", "Stamina", (150, 300, 500, 750), False, "the Unbreakable"),
+            ("effective_strength", "Strength", (75, 125, 200, 300), False, "the Mighty"),
+            ("effective_agility", "Agility", (100, 150, 200, 300), False, "the Quick"),
+            ("effective_intellect", "Intellect", (150, 300, 500, 750), False, "the Brilliant"),
+            ("effective_spirit", "Spirit", (50, 75, 120, 175), False, "the Serene"),
+            ("attack_power", "Attack Power", (750, 1250, 2000, 3000), False, None),
+            ("spell_power", "Spell Power", (150, 400, 1000, 1500), False, "the Arcane"),
+            ("healing_power", "Healing Power", (100, 175, 300, 450), False, "the Lifegiver"),
+            ("health", "Health", (3000, 6000, 10000, 15000), False, None),
+            ("mana", "Mana", (5000, 10000, 20000, 30000), False, None),
+            ("armor", "Armour", (3000, 6000, 12000, 20000), False, "the Bulwark"),
+            ("block_value", "Block Value", (75, 150, 300, 450), False, None),
+            ("mp5", "Mana a Tick", (5, 15, 30, 50), False, None),
+            ("crit_chance_physical", "Physical Crit", (10, 20, 30, 40), True, None),
+            ("crit_chance_spell", "Spell Crit", (10, 20, 30, 40), True, None),
+            ("dodge", "Dodge", (10, 25, 40, 55), True, "the Untouchable"),
+            ("haste", "Haste", (5, 15, 25, 40), True, None)):
         for i, n in enumerate(steps):
             shown = f"{n}%" if pct else f"{n:,}"
-            _a(out, f"stat_{attr}_{n}", "Character", f"{shown} {label}",
-               f"Have anyone in your party reach {shown} {label}.", ("rare", "epic", "legendary")[i], n,
-               ("stat", attr), title if i == 2 else None)
+            rank, rar = RANKS[i]
+            _a(out, f"stat_{attr}_{n}", "Character", f"{label}, {rank}: {shown}",
+               f"Have anyone in your party reach {shown} {label}.", rar, n, ("stat", attr),
+               title if i == 3 else None)
     for g, title in ((100, None), (1000, None), (10000, "the Wealthy"), (50000, "Who Owns the Auction House")):
         _a(out, f"gold_{g}", "Character", f"{g:,} Gold", f"Hold {g:,} gold at once.",
            "uncommon" if g < 10000 else "epic", g, ("gold",), title)
