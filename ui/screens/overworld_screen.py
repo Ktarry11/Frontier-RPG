@@ -2363,9 +2363,15 @@ class OverworldScreen(BaseScreen):
         # directly under the Mount (R) and Hearth (H) buttons, which already say their keys.
         # Kyle, 10 Nov: "we don't need BOTH of these here. people know how to move...."
 
+        # under the zone's name banner, on a dark band, so the two never print over each other
         if self.recruit_message:
+            _f = self.renderer._get_font("normal", None)
+            _w, _h = _f.size(self.recruit_message)
+            _band = pygame.Surface((min(_w + 24, VIEWPORT_WIDTH - 24), _h + 10), pygame.SRCALPHA)
+            _band.fill((8, 8, 16, 170))
+            screen.blit(_band, (VIEWPORT_X + 12, VIEWPORT_Y + 58))
             self.renderer.draw_text(screen, self.recruit_message,
-                                    (VIEWPORT_X + 20, VIEWPORT_Y + 20),
+                                    (VIEWPORT_X + 24, VIEWPORT_Y + 63),
                                     color=self.recruit_message_color)
 
         # Drawn last so it always sits on top of everything else on this

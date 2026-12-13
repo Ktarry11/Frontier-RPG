@@ -209,9 +209,6 @@ class GatePanel:
                 r.draw_text(screen, part, (x, y), color=DIM, size="small")
                 y += 19
             y += 8
-        gate = _gate_picture(right.bottom - 50 - y)
-        if gate is not None:
-            screen.blit(gate, (right.centerx - gate.get_width() // 2, right.bottom - 46 - gate.get_height()))
         r.draw_text(screen, "Checkpoints open as you reach them: depth 5, 10, 15 and on.", (x, right.bottom - 36),
                     color=DIM, size="small")
 
@@ -305,23 +302,6 @@ KEYSTONE = ("I walked off the edge of every map I owned and kept walking. The gr
             "and it doesn't like being watched while it works.")
 
 _COUNTS = None
-_GATE = {}
-
-
-def _gate_picture(height):
-    """The gate's own art, to stand in the empty end of the start card."""
-    height = int(height)
-    if height < 80:
-        return None
-    if height not in _GATE:
-        try:
-            from world.town.catalog import BUILDINGS as CATALOG
-            img = pygame.image.load(CATALOG["unmapped_gate"]["sprite"]).convert_alpha()
-            k = height / img.get_height()
-            _GATE[height] = pygame.transform.smoothscale(img, (int(img.get_width() * k), height))
-        except Exception:                   # noqa: BLE001
-            _GATE[height] = None
-    return _GATE[height]
 
 
 def _counts():
