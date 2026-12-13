@@ -51,8 +51,11 @@ def schedule(clock, state=None):
         return None
     day, hour = divmod(float(clock), 24.0)
     f["day"] = int(day) + (1 if hour >= LATE else 0)
-    from world.town.rank import name
     when = "tonight" if hour < LATE else "tomorrow evening"
+    if f.get("host"):
+        from world.town.hosted import news
+        return news(f["host"], f["kind"], when, t)
+    from world.town.rank import name
     return (f"The town's celebrating becoming a {name(f['rank']).lower()} {when}. Everyone will be gathered round "
             f"the waystone from the early evening.")
 
@@ -104,7 +107,13 @@ def gifts(clock, party, mail, rng=None):
     else:
         spec = {"goods": True, "gathered": {"herb": list(GIFT["gathered"]), "ore": list(GIFT["gathered"])},
                 "one_gathered": True}
-        if f.get("rank"):
+        if f.get("host"):
+            # A SETTLER'S PARTY (world/town/hosted.py): their toast is the letter, and everybody's gifts are in it
+            from world.town.hosted import toast
+            body = ("I wrote down what I said tonight, in case you missed any of it, and because I meant every "
+                    "word.\n\n\"" + (toast(f["host"], f["kind"]) or "") + "\"\n\nEverybody brought something, "
+                    "the way you do, and it's all in here with this.")
+        elif f.get("rank"):
             from world.town.rank import name
             body = (f"Everybody brought something to the party, the way you do when a town's done well. "
                     f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
@@ -132,8 +141,14 @@ def gifts(clock, party, mail, rng=None):
     if not parcel:
         f["gifted"] = True
         return None
-    mail.deliver(Letter("Your settlers", "From everyone at the party" if not f.get("event") else
-                        f"From everyone at {_title(f)}", body=body, goods=parcel, kind="parcel", sent_at=clock))
+    sender, subject = "Your settlers", ("From everyone at the party" if not f.get("event") else
+                                        f"From everyone at {_title(f)}")
+    if f.get("host"):
+        from world.town.hosted import letter_subject
+        from world.bond_manager import get_bond_manager
+        sender = get_bond_manager().name_of(f["host"]) or sender
+        subject = letter_subject(f["host"], f["kind"])
+    mail.deliver(Letter(sender, subject, body=body, goods=parcel, kind="parcel", sent_at=clock))
     f["gifted"] = True
     return got
 

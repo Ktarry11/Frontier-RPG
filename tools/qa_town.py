@@ -384,6 +384,7 @@ def findings():
     bad += _gem_patterns()
     bad += _hidden_looks()
     bad += _mounts_and_prizes()
+    bad += _hosted_parties()
     bad += _staged_below_cap()
     bad += _recipe_routes()
     bad += _content_invariants()
@@ -2003,7 +2004,8 @@ def _settlers():
         if S.asks(rid) != bool(w.get("ask_body")) and bm.get(rid).dial("warmth") >= S.ASKS_AT:
             bad.append(f"{rid} is warm enough to ask but has no letter")
         text = " ".join([w.get("ask_subject", ""), w.get("ask_body", ""), w.get("yes", ""), w.get("no_room", ""),
-                         w.get("move_in", ""), w.get("sworn_home", "")] + list(w.get("home", []))
+                         w.get("move_in", ""), w.get("sworn_home", ""), w.get("party_year", ""),
+                         w.get("party_sworn", "")] + list(w.get("home", []))
                         + list((w.get("errand_back") or {}).values())
                         + list((w.get("complain") or {}).values()))
         own = w.get("complain") or {}
@@ -2591,6 +2593,73 @@ def _mounts_and_prizes():
     t.games.update({str(d): {"race": {"place": 1}} for d in range(1000, 1005)})
     if not P.earned("fp_footrace_monument", t) or P.earned("fp_champion_statue", t):
         bad.append("the footrace monument or the champion's pedestal is earned wrongly")
+    return bad
+
+
+def _hosted_parties():
+    """A settler's own party (world/town/hosted.py): a year after moving in, and when they're Sworn. Each toast is
+    long enough to be a toast, each guest line names the host, a settler without a toast never throws one, and the
+    whole evening runs: planned, announced, the toast said at the waystone, and the toast mailed with the gifts."""
+    import json as _json
+    import random as _random
+    from world.town import hosted as H, festival as F, settlers as S
+    from world.town.state import get_town
+    from world.bond_manager import get_bond_manager
+    bad = []
+    for kind in H.KINDS:
+        pool = H.guest_lines(kind)
+        if len(pool) < 10:
+            bad.append(f"only {len(pool)} guest lines for a {kind} party, wanted 10 or more")
+        for ln in pool:
+            if "\u2014" in ln or "\u2013" in ln or " - " in ln:
+                bad.append(f"a {kind} party guest line has a dash: {ln[:50]}")
+            if [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, ln.lower())]:
+                bad.append(f"a {kind} party guest line uses an embargoed word")
+            if [x for x in re.split(r"(?<=[.!?])\s+", ln) if x and len(x.split()) <= 2]:
+                bad.append(f"a {kind} party guest line has a one- or two-word sentence: {ln[:50]}")
+        if sum("{host}" in ln for ln in pool) < len(pool) // 2:
+            bad.append(f"fewer than half the {kind} party guest lines name the host")
+    written = 0
+    for rid, w in S.lines().items():
+        for kind in H.KINDS:
+            got = w.get(f"party_{kind}")
+            if got is None:
+                continue
+            written += 1
+            n = len(re.findall(r"[.!?](?:\s|$)", got))
+            if n < 4:
+                bad.append(f"{rid}'s {kind} party toast is {n} sentences, wanted at least 4")
+        if ("party_year" in w) != ("party_sworn" in w):
+            bad.append(f"{rid} has one party toast written but not the other")
+    if written == 0:
+        return bad + ["no settler has a party toast written"]
+    # the whole evening, end to end, with a settler who has a toast and one who doesn't
+    host = next(r for r, w in S.lines().items() if w.get("party_year"))
+    none = next((r for r, w in S.lines().items() if not w.get("party_year")), None)
+    from world import town
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    t.settlers = {host: {"home": "h1", "since": 0.0}}
+    if none:
+        t.settlers[none] = {"home": "h2", "since": 0.0}
+    if H.plan(H.year_hours() - 1.0, t):
+        bad.append("a settler threw their year party before a year was up")
+    got = H.plan(H.year_hours() + 10.0, t)
+    if not got or got[0] != host or t.festival.get("host") != host:
+        bad.append(f"a year in town didn't plan {host}'s party (got {got})")
+        return bad
+    if none and none in [k for k, v in t.settlers.items() if v.get("partied_year")]:
+        bad.append("a settler with no toast written got a party")
+    news = F.schedule(H.year_hours() + 10.0, t)
+    first = get_bond_manager().name_of(host).split()[0]
+    if not news or first not in news:
+        bad.append(f"the year party's news doesn't name {first}: {news}")
+    if H.plan(H.year_hours() + 20.0, t):
+        bad.append("a second party was planned on top of one already set")
+    t.festival = None
+    if H.plan(H.year_hours() * 3, t) and t.festival.get("host") == host and t.festival.get("kind") == "year":
+        bad.append(f"{host} threw their year party twice")
     return bad
 
 

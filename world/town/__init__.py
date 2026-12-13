@@ -155,6 +155,8 @@ def tick(zone_manager=None, wallet=None):
     said = works.tick(t, wallet)
     from world.town.rank import settle as _rank_up
     said += _rank_up(t)
+    from world.town.hosted import plan as _hosted
+    _hosted(works.now(), t)                 # a settler due a party of their own takes a free evening
     from world.town.festival import schedule as _party
     party_news = _party(works.now(), t)
     if party_news:
