@@ -91,7 +91,8 @@ class CollectionScreen(BaseScreen):
         if self.search:
             q = self.search.lower()
             rows = [e for e in rows if (q in e["name"].lower() or q in e["blurb"].lower())
-                    and not (e["kind"] == "keepsake" and not C.learned(e["id"]))]     # an ungiven keepsake stays hidden
+                    and not (e["kind"] == "keepsake" and not C.learned(e["id"]))     # an ungiven keepsake stays hidden
+                    and not (e.get("secret") and e["kind"] != "achievement" and not C.learned(e["id"]))]
         if self.tab == "achievement":
             # earned first, newest at the top; then the rest, nearest to done first
             from world import achievements as A
@@ -333,7 +334,9 @@ class CollectionScreen(BaseScreen):
     # ------------------------------------------------------------ drawing
     def _icon(self, e, size):
         """A form shows its creature, a mount its own side view; everything else its bag icon."""
-        key = (e["id"], size)
+        from world import collection as C
+        hush = e.get("secret") and e["kind"] != "achievement" and not C.learned(e["id"])
+        key = (e["id"], size, hush)
         if key in self._pics:
             return self._pics[key]
         pic = None
@@ -344,6 +347,8 @@ class CollectionScreen(BaseScreen):
                 a = A.get(e["ach"])
                 path = "assets/props/interiors/ip_chest_small.png" if e.get("secret") else A.art_of(a)
                 src = pygame.image.load(path).convert_alpha()
+            elif hush:
+                src = None                     # a hidden place's look shows nothing until it's yours
             elif e["kind"] == "form" and e["effect"].get("sprite"):
                 src = pygame.image.load(e["effect"]["sprite"]).convert_alpha()
             elif e["kind"] == "mount":
@@ -498,6 +503,8 @@ class CollectionScreen(BaseScreen):
         name, blurb = e["name"], e["blurb"]
         if e["kind"] == "keepsake" and not known:
             name, blurb = f"A keepsake from {e['effect']['from']}", "You'll find out what it is when it's yours."
+        elif e.get("secret") and e["kind"] != "achievement" and not known:
+            name, blurb = "???", "A look from somewhere hidden. Nobody sells it."
         self.renderer.draw_text(screen, self.renderer.truncate(name, width), (tx, rect.y + 6),
                                 color=RARITY.get(e["rarity"], COLOR_WHITE) if known else DIM)
         self.renderer.draw_text(screen, self.renderer.truncate(blurb, width, font_size=14), (tx, rect.y + 31),
