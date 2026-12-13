@@ -132,17 +132,55 @@ def all_achievements():
         _a(out, f"sworn_{n}", "Companions", f"{n} Sworn",
            f"Have {n} {'companion' if n == 1 else 'companions'} swear to you.",
            "uncommon" if n < 10 else "epic", n, ("bond", 4), title)
-    # FACTIONS
-    for n, title in ((1, None), (5, None), (10, "the Ambassador"), (20, "Friend of Every Banner")):
-        _a(out, f"exalted_{n}", "Factions", f"Exalted with {n}", f"Reach Exalted with {n} "
-           f"{'faction' if n == 1 else 'factions'}.", "rare" if n < 10 else "epic", n, ("exalted",), title)
-    # THE COLLECTION
-    for kind, label, steps in (("mount", "Mounts", (5, 10, 25, 50, 100)), ("form", "Forms", (5, 10, 25)),
-                               ("title", "Titles", (5, 10, 25, 50))):
+    # FACTIONS: every faction at Honored, Revered and Exalted, and how many you stand well with (Kyle: "we need rep
+    # achievements? Like each faction, or a set number etc"). A secret faction is never named.
+    try:
+        from world.faction_manager import get_faction_manager
+        facs = sorted(((fid, f) for fid, f in get_faction_manager().factions.items() if not getattr(f, "secret", False)),
+                      key=lambda kv: kv[1].name)
+    except Exception:          # noqa: BLE001
+        facs = []
+    for fid, f in facs:
+        for tier, label, rar in (("honored", "Honored", "common"), ("revered", "Revered", "uncommon"),
+                                 ("exalted", "Exalted", "rare")):
+            _a(out, f"rep_{fid}_{tier}", "Factions", f"{label} by {f.name}",
+               f"Reach {label} with {f.name}.", rar, 1, ("rep_tier", fid, tier))
+    for tier, label, steps in (("honored", "Honored", (3, 5, 10, 20)), ("revered", "Revered", (3, 5, 10, 20))):
         for n in steps:
-            _a(out, f"col_{kind}_{n}", "Collection", f"{n} {label}", f"Learn {n} {label.lower()} in the Collection.",
-               "uncommon" if n < 25 else "rare" if n < 50 else "epic", n, ("col", kind),
-               "the Collector" if (kind, n) == ("mount", 50) else None)
+            _a(out, f"{tier}_{n}", "Factions", f"{label} with {n}", f"Reach {label} with {n} different factions.",
+               "uncommon" if n < 10 else "rare", n, ("rep_count", tier))
+    for n, title in ((1, None), (3, None), (5, None), (10, "the Ambassador"), (15, None), (20, "Friend of Every Banner"),
+                     (len(facs), "Beloved of the World")):
+        if n > len(facs) or any(x["id"] == f"exalted_{n}" for x in out):
+            continue
+        _a(out, f"exalted_{n}", "Factions", f"Exalted with {n}" if n < len(facs) else "Exalted with Them All",
+           f"Reach Exalted with {n} different factions." if n < len(facs) else
+           f"Reach Exalted with every one of the {n} factions.", "rare" if n < 10 else "epic" if n < len(facs)
+           else "legendary", n, ("rep_count", "exalted"), title)
+    # THE COLLECTION
+    # MOUNTS (Kyle: "Also mount collectors. Lots of options"): by count, by rarity, and the riding ranks
+    mount_titles = {25: "the Stablemaster", 50: "the Collector", 100: "Lord of the Stables",
+                    150: "Keeper of a Thousand Hooves"}
+    for n in (1, 5, 10, 15, 20, 25, 35, 50, 75, 100, 125, 150):
+        _a(out, f"col_mount_{n}", "Mounts", f"{n} {'Mount' if n == 1 else 'Mounts'}",
+           f"Learn {n} {'mount' if n == 1 else 'mounts'} in the Collection.",
+           "common" if n < 10 else "uncommon" if n < 25 else "rare" if n < 75 else "epic", n, ("col", "mount"),
+           mount_titles.get(n))
+    for rar, label, steps in (("uncommon", "Uncommon", (5, 15)), ("rare", "Rare", (1, 5, 15, 30)),
+                              ("epic", "Epic", (1, 3, 10, 20))):
+        for n in steps:
+            _a(out, f"col_mount_{rar}_{n}", "Mounts", f"{n} {label} {'Mount' if n == 1 else 'Mounts'}",
+               f"Learn {n} {rar} {'mount' if n == 1 else 'mounts'}.", "rare" if rar != "epic" else "epic", n,
+               ("col_rarity", "mount", rar), "the Rider of Legends" if (rar, n) == ("epic", 20) else None)
+    for n in (1, 2, 3):
+        _a(out, f"riding_{n}", "Mounts", ("First Time in the Saddle", "A Faster Steed", "Master of the Ride")[n - 1],
+           f"Learn riding rank {n}.", ("common", "uncommon", "rare")[n - 1], n, ("riding",))
+    for kind, label, steps in (("form", "Forms", (5, 10, 25, 50)), ("title", "Titles", (5, 10, 25, 50)),
+                               ("heirloom", "Heirlooms", (1, 5, 10)), ("keepsake", "Keepsakes", (1, 5, 10, 25))):
+        for n in steps:
+            _a(out, f"col_{kind}_{n}", "Collection", f"{n} {label if n > 1 else label[:-1]}",
+               f"Learn {n} {(label if n > 1 else label[:-1]).lower()} in the Collection.",
+               "uncommon" if n < 25 else "rare" if n < 50 else "epic", n, ("col", kind))
     # YOUR TOWN
     ranks = ["Claim", "Camp", "Steading", "Hamlet", "Village", "Town", "Large Town", "City", "Grand City",
              "Frontier City"]
@@ -184,8 +222,151 @@ def all_achievements():
            "uncommon" if n < 150 else "rare", n, ("furniture",), "the Homemaker" if n == 150 else None)
     _a(out, "walls_25", "Your Town", "Room to Breathe", "Build 25 lengths of wall inside your buildings.", "uncommon",
        25, ("walls",))
+    _challenges(out, runs)
+    _more(out)
     _LIST = out
     return out
+
+
+def _more(out):
+    """Exploring, secrets, the hidden feats, every companion sworn, recipes and gold (Kyle: "secrets found, skull zones
+    found, frontier zones found....even ???? Achievements that unlock when you kill a frontier boss", "No way we only
+    have 475 achievements")."""
+    for n, title in ((10, None), (25, None), (50, "the Wanderer of Roads"), (100, None), (150, "the World Walker"),
+                     (200, None), (250, "Who Has Been Everywhere")):
+        _a(out, f"explore_{n}", "Exploring", f"{n} Places Seen", f"Set foot in {n} different places.",
+           "common" if n < 50 else "uncommon" if n < 150 else "rare" if n < 250 else "epic", n, ("visited",), title)
+    # SECRETS: counts only, never where (hidden zones are never named)
+    for n, title in ((1, None), (10, None), (25, "the Curious"), (50, None), (100, "Finder of Hidden Things"),
+                     (200, "Who Walked Into Every Wall")):
+        _a(out, f"secrets_{n}", "Secrets", f"{n} {'Secret' if n == 1 else 'Secrets'} Found",
+           f"Find {n} of the world's secrets.", "uncommon" if n < 25 else "rare" if n < 100 else "epic", n,
+           ("secrets",), title)
+    try:
+        from world.hidden_zones import registry
+        reg = registry()
+    except Exception:          # noqa: BLE001
+        reg = {}
+    kinds = {"skull": sum(1 for v in reg.values() if v.get("kind") == "skull"),
+             "frontier": sum(1 for v in reg.values() if v.get("kind") == "frontier"),
+             "layer": sum(1 for v in reg.values() if v.get("kind") == "layer")}
+    for kind, label, steps, titles in (("skull", "Skull Zone", (1, 5, 10, 20, kinds["skull"]),
+                                        {10: "the Skull Seeker", kinds["skull"]: "Who Fears No Skull"}),
+                                       ("frontier", "Frontier Zone", (1, 3, 5, kinds["frontier"]),
+                                        {kinds["frontier"]: "Beyond the Frontier"}),
+                                       ("layer", "Hidden Depth", (1, 3, kinds["layer"]),
+                                        {kinds["layer"]: "the Deep Delver"})):
+        for n in sorted(set(x for x in steps if x)):
+            every = n == kinds[kind]
+            _a(out, f"found_{kind}_{n}", "Secrets", (f"Every {label}" if every else
+                                                     f"{n} {label if n == 1 else label + 's'} Found"),
+               f"Find {'every one of the' if every else n} {label.lower() if n == 1 and not every else label.lower() + 's'}"
+               f"{' hidden in the world' if every else ''}.", "rare" if not every else "legendary", n,
+               ("found", kind), titles.get(n))
+    # THE HIDDEN FEATS: every boss of a hidden place, shown as ??? until it's done
+    for zname, info in sorted(reg.items()):
+        for b in info.get("bosses") or []:
+            front = info.get("kind") == "frontier"
+            _a(out, f"hidden_{_slug(b)}", "Secrets", f"Slayer of {b}",
+               f"Beat {b}, somewhere nobody was supposed to find.", "legendary" if front else "epic", 1, ("killed", b))
+            out[-1]["hidden"] = True
+    # EVERY COMPANION SWORN
+    try:
+        from world.town.settlers import lines as _settler_lines
+        from world.bond_manager import get_bond_manager
+        bm = get_bond_manager()
+        rids = sorted(_settler_lines())
+        for rid in rids:
+            name = bm.name_of(rid) if bm.get(rid) is not None else None
+            if not name:
+                continue
+            _a(out, f"sworn_to_{rid}", "Companions", f"Sworn: {name}", f"Have {name} swear to you.", "rare", 1,
+               ("sworn_one", rid))
+    except Exception:          # noqa: BLE001
+        pass
+    for n, title in ((25, None), (50, None), (100, None), (250, "the Artisan"), (500, "Master of Every Craft")):
+        _a(out, f"recipes_{n}", "Professions", f"{n} Recipes Known", f"Know {n} recipes across your professions.",
+           "uncommon" if n < 100 else "rare" if n < 500 else "epic", n, ("recipes",), title)
+    # THE CALLBOARDS (Kyle: "Callboards, heroic Dungeons, crafting, timewalking .... so many achievements")
+    for n, title in ((1, None), (10, None), (50, None), (100, "the Dependable"), (250, None), (500, "Pillar of the Board"),
+                     (1000, "Who Read Every Notice")):
+        _a(out, f"board_{n}", "Callboards", f"{n} {'Notice' if n == 1 else 'Notices'} Answered",
+           f"Hand in {n} callboard {'notice' if n == 1 else 'notices'}.",
+           "common" if n < 50 else "uncommon" if n < 250 else "rare" if n < 1000 else "epic", n, ("tally", "callboard"),
+           title)
+    for tab, label, steps, titles in (
+            ("zone", "Zone Work", (10, 50, 150), {150: "the Roadwarden"}),
+            ("craft", "Craft Orders", (10, 50, 150), {150: "Maker of Orders"}),
+            ("gather", "Gathering Orders", (10, 50, 150), {150: "the Forager"}),
+            ("dungeon", "Dungeon Notices", (5, 25, 75), {75: "the Delver"}),
+            ("timewalk", "Timewalking Notices", (5, 25, 75), {75: "Walker Out of Time"}),
+            ("bounty", "Bounties", (5, 25, 75), {75: "the Bounty Hunter"}),
+            ("guild", "Guild Notices", (10, 50, 150), {150: "Friend of the Guilds"}),
+            ("envoy", "Envoy Errands", (5, 20, 50), {50: "the Envoy"})):
+        for i, n in enumerate(steps):
+            _a(out, f"board_{tab}_{n}", "Callboards", f"{label}: {n}", f"Hand in {n} {label.lower()} from the callboards.",
+               ("uncommon", "rare", "epic")[i], n, ("tally", "callboard:" + tab), titles.get(n))
+    # TIMEWALKING BOSSES
+    for n, title in ((1, None), (10, None), (50, None), (100, "the Timewalker"), (250, "Who Was There Before")):
+        _a(out, f"timewalk_boss_{n}", "Dungeons", f"Timewalking: {n} {'Boss' if n == 1 else 'Bosses'}",
+           f"Beat {n} {'boss' if n == 1 else 'bosses'} on timewalking runs.",
+           "common" if n < 10 else "uncommon" if n < 100 else "rare" if n < 250 else "epic", n,
+           ("tally", "timewalk_boss"), title)
+    # BOSSES, every kind, and the heroic ones
+    for n, title in ((10, None), (50, None), (100, None), (200, "the Boss Breaker"), (300, "Who Fears No Boss")):
+        _a(out, f"bosses_{n}", "Dungeons", f"{n} Bosses Beaten", f"Beat {n} different dungeon bosses.",
+           "common" if n < 100 else "uncommon" if n < 200 else "rare" if n < 300 else "epic", n, ("bosses", "normal"),
+           title)
+    for n, title in ((10, None), (50, None), (100, "the Heroic"), (150, "Heroic Beyond Measure")):
+        _a(out, f"heroic_bosses_{n}", "Dungeons", f"{n} Heroic Bosses", f"Beat {n} different bosses on heroic.",
+           "uncommon" if n < 100 else "epic" if n < 150 else "legendary", n, ("bosses", "heroic"),
+           title)
+    # THINGS MADE
+    for n, title in ((1, None), (50, None), (250, None), (1000, "the Industrious"), (2500, None), (5000, "the Workshop")):
+        _a(out, f"crafted_{n}", "Professions", f"{n:,} {'Thing' if n == 1 else 'Things'} Made",
+           f"Make {n:,} {'thing' if n == 1 else 'things'} with your professions.",
+           "common" if n < 250 else "uncommon" if n < 1000 else "rare" if n < 5000 else "epic", n, ("tally", "crafted"),
+           title)
+    for g, title in ((100, None), (1000, None), (10000, "the Wealthy"), (50000, "Who Owns the Auction House")):
+        _a(out, f"gold_{g}", "Character", f"{g:,} Gold", f"Hold {g:,} gold at once.",
+           "uncommon" if g < 10000 else "epic", g, ("gold",), title)
+
+
+def _challenges(out, runs):
+    """CHALLENGES (Kyle: "challenges / harder achievements are good too"): feats you have to go out of your way for.
+    Flawless means nobody in the party is down when the boss falls; alone means nobody but you."""
+    heroic = [r for r in runs if r["levels"][1] >= 55]
+    for r in heroic:
+        _a(out, f"flawless_{_slug(r['run'])}", "Challenges", f"Flawless: Heroic {r['run']}",
+           f"Beat every boss in {r['run']} on heroic with nobody in your party down when each one falls.", "legendary",
+           len(r["bosses"]), ("flawless_run", r["run"]))
+    for n, title in ((1, None), (5, "the Untouchable"), (10, "the Flawless")):
+        _a(out, f"flawless_runs_{n}", "Challenges", f"{n} Flawless Heroic {'Dungeon' if n == 1 else 'Dungeons'}",
+           f"Earn the flawless challenge of {n} heroic {'dungeon' if n == 1 else 'dungeons'}.",
+           "epic" if n == 1 else "legendary", n, ("flawless_runs",), title)
+    for n, title in ((10, None), (50, "Not a Scratch"), (150, None)):
+        _a(out, f"flawless_bosses_{n}", "Challenges", f"{n} Bosses Without a Fall",
+           f"Beat {n} different dungeon bosses with nobody in your party down at the end.",
+           "rare" if n < 50 else "epic", n, ("flawless_bosses",), title)
+    for n, title in ((1, None), (10, None), (25, "the Lone Wolf"), (60, "Army of One")):
+        _a(out, f"solo_{n}", "Challenges", f"Alone: {n} Dungeon {'Boss' if n == 1 else 'Bosses'}",
+           f"Beat {n} different dungeon {'boss' if n == 1 else 'bosses'} with no companions at your side.",
+           "rare" if n < 10 else "epic" if n < 60 else "legendary", n, ("solo_bosses",), title)
+    for n, title in ((10, None), (25, "the Completionist"), (50, "Who Read Every Word")):
+        _a(out, f"every_tale_{n}", "Challenges", f"Every Tale, {n} Times Over",
+           f"Finish every quest in {n} different zones.", "epic" if n < 50 else "legendary", n, ("every_tale",), title)
+    for aid, name, blurb, measure, rar, title in (
+            ("archery_45", "Bullseye Summer", "Score 45 or more at the Midsummer archery.", ("game_score", "archery", 45),
+             "epic", None),
+            ("archery_50", "Five in the Gold", "Score a perfect 50 at the Midsummer archery.",
+             ("game_score", "archery", 50), "legendary", "Deadeye"),
+            ("race_fast", "Wind at Your Heels", "Run the Blossom Fair footrace close to the fastest it can be run.",
+             ("race_fast", 1.08), "epic", None),
+            ("cooking_50", "A Feast for the Judges", "Score a perfect 50 in the Harvest Feast's cooking contest.",
+             ("game_score", "cooking", 50), "legendary", "the Feastmaker"),
+            ("perfect_year", "A Perfect Year", "Win the footrace, the archery and the cooking contest, and find every "
+             "lantern, all in the same year.", ("perfect_year",), "legendary", "Pride of the Town")):
+        _a(out, aid, "Challenges", name, blurb, rar, 1, measure, title)
 
 
 def _slug(s):
@@ -286,6 +467,67 @@ def progress(a, player=None, party=None):
         if k == "col":
             from world.collection import learned_entries
             return len(learned_entries(m[1]))
+        if k == "col_rarity":
+            from world.collection import learned_entries
+            return sum(1 for e in learned_entries(m[1]) if e.get("rarity") == m[2])
+        if k == "riding":
+            from world.travel_manager import get_travel_manager
+            return int(getattr(get_travel_manager(), "riding_rank", 0) or 0)
+        if k == "rep_tier":
+            from world.faction_manager import get_faction_manager
+            return 1 if get_faction_manager().at_least(m[1], m[2]) else 0
+        if k == "rep_count":
+            from world.faction_manager import get_faction_manager
+            fm = get_faction_manager()
+            return sum(1 for fid, f in fm.factions.items() if not getattr(f, "secret", False)
+                       and fm.at_least(fid, m[1]))
+        if k == "flawless_run":
+            from world.atlas import catalogue, record
+            run = next((r for r in catalogue() if r["run"] == m[1]), None)
+            rec = record()
+            return sum(1 for b in (run or {}).get("bosses", []) if rec.has_flawless(b, "heroic"))
+        if k == "flawless_runs":
+            return sum(1 for x in all_achievements() if x["id"].startswith("flawless_") and
+                       x["measure"][0] == "flawless_run" and done(x["id"]))
+        if k == "flawless_bosses":
+            from world.atlas import record
+            return len(record().flawless)
+        if k == "solo_bosses":
+            from world.atlas import record
+            return len(record().solo)
+        if k == "tally":
+            from world.atlas import record
+            return record().count(m[1])
+        if k == "bosses":
+            from world.atlas import record, run_of_boss
+            rec = record()
+            return sum(1 for b in rec.killed if rec.has_killed(b, m[1]) and run_of_boss(b))
+        if k == "visited":
+            from world.travel_manager import get_travel_manager
+            from world.hidden_zones import is_hidden
+            return sum(1 for z in getattr(get_travel_manager(), "visited_zones", set()) if not is_hidden(z))
+        if k == "secrets":
+            from world.secrets import get_secrets
+            return len(get_secrets().found)
+        if k == "found":
+            from world.travel_manager import get_travel_manager
+            from world.hidden_zones import registry
+            seen = getattr(get_travel_manager(), "visited_zones", set())
+            return sum(1 for z, v in registry().items() if v.get("kind") == m[1] and z in seen)
+        if k == "killed":
+            from world.atlas import record
+            rec = record()
+            return 1 if (rec.has_killed(m[1], "normal") or rec.has_killed(m[1], "heroic")) else 0
+        if k == "sworn_one":
+            from world.bond_manager import get_bond_manager
+            b = get_bond_manager().get(m[1])
+            return 1 if b is not None and b.stage >= 4 else 0
+        if k == "recipes":
+            return len(getattr(player, "known_recipes", ()) or ())
+        if k == "gold":
+            return int(getattr(party, "copper", 0) or 0) // 10000
+        if k == "every_tale":
+            return sum(1 for x in all_achievements() if x["id"].startswith("zone_all_") and done(x["id"]))
         from world.town.state import get_town
         t = get_town()
         if not t.founded:
@@ -309,6 +551,19 @@ def progress(a, player=None, party=None):
         if k == "games_all":
             return sum(1 for g in ("race", "archery", "cooking", "lanterns")
                        if any((day.get(g) or {}).get("place") == 1 for day in t.games.values()))
+        if k == "game_score":
+            return 1 if any(float((day.get(m[1]) or {}).get("score", -1)) >= m[2] for day in t.games.values()) else 0
+        if k == "race_fast":
+            return 1 if any(0 < float((day.get("race") or {}).get("shown", 99)) <= m[1] for day in t.games.values()) \
+                else 0
+        if k == "perfect_year":
+            years = {}
+            for day, games in t.games.items():
+                y = int(day) // 120
+                for g in ("race", "archery", "cooking", "lanterns"):
+                    if (games.get(g) or {}).get("place") == 1:
+                        years.setdefault(y, set()).add(g)
+            return 1 if any(len(v) == 4 for v in years.values()) else 0
         if k == "furniture":
             return sum(len(v) for v in t.interiors.values())
         if k == "walls":
@@ -361,7 +616,13 @@ ART = {"zone": "ip_map_table", "stories": "ip_book_stall", "level": "ip_armour_d
        "bond": "ip_tea_table", "exalted": "ip_tapestry", "col": "ip_trophy_cabinet", "town_rank": "ip_globe",
        "settlers": "ip_bed_double", "buildings": "ip_carpenter_bench", "raids": "ip_weapon_rack",
        "seasons": "ip_crystal_lamp", "game": "ip_lute_stand", "games_all": "ip_trophy_cabinet",
-       "furniture": "ip_armchair", "walls": "ip_crates"}
+       "furniture": "ip_armchair", "walls": "ip_crates", "rep_tier": "ip_tapestry", "rep_count": "ip_tapestry",
+       "col_rarity": "ip_saddle_stand", "riding": "ip_saddle_stand", "flawless_run": "ip_dragon_skull",
+       "flawless_runs": "ip_armour_display", "flawless_bosses": "ip_shield_wall", "solo_bosses": "ip_weapon_rack",
+       "every_tale": "ip_bookcase", "game_score": "ip_trophy_cabinet", "race_fast": "ip_trophy_cabinet",
+       "perfect_year": "ip_trophy_cabinet", "visited": "ip_map_table", "secrets": "ip_chest_small",
+       "found": "ip_shard_case", "killed": "ip_dragon_skull", "sworn_one": "ip_tea_table", "recipes": "ip_book_stall",
+       "gold": "ip_gold_table", "tally": "ip_notice_board", "bosses": "ip_weapon_rack"}
 GAME_ART = {"race": "assets/icons/quest_items/qi_pennant.png", "archery": "assets/icons/coa/archery_master.png",
             "cooking": "assets/icons/consumables/high_table_feast.png", "lanterns": "assets/props/interiors/ip_crystal_lamp.png"}
 PROF_ART = {"alchemy": "ip_alchemy_table", "blacksmithing": "ip_anvil", "enchanting": "ip_enchant_table",
@@ -381,17 +642,39 @@ def art_of(a):
         return GAME_ART.get(m[1], "assets/props/interiors/ip_trophy_cabinet.png")
     if m[0] == "prof":
         return f"assets/props/interiors/{PROF_ART.get(m[1], 'ip_anvil')}.png"
+    if m[0] == "col" and m[1] == "mount":
+        return "assets/props/interiors/ip_saddle_stand.png"
     return f"assets/props/interiors/{ART.get(m[0], 'ip_trophy_cabinet')}.png"
 
 
 # ---------------------------------------------------------------------- for the Collection's tab
-CATS = ["Zones", "Dungeons", "Character", "Professions", "Companions", "Factions", "Collection", "Your Town"]
+CATS = ["Zones", "Dungeons", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
+        "Mounts", "Collection", "Your Town"]
+
+
+#: achievement points by rarity, in tens (Kyle: "Slap an achievement score on each achievement lmao. Like increments
+#: of 10")
+POINTS = {"common": 10, "uncommon": 20, "rare": 30, "epic": 40, "legendary": 50}
+
+
+def points(a):
+    return POINTS.get(a["rarity"], 10)
+
+
+def score():
+    """(points earned, points there are)."""
+    L = all_achievements()
+    return sum(points(a) for a in L if done(a["id"])), sum(points(a) for a in L)
 
 
 def entries():
-    """The tab's cards, as Collection-shaped entries."""
+    """The tab's cards, as Collection-shaped entries. A hidden feat shows as ??? until it's done, so the tab never says
+    what or where it is."""
     out = []
     for a in all_achievements():
-        out.append({"id": PREFIX + a["id"], "ach": a["id"], "name": a["name"], "blurb": a["blurb"],
-                    "rarity": a["rarity"], "kind": "achievement", "cat": a["cat"], "effect": {}, "icon_id": None})
+        secret = a.get("hidden") and not done(a["id"])
+        out.append({"id": PREFIX + a["id"], "ach": a["id"], "name": "???" if secret else a["name"],
+                    "blurb": "A hidden feat. You'll know it when it happens." if secret else a["blurb"],
+                    "rarity": a["rarity"], "kind": "achievement", "cat": a["cat"], "effect": {}, "icon_id": None,
+                    "secret": bool(secret)})
     return out

@@ -350,6 +350,8 @@ class ProfessionsScreen(BaseScreen):
                 result = self.own_managers[profession].craft(player, recipe_id)
                 if result is not None:
                     ok, msg = True, f"Crafted {result.name}."
+                    from world.crafting_manager import _tally_craft
+                    _tally_craft()
                 elif len(player.inventory) >= player.inventory_capacity:
                     ok, msg = False, "Your bags are full."
                 else:
