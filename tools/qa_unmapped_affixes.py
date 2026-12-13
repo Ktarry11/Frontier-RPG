@@ -1,7 +1,6 @@
 """QA for the Unmapped's affixes (world/unmapped/affixes.py, combat/encounters/unmapped.py): the rolling rules, then
-every affix staged in a real CombatEngine, checked for what it does and, where the answer is mechanical, that the
-answer works (a cleanse ends Parasites and the rot, healing reduction cuts Overgrowth, area damage reaches past a
-phased enemy). Prints "affixes: OK".
+every affix staged in a real CombatEngine, checked for what it does (and that a cleanse ends Parasites and the rot,
+healing reduction cuts Overgrowth, and area attacks still reach a phased enemy). Prints "affixes: OK".
 
     SDL_VIDEODRIVER=dummy python3 tools/qa_unmapped_affixes.py
 """
@@ -114,6 +113,14 @@ def _rolling():
         if FAILS:
             return
     check(A.roll_open("60", 4, rng) == [], "a run below depth 5 has an affix")
+    # PLAIN WORDS (Kyle, 13 Dec 2026): what happens, never how to beat it, and no 1-2 word sentences
+    import re
+    for aid, (nm, _t, text) in A.AFFIXES.items():
+        for sent in re.split(r"(?<=[.!?])\s+", text):
+            check(len(sent.split()) >= 3, f"{nm}: a short sentence, '{sent}'")
+        for tell in ("focus", "kill ", "save ", "rotate", "lead with", "cleanse it", "spread", "commit", "ride it",
+                     "keep everyone", "finish them", "hit them together", "expect"):
+            check(tell not in text.lower(), f"{nm}: its text tells you how to beat it ('{tell}')")
 
 
 def _doors():
@@ -332,18 +339,28 @@ def _affix_fights():
     rule.after_turn(foes[1])
     check(foes[0].current_health - before == int(mx(foes[0]) * 0.10), "Dread didn't heal enemies 10%")
 
-    # ---- Phasing: can't be hurt until its next turn
+    # ---- Phasing: single-target attacks can't pick it; area attacks and damage over time still land
     eng, rule, allies, foes = _fight(["phasing"])
     rule._new_round()
     ph = rule.phased
-    check(ph is not None and ph.take_damage(3000, "fire") <= 1, "a phased enemy can still be hurt")
-    others = [f for f in foes if f is not ph]
-    check(others[0].take_damage(3000, "fire") > 1, "Phasing protected the wrong enemy")
+    check(ph is not None and rule.effect(ph, "um_phased") is not None, "nobody phased out")
+    if ph is not None:
+        book = allies[2].ability_book
+        single = next((a for a in book.abilities.values() if getattr(a, "target_type", None) == "enemy"), None)
+        area = next((a for a in book.abilities.values() if getattr(a, "target_type", None) == "enemy_aoe"), None)
+        ok, why = eng.execute_ability(allies[2], single.ability_id, ph)
+        check(not ok and "phased out" in why, "a single-target attack hit a phased enemy")
+        hp = ph.current_health
+        check(ph.take_damage(500, "fire") > 1 and ph.current_health < hp, "damage over time can't reach a phased "
+                                                                           "enemy")
+        if area is not None:
+            ok, why = eng.execute_ability(allies[2], area.ability_id, ph)
+            check(ok or "phased" not in str(why), "an area attack was refused against a phased enemy")
     rule._new_round()
     check(rule.phased is not ph, "the same enemy phased out twice running")
     eng, rule, allies, foes = _fight(["phasing"], n_enemies=1, boss=True)
     rule._new_round()
-    check(rule.phased is None, "a lone enemy phased out, so only damage over time could touch it")
+    check(rule.phased is None, "a lone enemy phased out")
 
     # ---- Time Skip
     eng, rule, allies, foes = _fight(["time_skip"])
@@ -380,7 +397,7 @@ def _affix_fights():
     n = len(eng.combat_log)
     for _ in range(3):
         rule.on_ability(allies[2], _Ab("Frostbolt", "mana", 30), foes[0], True)
-    check(any("surges" in line for line in eng.combat_log[n:]), "three spells didn't set off a surge")
+    check(any("Unstable Magic" in line for line in eng.combat_log[n:]), "three spells didn't set off a surge")
 
     # ---- every fight with affixes off has no rule at all
     from combat.combat_engine import CombatEngine

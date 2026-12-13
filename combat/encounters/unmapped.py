@@ -152,12 +152,12 @@ class UnmappedRule(Encounter):
                        damage_share_pct=SOULBOUND_PCT)
             self.badge(b, "um_soulbound", "Soulbound", 999, kind="buff", damage_share_to=a,
                        damage_share_pct=SOULBOUND_PCT)
-            self.say(f"{a.name} and {b.name} are soulbound: what hurts one, hurts the other.")
+            self.say(f"Soulbound: {a.name} and {b.name} share 25% of the damage either takes.")
         if self.has("mimicry") and live:
             pool = [e for e in live if not getattr(e, "is_boss", False)] or live
             self.mark = self.rng.choice(pool)
             self.badge(self.mark, "um_mimic_mark", "Mimic's Mark", 999, kind="buff")
-            self.say(f"{self.mark.name} watches your hands. It will turn your last trick back on you.")
+            self.say(f"Mimicry: {self.mark.name} is marked.")
         if self.has("sea_pressure"):
             for a in allies:
                 pricey = self._priciest(a)
@@ -190,7 +190,7 @@ class UnmappedRule(Encounter):
             self.mimic_store = None
             if user.is_alive() and dealt > 0:
                 hit = self.lose(user, dealt * MIMIC_PCT)
-                self.say(f"{monster.name} throws your {name} back at {user.name} for {hit}.")
+                self.say(f"Mimicry: {monster.name} uses {name} on {user.name} for {hit}.")
                 return True
         # THE WITNESS: an enemy throws back the first thing one of you did
         if self.has("witness") and self.round >= WITNESS_FROM_ROUND:
@@ -200,9 +200,9 @@ class UnmappedRule(Encounter):
                 rec[2] = True
                 if rec[1] > 0:
                     hit = self.lose(ally, rec[1] * WITNESS_PCT)
-                    self.say(f"{monster.name} remembers {ally.name}'s {rec[0]} and throws it back for {hit}.")
+                    self.say(f"The Witness: {monster.name} uses {ally.name}'s {rec[0]} on them for {hit}.")
                 else:
-                    self.say(f"{monster.name} tries to throw back {ally.name}'s {rec[0]}, and nothing comes of it.")
+                    self.say(f"The Witness: {monster.name} copies {ally.name}'s {rec[0]}, and it does nothing.")
                 return True
         return False
 
@@ -221,7 +221,7 @@ class UnmappedRule(Encounter):
                     self.reprised.add(e)
                     back = self.lose(actor, dealt_to[e] * REPRISAL_PCT)
                     if back:
-                        self.say(f"{e.name} hits back at {actor.name} for {back}.")
+                        self.say(f"Reprisal: {e.name} deals {back} back to {actor.name}.")
         # MIMICRY: remember the last thing used on the marked one
         if self.has("mimicry") and self.mark is not None and self.mark in targets and self.mark.is_alive():
             self.mimic_store = (ability.name, dealt_to.get(self.mark, 0), actor)
@@ -257,7 +257,7 @@ class UnmappedRule(Encounter):
                 if e.current_health < mx(e) * DESPERATE_AT and self.effect(e, "um_desperate") is None:
                     self.badge(e, "um_desperate", "Desperate", 999, kind="buff",
                                stat_mods={"damage_dealt_pct": DESPERATE_DMG, "haste": DESPERATE_HASTE})
-                    self.say(f"{e.name} is desperate now, and faster for it.")
+                    self.say(f"Desperate Measures: {e.name} deals more damage and acts faster.")
         if self.has("predators_instinct"):
             self._hunt()
         if actor is self.lead() or (self.lead() is None):
@@ -268,7 +268,7 @@ class UnmappedRule(Encounter):
         p = self.parasite
         if p and p["ally"] is actor:
             if self.effect(actor, "um_parasite") is None:
-                self.say(f"The parasite in {actor.name} dies, cleansed out.")
+                self.say(f"The parasite on {actor.name} is gone.")
                 self.parasite = None
                 return
             p["turns"] += 1
@@ -276,7 +276,7 @@ class UnmappedRule(Encounter):
                 hit = self.lose(actor, mx(actor) * PARASITE_PCT)
                 self._strip(actor, "um_parasite")
                 others = [a for a in self.engine.allies if a.is_alive() and a is not actor]
-                self.say(f"The parasite bursts out of {actor.name} for {hit}.")
+                self.say(f"Parasites: the parasite deals {hit} to {actor.name}.")
                 if others:
                     self._infect(self.rng.choice(others))
                 else:
@@ -285,7 +285,7 @@ class UnmappedRule(Encounter):
     def _infect(self, ally, first=False):
         self.badge(ally, "um_parasite", "Parasite", 999, dispel="disease")
         self.parasite = {"ally": ally, "turns": 0}
-        self.say(f"{ally.name} is carrying a parasite." if first else f"It burrows into {ally.name}.")
+        self.say(f"Parasites: {ally.name} has the parasite." if first else f"Parasites: the parasite moves to {ally.name}.")
 
     def _enemy_turn(self, monster):
         # PREDATOR'S INSTINCT: whoever had the most health took more
@@ -325,14 +325,14 @@ class UnmappedRule(Encounter):
         if dead_a and self.has("dread"):
             for e in self.enemies():
                 self.mend(e, mx(e) * DREAD_PCT * len(dead_a))
-            self.say("Dread rolls through the enemy: they're stronger for every one of you who falls.")
+            self.say("Dread: every enemy heals 10% of its health.")
         if self.has("last_laugh") and self.trash_pull() and not self.laughed:
             live = self.enemies()
             if len(live) == 1 and len(self.engine.enemies) > 1:
                 self.laughed = True
                 self.badge(live[0], "um_last_laugh", "The Last Laugh", 999, kind="buff",
                            stat_mods={"damage_dealt_pct": LAST_LAUGH_DMG})
-                self.say(f"{live[0].name} is the last one standing, and it's laughing.")
+                self.say(f"The Last Laugh: {live[0].name} deals 50% more damage.")
 
     def _rises(self, e):
         if not self.has("mulgore_dark") or e in self.risen:
@@ -341,7 +341,7 @@ class UnmappedRule(Encounter):
         if self.rng.random() >= RISE_CHANCE:
             return False
         e.current_health = max(1, int(mx(e) * RISE_AT))
-        self.say(f"{e.name} stands back up.")
+        self.say(f"Mulgore Dark: {e.name} comes back with 30% health.")
         return True
 
     def _enemy_died(self, e):
@@ -354,13 +354,13 @@ class UnmappedRule(Encounter):
                                  potency=max(1, int(mx(a) * BURST_PCT * stacks)))
                 if new is not None:
                     new._stacks = stacks
-            self.say(f"{e.name} bursts as it dies.")
+            self.say(f"Bursting: {e.name} dies and the party takes Burst.")
         if self.has("sanguine_rot") and trash:
             self.rot = ROT_ROUNDS
             for a in [a for a in self.engine.allies if a.is_alive()]:
                 self.badge(a, "um_rot", "Sanguine Rot", ROT_ROUNDS, kind="dot", dispel="magic",
                            potency=max(1, int(mx(a) * ROT_PARTY_PCT)))
-            self.say(f"{e.name} leaves a rot behind: it feeds them and eats at you.")
+            self.say(f"Sanguine Rot: {e.name} leaves a rot for 3 rounds.")
         if self.has("collector"):
             for s in self.enemies():
                 n = self.stack_on(s, "um_collector", "Collected", COLLECTOR_CAP, 999, stat="damage_dealt_pct",
@@ -373,7 +373,7 @@ class UnmappedRule(Encounter):
                 add = int(mx(e) * GRAVEBOUND_PCT)
                 strong.max_health += add
                 strong.current_health += add
-                self.say(f"{e.name}'s strength goes into {strong.name}.")
+                self.say(f"Gravebound: {strong.name} gains {add} maximum health.")
         self.first_death = False
 
     # ------------------------------------------------------------------ a new round
@@ -389,28 +389,28 @@ class UnmappedRule(Encounter):
             e = max(live, key=lambda x: x.current_health)
             got = self.mend(e, mx(e) * OVERGROWTH_PCT)
             if got > 0:
-                self.say(f"{e.name} regrows {got} health.")
+                self.say(f"Overgrowth: {e.name} heals {got}.")
         if self.has("unending") and r % UNENDING_EVERY == 0 and live:
             e = min(live, key=lambda x: x.current_health / max(1, mx(x)))
             got = self.mend(e, mx(e) * UNENDING_PCT)
             if got > 0:
-                self.say(f"{e.name} refuses to end, and restores {got} health.")
+                self.say(f"The Unending: {e.name} heals {got}.")
         if self.has("time_skip") and r % TIME_SKIP_EVERY == 0:
             for c in [c for c in list(self.engine.allies) + list(self.engine.enemies) if c.is_alive()]:
                 if hasattr(c, "ability_book"):
                     c.ability_book.decrement_all_cooldowns()
                 elif hasattr(c, "decrement_all_cooldowns"):
                     c.decrement_all_cooldowns()
-            self.say("Time skips: every cooldown jumps a turn forward.")
+            self.say("Time Skip: every cooldown goes down by 1 turn.")
         if self.has("fractured_time") and r % FRACTURE_EVERY == 0:
             everyone = [c for c in list(self.engine.allies) + list(self.engine.enemies) if c.is_alive()]
             meters = [getattr(c, "turn_meter", 0.0) for c in everyone]
             self.rng.shuffle(meters)
             for c, m in zip(everyone, meters):
                 c.turn_meter = m
-            self.say("Time fractures, and everyone's place in the turn order is shuffled.")
-        # PHASING never takes the last one standing, or the same one twice running: a lone boss that slipped out
-        # every round could only be hurt by damage over time
+            self.say("Fractured Time: the turn order is shuffled.")
+        # PHASING never takes the last one standing, or the same one twice running. A phased enemy can't be picked
+        # for a single-target attack (CombatEngine.execute_ability), but damage over time and area attacks still hit
         if self.has("phasing"):
             if self.phased is not None:
                 self._strip(self.phased, "um_phased")
@@ -419,8 +419,8 @@ class UnmappedRule(Encounter):
                 self.phased = None
                 return
             self.phased = self.rng.choice(pool)
-            self.badge(self.phased, "um_phased", "Phased Out", 1, kind="buff", stat_mods={"damage_taken_pct": -1.0})
-            self.say(f"{self.phased.name} slips half out of the world.")
+            self.badge(self.phased, "um_phased", "Phased Out", 1, kind="buff")
+            self.say(f"Phasing: {self.phased.name} is phased out until its next turn.")
 
     # ------------------------------------------------------------------ unstable magic
     def _spell_cast(self, caster):
@@ -434,17 +434,17 @@ class UnmappedRule(Encounter):
         if kind == "damage" and foes:
             f = self.rng.choice(foes)
             hit = self.lose(f, mx(f) * 0.08)
-            self.say(f"The magic surges out of {caster.name} and burns {f.name} for {hit}.")
+            self.say(f"Unstable Magic: a surge from {caster.name} deals {hit} to {f.name}.")
         elif kind == "healing" and friends:
             f = min(friends, key=lambda x: x.current_health / max(1, mx(x)))
             got = self.mend(f, mx(f) * 0.08)
-            self.say(f"The magic surges out of {caster.name} and mends {f.name} for {got}.")
+            self.say(f"Unstable Magic: a surge from {caster.name} heals {f.name} for {got}.")
         else:
             if hasattr(caster, "current_mana") and getattr(caster, "mana", 0):
                 caster.current_mana = min(caster.mana, caster.current_mana + int(caster.mana * 0.15))
             if hasattr(caster, "current_energy"):
                 caster.current_energy = min(100, caster.current_energy + 25)
-            self.say(f"The magic surges back into {caster.name} as raw power.")
+            self.say(f"Unstable Magic: a surge gives {caster.name} mana or energy.")
 
     # ------------------------------------------------------------------ the fight ends
     def end(self, victory):
