@@ -132,21 +132,23 @@ def creature_forms():
     raw = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))
     creatures = raw.get("creatures", raw)
     used = {sprite.split("/")[-1][:-4] for *_x, sprite in CURATED_FORMS}
-    by = {}
+    by, wearers = {}, {}
     for name, c in creatures.items():
         if name in hidden or not isinstance(c, dict):
             continue
         lo, hi = (c.get("level_range") or [1, 1])[:2]
-        if lo > 60:
-            continue
         sid = CS.sprite_file(name, c.get("template"))
-        if sid in used or not CS.sprite_path(sid).exists():
+        if sid in used:
+            curated_wearers.setdefault(sid, []).append(name)     # a hand-made charm drops from its creatures too
+            continue
+        if not CS.sprite_path(sid).exists():
             continue
         # the creature the picture was drawn for comes first (its name is in the sprite's id): a picture lent to a
         # stand-in, like a dungeon's trash before its own art, keeps its owner's name on the charm
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower().replace("the ", "")).strip("_")
         owns = -len(slug) if slug in sid else 0             # the closest match wins: Brine Court Tidecaller over
         by.setdefault(sid, []).append((bool(c.get("is_boss")), owns, lo, len(name), name))   # Court Tidecaller
+        wearers.setdefault(sid, []).append(name)
     taken = {e["name"] for e in ITEMS}
     out = []
     for sid in sorted(by):
@@ -162,20 +164,29 @@ def creature_forms():
         if boss_only:
             rar, (a, b) = ("rare", (150, 300)) if lo < 30 else ("epic", (300, 750))
             gold = _jitter(sid, a, a + (b - a) * min(1.0, lo / 60.0))
+            lo = min(lo, 60)
             blurb = f"Walk the map as {name}, which most people only ever see at the end of a dungeon."
         else:
             bands = [(10, "common", 2, 8), (20, "common", 8, 25), (30, "uncommon", 25, 60), (40, "uncommon", 60, 120),
-                     (50, "rare", 120, 220), (60, "rare", 220, 350)]
+                     (50, "rare", 120, 220), (60, "rare", 220, 350), (999, "epic", 350, 600)]
             top, rar, a, b = next(x for x in bands if lo <= x[0])
             gold = _jitter(sid, a, b)
             blurb = f"Walk the map as {'an' if name[0] in 'AEIOU' else 'a'} {name}."
-        out.append((f"form_{sid}", name, label, max(2, int(round(gold))), rar, blurb, f"assets/creatures/{sid}.png"))
+        out.append((f"form_{sid}", name, label, max(2, int(round(gold))), rar, blurb, f"assets/creatures/{sid}.png",
+                    sorted(wearers[sid])))
     return out
 
 
-for cid, name, label, gold, rar, blurb, sprite in creature_forms():
-    add(cid, label, "form", gold, rar, blurb, {"form_id": cid, "form_name": name, "sprite": sprite},
+curated_wearers = {}
+# every creature that wears the picture drops its charm, one kill in a thousand (Kyle, 12 Dec 2026: "each enemy has a
+# 0.1% chance to drop the collectable that let's you look like them")
+for cid, name, label, gold, rar, blurb, sprite, worn_by in creature_forms():
+    add(cid, label, "form", gold, rar, blurb, {"form_id": cid, "form_name": name, "sprite": sprite, "worn_by": worn_by},
         "qi_totem")
+for _i in ITEMS:
+    _sp = (_i["effect"].get("sprite") or "").split("/")[-1][:-4]
+    if _i["kind"] == "form" and _sp in curated_wearers:
+        _i["effect"]["worn_by"] = sorted(curated_wearers[_sp])
 
 # ---------------------------------------------------------------- titles (text with your name)
 from collection_titles import COMMON, UNCOMMON, RARE, EPIC  # noqa: E402

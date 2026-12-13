@@ -97,7 +97,10 @@ NPC_TURNOVER = 0.5
 #: Kyle, 18 Nov 2026: collectables are "randomly sold in the AH" by whoever has one, at whatever they ask, and the
 #: Collection section should hold "dozens to ~100" at a time across both books, each listed for about a market day
 #: and picked by rarity (world/collection.py's weights), so the rare ones stay rare.
-COLLECTION_TARGET = {"horde": 55, "goblin": 35}
+#: Kyle, 12 Dec 2026: "we haven't updated the AH in a long time. So new things need to be sold, including forms....I
+#: think we should add more AH listing". The Collection grew from about 650 things to about 1,950 (every creature's look
+#: is a form now), so the shelf grew with it: about three times as many listed at once.
+COLLECTION_TARGET = {"horde": 160, "goblin": 100}
 #: new listings an hour, per missing listing, so a book fills back up through the day, not all at once
 COLLECTION_ARRIVAL = 0.12
 COLLECTION_HOURS = (18.0, 30.0)

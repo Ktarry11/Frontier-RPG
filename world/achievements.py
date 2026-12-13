@@ -175,12 +175,18 @@ def all_achievements():
     for n in (1, 2, 3):
         _a(out, f"riding_{n}", "Mounts", ("First Time in the Saddle", "A Faster Steed", "Master of the Ride")[n - 1],
            f"Learn riding rank {n}.", ("common", "uncommon", "rare")[n - 1], n, ("riding",))
-    for kind, label, steps in (("form", "Forms", (5, 10, 25, 50)), ("title", "Titles", (5, 10, 25, 50)),
-                               ("heirloom", "Heirlooms", (1, 5, 10)), ("keepsake", "Keepsakes", (1, 5, 10, 25))):
+    # every creature's look is a form now (about 1,300), so the form collector goes a long way further
+    tops = {("form", 1000): "Who Wore a Thousand Faces", ("form", 250): "the Shapeless", ("title", 100): "the Titled",
+            ("heirloom", 50): "Keeper of Heirlooms", ("keepsake", 100): "the Sentimental"}
+    for kind, label, steps in (("form", "Forms", (5, 10, 25, 50, 100, 250, 500, 1000)),
+                               ("title", "Titles", (5, 10, 25, 50, 100)),
+                               ("heirloom", "Heirlooms", (1, 5, 10, 25, 50)),
+                               ("keepsake", "Keepsakes", (1, 5, 10, 25, 50, 100))):
         for n in steps:
-            _a(out, f"col_{kind}_{n}", "Collection", f"{n} {label if n > 1 else label[:-1]}",
-               f"Learn {n} {(label if n > 1 else label[:-1]).lower()} in the Collection.",
-               "uncommon" if n < 25 else "rare" if n < 50 else "epic", n, ("col", kind))
+            _a(out, f"col_{kind}_{n}", "Collection", f"{n:,} {label if n > 1 else label[:-1]}",
+               f"Learn {n:,} {(label if n > 1 else label[:-1]).lower()} in the Collection.",
+               "uncommon" if n < 25 else "rare" if n < 50 else "epic" if n < 500 else "legendary", n, ("col", kind),
+               tops.get((kind, n)))
     # YOUR TOWN
     ranks = ["Claim", "Camp", "Steading", "Hamlet", "Village", "Town", "Large Town", "City", "Grand City",
              "Frontier City"]
@@ -327,6 +333,32 @@ def _more(out):
            f"Make {n:,} {'thing' if n == 1 else 'things'} with your professions.",
            "common" if n < 250 else "uncommon" if n < 1000 else "rare" if n < 5000 else "epic", n, ("tally", "crafted"),
            title)
+    # STAT THRESHOLDS: anyone in the party reaching a number (Kyle: "party member goes over x stat"). Three ranks each,
+    # set against what a level 60 in epic gear five levels up actually reaches (measured with tools/sim_matrix.build,
+    # 12 Dec 2026): the first is good gear, the second the best of it, the third needs gems, enchants and buffs on top.
+    for attr, label, steps, pct, title in (
+            ("effective_stamina", "Stamina", (250, 500, 750), False, "the Unbreakable"),
+            ("effective_strength", "Strength", (100, 200, 300), False, "the Mighty"),
+            ("effective_agility", "Agility", (100, 200, 300), False, "the Quick"),
+            ("effective_intellect", "Intellect", (250, 500, 750), False, "the Brilliant"),
+            ("effective_spirit", "Spirit", (75, 120, 175), False, "the Serene"),
+            ("attack_power", "Attack Power", (1000, 2000, 3000), False, None),
+            ("spell_power", "Spell Power", (500, 1000, 1500), False, "the Arcane"),
+            ("healing_power", "Healing Power", (150, 300, 450), False, "the Lifegiver"),
+            ("health", "Health", (5000, 10000, 15000), False, None),
+            ("mana", "Mana", (10000, 20000, 30000), False, None),
+            ("armor", "Armour", (5000, 10000, 20000), False, "the Bulwark"),
+            ("block_value", "Block Value", (150, 300, 450), False, None),
+            ("mp5", "Mana a Tick", (15, 30, 50), False, None),
+            ("crit_chance_physical", "Physical Crit", (20, 30, 40), True, None),
+            ("crit_chance_spell", "Spell Crit", (20, 30, 40), True, None),
+            ("dodge", "Dodge", (25, 40, 55), True, "the Untouchable"),
+            ("haste", "Haste", (15, 25, 40), True, None)):
+        for i, n in enumerate(steps):
+            shown = f"{n}%" if pct else f"{n:,}"
+            _a(out, f"stat_{attr}_{n}", "Character", f"{shown} {label}",
+               f"Have anyone in your party reach {shown} {label}.", ("rare", "epic", "legendary")[i], n,
+               ("stat", attr), title if i == 2 else None)
     for g, title in ((100, None), (1000, None), (10000, "the Wealthy"), (50000, "Who Owns the Auction House")):
         _a(out, f"gold_{g}", "Character", f"{g:,} Gold", f"Hold {g:,} gold at once.",
            "uncommon" if g < 10000 else "epic", g, ("gold",), title)
@@ -495,6 +527,9 @@ def progress(a, player=None, party=None):
         if k == "solo_bosses":
             from world.atlas import record
             return len(record().solo)
+        if k == "stat":
+            side = [player] + list(getattr(party, "members", []) or [])
+            return int(max(float(getattr(c, m[1], 0) or 0) for c in side if c is not None))
         if k == "tally":
             from world.atlas import record
             return record().count(m[1])
@@ -622,7 +657,8 @@ ART = {"zone": "ip_map_table", "stories": "ip_book_stall", "level": "ip_armour_d
        "every_tale": "ip_bookcase", "game_score": "ip_trophy_cabinet", "race_fast": "ip_trophy_cabinet",
        "perfect_year": "ip_trophy_cabinet", "visited": "ip_map_table", "secrets": "ip_chest_small",
        "found": "ip_shard_case", "killed": "ip_dragon_skull", "sworn_one": "ip_tea_table", "recipes": "ip_book_stall",
-       "gold": "ip_gold_table", "tally": "ip_notice_board", "bosses": "ip_weapon_rack"}
+       "gold": "ip_gold_table", "tally": "ip_notice_board", "bosses": "ip_weapon_rack",
+       "stat": "ip_armour_stand"}
 GAME_ART = {"race": "assets/icons/quest_items/qi_pennant.png", "archery": "assets/icons/coa/archery_master.png",
             "cooking": "assets/icons/consumables/high_table_feast.png", "lanterns": "assets/props/interiors/ip_crystal_lamp.png"}
 PROF_ART = {"alchemy": "ip_alchemy_table", "blacksmithing": "ip_anvil", "enchanting": "ip_enchant_table",
