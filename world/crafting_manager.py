@@ -199,7 +199,9 @@ class CraftingManager:
             found = ", ".join(f"{m.name}" + (f" x{m.quantity}" if m.quantity > 1 else "") for m in product)
             return True, f"Prospected: {found}.", product
         if extra:
+            _tally_craft()
             return True, f"Crafted {self.output_name(r)}, and one more besides.", product
+        _tally_craft()
         return True, f"Crafted {self.output_name(r)}.", product
 
     def _award_craft_xp(self, character, recipe):
@@ -326,3 +328,12 @@ def get_crafting_manager():
     if _crafting_manager is None:
         _crafting_manager = CraftingManager()
     return _crafting_manager
+
+
+def _tally_craft():
+    """Count a thing made, for the achievements (world/achievements.py)."""
+    try:
+        from world.atlas import record
+        record().bump("crafted")
+    except Exception:          # noqa: BLE001
+        pass

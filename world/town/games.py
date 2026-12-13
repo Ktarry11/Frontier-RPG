@@ -184,7 +184,7 @@ def finish(game, score, shown, wallet=None, mail=None, at=None, state=None, extr
     day = _day(at)
     field = entrants(game, int(day), t)
     p = place(game, shown, field)
-    rec = {"score": score, "place": p}
+    rec = {"score": score, "place": p, "shown": shown}
     if extra:
         rec.update(extra)
     t.games.setdefault(day, {})[game] = rec

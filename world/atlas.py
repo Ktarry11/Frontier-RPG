@@ -48,6 +48,12 @@ class AtlasRecord:
         self.rules = {k: list(v) for k, v in (d.get("rules") or {}).items()}
         #: boss -> {"normal": time, "heroic": time} the first time it was beaten (world/achievements.py dungeon clears)
         self.killed = {k: dict(v) for k, v in (d.get("killed") or {}).items()}
+        #: boss -> {diff: time} beaten with nobody in the party down at the end (the achievements' challenges)
+        self.flawless = {k: dict(v) for k, v in (d.get("flawless") or {}).items()}
+        #: bosses beaten with nobody but you in the party
+        self.solo = set(d.get("solo") or [])
+        #: running counts for the achievements: callboard dailies by tab, timewalking bosses, things crafted
+        self.tally = {k: int(v) for k, v in (d.get("tally") or {}).items()}
 
     # ------------------------------------------------------------------ learning (each saves only when it's new)
     def _add(self, table, key, diff, value):
@@ -99,20 +105,39 @@ class AtlasRecord:
         return list((self.drops.get(boss) or {}).get(diff) or [])
 
     # ------------------------------------------------------------------ the file
-    def note_killed(self, boss, heroic=False):
+    def note_killed(self, boss, heroic=False, flawless=False, solo=False):
         diff = "heroic" if heroic else "normal"
-        if diff in self.killed.get(boss, {}):
-            return False
-        self.killed.setdefault(boss, {})[diff] = int(time.time())
+        new = False
+        if diff not in self.killed.get(boss, {}):
+            self.killed.setdefault(boss, {})[diff] = int(time.time())
+            new = True
+        if flawless and diff not in self.flawless.get(boss, {}):
+            self.flawless.setdefault(boss, {})[diff] = int(time.time())
+            new = True
+        if solo and boss not in self.solo:
+            self.solo.add(boss)
+            new = True
+        if new:
+            self.save()
+        return new
+
+    def bump(self, key, n=1):
+        self.tally[key] = self.tally.get(key, 0) + int(n)
         self.save()
-        return True
+
+    def count(self, key):
+        return self.tally.get(key, 0)
+
+    def has_flawless(self, boss, diff="heroic"):
+        return diff in self.flawless.get(boss, {})
 
     def has_killed(self, boss, diff="normal"):
         return diff in self.killed.get(boss, {})
 
     def to_dict(self):
         return {"discovered": sorted(self.discovered), "fought": self.fought, "abilities": self.abilities,
-                "drops": self.drops, "rules": self.rules, "killed": self.killed}
+                "drops": self.drops, "rules": self.rules, "killed": self.killed, "flawless": self.flawless,
+                "solo": sorted(self.solo), "tally": self.tally}
 
     def save(self):
         try:
