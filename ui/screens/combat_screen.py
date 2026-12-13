@@ -2135,6 +2135,17 @@ class CombatScreen(BaseScreen):
             screen.blit(panel_surf, log_panel.topleft)
 
         self.renderer.draw_text(screen, "Combat Log", (center_x, center_y), size="large", color=COLOR_GOLD)
+        # THE UNMAPPED's affixes on this fight (combat/encounters/unmapped.py), along the log's heading
+        _um = next((sc for sc in getattr(self.combat_engine, "_encounters", []) or []
+                    if type(sc).__name__ == "UnmappedRule"), None)
+        if _um is not None and _um.on:
+            from world.unmapped import affixes as _A
+            _txt = "Affixes: " + ", ".join(_A.name(a) for a in _A.AFFIXES if a in _um.on)
+            _f = self.renderer.font_small
+            while _f.size(_txt)[0] > log_width - 200 and "," in _txt:
+                _txt = _txt.rsplit(",", 1)[0] + "..."
+            self.renderer.draw_text(screen, _txt, (log_right_edge - _f.size(_txt)[0], center_y + 8),
+                                    size="small", color=(235, 190, 150))
         center_y += LOG_HEAD_GAP
         
         # Wrap each message to fit the available width, then take the last N

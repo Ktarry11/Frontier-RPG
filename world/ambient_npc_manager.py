@@ -75,6 +75,7 @@ class AmbientNPC:
         #: the Unmapped: its gate in town (world/town home_npcs) and the way on at the end of a depth
         self.unmapped_gate = bool(data.get("unmapped_gate", False))
         self.unmapped_way = bool(data.get("unmapped_way", False))
+        self.unmapped_chest = bool(data.get("unmapped_chest", False))
         self.house_piece = data.get("house_piece")
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.

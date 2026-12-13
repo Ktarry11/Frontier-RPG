@@ -1119,6 +1119,7 @@ class CombatEngine:
             success, message = chosen_ability.use(enemy, target, engine=self)
 
         if success:
+            enemy._last_ability = chosen_ability      # what it just did (the Unmapped's Unstable Magic reads it)
             # THE DUNGEON ATLAS: a boss's ability shows in the Atlas once it has been used (Kyle, 30 Nov 2026)
             if getattr(enemy, "is_boss", False):
                 try:
