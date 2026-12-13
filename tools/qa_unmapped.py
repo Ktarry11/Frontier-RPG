@@ -594,20 +594,35 @@ def _run():
     t6 = _gt()
     rec6 = R.records()
     keep6 = {k: (dict(v) if isinstance(v, dict) else list(v) if isinstance(v, list) else v) for k, v in rec6.items()}
-    # strange plots: one every 15 level-60 depths, each touching the land, never twice
+    # strange plots (Kyle: "wouldn't that ruin someone's town?"): depth earns CLAIMS, nothing opens by itself, you open
+    # a plot where you choose, free and empty, and its pieces are yours to place under Trophies
     if t6.founded:
         chunks0 = set(t6.chunks)
+        placed0 = len(t6.placed)
         rec6["best"]["60"] = 47
         said = PL.settle(t6)
-        new = set(t6.chunks) - chunks0
-        check(len(PL.plots(t6)) == 3 and len(new) == 3 and len(said) == 3, f"depth 47 opened {len(new)} plots, not 3")
-        for c in new:
-            check(any((c[0] + dx, c[1] + dy) in chunks0 | (new - {c}) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))),
-                  f"strange plot {c} doesn't touch the town's land")
-        check(PL.settle(t6) == [], "strange plots opened twice")
-        check(all(os.path.exists(p) for p, _h, _x, _y in PL.corner_props(t6)), "a strange plot's corner art is missing")
+        check(PL.claims(t6) == 3 and len(said) == 3 and set(t6.chunks) == chunks0 and len(t6.placed) == placed0,
+              "depth 47 didn't give 3 claims, or opened land or placed things on its own")
+        check(PL.settle(t6) == [], "the claims were announced twice")
+        check(PL.use_claim(t6, 40, 40) is not None, "a claim opened land that doesn't touch the town")
+        spot = next((cx + 1, cy) for cx, cy in sorted(chunks0) if (cx + 1, cy) not in chunks0)
+        check(PL.use_claim(t6, *spot) is None and spot in t6.chunks and PL.claims(t6) == 2,
+              "a claim didn't open the chunk chosen")
+        from world.town import catalog as CAT
+        CAT._ITEMS = None
+        mine = [i for i in CAT.items().values() if i.get("strange_plot")]
+        check(len(mine) == 6 and all(os.path.exists(i["sprite"]) for i in mine), "the plots' pieces aren't in the catalog")
+        check(sum(1 for i in mine if CAT.earned(i, t6)) == 6, "earned plot pieces don't show")
+        from world.town.build import Builder
+        from world.town.economy import Wallet
+        bld = Builder(t6, Wallet(None, hero))
+        check(all(bld.unlock_cost(i["id"]) == 0 for i in mine), "a strange plot's pieces cost Fragments to place")
+        from world.unmapped import curios as _CU
+        check(all(bld.unlock_cost(i) == 0 for i in _CU.decor_items()), "a bought curio costs Fragments again to place")
+        rec6["best"]["60"] = 14
+        check(not any(CAT.earned(i, t6) for i in mine) or PL.earned(t6) > 0, "plot pieces given before any claim")
         t6.chunks = chunks0
-        rec6["plots"] = {}
+        rec6["plots"], rec6["claims_told"] = {}, 0
     # the depth-locked biomes read the real record
     from world.town import biomes as BI
     check(not BI.open_to("glowcap", 24) and BI.open_to("glowcap", 25), "Glowcap Hollow doesn't open at depth 25")

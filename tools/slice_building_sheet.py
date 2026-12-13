@@ -1153,6 +1153,14 @@ _set("town_rl1", 6, 4, "assets/creatures", """
     rl_ssarvok_riptide rl_kolrah_sunscorch rl_hagga_dustmane rl_old_hoarmaw rl_rime_king rl_horned_vessir
     rl_lady_of_thorns rl_grubnash rl_maw_of_stone rl_raggah_one_ear rl_packmaster rl_stitched_captain""")
 
+#: THE UNMAPPED'S RAID LEADERS (claude/town_raid_leaders_rl2_prompt.md, Kyle 13 Dec 2026: "another 16 unmapped raid
+#: leaders"): they lead the things that follow you out of the Unmapped, alongside the Stitched Captain
+_set("town_rl2", 4, 4, "assets/creatures", """
+    rl_gatekeeper_of_nowhere rl_mirelle_two_tides rl_compass_eater rl_old_stitchwife
+    rl_borrowed_bear rl_empty_helm rl_lamplighter rl_wandering_isle
+    rl_seam_hound rl_tollkeeper rl_bramble_and_bone rl_hourglass_warden
+    rl_king_of_no_kingdom rl_gilded_golem rl_weathervane rl_first_who_followed""")
+
 #: faction banners for your town (claude/town_faction_banners_fb1_prompt.md): the envoys' gifts
 _set("town_fb1", 5, 4, "assets/buildings", """
     fb_argent_dawn fb_booty_bay_authority fb_crimson_codex fb_darkspear_tribe fb_deepcallers

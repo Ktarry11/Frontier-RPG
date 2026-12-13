@@ -228,6 +228,12 @@ def items():
             if (root / path).exists():
                 out[pid] = {"id": pid, "name": name, "sprite": path, "height": h, "solid": solid, "tab": "nature",
                             "style": None, "mirror": True}
+        # STRANGE PLOTS' pieces (world/unmapped/plots.py): free under Trophies once a claim of that kind is earned
+        try:
+            from world.unmapped.plots import decor_items as _plot_decor
+            out.update(_plot_decor())
+        except Exception:          # noqa: BLE001
+            pass
         # THE UNMAPPED OUTPOST's decor (world/unmapped/curios.py): bought with Charted Fragments, then free to place
         try:
             from world.unmapped.curios import decor_items
@@ -244,6 +250,9 @@ def earned(it, state=None):
     if it.get("legendary"):
         from world.achievements import done
         return done(it["achievement"])
+    if it.get("strange_plot"):
+        from world.unmapped.plots import kinds_earned
+        return it["strange_plot"] in kinds_earned(state)
     if it.get("curio"):
         from world.unmapped.curios import decor_owned
         return decor_owned(it["id"], state)
