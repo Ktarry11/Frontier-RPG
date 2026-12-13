@@ -9058,6 +9058,252 @@
       "source": "vendor",
       "faction": "oaren",
       "sea": true
+    },
+    "jc_cut_solid_glacier_sapphire": {
+      "name": "Solid Glacier Sapphire",
+      "inputs": {
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 310,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_solid_glacier_sapphire"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer"
+    },
+    "jc_cut_sparkling_glacier_sapphire": {
+      "name": "Sparkling Glacier Sapphire",
+      "inputs": {
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sparkling_glacier_sapphire"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor"
+    },
+    "jc_cut_lustrous_glacier_sapphire": {
+      "name": "Lustrous Glacier Sapphire",
+      "inputs": {
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_lustrous_glacier_sapphire"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "drop"
+    },
+    "jc_cut_stormy_glacier_sapphire": {
+      "name": "Stormy Glacier Sapphire",
+      "inputs": {
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_stormy_glacier_sapphire"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor",
+      "sold_by": [
+        "fq_orgrimmar",
+        "fq_undercity",
+        "fq_aurelion"
+      ]
+    },
+    "jc_cut_jagged_sylvan_emerald": {
+      "name": "Jagged Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 310,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_jagged_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        310,
+        320,
+        330,
+        340
+      ],
+      "source": "trainer"
+    },
+    "jc_cut_enduring_sylvan_emerald": {
+      "name": "Enduring Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_enduring_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor"
+    },
+    "jc_cut_dazzling_sylvan_emerald": {
+      "name": "Dazzling Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_dazzling_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "drop"
+    },
+    "jc_cut_sundered_sylvan_emerald": {
+      "name": "Sundered Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_sundered_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor",
+      "secret": true,
+      "sold_by": [
+        "secret_hz_winter_knapper"
+      ]
+    },
+    "jc_cut_lambent_sylvan_emerald": {
+      "name": "Lambent Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_lambent_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor",
+      "sold_by": [
+        "fq_orgrimmar",
+        "fq_undercity",
+        "fq_aurelion"
+      ]
+    },
+    "jc_cut_vivid_sylvan_emerald": {
+      "name": "Vivid Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_vivid_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "drop"
+    },
+    "jc_cut_serene_sylvan_emerald": {
+      "name": "Serene Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_serene_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor"
+    },
+    "jc_cut_piercing_sylvan_emerald": {
+      "name": "Piercing Sylvan Emerald",
+      "inputs": {
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "cut_piercing_sylvan_emerald"
+      },
+      "tool": "jewelers_kit",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "source": "vendor",
+      "secret": true,
+      "sold_by": [
+        "secret_hz_winter_knapper"
+      ]
     }
   }
 }
