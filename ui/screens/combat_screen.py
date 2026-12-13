@@ -874,6 +874,9 @@ class CombatScreen(BaseScreen):
         """Use a consumable from a slot. An Engineering EXPLOSIVE is thrown at every living enemy and spends the
         turn, like an attack; everything else is used as before (a potion does not spend the turn)."""
         engine = self.combat_engine
+        if engine is not None and getattr(engine, "_unmapped_no_consumables", False):
+            self.message_log.append("Curse of Empty Pockets: you can't use potions, food or drink on this run.")
+            return False
         if getattr(consumable, "consumable_type", None) == "explosive":
             enemies = engine.living_enemies() if engine is not None else []
             ok = consumable.use(actor, self.message_log, enemies=enemies)
@@ -2138,9 +2141,16 @@ class CombatScreen(BaseScreen):
         # THE UNMAPPED's affixes on this fight (combat/encounters/unmapped.py), along the log's heading
         _um = next((sc for sc in getattr(self.combat_engine, "_encounters", []) or []
                     if type(sc).__name__ == "UnmappedRule"), None)
-        if _um is not None and _um.on:
+        if _um is not None and (_um.on or _um.curses or _um.blessed):
             from world.unmapped import affixes as _A
-            _txt = "Affixes: " + ", ".join(_A.name(a) for a in _A.AFFIXES if a in _um.on)
+            _bits = []
+            if _um.on:
+                _bits.append("Affixes: " + ", ".join(_A.name(a) for a in _A.AFFIXES if a in _um.on))
+            if _um.curses:
+                _bits.append(f"{len(_um.curses)} curse{'s' if len(_um.curses) != 1 else ''}")
+            if _um.blessed:
+                _bits.append(f"{len(_um.blessed)} blessing{'s' if len(_um.blessed) != 1 else ''}")
+            _txt = "  |  ".join(_bits)
             _f = self.renderer.font_small
             while _f.size(_txt)[0] > log_width - 200 and "," in _txt:
                 _txt = _txt.rsplit(",", 1)[0] + "..."

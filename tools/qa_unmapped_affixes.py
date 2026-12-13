@@ -49,7 +49,7 @@ class _Rng(random.Random):
         return self.value
 
 
-def _fight(affixes, n_enemies=3, boss=False, rng=None):
+def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None):
     """A fight inside a depth: a 60 party of three against Unmapped trash (or a boss)."""
     from combat.encounters import unmapped as U
     from combat.combat_engine import CombatEngine
@@ -58,6 +58,8 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None):
     from world.creature_manager import CreatureManager
     from world.unmapped.run import dress
     U.FORCE = list(affixes)
+    U.FORCE_CURSES = list(curses or [])
+    U.FORCE_BLESSINGS = list(blessings or [])
     hero = Character("Hero", "Warrior", level=60)
     party = Party(hero)
     for name, cls in (("Ilsa", "Priest"), ("Orrin", "Mage")):
@@ -82,6 +84,8 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None):
     if rng is not None:
         rule.rng = rng
     U.FORCE = None
+    U.FORCE_CURSES = None
+    U.FORCE_BLESSINGS = None
     return eng, rule, party.members, foes
 
 
@@ -408,6 +412,88 @@ def _affix_fights():
     check(not any(isinstance(s, U.UnmappedRule) for s in e2._encounters), "the affix rule ran outside the Unmapped")
 
 
+def _curse_and_blessing_fights():
+    """U3: what curses and found blessings do in a fight (combat/encounters/unmapped.py)."""
+    from combat.encounters import unmapped as U
+    from entities.character import Character
+    base = Character("Base", "Warrior", level=60).health
+
+    # Thin Air and Withering: less maximum health in the fight, back after it
+    eng, rule, allies, foes = _fight([], curses=["thin_air"])
+    check(abs(allies[0].health / base - 0.90) < 0.02, f"Thin Air left {allies[0].health} of {base} health")
+    rule.end(True)
+    check(allies[0].health == base, "Thin Air's cut outlasted the fight")
+    # Deep Lungs: more
+    eng, rule, allies, foes = _fight([], blessings=["deep_lungs"])
+    check(abs(allies[0].health / base - 1.10) < 0.02, "Deep Lungs didn't give 10% more health")
+    rule.end(True)
+    # No Quarter and Quiet Mending
+    eng, rule, allies, foes = _fight([], curses=["no_quarter"], blessings=["quiet_mending"])
+    e = rule.effect(allies[0], "um_run")
+    check(e is not None and e.stat_mods.get("healing_taken_pct") == 0, "No Quarter and Quiet Mending don't add up")
+    # Borrowed Edge and Iron Skin
+    eng, rule, allies, foes = _fight([], blessings=["borrowed_edge", "iron_skin"])
+    e = rule.effect(allies[1], "um_run")
+    check(e is not None and e.stat_mods.get("damage_dealt_pct") == 8 and e.stat_mods.get("damage_taken_pct") == -0.08,
+          "Borrowed Edge or Iron Skin isn't on the party")
+    # Head Start
+    eng, rule, allies, foes = _fight([], blessings=["head_start"])
+    check(all(getattr(a, "turn_meter", 0) >= 25 for a in allies), "Head Start didn't put the party ahead")
+    # Mute Steel, the Broken Oath, Empty Pockets
+    eng, rule, allies, foes = _fight([], curses=["mute_steel", "broken_oath", "empty_pockets"])
+    check(all(a._procs_muted for a in allies), "Mute Steel didn't mute the party's procs")
+    ok, why = eng.execute_ability(allies[1], "personal_anything", foes[0])
+    check(not ok and "Broken Oath" in why, "the Broken Oath let a personal ability through")
+    check(getattr(eng, "_unmapped_no_consumables", False), "Empty Pockets didn't stop consumables")
+    rule.end(True)
+    check(not allies[0]._procs_muted and not getattr(eng, "_unmapped_no_consumables", False),
+          "Mute Steel or Empty Pockets outlasted the fight")
+    # Hollow Party
+    eng, rule, allies, foes = _fight([], curses=["hollow_party"])
+    hollow = [a for a in allies if all(ab.turns_remaining == ab.cooldown for ab in a.ability_book.abilities.values()
+                                       if (ab.cooldown or 0) > 0)
+              and any((ab.cooldown or 0) > 0 for ab in a.ability_book.abilities.values())]
+    check(len(hollow) >= 1, "nobody started the fight with everything on cooldown")
+    # Slow Hands
+    eng, rule, allies, foes = _fight([], curses=["slow_hands"])
+    ab = next(a for a in allies[0].ability_book.abilities.values() if (a.cooldown or 0) > 0)
+    ab.turns_remaining = ab.cooldown
+    rule._snap()
+    rule.on_ability(allies[0], ab, foes[0], True)
+    check(ab.turns_remaining == ab.cooldown + 2, "Slow Hands didn't add 2 turns")
+    # The Red Thread
+    eng, rule, allies, foes = _fight([], curses=["red_thread"])
+    rule._snap()
+    foes[0].current_health -= 900
+    rule.on_ability(allies[2], _Ab("Fireball"), foes[0], True)
+    check(rule.thread is allies[2] and rule.effect(allies[2], "um_red_thread") is not None,
+          "the Red Thread didn't mark whoever dealt the most")
+    rule.monster_turn(foes[1])
+    hp = allies[2].current_health
+    allies[2].current_health -= 500
+    rule.after_turn(foes[1])
+    check(hp - allies[2].current_health == 600, "the Red Thread didn't add 20%")
+    # The Empty Throne
+    eng, rule, allies, foes = _fight([], boss=True, curses=["empty_throne"])
+    check(rule.throne is not None and rule.throne in rule.on, "the Empty Throne gave the boss fight no affix")
+    eng, rule, allies, foes = _fight([], curses=["empty_throne"])
+    check(rule.throne is None, "the Empty Throne touched a fight without a boss")
+    # Second Breath, once
+    eng, rule, allies, foes = _fight([], blessings=["second_breath"])
+    allies[2].current_health = 0
+    rule.after_turn(foes[0])
+    check(allies[2].current_health == int(mx(allies[2]) * 0.30), "Second Breath didn't bring them back at 30%")
+    allies[1].current_health = 0
+    rule.after_turn(foes[0])
+    check(allies[1].current_health == 0, "Second Breath worked twice in one depth")
+    # Bloodwarm
+    eng, rule, allies, foes = _fight([], blessings=["bloodwarm"])
+    allies[0].current_health = mx(allies[0]) // 2
+    hp = allies[0].current_health
+    _kill(eng, rule, foes[0])
+    check(allies[0].current_health - hp == int(mx(allies[0]) * 0.03), "Bloodwarm didn't heal 3% on a kill")
+
+
 def findings():
     """For the full gate (tools/qa_quest_overhaul.py)."""
     return _findings_here()
@@ -423,6 +509,7 @@ def _findings_here():
         _rolling()
         _doors()
         _affix_fights()
+        _curse_and_blessing_fights()
     except Exception as e:                  # noqa: BLE001
         import traceback
         traceback.print_exc()

@@ -358,6 +358,17 @@ class DoorsPanel:
             rect = pygame.Rect(40 + i * (dw + gap), top, dw, dh)
             _card(screen, rect)
             r.draw_text(screen, f"Door {i + 1}", (rect.x + 16, rect.y + 12), color=GOLD)
+            if "broken_compass" in run.curses:
+                # CURSE OF THE BROKEN COMPASS: you pick blind
+                for j, part in enumerate(_wrap(r.font_small, "The Curse of the Broken Compass hides where this door "
+                                                             "goes and who's waiting at the end.", rect.w - 32)):
+                    r.draw_text(screen, part, (rect.x + 16, rect.y + 42 + j * 19), color=DIM, size="small")
+                gate = _gate_picture(min(rect.h - 170, int((rect.w - 60) * 1.1)))
+                if gate is not None:
+                    screen.blit(gate, (rect.centerx - gate.get_width() // 2, rect.y + 96))
+                self.rects[f"door_{i}"] = pygame.Rect(rect.x + 16, rect.bottom - 40, rect.w - 32, 30)
+                r.draw_button(screen, self.rects[f"door_{i}"], f"Go on to depth {nxt}")
+                continue
             place = C.place_name(door["clip"])
             for j, part in enumerate(_wrap(r.font_small, f"A piece of {place}, torn loose.", rect.w - 32)):
                 r.draw_text(screen, part, (rect.x + 16, rect.y + 42 + j * 19), color=TEXT, size="small")
@@ -394,6 +405,18 @@ class DoorsPanel:
                     f"{c['fragments']} Charted Fragments, not banked yet." if run.carried_count()
                     else "You're carrying nothing that isn't banked.")
         r.draw_text(screen, carrying, (info.x + 16, info.y + 12), color=TEXT, size="small")
+        from world.unmapped import blessings as _B, curses as _K
+        extra = []
+        if run.curses:
+            extra.append("Curses: " + ", ".join(_K.name(c).replace("Curse of ", "") for c in run.curses))
+        if run.blessings:
+            extra.append("Blessings: " + ", ".join(_B.name(b) for b in run.blessings))
+        if extra:
+            line = ".  ".join(extra) + "."
+            while r.font_small.size(line)[0] > info.w - 520 and len(line) > 20:
+                line = line[:-4].rstrip(", .") + "..."
+            r.draw_text(screen, line, (info.x + 16, info.y + 58 if not (run.carried_count() and until) else
+                                       info.y + 34), color=(200, 185, 235), size="small")
         if c["items"]:
             names = ", ".join(getattr(it, "name", "?") for it in c["items"][:4]) + ("..." if len(c["items"]) > 4 else "")
             r.draw_text(screen, names, (info.x + 16, info.y + 32), color=DIM, size="small")
@@ -473,6 +496,169 @@ class ChestPanel:
             r.draw_button(screen, self.rects["look"], "Look it over first")
         self.rects["leave"] = pygame.Rect(box.right - 154, by, 130, 36)
         r.draw_button(screen, self.rects["leave"], "Leave it")
+
+
+class EventPanel:
+    """A shrine or event along a depth (world/unmapped/events.py): its picture, what you see, and the choices. Drawn
+    over the world."""
+    over_world = True
+
+    def __init__(self, renderer, run):
+        self.renderer, self.run = renderer, run
+        self.rects = {}
+        self.choice = None
+        self.said = []
+        self._art = None
+
+    def handle_event(self, event):
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            return "close"
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            for key, rect in self.rects.items():
+                if rect.collidepoint(event.pos):
+                    if key == "close":
+                        return "close"
+                    if key.startswith("choice_"):
+                        self.choice = key[len("choice_"):]
+                        return "close"
+        return None
+
+    def render(self, screen):
+        from world.unmapped import events as E
+        r = self.renderer
+        self.rects = {}
+        ev = E.EVENTS[self.run.event["id"]]
+        veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        veil.fill((6, 5, 10, 150))
+        screen.blit(veil, (0, 0))
+        w = 760
+        text_w = w - 200
+        body = _wrap(r.font_small, ev["text"], text_w)
+        rows = [_wrap(r.font_small, label, w - 72) for _cid, label in ev["choices"]]
+        head = max(68 + 22 * len(body) + 18, 190)
+        h = head + sum(14 + 19 * len(rw) for rw in rows) + 10 * len(rows) + 12
+        box = pygame.Rect((SCREEN_WIDTH - w) // 2, max(20, (SCREEN_HEIGHT - h) // 2), w, h)
+        _card(screen, box)
+        if self._art is None:
+            try:
+                img = pygame.image.load(ev["art"]).convert_alpha()
+                k = 150 / max(img.get_size())
+                self._art = pygame.transform.smoothscale(img, (int(img.get_width() * k), int(img.get_height() * k)))
+            except Exception:               # noqa: BLE001
+                self._art = False
+        if self._art:
+            screen.blit(self._art, (box.x + 20, box.y + 24))
+        x, y = box.x + 184, box.y + 22
+        r.draw_text(screen, ev["title"], (x, y), color=GOLD, size="large")
+        y += 46
+        for part in body:
+            r.draw_text(screen, part, (x, y), color=TEXT, size="small")
+            y += 22
+        y = max(y + 18, box.y + 190)
+        mouse = pygame.mouse.get_pos()
+        for (cid, _label), lines in zip(ev["choices"], rows):
+            rect = pygame.Rect(box.x + 20, y, w - 40, 14 + 19 * len(lines))
+            self.rects[f"choice_{cid}"] = rect
+            hover = rect.collidepoint(mouse)
+            pygame.draw.rect(screen, (40, 34, 60) if hover else (24, 20, 36), rect, border_radius=6)
+            pygame.draw.rect(screen, (190, 160, 90) if hover else (110, 96, 140), rect, 1, border_radius=6)
+            for j, part in enumerate(lines):
+                r.draw_text(screen, part, (rect.x + 16, rect.y + 7 + j * 19), color=TEXT if cid != "leave" else DIM,
+                            size="small")
+            y = rect.bottom + 10
+
+
+class CursePanel:
+    """Between depths, now and then: take a curse for better rewards, or don't. Full screen on the gate painting."""
+
+    def __init__(self, renderer, run, said=()):
+        self.renderer, self.run = renderer, run
+        self.said = list(said)
+        self.rects = {}
+        self.choice = None          # a curse id, or "none"
+
+    def handle_event(self, event):
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            self.choice = "none"
+            return "close"
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            for key, rect in self.rects.items():
+                if rect.collidepoint(event.pos):
+                    self.choice = key
+                    return "close"
+        return None
+
+    def render(self, screen):
+        from ui import backdrops as _bd
+        from world.unmapped import curses as K
+        _bd.fill(screen, "menu_unmapped", (10, 10, 18))
+        r = self.renderer
+        self.rects = {}
+        W, H = SCREEN_WIDTH, SCREEN_HEIGHT
+        run = self.run
+        r.draw_text(screen, "A curse is offered", (40, 24), color=(225, 205, 255), size="large")
+        r.draw_text(screen, "Take one for the rest of the run, for better rewards, or walk on without one.",
+                    (40, 66), color=DIM, size="small")
+        y = 92
+        for line in self.said[-2:]:
+            r.draw_text(screen, line, (40, y), color=(240, 215, 150), size="small")
+            y += 20
+        offers = run.curse_offer or []
+        top = max(140, y + 14)
+        n = max(1, len(offers))
+        gap = 24
+        cw = (W - 80 - gap * (n - 1)) // n
+        ch = 260
+        for i, cid in enumerate(offers):
+            rect = pygame.Rect(40 + i * (cw + gap), top, cw, ch)
+            _card(screen, rect)
+            cy = rect.y + 18
+            r.draw_text(screen, K.name(cid), (rect.x + 20, cy), color=(235, 150, 130), size="large")
+            cy += 50
+            r.draw_text(screen, "What it does", (rect.x + 20, cy), color=GOLD, size="small")
+            cy += 24
+            for part in _wrap(r.font_normal, K.text(cid), rect.w - 40):
+                r.draw_text(screen, part, (rect.x + 20, cy), color=TEXT)
+                cy += 26
+            cy += 14
+            r.draw_text(screen, "What it pays", (rect.x + 20, cy), color=GOLD, size="small")
+            cy += 24
+            for part in _wrap(r.font_normal, K.pays(cid), rect.w - 40):
+                r.draw_text(screen, part, (rect.x + 20, cy), color=(170, 220, 160))
+                cy += 26
+            self.rects[cid] = pygame.Rect(rect.x + 20, rect.bottom - 56, rect.w - 40, 38)
+            r.draw_button(screen, self.rects[cid], f"Take the {K.name(cid)}")
+        # what this run already carries: curses, blessings and affixes, each with what it does
+        from world.unmapped import affixes as A, blessings as B
+        foot = pygame.Rect(40, top + ch + 20, W - 80, H - (top + ch + 20) - 24)
+        _card(screen, foot)
+        fx, fy = foot.x + 18, foot.y + 14
+        bonus = K.fragment_bonus(run.curses)
+        r.draw_text(screen, f"This run so far  (curses pay +{int(round(bonus * 100))}% Charted Fragments)", (fx, fy),
+                    color=GOLD)
+        fy += 30
+        col_w = (foot.w - 60) // 3
+        cols = [("Curses", [(K.name(c), K.text(c)) for c in run.curses]),
+                ("Blessings", [(B.name(b), B.text(b)) for b in run.blessings]),
+                ("Affixes", [(A.name(a), A.text(a)) for a in run.affixes])]
+        for ci, (head, rows) in enumerate(cols):
+            cx, cy = fx + ci * (col_w + 12), fy
+            r.draw_text(screen, head, (cx, cy), color=(235, 190, 150), size="small")
+            cy += 22
+            if not rows:
+                r.draw_text(screen, "None yet.", (cx, cy), color=DIM, size="small")
+            for nm, tx in rows:
+                if cy > foot.bottom - 58:
+                    r.draw_text(screen, "and more...", (cx, cy), color=DIM, size="small")
+                    break
+                r.draw_text(screen, nm, (cx, cy), color=TEXT, size="small")
+                cy += 18
+                for part in _wrap(r.font_small, tx, col_w - 10)[:2]:
+                    r.draw_text(screen, part, (cx + 10, cy), color=DIM, size="small")
+                    cy += 17
+                cy += 4
+        self.rects["none"] = pygame.Rect(foot.right - 236, foot.bottom - 48, 220, 34)
+        r.draw_button(screen, self.rects["none"], "No curse this time")
 
 
 #: what's cut into the gate's keystone (read by whoever stands at it; nobody in town will say who carved it)

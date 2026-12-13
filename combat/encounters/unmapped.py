@@ -41,8 +41,41 @@ SEA_PRESSURE = 0.25
 DREAD_PCT = 0.10
 
 
-#: a test's affixes (tools/qa_unmapped.py); None in the game
+#: a test's affixes, curses and blessings (tools/qa_unmapped*.py); None in the game
 FORCE = None
+FORCE_CURSES = None
+FORCE_BLESSINGS = None
+RED_THREAD_EXTRA = 0.20
+SLOW_HANDS = 2
+NO_QUARTER = -15
+
+
+def _run():
+    from world.unmapped.run import current
+    return current()
+
+
+def curses_for(engine):
+    if FORCE_CURSES is not None:
+        return list(FORCE_CURSES)
+    run = _run()
+    return list(run.curses) if run is not None else []
+
+
+def blessings_for(engine):
+    """The blessings found on this run that are on for this depth (Fraying switches one off)."""
+    if FORCE_BLESSINGS is not None:
+        return list(FORCE_BLESSINGS)
+    run = _run()
+    return [b for b in run.blessings if run.blessing_on(b)] if run is not None else []
+
+
+def health_cut(curses):
+    run = _run()
+    if run is not None and FORCE_CURSES is None:
+        return run.health_cut()
+    from world.unmapped import curses as K
+    return (K.THIN_AIR if "thin_air" in curses else 0.0) + (K.WITHERING_STEP if "withering" in curses else 0.0)
 
 
 def mx(c):
@@ -89,6 +122,12 @@ class UnmappedRule(Encounter):
         self.parasite = None         # {"ally", "turns"}
         self.spells = 0
         self.phased = None
+        self.curses = set(curses_for(engine))
+        self.blessed = set(blessings_for(engine))
+        self.dealt = {}              # ally -> damage dealt this fight (the Red Thread)
+        self.thread = None
+        self.throne = None           # the affix the Empty Throne added to this boss fight
+        self.breathed = False
 
     # the Atlas files dungeons and bosses: a depth's rule isn't one of them
     def _atlas(self, text):
@@ -140,7 +179,14 @@ class UnmappedRule(Encounter):
         self._alive_a = {a for a in self.engine.allies if a.is_alive()}
 
     # ------------------------------------------------------------------ the fight starts
+    def cursed(self, cid):
+        return cid in self.curses
+
+    def blessed_with(self, bid):
+        return bid in self.blessed
+
     def start(self):
+        self._start_run_effects()
         self._snap()
         live = self.enemies()
         allies = [a for a in self.engine.allies if a.is_alive()]
@@ -165,6 +211,59 @@ class UnmappedRule(Encounter):
                     a._unmapped_cost_up = {pricey.ability_id: SEA_PRESSURE}
         if self.has("predators_instinct"):
             self._hunt()
+
+    def _start_run_effects(self):
+        """What the run's curses and blessings do to the party for this fight."""
+        from world.unmapped import blessings as B
+        allies = [a for a in self.engine.allies if a.is_alive()]
+        cut = health_cut(self.curses)
+        mods = {}
+        if cut:
+            mods["max_health_pct"] = -cut
+        if self.cursed("no_quarter"):
+            mods["healing_taken_pct"] = NO_QUARTER
+        for bid in self.blessed:
+            for k, v in (B.mods(bid) or {}).items():
+                mods[k] = mods.get(k, 0) + v
+        for a in allies:
+            if mods:
+                was_full = a.current_health >= mx(a)
+                self.badge(a, "um_run", "The Unmapped", 999, kind="buff" if not cut else "debuff",
+                           stat_mods=dict(mods))
+                if hasattr(a, "_recalculate_derived_stats"):
+                    a._recalculate_derived_stats()
+                full = mx(a)
+                a.current_health = full if (was_full and cut == 0) else min(a.current_health, full)
+            if self.cursed("mute_steel"):
+                a._procs_muted = True
+            if self.cursed("broken_oath"):
+                a._oath_broken = True
+            if self.blessed_with("head_start"):
+                a.turn_meter = getattr(a, "turn_meter", 0.0) + B.HEAD_START
+        if self.cursed("empty_pockets"):
+            self.engine._unmapped_no_consumables = True
+        if self.cursed("hollow_party") and allies:
+            who = self.rng.choice(allies)
+            for ab in (getattr(getattr(who, "ability_book", None), "abilities", {}) or {}).values():
+                if (getattr(ab, "cooldown", 0) or 0) > 0:
+                    ab.turns_remaining = ab.cooldown
+            self.say(f"Curse of the Hollow Party: {who.name} starts with every ability on cooldown.")
+        if self.cursed("empty_throne") and any(getattr(e, "is_boss", False) for e in self.engine.enemies):
+            from world.unmapped import affixes as A
+            run = _run()
+            track = run.track if run is not None else "60"
+            depth = run.depth if run is not None else 200
+            tiers = set()
+            for d, ts in A.SLOTS.get(track, A.SLOTS["60"]):
+                if depth >= d:
+                    tiers |= set(ts)
+            pool = [a for a, v in A.AFFIXES.items() if v[1] in (tiers or {A.MILD}) and a not in self.on
+                    and a != "hollow_chests" and not any(frozenset((a, h)) in A.CLASHES for h in self.on)]
+            if pool:
+                self.throne = self.rng.choice(pool)
+                self.on.add(self.throne)
+                self.say(f"Curse of the Empty Throne: this fight also has {A.name(self.throne)}. "
+                         f"{A.text(self.throne)}")
 
     @staticmethod
     def _priciest(ally):
@@ -242,6 +341,18 @@ class UnmappedRule(Encounter):
         # UNSTABLE MAGIC: every 3rd spell from either side
         if self.has("unstable_magic") and is_spell(ability):
             self._spell_cast(actor)
+        # CURSE OF SLOW HANDS: every cooldown lasts 2 turns longer
+        if self.cursed("slow_hands") and (getattr(ability, "turns_remaining", 0) or 0) > 0:
+            ability.turns_remaining += SLOW_HANDS
+        # CURSE OF THE RED THREAD: keep the tally of who's dealt the most
+        if self.cursed("red_thread") and dealt > 0:
+            self.dealt[actor] = self.dealt.get(actor, 0) + dealt
+            top = max(self.dealt, key=lambda a: self.dealt[a])
+            if top is not self.thread:
+                if self.thread is not None:
+                    self._strip(self.thread, "um_red_thread")
+                self.thread = top
+                self.badge(top, "um_red_thread", "The Red Thread", 999)
         self._snap()
 
     # ------------------------------------------------------------------ after anyone's turn
@@ -294,6 +405,10 @@ class UnmappedRule(Encounter):
             lost = self._pre[top] - top.current_health
             if lost > 0 and top.is_alive():
                 self.lose(top, lost * PREDATOR_EXTRA)
+        if self.cursed("red_thread") and self._pre and self.thread in self._pre:
+            lost = self._pre[self.thread] - self.thread.current_health
+            if lost > 0 and self.thread.is_alive():
+                self.lose(self.thread, lost * RED_THREAD_EXTRA)
         self._pre = None
         if self.has("unstable_magic"):
             ab = getattr(monster, "_last_ability", None)
@@ -322,6 +437,12 @@ class UnmappedRule(Encounter):
             self._enemy_died(e)
         now_a = {a for a in self.engine.allies if a.is_alive()}
         dead_a = [a for a in self._alive_a if a not in now_a]
+        if dead_a and self.blessed_with("second_breath") and not self._breath_used():
+            from world.unmapped import blessings as B
+            back = dead_a.pop(0)
+            back.current_health = max(1, int(mx(back) * B.SECOND_BREATH))
+            self._use_breath()
+            self.say(f"Second Breath: {back.name} comes back with 30% health.")
         if dead_a and self.has("dread"):
             for e in self.enemies():
                 self.mend(e, mx(e) * DREAD_PCT * len(dead_a))
@@ -333,6 +454,18 @@ class UnmappedRule(Encounter):
                 self.badge(live[0], "um_last_laugh", "The Last Laugh", 999, kind="buff",
                            stat_mods={"damage_dealt_pct": LAST_LAUGH_DMG})
                 self.say(f"The Last Laugh: {live[0].name} deals 50% more damage.")
+
+    def _breath_used(self):
+        run = _run()
+        if run is not None and FORCE_BLESSINGS is None:
+            return getattr(run, "breath_depth", None) == run.depth
+        return self.breathed
+
+    def _use_breath(self):
+        run = _run()
+        if run is not None and FORCE_BLESSINGS is None:
+            run.breath_depth = run.depth
+        self.breathed = True
 
     def _rises(self, e):
         if not self.has("mulgore_dark") or e in self.risen:
@@ -346,6 +479,10 @@ class UnmappedRule(Encounter):
 
     def _enemy_died(self, e):
         trash = not getattr(e, "is_boss", False)
+        if self.blessed_with("bloodwarm"):
+            from world.unmapped import blessings as B
+            for a in [a for a in self.engine.allies if a.is_alive()]:
+                self.mend(a, mx(a) * B.BLOODWARM)
         if self.has("bursting") and trash:
             for a in [a for a in self.engine.allies if a.is_alive()]:
                 old = self.effect(a, "um_burst")
@@ -451,6 +588,12 @@ class UnmappedRule(Encounter):
         for a in self.engine.allies:
             if hasattr(a, "_unmapped_cost_up"):
                 a._unmapped_cost_up = None
+            a._procs_muted = False
+            a._oath_broken = False
+        self.engine._unmapped_no_consumables = False
         for c in list(self.engine.allies):
-            for eid in ("um_hunted", "um_parasite", "um_burst", "um_rot"):
+            for eid in ("um_hunted", "um_parasite", "um_burst", "um_rot", "um_red_thread", "um_run"):
                 self._strip(c, eid)
+            if hasattr(c, "_recalculate_derived_stats"):
+                c._recalculate_derived_stats()
+                c.current_health = min(c.current_health, mx(c))

@@ -627,6 +627,9 @@ class CombatEngine:
             return False, f"{target.name} is out of reach."
         if isinstance(target, (list, tuple)):
             target = [t for t in target if not (self.is_ally(t) and is_removed(t))] or target
+        # CURSE OF THE BROKEN OATH (the Unmapped): recruits can't use their own personal abilities
+        if getattr(actor, "_oath_broken", False) and str(ability_id).startswith("personal_"):
+            return False, "Curse of the Broken Oath: personal abilities can't be used on this run."
         # PHASING (the Unmapped): a phased enemy can't be picked for a single-target attack; area attacks still land
         if target is not None and not isinstance(target, (list, tuple)) and not self.is_ally(target) \
                 and any(getattr(e, "effect_id", None) == "um_phased" for e in getattr(target, "active_effects", []) or []):
