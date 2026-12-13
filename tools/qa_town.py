@@ -1263,6 +1263,22 @@ def _achievements():
     import tempfile
     from world import achievements as A, collection as C
     from world.town import catalog as Cat
+    # the score: every achievement worth 10 to 50, in tens; hidden feats show as ??? and give nothing away
+    for a in A.all_achievements():
+        p = A.points(a)
+        if p % 10 or not 10 <= p <= 50:
+            return f"achievement {a['id']} is worth {p}"
+    got, of = A.score()
+    if of != sum(A.points(a) for a in A.all_achievements()) or got > of:
+        return "achievement score doesn't add up"
+    secret = [e for e in A.entries() if e.get("secret")]
+    if len(secret) < 50 or any(e["name"] != "???" or "???" in e["blurb"] for e in secret):
+        return "hidden feats aren't hidden"
+    if any(A.get(e["ach"]).get("title") for e in secret):
+        return "a hidden feat gives a title that would name it"
+    for cat in ("Callboards", "Secrets", "Exploring"):
+        if not any(a["cat"] == cat for a in A.all_achievements()):
+            return f"no {cat} achievements"
     from entities import account_collection as AC
     from world.hidden_zones import registry
     bad = []

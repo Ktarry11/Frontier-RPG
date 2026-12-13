@@ -300,6 +300,12 @@ def on_turned_in(qm, quest, player):
         qm.daily_done = {}
     d = day()
     qm.daily_done[quest.quest_id] = [d, times_today(qm, quest.quest_id, d) + 1]
+    try:                                       # for the achievements (world/achievements.py)
+        from world.atlas import record
+        record().bump("callboard")
+        record().bump("callboard:" + str(cb.get("tab")))
+    except Exception:                          # noqa: BLE001
+        pass
     n = int(cb.get("marks", 0))
     if n and player is not None:
         mat = mark(n)

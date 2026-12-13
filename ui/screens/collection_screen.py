@@ -26,7 +26,7 @@ COLS = 2
 FILTERS = (("all", "All"), ("learned", "Learned"), ("missing", "Missing"))
 LEFT = 30
 GREY, DIM, GREEN, RED, GOLD = (170, 170, 180), (95, 95, 105), (140, 220, 160), (240, 160, 140), (230, 200, 120)
-RARITY = {"common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 221), "epic": (163, 53, 238)}
+RARITY = {"legendary": (255, 128, 0), "common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (0, 112, 221), "epic": (163, 53, 238)}
 
 
 def _hours(h):
@@ -190,6 +190,8 @@ class CollectionScreen(BaseScreen):
             when = A.done_at(a["id"])
             day = _t.strftime("%d %b %Y", _t.localtime(when)) if when else ""
             return f"Earned{(' on ' + day) if day else ''}.{reward}", GREEN, []
+        if e.get("secret"):
+            return "Not found yet.", DIM, []
         have = min(a["need"], A.progress(a, self.state_manager.player, self.state_manager.get_party()))
         return f"{have} of {a['need']}.{reward}", GOLD if have else DIM, []
 
@@ -340,7 +342,7 @@ class CollectionScreen(BaseScreen):
                 # an achievement shows what it gives: its set piece, else a trophy from the town's art
                 from world import achievements as A
                 a = A.get(e["ach"])
-                path = A.art_of(a)
+                path = "assets/props/interiors/ip_chest_small.png" if e.get("secret") else A.art_of(a)
                 src = pygame.image.load(path).convert_alpha()
             elif e["kind"] == "form" and e["effect"].get("sprite"):
                 src = pygame.image.load(e["effect"]["sprite"]).convert_alpha()
@@ -375,9 +377,15 @@ class CollectionScreen(BaseScreen):
         everything = C.entries()
         have = sum(1 for e in everything if C.learned(e["id"]))
         self.renderer.draw_text(screen, "COLLECTION", (LEFT, 20), size="large", color=COLOR_GOLD)
-        self.renderer.draw_text(screen, f"Shared by every character on this install.  {have} of {len(everything)} "
-                                        f"learned.  Collectables turn up on the auction house.", (LEFT, 66),
-                                color=GREY)
+        if self.tab == "achievement":
+            from world import achievements as A
+            got, of = A.score()
+            self.renderer.draw_text(screen, f"Shared by every character on this install.  Achievement score: {got:,} "
+                                            f"of {of:,}.", (LEFT, 66), color=GOLD)
+        else:
+            self.renderer.draw_text(screen, f"Shared by every character on this install.  {have} of {len(everything)} "
+                                            f"learned.  Collectables turn up on the auction house.", (LEFT, 66),
+                                    color=GREY)
         self.filter_rects = []
         fx = LEFT
         for key, label in FILTERS:
@@ -496,4 +504,13 @@ class CollectionScreen(BaseScreen):
                                 font_size=14, color=GREY if known else DIM)
         self.renderer.draw_text(screen, self.renderer.truncate(line, width, font_size=14), (tx, rect.y + 53),
                                 font_size=14, color=colour)
+        if e["kind"] == "achievement":
+            # its points, top right (Kyle: "Slap an achievement score on each achievement")
+            from world import achievements as A
+            pts = str(A.points(A.get(e["ach"])))
+            w = self.renderer._get_font(font_size=16).size(pts)[0] + 16
+            badge = pygame.Rect(rect.right - w - 10, rect.y + 8, w, 24)
+            self.renderer.draw_rect(screen, badge, (60, 48, 22) if known else (30, 30, 36))
+            self.renderer.draw_rect(screen, badge, GOLD if known else (70, 70, 80), fill=False)
+            self.renderer.draw_text(screen, pts, (badge.x + 8, badge.y + 3), font_size=16, color=GOLD if known else DIM)
         self.cards.append((rect, e))
