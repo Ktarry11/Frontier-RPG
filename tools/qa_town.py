@@ -1280,6 +1280,10 @@ def _interiors():
             rec = {"uid": 9000 + len(seen), "item": iid, "x": 0, "y": 0}
             seen.add(iid)
             for fl in range(I.floors(rec)):
+                t.placed.append(rec)
+                for b in I.check(rec, t, fl):
+                    bad.append(f"{iid} floor {fl + 1}: {b}")
+                t.placed.remove(rec)
                 tm = I.build(rec, t, fl)
                 W, H, x0, y0, fw, fh, dx, dw = I.frame(rec)
                 for p in I.furniture(rec, t, fl):
