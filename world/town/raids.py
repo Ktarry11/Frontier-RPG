@@ -184,9 +184,25 @@ KINDS = {
                "between": ["More of them come loping out of the brush.", "The hyenas start to howl."],
                "won": "The gnolls scatter, yipping. Your settlers count the chickens and find none missing."},
 }
-#: out of the Unmapped (claude/town_raid_leaders_rl1_prompt.md): drawn and written, but no raid sends him until the
-#: Unmapped exists
-HELD = ("The Stitched Captain",)
+#: OUT OF THE UNMAPPED (claude/town_raid_leaders_rl1_prompt.md): things that followed you back through the gate, led
+#: by the Stitched Captain. They can come to any town once you've been UNMAPPED_FROM deep on either track, alongside
+#: whatever else the land and the rank allow.
+UNMAPPED_FROM = 25
+KINDS["unmapped"] = {
+    "name": "things from the Unmapped",
+    "waves": [["Lost Light", "Lost Light"], ["Hollow Chest", "Lost Light"],
+              ["Fading Wisp", "Hollow Chest", "Lost Light"]],
+    "helper": "Lost Light",
+    "leaders": [("The Stitched Captain", "A tall figure in a captain's coat steps out of the dark. One of his arms "
+                                         "doesn't match the other, and the seam between them glows gold. The Stitched "
+                                         "Captain has followed you home.")],
+    "news": "Something has come through from the Unmapped and gathered at the edge of town. Lights are drifting "
+            "over the grass, and nobody's sure where they came from.",
+    "intro": "The lights drift toward you, and one of the chests by them opens its lid.",
+    "between": ["More lights come drifting over the grass.", "The air at the edge of town goes thin and strange."],
+    "won": "The last of the lights goes out. Your settlers stand there for a while, looking at the dark.",
+}
+HELD = ()
 #: who raids which land: the town's biome (world/town/biomes.py) picks the kinds; any other land gets any of them
 BY_BIOME = {
     "island": ["murlocs", "naga", "bandits"],
@@ -217,13 +233,13 @@ HOME_WEIGHT = 2
 
 
 def home_kinds(biome):
-    return list(BY_BIOME.get(biome) or sorted(KINDS))
+    return list(BY_BIOME.get(biome) or sorted(k for k in KINDS if k != "unmapped"))
 
 
 def far_kinds(biome):
     """The kinds that aren't the land's own, in the order they open for it (the same every time for that land)."""
     home = set(home_kinds(biome))
-    rest = sorted(k for k in KINDS if k not in home)
+    rest = sorted(k for k in KINDS if k not in home and k != "unmapped")
     random.Random(f"raiders:{biome}").shuffle(rest)
     return rest
 
@@ -247,9 +263,20 @@ def opened_at(biome, rank_now):
     return [k for k in kinds_for(biome, rank_now) if k not in before]
 
 
-def pick_kind(biome, rank_now, rng=random):
+def unmapped_open(state=None):
+    """Things can follow you out of the Unmapped once you've been UNMAPPED_FROM deep on either track."""
+    try:
+        from world.unmapped.run import records
+        return max(records(state)["best"].values() or [0]) >= UNMAPPED_FROM
+    except Exception:          # noqa: BLE001
+        return False
+
+
+def pick_kind(biome, rank_now, rng=random, state=None):
     home = set(home_kinds(biome))
     pool = kinds_for(biome, rank_now)
+    if unmapped_open(state):
+        pool = pool + ["unmapped"]
     return rng.choice([k for k in pool for _ in range(HOME_WEIGHT if k in home else 1)])
 
 
@@ -329,7 +356,7 @@ def roll(clock, in_town, state=None, rng=random):
         t.raid_rolled = day
         from world.town.rank import rank
         if rank(t) >= RAID_RANK and day - int(getattr(t, "raid_last", -GAP)) >= GAP and rng.random() < CHANCE:
-            kind = pick_kind(t.biome, rank(t), rng)
+            kind = pick_kind(t.biome, rank(t), rng, t)
             leader = rng.choice([n for n, _ in KINDS[kind]["leaders"] if n not in HELD])
             t.raid = {"kind": kind, "leader": leader, "day": day, "at": list(spot(t)), "state": "coming",
                       "level": _party_level()}

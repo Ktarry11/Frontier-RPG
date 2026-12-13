@@ -2224,8 +2224,8 @@ def _settlers():
                 bad.append(f"the {kind} raid has a creature the game doesn't know: {name}")
         if not 2 <= len(k["waves"]) <= 3:
             bad.append(f"the {kind} raid doesn't have 2 to 3 waves")
-        if len(k["leaders"]) != 2:
-            bad.append(f"the {kind} raid doesn't have two leaders")
+        if len(k["leaders"]) != (1 if kind == "unmapped" else 2):
+            bad.append(f"the {kind} raid doesn't have its leaders (two each, the Stitched Captain alone)")
         for name, line in k["leaders"]:
             sid = _CS.sprite_file(name, (known.get(name) or {}).get("template"))
             if not sid.startswith("rl_") or not _CS.sprite_path(sid).exists():
@@ -2248,19 +2248,28 @@ def _settlers():
         seen = []
         for r in range(Rd2.RAID_RANK, Rd2.ALL_OPEN_RANK + 1):
             now = Rd2.kinds_for(biome, r)
-            if not set(seen) <= set(now) or (seen and len(now) == len(seen) and len(now) < len(Rd2.KINDS)):
+            if not set(seen) <= set(now) or (seen and len(now) == len(seen) and len(now) < len(Rd2.KINDS) - 1):
                 bad.append(f"raiders on {biome} land don't open up steadily by rank (rank {r})")
                 break
             seen = now
-        if set(Rd2.kinds_for(biome, Rd2.ALL_OPEN_RANK)) != set(Rd2.KINDS):
+        if set(Rd2.kinds_for(biome, Rd2.ALL_OPEN_RANK)) != set(Rd2.KINDS) - {"unmapped"}:
             bad.append(f"not every kind of raider can reach a rank {Rd2.ALL_OPEN_RANK} town on {biome} land")
     import random as _rnd
     _rng = _rnd.Random(7)
     _picks = [Rd2.pick_kind("coast", 10, _rng) for _ in range(4000)]
     if _picks.count("murlocs") <= _picks.count("yetis"):
         bad.append("a coastal town's own raiders aren't more likely than far ones once everything's open")
-    if any(n in Rd2.HELD for k in Rd2.KINDS.values() for n, _ in k["leaders"]):
-        bad.append("a held raid leader (out of the Unmapped) can be sent before the Unmapped exists")
+    # OUT OF THE UNMAPPED: the Stitched Captain only comes once you've been deep enough
+    from world.unmapped.run import records as _umrec
+    _ur = _umrec()
+    _keep = dict(_ur["best"])
+    _ur["best"] = {"levelling": 0, "60": Rd2.UNMAPPED_FROM - 1}
+    if any(Rd2.pick_kind("forest", 10, _rnd.Random(i)) == "unmapped" for i in range(300)):
+        bad.append("things from the Unmapped raid a town before you've been deep enough")
+    _ur["best"]["60"] = Rd2.UNMAPPED_FROM
+    if not any(Rd2.pick_kind("forest", 10, _rnd.Random(i)) == "unmapped" for i in range(300)):
+        bad.append("things from the Unmapped never raid, even after you've been deep")
+    _ur["best"] = _keep
     # a leader's kit follows the level it's fought at
     lo, hi = _cm.spawn_creature("Mara Coldhand", level=25), _cm.spawn_creature("Mara Coldhand", level=60)
     first = lambda m: next(a.amount for a in m.abilities if a.kind == "damage")

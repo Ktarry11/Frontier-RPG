@@ -542,10 +542,22 @@ class BondManager:
                 hit = 10 * (1.6 if "grinding" in b.data.get("dislikes", []) else 1.0)
                 self._mood(b, -hit)
 
-    def on_wipe(self, party=None, at_dungeon_door=False):
-        """The whole party died. Returns the ids of anyone who walked out on the spot."""
+    def on_wipe(self, party=None, at_dungeon_door=False, unmapped=False):
+        """The whole party died. Returns the ids of anyone who walked out on the spot. unmapped: it happened in the
+        Unmapped, where runs are expected to end in death (Kyle: walkouts are gentler there), so it stings a little
+        and never counts toward walking out."""
         party = party or self.party
         gone = []
+        if unmapped:
+            for b in self._in(party):
+                self._mood(b, -3)
+            self.last_first_down = None
+            try:
+                from world.unmapped import voices
+                voices.on_wipe(party)
+            except Exception:
+                pass
+            return gone
         self.rel.on_wipe([b.rid for b in self._in(party)], first_down=getattr(self, "last_first_down", None))
         try:
             from world.conversations import get_conversations

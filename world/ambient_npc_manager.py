@@ -78,6 +78,7 @@ class AmbientNPC:
         self.unmapped_chest = bool(data.get("unmapped_chest", False))
         self.unmapped_event = bool(data.get("unmapped_event", False))
         self.unmapped_outpost = bool(data.get("unmapped_outpost", False))
+        self.unmapped_wall = bool(data.get("unmapped_wall", False))
         self.house_piece = data.get("house_piece")
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.

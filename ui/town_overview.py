@@ -96,7 +96,9 @@ class TownOverview:
                 else:
                     from ui.town_founding import BiomePicker
                     from world.town.rank import rank
-                    self.picker = BiomePicker(self.renderer, best_depth_60=0, town_rank=rank(self.state),
+                    from world.unmapped.run import records as _um
+                    self.picker = BiomePicker(self.renderer, best_depth_60=int(_um(self.state)["best"].get("60", 0)),
+                                              town_rank=rank(self.state),
                                               exclude=self.state.biome)
         return None
 

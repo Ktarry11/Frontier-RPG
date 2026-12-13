@@ -91,6 +91,15 @@ def build(state, at=None):
             if 0 <= mx < SIZE and 0 <= my < SIZE:
                 tm.collision_layer[my][mx] = "water"
     _wilds(tm, state, biome)
+    # STRANGE PLOTS (world/unmapped/plots.py): what came through stands at their corners
+    try:
+        from world.unmapped.plots import corner_props
+        for path, h, bx, by in corner_props(state):
+            w, hh = footprint(path, h)
+            mx, my = to_map(bx - w // 2, by - hh + 1)
+            tm.add_landmark(path, mx, my, w, hh, solid=False)
+    except Exception:          # noqa: BLE001
+        pass
     for rec in state.placed:
         add_placed(tm, rec, at)
     _event_decor(tm, state, at)
