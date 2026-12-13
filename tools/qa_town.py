@@ -383,6 +383,23 @@ def findings():
     bad += _achievements()
     bad += _gem_patterns()
     bad += _hidden_looks()
+    bad += _staged_below_cap()
+    return bad
+
+
+def _staged_below_cap():
+    """Kyle, 12 Dec 2026: "Nothing goes past 325! Yet" and "anything thats 60 only should have crafting up to skill 325".
+    A recipe flagged as waiting past 60 (staged_post_60) whose inputs the world already gives is a mistake: the flag
+    keeps it and everything made from it off the auction house."""
+    import json
+    from world.market import catalog as Cat
+    ok = Cat.obtainable()
+    bad = []
+    for prof, g in json.loads((ROOT / "data/crafting/recipes.json").read_text(encoding="utf-8"))["professions"].items():
+        for rid, r in (g.get("recipes") or {}).items():
+            ins = r.get("inputs") or {}
+            if r.get("staged_post_60") and (r.get("skill_required") or 0) <= 325 and ins and all(i in ok for i in ins):
+                bad.append(f"{prof}/{rid} is staged past 60, but everything it needs is in the world")
     return bad
 
 
