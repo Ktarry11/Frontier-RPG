@@ -114,11 +114,13 @@ class GatePanel:
                 if key == "collect":
                     self.note = collect_waiting(self.hero)
                     return None
-                if key in ("first", "prev", "next", "deepest"):
+                if key in ("first", "back5", "back1", "on1", "on5", "deepest"):
                     starts = self._starts()
                     i = starts.index(self.picked) if self.picked in starts else 0
-                    i = {"first": 0, "prev": max(0, i - 1), "next": min(len(starts) - 1, i + 1),
-                         "deepest": len(starts) - 1}[key]
+                    last = len(starts) - 1
+                    i = {"first": 0, "back5": i - 5, "back1": i - 1, "on1": i + 1, "on5": i + 5,
+                         "deepest": last}[key]
+                    i = max(0, min(last, i))
                     self._pick(starts[i])
                     return None
                 if key == "go_in":
@@ -224,27 +226,29 @@ class GatePanel:
         starts = self._starts()
         i = starts.index(self.picked) if self.picked in starts else 0
         bx = x
-        for key, label, w, live in (("first", "Depth 1", 104, i > 0), ("prev", "<", 44, i > 0)):
+        last = len(starts) - 1
+        for key, label, w, live in (("first", "Depth 1", 90, i > 0), ("back5", "-5", 46, i > 0),
+                                    ("back1", "-1", 46, i > 0)):
             self.rects[key] = pygame.Rect(bx, y, w, 38)
             r.draw_button(screen, self.rects[key], label)
             if not live:
                 _grey(screen, self.rects[key])
-            bx += w + 10
-        box = pygame.Rect(bx, y, 150, 38)
+            bx += w + 8
+        box = pygame.Rect(bx, y, 128, 38)
         pygame.draw.rect(screen, (20, 18, 32), box, border_radius=6)
         pygame.draw.rect(screen, (225, 205, 255), box, 2, border_radius=6)
         label = f"Depth {self.picked}"
         r.draw_text(screen, label, (box.centerx - r.font_normal.size(label)[0] // 2, box.y + 8), color=(240, 230, 255))
-        bx = box.right + 10
-        for key, label, w, live in (("next", ">", 44, i < len(starts) - 1),
-                                    ("deepest", "Deepest", 104, i < len(starts) - 1)):
+        bx = box.right + 8
+        for key, label, w, live in (("on1", "+1", 46, i < last), ("on5", "+5", 46, i < last),
+                                    ("deepest", "Deepest", 90, i < last)):
             self.rects[key] = pygame.Rect(bx, y, w, 38)
             r.draw_button(screen, self.rects[key], label)
             if not live:
                 _grey(screen, self.rects[key])
-            bx += w + 10
+            bx += w + 8
         y += 48
-        r.draw_text(screen, f"Checkpoints reached: {len(starts) - 1}. The arrow keys step through them too.",
+        r.draw_text(screen, f"Checkpoints reached: {last}. -1 and +1 move one checkpoint (5 depths), -5 and +5 move five.",
                     (x, y), color=DIM, size="small")
         y += 30
         if self.affixes:
@@ -271,8 +275,7 @@ class GatePanel:
 
 
 def _affix_lines(screen, r, affixes, x, y, width, compact=False):
-    """Each affix: its name and tier, then what it does and the answer to it. Compact runs the name into the
-    text, so five fit in the card."""
+    """Each affix: its name and tier, then what it does. Compact runs the name into the text, so five fit."""
     from world.unmapped import affixes as A
     if not affixes:
         r.draw_text(screen, "No affixes yet.", (x, y), color=DIM, size="small")
@@ -285,7 +288,7 @@ def _affix_lines(screen, r, affixes, x, y, width, compact=False):
             words = _wrap(r.font_small, A.text(aid), width - hw)
             first = words[0] if words else ""
             r.draw_text(screen, first, (x + hw, y), color=TEXT, size="small")
-            rest = " ".join(words[1:]) + (" " if len(words) > 1 else "") + A.answer(aid)
+            rest = " ".join(words[1:])
             y += 18
             for part in _wrap(r.font_small, rest.strip(), width - 16):
                 r.draw_text(screen, part, (x + 16, y), color=DIM, size="small")
@@ -295,7 +298,7 @@ def _affix_lines(screen, r, affixes, x, y, width, compact=False):
         r.draw_text(screen, f"{A.name(aid)}  ({A.TIER_NAMES[A.tier(aid)]})", (x, y), color=(235, 190, 150),
                     size="small")
         y += 20
-        for part in _wrap(r.font_small, f"{A.text(aid)} {A.answer(aid)}", width - 16):
+        for part in _wrap(r.font_small, A.text(aid), width - 16):
             r.draw_text(screen, part, (x + 16, y), color=DIM, size="small")
             y += 18
         y += 6
