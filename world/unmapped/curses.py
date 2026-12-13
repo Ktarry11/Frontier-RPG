@@ -22,7 +22,7 @@ CURSES = {
                         0.30, 0.05, None),
     "empty_pockets": ("Curse of Empty Pockets", "You can't use potions, food or drink for the rest of the run.",
                       0.35, 0.0, None),
-    "strangers_face": ("Curse of the Stranger's Face", "The pulls in each depth come from somewhere else in the "
+    "strangers_face": ("Curse of the Stranger's Face", "The enemies in each depth come from somewhere else in the "
                                                        "world, not from where the depth was torn.",
                        0.15, 0.03, None),
     "slow_hands": ("Curse of Slow Hands", "Every cooldown your party uses lasts 2 turns longer.", 0.25, 0.03, None),
@@ -37,7 +37,7 @@ CURSES = {
                  0.45, 0.06, None),
     "twin_affix": ("Curse of the Twin Affix", "Your next affix slot opens now, rolled from the tier after it.",
                    0.35, 0.05, None),
-    "mute_steel": ("Curse of Mute Steel", "Weapon and trinket procs don't fire.", 0.25, 0.04, None),
+    "mute_steel": ("Curse of Mute Steel", "Weapons and trinkets never set off their chance effects.", 0.25, 0.04, None),
     "old_blood": ("Curse of Old Blood", "Every enemy is one level higher.", 0.25, 0.04, None),
     "broken_oath": ("Curse of the Broken Oath", "Your recruits can't use their own personal abilities.",
                     0.40, 0.05, None),

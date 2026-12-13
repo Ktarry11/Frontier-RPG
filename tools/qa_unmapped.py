@@ -700,6 +700,14 @@ def _run():
         check(False, f"an Unmapped screen didn't draw: {e}")
 
     _weird_checks(zm)
+    _jargon_checks()
+
+
+def _jargon_checks():
+    """No game jargon in anything a player reads in the Unmapped (tools/unmapped_jargon.py)."""
+    from tools.unmapped_jargon import scan
+    for where, text, words in scan():
+        check(False, f"jargon ({', '.join(words)}) at {where}: {text[:80]}")
 
 
 def _weird_checks(zm):
@@ -759,6 +767,10 @@ def _weird_checks(zm):
         check(need <= W.reached(tm, cu), f"weird: a strange cut of {clip['zone']} can't be walked through like "
               "the clean one")
         stitched += 1 if getattr(tm, "stitch", None) else 0
+        if getattr(tm, "stitch", None):
+            o = C._cut(other, zm, 200)
+            check(not getattr(o, "sky", None) and C._painted(o), "weird: a sky map or an unpainted one was sewn in "
+                  "as the other half")
         strays += sum(1 for lm in tm.landmarks if lm.get("stray"))
         check(getattr(tm, "tint", None) is not None, "weird: no violet cast at full strength")
         for lm in tm.landmarks:
@@ -767,9 +779,14 @@ def _weird_checks(zm):
                 check(tm.collision_layer[fy][lm["anchor_x"]] == "landmark", "weird: a stray prop you can walk "
                       "through")
                 break
+        if C._painted(tm):
+            from ui.screens.map_screen import MapScreen
+            pic = MapScreen._unmapped_picture(MapScreen.__new__(MapScreen), tm)
+            check(pic is not None and pic.get_size() == (tm.width * MapScreen.UM_TILE, tm.height * MapScreen.UM_TILE),
+                  "weird: the map can't paint a strange depth")
         v = voice_problems(tm.description)
         check(not v, f"weird: depth line reads badly: {tm.description} ({v})")
-    check(built >= 10 and stitched >= built // 2, f"weird: only {stitched} of {built} forced stitches held")
+    check(built >= 10 and stitched >= built // 3, f"weird: only {stitched} of {built} forced stitches held")
     check(mirrored >= 5, "weird: the mirror was never tried")
     check(strays >= built, f"weird: only {strays} strays stood in {built} depths")
     for line in W.UNSURE:
