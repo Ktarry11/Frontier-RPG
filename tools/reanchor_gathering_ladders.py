@@ -176,7 +176,8 @@ PARK_ABOVE = {
     # TBC, Frostweave WotLK, Windwool MoP, Imperial Silk MoP). Kyle: "keep only
     # wow terminal stuff" means CLASSIC's terminal, so these wait with the
     # expansion rather than sitting in the Classic-era ladder.
-    "cloth_windwool": 330, "cloth_imperial_silk": 340,
+    # (Windwool and Imperial Silk came back into the ladder at 280 and 290 on 12 Dec 2026, Kyle: "feel free to use
+    # them now"; tools/build_windwool_silk.py)
     # Leather named for creatures the game does not have yet.
     "leather_frostwyrm": 350, "leather_behemoth": 360,
     # Three woods out of the reachable ladder - Kyle: "Use up to 21 wood into
