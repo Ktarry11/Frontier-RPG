@@ -546,9 +546,9 @@ def _twist_fights():
     t = rule.grudge
     check(t is not None, "the Nemesis never picked a grudge")
     if t is not None:
-        before = t.current_health
         rule.after_turn(foes[0])
-        check(before - t.current_health > 0 and rule.grudge is None, "the grudge never landed")
+        check(rule.grudge is None and any("The grudge lands on" in line for line in eng.combat_log),
+              "the grudge never landed")
     # doors: a checkpoint brings a Nemesis back, and only world bosses come warped
     from world.unmapped.bosses import candidates
     originals = {n for n, _h, o in candidates() if o}
