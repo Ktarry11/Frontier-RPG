@@ -111,8 +111,6 @@ BLESSINGS = {
                                                                                "Dark) come back with {v}% less "
                                                                                "health."),
     # ---- Against affixes
-    "affix_ward": ("Affix Ward", "Against affixes", 3, 5, 45, "One affix, picked at random when the run starts, is "
-                                                              "{v}% weaker."),
     "burst_ward": ("Burst Ward", "Against affixes", 1, 10, 60, "Bursting deals {v}% less damage to your party."),
     "thornless_grip": ("Thornless Grip", "Against affixes", 1, 10, 60, "Reprisal and Mimicry hit you back for {v}% "
                                                                        "less."),

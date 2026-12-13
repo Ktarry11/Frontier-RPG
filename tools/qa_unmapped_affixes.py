@@ -50,8 +50,7 @@ class _Rng(random.Random):
         return self.value
 
 
-def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None, loadout=None, warded=None,
-           recruit=False):
+def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=None, loadout=None, recruit=False):
     """A fight inside a depth: a 60 party of three against Unmapped trash (or a boss)."""
     from combat.encounters import unmapped as U
     from combat.combat_engine import CombatEngine
@@ -63,7 +62,6 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=No
     U.FORCE_CURSES = list(curses or [])
     U.FORCE_BLESSINGS = list(blessings or [])
     U.FORCE_LOADOUT = dict(loadout or {})
-    U.FORCE_WARDED = warded
     hero = Character("Hero", "Warrior", level=60)
     party = Party(hero)
     for name, cls in (("Ilsa", "Priest"), ("Orrin", "Mage")):
@@ -94,7 +92,6 @@ def _fight(affixes, n_enemies=3, boss=False, rng=None, curses=None, blessings=No
     U.FORCE_CURSES = None
     U.FORCE_BLESSINGS = None
     U.FORCE_LOADOUT = None
-    U.FORCE_WARDED = None
     return eng, rule, party.members, foes
 
 
@@ -642,14 +639,6 @@ def _loadout_fights():
     hp = allies[0].current_health
     rule.on_ability(allies[0], _Ab("Strike", "rage", 0), foes[0], True)
     check(hp - allies[0].current_health == 80, "Thornless Grip didn't cut Reprisal")
-    eng, rule, allies, foes = _fight(["overgrowth"], loadout={"affix_ward": 10}, warded="overgrowth")
-    for f in foes:
-        f.current_health = mx(f) // 2
-    top = max(foes, key=lambda f: f.current_health)
-    before = top.current_health
-    for _ in range(3):
-        rule._new_round()
-    check(top.current_health - before == int(mx(top) * 0.05 * 0.55), "Affix Ward didn't weaken the warded affix")
     # recruits: Shoulder to Shoulder, Steady Company
     eng, rule, allies, foes = _fight([], loadout={"shoulder_to_shoulder": 10, "steady_company": 10}, recruit=True)
     e = rule.effect(allies[0], "um_loadout")
