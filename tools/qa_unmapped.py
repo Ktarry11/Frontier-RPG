@@ -701,6 +701,41 @@ def _run():
 
     _weird_checks(zm)
     _jargon_checks()
+    _standing_checks(zm)
+
+
+def _standing_checks(zm):
+    """The boss is stronger for each of its depth's groups of enemies still standing: 10% each, 15% an elite group."""
+    import random
+    from entities.character import Character
+    from world.unmapped import run as R
+    hero = Character("Tester", "Warrior")
+    run = R.start(zm, hero, 1, rng=random.Random(21))
+    if run is None:
+        check(False, "standing: no run to test")
+        return
+    try:
+        groups = run.groups
+        n, el, bonus = run.standing()
+        want = sum(R.STANDING_ELITE if g.unmapped.get("elite") else R.STANDING_GROUP for g in groups)
+        check(n == len(groups) and abs(bonus - want) < 1e-6, f"standing: counted {n} groups at {bonus}, "
+              f"expected {len(groups)} at {want}")
+        bsp = [sp for sp in zm.cave_spawns.spawns if sp.is_boss][0]
+        boss = [m for m in zm.cave_spawns.build_monsters(bsp) if m.is_boss][0]
+        full = getattr(boss, "_unmapped_health", 1.0)
+        check(getattr(boss, "_um_standing", None) == (n, el, bonus), "standing: the boss didn't take the bonus")
+        for g in groups:
+            zm.cave_spawns.consume(g)
+        check(run.standing() == (0, 0, 0), "standing: beaten groups still count")
+        boss2 = [m for m in zm.cave_spawns.build_monsters(bsp) if m.is_boss][0]
+        bare = getattr(boss2, "_unmapped_health", 1.0)
+        check(not getattr(boss2, "_um_standing", None) and abs(full / bare - (1 + bonus)) < 1e-6,
+              f"standing: the bonus isn't {bonus:.0%} of the boss's health ({full} against {bare})")
+        # a group fought and run from still counts
+        groups[0].defeated = False
+        check(run.standing()[0] == 1, "standing: a group fought and run from stopped counting")
+    finally:
+        R.leave(zm)
 
 
 def _jargon_checks():

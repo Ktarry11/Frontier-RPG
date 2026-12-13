@@ -281,6 +281,13 @@ class UnmappedRule(Encounter):
                     self.badge(e, "um_warp_quick", "Quickened", 999, kind="buff", stat_mods={"haste": 30})
                 elif w == "doubled":
                     self._double(e)
+            st = getattr(e, "_um_standing", None)
+            if st:
+                n, _el, bonus = st
+                groups = "group of enemies is" if n == 1 else "groups of enemies are"
+                self.badge(e, "um_standing", f"+{round(bonus * 100)}% stronger", 999, kind="buff")
+                self.say(f"{n} {groups} still standing in this depth, so {e.name} has {round(bonus * 100)}% more "
+                         f"health and deals {round(bonus * 100)}% more damage.")
             if getattr(e, "_nemesis", False):
                 self.badge(e, "um_nemesis", "Nemesis", 999, kind="buff")
                 self.say(f"{e.name} is back, and it remembers you. Nemesis: it's tougher and it carries a grudge.")

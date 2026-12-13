@@ -176,6 +176,8 @@ class GatePanel:
                      "Beat the boss and the gate behind it opens on two or three doors. Each shows where it goes and "
                      "who's waiting.",
                      "Everything's 1% stronger every depth, and more of the enemies are elites as you go down.",
+                     "The boss is stronger for every group of enemies still standing in its depth: 10% more health "
+                     "and damage for each group, and 15% for each elite group.",
                      "What you find is only yours once you reach a checkpoint, every 5th depth. If you fall, or "
                      "leave between checkpoints, what you were carrying since the last one stays behind."):
             for i, part in enumerate(_wrap(r.font_small, line, left.w - 50)):

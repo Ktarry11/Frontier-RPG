@@ -943,6 +943,30 @@ class MapScreen(BaseScreen):
         ly += 24
         self.renderer.draw_text(screen, f"Position: {zm.player_x}, {zm.player_y}",
                                 (lx, ly), color=(150, 150, 165))
+        # THE UNMAPPED: how much stronger the boss is for the groups of enemies still standing (world/unmapped/run.py)
+        if getattr(tilemap, "is_unmapped", False):
+            try:
+                from world.unmapped import run as _UR
+                _run = _UR.current()
+                st = _run.standing() if _run is not None and getattr(_run, "boss", None) else None
+            except Exception:                   # noqa: BLE001
+                st = None
+            if st is not None:
+                n, elites, bonus = st
+                ly += 40
+                self.renderer.draw_text(screen, "The boss", (lx, ly), color=(220, 200, 120))
+                ly += 26
+                if n:
+                    pct = round(bonus * 100)
+                    self.renderer.draw_text(screen, f"+{pct}% health and damage", (lx, ly), color=(235, 150, 120))
+                    ly += 24
+                    what = f"{n} group{'s' if n != 1 else ''} of enemies standing"
+                    self.renderer.draw_text(screen, what, (lx, ly), color=(170, 170, 185))
+                    if elites:
+                        ly += 22
+                        self.renderer.draw_text(screen, f"({elites} of them elite)", (lx, ly), color=(170, 170, 185))
+                else:
+                    self.renderer.draw_text(screen, "No groups of enemies standing", (lx, ly), color=(150, 220, 140))
 
         # THE SECRETS COUNTER, bottom right (Kyle, 22 Nov 2026: "We could put it in the map, when we hit M in the bottom
         # right maybe? So per zone"). Open-world maps and towns only, and only where there's something to find.
