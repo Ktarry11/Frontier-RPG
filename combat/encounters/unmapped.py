@@ -103,6 +103,20 @@ def affixes_for(engine):
     return list(run.affixes) if run is not None else []
 
 
+#: CONVERGENCE (design D): at depths 50, 100, 150 and on, two of the run's affixes run together for that depth, both
+#: harder by this much. Only affixes whose strength the rule scales (k()) can converge.
+CONVERGE = 1.75
+FORCE_CONVERGED = None          # a test sets the pair
+
+
+def converged_for(engine):
+    if FORCE_CONVERGED is not None:
+        return list(FORCE_CONVERGED)
+    from world.unmapped.run import current
+    run = current()
+    return list(getattr(run, "converged", None) or []) if run is not None else []
+
+
 def in_unmapped(engine):
     return any(getattr(e, "_unmapped", None) is not None for e in getattr(engine, "enemies", []) or [])
 
@@ -114,6 +128,7 @@ class UnmappedRule(Encounter):
         super().__init__(engine, monster)
         self.rng = rng or getattr(engine, "unmapped_rng", None) or random
         self.on = set(affixes_for(engine))
+        self.converged = [a for a in converged_for(engine) if a in self.on]
         self.round = 0
         self._hp = {}
         self._alive_e = set()
@@ -204,8 +219,8 @@ class UnmappedRule(Encounter):
         return LO.value(bid, r)
 
     def k(self, *aids):
-        """How strong an affix hits, after the blessings made against it (1.0 is full)."""
-        f = 1.0
+        """How strong an affix hits, after the blessings made against it (1.0 is full), and Convergence on top."""
+        f = CONVERGE if any(a in self.converged for a in aids) else 1.0
         if any(a == "bursting" for a in aids):
             f *= 1 - self.L("burst_ward") / 100
         if any(a in ("reprisal", "mimicry") for a in aids):
@@ -222,6 +237,11 @@ class UnmappedRule(Encounter):
 
     def start(self):
         self._start_run_effects()
+        self._start_twists()
+        if len(self.converged) == 2:
+            from world.unmapped import affixes as A
+            a, b = (A.name(x) for x in self.converged)
+            self.say(f"Convergence: {a} and {b} run together on this depth, and both hit 75% harder.")
         self._snap()
         live = self.enemies()
         allies = [a for a in self.engine.allies if a.is_alive()]
@@ -246,6 +266,73 @@ class UnmappedRule(Encounter):
                     a._unmapped_cost_up = {pricey.ability_id: SEA_PRESSURE * self.k("sea_pressure")}
         if self.has("predators_instinct"):
             self._hunt()
+
+    # ---------------------------------------------------------------- warped bosses and the Nemesis (world/unmapped/run.py)
+    def _start_twists(self):
+        from world.unmapped.run import WARPS
+        self.grudge, self.grudge_turns = None, 0
+        for e in list(self.engine.enemies):
+            w = getattr(e, "_warp", None)
+            if w:
+                name, text = WARPS[w]
+                self.badge(e, "um_warp", f"Warped: {name}", 999, kind="buff")
+                self.say(f"{e.name} is warped. {name}: {text}")
+                if w == "quickened":
+                    self.badge(e, "um_warp_quick", "Quickened", 999, kind="buff", stat_mods={"haste": 30})
+                elif w == "doubled":
+                    self._double(e)
+            if getattr(e, "_nemesis", False):
+                self.badge(e, "um_nemesis", "Nemesis", 999, kind="buff")
+                self.say(f"{e.name} is back, and it remembers you. Nemesis: it's tougher and it carries a grudge.")
+
+    def _double(self, boss):
+        """Doubled: a second one at half health, as strong as the first."""
+        from entities.monster import Monster
+        cm = getattr(Monster, "_creature_manager", None)
+        if cm is None:
+            from world.creature_manager import CreatureManager
+            cm = Monster._creature_manager = CreatureManager()
+        try:
+            m = cm.spawn_creature(boss.name, level=boss.level)
+        except Exception:                   # noqa: BLE001
+            m = None
+        if m is None:
+            return
+        m.is_boss = True
+        m._warp_copy = True
+        for k in ("_unmapped", "_unmapped_health", "_unmapped_damage", "spawn_zone", "location_type"):
+            if hasattr(boss, k):
+                setattr(m, k, getattr(boss, k))
+        m.abilities = list(boss.abilities)
+        m.max_health = m.current_health = max(1, boss.max_health // 2)
+        m._difficulty_health = None
+        self.engine.summon_enemies(boss, [m])
+
+    def _twist_turn(self, e):
+        """After a warped boss or a Nemesis takes its turn."""
+        if not e.is_alive():
+            return
+        if getattr(e, "_warp", None) == "restless" and e.current_health < e.max_health:
+            amt = max(1, int(e.max_health * 0.03))
+            e.heal(amt)
+            self.say(f"Restless: {e.name} mends (+{amt}).")
+        if getattr(e, "_nemesis", False):
+            from combat.encounters.base import braced, warn, unwarn
+            self.grudge_turns += 1
+            allies = [a for a in self.engine.allies if a.is_alive()]
+            if self.grudge is not None and self.grudge_turns % 4 == 0:
+                t = self.grudge
+                self.grudge = None
+                unwarn(self.engine, "um_grudge")
+                if t.is_alive():
+                    amt = int(mx(t) * 0.18) // (2 if braced(t) else 1)
+                    t.take_damage(amt, "physical", attacker=e)
+                    self.say(f"The grudge lands on {t.name} ({amt}).")
+            elif self.grudge is None and self.grudge_turns % 4 == 3 and allies:
+                self.grudge = self.rng.choice(allies)
+                warn(self.engine, "um_grudge", f"The Nemesis has a grudge against {self.grudge.name}", 1,
+                     self.grudge)
+                self.say(f"{e.name} turns toward {self.grudge.name}. It has a grudge.")
 
     def _start_run_effects(self):
         """What the run's curses and blessings do to the party for this fight."""
@@ -383,6 +470,14 @@ class UnmappedRule(Encounter):
         dealt_to = {e: max(0, self._hp.get(e, e.current_health) - e.current_health) for e in self.engine.enemies}
         dealt = sum(dealt_to.values())
         targets = target if isinstance(target, (list, tuple)) else [target]
+        # MIRRORED (a warped boss): a spell that hurts it hurts the caster too
+        if self.engine.is_ally(actor) and is_spell(ability):
+            for e, d in dealt_to.items():
+                if d > 0 and getattr(e, "_warp", None) == "mirrored" and actor.is_alive():
+                    back = max(1, int(d * 0.2))
+                    actor.take_damage(back, "arcane", attacker=e)
+                    self.say(f"Mirrored: {actor.name}'s spell comes back at them ({back}).")
+                    break
         # REPRISAL: each enemy hits back once, for a share of the first thing used on it
         if self.has("reprisal"):
             for e in targets:
@@ -489,6 +584,7 @@ class UnmappedRule(Encounter):
             self._ally_turn(actor)
         else:
             self._enemy_turn(actor)
+            self._twist_turn(actor)
         self._deaths()
         if self.has("desperate_measures"):
             for e in self.enemies():

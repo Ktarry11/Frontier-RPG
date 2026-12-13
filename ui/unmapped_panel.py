@@ -346,6 +346,8 @@ class DoorsPanel:
         until = (R.CHECKPOINT - run.depth % R.CHECKPOINT) % R.CHECKPOINT
         sub = "You're at a checkpoint: everything you've found is banked." if until == 0 else \
             f"The next checkpoint is depth {run.depth + until}."
+        if nxt % R.CONVERGE_EVERY == 0 and len([a for a in run.affixes if a in R.CONVERGEABLE]) >= 2:
+            sub += f" Depth {nxt} is a Convergence: two of your affixes run together there, both harder."
         r.draw_text(screen, sub, (40, 66), color=DIM, size="small")
         from world.unmapped import affixes as A
         held = ", ".join(A.name(a) for a in run.affixes) if run.affixes else "none yet"
@@ -385,6 +387,13 @@ class DoorsPanel:
             notes = []
             if door.get("gilded"):
                 notes.append("Every pull is elite. It pays double Charted Fragments, with a much better chest.")
+            if door.get("nemesis"):
+                notes.append(f"Nemesis: {door['boss']} is back. It's tougher, it carries a grudge, and it pays "
+                             "double.")
+            if door.get("warp"):
+                from world.unmapped.run import WARPS as _W
+                wn, wt = _W[door["warp"]]
+                notes.append(f"Warped, {wn}: {wt}")
             knot = run.lv("pathfinders_knot")
             plan = door.get("plan") or {}
             if knot:
