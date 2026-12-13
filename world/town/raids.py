@@ -195,7 +195,45 @@ KINDS["unmapped"] = {
     "helper": "Lost Light",
     "leaders": [("The Stitched Captain", "A tall figure in a captain's coat steps out of the dark. One of his arms "
                                          "doesn't match the other, and the seam between them glows gold. The Stitched "
-                                         "Captain has followed you home.")],
+                                         "Captain has followed you home."),
+                # RL2 (claude/town_raid_leaders_rl2_prompt.md): sixteen more that came through behind you
+                ("The Gatekeeper of Nowhere", "A huge armoured doorman walks up carrying a whole door as a shield. "
+                                              "Through its little window you can see a blue sky that isn't this one. The "
+                                              "Gatekeeper of Nowhere has come to collect."),
+                ("Mirelle of the Two Tides", "A woman steps out of the dark with seawater dripping off one side of her "
+                                             "and desert sand blowing off the other. Mirelle of the Two Tides levels "
+                                             "her glaive at you."),
+                ("The Compass-Eater", "Something long-armed scuttles forward, bristling with brass needles that all "
+                                      "swing round to point at you. The Compass-Eater has found its way here."),
+                ("Old Stitchwife", "A bent old woman in a shawl of a hundred cloths shuffles up, gold thread trailing "
+                                   "from her fingers. Old Stitchwife wants to sew something new."),
+                ("The Borrowed Bear", "A bear rears up, its hide sewn together from tigers, leopards and wolves. The "
+                                      "Borrowed Bear roars with every one of their voices."),
+                ("The Empty Helm", "A suit of armour walks out of the dark with violet mist pouring from its joints. "
+                                   "The Empty Helm has nobody inside it, and it doesn't seem to mind."),
+                ("The Seamlight Lamplighter", "A tall thin figure in a wide hat strolls up, lighting violet lamps "
+                                              "that hang in the air around it. The Seamlight Lamplighter tips its "
+                                              "hat to you."),
+                ("The Wandering Isle", "A crab the size of a cart drags itself forward, a chunk of floating land on its "
+                                       "back with a little tree still growing on it. The Wandering Isle has wandered "
+                                       "into your town."),
+                ("The Seam-Hound", "A hound made of torn air pads forward, and through its body you can see the stars. "
+                                   "The Seam-Hound has your scent."),
+                ("The Tollkeeper", "A squat grey creature with a strongbox chained to its back rattles a flail of coins "
+                                   "at you. The Tollkeeper says there's a toll, and you haven't paid it."),
+                ("Bramble-and-Bone", "A figure of roots and old bones in a long coat steps out with a hooked sickle. "
+                                     "Bramble-and-Bone looks at your town like it's a field ready for cutting."),
+                ("The Hourglass Warden", "A robed figure walks up with violet sand pouring through the hourglass in "
+                                         "its chest. The Hourglass Warden says your time's nearly up."),
+                ("The King of No Kingdom", "A gaunt old king in five crowns welded into one sweeps forward. The King "
+                                           "of No Kingdom has decided your town will do."),
+                ("The Gilded Golem", "A golem of mismatched stone held together with gold stomps up, carrying the front "
+                                     "of somebody's cottage as a shield. The Gilded Golem wants more walls."),
+                ("The Weathervane", "A great iron rooster on a twisted post creaks toward you, the wind turning round "
+                                    "it. The Weathervane points at you and stops."),
+                ("The First Who Followed", "A tired traveller with a walking stick comes up the path. Behind him his "
+                                           "shadow stands up off the ground on its own. The First Who Followed has "
+                                           "finally caught up with you.")],
     "news": "Something has come through from the Unmapped and gathered at the edge of town. Lights are drifting "
             "over the grass, and nobody's sure where they came from.",
     "intro": "The lights drift toward you, and one of the chests by them opens its lid.",

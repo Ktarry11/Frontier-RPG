@@ -133,6 +133,55 @@ LEADERS = {
     "The Stitched Captain": ("rl_stitched_captain", "undead_warrior", [
         hit("Mismatched Blade", 240), hit("The Wrong Arm", 320, 4), mend("Golden Seam", 240, school="holy"),
         weaken("Broken Banner", {"attack_power": -40}, 5, 3)]),
+    # ---- RL2, the Unmapped's other leaders (claude/town_raid_leaders_rl2_prompt.md, Kyle's art 13 Dec 2026)
+    "The Gatekeeper of Nowhere": ("rl_gatekeeper_of_nowhere", "humanoid_warrior", [
+        hit("Iron Mace", 230), stun("Slammed Door", 230), buff("Barred Window", {"armor": 200}),
+        aoe("Wind From Another Sky", 160, 5, "arcane")]),
+    "Mirelle of the Two Tides": ("rl_mirelle_two_tides", "humanoid_warrior", [
+        hit("Hooked Glaive", 220), aoe("Two Tides", 170, 4, "frost"), dot("Sand in the Wound", 46, 4),
+        mend("Low Tide", 230, school="nature")]),
+    "The Compass-Eater": ("rl_compass_eater", "beast_fast", [
+        hit("Long Claws", 220), hit("Needle Quills", 290, 3), weaken("Every Way at Once", {"hit_rating": -8}, 5),
+        aoe("Spinning Needles", 160, 5)]),
+    "Old Stitchwife": ("rl_old_stitchwife", "humanoid_caster", [
+        hit("Bone Needle", 210, 0, "physical", 20), dot("Gold Thread", 48, 4, "holy", dispel="magic"),
+        stun("Sewn Shut", 200, 5, "arcane"), mend("Patch Herself Up", 260, school="holy")]),
+    "The Borrowed Bear": ("rl_borrowed_bear", "beast_large", [
+        hit("Mismatched Claws", 230), hit("Every Animal's Bite", 320, 4), aoe("Rearing Swipe", 170, 5),
+        buff("Borrowed Hide", {"armor": 180})]),
+    "The Empty Helm": ("rl_empty_helm", "undead_warrior", [
+        hit("Broken Lance", 230), hit("Charge From Nowhere", 310, 4),
+        weaken("Violet Mist", {"spell_power": -30, "attack_power": -30}, 5, 3), buff("Nothing Inside", {"armor": 200})]),
+    "The Seamlight Lamplighter": ("rl_lamplighter", "humanoid_caster", [
+        hit("Lamplighter's Pole", 210, 0, "fire", 20), aoe("Six Lamps", 160, 4, "fire"),
+        dot("Wick", 46, 4, "fire", dispel="magic"), stun("Snuffed", 200, 5, "shadow")]),
+    "The Wandering Isle": ("rl_wandering_isle", "beast_large", [
+        hit("Great Claw", 230), stun("Crushing Pincer", 240), aoe("Falling Earth", 170, 5),
+        buff("Shell of Land", {"armor": 220})]),
+    "The Seam-Hound": ("rl_seam_hound", "beast_fast", [
+        hit("Torn Jaws", 220, 0, "arcane"), hit("Through the Seam", 300, 3, "arcane"),
+        dot("Starlight Bleed", 46, 4, "arcane", dispel="magic"), buff("Staple Collar", {"agility": 40})]),
+    "The Tollkeeper": ("rl_tollkeeper", "humanoid_warrior", [
+        hit("Coin Flail", 230), aoe("Spilled Coins", 170, 4), weaken("The Toll", {"haste": -15}, 5, 3),
+        stun("Strongbox Slam", 240)]),
+    "Bramble-and-Bone": ("rl_bramble_and_bone", "undead_warrior", [
+        hit("Hooked Sickle", 220), dot("Root Grip", 48, 4, "nature", dispel="magic"),
+        aoe("Reaping Sweep", 170, 4), mend("Roots Grow Back", 240)]),
+    "The Hourglass Warden": ("rl_hourglass_warden", "humanoid_caster", [
+        hit("Pendulum", 210, 0, "arcane", 20), weaken("Slow Sand", {"haste": -20}, 5, 3),
+        aoe("Spilled Hour", 160, 4, "arcane"), buff("Turned Over", {"spell_power": 60})]),
+    "The King of No Kingdom": ("rl_king_of_no_kingdom", "undead_caster", [
+        hit("Sceptre", 210, 0, "shadow", 20), dot("Royal Decree", 48, 4, "shadow", dispel="magic"),
+        weaken("Kneel", {"attack_power": -40}, 5, 3), mend("Five Crowns", 250, school="shadow")]),
+    "The Gilded Golem": ("rl_gilded_golem", "elemental_bruiser", [
+        hit("Stone Fist", 240), stun("Cottage Wall", 250), aoe("Golden Seams Crack", 170, 5, "holy"),
+        buff("Mortared", {"armor": 240})]),
+    "The Weathervane": ("rl_weathervane", "elemental_caster", [
+        hit("Iron Beak", 210, 0, "physical", 20), aoe("Turning Wind", 170, 4, "nature"),
+        stun("Pointed North", 200, 5, "nature"), weaken("Creak", {"hit_rating": -8}, 5)]),
+    "The First Who Followed": ("rl_first_who_followed", "humanoid_rogue", [
+        hit("Walking Stick", 200), hit("The Shadow Reaches", 320, 4, "shadow"),
+        dot("Long Shadow", 48, 4, "shadow", dispel="magic"), weaken("Followed Home", {"agility": -20}, 6)]),
 }
 
 
@@ -141,6 +190,9 @@ def main():
     kt = json.loads(KITS.read_text(encoding="utf-8"))
     hyena = cr["creatures"].get("Dustmane Hyena", {}).get("ability_kit")
     for name, (kit_id, template, kit) in LEADERS.items():
+        old = cr["creatures"].get(name)
+        if old is not None and old.get("ability_kit") != kit_id:
+            raise SystemExit(f"{name} is already another creature in the game; give this leader another name")
         for a in kit:
             if a.get("kind") == "summon":
                 a["summon"]["kit"] = hyena
