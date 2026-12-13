@@ -2625,10 +2625,22 @@ def _hosted_parties():
             n = len(re.findall(r"[.!?](?:\s|$)", got))
             if n < 4:
                 bad.append(f"{rid}'s {kind} party toast is {n} sentences, wanted at least 4")
-        if ("party_year" in w) != ("party_sworn" in w):
-            bad.append(f"{rid} has one party toast written but not the other")
+        if "party_year" not in w or "party_sworn" not in w:
+            bad.append(f"{rid} is missing a party toast (every settler has both now)")
     if written == 0:
         return bad + ["no settler has a party toast written"]
+    # NOT ONE WRITER IN DIFFERENT HATS (Kyle: "don't let the templates make all 113 recruits sound like the same writer
+    # wearing different hats"): no stock closer may end more than a sixth of the toasts
+    closers = {}
+    for w in S.lines().values():
+        for kind in H.KINDS:
+            got = (w.get(f"party_{kind}") or "").lower()
+            for ph in ("raise your glasses", "raise your cups", "here's to", "eat, drink"):
+                if ph in got:
+                    closers[ph] = closers.get(ph, 0) + 1
+    for ph, n in closers.items():
+        if n > written // 6:
+            bad.append(f"{n} party toasts lean on '{ph}' (more than one in six sound alike)")
     # the whole evening, end to end, with a settler who has a toast and one who doesn't
     host = next(r for r, w in S.lines().items() if w.get("party_year"))
     none = next((r for r, w in S.lines().items() if not w.get("party_year")), None)
