@@ -385,6 +385,7 @@ def findings():
     bad += _hidden_looks()
     bad += _mounts_and_prizes()
     bad += _hosted_parties()
+    bad += _house()
     bad += _staged_below_cap()
     bad += _recipe_routes()
     bad += _content_invariants()
@@ -2687,6 +2688,111 @@ def _hosted_parties():
     t.festival = None
     if H.plan(H.year_hours() * 3, t) and t.festival.get("host") == host and t.festival.get("kind") == "year":
         bad.append(f"{host} threw their year party twice")
+    return bad
+
+
+def _house():
+    """Your own house (world/town/house.py, Kyle 12 Dec): it grows in place from tent to manor keeping what's inside,
+    rooms are made by furniture and capped by tier, the bed gives rested exp once a market day, the cellar keeps
+    things with the town, and a workshop forge counts as a forge."""
+    from world import town
+    from world.town import house as Hs, interiors as R
+    bad = []
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    h = Hs.house(t)
+    if h is None or h["item"] != "first_tent":
+        return bad + ["a new town's house isn't the first tent"]
+    if [r for r, _p, _w in Hs.rooms(h, t)] != ["bedroom", "cellar"]:
+        bad.append(f"the first tent's rooms are {Hs.rooms(h, t)}, wanted a bedroom and a cellar")
+    if not R.is_free_build(h, t) or not R.furniture(h, t):
+        bad.append("your house isn't yours to furnish, or lost what it came with")
+    if not any(n.get("house_room") == "bedroom" and n["zone"] == R.zone_name(h["uid"]) for n in town.home_npcs(t)):
+        bad.append("your bed can't be used")
+
+    class _P:
+        copper = 10 ** 9
+
+        def remove_currency(self, a):
+            self.copper -= a
+
+    class _H:
+        level = 60
+
+        def get_material_quantity(self, g):
+            return 10 ** 6
+
+        def consume_material(self, g, n):
+            pass
+    from world.town.economy import Wallet
+    # the tent grows into a cabin where it stands, keeping its things in the same places in the room
+    before = [(p["prop"], p["x"] - R.frame(h)[2], p["y"] - R.frame(h)[3]) for p in R.furniture(h, t)]
+    t.placed = [r for r in t.placed if r["uid"] == h["uid"] or r["item"] == "waystone"]
+    for cx in range(-3, 4):
+        for cy in range(-3, 4):
+            t.chunks.add((cx, cy))
+    ok, said = Hs.upgrade(h, Wallet(_P(), _H()), at=0.0, state=t)
+    if not ok:
+        bad.append(f"the tent wouldn't grow into a cabin: {said}")
+        return bad
+    h["done_at"] = None
+    h.pop("done_at")
+    after = [(p["prop"], p["x"] - R.frame(h)[2], p["y"] - R.frame(h)[3]) for p in R.furniture(h, t)]
+    from world.town.settlers import homes as _homes
+    if any(r["uid"] == h["uid"] for r in _homes(t)):
+        bad.append("your own house can be offered to a settler")
+    if h["item"] != "cabin" or sorted(before) != sorted(after):
+        bad.append(f"growing the house moved or lost what was inside ({before} became {after})")
+    # rooms are capped by tier: a cabin works four, the fifth waits
+    key = R.room_key(h)
+    W, Hh, x0, y0, fw, fh, dx, dw = R.frame(h)
+    t.interiors[key] = [{"id": 1, "prop": "ip_bed_single", "x": x0 + 1, "y": y0 + 1},
+                        {"id": 2, "prop": "ip_chest", "x": x0 + 4, "y": y0 + 1},
+                        {"id": 3, "prop": "ip_forge", "x": x0 + 7, "y": y0 + 2},
+                        {"id": 4, "prop": "ip_desk", "x": x0 + 1, "y": y0 + 4},
+                        {"id": 5, "prop": "ip_bookcase", "x": x0 + 5, "y": y0 + 4}]
+    got = [(r, w) for r, _p, w in Hs.rooms(h, t)]
+    if got != [("bedroom", True), ("cellar", True), ("workshop", True), ("study", True), ("library", False)]:
+        bad.append(f"a cabin's rooms are wrong or uncapped: {got}")
+    forge = next(p for p in t.interiors[key] if p["prop"] == "ip_forge")
+    if Hs.station_at(R.zone_name(h["uid"]), forge["x"], forge["y"] + 1, "forge") is None:
+        bad.append("your workshop's forge doesn't count as a forge")
+    # rested exp: once a market day, capped, and spent doubling kill exp
+    from entities.character import Character
+    hero = Character("Tester", "Warrior")
+    hero.level = 20
+
+    class _Party:
+        members = [hero]
+
+        def rest_at_inn(self, extra=()):
+            return []
+    Hs.sleep(_Party(), state=t, day=5)
+    first = hero.rested_xp
+    Hs.sleep(_Party(), state=t, day=5)
+    if not first or hero.rested_xp != first:
+        bad.append("a night in your own bed didn't give rest, or gave it twice in a day")
+    for d in range(6, 30):
+        Hs.sleep(_Party(), state=t, day=d)
+    if hero.rested_xp != Hs.rest_cap(hero):
+        bad.append("rested exp isn't capped")
+    if Hs.spend_rested(hero, 100) != 100 or hero.rested_xp != Hs.rest_cap(hero) - 100:
+        bad.append("rested exp doesn't double kill exp")
+    # the cellar keeps what's in it with the town, and can't be bought bigger
+    c = Hs.cellar(t)
+    from entities.item import Item
+    it = Item("qa_cellar_ring", "Cellar Test Ring", "ring", 10, "common")
+    if c.next_tab_price() is not None or len(c.tabs) != Hs.CELLAR_TABS["cabin"]:
+        bad.append("the cellar's tabs aren't the house's own")
+    if it is not None:
+        c.tabs[0][0] = it
+        Hs.save_cellar(c, t)
+        from world.town.state import TownState
+        t2 = TownState()
+        t2.load_dict(t.to_dict())
+        if Hs.cellar(t2).tabs[0][0] is None:
+            bad.append("what's in the cellar isn't kept with the town")
     return bad
 
 

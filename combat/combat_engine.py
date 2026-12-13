@@ -1558,7 +1558,7 @@ class CombatEngine:
         # show a clean "+X EXP" line without scraping combat_log text.
         self.exp_earned = exp_reward
 
-        for member, levels in self.party.award_experience(exp_reward):
+        for member, levels in self.party.award_experience(exp_reward, kill=True):
             if levels == 1:
                 self.combat_log.append(
                     f"{member.name} leveled up! Now level {member.level}!")

@@ -1094,6 +1094,10 @@ class ZoneManager:
         no tilemap layer involved (see forge_manager.py's docstring)."""
         if not self.current_zone:
             return None
+        from world.town.house import station_at
+        home = station_at(self.current_zone.name, self.player_x, self.player_y, "forge")
+        if home is not None:
+            return home                    # your house's workshop forge (world/town/house.py)
         return self.forge_manager.get_forge_at_location(
             self.current_zone.name, self.player_x, self.player_y
         )
@@ -1102,6 +1106,10 @@ class ZoneManager:
         """Sawmill within reach of the player (same lookup as the Forge)."""
         if not self.current_zone:
             return None
+        from world.town.house import station_at
+        home = station_at(self.current_zone.name, self.player_x, self.player_y, "sawmill")
+        if home is not None:
+            return home
         return self.sawmill_manager.get_forge_at_location(
             self.current_zone.name, self.player_x, self.player_y
         )

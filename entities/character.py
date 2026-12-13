@@ -125,6 +125,8 @@ class Character(StatusEffectMixin):
         self.char_class = char_class  # "Warrior", "Shaman", "Rogue", "Priest"
         self.level = level
         self.experience = 0
+        #: rested exp from a night in your own bed (world/town/house.py): kill exp counts double until it's used up
+        self.rested_xp = 0
         self.prestige_level = 0
         self.prestige_points = 0
 
@@ -4702,6 +4704,7 @@ class Character(StatusEffectMixin):
             "prestige_level": self.prestige_level,
             "prestige_points": self.prestige_points,
             "experience": self.experience,
+            "rested_xp": int(getattr(self, "rested_xp", 0) or 0),
             "strength": self.strength,
             "stamina": self.stamina,
             "intellect": self.intellect,
@@ -4805,6 +4808,7 @@ class Character(StatusEffectMixin):
         char.prestige_level = data.get("prestige_level", 0)
         char.prestige_points = data.get("prestige_points", 0)
         char.experience = data.get("experience", 0)
+        char.rested_xp = int(data.get("rested_xp", 0) or 0)
         char.strength = data["strength"]
         char.stamina = data["stamina"]
         char.intellect = data["intellect"]

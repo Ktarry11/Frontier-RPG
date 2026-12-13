@@ -17,6 +17,11 @@ REFOUND_COST = 200
 NAME_MAX = 28
 
 
+def item_name(rec):
+    from world.town.catalog import get
+    return (get(rec["item"]) or {}).get("name", rec["item"])
+
+
 class TownOverview:
     def __init__(self, renderer, state, wallet, on_refound):
         self.renderer = renderer
@@ -78,6 +83,13 @@ class TownOverview:
                         from world import town as _T
                         from world.market.market import _LIVE
                         _T.install(_LIVE.get("zone_manager"))
+            elif self.rects.get("house_up") and self.rects["house_up"].collidepoint(pos):
+                from world.town import house as Hs
+                ok, self.note = Hs.upgrade(Hs.house(self.state), self.wallet, state=self.state)
+                if ok:
+                    from world import town as _T
+                    from world.market.market import _LIVE
+                    _T.install(_LIVE.get("zone_manager"))
             elif self.rects.get("refound") and self.rects["refound"].collidepoint(pos):
                 if self.wallet.count("charted_fragment") < REFOUND_COST:
                     self.note = f"Moving the town to another land costs {REFOUND_COST} Charted Fragments."
@@ -154,6 +166,28 @@ class TownOverview:
         rent = Rn.due(getattr(hero, "level", 1), self.state)
         r.draw_text(screen, f"Each market day your town makes {made_txt}, and your settlers pay "
                             f"{Rn.money(rent) if rent else 'no'} rent.", (x, y), color=(215, 210, 190))
+        y += 30
+        # YOUR HOUSE (world/town/house.py): its tier, its rooms, and the way up
+        from world.town import house as Hs
+        hrec = Hs.house(self.state)
+        self.rects["house_up"] = None
+        if hrec is not None:
+            working = [rm for rm, _p, ok in Hs.rooms(hrec, self.state) if ok]
+            waiting = sum(1 for _r, _p, ok in Hs.rooms(hrec, self.state) if not ok)
+            names = ", ".join(working) if working else "no rooms yet"
+            txt = (f"Your house: {(item_name(hrec))}, {len(working)} of {Hs.ROOM_CAP[hrec['item']]} rooms "
+                   f"({names})")
+            if waiting:
+                txt += f", and {waiting} more waiting for a bigger house"
+            r.draw_text(screen, txt + ".", (x, y), color=(215, 205, 175), size="small")
+            nxt = Hs.next_tier(hrec)
+            if nxt:
+                cost = Hs.upgrade_cost(hrec) or {}
+                bits = ([f"{cost['gold']}g"] if cost.get("gold") else []) + \
+                       [f"{n} {GOODS[g]['name']}" for g, n in (cost.get("goods") or {}).items()]
+                label = f"Grow it into a {item_name({'item': nxt}).lower()} ({', '.join(bits) or 'free'})"
+                self.rects["house_up"] = pygame.Rect(panel.right - 24 - 520, y - 4, 520, 30)
+                r.draw_button(screen, self.rects["house_up"], label)
         y += 36
 
         # settlers

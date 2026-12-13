@@ -354,7 +354,7 @@ class Party:
     # Progression
     # ------------------------------------------------------------------
 
-    def award_experience(self, amount):
+    def award_experience(self, amount, kill=False):
         """
         Give XP to the whole roster. Active members earn full value; benched
         members earn BENCH_XP_RATIO of it so they trail without rotting.
@@ -369,7 +369,12 @@ class Party:
             # full heal from being a free resurrection.
             if not member.is_alive():
                 continue
-            gained = member.gain_experience(amount)
+            bonus = 0
+            if kill:
+                # RESTED (world/town/house.py): a night in your own bed doubles kill exp until the rest runs out
+                from world.town.house import spend_rested
+                bonus = spend_rested(member, amount)
+            gained = member.gain_experience(amount + bonus)
             if gained:
                 levelled.append((member, gained))
 
