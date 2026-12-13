@@ -26,7 +26,7 @@ XP_CAP_LEVEL = 60
 XP_CAP_PCT = 80
 
 TABS = (("mount", "Mounts"), ("form", "Forms"), ("title", "Titles"), ("travel", "Travel"), ("service", "Services"),
-        ("heirloom", "Heirlooms"), ("keepsake", "Keepsakes"))
+        ("heirloom", "Heirlooms"), ("keepsake", "Keepsakes"), ("achievement", "Achievements"))
 #: tomes sit on the Travel tab with the feathers and the hearths
 TAB_OF = {"mount": "mount", "form": "form", "title": "title", "travel": "travel", "tome": "travel",
           "service": "service", "heirloom": "heirloom", "keepsake": "keepsake"}
@@ -42,6 +42,13 @@ def data():
     global _DATA
     if _DATA is None:
         _DATA = json.loads(DATA.read_text(encoding="utf-8"))
+        # the titles achievements give (world/achievements.py) are Collection titles like any other
+        try:
+            from world.achievements import titles
+            have = {e["id"] for e in _DATA["collectables"]}
+            _DATA["collectables"] += [t for t in titles() if t["id"] not in have]
+        except Exception:          # noqa: BLE001
+            pass
     return _DATA
 
 
@@ -57,6 +64,9 @@ def get_entry(cid):
 
 
 def by_tab(tab):
+    if tab == "achievement":
+        from world.achievements import entries as _ach
+        return _ach()
     return [e for e in entries() if TAB_OF.get(e["kind"]) == tab]
 
 
