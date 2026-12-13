@@ -202,6 +202,12 @@ def items():
         for pid, it in prizes.items().items():
             if (root / it["sprite"]).exists():
                 out[pid] = it
+        # THE UNMAPPED OUTPOST's decor (world/unmapped/curios.py): bought with Charted Fragments, then free to place
+        try:
+            from world.unmapped.curios import decor_items
+            out.update(decor_items())
+        except Exception:          # noqa: BLE001
+            pass
         _ITEMS = out
     return _ITEMS
 
@@ -212,6 +218,9 @@ def earned(it, state=None):
     if it.get("legendary"):
         from world.achievements import done
         return done(it["achievement"])
+    if it.get("curio"):
+        from world.unmapped.curios import decor_owned
+        return decor_owned(it["id"], state)
     if it.get("prize"):
         from world.town import prizes
         from world.town.state import get_town

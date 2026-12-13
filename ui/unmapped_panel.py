@@ -794,6 +794,9 @@ class OutpostPanel:
                     self.group = key[6:]
                 elif key.startswith("pick:"):
                     self.sel = key[5:]
+                elif key == "buy_curio" and self.sel:
+                    from world.unmapped import curios as CU
+                    self.note = CU.buy(self.sel, self._wallet())
                 elif key == "buy" and self.sel:
                     self.note = LO.buy(self.sel, self._wallet())
                 elif key == "upgrade" and self.sel:
@@ -825,7 +828,7 @@ class OutpostPanel:
         left = pygame.Rect(40, 100, 520, H - 124)
         _card(screen, left)
         gx, gy = left.x + 14, left.y + 12
-        for g in LO.GROUPS:
+        for g in LO.GROUPS + ["Curios"]:
             w = r.font_small.size(g)[0] + 20
             if gx + w > left.right - 12:
                 gx, gy = left.x + 14, gy + 32
@@ -838,6 +841,8 @@ class OutpostPanel:
             gx += w + 8
         y = gy + 40
         mouse = pygame.mouse.get_pos()
+        if self.group == "Curios":
+            self._curio_list(screen, r, left, y, mouse)
         for bid in [b for b in LO.BLESSINGS if LO.group(b) == self.group]:
             rect = pygame.Rect(left.x + 12, y, left.w - 24, 28)
             self.rects["pick:" + bid] = rect
@@ -853,9 +858,16 @@ class OutpostPanel:
         right = pygame.Rect(left.right + 20, 100, W - left.right - 60, 300)
         _card(screen, right)
         x, y = right.x + 18, right.y + 14
-        if self.sel is None:
-            r.draw_text(screen, "Pick a blessing to see what it does.", (x, y), color=DIM)
-            for part in _wrap(r.font_small, "Each one has ten ranks. Buying one costs 40, 80 or 150 Charted Fragments "
+        from world.unmapped import curios as CU
+        if self.sel is not None and CU.get(self.sel) is not None:
+            self._curio_card(screen, r, right, x, y)
+        elif self.sel is None:
+            curio = self.group == "Curios"
+            r.draw_text(screen, "Pick one to see it." if curio else "Pick a blessing to see what it does.", (x, y),
+                        color=DIM)
+            for part in _wrap(r.font_small, "Titles, forms and mounts are yours on every character. Some are only sold "
+                                            "to those who've been deep enough." if curio else
+                                            "Each one has ten ranks. Buying one costs 40, 80 or 150 Charted Fragments "
                                             "by how strong it is, and each rank after costs eight times that rank "
                                             "squared.", right.w - 36):
                 y += 22
@@ -931,6 +943,62 @@ class OutpostPanel:
         if self.note:
             r.draw_text(screen, self.note, (slots.x + 18, slots.bottom - 28), color=(240, 215, 150), size="small")
 
+
+def _curio_list(self, screen, r, left, y, mouse):
+    from world.unmapped import curios as CU
+    deep = CU.deepest()
+    kinds = {"title": "Titles", "form": "Forms", "mount": "Mounts", "decor": "Town decor", "seal": "Insurance"}
+    last = None
+    for c in CU.on_sale():
+        if c["kind"] != last:
+            last = c["kind"]
+            r.draw_text(screen, kinds[c["kind"]], (left.x + 14, y + 2), color=(235, 190, 150), size="small")
+            y += 22
+        rect = pygame.Rect(left.x + 12, y, left.w - 24, 24)
+        if y + 24 > left.bottom - 8:
+            r.draw_text(screen, "and more below...", (left.x + 14, y), color=DIM, size="small")
+            break
+        self.rects["pick:" + c["id"]] = rect
+        if c["id"] == self.sel or rect.collidepoint(mouse):
+            pygame.draw.rect(screen, (50, 40, 76) if c["id"] == self.sel else (32, 28, 48), rect, border_radius=4)
+        have = CU.owned(c["id"])
+        locked = deep < c["depth"]
+        r.draw_text(screen, c["name"].replace("Title: ", "").replace("Reins of the ", "").replace("Charm of ", ""),
+                    (rect.x + 10, rect.y + 3), color=DIM if locked else TEXT, size="small")
+        tag = "Yours" if have else (f"Depth {c['depth']}" if locked else f"{c['price']:,}")
+        r.draw_text(screen, tag, (rect.right - 10 - r.font_small.size(tag)[0], rect.y + 3),
+                    color=(170, 220, 160) if have else DIM if locked else (235, 210, 150), size="small")
+        y += 25
+
+
+def _curio_card(self, screen, r, right, x, y):
+    from world.unmapped import curios as CU
+    c = CU.get(self.sel)
+    r.draw_text(screen, c["name"], (x, y), color=GOLD, size="large")
+    y += 44
+    for part in _wrap(r.font_normal, c["blurb"], right.w - 36):
+        r.draw_text(screen, part, (x, y), color=TEXT)
+        y += 24
+    y += 8
+    deep = CU.deepest()
+    if c["depth"]:
+        r.draw_text(screen, f"Sold to those who've reached depth {c['depth']}. You've reached {deep}.", (x, y),
+                    color=DIM, size="small")
+    if c["kind"] == "seal":
+        r.draw_text(screen, f"Seals carried: {CU.seals()} of {CU.SEAL_MAX}.", (x, y + 20), color=DIM, size="small")
+    by = right.bottom - 52
+    if CU.owned(c["id"]):
+        r.draw_text(screen, "Yours." if c["kind"] != "seal" else "You're carrying one.", (x, by + 8),
+                    color=(170, 220, 160))
+    elif deep < c["depth"]:
+        r.draw_text(screen, f"Reach depth {c['depth']} to buy it.", (x, by + 8), color=DIM)
+    else:
+        self.rects["buy_curio"] = pygame.Rect(x, by, 260, 36)
+        r.draw_button(screen, self.rects["buy_curio"], f"Buy for {c['price']:,}")
+
+
+OutpostPanel._curio_list = _curio_list
+OutpostPanel._curio_card = _curio_card
 
 _OUTPOST = {}
 

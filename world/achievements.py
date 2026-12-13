@@ -230,6 +230,7 @@ def all_achievements():
        25, ("walls",))
     _challenges(out, runs)
     _more(out)
+    _unmapped(out)
     _LIST = out
     return out
 
@@ -396,6 +397,167 @@ def _more(out):
     for g, title in ((100, None), (1000, None), (10000, "the Wealthy"), (50000, "Who Owns the Auction House")):
         _a(out, f"gold_{g}", "Character", f"{g:,} Gold", f"Hold {g:,} gold at once.",
            "uncommon" if g < 10000 else "epic", g, ("gold",), title)
+
+
+def _r(n, steps):
+    """A rarity by where n sits among the steps: the first fifth common, then uncommon, rare, epic, legendary."""
+    i = steps.index(n) / max(1, len(steps) - 1)
+    return "common" if i < 0.2 else "uncommon" if i < 0.45 else "rare" if i < 0.7 else "epic" if i < 0.95 \
+        else "legendary"
+
+
+def _unmapped(out):
+    """THE UNMAPPED (Kyle, 13 Dec 2026: "we will need to update achievements for the unmapped", "Have more in between.
+    People are achievement whores"). The design's big depth titles sit at 50, 100, 200 and 300 on the level-60 track,
+    with "the Unmapped" at 100. Counted in world/unmapped/run.records and stats. What a Hollow Chest is stays hidden
+    until you've met one, and the originals only appear once they're in the game."""
+    cat = "The Unmapped"
+
+    def add(aid, name, blurb, steps, n, measure, title=None, hidden=False):
+        if n == 1:
+            for one, a in ((" 1 different ", " a "), (" with 1 affix ", " with an affix "), (" 1 ", " a ")):
+                blurb = blurb.replace(one, a)
+            blurb = blurb.replace(" a event", " an event")
+            name = {"1 Curio Bought": "A Curio Bought", "1 Checkpoint Banked": "Banked", "1 Affix at Once": "One Affix",
+                    "1 Curse Taken": "Cursed", "1 Chest Opened": "A Chest in the Dark", "1 Strange Thing":
+                    "Something Strange", "1 Merchant Met": "A Merchant in the Dark",
+                    "1 Blessing Bought": "Blessed"}.get(name, name)
+        _a(out, aid, cat, name, blurb, _r(n, steps), n, measure, title)
+        if hidden:
+            out[-1]["hidden"] = True
+
+    steps = [1, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 75, 80, 90, 100, 110, 125, 150, 175, 180, 200, 225,
+             250, 275, 300]
+    titles = {50: "the Far-Gone", 100: "the Unmapped", 200: "the Deep-Charted", 300: "the Bottomless"}
+    for n in steps:
+        add(f"um_depth60_{n}", f"Depth {n}" if n > 1 else "Through the Gate",
+            f"Clear depth {n} of the Unmapped at level 60." if n > 1 else "Clear your first depth of the Unmapped at "
+            "level 60.", steps, n, ("um_best", "60"), titles.get(n))
+    lsteps = [1, 5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 100]
+    for n in lsteps:
+        add(f"um_depthlv_{n}", f"Young and Unmapped: Depth {n}" if n > 1 else "Young and Unmapped",
+            f"Clear depth {n} of the Unmapped before you reach level 60." if n > 1 else
+            "Clear your first depth of the Unmapped before you reach level 60.", lsteps, n, ("um_best", "levelling"),
+            "the Young Delver" if n == 50 else None)
+    rsteps = [1, 5, 10, 25, 50, 100, 250, 500, 1000]
+    rtitles = {250: "the Regular", 1000: "Who Always Goes Back"}
+    for n in rsteps:
+        add(f"um_runs_{n}", f"{n} Runs Through the Gate" if n > 1 else "The First Run",
+            f"Go through the Unmapped gate {n} times." if n > 1 else "Go through the Unmapped gate for the first time.", rsteps, n, ("um_runs",),
+            rtitles.get(n))
+    dsteps = [10, 25, 50, 100, 250, 500, 1000, 2500, 5000]
+    for n in dsteps:
+        add(f"um_depths_{n}", f"{n:,} Depths Cleared", f"Clear {n:,} depths of the Unmapped, counting every run.",
+            dsteps, n, ("um_stat", "depths"), "the Tireless" if n == 5000 else None)
+    csteps = [1, 10, 25, 50, 100, 250]
+    for n in csteps:
+        add(f"um_checkpoints_{n}", f"{n} {'Checkpoint' if n == 1 else 'Checkpoints'} Banked",
+            f"Reach {n} {'checkpoint' if n == 1 else 'checkpoints'} and bank what you found.", csteps, n,
+            ("um_stat", "checkpoints"))
+    fsteps = [100, 1000, 5000, 10000, 25000, 50000, 100000, 250000]
+    for n in fsteps:
+        add(f"um_fragments_{n}", f"{n:,} Charted Fragments", f"Bank {n:,} Charted Fragments over all your runs.",
+            fsteps, n, ("um_stat", "fragments"), "the Fragment-Rich" if n == 100000 else None)
+
+    # affixes and curses
+    from world.unmapped import affixes as AF, curses as CK, events as EV, loadout as LO
+    asteps = [1, 2, 3, 4, 5]
+    for n in asteps:
+        add(f"um_affixes_at_once_{n}", f"{n} {'Affix' if n == 1 else 'Affixes'} at Once",
+            f"Clear a depth with {n} {'affix' if n == 1 else 'affixes'} up.", asteps, n, ("um_stat", "most_affixes"),
+            "Unbothered" if n == 5 else None)
+    every = len(AF.AFFIXES)
+    bsteps = sorted({5, 10, 15, 20, every})
+    for n in bsteps:
+        add(f"um_affixes_{n}", "Every Affix Beaten" if n == every else f"{n} Affixes Beaten",
+            "Clear a depth under every affix there is." if n == every else
+            f"Clear depths under {n} different affixes.", bsteps, n, ("um_set", "affixes"),
+            "Who Has Seen It All Before" if n == every else None)
+    every = len(CK.CURSES)
+    ksteps = sorted({1, 5, 10, 15, every})
+    for n in ksteps:
+        add(f"um_curses_{n}", "Every Curse Taken" if n == every else
+            f"{n} {'Curse' if n == 1 else 'Curses'} Taken",
+            "Take every curse there is, at least once." if n == every else
+            f"Take {n} different {'curse' if n == 1 else 'curses'}.", ksteps, n, ("um_set", "curses"),
+            "the Accursed" if n == every else None)
+    hsteps = [2, 3, 4, 5, 6, 8]
+    for n in hsteps:
+        add(f"um_curses_at_once_{n}", f"{n} Curses Carried", f"Clear a depth while carrying {n} curses at once.",
+            hsteps, n, ("um_stat", "most_curses"), "Who Asked for More" if n == 8 else None)
+
+    # chests, events, gilded doors
+    xsteps = [1, 10, 25, 50, 100, 250, 500]
+    for n in xsteps:
+        add(f"um_chests_{n}", f"{n} {'Chest' if n == 1 else 'Chests'} Opened",
+            f"Open {n} {'chest' if n == 1 else 'chests'} in the Unmapped.", xsteps, n, ("um_stat", "chests"),
+            "Who Opens Everything" if n == 500 else None)
+    msteps = [1, 5, 10, 25, 50, 100]
+    for n in msteps:
+        add(f"um_mimics_{n}", "It Was a Hollow Chest" if n == 1 else f"{n} Hollow Chests Beaten",
+            "Beat a Hollow Chest." if n == 1 else f"Beat {n} Hollow Chests.", msteps, n, ("um_stat", "mimics"),
+            None, hidden=True)
+    esteps = [1, 10, 25, 50, 100, 250]
+    for n in esteps:
+        add(f"um_events_{n}", f"{n} Strange {'Thing' if n == 1 else 'Things'}",
+            f"Deal with {n} {'event' if n == 1 else 'events'} in the Unmapped.", esteps, n, ("um_stat", "events"))
+    every = len([e for e in EV.EVENTS if e not in EV.SPECIAL])
+    vsteps = sorted({3, 6, 9, every})
+    for n in vsteps:
+        add(f"um_event_kinds_{n}", "Every Strange Thing" if n == every else f"{n} Kinds of Strange",
+            "Meet every kind of event the Unmapped has." if n == every else
+            f"Meet {n} different kinds of event in the Unmapped.", vsteps, n, ("um_set", "event_kinds"),
+            "Who Has Seen Strange Things" if n == every else None)
+    tsteps = [1, 10, 25]
+    for n in tsteps:
+        add(f"um_merchants_{n}", f"{n} {'Merchant' if n == 1 else 'Merchants'} Met",
+            f"Do business with {n} {'merchant' if n == 1 else 'merchants'} in the Unmapped.", tsteps, n,
+            ("um_stat", "merchants"))
+    gsteps = [1, 10, 25, 50, 100]
+    for n in gsteps:
+        add(f"um_gilded_{n}", "Through a Gilded Door" if n == 1 else f"{n} Gilded Doors",
+            "Clear a depth behind a gilded door." if n == 1 else f"Clear {n} depths behind gilded doors.", gsteps, n,
+            ("um_stat", "gilded"), "the Gilded" if n == 100 else None)
+
+    # the Outpost
+    every = len(LO.BLESSINGS)
+    osteps = sorted({1, 5, 10, 25, 50, every})
+    for n in osteps:
+        add(f"um_blessings_{n}", "Every Blessing" if n == every else
+            f"{n} {'Blessing' if n == 1 else 'Blessings'} Bought",
+            "Own every blessing the Outpost sells." if n == every else
+            f"Own {n} {'blessing' if n == 1 else 'blessings'} from the Outpost.", osteps, n, ("um_owned",),
+            "Blessed Beyond Reason" if n == every else None)
+    for rank, label in ((5, "Halfway There"), (10, "Fully Blessed")):
+        add(f"um_rank_{rank}", label, f"Raise a blessing to rank {rank}.", [5, 10], rank, ("um_top_rank",))
+    nsteps = [5, 10, 25]
+    for n in nsteps:
+        add(f"um_rank10_{n}", f"{n} Blessings at Rank 10", f"Raise {n} blessings to rank 10.", nsteps, n,
+            ("um_rank10",))
+    lsteps = [4, 5, 6, 7, 8]
+    for n in lsteps:
+        add(f"um_loaded_{n}", f"{n} Blessings Loaded", f"Have {n} blessings loaded at once.", lsteps, n,
+            ("um_loaded",), "the Well Prepared" if n == 8 else None)
+    from world.unmapped import curios as CU
+    every = len([c for c in CU.shelf() if c["kind"] != "seal"])
+    usteps = sorted({1, 5, 10, every})
+    for n in usteps:
+        add(f"um_curios_{n}", "Every Curio" if n == every else f"{n} {'Curio' if n == 1 else 'Curios'} Bought",
+            "Buy every title, form, mount and piece of decor the Outpost sells." if n == every else
+            f"Buy {n} {'curio' if n == 1 else 'curios'} from the Outpost.", usteps, n, ("um_curios",),
+            "the Outpost's Best Customer" if n == every else None)
+
+    # the originals, once they're in the game
+    from world.unmapped.run import ORIGINALS
+    every = len(ORIGINALS())
+    if every:
+        gsteps = sorted({1, 5, 10, 15, every})
+        for n in gsteps:
+            add(f"um_originals_{n}", "Every Original" if n == every else
+                f"{n} {'Original' if n == 1 else 'Originals'} Beaten",
+                "Beat every one of the Unmapped's own originals." if n == every else
+                f"Beat {n} of the Unmapped's own originals.", gsteps, n, ("um_set", "originals"),
+                "Hunter of Originals" if n == every else None)
 
 
 def _challenges(out, runs):
@@ -604,6 +766,8 @@ def progress(a, player=None, party=None):
             return int(getattr(party, "copper", 0) or 0) // 10000
         if k == "every_tale":
             return sum(1 for x in all_achievements() if x["id"].startswith("zone_all_") and done(x["id"]))
+        if k.startswith("um_"):
+            return _um_progress(m)
         from world.town.state import get_town
         t = get_town()
         if not t.founded:
@@ -646,6 +810,33 @@ def progress(a, player=None, party=None):
             return sum(len(v) for v in t.interior_walls.values())
     except Exception:          # noqa: BLE001
         return 0
+    return 0
+
+
+def _um_progress(m):
+    """The Unmapped's counts (world/unmapped/run.records and stats, world/unmapped/loadout, curios)."""
+    from world.unmapped import run as R
+    k = m[0]
+    if k == "um_best":
+        return int(R.records()["best"].get(m[1], 0))
+    if k == "um_runs":
+        return int(R.records().get("runs", 0))
+    if k == "um_stat":
+        return int(R.stats()[m[1]])
+    if k == "um_set":
+        return len(R.stats()[m[1]])
+    from world.unmapped import loadout as LO
+    if k == "um_owned":
+        return len(LO.owned())
+    if k == "um_top_rank":
+        return max(LO.owned().values() or [0])
+    if k == "um_rank10":
+        return sum(1 for v in LO.owned().values() if v >= LO.MAX_RANK)
+    if k == "um_loaded":
+        return len(LO.loaded())
+    if k == "um_curios":
+        from world.unmapped import curios as CU
+        return sum(1 for c in CU.shelf() if c["kind"] != "seal" and CU.owned(c["id"]))
     return 0
 
 
@@ -738,12 +929,24 @@ def art_of(a):
         return f"assets/props/interiors/{PROF_ART.get(m[1], 'ip_anvil')}.png"
     if m[0] == "col" and m[1] == "mount":
         return "assets/props/interiors/ip_saddle_stand.png"
+    if m[0].startswith("um_"):
+        if m[-1] == "mimics":
+            return "assets/creatures/um_hollow_chest.png"
+        if m[-1] == "chests":
+            return "assets/tiles/stranglethorn/props/stv_strongbox.png"
+        try:
+            from world.town.catalog import BUILDINGS
+            b = "unmapped_outpost" if m[0] in ("um_owned", "um_top_rank", "um_rank10", "um_loaded", "um_curios") \
+                else "unmapped_gate"
+            return BUILDINGS[b]["sprite"]
+        except Exception:          # noqa: BLE001
+            pass
     return f"assets/props/interiors/{ART.get(m[0], 'ip_trophy_cabinet')}.png"
 
 
 # ---------------------------------------------------------------------- for the Collection's tab
 CATS = ["Zones", "Quest Chains", "Dungeons", "Callboards", "Challenges", "Exploring", "Secrets", "Character", "Professions", "Companions", "Factions",
-        "Mounts", "Collection", "Your Town"]
+        "Mounts", "Collection", "Your Town", "The Unmapped"]
 
 
 #: achievement points by rarity, in tens (Kyle: "Slap an achievement score on each achievement lmao. Like increments
