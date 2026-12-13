@@ -256,7 +256,21 @@ class TilemapRenderer:
             sprite = get_landmark_sprite(chunk["sprite_key"], px_w, px_h)
             if sprite is None:
                 continue
-            if clip_tiles is not None and tilemap is not None:
+            only = chunk.get("only")
+            if only is not None:
+                # A STITCHED DEPTH of the Unmapped (world/unmapped/weird.py): this chunk belongs to one side of the
+                # tear, and draws only on that side's tiles (and, for water and rock, only where its kind is)
+                for (tx, ty) in only:
+                    if not (tile_left <= tx < tile_right and tile_top <= ty < tile_bottom):
+                        continue
+                    if clip_tiles is not None and tilemap is not None and \
+                            tilemap.get_tile(tx, ty, clip_layer) not in clip_tiles:
+                        continue
+                    tscreen_x, tscreen_y = camera.world_to_screen(tx, ty, self.tile_size)
+                    screen.blit(sprite, (tscreen_x + viewport_rect.x, tscreen_y + viewport_rect.y),
+                                area=pygame.Rect((tx - cx0) * self.tile_size, (ty - cy0) * self.tile_size,
+                                                 self.tile_size, self.tile_size))
+            elif clip_tiles is not None and tilemap is not None:
                 # Clipped draw: one small blit per tile that actually
                 # matches, instead of one big rectangle blit. More calls,
                 # but only for a chunk's own footprint intersected with
@@ -296,7 +310,7 @@ class TilemapRenderer:
             # on pass 1's per-tile clipping alone - clean edges without
             # a blended fade are the correct look for an isolated
             # feature with no neighboring same-type chunk to blend into.
-            if clip_tiles is not None:
+            if clip_tiles is not None or chunk.get("only") is not None:
                 continue
             # "exact" chunks are one continuous painting (tools/terrain_painter.py):
             # already seamless, and the feather pass draws an OFFSET copy that would
@@ -853,6 +867,11 @@ class TilemapRenderer:
                                 only_collision_tiles={"cliff", "wall", "rock"})
         self._draw_road_segments(screen, camera, viewport_rect, tilemap,
                                   tile_left, tile_top, tile_right, tile_bottom)
+        if getattr(tilemap, "stitch", None):
+            self._draw_stitch(screen, camera, viewport_rect, tilemap)
+        if getattr(tilemap, "void", None) or getattr(tilemap, "seams", None):
+            self._draw_unmapped_ground(screen, camera, viewport_rect, tilemap,
+                                       tile_left, tile_top, tile_right, tile_bottom)
 
         # Render only visible tiles
         for y in range(tile_top, tile_bottom):
@@ -1588,6 +1607,10 @@ class TilemapRenderer:
         self._draw_pathfinder_light(screen, camera, viewport_rect, tilemap, player_pos, player)
         # ENVIRONMENT EFFECTS (docs/archive/environment_effects_art_prompts.md): shade first (multiplied), then the scrolling
         # weather and fog layers and the drifting particles, then light over everything
+        # THE VIOLET CAST of the deep Unmapped (world/unmapped/weird.py): multiplied over the world, under the effects
+        _tint = getattr(tilemap, "tint", None)
+        if _tint:
+            screen.fill(_tint, viewport_rect, special_flags=pygame.BLEND_RGB_MULT)
         _shade = getattr(tilemap, "shade", None)
         for _s in (_shade if isinstance(_shade, list) else [_shade] if _shade else ()):
             self._draw_shade(screen, camera, viewport_rect, _s)
@@ -1611,6 +1634,123 @@ class TilemapRenderer:
         # Draw viewport border
         from ui import theme as _theme
         pygame.draw.rect(screen, _theme.FRAME_INNER, viewport_rect, 2)   # gold keyline (blue and gold, 27 Nov 2026)
+
+    # ------------------------------------------------------------------ the strange ground of the deep Unmapped
+    def _draw_stitch(self, screen, camera, viewport_rect, tilemap):
+        """A stitched depth (world/unmapped/weird.stitch): the other place's ground, water, rock and roads, painted
+        once for the whole map, cut along the tear's smooth curve, and laid over this place; then the tear itself,
+        a dark crack with a faint violet glow. Kept on the map after the first frame."""
+        ts = self.tile_size
+        surf = getattr(tilemap, "_stitch_surf", None)
+        if surf is None or getattr(tilemap, "_stitch_ts", None) != ts:
+            surf = self._paint_stitch(tilemap, ts)
+            tilemap._stitch_surf, tilemap._stitch_ts = surf, ts
+        sx, sy = camera.world_to_screen(0, 0, ts)
+        screen.blit(surf, (sx + viewport_rect.x, sy + viewport_rect.y))
+
+    def _paint_stitch(self, tilemap, ts):
+        st = tilemap.stitch
+        W, H = tilemap.width * ts, tilemap.height * ts
+        art = pygame.Surface((W, H), pygame.SRCALPHA)
+        for c in st["ground"]:
+            img = get_landmark_sprite(c["sprite_key"], c["width_tiles"] * ts, c["height_tiles"] * ts)
+            if img is not None:
+                art.blit(img, (c["anchor_x"] * ts, c["anchor_y"] * ts))
+        for kind, layer, ok in (("water", "base", WATER_BASE_TILES), ("obstacle", "collision", {"cliff", "wall", "rock"})):
+            grid = st[layer]
+            for c in st[kind]:
+                img = get_landmark_sprite(c["sprite_key"], c["width_tiles"] * ts, c["height_tiles"] * ts)
+                if img is None:
+                    continue
+                for ty in range(max(0, c["anchor_y"]), min(tilemap.height, c["anchor_y"] + c["height_tiles"])):
+                    for tx in range(max(0, c["anchor_x"]), min(tilemap.width, c["anchor_x"] + c["width_tiles"])):
+                        if grid[ty][tx] in ok:
+                            art.blit(img, (tx * ts, ty * ts), area=pygame.Rect((tx - c["anchor_x"]) * ts,
+                                     (ty - c["anchor_y"]) * ts, ts, ts))
+        for seg in st["roads"]:
+            spr = get_landmark_sprite(seg["sprite_key"], ts, ts)
+            if spr is None:
+                continue
+            x0, y0, x1, y1 = seg["x0"], seg["y0"], seg["x1"], seg["y1"]
+            horiz = abs(x1 - x0) > abs(y1 - y0)
+            spr = pygame.transform.rotate(spr, 90) if horiz else spr
+            steps = max(abs(x1 - x0), abs(y1 - y0), 1)
+            for i in range(steps + 1):
+                tx = round(x0 + (x1 - x0) * i / steps)
+                ty = round(y0 + (y1 - y0) * i / steps)
+                art.blit(spr, (tx * ts, ty * ts))
+        # the cut: the other place's side of the curve, with a soft edge a few pixels wide
+        pts = [(x * ts, y * ts) for x, y in st["curve"]]
+        corner = {"left": [(0, H), (0, 0)], "right": [(W, H), (W, 0)],
+                  "top": [(W, 0), (0, 0)], "bottom": [(W, H), (0, H)]}[st["side"]]
+        if st["side"] in ("left", "right"):
+            poly = [(pts[0][0], 0)] + pts + [(pts[-1][0], H)] + corner
+        else:
+            poly = [(0, pts[0][1])] + pts + [(W, pts[-1][1])] + corner
+        mask = pygame.Surface((W, H), pygame.SRCALPHA)
+        pygame.draw.polygon(mask, (255, 255, 255, 255), poly)
+        small = pygame.transform.smoothscale(mask, (max(1, W // 3), max(1, H // 3)))
+        mask = pygame.transform.smoothscale(small, (W, H))
+        art.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
+        # the tear: a soft violet glow, then a dark crack with a thin bright edge
+        glow = pygame.Surface((W, H), pygame.SRCALPHA)
+        pygame.draw.lines(glow, (150, 90, 235, 60), False, pts, 14)
+        pygame.draw.lines(glow, (180, 125, 255, 90), False, pts, 7)
+        glow = pygame.transform.smoothscale(pygame.transform.smoothscale(glow, (max(1, W // 4), max(1, H // 4))),
+                                            (W, H))
+        art.blit(glow, (0, 0))
+        pygame.draw.lines(art, (34, 14, 52, 230), False, pts, 3)
+        pygame.draw.aalines(art, (210, 170, 255, 170), False, [(x + 1, y) for x, y in pts])
+        return art
+
+    def _draw_unmapped_ground(self, screen, camera, viewport_rect, tilemap, tl, tt, tr, tb):
+        """world/unmapped/weird.py: tilemap.void is the ground that has fallen away, ragged holes onto the dark;
+        tilemap.seams are violet cracks lying over the ground, `size` tiles square, some mirrored. Both are painted
+        once for the whole map, over the ground and roads and under everything standing on them."""
+        ts = self.tile_size
+        surf = getattr(tilemap, "_strange_surf", None)
+        if surf is None or getattr(tilemap, "_strange_ts", None) != ts:
+            surf = self._paint_strange_ground(tilemap, ts)
+            tilemap._strange_surf, tilemap._strange_ts = surf, ts
+        sx, sy = camera.world_to_screen(0, 0, ts)
+        screen.blit(surf, (sx + viewport_rect.x, sy + viewport_rect.y))
+
+    def _paint_strange_ground(self, tilemap, ts):
+        import math
+        from world.unmapped.weird import blob_radius
+        W, H = tilemap.width * ts, tilemap.height * ts
+        out = pygame.Surface((W, H), pygame.SRCALPHA)
+        for sm in getattr(tilemap, "seams", None) or ():
+            n = sm.get("size", 2)
+            img = get_landmark_sprite(sm["art"] + ("#mirror" if sm.get("mirror") else ""), ts * n, ts * n)
+            if img is not None:
+                out.blit(img, (sm["x"] * ts, sm["y"] * ts))
+        void = getattr(tilemap, "void", None) or {}
+        blobs = void.get("blobs") or ()
+        if blobs:
+            tex = get_landmark_sprite(void["art"], 512, 512)
+            hole = pygame.Surface((W, H), pygame.SRCALPHA)
+            if tex is not None:
+                for y in range(0, H, 512):
+                    for x in range(0, W, 512):
+                        hole.blit(tex, (x, y))
+            else:
+                hole.fill((12, 6, 22, 255))
+            mask = pygame.Surface((W, H), pygame.SRCALPHA)
+            lip = pygame.Surface((W, H), pygame.SRCALPHA)
+            for b in blobs:
+                pts = [((b[0] + math.cos(a) * blob_radius(b, a)) * ts, (b[1] + math.sin(a) * blob_radius(b, a)) * ts)
+                       for a in (i * math.tau / 72 for i in range(72))]
+                pygame.draw.polygon(mask, (255, 255, 255, 255), pts)
+                # the broken edge: a dark rim inside the hole, and the lip of the ground catching a little light
+                pygame.draw.polygon(lip, (20, 8, 30, 150), pts, 9)
+                pygame.draw.lines(lip, (120, 80, 170, 110), True, pts, 2)
+            small = pygame.transform.smoothscale(mask, (max(1, W // 2), max(1, H // 2)))
+            mask = pygame.transform.smoothscale(small, (W, H))
+            hole.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
+            out.blit(hole, (0, 0))
+            out.blit(lip, (0, 0))
+        return out
 
     # ------------------------------------------------------------------ the sky
     # docs/worldtree_brief.md, "How it's drawn": a sky map stands over the cloud sea. Its baked ground is see-through
