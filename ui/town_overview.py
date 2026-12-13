@@ -112,141 +112,387 @@ class TownOverview:
         self.on_refound()
 
     # ------------------------------------------------------------------ drawing
+    # The whole screen, over its own painting (ui/backdrops "menu_town", the desk until Kyle's town art comes): the
+    # town's name and rank across the top; on the left your house (its picture, its rooms and the way up) and what the
+    # town makes each market day with its latest news; on the right every settler with their portrait; the land's
+    # buttons along the bottom.
     def render(self, screen):
         if self.picker is not None:
             self.picker.render(screen)
             return
+        from ui import backdrops as _bd
+        _bd.fill(screen, "menu_town", (12, 12, 18))
         r = self.renderer
-        veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
-        veil.fill((6, 6, 10, 200))
-        screen.blit(veil, (0, 0))
-        panel = pygame.Rect(120, 40, SCREEN_WIDTH - 240, SCREEN_HEIGHT - 80)
-        pygame.draw.rect(screen, (20, 21, 30), panel, border_radius=8)
-        pygame.draw.rect(screen, (150, 125, 75), panel, 2, border_radius=8)
         self.rects = {}
-        x, y = panel.x + 24, panel.y + 18
+        W, H = SCREEN_WIDTH, SCREEN_HEIGHT
+        from world.town import biomes as B, rank as R
+        x, y = 36, 22
 
-        # name
+        # --- the name, rank and land
         if self.renaming:
             box = pygame.Rect(x, y, 420, 40)
             pygame.draw.rect(screen, (30, 30, 40), box)
             pygame.draw.rect(screen, (220, 200, 130), box, 2)
             caret = "|" if (pygame.time.get_ticks() // 450) % 2 == 0 else ""
             r.draw_text(screen, self.draft + caret, (box.x + 10, box.y + 6), color=(240, 225, 180), size="large")
-            r.draw_text(screen, "Type a name and press Enter.", (box.right + 14, y + 12), color=(160, 160, 170),
+            r.draw_text(screen, "Type a name and press Enter.", (box.right + 14, y + 12), color=(170, 170, 180),
                         size="small")
         else:
-            r.draw_text(screen, self.state.name, (x, y), color=(240, 215, 160), size="large")
+            r.draw_text(screen, self.state.name, (x, y), color=(245, 220, 165), size="large")
             w = r.font_large.size(self.state.name)[0]
             self.rects["rename"] = pygame.Rect(x + w + 16, y + 6, 90, 30)
             r.draw_button(screen, self.rects["rename"], "Rename")
-        self.rects["close"] = pygame.Rect(panel.right - 120, panel.y + 16, 100, 34)
+        self.rects["close"] = pygame.Rect(W - 136, 22, 100, 34)
         r.draw_button(screen, self.rects["close"], "Close (T)")
-        y += 52
-
-        from world.town import biomes as B, rank as R, rent as Rn, production as P, settlers as S, errands as Er
-        from world.town.economy import GOODS
-        from world.town.works import now
         rk, pts = R.rank(self.state), R.points(self.state)
         nxt = R.next_at(rk)
         land = B.BIOMES.get(self.state.biome, {}).get("name", "")
-        line = f"Rank {rk}, {R.name(rk)}.  {land}, {len(self.state.chunks)} stretches of land."
-        if nxt is not None:
-            line += f"  {nxt - pts} more points to rank {rk + 1}."
-        r.draw_text(screen, line, (x, y), color=(200, 225, 170))
-        y += 30
-        hero = getattr(self.wallet, "hero", None)
-        made, used = P.made(self.state, self.wallet.count)
-        net = {g: made.get(g, 0) - used.get(g, 0) for g in made}
-        made_txt = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in net.items() if n > 0) or "nothing yet"
-        idle = [P.PROCESS[k][0] for k in P.PROCESS
-                if any(P._kind(r) == k for r in P.workplaces(self.state)) and not made.get(P.PROCESS[k][1])]
-        if idle:
-            made_txt += " (" + ", ".join(sorted({f"waiting on {GOODS[g]['name']}" for g in idle})) + ")"
-        rent = Rn.due(getattr(hero, "level", 1), self.state)
-        r.draw_text(screen, f"Each market day your town makes {made_txt}, and your settlers pay "
-                            f"{Rn.money(rent) if rent else 'no'} rent.", (x, y), color=(215, 210, 190))
-        y += 30
-        # YOUR HOUSE (world/town/house.py): its tier, its rooms, and the way up
+        bar = pygame.Rect(x, 74, 420, 14)
+        lo = R.THRESHOLDS[rk - 1] if rk >= 1 else 0
+        frac = 1.0 if nxt is None else max(0.0, min(1.0, (pts - (lo or 0)) / max(1, nxt - (lo or 0))))
+        pygame.draw.rect(screen, (30, 28, 24), bar, border_radius=7)
+        pygame.draw.rect(screen, (196, 160, 82), (bar.x, bar.y, int(bar.w * frac), bar.h), border_radius=7)
+        pygame.draw.rect(screen, (150, 125, 75), bar, 1, border_radius=7)
+        tail = f"{nxt - pts} points to rank {rk + 1}" if nxt is not None else "the highest rank there is"
+        r.draw_text(screen, f"Rank {rk}, {R.name(rk)}.  {tail}.", (bar.right + 14, 70), color=(215, 230, 180),
+                    size="small")
+        r.draw_text(screen, f"{land}, {len(self.state.chunks)} stretches of land.", (bar.right + 14, 88),
+                    color=(185, 185, 175), size="small")
+
+        top, bottom = 118, H - 78
+        left = pygame.Rect(x, top, 470, bottom - top)
+        right = pygame.Rect(left.right + 18, top, W - left.right - 18 - x, bottom - top)
+        house_card = pygame.Rect(left.x, left.y, left.w, 318)
+        day_card = pygame.Rect(left.x, house_card.bottom + 14, left.w, left.bottom - house_card.bottom - 14)
+        for card in (house_card, day_card, right):
+            _card(screen, card)
+        self._house_card(screen, house_card)
+        self._day_card(screen, day_card)
+        self._settlers_card(screen, right)
+
+        # --- the land's buttons
+        fy = H - 62
+        from world.town import roads as Rd
+        from world.town.economy import GOODS
+        ups = Rd.upgrades(self.state)
+        self.rects["road_up"] = None
+        self.rects["refound"] = pygame.Rect(x, fy, 320, 38)
+        r.draw_button(screen, self.rects["refound"], f"Move to another land ({REFOUND_COST} Fragments)")
+        if ups:
+            a, b, change, c = ups[0]
+            price = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in c.items()) or "free"
+            self.rects["road_up"] = pygame.Rect(x + 336, fy, 420, 38)
+            r.draw_button(screen, self.rects["road_up"],
+                          f"Pave {Rd.SURFACES[a][0].lower()} roads as {Rd.SURFACES[b][0].lower()} ({price})")
+        if self.note:
+            nx = (self.rects["road_up"].right if self.rects["road_up"] else self.rects["refound"].right) + 16
+            for i, line in enumerate(_wrap(r, self.note, W - nx - 36, "small")[:2]):
+                r.draw_text(screen, line, (nx, fy + 2 + i * 18), color=(245, 220, 150), size="small")
+
+    # ------------------------------------------------------------------ your house
+    def _house_card(self, screen, card):
+        r = self.renderer
         from world.town import house as Hs
+        from world.town.economy import GOODS
+        from world.town.works import status
+        r.draw_text(screen, "Your house", (card.x + 16, card.y + 10), color=(235, 200, 130))
         hrec = Hs.house(self.state)
         self.rects["house_up"] = None
-        if hrec is not None:
-            working = [rm for rm, _p, ok in Hs.rooms(hrec, self.state) if ok]
-            waiting = sum(1 for _r, _p, ok in Hs.rooms(hrec, self.state) if not ok)
-            names = ", ".join(working) if working else "no rooms yet"
-            txt = (f"Your house: {(item_name(hrec))}, {len(working)} of {Hs.ROOM_CAP[hrec['item']]} rooms "
-                   f"({names})")
-            if waiting:
-                txt += f", and {waiting} more waiting for a bigger house"
-            r.draw_text(screen, txt + ".", (x, y), color=(215, 205, 175), size="small")
-            nxt = Hs.next_tier(hrec)
-            if nxt:
-                cost = Hs.upgrade_cost(hrec) or {}
-                bits = ([f"{cost['gold']}g"] if cost.get("gold") else []) + \
-                       [f"{n} {GOODS[g]['name']}" for g, n in (cost.get("goods") or {}).items()]
-                label = f"Grow it into a {item_name({'item': nxt}).lower()} ({', '.join(bits) or 'free'})"
-                self.rects["house_up"] = pygame.Rect(panel.right - 24 - 520, y - 4, 520, 30)
-                r.draw_button(screen, self.rects["house_up"], label)
-        y += 36
-
-        # settlers
-        r.draw_text(screen, f"Settlers ({len(self.state.settlers)})", (x, y), color=(220, 195, 130))
-        y += 30
-        rows = sorted(self.state.settlers)
-        if not rows:
-            r.draw_text(screen, "Nobody lives here yet. Recruits who count you as a Friend can be offered a home, "
-                                "once there's a finished cabin or house for them.", (x, y), color=(160, 160, 170),
+        if hrec is None:
+            for i, line in enumerate(_wrap(r, "You've no house in town. Build a manor and it's yours.", card.w - 32,
+                                           "small")):
+                r.draw_text(screen, line, (card.x + 16, card.y + 44 + i * 18), color=(180, 180, 185), size="small")
+            return
+        pic = _picture(_building_sprite(hrec["item"]), 150, 150)
+        if pic is not None:
+            screen.blit(pic, (card.x + 16 + (150 - pic.get_width()) // 2, card.y + 40 + (150 - pic.get_height())))
+        tx = card.x + 182
+        state = "being built up" if status(hrec) == "building" else ""
+        r.draw_text(screen, item_name(hrec) + (f", {state}" if state else ""), (tx, card.y + 40),
+                    color=(240, 225, 190))
+        rooms = Hs.rooms(hrec, self.state)
+        working = [x for x in rooms if x[2]]
+        r.draw_text(screen, f"{len(working)} of {Hs.ROOM_CAP[hrec['item']]} rooms in use", (tx, card.y + 64),
+                    color=(190, 200, 170), size="small")
+        # the rooms, each with the piece that makes it
+        cx, cy = tx, card.y + 90
+        for role, p, ok in rooms[:10]:
+            if cx + 136 > card.right - 8:
+                cx, cy = tx, cy + 36
+            if cy + 32 > card.bottom - 56:
+                break
+            icon = _picture(_prop_sprite(p["prop"]), 28, 28)
+            if icon is not None:
+                if not ok:
+                    icon = icon.copy()
+                    icon.fill((90, 90, 90, 255), special_flags=pygame.BLEND_RGBA_MULT)
+                screen.blit(icon, (cx + (28 - icon.get_width()) // 2, cy + (28 - icon.get_height())))
+            r.draw_text(screen, role.title(), (cx + 32, cy + 6), color=(220, 215, 195) if ok else (120, 120, 125),
                         size="small")
-        from world.bond_manager import get_bond_manager
+            cx += 140
+        if not rooms:
+            for i, line in enumerate(_wrap(r, "Set out a bed, a chest or a stove inside and it becomes a room.",
+                                           card.right - tx - 16, "small")):
+                r.draw_text(screen, line, (tx, card.y + 92 + i * 18), color=(175, 175, 180), size="small")
+        # what it holds, under the picture
+        hy = card.y + 198
+        cellar_tabs = Hs.CELLAR_TABS.get(hrec["item"], 1)
+        guests = sum(1 for x in rooms if x[2] and x[0] == "guest room")
+        hero = getattr(self.wallet, "hero", None)
+        rest = int(getattr(hero, "rested_xp", 0) or 0)
+        facts = [f"Cellar: {cellar_tabs} tab{'s' if cellar_tabs > 1 else ''} of storage, reached only at home.",
+                 f"Guest rooms: {guests}." + (" Recruits can stay over." if guests else " Another bed makes one."),
+                 (f"You're rested: {rest} exp to double." if rest else
+                  "Sleep in your bed to wake rested (below 60).")]
+        waiting = sum(1 for x in rooms if not x[2])
+        if waiting:
+            facts.append(f"{waiting} more room{'s' if waiting > 1 else ''} waiting for a bigger house.")
+        for line in facts:
+            r.draw_text(screen, line, (card.x + 16, hy), color=(200, 170, 120) if "waiting" in line
+                        else (185, 188, 180), size="small")
+            hy += 19
+        nxt = Hs.next_tier(hrec)
+        if nxt:
+            cost = Hs.upgrade_cost(hrec) or {}
+            bits = ([f"{cost['gold']}g"] if cost.get("gold") else []) + \
+                   [f"{n} {GOODS[g]['name']}" for g, n in (cost.get("goods") or {}).items()]
+            self.rects["house_up"] = pygame.Rect(card.x + 16, card.bottom - 42, 230, 32)
+            r.draw_button(screen, self.rects["house_up"], f"Grow it into a {item_name({'item': nxt}).lower()}")
+            caps = f"{Hs.ROOM_CAP[nxt]} rooms. " + (", ".join(bits) or "free")
+            for i, line in enumerate(_wrap(r, caps, card.right - 262 - 16, "small")[:2]):
+                r.draw_text(screen, line, (card.x + 262, card.bottom - 44 + i * 17), color=(200, 195, 170),
+                            size="small")
+        else:
+            r.draw_text(screen, "Your house is as big as it gets.", (card.x + 16, card.bottom - 36),
+                        color=(190, 200, 170), size="small")
+
+    # ------------------------------------------------------------------ each market day, and the news
+    def _day_card(self, screen, card):
+        r = self.renderer
+        from world.town import rent as Rn, production as P, raids as Rd
+        from world.town.economy import GOODS
+        r.draw_text(screen, "Each market day", (card.x + 16, card.y + 10), color=(235, 200, 130))
+        hero = getattr(self.wallet, "hero", None)
+        made, used = P.made(self.state, self.wallet.count)
+        net = [(g, made.get(g, 0) - used.get(g, 0)) for g in made if made.get(g, 0) - used.get(g, 0) > 0]
+        gx, gy = card.x + 16, card.y + 40
+        if not net:
+            r.draw_text(screen, "Nothing's being made yet. Build a woodcutter's yard or a quarry.", (gx, gy),
+                        color=(175, 175, 180), size="small")
+            gy += 26
+        for g, n in net[:6]:
+            icon = _picture(f"assets/gathering_nodes/reagents/{g}.png", 24, 24)
+            if icon is not None:
+                screen.blit(icon, (gx, gy))
+            r.draw_text(screen, f"{n} {GOODS[g]['name']}", (gx + 30, gy + 4), color=(220, 215, 195), size="small")
+            gx += 145
+            if gx + 140 > card.right:
+                gx, gy = card.x + 16, gy + 28
+        if gx != card.x + 16:
+            gy += 30
+        rent = Rn.due(getattr(hero, "level", 1), self.state)
+        r.draw_text(screen, f"Rent from your settlers: {Rn.money(rent) if rent else 'none yet'}.",
+                    (card.x + 16, gy), color=(215, 210, 190), size="small")
+        gy += 22
+        if self.state.raid:
+            kind = Rd.KINDS.get(self.state.raid.get("kind"), {}).get("name", "raiders")
+            r.draw_text(screen, f"{kind.capitalize()} are waiting at the southern edge of town.",
+                        (card.x + 16, gy), color=(235, 140, 120), size="small")
+            gy += 22
+        gy += 8
+        r.draw_text(screen, "Lately", (card.x + 16, gy), color=(235, 200, 130), size="small")
+        gy += 22
+        news = list(self.state.news)[-6:][::-1] or ["Nothing much has happened yet."]
+        for line in news:
+            parts = _wrap(r, line, card.w - 32, "small")
+            if gy + 18 * len(parts) > card.bottom - 8:
+                return                          # only whole lines of news, never half of one
+            for part in parts:
+                r.draw_text(screen, part, (card.x + 16, gy), color=(190, 190, 185), size="small")
+                gy += 18
+            gy += 4
+
+    # ------------------------------------------------------------------ settlers
+    def _settlers_card(self, screen, card):
+        r = self.renderer
+        from world.town import settlers as S, production as P, errands as Er, happiness as Hp
         from world.town.catalog import get as item, kind_of
+        from world.town.works import now
+        from world.bond_manager import get_bond_manager
+        from ui.recruit_portrait import get_recruit_face
+        rows = sorted(self.state.settlers, key=lambda rid: self.state.settlers[rid].get("since", 0))
+        r.draw_text(screen, f"Settlers ({len(rows)})", (card.x + 16, card.y + 10), color=(235, 200, 130))
+        folk = len(self.state.folk)
+        if folk:
+            r.draw_text(screen, f"and {folk} townsfolk at work", (card.x + 150, card.y + 14), color=(175, 175, 180),
+                        size="small")
         bm = get_bond_manager()
+        if not rows:
+            # nobody yet: who could come, and how
+            from world.town.settlers import can_settle, free_home
+            could = [rid for rid in sorted(bm.bonds) if can_settle(rid)]
+            msg = ("Nobody lives here yet. Recruits who count you as a Friend can be offered a home from their talk "
+                   "screen once there's a finished cabin or house free, and the warmest of them will write and ask.")
+            yy = card.y + 46
+            for line in _wrap(r, msg, card.w - 32, "small"):
+                r.draw_text(screen, line, (card.x + 16, yy), color=(195, 195, 190), size="small")
+                yy += 19
+            yy += 10
+            if not free_home(self.state):
+                r.draw_text(screen, "There's no cabin or house free for anybody yet. Build one in build mode.",
+                            (card.x + 16, yy), color=(200, 170, 120), size="small")
+                yy += 26
+            if could:
+                r.draw_text(screen, "Friends who could move in", (card.x + 16, yy), color=(235, 200, 130),
+                            size="small")
+                yy += 26
+                cw2 = (card.w - 44) // 2
+                for i, rid in enumerate(could[: 2 * max(1, (card.bottom - yy - 10) // 58)]):
+                    box = pygame.Rect(card.x + 16 + (i % 2) * (cw2 + 12), yy + (i // 2) * 58, cw2, 50)
+                    pygame.draw.rect(screen, (24, 22, 28), box, border_radius=6)
+                    pygame.draw.rect(screen, (90, 85, 70), box, 1, border_radius=6)
+                    face = get_recruit_face(rid, 42)
+                    if face is not None:
+                        screen.blit(face, (box.x + 4, box.y + 4))
+                    r.draw_text(screen, bm.name_of(rid), (box.x + 54, box.y + 6), color=(230, 222, 200), size="small")
+                    r.draw_text(screen, "A Friend, and ready to settle.", (box.x + 54, box.y + 26),
+                                color=(165, 175, 165), size="small")
+            else:
+                r.draw_text(screen, "None of your recruits is a Friend yet. Travel with them and they'll get there.",
+                            (card.x + 16, yy), color=(175, 175, 180), size="small")
+                yy += 26
+            self._wants(screen, card, yy + 18)
+            return
         jobs = P.jobs(self.state)
-        list_top, list_bottom = y, panel.bottom - 90
-        per = 26
-        fit = max(1, (list_bottom - list_top) // per)
-        self.scroll = min(self.scroll, max(0, len(rows) - fit))
-        for rid in rows[self.scroll:self.scroll + fit]:
-            name = bm.name_of(rid)
+        cols = 2
+        cw = (card.w - 32 - 12) // cols
+        ch = 66
+        area_top = card.y + 44
+        fit_rows = max(1, (card.bottom - 12 - area_top) // (ch + 8))
+        per_page = fit_rows * cols
+        self.scroll = min(self.scroll, max(0, (len(rows) - per_page + cols - 1) // cols))
+        start = self.scroll * cols
+        for i, rid in enumerate(rows[start:start + per_page]):
+            c, row = i % cols, i // cols
+            box = pygame.Rect(card.x + 16 + c * (cw + 12), area_top + row * (ch + 8), cw, ch)
+            pygame.draw.rect(screen, (24, 22, 28), box, border_radius=6)
+            mood = Hp.band(rid, self.state)
+            pygame.draw.rect(screen, Hp.COLOURS[mood], box, 1, border_radius=6)
+            face = get_recruit_face(rid, ch - 10)
+            if face is not None:
+                screen.blit(face, (box.x + 5, box.y + 5))
+            tx = box.x + ch + 4
+            r.draw_text(screen, bm.name_of(rid), (tx, box.y + 6), color=(240, 228, 200), size="small")
+            r.draw_text(screen, Hp.WORDS[mood], (box.right - 10 - r.font_small.size(Hp.WORDS[mood])[0], box.y + 6),
+                        color=Hp.COLOURS[mood], size="small")
             home = S.home_of(rid, self.state)
-            home_txt = (item(home["item"]) or {}).get("name", "home") if home else "no home"
             job = next((p for p in self.state.placed if p["uid"] == jobs.get(rid)), None)
-            job_txt = f"works at the {kind_of(job['item'])}" if job else "no work in town"
             if rid in self.state.errands:
                 left = max(0.0, float(self.state.errands[rid]["back_at"]) - now())
                 kind = Er.KINDS[self.state.errands[rid]["kind"]]["name"].lower()
-                art = "an" if kind[0] in "aeiou" else "a"
-                where = (f"out on {art} {kind}, back in about {left:.0f} hours" if left >= 1
-                         else f"due back from {art} {kind}")
+                where = f"out on an errand ({kind}), back in about {left:.0f} hours" if left >= 1 else \
+                    f"due back from an errand ({kind})"
             else:
                 _rec, why = S.place_of(rid, None, self.state)
                 where = {"home": "at home", "work": "at work", "market": "at the market",
                          "inn": "at the inn", "festival": "at the celebration"}.get(why, "at home")
-            from world.town import happiness as Hp
-            mood = Hp.band(rid, self.state)
-            r.draw_text(screen, name, (x, y), color=(235, 225, 200))
-            r.draw_text(screen, Hp.WORDS[mood], (x + 230, y + 2), color=Hp.COLOURS[mood], size="small")
-            want = Hp.WANTS.get(Hp.worst(rid, self.state) or "") if mood in ("unhappy", "miserable") else None
-            tail = f", {want}" if want else ""
-            r.draw_text(screen, f"{home_txt}, {job_txt}, {where}{tail}.", (x + 320, y), color=(175, 175, 185),
+            line1 = f"{(item(home['item']) or {}).get('name', 'Home') if home else 'No home'}, " + \
+                    (f"works at the {kind_of(job['item']).replace('_', ' ')}" if job else "no work in town")
+            r.draw_text(screen, _fit(r, line1, box.right - tx - 8), (tx, box.y + 26), color=(185, 185, 190),
                         size="small")
-            y += per
-        if len(rows) > fit:
-            r.draw_text(screen, "Scroll for more", (panel.right - 160, list_bottom), color=(200, 180, 120),
+            want = Hp.WANTS.get(Hp.worst(rid, self.state) or "") if mood in ("unhappy", "miserable") else None
+            line2 = where[0].upper() + where[1:] + (f", {want}" if want else "") + "."
+            r.draw_text(screen, _fit(r, line2, box.right - tx - 8), (tx, box.y + 44),
+                        color=(200, 170, 130) if want else (165, 175, 165), size="small")
+        if len(rows) > per_page:
+            r.draw_text(screen, "Scroll for more", (card.right - 140, card.y + 14), color=(200, 180, 120),
                         size="small")
 
-        # re-founding
-        fy = panel.bottom - 56
-        from world.town import roads as Rd
-        ups = Rd.upgrades(self.state)
-        self.rects["road_up"] = None
-        if ups:
-            a, b, change, c = ups[0]
-            price = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in c.items()) or "free"
-            self.rects["road_up"] = pygame.Rect(x + 316, fy, 380, 36)
-            r.draw_button(screen, self.rects["road_up"],
-                          f"Pave {Rd.SURFACES[a][0].lower()} roads as {Rd.SURFACES[b][0].lower()} ({price})")
-        self.rects["refound"] = pygame.Rect(x, fy, 300, 36)
-        r.draw_button(screen, self.rects["refound"], f"Move to another land ({REFOUND_COST} Fragments)")
-        if self.note:
-            r.draw_text(screen, self.note, (x + 320, fy + 8), color=(240, 215, 150), size="small")
+
+    def _wants(self, screen, card, yy):
+        """What settlers look for in a town, ticked off as it's built (world/town/happiness.py)."""
+        r = self.renderer
+        from world.town import happiness as Hp
+        from world.town.settlers import free_home
+        standing = Hp._kinds_standing(self.state)
+        r.draw_text(screen, "What settlers look for", (card.x + 16, yy), color=(235, 200, 130), size="small")
+        yy += 26
+        rows = [("A home of their own, a cabin or a house", free_home(self.state) is not None)]
+        names = {"inn": "An inn", "market": "A market stall", "well": "A well"}
+        for kind, pts in Hp.PLACES.items():
+            rows.append((f"{names.get(kind, kind.title())} (+{pts} happiness)", kind in standing))
+        rows.append((f"Comforts like a bakery, bathhouse or shrine (up to +{Hp.COMFORT_CAP})",
+                     any(k in standing for k in Hp.COMFORTS)))
+        for text, done in rows:
+            mark = (120, 200, 120) if done else (110, 105, 95)
+            pygame.draw.circle(screen, mark, (card.x + 26, yy + 9), 6, 0 if done else 2)
+            r.draw_text(screen, text, (card.x + 42, yy), color=(210, 210, 200) if done else (170, 170, 170),
+                        size="small")
+            yy += 24
+
+
+# ---------------------------------------------------------------------- helpers
+_PICS = {}
+
+
+def _picture(path, w, h):
+    """An image scaled to fit w by h (kept in proportion), or None."""
+    key = (path, w, h)
+    if key not in _PICS:
+        surf = None
+        try:
+            import os
+            if path and os.path.exists(path):
+                img = pygame.image.load(path)
+                if pygame.display.get_surface() is not None:
+                    img = img.convert_alpha()
+                k = min(w / img.get_width(), h / img.get_height())
+                surf = pygame.transform.smoothscale(img, (max(1, int(img.get_width() * k)),
+                                                          max(1, int(img.get_height() * k))))
+        except Exception:                                   # noqa: BLE001
+            surf = None
+        _PICS[key] = surf
+    return _PICS[key]
+
+
+def _building_sprite(item_id):
+    from world.town.catalog import get
+    from world.town import art
+    path = (get(item_id) or {}).get("sprite") or ""
+    import os
+    return art(os.path.splitext(os.path.basename(path))[0]) if path else None
+
+
+def _prop_sprite(pid):
+    from world.town.interiors import sprite
+    return sprite(pid)
+
+
+def _card(screen, rect):
+    veil = pygame.Surface(rect.size, pygame.SRCALPHA)
+    veil.fill((14, 13, 18, 215))
+    screen.blit(veil, rect.topleft)
+    pygame.draw.rect(screen, (150, 125, 75), rect, 1, border_radius=8)
+
+
+def _wrap(r, text, width, size):
+    font = r.font_small if size == "small" else r.font_normal
+    words, lines, cur = str(text).split(), [], ""
+    for w in words:
+        trial = (cur + " " + w).strip()
+        if font.size(trial)[0] <= width or not cur:
+            cur = trial
+        else:
+            lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _fit(r, text, width):
+    if r.font_small.size(text)[0] <= width:
+        return text
+    while text and r.font_small.size(text + "...")[0] > width:
+        text = text[:-1]
+    return text.rstrip(" ,") + "..."
