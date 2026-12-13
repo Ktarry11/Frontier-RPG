@@ -123,6 +123,29 @@ def rare_drop(creature_name, rng=None):
     return None
 
 
+#: one kill in a thousand drops the charm of the creature's own look (Kyle, 12 Dec 2026)
+LOOK_DROP_CHANCE = 0.001
+_WORN = None
+
+
+def form_of_creature(creature_name):
+    """The Collection form that makes you look like this creature, or None."""
+    global _WORN
+    if _WORN is None:
+        _WORN = {}
+        for e in entries():
+            for n in (e.get("effect") or {}).get("worn_by") or ():
+                _WORN.setdefault(n, e["id"])
+    return _WORN.get(creature_name)
+
+
+def look_drop(creature_name, rng=None):
+    """The Collection id of the creature's own charm if this kill drops it, else None."""
+    import random
+    cid = form_of_creature(creature_name)
+    return cid if cid and (rng or random).random() < LOOK_DROP_CHANCE else None
+
+
 def exalted_mount_of(faction_id):
     """The Collection id of the mount a faction's quartermaster sells at Exalted (sheets H11 to H13), or None."""
     for e in entries():

@@ -223,6 +223,15 @@ def _raw_sources():
     except Exception:
         pass
     ok.update((_load("data/creatures/mob_materials.json").get("materials") or {}).keys())
+    # THE SEA (claude/underwater_zone_brief.md): its cloth and leather by depth, and what its great beasts drop
+    ok.update((_load("data/creatures/sea_mob_materials.json").get("materials") or {}).keys())
+    try:
+        from entities.material_tiers import SEA_POOLS
+        for pools in SEA_POOLS.values():
+            for table in pools.values():
+                ok.update(table.keys())
+    except Exception:
+        pass
     # DISENCHANTING (world/enchanting.py): green, blue and purple gear breaks into dust, essences and shards, and
     # at the top a Nexus Crystal. Left out, nothing an enchanter or a runecrafter makes was "obtainable", so the
     # auction house carried no enchanting materials, no rune inks, no runes and no enchant scrolls at all.

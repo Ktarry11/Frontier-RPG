@@ -1768,6 +1768,19 @@ class CombatEngine:
                     self.combat_log.append(f"{enemy.name} dropped {_mount.name}, but your bags are full!")
                     self.loot_missed.insert(0, _mount.name)
 
+            # ITS OWN LOOK, one kill in a thousand: the charm that lets you walk the map as this creature, a bag item
+            # like any collectable, to learn or to sell (Kyle, 12 Dec 2026)
+            from world.collection import look_drop as _look_drop
+            _look_id = _look_drop(enemy.name)
+            _look = _make_collectable(_look_id) if _look_id else None
+            if _look is not None:
+                if self.player.add_to_inventory(_look):
+                    self.loot_gained.append(_look)
+                    self.combat_log.append(f"{enemy.name} dropped: {_look.name}!")
+                else:
+                    self.combat_log.append(f"{enemy.name} dropped {_look.name}, but your bags are full!")
+                    self.loot_missed.insert(0, _look.name)
+
             # Per-creature LootItem drops (quest items, materials, trash)
             # - a real drop table, separate from the gear roll above.
             # Added specifically to close the Sagewood Petal gap Kyle
