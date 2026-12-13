@@ -39,6 +39,7 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 SHEETS = {
     # ---- the town's raid leaders (claude/town_raid_leaders_rl1_prompt.md, RL1, Kyle's art 12 Dec 2026)
     'town_rl1': ['rl_mara_coldhand', 'rl_old_dace_fennick', 'rl_tuskmother_grukka', 'rl_bristlechief_oggar', 'rl_old_greyjaw', 'rl_hollowmother', 'rl_skraeva_stormshriek', 'rl_widow_kessra', 'rl_gorvul', 'rl_mother_mogga', 'rl_glurrga', 'rl_tide_mother_sshalva', 'rl_ssarvok_riptide', 'rl_kolrah_sunscorch', 'rl_hagga_dustmane', 'rl_old_hoarmaw', 'rl_rime_king', 'rl_horned_vessir', 'rl_lady_of_thorns', 'rl_grubnash', 'rl_maw_of_stone', 'rl_raggah_one_ear', 'rl_packmaster', 'rl_stitched_captain'],
+    'town_rl2': ['rl_gatekeeper_of_nowhere', 'rl_mirelle_two_tides', 'rl_compass_eater', 'rl_old_stitchwife', 'rl_borrowed_bear', 'rl_empty_helm', 'rl_lamplighter', 'rl_wandering_isle', 'rl_seam_hound', 'rl_tollkeeper', 'rl_bramble_and_bone', 'rl_hourglass_warden', 'rl_king_of_no_kingdom', 'rl_gilded_golem', 'rl_weathervane', 'rl_first_who_followed'],
     # ---- the Searing Gorge's cave bosses and the slag crawler (claude/ek_zones_art_prompts.md, SG1, 8 Dec 2026)
     'gorge_sg1': ['sg_chainmistress', 'sg_overseer_maltorius', 'sg_lathoric', 'sg_emberwyrm', 'sg_obsidion',
                   'sg_slag_crawler'],
@@ -372,6 +373,23 @@ _RULES = [
     (r"^raggah\ one\-ear$", "rl_raggah_one_ear"),
     (r"^the\ packmaster$", "rl_packmaster"),
     (r"^the\ stitched\ captain$", "rl_stitched_captain"),
+    # RL2, the Unmapped's other raid leaders (claude/town_raid_leaders_rl2_prompt.md)
+    (r"^the\ gatekeeper\ of\ nowhere$", "rl_gatekeeper_of_nowhere"),
+    (r"^mirelle\ of\ the\ two\ tides$", "rl_mirelle_two_tides"),
+    (r"^the\ compass\-eater$", "rl_compass_eater"),
+    (r"^old\ stitchwife$", "rl_old_stitchwife"),
+    (r"^the\ borrowed\ bear$", "rl_borrowed_bear"),
+    (r"^the\ empty\ helm$", "rl_empty_helm"),
+    (r"^the\ seamlight\ lamplighter$", "rl_lamplighter"),
+    (r"^the\ wandering\ isle$", "rl_wandering_isle"),
+    (r"^the\ seam\-hound$", "rl_seam_hound"),
+    (r"^the\ tollkeeper$", "rl_tollkeeper"),
+    (r"^bramble\-and\-bone$", "rl_bramble_and_bone"),
+    (r"^the\ hourglass\ warden$", "rl_hourglass_warden"),
+    (r"^the\ king\ of\ no\ kingdom$", "rl_king_of_no_kingdom"),
+    (r"^the\ gilded\ golem$", "rl_gilded_golem"),
+    (r"^the\ weathervane$", "rl_weathervane"),
+    (r"^the\ first\ who\ followed$", "rl_first_who_followed"),
     (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),
     # MULGORE, THE WEST (tools/build_west_mulgore_creatures.py; Act 6). Two bosses of Kyle's own (WM3, WM4); the harpies,
     # the Paid and Gazzik's crew wear sprites we already have (reuse first)
