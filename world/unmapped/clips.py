@@ -70,8 +70,78 @@ def place_name(clip):
     return clip["zone"]
 
 
-def build(clip, zm, depth):
-    """The depth's Tilemap, cut from the clip's zone (None if the zone isn't loaded)."""
+def build(clip, zm, depth, weird=None, rng=random):
+    """The depth's Tilemap, cut from the clip's zone (None if the zone isn't loaded), with whatever is strange about
+    it (world/unmapped/weird.py; `weird` is the door's plan for it). tm.clip_used is the clip as built: a mirrored
+    depth has its start, pulls and arena flipped too."""
+    tm = _cut(clip, zm, depth)
+    if tm is None:
+        return None
+    tm.clip_used = clip
+    if weird:
+        _make_weird(tm, clip, zm, depth, weird, rng)
+    return tm
+
+
+def _make_weird(tm, clip, zm, depth, weird, rng):
+    from world.unmapped import weird as W
+    line = None
+    need = W.reached(tm, clip)          # what you can walk to in the clean clip stays walkable to
+    if weird.get("stitch"):
+        other = _cut(weird["stitch"], zm, depth)
+        if other is not None and (other.width, other.height) == (tm.width, tm.height):
+            keep = W.keep_tiles(clip, tm.width, tm.height)
+            saved = _snapshot(tm)
+            W.stitch(tm, other, weird.get("stitch_side", "right"), rng, keep=keep)
+            if W.walkable_path(tm, clip, need):
+                line = tm.stitched_line
+                tm.stitched_from = place_name(weird["stitch"])
+            else:
+                _restore(tm, saved)
+    if weird.get("light_from"):
+        src = zm.get_zone_by_name(weird["light_from"])
+        if src is not None:
+            W.borrow_light(tm, src)
+    if weird.get("cast"):
+        W.cast(tm, weird["cast"])
+    if weird.get("strays"):
+        src = zm.get_zone_by_name(weird["strays"]["zone"])
+        if src is not None:
+            props = W.stray_props(src, weird["strays"]["n"], rng)
+            W.place_strays(tm, clip, props, rng, avoid=W.keep_tiles(clip, tm.width, tm.height), need=need)
+    if weird.get("broken"):
+        W.break_ground(tm, clip, rng, need=need)
+    if weird.get("seams"):
+        W.add_seams(tm, clip, weird["seams"], rng, line=line)
+    if weird.get("mirror"):
+        flipped = W.mirror(tm, clip)
+        if getattr(tm, "seams", None):
+            for sm in tm.seams:
+                sm["x"] = tm.width - sm["x"] - sm["size"]
+        if getattr(tm, "void", None):
+            tm.void["blobs"] = [(tm.width - b[0], b[1], b[2], b[3], b[4], not b[5]) for b in tm.void["blobs"]]
+        tm.clip_used = flipped
+    if weird.get("unsure"):
+        tm.description = W.depth_line(depth, place_name(clip), unsure=True, rng=rng)
+    tm.weird = {k: v for k, v in weird.items() if k not in ("stitch",)}
+
+
+def _snapshot(tm):
+    import copy
+    keys = ("base_layer", "visual_layer", "collision_layer", "ground_chunks", "water_chunks", "obstacle_chunks",
+            "landmarks", "road_segments", "_ground_chunk_lookup", "_water_chunk_lookup", "_obstacle_chunk_lookup")
+    return {k: copy.copy(getattr(tm, k)) if not k.endswith("_layer") else [list(r) for r in getattr(tm, k)]
+            for k in keys if hasattr(tm, k)}
+
+
+def _restore(tm, saved):
+    for k, v in saved.items():
+        setattr(tm, k, v)
+    tm.stitched_line = None
+    tm.stitch = None
+
+
+def _cut(clip, zm, depth):
     from world.tilemap import Tilemap
     src = zm.get_zone_by_name(clip["zone"])
     if src is None:
