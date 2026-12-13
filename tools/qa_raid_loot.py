@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Every raid's loot table, held to Kyle's rules (claude/raid_tier1_design.md).
+
+    PYTHONPATH=. python3 tools/qa_raid_loot.py
+
+Kyle, 13 Dec 2026: "About 12 drops per boss. About 1 trash epic per boss", "I don't want the same generic weapon or
+armor over and over and over bro. We have over 90 specs", and "Keep in mind raids should feel rewarding and special."
+
+For each data/loot/raid_*_loot.json:
+  * each boss has 10 to 14 pieces, and the trash has about one epic a boss and a material
+  * every name is its own, in the file and in the whole game's loot, and so is every flavour line
+  * every piece is an epic on the item level curve (entities/item_budget, 0.9 to 1.1), with no stat under its floor
+    (tools/build_epic_drops.drip_floor) and armour where its slot carries it
+  * every one of the 11 gear niches (world/spec_gear_needs.niches) has a piece of its own armour and stat line
+  * every proc names a chance and a cooldown and says what it does, with no flat number in its effect
+  * every boss is given a T1 token pair in data/items/set_tokens.json
+"""
+import json
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+
+
+def _all_names(skip):
+    names = {}
+    for path in (ROOT / "data/loot").glob("*.json"):
+        if path == skip:
+            continue
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        rows = doc.get("bosses", doc) if isinstance(doc, dict) else {}
+        for _b, defs in rows.items():
+            if isinstance(defs, list):
+                for d in defs:
+                    if isinstance(d, dict) and d.get("name"):
+                        names[d["name"]] = path.name
+    return names
+
+
+def check(path):
+    from entities.item_budget import budget_ratio
+    from tools.build_epic_drops import drip_floor
+    from world.spec_gear_needs import niches, wanted_stats
+    bad = []
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    bosses = {k: v for k, v in doc.items() if isinstance(v, list) and not k.startswith("_")}
+    trash = doc.get("_trash_epics") or []
+    if not bosses:
+        return [f"{path.name}: no bosses"]
+    for boss, defs in bosses.items():
+        if not 10 <= len(defs) <= 14:
+            bad.append(f"{path.name}: {boss} has {len(defs)} pieces (about 12)")
+    if not 1 <= len(trash) <= len(bosses) + 1:
+        bad.append(f"{path.name}: {len(trash)} trash epics for {len(bosses)} bosses (about one a boss)")
+    if not (doc.get("_material") or {}).get("item_id"):
+        bad.append(f"{path.name}: no raid material")
+    items = [d for v in bosses.values() for d in v] + trash
+    elsewhere = _all_names(path)
+    seen, lines = set(), set()
+    for d in items:
+        n = d.get("name", "?")
+        if n in seen:
+            bad.append(f"{path.name}: two pieces named {n}")
+        if n in elsewhere:
+            bad.append(f"{path.name}: {n} is already in {elsewhere[n]}")
+        seen.add(n)
+        fl = d.get("flavor_text", "")
+        if not fl or fl in lines:
+            bad.append(f"{path.name}: {n} has no flavour line of its own")
+        lines.add(fl)
+        if d.get("rarity") != "epic":
+            bad.append(f"{path.name}: {n} isn't an epic")
+        r = budget_ratio(d)
+        if r is None or not 0.9 <= r <= 1.1:
+            bad.append(f"{path.name}: {n} is off the item curve ({r})")
+        for g in ("primary_stats", "secondary_stats"):
+            for st, v in (d.get(g) or {}).items():
+                if 0 < v < drip_floor(st, d.get("item_level", 0)):
+                    bad.append(f"{path.name}: {n} has a drip of {v} {st}")
+        if d.get("armor_type") not in (None, "accessory") and d.get("slot") != "back" and not d.get("armor_value"):
+            bad.append(f"{path.name}: {n} has no armour")
+        proc = d.get("proc")
+        if proc:
+            eff = proc.get("apply_effect") or {}
+            if not proc.get("chance") or not proc.get("icd") or not proc.get("describe"):
+                bad.append(f"{path.name}: {n}'s proc needs a chance, a cooldown and a description")
+            if proc.get("damage_flat") or proc.get("heal_flat") or not eff.get("stat_mods"):
+                bad.append(f"{path.name}: {n}'s proc should be a buff that grows with gear, not a flat number")
+    boss_items = [d for v in bosses.values() for d in v]
+    for (arm, tpl), _specs in niches().items():
+        if not any(d.get("armor_type") == arm and d.get("stat_template") == tpl and d.get("slot") != "back"
+                   for d in boss_items):
+            bad.append(f"{path.name}: nothing for the {arm} {tpl} specs ({wanted_stats(tpl)[0]})")
+    tok = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["bosses"]
+    for boss in bosses:
+        spec = tok.get(boss) or {}
+        if spec.get("tier") != "T1" or len(spec.get("slots") or []) != 2:
+            bad.append(f"{path.name}: {boss} carries no T1 token pair")
+    return bad
+
+
+def findings():
+    bad = []
+    files = sorted((ROOT / "data/loot").glob("raid_*_loot.json"))
+    for path in files:
+        bad += check(path)
+    # every raid boss drops a T1 token every kill
+    from world import set_tokens
+    import random
+    for path in files:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        for boss in (k for k, v in doc.items() if isinstance(v, list) and not k.startswith("_")):
+            for seed in range(6):
+                got = set_tokens.roll(boss, random.Random(seed))
+                if len(got) != 1 or not got[0]["item_id"].startswith("t1_token_"):
+                    bad.append(f"{boss} rolled {got and got[0]['item_id']}, not a T1 token")
+                    break
+    return bad
+
+
+if __name__ == "__main__":
+    out = findings()
+    for b in out:
+        print("FAIL", b)
+    print("raid loot:", "OK" if not out else f"{len(out)} problems")
+    sys.exit(1 if out else 0)

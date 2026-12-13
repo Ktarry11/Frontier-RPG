@@ -51,7 +51,10 @@ def roll(boss_name, rng=random):
         return []
     if not spec.get("guaranteed") and rng.random() >= data().get("chance", 0.0):
         return []
-    token_id = f"t0_token_{spec['slot']}_{rng.choice(spec['types'])}"
+    # a raid boss carries T1 tokens for a pair of slots (tools/build_gallery_zero_loot.py): "tier" and "slots"
+    tier = str(spec.get("tier", "T0")).lower()
+    slot = rng.choice(spec["slots"]) if spec.get("slots") else spec["slot"]
+    token_id = f"{tier}_token_{slot}_{rng.choice(spec['types'])}"
     t = token(token_id)
     if t is None:
         return []

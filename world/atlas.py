@@ -333,10 +333,12 @@ def possible_drops(boss, diff):
         from world import set_tokens
         spec = set_tokens.data()["bosses"].get(boss)
         if spec:
-            for t in spec.get("types") or []:
-                tok = set_tokens.token(f"t0_token_{spec['slot']}_{t}")
-                if tok and tok["name"] not in names:
-                    names.append(tok["name"])
+            tier = str(spec.get("tier", "T0")).lower()
+            for slot in (spec.get("slots") or [spec.get("slot")]):
+                for t in spec.get("types") or []:
+                    tok = set_tokens.token(f"{tier}_token_{slot}_{t}")
+                    if tok and tok["name"] not in names:
+                        names.append(tok["name"])
     except Exception:
         pass
     if diff == "heroic":

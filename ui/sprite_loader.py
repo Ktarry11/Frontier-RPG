@@ -520,10 +520,10 @@ def cache_stats():
 #: How tall a creature stands on a dungeon floor, in tiles. A boss is unmistakable at a glance -
 #: Kyle, 2026-09-09: "boss sprites in dungeon need to be way bigger" - and trash is a little over
 #: a tile so a pull of four reads as four bodies rather than a wall.
-CREATURE_TILES = {"trash": 1.7, "boss": 4.0}
+CREATURE_TILES = {"trash": 1.7, "boss": 4.0, "elite": 2.6}   # elite: a raid's elites (raid_elite in creatures.json)
 
 
-def get_creature_sprite(name, template=None, tile_size=48, boss=False):
+def get_creature_sprite(name, template=None, tile_size=48, boss=False, elite=False):
     """Scaled creature sprite for a dungeon floor, or None if the art is missing.
 
     Resolution lives in creature_sprites.sprite_file (name, then title, then family, then stat
@@ -532,7 +532,7 @@ def get_creature_sprite(name, template=None, tile_size=48, boss=False):
     into a square.
     """
     from creature_sprites import sprite_file, sprite_path
-    kind = "boss" if boss else "trash"
+    kind = "boss" if boss else ("elite" if elite else "trash")
     sid = sprite_file(name, template)
     cache_key = ("creature", sid, kind, tile_size)
     if cache_key in _sprite_cache:

@@ -20,6 +20,7 @@ architecture recoloured to arcane violet by tools/hue_shift_buildings.py, becaus
 architecture under crystal light rather than sunlight. The `be_*` originals stay untouched for Silvermoon.
 
 HARD CONTRACT (world/portal_manager.py): portal (48, 78) <-> The Crystalline Underdark (72, 80).
+Dig Site Zero's shaft (82, 69), at the dig scaffold in Gallery One <-> Gallery Zero, the Underdark raid (75, 2).
 Prop rule (Kyle): less is more; logical for the room; a few centrepieces.
 """
 import sys
@@ -44,7 +45,8 @@ SEED = 1041
 
 UDP = "assets/tiles/underdark/props/"
 
-PORTALS = {(48, 86): "The Crystalline Underdark"}
+PORTALS = {(48, 86): "The Crystalline Underdark",
+           (82, 69): "Gallery Zero"}             # Dig Site Zero's shaft, at the scaffold (the Underdark raid)
 ARRIVALS = [(48, 82)]
 START = (48, 81)
 
