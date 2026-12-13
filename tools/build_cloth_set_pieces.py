@@ -35,6 +35,13 @@ ADD = [
     ("p300_ta_windwool_shoulder", "hands", "Windwool Gloves", "Windwool, light as breath and warm as a held hand."),
     ("p300_ta_imperial_silk_hands", "head", "Imperial Silk Hood", "Imperial silk, cut for a court that no longer exists."),
     ("p300_ta_imperial_silk_waist", "chest", "Imperial Silk Robe", "Imperial silk in a robe fit for a healer of the court."),
+    # Kyle, 12 Dec 2026: "expand out uses with them to more patterns" (tools/build_windwool_silk.py)
+    ("p300_ta_windwool_wrist", "waist", "Windwool Sash", "Windwool, knotted loose. It lifts a little whenever you cast."),
+    ("p300_ta_windwool_wrist", "feet", "Windwool Slippers", "Windwool soles. You land from a jump like a leaf does."),
+    ("p300_ta_windwool_shoulder", "back", "Windwool Cloak", "A cloak of windwool that billows in still rooms."),
+    ("p300_ta_imperial_silk_waist", "shoulder", "Imperial Silk Mantle", "Imperial silk, pleated the way the old court liked it."),
+    ("p300_ta_imperial_silk_waist", "wrist", "Imperial Silk Cuffs", "Imperial silk cuffs, stitched with a crest nobody remembers."),
+    ("p300_ta_imperial_silk_hands", "back", "Imperial Silk Cloak", "Imperial silk, heavy as a promise and twice as fine."),
     ("p300_ta_voidweave_head", "legs", "Voidweave Leggings", "Voidweave. Looking at the folds too long makes you dizzy."),
 ]
 
