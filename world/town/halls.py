@@ -25,7 +25,8 @@ def _in_town():
         from world.town.town_map import TOWN_ZONE
         zm = _LIVE.get("zone_manager")
         z = getattr(zm, "current_zone", None)
-        return z is not None and z.name == TOWN_ZONE
+        # inside one of the town's buildings counts too: you craft at your hall's benches, indoors
+        return z is not None and (z.name == TOWN_ZONE or bool(getattr(z, "is_town_interior", False)))
     except Exception:          # noqa: BLE001
         return False
 
@@ -48,3 +49,21 @@ def extra(profession, rng=random):
     """1 if the hall makes one more this time, else 0."""
     c = chance(profession)
     return 1 if c and rng.random() < c / 100 else 0
+
+
+def has_hall(profession, state=None, in_town=None):
+    """(ok, why not): are you in your town with a finished hall for this profession? Reworking found gear is done
+    there (world/rework.py; Kyle, 12 Dec 2026: "You, at your town's hall")."""
+    from world.town.state import get_town
+    from world.town.catalog import HALLS
+    t = state or get_town()
+    names = [HALLS[k][0] for k in hall_kinds(profession) if k in HALLS] or ["Smithy"]
+    hall = names[0]
+    if not t.founded:
+        return False, "Reworking is done at a crafting hall in your own town."
+    if not (in_town if in_town is not None else _in_town()):
+        return False, f"Reworking is done at your town's {hall}."
+    if not chance(profession, t, True):
+        return False, f"Your town needs a finished {hall} to rework this."
+    return True, ""
+
