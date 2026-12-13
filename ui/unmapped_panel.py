@@ -75,6 +75,8 @@ class GatePanel:
         self.renderer, self.hero, self.party = renderer, hero, party
         self.rects = {}
         self.choice = None
+        self.affixes = None         # what the run starting at self.picked will carry (rolled when it's picked)
+        self.picked = None
         self.note = ""
         global _COUNTS
         _COUNTS = None              # count again each time the gate opens: you may have found somewhere since
@@ -93,8 +95,22 @@ class GatePanel:
                     self.note = collect_waiting(self.hero)
                     return None
                 if key.startswith("start_"):
-                    self.choice = int(key.split("_")[1])
+                    d = int(key.split("_")[1])
+                    from world.unmapped import affixes as A
+                    track = R.track_for(getattr(self.hero, "level", 1))
+                    if A.slots_open(track, d) == 0:
+                        self.choice, self.affixes = d, []
+                        return "close"
+                    # a checkpoint start rolls its open slots now, so you see them before you go in
+                    if self.picked != d:
+                        self.picked, self.affixes = d, A.roll_open(track, d)
+                    return None
+                if key == "go_in" and self.picked is not None:
+                    self.choice = self.picked
                     return "close"
+                if key == "back":
+                    self.picked, self.affixes = None, None
+                    return None
         return None
 
     def render(self, screen):
@@ -180,24 +196,31 @@ class GatePanel:
             y += 19
         if self.note:
             r.draw_text(screen, self.note, (x, left.bottom - 30), color=(240, 215, 150), size="small")
-        # --- your party and where to start
+        # --- your party and where to start (a picked checkpoint gives the party's room to its affixes)
         x, y = right.x + 18, right.y + 14
-        r.draw_text(screen, "Your party", (x, y), color=GOLD)
-        _party(screen, r, self.party, self.hero, x, y + 32, right.w - 36)
-        y += 150
+        if self.picked is None:
+            r.draw_text(screen, "Your party", (x, y), color=GOLD)
+            _party(screen, r, self.party, self.hero, x, y + 32, right.w - 36)
+            y += 150
         r.draw_text(screen, "Where to start", (x, y), color=GOLD)
         y += 32
         bx, by = x, y
-        for d in R.starts(track):
-            rect = pygame.Rect(bx, by, 130, 40)
+        starts = R.starts(track)
+        if len(starts) > 9:                 # depth 1 and your eight deepest checkpoints
+            starts = [1] + starts[-8:]
+        for d in starts:
+            rect = pygame.Rect(bx, by, 112, 38)
             self.rects[f"start_{d}"] = rect
             r.draw_button(screen, rect, "Depth 1" if d == 1 else f"Depth {d}")
-            bx += 142
-            if bx + 130 > right.right - 12:
-                bx, by = x, by + 50
-            if by + 40 > right.bottom - 60:
-                break
-        y = by + 70
+            if d == self.picked:
+                pygame.draw.rect(screen, (225, 205, 255), rect.inflate(6, 6), 2, border_radius=6)
+            bx += 122
+            if bx + 112 > right.right - 12:
+                bx, by = x, by + 48
+        y = by + 56
+        if self.picked is not None:
+            self._picked_card(screen, r, x, y, right)
+            return
         r.draw_text(screen, "What's out there", (x, y), color=GOLD)
         y += 30
         places, bosses = _counts()
@@ -214,6 +237,52 @@ class GatePanel:
             screen.blit(gate, (right.centerx - gate.get_width() // 2, right.bottom - 46 - gate.get_height()))
         r.draw_text(screen, "Checkpoints open as you reach them: depth 5, 10, 15 and on.", (x, right.bottom - 36),
                     color=DIM, size="small")
+
+
+    def _picked_card(self, screen, r, x, y, right):
+        """A checkpoint start: the affixes the run will carry, then go in or pick again."""
+        from world.unmapped import affixes as A
+        r.draw_text(screen, f"Starting at depth {self.picked}, this run carries", (x, y), color=GOLD)
+        y += 28
+        y = _affix_lines(screen, r, self.affixes or [], x, y, right.w - 36, compact=True)
+        if len(self.affixes or []) < 5:
+            r.draw_text(screen, "Deeper slots open at the doors as you go.", (x, y + 2), color=DIM, size="small")
+        self.rects["go_in"] = pygame.Rect(x, right.bottom - 56, 240, 38)
+        r.draw_button(screen, self.rects["go_in"], f"Go in at depth {self.picked}")
+        self.rects["back"] = pygame.Rect(x + 252, right.bottom - 56, 140, 38)
+        r.draw_button(screen, self.rects["back"], "Pick again")
+
+
+def _affix_lines(screen, r, affixes, x, y, width, compact=False):
+    """Each affix: its name and tier, then what it does and the answer to it. Compact runs the name into the
+    text, so five fit in the card."""
+    from world.unmapped import affixes as A
+    if not affixes:
+        r.draw_text(screen, "No affixes yet.", (x, y), color=DIM, size="small")
+        return y + 22
+    for aid in affixes:
+        if compact:
+            head = f"{A.name(aid)}:"
+            hw = r.font_small.size(head + " ")[0]
+            r.draw_text(screen, head, (x, y), color=(235, 190, 150), size="small")
+            words = _wrap(r.font_small, A.text(aid), width - hw)
+            first = words[0] if words else ""
+            r.draw_text(screen, first, (x + hw, y), color=TEXT, size="small")
+            rest = " ".join(words[1:]) + (" " if len(words) > 1 else "") + A.answer(aid)
+            y += 18
+            for part in _wrap(r.font_small, rest.strip(), width - 16):
+                r.draw_text(screen, part, (x + 16, y), color=DIM, size="small")
+                y += 18
+            y += 5
+            continue
+        r.draw_text(screen, f"{A.name(aid)}  ({A.TIER_NAMES[A.tier(aid)]})", (x, y), color=(235, 190, 150),
+                    size="small")
+        y += 20
+        for part in _wrap(r.font_small, f"{A.text(aid)} {A.answer(aid)}", width - 16):
+            r.draw_text(screen, part, (x + 16, y), color=DIM, size="small")
+            y += 18
+        y += 6
+    return y
 
 
 class DoorsPanel:
@@ -250,6 +319,10 @@ class DoorsPanel:
         sub = "You're at a checkpoint: everything you've found is banked." if until == 0 else \
             f"The next checkpoint is depth {run.depth + until}."
         r.draw_text(screen, sub, (40, 66), color=DIM, size="small")
+        from world.unmapped import affixes as A
+        held = ", ".join(A.name(a) for a in run.affixes) if run.affixes else "none yet"
+        r.draw_text(screen, f"This run's affixes: {held}", (W - 40 - r.font_small.size(
+            f"This run's affixes: {held}")[0], 66), color=(235, 190, 150), size="small")
         y = 92
         for line in self.said[-2:]:
             for part in _wrap(r.font_small, line, W - 80):
@@ -269,11 +342,25 @@ class DoorsPanel:
             for j, part in enumerate(_wrap(r.font_small, f"A piece of {place}, torn loose.", rect.w - 32)):
                 r.draw_text(screen, part, (rect.x + 16, rect.y + 42 + j * 19), color=TEXT, size="small")
             key = door["boss"]
-            if key not in self._pics:
-                self._pics[key] = _boss_picture(key, min(rect.w - 60, dh - 170))
-            pic = self._pics[key]
+            # a slot opens behind this door: its affix, above the boss
+            pic_bottom = rect.bottom - 92
+            if door.get("affix"):
+                from world.unmapped import affixes as A
+                aid = door["affix"]
+                aff_lines = _wrap(r.font_small, A.text(aid), rect.w - 48)
+                ay = rect.bottom - 100 - 19 * len(aff_lines) - 22
+                r.draw_text(screen, f"Adds an affix: {A.name(aid)}", (rect.x + 16, ay), color=(235, 190, 150),
+                            size="small")
+                for j, part in enumerate(aff_lines):
+                    r.draw_text(screen, part, (rect.x + 32, ay + 22 + j * 19), color=DIM, size="small")
+                pic_bottom = ay - 10
+            room = max(40, min(rect.w - 60, pic_bottom - (rect.y + 80)))
+            pk = (key, room)
+            if pk not in self._pics:
+                self._pics[pk] = _boss_picture(key, room)
+            pic = self._pics[pk]
             if pic is not None:
-                screen.blit(pic, (rect.centerx - pic.get_width() // 2, rect.y + 86))
+                screen.blit(pic, (rect.centerx - pic.get_width() // 2, rect.y + 80))
             r.draw_text(screen, "Waiting at the end:", (rect.x + 16, rect.bottom - 84), color=DIM, size="small")
             r.draw_text(screen, key, (rect.x + 16, rect.bottom - 64), color=(240, 225, 200))
             self.rects[f"door_{i}"] = pygame.Rect(rect.x + 16, rect.bottom - 40, rect.w - 32, 30)
@@ -297,6 +384,76 @@ class DoorsPanel:
         if run.carried_count() and until:
             r.draw_text(screen, "Leaving now loses what isn't banked.", (info.x + 16, info.y + 58),
                         color=(235, 150, 130), size="small")
+
+
+class ChestPanel:
+    """The chest at the end of a depth: open it, look it over first, or leave it. Drawn over the world (over_world)."""
+    over_world = True
+
+    def __init__(self, renderer, run):
+        self.renderer, self.run = renderer, run
+        self.rects = {}
+        self.choice = None          # "open" or None
+        self.seen = run.chest.get("looked") and run.look_at_chest() or ""
+        self._art = None
+
+    def handle_event(self, event):
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            return "close"
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            for key, rect in self.rects.items():
+                if not rect.collidepoint(event.pos):
+                    continue
+                if key == "look":
+                    self.seen = self.run.look_at_chest()
+                    return None
+                if key == "open":
+                    self.choice = "open"
+                    return "close"
+                if key == "leave":
+                    return "close"
+        return None
+
+    def render(self, screen):
+        from world.unmapped import affixes as A
+        r = self.renderer
+        self.rects = {}
+        veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        veil.fill((6, 5, 10, 150))
+        screen.blit(veil, (0, 0))
+        w, h = 620, 236
+        box = pygame.Rect((SCREEN_WIDTH - w) // 2, (SCREEN_HEIGHT - h) // 2, w, h)
+        _card(screen, box)
+        if self._art is None:
+            try:
+                from world.unmapped.run import CHEST_ART
+                img = pygame.image.load(CHEST_ART).convert_alpha()
+                k = 120 / max(img.get_size())
+                self._art = pygame.transform.smoothscale(img, (int(img.get_width() * k), int(img.get_height() * k)))
+            except Exception:               # noqa: BLE001
+                self._art = False
+        if self._art:
+            screen.blit(self._art, (box.x + 24, box.y + 28))
+        x, y = box.x + 168, box.y + 24
+        r.draw_text(screen, "A chest", (x, y), color=GOLD, size="large")
+        y += 46
+        lines = ["Whoever left it here didn't come back for it."]
+        if self.seen:
+            lines.append(self.seen)
+        for line in lines:
+            for part in _wrap(r.font_small, line, box.right - x - 24):
+                r.draw_text(screen, part, (x, y), color=TEXT, size="small")
+                y += 20
+            y += 8
+        by = box.bottom - 58
+        mimic_seen = self.run.chest.get("looked") and self.run.chest.get("mimic")
+        self.rects["open"] = pygame.Rect(box.x + 24, by, 170, 36)
+        r.draw_button(screen, self.rects["open"], "Fight it" if mimic_seen else "Open it")
+        if not self.run.chest.get("looked"):
+            self.rects["look"] = pygame.Rect(box.x + 206, by, 200, 36)
+            r.draw_button(screen, self.rects["look"], "Look it over first")
+        self.rects["leave"] = pygame.Rect(box.right - 154, by, 130, 36)
+        r.draw_button(screen, self.rects["leave"], "Leave it")
 
 
 #: what's cut into the gate's keystone (read by whoever stands at it; nobody in town will say who carved it)
