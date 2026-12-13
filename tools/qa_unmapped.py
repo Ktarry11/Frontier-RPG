@@ -699,6 +699,87 @@ def _run():
         traceback.print_exc()
         check(False, f"an Unmapped screen didn't draw: {e}")
 
+    _weird_checks(zm)
+
+
+def _weird_checks(zm):
+    """THE DEEPER, THE WEIRDER (world/unmapped/weird.py): the ladder's steps come where they should, and a strange
+    depth is never harder to walk through than the clean clip it was made from."""
+    import random
+    from world.unmapped import weird as W, clips as C, bosses as B
+    from tools.build_tempest_quests import voice_problems
+    rng = random.Random(11)
+    C.ZM = zm
+    for depth, banned in ((1, ("stitch", "light_from", "strays", "mirror", "unsure", "cast", "broken")),
+                          (49, ("stitch", "light_from", "strays", "mirror", "unsure", "cast", "broken")),
+                          (74, ("light_from", "strays", "mirror", "unsure", "cast", "broken")),
+                          (99, ("strays", "mirror", "unsure", "broken")), (149, ("unsure", "broken")),
+                          (199, ("unsure",))):
+        for _ in range(40):
+            got = W.plan(rng.choice(C.usable()), depth, rng)
+            bad = [k for k in banned if k in got]
+            if bad:
+                check(False, f"weird: depth {depth} got {bad} too early")
+                break
+    if not W.art_ready("seam"):
+        check(not any("seams" in W.plan(rng.choice(C.usable()), 150, rng) for _ in range(20)),
+              "weird: seams planned without their art")
+    if not W.art_ready("void"):
+        check(not any("broken" in W.plan(rng.choice(C.usable()), 190, rng) for _ in range(30)),
+              "weird: broken ground planned without its art")
+    deep = [W.plan(rng.choice(C.usable()), 200, rng) for _ in range(60)]
+    check(sum(1 for p in deep if p.get("stitch")) >= 20, "weird: depth 200 is hardly ever stitched")
+    check(sum(1 for p in deep if p.get("unsure")) >= 10, "weird: depth 200 never loses track of where it was")
+    # the deep's originals outnumber the world's bosses
+    p200, p100 = B.pool(200), B.pool(100)
+    share = lambda p: sum(w for n, w in p if n.startswith("um_") or w > 1) / float(sum(w for _n, w in p))  # noqa: E731
+    check(share(p200) >= 0.5, f"weird: originals are only {share(p200):.0%} of the ends at depth 200")
+    check(share(p100) < 0.15, f"weird: originals are already {share(p100):.0%} of the ends at depth 100")
+    # build strange depths with every step forced on, and walk them
+    built = stitched = mirrored = strays = 0
+    for i in range(14):
+        clip = rng.choice(C.usable())
+        clean = C.build(clip, zm, 200)
+        if clean is None:
+            continue
+        need = W.reached(clean, clip)
+        other = C.pick(1, rng, avoid=[clip["zone"]])[0]
+        weird = {"stitch": other, "stitch_side": rng.choice(("left", "right", "top", "bottom")),
+                 "light_from": other["zone"], "cast": 1.0, "strays": {"zone": other["zone"], "n": 5},
+                 "mirror": i % 2 == 0, "unsure": True}
+        tm = C.build(clip, zm, 200, weird=weird, rng=rng)
+        built += 1
+        cu = tm.clip_used
+        if weird["mirror"]:
+            mirrored += 1
+            w = tm.width
+            need = {(w - 1 - x, y) for x, y in need}
+            check(cu["start"] == [w - 1 - clip["start"][0], clip["start"][1]], "weird: a mirrored depth's start "
+                  "wasn't flipped")
+        check(need <= W.reached(tm, cu), f"weird: a strange cut of {clip['zone']} can't be walked through like "
+              "the clean one")
+        stitched += 1 if getattr(tm, "stitch", None) else 0
+        strays += sum(1 for lm in tm.landmarks if lm.get("stray"))
+        check(getattr(tm, "tint", None) is not None, "weird: no violet cast at full strength")
+        for lm in tm.landmarks:
+            if lm.get("stray"):
+                fy = lm["anchor_y"] + lm["height_tiles"] - 1
+                check(tm.collision_layer[fy][lm["anchor_x"]] == "landmark", "weird: a stray prop you can walk "
+                      "through")
+                break
+        v = voice_problems(tm.description)
+        check(not v, f"weird: depth line reads badly: {tm.description} ({v})")
+    check(built >= 10 and stitched >= built // 2, f"weird: only {stitched} of {built} forced stitches held")
+    check(mirrored >= 5, "weird: the mirror was never tried")
+    check(strays >= built, f"weird: only {strays} strays stood in {built} depths")
+    for line in W.UNSURE:
+        v = voice_problems(line.format(p="Feralas"))
+        check(not v, f"weird: an unsure line reads badly: {line} ({v})")
+    notes = W.door_notes({"stitch": other, "light_from": "Feralas", "mirror": True, "strays": {}, "broken": True},
+                         C.place_name)
+    for n in notes:
+        check(not voice_problems(n), f"weird: a door note reads badly: {n}")
+
 
 
 def findings():

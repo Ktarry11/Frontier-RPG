@@ -57,18 +57,23 @@ def beaten(name):
         return False
 
 
-def pool():
-    """[(name, weight)] for a run right now."""
-    out = []
-    for name, hidden, original in candidates():
-        if hidden and not beaten(name):
-            continue
-        out.append((name, ORIGINAL_WEIGHT if original else 1))
-    return out
+def pool(depth=None):
+    """[(name, weight)] for a run right now. From depth 200 down the originals outnumber the world's bosses
+    (world/unmapped/weird.original_share): their weight is set so they make up that share of the pool."""
+    rows = [(name, original) for name, hidden, original in candidates() if not (hidden and not beaten(name))]
+    weight = ORIGINAL_WEIGHT
+    if depth is not None:
+        from world.unmapped.weird import original_share
+        share = original_share(depth)
+        n_orig = sum(1 for _n, o in rows if o)
+        n_world = len(rows) - n_orig
+        if share and n_orig and n_world:
+            weight = max(ORIGINAL_WEIGHT, share * n_world / ((1 - share) * n_orig))
+    return [(name, weight if original else 1) for name, original in rows]
 
 
-def pick(rng=random, avoid=()):
-    p = [(n, w) for n, w in pool() if n not in avoid]
+def pick(rng=random, avoid=(), depth=None):
+    p = [(n, w) for n, w in pool(depth) if n not in avoid]
     if not p:
         return None
     names, weights = zip(*p)

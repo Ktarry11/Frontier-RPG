@@ -242,7 +242,7 @@ class Run:
         here = [self.clip["zone"]] if self.clip else []
         out = []
         for clip in C.pick(n, rng, avoid=here):
-            boss = B.pick(rng, avoid=[d["boss"] for d in out] + ([self.boss] if self.boss else []))
+            boss = B.pick(rng, avoid=[d["boss"] for d in out] + ([self.boss] if self.boss else []), depth=self.depth + 1)
             if boss:
                 out.append({"clip": clip, "boss": boss})
         # THE NEMESIS: at a checkpoint depth, one door leads back to a boss already beaten on this run
@@ -258,12 +258,16 @@ class Run:
         # HIDDEN PASSAGE: now and then, one more door, gilded
         if self.lval("hidden_passage") and rng.random() < self.lval("hidden_passage") / 100:
             extra = C.pick(1, rng, avoid=here + [d["clip"]["zone"] for d in out])
-            boss = B.pick(rng, avoid=[d["boss"] for d in out])
+            boss = B.pick(rng, avoid=[d["boss"] for d in out], depth=self.depth + 1)
             if extra and boss:
                 out.append({"clip": extra[0], "boss": boss, "gilded": True})
         # what's behind each door is decided now, so Pathfinder's Knot can show it truthfully
         for d in out:
             d["plan"] = self._plan(d, rng)
+        # THE DEEPER, THE WEIRDER (world/unmapped/weird.py): what's strange about each depth, decided here too
+        from world.unmapped import weird as W
+        for d in out:
+            d["weird"] = W.plan(d["clip"], self.depth + 1, rng, pick=C.pick)
         # A SLOT OPENS behind these doors: each one offers a different affix for it
         from world.unmapped import affixes as A
         slot = A.slot_opening_at(self.track, self.depth + 1)
@@ -292,9 +296,10 @@ class Run:
         from world.unmapped import clips as C
         from world.cave_spawns import SpawnPoint
         clip, boss = door["clip"], door["boss"]
-        tm = C.build(clip, zm, self.depth)
+        tm = C.build(clip, zm, self.depth, weird=door.get("weird"), rng=rng)
         if tm is None:
             return False
+        clip = tm.clip_used            # a mirrored depth's start, pulls and arena are flipped with it
         # THE ARENA is 5 by 5 of open ground round (ax, ay): the gate stands on its middle row with its top against
         # whatever's behind, the boss two rows in front of it, and the chest beside the boss. The gate used to stand
         # three rows above the arena, and two clips in three have their arena near the top edge, so it was cut off.

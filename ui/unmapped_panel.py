@@ -394,6 +394,9 @@ class DoorsPanel:
                 from world.unmapped.run import WARPS as _W
                 wn, wt = _W[door["warp"]]
                 notes.append(f"Warped, {wn}: {wt}")
+            # what's strange about the place itself (world/unmapped/weird.py)
+            from world.unmapped import weird as _WD
+            notes.extend(_WD.door_notes(door.get("weird") or {}, C.place_name))
             knot = run.lv("pathfinders_knot")
             plan = door.get("plan") or {}
             if knot:
