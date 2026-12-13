@@ -875,18 +875,24 @@ def check(player=None, party=None):
     new = []
     col = _col()
     changed = False
-    for a in all_achievements():
-        if done(a["id"]):
-            continue
-        if progress(a, player, party) >= a["need"]:
-            col.learned[PREFIX + a["id"]] = int(time.time())
-            if a["title"]:
-                col.learned[title_id(a["id"])] = int(time.time())
-            m = mount_of(a["id"])
-            if m is not None:
-                col.learned[m["id"]] = int(time.time())
-            new.append(a)
-            changed = True
+    # an achievement can count others (titles, mounts, achievements earned), so one earned in a pass can complete
+    # another: go round again until a pass earns nothing, so a single check gives everything that's now complete
+    for _round in range(10):
+        earned_now = False
+        for a in all_achievements():
+            if done(a["id"]):
+                continue
+            if progress(a, player, party) >= a["need"]:
+                col.learned[PREFIX + a["id"]] = int(time.time())
+                if a["title"]:
+                    col.learned[title_id(a["id"])] = int(time.time())
+                m = mount_of(a["id"])
+                if m is not None:
+                    col.learned[m["id"]] = int(time.time())
+                new.append(a)
+                changed = earned_now = True
+        if not earned_now:
+            break
     if changed:
         col.save()
     return new

@@ -17,6 +17,17 @@ from ui.coin_format import format_coins
 
 
 
+
+def threat_colour(pct):
+    """WoW's threat colours: grey-white well clear, yellow from 80%, orange from 95%, red at 100% and over."""
+    if pct >= 100:
+        return (255, 90, 80)
+    if pct >= 95:
+        return (255, 150, 60)
+    if pct >= 80:
+        return (255, 210, 80)
+    return (185, 185, 200)
+
 class _ConsumableTip:
     """A hotbar consumable seen through the ability tooltip (ui/ability_tooltip.py reads get_tooltip_lines). The
     slot shows only the icon and the count, so the hover is where its name and what it does live."""
@@ -1518,6 +1529,7 @@ class CombatScreen(BaseScreen):
         stacked right-side column so a multi-enemy pull reads left-to-right
         instead of top-to-bottom.
         """
+        self._enemy_card_rects = []
         enemies = self.combat_engine.enemies
         if not enemies:
             return 190  # nothing to draw - fall back to the old fixed value
@@ -1604,6 +1616,20 @@ class CombatScreen(BaseScreen):
                                             font_size=12,
                                             color=(120, 220, 120) if in_tank_posture(on) else (255, 140, 110))
                 card_bottom += 12
+                # YOUR THREAT on it, WoW's target-frame number, for whoever's turn it is (else the hero)
+                if hasattr(self.combat_engine, "threat_pct"):
+                    me = self._acting_member() or getattr(self.state_manager, "player", None)
+                    pct = self.combat_engine.threat_pct(foe, me) if me is not None else None
+                    if pct is not None:
+                        held = on is me
+                        t_txt = f"{me.name}: holding it" if held else f"{me.name}'s threat: {pct}%"
+                        font = self.renderer._get_font(None, 12)
+                        while len(t_txt) > 6 and font.size(t_txt)[0] > card_w:
+                            t_txt = t_txt[:-1]
+                        self.renderer.draw_text_shadow(screen, t_txt,
+                                                       (x + (card_w - font.size(t_txt)[0]) // 2, card_bottom - 2),
+                                                       font, color=(120, 220, 120) if held else threat_colour(pct))
+                        card_bottom += 13
 
             # Mana bar - only for casters (max_mana > 0). Thinner than the
             # HP bar and no numeric overlay so a row of mixed melee/caster
@@ -1668,6 +1694,8 @@ class CombatScreen(BaseScreen):
                 card_bottom = art_rect.bottom + 4
 
             max_bottom = max(max_bottom, card_bottom)
+            if alive:
+                self._enemy_card_rects.append((pygame.Rect(x, y, card_w, card_bottom - y), foe))
 
         return max_bottom
 
@@ -1810,6 +1838,54 @@ class CombatScreen(BaseScreen):
                                           width=rect.width - 14, height=10,
                                           bar_color=COLOR_GREEN)
 
+    def _draw_threat_hover(self, screen):
+        """Hovering an enemy shows its whole threat list (Kyle, 13 Dec 2026, WoW's way): everyone in the party, who
+        it's on, and each one's threat as a share of what would turn it, with a bar."""
+        if getattr(self, "hovered_ability", None) is not None or getattr(self, "hovered_effect", None) is not None:
+            return
+        if not hasattr(self.combat_engine, "threat_list"):
+            return
+        pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
+        hit = next((foe for rect, foe in getattr(self, "_enemy_card_rects", []) or [] if rect.collidepoint(pos)), None)
+        if hit is None or not hit.is_alive():
+            return
+        # a pet that has never touched it is just noise in the list
+        pets = set(getattr(self.combat_engine, "pets", []) or [])
+        rows = [r for r in self.combat_engine.threat_list(hit) if not (r[0] in pets and r[1] <= 0 and not r[2])]
+        if not rows:
+            return
+        from ui import theme
+        w, row_h = 300, 22
+        h = 36 + row_h * len(rows)
+        x = min(pos[0] + 16, SCREEN_WIDTH - w - 6)
+        y = min(pos[1] + 12, SCREEN_HEIGHT - h - 6)
+        box = pygame.Rect(x, y, w, h)
+        pygame.draw.rect(screen, (14, 13, 20), box)
+        pygame.draw.rect(screen, theme.FRAME, box, 1)
+        title = f"Threat on {hit.name}"
+        font = self.renderer.font_small
+        while len(title) > 12 and font.size(title)[0] > w - 20:
+            title = title[:-1]
+        self.renderer.draw_text(screen, title, (x + 10, y + 8), size="small", color=COLOR_GOLD)
+        ty = y + 34
+        for ally, pct, holds in rows:
+            name = ally.name
+            while len(name) > 4 and font.size(name)[0] > 110:
+                name = name[:-1]
+            self.renderer.draw_text(screen, name, (x + 10, ty), size="small",
+                                    color=(120, 220, 120) if holds else COLOR_WHITE)
+            bar = pygame.Rect(x + 126, ty + 4, 110, 10)
+            pygame.draw.rect(screen, (40, 36, 48), bar)
+            fill = 1.0 if holds else min(1.0, pct / 100.0)
+            colour = (120, 220, 120) if holds else threat_colour(pct)
+            if fill > 0:
+                pygame.draw.rect(screen, colour, (bar.x, bar.y, max(1, int(bar.w * fill)), bar.h))
+            pygame.draw.rect(screen, (90, 84, 100), bar, 1)
+            label = "holding" if holds else f"{pct}%"
+            lw = font.size(label)[0]
+            self.renderer.draw_text(screen, label, (x + w - 10 - lw, ty), size="small", color=colour)
+            ty += row_h
+
     def _draw_pet_hover(self, screen):
         """A pet's stats on hover over its chip (Kyle, 1 Dec 2026: "Pets should have stats"; entities/pet.stat_card)."""
         pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
@@ -1937,8 +2013,11 @@ class CombatScreen(BaseScreen):
                 holding, total, near = aggro(member)
                 if holding:
                     aggro_txt, aggro_c = f"AGGRO {holding}/{total}", ((120, 220, 120) if posture else (255, 110, 90))
-                elif near:
-                    aggro_txt, aggro_c = "NEAR PULL", (255, 210, 80)
+                elif hasattr(self.combat_engine, "highest_threat_pct"):
+                    # WoW's threat number: 100% is where an enemy turns to you
+                    pct = self.combat_engine.highest_threat_pct(member)
+                    if pct > 0:
+                        aggro_txt, aggro_c = f"Threat {pct}%", threat_colour(pct)
 
             # Name and row tag get their own lines (rather than squeezed
             # side by side) so neither gets clipped or overlaps the next
@@ -2397,6 +2476,7 @@ class CombatScreen(BaseScreen):
         elif self.combat_engine.is_active:
             self._draw_effect_hover(screen)
             self._draw_pet_hover(screen)
+            self._draw_threat_hover(screen)
         
         # Combat over overlay. Result text is now measured and truly
         # centered (the old fixed "-80" offset only centered "Victory!" by
