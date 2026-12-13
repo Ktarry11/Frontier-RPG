@@ -250,6 +250,14 @@ class GatePanel:
         y += 48
         r.draw_text(screen, f"Checkpoints reached: {last}. -1 and +1 move one checkpoint (5 depths), -5 and +5 move five.",
                     (x, y), color=DIM, size="small")
+        y += 22
+        from world.unmapped import loadout as _LO
+        names = [f"{_LO.name(b)} {_LO.owned().get(b, 1)}" for b in _LO.loaded()]
+        line = (f"Outpost blessings loaded ({len(names)} of {_LO.slots()}): " + ", ".join(names)) if names else \
+            "No Outpost blessings loaded. Buy and load them at the Unmapped Outpost."
+        while r.font_small.size(line)[0] > right.w - 36 and len(line) > 30:
+            line = line[:-4].rstrip(", ") + "..."
+        r.draw_text(screen, line, (x, y), color=(170, 220, 160) if names else DIM, size="small")
         y += 30
         if self.affixes:
             r.draw_text(screen, f"Starting at depth {self.picked}, this run carries", (x, y), color=GOLD)
@@ -357,7 +365,10 @@ class DoorsPanel:
         for i, door in enumerate(doors):
             rect = pygame.Rect(40 + i * (dw + gap), top, dw, dh)
             _card(screen, rect)
-            r.draw_text(screen, f"Door {i + 1}", (rect.x + 16, rect.y + 12), color=GOLD)
+            if door.get("gilded"):
+                pygame.draw.rect(screen, (235, 195, 90), rect, 3, border_radius=8)
+            r.draw_text(screen, "A gilded door" if door.get("gilded") else f"Door {i + 1}", (rect.x + 16, rect.y + 12),
+                        color=(245, 205, 100) if door.get("gilded") else GOLD)
             if "broken_compass" in run.curses:
                 # CURSE OF THE BROKEN COMPASS: you pick blind
                 for j, part in enumerate(_wrap(r.font_small, "The Curse of the Broken Compass hides where this door "
@@ -370,8 +381,33 @@ class DoorsPanel:
                 r.draw_button(screen, self.rects[f"door_{i}"], f"Go on to depth {nxt}")
                 continue
             place = C.place_name(door["clip"])
-            for j, part in enumerate(_wrap(r.font_small, f"A piece of {place}, torn loose.", rect.w - 32)):
-                r.draw_text(screen, part, (rect.x + 16, rect.y + 42 + j * 19), color=TEXT, size="small")
+            # what Hidden Passage and Pathfinder's Knot tell you about the depth behind it
+            notes = []
+            if door.get("gilded"):
+                notes.append("Every pull is elite. It pays double Charted Fragments, with a much better chest.")
+            knot = run.lv("pathfinders_knot")
+            plan = door.get("plan") or {}
+            if knot:
+                from world.unmapped import loadout as _LO, events as _EV
+                lvl = _LO.knot_level(knot)
+                ev = plan.get("event")
+                if not ev:
+                    notes.append("Pathfinder's Knot: no shrine or event on the way.")
+                elif lvl == 1:
+                    notes.append("Pathfinder's Knot: there's a shrine or event on the way.")
+                else:
+                    notes.append(f"Pathfinder's Knot: {_EV.EVENTS[ev]['title']} is on the way.")
+                if lvl == 3:
+                    el = sum(1 for x in plan.get("elites", []) if x)
+                    notes.append(f"{el} of its {len(plan.get('elites', []))} pulls are elite.")
+            ny = rect.y + 42
+            for part in _wrap(r.font_small, f"A piece of {place}, torn loose.", rect.w - 32):
+                r.draw_text(screen, part, (rect.x + 16, ny), color=TEXT, size="small")
+                ny += 19
+            for note in notes:
+                for part in _wrap(r.font_small, note, rect.w - 32):
+                    r.draw_text(screen, part, (rect.x + 16, ny), color=(235, 205, 140), size="small")
+                    ny += 19
             key = door["boss"]
             # a slot opens behind this door: its affix, above the boss
             pic_bottom = rect.bottom - 92
@@ -385,13 +421,14 @@ class DoorsPanel:
                 for j, part in enumerate(aff_lines):
                     r.draw_text(screen, part, (rect.x + 32, ay + 22 + j * 19), color=DIM, size="small")
                 pic_bottom = ay - 10
-            room = max(40, min(rect.w - 60, pic_bottom - (rect.y + 80)))
+            pic_top = max(rect.y + 80, ny + 8)
+            room = max(40, min(rect.w - 60, pic_bottom - pic_top))
             pk = (key, room)
             if pk not in self._pics:
                 self._pics[pk] = _boss_picture(key, room)
             pic = self._pics[pk]
             if pic is not None:
-                screen.blit(pic, (rect.centerx - pic.get_width() // 2, rect.y + 80))
+                screen.blit(pic, (rect.centerx - pic.get_width() // 2, pic_top))
             r.draw_text(screen, "Waiting at the end:", (rect.x + 16, rect.bottom - 84), color=DIM, size="small")
             r.draw_text(screen, key, (rect.x + 16, rect.bottom - 64), color=(240, 225, 200))
             self.rects[f"door_{i}"] = pygame.Rect(rect.x + 16, rect.bottom - 40, rect.w - 32, 30)
@@ -724,3 +761,190 @@ def _item_from(raw):
         return Item.from_dict(raw) if "slot" in raw else LootItem.from_dict(raw)
     except Exception:                       # noqa: BLE001
         return None
+
+
+class OutpostPanel:
+    """The Unmapped Outpost in town (world/unmapped/loadout.py): buy and upgrade blessings with Charted Fragments, and
+    load them into your slots. Full screen on the gate painting."""
+
+    def __init__(self, renderer, hero, party):
+        self.renderer, self.hero, self.party = renderer, hero, party
+        from world.unmapped import loadout as LO
+        self.group = LO.GROUPS[0]
+        self.sel = None
+        self.choice = None
+        self.rects = {}
+        self.note = ""
+
+    def _wallet(self):
+        from world.town.economy import Wallet
+        return Wallet(self.party, self.hero)
+
+    def handle_event(self, event):
+        from world.unmapped import loadout as LO
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            return "close"
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            for key, rect in list(self.rects.items()):
+                if not rect.collidepoint(event.pos):
+                    continue
+                if key == "close":
+                    return "close"
+                if key.startswith("group:"):
+                    self.group = key[6:]
+                elif key.startswith("pick:"):
+                    self.sel = key[5:]
+                elif key == "buy" and self.sel:
+                    self.note = LO.buy(self.sel, self._wallet())
+                elif key == "upgrade" and self.sel:
+                    self.note = LO.upgrade(self.sel, self._wallet())
+                elif key == "load" and self.sel:
+                    self.note = LO.load(self.sel)
+                elif key == "unload" and self.sel:
+                    self.note = LO.unload(self.sel)
+                return None
+        return None
+
+    def render(self, screen):
+        from ui import backdrops as _bd
+        from world.unmapped import loadout as LO
+        _bd.fill(screen, "menu_unmapped", (10, 10, 18))
+        r = self.renderer
+        self.rects = {}
+        W, H = SCREEN_WIDTH, SCREEN_HEIGHT
+        owned = LO.owned()
+        loaded = LO.loaded()
+        frags = self._wallet().count("charted_fragment")
+        r.draw_text(screen, "The Unmapped Outpost", (40, 24), color=(225, 205, 255), size="large")
+        r.draw_text(screen, "Blessings bought here are yours to keep. Load them before a run, and they're on for your "
+                            "whole party until it ends.", (40, 66), color=DIM, size="small")
+        r.draw_text(screen, f"Charted Fragments: {frags:,}", (W - 420, 32), color=(235, 210, 150))
+        self.rects["close"] = pygame.Rect(W - 140, 24, 100, 34)
+        r.draw_button(screen, self.rects["close"], "Close")
+        # ---- the groups and the list
+        left = pygame.Rect(40, 100, 520, H - 124)
+        _card(screen, left)
+        gx, gy = left.x + 14, left.y + 12
+        for g in LO.GROUPS:
+            w = r.font_small.size(g)[0] + 20
+            if gx + w > left.right - 12:
+                gx, gy = left.x + 14, gy + 32
+            rect = pygame.Rect(gx, gy, w, 26)
+            self.rects["group:" + g] = rect
+            on = g == self.group
+            pygame.draw.rect(screen, (60, 48, 90) if on else (24, 20, 36), rect, border_radius=5)
+            pygame.draw.rect(screen, (225, 205, 255) if on else (110, 96, 140), rect, 1, border_radius=5)
+            r.draw_text(screen, g, (rect.x + 10, rect.y + 4), color=TEXT if on else DIM, size="small")
+            gx += w + 8
+        y = gy + 40
+        mouse = pygame.mouse.get_pos()
+        for bid in [b for b in LO.BLESSINGS if LO.group(b) == self.group]:
+            rect = pygame.Rect(left.x + 12, y, left.w - 24, 28)
+            self.rects["pick:" + bid] = rect
+            if bid == self.sel or rect.collidepoint(mouse):
+                pygame.draw.rect(screen, (50, 40, 76) if bid == self.sel else (32, 28, 48), rect, border_radius=4)
+            rank = owned.get(bid)
+            r.draw_text(screen, LO.name(bid), (rect.x + 10, rect.y + 5), color=TEXT if rank else DIM, size="small")
+            tag = (f"Rank {rank}" + ("  loaded" if bid in loaded else "")) if rank else f"{LO.buy_cost(bid)} to buy"
+            r.draw_text(screen, tag, (rect.right - 10 - r.font_small.size(tag)[0], rect.y + 5),
+                        color=(170, 220, 160) if bid in loaded else (235, 210, 150) if rank else DIM, size="small")
+            y += 30
+        # ---- the chosen blessing
+        right = pygame.Rect(left.right + 20, 100, W - left.right - 60, 300)
+        _card(screen, right)
+        x, y = right.x + 18, right.y + 14
+        if self.sel is None:
+            r.draw_text(screen, "Pick a blessing to see what it does.", (x, y), color=DIM)
+            for part in _wrap(r.font_small, "Each one has ten ranks. Buying one costs 40, 80 or 150 Charted Fragments "
+                                            "by how strong it is, and each rank after costs eight times that rank "
+                                            "squared.", right.w - 36):
+                y += 22
+                r.draw_text(screen, part, (x, y + 12), color=DIM, size="small")
+            out = _outpost_picture(right.h - 110)
+            if out is not None:
+                screen.blit(out, (right.centerx - out.get_width() // 2, right.bottom - 12 - out.get_height()))
+        else:
+            bid = self.sel
+            rank = owned.get(bid, 0)
+            r.draw_text(screen, LO.name(bid), (x, y), color=GOLD, size="large")
+            r.draw_text(screen, f"{LO.group(bid)}.  " + (f"Rank {rank} of {LO.MAX_RANK}." if rank else "Not bought."),
+                        (x, y + 40), color=DIM, size="small")
+            y += 70
+            label = f"At rank {rank}:" if rank else "At rank 1:"
+            r.draw_text(screen, label, (x, y), color=(235, 190, 150), size="small")
+            y += 20
+            for part in _wrap(r.font_normal, LO.text(bid, max(1, rank)), right.w - 36):
+                r.draw_text(screen, part, (x, y), color=TEXT)
+                y += 24
+            if rank and rank < LO.MAX_RANK:
+                y += 6
+                r.draw_text(screen, f"At rank {rank + 1}:", (x, y), color=(235, 190, 150), size="small")
+                y += 20
+                for part in _wrap(r.font_small, LO.text(bid, rank + 1), right.w - 36):
+                    r.draw_text(screen, part, (x, y), color=DIM, size="small")
+                    y += 19
+            by = right.bottom - 52
+            if not rank:
+                self.rects["buy"] = pygame.Rect(x, by, 240, 36)
+                r.draw_button(screen, self.rects["buy"], f"Buy for {LO.buy_cost(bid)}")
+            elif rank < LO.MAX_RANK:
+                self.rects["upgrade"] = pygame.Rect(x, by, 280, 36)
+                r.draw_button(screen, self.rects["upgrade"], f"Rank {rank + 1} for {LO.upgrade_cost(rank + 1):,}")
+            if rank:
+                key = "unload" if bid in loaded else "load"
+                self.rects[key] = pygame.Rect(right.right - 198, by, 180, 36)
+                r.draw_button(screen, self.rects[key], "Take it out" if key == "unload" else "Load it")
+        # ---- the slots
+        slots = pygame.Rect(right.x, right.bottom + 20, right.w, H - right.bottom - 44)
+        _card(screen, slots)
+        n = LO.slots()
+        r.draw_text(screen, f"Your loadout: {len(loaded)} of {n} slots", (slots.x + 18, slots.y + 12), color=GOLD)
+        nxt = LO.next_slot_at()
+        if nxt:
+            msg = f"Another slot opens at depth {nxt}."
+            r.draw_text(screen, msg, (slots.right - 18 - r.font_small.size(msg)[0], slots.y + 16), color=DIM,
+                        size="small")
+        sw = (slots.w - 36 - 3 * 10) // 4
+        for i in range(8):
+            rect = pygame.Rect(slots.x + 18 + (i % 4) * (sw + 10), slots.y + 46 + (i // 4) * 66, sw, 56)
+            if i < len(loaded):
+                bid = loaded[i]
+                self.rects["pick:" + bid] = rect
+                pygame.draw.rect(screen, (40, 34, 62), rect, border_radius=6)
+                pygame.draw.rect(screen, (190, 160, 90), rect, 1, border_radius=6)
+                for j, part in enumerate(_wrap(r.font_small, LO.name(bid), rect.w - 16)[:2]):
+                    r.draw_text(screen, part, (rect.x + 8, rect.y + 6 + j * 17), color=TEXT, size="small")
+                r.draw_text(screen, f"Rank {owned.get(bid, 1)}", (rect.x + 8, rect.bottom - 20),
+                            color=(170, 220, 160), size="small")
+            elif i < n:
+                pygame.draw.rect(screen, (22, 20, 32), rect, border_radius=6)
+                pygame.draw.rect(screen, (110, 96, 140), rect, 1, border_radius=6)
+                r.draw_text(screen, "Empty", (rect.x + 8, rect.y + 18), color=DIM, size="small")
+            else:
+                pygame.draw.rect(screen, (14, 12, 20), rect, border_radius=6)
+                pygame.draw.rect(screen, (60, 54, 76), rect, 1, border_radius=6)
+                d = LO.SLOT_DEPTHS[i - LO.BASE_SLOTS]
+                r.draw_text(screen, f"Opens at depth {d}", (rect.x + 8, rect.y + 18), color=(110, 105, 120),
+                            size="small")
+        r.draw_text(screen, "Loaded blessings switch on when you go through the gate, and they can't be changed once "
+                            "you're inside.", (slots.x + 18, slots.y + 184), color=DIM, size="small")
+        if self.note:
+            r.draw_text(screen, self.note, (slots.x + 18, slots.bottom - 28), color=(240, 215, 150), size="small")
+
+
+_OUTPOST = {}
+
+
+def _outpost_picture(height):
+    height = int(height)
+    if height < 60:
+        return None
+    if height not in _OUTPOST:
+        try:
+            from world.town.catalog import BUILDINGS
+            img = pygame.image.load(BUILDINGS["unmapped_outpost"]["sprite"]).convert_alpha()
+            k = height / img.get_height()
+            _OUTPOST[height] = pygame.transform.smoothscale(img, (int(img.get_width() * k), height))
+        except Exception:                   # noqa: BLE001
+            _OUTPOST[height] = None
+    return _OUTPOST[height]

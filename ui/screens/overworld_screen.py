@@ -518,6 +518,10 @@ class OverworldScreen(BaseScreen):
                     from ui.unmapped_panel import GatePanel
                     self.unmapped_panel = GatePanel(self.renderer, self.state_manager.player,
                                                     self.state_manager.get_party())
+                elif ambient_npc and getattr(ambient_npc, "unmapped_outpost", False):
+                    from ui.unmapped_panel import OutpostPanel
+                    self.unmapped_panel = OutpostPanel(self.renderer, self.state_manager.player,
+                                                       self.state_manager.get_party())
                 elif ambient_npc and getattr(ambient_npc, "unmapped_way", False):
                     self._unmapped_way_on()
                 elif ambient_npc and getattr(ambient_npc, "unmapped_chest", False):

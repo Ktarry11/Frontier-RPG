@@ -105,6 +105,7 @@ class TownState:
         self.raid_last = -100
         self.raid_rolled = -1
         self.mood_hits = []
+        self.mood_lifts = {}            # Settler's Charm (world/unmapped/run.py): rid -> {"points", "until"}
 
     @property
     def founded(self):
@@ -163,7 +164,8 @@ class TownState:
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
                 "season_day": self.season_day, "event_day": self.event_day, "raid": dict(self.raid) if self.raid else None,
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
-                "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
+                "mood_hits": [dict(h) for h in self.mood_hits],
+                "mood_lifts": {k: dict(v) for k, v in (self.mood_lifts or {}).items()}, "guest_day": self.guest_day,
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
                 "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen), "raids_won": self.raids_won, "seasons_seen": self.seasons_seen, "covers_earned": list(self.covers_earned),
                 "games": {k: dict(v) for k, v in self.games.items()},
@@ -205,6 +207,7 @@ class TownState:
         self.raid_last = int(d.get("raid_last", -100))
         self.raid_rolled = int(d.get("raid_rolled", -1))
         self.mood_hits = [dict(h) for h in d.get("mood_hits") or []]
+        self.mood_lifts = {k: dict(v) for k, v in (d.get("mood_lifts") or {}).items()}
         self._ensure_waystone()
         self.guest_day = int(d.get("guest_day", -1))
         self.folk = [dict(f) for f in d.get("folk") or []]
