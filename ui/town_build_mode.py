@@ -240,6 +240,16 @@ class BuildMode:
         tile = self._screen_to_tile(pos)
         if self.clearing_tool:
             wx, wy = to_world(*tile)
+            from world.unmapped import plots as _PL
+            if _PL.claims(self.state) > 0:
+                # a strange plot claim (world/unmapped/plots.py): this chunk opens now, free, with nothing on it
+                why = _PL.use_claim(self.state, wx // CHUNK, wy // CHUNK)
+                left = _PL.claims(self.state)
+                self._say(f"The strange plot is yours. {left} {'claim' if left == 1 else 'claims'} left."
+                          if why is None else f"Can't open it there: {why}.")
+                if why is None:
+                    self._rebuilt()
+                return None
             why = W.begin_clearing(self.state, wx // CHUNK, wy // CHUNK, self.wallet)
             self._say("Clearing has started. It takes a market day." if why is None else f"Can't clear: {why}.")
             if why is None:
@@ -618,7 +628,10 @@ class BuildMode:
         if focus:
             self._draw_cost(screen, p, focus)
         self.clear_rect = pygame.Rect(p.x + 10, SCREEN_HEIGHT - 40 + 4, 150, 30)
-        r.draw_button(screen, self.clear_rect, f"Clear land ({E.clear_gold(self.state)}g)",
+        from world.unmapped import plots as _PL
+        _claims = _PL.claims(self.state)
+        r.draw_button(screen, self.clear_rect, f"Open a plot ({_claims} left)" if _claims else
+                      f"Clear land ({E.clear_gold(self.state)}g)",
                       color=(60, 90, 50) if self.clearing_tool else (45, 45, 55))
         # quick bar: favourites then recent
         quick = [i for i in self.state.favourites if C.get(i)] + [i for i in self.state.recent
