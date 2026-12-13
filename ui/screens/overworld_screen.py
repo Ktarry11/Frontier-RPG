@@ -134,8 +134,9 @@ class OverworldScreen(BaseScreen):
         # THE UNMAPPED's gate and doors (ui/unmapped_panel.py) take the whole screen while they're up
         if getattr(self, "unmapped_panel", None):
             if self.unmapped_panel.handle_event(event) == "close":
-                self._unmapped_choice(self.unmapped_panel)
+                closing = self.unmapped_panel
                 self.unmapped_panel = None
+                self._unmapped_choice(closing)      # may open the next screen (a curse offer leads to the doors)
             return
         # A FESTIVAL GAME at a table or the butts (ui/town_games.py) takes the whole screen while it's up
         if getattr(self, "town_game", None):
@@ -521,6 +522,8 @@ class OverworldScreen(BaseScreen):
                     self._unmapped_way_on()
                 elif ambient_npc and getattr(ambient_npc, "unmapped_chest", False):
                     self._unmapped_chest()
+                elif ambient_npc and getattr(ambient_npc, "unmapped_event", False):
+                    self._unmapped_event()
                 elif ambient_npc and getattr(ambient_npc, "house_room", None):
                     self._use_house_room(ambient_npc)
                 elif ambient_npc and getattr(ambient_npc, "town_game", None):
@@ -892,6 +895,9 @@ class OverworldScreen(BaseScreen):
         """Everyone who needs it eats (kind='meal') or drinks (kind='drink')."""
         verb, noun, bar = (("eat", "food", "health") if kind == "meal" else ("drink", "water", "mana"))
         red, green = (240, 140, 140), (140, 220, 160)
+        if self._unmapped_cursed("empty_pockets"):
+            self._notify("Curse of Empty Pockets: you can't use potions, food or drink on this run.", red)
+            return 0
         stock = self._rest_stock(kind)
         if not stock:
             self._notify(f"You have no {noun}.", red)
@@ -1896,7 +1902,7 @@ class OverworldScreen(BaseScreen):
                 book = getattr(member, "ability_book", None)
                 if book is not None and hasattr(book, "tick_all_cooldowns_seconds"):
                     book.tick_all_cooldowns_seconds(dt)
-                if hasattr(member, "tick_out_of_combat_regen"):
+                if hasattr(member, "tick_out_of_combat_regen") and not self._unmapped_cursed("long_walk"):
                     member.tick_out_of_combat_regen(dt, is_moving=not is_standing_still)
 
         player = self.state_manager.player
@@ -2553,6 +2559,17 @@ class OverworldScreen(BaseScreen):
         z = self.zone_manager.current_zone
         return z is not None and getattr(z, "is_player_town", False)
 
+    def _unmapped_cursed(self, cid):
+        """True while a run of the Unmapped carries this curse and you're inside it."""
+        try:
+            from world.unmapped import UNMAPPED_ZONE
+            from world.unmapped.run import current
+            run = current()
+            return run is not None and cid in run.curses and \
+                getattr(self.zone_manager.current_zone, "name", None) == UNMAPPED_ZONE
+        except Exception:                   # noqa: BLE001
+            return False
+
     def _unmapped_way_on(self):
         """The gate at the end of a depth: shut while its boss stands, the doors on once it's down."""
         from world.unmapped import run as R
@@ -2565,8 +2582,26 @@ class OverworldScreen(BaseScreen):
         said = run.clear()
         if not run.doors:
             run.roll_doors()
+        if run.curse_offer:
+            from ui.unmapped_panel import CursePanel
+            self.unmapped_panel = CursePanel(self.renderer, run, said)
+            return
         from ui.unmapped_panel import DoorsPanel
         self.unmapped_panel = DoorsPanel(self.renderer, run, said)
+
+    def _unmapped_event(self):
+        """A shrine or event along the depth."""
+        from world.unmapped import run as R
+        run = R.current()
+        if run is None or not run.event or run.event["done"]:
+            return
+        from ui.unmapped_panel import EventPanel
+        self.unmapped_panel = EventPanel(self.renderer, run)
+
+    def _unmapped_fight(self, monsters):
+        self.state_manager.current_enemy = monsters[0]
+        self.state_manager.current_enemies = monsters
+        self.state_manager.transition_to(GameState.COMBAT)
 
     def _unmapped_chest(self):
         """The chest at the end of a depth: shut while the boss stands, then open, look first, or leave it."""
@@ -2583,15 +2618,28 @@ class OverworldScreen(BaseScreen):
     def _unmapped_choice(self, panel):
         """What was picked on the gate's screen, the doors or a chest."""
         from world.unmapped import run as R
-        from ui.unmapped_panel import ChestPanel
+        from ui.unmapped_panel import ChestPanel, CursePanel, DoorsPanel, EventPanel
+        if isinstance(panel, EventPanel):
+            if panel.choice:
+                lines, fight = panel.run.resolve_event(panel.choice)
+                if lines:
+                    self._notify(" ".join(lines), color=(240, 215, 150), duration=7.0)
+                if fight:
+                    self._unmapped_fight(fight)
+            return
+        if isinstance(panel, CursePanel):
+            run = panel.run
+            if panel.choice and panel.choice != "none":
+                run.take_curse(panel.choice)
+            run.curse_offer = None
+            self.unmapped_panel = DoorsPanel(self.renderer, run, panel.said)
+            return
         if isinstance(panel, ChestPanel):
             if panel.choice == "open":
                 what, got = panel.run.open_chest(self.zone_manager)
                 if what == "mimic":
                     self._notify("The chest opens its mouth.", color=(235, 150, 130), duration=3.0)
-                    self.state_manager.current_enemy = got[0]
-                    self.state_manager.current_enemies = got
-                    self.state_manager.transition_to(GameState.COMBAT)
+                    self._unmapped_fight(got)
                 elif got:
                     self._notify(" ".join(got), color=(240, 215, 150), duration=6.0)
             return
@@ -2600,7 +2648,7 @@ class OverworldScreen(BaseScreen):
         if isinstance(panel, GatePanel):
             if panel.choice is not None:
                 got = R.start(self.zone_manager, self.state_manager.player, panel.choice,
-                              affixes=getattr(panel, "affixes", None))
+                              affixes=getattr(panel, "affixes", None), party=self.state_manager.get_party())
                 if got is None:
                     self._notify("The gate won't open. There's nowhere for it to go.", color=(220, 180, 160))
                 else:
