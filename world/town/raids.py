@@ -13,8 +13,9 @@ wait there until the end of the next market day. Walk up to them and the fight s
 runner (world/quest_fights.py, fight id FIGHT_ID): the waves back to back, then the leader. The raiders are always
 at your party's level.
 
-WHO COMES. Twelve kinds of raider, and which ones depends on the land the town is on (BY_BIOME): murlocs and naga on
-the coast, wolves and quilboar in the woods, yetis in the snow. Each kind has two named leaders of their own (Kyle's
+WHO COMES. Twelve kinds of raider. At first the land the town is on decides (BY_BIOME): murlocs and naga on the
+coast, wolves and quilboar in the woods, yetis in the snow. As the town's rank grows, word spreads and the other kinds
+open up a few at a time, until any of them can come (kinds_for, ALL_OPEN_RANK). Each kind has two named leaders of their own (Kyle's
 RL1 art, tools/build_town_raid_leaders.py), and the raid brings one of them, a little above the party's level, with
 one of their own beside them. Their kits are written for level 40 and follow the party's level up or down, and so do
 the everyday creatures in the waves (rescale_kits, world/quest_fights.py). Raiders from the Unmapped (the Stitched
@@ -206,8 +207,50 @@ BY_BIOME = {
 }
 
 
-def kinds_for(biome):
+#: WHO COMES, AS THE TOWN GROWS (Kyle, 12 Dec 2026: "biome dictacts what raider styles you get in the begining, but then
+#: as town rank goes up all options eventually open up"). At RAID_RANK only the land's own kinds come; each rank after
+#: that opens a share of the others, in an order fixed for each land (far_kinds), until every kind can come at
+#: ALL_OPEN_RANK. The land's own kinds stay twice as likely as the rest (HOME_WEIGHT, my call), so a coastal town
+#: still mostly gets murlocs and naga.
+ALL_OPEN_RANK = 8
+HOME_WEIGHT = 2
+
+
+def home_kinds(biome):
     return list(BY_BIOME.get(biome) or sorted(KINDS))
+
+
+def far_kinds(biome):
+    """The kinds that aren't the land's own, in the order they open for it (the same every time for that land)."""
+    home = set(home_kinds(biome))
+    rest = sorted(k for k in KINDS if k not in home)
+    random.Random(f"raiders:{biome}").shuffle(rest)
+    return rest
+
+
+def kinds_for(biome, rank_now=None):
+    """Who can raid a town on this land at this rank (no rank: only the land's own)."""
+    home = home_kinds(biome)
+    if rank_now is None or rank_now <= RAID_RANK:
+        return home
+    far = far_kinds(biome)
+    steps = ALL_OPEN_RANK - RAID_RANK
+    n = len(far) if rank_now >= ALL_OPEN_RANK else -(-len(far) * (rank_now - RAID_RANK) // steps)
+    return home + far[:n]
+
+
+def opened_at(biome, rank_now):
+    """The kinds this rank opens on this land (for the rank-up news)."""
+    if rank_now <= RAID_RANK:
+        return []
+    before = set(kinds_for(biome, rank_now - 1))
+    return [k for k in kinds_for(biome, rank_now) if k not in before]
+
+
+def pick_kind(biome, rank_now, rng=random):
+    home = set(home_kinds(biome))
+    pool = kinds_for(biome, rank_now)
+    return rng.choice([k for k in pool for _ in range(HOME_WEIGHT if k in home else 1)])
 
 
 def leader_of(raid):
@@ -286,7 +329,7 @@ def roll(clock, in_town, state=None, rng=random):
         t.raid_rolled = day
         from world.town.rank import rank
         if rank(t) >= RAID_RANK and day - int(getattr(t, "raid_last", -GAP)) >= GAP and rng.random() < CHANCE:
-            kind = rng.choice(kinds_for(t.biome))
+            kind = pick_kind(t.biome, rank(t), rng)
             leader = rng.choice([n for n, _ in KINDS[kind]["leaders"] if n not in HELD])
             t.raid = {"kind": kind, "leader": leader, "day": day, "at": list(spot(t)), "state": "coming",
                       "level": _party_level()}

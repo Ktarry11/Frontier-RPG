@@ -2239,6 +2239,25 @@ def _settlers():
     from world.town.biomes import ORDER as _BIOMES
     if set(_BIOMES) - set(Rd2.BY_BIOME):
         bad.append(f"no raiders for these lands: {sorted(set(_BIOMES) - set(Rd2.BY_BIOME))}")
+    # BIOME FIRST, THEN EVERYONE (Kyle, 12 Dec): only the land's own kinds at the first raiding rank, more at each rank
+    # after, never fewer, and every kind by ALL_OPEN_RANK
+    for biome in Rd2.BY_BIOME:
+        if Rd2.kinds_for(biome, Rd2.RAID_RANK) != Rd2.home_kinds(biome):
+            bad.append(f"a new raiding town on {biome} land gets raiders from beyond its own land")
+        seen = []
+        for r in range(Rd2.RAID_RANK, Rd2.ALL_OPEN_RANK + 1):
+            now = Rd2.kinds_for(biome, r)
+            if not set(seen) <= set(now) or (seen and len(now) == len(seen) and len(now) < len(Rd2.KINDS)):
+                bad.append(f"raiders on {biome} land don't open up steadily by rank (rank {r})")
+                break
+            seen = now
+        if set(Rd2.kinds_for(biome, Rd2.ALL_OPEN_RANK)) != set(Rd2.KINDS):
+            bad.append(f"not every kind of raider can reach a rank {Rd2.ALL_OPEN_RANK} town on {biome} land")
+    import random as _rnd
+    _rng = _rnd.Random(7)
+    _picks = [Rd2.pick_kind("coast", 10, _rng) for _ in range(4000)]
+    if _picks.count("murlocs") <= _picks.count("yetis"):
+        bad.append("a coastal town's own raiders aren't more likely than far ones once everything's open")
     if any(n in Rd2.HELD for k in Rd2.KINDS.values() for n, _ in k["leaders"]):
         bad.append("a held raid leader (out of the Unmapped) can be sent before the Unmapped exists")
     # a leader's kit follows the level it's fought at
