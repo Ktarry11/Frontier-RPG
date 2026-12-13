@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1181,6 +1181,14 @@ _set("raid_gz1", 4, 4, "assets/creatures", """
     gz_hollowed_digger gz_survey_golem gz_shaft_crawler gz_foreman_remnant
     gz_lattice_warden gz_echo_shard gz_mosaic_sentinel gz_glass_flutter
     gz_antechamber_keeper gz_door_kept gz_unfinished_thing gz_breach_hound""")
+
+#: GALLERY ZERO'S OWN PROPS (claude/raid_gallery_zero_props_prompt.md; Kyle's sheet GZP1, 13 Dec 2026): the Codex's dead
+#: dig, the Breach Seal, and the ancient antechamber. Violet on magenta, so the tight key.
+_set("raid_gzp1", 6, 4, "assets/tiles/gallery_zero/props", """
+    gz_shaft_winch gz_ore_cart gz_pit_props gz_cave_in_rubble gz_crystal_crewman gz_dig_lamp
+    gz_tool_rack gz_buckets_rope gz_breach_seal gz_broken_floor gz_fallen_lintel gz_mosaic_pillar
+    gz_mosaic_pillar_broken gz_bronze_brazier gz_guardian_statue gz_mosaic_fragment gz_lattice_obelisk gz_mirror_monolith
+    gz_bronze_urn gz_offering_basin gz_kept_slab gz_inner_door gz_hinge_pin gz_floor_seam""")
 
 #: the town's style-variant buildings lit for night (claude/town_variant_night_vn1_prompt.md): they reuse zone art, so
 #: their night art is a relit copy of a reference sheet laid out from the day pictures, in this order

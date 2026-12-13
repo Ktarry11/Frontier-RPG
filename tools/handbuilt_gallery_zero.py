@@ -32,7 +32,7 @@ from world.tilemap import Tilemap
 from tools.dungeon_builder import Builder
 
 UD = "assets/tiles/underdark/props/"
-DP = "assets/tiles/dungeon_props/"
+GZ = "assets/tiles/gallery_zero/props/"     # the raid's own (Kyle's sheet GZP1)
 
 NAME = "Gallery Zero"
 FLOORS = (NAME,)
@@ -84,28 +84,40 @@ SPEC = dict(
     final="The Hinge",
     doors=[STAIR_UP, FAST_EXIT],
     dressing=[
-        # the Shaft Foot: where the Codex came down, and the last of their camp
-        (UD + "ud_dig_scaffold", 66, 8, 7, False),
-        (UD + "ud_survey_tripod", 70, 16, 4, False),
+        # the Shaft Foot: where the Codex came down, and what they left
+        (GZ + "gz_ore_cart", 84, 10, 3, False), (GZ + "gz_buckets_rope", 66, 16, 3, False),
+        (GZ + "gz_tool_rack", 84, 17, 3, False), (GZ + "gz_dig_lamp", 70, 11, 4, False),
+        (UD + "ud_dig_scaffold", 64, 9, 6, False),
         # the Lower Workings and the Survey Cut
-        (UD + "ud_masonry_rubble", 30, 44, 3, False), (UD + "ud_survey_tripod", 46, 38, 4, False),
-        (UD + "ud_specimen_rack", 120, 40, 4, False), (UD + "ud_survey_tripod", 126, 44, 4, False),
+        (GZ + "gz_pit_props", 30, 44, 3, False), (GZ + "gz_dig_lamp", 46, 38, 4, False),
+        (UD + "ud_survey_tripod", 52, 33, 4, False), (GZ + "gz_ore_cart", 22, 52, 3, False),
+        (GZ + "gz_tool_rack", 100, 38, 3, False), (GZ + "gz_dig_lamp", 112, 36, 4, False),
+        (UD + "ud_specimen_rack", 120, 40, 4, False), (UD + "ud_survey_tripod", 127, 44, 4, False),
         # the Cave-In: the crew, still in the crystal
-        (UD + "ud_crystal_violet", 60, 58, 5, False), (UD + "ud_crystal_violet", 90, 58, 5, False),
-        (UD + "ud_cocooned_shape", 64, 66, 3, False), (UD + "ud_cocooned_shape", 86, 66, 3, False),
-        (UD + "ud_cocooned_shape", 54, 68, 3, False), (UD + "ud_masonry_rubble", 96, 68, 3, False),
-        # the Breach
-        (UD + "ud_fallen_arch", 68, 82, 6, False), (UD + "ud_broken_column", 84, 88, 6, False),
-        # the Mosaic Hall and its wings
-        (UD + "ud_statue_armless", 32, 100, 7, False), (UD + "ud_statue_armless", 118, 100, 7, False),
-        (UD + "ud_lattice_growth", 22, 118, 4, False), (UD + "ud_lattice_growth", 38, 134, 4, False),
-        (UD + "ud_rune_stone", 108, 120, 5, False), (UD + "ud_arcane_brazier", 120, 120, 4, False),
+        (GZ + "gz_crystal_crewman", 60, 60, 4, False), (GZ + "gz_crystal_crewman", 90, 60, 4, False),
+        (GZ + "gz_crystal_crewman", 54, 69, 4, False), (UD + "ud_crystal_violet", 66, 67, 3, False),
+        (UD + "ud_crystal_violet", 86, 67, 3, False), (GZ + "gz_cave_in_rubble", 97, 68, 3, False),
+        # the Breach: the hole they broke through the floor
+        (GZ + "gz_broken_floor", 68, 85, 3, False), (GZ + "gz_fallen_lintel", 82, 82, 2, False),
+        (UD + "ud_broken_column", 84, 89, 5, False),
+        # the Mosaic Hall (its pillars stand on the pillar tiles, below)
+        (GZ + "gz_guardian_statue", 32, 102, 5, False), (GZ + "gz_guardian_statue", 118, 102, 5, False),
+        (GZ + "gz_bronze_brazier", 66, 101, 4, False), (GZ + "gz_bronze_brazier", 84, 101, 4, False),
+        (GZ + "gz_mosaic_fragment", 48, 109, 4, False), (GZ + "gz_bronze_urn", 102, 109, 3, False),
+        # the Lattice Gallery and the Keeper's Antechamber
+        (UD + "ud_lattice_growth", 21, 117, 4, False), (UD + "ud_lattice_growth", 39, 135, 4, False),
+        (GZ + "gz_offering_basin", 120, 122, 3, False), (GZ + "gz_bronze_brazier", 106, 127, 4, False),
+        (GZ + "gz_bronze_urn", 127, 130, 3, False),
         # the Mirror Hall
-        (UD + "ud_crystal_spire", 62, 132, 6, False), (UD + "ud_crystal_spire", 88, 132, 6, False),
-        # the Kept Rooms and the Inner Door
-        (UD + "ud_broken_column", 54, 156, 6, False), (UD + "ud_broken_column", 96, 156, 6, False),
-        (UD + "ud_rune_stone", 60, 182, 5, False), (UD + "ud_rune_stone", 90, 182, 5, False),
-        (UD + "ud_crystal_float", 75, 184, 5, False),
+        (GZ + "gz_mirror_monolith", 62, 131, 4, False), (GZ + "gz_mirror_monolith", 88, 131, 4, False),
+        (GZ + "gz_mosaic_pillar_broken", 68, 137, 4, False),
+        # the Long Stair and the Kept Rooms
+        (GZ + "gz_bronze_brazier", 71, 146, 4, False),
+        (GZ + "gz_kept_slab", 54, 156, 4, False), (GZ + "gz_kept_slab", 96, 156, 4, False),
+        (GZ + "gz_kept_slab", 68, 163, 4, False), (GZ + "gz_floor_seam", 84, 161, 2, False),
+        # the Inner Door, shut behind the Hinge
+        (GZ + "gz_inner_door", 75, 188, 6, False), (GZ + "gz_hinge_pin", 60, 183, 5, False),
+        (GZ + "gz_hinge_pin", 90, 183, 5, False), (GZ + "gz_floor_seam", 66, 178, 2, False),
     ],
 )
 
@@ -195,6 +207,16 @@ def build_floor(name=NAME):
                 zone.collision_layer[yy][dx] = None
     _seal(zone, START)
     _dress(b)
+    # the pillars stand on their own rock tiles: the Mosaic Hall's mosaic columns (two of them broken), the Lattice
+    # Gallery's obelisks
+    for i, (x, y) in enumerate(SPEC["pillars"]):
+        if y < 112:
+            art = "gz_mosaic_pillar_broken" if i in (2, 5) else "gz_mosaic_pillar"
+        else:
+            art = "gz_lattice_obelisk"
+        b.prop(f"{GZ}{art}.png", x + 1, y + 1, 4, solid=False)
+    # the headframe over the stair up: the way out is the shaft
+    b.prop(f"{GZ}gz_shaft_winch.png", STAIR_UP[0], 5, 5, solid=False)
     _seal(zone, START)
     fixed = []
     for (x, y, n) in SPEC["bosses"]:

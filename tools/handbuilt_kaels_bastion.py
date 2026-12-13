@@ -185,6 +185,8 @@ def dress(L):
     b("bud_stable", 74, 77, 6, nudge=1)
     p(U("ud_codex_crates"), 28, 67, 3)
     p(U("ud_dig_scaffold"), 82, 68, 7)
+    # Dig Site Zero's shaft, the way into Gallery Zero (the Underdark raid), under the Breach Seal
+    L.deco("gz_breach_seal", 82, 71, 4, path_dir="assets/tiles/gallery_zero/props/")
     p(U("ud_specimen_rack"), 66, 67, 4)
 
     # ================= GALLERY TWO - "the Long Shelf": trade, and the town's one open square ================
