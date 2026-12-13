@@ -244,6 +244,15 @@ def _location(rid, at):
         return TOWN_ZONE, x, y
     # everyone at this building right now, in a fixed order, each on the next free spot round it
     here = sorted(r for r in t.settlers if r not in t.errands and place_of(r, at, t)[0] is rec)
+    # INSIDE: the inn of an evening and their work in the morning are spent indoors when the building has an inside
+    # (world/town/interiors.py; Kyle: "we can have NPCs inside the inn and tavern too"). The building's own worker
+    # (a townsperson) keeps the first spot, by the counter.
+    from world.town import interiors as _rooms
+    if why in ("inn", "work") and _rooms.enterable(rec):
+        spots = _rooms.people_spots(rec, t)
+        i = here.index(rid) + 1 if rid in here else 1
+        if i < len(spots):
+            return (_rooms.zone_name(rec["uid"]),) + tuple(spots[i])
     taken = set()
     from world.town import festival
     ring = festival.SPOTS if why == "festival" else SPOTS

@@ -556,9 +556,10 @@ def _townsfolk():
             clock["t"] = 24.0 * 5 + 10
             shop = next((v for v in F.vendors() if v.vendor_id == f"town_folk_{fid}"), None)
             from world.town.town_map import to_map
-            bx, by = to_map(bakery["x"], bakery["y"])
-            if shop is None or abs(shop.x - bx) > 4 or abs(shop.y - by) > 3:
-                bad.append("the baker isn't keeping shop at the bakery in working hours")
+            from world.town import interiors as _rooms
+            # a bakery has an inside (world/town/interiors.py), so the baker keeps shop in there
+            if shop is None or shop.zone != _rooms.zone_name(bakery["uid"]):
+                bad.append("the baker isn't keeping shop inside the bakery in working hours")
             elif shop.sells != F.trades()["baker"]["sells"]:
                 bad.append("the baker's shop doesn't sell the baker's supplies")
             if any(p["npc_id"] == f"town_folk_{fid}" for p in F.people()):
@@ -566,8 +567,11 @@ def _townsfolk():
             from world.vendor_manager import get_vendor_manager
             from world.town.town_map import TOWN_ZONE
             if not any(getattr(v, "vendor_id", "") == f"town_folk_{fid}"
-                       for v in get_vendor_manager().get_vendors_in_zone(TOWN_ZONE)):
-                bad.append("the town's vendors don't include the baker's shop")
+                       for v in get_vendor_manager().get_vendors_in_zone(_rooms.zone_name(bakery["uid"]))):
+                bad.append("the bakery's vendors don't include the baker's shop")
+            if any(getattr(v, "vendor_id", "") == f"town_folk_{fid}"
+                   for v in get_vendor_manager().get_vendors_in_zone(TOWN_ZONE)):
+                bad.append("the baker keeps shop outside and in at once")
             clock["t"] = 24.0 * 5 + 20
             me = next((p for p in F.people() if p["npc_id"] == f"town_folk_{fid}"), None)
             if me is None or (me["x"], me["y"]) != to_map(*S.door(cabin)):
@@ -1302,6 +1306,17 @@ def _interiors():
             bad.append("a bigger building doesn't get a bigger room (Kyle)")
         if I.floors({"item": "inn_timber"}) != 2:
             bad.append("the inn has stairs but no upstairs")
+        # people inside: the inn's evening crowd stands on open floor, the innkeeper first by the desk
+        inn = {"uid": 8800, "item": "inn_timber", "x": 40, "y": 40}
+        t.placed.append(inn)
+        tm = I.build(inn, t)
+        sp = I.people_spots(inn, t)
+        desk = next(p for p in I.furniture(inn, t) if p["prop"] == "ip_inn_desk")
+        if len(sp) < 12 or any(not tm.is_walkable(*xy) or xy == tm.arrival for xy in sp):
+            bad.append("there aren't enough open places for people to stand inside the inn")
+        elif abs(sp[0][0] - desk["x"]) > 2 or abs(sp[0][1] - desk["y"]) > 1:
+            bad.append("the innkeeper doesn't stand by the inn's desk")
+        t.placed.remove(inn)
         # your manor is free build: place, refuse what doesn't fit, take away; and its name keeps
         t.place("manor", 0, 12)
         man = t.placed[-1]
