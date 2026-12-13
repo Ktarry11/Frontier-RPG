@@ -42,6 +42,18 @@ CHEST_FRAGMENTS = 2
 CHEST_GEAR = 0.05
 MIMIC_CHANCE = 0.35
 MIMIC = "Hollow Chest"
+#: what looking a chest over tells you, real or not: nothing you can trust
+CHEST_LOOKS = (
+    "You crouch and look it over. Old wood, black iron, a lock somebody's already worked at. It could be anything.",
+    "The lid sits a finger's width open. Whether that's from the last hand to try it or something else, you can't "
+    "say.",
+    "You knock on the side. It knocks back, or the echo does. Out here you honestly can't tell which.",
+    "There's a smell off it like old coins and wet leather. That's what chests smell like, probably.",
+    "You stare at the keyhole for a long while. Nothing in it stares back, as far as you can see.",
+    "The iron bands are warm where your hand rests. The sun's been on it, you tell yourself. There's no sun here.",
+    "It looks exactly like a chest. In the Unmapped, that's either very good news or very bad news.",
+    "A scrape on the ground runs from where it sits to somewhere else. Someone dragged it here. Or it walked.",
+)
 #: Fortified (trash) and Tyrannical (bosses and elites)
 HARDER_HEALTH, HARDER_DAMAGE = 1.30, 1.15
 
@@ -191,16 +203,16 @@ class Run:
         """Where you stand to use the chest."""
         return None if not self.chest else (self.chest["sx"], self.chest["sy"])
 
-    def look_at_chest(self):
-        """Look the chest over first. Returns what you see."""
+    def look_at_chest(self, rng=random):
+        """Look the chest over first. It never tells you (Kyle, 13 Dec 2026: "state you can't tell in some manner.
+        Just fuck with people"): a real chest and a mimic draw from the same lines, so looking settles nothing."""
         c = self.chest
         if not c or c["opened"]:
             return ""
+        if not c.get("look"):
+            c["look"] = rng.choice(CHEST_LOOKS)
         c["looked"] = True
-        if c["mimic"]:
-            return ("The wood is warm, and the lock breathes. When you lean close, the seam along the lid twitches "
-                    "shut. This isn't a chest.")
-        return "It's an ordinary chest: cold iron, old wood and a lock that's already been broken."
+        return c["look"]
 
     def open_chest(self, zm, rng=random):
         """Open it. Returns ("loot", lines) or ("mimic", [monster]) for a fight."""

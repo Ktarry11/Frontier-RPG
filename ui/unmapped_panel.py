@@ -70,19 +70,39 @@ def _party(screen, r, party, hero, x, y, w):
         cx += min(92, w // 5)
 
 
+def _grey(screen, rect):
+    """A button that can't be pressed right now."""
+    veil = pygame.Surface(rect.size, pygame.SRCALPHA)
+    veil.fill((10, 10, 18, 150))
+    screen.blit(veil, rect.topleft)
+
+
 class GatePanel:
     def __init__(self, renderer, hero, party):
         self.renderer, self.hero, self.party = renderer, hero, party
         self.rects = {}
         self.choice = None
-        self.affixes = None         # what the run starting at self.picked will carry (rolled when it's picked)
-        self.picked = None
+        self.affixes = []           # what the run starting at self.picked carries (rolled when it's picked)
+        self.picked = 1
         self.note = ""
         global _COUNTS
         _COUNTS = None              # count again each time the gate opens: you may have found somewhere since
 
-    def handle_event(self, event):
+    def _track(self):
         from world.unmapped import run as R
+        return R.track_for(getattr(self.hero, "level", 1))
+
+    def _starts(self):
+        from world.unmapped import run as R
+        return R.starts(self._track())
+
+    def _pick(self, depth):
+        """A start depth: its open slots are rolled now, so you see them before you go in."""
+        from world.unmapped import affixes as A
+        if depth != self.picked:
+            self.picked, self.affixes = depth, A.roll_open(self._track(), depth)
+
+    def handle_event(self, event):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             return "close"
         if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
@@ -94,23 +114,21 @@ class GatePanel:
                 if key == "collect":
                     self.note = collect_waiting(self.hero)
                     return None
-                if key.startswith("start_"):
-                    d = int(key.split("_")[1])
-                    from world.unmapped import affixes as A
-                    track = R.track_for(getattr(self.hero, "level", 1))
-                    if A.slots_open(track, d) == 0:
-                        self.choice, self.affixes = d, []
-                        return "close"
-                    # a checkpoint start rolls its open slots now, so you see them before you go in
-                    if self.picked != d:
-                        self.picked, self.affixes = d, A.roll_open(track, d)
+                if key in ("first", "prev", "next", "deepest"):
+                    starts = self._starts()
+                    i = starts.index(self.picked) if self.picked in starts else 0
+                    i = {"first": 0, "prev": max(0, i - 1), "next": min(len(starts) - 1, i + 1),
+                         "deepest": len(starts) - 1}[key]
+                    self._pick(starts[i])
                     return None
-                if key == "go_in" and self.picked is not None:
+                if key == "go_in":
                     self.choice = self.picked
                     return "close"
-                if key == "back":
-                    self.picked, self.affixes = None, None
-                    return None
+        if event.type == pygame.KEYDOWN and event.key in (pygame.K_LEFT, pygame.K_RIGHT):
+            starts = self._starts()
+            i = starts.index(self.picked) if self.picked in starts else 0
+            i = max(0, i - 1) if event.key == pygame.K_LEFT else min(len(starts) - 1, i + 1)
+            self._pick(starts[i])
         return None
 
     def render(self, screen):
@@ -196,61 +214,60 @@ class GatePanel:
             y += 19
         if self.note:
             r.draw_text(screen, self.note, (x, left.bottom - 30), color=(240, 215, 150), size="small")
-        # --- your party and where to start (a picked checkpoint gives the party's room to its affixes)
+        # --- your party, where to start (a stepper, the same size however deep you've been), then what it carries
         x, y = right.x + 18, right.y + 14
-        if self.picked is None:
-            r.draw_text(screen, "Your party", (x, y), color=GOLD)
-            _party(screen, r, self.party, self.hero, x, y + 32, right.w - 36)
-            y += 150
+        r.draw_text(screen, "Your party", (x, y), color=GOLD)
+        _party(screen, r, self.party, self.hero, x, y + 30, right.w - 36)
+        y += 146
         r.draw_text(screen, "Where to start", (x, y), color=GOLD)
         y += 32
-        bx, by = x, y
-        starts = R.starts(track)
-        if len(starts) > 9:                 # depth 1 and your eight deepest checkpoints
-            starts = [1] + starts[-8:]
-        for d in starts:
-            rect = pygame.Rect(bx, by, 112, 38)
-            self.rects[f"start_{d}"] = rect
-            r.draw_button(screen, rect, "Depth 1" if d == 1 else f"Depth {d}")
-            if d == self.picked:
-                pygame.draw.rect(screen, (225, 205, 255), rect.inflate(6, 6), 2, border_radius=6)
-            bx += 122
-            if bx + 112 > right.right - 12:
-                bx, by = x, by + 48
-        y = by + 56
-        if self.picked is not None:
-            self._picked_card(screen, r, x, y, right)
-            return
-        r.draw_text(screen, "What's out there", (x, y), color=GOLD)
+        starts = self._starts()
+        i = starts.index(self.picked) if self.picked in starts else 0
+        bx = x
+        for key, label, w, live in (("first", "Depth 1", 104, i > 0), ("prev", "<", 44, i > 0)):
+            self.rects[key] = pygame.Rect(bx, y, w, 38)
+            r.draw_button(screen, self.rects[key], label)
+            if not live:
+                _grey(screen, self.rects[key])
+            bx += w + 10
+        box = pygame.Rect(bx, y, 150, 38)
+        pygame.draw.rect(screen, (20, 18, 32), box, border_radius=6)
+        pygame.draw.rect(screen, (225, 205, 255), box, 2, border_radius=6)
+        label = f"Depth {self.picked}"
+        r.draw_text(screen, label, (box.centerx - r.font_normal.size(label)[0] // 2, box.y + 8), color=(240, 230, 255))
+        bx = box.right + 10
+        for key, label, w, live in (("next", ">", 44, i < len(starts) - 1),
+                                    ("deepest", "Deepest", 104, i < len(starts) - 1)):
+            self.rects[key] = pygame.Rect(bx, y, w, 38)
+            r.draw_button(screen, self.rects[key], label)
+            if not live:
+                _grey(screen, self.rects[key])
+            bx += w + 10
+        y += 48
+        r.draw_text(screen, f"Checkpoints reached: {len(starts) - 1}. The arrow keys step through them too.",
+                    (x, y), color=DIM, size="small")
         y += 30
-        places, bosses = _counts()
-        for line in (f"{places:,} stretches of the world can turn up behind a door, and {bosses} bosses can be waiting "
-                     f"at the end of one.",
-                     "Places you haven't found yourself stay out of it until you have, and so do the bosses "
-                     "who live there."):
-            for part in _wrap(r.font_small, line, right.w - 36):
-                r.draw_text(screen, part, (x, y), color=DIM, size="small")
-                y += 19
-            y += 8
-        gate = _gate_picture(right.bottom - 50 - y)
-        if gate is not None:
-            screen.blit(gate, (right.centerx - gate.get_width() // 2, right.bottom - 46 - gate.get_height()))
-        r.draw_text(screen, "Checkpoints open as you reach them: depth 5, 10, 15 and on.", (x, right.bottom - 36),
-                    color=DIM, size="small")
-
-
-    def _picked_card(self, screen, r, x, y, right):
-        """A checkpoint start: the affixes the run will carry, then go in or pick again."""
-        from world.unmapped import affixes as A
-        r.draw_text(screen, f"Starting at depth {self.picked}, this run carries", (x, y), color=GOLD)
-        y += 28
-        y = _affix_lines(screen, r, self.affixes or [], x, y, right.w - 36, compact=True)
-        if len(self.affixes or []) < 5:
-            r.draw_text(screen, "Deeper slots open at the doors as you go.", (x, y + 2), color=DIM, size="small")
-        self.rects["go_in"] = pygame.Rect(x, right.bottom - 56, 240, 38)
+        if self.affixes:
+            r.draw_text(screen, f"Starting at depth {self.picked}, this run carries", (x, y), color=GOLD)
+            y += 28
+            _affix_lines(screen, r, self.affixes, x, y, right.w - 36, compact=True)
+        else:
+            r.draw_text(screen, "What's out there", (x, y), color=GOLD)
+            y += 30
+            places, bosses = _counts()
+            for line in (f"{places:,} stretches of the world can turn up behind a door, and {bosses} bosses can be "
+                         f"waiting at the end of one.",
+                         "Places you haven't found yourself stay out of it until you have, and so do the bosses "
+                         "who live there. Affixes start at depth 5."):
+                for part in _wrap(r.font_small, line, right.w - 36):
+                    r.draw_text(screen, part, (x, y), color=DIM, size="small")
+                    y += 19
+                y += 8
+            gate = _gate_picture(right.bottom - 70 - y)
+            if gate is not None:
+                screen.blit(gate, (right.right - 30 - gate.get_width(), right.bottom - 66 - gate.get_height()))
+        self.rects["go_in"] = pygame.Rect(x, right.bottom - 54, 260, 38)
         r.draw_button(screen, self.rects["go_in"], f"Go in at depth {self.picked}")
-        self.rects["back"] = pygame.Rect(x + 252, right.bottom - 56, 140, 38)
-        r.draw_button(screen, self.rects["back"], "Pick again")
 
 
 def _affix_lines(screen, r, affixes, x, y, width, compact=False):
@@ -446,9 +463,8 @@ class ChestPanel:
                 y += 20
             y += 8
         by = box.bottom - 58
-        mimic_seen = self.run.chest.get("looked") and self.run.chest.get("mimic")
         self.rects["open"] = pygame.Rect(box.x + 24, by, 170, 36)
-        r.draw_button(screen, self.rects["open"], "Fight it" if mimic_seen else "Open it")
+        r.draw_button(screen, self.rects["open"], "Open it")
         if not self.run.chest.get("looked"):
             self.rects["look"] = pygame.Rect(box.x + 206, by, 200, 36)
             r.draw_button(screen, self.rects["look"], "Look it over first")
