@@ -133,6 +133,13 @@ def converge_pair(affixes, depth, rng=random):
     return rng.sample(pool, 2) if len(pool) >= 2 else []
 
 
+# STANDING GROUPS (Kyle, 13 Dec 2026: "To prevent people from zooming to the boss... the boss gets bonus hp and power
+# based on number of enemies left alive", "elites count for more"): the boss is this much stronger, in health and in
+# damage, for each of its depth's own groups of enemies still standing when the fight starts. Groups from shrines and
+# events, and the elite the Curse of the Unwelcome Guest brings, don't count; a group fought and run from still does.
+STANDING_GROUP, STANDING_ELITE = 0.10, 0.15
+
+
 # STRANGER ENEMIES DEEPER DOWN (the design: "corrupted, mixed-up mobs from other zones"): from STRANGE_FROM a pull
 # can carry one creature from another place, more often the deeper you go
 STRANGE_FROM, STRANGE_STEP, STRANGE_CAP = 25, 0.005, 0.5
@@ -349,6 +356,7 @@ class Run:
         bp.unmapped = {"power": power, "elite": 0, "echo": self.prev_boss if "echoes" in self.curses else None,
                        "guest": "unwelcome_guest" in self.curses, "boss": boss, "warp": self.warp,
                        "nemesis": self.nemesis}
+        self.groups = list(spawns)              # the depth's own groups of enemies, before the boss joins them
         spawns.append(bp)
         tm.unmapped_spawns = spawns
         self.chest = self._place_chest(tm, ax, ay, rng)
@@ -379,6 +387,13 @@ class Run:
         finally:
             self.moving = False
         return True
+
+    def standing(self):
+        """(groups still standing, elite groups among them, the boss's bonus as a fraction)."""
+        left = [sp for sp in getattr(self, "groups", []) if not sp.defeated and sp.members]
+        elites = sum(1 for sp in left if (getattr(sp, "unmapped", None) or {}).get("elite"))
+        bonus = STANDING_ELITE * elites + STANDING_GROUP * (len(left) - elites)
+        return len(left), elites, round(bonus, 4)
 
     def _reset_cooldowns(self):
         """Every cooldown, recruits' included, comes back at the start of each depth (the design, section 5)."""
@@ -1133,6 +1148,13 @@ def dress(monster, info):
             monster._nemesis = True
             hp *= NEMESIS_HEALTH
             dmg *= NEMESIS_DAMAGE
+        # STANDING GROUPS: stronger for each of the depth's groups of enemies still standing
+        if _RUN is not None and not getattr(monster, "_warp_copy", False):
+            n, elites, bonus = _RUN.standing()
+            if bonus > 0:
+                hp *= 1 + bonus
+                dmg *= 1 + bonus
+                monster._um_standing = (n, elites, bonus)
     if hp != 1.0 or dmg != 1.0:
         monster._unmapped_health = hp
         monster._unmapped_damage = dmg
