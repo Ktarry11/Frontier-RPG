@@ -1,5 +1,5 @@
 {
-  "_about": "What each recruit says about moving into your town (world/town/settlers.py; claude/unmapped_town_design.md, section 4). A recruit can only move in once their lines are written here. 'ask_subject' and 'ask_body' are the letter a warm one sends you at Friend (warmth 1.0 or more); the rest wait to be asked. 'yes' is their answer when you offer, 'no_room' is what they say when there's no free cabin or house, 'move_in' is the first talk at their new home, 'home' rotates after that, and 'sworn_home' joins it at Sworn. Writing order (Kyle): the five first, then the male recruits, then the 31 female recruits. 'errand_back' is the note in the parcel when they come home from an errand (world/town/errands.py): 'any' for most, with their own for 'clearing' and 'venture'.",
+  "_about": "What each recruit says about moving into your town (world/town/settlers.py; claude/unmapped_town_design.md, section 4). A recruit can only move in once their lines are written here. 'ask_subject' and 'ask_body' are the letter a warm one sends you at Friend (warmth 1.0 or more); the rest wait to be asked. 'yes' is their answer when you offer, 'no_room' is what they say when there's no free cabin or house, 'move_in' is the first talk at their new home, 'home' rotates after that, and 'sworn_home' joins it at Sworn. Writing order (Kyle): the five first, then the male recruits, then the 31 female recruits. 'errand_back' is the note in the parcel when they come home from an errand (world/town/errands.py): 'any' for most, with their own for 'clearing' and 'venture'. 'party_year' and 'party_sworn' are the toast a settler gives at the party they throw a year after moving in, and when they're Sworn to you (world/town/hosted.py); the toast is also the letter in the party's parcel.",
   "settlers": {
     "kourosh_mage": {
       "yes": "I'd already worked out the odds that you'd ask, and I'm pleased to say I was too pessimistic. I'll bring the notebooks and leave the crystals where they are. They don't travel well and neither do I, but I'll make an exception.",
@@ -34,7 +34,9 @@
           "Somebody's shirt is lying on my desk, on top of three weeks of notes. I'm not moving it. I'm going to look at it all day and think about how it got there."
         ],
         "sworn_home": "My mother's name is still down by the floor, and now there are four more beside it, smaller still. Nobody's asked me why. I think they all know, and it's the first time in my life I haven't needed to explain a figure."
-      }
+      },
+      "party_year": "A year ago tonight I sat on that step and worked out the odds of this town lasting, and then I put the paper in the stove without reading it twice. I'd like to tell you I was wrong. I'm a professional, so I'll only say the paper was pessimistic. I've written the weather down every morning for a year, and I've noticed that the bad days were all ones I spent alone. So raise whatever you're holding, to the floor that's two fingers out of true, and to all of you, for making the sum come out kinder than I had any right to expect.",
+      "party_sworn": "I don't make speeches, so I've written this one down, which is worse. Most of my life I worked out how likely things were, and I was very good at it, and it never once made me feel safe. Then somebody asked me for a number I'd never told a living soul, and I told them, and nothing broke. The first volume of my notes has gone to the one person I trust with it. Please drink now, before I start explaining the margins."
     },
     "kesten_the_catalogued": {
       "yes": "Yes, I'd like that. I'll need somewhere dry for the notebooks and somewhere quiet to copy them out, and I'd like a door that locks, though I don't think I'll use it. I've spent long enough sleeping where other people decided I'd sleep.",
@@ -69,7 +71,9 @@
           "Kourosh tried to explain probability to me in bed last night. I stopped him by the third sentence, and I'm not going to tell you how."
         ],
         "sworn_home": "I said all your names out loud in this room last night, to hear what they sounded like with my own walls round them. They sounded like they belonged here. So do you."
-      }
+      },
+      "party_year": "A year ago I couldn't sleep in a room whose walls I hadn't been given by somebody else. Since then I've catalogued every one of them twice, and the second time I did it for pleasure. I keep a record of everything, so I kept one of this year, and last night I read it back. It's the first record I've ever kept where every name in it was written down by someone who wished that person well. Thank you for being in it. You're filed under friends, and I don't use that heading lightly.",
+      "party_sworn": "Her name was Liis. I'm saying it out loud tonight, in front of all of you, because I want it said somewhere other than my own room, and I want it said by me. For two years I was a line in somebody else's ledger, and I've spent every year since trying to be a person again instead of an entry. Tonight I'd rather be a line in yours. The first volume of what the Scourge did to us is copied out, and the second copy belongs to the one who walked through it with me. Don't ask me to read any of it aloud, please. I'd only stop to correct myself."
     },
     "faris_shaman": {
       "ask_subject": "A place by the water?",
@@ -106,7 +110,9 @@
           "Kourosh says the walls in this house are thin. I've told him that's only a problem for people who are embarrassed, and none of us are."
         ],
         "sworn_home": "Haidar's letter is in the drawer by my bed, and I still read it every night. Then I put out the lamp and listen to the house, and it isn't quiet any more, God be praised. When the boys come, they'll meet every one of you."
-      }
+      },
+      "party_year": "In my first week here I found the water under this town, and I told it we would be friends. It has kept its side of the bargain, and I like to think I've kept mine. My grandfather used to say you look after the water first and everything else looks after itself, and for a whole year I've watched this place prove him right. There's tea, and of course there's far too much of it. Drink it all, every one of you, or I'll be giving it to the trees again tomorrow morning.",
+      "party_sworn": "Some of you have heard me read my brother's letter so many times you could read it back to me, and tonight I'll spare you. Haidar is alive, and the boys are alive, and they're coming, and I'm going to take them down to the stream and teach them the birds. The date stone by my door has sent up its first green leaf. My grandfather's beads have gone to the one person here who looks after the water first, and I'm prouder of that than of anything I've ever grown. Eat, please, eat. I cooked for a family twice the size of mine, out of habit, and tonight it finally fits."
     },
     "tarek_templar": {
       "ask_subject": "The water at your place",
@@ -143,7 +149,9 @@
           "Stay till the fire's down. Then stay after that, because I've had a long day and I know exactly how I want to end it."
         ],
         "sworn_home": "I still sit by Omar's stone in the evenings. These days one of you usually comes and sits with me, and nobody says anything, and it's the kindest thing anybody's ever done for me."
-      }
+      },
+      "party_year": "A year ago I left my door open every night, just to prove to myself that nobody was watching. I still leave it open, but now it's because somebody might want soup. I spent most of my life being careful, and most of this year not having to be, and I'd recommend the second to anybody. The well on the north side runs sweet, and I'm taking the credit, because I marked the spot with a stone before anyone could build on it. To a house nobody watches, and to the people who make it worth keeping the door open.",
+      "party_sworn": "There's a stone by the well with nothing written on it, and a few of you have asked me what it's for. It's for a man called Omar, who taught chemistry and laughed at everything, including me. I've never said his name in front of a crowd before, because where I come from, saying it could cost somebody everything. I'm saying it tonight because here it costs nothing, and you're the reason that's true. So sit down and eat, and if you've got a laugh in you, let it out loud. He'd have liked this lot."
     },
     "rafa_guardian": {
       "ask_subject": "Have you got a stage out there?",
@@ -180,7 +188,9 @@
           "Faris asked me for a love song in Arabic and Kesten asked me for one in Estonian, on the same night, about the same person. I think it was you, and I've written both."
         ],
         "sworn_home": "The song's finished. I played it on this step at two in the morning, and four windows lit up one after the other, and then yours. You're still getting it first, front row, and they can share the second."
-      }
+      },
+      "party_year": "One whole year in my own house, and I've sung on that step every single night, and Mabry has clapped about half the time, which is a better ratio than most weddings. For eleven years I sang at other people's parties and went home before the cake. Tonight it's my party, I'm staying for the cake, and I'm having two slices. Somebody give me a chord. If you know the words, sing, and if you don't, sing louder.",
+      "party_sworn": "I promised you'd hear it first, front row, and I'm a man who keeps his setlist. This is the first song I've ever written that belongs to me, and it's about every one of you, so if you hear yourself in it, no, you don't get royalties. For eleven years I stood at the front of other people's first dances and wondered when mine would come. I think this is it, and it's better than I imagined, because I get to sing it. If anybody requests something else, they're out of the band."
     },
     "dan_warrior": {
       "yes": "Go on, then. I'll bring my shield and a kettle, and I'll want the bunk nearest the door.",
@@ -205,7 +215,9 @@
         "well": "I fetch water every morning like it's nineteen hundred. A well is all I'm asking for, and I'll dig half of it myself.",
         "work": "I'm not built for sitting about. Give me {building} and a shift to work, and you'll not hear another word from me.",
         "small": "It's a nice spot, but it's quiet. I spent twenty-two years with three hundred lads on a floor, and I'd not mind a few more neighbours."
-      }
+      },
+      "party_year": "I'm not one for speeches, so I'll keep it short and you can get back to the ale. A year ago I checked the door shut properly and called it home, and it's still shutting properly, which is more than I can say for the plant. You lot have turned into a decent crew. Nobody's let anybody down all year, and that's all I ever wanted from a shift. So here's to you, then, and the kettle's on after if anyone wants a proper cup.",
+      "party_sworn": "Jade's still out there, a paramedic doing the job somewhere, and I've stopped thinking of that as something I failed at. I spent years trying to build a crew out of whoever was in the tavern, and it never took. Then I stopped trying and found one anyway, and it's this lot, standing round a stone in the dark with cups in their hands. I've written your name at the top of my list, just under hers. That's the speech done, so somebody put the kettle on before I say something daft."
     },
     "silas_rogue": {
       "yes": "Yes, and I'll tell you why, since you didn't ask. A town nobody's mapped yet has no history, and I'd like to be in on the ground floor of something honest for once.",
@@ -230,7 +242,9 @@
         "well": "We carry our water up from the stream in buckets, like smugglers with nothing worth smuggling. A well would save my dignity and my back.",
         "work": "Idle hands, as my old mum used to say, end up in other people's pockets. Put up {building} and I'll keep mine honest.",
         "small": "It's a lovely town, but it's small enough that I know everybody's business by lunchtime. Bring in a few more people and give me something to do in the afternoons."
-      }
+      },
+      "party_year": "I told you a year ago the market here would be worth something, and I'm pleased to report I was right, and a little embarrassed that I wrote it all down for free. In Antwerp I'd have taken a cut of tonight's ale. Here I've paid for every barrel myself, with money I earned honestly, which still feels like a strange thing to say out loud. Drink up, all of you. I've already worked out which of you will want a second, and I've ordered accordingly.",
+      "party_sworn": "I used to flip a coin for anything I didn't want to decide, and most of you have watched me do it, and a few of you have lost a bet on it. I don't have the coin any more, because I gave it to someone I trust more than luck. My brother came through the waystone last week, looked round for a long time, and said this place suits me. From Jens that's a speech, and he was right. So here's to deciding things for myself. It's harder than flipping a coin, and it's much, much better."
     },
     "marco_paladin": {
       "ask_subject": "A door for an old man",
@@ -257,7 +271,9 @@
         "well": "Every morning I watch the older ones carry water up from the stream. It isn't right. Build a well, and I'll make the pulley myself.",
         "work": "My hands need to be busy, or I start thinking about home. If you built {building}, I'd have somewhere to put them.",
         "small": "It's a good town, but a small one. A neighbourhood needs enough people to argue with, and we don't have enough yet."
-      }
+      },
+      "party_year": "A year ago I put a good lock on a door that's always open, and some of you laughed at me, and you were right to. In Naples the whole street sent for me when something was wrong, and here you send for me when a fence is crooked, and I'd like you to know I prefer the fence. I've mended forty things this year and two friendships, and the friendships took longer. Eat, eat, there's more coming. An old man doesn't cook this much for people he doesn't love.",
+      "party_sworn": "Sara is here tonight with the boy, and he's hiding behind her legs again, so please don't all look at him at once. Three years ago I was more afraid of a list than of anything in this world. Somebody walked me to it and stood next to me while I read it, and that's the only reason my grandson knows my face. Carmela and Giulia are still out there, and I'll keep this door open for them as long as it stands. Raise your glasses, all of you, and Matteo, you can raise your milk."
     },
     "ryan_warlock": {
       "yes": "All right, I'll take it, and I'll pay rent like everybody else before you offer to waive it. I've had enough of things I didn't pay for.",
@@ -282,7 +298,9 @@
         "well": "Every bucket hauled up from the stream is an hour of somebody's day thrown away. A well's the cheapest fix in town and the best return on it. Trust me, I used to price this kind of thing for a living.",
         "work": "I'm better with something to do than without, and that's been true my whole life. Build {building} and point me at it.",
         "small": "It's a nice little operation, but it's small. I'd like to see it grow, mostly so I've got somebody new to apologise to."
-      }
+      },
+      "party_year": "I promised myself I'd be the quiet one at the end of the row, and I've mostly managed it, so thank you for coming to the quiet one's party. A year ago I didn't think I'd earned a door of my own. I'm still not sure I have, but I've kept the town's accounts straight and I've kept my word, which is two more things than I ever managed in Boston. My demon sends his regards. He doesn't, but my grandmother taught me it's the polite thing to say.",
+      "party_sworn": "My son wrote back. It was three lines, about his unit and the weather out here, and I've read them more times than I've read anything in my life. He doesn't owe me a father and he hasn't asked for one, and I've learned to be glad of three lines. I told someone I didn't deserve a party, and they told me that isn't how parties work. So I'll take it, and I'll say thank you and mean it, because my grandmother would want that on the record."
     },
     "marcus_stormbringer": {
       "ask_subject": "The weather at your place",
@@ -309,7 +327,9 @@
         "well": "There's water under this town, I'd bet on it, and we're carrying ours from the stream. A well's an easy win, and I've already worked out where the water table sits.",
         "work": "My mornings are a bit too free, and I'm not good at free. If you built {building}, I'd work it and check the clouds between jobs.",
         "small": "It's a lovely town, but it's small, and I'd like more people to tell about tomorrow's rain. More neighbours means more forecasts, and more people being pleasantly surprised."
-      }
+      },
+      "party_year": "I've posted the forecast on the town board every morning for a year now, and I've been right more often than Mabry's knee, though not by as much as I'd like. For most of my life I told people what was coming and watched them ignore it. Here you read the board and bring the washing in, and you can't imagine what that does for a man like me. For the record, it's clear skies tonight with a light wind from the west. I checked twice, so stay as late as you want.",
+      "party_sworn": "There's a name on my wall, a town and a date and the boy I pulled out of the water, and some of you think it's a strange thing to hang under a window. For years I was right early and it changed nothing, and somewhere along the way that stopped being true. The storm answers me now, and so do all of you, and I'm learning to live with both of those. My mum thought my job was a waste of a good degree. Tonight, with all of you here, I think even she'd have come round."
     },
     "ivan_warrior": {
       "yes": "Yes, I will come on Thursday at nine in the morning, and I will not be late.",
