@@ -200,10 +200,10 @@ PIECES = {
         (52, "neck", None, "agility", "Filigree Fang Pendant"),
         (52, "ring", None, "tank_any", "Filigree Bulwark Ring"),
         (52, "trinket", None, "caster", "Filigree Orrery Charm"),
-        (60, "ring", None, "crusader", "Masterwork Signet of Oaths"),
-        (60, "neck", None, "high_healer", "Masterwork Choker of Grace"),
-        (60, "ring", None, "rogue_crit", "Masterwork Cutthroat Band"),
-        (60, "trinket", None, "strength", "Masterwork Warlord's Seal"),
+        (60, "ring", None, "crusader", "Goldsmith's Signet of Oaths"),
+        (60, "neck", None, "high_healer", "Goldsmith's Choker of Grace"),
+        (60, "ring", None, "rogue_crit", "Goldsmith's Cutthroat Band"),
+        (60, "trinket", None, "strength", "Goldsmith's Seal of the Warlord"),
     ]),
 }
 

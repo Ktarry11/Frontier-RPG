@@ -120,6 +120,12 @@ def main():
         # The secret sellers (tools/build_secrets.py) stand behind buildings and inside walls on
         # purpose, so a wall beside them is the point; tools/qa_secrets.py checks they can be
         # walked to instead.
+        # Kyle's easter eggs (tools/build_easter_eggs.py) hide in a hidey-hole the same way: a wall beside them is
+        # fine, as long as one side is open to walk up to
+        if v["vendor_id"].startswith("egg_"):
+            if all((x + dx, y + dy) in blocked for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                fails.append(f"hidden vendor {v['name']} at ({x},{y}) in {zone} can't be walked up to")
+            continue
         if blocked and not v["vendor_id"].startswith("secret_"):
             fails.append(f"hidden vendor {v['name']} at ({x},{y}) in {zone} has unwalkable tiles "
                          f"around them: {blocked}")
