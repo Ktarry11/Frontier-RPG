@@ -385,7 +385,22 @@ def findings():
     bad += _hidden_looks()
     bad += _staged_below_cap()
     bad += _recipe_routes()
+    bad += _content_invariants()
     return bad
+
+
+def _content_invariants():
+    """tools/validate_content.py over all 3,000-odd recipes in every profession: outputs the engine can build, inputs a
+    player can actually hold (world/crafting_sources.py), kits and parts with a use. It wasn't in any gate, which is how
+    it drifted to 578 false alarms and hid the real ones (Kyle, 12 Dec 2026: "fix crafting properly")."""
+    import subprocess
+    env = dict(os.environ, PYTHONPATH=str(ROOT), SDL_VIDEODRIVER="dummy")
+    out = subprocess.run([sys.executable, str(ROOT / "tools/validate_content.py")], cwd=ROOT, env=env,
+                         capture_output=True, text=True, timeout=900)
+    if out.returncode == 0:
+        return []
+    lines = [ln.strip() for ln in out.stdout.splitlines() if ln.startswith("    ")]
+    return (lines[:10] or ["content invariants failed"])
 
 
 def _recipe_routes():

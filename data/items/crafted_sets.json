@@ -465,10 +465,10 @@
       "lean": "healer",
       "required_level": 58,
       "pieces": {
-        "hands": "Imperial Silk Gloves",
-        "head": "Imperial Silk Hood",
         "chest": "Imperial Silk Robe",
-        "waist": "Imperial Silk Sash"
+        "shoulder": "Imperial Silk Mantle",
+        "waist": "Imperial Silk Sash",
+        "wrist": "Imperial Silk Cuffs"
       },
       "bonuses": {
         "2": {
@@ -495,16 +495,16 @@
         }
       },
       "recipes": {
-        "hands": "p300_ta_imperial_silk_hands",
-        "head": "p300_ta_imperial_silk_head_set",
         "chest": "p300_ta_imperial_silk_chest_set",
-        "waist": "p300_ta_imperial_silk_waist"
+        "shoulder": "p300_ta_imperial_silk_shoulder_set",
+        "waist": "p300_ta_imperial_silk_waist",
+        "wrist": "p300_ta_imperial_silk_wrist_set"
       },
       "roles": {
-        "hands": "healer",
-        "head": "healer",
         "chest": "healer",
-        "waist": "healer"
+        "shoulder": "healer",
+        "waist": "healer",
+        "wrist": "healer"
       }
     },
     "craft_moonglow_healer_5": {
@@ -4627,6 +4627,104 @@
         "chest": "tank",
         "legs": "tank",
         "shoulder": "tank"
+      }
+    },
+    "craft_imperial_healer_5_2": {
+      "name": "Imperial Silk Vestments",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Imperial",
+      "lean": "healer",
+      "required_level": 59,
+      "pieces": {
+        "hands": "Imperial Silk Gloves",
+        "head": "Imperial Silk Hood",
+        "feet": "Imperial Silk Slippers",
+        "legs": "Imperial Silk Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 55
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_ta_imperial_silk_hands",
+        "head": "p300_ta_imperial_silk_head_set",
+        "feet": "p300_ta_imperial_silk_feet",
+        "legs": "p300_ta_imperial_silk_legs"
+      },
+      "roles": {
+        "hands": "healer",
+        "head": "healer",
+        "feet": "healer",
+        "legs": "healer"
+      }
+    },
+    "craft_windwool_caster_5_2": {
+      "name": "Windwool Vestments",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Windwool",
+      "lean": "caster",
+      "required_level": 58,
+      "pieces": {
+        "chest": "Windwool Robe",
+        "feet": "Windwool Slippers",
+        "waist": "Windwool Sash",
+        "wrist": "Windwool Cuffs"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 31
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 58,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Windwool for 58 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "p300_ta_windwool_chest",
+        "feet": "p300_ta_windwool_feet_set",
+        "waist": "p300_ta_windwool_waist_set",
+        "wrist": "p300_ta_windwool_wrist"
+      },
+      "roles": {
+        "chest": "caster",
+        "feet": "caster",
+        "waist": "caster",
+        "wrist": "caster"
       }
     }
   }
