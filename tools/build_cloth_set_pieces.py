@@ -63,6 +63,10 @@ def main():
         rid = f"{sib_id.rsplit('_', 1)[0]}_{slot}_set"
         r = copy.deepcopy(sib)
         r["name"] = name
+        if r.get("source") == "quest":
+            # a quest rewards the sibling, not this piece: copied as "quest", nothing would ever teach it
+            # (tools/qa_recipe_sources.py, 12 Dec 2026), so the new piece is a world drop instead
+            r["source"] = "drop"
         out = r["output"]
         old = out.pop("item")
         out["slot"] = slot

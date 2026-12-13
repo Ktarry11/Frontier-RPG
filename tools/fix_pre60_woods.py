@@ -40,7 +40,10 @@ RETIER = {
 }
 #: the new wood grows in every zone that grows its neighbour, at this weight
 GROWS_WITH = {"wood_emberwood_stump": "wood_moonpetal_tree", "wood_frostheart_tree": "wood_starleaf_tree",
-              "wood_ebonthorn_stump": "wood_stormoak_tree"}
+              "wood_ebonthorn_stump": "wood_stormoak_tree",
+              # Kyle, 12 Dec 2026: "fix crafting properly". Sunheart sat in the ladder at 300 with nowhere to grow,
+              # so its plank and the six level-59 Sunheart pieces could never be made
+              "wood_sunheart_stump": "wood_stormoak_tree"}
 WEIGHT = 2
 
 
