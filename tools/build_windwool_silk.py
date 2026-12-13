@@ -2,7 +2,8 @@
 """Windwool and Imperial Silk come into the pre-60 ladder, with their bolts and two bags.
 
     PYTHONPATH=. python3 tools/build_windwool_silk.py \\
-        && PYTHONPATH=. python3 tools/build_cloth_set_pieces.py && PYTHONPATH=. python3 tools/build_crafted_sets.py
+        && PYTHONPATH=. python3 tools/build_cloth_set_pieces.py && PYTHONPATH=. python3 tools/build_crafted_sets.py \
+        && PYTHONPATH=. python3 tools/curve_pass.py
 
 Kyle, 12 Dec 2026, on the fourteen tailoring patterns (skill 280 to 300) that used these two cloths while the cloths
 themselves were parked above the cap: "feel free to use them now and expand out uses with them to more patterns".
