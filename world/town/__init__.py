@@ -87,12 +87,16 @@ def gates(state=None):
     from world.town.works import status
     out = []
     for rec in t.placed:
-        if rec["item"] not in ("unmapped_gate", "unmapped_outpost") or status(rec) != "done":
+        if rec["item"] not in ("unmapped_gate", "unmapped_outpost", "wall_of_runs") or status(rec) != "done":
             continue
         gx, gy = to_map(rec["x"], rec["y"] + 1)
         if rec["item"] == "unmapped_gate":
             out.append({"npc_id": f"town_unmapped_gate_{rec['uid']}", "name": "The Unmapped Gate", "zone": TOWN_ZONE,
                         "x": gx, "y": gy, "greeting": "The way into the Unmapped.", "unmapped_gate": True,
+                        "invisible": True})
+        elif rec["item"] == "wall_of_runs":
+            out.append({"npc_id": f"town_wall_of_runs_{rec['uid']}", "name": "The Wall of Runs", "zone": TOWN_ZONE,
+                        "x": gx, "y": gy, "greeting": "Your deepest runs, carved in stone.", "unmapped_wall": True,
                         "invisible": True})
         else:
             out.append({"npc_id": f"town_unmapped_outpost_{rec['uid']}", "name": "The Unmapped Outpost",
@@ -179,6 +183,8 @@ def tick(zone_manager=None, wallet=None):
     said = works.tick(t, wallet)
     from world.town.rank import settle as _rank_up
     said += _rank_up(t)
+    from world.unmapped.plots import settle as _plots
+    said += _plots(t)
     from world.town.hosted import plan as _hosted
     _hosted(works.now(), t)                 # a settler due a party of their own takes a free evening
     from world.town.festival import schedule as _party
