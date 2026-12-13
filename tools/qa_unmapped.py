@@ -168,23 +168,46 @@ def _run():
 
 
 def findings():
-    """For the full gate (tools/qa_quest_overhaul.py): what's wrong, as lines."""
+    """For the full gate (tools/qa_quest_overhaul.py): what's wrong, as lines. Runs in its own process, because a
+    run loads the whole world and the gate already holds a lot in memory."""
+    import subprocess
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    env = dict(os.environ, SDL_VIDEODRIVER="dummy", PYTHONPATH=root)
+    try:
+        out = subprocess.run([sys.executable, os.path.abspath(__file__)], cwd=root, env=env, capture_output=True,
+                             text=True, timeout=900).stdout
+    except subprocess.TimeoutExpired:
+        return ["the Unmapped QA took longer than 15 minutes"]
+    bad = [ln[5:] for ln in out.splitlines() if ln.startswith("FAIL ")]
+    if "unmapped: OK" not in out and not bad:
+        bad.append("the Unmapped QA didn't finish: " + (out.strip().splitlines() or ["no output"])[-1][:200])
+    return bad
+
+
+def _findings_here():
+    """The checks, in this process."""
     FAILS.clear()
     try:
         _run()
     except Exception as e:                  # noqa: BLE001
         import traceback
         traceback.print_exc()
-        FAILS.append(f"the Unmapped QA crashed: {e}")
+        check(False, f"the Unmapped QA crashed: {e}")
     finally:
+        # let the world go: the full gate holds a lot in memory already
         try:
             from world.town import reset_town
+            from world.unmapped import clips as _C, run as _R
             reset_town()
+            _C.ZM = None
+            _R._RUN = None
         except Exception:                   # noqa: BLE001
             pass
+        import gc
+        gc.collect()
     return list(FAILS)
 
 
 if __name__ == "__main__":
-    bad = findings()
+    bad = _findings_here()
     print("unmapped: OK" if not bad else f"unmapped: {len(bad)} FAILED")
