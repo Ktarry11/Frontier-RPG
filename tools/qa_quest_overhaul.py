@@ -39,6 +39,10 @@ def main():
     # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
     from qa_unmapped import findings as unmapped_findings
     early += [f"unmapped: {x}" for x in unmapped_findings()]
+    # The raid system: sealed way in, weekly saves, wipes, the key, trash drops (Kyle, 13 Dec 2026; tools/qa_raid.py),
+    # early and in its own process, like the Unmapped's, before the gate holds much
+    from qa_raid import findings as raid_findings
+    early += [f"raid: {x}" for x in raid_findings()]
     # its affixes (tools/qa_unmapped_affixes.py): the rolling rules, and every affix staged in a real fight
     from qa_unmapped_affixes import findings as affix_findings
     early += [f"unmapped affixes: {x}" for x in affix_findings()]

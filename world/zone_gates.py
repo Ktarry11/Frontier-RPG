@@ -90,6 +90,14 @@ def min_level(zone_name):
 
 def refusal(zone_name, player):
     """The message a player gets when they're turned away from zone_name, or None if they may go in."""
+    # A RAID (world/raid.py) opens at 60, once you've unlocked it
+    try:
+        from world.raid import refusal as _raid_refusal
+        r = _raid_refusal(zone_name, player)
+        if r:
+            return r
+    except Exception:                       # noqa: BLE001
+        pass
     need = min_level(zone_name)
     if not need or player is None or getattr(player, "level", 0) >= need:
         return None
