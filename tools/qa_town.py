@@ -382,6 +382,24 @@ def findings():
     bad += _interiors()
     bad += _achievements()
     bad += _gem_patterns()
+    bad += _hidden_looks()
+    return bad
+
+
+def _hidden_looks():
+    """Kyle, 12 Dec 2026: "Hidden can drop. AH won't sell them though." Every creature with art has a look it can drop;
+    a look only hidden places wear is found only and secret, and the auction house never lists one."""
+    from world import collection as C
+    from world.hidden_zones import creature_kinds
+    bad = []
+    secret = [e for e in C.entries() if e.get("secret") and e["kind"] == "form"]
+    if len(secret) < 30:
+        bad.append(f"only {len(secret)} hidden looks")
+    bad += [f"{e['id']} is secret but the auction house could list it" for e in secret if not e.get("found_only")]
+    hid = sorted(creature_kinds())
+    missing = [n for n in hid if C.form_of_creature(n) is None]
+    if len(missing) > len(hid) // 4:
+        bad.append(f"{len(missing)} of {len(hid)} hidden creatures have no look to drop")
     return bad
 
 
