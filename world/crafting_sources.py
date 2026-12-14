@@ -158,6 +158,11 @@ def raw_sources(include_hidden=True):
                 ok.add(row[k])
     if "nexus_crystal" in (_load("data/gathering/materials.json").get("materials") or {}):
         ok.add("nexus_crystal")
+    # a raid's own material, off its trash (world/raid.trash_drops: the loot file's "_material")
+    for r in ((_load("data/raids/raids.json").get("raids") or {}).values()):
+        mat = (_load(r.get("loot") or "").get("_material") or {}) if r.get("loot") else {}
+        if mat.get("item_id"):
+            ok.add(mat["item_id"])
     # bought, for gold or for barter
     for v in (_load("data/npcs/vendors.json").get("vendors") or []):
         if not include_hidden and (str(v.get("hidden")) == "True" or str(v.get("vendor_id", "")).startswith("secret")):

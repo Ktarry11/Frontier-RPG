@@ -92,8 +92,21 @@ def check(path):
             eff = proc.get("apply_effect") or {}
             if not proc.get("chance") or not proc.get("icd") or not proc.get("describe"):
                 bad.append(f"{path.name}: {n}'s proc needs a chance, a cooldown and a description")
-            if proc.get("damage_flat") or proc.get("heal_flat") or not eff.get("stat_mods"):
-                bad.append(f"{path.name}: {n}'s proc should be a buff that grows with gear, not a flat number")
+            # Grows with gear (Kyle: "236 arcane on ilvl 69 is basically the same shit wow fell into"): a percentage
+            # buff, or an effect that scales with the blow, the heal, the health or the caster's power (a shield, a
+            # splash, a free attack, a leech, mana back, a damage or heal over time that grows with power). Never a
+            # flat number of damage, healing or a stat.
+            mods = eff.get("stat_mods") or {}
+            scaling = any(proc.get(k) for k in ("shield_pct", "splash_damage", "splash_heal", "extra_attack",
+                                                 "leech_pct", "smart_heal_pct")) \
+                or (proc.get("grant_resource") or {}).get("pct_max") \
+                or eff.get("absorb_pct_max_health") or eff.get("power_coef") or eff.get("heal_power_coef")
+            if proc.get("damage_flat") or proc.get("heal_flat") or eff.get("potency") or eff.get("heal_total") \
+                    or any(not k.endswith("_pct") for k in mods) or not (mods or scaling):
+                bad.append(f"{path.name}: {n}'s proc should grow with gear, not be a flat number")
+            txt = proc.get("describe") or ""
+            if "%" not in txt or "turn" not in txt:
+                bad.append(f"{path.name}: {n}'s proc text should give its chance and its cooldown")
     boss_items = [d for v in bosses.values() for d in v]
     for (arm, tpl), _specs in niches().items():
         if not any(d.get("armor_type") == arm and d.get("stat_template") == tpl and d.get("slot") != "back"

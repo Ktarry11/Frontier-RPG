@@ -247,18 +247,13 @@
       "proc": {
         "trigger": "on_crit",
         "chance": 15,
-        "icd": 6,
-        "apply_effect": {
-          "effect_id": "gz_tally",
-          "name": "Count Them Off",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "attack_power": 120
-          },
-          "on_target": false
+        "icd": 5,
+        "splash_damage": {
+          "pct": 0.35,
+          "school": "physical",
+          "max_targets": 2
         },
-        "describe": "Your critical strikes have a chance to make you Count Them Off: 120 Attack Power for 3 turns."
+        "describe": "Your critical strikes have a 15% chance to Count Them Off, striking up to two other enemies for 35% as much. Can't happen again for 5 turns."
       }
     },
     {
@@ -557,11 +552,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 110
+            "damage_dealt_pct": 6
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to make you cast Twice Over: 110 Spell Power for 3 turns."
+        "describe": "Your damaging spells have a 10% chance to make you cast Twice Over: 6% more damage for 3 turns. Can't happen again for 5 turns."
       }
     }
   ],
@@ -842,11 +837,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "armor": 900
+            "armor_pct": 12
           },
           "on_target": false
         },
-        "describe": "When you're struck, you have a chance to Hold the Door: 900 Armor for 3 turns."
+        "describe": "When you're struck, a 12% chance to Hold the Door: 12% more armour for 3 turns. Can't happen again for 6 turns."
       }
     }
   ],
@@ -919,18 +914,18 @@
       "proc": {
         "trigger": "on_heal_cast",
         "chance": 12,
-        "icd": 5,
+        "icd": 4,
         "apply_effect": {
           "effect_id": "gz_crew_rag",
           "name": "Patched Up",
-          "effect_type": "buff",
+          "effect_type": "hot",
           "duration": 3,
-          "stat_mods": {
-            "healing_power": 110
-          },
+          "heal_total": 0,
+          "heal_power_coef": 0.4,
+          "on_healed": true,
           "on_target": false
         },
-        "describe": "Your heals have a chance to leave you Patched Up: 110 Healing Power for 3 turns."
+        "describe": "Your heals have a 12% chance to leave the ally Patched Up, healing them again over 3 turns, growing with your healing power. Can't happen again for 4 turns."
       }
     }
   ],

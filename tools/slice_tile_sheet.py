@@ -324,6 +324,18 @@ _set("frontier_town", 4, 4, "tools/tile_sheets/frontier_town_ground.png", "asset
 """)
 
 
+# THE UNDERFORGE'S GROUND (claude/raid_underforge_ground_prompt.md, Kyle 13 Dec 2026: raids are the capstone and must not
+# look like a dungeon). 36 tiles, 6x6 on a 1536x1536 sheet: the Watch's floors and walls, the Breach, the Foundry's
+# floors, walls and pour, the Storm Heart.
+_set("underforge", 6, 6, "tools/tile_sheets/underforge_ground.png", "assets/tiles/underforge/ground", """
+    uf_hall_slabs uf_hall_slabs_worn uf_hall_runes uf_hall_rushes uf_yard_setts uf_hearth_ash
+    uf_hall_wall uf_hall_wall_carved uf_timber_wall uf_seal_wall uf_rubble_wall uf_deep_rock
+    uf_seal_cracked uf_seal_shards uf_breach_grit uf_breach_void uf_fallen_masonry uf_breach_rock
+    uf_forge_plates uf_forge_grate uf_slag_floor uf_grafted_floor uf_soot_stone uf_crucible_tiles
+    uf_foundry_pipes uf_foundry_brick uf_molten_crystal uf_molten_crust uf_crystal_wall uf_hot_iron
+    uf_engine_plates uf_storm_scorch uf_conduit_stone uf_storm_void uf_storm_void_deep uf_storm_wall
+""")
+
 # AZSHARA (docs/archive/azshara_art_prompts.md sheet 1, Kyle 17 Nov 2026). 8x6 = 48 cells on a 1254x1254 sheet, so the
 # cells are taller than wide and are resized square. It came from the first version of the prompt, so cell 16 is a
 # snow-dusted rock and cell 40 a kelp-tangled floor (the rewrite asks for two walls there). Rows MEASURED (Kyle spotted
