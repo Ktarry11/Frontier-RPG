@@ -3596,6 +3596,187 @@
         "mult": 0.9
       },
       "text": "100% of your DoTs hit all at once for 90% of their total."
+    },
+    "rune_thunder_4": {
+      "name": "First House Rune of Thunder",
+      "family": "thunder",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "crit_damage_pct": -0.2
+      },
+      "procs": [
+        {
+          "trigger": "on_crit",
+          "chance": 100,
+          "icd": 1,
+          "describe": "Your critical hits call down lightning for 190 nature damage.",
+          "damage_flat": 190,
+          "school": "nature"
+        }
+      ],
+      "text": "Critical hits call down lightning for 190. But your crits do 20% less.",
+      "raid": "underforge"
+    },
+    "rune_bastion_4": {
+      "name": "First House Rune of the Bastion",
+      "family": "bastion",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "max_health_pct": 0.18,
+        "all_damage": -0.1
+      },
+      "procs": [],
+      "text": "Your health is 18% higher. But you deal 10% less damage.",
+      "raid": "underforge"
+    },
+    "rune_radiance_4": {
+      "name": "First House Rune of the Halo",
+      "family": "radiance",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "all_ability_cost_pct": -0.15
+      },
+      "procs": [
+        {
+          "trigger": "on_heal_cast",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Your heals spill 28% onto up to three other allies.",
+          "splash_heal": {
+            "pct": 0.28,
+            "max_targets": 3
+          }
+        }
+      ],
+      "text": "Your heals spill 28% onto up to three other allies. But abilities cost 15% more.",
+      "raid": "underforge"
+    },
+    "rune_chain_reaction_4": {
+      "name": "Zero-Glass Rune of Chain Reaction",
+      "family": "chain_reaction",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "threat_generation_pct": 0.45
+      },
+      "procs": [
+        {
+          "trigger": "on_crit",
+          "chance": 100,
+          "icd": 1,
+          "describe": "Your critical hits splash 85% onto two other enemies.",
+          "splash_damage": {
+            "pct": 0.85,
+            "max_targets": 2
+          }
+        }
+      ],
+      "text": "Critical hits splash 85% onto two other enemies. But you make 45% more threat.",
+      "raid": "gallery_zero"
+    },
+    "rune_evasion_4": {
+      "name": "Zero-Glass Rune of Evasion",
+      "family": "evasion",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "dodge_rating": 6,
+        "armor": -800
+      },
+      "procs": [],
+      "text": "You dodge 6% more often. But you lose 800 armour.",
+      "raid": "gallery_zero"
+    },
+    "rune_communion_4": {
+      "name": "Zero-Glass Rune of Communion",
+      "family": "communion",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "healing_done": -0.15
+      },
+      "procs": [
+        {
+          "trigger": "on_heal_cast",
+          "chance": 100,
+          "icd": 0,
+          "describe": "Your heals also heal another ally for 60%.",
+          "splash_heal": {
+            "pct": 0.6,
+            "max_targets": 1
+          }
+        }
+      ],
+      "text": "Your heals also heal one more ally for 60%. But your heals are 15% weaker.",
+      "raid": "gallery_zero"
+    },
+    "rune_rot_4": {
+      "name": "Stormtide Rune of Rot",
+      "family": "rot",
+      "rank": 4,
+      "capstone": false,
+      "role": "damage",
+      "level": 60,
+      "effects": {
+        "dot_damage": 0.45,
+        "all_damage": -0.12
+      },
+      "procs": [],
+      "text": "Your damage over time does 45% more. But everything else does 12% less.",
+      "raid": "sunless_call"
+    },
+    "rune_riposte_4": {
+      "name": "Stormtide Rune of Riposte",
+      "family": "riposte",
+      "rank": 4,
+      "capstone": false,
+      "role": "tank",
+      "level": 60,
+      "effects": {
+        "magic_damage_taken_pct": 0.1
+      },
+      "procs": [
+        {
+          "trigger": "on_avoid",
+          "chance": 100,
+          "icd": 0,
+          "describe": "When you dodge or parry, you strike back for 260.",
+          "damage_flat": 260,
+          "school": "physical"
+        }
+      ],
+      "text": "Dodging or parrying strikes back for 260. But you take 10% more magic damage.",
+      "raid": "sunless_call"
+    },
+    "rune_triage_4": {
+      "name": "Stormtide Rune of Triage",
+      "family": "triage",
+      "rank": 4,
+      "capstone": false,
+      "role": "healing",
+      "level": 60,
+      "effects": {
+        "low_health_healing_pct": 0.45,
+        "healing_done": -0.12
+      },
+      "procs": [],
+      "text": "Your heals are 45% stronger on allies under 35% health. But your heals are 12% weaker all the time.",
+      "raid": "sunless_call"
     }
   }
 }

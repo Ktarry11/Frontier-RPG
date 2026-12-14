@@ -72,6 +72,13 @@ def main():
         if sid not in secret_ids:
             fails.append(f"recipe find {rid}: its cache isn't a cache")
         placed.add(rid)
+    # a raid's own pool, off its bosses and trash (world/raid.roll_pattern, tools/build_raid_crafting.py): the raid has
+    # to exist and have bosses
+    from world import raid as _raid
+    for raid_id, ids in _finds().get("raids", {}).items():
+        if not (_raid.get(raid_id) or {}).get("bosses"):
+            fails.append(f"raid pool {raid_id} isn't a raid with bosses")
+        placed.update(ids)
     # a Master epic pattern drops from heroic bosses (world/heroic.roll_pattern, tools/build_master_crafting.py)
     from world.recipe_manager import all_recipes_by_source
     heroic = set(all_recipes_by_source("heroic"))

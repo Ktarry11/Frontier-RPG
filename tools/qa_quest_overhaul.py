@@ -47,6 +47,9 @@ def main():
     # its own process, early
     from qa_collection import findings as collection_findings
     early += [f"collection: {x}" for x in collection_findings()]
+    # Flasks hold both elixir slots, and every raid brew and meal is in the game (tools/qa_flasks.py, 14 Dec 2026)
+    from qa_flasks import findings as flask_findings
+    early += [f"flasks: {x}" for x in flask_findings()]
     # its affixes (tools/qa_unmapped_affixes.py): the rolling rules, and every affix staged in a real fight
     from qa_unmapped_affixes import findings as affix_findings
     early += [f"unmapped affixes: {x}" for x in affix_findings()]

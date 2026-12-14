@@ -21143,6 +21143,268 @@
       "source": "drop",
       "sea": true,
       "found_on": "Lancer Prime Kaedris"
+    },
+    "uf_ingot_handlers_grips": {
+      "name": "Ingot-Handler's Grips",
+      "inputs": {
+        "leather_chimera": 6,
+        "leather_leviathan_scale": 4,
+        "storm_forged_ingot": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "Thick chimera hide, double stitched, for lifting bars straight out of the quench.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Ingot-Handler's Grips",
+          "slot": "hands",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 22,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "attack_power": 70
+          },
+          "armor_value": 354,
+          "required_level": 60,
+          "sell_price": 30904,
+          "flavor_text": "Thick chimera hide, double stitched, for lifting bars straight out of the quench.",
+          "identity": "feral",
+          "icon_id": "gear_epic_hands_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "gz_counterparts_hauberk": {
+      "name": "Counterpart's Mirrored Hauberk",
+      "inputs": {
+        "leather_chimera": 8,
+        "leather_leviathan_scale": 6,
+        "zero_glass": 5
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Scale backed with zero-glass, so every scale shows someone a little like you. Nobody likes the way they move.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Counterpart's Mirrored Hauberk",
+          "slot": "chest",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 33,
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "attack_power": 100
+          },
+          "armor_value": 820,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Scale backed with zero-glass, so every scale shows someone a little like you. Nobody likes the way they move.",
+          "identity": "hunter",
+          "icon_id": "gear_epic_chest_mail_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Counterpart",
+      "raid": "gallery_zero"
+    },
+    "gz_breach_runners_treads": {
+      "name": "Breach-Runner's Treads",
+      "inputs": {
+        "leather_chimera": 6,
+        "leather_leviathan_scale": 4,
+        "zero_glass": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Soft soles for the long stair. The runners who wore them never let their footsteps echo.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Breach-Runner's Treads",
+          "slot": "feet",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 26,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "attack_power": 68
+          },
+          "armor_value": 354,
+          "required_level": 60,
+          "sell_price": 30904,
+          "flavor_text": "Soft soles for the long stair. The runners who wore them never let their footsteps echo.",
+          "identity": "agility",
+          "icon_id": "gear_epic_feet_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "sc_drowning_hand_gauntlets": {
+      "name": "Drowning-Hand Gauntlets",
+      "inputs": {
+        "leather_chimera": 6,
+        "leather_leviathan_scale": 4,
+        "stormtide_pearl": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "Mail cuffs over sharkskin, the fingers long and webbed. Whatever you grab, you keep.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Drowning-Hand Gauntlets",
+          "slot": "hands",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 21
+          },
+          "secondary_stats": {
+            "attack_power": 58,
+            "crit_chance_physical": 21
+          },
+          "armor_value": 567,
+          "required_level": 60,
+          "sell_price": 30904,
+          "flavor_text": "Mail cuffs over sharkskin, the fingers long and webbed. Whatever you grab, you keep.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_epic_hands_mail_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "found_on": "The Drowning Hand",
+      "raid": "sunless_call"
+    },
+    "sc_deepkelp_leggings": {
+      "name": "Deepkelp Leggings",
+      "inputs": {
+        "leather_chimera": 8,
+        "leather_leviathan_scale": 6,
+        "stormtide_pearl": 5
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Ironkelp cured and quilted in layers. Something heavy has to push a long way to get through.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Deepkelp Leggings",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 62,
+            "agility": 41
+          },
+          "secondary_stats": {
+            "dodge_rating": 31
+          },
+          "armor_value": 512,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Ironkelp cured and quilted in layers. Something heavy has to push a long way to get through.",
+          "identity": "bear",
+          "icon_id": "gear_epic_legs_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
     }
   }
 }
