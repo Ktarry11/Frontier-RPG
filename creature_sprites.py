@@ -36,6 +36,10 @@ SPRITE_DIR = Path(__file__).parent / "assets" / "creatures"
 #: The counts are what the generator ACTUALLY produced, read off the staged contact sheets - it
 #: gave one fewer syndicate rogue, boar and skeleton archer than asked, and one extra felhound
 #: and two extra spore caps. Asking for a count does not get you that count.
+#: sheets that REDRAW sprites an earlier sheet already holds: the later art wins, and the earlier sheet keeps the
+#: id so it still slices in prompt order (CS21, 29 Nov 2026: eight Caelora bosses and rares that read too generic)
+REDRAWS = {'caelora_cs21'}
+
 SHEETS = {
     # ---- the town's raid leaders (claude/town_raid_leaders_rl1_prompt.md, RL1, Kyle's art 12 Dec 2026)
     'town_rl1': ['rl_mara_coldhand', 'rl_old_dace_fennick', 'rl_tuskmother_grukka', 'rl_bristlechief_oggar', 'rl_old_greyjaw', 'rl_hollowmother', 'rl_skraeva_stormshriek', 'rl_widow_kessra', 'rl_gorvul', 'rl_mother_mogga', 'rl_glurrga', 'rl_tide_mother_sshalva', 'rl_ssarvok_riptide', 'rl_kolrah_sunscorch', 'rl_hagga_dustmane', 'rl_old_hoarmaw', 'rl_rime_king', 'rl_horned_vessir', 'rl_lady_of_thorns', 'rl_grubnash', 'rl_maw_of_stone', 'rl_raggah_one_ear', 'rl_packmaster', 'rl_stitched_captain'],
@@ -239,8 +243,6 @@ SHEETS = {
     'caelora_cs20': ['cs_stormcrest_gull', 'cs_cloudskate', 'cs_bridge_wind_sprite', 'cs_wrack_roc', 'cs_wrack_harpy', 'cs_squall_wraith', 'cs_nesting_thunderbeak', 'cs_chewed_rock_elemental', 'cs_cargo_lifter', 'cs_woken_instrument', 'cs_wandering_orrery', 'cs_crated_specimen', 'cs_animated_ledger', 'cs_drop_shade', 'cs_underhang_crawler', 'cs_strongroom_sentinel', 'cs_tallied_specimen', 'cs_woken_lens', 'cs_rare_squallmother', 'cs_rare_rims_mouth', 'cs_rare_tallymaster', 'cs_rare_item_406', 'cs_boss_rim_eater', 'cs_boss_hadria_vence'],  # the Coffer Ring (docs/archive/caelora_coffer_ring_art_prompts.md)
     'caelora_cs21': ['cs_boss_rim_eater', 'cs_boss_brood_mother_skarn', 'cs_boss_underjaw', 'cs_boss_corvin_ash', 'cs_rare_overseer_valen', 'cs_rare_sundered_warden', 'cs_rare_squallmother', 'cs_rare_goldenhorn'],  # boss and rare redos (docs/archive/caelora_boss_redo_prompts.md)
     'caelora_cs24': ['sc_loose_shardling', 'sc_ledge_elemental', 'sc_woken_cutting', 'sc_spoil_elemental', 'sc_heap_dust_devil', 'sc_slagged_golem', 'sc_splitstone_scab', 'sc_cart_robber', 'sc_splitstone_bruiser', 'sc_splitstone_lookout', 'sc_runaway_golem', 'sc_splitstone_tunneler', 'sc_lamp_man', 'sc_flooded_shardling', 'sc_splitstone_sentry', 'sc_turned_cutter', 'sc_saw_construct', 'sc_splitstone_cutter', 'sc_splitstone_fence', 'sc_splitstone_enforcer', 'sc_bound_golem', 'sc_brightvein_burrower', 'sc_dulled_elemental', 'sc_fallen_anchor_stone', 'sc_shard_wraith', 'sc_splitstone_wrecker', 'sc_geode_guardian', 'sc_greying_shardling', 'sc_rare_old_glint', 'sc_rare_spoil_king', 'sc_rare_sefton_marrow', 'sc_rare_two_ton_brisca', 'sc_rare_dullmaw', 'sc_rare_falling_stone', 'sc_boss_crowbar_dunn', 'sc_boss_seam_eater'],  # the Shardcut (docs/archive/caelora_shardcut_art_prompts.md)
-    'caelora_cs25': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane'],  # the Crownlands (docs/archive/caelora_crownlands_art_prompts.md)
-    'caelora_cs26': ['sa_flamingo', 'sa_salt_walker', 'sa_boss_mallku', 'sa_boss_salt_memory'],  # the 1-24 sky's frontier (docs/archive/caelora_hidden_art_prompts.md)
     # ---- MULGORE, the quillboar ground (docs/mulgore_art_prompts.md MG9 and MG10, 1 Dec 2026: "Warped and mutilated")
     'mulgore_mg9': ['qg_gorehide_brute', 'qg_thornspitter', 'qg_fleshweaver_mystic', 'qg_bristleback_gorger',
                     'qg_bramblesow', 'qg_gorefield_broodling', 'qg_rare_gorefather_trask', 'qg_splithorn_kodo',
@@ -266,6 +268,21 @@ SHEETS = {
     'mulgore_ad1': ['ft_hunter_rise_stalker', 'ft_spirit_rise_wailer', 'ft_rootflesh_creeper', 'ft_bluff_fallen_brave'],
     'mulgore_ad2': ['ft_boss_hornbreaker'],
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
+    # ---- registered 14 Dec 2026: sheets that were sliced and on disk but missing here, so the QA called them undrawn
+    'ek_middle_creatures': ['dm_grunt', 'dm_bonecrusher', 'dm_chain_handler', 'dm_shaman', 'dm_whelp_rider', 'dm_warlord', 'red_drake_loose', 'red_dragon_maddened', 'red_whelp_feral', 'red_dragonspawn', 'red_broodguard_drake', 'red_dragon_matriarch', 'bayou_alligator', 'bayou_bull_gator', 'swamp_cottonmouth', 'swamp_mosquito_swarm', 'swamp_snapping_turtle', 'bog_heron_stalker', 'br_grunt', 'br_warlock', 'br_outrunner', 'br_worg_rider', 'br_warcaller', 'br_overlord', 'black_whelp', 'black_drake', 'black_dragonspawn', 'black_flamecaller', 'titan_stone_keeper', 'petrified_wanderer'],  # the Badlands, the Gorge and the Steppes (tools/slice_building_sheet.py)
+    'raid_uf1': ['uf_skarnvald', 'uf_veythrar', 'uf_foundry_sentinel', 'uf_calyx', 'uf_kaedris', 'uf_corvane', 'uf_isselt', 'uf_brannoc', 'uf_ilvane', 'uf_thrundvar'],  # the Underforge raid (tools/slice_building_sheet.py)
+    'raid_uf2': ['uf_seal_warden', 'uf_rune_sentry', 'uf_thunderhall_hound', 'uf_choir_singer', 'uf_gale_wisp', 'uf_bombardier', 'uf_forge_golem', 'uf_slag_crawler', 'uf_grafted_apprentice', 'uf_molten_shard', 'uf_first_house_ghost', 'uf_first_house_lancer', 'uf_conduit', 'uf_living_lightning', 'uf_hunger_wrought'],  # the Underforge raid
+    'raid_sc1': ['sun_shadow_of_tethys', 'sun_drowning_hand', 'sun_ysandra', 'sun_ssarath'],  # the Sunless Call raid
+    'raid_sc2': ['sun_siren_low', 'sun_siren_high', 'sun_siren_broken', 'sun_myrmidon', 'sun_wavecaller', 'sun_tide_hound', 'sun_breakwater_golem', 'sun_deckhand', 'sun_spume_elemental', 'sun_deepwater_lurker', 'sun_glassfin_shoal', 'sun_angler', 'sun_crushed_wraith', 'sun_wreck_crab', 'sun_acolyte', 'sun_pearl_warden', 'sun_spawn_of_shadow', 'sun_hushed_drowner'],  # the Sunless Call raid
+    'sea_dg1': ['dg_bosun_corrigan', 'dg_weeping_figurehead', 'dg_old_grindtooth', 'dg_number_nine', 'dg_ezra_vane', 'dg_drowned_chaplain', 'dg_the_tallyman', 'dg_admiral_grey'],  # the sea dungeon bosses, dg1_drowned_fleet.png (tools/slice_sea_sheets.py)
+    'sea_dg2': ['dg_spire_captain_nethiss', 'dg_hisska', 'dg_holdfast_colossus', 'dg_siren_lyssara', 'dg_tidehunter_vashaal', 'dg_column_warden', 'dg_lady_iskarra', 'dg_spire_ward_stone'],  # the sea dungeon bosses, dg2_tide_spire.png (tools/slice_sea_sheets.py)
+    'sea_dg3': ['dg_gate_captain_zhaal', 'dg_eelmaster_ssorvek', 'dg_tidecaller_nyssa', 'dg_coral_executioner', 'dg_court_sorceress_ilvaree', 'dg_first_sentinel', 'dg_prince_thalassar', 'dg_queen_sythara'],  # the sea dungeon bosses, dg3_coral_throne.png (tools/slice_sea_sheets.py)
+    'sea_dg4': ['dg_chimney_mother', 'dg_smoulderheart', 'dg_sefa_tuilagi', 'dg_gulper_king', 'dg_long_chain', 'dg_deepglass_warden', 'dg_kettleheart', 'dg_scald_sprite'],  # the sea dungeon bosses, dg4_black_chimneys.png (tools/slice_sea_sheets.py)
+    'sea_dg5': ['dg_door_warden', 'dg_lamplighter', 'dg_dimmed_chorister', 'dg_hollow_archivist', 'dg_keeper_who_stayed', 'dg_thrall_mother', 'dg_elder_unlit_light', 'dg_first_lantern'],  # the sea dungeon bosses, dg5_drowned_lantern.png (tools/slice_sea_sheets.py)
+    'sea_hidden_1': ['ss_moha_moha', 'ss_abaia', 'ss_bakunawa', 'ss_dalisay', 'ss_umibozu', 'ss_isonade'],  # the sea's hidden bosses (tools/slice_sea_sheets.py)
+    'sea_hidden_2': ['ss_taniwha', 'ss_ponaturi_matriarch', 'ss_bloop', 'ss_hadal_king', 'ss_deepest_light', 'ss_pressure_wraith'],  # the sea's hidden bosses
+    'sea_rares': ['sea_rare_barnaby_the_bumphead', 'sea_rare_captain_abernathy_cole', 'sea_rare_chief_gurgleglint', 'sea_rare_eelmaster_szoth', 'sea_rare_eight_hands_ola', 'sea_rare_hagmother', 'sea_rare_hymnback', 'sea_rare_kingband', 'sea_rare_old_goldenwing', 'sea_rare_old_mudsnout', 'sea_rare_rootgrinder', 'sea_rare_sea_witch_ilvenna', 'sea_rare_stalk_mistress_vashra', 'sea_rare_tangleking_mrrglash', 'sea_rare_the_brass_widow', 'sea_rare_the_dimmed_lamp', 'sea_rare_the_duchess_of_spines', 'sea_rare_the_long_lantern', 'sea_rare_the_unbowed_sentinel', 'sea_rare_tidehunter_zhaliss'],  # recoloured from the sea sheets, drawn larger (tools/build_sea_more_rares.py)
+    'one_offs': ['wc_admiral_squawks', 'um_hollow_chest'],  # a world chain's parrot admiral and the Unmapped's Hollow Chest, each made on its own
 }
 
 #: sprite id -> how many different looks of it the sheets draw, as <id>_1 .. <id>_n.
@@ -2816,6 +2833,10 @@ for _sid in ("dw_twice_ogre", "dw_echo"):
 # THE SKY (Kyle's sheets SK12 to SK14, 19 Nov 2026): the Sunward Crown wears the first of it
 # (tools/build_sunward_crown_content.py). The rest waits for the Celestial Expanse, Aurelion, the Anchorfields, the
 # Ascendant Bastions, the Firmament and the Veyr and Kharad continents, and comes off this list as each is built.
+# THE FALLEN BLUFF (Mulgore's raid, sheets A, B and Cairne's two): parked until the raid's creatures are written
+for _sid in (SHEETS["fallen_bluff_a"] + SHEETS["fallen_bluff_b"] + SHEETS["fallen_bluff_cairne"]
+             + SHEETS["fallen_bluff_cairne_unmade"]):
+    SPARE.setdefault(_sid, "the Fallen Bluff raid's art, parked until the raid is built")
 for _sid in SHEETS["sky_aetherians"] + SHEETS["sky_veyr_kharad"] + SHEETS["sky_beasts"]:
     SPARE.setdefault(_sid, "a sky figure, parked until the sky zone it's for is built")
 # THE CAELORA START ROUTE (Kyle's sheets CS10 and CS11, 28 Nov 2026): the White Expanse wears its share

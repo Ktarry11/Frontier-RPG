@@ -60,7 +60,9 @@ def main():
 
     # ---- 1. nothing drawn twice, no sheet too big to generate
     flat = [s for v in CS.SHEETS.values() for s in v]
-    dup = [s for s, k in Counter(flat).items() if k > 1]
+    # a redraw sheet's ids are meant to be on an earlier sheet too (creature_sprites.REDRAWS)
+    redrawn = {s for k in getattr(CS, "REDRAWS", ()) for s in CS.SHEETS[k]}
+    dup = [s for s, k in Counter(flat).items() if k > 1 and s not in redrawn]
     if dup:
         bad.append(f"drawn more than once: {dup}")
     for name, v in CS.SHEETS.items():
