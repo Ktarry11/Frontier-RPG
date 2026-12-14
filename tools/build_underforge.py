@@ -49,6 +49,8 @@ BOSSES = [SKARNVALD, VEYTHRAR, SENTINEL, CALYX, CORVANE, ILVANE, THRUNDVAR]
 ISSELT, BRANNOC, KAEDRIS = "Isselt the Grafted", "Brannoc the Grafted", "Lancer Prime Kaedris"
 #: what only a fight calls in (the Grafted come in with Corvane; the conduits with the Engine)
 ADDS = (ISSELT, BRANNOC, "Storm-Fed Conduit")
+#: the optional boss: a real boss (he drops his own pool, entities/boss_loot), off the way to the Storm Heart
+OPTIONAL = (KAEDRIS,)
 
 #: name -> (template, kit, elite, the map it walks)
 ROWS = {
@@ -223,9 +225,10 @@ def build():
             raise SystemExit(f"{name} is already a creature that isn't the Underforge's; rename it")
         if kid in kits and (old is None or old.get("ability_kit") != kid):
             raise SystemExit(f"kit {kid} already exists for something else")
-        row = {"template": template, "level_range": [60, 60], "is_boss": name in BOSSES, "ability_kit": kid,
+        row = {"template": template, "level_range": [60, 60], "is_boss": name in BOSSES or name in OPTIONAL,
+               "ability_kit": kid,
                "raid": TAG, "quest_only": True, "where": where}
-        if name in BOSSES:
+        if name in BOSSES or name in OPTIONAL:
             row["raid_boss"] = True
             row["boss_multiplier"] = 5.0
         if elite:
@@ -241,7 +244,7 @@ def build():
     enc = json.loads(ENCOUNTERS.read_text(encoding="utf-8"))
     caves = enc["zones"].setdefault(PARENT, {}).setdefault("caves", {})
     for where, mapname in MAPS.items():
-        caves[mapname] = {"name": mapname, "creatures": {n: (0 if n in BOSSES else 4) for n, r in ROWS.items()
+        caves[mapname] = {"name": mapname, "creatures": {n: (0 if n in BOSSES or n in OPTIONAL else 4) for n, r in ROWS.items()
                                                          if where in (r[3] if isinstance(r[3], tuple) else (r[3],))
                                                          and n not in ADDS}}
     ENCOUNTERS.write_text(json.dumps(enc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
