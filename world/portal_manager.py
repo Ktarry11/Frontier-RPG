@@ -1417,10 +1417,10 @@ class PortalManager:
             },
             "The Sunless Call: The Descent": {
                 (14, 0): ("The Sunless Call: The Rim", 84, 6),
-                (75, 149): ("The Sunless Call: The Floor", 80, 3),
+                (75, 84): ("The Sunless Call: The Floor", 80, 3),     # down out of the bottom of the vortex
             },
             "The Sunless Call: The Floor": {
-                (80, 0): ("The Sunless Call: The Descent", 75, 145),
+                (80, 0): ("The Sunless Call: The Descent", 75, 80),
                 (80, 131): ("The Sunless Call: The Hush", 75, 3),
             },
             "The Sunless Call: The Hush": {
