@@ -61,8 +61,11 @@ def main():
             if f"Slot{slot}Hero" not in text:
                 fails.append(f"slot {slot} did not contain its own character after setup")
 
+        # ONE manager for the whole check, as a running game has: each one builds the world (about 3 GB headless),
+        # and three of them ran this check out of memory (14 Dec 2026), killing it before the finally could put the
+        # saves back. Loading a slot and starting a new character are what the one manager does in play anyway.
         # Load slot 3 and quicksave the way F5 does - with NO filename.
-        gsm2 = GameStateManager(screen)
+        gsm2 = gsm
         if not gsm2.load_game(save_slot_filename(3)):
             fails.append("could not load slot 3")
         else:
@@ -101,7 +104,7 @@ def main():
         # ------------------------------------------------------------------
         snapshot = {s: (SAVES / save_slot_filename(s)).read_text(encoding="utf-8") for s in range(1, 6)}
 
-        gsm3 = GameStateManager(screen)
+        gsm3 = gsm
         gsm3.load_game(save_slot_filename(2))
         gsm3.begin_new_character()          # what the New Game button does
         gsm3.player = Character(name="FreshShaman", char_class="Shaman", level=1)
