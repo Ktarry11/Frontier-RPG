@@ -40,6 +40,11 @@ def main():
         return ((mats.get(mid) or {}).get("skill_range") or [0])[0]
 
     recipes = _load_all_recipes()
+    consumables = {}
+    for _sec, _es in json.loads((ROOT / "data/consumables/consumable_types.json").read_text(encoding="utf-8")).items():
+        for _e in (_es if isinstance(_es, list) else []):
+            if isinstance(_e, dict) and _e.get("consumable_id"):
+                consumables[_e["consumable_id"]] = _e
     # which made materials are level-60, to a fixed point (a stick made of a level-60 plank is level-60 too)
     hi = {m for m in mats if skill(m) > PRE_60_SKILL_CEILING}
     makes = {}
@@ -70,7 +75,12 @@ def main():
                 if all(any(i in hi for i in (rr.get("inputs") or {})) for _r, rr in makes.get(out, [])):
                     bad.append(f"{prof} {rid}: makes pre-60 {out} only from {used}")
             continue
+        if o.get("kind") == "prospect":
+            continue                    # prospecting a level-60 ore gives that ore's level-60 stones
         item = o.get("item") if isinstance(o.get("item"), dict) else o
+        if o.get("kind") == "consumable":
+            # a brew's level is the consumable's own, not the recipe output's (which names only the id)
+            item = consumables.get(o.get("consumable_id")) or item
         worn = item.get("required_level") or max(1, (item.get("item_level") or 0) - 2)
         if worn < 60:
             bad.append(f"{prof} {rid}: {item.get('name') or rid} worn at {worn} needs {used}")
