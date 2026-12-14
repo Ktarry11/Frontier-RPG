@@ -5,7 +5,7 @@
 
 Kyle, 13 Dec 2026: "About 12 drops per boss. About 1 trash epic per boss", and "I don't want the same generic weapon or
 armor over and over and over bro. We have over 90 specs." So each of the three bosses has twelve pieces of its own, two
-of which drop each kill beside a guaranteed T1 set token (three items a kill), and the raid's trash has three epics of
+of which drop each kill (three items a kill; the Hinge's third is the raid's one T1 token), and the raid's trash has three epics of
 its own and Zero-Glass, the raid's material.
 
 The spread, across the raid's 36 boss pieces: every one of the 11 gear niches (world/spec_gear_needs) gets a wrist or
@@ -33,8 +33,12 @@ TOKENS = ROOT / "data/items/set_tokens.json"
 ILVL = 75
 SANNORETH, COUNTERPART, HINGE = "Overseer Sannoreth", "The Counterpart", "The Hinge"
 
-#: which T1 token slots each boss carries (one guaranteed a kill, its armour type rolled from all four)
-TOKEN_SLOTS = {SANNORETH: ["hands", "feet"], COUNTERPART: ["head", "shoulder"], HINGE: ["chest", "legs"]}
+#: THE T1 TOKENS (Kyle, 13 Dec 2026): only each raid's last boss drops one, one slot a raid, six slots over the four
+#: T1 raids: "One token drops from Tethys, one drops from final boss in celestial raid, one drops from last boss in
+#: underdark, then last 3 from fallen bluffs." So the Hinge carries the hands, guaranteed, its armour type rolled
+#: from all four, and Sannoreth and the Counterpart carry none (they drop three of their own a kill instead).
+TOKEN_SLOTS = {HINGE: ["hands"]}
+NO_TOKEN = [SANNORETH, COUNTERPART]
 
 
 def buff_proc(trigger, chance, icd, eid, name, turns, mods, text):
@@ -284,8 +288,9 @@ def make(row, table_a, table_w):
 
 def build():
     table_a, table_w = _templates()
-    out = {"_notes": "Gallery Zero, the Underdark raid (tools/build_gallery_zero_loot.py). Each boss drops two of "
-                     "its twelve and a guaranteed T1 token a kill; the trash has its own three epics and Zero-Glass."}
+    out = {"_notes": "Gallery Zero, the Underdark raid (tools/build_gallery_zero_loot.py). Each boss drops "
+                     "three of its twelve a kill, the Hinge two and the raid's T1 token; the trash has its own three "
+                     "epics and Zero-Glass."}
     for boss, rows in ((SANNORETH, SANNORETH_LOOT), (COUNTERPART, COUNTERPART_LOOT), (HINGE, HINGE_LOOT)):
         out[boss] = [make(r, table_a, table_w) for r in rows]
     out["_trash_epics"] = [make(r, table_a, table_w) for r in TRASH_EPICS]
@@ -299,6 +304,8 @@ def build():
     for boss, slots in TOKEN_SLOTS.items():
         tok["bosses"][boss] = {"tier": "T1", "slots": slots, "guaranteed": True,
                                "types": ["plate", "mail", "leather", "cloth"]}
+    for boss in NO_TOKEN:
+        tok["bosses"].pop(boss, None)
     TOKENS.write_text(json.dumps(tok, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Gallery Zero loot: {sum(len(v) for k, v in out.items() if isinstance(v, list))} items written")
 

@@ -246,7 +246,7 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1", "raid_sc1", "raid_sc2"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1", "raid_sc1", "raid_sc2", "raid_scp1"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1192,6 +1192,14 @@ _set("raid_sc2", 6, 3, "assets/creatures", """
     sun_siren_low sun_siren_high sun_siren_broken sun_myrmidon sun_wavecaller sun_tide_hound
     sun_breakwater_golem sun_deckhand sun_spume_elemental sun_deepwater_lurker sun_glassfin_shoal sun_angler
     sun_crushed_wraith sun_wreck_crab sun_acolyte sun_pearl_warden sun_spawn_of_shadow sun_hushed_drowner""")
+
+#: THE SUNLESS CALL'S OWN PROPS (claude/raid_sunless_call_props_prompt.md; Kyle's sheet SCP1, 13 Dec 2026): the naga's
+#: ritual pieces for the rim, their temple to their wrong god, and what the Shadow leaves. Tight key.
+_set("raid_scp1", 6, 4, "assets/tiles/sunless_call/props", """
+    sun_summoning_pylon sun_pearl_totem sun_chained_offering sun_chorus_dais sun_war_standard sun_tide_drum
+    sun_offering_cage sun_shell_brazier sun_wrong_idol sun_wrong_idol_broken sun_altar sun_crown_mould
+    sun_temple_column sun_temple_column_fallen sun_reliquary sun_scale_banner sun_summoning_circle sun_black_pool
+    sun_crushed_statue sun_silenced_bell sun_shell_husk sun_black_column sun_vault_stone sun_dead_lantern""")
 
 #: GALLERY ZERO'S OWN PROPS (claude/raid_gallery_zero_props_prompt.md; Kyle's sheet GZP1, 13 Dec 2026): the Codex's dead
 #: dig, the Breach Seal, and the ancient antechamber. Violet on magenta, so the tight key.

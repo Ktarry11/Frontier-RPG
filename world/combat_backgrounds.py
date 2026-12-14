@@ -564,6 +564,11 @@ ZONE_BACKGROUND.update({
     "The Taniwha's Deep": ("nautical", "Flooded"),
     'The Challenger Deep': ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
+    # the Sunless Call, the Tempest raid (tools/handbuilt_sunless_call.py): the rim, then under the water
+    "The Sunless Call: The Rim": ("nautical", "Flooded"),
+    "The Sunless Call: The Descent": ("nautical", "Flooded"),
+    "The Sunless Call: The Floor": ("nautical", "Flooded"),
+    "The Sunless Call: The Hush": ("nautical", "Flooded"),
 })
 
 ZONE_BACKGROUND.update({
@@ -573,6 +578,7 @@ ZONE_BACKGROUND.update({
     "Pearlwatch": ("nautical", "Deck"),                  # the stilt village's boardwalks over the lagoon
     "The Bloodsail Anchorage": ("nautical", "Deck"),     # a cove, not a ship at all
     "The Bloodsail Raider": ("nautical", "Deck"),        # weather deck, stern to bow
+    "The Sunless Call": ("nautical", "Deck"),            # the raid's boat (the Raider's deck, hired out)
     "The Galleon's Weather Deck": ("nautical", "Deck"),
     "The Lashings": ("nautical", "Deck"),                # nine hulls lashed together
 
