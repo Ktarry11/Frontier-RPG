@@ -162,7 +162,7 @@ def main():
         icon = i.get("icon_id")
         if not icon or not (ROOT / "assets/icons/gear" / f"{icon}.png").exists():
             bad.append(f"{i['name']} has no icon on disk")
-        elif blob.count(f'"{icon}"') != 1:
+        elif blob.count(f'"{icon}"') > 2:        # Kyle, 11 Dec 2026: an icon may sit on two items, no more
             bad.append(f"{i['name']}'s icon {icon} is used {blob.count(chr(34) + icon + chr(34))} times")
 
     # ---- every boss acts and throws something dangerous (Kyle: "make sure bosses are not just debuffing. they
