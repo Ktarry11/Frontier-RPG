@@ -268,8 +268,11 @@ def main():
         # a settlement on this map or the nearest one by road (Kyle, 16 Nov 2026: "dying in VoT flings me to
         # cross roads"): a safe subzone, or a starting zone's camp
         from world.start_zones import START_ZONES
-        in_settlement = (((dest.get_subzone_at(x, y) or {}).get("table_key")
-                          and zm.creature_manager.is_safe_subzone(zone_name, dest.get_subzone_at(x, y)["table_key"]))
+        # ANY safe area covering the tile: get_subzone_at gives the innermost one, and the Air-Bell's edge is also
+        # The Landing, which is the Air-Bell's own dock, not a separate place
+        in_settlement = (any(sz["x"] <= x < sz["x"] + sz["w"] and sz["y"] <= y < sz["y"] + sz["h"]
+                             and zm.creature_manager.is_safe_subzone(zone_name, sz.get("table_key"))
+                             for sz in (getattr(dest, "subzones", []) or []))
                          or any(st.zone_name == zone_name and (st.x, st.y) == (x, y) for st in START_ZONES))
         if not (in_town or in_settlement):
             nowhere.append(f"{name} -> {zone_name} ({label})")
@@ -283,7 +286,14 @@ def main():
         for spot in ((2, 2), (tm.width - 3, tm.height - 3), (tm.width // 2, tm.height // 2)):
             zm.player_x, zm.player_y = spot
             got = zm.respawn_point()[:3]
-            if got != (st.zone_name, st.x, st.y):
+            # the camp, or the edge of the safe ground the camp stands in (you wake at a settlement's nearest edge)
+            camp_ground = [sz for sz in (getattr(tm, "subzones", []) or [])
+                           if zm.creature_manager.is_safe_subzone(st.zone_name, sz.get("table_key"))
+                           and sz["x"] <= st.x < sz["x"] + sz["w"] and sz["y"] <= st.y < sz["y"] + sz["h"]]
+            at_camp = got == (st.zone_name, st.x, st.y) or (
+                got[0] == st.zone_name and any(sz["x"] <= got[1] < sz["x"] + sz["w"]
+                                               and sz["y"] <= got[2] < sz["y"] + sz["h"] for sz in camp_ground))
+            if not at_camp:
                 bad.append(f"died in {st.zone_name} at {spot}: woke at {got}, not the camp {(st.x, st.y)}")
     # the walk outward takes the nearest town by road, and a town that was never flagged still counts
     for nm, want in (("Durotar", "Razor Hill"), ("Echo Isles", "Razor Hill"), ("Scarlet Monastery Grounds", "Brill")):
