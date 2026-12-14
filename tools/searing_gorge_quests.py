@@ -225,8 +225,8 @@ def build():
         "downhill. Some of it's standing up and walking, and the elementals it makes come down off the ice toward "
         "the warm ground. Wherever they reach the lava, the steam goes up like a bomb, and two of the dwarves' "
         "vent crews have been scalded that way. We can't stop the glacier melting, but we can stop it walking. Go "
-        "back up the Glacier Tongue and put down the Meltwater Elementals before they reach the lava.",
-        [k("Meltwater Elemental", 10, RIM)],
+        "back up the Glacier Tongue and put down the Meltwater Spirits before they reach the lava.",
+        [k("Meltwater Spirit", 10, RIM)],
         "They're cold enough to stop your heart if you let them touch you. Don't let them.",
         "No new steam blasts on the rim since yesterday. I've told the vent crews they can go back to work, and "
         "they've told me they'll believe it when they see it."))
@@ -388,9 +388,9 @@ def build():
         "I've watched the Seam for a month, and it doesn't just widen, it lets things through. Fire elementals come up out of it every night, and "
         "molten ones that are bigger and slower, and they spread out across the Cauldron. The loyalists think "
         "they're gifts from the Firelord, and they might be right. Whatever they are, they're burning everything "
-        "they touch. Go back into the Seam and put down the Seam Elementals and the Molten Elementals coming up "
+        "they touch. Go back into the Seam and put down the Seam Elementals and the Molten Brutes coming up "
         "out of it.",
-        [k("Seam Elemental", 8, CAU), k("Molten Elemental", 6, CAU)],
+        [k("Seam Elemental", 8, CAU), k("Molten Brute", 6, CAU)],
         "The molten ones go up like a volcano when they die, so don't be standing next to one.",
         "Fewer of them last night than the night before. The Seam's still wider, but at least what comes out of "
         "it's not walking about."))

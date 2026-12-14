@@ -2866,11 +2866,20 @@
     "Molten Elemental": {
       "template": "elemental_bruiser",
       "level_range": [
+        13,
+        16
+      ],
+      "is_boss": false,
+      "ability_kit": "molten_elemental"
+    },
+    "Molten Brute": {
+      "template": "elemental_bruiser",
+      "level_range": [
         50,
         51
       ],
       "is_boss": false,
-      "ability_kit": "molten_elemental"
+      "ability_kit": "molten_brute"
     },
     "Deviate Viper": {
       "template": "vermin_sneaky",
@@ -26822,11 +26831,20 @@
     "Meltwater Elemental": {
       "template": "elemental_caster",
       "level_range": [
+        58,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "meltwater_elemental"
+    },
+    "Meltwater Spirit": {
+      "template": "elemental_caster",
+      "level_range": [
         46,
         47
       ],
       "is_boss": false,
-      "ability_kit": "meltwater_elemental"
+      "ability_kit": "meltwater_spirit"
     },
     "Icefall Yeti": {
       "template": "beast_large",
