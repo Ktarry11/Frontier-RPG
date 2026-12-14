@@ -178,14 +178,18 @@ def refusal(zone_name, player=None, tm=None, from_zone=None):
 
 def door_refusal(zone_name, x, y, tm=None):
     """A raid door that opens only once a boss is down this week, or None. A raid's "doors" in raids.json:
-    {"<map>|<x>,<y>": {"after": "<boss>", "sealed": "what you're told until then"}}."""
+    {"<map>|<x>,<y>": {"after": "<boss>", "sealed": "what you're told until then"}}. "after" can be a list, for a
+    door that waits on several (the Underforge's Storm Heart opens once both other wings' last bosses are down)."""
     rid = raid_of_zone(zone_name)
     if rid is None:
         return None
     door = ((get(rid) or {}).get("doors") or {}).get(f"{zone_name}|{x},{y}")
     if not door:
         return None
-    if door.get("after") in bosses_down(rid, tm):
+    need = door.get("after")
+    need = need if isinstance(need, list) else [need]
+    down = bosses_down(rid, tm)
+    if all(b in down for b in need):
         return None
     return door.get("sealed") or "That way isn't open yet."
 
