@@ -5,7 +5,7 @@
 
 Every claim is something Kyle asked for on 18 Nov 2026:
   1. THE CATALOGUE: hundreds of collectables ("I'd want 100s to 1000s of fun collection stuff"), 2g to 750g ("Some
-     are dirt cheap. Some are expensive"), every form has its picture, none is a creature from a hidden place, and
+     are dirt cheap. Some are expensive"), every form has its picture, a hidden creature's form is secret and found only, and
      a full heirloom set is +80% XP.
   2. ITS OWN FILE, OUTSIDE THE SAVES, and learning is one transaction: the item leaves the bag, the file is written
      and the character saved together; a failed character save rolls the learning back and the item stays.
@@ -15,7 +15,7 @@ Every claim is something Kyle asked for on 18 Nov 2026:
   5. HEIRLOOMS: one for every class that can use it, fitted to the wearer (armour type, stats), re-fitted on level
      up, +10/+20% XP while worn up to 80%, none at 60, can't be sold or auctioned, one copy at a time.
   6. SERVICES: once per market day.
-  7. THE AUCTION HOUSE: "dozens to ~100" listed at a time across both books, in a Collection category, the rare ones
+  7. THE AUCTION HOUSE: "dozens to ~100" listed at once, raised about threefold on 12 Dec 2026 as the Collection grew, in a Collection category, the rare ones
      rarer, and a bought one arrives as a learnable item.
 """
 import os
@@ -34,6 +34,23 @@ import pygame  # noqa: E402
 pygame.init()
 
 
+def findings():
+    """For the full gate: runs in its own process (it loads the world and a market). Kept in the gate from 14 Dec 2026,
+    after two of its checks went stale unnoticed while it ran only by hand."""
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    env = dict(os.environ, SDL_VIDEODRIVER="dummy", PYTHONPATH=str(root))
+    try:
+        out = subprocess.run([sys.executable, str(Path(__file__).resolve())], cwd=root, env=env,
+                             capture_output=True, text=True, timeout=900).stdout
+    except subprocess.TimeoutExpired:
+        return ["the Collection QA took longer than 15 minutes"]
+    if "PASS:" in out:
+        return []
+    bad = [ln.strip()[2:] for ln in out.splitlines() if ln.startswith("  - ")]
+    return bad or ["the Collection QA didn't finish: " + (out.strip().splitlines() or ["no output"])[-1][:200]]
+
+
 def main():
     bad = []
     from entities import account_collection as AC
@@ -50,7 +67,9 @@ def main():
         if len(es) < 500:
             bad.append(f"only {len(es)} collectables; Kyle wants hundreds")
         for e in es:
-            if e["kind"] != "keepsake" and not 2 * 10000 <= e["price"] <= 750 * 10000:   # keepsakes are given
+            # keepsakes are given, and a found-only thing (a raid's key, an Unmapped curio, an earned title) is never
+            # sold, so it has no price to be in range
+            if e["kind"] != "keepsake" and not e.get("found_only") and not 2 * 10000 <= e["price"] <= 750 * 10000:
                 bad.append(f"{e['id']} costs {e['price'] // 10000}g, outside 2-750g")
         import creature_sprites as CS
         from world.hidden_zones import creature_kinds
@@ -59,8 +78,10 @@ def main():
             if e["kind"] == "form":
                 if not C.art_ready(e["id"]):
                     bad.append(f"{e['id']} has no picture")
-                if e["effect"]["form_name"] in hidden_names:
-                    bad.append(f"a form is named for a creature from a hidden place ({e['id']})")
+                # a hidden creature drops its own look (12 Dec 2026, 3aee18482), and that's only safe while it stays
+                # found only (never on the auction house) and secret ("???" in the Collection until it's yours)
+                if e["effect"]["form_name"] in hidden_names and not (e.get("found_only") and e.get("secret")):
+                    bad.append(f"a hidden creature's form isn't kept secret and found only ({e['id']})")
         kinds = {}
         for e in es:
             kinds[e["kind"]] = kinds.get(e["kind"], 0) + 1
@@ -279,8 +300,12 @@ def main():
         avg = sum(counts) / len(counts)
         print(f"  {avg:.1f} listed on average ({min(counts)}-{max(counts)}), {len(seen)} different in 3 days, "
               f"{min(prices) // 10000}g-{max(prices) // 10000}g")
-        if not 50 <= avg <= 120:
-            bad.append(f"{avg:.1f} collectables listed on average, Kyle said dozens to about 100")
+        # Kyle, 18 Nov 2026: "dozens to ~100"; then 12 Dec 2026, with the Collection three times the size: "I think we
+        # should add more AH listing" (world/market/market.COLLECTION_TARGET, about three times as many at once)
+        from world.market.market import COLLECTION_TARGET
+        want = sum(COLLECTION_TARGET.values())
+        if not 0.6 * want <= avg <= want:
+            bad.append(f"{avg:.1f} collectables listed on average, the shelf is meant to hold about {want}")
         if min(prices) < 1 * 10000 or max(prices) > 1500 * 10000:
             bad.append("collectable prices wandered far outside 2-750g")
         a = m.collection_listings("horde")[0]

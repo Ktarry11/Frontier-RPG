@@ -1,6 +1,6 @@
 """The raid system (world/raid.py; Kyle, 13 Dec 2026). Run on a stand-in raid made of a real dungeon's map, since no
 raid is built yet: the way in is sealed until unlocked, the week's kills stay dead across visits and a wipe, the week
-resets them, the final boss's first kill gives the key once, the key opens the raid for another character, the trash
+resets them, the final boss drops the account's key until it's learned, learning it opens the raid for every character, the trash
 has its own drops, and the saves survive a save and load.
 """
 import json
@@ -85,21 +85,50 @@ def _findings_here():
                 bad.append("enemies killed this week came back on the next visit")
         if R.bosses_down("qa_raid", tm) != [bosses[0]]:
             bad.append(f"bosses down reads {R.bosses_down('qa_raid', tm)}")
-        # the final boss's first kill gives the key, once
-        last = next(sp for sp in zm.cave_spawns.spawns if sp.is_boss and sp.creature_name == bosses[-1])
-        got = R.record_kill(zm, last, tm)
-        keys = [i for k, i in got if k == "key"]
-        if len(keys) != 1 or R.key_raid(keys[0]) != "qa_raid":
-            bad.append("the final boss's first kill didn't give the raid's key")
-        tm.raid_saves["qa_raid"]["killed"].remove("boss|" + bosses[-1])
-        if any(k == "key" for k, _i in R.record_kill(zm, last, tm)):
-            bad.append("the final boss gave the key a second time")
-        # the key opens the raid for another character
-        other = TravelManager()
-        if keys:
-            used, _msg = R.use_key(keys[0], other)
-            if not used or not R.unlocked("qa_raid", other):
-                bad.append("the key didn't open the raid for another character")
+        # THE KEY IS THE ACCOUNT'S (Kyle, 14 Dec 2026): the final boss drops a Collection item until the account has
+        # learned it; learning it opens the raid for every character, quests or no quests
+        from entities import account_collection as AC
+        import world.collection as COL
+        col_file = tempfile.mktemp(suffix=".json")
+        old_col = AC.use_path(col_file)
+        COL._DATA = None
+        try:
+            cid = R.collection_id("qa_raid")
+            if COL.get_entry(cid) is None:
+                bad.append("the raid's key isn't in the Collection")
+            fresh = TravelManager()
+            if R.unlocked("qa_raid", fresh):
+                bad.append("a character who hasn't done the quests had the raid open before the key was learned")
+            last = next(sp for sp in zm.cave_spawns.spawns if sp.is_boss and sp.creature_name == bosses[-1])
+            got = R.record_kill(zm, last, tm)
+            keys = [i for k, i in got if k == "key"]
+            if len(keys) != 1 or getattr(keys[0], "collection_id", None) != cid:
+                bad.append("the final boss didn't drop the account's key")
+            tm.raid_saves["qa_raid"]["killed"].remove("boss|" + bosses[-1])
+            if not any(k == "key" for k, _i in R.record_kill(zm, last, tm)):
+                bad.append("the final boss stopped dropping the key before the account learned it")
+            if keys:
+                bag = [keys[0]]
+                ok, msg = AC.get_collection().learn_from_bag(keys[0], bag)
+                if not ok or bag:
+                    bad.append(f"the key couldn't be learned from the bags: {msg}")
+            if not R.unlocked("qa_raid", fresh) or R.refusal(MAP, hero, tm=fresh) is not None:
+                bad.append("learning the key didn't open the raid for another character")
+            tm.raid_saves["qa_raid"]["killed"].remove("boss|" + bosses[-1])
+            if any(k == "key" for k, _i in R.record_kill(zm, last, tm)):
+                bad.append("the final boss still dropped the key after the account had learned it")
+            # an old bag key from before still works, and teaches the account
+            AC.use_path(tempfile.mktemp(suffix=".json"))
+            used, _msg = R.use_key(R.make_bag_key("qa_raid"), TravelManager())
+            if not used or not R.account_has_key("qa_raid"):
+                bad.append("an old bag key didn't teach the account the raid's key")
+        finally:
+            AC.use_path(old_col)
+            COL._DATA = None
+            try:
+                os.remove(col_file)
+            except OSError:
+                pass
         # a new week resets the raid
         tm.raid_saves["qa_raid"]["week"] = R.week() - 1
         if R.killed_this_week("qa_raid", tm):

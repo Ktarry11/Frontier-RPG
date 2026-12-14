@@ -11,8 +11,13 @@ and his calls on how a raid works:
   * THREE ITEMS A BOSS, item level 75: two from the boss's own pool of about twelve (entities/boss_loot reads each
     raid's loot file) and a T1 set token every kill (world/set_tokens.py);
   * TRASH WITH ITS OWN DROPS: "where groups not strong enough to kill raid bosses would farm trash for epics";
-  * THE KEY: the final boss drops the raid's key "100% first time he's killed. I don't want to punish alts". Using it
-    unlocks the raid for whoever uses it, so another character skips the unlock chain.
+  * THE KEY: the final boss drops the raid's key "100% first time he's killed. I don't want to punish alts".
+    14 Dec 2026, Kyle: "each final boss of a raid will drop an account-wide collection item that allows alts to skip
+    the quest chain to unlock the raid (but people can still do the quests if they want)". So the key is a Collection
+    entry (collectables() below, merged in by world/collection.data(), on the Travel tab): the final boss drops it
+    until the account has learned it, and once it's learned every character has the raid open. The unlock chain
+    still works on its own for anyone who wants to do it. The old bag key (raid_key_<id>) still works: using it
+    teaches the account the same entry.
 
 A raid is in data/raids/raids.json:
 
@@ -139,9 +144,40 @@ def spawn_key(zone_name, sp):
 
 
 # ---------------------------------------------------------------------- the way in
+def collection_id(raid_id):
+    """The raid's account-wide key in the Collection."""
+    return f"raid_{raid_id}"
+
+
+def collectables():
+    """The Collection's entries for every raid's key (world/collection.data() merges them in). Found only: the final
+    boss carries it, so it never turns up on the auction house."""
+    out = []
+    for rid, r in raids().items():
+        if not r.get("bosses"):
+            continue
+        out.append({"id": collection_id(rid), "name": r.get("key_name") or f"Key to {r.get('name', rid)}",
+                    "kind": "travel", "price": 0, "rarity": "epic",
+                    "blurb": r.get("key_text") or f"It opens {r.get('name', rid)}.",
+                    "effect": {"raid": rid, "raid_name": r.get("name", rid), "from": final_boss(rid)},
+                    "icon_id": r.get("key_icon") or "qi_tablet", "art": r.get("key_icon") or "qi_tablet",
+                    "needs_art": False, "found_only": True, "source": f"raid:{rid}"})
+    return out
+
+
+def account_has_key(raid_id):
+    try:
+        from world.collection import learned
+        return learned(collection_id(raid_id))
+    except Exception:                       # noqa: BLE001
+        return False
+
+
 def unlocked(raid_id, tm=None):
     tm = _tm(tm)
     if raid_id in (getattr(tm, "raid_unlocks", None) or set()):
+        return True
+    if account_has_key(raid_id):
         return True
     q = (get(raid_id) or {}).get("unlock_quest")
     if q:
@@ -204,14 +240,21 @@ def key_raid(item):
 
 
 def use_key(item, tm=None):
-    """Using a raid's key: the raid opens for this character. -> (used, message)."""
+    """Using an old bag key (from before the key went into the Collection): the account learns the raid's key, so it
+    opens for every character, and this one has it open whatever happens. -> (used, message)."""
     rid = key_raid(item)
     r = get(rid) if rid else None
     if r is None:
         return False, "Nothing happens."
-    if unlocked(rid, tm):
-        return False, f"{r['name']} is already open to you."
+    if account_has_key(rid):
+        return False, f"{r['name']} is already open to all your characters."
     unlock(rid, tm)
+    try:
+        from world.collection import grant
+        if grant(collection_id(rid)):
+            return True, f"{r['name']} is open to all your characters now."
+    except Exception:                       # noqa: BLE001
+        pass
     return True, f"{r['name']} is open to you now."
 
 
@@ -247,9 +290,10 @@ def record_kill(zm, sp, tm=None):
     lines = []
     r = get(rid) or {}
     if getattr(sp, "is_boss", False) and sp.creature_name == final_boss(rid):
-        firsts = set(getattr(tm, "raid_first_kills", set()) or set())
-        if rid not in firsts:
-            tm.raid_first_kills = firsts | {rid}
+        tm.raid_first_kills = set(getattr(tm, "raid_first_kills", set()) or set()) | {rid}
+        # the account's key, every kill until the account has learned it (learning it is what opens the raid for
+        # the alts, so a key nobody has learned yet must never be withheld)
+        if not account_has_key(rid):
             item = make_key(rid)
             if item is not None:
                 lines.append(("key", item))
@@ -257,7 +301,19 @@ def record_kill(zm, sp, tm=None):
 
 
 def make_key(raid_id):
-    """The raid's key, as a bag item another character can be given, mailed or sold."""
+    """The raid's key: the Collection item, learned from the bags for every character on the account."""
+    try:
+        from world.collection import make_item
+        item = make_item(collection_id(raid_id))
+        if item is not None:
+            return item
+    except Exception:                       # noqa: BLE001
+        pass
+    return make_bag_key(raid_id)
+
+
+def make_bag_key(raid_id):
+    """The old per-character bag key, kept so one already in somebody's bags still builds and still works."""
     r = get(raid_id) or {}
     try:
         from entities.loot_item import LootItem
