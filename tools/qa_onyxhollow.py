@@ -113,8 +113,10 @@ def main():
 
     # 6, 7
     everyone = dict(O.NPC_POSITIONS)
-    if set(everyone) != set(vendors) | set(npcs):
-        bad.append(f"people on the map and on file differ: {sorted(set(everyone) ^ (set(vendors) | set(npcs)))}")
+    # the map's own people are all on file; the townsfolk and the callboard came later (their own builders) and
+    # are held to footing below
+    if not set(everyone) <= set(vendors) | set(npcs):
+        bad.append(f"people on the map but not on file: {sorted(set(everyone) - (set(vendors) | set(npcs)))}")
     for nid, (x, y) in everyone.items():
         rec = vendors.get(nid) or npcs.get(nid) or {}
         if (rec.get("x"), rec.get("y")) != (x, y):
@@ -126,6 +128,14 @@ def main():
             bad.append(f"{nid} is drawn under {over}")
         if not Path(f"assets/npcs/leaders/{nid}/down.png").exists():
             bad.append(f"{nid} has no figure of their own")
+    for nid in sorted((set(vendors) | set(npcs)) - set(everyone)):
+        rec = vendors.get(nid) or npcs.get(nid) or {}
+        x, y = rec.get("x"), rec.get("y")
+        if not beside((x, y)):
+            bad.append(f"{nid} (added later) cannot be reached")
+        over = [lm["sprite_key"].split("/")[-1] for lm in zone.landmarks if covered(lm, x, y) > 0.5]
+        if over:
+            bad.append(f"{nid} (added later) is drawn under {over}")
     if "assets/npcs/leaders/{getattr(vendor, 'vendor_id', '')}" not in Path("ui/tilemap_renderer.py").read_text(encoding="utf-8"):
         bad.append("the map does not draw a vendor's own figure")
 

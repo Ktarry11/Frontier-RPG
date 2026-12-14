@@ -307,6 +307,15 @@ def roster(market):
                 recruits[r["name"]] = _slug_zone(r.get("zone", ""))
     except Exception:
         pass
+    # a name a hidden place's NPC also wears never trades, even when someone in the open shares it: seeing it on
+    # the board would point at the place (Ingrid Solberg, 14 Dec 2026)
+    try:
+        doc = json.loads((C.ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))
+        secret = {n.get("name") for n in doc.get("npcs", [])
+                  if _slug_zone(n.get("zone", "")) in hidden or str(n.get("npc_id", "")).startswith("hz_")}
+        names = {n: z for n, z in names.items() if n not in secret}
+    except Exception:
+        pass
     pool = []
     for n, z in sorted(names.items()):
         h = zlib.crc32(n.encode("utf-8"))
@@ -517,7 +526,9 @@ class Market:
     def index(self, ikey):
         # today's callboard orders (world/callboard.py) push what they ask for up, until the board turns over
         from world.callboard import market_boost
-        return math.exp(self.log_index(ikey)) * market_boost(ikey)
+        # the boost rides on the index but never past the clamp: the market "never goes to infinity" (section 1),
+        # and a board order on a good already at 3.0 had it at 4.05
+        return min(math.exp(LOG_HI), math.exp(self.log_index(ikey)) * market_boost(ikey))
 
     def going(self, good, ikey=None):
         """Going price per unit right now: fair value x I."""
