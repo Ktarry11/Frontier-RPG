@@ -143,7 +143,7 @@ def main():
         M[eid] = {"name": e["name"], "material_type": "enchant_scroll", "profession": "enchanting",
                   "tier": "endgame" if e["tier"] >= 5 else "early", "stack_limit": 20,
                   "sell_price": 60 * e["level"] * (2 if e["tier"] >= 6 else 1), "icon_id": icon,
-                  "description": f"A scroll holding an enchantment for {what}s. Read it onto gear with the "
+                  "description": f"A scroll holding an enchantment for {what if what.endswith('s') else what + 's'}. Read it onto gear with the "
                                  f"Enchant button in your bags."}
         s = e["skill"]
         rec["recipes"]["ench_" + eid[len("enchant_"):]] = {

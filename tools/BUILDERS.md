@@ -6,6 +6,10 @@ Every `tools/build_*.py` was run ALONE on a clean copy of the repo (`tools/dev/b
 
 **THE RULE:** a builder under DRIFTED or BROKEN is **not re-run** until `bash tools/dev/builder_drift.sh <builder>` has been run and its diff read. Drift means a later pass (a one-shot rescale, a curve pass, a hand fix, another builder) changed that data after this builder wrote it; re-running throws that work away. When a drifted builder has to change, bring it in step first (make it reproduce the committed data), then make the change. A builder under SAFE reproduces the committed data exactly.
 
+**AFTER ANY BUILDER THAT WRITES `data/npcs/vendors.json`** (there are about seventy), run `PYTHONPATH=. python3 tools/fix_vendor_levels.py`. Most town builders hand their vendors the same old shelf (Major potions, Spiced Haunch, Honeyed Mead), and on 14 Dec 2026 that had put 98 under-levelled listings on 30 level-60 vendors again. The fixer is idempotent and only touches tier chains.
+
+**AFTER A FACTION BUILDER** (anything made on `build_faction_rewards.py`, which writes rep patterns on stand-in inputs), run `PYTHONPATH=. python3 tools/fix_rep_stand_ins.py` so the Revered and Exalted patterns get their level-60 materials.
+
 Totals: 73 safe, 276 drifted, 45 broken (of 394).
 
 ## DRIFTED (276): re-running changes committed data

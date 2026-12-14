@@ -92,19 +92,29 @@ def main():
     import build_feathermoon_sentinels as FMS   # Feralas's Feathermoon Sentinels (19 Nov 2026)
     import build_highbough_tribes as HBT        # the World Tree's Highbough Tribes (20 Nov 2026)
     import build_aetherians_shelf as AET        # the Aetherians, with Aurelion (21 Nov 2026)
-    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM}
+    import build_everlook as EVL                # Everlook (Dec 2026)
+    import build_thorium_point as TPB           # the Thorium Brotherhood (Dec 2026)
+    import build_nine_banners as NB             # the Nine Banners (Dec 2026)
+    NEW = (EVL, TPB, NB)
+    # shelves of a different shape, each held to its own check: the sea's two (tools/qa_sea_factions.py) and the
+    # Unbroken Horn (tools/qa_unbroken_horn.py)
+    OWN_CHECK = {"deepcallers", "oaren", "unbroken_horn"}
+    QMS = {**B.QM, **PR.QM, TM.FID: TM.QM_ID, SC.FID: SC.QM, LQ.FID: LQ.QM, **MGF.QM, **FMS.QM, **HBT.QM, **AET.QM, **{m.FID: m.QM for m in NEW}}
     REVERED = {**B.REVERED, **PR.REVERED, TM.FID: TM.REVERED, SC.FID: SC.REVERED, LQ.FID: LQ.REVERED,
-               **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED}
+               **MGF.REVERED, **FMS.REVERED, **HBT.REVERED, **AET.REVERED,
+                **{m.FID: m.REVERED for m in NEW}}
     EXALTED = {**B.EXALTED, **PR.EXALTED, TM.FID: TM.EXALTED, SC.FID: SC.EXALTED, LQ.FID: LQ.EXALTED,
-               **MGF.EXALTED, **FMS.EXALTED, **HBT.EXALTED, **AET.EXALTED}
+               **MGF.EXALTED, **FMS.EXALTED, **HBT.EXALTED, **AET.EXALTED,
+               **{m.FID: m.EXALTED for m in NEW}}
     EXALTED_RECIPES = {**B.EXALTED_RECIPES, **PR.EXALTED_RECIPES, TM.FID: TM.EXALTED_RECIPES,
                        SC.FID: [r[:8] for r in SC.EXALTED_RECIPES], LQ.FID: [r[:8] for r in LQ.EXALTED_RECIPES],
                        **{f: [r[:8] for r in v] for f, v in MGF.EXALTED_RECIPES.items()},
                        **{f: [r[:8] for r in v] for f, v in FMS.EXALTED_RECIPES.items()},
                        **{f: [r[:8] for r in v] for f, v in HBT.EXALTED_RECIPES.items()},
-                       **{f: [r[:8] for r in v] for f, v in AET.EXALTED_RECIPES.items()}}
+                       **{f: [r[:8] for r in v] for f, v in AET.EXALTED_RECIPES.items()},
+                       **{m.FID: [r[:8] for r in m.EXALTED_RECIPES] for m in NEW}}
     shelved = {fid for fid, f in fd.items() if not f.get("secret") and (f.get("rewards") or {}).get("vendor_stock")}
-    check(shelved <= set(QMS), f"factions with a shelf this check doesn't know: {sorted(shelved - set(QMS))}")
+    check(shelved <= set(QMS) | OWN_CHECK, f"factions with a shelf this check doesn't know: {sorted(shelved - set(QMS) - OWN_CHECK)}")
     totals = {"blue": 0, "epic": 0, "recipes": 0}
     for fid, qm in QMS.items():
         check(qm in vm.vendors, f"{fid}: quartermaster {qm} doesn't exist")
@@ -174,7 +184,7 @@ def main():
     # A DIRECTION, NOT A CAGE (Kyle, 15 Nov 2026: "DONT tunnel people... Don't pigeon hole!!!"): every faction
     # serves tanks, healers, casters and fighters, and single-school spell power is a rare exception
     import build_crafted_gear as C
-    ROLE = {"tank": "tank", "shield_tank": "tank", "bear": "tank", "bear_weapon": "tank", "tank_weapon": "tank", "healer": "healer", "high_healer": "healer",
+    ROLE = {"tank": "tank", "shield_tank": "tank", "bear": "tank", "tank_any": "tank", "bulwark": "tank", "bear_weapon": "tank", "tank_weapon": "tank", "healer": "healer", "high_healer": "healer",
             "tide_healer": "healer", "spirit_healer": "healer", "plate_healer": "healer"}
     SCHOOL = {"fire", "frost", "nature", "shadow", "arcane", "holy"}
     one_school = []

@@ -8658,19 +8658,17 @@
     "rep_tp_magma_set_pendant": {
       "name": "Magma-Set Pendant",
       "inputs": {
-        "setting_necklace_thorium": 1,
-        "bar_thorium": 2,
-        "gem_azure_diamond": 4,
-        "mob_scorchglass_scale": 1
+        "bar_frostforged_silver": 2,
+        "gem_glacier_sapphire": 2
       },
-      "skill_required": 300,
+      "skill_required": 305,
       "output": {
         "kind": "armor",
         "slot": "neck",
         "stat_template": "int_caster",
         "item_level": 66,
         "rarity": "rare",
-        "material_tier": "thorium",
+        "material_tier": "frostforged_silver",
         "identity": "caster_crit",
         "flavor": "A fire opal from the Seam's edge, set in thorium while it was still warm.",
         "fixed_item_level": true,
@@ -8700,14 +8698,13 @@
         }
       },
       "skill_range": [
-        300,
-        305,
-        310,
-        315
+        308,
+        313,
+        318,
+        323
       ],
       "source": "vendor",
       "faction": "thorium_brotherhood",
-      "_rare_ingredients_todo": true,
       "tool": "jewelers_kit"
     },
     "sea_lagoon_pearl_necklace": {
