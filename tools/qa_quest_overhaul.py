@@ -193,6 +193,9 @@ def main():
     # Gallery Zero's unlock chain, played through (tools/qa_gallery_zero_chain.py)
     from qa_gallery_zero_chain import findings as gz_chain_findings
     bad += [f"gallery zero chain: {x}" for x in gz_chain_findings()]
+    # The Sunless Call's unlock chain, played through (tools/qa_sunless_call_chain.py)
+    from qa_sunless_call_chain import findings as sun_chain_findings
+    bad += [f"sunless call chain: {x}" for x in sun_chain_findings()]
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
