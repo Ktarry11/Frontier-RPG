@@ -98,7 +98,10 @@ def main():
             ab.use(c, friend, party=[c, friend], free=True)
             return friend.current_health - before
         # measured on a target with room to take the whole heal either way
-        friend.health = max(friend.health, 10 ** 5)
+        # (as stamina: health is worked out again from stamina on every cast, so a bare health=10**5 snapped
+        # back to his real maximum mid-measure and the 90% case came out negative)
+        friend.stamina += 12500
+        friend._recalculate_derived_stats()
         high = average(lambda: healed(0.90))
         low = average(lambda: healed(0.05))
         check(low > high * 1.6, f"The Arithmetic healed {low:.0f} at 5% health and {high:.0f} at 90% - "

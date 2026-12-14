@@ -589,6 +589,7 @@ _RULES = [
     (r"^hoodoo\ rumbler$", "elemental_earth_2"),
     (r"^wash\ scorpid$", "scorpion"),
     (r"^carrion\ vulture$", "pl_carrion_vulture"),
+    (r"^wash\ vulture$", "pl_carrion_vulture"),
     (r"^wash\ dust\ devil$", "sc_heap_dust_devil"),
     (r"^shadowforge\ warrior$", "dark_iron_digger"),
     (r"^shadowforge\ ambusher$", "dark_iron_cutthroat"),

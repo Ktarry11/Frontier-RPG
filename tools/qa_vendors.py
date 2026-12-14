@@ -37,6 +37,12 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 #: AFTER the country around it, so the tier tracks the top of that band, not its middle.
 TOWN_REGION = {
     "razor_hill": "Durotar",
+    # 14 Dec 2026: the newer towns, each priced for the country its gate opens onto (Kargath's band runs the
+    # whole Badlands, Flame Crest's the whole Steppes); the camp and the Ring are keyed by their own map
+    "kargath": "Badlands North",
+    "flame_crest": "The East Steppes",
+    "west_steppes": "The West Steppes",
+    "coffer_ring": "The Coffer Ring",
     # A capital outfits people heading INTO the country around it, not people farming its own
     # streets, so Orgrimmar is priced for the Barrens its gates open onto.
     "orgrimmar": "Central Barrens",

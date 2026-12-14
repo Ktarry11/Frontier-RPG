@@ -2581,29 +2581,21 @@
     ],
     "carrion_vulture": [
       {
-        "name": "Peck",
+        "name": "Talon Rake",
         "kind": "damage",
-        "amount": 166,
+        "amount": 26,
         "cooldown": 0,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Gouge",
-        "kind": "damage",
-        "amount": 142,
-        "cooldown": 3,
         "mana_cost": 0,
         "school": "physical"
       },
       {
         "name": "Carrion Rot",
         "kind": "dot",
-        "amount": 44,
+        "amount": 7,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3
+        "duration": 4
       }
     ],
     "sandpincer_crawler": [
@@ -150256,6 +150248,33 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature"
+      }
+    ],
+    "wash_vulture": [
+      {
+        "name": "Peck",
+        "kind": "damage",
+        "amount": 166,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gouge",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Carrion Rot",
+        "kind": "dot",
+        "amount": 44,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
       }
     ]
   }
