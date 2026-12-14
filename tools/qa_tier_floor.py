@@ -93,8 +93,9 @@ def main():
             for _ in range(SAMPLES):
                 for mid, _qty in roll(dummy):
                     got.add(mid)
-        if not (20 <= len(want) <= 22):
-            fails.append(f"{label}: {len(want)} materials before 60, Kyle asked for 20-22")
+        # Kyle asked for 20-22, then on 14 Dec 2026 kept cloth's 24 ("24 is fine")
+        if not (20 <= len(want) <= 24):
+            fails.append(f"{label}: {len(want)} materials before 60, Kyle asked for 20-24")
         if want - got:
             fails.append(f"{label}: never drops before 60: {', '.join(sorted(want - got))}")
 

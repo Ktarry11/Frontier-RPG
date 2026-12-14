@@ -48,7 +48,8 @@ def main():
     def live(o):
         """The data the game reads - dev notes ("_source" and the like) are history, not references."""
         if isinstance(o, dict):
-            return {k: live(v) for k, v in o.items() if not k.startswith("_")}
+            # an icon_id names a picture, not an ability: a live spell may borrow a cut one's art
+            return {k: live(v) for k, v in o.items() if not k.startswith("_") and k != "icon_id"}
         if isinstance(o, list):
             return [live(v) for v in o]
         return o

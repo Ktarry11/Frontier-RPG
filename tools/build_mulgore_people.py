@@ -513,8 +513,9 @@ AMBIENT.update({
     "bt_sinaya": ("bloodhoof", "Sinaya Gloomwalker", "tauren", F, 8, "down",
                   "Torvah's in the hall, and he's always in the hall when I come by. I'm a patient woman, but I didn't "
                   "walk all this way to look at a door."),
-    "bt_banker": ("bloodhoof", "Banker Holds-the-Count", "tauren", M, 6, "down",
-                  "Bloodhoof's vault is open again, and everything in it's where its owner left it. Yours will be too."),
+    # every bank is MerchantTusk's (Kyle, 14 Dec 2026: "Make it MerchantTusk")
+    "bt_banker": ("bloodhoof", "MerchantTusk", "troll", M, 3, "down",
+                  "Bloodhoof got its vault back, mon, and it still be only one bank and only one me. Hand me ya things."),
     "pt_bt_smith": ("bloodhoof", "Smith Ama Boateng", "human", F, 4, "down",
                     "Mining, smithing and jewelcrafting. I learned the last two in a goblin mine, so I'm cheap and I "
                     "don't complain about the heat."),
