@@ -93,15 +93,21 @@ def main():
     for i in items:
         by_icon[i.get("icon_id")].add(i["name"])
     epics = {i["name"]: i for i in items if i.get("rarity") in ("epic", "legendary")}
-    shared = [n for n, i in epics.items() if len(by_icon[i["icon_id"]]) > 1 or elsewhere.get(i["icon_id"])]
+    # ...relaxed by Kyle on 11 Dec 2026 for epics: "epics dont need unique icons....too many icons", "just minimize
+    # overlap". An epic's icon may be on one other item too, never two (tools/handbuilt_epic.assign_icons).
+    shared = [n for n, i in epics.items()
+              if len(by_icon[i["icon_id"]]) + len(elsewhere.get(i["icon_id"]) or ()) > 2]
     if shared:
         bad.append(f"{len(shared)} crafted epics share their icon, e.g. {shared[:4]}")
-    print(f"5. crafted epics with an icon of their own: {len(epics) - len(shared)}/{len(epics)}")
+    print(f"5. crafted epics on at most one other item's icon: {len(epics) - len(shared)}/{len(epics)}")
     ep = json.loads((ROOT / "data/loot/epic_drops.json").read_text(encoding="utf-8"))
     epic_owned = {d.get("icon_id") for k in ("world", "dungeon") for d in ep.get(k, [])}
-    on_epic = sorted({i["name"] for i in items if i.get("icon_id") in epic_owned})
+    # a named epic's icon on two items is the 11 Dec rule; on three it's a stack of greens
+    # (tools/spread_crafted_off_epic_icons.py moves them off)
+    on_epic = sorted({i["name"] for i in items if i.get("icon_id") in epic_owned
+                      and len(by_icon[i["icon_id"]]) + len(elsewhere.get(i["icon_id"]) or ()) > 2})
     if on_epic:
-        bad.append(f"{len(on_epic)} crafted pieces draw a named epic's icon, e.g. {on_epic[:4]}")
+        bad.append(f"{len(on_epic)} crafted pieces pile onto a named epic's icon, e.g. {on_epic[:4]}")
     plain_names = {i["name"] for i in plain}
     many = sum(1 for icon, names in by_icon.items() if len(names & plain_names) > 1)
     print(f"   (greens and blues: {many} icons still on more than one piece, where a slot's art runs short)")
