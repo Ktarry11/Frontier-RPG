@@ -18927,17 +18927,17 @@
     "rep_ev_trappers_fur_bracers": {
       "name": "Trapper's Fur Bracers",
       "inputs": {
-        "leather_frostscale": 10,
-        "thread_silken": 2
+        "leather_manticore": 4,
+        "thread_silken": 1
       },
-      "skill_required": 300,
+      "skill_required": 305,
       "output": {
         "kind": "armor",
         "slot": "wrist",
         "stat_template": "agi_physical",
         "item_level": 66,
         "rarity": "rare",
-        "material_tier": "frostscale",
+        "material_tier": "manticore",
         "identity": "agility",
         "flavor": "Silas Okpik's pattern from the Mackenzie Delta: fur turned in, so the cold stays out.",
         "fixed_item_level": true,
@@ -18967,14 +18967,13 @@
         }
       },
       "skill_range": [
-        300,
-        305,
-        310,
-        315
+        308,
+        313,
+        318,
+        323
       ],
       "source": "vendor",
-      "faction": "everlook",
-      "_rare_ingredients_todo": true
+      "faction": "everlook"
     },
     "rep_horn_gloamhide_tunic": {
       "name": "Gloamhide Tunic",
@@ -19189,17 +19188,19 @@
     "rep_nb_steppe_rider_harness": {
       "name": "Steppe Rider's Harness",
       "inputs": {
-        "leather_frostscale": 10,
-        "thread_silken": 2
+        "leather_chimera": 12,
+        "leather_manticore": 4,
+        "thread_silken": 2,
+        "gem_sylvan_emerald": 1
       },
-      "skill_required": 300,
+      "skill_required": 320,
       "output": {
         "kind": "armor",
         "slot": "chest",
         "stat_template": "agi_int_hybrid",
         "item_level": 68,
         "rarity": "epic",
-        "material_tier": "frostscale",
+        "material_tier": "chimera",
         "identity": "hunter",
         "flavor": "The Banners' best riding leather, cut and stitched so you can draw a bow at a gallop and never feel it.",
         "fixed_item_level": true,
@@ -19229,29 +19230,28 @@
         }
       },
       "skill_range": [
-        300,
-        305,
-        310,
-        315
+        323,
+        328,
+        333,
+        338
       ],
       "source": "vendor",
-      "faction": "nine_banners",
-      "_rare_ingredients_todo": true
+      "faction": "nine_banners"
     },
     "rep_nb_saddle_leather_bracers": {
       "name": "Saddle-Leather Bracers",
       "inputs": {
-        "leather_frostscale": 10,
-        "thread_silken": 2
+        "leather_manticore": 4,
+        "thread_silken": 1
       },
-      "skill_required": 300,
+      "skill_required": 305,
       "output": {
         "kind": "armor",
         "slot": "wrist",
         "stat_template": "agi_physical",
         "item_level": 66,
         "rarity": "rare",
-        "material_tier": "frostscale",
+        "material_tier": "manticore",
         "identity": "agility",
         "flavor": "The first thing a Banners child learns to stitch is a bracer for a bow arm.",
         "fixed_item_level": true,
@@ -19281,29 +19281,28 @@
         }
       },
       "skill_range": [
-        300,
-        305,
-        310,
-        315
+        308,
+        313,
+        318,
+        323
       ],
       "source": "vendor",
-      "faction": "nine_banners",
-      "_rare_ingredients_todo": true
+      "faction": "nine_banners"
     },
     "rep_nb_eagle_feather_cloak": {
       "name": "Eagle-Feather Cloak",
       "inputs": {
-        "leather_frostscale": 10,
-        "thread_silken": 2
+        "leather_manticore": 6,
+        "thread_silken": 1
       },
-      "skill_required": 300,
+      "skill_required": 305,
       "output": {
         "kind": "armor",
         "slot": "back",
         "stat_template": "agi_int_hybrid",
         "item_level": 66,
         "rarity": "rare",
-        "material_tier": "frostscale",
+        "material_tier": "manticore",
         "identity": "hunter",
         "flavor": "Moulted eagle feathers stitched on soft hide. Nobody plucks an eagle for it, and they'll ask.",
         "fixed_item_level": true,
@@ -19333,14 +19332,13 @@
         }
       },
       "skill_range": [
-        300,
-        305,
-        310,
-        315
+        308,
+        313,
+        318,
+        323
       ],
       "source": "vendor",
-      "faction": "nine_banners",
-      "_rare_ingredients_todo": true
+      "faction": "nine_banners"
     },
     "sea_sharkskin_jerkin": {
       "name": "Sharkskin Jerkin",

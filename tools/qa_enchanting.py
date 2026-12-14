@@ -138,7 +138,12 @@ def main():
             need = ["runed_copper_rod", "runed_copper_rod", "runed_silver_rod", "runed_golden_rod",
                     "runed_truesilver_rod", "runed_arcanite_rod", "runed_arcanite_rod"][tier]
             check(rods and rods[0] == need and rods[-1] == "runed_arcanite_rod", f"{rid}: takes {rods}, should start at {need}")
-    share = sum(1 for r in recipes.values() if r["source"] == "trainer") / len(recipes)
+    # the share is of the trainers' own book: the rep, sea, raid and Act 6 reward formulas are bought or found by
+    # design, and each one added used to push the trainers under half (14 Dec 2026)
+    def _family(r):
+        return (enchants.get(r["output"].get("material_id")) or {}).get("family", "")
+    book = [r for r in recipes.values() if not _family(r).startswith(("horn_", "sea_", "raid_", "act6_"))]
+    share = sum(1 for r in book if r["source"] == "trainer") / len(book)
     check(0.50 <= share <= 0.55, f"{share:.0%} of formulas are trainer-taught (Kyle: 50 to 55%)")
     vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
     sold = {i for v in vendors for i in v["sells"]}

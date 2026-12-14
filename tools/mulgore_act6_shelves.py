@@ -48,11 +48,13 @@ SHELVES = {
     "bt_ines": [f"unique:{u}" for u in INES_UNIQUES] + ["whetstone", "flux_strong"],
     "bt_seal_crew": ["alch_x16_fire_protection_55", "alch_x16_frost_protection_55", "alch_x16_nature_protection_55",
                      "alch_x16_shadow_protection_55", "alch_x16_arcane_protection_55", "flask_x16_chromatic",
-                     "ench_cloak_major_warding", "ench_weapon_major_valor", "ench_2h_major_valor",
-                     "ench_weapon_major_wildheart", "ench_2h_major_wildheart", "ench_gloves_major_healing"],
-    "et_conclave_qm": ["ench_weapon_major_stormcaller", "ench_boots_major_stormcaller", "ench_weapon_major_spell_power",
-                       "ench_2h_major_spell_power", "ench_weapon_major_healing", "ench_bracer_major_healing",
-                       "ench_boots_major_vigor"],
+                     # their own formulas (tools/build_act6_enchants.py, Kyle 14 Dec 2026): the rep patterns that
+                     # stood here were the quartermasters', and stay theirs
+                     "ench_act6_cloak_sealed_seams", "ench_act6_weapon_gravediggers_swing", "ench_act6_2h_gravediggers_heft",
+                     "ench_act6_weapon_fence_runners_edge", "ench_act6_2h_long_shift", "ench_act6_gloves_steady_hands"],
+    "et_conclave_qm": ["ench_act6_weapon_dawnquill", "ench_act6_boots_sunwalkers_stride", "ench_act6_weapon_eclipse_focus",
+                       "ench_act6_2h_eclipse_focus", "ench_act6_weapon_heart_handed_over", "ench_act6_bracer_quill_hand",
+                       "ench_act6_boots_long_road_home"],
 }
 
 #: Gazzik's prices are his own (a third more); Ines charges what it costs

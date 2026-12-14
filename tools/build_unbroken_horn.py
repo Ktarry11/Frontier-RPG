@@ -384,7 +384,7 @@ def build(bad):
         what = en["groups"][rec["group"]]["label"].lower()
         mats["materials"][eid] = {"name": rec["name"], "material_type": "enchant_scroll", "profession": "enchanting",
                                   "tier": "endgame", "stack_limit": 20, "sell_price": 3200, "icon_id": icon,
-                                  "description": f"A scroll holding an enchantment for {what}s. Read it onto gear "
+                                  "description": f"A scroll holding an enchantment for {what if what.endswith('s') else what + 's'}. Read it onto gear "
                                                  f"with the Enchant button in your bags."}
     # recipes
     docs = {}

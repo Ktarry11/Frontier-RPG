@@ -528,7 +528,7 @@ def build(bad, waiting):
         mats_doc["materials"][eid] = {"name": rec["name"], "material_type": "enchant_scroll",
                                       "profession": "enchanting", "tier": "endgame", "stack_limit": 20,
                                       "sell_price": 3000, "icon_id": icon,
-                                      "description": f"A scroll holding an enchantment for {what}s. Read it onto "
+                                      "description": f"A scroll holding an enchantment for {what if what.endswith('s') else what + 's'}. Read it onto "
                                                      f"gear with the Enchant button in your bags."}
         s = rec["skill"]
         SR._book(docs, "enchanting")["raid_" + eid] = {

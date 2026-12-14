@@ -7880,6 +7880,305 @@
       ],
       "source": "drop",
       "raid": "sunless_call"
+    },
+    "ench_act6_cloak_sealed_seams": {
+      "name": "Enchant Cloak: Sealed Seams",
+      "inputs": {
+        "illusion_dust": 4,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 286,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_cloak_sealed_seams"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        286,
+        296,
+        306,
+        316
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_weapon_gravediggers_swing": {
+      "name": "Enchant Weapon: Gravedigger's Swing",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_weapon_gravediggers_swing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        296,
+        306,
+        316,
+        326
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_2h_gravediggers_heft": {
+      "name": "Enchant 2H Weapon: Gravedigger's Heft",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 297,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_2h_gravediggers_heft"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        297,
+        307,
+        317,
+        327
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_weapon_fence_runners_edge": {
+      "name": "Enchant Weapon: Fence Runner's Edge",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 297,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_weapon_fence_runners_edge"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        297,
+        307,
+        317,
+        327
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_2h_long_shift": {
+      "name": "Enchant 2H Weapon: The Long Shift",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_2h_long_shift"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        296,
+        306,
+        316,
+        326
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_gloves_steady_hands": {
+      "name": "Enchant Gloves: Steady Hands",
+      "inputs": {
+        "illusion_dust": 4,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_gloves_steady_hands"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        288,
+        298,
+        308,
+        318
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_weapon_dawnquill": {
+      "name": "Enchant Weapon: Dawnquill",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 298,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_weapon_dawnquill"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        298,
+        308,
+        318,
+        328
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_boots_sunwalkers_stride": {
+      "name": "Enchant Boots: Sunwalker's Stride",
+      "inputs": {
+        "illusion_dust": 4,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 291,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_boots_sunwalkers_stride"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        291,
+        301,
+        311,
+        321
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_weapon_eclipse_focus": {
+      "name": "Enchant Weapon: Eclipse Focus",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 295,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_weapon_eclipse_focus"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        295,
+        305,
+        315,
+        325
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_2h_eclipse_focus": {
+      "name": "Enchant 2H Weapon: Eclipse Focus",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 2,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_2h_eclipse_focus"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        296,
+        306,
+        316,
+        326
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_weapon_heart_handed_over": {
+      "name": "Enchant Weapon: The Heart Handed Over",
+      "inputs": {
+        "illusion_dust": 5,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_weapon_heart_handed_over"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        296,
+        306,
+        316,
+        326
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_bracer_quill_hand": {
+      "name": "Enchant Bracer: Quill Hand",
+      "inputs": {
+        "illusion_dust": 4,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 294,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_bracer_quill_hand"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        294,
+        304,
+        314,
+        324
+      ],
+      "source": "vendor"
+    },
+    "ench_act6_boots_long_road_home": {
+      "name": "Enchant Boots: The Long Road Home",
+      "inputs": {
+        "illusion_dust": 4,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 290,
+      "output": {
+        "kind": "material",
+        "material_id": "act6_boots_long_road_home"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        290,
+        300,
+        310,
+        320
+      ],
+      "source": "vendor"
     }
   }
 }
