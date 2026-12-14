@@ -53,7 +53,7 @@
             "spell_power": 18
           },
           "label": "Ring (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -71,7 +71,7 @@
           "weapon_damage_max": 102,
           "attack_speed": 2.4,
           "label": "Mace (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 24,
             "haste": 8
@@ -212,7 +212,7 @@
           "weapon_damage_max": 144,
           "attack_speed": 3.6,
           "label": "Two-Hand Axe (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -379,7 +379,7 @@
           "weapon_damage_max": 74,
           "attack_speed": 3.4,
           "label": "Two-Hand Axe (AP/Str/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 21,
             "crit_chance_physical": 8
@@ -471,7 +471,7 @@
           "weapon_damage_max": 77,
           "attack_speed": 3.4,
           "label": "Polearm (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -509,7 +509,7 @@
             "crit_chance_spell": 5
           },
           "label": "Tome (SP/Sta/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         },
@@ -725,7 +725,7 @@
           "weapon_damage_max": 74,
           "attack_speed": 3.4,
           "label": "Two-Hand Mace (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 28,
             "haste": 9
@@ -915,7 +915,7 @@
           "weapon_damage_max": 94,
           "attack_speed": 2.4,
           "label": "Sword (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 21
           },
@@ -1007,7 +1007,7 @@
           "weapon_damage_max": 96,
           "attack_speed": 1.8,
           "label": "Dagger (SP/Hit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "precise_caster",
           "stat_template": "int_caster"
         },
@@ -1196,7 +1196,7 @@
           "weapon_damage_max": 100,
           "attack_speed": 1.9,
           "label": "Wand (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -1233,7 +1233,7 @@
             "crit_chance_physical": 6
           },
           "label": "Ring (AP/Agi/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         }
@@ -1284,7 +1284,7 @@
           "weapon_damage_max": 162,
           "attack_speed": 3.6,
           "label": "Polearm (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -1473,7 +1473,7 @@
           "weapon_damage_max": 54,
           "attack_speed": 2.0,
           "label": "Wand (SP/Sta/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         },
@@ -1559,7 +1559,7 @@
           "weapon_damage_max": 89,
           "attack_speed": 3.4,
           "label": "Two-Hand Mace (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 31
           },
@@ -1658,7 +1658,7 @@
             "stamina": 2
           },
           "label": "Cloak (AP/Agi/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 12
           },
@@ -1750,7 +1750,7 @@
           "weapon_damage_max": 106,
           "attack_speed": 3.2,
           "label": "Polearm (AP/Agi/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "assassin",
           "stat_template": "agi_physical"
         },
@@ -1839,7 +1839,7 @@
           "weapon_damage_max": 69,
           "attack_speed": 2.7,
           "label": "Bow (AP/Hit/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "physical",
           "stat_template": "agi_physical"
         },
@@ -2027,7 +2027,7 @@
           "weapon_damage_max": 55,
           "attack_speed": 3.0,
           "label": "Staff (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -2116,7 +2116,7 @@
           "weapon_damage_max": 138,
           "attack_speed": 3.1,
           "label": "Two-Hand Sword (AP/Str/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         },
@@ -2532,7 +2532,7 @@
             "spell_power": 12
           },
           "label": "Tome (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -2621,7 +2621,7 @@
           "weapon_damage_max": 112,
           "attack_speed": 3.4,
           "label": "Polearm (AP/Str/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_crit",
           "stat_template": "str_physical"
         },
@@ -2805,7 +2805,7 @@
           "weapon_damage_max": 117,
           "attack_speed": 1.8,
           "label": "Dagger (AP/Crit/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         },
@@ -2893,7 +2893,7 @@
           "weapon_damage_max": 85,
           "attack_speed": 3.4,
           "label": "Staff (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -3029,7 +3029,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 2.6,
           "label": "Sword (AP/Hit/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 9,
             "hit_rating": 5
@@ -3079,7 +3079,7 @@
           "weapon_damage_max": 50,
           "attack_speed": 1.9,
           "label": "Wand (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -3247,7 +3247,7 @@
           "weapon_damage_max": 34,
           "attack_speed": 2.9,
           "label": "Staff (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -3269,7 +3269,7 @@
           "weapon_damage_max": 52,
           "attack_speed": 2.5,
           "label": "Bow (AP/Hit/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "physical",
           "stat_template": "agi_physical"
         },
@@ -3435,7 +3435,7 @@
             "spell_hit_rating": 5
           },
           "label": "Necklace (SP/Hit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "precise_caster",
           "stat_template": "int_caster"
         },
@@ -3476,7 +3476,7 @@
           "weapon_damage_max": 89,
           "attack_speed": 2.6,
           "label": "Mace (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -3527,7 +3527,7 @@
           "weapon_damage_max": 124,
           "attack_speed": 3.4,
           "label": "Two-Handed Mace (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -3645,7 +3645,7 @@
           "weapon_damage_max": 124,
           "attack_speed": 3.0,
           "label": "Polearm (AP/Agi/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 38,
             "hit_rating": 15
@@ -3815,7 +3815,7 @@
             "healing_power": 13
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         },
@@ -3830,7 +3830,7 @@
             "stamina": 3
           },
           "label": "Cloak (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 15
           },
@@ -3900,7 +3900,7 @@
           "weapon_damage_max": 127,
           "attack_speed": 3.3,
           "label": "Two-Handed Axe (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 46
           },
@@ -5101,7 +5101,7 @@
             "crit_chance_spell": 7
           },
           "label": "Necklace (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -5142,7 +5142,7 @@
           "weapon_damage_max": 67,
           "attack_speed": 3.4,
           "label": "Staff (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         }
@@ -5193,7 +5193,7 @@
           "weapon_damage_max": 164,
           "attack_speed": 3.5,
           "label": "Two-Handed Sword (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -5311,7 +5311,7 @@
           "weapon_damage_max": 164,
           "attack_speed": 3.4,
           "label": "Polearm (AP/Agi/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 54,
             "hit_rating": 20
@@ -5480,7 +5480,7 @@
             "healing_power": 20
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         },
@@ -5494,7 +5494,7 @@
             "strength": 9
           },
           "label": "Cloak (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 22,
             "haste": 7
@@ -5568,7 +5568,7 @@
           "weapon_damage_max": 170,
           "attack_speed": 3.3,
           "label": "Two-Handed Axe (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -5687,7 +5687,7 @@
           "weapon_damage_max": 170,
           "attack_speed": 3.0,
           "label": "Polearm (AP/Agi/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 64
           },
@@ -5856,7 +5856,7 @@
             "spell_hit_rating": 8
           },
           "label": "Necklace (SP/Hit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "precise_caster",
           "stat_template": "int_caster"
         },
@@ -5897,7 +5897,7 @@
           "weapon_damage_max": 71,
           "attack_speed": 2.9,
           "label": "Staff (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -5948,7 +5948,7 @@
           "weapon_damage_max": 179,
           "attack_speed": 3.1,
           "label": "Two-Handed Sword (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -6067,7 +6067,7 @@
           "weapon_damage_max": 179,
           "attack_speed": 3.2,
           "label": "Polearm (AP/Agi/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 70
           },
@@ -6236,7 +6236,7 @@
             "healing_power": 26
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         },
@@ -6251,7 +6251,7 @@
             "stamina": 5
           },
           "label": "Cloak (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 23
           },
@@ -6324,7 +6324,7 @@
           "weapon_damage_max": 188,
           "attack_speed": 3.3,
           "label": "Two-Handed Mace (AP/Str/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         },
@@ -6441,7 +6441,7 @@
           "weapon_damage_max": 188,
           "attack_speed": 3.4,
           "label": "Polearm (AP/Agi/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 62,
             "hit_rating": 23
@@ -7932,7 +7932,7 @@
             "crit_chance_spell": 5
           },
           "label": "Necklace (SP/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -7973,7 +7973,7 @@
           "weapon_damage_max": 30,
           "attack_speed": 3.4,
           "label": "Staff (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -8024,7 +8024,7 @@
           "weapon_damage_max": 74,
           "attack_speed": 3.6,
           "label": "Two-Handed Sword (AP/Str/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_crit",
           "stat_template": "str_physical"
         },
@@ -8138,7 +8138,7 @@
             "intellect": 4
           },
           "label": "Cloak (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 9
           },
@@ -8176,7 +8176,7 @@
             "spell_hit_rating": 5
           },
           "label": "Ring (SP/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "precise_caster",
           "stat_template": "int_caster"
         }
@@ -8308,7 +8308,7 @@
             "crit_chance_spell": 5
           },
           "label": "Necklace (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -8349,7 +8349,7 @@
           "weapon_damage_max": 35,
           "attack_speed": 3.1,
           "label": "Staff (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -8400,7 +8400,7 @@
           "weapon_damage_max": 86,
           "attack_speed": 3.7,
           "label": "Two-Handed Mace (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -8515,7 +8515,7 @@
             "stamina": 4
           },
           "label": "Cloak (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 8
           },
@@ -8555,7 +8555,7 @@
             "crit_chance_spell": 5
           },
           "label": "Ring (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         }
@@ -8688,7 +8688,7 @@
             "crit_chance_spell": 5
           },
           "label": "Necklace (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -8729,7 +8729,7 @@
           "weapon_damage_max": 37,
           "attack_speed": 3.2,
           "label": "Staff (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }
@@ -8780,7 +8780,7 @@
           "weapon_damage_max": 92,
           "attack_speed": 3.4,
           "label": "Two-Handed Axe (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -8895,7 +8895,7 @@
             "stamina": 4
           },
           "label": "Cloak (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 8
           },
@@ -8935,7 +8935,7 @@
             "spell_power": 8
           },
           "label": "Ring (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "sturdy_caster",
           "stat_template": "int_caster"
         }
@@ -9068,7 +9068,7 @@
             "crit_chance_spell": 5
           },
           "label": "Necklace (SP/Crit/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         },
@@ -9109,7 +9109,7 @@
           "weapon_damage_max": 38,
           "attack_speed": 3.4,
           "label": "Staff (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }
@@ -9160,7 +9160,7 @@
           "weapon_damage_max": 95,
           "attack_speed": 3.5,
           "label": "Polearm (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -9274,7 +9274,7 @@
             "intellect": 2
           },
           "label": "Cloak (SP/Hit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 10,
             "spell_hit_rating": 5
@@ -9315,7 +9315,7 @@
             "crit_chance_spell": 5
           },
           "label": "Ring (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         }
@@ -10224,7 +10224,7 @@
             "intellect": 3
           },
           "label": "Cloak (SP/Hit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 14,
             "spell_hit_rating": 6
@@ -10308,7 +10308,7 @@
             "healing_power": 16
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         },
@@ -10393,7 +10393,7 @@
           "weapon_damage_max": 102,
           "attack_speed": 2.4,
           "label": "Sword (AP/Str/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 19,
             "crit_chance_physical": 7
@@ -10499,7 +10499,7 @@
           "weapon_damage_max": 56,
           "attack_speed": 3.2,
           "label": "Staff (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -10581,7 +10581,7 @@
             "stamina": 7
           },
           "label": "Cloak (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 15
           },
@@ -10664,7 +10664,7 @@
             "healing_power": 22
           },
           "label": "Necklace (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         },
@@ -10752,7 +10752,7 @@
           "weapon_damage_max": 62,
           "attack_speed": 3.2,
           "label": "Staff (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -10832,7 +10832,7 @@
           "weapon_damage_max": 113,
           "attack_speed": 2.4,
           "label": "Sword (AP/Str/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 21,
             "crit_chance_physical": 8
@@ -10918,7 +10918,7 @@
             "stamina": 8
           },
           "label": "Cloak (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 16
           },
@@ -11001,7 +11001,7 @@
             "healing_power": 20
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         },
@@ -11090,7 +11090,7 @@
           "weapon_damage_max": 69,
           "attack_speed": 3.2,
           "label": "Staff (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -11170,7 +11170,7 @@
           "weapon_damage_max": 126,
           "attack_speed": 1.7,
           "label": "Dagger (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 31,
             "haste": 10

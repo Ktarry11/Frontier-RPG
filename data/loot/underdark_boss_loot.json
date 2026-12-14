@@ -18,7 +18,7 @@
       "weapon_damage_min": 89,
       "weapon_damage_max": 121,
       "attack_speed": 3.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical",
       "stat_template": "agi_physical"
     },
@@ -90,7 +90,7 @@
       "weapon_damage_min": 66,
       "weapon_damage_max": 89,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -164,7 +164,7 @@
       "weapon_damage_min": 91,
       "weapon_damage_max": 124,
       "attack_speed": 3.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -218,7 +218,7 @@
         "attack_power": 18,
         "haste": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -237,7 +237,7 @@
       },
       "label": "Tome (SP/Int)",
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     }
@@ -260,7 +260,7 @@
       "weapon_damage_min": 69,
       "weapon_damage_max": 94,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -314,7 +314,7 @@
       "secondary_stats": {
         "healing_power": 14
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     }
@@ -337,7 +337,7 @@
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
       "attack_speed": 2.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -390,7 +390,7 @@
         "spell_power": 14,
         "spell_hit_rating": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -413,7 +413,7 @@
       "weapon_damage_min": 39,
       "weapon_damage_max": 53,
       "attack_speed": 3.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     },
@@ -486,7 +486,7 @@
         "healing_power": 23
       },
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
@@ -540,7 +540,7 @@
         "defense_rating": 7,
         "dodge_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
@@ -564,7 +564,7 @@
       "weapon_damage_min": 98,
       "weapon_damage_max": 133,
       "attack_speed": 3.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength",
       "stat_template": "str_physical"
     },
@@ -635,7 +635,7 @@
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 2.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -689,7 +689,7 @@
         "spell_power": 18,
         "haste": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "haste_caster",
       "stat_template": "int_caster"
     }
@@ -712,7 +712,7 @@
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 2.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
     },
@@ -775,7 +775,7 @@
       },
       "label": "Tome (SP/Int/Haste)",
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "haste_caster",
       "stat_template": "int_caster"
     },
@@ -813,7 +813,7 @@
       "weapon_damage_min": 61,
       "weapon_damage_max": 83,
       "attack_speed": 2.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -886,7 +886,7 @@
       "weapon_damage_min": 74,
       "weapon_damage_max": 100,
       "attack_speed": 2.6,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     },
@@ -954,7 +954,7 @@
       },
       "label": "Tome (SP/Hit/Int)",
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -1025,7 +1025,7 @@
         "defense_rating": 8,
         "dodge_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
@@ -1049,7 +1049,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 2.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -1104,7 +1104,7 @@
         "attack_power": 15,
         "crit_chance_physical": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
     }
@@ -1127,7 +1127,7 @@
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
       "attack_speed": 2.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -1205,7 +1205,7 @@
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
       "attack_speed": 2.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical",
       "stat_template": "agi_physical"
     },
@@ -1258,7 +1258,7 @@
         "spell_power": 15,
         "crit_chance_spell": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     }

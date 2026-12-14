@@ -19,7 +19,7 @@
       "weapon_damage_min": 38,
       "weapon_damage_max": 52,
       "attack_speed": 1.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     },
@@ -96,7 +96,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 86,
       "attack_speed": 3.6,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 25,
         "hit_rating": 10
@@ -156,7 +156,7 @@
         "spell_power": 7,
         "spell_hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -194,7 +194,7 @@
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
       "attack_speed": 3.3,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -247,7 +247,7 @@
         "intellect": 5,
         "stamina": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 9
       },
@@ -289,7 +289,7 @@
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
       "attack_speed": 2.7,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 15,
         "crit_chance_physical": 5
@@ -345,7 +345,7 @@
       "primary_stats": {
         "strength": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 14,
         "haste": 5
@@ -373,7 +373,7 @@
       "weapon_damage_min": 33,
       "weapon_damage_max": 45,
       "attack_speed": 3.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "haste_caster",
       "stat_template": "int_caster"
     },
@@ -428,7 +428,7 @@
       "secondary_stats": {
         "spell_power": 10
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -467,7 +467,7 @@
         "spell_power": 17,
         "spell_hit_rating": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -489,7 +489,7 @@
       "weapon_damage_min": 89,
       "weapon_damage_max": 121,
       "attack_speed": 3.2,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -569,7 +569,7 @@
       "weapon_damage_min": 102,
       "weapon_damage_max": 138,
       "attack_speed": 1.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
     },
@@ -625,7 +625,7 @@
         "attack_power": 20,
         "haste": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -660,7 +660,7 @@
       "primary_stats": {
         "strength": 7
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 18,
         "crit_chance_physical": 7
@@ -686,7 +686,7 @@
       "weapon_damage_min": 109,
       "weapon_damage_max": 147,
       "attack_speed": 3.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -763,7 +763,7 @@
       "secondary_stats": {
         "spell_power": 31
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -844,7 +844,7 @@
       "weapon_damage_min": 59,
       "weapon_damage_max": 80,
       "attack_speed": 3.2,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -900,7 +900,7 @@
         "attack_power": 21,
         "hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical",
       "stat_template": "agi_physical"
     },
@@ -962,7 +962,7 @@
       "weapon_damage_min": 111,
       "weapon_damage_max": 150,
       "attack_speed": 3.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -977,7 +977,7 @@
         "intellect": 7,
         "stamina": 7
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 15
       },
@@ -1035,7 +1035,7 @@
         "agility": 6,
         "intellect": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 18
       },
@@ -1060,7 +1060,7 @@
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -1099,7 +1099,7 @@
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 10,
         "crit_chance_physical": 5
@@ -1159,7 +1159,7 @@
         "spell_power": 6,
         "crit_chance_spell": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -1194,7 +1194,7 @@
       "primary_stats": {
         "strength": 2
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 4,
         "crit_chance_physical": 5
@@ -1278,7 +1278,7 @@
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
       "attack_speed": 2.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "hunter_crit",
       "stat_template": "agi_physical"
     },
@@ -1296,7 +1296,7 @@
       "secondary_stats": {
         "healing_power": 12
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     },
@@ -1412,7 +1412,7 @@
       "weapon_damage_min": 24,
       "weapon_damage_max": 32,
       "attack_speed": 3.2,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -1462,7 +1462,7 @@
       "required_level": 15,
       "flavor_text": "It's warm, and it's growing. Slowly.",
       "primary_stats": {},
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 7,
         "spell_hit_rating": 5
@@ -1486,7 +1486,7 @@
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 1.6,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 13,
         "haste": 5
@@ -1547,7 +1547,7 @@
       "weapon_damage_min": 91,
       "weapon_damage_max": 123,
       "attack_speed": 3.5,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 42
       },
@@ -1587,7 +1587,7 @@
       "secondary_stats": {
         "healing_power": 13
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     }
@@ -1606,7 +1606,7 @@
       "secondary_stats": {
         "spell_power": 16
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -1700,7 +1700,7 @@
       "weapon_damage_min": 39,
       "weapon_damage_max": 53,
       "attack_speed": 2.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -1722,7 +1722,7 @@
       "weapon_damage_min": 96,
       "weapon_damage_max": 130,
       "attack_speed": 3.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -1818,7 +1818,7 @@
         "spell_power": 16,
         "crit_chance_spell": 8
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     },
@@ -1840,7 +1840,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 2.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     },
@@ -1917,7 +1917,7 @@
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 1.7,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 19,
         "crit_chance_physical": 7
@@ -1980,7 +1980,7 @@
         "spell_power": 29,
         "spell_hit_rating": 12
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -2002,7 +2002,7 @@
       "weapon_damage_min": 160,
       "weapon_damage_max": 217,
       "attack_speed": 3.6,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_hit",
       "stat_template": "str_physical"
     },
@@ -2083,7 +2083,7 @@
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -2144,7 +2144,7 @@
       "weapon_damage_min": 28,
       "weapon_damage_max": 38,
       "attack_speed": 3.3,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -2200,7 +2200,7 @@
         "spell_power": 8,
         "spell_hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -2220,7 +2220,7 @@
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
       "attack_speed": 1.6,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 16,
         "haste": 5
@@ -2286,7 +2286,7 @@
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
       "attack_speed": 3.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -2338,7 +2338,7 @@
       "primary_stats": {
         "intellect": 4
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 11,
         "spell_hit_rating": 5
@@ -2362,7 +2362,7 @@
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
       "attack_speed": 3.8,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 43,
         "haste": 14
@@ -2403,7 +2403,7 @@
         "spell_power": 12,
         "spell_hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -2423,7 +2423,7 @@
         "spell_power": 17,
         "crit_chance_spell": 8
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     },
@@ -2445,7 +2445,7 @@
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
       "attack_speed": 2.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -2526,7 +2526,7 @@
       "weapon_damage_min": 77,
       "weapon_damage_max": 104,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -2717,7 +2717,7 @@
       "weapon_damage_min": 98,
       "weapon_damage_max": 133,
       "attack_speed": 3.3,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
     },
@@ -2794,7 +2794,7 @@
       "secondary_stats": {
         "spell_power": 23
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -2853,7 +2853,7 @@
         "spell_power": 37,
         "haste": 11
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "haste_caster",
       "stat_template": "int_caster"
     },
@@ -2875,7 +2875,7 @@
       "weapon_damage_min": 123,
       "weapon_damage_max": 166,
       "attack_speed": 1.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit",
       "stat_template": "agi_physical"
     },
@@ -2952,7 +2952,7 @@
       "secondary_stats": {
         "spell_power": 25
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -2973,7 +2973,7 @@
       "weapon_damage_min": 68,
       "weapon_damage_max": 93,
       "attack_speed": 2.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -3126,7 +3126,7 @@
       "weapon_damage_min": 94,
       "weapon_damage_max": 127,
       "attack_speed": 3.5,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 40,
         "hit_rating": 15
@@ -3148,7 +3148,7 @@
       "secondary_stats": {
         "healing_power": 15
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     }
@@ -3172,7 +3172,7 @@
       "weapon_damage_min": 49,
       "weapon_damage_max": 67,
       "attack_speed": 3.3,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -3257,7 +3257,7 @@
         "agility": 6,
         "stamina": 3
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 15
       },
@@ -3322,7 +3322,7 @@
       "weapon_damage_min": 102,
       "weapon_damage_max": 138,
       "attack_speed": 3.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit",
       "stat_template": "agi_physical"
     },
@@ -3354,7 +3354,7 @@
       "secondary_stats": {
         "healing_power": 19
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     }
@@ -3412,7 +3412,7 @@
       "weapon_damage_min": 76,
       "weapon_damage_max": 102,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 20,
         "crit_chance_physical": 7
@@ -3454,7 +3454,7 @@
       "secondary_stats": {
         "healing_power": 25
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     }
@@ -3478,7 +3478,7 @@
       "weapon_damage_min": 54,
       "weapon_damage_max": 73,
       "attack_speed": 3.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     },
@@ -3557,7 +3557,7 @@
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
       "attack_speed": 2.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit",
       "stat_template": "agi_physical"
     },
@@ -4192,7 +4192,7 @@
       "primary_stats": {
         "strength": 7
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 17,
         "crit_chance_physical": 7
@@ -4296,7 +4296,7 @@
       "weapon_damage_min": 118,
       "weapon_damage_max": 160,
       "attack_speed": 2.4,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     },
@@ -4371,7 +4371,7 @@
         "spell_power": 15,
         "crit_chance_spell": 8
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     }
@@ -4461,7 +4461,7 @@
       "secondary_stats": {
         "spell_power": 24
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     }
@@ -4519,7 +4519,7 @@
       "weapon_damage_min": 99,
       "weapon_damage_max": 135,
       "attack_speed": 2.1,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 35,
         "haste": 11
@@ -4556,7 +4556,7 @@
       "primary_stats": {
         "strength": 10
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 24,
         "haste": 8
@@ -4577,7 +4577,7 @@
         "agility": 9,
         "stamina": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 23
       },
@@ -4636,7 +4636,7 @@
       "weapon_damage_min": 129,
       "weapon_damage_max": 174,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 32,
         "crit_chance_physical": 12
@@ -4682,7 +4682,7 @@
       "weapon_damage_min": 71,
       "weapon_damage_max": 96,
       "attack_speed": 2.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -4757,7 +4757,7 @@
       "secondary_stats": {
         "healing_power": 22
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     }
@@ -5513,7 +5513,7 @@
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 12
       },
@@ -5533,7 +5533,7 @@
       "secondary_stats": {
         "spell_power": 12
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -5629,7 +5629,7 @@
       "secondary_stats": {
         "spell_power": 12
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     },
@@ -5698,7 +5698,7 @@
       "required_level": 14,
       "flavor_text": "The stone's a different colour every time you look.",
       "primary_stats": {},
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 6,
         "crit_chance_spell": 5
@@ -5726,7 +5726,7 @@
       "weapon_damage_min": 23,
       "weapon_damage_max": 31,
       "attack_speed": 2.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -5801,7 +5801,7 @@
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 2.2,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 8,
         "crit_chance_physical": 5
@@ -5821,7 +5821,7 @@
       "primary_stats": {
         "intellect": 4
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 10
       },
@@ -5846,7 +5846,7 @@
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
       "attack_speed": 2.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -5924,7 +5924,7 @@
       "secondary_stats": {
         "healing_power": 14
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -5999,7 +5999,7 @@
       "secondary_stats": {
         "healing_power": 10
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     }
@@ -6094,7 +6094,7 @@
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 15,
         "crit_chance_physical": 5
@@ -6118,7 +6118,7 @@
       "secondary_stats": {
         "healing_power": 18
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     },
@@ -6197,7 +6197,7 @@
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
       "attack_speed": 3.4,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     }
@@ -6236,7 +6236,7 @@
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
       "attack_speed": 2.4,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 16,
         "haste": 5
@@ -6300,7 +6300,7 @@
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     }
@@ -6321,7 +6321,7 @@
       "secondary_stats": {
         "healing_power": 14
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -6354,7 +6354,7 @@
       "primary_stats": {
         "agility": 3
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 8,
         "crit_chance_physical": 5
@@ -6372,7 +6372,7 @@
       "primary_stats": {
         "intellect": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "spell_power": 12
       },
@@ -7014,7 +7014,7 @@
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,
       "attack_speed": 3.6,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 46,
         "hit_rating": 17
@@ -7073,7 +7073,7 @@
       "secondary_stats": {
         "spell_power": 18
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     }
@@ -7094,7 +7094,7 @@
         "spell_power": 25,
         "crit_chance_spell": 10
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -7166,7 +7166,7 @@
         "strength": 8,
         "stamina": 3
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 16
       },
@@ -7246,7 +7246,7 @@
       "secondary_stats": {
         "healing_power": 23
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     },
@@ -7304,7 +7304,7 @@
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
       "attack_speed": 1.7,
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 27
       },
@@ -7441,7 +7441,7 @@
       "secondary_stats": {
         "healing_power": 26
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer",
       "stat_template": "spi_healer"
     },
@@ -7477,7 +7477,7 @@
         "strength": 10,
         "stamina": 6
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 27
       },
@@ -7494,7 +7494,7 @@
       "primary_stats": {
         "stamina": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "secondary_stats": {
         "attack_power": 21,
         "hit_rating": 5
