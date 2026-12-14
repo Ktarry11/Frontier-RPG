@@ -251,7 +251,8 @@ def main():
 
     # Kyle: "They will only be in 10% of the skull zones" - and then asked for a second, in the
     # Underdark dungeon. So rare, not a rule of exactly one in ten: never more than one in four.
-    if kinds.get("frontier", 0) * 4 > max(4, kinds.get("skull", 0) + kinds.get("layer", 0)):
+    # One in four, rounded up (Kyle, 14 Dec 2026, at 10 against 39: "Loosen the rule to fit").
+    if kinds.get("frontier", 0) > max(1, -(-(kinds.get("skull", 0) + kinds.get("layer", 0)) // 4)):
         bad.append("frontier zones are getting common")
     print(f"{kinds.get('layer', 0)} hidden layers, {kinds.get('skull', 0)} skull zones, "
           f"{kinds.get('frontier', 0)} frontier zones, {len(ck)} creatures, "

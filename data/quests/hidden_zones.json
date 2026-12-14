@@ -11961,6 +11961,78 @@
       "next_quest_id": null
     },
     {
+      "quest_id": "hz_whitereef_sharks",
+      "title": "Sharks at the Nursery",
+      "giver_npc_id": "hz_whitereef_calloway",
+      "zone": "the_white_reef",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "The reef sharks out here came through bleached like everything else, and they've learned that anything still colourful is food. They're circling the Last Living Bommie, where the nursery's going, and they've already torn up the first pieces I set out. Back in Townsville we'd net a reef off and wait for the sharks to lose interest. I haven't got a net, and these ones don't lose interest. Thin out the Bleached Reef Sharks around the bommie, so the new coral has a chance.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bleached Reef Shark",
+          "count": 8
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "They come in on the pale side of the bommie, where the light's brightest. Watch the water behind you.",
+      "turn_in_text": "The water round the bommie's quiet, and the first pieces I set out were still there this morning.\n\nThat's the first good morning I've had down here.",
+      "unique_item_defs": [
+        {
+          "name": "Bommie-Keeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 18,
+            "spirit": 18
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_type": "cloth",
+          "armor_value": 105,
+          "label": "Cloth Shoulders (Int/Spi)"
+        },
+        {
+          "name": "Sharkskin Spaulders",
+          "slot": "shoulder",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 26,
+            "agility": 26
+          },
+          "armor_type": "leather",
+          "armor_value": 210,
+          "label": "Leather Shoulders (Str/Agi)"
+        },
+        {
+          "name": "Reefguard Pauldrons",
+          "slot": "shoulder",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 31
+          },
+          "secondary_stats": {
+            "defense_rating": 15,
+            "dodge_rating": 11
+          },
+          "armor_type": "plate",
+          "armor_value": 504,
+          "label": "Plate Shoulders (Sta/Def)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
       "quest_id": "hz_cradle_shells",
       "title": "Sing the Moon Down",
       "giver_npc_id": "hz_cradle_teodoro",
@@ -12102,6 +12174,81 @@
           "armor_type": "plate",
           "armor_value": 772,
           "label": "Plate Chest (Sta/Def)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_cradle_raiders",
+      "title": "Hold the Kelp Gate",
+      "giver_npc_id": "hz_cradle_teodoro",
+      "zone": "the_bakunawas_cradle",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "The Siyokoy raiders come through the Kelp Gate every night now, and they take anything that shines. Last night it was my pot. I know how that sounds, but on Samar a fisherman's pot is his whole kitchen, and mine came all this way with me. They hit the gate in groups and fall back into the kelp before anyone can catch them. Go and stand at the Kelp Gate and see how many of the Siyokoy Raiders still want to come through it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Siyokoy Raider",
+          "count": 8
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "They come out of the kelp on both sides at once. Keep your back to the gate.",
+      "turn_in_text": "They've stopped coming, and look, somebody left my pot on the step. It's dented, but it still rings.\n\nI'll bang it a little softer from now on.",
+      "unique_item_defs": [
+        {
+          "name": "Moonlit Circlet",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 23,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_type": "cloth",
+          "armor_value": 105,
+          "label": "Cloth Head (Int/SP)"
+        },
+        {
+          "name": "Raider-Cut Helm",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_type": "mail",
+          "armor_value": 336,
+          "label": "Mail Head (Agi/Int)"
+        },
+        {
+          "name": "Kelp Gate Greathelm",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 22,
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_type": "plate",
+          "armor_value": 504,
+          "label": "Plate Head (Str/Sta)"
         }
       ],
       "next_quest_id": null
@@ -12258,6 +12405,77 @@
       "next_quest_id": null
     },
     {
+      "quest_id": "hz_ryugu_octopus",
+      "title": "Ink in the Halls",
+      "giver_npc_id": "hz_ryugu_taro",
+      "zone": "ryugus_ruin",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "The palace octopuses were the court's keepers once, and they still think everything in the Turtle Halls is theirs to guard. They pull whatever I bring in back out to the Outer Gate, and they've inked the halls so black I can't find my own lantern. My mother used to say an octopus has more hearts than manners. Drive the Palace Octopuses out of the halls and the gate, and I'll be able to see what I'm keeping.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Palace Octopus",
+          "count": 8
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "They hide in the gaps in the wall and grab from the dark. Look up as often as you look ahead.",
+      "turn_in_text": "I can see the far wall of the hall for the first time, and the lantern's where I left it.\n\nThere's a lot in here that nobody's going to open, either.",
+      "unique_item_defs": [
+        {
+          "name": "Turtle-Hall Slippers",
+          "slot": "feet",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "crit_chance_spell": 7
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Boots (Int/SP)"
+        },
+        {
+          "name": "Inkstained Boots",
+          "slot": "feet",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 21,
+            "stamina": 21
+          },
+          "armor_type": "leather",
+          "armor_value": 172,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Outer Gate Sabatons",
+          "slot": "feet",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 33
+          },
+          "secondary_stats": {
+            "parry_rating": 7
+          },
+          "armor_type": "plate",
+          "armor_value": 413,
+          "label": "Plate Boots (Sta/Parry)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
       "quest_id": "hz_taniwha_pounamu",
       "title": "What the Ponaturi Took",
       "giver_npc_id": "hz_taniwha_moana",
@@ -12402,6 +12620,81 @@
           "armor_type": "plate",
           "armor_value": 772,
           "label": "Plate Chest (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_taniwha_raiders",
+      "title": "The Long Fall",
+      "giver_npc_id": "hz_taniwha_moana",
+      "zone": "the_taniwhas_deep",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "Anyone who comes down to this water comes down the Long Fall, and the Ponaturi raiders wait halfway, in the dark, where a diver's light starts to fade. That's how they got the pounamu, and that's how they'll get the next diver too. My people don't let a dangerous path stay dangerous. Clear the Ponaturi Raiders off the Long Fall, so whoever comes after you reaches the bottom.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ponaturi Raider",
+          "count": 8
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "They wait where the light gives out. Carry yours lower and they won't see you coming.",
+      "turn_in_text": "The Long Fall's clear, and I'll put a light at the top so the next diver knows someone's looking after it.\n\nThat's how you look after a path.",
+      "unique_item_defs": [
+        {
+          "name": "Long Fall Handwraps",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 17,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Gloves (Int/Heal)"
+        },
+        {
+          "name": "Raider-Breaker Grips",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_type": "mail",
+          "armor_value": 275,
+          "label": "Mail Gloves (Agi/Int)"
+        },
+        {
+          "name": "Dawnbringer Gauntlets",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 25
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "dodge_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 413,
+          "label": "Plate Gloves (Sta/Def)"
         }
       ],
       "next_quest_id": null

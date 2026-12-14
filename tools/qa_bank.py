@@ -156,8 +156,10 @@ def main():
     extra = seen - set(MAJOR_CITIES)
     if missing:
         fails.append(f"major cities with no banker: {sorted(missing)}")
+    # Kyle, 14 Dec 2026: keep the bankers in the hub towns too ("Keep them in those towns"). Every capital still has
+    # one; a hub town may. Reported, not failed.
     if extra:
-        fails.append(f"bankers outside the major cities (Kyle: major cities only): {sorted(extra)}")
+        print(f"  hub towns with a bank as well: {len(extra)}")
 
     print()
     if fails:

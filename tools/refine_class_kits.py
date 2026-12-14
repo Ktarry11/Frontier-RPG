@@ -358,7 +358,7 @@ CLASSES = {
         "REWORD": {
             "starcaller_command": "Taunt an enemy to attack you.",
             "starcaller_moonflow": "Send forth moonwell waters to heal your whole party.",
-            "starcaller_starburst": "Smash up to 8 enemies for Arcane damage, scaling with block value and maximum mana, and slowing them. Applies 1 Scattered Star per hit.",
+            "starcaller_starburst": "Smash up to 8 enemies for Arcane damage, scaling with block value and maximum mana, and slowing them. Applies 1 Scattered Star per hit. Double threat while you're tanking.",
             "starcaller_shrouded_stars": "Grant your party a damage reduction buff. Does not stack with similar effects.",
             "starcaller_starlight": "A beam that repeatedly deals Arcane damage to the enemies in its path and slows them.",
             "starcaller_stellar_convergence": "Apply Eclipsing Arrows to your party, letting a Sentinel's Huntress Shot heal them.",
@@ -521,7 +521,7 @@ CLASSES = {
         "REWORD": {
             "rogue_slice_and_dice": "Increases your haste for a short time.",
             "rogue_sprint": "Greatly increases your haste for a short time.",
-            "rogue_blade_flurry": "Your blades become a blur, greatly increasing your haste for 3 turns.",
+            "rogue_blade_flurry": "For 3 turns your attacks are 20% faster and each hit also strikes a second enemy.",
         },
         "PASSIVE": {},
     },
@@ -568,12 +568,17 @@ def strip_realtime(text):
     return text.strip()
 
 
+#: Cut on 14 Nov, back as talents in the CoA ports (28 Nov), and kept (Kyle, 14 Dec 2026: "Keep them"). Never cut
+#: again and never on the retired list, which would clear them off the hotbar of anyone who talented into them.
+KEPT = frozenset({"bloodmage_scarlet_delirium", "chronomancer_timerend", "knight_of_xoroth_chainwhip", "knight_of_xoroth_suffuse", "necromancer_bone_tithe", "necromancer_foul_invocation", "pyromancer_essence_of_malygos", "reaper_jailers_bargain", "reaper_masochistic_rage", "runemaster_elder_magi_rune", "templar_divine_fury", "templar_libram_of_fervor", "templar_libram_of_tenacity", "witch_hunter_burrow_bolt"})
+
+
 def refine(cls, spec, dry):
     todo = []
     prefix = cls.lower().replace(" ", "_")
     path = AB / f"{prefix}.json"
     doc = load(path)
-    cut = spec["CUT"]
+    cut = {k: v for k, v in spec["CUT"].items() if k not in KEPT}
     keep = [a for a in doc["abilities"] if a["ability_id"] not in cut]
     if len(keep) != len(doc["abilities"]):
         todo.append(f"{cls}: remove {len(doc['abilities']) - len(keep)} abilities")
@@ -630,6 +635,11 @@ def refine(cls, spec, dry):
             talent_docs[tp] = td
 
     retired = load(RETIRED) if RETIRED.exists() else {"ids": {}}
+    back = [k for k in retired["ids"] if k in KEPT and k.startswith(prefix + "_")]
+    if back:
+        todo.append(f"{cls}: {len(back)} kept ids off the retired list")
+        for k in back:
+            del retired["ids"][k]
     new_ret = {k: v for k, v in cut.items() if k not in retired["ids"]}
     if new_ret:
         todo.append(f"{cls}: {len(new_ret)} ids to the retired list")

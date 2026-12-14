@@ -312,6 +312,8 @@ HOT_BASE = 0.8           # a HoT, total (the healing formula replaces it: see be
 #: cooldown (turns) -> weight. A cast you can only make every few turns carries more of your power,
 #: the way a long cast time does in WoW.
 COOLDOWN_WEIGHTS = [(8, 1.7), (5, 1.45), (3, 1.25), (2, 1.1), (0, 1.0)]
+#: turns of cooldown at which a quick spell keeps all its power (see apply)
+COOLDOWN_BUYS_BACK = 8
 
 AOE_SHARE = 0.5          # unlimited targets
 AOE_SMALL_SHARE = 0.7    # two or three targets
@@ -446,6 +448,17 @@ def apply(ability, entry):
         speed = 1.0
     if speed != 1.0:
         c = {k: v * speed for k, v in c.items()}
+    # A SPELL WITH A REAL COOLDOWN KEEPS MORE OF ITS POWER WHEN IT'S QUICK (Kyle, 14 Dec 2026: "Cooldowns keep more
+    # power"). Deep Freeze (instant, 6 turns) took a third of a medium cast's share and ended at half of Fireball's,
+    # against both rules saying a big cooldown takes more. The cooldown buys back the speed penalty in proportion to
+    # its length, all of it at COOLDOWN_BUYS_BACK turns: Deep Freeze 0.72 -> 1.81 (over Fireball's 1.50), Fire Blast
+    # (3 turns) 0.62 -> 1.09, Ice Lance (2) 0.55 -> 0.83. Spell and healing power only; a physical special's attack
+    # power share is sized its own way, and an over-time effect keeps its own rule.
+    cd = entry.get("cooldown") or 0
+    if speed < 1.0 and cd >= 2 and entry.get("effect_type") not in ("dot", "spell_dot", "hot"):
+        kept = speed + (1.0 - speed) * min(1.0, cd / COOLDOWN_BUYS_BACK)
+        for k in ("sp", "heal"):
+            c[k] = c[k] * kept / speed
     fixed = set()
     for key, attr in KIND_ATTR.items():
         given = entry.get(attr)

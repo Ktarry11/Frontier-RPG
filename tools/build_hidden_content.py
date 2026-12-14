@@ -5037,6 +5037,19 @@ def sea_hidden_quests():
             ("Reef-Survey Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int)"),
             ("White Flats Breastplate", "chest", "of the Champion", "plate", None, "Plate Chest (Str/Sta)"),
             rarity="epic"), elite=True),
+        Q("hz_whitereef_sharks", "Sharks at the Nursery", "hz_whitereef_calloway", "the_white_reef", L,
+          [{"type": "kill", "target": "Bleached Reef Shark", "count": 8}],
+          "The reef sharks out here came through bleached like everything else, and they've learned that anything "
+          "still colourful is food. They're circling the Last Living Bommie, where the nursery's going, and they've "
+          "already torn up the first pieces I set out. Back in Townsville we'd net a reef off and wait for the sharks "
+          "to lose interest. I haven't got a net, and these ones don't lose interest. Thin out the Bleached Reef "
+          "Sharks around the bommie, so the new coral has a chance.",
+          "They come in on the pale side of the bommie, where the light's brightest. Watch the water behind you.",
+          "The water round the bommie's quiet, and the first pieces I set out were still there this morning.\n\n"
+          "That's the first good morning I've had down here.",
+          R(L, ("Bommie-Keeper's Mantle", "shoulder", "of the Prophet", "cloth", None, "Cloth Shoulders (Int/Spi)"),
+            ("Sharkskin Spaulders", "shoulder", "of the Tiger", "leather", None, "Leather Shoulders (Str/Agi)"),
+            ("Reefguard Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def)"))),
         Q("hz_cradle_shells", "Sing the Moon Down", "hz_cradle_teodoro", "the_bakunawas_cradle", L,
           [{"type": "fetch", "target": "cradle_moon_shell", "count": 6}],
           "Back on Samar, when the moon went dark, my lola said the Bakunawa had swallowed it, and we'd bang pots "
@@ -5066,6 +5079,18 @@ def sea_hidden_quests():
             ("Serpent-Slayer's Jerkin", "chest", "of the Tiger", "leather", None, "Leather Chest (Agi/Crit)"),
             ("Moon-Keeper's Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def)"),
             rarity="epic"), elite=True),
+        Q("hz_cradle_raiders", "Hold the Kelp Gate", "hz_cradle_teodoro", "the_bakunawas_cradle", L,
+          [{"type": "kill", "target": "Siyokoy Raider", "count": 8}],
+          "The Siyokoy raiders come through the Kelp Gate every night now, and they take anything that shines. Last "
+          "night it was my pot. I know how that sounds, but on Samar a fisherman's pot is his whole kitchen, and mine "
+          "came all this way with me. They hit the gate in groups and fall back into the kelp before anyone can catch "
+          "them. Go and stand at the Kelp Gate and see how many of the Siyokoy Raiders still want to come through it.",
+          "They come out of the kelp on both sides at once. Keep your back to the gate.",
+          "They've stopped coming, and look, somebody left my pot on the step. It's dented, but it still rings.\n\n"
+          "I'll bang it a little softer from now on.",
+          R(L, ("Moonlit Circlet", "head", "of the Sorcerer", "cloth", None, "Cloth Head (Int/SP)"),
+            ("Raider-Cut Helm", "head", "of the Hunt", "mail", None, "Mail Head (Agi/Int)"),
+            ("Kelp Gate Greathelm", "head", "of the Champion", "plate", None, "Plate Head (Str/Sta)"))),
         Q("hz_ryugu_seals", "The Palace Seals", "hz_ryugu_taro", "ryugus_ruin", L,
           [{"type": "fetch", "target": "ryugu_palace_seal", "count": 6}],
           "My family fished out of Tango for three hundred years, and every one of us was told the story of the man "
@@ -5095,6 +5120,18 @@ def sea_hidden_quests():
             ("Moat-Diver's Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int)"),
             ("Palace Guard Breastplate", "chest", "of the Juggernaut", "plate", None, "Plate Chest (Str/Crit)"),
             rarity="epic"), elite=True),
+        Q("hz_ryugu_octopus", "Ink in the Halls", "hz_ryugu_taro", "ryugus_ruin", L,
+          [{"type": "kill", "target": "Palace Octopus", "count": 8}],
+          "The palace octopuses were the court's keepers once, and they still think everything in the Turtle Halls is "
+          "theirs to guard. They pull whatever I bring in back out to the Outer Gate, and they've inked the halls so "
+          "black I can't find my own lantern. My mother used to say an octopus has more hearts than manners. Drive "
+          "the Palace Octopuses out of the halls and the gate, and I'll be able to see what I'm keeping.",
+          "They hide in the gaps in the wall and grab from the dark. Look up as often as you look ahead.",
+          "I can see the far wall of the hall for the first time, and the lantern's where I left it.\n\nThere's a lot "
+          "in here that nobody's going to open, either.",
+          R(L, ("Turtle-Hall Slippers", "feet", "of the Invoker", "cloth", None, "Cloth Boots (Int/SP)"),
+            ("Inkstained Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Outer Gate Sabatons", "feet", "of the Juggernaut", "plate", None, "Plate Boots (Sta/Parry)"))),
         Q("hz_taniwha_pounamu", "What the Ponaturi Took", "hz_taniwha_moana", "the_taniwhas_deep", L,
           [{"type": "fetch", "target": "taniwha_stolen_pounamu", "count": 6}],
           "My people say a taniwha guards deep water, and you show it respect, or you don't come home. The Ponaturi "
@@ -5123,6 +5160,18 @@ def sea_hidden_quests():
             ("Pounamu-Bound Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
             ("Shelf-Breaker Breastplate", "chest", "of the Champion", "plate", None, "Plate Chest (Str/Sta)"),
             rarity="epic"), elite=True),
+        Q("hz_taniwha_raiders", "The Long Fall", "hz_taniwha_moana", "the_taniwhas_deep", L,
+          [{"type": "kill", "target": "Ponaturi Raider", "count": 8}],
+          "Anyone who comes down to this water comes down the Long Fall, and the Ponaturi raiders wait halfway, in the "
+          "dark, where a diver's light starts to fade. That's how they got the pounamu, and that's how they'll get "
+          "the next diver too. My people don't let a dangerous path stay dangerous. Clear the Ponaturi Raiders off "
+          "the Long Fall, so whoever comes after you reaches the bottom.",
+          "They wait where the light gives out. Carry yours lower and they won't see you coming.",
+          "The Long Fall's clear, and I'll put a light at the top so the next diver knows someone's looking after "
+          "it.\n\nThat's how you look after a path.",
+          R(L, ("Long Fall Handwraps", "hands", "of the Physician", "cloth", None, "Cloth Gloves (Int/Heal)"),
+            ("Raider-Breaker Grips", "hands", "of the Hunt", "mail", None, "Mail Gloves (Agi/Int)"),
+            ("Dawnbringer Gauntlets", "hands", "of the Defender", "plate", None, "Plate Gloves (Sta/Def)"))),
         Q("hz_challenger_breath", "A Breath From Above", "hz_challenger_listener", "the_challenger_deep", L,
           [{"type": "fetch", "target": "challenger_held_breath", "count": 6}],
           "I came down here because the sound was calling, and I've stayed to listen to it, because somebody should. "
