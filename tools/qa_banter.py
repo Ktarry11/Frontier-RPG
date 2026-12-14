@@ -54,7 +54,8 @@ def main():
     print("== nobody names another companion")
     named = []
     for ln in lines:
-        words = set(re.findall(r"[A-Za-z']+", ln.text))
+        # a place named for a saint is a place, not a companion: Valentina's San Pedro (de Atacama) is not Pedro
+        words = set(re.findall(r"[A-Za-z']+", re.sub(r"\b(?:San|Santa|Santo|Saint|St)\.? [A-Z][a-z]+", "", ln.text)))
         hits = (words & all_names) - {first_names.get(ln.recruit_id)}
         if hits:
             named.append((ln.recruit_id, sorted(hits), ln.text[:60]))

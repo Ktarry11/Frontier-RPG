@@ -180,7 +180,10 @@ def check(aid, field, a):
                     f"not heal")
     elif field == "potency":
         # a shield's size scales with potency too (combat/abilities.py, 20 Nov 2026: Mana Shield's absorb)
-        if not has_stat_mods(a) and not a.get("absorb_pct_max_health"):
+        # ...and so does a refill's share (Mana Tide's mana_restore_pct, 14 Dec 2026: Restorative Totems)
+        refill = a.get("effect_type") == "restore_resource" and any(
+            isinstance(r, dict) and r.get("mana_restore_pct") for r in (a.get("ranks") or []))
+        if not has_stat_mods(a) and not a.get("absorb_pct_max_health") and not refill:
             return (f"{aid} carries no stat_mods, so there is no potency to "
                     f"scale")
     elif field == "duration":

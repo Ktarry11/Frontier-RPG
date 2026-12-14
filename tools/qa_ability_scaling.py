@@ -83,7 +83,9 @@ def main():
         check(f"{ab.name}: {lo} at 15 -> {hi} at 60", lo and hi / lo >= 3.5, f"{hi / max(1, lo):.1f}x")
     fb_ = book("Mage")["mage_fireball"]
     top = at(fb_, 60).effect_value
-    check(f"Fireball's top rank is {top} (~25x rank 1, like Classic's Lightning Bolt 16 -> 452)", 900 <= top <= 1300)
+    r1 = at(fb_, 1).effect_value
+    check(f"Fireball's top rank is {top}, {top / max(1, r1):.1f}x rank 1 (~25x, like Classic's Lightning Bolt 16 -> 452)",
+          20 <= top / max(1, r1) <= 30)
     import json
     raw = json.load(open("data/abilities/mage.json", encoding="utf-8"))
     raw = raw if isinstance(raw, list) else raw.get("abilities", raw)
@@ -150,7 +152,9 @@ def main():
     wand = next((e for e in _load_universal_ability_data() if e.get("sp_coefficient") is not None), None)
     if wand:
         w = _ability_from_data(wand)
-        check("the Wand's own 0.3 is used exactly", abs(S.coefficient(w, "sp") - 0.3) < 1e-9)
+        # its own number, whatever it is now (0.3, then 0.6 in the 3 Dec wand pass): the rules never override it
+        check(f"the Wand's own {wand['sp_coefficient']} is used exactly",
+              abs(S.coefficient(w, "sp") - wand["sp_coefficient"]) < 1e-9)
 
     print("4. a real cast")
     from entities.character import Character

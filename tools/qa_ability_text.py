@@ -37,6 +37,9 @@ TEACHES = re.compile(r'^\s*(Teaches|Learn|Grants|Unlocks)\b', re.I)
 
 #: Descriptions that state their effect plainly in vocabulary MECH lacks.
 ALLOW = {
+    # taunts and a cleanse said without the jargon (Kyle: no game words in player text): the target comes at you,
+    # or a curse and a poison come out
+    "Blood Summons", "Hand of Reckoning", "Mountain's Challenge", "Oath of Challenge", "Blight Antidote",
     "Call of the Ancestors",
     # "Retaliation" and "High Guard" used to be excepted here because
     # guardian_vanguard was on a no-touch list during the Oct 31 description

@@ -56,7 +56,8 @@ sys.path.insert(0, str(ROOT))
 from combat.status_effects import StatusEffect  # noqa: E402
 
 #: Stripped by the proc path before construction (status_effects.py:1451).
-STRIPPED = {"on_target", "absorb_pct_max_health"}
+# read from the game: the keys combat/status_effects strips off a spec before building the StatusEffect
+from combat.status_effects import APPLY_SPEC_ROUTING_KEYS as STRIPPED  # noqa: E402
 
 #: Introspected, never hard-coded, so this cannot drift from the real
 #: constructor. A copied list is how the original mistake survived review.

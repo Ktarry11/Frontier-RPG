@@ -34,6 +34,13 @@ Effects from different abilities have different ids and stack normally.
 """
 
 
+
+#: Keys an apply_effect spec carries to route or size the effect, read here and never handed to StatusEffect:
+#: who it lands on (on_target, on_healed) and how big it is (absorb_pct_max_health, heal_total, heal_power_coef,
+#: power_coef, power). tools/qa_apply_effect_fields.py reads this, so the check and the game can't disagree.
+APPLY_SPEC_ROUTING_KEYS = frozenset({"on_target", "on_healed", "absorb_pct_max_health", "heal_total",
+                                     "heal_power_coef", "power_coef", "power"})
+
 class DamageSchool:
     """Real WotLK-style spell schools, plus PHYSICAL. Used by Ability.
     damage_school and Character.take_damage's damage_type parameter to
@@ -2747,9 +2754,7 @@ class StatusEffectMixin:
                         fired_something = True
                     continue
                 if hasattr(recipient, "apply_status_effect"):
-                    spec_kwargs = {k: v for k, v in apply_spec.items()
-                                   if k not in ("on_target", "on_healed", "absorb_pct_max_health", "heal_total",
-                                                "heal_power_coef", "power_coef", "power")}
+                    spec_kwargs = {k: v for k, v in apply_spec.items() if k not in APPLY_SPEC_ROUTING_KEYS}
                     # A HoT SIZED BY THE CARRIER'S HEALING (Earthliving Weapon, 3 Dec 2026): heal_total (world-scaled
                     # at the carrier's level) plus heal_power_coef of their healing power, spread over its turns.
                     if apply_spec.get("heal_total") or apply_spec.get("heal_power_coef"):
