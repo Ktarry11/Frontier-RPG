@@ -9304,6 +9304,321 @@
       "sold_by": [
         "secret_hz_winter_knapper"
       ]
+    },
+    "uf_skald_line_torc": {
+      "name": "Torc of the Skald-Lines",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "storm_forged_ingot": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "high_healer",
+        "flavor": "A twist of storm-steel with every skald's name stamped along it, the newest nearest the clasp.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Torc of the Skald-Lines",
+          "slot": "neck",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 17,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 72
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "A twist of storm-steel with every skald's name stamped along it, the newest nearest the clasp.",
+          "identity": "high_healer",
+          "icon_id": "gear_epic_neck_3"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "uf_first_house_seal_ring": {
+      "name": "Seal-Ring of the First House",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "storm_forged_ingot": 4
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_hit",
+        "flavor": "The house's mark cut deep into the bezel. Press it into wax and the wax comes away warm.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Seal-Ring of the First House",
+          "slot": "ring",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 19
+          },
+          "secondary_stats": {
+            "attack_power": 52,
+            "hit_rating": 19
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "The house's mark cut deep into the bezel. Press it into wax and the wax comes away warm.",
+          "identity": "strength_hit",
+          "icon_id": "gear_epic_ring_2"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "gz_lattice_cut_choker": {
+      "name": "Lattice-Cut Choker",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "zero_glass": 4,
+        "gem_deepglass_lens": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "caster_crit",
+        "flavor": "Zero-glass cut to the lattice's own angles. Look down through it and the floor goes on a long way.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Lattice-Cut Choker",
+          "slot": "neck",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 56,
+            "crit_chance_spell": 22
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "Zero-glass cut to the lattice's own angles. Look down through it and the floor goes on a long way.",
+          "identity": "caster_crit",
+          "icon_id": "gear_epic_neck_2"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "gz_band_of_the_second_face": {
+      "name": "Band of the Second Face",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "zero_glass": 4,
+        "gem_deepglass_lens": 1
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "rogue_crit",
+        "flavor": "There's a face in the glass, and it's yours, and it's looking a moment behind you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Band of the Second Face",
+          "slot": "ring",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19
+          },
+          "secondary_stats": {
+            "attack_power": 51,
+            "crit_chance_physical": 19
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "There's a face in the glass, and it's yours, and it's looking a moment behind you.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_epic_ring_3"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "sc_stormtide_pendant": {
+      "name": "Stormtide Pendant",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "stormtide_pearl": 4,
+        "gem_lagoon_pearl": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "shield_tank",
+        "flavor": "A single grey pearl on a chain of sylvanite. When something hits you, the lightning inside it flinches.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Stormtide Pendant",
+          "slot": "neck",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 29,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "block_value": 26
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "A single grey pearl on a chain of sylvanite. When something hits you, the lightning inside it flinches.",
+          "identity": "shield_tank",
+          "icon_id": "gear_epic_neck_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
+    },
+    "sc_drowned_signet": {
+      "name": "Drowned Signet",
+      "inputs": {
+        "bar_sylvanite": 4,
+        "gem_glacier_sapphire": 2,
+        "stormtide_pearl": 4,
+        "gem_lagoon_pearl": 1
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "spirit_caster",
+        "flavor": "A drowned captain's ring, reset with a stormtide pearl. The crest on it belonged to a fleet nobody remembers.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Drowned Signet",
+          "slot": "ring",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 32
+          },
+          "secondary_stats": {
+            "spell_power": 60
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "A drowned captain's ring, reset with a stormtide pearl. The crest on it belonged to a fleet nobody remembers.",
+          "identity": "spirit_caster",
+          "icon_id": "gear_epic_ring_3"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
     }
   }
 }

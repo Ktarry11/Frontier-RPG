@@ -7568,6 +7568,318 @@
       "source": "drop",
       "sea": true,
       "found_on": "The Listener in the Stem"
+    },
+    "raid_enchant_weapon_thunderwrought": {
+      "name": "Enchant Weapon: Thunderwrought",
+      "inputs": {
+        "umbral_dust": 14,
+        "eclipse_essence": 4,
+        "storm_forged_ingot": 3
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_thunderwrought"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "raid_enchant_shield_gate_ward": {
+      "name": "Enchant Shield: Gate-Ward",
+      "inputs": {
+        "umbral_dust": 12,
+        "eclipse_shard": 2,
+        "storm_forged_ingot": 3
+      },
+      "skill_required": 323,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_gate_ward"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "raid_enchant_gloves_forgehand": {
+      "name": "Enchant Gloves: Forgehand",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 2,
+        "storm_forged_ingot": 2
+      },
+      "skill_required": 321,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_forgehand"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        321,
+        326,
+        331,
+        336
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "raid_enchant_bracer_skald_song": {
+      "name": "Enchant Bracer: Skald-Song",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 2,
+        "storm_forged_ingot": 2
+      },
+      "skill_required": 321,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_skald_song"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        321,
+        326,
+        331,
+        336
+      ],
+      "source": "drop",
+      "raid": "underforge"
+    },
+    "raid_enchant_2h_mirrorstroke": {
+      "name": "Enchant 2H Weapon: Mirrorstroke",
+      "inputs": {
+        "umbral_dust": 16,
+        "eclipse_essence": 4,
+        "zero_glass": 3
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_mirrorstroke"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "raid_enchant_cloak_counterparts_veil": {
+      "name": "Enchant Cloak: Counterpart's Veil",
+      "inputs": {
+        "umbral_dust": 12,
+        "eclipse_shard": 2,
+        "zero_glass": 3
+      },
+      "skill_required": 323,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_counterparts_veil"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "raid_enchant_ring_lattice": {
+      "name": "Enchant Ring: Lattice",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "zero_glass": 2
+      },
+      "skill_required": 321,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_lattice"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        321,
+        326,
+        331,
+        336
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "raid_enchant_off_hand_zero_sight": {
+      "name": "Enchant Off-Hand: Zero-Sight",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 3,
+        "zero_glass": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_zero_sight"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "raid": "gallery_zero"
+    },
+    "raid_enchant_weapon_undertow_hymn": {
+      "name": "Enchant Weapon: Undertow Hymn",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 4,
+        "stormtide_pearl": 3
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_undertow_hymn"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
+    },
+    "raid_enchant_weapon_drowning_grip": {
+      "name": "Enchant Weapon: Drowning Grip",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 4,
+        "stormtide_pearl": 3
+      },
+      "skill_required": 324,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_drowning_grip"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        324,
+        329,
+        334,
+        339
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
+    },
+    "raid_enchant_chest_stormtide": {
+      "name": "Enchant Chest: Stormtide",
+      "inputs": {
+        "pearl_dust": 12,
+        "tide_essence": 3,
+        "stormtide_pearl": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_stormtide"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
+    },
+    "raid_enchant_boots_riptide_stride": {
+      "name": "Enchant Boots: Riptide Stride",
+      "inputs": {
+        "pearl_dust": 10,
+        "tide_essence": 2,
+        "stormtide_pearl": 2
+      },
+      "skill_required": 321,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_riptide_stride"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        321,
+        326,
+        331,
+        336
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
+    },
+    "raid_enchant_gloves_pearl_divers_touch": {
+      "name": "Enchant Gloves: Pearl-Diver's Touch",
+      "inputs": {
+        "pearl_dust": 12,
+        "tide_essence": 3,
+        "stormtide_pearl": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_pearl_divers_touch"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "raid": "sunless_call"
     }
   }
 }

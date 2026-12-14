@@ -11,7 +11,7 @@ gear leave the anonymous pool, so the place is where you get them, or now and th
 still turn up anywhere, at the anonymous pool's long odds.
 
 data/professions/recipe_finds.json is written by tools/build_recipe_finds.py: {"creatures": {name: recipe id},
-"caches": {secret id: recipe id}}. Nothing here says where anything is to the player; the scroll simply drops.
+"caches": {secret id: recipe id}}, and "raids": {raid id: [recipe ids]} by tools/build_raid_crafting.py. Nothing here says where anything is to the player; the scroll simply drops.
 """
 import json
 import random
@@ -38,9 +38,15 @@ def data():
 
 
 def found_ids():
-    """Every recipe that belongs to a place."""
+    """Every recipe that belongs to a place (a raid's pool counts: world/raid.roll_pattern)."""
     d = data()
-    return set(d.get("creatures", {}).values()) | set(d.get("caches", {}).values())
+    return set(d.get("creatures", {}).values()) | set(d.get("caches", {}).values()) \
+        | {rid for ids in d.get("raids", {}).values() for rid in ids}
+
+
+def raid_pool(raid_id):
+    """The patterns a raid's bosses and trash drop now and then (tools/build_raid_crafting.py)."""
+    return list(data().get("raids", {}).get(raid_id, []))
 
 
 def exclusive_ids():

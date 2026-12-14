@@ -8778,6 +8778,253 @@
         },
         "describe": "Your damaging spells have a 10% chance to grant Lightspeak: +70 Spell Power for 3 turns (4-turn cooldown)."
       }
+    },
+    "enchant_weapon_thunderwrought": {
+      "name": "Enchant Weapon: Thunderwrought",
+      "title": "Thunderwrought",
+      "group": "weapon",
+      "family": "raid_thunderwrought",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 325,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "describe": "Your attacks have a 12% chance to be Thunderwrought, arcing into up to two other enemies for 40% as much as nature damage. Can't happen again for 3 turns.",
+        "splash_damage": {
+          "pct": 0.4,
+          "school": "nature",
+          "max_targets": 2
+        }
+      }
+    },
+    "enchant_shield_gate_ward": {
+      "name": "Enchant Shield: Gate-Ward",
+      "title": "Gate-Ward",
+      "group": "shield",
+      "family": "raid_gate_ward",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 323,
+      "stats": {
+        "stamina": 4
+      },
+      "hybrid": true,
+      "proc": {
+        "trigger": "on_block",
+        "chance": 25,
+        "icd": 5,
+        "describe": "When you block, a 25% chance the Gate-Ward rises: a ward absorbs 40% as much as the blow you blocked, for 3 turns. Can't happen again for 5 turns.",
+        "shield_pct": {
+          "pct": 0.4,
+          "name": "Gate-Ward",
+          "duration": 3
+        }
+      }
+    },
+    "enchant_gloves_forgehand": {
+      "name": "Enchant Gloves: Forgehand",
+      "title": "Forgehand",
+      "group": "gloves",
+      "family": "raid_forgehand",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 321,
+      "stats": {
+        "strength": 9,
+        "hit_rating": 6
+      },
+      "hybrid": true
+    },
+    "enchant_bracer_skald_song": {
+      "name": "Enchant Bracer: Skald-Song",
+      "title": "Skald-Song",
+      "group": "bracer",
+      "family": "raid_skald_song",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 321,
+      "stats": {
+        "healing_power": 16,
+        "spirit": 5
+      },
+      "hybrid": true
+    },
+    "enchant_2h_mirrorstroke": {
+      "name": "Enchant 2H Weapon: Mirrorstroke",
+      "title": "Mirrorstroke",
+      "group": "2h",
+      "family": "raid_mirrorstroke",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 325,
+      "stats": {
+        "stamina": 6
+      },
+      "hybrid": true,
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 4,
+        "describe": "Your critical strikes have a 15% chance to be Mirrored: a free attack at once. Can't happen again for 4 turns.",
+        "extra_attack": true
+      }
+    },
+    "enchant_cloak_counterparts_veil": {
+      "name": "Enchant Cloak: Counterpart's Veil",
+      "title": "Counterpart's Veil",
+      "group": "cloak",
+      "family": "raid_counterparts_veil",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 323,
+      "stats": {
+        "stamina": 5
+      },
+      "hybrid": true,
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 6,
+        "describe": "When you're struck, a 10% chance the Veil takes your place: a ward absorbs 50% as much as the blow you just took, for 3 turns. Can't happen again for 6 turns.",
+        "shield_pct": {
+          "pct": 0.5,
+          "name": "Counterpart's Veil",
+          "duration": 3
+        }
+      }
+    },
+    "enchant_ring_lattice": {
+      "name": "Enchant Ring: Lattice",
+      "title": "Lattice",
+      "group": "ring",
+      "family": "raid_lattice",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 321,
+      "stats": {
+        "spell_power": 6,
+        "intellect": 3
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_zero_sight": {
+      "name": "Enchant Off-Hand: Zero-Sight",
+      "title": "Zero-Sight",
+      "group": "off_hand",
+      "family": "raid_zero_sight",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {
+        "spell_power": 10,
+        "intellect": 5
+      },
+      "hybrid": true
+    },
+    "enchant_weapon_undertow_hymn": {
+      "name": "Enchant Weapon: Undertow Hymn",
+      "title": "Undertow Hymn",
+      "group": "weapon",
+      "family": "raid_undertow_hymn",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 325,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 4,
+        "describe": "Your heals have a 12% chance to sing the Undertow Hymn over the ally, healing them again over 4 turns, growing with your healing power. Can't happen again for 4 turns.",
+        "apply_effect": {
+          "effect_id": "ench_sc_undertow_hymn",
+          "name": "Undertow Hymn",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 0.4,
+          "on_healed": true,
+          "on_target": false
+        }
+      }
+    },
+    "enchant_weapon_drowning_grip": {
+      "name": "Enchant Weapon: Drowning Grip",
+      "title": "Drowning Grip",
+      "group": "weapon",
+      "family": "raid_drowning_grip",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 324,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 3,
+        "describe": "Your attacks have a 15% chance to take a Drowning Grip, healing you for 25% of the damage they deal. Can't happen again for 3 turns.",
+        "leech_pct": 0.25
+      }
+    },
+    "enchant_chest_stormtide": {
+      "name": "Enchant Chest: Stormtide",
+      "title": "Stormtide",
+      "group": "chest",
+      "family": "raid_stormtide",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {
+        "stamina": 8,
+        "intellect": 6,
+        "spirit": 6
+      },
+      "hybrid": true
+    },
+    "enchant_boots_riptide_stride": {
+      "name": "Enchant Boots: Riptide Stride",
+      "title": "Riptide Stride",
+      "group": "boots",
+      "family": "raid_riptide_stride",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 321,
+      "stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "hybrid": true
+    },
+    "enchant_gloves_pearl_divers_touch": {
+      "name": "Enchant Gloves: Pearl-Diver's Touch",
+      "title": "Pearl-Diver's Touch",
+      "group": "gloves",
+      "family": "raid_pearl_divers_touch",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {
+        "spell_power": 10,
+        "spell_hit_rating": 5
+      },
+      "hybrid": true
     }
   },
   "disenchant": [

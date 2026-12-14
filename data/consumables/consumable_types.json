@@ -321,6 +321,21 @@
       "vendor_price": 9875,
       "sell_price": 800,
       "buff_category": null
+    },
+    {
+      "consumable_id": "raid_potion_stormtide_healing",
+      "name": "Stormtide Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "A pearl's worth of storm in a bottle. It hits like a wave and brings you back up.",
+      "effect_value": 2300,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 900,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -644,6 +659,21 @@
       "stack_limit": 20,
       "vendor_price": 9875,
       "sell_price": 800,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "raid_potion_zero_glass_mana",
+      "name": "Zero-Glass Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "A sliver of zero-glass dissolved slow in the dark. It gives back more than it should.",
+      "effect_value": 2300,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 900,
       "buff_category": null
     }
   ],
@@ -4377,6 +4407,216 @@
         "intellect": 12,
         "spirit": 12,
         "stamina": 12
+      }
+    },
+    {
+      "consumable_id": "raid_flask_storm_forge",
+      "name": "Flask of the Storm-Forge",
+      "consumable_type": "elixir",
+      "description": "Thick as poured metal, and it tingles going down. +90 Stamina and +30 Defense Rating for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 4000,
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "stamina": 90,
+        "defense_rating": 30
+      }
+    },
+    {
+      "consumable_id": "raid_flask_thunderhall",
+      "name": "Flask of the Thunderhall",
+      "consumable_type": "elixir",
+      "description": "Brewed in the longhall's own copper. It goes down like a hammer blow. +30 Strength and +30 Agility and +50 Attack Power for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 4000,
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "strength": 30,
+        "agility": 30,
+        "attack_power": 50
+      }
+    },
+    {
+      "consumable_id": "raid_flask_zero_light",
+      "name": "Flask of Zero Light",
+      "consumable_type": "elixir",
+      "description": "Violet, and darker at the bottom than a flask that size should be. +120 Spell Power and +18 Intellect for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 4000,
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "spell_power": 120,
+        "intellect": 18
+      }
+    },
+    {
+      "consumable_id": "raid_flask_undertow",
+      "name": "Flask of the Undertow",
+      "consumable_type": "elixir",
+      "description": "Grey-green and never still. It pulls at the glass like a tide going out. +120 Healing Power and +12 Mana per turn for an hour. Flask: it holds both your battle and guardian elixir slots.",
+      "effect_value": 0,
+      "effect_duration": 3600,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 4000,
+      "buff_category": "flask",
+      "stat_bonuses": {
+        "healing_power": 120,
+        "mp5": 12
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_thanes_draught",
+      "name": "Thane's Battle Draught",
+      "consumable_type": "elixir",
+      "description": "What the gate-guard drank before a shift, by the smell of it. +26 Strength and +40 Attack Power for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 26,
+        "attack_power": 40
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_drowned_eye",
+      "name": "Elixir of the Drowned Eye",
+      "consumable_type": "elixir",
+      "description": "Salt-sharp. Everything goes very clear and a little far away. +26 Agility and +10 Hit Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "agility": 26,
+        "hit_rating": 10
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_lattice_sight",
+      "name": "Elixir of Lattice Sight",
+      "consumable_type": "elixir",
+      "description": "Every line in the room goes straight and bright, and you can see where they meet. +55 Spell Power and +8 Spell Hit Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 55,
+        "spell_hit_rating": 8
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_mirror_tonic",
+      "name": "Mirror Tonic",
+      "consumable_type": "elixir",
+      "description": "Clear as glass, and your reflection in it drinks first. +65 Healing Power and +14 Spirit for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "healing_power": 65,
+        "spirit": 14
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_gate_thane",
+      "name": "Elixir of the Gate-Thane",
+      "consumable_type": "elixir",
+      "description": "Granite dust in honey. Your skin feels like it would turn a chisel. +50 Stamina and +450 Armor for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 50,
+        "armor": 450
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_glass_skin",
+      "name": "Glass-Skin Elixir",
+      "consumable_type": "elixir",
+      "description": "Gold and very cold. For a while the light seems to go round you instead of in. +26 Intellect and +26 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "intellect": 26,
+        "stamina": 26
+      }
+    },
+    {
+      "consumable_id": "raid_elixir_pearl_calm",
+      "name": "Elixir of Pearl Calm",
+      "consumable_type": "elixir",
+      "description": "Deep blue and very still. Your breathing slows to match it. +10 Mana per turn and +18 Spirit for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 320,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "mp5": 10,
+        "spirit": 18
       }
     }
   ],
@@ -10223,6 +10463,124 @@
         "stamina": 18
       },
       "party": true
+    },
+    {
+      "consumable_id": "raid_feast_forge_hall",
+      "name": "Forge-Hall Feast",
+      "consumable_type": "meal",
+      "description": "A whole roast turned over the forge's own coals, with dark bread for the gravy. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength and +22 Agility and +22 Intellect and +22 Spirit and +22 Stamina) for 30 minutes. Shared with the whole party.",
+      "effect_value": 2800,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 22,
+        "agility": 22,
+        "intellect": 22,
+        "spirit": 22,
+        "stamina": 22
+      },
+      "party": true
+    },
+    {
+      "consumable_id": "raid_meal_survey_camp_stew",
+      "name": "Survey Camp Stew",
+      "consumable_type": "meal",
+      "description": "The surveyors' own pot: kodo, roots and whatever was in the pack, cooked a long time. Restores health over 30 seconds while you rest, and leaves you well fed (+26 Stamina and +26 Spirit) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 26,
+        "spirit": 26
+      }
+    },
+    {
+      "consumable_id": "raid_meal_saffron_bisque",
+      "name": "Saffron Pearl Bisque",
+      "consumable_type": "meal",
+      "description": "Golden and rich, with a little zero-glass salt that makes it taste of somewhere far older. Restores health over 30 seconds while you rest, and leaves you well fed (+48 Healing Power and +14 Spirit) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 48,
+        "spirit": 14
+      }
+    },
+    {
+      "consumable_id": "raid_meal_pearl_divers_chowder",
+      "name": "Pearl-Diver's Chowder",
+      "consumable_type": "meal",
+      "description": "Lanternfish and clams in cream, the pearl-diver's reward for a good haul. Restores health over 30 seconds while you rest, and leaves you well fed (+40 Spell Power and +14 Intellect) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 40,
+        "intellect": 14
+      }
+    },
+    {
+      "consumable_id": "raid_meal_tidewardens_steak",
+      "name": "Tidewarden's Steak",
+      "consumable_type": "meal",
+      "description": "A slab of trevally seared hard, the way the naga guards ate on the long watch. Restores health over 30 seconds while you rest, and leaves you well fed (+26 Strength and +26 Stamina) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 26,
+        "stamina": 26
+      }
+    },
+    {
+      "consumable_id": "raid_meal_stormfin_steak",
+      "name": "Smoked Stormfin Steak",
+      "consumable_type": "meal",
+      "description": "Smoked over driftwood until the skin goes copper. It tastes faintly of lightning. Restores health over 30 seconds while you rest, and leaves you well fed (+26 Agility and +26 Stamina) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "agility": 26,
+        "stamina": 26
+      }
     }
   ],
   "lures": [
@@ -12062,6 +12420,64 @@
       "stat_bonuses": {
         "spirit": 14,
         "mp5": 5
+      }
+    },
+    {
+      "consumable_id": "raid_drink_thunderhall_mead",
+      "name": "Thunderhall Mead",
+      "consumable_type": "drink",
+      "description": "Gold and heavy, poured from the horn the way the skalds poured it. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Strength and +14 Agility and +10 Stamina) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2800,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 140,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "strength": 14,
+        "agility": 14,
+        "stamina": 10
+      }
+    },
+    {
+      "consumable_id": "raid_drink_zero_glass_tea",
+      "name": "Zero-Glass Tea",
+      "consumable_type": "drink",
+      "description": "Steeped over a shard of the glass, so it never quite cools. Restores mana over 36 seconds while you rest, and leaves you refreshed (+28 Spell Power and +6 Mana per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2800,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 140,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spell_power": 28,
+        "mp5": 6
+      }
+    },
+    {
+      "consumable_id": "raid_drink_deep_eye_grog",
+      "name": "Deep-Eye Grog",
+      "consumable_type": "drink",
+      "description": "Dark rum cut with kelp water. The sailors swear it lets you see in the dark. Restores mana over 36 seconds while you rest, and leaves you refreshed (+22 Spirit and +8 Mana per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2800,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 140,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spirit": 22,
+        "mp5": 8
       }
     }
   ],
