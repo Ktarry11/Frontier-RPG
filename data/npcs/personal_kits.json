@@ -2039,16 +2039,16 @@
         "ability_id": "personal_marta_fixes_it_properly",
         "name": "Fixes It Properly",
         "from": "'She undercuts them by a third and fixes it properly.'",
-        "engine": "live: damage_dealt_pct on her devices (they do not expire, so there is nothing to lengthen)",
+        "engine": "live: damage_dealt_pct on herself (Kyle, 14 Dec 2026: she is Demolition and builds no devices, so her bombs and rockets get it)",
         "effect_type": "buff",
-        "target_type": "pet",
+        "target_type": "self",
         "resource_type": "mana",
         "cooldown": 12,
         "duration": 6,
         "stat_mods": {
           "damage_dealt_pct": 20
         },
-        "description": "For 6 turns every device Marta has out deals 20% more damage.",
+        "description": "Marta sets her fuses and her rockets the way they should have been set at the factory, and for 6 turns everything she throws or fires deals 20% more damage.",
         "ranks": [
           {
             "rank": 1,
