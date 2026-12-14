@@ -5124,7 +5124,7 @@ def sea_hidden_quests():
           [{"type": "kill", "target": "Palace Octopus", "count": 8}],
           "The palace octopuses were the court's keepers once, and they still think everything in the Turtle Halls is "
           "theirs to guard. They pull whatever I bring in back out to the Outer Gate, and they've inked the halls so "
-          "black I can't find my own lantern. My mother used to say an octopus has more hearts than manners. Drive "
+          "black I can't find my own lantern. My mother used to say an octopus has more hearts than manners. These ones have neither, as far as I can tell. Drive "
           "the Palace Octopuses out of the halls and the gate, and I'll be able to see what I'm keeping.",
           "They hide in the gaps in the wall and grab from the dark. Look up as often as you look ahead.",
           "I can see the far wall of the hall for the first time, and the lantern's where I left it.\n\nThere's a lot "
@@ -5164,7 +5164,7 @@ def sea_hidden_quests():
           [{"type": "kill", "target": "Ponaturi Raider", "count": 8}],
           "Anyone who comes down to this water comes down the Long Fall, and the Ponaturi raiders wait halfway, in the "
           "dark, where a diver's light starts to fade. That's how they got the pounamu, and that's how they'll get "
-          "the next diver too. My people don't let a dangerous path stay dangerous. Clear the Ponaturi Raiders off "
+          "the next diver too. My people don't let a dangerous path stay dangerous. We clear it, and then we name it, so nobody forgets why. Clear the Ponaturi Raiders off "
           "the Long Fall, so whoever comes after you reaches the bottom.",
           "They wait where the light gives out. Carry yours lower and they won't see you coming.",
           "The Long Fall's clear, and I'll put a light at the top so the next diver knows someone's looking after "
