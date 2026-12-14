@@ -62,6 +62,46 @@
           "sealed": "The naga's wards still hold the way down. Ysandra is keeping them up."
         }
       }
+    },
+    "underforge": {
+      "name": "The Underforge of the First House",
+      "maps": [
+        "The Underforge of the First House",
+        "The Underforge: The Thanes' Watch",
+        "The Underforge: The Foundry",
+        "The Underforge: The Storm Heart"
+      ],
+      "bosses": [
+        "Skarnvald, the Gate-Thane",
+        "Skald-Chief Vey'thrar",
+        "The Foundry Sentinel",
+        "Calyx, the Living Crucible",
+        "Corvane the Grafted",
+        "Lancer Prime Kaedris",
+        "Forgemaster Ilvane Ostra",
+        "Thrundvar, the Engine That Hungers"
+      ],
+      "unlock_quest": "uf_the_seal_of_the_first_house",
+      "sealed": "The crack in the Sunken Seal is wide enough to see through and no wider. Storm-light moves down there, and the stone won't give for you.",
+      "key_name": "Seal of the First House",
+      "key_text": "A disc of storm-steel stamped with the First House's mark, taken from the Engine's cradle. Press it to the crack in the Sunken Seal and the stone remembers it should open.",
+      "key_icon": "raid_key_underforge",
+      "loot": "data/loot/raid_underforge_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "The Underforge of the First House|60,98": {
+          "after": [
+            "Skald-Chief Vey'thrar",
+            "Corvane the Grafted"
+          ],
+          "sealed": "The First House's door won't move while the Watch's skalds still sing and the Foundry's grafter still works. Both halls have to fall quiet first."
+        },
+        "The Underforge: The Storm Heart|70,169": {
+          "after": "Thrundvar, the Engine That Hungers",
+          "sealed": "The way out runs past the Engine's cradle, and the Engine is still in it."
+        }
+      }
     }
   }
 }

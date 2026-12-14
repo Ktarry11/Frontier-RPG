@@ -19822,6 +19822,112 @@
               "icon_id": "gear_epic_crafted_imperial_silk_cloak"
             }
           }
+        },
+        "uf_verse_woven_hood": {
+          "name": "Verse-Woven Skald's Hood",
+          "inputs": {
+            "bolt_chronoweave": 10,
+            "storm_forged_ingot": 3,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 360,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "Stormweave stitched with the skalds' verses in storm-thread. The hurt hear the words, even if you don't.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Verse-Woven Skald's Hood",
+              "slot": "head",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 23,
+                "spirit": 18
+              },
+              "secondary_stats": {
+                "healing_power": 99
+              },
+              "armor_value": 216,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Stormweave stitched with the skalds' verses in storm-thread. The hurt hear the words, even if you don't.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_head_cloth_1"
+            }
+          },
+          "skill_range": [
+            360,
+            365,
+            370,
+            375
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Skald-Chief Vey'thrar"
+        },
+        "uf_crucible_glass_leggings": {
+          "name": "Crucible-Glass Leggings",
+          "inputs": {
+            "bolt_chronoweave": 12,
+            "storm_forged_ingot": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 360,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "Stormweave run through the melt and drawn out as glass thread. They ripple like the pour when you walk.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Crucible-Glass Leggings",
+              "slot": "legs",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 36
+              },
+              "secondary_stats": {
+                "spell_power": 113,
+                "haste": 30
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Stormweave run through the melt and drawn out as glass thread. They ripple like the pour when you walk.",
+              "identity": "haste_caster",
+              "icon_id": "gear_epic_legs_cloth_1"
+            }
+          },
+          "skill_range": [
+            360,
+            365,
+            370,
+            375
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Calyx, the Living Crucible"
         }
       }
     },
@@ -36185,6 +36291,63 @@
           "source": "drop",
           "sea": true,
           "found_on": "The Drifting Queen"
+        },
+        "uf_conduit_staff": {
+          "name": "Stormoak Conduit Staff",
+          "inputs": {
+            "plank_stormoak": 14,
+            "storm_forged_ingot": 5,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 360,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "storm",
+            "flavor": "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Stormoak Conduit Staff",
+              "slot": "main_hand",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 76
+              },
+              "secondary_stats": {
+                "nature_spell_power": 248,
+                "haste": 76
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 59431,
+              "flavor_text": "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you.",
+              "identity": "storm",
+              "icon_id": "gear_epic_staff_3",
+              "weapon_damage_min": 143,
+              "weapon_damage_max": 193,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            360,
+            365,
+            370,
+            375
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Thrundvar, the Engine That Hungers"
         }
       }
     },
@@ -45311,6 +45474,64 @@
             "consumable_id": "device_jumper_cables_xl"
           },
           "count": 1
+        },
+        "uf_rivet_cannon": {
+          "name": "Ilvane's Rivet-Cannon",
+          "inputs": {
+            "bar_sylvanite": 6,
+            "part_pressure_valve": 3,
+            "storm_forged_ingot": 5,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 360,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "marksman",
+            "flavor": "Built from her notes, which assume you know what you're doing. The recoil assumes you don't.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Ilvane's Rivet-Cannon",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 24
+              },
+              "secondary_stats": {
+                "attack_power": 66,
+                "haste": 21
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Built from her notes, which assume you know what you're doing. The recoil assumes you don't.",
+              "identity": "marksman",
+              "icon_id": "gear_epic_gun_1",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 2.9,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            360,
+            365,
+            370,
+            375
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Forgemaster Ilvane Ostra"
         }
       }
     },

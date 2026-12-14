@@ -6501,6 +6501,9 @@ def _build_all_zones():
     from tools import handbuilt_sunless_call as dsc          # the Tempest raid off the Ashen Reach's north tip
     for _n in dsc.FLOORS:
         zones[_n] = dsc.generate_floor(_n)
+    from tools import handbuilt_underforge as duf            # the Celestial raid under the Sunward Crown's seal
+    for _n in duf.FLOORS:
+        zones[_n] = duf.generate_floor(_n)
     from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
     for _floor in dwsd.FLOORS:
         zones[_floor] = dwsd.generate_floor(_floor)

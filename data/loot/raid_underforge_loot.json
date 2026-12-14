@@ -1,0 +1,2482 @@
+{
+  "_notes": "The Underforge of the First House, the Celestial raid (tools/build_underforge_loot.py). Each boss drops three of its pool a kill, Thrundvar two and the T1 chest token; Lancer Prime Kaedris is optional. The trash has its own eight epics and the Storm-Forged Ingot.",
+  "Skarnvald, the Gate-Thane": [
+    {
+      "name": "Gate-Thane's Warhelm",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 62,
+        "strength": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 41,
+        "parry_rating": 21
+      },
+      "armor_value": 1240,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Granite set in iron, with a slot for the eyes and nothing for the ears. A thane was meant to watch, not listen.",
+      "identity": "tank_parry"
+    },
+    {
+      "name": "Bracers of the Long Watch",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The Kharad kept a healer at every gate. These were hers, and the gate never fell while she wore them.",
+      "identity": "plate_healer_mp5"
+    },
+    {
+      "name": "Warden's Rune-Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 48,
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "dodge_rating": 32
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every buckle is a rune of holding. They were cut for a warden twice your size, so the last hole is new.",
+      "identity": "bear_dodge"
+    },
+    {
+      "name": "Cord of the Shut Gate",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "spell_hit_rating": 18
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Plaited from the rope that hauled the gate shut. Nobody's untied the knot.",
+      "identity": "caster_spell_hit"
+    },
+    {
+      "name": "Thanesguard Wristwraps",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "hit_rating": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Mail rings over hide, worn by the archers on the gatehouse wall. They never once had to shoot.",
+      "identity": "agility_crit_hit"
+    },
+    {
+      "name": "Cloak of the Kharad Watch",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 49,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "block_value": 16
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Grey wool, heavy as a blanket. The wardens slept in them on the wall.",
+      "identity": "tank_block"
+    },
+    {
+      "name": "Torc of the Gate-Thane",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 18,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Twisted bronze, thick as a finger. It was a gift from the first thane to the last, and it passed through forty hands between.",
+      "identity": "strength_armpen"
+    },
+    {
+      "name": "Seal-Keeper's Ring",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "mp5": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ring for whoever held the seal's key. The key is long gone; the ring still opens nothing.",
+      "identity": "hunter_mana"
+    },
+    {
+      "name": "Skarnvald's Rune-Wall",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 40,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "block_value": 27,
+        "block_rating": 13
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The shield the rune-light came off. Hit it hard enough and you can still see the runes move.",
+      "identity": "shield_tank",
+      "block_value": 221
+    },
+    {
+      "name": "Gate-Bar Greataxe",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 137,
+        "stamina": 69
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 69,
+        "armor_penetration_pct": 34
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Forged from the bar that held the gate. It still swings like it's falling into its brackets.",
+      "identity": "strength_crit_slow",
+      "weapon_damage_min": 498,
+      "weapon_damage_max": 674,
+      "attack_speed": 4.2
+    },
+    {
+      "name": "Libram of the Held Line",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "libram",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 34,
+        "strength": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 17,
+        "block_value": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The Kharad's oath of the gate, copied out by a paladin who stood the line beside them.",
+      "identity": "paladin_tank_relic",
+      "proc": {
+        "trigger": "on_block",
+        "chance": 25,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "uf_held_line",
+          "name": "The Line Holds",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 4
+          },
+          "on_target": false,
+          "max_stacks": 3
+        },
+        "describe": "When you block, a 25% chance the Line Holds: 4% more armour for 4 turns, stacking up to 3 times. Can't happen again for 5 turns."
+      }
+    },
+    {
+      "name": "Rune of the Unbroken Gate",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "defense_rating": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A rune stone cut from the gate itself. Hold it and you feel the weight of every blow it ever turned.",
+      "identity": "tank_absorb",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "describe": "When you're struck, a 12% chance the Gate Holds: a ward absorbs 50% as much as the blow you just took, for 3 turns. Can't happen again for 5 turns.",
+        "shield_pct": {
+          "pct": 0.5,
+          "name": "The Gate Holds",
+          "duration": 3
+        }
+      }
+    }
+  ],
+  "Skald-Chief Vey'thrar": [
+    {
+      "name": "Skald's Mantle of Long Verses",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 28,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 14
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Embroidered with every verse the skalds ever sang. The last verse runs off the hem and stops.",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Bindings of the Bound Choir",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "spell_penetration": 20
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The choir wore these when Vey'thrar bound them. They're still warm where the chains sat.",
+      "identity": "pen_caster_wrist"
+    },
+    {
+      "name": "Drum-Hide Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 61,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 40,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Cut from a drum that split in the middle of a war-song. The drummer kept going on the rim.",
+      "identity": "mail_healer_haste"
+    },
+    {
+      "name": "Belt of the Answered Call",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "haste": 20,
+        "attack_power": 40
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn by whoever answered the horn first. There was always a fight over it.",
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Wristguards of the Ring",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 19,
+        "arcane_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Leather from the Skald's Ring, where moonlight came down a shaft no one ever found the top of.",
+      "identity": "balance_schools"
+    },
+    {
+      "name": "Shroud of the Last Verse",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A skald's travelling cloak, patched at the elbows. It smells of smoke and old songs.",
+      "identity": "agility_hit"
+    },
+    {
+      "name": "Chorus-Bone Necklace",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "spell_power": 39,
+        "spell_penetration": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Three little bones on a cord, one for each singer. They click in time when you cast.",
+      "identity": "caster_pen"
+    },
+    {
+      "name": "Skald-Chief's Band",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 30,
+        "intellect": 30,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 15,
+        "healing_power": 30
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Heavy gold, cut with the skald-chief's mark. He sang the oath that sealed the forge with it on.",
+      "identity": "paladin_hybrid"
+    },
+    {
+      "name": "War-Horn of the Thanes",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A curling horn bound in silver. Blow it and the hurt stand straighter, though it makes no sound you can hear.",
+      "identity": "healer_held"
+    },
+    {
+      "name": "Staff of the Skald's Ring",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 152,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "spell_power": 76,
+        "crit_chance_spell": 38,
+        "hit_rating": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A standing stone's sliver, bound in oak. The runes on it are verses, and the verses rhyme.",
+      "identity": "caster_staff",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Vey'thrar's Crescendo",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 65,
+        "spirit": 43
+      },
+      "secondary_stats": {
+        "healing_power": 43,
+        "haste": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A rune-hammer the skald-chief kept time with. It's lighter than it looks, and quicker.",
+      "identity": "healer_mace_fast",
+      "weapon_damage_min": 246,
+      "weapon_damage_max": 333,
+      "attack_speed": 2.0
+    },
+    {
+      "name": "The Song That Holds",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 85,
+        "spirit": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A verse cut into a slip of horn. Read it aloud and the words carry further than your voice does.",
+      "identity": "healer_splash",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 4,
+        "describe": "Your heals have a 12% chance to carry the Song That Holds to up to two other allies for 30% as much. Can't happen again for 4 turns.",
+        "splash_heal": {
+          "pct": 0.3,
+          "max_targets": 2
+        }
+      }
+    }
+  ],
+  "The Foundry Sentinel": [
+    {
+      "name": "Sentinel-Plate Sabatons",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Pried off the Sentinel's own feet. They ring on stone like a hammer on an anvil.",
+      "identity": "strength_hit_crit"
+    },
+    {
+      "name": "Hammer-Floor Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 59,
+        "strength": 20
+      },
+      "secondary_stats": {
+        "dodge_rating": 20,
+        "defense_rating": 20
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Dented the same way on both arms. Whoever wore them caught a lot of hammers.",
+      "identity": "tank_dodge"
+    },
+    {
+      "name": "Pour-Line Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A leather belt scorched black on one side, where the pour ran too close.",
+      "identity": "druid_healer_mp5"
+    },
+    {
+      "name": "Cogwork Wristguards",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 41,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "spell_power": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Little brass gears turn inside them when you move your hand. Nobody knows what they're counting.",
+      "identity": "tinker_hybrid"
+    },
+    {
+      "name": "Smelter's Sash",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 65,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "fire_spell_power": 22,
+        "arcane_spell_power": 22,
+        "haste": 22
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Spun from slag wool. It never quite stops smoking.",
+      "identity": "fire_arcane"
+    },
+    {
+      "name": "Cloak of the Hammer Floor",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "armor_penetration_pct": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Heavy leather sewn to a back of iron scale. It's kept the sparks off a hundred smiths.",
+      "identity": "strength_armpen"
+    },
+    {
+      "name": "Pendant of the Struck Anvil",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "attack_power": 31
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A chip of the Sentinel's anvil, still ringing faintly if you hold it to your ear.",
+      "identity": "agility_crit"
+    },
+    {
+      "name": "Signet of the Measured Blow",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "healing_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A gauge ring the First House used to check a hammer's weight. It fits a finger just as well.",
+      "identity": "healer_crit"
+    },
+    {
+      "name": "Hammerfall",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 162,
+        "stamina": 81
+      },
+      "secondary_stats": {
+        "attack_power": 81,
+        "haste": 40
+      },
+      "armor_value": 214,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The Sentinel's own hammer, cut down to a size you can lift. It still wants to fall.",
+      "identity": "strength_haste_slow",
+      "weapon_damage_min": 498,
+      "weapon_damage_max": 674,
+      "attack_speed": 4.3
+    },
+    {
+      "name": "Rivet-Gun of the Foundry",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It was built to drive rivets into storm plate. It does the same to anything else.",
+      "identity": "agility_gun",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.7
+    },
+    {
+      "name": "Sentinel's Spare Fist",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 72,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "haste": 24,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The Sentinel had six hands and kept a spare. This is the spare, and it's fast.",
+      "identity": "agility_fist_fast",
+      "weapon_damage_min": 246,
+      "weapon_damage_max": 333,
+      "attack_speed": 1.6
+    },
+    {
+      "name": "Cog of the Falling Hammer",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 72,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A brass cog off the Sentinel's arm. Wind it and it turns twice for every turn you give it.",
+      "identity": "physical_extra_attack",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 4,
+        "describe": "Your critical strikes have a 15% chance to let the Hammer Fall Again: a free attack at once. Can't happen again for 4 turns.",
+        "extra_attack": true
+      }
+    }
+  ],
+  "Calyx, the Living Crucible": [
+    {
+      "name": "Crucible-Glass Handwraps",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "fire_spell_power": 19,
+        "shadow_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Spun glass cloth, cool to the touch however hot the pour. Calyx sloughed them off like skin.",
+      "identity": "fire_shadow_hands"
+    },
+    {
+      "name": "Bands of the Hardening",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 60,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "armor_penetration_pct": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "They harden when you're struck and soften when you're not. The Crucible did the same.",
+      "identity": "agility_armpen"
+    },
+    {
+      "name": "Layered Crystal Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 56,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "healing_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Five layers of crystal, each one grown over the last. You can count the fights in them like rings in a tree.",
+      "identity": "plate_caster_holy"
+    },
+    {
+      "name": "Melt-Runner's Cord",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 61,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "hit_rating": 20,
+        "haste": 20
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn by the ones who ran the melt from the crucible to the moulds. None of them ran slowly.",
+      "identity": "agility_haste_hit"
+    },
+    {
+      "name": "Cloak of the Living Pour",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "haste": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It ripples when you walk, like the pour does. It's never quite the same colour twice.",
+      "identity": "healer_haste"
+    },
+    {
+      "name": "Shard-Heart Choker",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "block_value": 18,
+        "defense_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A shard of Calyx's heart, still faintly warm, set in a plain iron collar.",
+      "identity": "tank_block"
+    },
+    {
+      "name": "Ring of the Cooling Crucible",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A drop of the melt, cooled into a band. It's never quite round.",
+      "identity": "agility_hit_crit"
+    },
+    {
+      "name": "Wand of the Living Crucible",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 45,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 45,
+        "haste": 23
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A glass rod with the melt still moving inside it. It fires what it holds.",
+      "identity": "caster_wand_haste",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.1
+    },
+    {
+      "name": "Crucible-Tongs",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 164,
+        "stamina": 82
+      },
+      "secondary_stats": {
+        "hit_rating": 41,
+        "armor_penetration_pct": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The long tongs that lifted Calyx's heart from the fire. Someone ground an edge on both jaws.",
+      "identity": "agility_polearm",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "Melt-Ladle Mace",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 66,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "spell_power": 44,
+        "crit_chance_spell": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ladle head on a forged shaft. The bowl still glows when you swing it.",
+      "identity": "caster_mace",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "Idol of the Layered Bark",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "idol",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 37,
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "dodge_rating": 18,
+        "defense_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A little crystal bear, grown in layers like Calyx. It hardens in your hand when something hits you.",
+      "identity": "bear_relic",
+      "proc": {
+        "trigger": "on_dodge",
+        "chance": 40,
+        "icd": 1,
+        "apply_effect": {
+          "effect_id": "uf_layered_bark",
+          "name": "Layered Bark",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "armor_pct": 3
+          },
+          "on_target": false,
+          "max_stacks": 5
+        },
+        "describe": "When you dodge, a 40% chance to grow a Layer: 3% more armour for 4 turns, stacking up to 5 times. Can't happen again for 1 turn."
+      }
+    },
+    {
+      "name": "Seed of the Living Crucible",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 97,
+        "haste": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A bead of the melt that never set. Drop it on a wound and the wound spreads.",
+      "identity": "dot_spread",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 2,
+        "describe": "Each tick of your damage over time has a 10% chance to Spread, dealing that tick again to up to two other enemies. Can't happen again for 2 turns.",
+        "ticks_only": true,
+        "splash_damage": {
+          "pct": 1.0,
+          "school": "same",
+          "max_targets": 2
+        }
+      }
+    }
+  ],
+  "Corvane the Grafted": [
+    {
+      "name": "Grafted Legguards",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 68,
+        "stamina": 45
+      },
+      "secondary_stats": {
+        "attack_power": 45,
+        "crit_chance_physical": 23
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Leather with crystal grown through it at the knee. It moves with you, which is the unsettling part.",
+      "identity": "agility_crit_legs"
+    },
+    {
+      "name": "Isselt's Graft-Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 26,
+        "spirit": 26
+      },
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 13
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Isselt's own, with the crystal still growing out of the lining. It doesn't hurt. That's the worst of it.",
+      "identity": "spirit_healer_mp5"
+    },
+    {
+      "name": "Brannoc's Shell-Belt",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 63,
+        "strength": 21
+      },
+      "secondary_stats": {
+        "parry_rating": 21,
+        "dodge_rating": 21
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Grown from the shell that covered Brannoc. Half of it is still trying to cover you.",
+      "identity": "tank_avoid"
+    },
+    {
+      "name": "Grafter's Sash",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 41,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "healing_power": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every loop holds a graft that was never used. They're labelled in a hand that shakes.",
+      "identity": "felsworn_hybrid"
+    },
+    {
+      "name": "Bracers of the Unwilling Smith",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 57,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "nature_spell_power": 19,
+        "fire_spell_power": 19,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Worn by a smith who didn't want the graft. The crystal grew in anyway.",
+      "identity": "elemental_schools"
+    },
+    {
+      "name": "Cloak of the Grafted",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 30,
+        "intellect": 30,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 15,
+        "spell_power": 30
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Its lining is crystal thread, grown through the weave. It hums when you swing a weapon.",
+      "identity": "paladin_dps"
+    },
+    {
+      "name": "Corvane's Choker of Shards",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 34,
+        "intellect": 34,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "haste": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ring of crystal splinters he cut off himself. He grew them back by morning.",
+      "identity": "hunter_haste"
+    },
+    {
+      "name": "Band of Two Smiths",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 58
+      },
+      "secondary_stats": {
+        "dodge_rating": 19,
+        "defense_rating": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two rings grown together into one, a smith's name on each side.",
+      "identity": "tank_dodge"
+    },
+    {
+      "name": "Graft-Knife",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 65,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "hit_rating": 22,
+        "crit_chance_physical": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The knife Corvane opened them with. It's light, it's quick, and it's never been cleaned.",
+      "identity": "agility_dagger_fast",
+      "weapon_damage_min": 246,
+      "weapon_damage_max": 333,
+      "attack_speed": 1.4
+    },
+    {
+      "name": "Crystal-Grown Crossbow",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "crossbow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The stock grew out of a dead smith's bench. The string is crystal thread, and it doesn't fray.",
+      "identity": "agility_crossbow",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.7
+    },
+    {
+      "name": "Brannoc's Shell",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 12
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "mp5": 12
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The shell that grew over Brannoc while he worked. Lighter than steel, and it heals what it covers.",
+      "identity": "healer_shield",
+      "block_value": 221
+    },
+    {
+      "name": "Graft of Two Hands",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 74,
+        "hit_rating": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A little crystal hand. Hold it and something nearby moves when you move.",
+      "identity": "pet_physical",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "uf_two_hands",
+          "name": "Two Hands",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 25
+          },
+          "on_target": false,
+          "on_pets": true
+        },
+        "describe": "Your critical strikes have a 20% chance to Graft your pets to you: they deal 25% more damage for 3 turns. Can't happen again for 4 turns."
+      }
+    }
+  ],
+  "Lancer Prime Kaedris": [
+    {
+      "name": "Lancer Prime's Greaves",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 77,
+        "stamina": 51
+      },
+      "secondary_stats": {
+        "hit_rating": 26,
+        "armor_penetration_pct": 26
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Mail made in a mould, every ring the same. He mirrored whoever he fought, and his legs never once tired.",
+      "identity": "agility_armpen_legs"
+    },
+    {
+      "name": "Mirrored Wristguards",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 61,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "haste": 20,
+        "hit_rating": 20
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Polished so bright that whoever you face sees themselves first.",
+      "identity": "strength_haste_hit"
+    },
+    {
+      "name": "Assembly-Line Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 42,
+        "spirit": 42
+      },
+      "secondary_stats": {
+        "healing_power": 42,
+        "haste": 21
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Stamped out by the hundred for the lancers' menders. This is the only one left.",
+      "identity": "spirit_healer_haste"
+    },
+    {
+      "name": "Lancer's Pennant-Cloak",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 22,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "mp5": 11
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A pennant off a lance, long enough to wear. The First House's mark is picked out in storm-thread.",
+      "identity": "hunter_mana"
+    },
+    {
+      "name": "Prime's Gorget",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The rank collar of the Lancer Prime. The others on the line had a number. He had a name.",
+      "identity": "strength_crit_haste"
+    },
+    {
+      "name": "Seal of the Line",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 51
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "spell_hit_rating": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every lancer in the bay wore one, and every one is engraved with the same face.",
+      "identity": "caster_spell_hit"
+    },
+    {
+      "name": "Kaedris's Lance",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 161,
+        "stamina": 81
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 40,
+        "crit_chance_physical": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Storm-steel, made for a charge. It still pulls forward in your hands.",
+      "identity": "strength_polearm",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.2
+    },
+    {
+      "name": "Mirror-Edge Sabre",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 72,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 24,
+        "haste": 24
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A short, fast blade polished to a mirror. Kaedris carried it for when the lance was too long.",
+      "identity": "agility_sword_fast",
+      "weapon_damage_min": 246,
+      "weapon_damage_max": 333,
+      "attack_speed": 2.2
+    },
+    {
+      "name": "Shield of the Mirrored Guard",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 42,
+        "strength": 28
+      },
+      "secondary_stats": {
+        "block_value": 28,
+        "parry_rating": 14
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Its face is a mirror. It gave back half of everything that hit it, and the other half to whoever carried it.",
+      "identity": "shield_tank_parry",
+      "block_value": 221
+    },
+    {
+      "name": "Mirror of the Lancer Prime",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "parry_rating": 21,
+        "defense_rating": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A disc of polished storm-steel. Look into it during a fight and you'll see the blow coming.",
+      "identity": "tank_riposte",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 30,
+        "icd": 3,
+        "describe": "When you dodge or parry, a 30% chance to Mirror the blow: a free attack at once. Can't happen again for 3 turns.",
+        "extra_attack": true
+      }
+    }
+  ],
+  "Forgemaster Ilvane Ostra": [
+    {
+      "name": "Forgemaster's Scale Smock",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "spirit": 18
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "mp5": 18
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Ilvane worked in this, and mended her golems in it too. The scorch marks are in the shape of hands.",
+      "identity": "mail_healer_chest"
+    },
+    {
+      "name": "Blueprint Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 41,
+        "intellect": 41,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "spell_power": 20
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Two rolled plans, stiffened and strapped on. One is for a golem. The other has been scratched out.",
+      "identity": "felsworn_caster_hybrid"
+    },
+    {
+      "name": "Reforger's Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 54,
+        "strength": 18
+      },
+      "secondary_stats": {
+        "dodge_rating": 18,
+        "block_value": 18
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Plates that slide over each other like a golem's joints. Ilvane wore it to stand among her work.",
+      "identity": "tank_mail"
+    },
+    {
+      "name": "Cuffs of the Golem-Wright",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 54,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "She wrote the golems' orders on the inside of these. Some of the orders are still there.",
+      "identity": "plate_caster"
+    },
+    {
+      "name": "Cape of the Unbuilt",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 50,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 34,
+        "frost_spell_power": 34
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Her apprentices drew on it in chalk. Most of what they drew was never built.",
+      "identity": "shadow_frost"
+    },
+    {
+      "name": "Ilvane's Gauge-Chain",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 33,
+        "spirit": 33
+      },
+      "secondary_stats": {
+        "healing_power": 33,
+        "crit_chance_spell": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A chain of little brass gauges, each one reading something different. None of them read zero.",
+      "identity": "healer_crit_neck"
+    },
+    {
+      "name": "Ring of the Second Reforging",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Broken in half and forged back together. The seam is the strongest part.",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Ostra's Riveting Hammer",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 45,
+        "intellect": 45,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_physical": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A small hammer with a long memory. Every rivet in the Underforge was set with it.",
+      "identity": "paladin_mace",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5
+    },
+    {
+      "name": "Golem-Wright's Throwing Wedges",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "thrown",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 57
+      },
+      "secondary_stats": {
+        "haste": 19,
+        "crit_chance_physical": 19
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Iron wedges for splitting a seized joint. They fly true, and they come back with sparks on them.",
+      "identity": "thrower",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 1.9
+    },
+    {
+      "name": "The Golem-Wright's Ledger",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 59,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "spell_hit_rating": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Every golem she built, with its weight and its weakness. Her handwriting gets smaller toward the end.",
+      "identity": "caster_held"
+    },
+    {
+      "name": "Ilvane's Pocket Reforge",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 64,
+        "healing_power": 64
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A forge the size of a fist. It doesn't make anything. It gives back what you spent.",
+      "identity": "mana_return",
+      "proc": {
+        "trigger": "on_damage_or_heal_cast",
+        "chance": 12,
+        "icd": 4,
+        "describe": "Your damaging and healing spells have a 12% chance to Reforge, returning 4% of your mana. Can't happen again for 4 turns.",
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        }
+      }
+    },
+    {
+      "name": "Mended Golem-Heart",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 42,
+        "mp5": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "The heart out of a golem she mended a hundred times. It still beats when someone near it is hurt.",
+      "identity": "healer_hot",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "describe": "Your heals have a 15% chance to leave the ally Mended, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.",
+        "apply_effect": {
+          "effect_id": "uf_golem_heart",
+          "name": "Mended",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 0.5,
+          "on_healed": true,
+          "on_target": false
+        }
+      }
+    }
+  ],
+  "Thrundvar, the Engine That Hungers": [
+    {
+      "name": "Crown of the Conduits",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 74,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "spell_power": 49,
+        "haste": 25
+      },
+      "armor_value": 516,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ring of dead conduit wire bent into a circlet. Lightning still finds its way to it in a storm.",
+      "identity": "druid_caster_head"
+    },
+    {
+      "name": "Engine-Shackle Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "attack_power": 31
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Cut off the chains that held Thrundvar to its cradle. The links that are left still strain.",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Belt of the Hungering Core",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 53,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "hit_rating": 18,
+        "haste": 18
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A belt of storm-tanned hide round a hungry iron buckle. It pulls tighter after every fight.",
+      "identity": "leather_strength"
+    },
+    {
+      "name": "Stormwire Cord",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 71
+      },
+      "secondary_stats": {
+        "nature_spell_power": 24,
+        "arcane_spell_power": 24,
+        "haste": 24
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Conduit wire braided into a cord. Your hair stands up when you tie it.",
+      "identity": "nature_arcane"
+    },
+    {
+      "name": "Cloak of the Caged Storm",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 18,
+        "armor_penetration_pct": 18
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "It billows when there's no wind, and it always billows toward the Engine.",
+      "identity": "agility_armpen"
+    },
+    {
+      "name": "Heart-Wire Pendant",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 53,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "spell_power": 36,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A coil of wire from the Engine's heart. It's warm, and it's hungry, and it feeds you.",
+      "identity": "caster_haste"
+    },
+    {
+      "name": "Band of the Engine's Hunger",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ring of black storm-steel. It drinks the light around it, but it gives the hurt their colour back.",
+      "identity": "healer_mp5_ring"
+    },
+    {
+      "name": "Thrundvar's Conduit-Edge",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 129,
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 64,
+        "hit_rating": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A greatsword cut from a conduit blade. Lightning runs down the fuller when it swings.",
+      "identity": "strength_sword_slow",
+      "weapon_damage_min": 498,
+      "weapon_damage_max": 674,
+      "attack_speed": 4.1
+    },
+    {
+      "name": "Engine-Breaker's Bow",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 16,
+        "attack_power": 31
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Strung with conduit wire and bent from the Engine's cradle arm. It cracks like thunder.",
+      "identity": "agility_bow",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.9
+    },
+    {
+      "name": "Storm-Axe of the First House",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 73,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "haste": 24,
+        "attack_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A sky smith's hatchet, quick and bright, with a storm in the head of it.",
+      "identity": "agility_axe",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.8
+    },
+    {
+      "name": "Totem of the Caged Storm",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "totem",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 48,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A little iron cage with a spark trapped in it. When you call lightning, it answers too.",
+      "identity": "shaman_relic",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 4,
+        "describe": "Your damaging spells have a 12% chance to Arc, striking up to three other enemies for 40% as much as nature damage. Can't happen again for 4 turns.",
+        "splash_damage": {
+          "pct": 0.4,
+          "school": "nature",
+          "max_targets": 3
+        }
+      }
+    },
+    {
+      "name": "The Engine's Hunger",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 95,
+        "haste": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A shard of the Engine's core. It feeds on what you hit, and shares.",
+      "identity": "physical_leech",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 3,
+        "describe": "Your attacks have a 15% chance to Feed, healing you for 30% of the damage they deal. Can't happen again for 3 turns.",
+        "leech_pct": 0.3
+      }
+    }
+  ],
+  "_trash_epics": [
+    {
+      "name": "Seal-Warden's Spike",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 74,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "spell_power": 49,
+        "spell_penetration": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A rune spike the Kharad drove into the seal's joints. It still wants to be driven into something.",
+      "identity": "caster_dagger",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8
+    },
+    {
+      "name": "Thunderhall Hound's Collar",
+      "slot": "neck",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 47,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A spiked collar with a bell that rings only when the hound is about to bite.",
+      "identity": "agility_hit_neck"
+    },
+    {
+      "name": "Bombardier's Fuse-Wand",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 42,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "fire_spell_power": 21,
+        "shadow_spell_power": 21,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A fuse that never finishes burning. Point it and something else does.",
+      "identity": "fire_shadow_wand",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.1
+    },
+    {
+      "name": "Ghost-Smith's Gloves",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 52,
+        "stamina": 35
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 17,
+        "haste": 17
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "You can see your fingers through them in the right light. The ghost who wore them never noticed he was dead.",
+      "identity": "strength_hands"
+    },
+    {
+      "name": "Hunger-Wrought Maul",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 153,
+        "stamina": 76
+      },
+      "secondary_stats": {
+        "dodge_rating": 38,
+        "attack_power": 76
+      },
+      "armor_value": 214,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A maul the Hunger-Wrought grew out of their own arms. It's lighter than it should be.",
+      "identity": "bear_mace",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.6
+    },
+    {
+      "name": "Choir-Singer's Shawl",
+      "slot": "back",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {
+        "healing_power": 38,
+        "haste": 19
+      },
+      "armor_value": 187,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "Grey wool with a bound singer's knot at the throat. It hums a note you can't quite hear.",
+      "identity": "healer_back"
+    },
+    {
+      "name": "Spark of Living Lightning",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 76,
+        "crit_chance_spell": 25
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A spark in a glass bead that never goes out. It crackles when you're about to be hit.",
+      "identity": "caster_shield",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "uf_living_spark",
+          "name": "Living Spark",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 4
+          },
+          "on_target": false,
+          "absorb_pct_max_health": 0.05
+        },
+        "describe": "Your damaging spells have a 10% chance to wake the Living Spark: 4% more damage and a ward that absorbs 5% of your health for 3 turns. Can't happen again for 5 turns."
+      }
+    },
+    {
+      "name": "Molten Shard Signet",
+      "slot": "ring",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 36,
+        "intellect": 36,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "spell_power": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 38250,
+      "flavor_text": "A ring of cooled melt with a shard of crystal still hot at its heart.",
+      "identity": "tinker_ring"
+    }
+  ],
+  "_material": {
+    "item_id": "storm_forged_ingot",
+    "name": "Storm-Forged Ingot",
+    "rarity": "rare",
+    "sell_price": 1400,
+    "icon_id": "storm_forged_ingot",
+    "description": "A bar of the First House's storm-steel, still faintly charged. It hums against your palm like a bee in a closed hand."
+  }
+}

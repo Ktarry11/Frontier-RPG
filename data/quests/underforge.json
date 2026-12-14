@@ -1,0 +1,226 @@
+{
+  "quests": [
+    {
+      "quest_id": "uf_the_light_under_the_seal",
+      "title": "The Light Under the Seal",
+      "giver_npc_id": "au_first_speaker",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "First Speaker Aldren Sorvaine has had a report from the Crown. The light under the cracked Sunken Seal has changed colour, from gold to a hard storm blue. The council has written a writ for Archivist Elyon Sarre in Lenswatch to look into it, and the Speaker would like it carried by someone the council can't be accused of choosing.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "uf_council_writ",
+          "count": 1,
+          "label": "The Council's Writ handed to Archivist Elyon Sarre in Lenswatch"
+        }
+      ],
+      "accept_text": "Take this to Elyon Sarre, in Lenswatch. He watched the seal crack, and he hasn't stopped watching it since.\n\nI'll tell you why it's you carrying it. Half the council wants the seal looked into and the other half wants it bricked over, and both halves would read anything I sent as a move against them. Nobody can say that about you. You don't belong to any of us. Some days I think that's the most useful thing about you.",
+      "turn_in_text": "From the council? With every name on it? Well. They must be frightened.\n\nThey should be. The light under the seal was gold when it cracked. It's been blue for nine days now, and it's brighter at night than in the day. I've been writing it all down, and nobody's asked to read it until now.",
+      "next_quest_id": "uf_hammers_under_the_stone",
+      "reward_exp": 5800,
+      "reward_gold": 12000,
+      "turn_in_npc_id": "sc_seal_watcher",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "uf_council_writ",
+            "name": "The Council's Writ",
+            "description": "A writ under the First Speaker's seal, giving the bearer leave to look into the Sunken Seal on the council's behalf. It's been signed by every councillor, and one of the signatures is very small.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "auq_a_voice_in_the_hall"
+      ]
+    },
+    {
+      "quest_id": "uf_hammers_under_the_stone",
+      "title": "Hammers Under the Stone",
+      "giver_npc_id": "sc_seal_watcher",
+      "zone": "lenswatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Elyon Sarre won't go near the Sunken Seal any more. The last time he knelt at the crack, he heard something under it, and he'd like someone else to listen before he writes down what he thinks it was.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_sunward_crown",
+          "target_x": 178,
+          "target_y": 64,
+          "radius": 3,
+          "label": "Listen at the crack in the Sunken Seal"
+        }
+      ],
+      "accept_text": "The Sunken Seal, on the Crown, in its moat of open sky. Kneel by the crack and put your ear to the stone. Don't look into the light. Just listen, and come back and tell me what you heard.\n\nI won't tell you what I heard. If you hear the same thing without me telling you, I'll know I didn't imagine it.",
+      "turn_in_text": "Hammers. You heard hammers.\n\nSo did I. Four strokes and a rest, four and a rest, like a smith keeping time. Nobody's swung a hammer under that seal since before Aurelion was built, and something down there is still keeping time.",
+      "next_quest_id": "uf_a_record_cut_out",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "requires_quests": [
+        "uf_the_light_under_the_seal"
+      ]
+    },
+    {
+      "quest_id": "uf_a_record_cut_out",
+      "title": "A Record Cut Out",
+      "giver_npc_id": "sc_seal_watcher",
+      "zone": "lenswatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Elyon Sarre has checked the rhythm of the hammers against every smithing record Lenswatch keeps, and found nothing. He's also found that the Hall of Memory in Aurelion has a record missing from the oldest shelf, and the index says it was never there. He'd like Councillor Idrel Marrowell to see his note.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "uf_sarres_note",
+          "count": 1,
+          "label": "Archivist Sarre's Note handed to Councillor Idrel Marrowell in Aurelion"
+        }
+      ],
+      "accept_text": "Councillor Marrowell keeps the Hall of Memory, in the Council Ring in Aurelion. Give her this.\n\nEvery record we have is numbered, and the numbers run without a gap. Except one. On the oldest shelf, between the founding of the second house and the founding of the third, the numbers skip. The index says there was no first house. Houses don't start counting at two.",
+      "turn_in_text": "Elyon's always been thorough. I'd hoped he'd be thorough about something else.\n\nHe's right. There was a first house. Every keeper of this hall is told so on the day they take the keys, and told never to say it. I've kept that promise for thirty years. I'm going to break it now, because whatever's under that seal doesn't care what we promised.",
+      "next_quest_id": "uf_the_censors_pages",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "uf_sarres_note",
+            "name": "Archivist Sarre's Note",
+            "description": "Two pages in Elyon Sarre's tidy hand, with a list of every record he checked, and a gap in it where one should be.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "au_councillor_memory",
+      "requires_quests": [
+        "uf_hammers_under_the_stone"
+      ]
+    },
+    {
+      "quest_id": "uf_the_censors_pages",
+      "title": "The Censor's Pages",
+      "giver_npc_id": "au_councillor_memory",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The First House's record wasn't burned. Councillor Idrel Marrowell knows that much, because the keepers' own ledger says it was taken: lent out under a council seal to the Ascendancy's archivists, and never brought back. The Ascendancy's Archivist-Censor, Mallen Roe, keeps everything he's told to burn in the Ascendant Spire, and burns it slowly.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archivist-Censor Mallen Roe",
+          "count": 1,
+          "zone": "the_ascendant_spire"
+        },
+        {
+          "type": "fetch",
+          "target": "uf_struck_pages",
+          "count": 1
+        }
+      ],
+      "accept_text": "The Ascendant Spire, at the heart of the Citadel of Ascent. Mallen Roe keeps the Inquisitorium's archive, and the pages will be wherever he keeps the things he hasn't got round to burning yet.\n\nDon't bring them to me. Take them to Ilaren Vey. He's a scholar of the split house, and the split house never forgot the way the rest of us were taught to. He'll read them, and he'll tell you the truth about what's in them, which is more than I trust myself to do.",
+      "turn_in_text": "You've brought me the struck pages. Idrel sent you, didn't she? She's the only one on the council brave enough to.\n\nGive me a moment with them.\n\nThere was a First House. It was the greatest of us, and the oldest, and it built things nobody else could. Then it built one thing too many, and the other houses struck its name from every record, and pretended they'd always been the first.",
+      "next_quest_id": "uf_the_gate_rune",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "turn_in_npc_id": "au_ilaren",
+      "requires_quests": [
+        "uf_a_record_cut_out"
+      ]
+    },
+    {
+      "quest_id": "uf_the_gate_rune",
+      "title": "The Gate-Rune",
+      "giver_npc_id": "au_ilaren",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The struck pages tell Ilaren Vey how the First House ended. It built a forge under the Crown and a weapon in it, out of living storm, and the Kharad who lived above sealed the forge shut with the smiths still inside. The seal opens to one thing, the Kharad gate-rune, and the pages say the Ascendancy carried it off when it first surveyed the Crown. Foundry-Master Cassor Vane has it in the Gravity Foundry.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Foundry-Master Cassor Vane",
+          "count": 1,
+          "zone": "the_gravity_foundry"
+        },
+        {
+          "type": "fetch",
+          "target": "uf_kharad_gate_rune",
+          "count": 1
+        }
+      ],
+      "accept_text": "The Gravity Foundry, at the south gate of the Citadel of Ascent. Cassor Vane builds the Ascendancy's gravity engines, and the pages say he learned to from a First House plan carved on the back of that rune. He won't have thrown it away. Engineers never throw anything away.\n\nI'll tell you the part of the pages that frightens me. The Kharad didn't seal the forge to keep the smiths in. They sealed it to keep the weapon in, and the smiths wouldn't leave it.",
+      "turn_in_text": "That's the rune. I can feel it from here, like standing too close to a fire.\n\nThe Kharad cut it into the seal's gate when they shut it, and cut it out again when the work was done, so nobody could follow them. The Ascendancy found it, and used it to learn how to make stone heavy. Of course they did.",
+      "next_quest_id": null,
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "requires_quests": [
+        "uf_the_censors_pages"
+      ]
+    },
+    {
+      "quest_id": "uf_ash_for_the_storm",
+      "title": "Ash for the Storm",
+      "giver_npc_id": "au_leandro",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Leandro Arrieta has heard what's under the seal. If there's a storm down there, whoever goes in will be walking through it, and the Earthborn at Lenswatch learned a trick their first winter on the Crown: ash from the Forge-Ash Wisps holds a charge, and rubbed into cloth and leather it draws lightning off you instead of into you.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "uf_storm_charged_ash",
+          "count": 8
+        }
+      ],
+      "accept_text": "The Forge-Ash Wisps on the Ascendant Bastions, round the Bastion of Ascent and its causeway. When they go out they leave a little pile of ash behind, and the good ash crackles. Bring me eight handfuls.\n\nWe didn't know any of this when we came up here. We were struck by lightning a lot, the first winter. Somebody noticed the ones who'd been cleaning out the Ascendancy's forges got hit less, and after that we all volunteered for the forges.",
+      "turn_in_text": "That's good ash. Feel it pull at your fingers.\n\nI'll have it rubbed into a coat for everyone who's going down, by morning. It won't stop a storm. It'll make the storm think twice about which of you it wants, and down there, I'd guess that's worth a great deal.",
+      "next_quest_id": null,
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "requires_quests": [
+        "uf_a_record_cut_out"
+      ]
+    },
+    {
+      "quest_id": "uf_the_seal_of_the_first_house",
+      "title": "The Seal of the First House",
+      "giver_npc_id": "au_ilaren",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "With the gate-rune in your pack and Leandro's coats ready, Ilaren Vey can send you under the seal. The rune goes back where the Kharad cut it from, in the crack in the Sunken Seal, and the seal should remember it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_sunward_crown",
+          "target_x": 178,
+          "target_y": 64,
+          "radius": 2,
+          "label": "Press the gate-rune to the crack in the Sunken Seal"
+        }
+      ],
+      "accept_text": "Take the rune to the Sunken Seal and press it into the crack, where the light's brightest. The seal should know it. Then come back and tell me it opened, and I'll tell the council, and watch their faces.\n\nI'll be honest with you. The pages don't say what the weapon was for, or who it was meant to be used on. They only say it was never finished, and that it was hungry. I'd like to know which part of that worries me more.",
+      "turn_in_text": "It opened. The council will have heard it in the Hall, I should think.\n\nThe way down is yours now, and whoever you take with you. The Kharad sealed that forge with their own wardens standing guard over it, and the pages say they never came back up either. Be careful what you wake down there. Some of it's been waiting longer than my people have had names.",
+      "next_quest_id": null,
+      "reward_exp": 5800,
+      "reward_gold": 36000,
+      "requires_quests": [
+        "uf_the_gate_rune",
+        "uf_ash_for_the_storm"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "item_id": "uf_council_writ",
+      "name": "The Council's Writ"
+    },
+    {
+      "item_id": "uf_sarres_note",
+      "name": "Archivist Sarre's Note"
+    }
+  ]
+}

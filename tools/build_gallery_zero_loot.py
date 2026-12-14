@@ -83,8 +83,10 @@ SANNORETH_LOOT = [
     ("The Tally of the Missing", "trinket", "accessory", None, "str_physical", {},
      {"attack_power": 3, "hit_rating": 1}, "physical",
      "A string of brass dig tags, one for every digger who went down. Rubbing them is a habit you won't remember starting.",
-     buff_proc("on_crit", 15, 6, "gz_tally", "Count Them Off", 3, {"attack_power": 120},
-               "Your critical strikes have a chance to make you Count Them Off: 120 Attack Power for 3 turns.")),
+     {"trigger": "on_crit", "chance": 15, "icd": 5,
+      "splash_damage": {"pct": 0.35, "school": "physical", "max_targets": 2},
+      "describe": "Your critical strikes have a 15% chance to Count Them Off, striking up to two other enemies for "
+                  "35% as much. Can't happen again for 5 turns."}),
     ("Seam-Bitten Signet", "ring", "accessory", None, "str_int_hybrid", {"stamina": 3},
      {"defense_rating": 2, "block_value": 1}, "tank",
      "A Codex officer's seal ring with a seam of violet running through the stone. The seal no longer prints.", None),
@@ -127,8 +129,9 @@ COUNTERPART_LOOT = [
     ("Shard of the Self", "trinket", "accessory", None, "int_caster", {},
      {"spell_power": 3, "spell_penetration": 1}, "caster",
      "A splinter of the Counterpart that never stopped copying. It copies you now.",
-     buff_proc("on_damage_cast", 10, 5, "gz_self_shard", "Twice Over", 3, {"spell_power": 110},
-               "Your damaging spells have a chance to make you cast Twice Over: 110 Spell Power for 3 turns.")),
+     buff_proc("on_damage_cast", 10, 5, "gz_self_shard", "Twice Over", 3, {"damage_dealt_pct": 6},
+               "Your damaging spells have a 10% chance to make you cast Twice Over: 6% more damage for 3 turns. "
+               "Can't happen again for 5 turns.")),
 ]
 
 HINGE_LOOT = [
@@ -169,8 +172,9 @@ HINGE_LOOT = [
     ("The Door's Patience", "trinket", "accessory", None, "str_int_hybrid", {"stamina": 3},
      {"defense_rating": 2}, "tank",
      "A shard of the inner door. It's waited a very long time, and it teaches you how.",
-     buff_proc("on_damage_taken", 12, 6, "gz_door_patience", "Hold the Door", 3, {"armor": 900},
-               "When you're struck, you have a chance to Hold the Door: 900 Armor for 3 turns.")),
+     buff_proc("on_damage_taken", 12, 6, "gz_door_patience", "Hold the Door", 3, {"armor_pct": 12},
+               "When you're struck, a 12% chance to Hold the Door: 12% more armour for 3 turns. Can't happen again "
+               "for 6 turns.")),
 ]
 
 #: the trash's own epics (Kyle: "About 1 trash epic per boss")
@@ -184,8 +188,11 @@ TRASH_EPICS = [
     ("Rag of the Hollowed Crew", "trinket", "accessory", None, "spi_healer", {},
      {"healing_power": 3, "mp5": 1}, "healer",
      "A crimson work rag, stiff with crystal dust. The crew tied them on each other's wounds.",
-     buff_proc("on_heal_cast", 12, 5, "gz_crew_rag", "Patched Up", 3, {"healing_power": 110},
-               "Your heals have a chance to leave you Patched Up: 110 Healing Power for 3 turns.")),
+     {"trigger": "on_heal_cast", "chance": 12, "icd": 4,
+      "apply_effect": {"effect_id": "gz_crew_rag", "name": "Patched Up", "effect_type": "hot", "duration": 3,
+                       "heal_total": 0, "heal_power_coef": 0.4, "on_healed": True, "on_target": False},
+      "describe": "Your heals have a 12% chance to leave the ally Patched Up, healing them again over 3 turns, "
+                  "growing with your healing power. Can't happen again for 4 turns."}),
 ]
 
 MATERIAL = {"item_id": "zero_glass", "name": "Zero-Glass", "rarity": "rare", "sell_price": 1200,

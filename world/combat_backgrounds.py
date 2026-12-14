@@ -237,6 +237,10 @@ ZONE_BACKGROUND = {
     "The Stormsplit": "jungle",                   # the lightning split in the trunk
     "The Golem Vault": "crystal",                 # the Kharad's vault under the Golem Fields
     "Gallery Zero": "crystal",                    # the Underdark raid: the dig, then the ancient halls
+    "The Underforge of the First House": "crystal",   # the Celestial raid: the broken seal
+    "The Underforge: The Thanes' Watch": "keep",      # the Kharad's longhall
+    "The Underforge: The Foundry": "fire_dungeon",    # the pour and the hammers
+    "The Underforge: The Storm Heart": "sky",         # the caged storm
     "The Storm-Well": "crystal",                  # the vault's second floor, the bound storm
     "The Keel": "crystal",                        # the third anchor's cracking keel
     "The Hearthdeep": "fire_dungeon",             # the Threefold Forge's roots: the flues and the deep anvil

@@ -270,6 +270,17 @@ def _first(table, name):
 #: ONE LINK, ONE LOOK: a link whose frame depends on both ends, where the by-map tables can't tell (a raid whose maps
 #: change what they are on the way down). (src, dest) -> sprite. First in choose().
 PAIRS = {
+    # the Underforge (tools/handbuilt_underforge.py): Kharad stone on the way in and up to the Watch, the sky smiths'
+    # foundry doors east, their vault door south, and the stair back up to the seal
+    ("The Sunward Crown", "The Underforge of the First House"): "ent_door_kharad_vault",
+    ("The Underforge of the First House", "The Sunward Crown"): "ent_exit_kharad_stair",
+    ("The Underforge of the First House", "The Underforge: The Thanes' Watch"): "ent_gate_kharad",
+    ("The Underforge: The Thanes' Watch", "The Underforge of the First House"): "ent_exit_kharad_stair",
+    ("The Underforge of the First House", "The Underforge: The Foundry"): "ent_door_foundry",
+    ("The Underforge: The Foundry", "The Underforge of the First House"): "ent_exit_foundry",
+    ("The Underforge of the First House", "The Underforge: The Storm Heart"): "ent_dwarven_vault",
+    ("The Underforge: The Storm Heart", "The Underforge of the First House"): "ent_exit_dwarven_vault",
+    ("The Underforge: The Storm Heart", "The Sunward Crown"): "ent_exit_kharad_stair",
     # the Sunless Call (tools/handbuilt_sunless_call.py): a gangplank onto the boat and off it, naga stone on the
     # way down into their temple, coral on the way back up, and his dark rock round the Hush
     ("The Ashen Reach", "The Sunless Call"): "ent_exit_gangplank",

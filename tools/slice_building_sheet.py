@@ -246,7 +246,8 @@ _set("town_um4", 6, 2, "assets/props/town", """
     um_decor_seam_shard um_decor_mile_marker um_decor_kettle_chimney um_decor_lost_lights um_decor_upside_tree um_decor_two_sky_window""")
 
 #: sheets full of violet and pink close to the key colour: sliced with the tight key (see slice_sheet)
-TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1", "raid_sc1", "raid_sc2", "raid_scp1"}
+TIGHT = {"town_trees1", "town_water1", "town_rl2", "um_seams", "raid_gz1", "raid_gzp1", "raid_sc1", "raid_sc2", "raid_scp1",
+         "raid_uf1", "raid_uf2", "raid_ufp1"}
 
 #: PLACEABLE TREES AND WATER (Kyle's own sheets, 13 Dec 2026: "I'd also like some outdoor tree options that players
 #: can place", "And some pre-built water placements. These ones (trees and water) can be larger"). world/town/catalog.py
@@ -1192,6 +1193,25 @@ _set("raid_sc2", 6, 3, "assets/creatures", """
     sun_siren_low sun_siren_high sun_siren_broken sun_myrmidon sun_wavecaller sun_tide_hound
     sun_breakwater_golem sun_deckhand sun_spume_elemental sun_deepwater_lurker sun_glassfin_shoal sun_angler
     sun_crushed_wraith sun_wreck_crab sun_acolyte sun_pearl_warden sun_spawn_of_shadow sun_hushed_drowner""")
+
+#: THE UNDERFORGE OF THE FIRST HOUSE (claude/raid_underforge_creatures_prompts.md; Kyle's sheets UF1 and UF2, 13 Dec
+#: 2026): the ten bosses and the fifteen trash. Blue light on magenta, so the tight key.
+_set("raid_uf1", 5, 2, "assets/creatures", """
+    uf_skarnvald uf_veythrar uf_foundry_sentinel uf_calyx uf_kaedris
+    uf_corvane uf_isselt uf_brannoc uf_ilvane uf_thrundvar""")
+_set("raid_uf2", 5, 3, "assets/creatures", """
+    uf_seal_warden uf_rune_sentry uf_thunderhall_hound uf_choir_singer uf_gale_wisp
+    uf_bombardier uf_forge_golem uf_slag_crawler uf_grafted_apprentice uf_molten_shard
+    uf_first_house_ghost uf_first_house_lancer uf_conduit uf_living_lightning uf_hunger_wrought""")
+
+#: THE UNDERFORGE'S OWN PROPS (claude/raid_underforge_props_prompt.md; Kyle's sheet UFP1, 13 Dec 2026): ten for the
+#: Thanes' Watch, ten for the Foundry, ten for the Storm Heart. Tight key.
+_set("raid_ufp1", 6, 5, "assets/tiles/underforge/props", """
+    uf_thane_pillar uf_thane_throne uf_shield_rack uf_chained_stormstone uf_skald_drum uf_horn_stand
+    uf_longhall_hearth uf_warden_statue uf_runestone uf_seal_banner uf_great_crucible uf_pour_channel
+    uf_ingot_rack uf_smith_bench uf_lancer_frame uf_hammer_press uf_crystal_cart uf_quench_trough
+    uf_grafted_anvil uf_mould_rack uf_ilvane_anvil uf_blueprint_lectern uf_storm_cage uf_chain_anchor
+    uf_dead_conduit uf_engine_cradle uf_lightning_rod uf_first_house_door uf_defaced_banner uf_forge_lantern""")
 
 #: THE SUNLESS CALL'S OWN PROPS (claude/raid_sunless_call_props_prompt.md; Kyle's sheet SCP1, 13 Dec 2026): the naga's
 #: ritual pieces for the rim, their temple to their wrong god, and what the Shadow leaves. Tight key.
