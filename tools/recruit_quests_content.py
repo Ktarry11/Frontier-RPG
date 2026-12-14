@@ -15024,7 +15024,7 @@ RECRUITS["tariq_bloodmage"] = dict(
 # =====================================================================================================================
 # RAFA (Guardian 24, Ratchet). Claude's own recruit (claude/recruit_profile_rafa.md). Goal: to know if his band made it
 # through, and to sing something nobody requested. Toni the drummer, always late, is found drumming the rowing beat on
-# a Southsea ship off the Merchant Coast, press-ganged and still late on every stroke. Marta and Javi stay unknown.
+# a Southsea ship off the Merchant Coast, press-ganged and still late on every stroke. Nuria and Javi stay unknown.
 # Ending (Claude's, for Kyle to confirm, 5 Dec 2026): Toni comes back to Ratchet, and Rafa plays his own song at
 # Molka's tavern with Toni coming in late on the drums. Happy.
 # =====================================================================================================================
@@ -15060,7 +15060,7 @@ RECRUITS["rafa_guardian"] = dict(
         dict(id="rq_rafa_last_orders", title="Last Orders", giver="ratchet_tavern_keeper",
              turn_in="ratchet_tavern_keeper", zone="Ratchet",
              desc=("Rafa sang in a wedding band in Valencia for eleven years, four of them in a van every weekend. "
-                   "There was Toni on drums, Marta on keys and Javi on bass, and Rafa out front with the microphone. "
+                   "There was Toni on drums, Nuria on keys and Javi on bass, and Rafa out front with the microphone. "
                    "He doesn't know if any of them came through. Last night a sailor at the bar talked about a "
                    "drummer on a Southsea ship who keeps the rowing time and comes in late on every single stroke. "
                    "Rafa laughed at the story for a full minute and then went very quiet. Tavern Keeper Molka hears "
@@ -15111,7 +15111,7 @@ RECRUITS["rafa_guardian"] = dict(
         dict(id="rq_rafa_nobody_requested", title="The Song Nobody Requested", giver="rq_toni_ferrer",
              turn_in="ratchet_tavern_keeper", zone="Ratchet",
              desc=("Toni Ferrer, the drummer from Rafa's wedding band, is back in Ratchet, sunburnt, skinny and still "
-                   "late to everything. He hasn't seen Marta or Javi since the night the worlds came together, and "
+                   "late to everything. He hasn't seen Nuria or Javi since the night the worlds came together, and "
                    "neither has anyone he asked on the boat. Rafa wrote a song of his own on the road, the first one "
                    "that's ever been his, and he's never played it to anyone. Toni wants to play it with him tonight "
                    "at Molka's, the two of them, and he's asked you to be in the front row. Rafa has said yes, which "
