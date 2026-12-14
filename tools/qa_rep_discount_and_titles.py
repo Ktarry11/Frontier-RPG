@@ -89,6 +89,7 @@ def main():
             out = {}
             from ui.screens.vendor_screen import VendorScreen
             vs = VendorScreen.__new__(VendorScreen)
+            vs.vendor = types.SimpleNamespace()       # _unit_price reads the vendor's own price list now
             vs._barter = lambda: None
             out["vendor"] = vs._unit_price(types.SimpleNamespace(vendor_price=10000, sell_price=2500))
             from world import training_manager as TM
@@ -130,6 +131,7 @@ def main():
         # 4. not barter, not selling, not the AH
         from ui.screens.vendor_screen import VendorScreen
         vs = VendorScreen.__new__(VendorScreen)
+        vs.vendor = types.SimpleNamespace()
         vs._barter = lambda: {"prices": {"x": 7}, "default": 7}
         check(vs._unit_price(types.SimpleNamespace(_sells_id="x", vendor_price=10000)) == 7, "a barter price moved")
         market_src = (ROOT / "world/market/market.py").read_text(encoding="utf-8")

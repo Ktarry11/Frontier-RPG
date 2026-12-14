@@ -67,6 +67,11 @@ def _quest_item_name(item_id):
                 if isinstance(node, dict):
                     if node.get("item_id") and node.get("name"):
                         _QUEST_ITEM_NAMES.setdefault(node["item_id"], node["name"])
+                    # a mail starter's letter is {"item": {"id", "name"}} (data/quests/mail_starters.json): without
+                    # this, "Deliver mcq mornstride letter."
+                    _it = node.get("item")
+                    if isinstance(_it, dict) and _it.get("id") and _it.get("name"):
+                        _QUEST_ITEM_NAMES.setdefault(_it["id"], _it["name"])
                     stack.extend(node.values())
                 elif isinstance(node, list):
                     stack.extend(node)
@@ -1638,8 +1643,14 @@ class QuestDialogScreen(BaseScreen):
             elif kind == "craft":
                 out.append(f"Craft {count} {name}." if count > 1 else f"Craft {name}.")
             elif kind == "fight":
+                # a fight's "objective" is the id of the objective it credits, never words: every one of the 203
+                # read as its own id ("mq_hold_the_wall"). Its "where" is the place, written to be read.
                 from world.quest_fights import fights as _fights
-                out.append(_fights().get(str(target), {}).get("objective") or f"Win the fight at {name}.")
+                _f = _fights().get(str(target), {})
+                where = _f.get("where")
+                _label = field(obj, "label")
+                out.append(_label.rstrip(".") + "." if _label else
+                           (f"Win the fight at {where}." if where else "Win the fight."))
             elif kind == "explore":
                 where = field(obj, "zone") or name
                 # Zones are stored as ids ("northern_tanaris"); title-case
@@ -1675,6 +1686,10 @@ class QuestDialogScreen(BaseScreen):
                     who = (getattr(getattr(self, "npc", None), "name", None)
                            or "the quest giver")
                 out.append(f"Speak with {who}.")
+            elif kind == "town":
+                # your town's milestones (data/quests/town_intro.json) are written as instructions in their label
+                label = field(obj, "label")
+                out.append(label.rstrip(".") + "." if label else "See to your town.")
             elif kind == "story":
                 # No condition to state - it completes on accept or by a scripted event.
                 continue

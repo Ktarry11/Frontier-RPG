@@ -140,7 +140,7 @@ def main():
     for v in json.loads(Path("data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]:
         people.setdefault(v["vendor_id"], v)
     quests = [q for f in sorted(glob.glob("data/quests/*.json"))
-              for q in json.loads(Path(f).read_text(encoding="utf-8"))["quests"]]
+              for q in (json.loads(Path(f).read_text(encoding="utf-8")).get("quests") or [])]   # not every file is quests
 
     bad = []
     for region, (qzones, hubs, inner) in REGIONS.items():

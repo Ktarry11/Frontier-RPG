@@ -34,7 +34,16 @@ def main():
 
     bad = []
     qm = QuestManager()
-    reps = [q for q in qm.quests.values() if getattr(q, "repeatable", False)]
+    # the repeatable REPUTATION quests this checks: a callboard daily is repeatable too, but it pays gold and marks and
+    # never standing (Kyle, 3 Dec 2026), it's often a kill, and tools/qa_callboard* hold it to its own rules
+    reps = [q for q in qm.quests.values() if getattr(q, "repeatable", False) and not getattr(q, "callboard", None)]
+    # and only the turn-ins that pay standing: a specialisation's switch quest (spq_*_switch) is redone per switch with
+    # quest items that drop again each time it's taken, and hands in only for someone in the trade
+    from world.faction_manager import get_faction_manager as _gfm
+    reps = [q for q in reps if _gfm().quest_reward({"quest_id": q.quest_id, "zone": q.zone})[0]
+            and not getattr(q, "grants_specialisation", None)]   # (a switch needs the trade; its own QA has it)
+    # it's about TURN-INS: a weekly kill (a leviathan's, a fight objective) has nothing to stack
+    reps = [q for q in reps if q.objectives and str(getattr(q.objectives[0], "objective_type", "")).lower().split(".")[-1] in ("fetch", "collect", "gather")]
     if not reps:
         print("FAIL - no repeatable quests loaded")
         return 1
@@ -53,14 +62,22 @@ def main():
     fm = get_faction_manager()
     drops = json.loads((ROOT / "data/creatures/quest_drops.json").read_text(encoding="utf-8"))["drops"]
     dropped = {r["item_id"]: r for rows in drops.values() for r in rows}
+    _mats = set(json.loads((ROOT / "data/gathering/materials.json").read_text(encoding="utf-8"))["materials"])
     for q in reps:
         obj = q.objectives[0]
+        # a material turn-in ("mat:<id>", the sea's and the Oaren's dailies): gathered, never dropped, so it can't
+        # stop dropping; it only has to be a real material
+        if str(obj.target).startswith("mat:"):
+            if obj.target[4:] not in _mats:
+                bad.append(f"{q.quest_id}: wants {obj.target[4:]}, which isn't a material")
+            continue
         if obj.target not in dropped:
             bad.append(f"{q.quest_id}: nothing drops {obj.target}")
             continue
         if dropped[obj.target].get("category") == "quest":
             bad.append(f"{q.quest_id}: {obj.target} is a quest item, so it stops dropping once you have enough")
         row = dropped[obj.target]
+        fid, amt = None, 0                  # (so a quest that can't be taken still prints its line)
         for round_ in (1, 2):
             if not qm.accept_quest(q.quest_id, player_level=60, player=hero):
                 bad.append(f"{q.quest_id}: couldn't be taken (round {round_})")

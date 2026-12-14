@@ -5312,7 +5312,9 @@ class Ability:
                                 real_time_seconds=None,
                             )
                             t.apply_status_effect(dot_effect)
-                    summary += f" ({dot_amount} lingering damage over 1 turn)"
+                    _turns = int(self.applies_dot_turns or 1)
+                    summary += (f" ({dot_amount} lingering damage over 1 turn)" if _turns == 1 else
+                                f" (and it burns for {dot_amount} a turn for {_turns} turns)")
 
                 return summary
             return f"{caster.name} casts {self.name}!"

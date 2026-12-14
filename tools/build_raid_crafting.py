@@ -523,7 +523,7 @@ def build(bad, waiting):
         if p and not ("%" in p["describe"] and "turn" in p["describe"]):
             bad.append(f"{eid}: its proc doesn't say its chance and cooldown")
         bad += [f"{eid}: unknown {m}" for m in inputs if m not in known]
-        en["enchants"][eid] = dict(rec)
+        en["enchants"][eid] = {**rec, "raid": raid}
         what = en["groups"][rec["group"]]["label"].lower()
         mats_doc["materials"][eid] = {"name": rec["name"], "material_type": "enchant_scroll",
                                       "profession": "enchanting", "tier": "endgame", "stack_limit": 20,
