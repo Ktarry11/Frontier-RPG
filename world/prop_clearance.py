@@ -36,9 +36,12 @@ SOFT = re.compile(
     r"root|stump|log|deadfall|snag|sapling|canopy|frond|ivy|lichen|web|mangrove|hibiscus|banana|"
     r"huckleberry|fireweed|thicket|tussock|krummholz|redwood|sequoia|sorrel|salal|"
     r"puddle|pool|crack|fissure|rug|circle|rune_floor|shadow|glow|light|ember|smoke|"
-    r"streamers|banner|rope_railing|fence|wall_section|palisade|bridge|plank|deck|stair|ramp", re.I)
+    r"streamers|banner|rope_railing|fence|wall_section|palisade|bridge|plank|deck|stair|ramp|"
+    # the World Tree's canopy and Felwood's dead ironwood are trees by another name (14 Dec 2026: 157 of the 160
+    # props the pass took were their crowns and branches, eaten as if they were crates)
+    r"leaf|branch|ironwood|blossom|bromeliad|curtain|spruce", re.I)
 #: Rock on rock is a rock pile. Only compared against something made.
-ROCK = re.compile(r"rock|boulder|spire|stone|stack|stalag|crystal|rubble|slag|cairn|bramble|"
+ROCK = re.compile(r"rock|boulder|spire|stone|stack|stalag|crystal|rubble|slag|cairn|bramble|spikes|"
                   r"obelisk|bones|skull|rib", re.I)
 
 _feet = {}
@@ -174,7 +177,18 @@ def shared_ground(tilemap):
 
 
 def clear_props_through_props(tilemap):
-    """Remove the lesser prop of every pair sharing ground. Returns the number removed."""
+    """Remove the lesser prop of every pair sharing ground. Returns the number removed.
+
+    The same picture placed twice on the same tile (a scatter clamping two picks to the map's edge) is one prop
+    drawn twice: the copy goes first and isn't counted, since nothing the player could see was lost."""
+    seen, copies = set(), []
+    for lm in getattr(tilemap, "landmarks", None) or []:
+        key = (lm.get("sprite_key"), lm.get("anchor_x"), lm.get("anchor_y"))
+        if key in seen and not is_building(lm):
+            copies.append(lm)
+        seen.add(key)
+    if copies:
+        remove_landmarks(tilemap, copies)
     doomed = []
     for (_share, a, b) in shared_ground(tilemap):
         if any(a is d or b is d for d in doomed):
