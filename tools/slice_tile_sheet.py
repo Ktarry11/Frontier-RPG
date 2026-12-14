@@ -336,6 +336,15 @@ _set("underforge", 6, 6, "tools/tile_sheets/underforge_ground.png", "assets/tile
     uf_engine_plates uf_storm_scorch uf_conduit_stone uf_storm_void uf_storm_void_deep uf_storm_wall
 """)
 
+# GALLERY ZERO'S GROUND (claude/raid_gallery_zero_ground_prompt.md, the raid rebuilt 13 Dec 2026: its own ground, not
+# the open Underdark's). 24 tiles, 6x4 on a 1536x1024 sheet: the Codex's dig, the builders' halls, the threshold.
+_set("gallery_zero", 6, 4, "tools/tile_sheets/gallery_zero_ground.png", "assets/tiles/gallery_zero/ground", """
+    gz_dig_gravel gz_dig_mud gz_dig_boards gz_crystal_rubble gz_dig_rock gz_shored_rock
+    gz_cut_stone gz_mosaic gz_mosaic_worn gz_mosaic_gold gz_lattice_floor gz_bronze_inlay
+    gz_mirror_stone gz_cut_wall gz_lattice_wall gz_crystal_vein_rock gz_black_water gz_breach_edge
+    gz_seam_stone gz_old_stone gz_kept_floor gz_threshold_glyph gz_seam_wall gz_dust_stone
+""")
+
 # AZSHARA (docs/archive/azshara_art_prompts.md sheet 1, Kyle 17 Nov 2026). 8x6 = 48 cells on a 1254x1254 sheet, so the
 # cells are taller than wide and are resized square. It came from the first version of the prompt, so cell 16 is a
 # snow-dusted rock and cell 40 a kelp-tangled floor (the rewrite asks for two walls there). Rows MEASURED (Kyle spotted

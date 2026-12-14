@@ -260,6 +260,14 @@ def _cells_of(shape):
             for y in range(y0, y0 + h + 1):
                 for x in range(x0, x1 + 1):
                     yield x, y
+    elif kind == "trap":
+        # a funnel: (x0, x1) wide at y0, narrowing (or widening) straight to (x2, x3) at y1
+        _k, x0, x1, y0, x2, x3, y1 = shape
+        for y in range(y0, y1 + 1):
+            t = (y - y0) / max(1, y1 - y0)
+            a, b = round(x0 + (x2 - x0) * t), round(x1 + (x3 - x1) * t)
+            for x in range(a, b + 1):
+                yield x, y
     elif kind == "path":
         _k, pts, w = shape
         for (ax, ay), (bx, by) in zip(pts, pts[1:]):
