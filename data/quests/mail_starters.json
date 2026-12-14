@@ -102,6 +102,23 @@
         "icon": "qi_letter"
       },
       "delay_hours": 0
+    },
+    {
+      "id": "sunless_call_invite",
+      "quest_id": "sun_the_sea_that_sings",
+      "trigger": {
+        "level": 60
+      },
+      "sender": "Thane Durgan Ashhold",
+      "subject": "The sea north of Tempest Isle",
+      "body": "I'm writing to you because the people who could help me are already busy and the ones who aren't can't. Two of Cinderwharf's barges went round the north tip of the island this month, and neither came home with its crew. My sailors say the sea out there has started to sing. I've seen it through the glass, and there's something turning in the water that wasn't there before. Come to my hall in Cinderwharf and bring this letter with you. I'll tell you the rest when you're here, because I'd rather not put it on paper that might be read.",
+      "item": {
+        "id": "sun_ashhold_letter",
+        "name": "Thane Ashhold's Letter",
+        "description": "A letter sealed in black wax with the anvil of Khaz Varun. The hand is careful and square, like someone who learned to write on stone.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
     }
   ]
 }
