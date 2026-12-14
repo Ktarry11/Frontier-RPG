@@ -388,7 +388,7 @@ ve_proc = dict(ve.get("proc") or {"trigger": "on_damage_cast", "chance": 100, "i
 ve_proc["leech_pct"] = {"pct": 0.15, "smart": True}
 put_ability("priest", {"ability_id": "priest_vampiric_embrace", "name": "Vampiric Embrace", "resource_type": "mana",
     "cooldown": 0, "effect_type": "buff", "duration": 30, "target_type": "self", "buff_scope": "raid",
-    "proc": ve_proc, "description": "For 30 minutes, 15% of your Shadow damage heals your most wounded ally.",
+    "proc": ve_proc, "description": "While it lasts, 15% of your Shadow damage heals your most wounded ally.",
     "ranks": one_rank(lv(2), 30), "cast_speed": "instant"})
 teach("priest_shadow", "Vampiric Embrace", "priest_vampiric_embrace", "your Shadow damage heals the neediest ally.")
 put_ability("priest", {"ability_id": "priest_dispersion", "name": "Dispersion", "resource_type": "mana",
@@ -423,7 +423,7 @@ add_node("shaman_enhancement", 4, "Lava Lash", "shaman_lava_lash", "an off-hand 
 put_ability("mage", {"ability_id": "mage_focus_magic", "name": "Focus Magic", "resource_type": "mana",
     "cooldown": 0, "effect_type": "buff", "duration": 30, "target_type": "ally", "buff_scope": "raid",
     "unique_target": True, "stat_mods": {"crit_chance_spell": 3},
-    "description": "Focus one ally's magic: 3% more spell critical strike chance for 30 minutes. One ally at a time.",
+    "description": "Focus one ally's magic: 3% more spell critical strike chance. One ally at a time.",
     "ranks": one_rank(lv(1), 30), "cast_speed": "instant"})
 teach("mage_arcane", "Focus Magic", "mage_focus_magic", "an ally gets 3% spell crit.")
 put_ability("mage", {"ability_id": "mage_living_bomb", "name": "Living Bomb", "resource_type": "mana",
@@ -480,7 +480,7 @@ teach("warlock_affliction", "Haunt", "warlock_haunt", "Shadow damage, and the ta
 put_ability("warlock", {"ability_id": "warlock_soul_link", "name": "Soul Link", "resource_type": "mana",
     "cooldown": 0, "effect_type": "buff", "duration": 30, "target_type": "self", "buff_scope": "raid",
     "stat_mods": {"damage_taken_pct": -0.15},
-    "description": "Bind your soul to your demon's: you take 15% less damage for 30 minutes.",
+    "description": "Bind your soul to your demon's: you take 15% less damage while it lasts.",
     "ranks": one_rank(lv(1), 30), "cast_speed": "instant"})
 teach("warlock_demonology", "Soul Link", "warlock_soul_link", "you take 15% less damage.")
 put_ability("warlock", {"ability_id": "warlock_fel_domination", "name": "Fel Domination", "resource_type": "mana",

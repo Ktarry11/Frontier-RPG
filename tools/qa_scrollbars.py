@@ -120,6 +120,8 @@ def main():
     ps = gsm.states[GameState.PROFESSIONS]
     ps.active_tab = "enchanting"
     ps.craft_scroll = 0
+    # the list shows only recipes you know (Kyle, 3 Dec 2026), so teach the whole book first
+    hero.known_recipes |= {rid for rid, _r in ps._craft_recipes("enchanting")}
 
     def ps_render():
         screen.fill((0, 0, 0))

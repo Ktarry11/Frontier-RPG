@@ -2902,7 +2902,10 @@ class Character(StatusEffectMixin):
         retired = _retired_ability_ids()
         for slots in (self.hotbar, getattr(self, "extra_slots", None) or []):
             for i, aid in enumerate(slots):
-                if aid and aid in retired:
+                # ...but only if it really is gone. Fourteen ids the refine cut came back in the CoA ports (28 Nov,
+                # Foul Invocation, Divine Fury, Elder Magi Rune...), and a stale entry here was clearing them off
+                # the hotbar of anyone who slotted them.
+                if aid and aid in retired and aid not in known:
                     slots[i] = None
                     continue
                 if aid and aid in known and aid not in learned:

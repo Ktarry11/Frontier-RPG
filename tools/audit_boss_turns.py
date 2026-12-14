@@ -71,6 +71,54 @@ def dangers(m, success):
     return sorted(found)
 
 
+#: what a pattern mechanic (combat/encounters/patterns.M) throws, by kind. A blow is the warned heavy hit, a row or a
+#: soak hits the party, adds drive the fight, and a stack, spread, drain, ramp or timer is pressure that kills if it
+#: isn't answered. Hold, cast, remove, wall, reflect and fixate change the fight without being the threat themselves.
+SCRIPT_DANGER = {"blow": "big hit", "row": "party blast", "soak": "party blast", "adds": "adds", "summon": "adds",
+                 "stack": "killing DoT", "spread": "killing DoT", "drain": "killing DoT", "ramp": "ramp",
+                 "timer": "ramp"}
+
+
+def script_dangers(name, kit_id):
+    """What a boss's encounter script throws (combat/encounters). The script takes the moves it owns out of the kit
+    (Encounter.claim_kit) and fires them on its own timing, so the kit-side count above never sees them: Armsmaster
+    Grell read as toothless while his script warned and dropped the Armsmaster's Blow on the tank every four turns.
+    Normal mode only, as the fight above is: a heroic=True mechanic does not run there."""
+    try:
+        from combat.encounters import BOSSES, _load
+        _load()
+    except Exception:
+        return []
+    cls = BOSSES.get(name)
+    if cls is None:
+        return []
+    # a hand-written script can name its threat outright when it isn't one of the shapes below (Satyr Warlord's
+    # rampage: heavy hits at random party members, which no kit-size test sees)
+    found = set(getattr(cls, "DANGERS", ()) or ())
+    for mech in getattr(cls, "MECHS", None) or []:
+        if not getattr(mech, "heroic", False) and getattr(mech, "kind", None) in SCRIPT_DANGER:
+            found.add(SCRIPT_DANGER[mech.kind])
+    # a hand-written script owns kit moves by name: judge those by the same sizes as any kit move
+    owned = set(getattr(cls, "OWNS", ()) or ())
+    if owned:
+        from entities.monster import get_kits
+        kit = get_kits().get(kit_id) or []
+        basic = max(1, (kit[0].get("amount") if kit else 0) or 1)
+        for e in kit:
+            if e.get("name") not in owned:
+                continue
+            kind, amt = e.get("kind", "damage"), e.get("amount", 0) or 0
+            if kind == "summon":
+                found.add("adds")
+            elif kind == "damage" and e.get("is_aoe") and amt >= 0.9 * basic:
+                found.add("party blast")
+            elif kind == "damage" and amt >= 1.6 * basic:
+                found.add("big hit")
+            elif kind == "dot" and amt * max(1, e.get("duration", 0) or 0) >= 1.5 * basic:
+                found.add("killing DoT")
+    return sorted(found)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--worst", type=int, default=40)
@@ -116,7 +164,7 @@ def assess(names, cm=None):
         passive = sum(succ[i] for i, ab in enumerate(m.abilities) if ab.kind in PASSIVE_KINDS)
         dead = [ab.name for i, ab in enumerate(m.abilities)
                 if ab.kind in ("buff", "debuff") and not succ[i] and not ab.hp_below]
-        found = dangers(m, succ)
+        found = sorted(set(dangers(m, succ)) | set(script_dangers(name, m.kit_id)))
         rows.append(dict(name=name, level=level, kind=kind_of(m), passive=passive / acted, acted=r["acted"],
                          dangers=found, dead=dead))
     return rows, skipped

@@ -1,0 +1,508 @@
+{
+  "_notes": "Specs whose gear was set by hand after tools/build_spec_gear.py derived it, kept whole. The builder lays these over its own guesses last, so a rebuild keeps them: the Sentinel's bow and the balance pass (28 Nov 2026), the Runemaster in leather (5 Dec 2026), and the rest of what changed in data/items/spec_gear.json since the builder last ran (26 Nov). Taken from the live file on 14 Dec 2026 (qa_starting_gear: the builder and the data disagreed on 36 of 97). Delete a spec here to hand it back to the builder.",
+  "barbarian_ancestry": {
+    "class": "Barbarian",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "leather",
+    "school": "frost",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "axe_2h",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "barbarian_headhunting": {
+    "class": "Barbarian",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "leather",
+    "school": "frost",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "axe_2h",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "bloodmage_fleshweaver": {
+    "class": "Bloodmage",
+    "role": "healer",
+    "role_source": "coa_playstyles",
+    "stat_template": "spi_healer",
+    "armor_type": "leather",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "bloodmage_sanguine": {
+    "class": "Bloodmage",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "leather",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_1h",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "chronomancer_artificer": {
+    "class": "Chronomancer",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "int_caster",
+    "armor_type": "cloth",
+    "school": "arcane",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "cultist_corruption": {
+    "class": "Cultist",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_int_hybrid",
+    "armor_type": "plate",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "cultist_godblade": {
+    "class": "Cultist",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "druid_feral": {
+    "class": "Druid",
+    "role": "tank",
+    "role_source": "talents",
+    "stat_template": "agi_physical",
+    "armor_type": "leather",
+    "school": "nature",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": null
+    }
+  },
+  "felsworn_infernal": {
+    "class": "Felsworn",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_int_hybrid",
+    "armor_type": "leather",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "fist_weapon",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "guardian_gladiator": {
+    "class": "Guardian",
+    "role": "melee_dps",
+    "role_source": "recruits.json",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "guardian_inspiration": {
+    "class": "Guardian",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": "arcane",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "guardian_vanguard": {
+    "class": "Guardian",
+    "role": "tank",
+    "role_source": "recruits.json",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": "shield",
+      "ranged": null
+    }
+  },
+  "knight_of_xoroth_hellfire": {
+    "class": "Knight of Xoroth",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": "fire",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_2h",
+      "off_hand": null,
+      "ranged": "crossbow"
+    }
+  },
+  "necromancer_animation": {
+    "class": "Necromancer",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "int_caster",
+    "armor_type": "cloth",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "paladin_retribution": {
+    "class": "Paladin",
+    "role": "melee_dps",
+    "role_source": "talents",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": "holy",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "libram"
+    }
+  },
+  "primalist_geomancy": {
+    "class": "Primalist",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_int_hybrid",
+    "armor_type": "plate",
+    "school": "fire",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "totem"
+    }
+  },
+  "pyromancer_draconic": {
+    "class": "Pyromancer",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "int_caster",
+    "armor_type": "cloth",
+    "school": "fire",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "ranger_farstrider": {
+    "class": "Ranger",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "leather",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_1h",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "reaper_harvest": {
+    "class": "Reaper",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "mail",
+    "school": "shadow",
+    "dual_wield": true,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": "mace_1h",
+      "ranged": "thrown"
+    }
+  },
+  "reaper_soul": {
+    "class": "Reaper",
+    "role": "melee_dps",
+    "role_source": "recruits.json",
+    "stat_template": "agi_physical",
+    "armor_type": "mail",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "runemaster_engravement": {
+    "class": "Runemaster",
+    "role": "ranged_dps",
+    "role_source": "talents",
+    "stat_template": "int_caster",
+    "armor_type": "leather",
+    "school": "fire",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "runemaster_riftblade": {
+    "class": "Runemaster",
+    "role": "melee_dps",
+    "role_source": "recruits.json",
+    "stat_template": "int_caster",
+    "armor_type": "leather",
+    "school": "frost",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_1h",
+      "off_hand": "tome",
+      "ranged": "wand"
+    }
+  },
+  "starcaller_sentinel": {
+    "class": "Starcaller",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "int_caster",
+    "armor_type": "plate",
+    "school": "arcane",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "bow"
+    },
+    "_weapons_note": "28 Nov 2026: a bow, not a wand. Sentinel is CoA's Moonbow, an Intellect archer (Keen Sight turns Intellect into ranged Attack Power, Huntress Shot and Starfire Shot are shots); with a wand its shots rolled wand damage and it measured too weak at any aura."
+  },
+  "starcaller_warden": {
+    "class": "Starcaller",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_physical",
+    "armor_type": "plate",
+    "school": "arcane",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "stormbringer_maelstrom": {
+    "class": "Stormbringer",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "int_caster",
+    "armor_type": "cloth",
+    "school": "frost",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "sun_cleric_piety": {
+    "class": "Sun Cleric",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_int_hybrid",
+    "armor_type": "plate",
+    "school": "fire",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "libram"
+    }
+  },
+  "sun_cleric_valkyrie": {
+    "class": "Sun Cleric",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "str_int_hybrid",
+    "armor_type": "plate",
+    "school": "holy",
+    "dual_wield": true,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": "mace_1h",
+      "ranged": "libram"
+    }
+  },
+  "templar_zealot": {
+    "class": "Templar",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "leather",
+    "school": "holy",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_2h",
+      "off_hand": null,
+      "ranged": "libram"
+    }
+  },
+  "venomancer_stalking": {
+    "class": "Venomancer",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "mail",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_2h",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "venomancer_venom": {
+    "class": "Venomancer",
+    "role": "ranged_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_int_hybrid",
+    "armor_type": "mail",
+    "school": "nature",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "dagger",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "venomancer_vizier": {
+    "class": "Venomancer",
+    "role": "healer",
+    "role_source": "recruits.json",
+    "stat_template": "spi_healer",
+    "armor_type": "mail",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "bow"
+    }
+  },
+  "warlock_affliction": {
+    "class": "Warlock",
+    "role": "ranged_dps",
+    "role_source": "talents",
+    "stat_template": "int_caster",
+    "armor_type": "cloth",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "witch_doctor_shadowhunting": {
+    "class": "Witch Doctor",
+    "role": "ranged_dps",
+    "role_source": "talents",
+    "stat_template": "agi_int_hybrid",
+    "armor_type": "leather",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "witch_doctor_voodoo": {
+    "class": "Witch Doctor",
+    "role": "ranged_dps",
+    "role_source": "recruits.json",
+    "stat_template": "agi_int_hybrid",
+    "armor_type": "leather",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "witch_hunter_boltslinger": {
+    "class": "Witch Hunter",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "mail",
+    "school": "shadow",
+    "dual_wield": true,
+    "weapons": {
+      "main_hand": "sword_1h",
+      "off_hand": "sword_1h",
+      "ranged": "crossbow"
+    }
+  },
+  "witch_hunter_houndmaster": {
+    "class": "Witch Hunter",
+    "role": "melee_dps",
+    "role_source": "coa_playstyles",
+    "stat_template": "agi_physical",
+    "armor_type": "mail",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "sword_2h",
+      "off_hand": null,
+      "ranged": "crossbow"
+    }
+  }
+}
