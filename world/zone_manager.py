@@ -866,16 +866,26 @@ class ZoneManager:
                 return (name, door[1], door[2], f"the gates of {name}")
             return (name, px, py, name)
 
+        # A STARTING ZONE WAKES YOU IN ITS OWN CAMP (qa_revival): dying in a far corner of Amberleaf Glade put you
+        # through the nearer gate into Dawnrest, and the White Expanse's into Lumen Reach, a map away from home
+        here = self._settlement_on(name, px, py)
+        from world.start_zones import START_ZONES
+        home = next((st for st in START_ZONES if st.zone_name == name), None)
+        if home is not None:
+            return (name, home.x, home.y, home.camp or f"the camp in {home.label}")
+
         best = None   # (distance, zone, x, y, label)
         for (x, y) in self.portal_manager.get_portal_positions(name):
             dest = self.portal_manager.get_destination(name, x, y)
             if not dest or dest[0] not in self.zones:
                 continue
+            # a boat is not a gate: the Dawnhaven boat off Echo Isles woke a troll a sea away in Firstlight Spire
+            if self._is_crossing(name, x, y):
+                continue
             if self._is_town_map(dest[0]):
-                d = abs(x - px) + abs(y - py)
+                d = abs(x - px) + abs(y - py) + self._wake_level_penalty(name, dest[0])
                 if best is None or d < best[0]:
                     best = (d, dest[0], dest[1], dest[2], f"the gates of {dest[0]}")
-        here = self._settlement_on(name, px, py)
         if here and (best is None or here[0] < best[0]):
             best = here
         if best:
@@ -897,15 +907,12 @@ class ZoneManager:
                 if not dest or dest[0] in done or dest[0] not in self.zones or dest[0] in self.cave_names:
                     continue
                 c = cost + abs(x - ax) + abs(y - ay)
+                src_map = self.zones[z]["tilemap"]
+                if self._is_crossing(z, x, y):
+                    c += self.WAKE_BOAT_DETOUR
                 n += 1
                 if self._is_town_map(dest[0]):
-                    # A town for a much higher level than where you fell loses to the one you'd expect: the
-                    # Monastery's grounds (28-42) wake you in Brill, not in the Bulwark (51-54) a few tiles nearer
-                    # by road. Ten tiles a level past five levels of gap.
-                    from world.zone_levels import band
-                    hb, tb = band(name), band(dest[0])
-                    if hb and tb and tb[0] > hb[1] + 5:
-                        c += 10 * (tb[0] - hb[1] - 5)
+                    c += self._wake_level_penalty(name, dest[0])
                     heapq.heappush(heap, (c, n, dest[0], dest[1], dest[2],
                                           (dest[0], dest[1], dest[2], f"the gates of {dest[0]}")))
                     continue
@@ -915,7 +922,64 @@ class ZoneManager:
                     # not at the Bulwark on the Plaguelands' side of the same walk
                     heapq.heappush(heap, (c + there[0] + 20, n, dest[0], dest[1], dest[2], there[1:]))
                 heapq.heappush(heap, (c, n, dest[0], dest[1], dest[2], None))
+        # NO ROAD OUT (a place whose only link runs one way in): step back out through the door that leads here and
+        # take the nearest town from there, never stand the party up on the spot it fell
+        if not getattr(self, "_waking_from_outside", False):
+            ways_in = [(sz, sx, sy, dz) for (sz, sx, sy), (dz, _dx, _dy) in self.portal_manager._lookup.items()]
+            try:    # a hidden place's door lives with the secrets, not the portal links (world/secrets.py)
+                from world.secrets import get_secrets
+                ways_in += [(sz, sx, sy, dz) for (sz, sx, sy, dz, _tx, _ty) in get_secrets().doors()]
+            except Exception:
+                pass
+            # out through the door, and out again while that only leads into a cave, to the first open ground
+            src, target, seen = None, name, {name}
+            for _ in range(4):
+                hop = next(((sz, sx, sy) for (sz, sx, sy, dz) in ways_in
+                            if dz == target and sz not in seen and sz in self.zones), None)
+                if hop is None:
+                    break
+                if hop[0] not in self.cave_names:
+                    src = hop
+                    break
+                seen.add(hop[0])
+                target = hop[0]
+            if src:
+                saved = (self.current_zone, self.player_x, self.player_y)
+                self._waking_from_outside = True
+                try:
+                    self.current_zone = self.zones[src[0]]["tilemap"]
+                    self.player_x, self.player_y = src[1], src[2]
+                    got = self.respawn_point()
+                finally:
+                    self.current_zone, self.player_x, self.player_y = saved
+                    self._waking_from_outside = False
+                if got[0] != src[0] or (got[1], got[2]) != (src[1], src[2]):
+                    return got
         return (name, px, py, name)
+
+    #: Tiles a boat crossing adds to the walk home after a wipe: a boat links places a sea apart, so the town
+    #: at the far end only wins when there is no road to anything nearer.
+    WAKE_BOAT_DETOUR = 200
+
+    #: Sea and air crossings drawn as plain portal tiles rather than "boat" ones. The Dawnhaven boat is the one
+    #: that mattered: from Echo Isles it outran the road to Razor Hill and woke a troll party in Firstlight Spire.
+    WAKE_CROSSINGS = {("Durotar", 123, 86), ("Firstlight Spire", 98, 58)}
+
+    def _is_crossing(self, zone_name, x, y):
+        tm = self.zones.get(zone_name, {}).get("tilemap")
+        return ((zone_name, x, y) in self.WAKE_CROSSINGS
+                or (tm is not None and tm.get_interaction(x, y) == "boat"))
+
+    def _wake_level_penalty(self, died_in, town):
+        """Tiles added to a town's distance when it serves much higher levels than where you fell. The Monastery's
+        grounds (28-41) wake you in Brill, not at the Bulwark a few tiles nearer. Ten tiles a level past five levels
+        of gap, read off the town's top level: a crossroads town inherits a wide band from both sides (the Bulwark
+        reads 7-54), and its low end says nothing about who it is for."""
+        from world.zone_levels import band
+        hb, tb = band(died_in), band(town)
+        if hb and tb and tb[1] > hb[1] + 5:
+            return 10 * (tb[1] - hb[1] - 5)
+        return 0
 
     #: Towns built before tilemap.is_town existed and never flagged. Not flagged here either, because
     #: is_town also picks their door art and gathering rules; this list only says you can wake in them.

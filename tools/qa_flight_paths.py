@@ -49,9 +49,18 @@ def main():
             bad.append(f"{nid}: master stands at ({master.x},{master.y}), off the "
                        f"{t.width}x{t.height} map of {zone}")
             continue
-        if t.get_interaction(master.x, master.y) != "npc":
-            bad.append(f"{nid}: no NPC tile at the master's position ({master.x},{master.y}) "
-                       f"in {zone} - the flight would land on nobody")
+        # A FLIGHT PUTS YOU ON THE MASTER'S OWN TILE (travel_service_screen: transition_to_zone(zone, master.x,
+        # master.y)) and talking is a coordinate match (vendor_manager / ambient_npc_manager .get_*_at_location), so
+        # what matters is that the tile can be stood on and that looking there finds this master. The "npc"
+        # interaction tile is only a placement marker the renderer skips; most vendors never had one.
+        if not t.is_walkable(master.x, master.y):
+            bad.append(f"{nid}: the master's tile ({master.x},{master.y}) in {zone} can't be stood on - "
+                       f"the flight would land in a wall")
+        found = (zm.vendor_manager.get_vendor_at_location(t.name, master.x, master.y)
+                 or get_ambient_npc_manager().get_npc_at_location(t.name, master.x, master.y))
+        if found is not master:
+            bad.append(f"{nid}: looking at ({master.x},{master.y}) in {zone} finds "
+                       f"{getattr(found, 'name', None)!r}, not the master - the flight would land on nobody")
         scanned = (list(get_ambient_npc_manager().get_npcs_in_zone(t.name))
                    + list(zm.vendor_manager.get_vendors_in_zone(t.name)))
         marked = [n for n in scanned if "flight" in services_for_npc(n)]
