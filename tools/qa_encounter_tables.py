@@ -76,6 +76,11 @@ def main():
             bad.append(f"{z.name!r} is a cave with no .region, so its table can never be found")
             continue
         table = cm.get_encounter_table(region, "cave", z.name)
+        # a SAFE place on purpose (Mulgore's survivors' cave, the miners' mine once it's theirs): flagged safe, nothing
+        # spawns there and the open zone's table is never rolled instead (world/zone_manager.trigger_encounter)
+        if not table and cm.is_safe_subzone(region, z.name):
+            checked += 1
+            continue
         if not table:
             bad.append(f"{z.name!r} resolves NO table at zones[{region!r}]['caves'][{z.name!r}] - "
                        f"its pinned bosses will not spawn and the player will meet {region}'s "

@@ -62,6 +62,7 @@ NECKS = [
 ]
 #: the bridges: out to the Lenswold at the bottom, and two across the gorge
 BRIDGES = [
+    ([(0, 40), (7, 40)], 2.4),          # in from Low Hoist's east gate: the gate stood alone over the drop without it
     ([(152, 140), (152, 150)], 2.8),
     ([(80, 46), (80, 72)], 2.0),
     ([(144, 102), (172, 96)], 2.0),
@@ -319,9 +320,26 @@ def in_a_camp():
     return m
 
 
+def _gate_lanes():
+    """The road from each gate to where you arrive. The drop must never cut it: it took the two tiles before a gate
+    at the map's edge, the gate was left alone in the void, and seal_unreachable walled it up (qa_portals)."""
+    keep = set()
+    for (px, py), (ax, ay) in zip(PORTALS, ARRIVALS):
+        steps = max(abs(ax - px), abs(ay - py), 1)
+        for i in range(steps + 1):
+            cx, cy = round(px + (ax - px) * i / steps), round(py + (ay - py) * i / steps)
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    keep.add((cx + dx, cy + dy))
+    return keep
+
+
 def open_the_drop(L):
     z = L.z
+    lanes = _gate_lanes()
     for y, x in zip(*np.nonzero(drop_mask(L))):
+        if (int(x), int(y)) in lanes:
+            continue
         z.set_tile(int(x), int(y), "grass", "base")
         z.set_tile(int(x), int(y), "cliff", "collision")
 

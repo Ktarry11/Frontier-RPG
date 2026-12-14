@@ -65,6 +65,9 @@ def sea(gx, gy):
     gy = np.asarray(gy, float)
     land = _poly(gx, gy, LAND) + _wob(gx, gy)
     land = np.maximum(land, -(_poly(gx, gy, PIT) + 0.6 * _wob(gx, gy)))
+    # THE HAUL ROAD RUNS ON TO THE NORTH GATE (35,1): the ledge stopped two tiles short and left the gate over the drop
+    over = np.maximum.reduce([gy - 6.5, -1.0 - gy, np.zeros_like(gy)])
+    land = np.minimum(land, np.hypot(gx - 35.5, over) - 2.2 + 0.3 * _wob(gx, gy))
     edge = np.maximum.reduce([1.0 - gx, gx - (W - 0.5), -0.5 - gy, gy - (H - 1.0)])
     return np.maximum(land, edge * 3.0)
 
@@ -161,9 +164,26 @@ def drop_mask(L=None):
     return sea(xs + 0.5, ys + 0.5) > 0
 
 
+def _gate_lanes():
+    """The road from each gate to where you arrive. The drop must never cut it: it took the two tiles before a gate
+    at the map's edge, the gate was left alone in the void, and seal_unreachable walled it up (qa_portals)."""
+    keep = set()
+    for (px, py), (ax, ay) in zip(PORTALS, ARRIVALS):
+        steps = max(abs(ax - px), abs(ay - py), 1)
+        for i in range(steps + 1):
+            cx, cy = round(px + (ax - px) * i / steps), round(py + (ay - py) * i / steps)
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    keep.add((cx + dx, cy + dy))
+    return keep
+
+
 def open_the_drop(L):
     z = L.z
+    lanes = _gate_lanes()
     for y, x in zip(*np.nonzero(drop_mask(L))):
+        if (int(x), int(y)) in lanes:
+            continue
         z.set_tile(int(x), int(y), "grass", "base")
         z.set_tile(int(x), int(y), "cliff", "collision")
 
