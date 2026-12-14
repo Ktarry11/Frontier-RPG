@@ -6370,6 +6370,8 @@ class Ability:
                 # two recruit abilities that say "each ally's maximum resource" refilled the
                 # caster and nobody else.
                 got = []
+                # a talent that grows this refill (Restorative Totems on Mana Tide, 7% a rank) grows the share it gives
+                share = self.mana_restore_pct * (1.0 + self._talent(caster, f"ability_{self.ability_id}_potency"))
                 for ally in self._recipients(caster, target if target is not None else party):
                     if not hasattr(ally, "gain_resource") or not ally.is_alive():
                         continue
@@ -6380,7 +6382,7 @@ class Ability:
                         continue
                     if self.restore_max_frac and ally.get_resource(pool) > top * self.restore_max_frac:
                         continue
-                    if ally.gain_resource(pool, int(top * self.mana_restore_pct / 100.0)) > 0:
+                    if ally.gain_resource(pool, int(top * share / 100.0)) > 0:
                         got.append(ally.name)
                 if not got:
                     return f"{caster.name} uses {self.name}, but nobody needed it."
@@ -6388,7 +6390,8 @@ class Ability:
             resource_type = (self.restore_resource_type
                              or getattr(caster, "resource_type", "mana"))
             max_resource = caster.get_resource_max(resource_type)
-            restore_amt = int(max_resource * (self.mana_restore_pct / 100.0))
+            share = self.mana_restore_pct * (1.0 + self._talent(caster, f"ability_{self.ability_id}_potency"))
+            restore_amt = int(max_resource * (share / 100.0))
             restored = caster.gain_resource(resource_type, restore_amt)
             return f"{caster.name} channels {self.name}, restoring {restored} {resource_type}!"
 
