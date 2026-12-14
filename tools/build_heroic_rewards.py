@@ -619,12 +619,12 @@ SEA_HEROIC_ONLY = {
                               "strength_haste", "A sealed letter in an oilskin pouch on a chain. Nobody's opened it, "
                               "and the wax still looks fresh."),
     "Lady Iskarra, the Queen's Hand": ("hb_hand_of_the_queen", "Hand of the Queen", "hands", "armor", "cloth",
-                                       "caster_crit", "Gloves of gold scale, cut for four hands and taken in for "
+                                       "haste_caster", "Gloves of gold scale, cut for four hands and taken in for "
                                        "two."),
     "Queen Sythara": ("hb_crown_eels_coil", "The Crowned Eel's Coil", "waist", "armor", "mail", "hunter_precise",
                       "A belt of black and gold eel-skin, and the eel's crest is still on the buckle."),
     "Kettleheart, the Vent's Core": ("hb_pressure_born_signet", "Pressure-Born Signet", "ring", "armor", None,
-                                     "tank_any", "A ring of black glass the vents squeezed out of nothing. It's "
+                                     "bulwark", "A ring of black glass the vents squeezed out of nothing. It's "
                                      "warm all the way through."),
     "The First Lantern": ("hb_light_the_oaren_kept", "The Light the Oaren Kept", "back", "armor", None,
                           "spirit_healer", "A cloak woven round a single pearl of cold light. It hums, very "
@@ -634,6 +634,13 @@ SEA_HEROIC_ONLY = {
 #: Kyle, 4 Dec 2026: "then make sure things are different bro". Each item names its own build_crafted_gear identity
 #: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
 HEROIC_ONLY = {
+    # the two dungeons built after this list (14 Dec 2026): Uldaman's titan warden and the Black Ordu's khan
+    "Archaedas": ("hb_watchers_stoneplate_bracers", "Watcher's Stoneplate Bracers", "wrist", "armor", "plate",
+                  "strength_hit", "Cut from the same grey stone as the watcher himself. They still feel faintly "
+                  "warm, as if something inside is keeping count.", "gear_epic_wrist_plate_1"),
+    "Ghazrath the Patient": ("hb_mantle_of_the_long_wait", "Mantle of the Long Wait", "shoulder", "armor", "leather",
+                             "agility", "Felt and horsehide, stitched by somebody who expected to wear it for a "
+                             "very long time.", "gear_epic_shoulder_leather_1"),
     "Azurmaw, Eldest of Mazthoril": ("hb_heart_of_the_frozen_clutch", "Heart of the Frozen Clutch", "neck", "armor",
                                      None, "frost", "A chip of the ice round Azurmaw's eggs. Something inside it "
                                      "still moves now and then.", "gear_epic_neck_3"),

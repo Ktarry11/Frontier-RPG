@@ -380,7 +380,7 @@ def main():
     vd = json.loads(VENDORS.read_text(encoding="utf-8"))
     vd["vendors"] = [v for v in vd["vendors"] if not v["vendor_id"].startswith("cg_")]
     for q in qms:
-        vd["vendors"].append(dict(q, sells=[r[0] for r in rows], tabs=TABS, shelf="frontier", lines=LINES,
+        vd["vendors"].append(dict(q, sells=[r[0] for r in rows], tabs=TABS, shelf="guild", lines=LINES,
                                   line_by_id={r[0]: r[2] for r in rows},
                                   barter={"currency": CUR, "name": "Crafter Commendations", "icon": CUR,
                                           "default": 20, "prices": {r[0]: r[1] for r in rows}}))
