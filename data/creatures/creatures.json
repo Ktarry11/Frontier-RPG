@@ -35009,15 +35009,17 @@
         60,
         60
       ],
-      "is_boss": false,
+      "is_boss": true,
       "ability_kit": "uf_lancer_prime_kaedris",
       "raid": "underforge",
       "quest_only": true,
       "where": "foundry",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
       "raid_elite": true,
       "tune": {
-        "health": 11.0,
-        "damage": 19
+        "health": 1.1,
+        "damage": 10
       }
     },
     "First House Bombardier": {
