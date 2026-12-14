@@ -221,8 +221,8 @@
       "sell_price": 38250,
       "flavor_text": "Forged from the bar that held the gate. It still swings like it's falling into its brackets.",
       "identity": "strength_crit_slow",
-      "weapon_damage_min": 498,
-      "weapon_damage_max": 674,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 4.2
     },
     {
@@ -543,8 +543,8 @@
       "sell_price": 38250,
       "flavor_text": "A rune-hammer the skald-chief kept time with. It's lighter than it looks, and quicker.",
       "identity": "healer_mace_fast",
-      "weapon_damage_min": 246,
-      "weapon_damage_max": 333,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.0
     },
     {
@@ -777,8 +777,8 @@
       "sell_price": 38250,
       "flavor_text": "The Sentinel's own hammer, cut down to a size you can lift. It still wants to fall.",
       "identity": "strength_haste_slow",
-      "weapon_damage_min": 498,
-      "weapon_damage_max": 674,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 4.3
     },
     {
@@ -827,8 +827,8 @@
       "sell_price": 38250,
       "flavor_text": "The Sentinel had six hands and kept a spare. This is the spare, and it's fast.",
       "identity": "agility_fist_fast",
-      "weapon_damage_min": 246,
-      "weapon_damage_max": 333,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.6
     },
     {
@@ -1361,8 +1361,8 @@
       "sell_price": 38250,
       "flavor_text": "The knife Corvane opened them with. It's light, it's quick, and it's never been cleaned.",
       "identity": "agility_dagger_fast",
-      "weapon_damage_min": 246,
-      "weapon_damage_max": 333,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 1.4
     },
     {
@@ -1406,12 +1406,12 @@
         "healing_power": 25,
         "mp5": 12
       },
-      "armor_value": 1898,
+      "armor_value": 1138,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "The shell that grew over Brannoc while he worked. Lighter than steel, and it heals what it covers.",
       "identity": "healer_shield",
-      "block_value": 221
+      "block_value": 132
     },
     {
       "name": "Graft of Two Hands",
@@ -1629,8 +1629,8 @@
       "sell_price": 38250,
       "flavor_text": "A short, fast blade polished to a mirror. Kaedris carried it for when the lance was too long.",
       "identity": "agility_sword_fast",
-      "weapon_damage_min": 246,
-      "weapon_damage_max": 333,
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
       "attack_speed": 2.2
     },
     {
@@ -2154,8 +2154,8 @@
       "sell_price": 38250,
       "flavor_text": "A greatsword cut from a conduit blade. Lightning runs down the fuller when it swings.",
       "identity": "strength_sword_slow",
-      "weapon_damage_min": 498,
-      "weapon_damage_max": 674,
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
       "attack_speed": 4.1
     },
     {
@@ -2439,12 +2439,12 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "damage_dealt_pct": 4
+            "damage_dealt_pct": 5
           },
           "on_target": false,
           "absorb_pct_max_health": 0.05
         },
-        "describe": "Your damaging spells have a 10% chance to wake the Living Spark: 4% more damage and a ward that absorbs 5% of your health for 3 turns. Can't happen again for 5 turns."
+        "describe": "Your damaging spells have a 10% chance to wake the Living Spark: 5% more damage and a ward that absorbs 5% of your health for 3 turns. Can't happen again for 5 turns."
       }
     },
     {
