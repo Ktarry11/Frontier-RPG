@@ -37,7 +37,7 @@ import build_sea_patterns as SP  # noqa: E402
 
 A, W = "armor", "weapon"
 EPIC = 72
-SKILL = 360
+SKILL = 325  # the T1 skill cap (Kyle, 14 Dec 2026: "325 is cap for T1")
 
 #: the raid's material, a crafting reagent from now on (the trash drops it, tools/build_underforge_loot.MATERIAL)
 INGOT = {"name": "Storm-Forged Ingot", "material_type": "mob_reagent", "profession": "trade_goods",
