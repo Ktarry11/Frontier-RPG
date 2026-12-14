@@ -24,7 +24,7 @@ CONSUMABLE = {"food": "Food & Drink", "meals": "Food & Drink", "cooked_meals": "
               "drinks": "Food & Drink", "health_potions": "Potions", "mana_potions": "Potions",
               "elixirs": "Elixirs", "flasks": "Elixirs", "explosives": "Explosives", "gadgets": "Gadgets",
               "ammo": "Ammo", "ammos": "Ammo", "lures": "Lures", "oils": "Oils", "weapon_oils": "Oils",
-              "status_potions": "Potions", "revive_items": "Potions"}
+              "status_potions": "Potions", "revive_items": "Potions", "cures": "Cures"}
 
 MATERIAL = {"bolt": "Cloth", "cloth": "Cloth", "bar": "Bars", "ingot": "Bars", "leather": "Leather",
             "hide": "Leather", "upgrade_kit": "Upgrade Kits", "plank": "Planks", "lumber": "Planks",
@@ -35,7 +35,7 @@ MATERIAL = {"bolt": "Cloth", "cloth": "Cloth", "bar": "Bars", "ingot": "Bars", "
 BY_TYPE = {"health_potion": "Potions", "mana_potion": "Potions", "potion": "Potions", "elixir": "Elixirs",
            "flask": "Elixirs", "food": "Food & Drink", "meal": "Food & Drink", "drink": "Food & Drink",
            "explosive": "Explosives", "bomb": "Explosives", "gadget": "Gadgets", "ammo": "Ammo",
-           "lure": "Lures"}
+           "lure": "Lures", "cure": "Cures"}
 
 #: enchantments by what they go on, in the same words as the gear tabs
 ENCHANT_GROUP = {"2h": "Two-Handers", "weapon": "Weapons", "bracer": "Wrists", "bracers": "Wrists",
@@ -47,7 +47,7 @@ ORDER = ["Head", "Shoulders", "Chest", "Wrists", "Hands", "Waist", "Legs", "Feet
          "Weapons", "Two-Handers", "Shields", "Off-hands", "Quivers", "Guns", "Bows", "Wands", "Trinkets", "Jewellery", "Bags",
          "Red", "Orange", "Yellow", "Green", "Blue", "Purple", "Meta", "Prismatic", "Prospecting",
          "Tank", "Damage", "Healing", "Any role", "Capstones",
-         "Food & Drink", "Potions", "Elixirs", "Transmutes", "Oils", "Explosives", "Gadgets", "Ammo", "Lures",
+         "Food & Drink", "Potions", "Elixirs", "Cures", "Transmutes", "Oils", "Explosives", "Gadgets", "Ammo", "Lures",
          "Figurines", "Cloth", "Leather", "Bars", "Planks", "Thread", "Parts", "Rods", "Scopes",
          "Upgrade Kits", "Materials"]
 
