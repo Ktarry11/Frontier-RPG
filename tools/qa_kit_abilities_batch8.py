@@ -4,7 +4,7 @@
     python3 tools/qa_kit_abilities_batch8.py
 
 Pavlo (enemies that repeat themselves hit softer), Imelda (the duel), Khalid (the trap),
-Owen (lapsed buffs come back), Marta (devices hit harder), Gianluca (the right resistance).
+Owen (lapsed buffs come back), Marta (her bombs hit harder), Gianluca (the right resistance).
 """
 import json
 import os
@@ -124,29 +124,19 @@ def main():
     ok, msg = ab.use(ch, ch, party=[ch], engine=eng)
     check(not any(e.effect_id == "t_ward" for e in ch.active_effects), "Record: brought back a buff that lapsed long ago")
 
-    # ---- Marta: devices hit harder ----
+    # ---- Marta: her bombs and rockets hit harder (Kyle, 14 Dec 2026: she's Demolition, so no devices) ----
     ch, ab, mobs, eng = setup("Fixes It Properly")
-    summon = next((x for x in ch.ability_book.get_all_abilities()
-                   if getattr(x, "effect_type", "") == "summon_pet"), None)
-    if summon is None:
-        check(False, "Fixes It Properly: Marta has nothing to summon in this build")
-    else:
-        summon.is_learned = True     # her build's device need not be trained at this level; the buff is what's tested
-        summon.turns_remaining = 0
-        summon.use(ch, ch, party=[ch], engine=eng)
-        eng.sync_pets()
-        pet = getattr(ch, "active_pet", None)
-        check(pet is not None, "Fixes It Properly: harness - no device came out")
-        if pet is not None:
-            ok, msg = ab.use(ch, pet, party=[ch], engine=eng)
-            held = [e for e in (getattr(pet, "active_effects", None) or []) if e.effect_id == ab.ability_id]
-            check(ok and held and held[0].stat_mods.get("damage_dealt_pct") == 20, f"Fixes It Properly: not on the device ({msg!r})")
-            check(not any(e.effect_id == ab.ability_id for e in ch.active_effects), "Fixes It Properly: landed on Marta")
-            pa = next((x for x in pet.ability_book.get_all_abilities()), None) if hasattr(pet, "ability_book") else None
-            if pa is not None and held:
-                with_buff = pa._damage_multiplier(pet, "physical", mobs[0])
-                pet._discard_effect(held[0])
-                check(with_buff > pa._damage_multiplier(pet, "physical", mobs[0]), "Fixes It Properly: the device hits no harder")
+    bomb = next((x for x in ch.ability_book.get_all_abilities()
+                 if x.is_learned and x.ability_id in ("tinker_bomb_toss", "tinker_rocket_launcher", "tinker_scrap_shot")), None)
+    check(bomb is not None, "Fixes It Properly: Marta knows no bomb or rocket to test with")
+    if bomb is not None:
+        school = getattr(bomb, "damage_school", None) or "fire"
+        before = bomb._damage_multiplier(ch, school, mobs[0])
+        ok, msg = ab.use(ch, ch, party=[ch], engine=eng)
+        held = [e for e in ch.active_effects if e.effect_id == ab.ability_id]
+        check(ok and held and held[0].stat_mods.get("damage_dealt_pct") == 20 and held[0].duration == 6,
+              f"Fixes It Properly: not on Marta for 6 turns ({msg!r})")
+        check(bomb._damage_multiplier(ch, school, mobs[0]) > before * 1.15, "Fixes It Properly: her bombs hit no harder")
 
     # ---- Gianluca: the right resistance ----
     ch, ab, mobs, eng = setup("He Already Knew", kinds=("humanoid_caster", "humanoid_caster"))
@@ -162,7 +152,7 @@ def main():
         check(held is not None and held.stat_mods.get("physical_damage_taken_pct") == -10,
               f"He Already Knew: no magic about, buff gave {held and held.stat_mods}")
 
-    print("6 abilities: reuse stacks, duel, trap, lapsed buffs, devices, anticipated resistance")
+    print("6 abilities: reuse stacks, duel, trap, lapsed buffs, bombs, anticipated resistance")
     if bad:
         print("FAIL:")
         for b in bad:
