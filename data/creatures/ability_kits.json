@@ -1800,33 +1800,21 @@
     ],
     "molten_elemental": [
       {
-        "name": "Molten Fist",
+        "name": "Molten Touch",
         "kind": "damage",
-        "amount": 200,
+        "amount": 56,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire"
       },
       {
-        "name": "Eruption",
-        "kind": "damage",
-        "amount": 162,
-        "cooldown": 4,
+        "name": "Lava Spit",
+        "kind": "dot",
+        "amount": 14,
+        "cooldown": 3,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Seared",
-        "kind": "debuff",
-        "amount": 0,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 2,
-        "stat_mods": {
-          "dodge_rating": -16
-        }
+        "duration": 3
       }
     ],
     "zalazane": [
@@ -118074,26 +118062,26 @@
     ],
     "meltwater_elemental": [
       {
-        "name": "Glacial Bolt",
+        "name": "Meltwater Bolt",
         "kind": "damage",
-        "amount": 178,
+        "amount": 230,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "frost"
       },
       {
-        "name": "Meltwater Surge",
+        "name": "Flood",
         "kind": "damage",
-        "amount": 149,
+        "amount": 193,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "frost",
         "is_aoe": true
       },
       {
-        "name": "Numbing Cold",
+        "name": "Chilled to the Bone",
         "kind": "dot",
-        "amount": 48,
+        "amount": 62,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "frost",
@@ -150275,6 +150263,66 @@
         "mana_cost": 0,
         "school": "physical",
         "duration": 3
+      }
+    ],
+    "molten_brute": [
+      {
+        "name": "Molten Fist",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Eruption",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Seared",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "meltwater_spirit": [
+      {
+        "name": "Glacial Bolt",
+        "kind": "damage",
+        "amount": 178,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Meltwater Surge",
+        "kind": "damage",
+        "amount": 149,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Numbing Cold",
+        "kind": "dot",
+        "amount": 48,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
       }
     ]
   }

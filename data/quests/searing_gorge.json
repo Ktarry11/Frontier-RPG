@@ -769,11 +769,11 @@
       "zone": "thorium_point",
       "level_min": 46,
       "level_max": 47,
-      "description": "My instruments put the glacier's melt at four times what it ought to be, and it's not just running downhill. Some of it's standing up and walking, and the elementals it makes come down off the ice toward the warm ground. Wherever they reach the lava, the steam goes up like a bomb, and two of the dwarves' vent crews have been scalded that way. We can't stop the glacier melting, but we can stop it walking. Go back up the Glacier Tongue and put down the Meltwater Elementals before they reach the lava.",
+      "description": "My instruments put the glacier's melt at four times what it ought to be, and it's not just running downhill. Some of it's standing up and walking, and the elementals it makes come down off the ice toward the warm ground. Wherever they reach the lava, the steam goes up like a bomb, and two of the dwarves' vent crews have been scalded that way. We can't stop the glacier melting, but we can stop it walking. Go back up the Glacier Tongue and put down the Meltwater Spirits before they reach the lava.",
       "objectives": [
         {
           "type": "kill",
-          "target": "Meltwater Elemental",
+          "target": "Meltwater Spirit",
           "count": 10,
           "zone": "gorge_rim"
         }
@@ -2363,7 +2363,7 @@
       "zone": "thorium_point",
       "level_min": 49,
       "level_max": 51,
-      "description": "I've watched the Seam for a month, and it doesn't just widen, it lets things through. Fire elementals come up out of it every night, and molten ones that are bigger and slower, and they spread out across the Cauldron. The loyalists think they're gifts from the Firelord, and they might be right. Whatever they are, they're burning everything they touch. Go back into the Seam and put down the Seam Elementals and the Molten Elementals coming up out of it.",
+      "description": "I've watched the Seam for a month, and it doesn't just widen, it lets things through. Fire elementals come up out of it every night, and molten ones that are bigger and slower, and they spread out across the Cauldron. The loyalists think they're gifts from the Firelord, and they might be right. Whatever they are, they're burning everything they touch. Go back into the Seam and put down the Seam Elementals and the Molten Brutes coming up out of it.",
       "objectives": [
         {
           "type": "kill",
@@ -2373,7 +2373,7 @@
         },
         {
           "type": "kill",
-          "target": "Molten Elemental",
+          "target": "Molten Brute",
           "count": 6,
           "zone": "cauldron"
         }
