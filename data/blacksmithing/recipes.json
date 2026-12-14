@@ -21667,6 +21667,112 @@
       "source": "drop",
       "sea": true,
       "found_on": "The Boiling Fist"
+    },
+    "uf_gate_thane_legplates": {
+      "name": "Gate-Thane's Granite Legplates",
+      "inputs": {
+        "bar_sylvanite": 14,
+        "storm_forged_ingot": 6,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 360,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "Storm-steel faced with granite from the gate. They're heavy, and they mean you aren't moving.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Gate-Thane's Granite Legplates",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 66,
+            "strength": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 53
+          },
+          "armor_value": 1230,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Storm-steel faced with granite from the gate. They're heavy, and they mean you aren't moving.",
+          "identity": "tank",
+          "icon_id": "gear_epic_legs_plate_1"
+        }
+      },
+      "skill_range": [
+        360,
+        365,
+        370,
+        375
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Skarnvald, the Gate-Thane"
+    },
+    "uf_sentinel_gauntlets": {
+      "name": "Sentinel-Forged Gauntlets",
+      "inputs": {
+        "bar_sylvanite": 10,
+        "storm_forged_ingot": 4,
+        "gem_glacier_sapphire": 1
+      },
+      "skill_required": 360,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "Made to the Sentinel's own pattern, finger for finger. The knuckles are the heaviest part.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Sentinel-Forged Gauntlets",
+          "slot": "hands",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 21
+          },
+          "secondary_stats": {
+            "attack_power": 58,
+            "crit_chance_physical": 21
+          },
+          "armor_value": 851,
+          "required_level": 60,
+          "sell_price": 30904,
+          "flavor_text": "Made to the Sentinel's own pattern, finger for finger. The knuckles are the heaviest part.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_hands_plate_1"
+        }
+      },
+      "skill_range": [
+        360,
+        365,
+        370,
+        375
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Foundry Sentinel"
     }
   }
 }

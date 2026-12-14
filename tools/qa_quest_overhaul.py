@@ -196,6 +196,9 @@ def main():
     # The Sunless Call's unlock chain, played through (tools/qa_sunless_call_chain.py)
     from qa_sunless_call_chain import findings as sun_chain_findings
     bad += [f"sunless call chain: {x}" for x in sun_chain_findings()]
+    # The Underforge's unlock chain, played through (tools/qa_underforge_chain.py)
+    from qa_underforge_chain import findings as uf_chain_findings
+    bad += [f"underforge chain: {x}" for x in uf_chain_findings()]
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
