@@ -69,7 +69,7 @@ def main():
             icon = f"cut_{cid[4:]}"
             mats[cid] = {
                 "name": name, "material_type": "cut_gem", "profession": "jewelcrafting", "tier": m["tier"],
-                "description": f"A cut {colour} gem: {J.stat_text(stats)}. Fits a {fits} socket.",
+                "description": f"A cut {colour} gem: {J.stat_text(stats)}. {"Fits any socket" if fits == "any" else f"Fits a {fits} socket"}.",
                 "stack_limit": 20, "sell_price": int(m["sell_price"] * 1.5),
                 "icon_id": icon if (ROOT / "assets/gathering_nodes/gems" / f"{icon}.png").exists() else m["icon_id"],
                 "skill_range": list(m["skill_range"]),

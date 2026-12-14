@@ -123,6 +123,8 @@ def main():
         # any measure a long road. Forcing them under the bar would mean paying ~110 a quest, below the
         # band Kyle set on 2026-10-28, so the rule is the thing that was too simple, not the number.
         #
+        # (Kyle, 14 Dec 2026: "reduce rep gain for main factions" - Orgrimmar, the Forsaken and the Aetherians now pay
+        # under that floor, 95 / 110 / 148 a quest, so Exalted comes about 70% of the way through each pool.)
         # What actually matters is WHEN in the pool it happens. Exalted at 69% is a campaign; Exalted at
         # 20% is a faction whose last three tiers are scenery. So the check measures the fraction.
         if fac.tier_id == "exalted":

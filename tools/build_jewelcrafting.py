@@ -300,7 +300,7 @@ def main():
             mats[cid] = {
                 "name": name, "material_type": "cut_gem", "profession": "jewelcrafting",
                 "tier": m["tier"],
-                "description": f"A cut {colour} gem: {stat_text}. Fits a {fits} socket.",
+                "description": f"A cut {colour} gem: {stat_text}. {"Fits any socket" if fits == "any" else f"Fits a {fits} socket"}.",
                 "stack_limit": 20, "sell_price": int(m["sell_price"] * 1.5),
                 # its own polished icon once tools/build_cut_gem_icons.py has drawn it
                 "icon_id": (f"cut_{cid[4:]}" if (ROOT / "assets/gathering_nodes/gems" / f"cut_{cid[4:]}.png").exists()
