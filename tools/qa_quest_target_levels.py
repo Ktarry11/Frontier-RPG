@@ -89,6 +89,7 @@ def tables(creatures, hidden):
         for where, table in tabs:
             rows = [(c, over.get(c) or creatures[c]["level_range"]) for c, w in table.items()
                     if w and c in creatures and c not in hidden and not creatures[c].get("is_boss")
+                    and not creatures[c].get("quest_only")     # walks only while its quest wants it
                     and creatures[c].get("level_range")]
             if len(rows) < 3:
                 continue

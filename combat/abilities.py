@@ -6146,12 +6146,13 @@ class Ability:
                     continue
                 # ONE OF EACH (Kyle, 3 Dec 2026: "blight antidote can do 1 curse 1 poison"): dispel_each takes one
                 # effect per listed school instead of dispel_count of any of them.
-                _passes = ([[t] for t in self.dispel_type]
+                # A plain list (Cleanse's "poison, disease or magic") goes to dispel_effect whole, which takes the
+                # first effect of ANY listed school; taking only its first school had stopped every multi-school
+                # dispel from ever touching a disease or a magic effect.
+                _passes = (list(self.dispel_type)
                            if getattr(self, "dispel_each", False) and isinstance(self.dispel_type, (list, tuple))
                            else [self.dispel_type] * self.dispel_count)
                 for _school in _passes:
-                    if isinstance(_school, list):
-                        _school = _school[0]
                     removed = recipient.dispel_effect(_school)
                     if removed is None:
                         if getattr(self, "dispel_each", False):

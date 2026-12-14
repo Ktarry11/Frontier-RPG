@@ -464,8 +464,8 @@ def build():
         "The wash has its own dust devils, and the carrion vultures fly with them, picking off whatever the storm "
         "knocks down. One of my riders went down in the wash last week. She walked out, but her wyvern didn't. I've "
         "flown this route for six years, and it's never been this bad. Clear the sky over the Scorpid Wash of "
-        "Carrion Vultures and the Wash Dust Devils they follow.",
-        [k("Carrion Vulture", 8, BS), k("Wash Dust Devil", 6, BS)],
+        "Wash Vultures and the Wash Dust Devils they follow.",
+        [k("Wash Vulture", 8, BS), k("Wash Dust Devil", 6, BS)],
         "Kill the dust devils first. The vultures won't fly without them.",
         "Clear sky over the wash this morning. My riders are already arguing about who gets the south route."))
     a(Q("bdq_angor_fortress", "Angor Fortress", SPY, 44, 45, "Gatecrasher's",

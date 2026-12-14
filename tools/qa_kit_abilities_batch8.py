@@ -82,6 +82,7 @@ def main():
     basic = ch.ability_book.abilities[ch.get_basic_attack_id()]
     mine = basic._damage_multiplier(ch, "physical", mobs[0])
     ok, _ = ab.use(ch, mobs[0], party=[ch], engine=eng)
+    D = difficulty.factor(mobs[0], "damage")     # this foe's own level, not Pavlo's
     check(ok and abs(mobs[0].damage_output_multiplier / D - 1.3) < 1e-9, f"Duel: the target deals x{mobs[0].damage_output_multiplier / D}, wanted 1.3")
     # the spec aura (combat/ability_scaling.spec_aura, 15 Nov 2026) multiplies the whole multiplier, so the
     # duel's +30% arrives as +30% x the aura: divide it back out
@@ -130,6 +131,8 @@ def main():
     if summon is None:
         check(False, "Fixes It Properly: Marta has nothing to summon in this build")
     else:
+        summon.is_learned = True     # her build's device need not be trained at this level; the buff is what's tested
+        summon.turns_remaining = 0
         summon.use(ch, ch, party=[ch], engine=eng)
         eng.sync_pets()
         pet = getattr(ch, "active_pet", None)

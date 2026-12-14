@@ -89,7 +89,7 @@ def build():
                     requires_trade={"trade": trade, "skill": 225, "level": 40, "specialised": False}))
         qs.append(Q(f"spq_{sid}_errand", t2, m, SQ.LV_ERRAND, d2,
                     [{"type": "fetch", "target": iid, "count": count, "label": iname}], a2, x2,
-                    nxt=f"spq_{sid}_choice"))
+                    nxt=f"spq_{sid}_choice", level_max=SQ.LV_ERRAND + 3))     # the mobs run 45-47
         qs.append(Q(f"spq_{sid}_choice", t3, m, SQ.LV_CHOICE, d3,
                     [{"type": "dialogue", "topics": list(SQ.TOPICS)}], a3, x3,
                     grants_specialisation=grant, reward_recipe=s["reward"]))

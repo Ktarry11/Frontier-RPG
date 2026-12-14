@@ -817,7 +817,7 @@ ERRANDS = [
      "Be gentle with the wisps. They've survived the corruption this long, and they don't deserve your boots.",
      "Clean as rain. The shaman will drink these and feel nothing of Felwood. Here's a recipe that needs essence "
      "like this."),
-    ("pq_blacksmithing_e2", "pt_th_forge", "blacksmithing", 50, ("blac_x29r_brace_55", 1, "Thorium Battle Brace"),
+    ("pq_blacksmithing_e2", "pt_th_forge", "blacksmithing", 52, ("blac_x29r_brace_55", 1, "Thorium Battle Brace"),
      ("pqi_fel_plate", "Fel-Forged Plate Shard", "A jagged shard of a felguard's armour, still warm and faintly "
       "green. The metal underneath the fel is very good.", "South Felwood", ["Felguard Sentry"], 5),
      "Plate Off the Felguard",
