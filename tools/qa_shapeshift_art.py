@@ -44,6 +44,8 @@ def main():
     facings = ("down", "left", "right", "up")
     # 1
     for fid in forms.FORMS:
+        if forms.FORMS[fid].get("no_art"):    # a stance, not a shape (Cryotherapy): nothing to draw
+            continue
         for d in facings:
             check((ROOT / f"assets/forms/{fid}_{d}.png").exists(), f"{fid} has no {d} facing")
 
