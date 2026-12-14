@@ -37,8 +37,19 @@ def main():
     from world.hidden_zones import registry, creature_kinds
     hidden, secret = set(registry()), set(creature_kinds())
     mob = {k: v for k, v in mats.items() if v.get("material_type") == "mob_reagent"}
-    if len(mob) < 48 or set(mob) != set(drops):
-        bad.append(f"{len(mob)} mob_reagent materials and {len(drops)} drop rows: at least the sheet's 48, the same set")
+    # two other real sources: the sea's own table (data/creatures/sea_mob_materials.json, ambergris), and a raid's
+    # material, off its trash (data/raids/raids.json loot file "_material", world/raid.trash_drops)
+    sea = set(json.loads((ROOT / "data/creatures/sea_mob_materials.json").read_text(encoding="utf-8"))["materials"])
+    raid_mats = set()
+    for r in json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"].values():
+        if r.get("loot"):
+            loot = json.loads((ROOT / r["loot"]).read_text(encoding="utf-8"))
+            if (loot.get("_material") or {}).get("item_id"):
+                raid_mats.add(loot["_material"]["item_id"])
+    elsewhere = {k for k in mob if k in sea or (k in raid_mats and mob[k].get("source") == "raid")}
+    if len(drops) < 48 or set(mob) - elsewhere != set(drops):
+        bad.append(f"{len(mob)} mob_reagent materials ({len(elsewhere)} from the sea's table or a raid) and "
+                   f"{len(drops)} drop rows: at least the sheet's 48, the same set")
 
     # ---- 1 and 2
     for mid, d in drops.items():

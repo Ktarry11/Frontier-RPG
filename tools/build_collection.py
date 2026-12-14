@@ -529,6 +529,16 @@ EXALTED_TITLES = {
     "the_wakened": "{name} the Wakeful",
     "the_unnamed": "{name} the Unwritten",
     "feathermoon_sentinels": "{name}, Sentinel of Feathermoon",
+    # the factions added after the titles went in (14 Dec 2026; Kyle, 18 Nov: "each faction should get a title for
+    # reaching exalted with them")
+    "highbough_tribes": "{name}, Climber of the High Boughs",
+    "aetherians": "{name}, Guest of the Houses",
+    "everlook": "{name} of Everlook",
+    "unbroken_horn": "{name} of the Unbroken Horn",
+    "thorium_brotherhood": "{name}, Brother of Thorium",
+    "nine_banners": "{name}, Rider of the Nine Banners",
+    "deepcallers": "{name}, Bell-Diver of Pearlwatch",
+    "oaren": "{name}, Who Speaks in Light",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
 for _fid, _fmt in EXALTED_TITLES.items():

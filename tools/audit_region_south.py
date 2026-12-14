@@ -73,7 +73,7 @@ def main():
     quests = []
     for f in sorted(Path("data/quests").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
-        quests += d["quests"] if isinstance(d, dict) else d
+        quests += (d.get("quests") or []) if isinstance(d, dict) else d    # mail_starters, quest_fights: no quests
 
     total = 0
     for name in REGION:

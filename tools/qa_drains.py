@@ -10,8 +10,8 @@ CLAIMS
   1. Drain Life hurts the target and heals the Warlock for what it dealt.
   2. (No player Drain Mana: Kyle, 15 Nov 2026, "No drain mana." A monster's is checked in 7.)
   3. Siphon Life (talent): Corruption's ticks heal the Warlock for 40% of each tick.
-  4. Vampiric Embrace (talent): Shadow damage heals the Priest for 20%, a Shadow DoT's ticks too, and Holy damage
-     doesn't.
+  4. Vampiric Embrace (a spell its talent teaches, 3 Dec 2026): once cast, 15% of Shadow damage heals the most
+     wounded ally, a Shadow DoT's ticks too, and Holy damage doesn't.
   5. Soul Leech (talent): when it fires, a Destruction spell heals for 20% of its damage.
   6. Every "deals damage and heals you" ability of all thirty classes (damage_and_heal) heals its caster.
   7. Monsters: a Drain Life or Life Drain hurts its target and heals the monster; Mana Drain burns the target's
@@ -92,9 +92,14 @@ def main():
 
     def cast(c, ab, m):
         ab.turns_remaining = 0
-        h0, hp0 = c.current_health, m.current_health
+        c.current_health = 1           # room to heal whatever a cast deals: a level 40 has only ~800 health, and a
+        h0, hp0 = c.current_health, m.current_health   # heal that fills you up looks like a short drain
         ab.use(c, m, party=[c], free=True)
         return c.current_health - h0, hp0 - m.current_health
+
+    def capped(c, want):
+        """What a heal of `want` can actually land from 1 health."""
+        return min(int(want), c.health - 1)
 
     random.seed(5)
 
@@ -104,7 +109,7 @@ def main():
     if check(ab is not None, "no Drain Life"):
         healed, dealt = cast(w, ab, mob())
         check(dealt > 0, "Drain Life did no damage")
-        check(healed > 0 and abs(healed - dealt) <= max(2, dealt * 0.05),
+        check(healed > 0 and abs(healed - capped(w, dealt)) <= max(2, dealt * 0.05),
               f"Drain Life dealt {dealt} and healed {healed} (should heal what it deals)")
 
     # ---- 3. Siphon Life
@@ -129,14 +134,18 @@ def main():
     m.tick_status_effects()
     check(w2.current_health == h0, "Corruption healed a Warlock without Siphon Life")
 
-    # ---- 4. Vampiric Embrace
+    # ---- 4. Vampiric Embrace: a spell the talent teaches (3 Dec 2026), cast as a buff; 15% of Shadow damage heals the
+    # most wounded ally (alone here, the Priest), a Shadow DoT's ticks too, and Holy damage doesn't
     p = hero("Priest")
     check(talent(p, "priest_shadow_vampiric_embrace"), "couldn't learn Vampiric Embrace")
+    ve = ability(p, "priest_vampiric_embrace")
+    if check(ve is not None, "Vampiric Embrace isn't taught by its talent"):
+        ve.use(p, p, party=[p], free=True)
     mb = ability(p, "priest_mind_blast")
     if check(mb is not None, "no Mind Blast"):
         healed, dealt = cast(p, mb, mob())
-        check(dealt > 0 and abs(healed - int(dealt * 0.2)) <= 2,
-              f"Mind Blast dealt {dealt} and healed {healed} with Vampiric Embrace (want 20%)")
+        check(dealt > 0 and abs(healed - capped(p, dealt * 0.15)) <= 2,
+              f"Mind Blast dealt {dealt} and healed {healed} with Vampiric Embrace (want 15%)")
     smite = ability(p, "priest_smite")
     if check(smite is not None, "no Smite"):
         healed, dealt = cast(p, smite, mob())
@@ -145,11 +154,12 @@ def main():
     if check(swp is not None, "no Shadow Word: Pain"):
         m = mob()
         swp.use(p, m, party=[p], free=True)
+        p.current_health = 1
         h0, hp0 = p.current_health, m.current_health
         m.tick_status_effects()
         tick = hp0 - m.current_health
-        check(tick > 0 and abs((p.current_health - h0) - int(tick * 0.2)) <= 2,
-              f"a Shadow Word: Pain tick of {tick} healed {p.current_health - h0} (want 20%)")
+        check(tick > 0 and abs((p.current_health - h0) - int(tick * 0.15)) <= 2,
+              f"a Shadow Word: Pain tick of {tick} healed {p.current_health - h0} (want 15%)")
 
     # ---- 5. Soul Leech, forced to fire
     w = hero("Warlock")

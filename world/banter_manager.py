@@ -206,7 +206,14 @@ class BanterManager:
         except Exception:
             return
         if lines:
-            self.current = BanterBeat([(rid, bm.name_of(rid), f"\"{t}\"") for rid, t in lines], hold=6.0)
+            # {player} in an argument that pulls the player in ("{player}, pray or patch?") is the hero's name, filled
+            # the way the conversations fill it; it was shown raw
+            try:
+                pname = bm.rel.groups._player_name()
+            except Exception:                      # noqa: BLE001
+                pname = "friend"
+            self.current = BanterBeat([(rid, bm.name_of(rid), "\"" + str(t).replace("{player}", pname) + "\"")
+                                       for rid, t in lines], hold=6.0)
             self.since_last_beat = 0.0
             self.since_scene = 0.0
             ask = getattr(bm.rel, "last_ask", None)

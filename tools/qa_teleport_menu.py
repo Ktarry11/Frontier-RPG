@@ -8,8 +8,8 @@ a separate menu that replaces the stuck. Remove the hotkey from it." FOUR CLAIMS
   1. Every innkeeper's town is on the list, once, with a name (world/fast_travel.py).
   2. Teleporting to each one puts you in that zone, on a walkable tile, within three tiles of
      the innkeeper.
-  3. The overworld has a Teleport button and no Unstuck button, and U (the Collection's key since
-     17 Nov) opens neither.
+  3. Teleport is in the Testing menu's Travel tab (moved there 12 Dec 2026), there's no Unstuck button, and U
+     (the Collection's key since 17 Nov) opens neither.
   4. No town's label is a bare zone slug.
 """
 import json
@@ -53,8 +53,10 @@ def main():
                        f"{off} tiles from the inn at {(d['x'], d['y'])}")
 
     src = (ROOT / "ui/screens/overworld_screen.py").read_text(encoding="utf-8")
-    if '"Teleport"' not in src or 'self.tab_rects["teleport"]' not in src:
-        bad.append("no Teleport button in the tab column")
+    # Teleport moved into the Testing menu's Travel tab (12 Dec 2026, e2e4de522), which lists the same towns
+    test_src = (ROOT / "ui/screens/testing_screen.py").read_text(encoding="utf-8")
+    if "T.towns(zm)" not in test_src or "T.teleport(" not in test_src:
+        bad.append("the Testing menu's Travel tab doesn't teleport to the towns")
     if re.search(r'"Unstuck', src):
         bad.append("the Unstuck button is still there")
     m = re.search(r"event\.key == pygame\.K_u:(.*?)return", src, re.S)
