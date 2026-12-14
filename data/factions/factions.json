@@ -221,8 +221,8 @@
         "The city keeps its regard in quartermasters' ledgers rather than speeches. It remembers who held the Barrens road when the quillboar came boiling out of Brambleblade, who went down into Ragefire Chasm when the Burning Blade came up out of it, and who stood on the wall the night it mattered."
       ],
       "quest_rep": {
-        "default": 165,
-        "boss": 240,
+        "default": 95,
+        "boss": 140,
         "capstones": {},
         "zones": [
           "valley_of_trials",
@@ -473,7 +473,8 @@
           "bsq_into_the_clutch",
           "bsq_scaldmaw_and_the_twins",
           "bsq_vaelathra"
-        ]
+        ],
+        "_rate_note": "Kyle, 14 Dec 2026: \"reduce rep gain for main factions\". Lowered so Exalted comes about 70% of the way through the faction's quests, not 40-50% (qa_factions)."
       },
       "kill_rep": {
         "_comment": "The Horde's standing enemies in its own territory - the cult under the city, the centaur on the Barrens road, the quilboar in the fields, the harpies on the ridge.",
@@ -687,8 +688,8 @@
         "What the Forsaken won't forgive is the Scarlet Crusade, who kill them on sight for the crime of having been murdered, and the cults still serving the thing that did the murdering. Standing with the Undercity is mostly a tally of how many of either you've put back in the ground."
       ],
       "quest_rep": {
-        "default": 150,
-        "boss": 175,
+        "default": 110,
+        "boss": 128,
         "capstones": {},
         "zones": [
           "deathknell",
@@ -767,7 +768,8 @@
           "mq5_the_doctor",
           "mq6_the_ravaged_caravan",
           "mq7_raising_the_camp"
-        ]
+        ],
+        "_rate_note": "Kyle, 14 Dec 2026: \"reduce rep gain for main factions\". Lowered so Exalted comes about 70% of the way through the faction's quests, not 40-50% (qa_factions)."
       },
       "kill_rep": {
         "_comment": "The Scarlet Crusade, who kill them on sight, and the cults still serving the thing that made them.",
@@ -4117,8 +4119,8 @@
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_sunward_crown_quests.py, tools/build_celestial_expanse_quests.py). Only Lenswatch is a zone here: a zone pays for every quest in it, and the Crown and the Expanse have Earthborn givers who pay nobody, so their Aetherian quests are listed one by one.",
-        "default": 200,
-        "boss": 250,
+        "default": 148,
+        "boss": 185,
         "capstones": {},
         "zones": [
           "lenswatch"
@@ -4513,7 +4515,8 @@
           "mq3_steel_for_the_ledge",
           "mq3_sit_with_ottavin",
           "mq4_ottavins_last_engine"
-        ]
+        ],
+        "_rate_note": "Kyle, 14 Dec 2026: \"reduce rep gain for main factions\". Lowered so Exalted comes about 70% of the way through the faction's quests, not 40-50% (qa_factions)."
       },
       "rewards": {
         "vendor_stock": {
