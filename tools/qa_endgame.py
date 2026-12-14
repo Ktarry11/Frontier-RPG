@@ -362,7 +362,9 @@ def main():
         w = (getattr(eng, "encounter_warnings", None) or {}).get("swallow")
         if not w or w.get("target") is not g or not w.get("turns"):
             bad.append(f"the swallow has no warning naming {g.name} with a turn count: {w}")
-        ok, _ = eng.execute_ability(chars[1], "rogue_sinister_strike", g)
+        # someone ELSE tries to aim at them (aiming at yourself is allowed, and the swallow may have taken the rogue)
+        aimer, aim = (chars[1], "rogue_sinister_strike") if g is not chars[1] else (chars[2], "mage_fireball")
+        ok, _ = eng.execute_ability(aimer, aim, g)
         if ok:
             bad.append("an ally could aim an ability at a swallowed member")
         gnash.current_health -= int(gnash.max_health * 0.3)

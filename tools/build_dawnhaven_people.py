@@ -34,6 +34,8 @@ DUROTAR_DOCK = (119, 84)
 
 FOOD = ["bread_and_cheese", "roasted_meat", "meal_tough_jerky", "meal_trailbread", "drink_waterskin",
         "drink_barley_beer", "cook_flour", "cook_honey", "cook_spice", "cook_mushroom", "cook_fruit", "cook_water"]
+#: a starting area's shop (gear level 4) sells what a new character can eat: trailbread and barley beer want level 10
+STARTER_FOOD = [f for f in FOOD if f not in ("meal_trailbread", "drink_barley_beer")]
 GOODS = ["healing_potion_minor", "mana_potion_minor", "vial_empty", "parchment", "small_burlap_sack",
          "worn_leather_satchel", "beast_lure_lesser", "kit_field_repair", "healing_potion_standard"]
 
@@ -187,7 +189,7 @@ AMBIENT = {
 
 #: vendor_id -> (zone module, name, race, gender, variant, facing, gear level, sells gear, stock, greeting)
 VENDORS = {
-    "dh_amberwatch_trader": (AL, "Provisioner Faelin Sunleaf", "blood_elf", M, 26, "left", 4, False, FOOD + GOODS[:4],
+    "dh_amberwatch_trader": (AL, "Provisioner Faelin Sunleaf", "blood_elf", M, 26, "left", 4, False, STARTER_FOOD + GOODS[:4],
                              "Food, water and the odd potion. Everything here came across on a boat or out of the "
                              "grove, and I'm not proud about which."),
     "dh_dawnrest_cook": (DR, "Giulia Ferraro", "human", F, 5, "down", 7, False, FOOD,
