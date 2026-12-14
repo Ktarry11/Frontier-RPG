@@ -38,6 +38,10 @@ ALLOWED = {
 }
 
 
+#: levels apart that still count as arriving together
+WINDOW = 3
+
+
 def npc_ids():
     ids = set()
     for f in ("ambient_npcs.json", "vendors.json", "trainers.json", "recruits.json"):
@@ -62,21 +66,41 @@ def main():
         if m["giver"] not in ids:
             bad.append(f"{q} moved to {m['giver']}, who is nobody")
 
-    count = collections.Counter()
+    # WHAT'S ON OFFER AT ONCE (Kyle, 14 Dec 2026: "Quest givers over the 4 ceiling is fine if they're not all given
+    # at once", and "Callboard should never ever show 892 quests as it cycles daily"). A giver's quests count if a
+    # player could see them side by side: not a later step of the giver's own chain (it waits for the one before),
+    # not a repeatable (the callboard's dailies and the factions' cycle; the board's own QA holds its daily size),
+    # and of a trade-gated giver's quests only one trade's (a smith sees the smith's, never the tailor's too).
+    by_giver = collections.defaultdict(list)
     for path in glob.glob(str(ROOT / "data" / "quests" / "*.json")):
-        for q in json.loads(Path(path).read_text(encoding="utf-8")).get("quests", []):
+        doc = json.loads(Path(path).read_text(encoding="utf-8"))
+        for q in (doc.get("quests") or []) if isinstance(doc, dict) else []:
             if q.get("giver_npc_id"):
-                count[q["giver_npc_id"]] += 1
+                by_giver[q["giver_npc_id"]].append(q)
+    total = collections.Counter({g: len(qs) for g, qs in by_giver.items()})
+    count = collections.Counter()
+    for g, qs in by_giver.items():
+        ids = {q["quest_id"] for q in qs}
+        roots = [q for q in qs if not q.get("repeatable") and not q.get("callboard")
+                 and not ({*(q.get("requires_quests") or []), *(q.get("requires_any_quests") or [])} & ids)]
+        # and they come as you level: what unlocks within WINDOW levels of each other arrives together
+        best = 0
+        for lo in sorted({int(q.get("level_min") or 1) for q in roots}):
+            near = [q for q in roots if lo <= int(q.get("level_min") or 1) < lo + WINDOW]
+            open_to_all = [q for q in near if not q.get("requires_trade")]
+            per_trade = collections.Counter(json.dumps(q["requires_trade"], sort_keys=True) for q in near
+                                            if q.get("requires_trade"))
+            best = max(best, len(open_to_all) + (max(per_trade.values()) if per_trade else 0))
+        count[g] = best
     for g, n in count.most_common():
         if n <= CEILING:
             break
         if g not in ALLOWED:
-            bad.append(f"{g} gives {n} quests (ceiling {CEILING})")
+            bad.append(f"{g} offers {n} quests at once ({total[g]} in all; ceiling {CEILING})")
     for g in ALLOWED:
         if count[g] <= CEILING:
-            bad.append(f"{g} is on the allowed list with {count[g]} quests - take it off")
-
-    print(f"{len(load_moves())} quests moved; busiest givers: "
+            bad.append(f"{g} is on the allowed list with {count[g]} quests at once - take it off")
+    print(f"{len(load_moves())} quests moved; most on offer at once: "
           + ", ".join(f"{g} {n}" for g, n in count.most_common(6)))
     if bad:
         print(f"\n{len(bad)} problem(s):")

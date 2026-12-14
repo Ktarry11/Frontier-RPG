@@ -224,6 +224,17 @@ def rare_tune(name):
     return float(_RARE_TUNE.get(name, 1.0))
 
 
+def _curve(points, level):
+    """[[level, value], ...] read straight between its points, flat past either end."""
+    pts = sorted((float(a), float(b)) for a, b in points)
+    if level <= pts[0][0]:
+        return pts[0][1]
+    for (l0, v0), (l1, v1) in zip(pts, pts[1:]):
+        if level <= l1:
+            return v0 + (v1 - v0) * (level - l0) / (l1 - l0)
+    return pts[-1][1]
+
+
 def factor(monster, what):
     f = float((table().get(kind_of(monster)) or {}).get(what, 1.0))
     # a depth of the Unmapped: 1% stronger a depth, more for an elite (world/unmapped/run.dress)
@@ -266,7 +277,13 @@ def factor(monster, what):
             f *= float(hk.get(what, 1.0))
     # THE 10-25 BAND (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps
     # it"): every creature in it, on top of its row, easing back to 1x between to_level and fade_to.
-    band = table().get("level_band") or {}
+    # THE CURVE BY LEVEL (Kyle, 14 Dec 2026: "Difficulty should slowly ramp"): the gentle first levels and the 10-25 band
+    # as one curve read between its points, so no single level doubles a creature (the two rows below met at a cliff
+    # between 9 and 10). When it's there, it replaces them.
+    curve = (table().get("level_curve") or {}).get(what)
+    if curve:
+        f *= _curve(curve, getattr(monster, "level", 1) or 1)
+    band = {} if curve else (table().get("level_band") or {})
     if what in band:
         lv = getattr(monster, "level", 1) or 1
         lo, hi = int(band.get("from_level", 10)), int(band.get("to_level", 25))
@@ -276,7 +293,7 @@ def factor(monster, what):
             f *= full
         elif hi < lv < fade:
             f *= full + (1.0 - full) * (lv - hi) / float(fade - hi)
-    low = table().get("low_level") or {}
+    low = {} if curve else (table().get("low_level") or {})
     if (getattr(monster, "level", 99) or 99) < int(low.get("below_level", 0)):
         f *= float(low.get(what, 1.0))
     # A WHOLE ZONE TUNED (Kyle, 23 Nov 2026: "Deathknell is overtuned, drop whole zone damage by 15% and HP by 10%"):

@@ -135,7 +135,8 @@
     "_about": "Kyle, 16 Nov 2026: 'tone down the difficulty before lvl 10 by about 20% overall. Any enemies below lvl 10 should deal 20% less damage and have 15% less HP.' Multiplies whatever row above the creature falls under, for every creature under below_level.",
     "below_level": 10,
     "damage": 0.8,
-    "health": 0.85
+    "health": 0.85,
+    "_replaced_by": "level_curve (14 Dec 2026): read for reference; world/difficulty.factor uses level_curve when it's there"
   },
   "_hidden_27nov": "Kyle, 27 Nov 2026, after tools/sim_tank_survival.py had a same-level tank in greens or blues slaughtered (dead within three hits) in 41% of 5-man hidden-layer fights, party winning 67%: 'Drop the hidden zone damage by 1x and hp by 0.5x'. Hidden layers 4.0/4.0 -> 3.0 damage / 3.5 health.",
   "_hidden_18nov": "Kyle, 18 Nov 2026, after a tester's druid went from 1439 to 109 in one hit from Amberheart, the Sap-Mother: 'So lets drop down skull zone by 1x for hp and damage and frontier zones by 1.5x and 1.5x hp and damage'. Skull zones 2.5 -> 1.5; frontier deep 5.0/5.5 -> 3.5/4.0; frontier open 3.5/3.5 -> 2.0/2.0. Hidden layers stay 4/4.5. Then: 'Drop damage to 3.5x for frontier caves and dungeons. Drop hidden layers to 4x as well': frontier deep damage 4.0 -> 3.5, hidden layer damage 4.5 -> 4.0.",
@@ -230,7 +231,8 @@
     "fade_to": 28,
     "health": 1.75,
     "damage": 1.75,
-    "_why": "Kyle, 26 Nov 2026: 'in terms of difficulty, the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps it... just stomping wailing caverns with 2x hp and 2x damage.' Every creature from level 10 to 25, on top of its own row; it fades back to 1x by fade_to so level 26 is not a cliff. Below 10 the low_level row still applies."
+    "_why": "Kyle, 26 Nov 2026: 'in terms of difficulty, the 10-25 band can be boosted 1.75x hp and 1.75x damage. Party of 5 stomps it... just stomping wailing caverns with 2x hp and 2x damage.' Every creature from level 10 to 25, on top of its own row; it fades back to 1x by fade_to so level 26 is not a cliff. Below 10 the low_level row still applies.",
+    "_replaced_by": "level_curve (14 Dec 2026): read for reference; world/difficulty.factor uses level_curve when it's there"
   },
   "dungeon_ramp": {
     "_why": "Kyle, 29 Nov 2026: 'I think there should be a bit of a steady ramp in normals too. Lvl 60 Dungeons should still be a bit of a challenge, less than heroic but not a loot bag.' tools/sim_endgame.py --content normal had an at-level party in level-appropriate blues winning 99-100% of normal dungeon bosses from 25 to 60, nearly all without a death, in three or four turns a character. Multiplies a normal five-player dungeon's monsters (world/difficulty.in_normal_dungeon) on top of their row; [level, factor] points, straight lines between. It starts where the 10-25 level_band fades out (28). Measured after it, a careful at-level party: 25-39 wins all, a death now and then; 40-54 nearly all, deaths common; 55-60 about three in four (heroic: under half in the same gear). A party that ignores the wind-up: about a third at 58-60.",
@@ -363,5 +365,52 @@
       "health": 1.15,
       "damage": 1.0
     }
+  },
+  "level_curve": {
+    "health": [
+      [
+        1,
+        0.85
+      ],
+      [
+        7,
+        0.85
+      ],
+      [
+        15,
+        1.75
+      ],
+      [
+        25,
+        1.75
+      ],
+      [
+        28,
+        1.0
+      ]
+    ],
+    "damage": [
+      [
+        1,
+        0.8
+      ],
+      [
+        7,
+        0.8
+      ],
+      [
+        15,
+        1.75
+      ],
+      [
+        25,
+        1.75
+      ],
+      [
+        28,
+        1.0
+      ]
+    ],
+    "_why": "Kyle, 14 Dec 2026: \"Difficulty should slowly ramp, I know right now 9 to 10 or 19 to 20 (these jumps are sudden and not a slow ramp).\" The two rows this replaces met at a cliff: low_level (16 Nov: 'any enemies below lvl 10 should deal 20% less damage and have 15% less HP') ended at 9, and level_band (26 Nov: 'the 10-25 band can be boosted 1.75x hp and 1.75x damage') started at full strength at 10, so a creature's health went from x1.02 to x2.10 in one level. Both ends stay where Kyle put them; between level 7 and 15 it climbs about a tenth a level instead, and it still eases back to x1 between 25 and 28. Read straight between the points, flat past either end; every creature, on top of its own row (world/difficulty.factor)."
   }
 }

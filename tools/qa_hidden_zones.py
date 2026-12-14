@@ -142,9 +142,6 @@ def main():
     # 5. creatures
     from world.creature_manager import CreatureManager
     cm = zm.creature_manager if hasattr(zm, "creature_manager") else CreatureManager()
-    # Kyle, 18 Nov 2026: skull zones down 1x, frontier zones down 1.5x (data/balance/monster_difficulty.json)
-    want = {"hidden_layer": (4.0, 4.0), "skull_zone": (1.5, 1.5),
-            "frontier_deep": (3.5, 3.5), "frontier_open": (2.0, 2.0)}
     lift = {"hidden_layer": (4, 5), "skull_zone": (4, 5), "frontier_deep": (8, 8), "frontier_open": (8, 8)}
     ck = creature_kinds()
     if not ck:
@@ -160,15 +157,18 @@ def main():
             continue
         if difficulty.kind_of(m) != kind:
             bad.append(f"a hidden creature is the wrong kind ({difficulty.kind_of(m)})")
-        h, dmg = want[kind]
-        low = difficulty.table().get("low_level") or {}
-        if m.level < int(low.get("below_level", 0)):      # the first ten levels are gentler everywhere
-            h, dmg = h * float(low.get("health", 1.0)), dmg * float(low.get("damage", 1.0))
-        # the 10-25 band (Kyle, 26 Nov 2026: "the 10-25 band can be boosted 1.75x hp and 1.75x damage") sits on top of
-        # the kind's row; the Lowfold (11-12, 28 Nov 2026) is the first hidden map inside it
-        band = difficulty.table().get("level_band") or {}
-        if band and int(band.get("from_level", 10)) <= m.level <= int(band.get("to_level", 25)):
-            h, dmg = h * float(band.get("health", 1.0)), dmg * float(band.get("damage", 1.0))
+        # the kind's own row as the data has it (it was tuned down from 4x since this was written), on the level
+        # curve every creature rides (data/balance/monster_difficulty.json level_curve, 14 Dec 2026)
+        row = difficulty.table().get(kind) or {}
+        h, dmg = float(row.get("health", 1.0)), float(row.get("damage", 1.0))
+        curve = difficulty.table().get("level_curve") or {}
+        if curve:
+            h *= difficulty._curve(curve["health"], m.level)
+            dmg *= difficulty._curve(curve["damage"], m.level)
+        # Kyle, 14 Dec 2026: "The 7x should only be in the 'integration zone' which isn't built yet": nothing else
+        # reaches it
+        if max(h, dmg) >= 7.0 - 1e-9:
+            bad.append("a hidden creature reaches 7x, which is the Integration zone's alone")
         if abs(getattr(m, "_difficulty_health", 0) - h) > 1e-6 or abs(difficulty.factor(m, "damage") - dmg) > 1e-6:
             bad.append(f"a hidden creature is not at {h}x health / {dmg}x damage")
         lo, hi = lift[kind]
