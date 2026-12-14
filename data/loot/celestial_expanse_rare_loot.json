@@ -92,7 +92,23 @@
         "spell_power": 12
       },
       "stat_template": "int_caster",
-      "item_id": "cei_shard_of_the_unbound_core"
+      "item_id": "cei_shard_of_the_unbound_core",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "unbound_core_burn",
+          "name": "Unbound",
+          "effect_type": "dot",
+          "duration": 4,
+          "potency": 18,
+          "damage_school": "arcane",
+          "power_coef": 0.4,
+          "on_target": true
+        },
+        "describe": "Your damaging spells have a 10% chance to leave the target Unbound, burning for Arcane damage over 4 turns that grows with your spell power. Can't happen again for 4 turns."
+      }
     },
     {
       "name": "Golem-Plate Breastplate",

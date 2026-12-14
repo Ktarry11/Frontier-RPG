@@ -386,7 +386,15 @@
         "spell_power": 13
       },
       "stat_template": "int_caster",
-      "item_id": "abi_every_gun_loaded"
+      "item_id": "abi_every_gun_loaded",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 8,
+        "icd": 5,
+        "damage_flat": 110,
+        "school": "fire",
+        "describe": "Your damaging spells have an 8% chance to fire Every Gun, a Fire blast at your target that grows with your spell power. Can't happen again for 5 turns."
+      }
     }
   ],
   "Old Thunderhead": [
