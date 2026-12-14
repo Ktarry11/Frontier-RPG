@@ -118,6 +118,31 @@ ZONE_POOLS = {
     "holdfasts": ("pool_whirlpool",), "reef_wall": ("pool_whirlpool", "pool_brine"),
     "coral_gardens": ("pool_whirlpool", "pool_brine"), "brine_marches": ("pool_whirlpool",),
     "glow_plains": ("pool_glowing",), "lantern_trench": ("pool_glowing",),
+    # 14 Dec 2026: the zones built since the sheet, each on the water its map has
+    "wetlands_north": ("pool_swamp", "pool_reeds"),        # the fens and the marsh channels
+    "wetlands_south": ("pool_swamp", "pool_river"),
+    "badlands_north": ("pool_river", "pool_oasis"),        # the canyon river and the seeps under the mesas
+    "badlands_south": ("pool_oasis", "pool_river"),
+    "gorge_rim": ("pool_lava", "pool_bubbling"),           # the Gorge's hot runoff
+    "cauldron": ("pool_lava", "pool_bubbling"),
+    "east_steppes": ("pool_river", "pool_bubbling"),       # the creeks through the burning grass
+    "west_steppes": ("pool_river", "pool_bubbling"),
+    "scorch": ("pool_lava", "pool_bubbling"),              # the black glass and the hot pools
+    "winterspring_north": ("pool_ice_hole", "pool_river"),
+    "winterspring_east": ("pool_ice_hole", "pool_river"),
+    "winterspring_south": ("pool_ice_hole", "pool_river"),
+    "winterspring_west": ("pool_ice_hole", "pool_fresh"),
+    # hidden maps added since (data/world/hidden_zones.json), each on its parent's water
+    "amber_run": ("pool_fresh",), "lowfold": ("pool_fresh",), "coil": ("pool_fresh",),
+    "splitlight": ("pool_fresh", "pool_glowing"), "salar": ("pool_brine", "pool_fresh"),
+    "hedgewild": ("pool_fresh", "pool_reeds"), "rougarous_run": ("pool_swamp", "pool_moonlit"),
+    "grand_stair": ("pool_river",), "hidden_folks_field": ("pool_bubbling", "pool_ice_hole"),
+    "flaming_cliffs": ("pool_oasis", "pool_bubbling"), "eight_lakes": ("pool_fresh", "pool_river"),
+    "hollow_fangs": ("pool_ice_hole", "pool_fresh"), "ten_thousand_smokes": ("pool_bubbling", "pool_ice_hole"),
+    "singing_ice": ("pool_ice_hole",),
+    "white_reef": ("pool_coast", "pool_brine"), "bakunawas_cradle": ("pool_brine", "pool_whirlpool"),
+    "ryugus_ruin": ("pool_whirlpool", "pool_brine"), "taniwhas_deep": ("pool_glowing",),
+    "challenger_deep": ("pool_glowing",),
 }
 
 

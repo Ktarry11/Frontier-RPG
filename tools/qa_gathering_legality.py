@@ -71,9 +71,13 @@ print("\n== the pre-60 line is skill 300 for ore and wood too")
 # tiers)." The old ceilings here (ore at Thorium, wood never on the "endgame" tier label) predate the
 # "go to skill 300" crafting canon and were failing on exactly those two. The line is now the same one
 # the game uses, material_tiers.is_postgame, and qa_no_postgame_below_pure_60 holds it per zone band.
-from entities.material_tiers import is_postgame
+from entities.material_tiers import is_postgame, is_pure_60
 over = []
 for zone, spec in pools.items():
+    # a pure level-60 zone is where the postgame ore and wood live (Mulgore's Quillboar Ground: Umbrite, Sylvanite,
+    # Bloodbark, 7 Dec 2026); the line is for everywhere below it
+    if is_pure_60(zone):
+        continue
     for mid in (spec.get("table") or {}):
         mat = materials.get(mid)
         if mat and mat.get("material_type") in ("ore", "bar", "wood", "plank") and is_postgame(mid, materials):
