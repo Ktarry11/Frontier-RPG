@@ -194,7 +194,7 @@ def dress(L):
     # ---- the Horde Post: the roost, a guard post, the envoy's tent, banners
     B("orc_wyvern_roost", 132, 28, 11)
     B("orc_guard_post", 114, 38, 7)
-    B("fw_sentinel_tent", 116, 24, 5)
+    B("fw_sentinel_tent", 121, 32, 5)          # by the roost, off the chapel (14 Dec 2026)
     A("war_banner", 120, 46, 5)
     A("war_banner", 132, 46, 5)
     # ---- the town filling out between the districts

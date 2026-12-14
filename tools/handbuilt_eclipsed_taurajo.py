@@ -210,7 +210,7 @@ def dress(L):
     B("ae_war_standard", 83, 22, 4, nudge=1)
     B("mw_siege_engine_frame", 86, 25, 5, nudge=2)
     B("mw_engineer_bench", 83, 29, 3, nudge=2)
-    B("ae_supply_crates", 75, 30, 3, nudge=2)
+    B("ae_supply_crates", 68, 35, 3, nudge=2)        # off the door's ground (it was drawn through the arch)
     # Velanthe's camp: her command tent and the door she's building, not lit in Act 1
     B("be_command_tent", 70, 31, 6, nudge=2)
     B("mw_sunreach_portal_unlit", 77, 33, 5, nudge=2)
@@ -219,7 +219,7 @@ def dress(L):
             lm["after_quest"] = "mq4_the_door_opens"
             lm["after_sprite"] = "assets/buildings/mw_sunreach_portal_lit.png"
     B("be_guard_post", 65, 31, 3, nudge=1)
-    B("tl_mana_cell_rack", 74, 30, 3, nudge=2)
+    B("tl_mana_cell_rack", 73, 35, 3, nudge=2)       # in front of the door it will light
     # the services by the east gate: the inn's fire, the bank and mail, the quartermaster's post
     B("tau_bonfire_pavilion", 82, 35, 6, nudge=2)
     B("tau_trading_post", 86, 44, 5, nudge=2)

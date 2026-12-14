@@ -279,7 +279,7 @@ def dress(L):
     B("gs_trunk_stair", 134, 15, 9)
     B("gs_waterfall_shrine", 146, 17, 10)
     B("gs_trunk_tower_house", 176, 18, 12)
-    B("gs_guard_post", 12, 24, 6)
+    B("gs_guard_post", 19, 24, 6)                       # beside the balcony house, not in it (14 Dec 2026)
     B("gs_guard_post", 60, 28, 6)
     B("gs_prayer_streamers", 80, 29, 6)
     B("gs_prayer_streamers", 104, 29, 6)
@@ -346,7 +346,7 @@ def dress(L):
     B("gs_house_large", 40, 84, 11)
     B("gs_hut_round", 12, 120, 8)
     B("gs_balcony_house", 58, 120, 9)
-    B("gs_house_medium", 150, 98, 9)
+    B("gs_house_medium", 163, 103, 9)                   # out from behind the bat roost (14 Dec 2026)
     B("gs_hut_round", 166, 128, 8)
     B("gs_house_medium", 130, 126, 8)
     # ---- the Falls, grown: a tea house by the water

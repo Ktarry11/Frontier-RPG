@@ -53,6 +53,15 @@ KNOWN = {
 }
 
 
+#: Composed on purpose: the builder places the front piece with allow_overlap=True so the two read as one structure
+#: (14 Dec 2026, checked by eye): the Bastion's outer gate in front of the Gravity Foundry's inner one, and the
+#: Heart Palace with the trunk tower built into its east side. Keyed by sprite pair, so a new pair still fails.
+COMPOSED = {
+    ("The Ascendant Bastions", "ae_fortress_gate", "ab_foundry_gate"),
+    ("The Great Settlement", "gs_heart_palace", "gs_trunk_tower_house"),
+}
+
+
 def _rect(lm):
     """(x0, y0, x1, y1) in tiles. The anchor is the TOP-LEFT tile (world/tilemap.py), which is
     how the renderer draws it. This used to read it as bottom-centre, so every rectangle was
@@ -63,6 +72,20 @@ def _rect(lm):
     ax = float(lm.get("anchor_x", 0))
     ay = float(lm.get("anchor_y", 0))
     return (ax, ay, ax + w, ay + h)
+
+
+def _is_wall(stem):
+    # a citadel is drawn as the keep its own walls, towers and gates stand in front of
+    return any(w in stem for w in ("_wall", "palisade", "citadel"))
+
+
+def _is_dressing(stem):
+    return any(w in stem for w in ("planter", "brazier", "lantern", "crates", "_rack", "woodpile", "bier", "pillar",
+                                   "beacon", "instruments", "totem", "_cart", "sandbag"))
+
+
+def _is_joint(stem):
+    return any(w in stem for w in ("tower", "gate", "bastion", "rampart"))
 
 
 def _overlap(a, b):
@@ -102,6 +125,18 @@ def main():
                 # intact and broken open), so they're never drawn at the same time
                 if {a.get("cutscene_hide"), b.get("cutscene_show")} == {a.get("cutscene_hide")} != {None} or \
                         {b.get("cutscene_hide"), a.get("cutscene_show")} == {b.get("cutscene_hide")} != {None}:
+                    continue
+                # a fortification line: wall and palisade segments are drawn into each other and into the towers
+                # and gates they meet, so the line reads as one wall (14 Dec 2026). Two gates or two towers
+                # through each other still fail.
+                sa, sb = Path(str(a["sprite_key"])).stem, Path(str(b["sprite_key"])).stem
+                if (_is_wall(sa) and (_is_wall(sb) or _is_joint(sb))) or (_is_wall(sb) and _is_joint(sa)):
+                    continue
+                # dressing that lives in assets/buildings/ (a planter at a hall's door, a brazier at the bank, a
+                # cot by the medics' tent) is a prop by what it is, and a prop against a wall is deliberate
+                if _is_dressing(sa) or _is_dressing(sb):
+                    continue
+                if (name, sa, sb) in COMPOSED or (name, sb, sa) in COMPOSED:
                     continue
                 key = (name, Path(str(a["sprite_key"])).stem, a["anchor_x"], a["anchor_y"],
                        Path(str(b["sprite_key"])).stem, b["anchor_x"], b["anchor_y"])

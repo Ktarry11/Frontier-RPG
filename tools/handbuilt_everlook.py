@@ -105,7 +105,7 @@ NPC_POSITIONS = {
     # ---- Trade Row
     "ev_vizzle":        (40, 34),     # Vizzle Furbottom, fur trader
     "ev_emporium":      (28, 28),     # the emporium's keeper
-    "ev_fireworks":     (22, 36),     # the fireworks seller
+    "ev_fireworks":     (19, 34),     # the fireworks seller, at her shop's door
     "ev_postmaster":    (44, 26),     # the post office
     # ---- Skyward
     "ev_flightmaster":  (132, 22),    # the zeppelin tower: the flight path
@@ -173,12 +173,12 @@ def dress(L):
     A("gs_lantern_post", 100, 34, 5)
     # ---- Trade Row: shops, the post office, a trader's dome and the fur trader's house
     B("gob_emporium", 24, 24, 10)
-    B("gob_fireworks_shop", 16, 38, 8)
+    B("gob_fireworks_shop", 18, 33, 8)      # clear of the barracks' roof (14 Dec 2026: it stood in it)
     B("gob_post_office", 46, 22, 8)
     B("ev_home_trader_dome", 52, 40, 9)
     B("ev_home_fur_trader", 32, 44, 8)
     A("gs_mail_post", 48, 30, 4)
-    A("gob_rocket_crates", 22, 32, 3)
+    A("gob_rocket_crates", 25, 37, 3)
     A("gs_crates", 36, 26, 3)
     # ---- Skyward: the zeppelin tower, the customs house, the racers' garage, the engineer's windmill house
     B("ev_zeppelin_tower", 136, 32, 16)
