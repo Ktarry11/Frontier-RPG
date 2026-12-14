@@ -697,20 +697,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 53,
-        "stamina": 18
+        "stamina": 53,
+        "strength": 18
       },
       "secondary_stats": {
-        "crit_chance_physical": 18,
-        "armor_penetration_pct": 18
+        "dodge_rating": 18,
+        "defense_rating": 18
       },
       "armor_value": 187,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "Heavy leather sewn to a back of iron scale. It's kept the sparks off a hundred smiths.",
-      "identity": "strength_armpen"
+      "identity": "tank_back"
     },
     {
       "name": "Pendant of the Struck Anvil",
@@ -719,20 +719,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 47,
+        "intellect": 48,
         "stamina": 16
       },
       "secondary_stats": {
-        "crit_chance_physical": 16,
-        "attack_power": 31
+        "spell_power": 32,
+        "spell_hit_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "A chip of the Sentinel's anvil, still ringing faintly if you hold it to your ear.",
-      "identity": "agility_crit"
+      "identity": "caster_spell_hit_neck"
     },
     {
       "name": "Signet of the Measured Blow",
@@ -1524,21 +1524,20 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 22,
-        "intellect": 22,
-        "stamina": 11
+        "intellect": 48,
+        "stamina": 16
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "mp5": 11
+        "spell_power": 32,
+        "hit_rating": 16
       },
       "armor_value": 187,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "A pennant off a lance, long enough to wear. The First House's mark is picked out in storm-thread.",
-      "identity": "hunter_mana"
+      "identity": "caster_hit_back"
     },
     {
       "name": "Prime's Gorget",
@@ -2008,20 +2007,20 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 47,
-        "stamina": 31
+        "stamina": 65,
+        "strength": 22
       },
       "secondary_stats": {
-        "crit_chance_physical": 16,
-        "attack_power": 31
+        "parry_rating": 22,
+        "defense_rating": 22
       },
       "armor_value": 1014,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "Cut off the chains that held Thrundvar to its cradle. The links that are left still strain.",
-      "identity": "strength_crit"
+      "identity": "tank_parry_wrist"
     },
     {
       "name": "Belt of the Hungering Core",
@@ -2120,18 +2119,18 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 23,
-        "spirit": 23
+        "intellect": 33,
+        "spirit": 33
       },
       "secondary_stats": {
-        "healing_power": 23,
-        "mp5": 11
+        "healing_power": 33,
+        "crit_chance_spell": 17
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 38250,
       "flavor_text": "A ring of black storm-steel. It drinks the light around it, but it gives the hurt their colour back.",
-      "identity": "healer_mp5_ring"
+      "identity": "healer_crit_ring"
     },
     {
       "name": "Thrundvar's Conduit-Edge",
