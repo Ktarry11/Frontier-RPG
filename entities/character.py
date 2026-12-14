@@ -4297,11 +4297,14 @@ class Character(StatusEffectMixin):
         # the one before it.
         _school = damage_type if isinstance(damage_type, str) else "mixed"
         _repeat = self.get_status_stat_mod("repeat_school_taken_pct")
+        _repeat_mult = 1.0
         if _repeat and getattr(self, "_last_hit_school", None) == _school:
-            taken_mult += _repeat / 100.0
+            # "50% less" means half of what would have landed, so it multiplies; added to the sum it took
+            # half off the whole and left the rest of his reductions stacking under it (0.47x, not 0.50x)
+            _repeat_mult = max(0.0, 1.0 + _repeat / 100.0)
         self._last_hit_school = _school
 
-        taken_mult = max(0.0, taken_mult)
+        taken_mult = max(0.0, taken_mult) * _repeat_mult
 
         # every reduction together reaching 100% means nothing lands (Wave 4, Pavlo's "the party
         # takes no damage for a turn"); short of that, a hit always does at least 1

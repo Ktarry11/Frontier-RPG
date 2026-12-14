@@ -3356,11 +3356,20 @@
     "Carrion Vulture": {
       "template": "beast_fast",
       "level_range": [
+        2,
+        5
+      ],
+      "is_boss": false,
+      "ability_kit": "carrion_vulture"
+    },
+    "Wash Vulture": {
+      "template": "beast_fast",
+      "level_range": [
         43,
         44
       ],
       "is_boss": false,
-      "ability_kit": "carrion_vulture"
+      "ability_kit": "wash_vulture"
     },
     "Sandpincer Crawler": {
       "template": "vermin_sneaky",

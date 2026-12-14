@@ -112,8 +112,10 @@ def main():
             bad.append(f"{nid} stands on a tile nobody can stand on")
     islanders = [r for r in people.values() if r["zone"] in maps and not r.get("hidden")   # hidden sellers: world/secrets.py
                  and not r.get("is_mailbox")]                                           # the mailboxes: tools/place_market_npcs.py
-    if len(islanders) != 40:
-        bad.append(f"{len(islanders)} people on the island, expected 40")
+    # forty when the quests were written; the towns have filled in since (trainers, the bank, the market), so
+    # forty is the floor now, not the count
+    if len(islanders) < 40:
+        bad.append(f"{len(islanders)} people on the island, expected at least 40")
     travel = json.loads((ROOT / "data/travel/travel_data.json").read_text(encoding="utf-8"))
     for inn in ("ts_landing_cook", "cw_innkeeper"):
         if "inn" not in travel["services"].get(inn, []):
