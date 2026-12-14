@@ -1797,9 +1797,12 @@ class Character(StatusEffectMixin):
         agility_block_bonus = eff_agility * bonuses.get("spirit_guard_block_from_agility", 0.0)
         # BLOCK VALUE: how much a blocked hit loses. Strength, the shield itself, and the talent
         # conversions - block_rating and Spirit Guard's agility conversion are rating, i.e. value.
+        # ...and flat block value from anywhere else: a set bonus (the Shieldwall's) or a "block_value_from_*"
+        # conversion lands in bonuses["block_value"], which nothing here read (qa_gear_sets, 14 Dec 2026)
         self.block_value = (eff_strength * self.BLOCK_VALUE_FROM_STRENGTH
                             + self.equipment.get_total_block_value()
-                            + bonuses.get("block_rating", 0) + agility_block_bonus)
+                            + bonuses.get("block_rating", 0) + agility_block_bonus
+                            + bonuses.get("block_value", 0))
         # block_value_pct scales the VALUE, which is what its name always said and what the two
         # talents using it meant. Before the split it scaled the number being used as a chance.
         self.block_value *= (1.0 + bonuses.get("block_value_pct", 0))

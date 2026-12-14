@@ -27,10 +27,15 @@ def main():
     from world import gear_sets as G
     from entities.item import Item
 
-    sets = json.loads((ROOT / "data/items/gear_sets.json").read_text(encoding="utf-8"))["sets"]
+    # the T0 sets only: the raid's T1 sets (tools/build_raid_tier1, 14 Dec 2026) draw their own art their own way
+    sets = {k: v for k, v in json.loads((ROOT / "data/items/gear_sets.json").read_text(encoding="utf-8"))["sets"].items()
+            if k.startswith("t0_")}
     bad, drawn, waiting, files = [], [], [], 0
     for n, classes in T.SHEETS.items():
-        have = (T.SHEET_DIR / f"t0_sets_sheet{n}.png").exists()
+        # drawn if its sheet is here OR its sliced icons are: the sheets are gitignored, so a fresh clone has the
+        # icons and never the sheets
+        have = (T.SHEET_DIR / f"t0_sets_sheet{n}.png").exists() or all(
+            (T.OUT / f"{T.set_id(c)}_{slot}.png").exists() for c in classes for slot in T.SLOTS)
         for c in classes:
             (drawn if have else waiting).append(T.set_id(c))
     if set(drawn) | set(waiting) != set(sets):

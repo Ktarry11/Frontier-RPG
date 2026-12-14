@@ -287,7 +287,7 @@ def main():
                     bad.append(f"{sid}/{key}: a {need}-piece bonus on a set of {len(pieces)}")
                 sig = (d.get("class"), json.dumps(bonus.get("stats"), sort_keys=True))
                 if sig not in proven:
-                    probe = make(d.get("class", "Warrior"))
+                    probe = make(d.get("class") or "Warrior")     # a set for anyone says class: null
                     before = {k: v for k, v in vars(probe).items() if isinstance(v, (int, float))}
                     GS.register("_probe", {"pieces": {"head": "p"}, "bonuses": {"1": bonus}})
                     probe.equipment.slots["head"] = piece("head", "_probe")
@@ -299,7 +299,10 @@ def main():
                 for stat in (bonus.get("stats") or {}):
                     want = {"spirit": "effective_spirit", "stamina": "effective_stamina", "strength": "effective_strength",
                             "agility": "effective_agility", "intellect": "effective_intellect"}.get(stat, stat)
-                    if want not in moved:
+                    # a rating shows as what it converts into: defense into dodge and parry, dodge rating into dodge
+                    shows = {"defense_rating": ("dodge", "parry"), "dodge_rating": ("dodge",),
+                             "parry_rating": ("parry",)}.get(stat, (want,))
+                    if not any(w in moved for w in shows):
                         bad.append(f"{sid}/{key}: the {need}-piece bonus says +{stat} and {want} does not "
                                    f"move on a {d.get('class')} (moved: {moved[:6]})")
         for slot, names in names_by_slot.items():
