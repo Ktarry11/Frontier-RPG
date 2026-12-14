@@ -141,6 +141,11 @@ class Consumable:
         # the twenty seconds of standing still, not a cooldown.
         if character.consumable_cooldown > 0 and self.consumable_type not in ("meal", "drink"):
             return False
+        # A FLASK fills both elixir slots (Kyle, 14 Dec 2026: "proper raid flasks (battle + guardian)"), so it needs
+        # both free, and while it's up neither kind of elixir goes on
+        if self.buff_category == "flask" and (character.guardian_buff is not None
+                                              or character.battle_buff is not None):
+            return False
         if self.buff_category == "guardian" and character.guardian_buff is not None:
             return False  # Can't stack two guardian elixirs
         if self.buff_category == "battle" and character.battle_buff is not None:

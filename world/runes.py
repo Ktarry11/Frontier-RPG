@@ -155,7 +155,8 @@ def resonances(character):
     if len(trio) != 3:
         return []
     d = resonance_data()
-    scale = min(int(rn.get("rank") or 1) for _r, rn in trio) / 3.0
+    # a raid's rank four (tools/build_raid_crafting.py) wakes a resonance at full, never past it
+    scale = min(min(int(rn.get("rank") or 1), 3) for _r, rn in trio) / 3.0
     roles = [rn.get("role") or "any" for _r, rn in trio]
     out = []
     real = [r for r in roles if r != "any"]

@@ -5530,6 +5530,294 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "raid_brew_flask_storm_forge": {
+          "name": "Flask of the Storm-Forge",
+          "inputs": {
+            "herb_bloodthistle": 5,
+            "herb_nightcap": 3,
+            "storm_forged_ingot": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_flask_storm_forge"
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_brew_elixir_thanes_draught": {
+          "name": "Thane's Battle Draught",
+          "inputs": {
+            "herb_bloodthistle": 3,
+            "herb_wraithbloom": 1,
+            "storm_forged_ingot": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_thanes_draught"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_brew_flask_zero_light": {
+          "name": "Flask of Zero Light",
+          "inputs": {
+            "herb_voidpetal": 3,
+            "herb_nightcap": 3,
+            "zero_glass": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_flask_zero_light"
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_brew_elixir_mirror_tonic": {
+          "name": "Mirror Tonic",
+          "inputs": {
+            "herb_wraithbloom": 2,
+            "herb_nightcap": 2,
+            "zero_glass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_mirror_tonic"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_brew_potion_zero_glass_mana": {
+          "name": "Zero-Glass Mana Potion",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_nightcap": 2,
+            "zero_glass": 1,
+            "vial_crystal": 2
+          },
+          "skill_required": 323,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_potion_zero_glass_mana",
+            "count": 2
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_brew_flask_undertow": {
+          "name": "Flask of the Undertow",
+          "inputs": {
+            "herb_kelpheart": 5,
+            "herb_darklight_lily": 3,
+            "stormtide_pearl": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_flask_undertow"
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_brew_elixir_drowned_eye": {
+          "name": "Elixir of the Drowned Eye",
+          "inputs": {
+            "herb_kelpheart": 2,
+            "herb_sunweed": 2,
+            "stormtide_pearl": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_drowned_eye"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_brew_potion_stormtide_healing": {
+          "name": "Stormtide Healing Potion",
+          "inputs": {
+            "herb_sunweed": 2,
+            "herb_kelpheart": 1,
+            "stormtide_pearl": 1,
+            "vial_crystal": 2
+          },
+          "skill_required": 323,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_potion_stormtide_healing",
+            "count": 2
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_brew_flask_thunderhall": {
+          "name": "Flask of the Thunderhall",
+          "inputs": {
+            "herb_bloodthistle": 5,
+            "herb_wraithbloom": 2,
+            "storm_forged_ingot": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_flask_thunderhall"
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_brew_elixir_lattice_sight": {
+          "name": "Elixir of Lattice Sight",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_nightcap": 2,
+            "zero_glass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_lattice_sight"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_brew_elixir_gate_thane": {
+          "name": "Elixir of the Gate-Thane",
+          "inputs": {
+            "herb_bloodthistle": 2,
+            "herb_nightcap": 2,
+            "storm_forged_ingot": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_gate_thane"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_brew_elixir_glass_skin": {
+          "name": "Glass-Skin Elixir",
+          "inputs": {
+            "herb_wraithbloom": 1,
+            "herb_voidpetal": 1,
+            "zero_glass": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_glass_skin"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_brew_elixir_pearl_calm": {
+          "name": "Elixir of Pearl Calm",
+          "inputs": {
+            "herb_darklight_lily": 2,
+            "herb_kelpheart": 1,
+            "stormtide_pearl": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_elixir_pearl_calm"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
         }
       }
     },
@@ -19928,6 +20216,216 @@
           "source": "drop",
           "sea": true,
           "found_on": "Calyx, the Living Crucible"
+        },
+        "uf_stormstep_slippers": {
+          "name": "Stormstep Slippers",
+          "inputs": {
+            "bolt_chronoweave": 8,
+            "storm_forged_ingot": 3,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "Stormweave over cork, so the floor's charge never reaches the feet. Mostly.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Stormstep Slippers",
+              "slot": "feet",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "spell_power": 62,
+                "crit_chance_spell": 25
+              },
+              "armor_value": 177,
+              "required_level": 60,
+              "sell_price": 30904,
+              "flavor_text": "Stormweave over cork, so the floor's charge never reaches the feet. Mostly.",
+              "identity": "caster_crit",
+              "icon_id": "gear_epic_feet_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "gz_overseers_survey_mantle": {
+          "name": "Overseer's Survey Mantle",
+          "inputs": {
+            "bolt_chronoweave": 9,
+            "zero_glass": 3,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "precise_caster",
+            "flavor": "Cut to her pattern, with the survey marks she stitched into her own shoulders sewn in glass thread.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Overseer's Survey Mantle",
+              "slot": "shoulder",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 20
+              },
+              "secondary_stats": {
+                "spell_power": 75,
+                "spell_hit_rating": 30
+              },
+              "armor_value": 216,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Cut to her pattern, with the survey marks she stitched into her own shoulders sewn in glass thread.",
+              "identity": "precise_caster",
+              "icon_id": "gear_epic_shoulder_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "Overseer Sannoreth",
+          "raid": "gallery_zero"
+        },
+        "sc_cloak_of_nine_voices": {
+          "name": "Cloak of Nine Voices",
+          "inputs": {
+            "bolt_chronoweave": 7,
+            "stormtide_pearl": 2,
+            "gem_glacier_sapphire": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "back",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "spirit_healer",
+            "flavor": "Nine threads of pearl-grey silk, one for each voice. In a quiet room you can hear them hum.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Cloak of Nine Voices",
+              "slot": "back",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 22,
+                "intellect": 22
+              },
+              "secondary_stats": {
+                "healing_power": 59
+              },
+              "armor_value": 157,
+              "required_level": 60,
+              "sell_price": 26149,
+              "flavor_text": "Nine threads of pearl-grey silk, one for each voice. In a quiet room you can hear them hum.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_epic_back_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "The Chorus of Nine",
+          "raid": "sunless_call"
+        },
+        "sc_undertow_robe": {
+          "name": "Undertow Robe",
+          "inputs": {
+            "bolt_chronoweave": 12,
+            "stormtide_pearl": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "haste_caster",
+            "flavor": "Grey silk that drags at your ankles like water going out. Spells come off it fast, as if pulled.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Undertow Robe",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 36
+              },
+              "secondary_stats": {
+                "spell_power": 113,
+                "haste": 30
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Grey silk that drags at your ankles like water going out. Spells come off it fast, as if pulled.",
+              "identity": "haste_caster",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
         }
       }
     },
@@ -36307,7 +36805,7 @@
             "item_level": 72,
             "rarity": "epic",
             "material_tier": "dreamwillow",
-            "identity": "storm",
+            "identity": "caster",
             "flavor": "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you.",
             "fixed_item_level": true,
             "required_level": 60,
@@ -36321,17 +36819,16 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 76
+                "intellect": 88
               },
               "secondary_stats": {
-                "nature_spell_power": 248,
-                "haste": 76
+                "spell_power": 198
               },
               "armor_value": 0,
               "required_level": 60,
               "sell_price": 59431,
               "flavor_text": "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you.",
-              "identity": "storm",
+              "identity": "caster",
               "icon_id": "gear_epic_staff_3",
               "weapon_damage_min": 143,
               "weapon_damage_max": 193,
@@ -36348,6 +36845,329 @@
           "source": "drop",
           "sea": true,
           "found_on": "Thrundvar, the Engine That Hungers"
+        },
+        "uf_stormoak_greatbow": {
+          "name": "Stormoak Greatbow",
+          "inputs": {
+            "plank_stormoak": 11,
+            "storm_forged_ingot": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "hunter_precise",
+            "flavor": "Strung with drawn storm-steel. The arrow leaves with a crack you feel in your back teeth.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Stormoak Greatbow",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 19
+              },
+              "secondary_stats": {
+                "attack_power": 52,
+                "hit_rating": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Strung with drawn storm-steel. The arrow leaves with a crack you feel in your back teeth.",
+              "identity": "hunter_precise",
+              "icon_id": "gear_epic_bow_1",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "gz_violet_glass_wand": {
+          "name": "Violet-Glass Wand",
+          "inputs": {
+            "plank_stormoak": 11,
+            "zero_glass": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "death",
+            "flavor": "Stormoak with a rod of zero-glass down its heart. What comes out the end is older than the wand.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "wand",
+            "item": {
+              "name": "Violet-Glass Wand",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "spell_power": 73,
+                "spell_penetration": 29
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Stormoak with a rod of zero-glass down its heart. What comes out the end is older than the wand.",
+              "identity": "death",
+              "icon_id": "gear_epic_wand_2",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 1.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "gz_libram_of_the_inner_door": {
+          "name": "Libram of the Inner Door",
+          "inputs": {
+            "plank_stormoak": 11,
+            "zero_glass": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "str_int_hybrid",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "crusader",
+            "flavor": "Oak boards round pages of glass. The last page is a door, and it's shut.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "libram",
+            "item": {
+              "name": "Libram of the Inner Door",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "libram",
+              "stat_template": "str_int_hybrid",
+              "primary_stats": {
+                "strength": 21,
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "attack_power": 58
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Oak boards round pages of glass. The last page is a door, and it's shut.",
+              "identity": "crusader",
+              "icon_id": "gear_epic_libram_1",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_damage_or_heal_cast",
+                "chance": 12,
+                "icd": 5,
+                "describe": "Your spells and attacks have a 12% chance to make the Door Hold: 6% more damage and healing for 3 turns. Can't happen again for 5 turns.",
+                "apply_effect": {
+                  "effect_id": "gz_libram_held",
+                  "name": "The Door Holds",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "healing_done_pct": 6,
+                    "damage_dealt_pct": 6
+                  },
+                  "on_target": false
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "sc_ysandras_tidecalling_totem": {
+          "name": "Ysandra's Tidecalling Totem",
+          "inputs": {
+            "plank_stormoak": 11,
+            "stormtide_pearl": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "tide_healer",
+            "flavor": "Driftwood carved into a cresting wave, a stormtide pearl set in its curl. It's never dry.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "totem",
+            "item": {
+              "name": "Ysandra's Tidecalling Totem",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "totem",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 16
+              },
+              "secondary_stats": {
+                "healing_power": 79
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Driftwood carved into a cresting wave, a stormtide pearl set in its curl. It's never dry.",
+              "identity": "tide_healer",
+              "icon_id": "gear_inv_wand_04",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 12,
+                "icd": 4,
+                "describe": "Your heals have a 12% chance to call the Tide, carrying them to up to two other allies for 30% as much. Can't happen again for 4 turns.",
+                "splash_heal": {
+                  "pct": 0.3,
+                  "max_targets": 2
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "found_on": "High Tidecaller Ysandra",
+          "raid": "sunless_call"
+        },
+        "sc_idol_of_the_stormtide": {
+          "name": "Idol of the Stormtide",
+          "inputs": {
+            "plank_stormoak": 11,
+            "stormtide_pearl": 4,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "feral",
+            "flavor": "A little carved seal with a grey pearl for an eye. Rub it before a fight and you'll feel the swell.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "idol",
+            "item": {
+              "name": "Idol of the Stormtide",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "idol",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 20,
+                "stamina": 18
+              },
+              "secondary_stats": {
+                "attack_power": 61
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "A little carved seal with a grey pearl for an eye. Rub it before a fight and you'll feel the swell.",
+              "identity": "feral",
+              "icon_id": "gear_inv_idol_1",
+              "weapon_damage_min": 0,
+              "weapon_damage_max": 0,
+              "attack_speed": 0.0,
+              "block_value": 0,
+              "proc": {
+                "trigger": "on_weapon_swing",
+                "chance": 15,
+                "icd": 4,
+                "describe": "Your attacks have a 15% chance to catch the Swell: 8% more damage for 3 turns. Can't happen again for 4 turns.",
+                "apply_effect": {
+                  "effect_id": "sc_idol_swell",
+                  "name": "The Swell",
+                  "effect_type": "buff",
+                  "duration": 3,
+                  "stat_mods": {
+                    "damage_dealt_pct": 8
+                  },
+                  "on_target": false
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
         }
       }
     },
@@ -45532,6 +46352,316 @@
           "source": "drop",
           "sea": true,
           "found_on": "Forgemaster Ilvane Ostra"
+        },
+        "uf_galvanic_coil": {
+          "name": "Galvanic Coil",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 4,
+            "storm_forged_ingot": 5,
+            "gem_glacier_sapphire": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "caster",
+            "flavor": "A spool of storm-steel wire that never quite stops humming. Don't wear it near your teeth.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "Galvanic Coil",
+              "slot": "trinket",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 29
+              },
+              "secondary_stats": {
+                "spell_power": 64
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33281,
+              "flavor_text": "A spool of storm-steel wire that never quite stops humming. Don't wear it near your teeth.",
+              "identity": "caster",
+              "icon_id": "gear_epic_trinket_4",
+              "proc": {
+                "trigger": "on_damage_cast",
+                "chance": 12,
+                "icd": 4,
+                "describe": "Your damaging spells have a 12% chance to Discharge, striking up to two other enemies for 35% as much as nature damage. Can't happen again for 4 turns.",
+                "splash_damage": {
+                  "pct": 0.35,
+                  "school": "nature",
+                  "max_targets": 2
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "gz_zero_glass_seer_lenses": {
+          "name": "Zero-Glass Seer's Lenses",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 3,
+            "zero_glass": 5,
+            "gem_glacier_sapphire": 2,
+            "gem_deepglass_lens": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "sturdy_caster",
+            "flavor": "Two lenses of violet glass on a brass frame. Everything looks older through them, including your friends.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Zero-Glass Seer's Lenses",
+              "slot": "head",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 34,
+                "stamina": 34
+              },
+              "secondary_stats": {
+                "spell_power": 69
+              },
+              "armor_value": 216,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Two lenses of violet glass on a brass frame. Everything looks older through them, including your friends.",
+              "identity": "sturdy_caster",
+              "icon_id": "gear_epic_head_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "gz_surveyors_compass": {
+          "name": "Surveyor's Compass",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 4,
+            "zero_glass": 5,
+            "gem_glacier_sapphire": 2,
+            "gem_deepglass_lens": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "healer",
+            "flavor": "Its needle points at whoever's hurt worst. It took the surveyors a long time to work out what it was for.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "Surveyor's Compass",
+              "slot": "trinket",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 17,
+                "intellect": 13
+              },
+              "secondary_stats": {
+                "healing_power": 72
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33281,
+              "flavor_text": "Its needle points at whoever's hurt worst. It took the surveyors a long time to work out what it was for.",
+              "identity": "healer",
+              "icon_id": "gear_epic_trinket_4",
+              "proc": {
+                "trigger": "on_heal_cast",
+                "chance": 15,
+                "icd": 3,
+                "describe": "Your heals have a 15% chance to leave the ally Found, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns.",
+                "apply_effect": {
+                  "effect_id": "gz_compass_mended",
+                  "name": "Found",
+                  "effect_type": "hot",
+                  "duration": 4,
+                  "heal_total": 0,
+                  "heal_power_coef": 0.45,
+                  "on_healed": true,
+                  "on_target": false
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "sc_pressure_chronometer": {
+          "name": "Pressure Chronometer",
+          "inputs": {
+            "bar_sylvanite": 7,
+            "part_pressure_valve": 4,
+            "stormtide_pearl": 5,
+            "gem_glacier_sapphire": 2,
+            "gem_lagoon_pearl": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "str_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "tank_any",
+            "flavor": "A diver's watch that measures the weight above you instead of the time. It's never once been wrong.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": null,
+            "item": {
+              "name": "Pressure Chronometer",
+              "slot": "trinket",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "stamina": 40
+              },
+              "secondary_stats": {
+                "defense_rating": 27,
+                "dodge_rating": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33281,
+              "flavor_text": "A diver's watch that measures the weight above you instead of the time. It's never once been wrong.",
+              "identity": "tank_any",
+              "icon_id": "gear_epic_trinket_1",
+              "proc": {
+                "trigger": "on_damage_taken",
+                "chance": 12,
+                "icd": 5,
+                "describe": "When you're struck, a 12% chance to Equalise: a ward absorbs 40% as much as the blow you just took, for 3 turns. Can't happen again for 5 turns.",
+                "shield_pct": {
+                  "pct": 0.4,
+                  "name": "Equalised",
+                  "duration": 3
+                }
+              }
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "sc_vortex_spring_crossbow": {
+          "name": "Vortex-Spring Crossbow",
+          "inputs": {
+            "bar_sylvanite": 6,
+            "part_pressure_valve": 3,
+            "stormtide_pearl": 5,
+            "gem_glacier_sapphire": 2,
+            "gem_lagoon_pearl": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "deadeye",
+            "flavor": "Wound by a spring that turns the way the vortex does. It never needs cranking twice.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Vortex-Spring Crossbow",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 16
+              },
+              "secondary_stats": {
+                "attack_power": 56,
+                "hit_rating": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Wound by a spring that turns the way the vortex does. It never needs cranking twice.",
+              "identity": "deadeye",
+              "icon_id": "gear_inv_weapon_crossbow_03",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 3.1,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
         }
       }
     },
@@ -49874,6 +51004,208 @@
             "consumable_id": "meal_seafarers_feast"
           },
           "count": 1
+        },
+        "raid_cook_feast_forge_hall": {
+          "name": "Forge-Hall Feast",
+          "inputs": {
+            "meat_warped_kodo_flank": 6,
+            "herb_bloodthistle": 2,
+            "storm_forged_ingot": 1,
+            "cook_spice": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_feast_forge_hall",
+            "count": 5
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_cook_meal_survey_camp_stew": {
+          "name": "Survey Camp Stew",
+          "inputs": {
+            "meat_warped_kodo_flank": 3,
+            "herb_wraithbloom": 1,
+            "zero_glass": 1,
+            "cook_water": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_survey_camp_stew",
+            "count": 2
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_cook_meal_saffron_bisque": {
+          "name": "Saffron Pearl Bisque",
+          "inputs": {
+            "fish_coral_trout": 2,
+            "herb_sunweed": 1,
+            "zero_glass": 1,
+            "cook_water": 1
+          },
+          "skill_required": 323,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_saffron_bisque",
+            "count": 2
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_cook_meal_pearl_divers_chowder": {
+          "name": "Pearl-Diver's Chowder",
+          "inputs": {
+            "fish_abyssal_lanternfish": 2,
+            "fish_coral_trout": 1,
+            "stormtide_pearl": 1,
+            "cook_water": 1
+          },
+          "skill_required": 323,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_pearl_divers_chowder",
+            "count": 2
+          },
+          "skill_range": [
+            323,
+            328,
+            333,
+            338
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_cook_meal_tidewardens_steak": {
+          "name": "Tidewarden's Steak",
+          "inputs": {
+            "fish_giant_trevally": 2,
+            "cook_spice": 1,
+            "stormtide_pearl": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_tidewardens_steak",
+            "count": 2
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_cook_meal_stormfin_steak": {
+          "name": "Smoked Stormfin Steak",
+          "inputs": {
+            "fish_giant_trevally": 2,
+            "herb_sunweed": 1,
+            "stormtide_pearl": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_meal_stormfin_steak",
+            "count": 2
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
+        },
+        "raid_cook_drink_thunderhall_mead": {
+          "name": "Thunderhall Mead",
+          "inputs": {
+            "herb_bloodthistle": 1,
+            "storm_forged_ingot": 1,
+            "cook_water": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_drink_thunderhall_mead",
+            "count": 3
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "underforge"
+        },
+        "raid_cook_drink_zero_glass_tea": {
+          "name": "Zero-Glass Tea",
+          "inputs": {
+            "herb_nightcap": 1,
+            "zero_glass": 1,
+            "cook_water": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_drink_zero_glass_tea",
+            "count": 3
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "gallery_zero"
+        },
+        "raid_cook_drink_deep_eye_grog": {
+          "name": "Deep-Eye Grog",
+          "inputs": {
+            "herb_kelpheart": 1,
+            "stormtide_pearl": 1,
+            "cook_water": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "raid_drink_deep_eye_grog",
+            "count": 3
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "raid": "sunless_call"
         }
       }
     }

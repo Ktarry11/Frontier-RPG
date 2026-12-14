@@ -5506,7 +5506,11 @@ class Character(StatusEffectMixin):
         """
         buff_tuple = (consumable, consumable.effect_duration if seconds is None else seconds)
         
-        if buff_category == "guardian":
+        if buff_category == "flask":
+            # a flask holds both elixir slots for as long as it lasts; its stats count once (get_active_buff_stats)
+            self.guardian_buff = buff_tuple
+            self.battle_buff = buff_tuple
+        elif buff_category == "guardian":
             self.guardian_buff = buff_tuple
         elif buff_category == "battle":
             self.battle_buff = buff_tuple
@@ -5540,9 +5544,13 @@ class Character(StatusEffectMixin):
         """
         buff_stats = {}
 
-        for buff in (self.guardian_buff, self.battle_buff, self.food_buff, getattr(self, "drink_buff", None),
-                     self.ammo_buff, getattr(self, "oil_buff", None), getattr(self, "gadget_buff", None)):
+        for i, buff in enumerate((self.guardian_buff, self.battle_buff, self.food_buff,
+                                  getattr(self, "drink_buff", None), self.ammo_buff, getattr(self, "oil_buff", None),
+                                  getattr(self, "gadget_buff", None))):
             if buff is None:
+                continue
+            # a flask sits in both elixir slots but counts once: from the guardian slot (index 0), not the battle one
+            if i == 1 and getattr(buff[0], "buff_category", None) == "flask":
                 continue
             consumable, _ = buff
             for stat_name, amount in consumable.stat_bonuses.items():

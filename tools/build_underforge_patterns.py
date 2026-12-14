@@ -19,7 +19,7 @@ slot and role, and none in a slot a boss here already drops for the same role:
   Corvane        leatherworking  leather chest, agility
   Kaedris        leatherworking  mail shoulders, hunter
   Ilvane         engineering     a gun
-  Thrundvar      woodworking     a staff of storm
+  Thrundvar      woodworking     a caster's staff (general spell power: no single-school pieces, Kyle 11 Dec 2026)
 """
 import json
 import os
@@ -69,7 +69,7 @@ PATTERNS = [
     ("uf_rivet_cannon", "engineering", "Ilvane's Rivet-Cannon", "ranged", W, "gun", "marksman",
      "Forgemaster Ilvane Ostra",
      "Built from her notes, which assume you know what you're doing. The recoil assumes you don't."),
-    ("uf_conduit_staff", "woodworking", "Stormoak Conduit Staff", "main_hand", W, "staff", "storm",
+    ("uf_conduit_staff", "woodworking", "Stormoak Conduit Staff", "main_hand", W, "staff", "caster",
      "Thrundvar, the Engine That Hungers",
      "Stormoak bound with a length of the Engine's conduit. It crackles in your hands, and it's glad of you."),
 ]

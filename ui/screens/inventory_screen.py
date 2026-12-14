@@ -476,10 +476,13 @@ class InventoryScreen(BaseScreen):
                     and consumable.consumable_type not in ("meal", "drink")):
                 _t = -(-subject.consumable_cooldown // 1)
                 self.equip_error = f"On cooldown ({_t:.0f} turn{'s' if _t != 1 else ''})."
+            elif consumable.buff_category == "flask" and (subject.guardian_buff or subject.battle_buff):
+                held = (subject.guardian_buff or subject.battle_buff)[0]
+                self.equip_error = f"A flask needs both elixir slots free. {held.name} is still active."
             elif consumable.buff_category == "guardian" and subject.guardian_buff is not None:
-                self.equip_error = "A guardian elixir is already active."
+                self.equip_error = f"{subject.guardian_buff[0].name} is already active."
             elif consumable.buff_category == "battle" and subject.battle_buff is not None:
-                self.equip_error = "A battle elixir is already active."
+                self.equip_error = f"{subject.battle_buff[0].name} is already active."
             else:
                 self.equip_error = f"{subject.name} cannot use {consumable.name} right now."
             self.equip_error_timer = 3.0

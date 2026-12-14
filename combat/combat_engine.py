@@ -1812,6 +1812,13 @@ class CombatEngine:
             own = roll_creature(enemy, heroic=bool(self.heroic))
             if own:
                 scroll_id = own
+            else:
+                # or one of a raid's own patterns, off its bosses and its trash (world/raid.roll_pattern)
+                try:
+                    from world.raid import roll_pattern as _raid_pattern
+                    scroll_id = _raid_pattern(enemy, getattr(self.zone, "name", self.zone)) or scroll_id
+                except Exception as exc:    # noqa: BLE001
+                    print(f"WARNING: raid pattern roll failed: {exc}")
             if scroll_id:
                 from world.recipe_manager import make_recipe_scroll
                 scroll = make_recipe_scroll(scroll_id)

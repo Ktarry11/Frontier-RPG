@@ -359,6 +359,26 @@ def trash_drops(enemy, zone_name, rng=random):
     return out
 
 
+#: A RAID'S CRAFTING POOL (Kyle, 14 Dec 2026: "expand out raid crafting a lot. For all professions"): a boss's kill or
+#: a trash enemy's now and then drops one of the raid's own patterns (world/recipe_finds.raid_pool), on top of a boss's
+#: own named pattern
+PATTERN_CHANCE_BOSS = 0.3
+PATTERN_CHANCE_TRASH = 0.015
+
+
+def roll_pattern(enemy, zone_name, rng=random):
+    """The recipe id of a raid pattern this kill drops, or None."""
+    rid = raid_of_zone(zone_name)
+    if rid is None or getattr(enemy, "is_summoned", False):
+        return None
+    from world.recipe_finds import raid_pool
+    pool = raid_pool(rid)
+    if not pool:
+        return None
+    chance = PATTERN_CHANCE_BOSS if getattr(enemy, "is_boss", False) else PATTERN_CHANCE_TRASH
+    return rng.choice(pool) if rng.random() < chance else None
+
+
 def summary(raid_id, tm=None):
     """For the map and the way in: (bosses down, bosses in all, groups killed)."""
     r = get(raid_id) or {}

@@ -78,7 +78,11 @@ def main():
             check(" But " in rn["text"], f"{rid} has no trade-off")
     for fam, rows in fams.items():
         rows.sort(key=lambda r: r["rank"])
-        check([r["rank"] for r in rows] == [1, 2, 3], f"{fam}: ranks {[r['rank'] for r in rows]}")
+        # a raid's rank four (Kyle, 14 Dec 2026: "Rank 4 of old families") sits on top: raid only, level 60
+        four = [r for r in rows if r["rank"] == 4]
+        check([r["rank"] for r in rows] in ([1, 2, 3], [1, 2, 3, 4]), f"{fam}: ranks {[r['rank'] for r in rows]}")
+        check(all(r.get("raid") and r["level"] == 60 and not r["capstone"] for r in four),
+              f"{fam}: a rank four that isn't a raid's level 60 rune")
         check(all(a["level"] < b["level"] for a, b in zip(rows, rows[1:])), f"{fam}: levels don't rise")
         if rows[0]["capstone"]:
             ce = [r["capstone_effect"] for r in rows]
@@ -97,7 +101,8 @@ def main():
     for rid, r in recipes.items():
         for m in r["inputs"]:
             check(m in mats, f"{rid}: no material {m}")
-    share = sum(1 for r in recipes.values() if r["source"] == "trainer") / len(recipes)
+    base = [r for r in recipes.values() if not r.get("raid")]     # the raids' rank fours drop, by design
+    share = sum(1 for r in base if r["source"] == "trainer") / len(base)
     check(0.50 <= share <= 0.55, f"{share:.0%} of rune recipes are taught (Kyle: 50 to 55%)")
     vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
     sold = {i for v in vendors for i in v["sells"]}
