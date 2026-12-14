@@ -154,8 +154,10 @@ def main():
                 fails.append(f"{it.name}'s icon {d.get('icon_id')} is not on disk")
             if d.get("item_level", 0) >= 50 and d.get("slot") == "trinket" and not d.get("proc"):
                 fails.append(f"{it.name} is a level 50+ trinket that does nothing")
+    # Kyle, 11 Dec 2026: "epics dont need unique icons....too many icons", "just minimize overlap": an icon may be
+    # shared by two epics, never three (tools/handbuilt_epic.assign_icons holds the same line)
     for icon, n in icons.items():
-        if n > 1:
+        if n > 2:
             fails.append(f"{n} epics share the icon {icon}")
     if data.get("pending"):
         fails.append(f"{len(data['pending'])} epics are still waiting on an icon")
