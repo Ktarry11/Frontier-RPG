@@ -27,9 +27,9 @@ def main():
     a = ap.parse_args()
     data = Path(a.data)
     tabmap = dict(x.split("=") for x in a.tabs.split(","))
-    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text())
+    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text(encoding="utf-8"))
     tt = {}
-    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson") as f:
+    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson", encoding="utf-8") as f:
         for line in f:
             o = json.loads(line); tt[o["id"]] = o
 
@@ -51,7 +51,7 @@ def main():
         if len(t) > len(tips.get(norm(n), "")):
             tips[norm(n)] = t
     cls = set(tabs.get("Class", {}))
-    ours = json.loads((ROOT / f"data/abilities/{a.slug}.json").read_text())["abilities"]
+    ours = json.loads((ROOT / f"data/abilities/{a.slug}.json").read_text(encoding="utf-8"))["abilities"]
     have = {norm(x["name"]) for x in ours}
     print("== our abilities")
     for x in ours:

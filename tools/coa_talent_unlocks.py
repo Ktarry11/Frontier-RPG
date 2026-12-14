@@ -35,9 +35,9 @@ def main():
     a = ap.parse_args()
     data = Path(a.data)
     tabmap = {k: v.split("+") for k, v in (x.split("=") for x in a.tabs.split(","))}
-    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text())
+    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text(encoding="utf-8"))
     tt = {}
-    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson") as f:
+    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson", encoding="utf-8") as f:
         for line in f:
             o = json.loads(line); tt[o["id"]] = o.get("name")
     talent_tabs, free_tabs = {}, {}
@@ -55,12 +55,12 @@ def main():
             talent_tabs.setdefault(k, set()).add(r["Tab"])
     trees = {}
     for f in sorted((ROOT / "data/talents").glob(f"{a.slug}_*.json")):
-        t = json.loads(f.read_text()); trees[t["tree_id"]] = (f, t)
+        t = json.loads(f.read_text(encoding="utf-8")); trees[t["tree_id"]] = (f, t)
     taught = {u for _f, t in trees.values() for n in t["nodes"]
               for u in ([n.get("effects", {}).get("unlock_ability")] if isinstance(n.get("effects", {}).get("unlock_ability"), str)
                         else (n.get("effects", {}).get("unlock_ability") or []))}
     ap_ = ROOT / f"data/abilities/{a.slug}.json"
-    doc = json.loads(ap_.read_text())
+    doc = json.loads(ap_.read_text(encoding="utf-8"))
     changed = []
     for ab in doc["abilities"]:
         aid = ab["ability_id"]
@@ -117,9 +117,9 @@ def main():
     for name, tree_id, tier, lv in changed:
         print(f"  talent: {name:<28} -> {tree_id} tier {tier} (learned at {lv})")
     if a.write and changed:
-        ap_.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+        ap_.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         for f, t in trees.values():
-            f.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n")
+            f.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print("written")
 
 

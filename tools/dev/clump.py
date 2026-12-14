@@ -1,7 +1,7 @@
 import json,sys,collections
 sys.path.insert(0,'/home/claude/frontier-rpg')
 from world.zone_keys import zone_key
-amb=json.load(open('data/npcs/ambient_npcs.json'))['npcs']; ven=json.load(open('data/npcs/vendors.json'))['vendors']
+amb=json.load(open('data/npcs/ambient_npcs.json', encoding="utf-8"))['npcs']; ven=json.load(open('data/npcs/vendors.json', encoding="utf-8"))['vendors']
 pos=collections.defaultdict(list)
 for n in amb+ven:
     if n.get('x') is not None and not n.get('is_mailbox'): pos[zone_key(str(n['zone']))].append((n['x'],n['y']))

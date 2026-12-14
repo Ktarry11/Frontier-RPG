@@ -31,9 +31,9 @@ def main():
     # a tab can feed two specs: "Blood=bloodmage_sanguine+bloodmage_fleshweaver" (a 4th spec grew out of it)
     tabmap = {k: v.split("+") for k, v in (x.split("=") for x in a.tabs.split(","))}
     all_specs = {s for v in tabmap.values() for s in v}
-    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text())
+    nodes = json.loads((data / "client-content/CharacterAdvancementData.json").read_text(encoding="utf-8"))
     tt = {}
-    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson") as f:
+    with open(data / "spell-tooltips/all-spell-tooltips-merged.ndjson", encoding="utf-8") as f:
         for line in f:
             o = json.loads(line); tt[o["id"]] = o.get("name")
 
@@ -51,13 +51,13 @@ def main():
                 in_tab.setdefault(n, set()).add(r["Tab"])
     taught = {}
     for f in glob.glob(str(ROOT / f"data/talents/{a.slug}_*.json")):
-        t = json.loads(Path(f).read_text())
+        t = json.loads(Path(f).read_text(encoding="utf-8"))
         for n in t["nodes"]:
             u = n.get("effects", {}).get("unlock_ability")
             for x in ([u] if isinstance(u, str) else (u or [])):
                 taught.setdefault(x, set()).add(t["tree_id"])
     p = ROOT / f"data/abilities/{a.slug}.json"
-    doc = json.loads(p.read_text())
+    doc = json.loads(p.read_text(encoding="utf-8"))
     for ab in doc["abilities"]:
         if "Kyle" in str(ab.get("_spec_source", "")):
             print(f"  keep  {ab['name']:<28} {ab.get('specs')}  (set by hand)")
@@ -83,7 +83,7 @@ def main():
             else:
                 ab.pop("specs", None)
     if a.write:
-        p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+        p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"wrote {p.relative_to(ROOT)}")
 
 

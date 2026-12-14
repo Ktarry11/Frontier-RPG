@@ -35,7 +35,8 @@ ALLOWED = {("sun_cleric_blessing_of_purity", "damage_taken_pct", -1.0),
            # "next spell free" / "abilities cost no mana": 1.0 is free (talented_cost clamps it to 90%)
            ("personal_marco_a_formality_arrived_late", "all_ability_cost_pct", 1.0),
            ("mage_frost_brain_freeze", "all_ability_cost_pct", 1.0),
-           ("necromancer_animation_bone_king", "all_ability_cost_pct", 1.0)}
+           ("necromancer_animation_bone_king", "all_ability_cost_pct", 1.0),
+           ("priest_inner_focus", "all_ability_cost_pct", 1.0)}      # "Your next spell costs almost nothing"
 
 
 def main():

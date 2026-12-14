@@ -39,7 +39,8 @@ def main():
         from world import gear_sets, set_tokens
     T = set_tokens.data()
     bad = []
-    order = list(T["bosses"])
+    # the T0 token bosses; the T1 raids' tokens ("tier": "T1", a list of slots) are tools/qa_raid_loot.py's
+    order = [n for n, v in T["bosses"].items() if v.get("tier", "T0") == "T0"]
     # 19 on Tempest Isle, 5 in the Royal Hive (shoulders) and 8 in Jaedenar (hands), 14 Nov 2026; then the
     # Plaguelands, 16 Nov 2026: 12 in Scholomance (heads), 14 in Stratholme (chests), 10 in Hearthglen (feet)
     # and Deadwind's Exclusion Zone, 18 Nov 2026: 6 (the bracers, moved there from Khaz Varun)
@@ -146,6 +147,8 @@ def main():
         bad.append("the combat engine does not roll set tokens")
     sets = json.loads((ROOT / "data/items/gear_sets.json").read_text(encoding="utf-8"))["sets"]
     for sid, d in sets.items():
+        if not sid.startswith("t0_"):
+            continue            # T1's six pieces have no wrist, waist or legs of T0's levels
         for slot, want in (("wrist", 53), ("waist", 54), ("legs", 57)):
             f = d["slots"][slot]
             if (f["required_level"], f["item_level"]) != (want, want + 3):

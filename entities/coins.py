@@ -22,6 +22,11 @@ Two shapes, and the difference is whether the width is allowed to move:
 """
 
 
+def whole_gold(copper):
+    """How many whole gold pieces this much copper is (an achievement's gold count, say). The one place it's done."""
+    return max(0, int(copper or 0)) // 10000
+
+
 def coins(copper, full=False):
     """Copper as gold/silver/copper. `full` keeps all three parts so the width is stable."""
     g, rem = divmod(max(0, int(copper)), 10000)

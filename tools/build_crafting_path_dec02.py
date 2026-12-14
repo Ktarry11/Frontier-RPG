@@ -364,9 +364,9 @@ def main():
     gear, _ = crafted_gear()
     # ...and without specialisations' exclusives, which only one specialist can make: the general path is everyone's
     gear = [g for g in gear if g["name"] not in own_names and not g.get("spec")]
-    specs = {k: v for k, v in json.loads((ROOT / "data/items/spec_gear.json").read_text()).items()
+    specs = {k: v for k, v in json.loads((ROOT / "data/items/spec_gear.json").read_text(encoding="utf-8")).items()
              if not k.startswith("_")}
-    cwm = json.loads((ROOT / "data/items/weapon_types.json").read_text())["class_weapon_map"]
+    cwm = json.loads((ROOT / "data/items/weapon_types.json").read_text(encoding="utf-8"))["class_weapon_map"]
     ORDER = ["chest", "legs", "head", "hands", "weapon", "feet", "shoulder", "waist", "wrist", "finger", "neck",
              "back", "trinket"]
     plan = []

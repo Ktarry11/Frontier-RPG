@@ -775,7 +775,8 @@ def progress(a, player=None, party=None):
         if k == "recipes":
             return len(getattr(player, "known_recipes", ()) or ())
         if k == "gold":
-            return int(getattr(party, "copper", 0) or 0) // 10000
+            from entities.coins import whole_gold
+            return whole_gold(getattr(party, "copper", 0))
         if k == "every_tale":
             return sum(1 for x in all_achievements() if x["id"].startswith("zone_all_") and done(x["id"]))
         if k.startswith("um_"):

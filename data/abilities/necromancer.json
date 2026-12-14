@@ -1964,7 +1964,7 @@
       "duration": 3,
       "stat_mods": {
         "damage_dealt_pct": 15,
-        "max_health_pct": 20.0
+        "max_health_pct": 0.2
       },
       "description": "Become an undead monstrosity: your damage is increased by 15% and your maximum health by 20% for 3 turns.",
       "target_type": "self",
@@ -1997,7 +1997,8 @@
       "_source": "28 Nov 2026, Kyle: 'Next batch, you pick. Same style with skills and talents and spec specific'. A CoA spell from the live tooltips (coa-preservation-data), kept to what works turn-based; sized against the class's own main spell on the authored rank line.",
       "requires_talent": true,
       "_tuning": [
-        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)"
+        "28 Nov 2026: its talent opens at level 24 but rank 1 was 39; ranks added from 24 on the authored line so it arrives sized for the level it is taken at (tools/align_talent_spell_ranks.py)",
+        "14 Dec 2026: max_health_pct 20.0 -> 0.2. A status effect's max_health_pct is a fraction, so 20.0 was +2000% health, not the +20% its text says (tools/qa_status_fraction_units.py)."
       ]
     }
   ]

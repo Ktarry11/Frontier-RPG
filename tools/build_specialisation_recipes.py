@@ -241,7 +241,7 @@ def main():
     import re
     import crafted_icon_palette as CP
     from assign_crafted_icons import icons_used_elsewhere, pack_id, WEAPON_LABEL
-    used_icons = collections.Counter(i for n, i in json.loads((ROOT / "data/items/crafted_icons.json").read_text())
+    used_icons = collections.Counter(i for n, i in json.loads((ROOT / "data/items/crafted_icons.json").read_text(encoding="utf-8"))
                                      ["icons"].items() if n not in own_names)
     for rs in recipes.values():
         for rid, r in rs.items():
@@ -249,7 +249,7 @@ def main():
             if isinstance(it, dict) and it.get("icon_id"):
                 used_icons[it["icon_id"]] += 1
     elsewhere = icons_used_elsewhere()
-    labels = json.loads((ROOT / "tools/pack_icon_labels.json").read_text())
+    labels = json.loads((ROOT / "tools/pack_icon_labels.json").read_text(encoding="utf-8"))
     installed = {pack_id(src, k): (k, m) for src, (k, m) in labels.items()
                  if (ROOT / "assets/icons/gear" / f"{pack_id(src, k)}.png").exists()}
 

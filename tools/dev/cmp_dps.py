@@ -1,5 +1,5 @@
 import json,statistics,sys,collections
-b=json.load(open(sys.argv[1])); a=json.load(open(sys.argv[2]))
+b=json.load(open(sys.argv[1], encoding="utf-8")); a=json.load(open(sys.argv[2], encoding="utf-8"))
 specs=collections.defaultdict(dict)
 for k,v in b.items():
     s,lv=k.split('|'); specs[s][lv]=(v[0], a.get(k,[0])[0])

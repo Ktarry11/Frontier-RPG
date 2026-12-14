@@ -32,7 +32,7 @@ def num(v):
 def caps():
     out = {}
     for f in glob.glob(str(ROOT / "data/talents/*.json")):
-        t = json.loads(Path(f).read_text())
+        t = json.loads(Path(f).read_text(encoding="utf-8"))
         if cls_of(t["tree_id"]) not in CLASSIC:
             continue
         for n in t["nodes"]:
@@ -72,7 +72,7 @@ def main():
     cap = caps()
     n_over = 0
     for f in sorted(glob.glob(str(ROOT / "data/talents/*.json"))):
-        p = Path(f); t = json.loads(p.read_text())
+        p = Path(f); t = json.loads(p.read_text(encoding="utf-8"))
         if cls_of(t["tree_id"]) in CLASSIC:
             continue
         changed = False
@@ -93,7 +93,7 @@ def main():
                                                      f"{cap[k]:g} (tools/talent_classic_caps.py)")
                         changed = True
         if changed:
-            p.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n")
+            p.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{n_over} CoA talent effect(s) over the classic cap" + (" - capped" if a.write else ""))
     return 0
 

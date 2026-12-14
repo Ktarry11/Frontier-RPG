@@ -144,7 +144,7 @@ def main():
           _party.default_row_for("warrior") == _party.FRONT_ROW)
     check("the pet classes get their extra pet slots",
           [_Char("T", c, level=60).max_extra_pets
-           for c in ("necromancer", "tinker", "witch_hunter")] == [3, 2, 2])
+           for c in ("necromancer", "tinker", "witch_hunter")] == [3, 1, 2])   # the Tinker's one extra: its Sentry Turret
 
     # ---- 4. class icons -----------------------------------------------------
     from ui.class_portrait import get_class_icon
