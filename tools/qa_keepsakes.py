@@ -53,7 +53,9 @@ def main():
     # 2
     for cid in tab:
         e = C.get_entry(cid)
-        check(e.get("found_only") and e.get("source", "").startswith(("sworn:", "cutscene:")), f"{cid}: can be sold")
+        # a recruit's, a moment's, or a quest's (Mulgore's dead and the miners' lamp, docs/mulgore_act4_plan.md)
+        check(e.get("found_only") and e.get("source", "").startswith(("sworn:", "cutscene:", "quest:")),
+              f"{cid}: can be sold")
     src = (ROOT / "world/market/market.py").read_text(encoding="utf-8")
     check('not e.get("found_only")' in src, "traders can list found-only collectables")
 

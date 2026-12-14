@@ -100,7 +100,8 @@ def main():
     all_zones = set()
     for fn in sorted(Path("data/quests").glob("*.json")):
         qd = json.loads(fn.read_text(encoding="utf-8"))
-        for q in (qd["quests"] if "quests" in qd else qd):
+        # (mail_starters.json and quest_fights.json live here too and aren't quest lists)
+        for q in (qd.get("quests") or [] if isinstance(qd, dict) else qd):
             all_zones.add(q["zone"])
             fid, amt = fm.quest_reward(q)
             if fid:
@@ -185,7 +186,7 @@ def main():
     all_q = set()
     for p in sorted(Path("data/quests").glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
-        all_q |= {q["quest_id"] for q in (d["quests"] if "quests" in d else d)}
+        all_q |= {q["quest_id"] for q in ((d.get("quests") or []) if isinstance(d, dict) else d)}
     recruits = {r["recruit_id"] for r in json.loads(Path("data/npcs/recruits.json").read_text(encoding="utf-8"))["recruits"]}
     vendors = {v["vendor_id"] for v in json.loads(Path("data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]}
     # A vendor's shelf is consumables AND trade materials - vial_empty and whetstone are materials, not

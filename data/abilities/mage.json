@@ -28,7 +28,7 @@
       "effect_type": "spell_damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Deals Fire damage to the target.",
+      "description": "Deals Fire damage to the target and leaves it burning for a little more over 3 turns.",
       "ranks": [
         {
           "rank": 1,
@@ -89,8 +89,11 @@
       "damage_school": "fire",
       "cast_speed": "medium",
       "_tuning": [
-        "23 Nov 2026: cost x0.65, damage x1.2. The mage's mana had leaned on Ice Lance, an instant 20-mana hit it could cast every turn; once Kyle ruled that out (\"We should not have damage skills that are low mana with no cooldown being instant\") the mage fell 20-30% under the other damage specs in tools/sim_dps_parity.py, and its fillers were made cheaper to carry it"
-      ]
+        "23 Nov 2026: cost x0.65, damage x1.2. The mage's mana had leaned on Ice Lance, an instant 20-mana hit it could cast every turn; once Kyle ruled that out (\"We should not have damage skills that are low mana with no cooldown being instant\") the mage fell 20-30% under the other damage specs in tools/sim_dps_parity.py, and its fillers were made cheaper to carry it",
+        "14 Dec 2026: a burn after the hit, like Classic's (Kyle: \"fireball should have a dot added on\"): 4% of the hit each turn for 3 turns, about 12% more in all."
+      ],
+      "applies_dot_pct": 0.04,
+      "applies_dot_turns": 3
     },
     {
       "ability_id": "mage_frostbolt",

@@ -63,7 +63,10 @@ def zone_map(zm):
 
 def load(name):
     d = json.loads((ROOT / f"data/quests/{name}.json").read_text(encoding="utf-8"))
-    return d["quests"] if isinstance(d, dict) and "quests" in d else d
+    # data/quests also holds files that aren't quest lists (mail_starters.json, quest_fights.json): no quests there
+    if isinstance(d, dict):
+        return d.get("quests") or []
+    return d if isinstance(d, list) else []
 
 
 def main():

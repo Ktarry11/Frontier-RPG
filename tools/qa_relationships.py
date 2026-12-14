@@ -126,7 +126,8 @@ def main(argv):
                 # pair beats run to 6 lines; the written group scenes (_ensembles.json) run to 7
                 check(1 <= len(lines) <= 7, f"a beat with {len(lines)} lines")
                 for rid, text in lines:
-                    check("{" not in text, f"unfilled brace: {text!r}")
+                    # {player} is filled where the beat is shown (world/banter_manager); any other brace is a hole
+                    check("{" not in text.replace("{player}", ""), f"unfilled brace: {text!r}")
                     for other in ids:
                         first = names[other].split()[0]
                         if other != rid and "STAND-IN" in text and re.search(rf", {re.escape(first)}\.$", text) \
