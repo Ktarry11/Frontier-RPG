@@ -34796,6 +34796,434 @@
         "health": 2.4,
         "damage": 11.0
       }
+    },
+    "Skarnvald, the Gate-Thane": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_skarnvald_the_gate_thane",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 10
+      }
+    },
+    "Skald-Chief Vey'thrar": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_skald_chief_vey_thrar",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 8
+      }
+    },
+    "Kharad Seal-Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_kharad_seal_warden",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11
+      }
+    },
+    "Rune-Hewn Sentry": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_rune_hewn_sentry",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "tune": {
+        "health": 2.2,
+        "damage": 10
+      }
+    },
+    "Thunderhall Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_thunderhall_hound",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "tune": {
+        "health": 1.8,
+        "damage": 9
+      }
+    },
+    "Bound Choir Singer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_bound_choir_singer",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "watch",
+      "tune": {
+        "health": 1.8,
+        "damage": 7
+      }
+    },
+    "Gale Wisp": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_gale_wisp",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": [
+        "breach",
+        "watch"
+      ],
+      "tune": {
+        "health": 1.8,
+        "damage": 8
+      }
+    },
+    "The Foundry Sentinel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_the_foundry_sentinel",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.1,
+        "damage": 11
+      }
+    },
+    "Calyx, the Living Crucible": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_calyx_the_living_crucible",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.45,
+        "damage": 6.5
+      }
+    },
+    "Corvane the Grafted": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_corvane_the_grafted",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 0.9,
+        "damage": 13
+      }
+    },
+    "Isselt the Grafted": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_isselt_the_grafted",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "tune": {
+        "health": 1,
+        "damage": 8
+      }
+    },
+    "Brannoc the Grafted": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_brannoc_the_grafted",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "tune": {
+        "health": 1,
+        "damage": 8
+      }
+    },
+    "Lancer Prime Kaedris": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_lancer_prime_kaedris",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "raid_elite": true,
+      "tune": {
+        "health": 7.0,
+        "damage": 14
+      }
+    },
+    "First House Bombardier": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_first_house_bombardier",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "tune": {
+        "health": 2.0,
+        "damage": 7
+      }
+    },
+    "Forge-Bound Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_forge_bound_golem",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": [
+        "foundry",
+        "heart"
+      ],
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11
+      }
+    },
+    "Forge Slag Crawler": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_forge_slag_crawler",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "tune": {
+        "health": 2.2,
+        "damage": 10
+      }
+    },
+    "Crystal-Grafted Apprentice": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_crystal_grafted_apprentice",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": [
+        "breach",
+        "foundry"
+      ],
+      "tune": {
+        "health": 2.0,
+        "damage": 10
+      }
+    },
+    "Molten Shard": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_molten_shard",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "foundry",
+      "tune": {
+        "health": 1.8,
+        "damage": 7
+      }
+    },
+    "Forgemaster Ilvane Ostra": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_forgemaster_ilvane_ostra",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.7,
+        "damage": 8
+      }
+    },
+    "Thrundvar, the Engine That Hungers": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "uf_thrundvar_the_engine_that_hungers",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.3,
+        "damage": 22
+      }
+    },
+    "Ghost of the First House": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_ghost_of_the_first_house",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 2.0,
+        "damage": 10
+      }
+    },
+    "First House Lancer": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_first_house_lancer",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11
+      }
+    },
+    "Storm-Fed Conduit": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_storm_fed_conduit",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 1,
+        "damage": 6
+      }
+    },
+    "Living Lightning": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_living_lightning",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "tune": {
+        "health": 1.8,
+        "damage": 7
+      }
+    },
+    "Hunger-Wrought": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "uf_hunger_wrought",
+      "raid": "underforge",
+      "quest_only": true,
+      "where": "heart",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11
+      }
     }
   }
 }
