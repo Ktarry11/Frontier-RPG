@@ -17680,17 +17680,19 @@
         "rep_ev_frostweave_overcoat": {
           "name": "Frostweave Overcoat",
           "inputs": {
-            "bolt_voidweave": 16,
-            "thread_silken": 2
+            "bolt_chronoweave": 10,
+            "bolt_dreamsilk": 4,
+            "thread_silken": 2,
+            "gem_glacier_sapphire": 1
           },
-          "skill_required": 300,
+          "skill_required": 320,
           "output": {
             "kind": "armor",
             "slot": "chest",
             "stat_template": "spi_healer",
             "item_level": 68,
             "rarity": "epic",
-            "material_tier": "voidweave",
+            "material_tier": "chronoweave",
             "identity": "spirit_healer",
             "flavor": "Vix Silkspindle's pattern, woven so tight the wind gives up. She only teaches it to friends of the town.",
             "fixed_item_level": true,
@@ -17720,14 +17722,13 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            323,
+            328,
+            333,
+            338
           ],
           "source": "vendor",
-          "faction": "everlook",
-          "_rare_ingredients_todo": true
+          "faction": "everlook"
         },
         "t1_tail_bolt_mournweave": {
           "name": "Bolt of Mournweave",
@@ -17958,17 +17959,19 @@
         "rep_nb_white_felt_mantle": {
           "name": "White Felt Mantle",
           "inputs": {
-            "bolt_voidweave": 16,
-            "thread_silken": 2
+            "bolt_chronoweave": 7,
+            "bolt_dreamsilk": 3,
+            "thread_silken": 1,
+            "gem_glacier_sapphire": 1
           },
-          "skill_required": 300,
+          "skill_required": 320,
           "output": {
             "kind": "armor",
             "slot": "shoulder",
             "stat_template": "spi_healer",
             "item_level": 68,
             "rarity": "epic",
-            "material_tier": "voidweave",
+            "material_tier": "chronoweave",
             "identity": "spirit_healer",
             "flavor": "Felt pressed from the herds' own wool, layered until no spark gets through. The shamans wear nothing else.",
             "fixed_item_level": true,
@@ -17998,29 +18001,28 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            323,
+            328,
+            333,
+            338
           ],
           "source": "vendor",
-          "faction": "nine_banners",
-          "_rare_ingredients_todo": true
+          "faction": "nine_banners"
         },
         "rep_nb_felt_lined_boots": {
           "name": "Felt-Lined Boots",
           "inputs": {
-            "bolt_voidweave": 16,
-            "thread_silken": 2
+            "bolt_dreamsilk": 5,
+            "thread_silken": 1
           },
-          "skill_required": 300,
+          "skill_required": 305,
           "output": {
             "kind": "armor",
             "slot": "feet",
             "stat_template": "int_caster",
             "item_level": 66,
             "rarity": "rare",
-            "material_tier": "voidweave",
+            "material_tier": "dreamsilk",
             "identity": "caster_crit",
             "flavor": "Thick felt inside, silk outside, and warm enough for a winter on the steppe.",
             "fixed_item_level": true,
@@ -18050,14 +18052,13 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            308,
+            313,
+            318,
+            323
           ],
           "source": "vendor",
-          "faction": "nine_banners",
-          "_rare_ingredients_todo": true
+          "faction": "nine_banners"
         },
         "sea_bolt_sea_silk": {
           "name": "Bolt of Sea Silk",
@@ -45461,18 +45462,19 @@
         "rep_ev_sourdough_sharpshooter": {
           "name": "Sourdough Sharpshooter",
           "inputs": {
-            "bar_elementium": 10,
-            "bar_arcanite": 4,
-            "part_gear_assembly": 4
+            "bar_sylvanite": 7,
+            "bar_frostforged_silver": 3,
+            "part_gear_assembly": 2,
+            "gem_glacier_sapphire": 1
           },
-          "skill_required": 300,
+          "skill_required": 320,
           "output": {
             "kind": "weapon",
             "slot": "ranged",
             "stat_template": "agi_int_hybrid",
             "item_level": 68,
             "rarity": "epic",
-            "material_tier": "elementium",
+            "material_tier": "sylvanite",
             "identity": "hunter",
             "flavor": "Bud Halvorsen's old rifle, rebuilt by Professor Fizzlebang. It still shoots straight, and so does Bud.",
             "fixed_item_level": true,
@@ -45506,14 +45508,13 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            323,
+            328,
+            333,
+            338
           ],
           "source": "vendor",
-          "faction": "everlook",
-          "_rare_ingredients_todo": true
+          "faction": "everlook"
         },
         "rep_horn_eclipse_goggles": {
           "name": "Eclipse Goggles",
@@ -45762,18 +45763,19 @@
         "rep_tp_pressure_bolt_launcher": {
           "name": "Pressure-Bolt Launcher",
           "inputs": {
-            "bar_elementium": 10,
-            "bar_arcanite": 4,
-            "part_gear_assembly": 4
+            "bar_sylvanite": 7,
+            "bar_frostforged_silver": 3,
+            "part_gear_assembly": 2,
+            "gem_glacier_sapphire": 1
           },
-          "skill_required": 300,
+          "skill_required": 320,
           "output": {
             "kind": "weapon",
             "slot": "ranged",
             "stat_template": "agi_int_hybrid",
             "item_level": 68,
             "rarity": "epic",
-            "material_tier": "elementium",
+            "material_tier": "sylvanite",
             "identity": "hunter",
             "flavor": "Gunnar's design, built to drive anchor bolts into hot rock. The Brotherhood found other uses.",
             "fixed_item_level": true,
@@ -45807,30 +45809,28 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            323,
+            328,
+            333,
+            338
           ],
           "source": "vendor",
-          "faction": "thorium_brotherhood",
-          "_rare_ingredients_todo": true
+          "faction": "thorium_brotherhood"
         },
         "rep_tp_vent_gauge_goggles": {
           "name": "Vent-Gauge Goggles",
           "inputs": {
-            "bar_elementium": 10,
-            "bar_arcanite": 4,
-            "part_gear_assembly": 4
+            "bar_frostforged_silver": 6,
+            "part_gear_assembly": 2
           },
-          "skill_required": 300,
+          "skill_required": 305,
           "output": {
             "kind": "armor",
             "slot": "head",
             "stat_template": "agi_physical",
             "item_level": 66,
             "rarity": "rare",
-            "material_tier": "elementium",
+            "material_tier": "frostforged_silver",
             "identity": "agility",
             "flavor": "Dr. Hallsdottir's crew wear them to read the pressure in a vent before they go near it.",
             "fixed_item_level": true,
@@ -45860,14 +45860,13 @@
             }
           },
           "skill_range": [
-            300,
-            305,
-            310,
-            315
+            308,
+            313,
+            318,
+            323
           ],
           "source": "vendor",
-          "faction": "thorium_brotherhood",
-          "_rare_ingredients_todo": true
+          "faction": "thorium_brotherhood"
         },
         "sea_deepglass_goggles": {
           "name": "Deepglass Goggles",

@@ -432,7 +432,7 @@ def main():
         enchants[eid] = e
         mats[eid] = {"name": e["name"], "material_type": "enchant_scroll", "profession": "enchanting",
                      "tier": "early",
-                     "description": f"A scroll holding an enchantment for {GROUPS[e['group']][0].lower()}s"
+                     "description": f"A scroll holding an enchantment for {GROUPS[e['group']][0].lower().rstrip('s')}s"
                                     f"{' (any weapon)' if e['group'] == 'weapon' else ''}. Read it onto "
                                     f"gear with the Enchant button in your bags.",
                      "stack_limit": 20, "sell_price": max(10, e["level"] * 8),

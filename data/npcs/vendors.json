@@ -8497,10 +8497,10 @@
       "facing": "down",
       "greeting": "Bread from the Sunmother's ovens and fruit from the gardens, and there's plenty of fruit now. It's the one thing nobody here's complaining about.",
       "sells": [
-        "bread_and_cheese",
+        "spiced_wine",
         "roasted_meat",
         "meal_trailbread",
-        "drink_waterskin",
+        "drink_barley_beer",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -22804,8 +22804,8 @@
       "facing": "down",
       "greeting": "Rope, satchels and bandages, and whatever else comes up on the lift. I'll buy what you bring back from the forest, if it's not still moving.",
       "sells": [
-        "healing_potion_minor",
-        "mana_potion_minor",
+        "healing_potion_standard",
+        "mana_potion_standard",
         "vial_empty",
         "parchment",
         "small_burlap_sack",
@@ -22830,10 +22830,10 @@
       "facing": "down",
       "greeting": "Bread from the refectory ovens and tea from the physic garden. Scholars live on both, and complain about both.",
       "sells": [
-        "bread_and_cheese",
+        "spiced_wine",
         "roasted_meat",
         "meal_trailbread",
-        "drink_waterskin",
+        "drink_barley_beer",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -22858,8 +22858,8 @@
       "facing": "down",
       "greeting": "Ink, rope, lanterns and bandages, and whatever else the students forget to bring. I'll buy what you carry down from the slope, if it isn't still ticking.",
       "sells": [
-        "healing_potion_minor",
-        "mana_potion_minor",
+        "healing_potion_standard",
+        "mana_potion_standard",
         "vial_empty",
         "parchment",
         "small_burlap_sack",
@@ -22884,10 +22884,10 @@
       "facing": "down",
       "greeting": "Bread, salt fish and hot tea. On the Ring you eat what the skiffs bring, and you're grateful when they bring it.",
       "sells": [
-        "bread_and_cheese",
+        "spiced_wine",
         "roasted_meat",
         "meal_trailbread",
-        "drink_waterskin",
+        "drink_barley_beer",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -22912,8 +22912,8 @@
       "facing": "down",
       "greeting": "Rope, lamp oil, bandages and a few blades. I'll buy what you carry back from round the Ring, as long as it isn't stamped with the sunburst.",
       "sells": [
-        "healing_potion_minor",
-        "mana_potion_minor",
+        "healing_potion_greater",
+        "mana_potion_greater",
         "vial_empty",
         "parchment",
         "small_burlap_sack",
@@ -22938,10 +22938,10 @@
       "facing": "down",
       "greeting": "Bread, salt meat and water that's only a little gritty. The crews eat it, so you can too.",
       "sells": [
-        "bread_and_cheese",
+        "spiced_wine",
         "roasted_meat",
         "meal_trailbread",
-        "drink_waterskin",
+        "drink_barley_beer",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -22966,8 +22966,8 @@
       "facing": "down",
       "greeting": "Rope, lamp oil, bandages and the odd blade off a crew that won't need it. I'll buy what you bring back up from the ledges.",
       "sells": [
-        "healing_potion_minor",
-        "mana_potion_minor",
+        "healing_potion_standard",
+        "mana_potion_standard",
         "vial_empty",
         "parchment",
         "small_burlap_sack",
@@ -22992,10 +22992,9 @@
       "facing": "down",
       "greeting": "Bread from the house ovens, orchard fruit, salt pork and tea. The meadow eats first, so take what you need and leave the rest.",
       "sells": [
-        "bread_and_cheese",
         "roasted_meat",
-        "meal_trailbread",
-        "drink_waterskin",
+        "meal_river_fish",
+        "drink_spring_flask",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -23020,8 +23019,8 @@
       "facing": "down",
       "greeting": "Rope, lamp oil, bandages and a few good blades. I'll buy what you bring back from the road, as long as the assessor doesn't see me do it.",
       "sells": [
-        "healing_potion_minor",
-        "mana_potion_minor",
+        "healing_potion_greater",
+        "mana_potion_greater",
         "vial_empty",
         "parchment",
         "small_burlap_sack",
@@ -23432,12 +23431,12 @@
         "alch_x16_shadow_protection_55",
         "alch_x16_arcane_protection_55",
         "flask_x16_chromatic",
-        "ench_cloak_major_warding",
-        "ench_weapon_major_valor",
-        "ench_2h_major_valor",
-        "ench_weapon_major_wildheart",
-        "ench_2h_major_wildheart",
-        "ench_gloves_major_healing"
+        "ench_act6_cloak_sealed_seams",
+        "ench_act6_weapon_gravediggers_swing",
+        "ench_act6_2h_gravediggers_heft",
+        "ench_act6_weapon_fence_runners_edge",
+        "ench_act6_2h_long_shift",
+        "ench_act6_gloves_steady_hands"
       ]
     },
     {
@@ -23460,13 +23459,13 @@
         "mq6_hand_over_the_heart"
       ],
       "sells": [
-        "ench_weapon_major_stormcaller",
-        "ench_boots_major_stormcaller",
-        "ench_weapon_major_spell_power",
-        "ench_2h_major_spell_power",
-        "ench_weapon_major_healing",
-        "ench_bracer_major_healing",
-        "ench_boots_major_vigor"
+        "ench_act6_weapon_dawnquill",
+        "ench_act6_boots_sunwalkers_stride",
+        "ench_act6_weapon_eclipse_focus",
+        "ench_act6_2h_eclipse_focus",
+        "ench_act6_weapon_heart_handed_over",
+        "ench_act6_bracer_quill_hand",
+        "ench_act6_boots_long_road_home"
       ]
     },
     {
@@ -23531,7 +23530,6 @@
         "meal_ember_glazed_ribs",
         "meal_house_jerky",
         "drink_starfall_wine",
-        "drink_deepwell_cordial",
         "healing_potion_sovereign"
       ]
     },
@@ -40862,8 +40860,8 @@
       "facing": "down",
       "greeting": "The Brotherhood pays its friends in steel, and I'm the one who keeps count of who our friends are. Work for the Thane and your name goes up my slate. The higher it goes, the better the shelf gets.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_mega",
+        "mana_potion_mega",
         "whetstone",
         "flux_medium"
       ]
@@ -40885,9 +40883,9 @@
       "facing": "down",
       "greeting": "Welcome to the Quench Pool. The water in the baths comes up hot out of the ground, and the ale comes up cold out of the cellar. I'll bind your hearth here if you want to wake up somewhere that isn't on fire.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
+        "meal_kodo_ribs",
+        "drink_birch_wine",
+        "hunters_brace_platter",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -40916,10 +40914,10 @@
       "facing": "down",
       "greeting": "Kargath's riders need somewhere to land between the Badlands and the Steppes, and the Thane lets us use her ledge. The wyverns hate the steam. Tell me where you're going.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "healing_potion_major",
-        "mana_potion_major"
+        "meal_kodo_ribs",
+        "drink_birch_wine",
+        "healing_potion_mega",
+        "mana_potion_mega"
       ]
     },
     {
@@ -40940,14 +40938,14 @@
       "greeting": "Everything a body needs on the rim: arrows, bandages, salves for the burns and boots that won't melt. The Icelanders taught me to stock wool socks, and I've sold every pair.",
       "sells": [
         "parchment",
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_mega",
+        "mana_potion_mega",
         "beast_lure_lesser",
         "beast_lure",
-        "heavy_arrows",
-        "heavy_bolts",
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "meal_kodo_ribs",
+        "drink_birch_wine",
         "verdant_reagent_case"
       ]
     },
@@ -40990,9 +40988,9 @@
       "facing": "down",
       "greeting": "This is the Ember Hearth, and the name was a joke before the grass started burning. Sit down and eat something. I'll bind your hearth if you want to wake up behind a wall that isn't on fire.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
+        "hunters_brace_platter",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -41021,10 +41019,10 @@
       "facing": "down",
       "greeting": "The wyverns fly high over the steppe, because the smoke chokes them low down and the black dragons hunt anything that flies near the mountain. Tell me where you're going and I'll pick you one that isn't afraid of either.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "healing_potion_major",
-        "mana_potion_major"
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork"
       ]
     },
     {
@@ -41045,14 +41043,14 @@
       "greeting": "Arrows, bandages and wet cloth for your face when the smoke comes. The herders taught us that last one, and it's the best thing I sell.",
       "sells": [
         "parchment",
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork",
         "beast_lure_lesser",
         "beast_lure",
-        "heavy_arrows",
-        "heavy_bolts",
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
+        "broadhead_arrows",
+        "quarrel_bolts",
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
         "verdant_reagent_case"
       ]
     },
@@ -41095,10 +41093,10 @@
       "facing": "left",
       "greeting": "Orgrimmar sends the stores up the ridge and I hand them out. Anything spare, I'll sell. The Commander says a blade on a rack doesn't kill any dragons.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
-        "heavy_arrows",
-        "heavy_bolts",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork",
+        "broadhead_arrows",
+        "quarrel_bolts",
         "ironbound_prospector_case"
       ]
     },
@@ -41119,8 +41117,8 @@
       "facing": "down",
       "greeting": "My family has traded horses on the steppe for longer than anyone wrote it down. I can't sell you a horse, because the Banners don't sell their horses to strangers. I can sell you airag, though, and dried curd, and you'll thank me on a long ride.",
       "sells": [
-        "drink_honeyed_mead",
-        "spiced_stew",
+        "drink_deepwell_cordial",
+        "hunters_brace_platter",
         "cook_cheese",
         "cook_water"
       ]
@@ -41142,10 +41140,10 @@
       "facing": "down",
       "greeting": "Everything the Banners make, I keep, and everything I keep, I'll trade to a friend. Prove you're one out on the grass and you'll find my tent a lot friendlier.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
-        "heavy_arrows",
-        "heavy_bolts"
+        "healing_potion_masterwork",
+        "mana_potion_masterwork",
+        "barbed_arrows",
+        "barbed_bolts"
       ]
     },
     {
@@ -41165,9 +41163,9 @@
       "facing": "down",
       "greeting": "Welcome to the Driftwood. Every plank in it came off a wreck, and the roof's the hull of the ship that brought the castaways in. I'll bind your hearth here if you want to wake up to the sound of the lagoon.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
         "cook_flour",
         "cook_honey",
         "cook_spice",
@@ -41193,10 +41191,10 @@
       "facing": "down",
       "greeting": "Last stop before the edge of the map, pal. My birds fly anywhere there's land, and there's nothing under the water for them to land on. If you want to go down, you swim.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "healing_potion_major",
-        "mana_potion_major"
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign"
       ]
     },
     {
@@ -41217,12 +41215,12 @@
       "greeting": "Arrows, bandages, salt pork and dry socks, all of it shipped in from Booty Bay at a very fair markup. The divers say the sea gives you everything you need. The sea doesn't take gold, though, and I do.",
       "sells": [
         "parchment",
-        "healing_potion_major",
-        "mana_potion_major",
-        "heavy_arrows",
-        "heavy_bolts",
-        "meal_spiced_haunch",
-        "drink_honeyed_mead"
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "starleaf_arrows",
+        "starleaf_bolts",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine"
       ]
     },
     {
@@ -41242,11 +41240,11 @@
       "facing": "down",
       "greeting": "There's air in the bell, a stove that runs on bladder gas and a pot that never empties. It's the only warm place in the kelp, so I'll bind your hearth here if you're staying down. Mind your head on the way in, because everybody hits it.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
-        "healing_potion_major",
-        "mana_potion_major",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
         "cook_spice",
         "cook_water",
         "cook300_darkclaw_thermidor",
@@ -41271,11 +41269,11 @@
       "facing": "down",
       "greeting": "Fizzik built the first bell, so naturally I built a better one. This one's got a second room and a stove that doesn't leak, and it hangs off a cliff, which he never thought of. I'll bind your hearth here if you're working the wall.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
-        "healing_potion_major",
-        "mana_potion_major",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
         "cook_spice",
         "cook_water"
       ]
@@ -41297,11 +41295,11 @@
       "facing": "down",
       "greeting": "My boys each built a bell and each one thinks his is the best, so I built this one to settle it. It's the deepest air in the sea, and it's never leaked a bubble. I'll bind your hearth here, and you can tell them both their mother won.",
       "sells": [
-        "meal_spiced_haunch",
-        "drink_honeyed_mead",
-        "spiced_stew",
-        "healing_potion_major",
-        "mana_potion_major",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
         "cook_spice",
         "cook_water"
       ]
@@ -41323,12 +41321,12 @@
       "facing": "down",
       "greeting": "Everything on this mat came down the Long Drop on somebody's back, so the prices include the climb. I've got potions, food and a very good rope. Ask me about the rope, because nobody ever does.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
         "cook_water",
         "cook_spice",
-        "drink_honeyed_mead",
-        "meal_spiced_haunch"
+        "drink_starfall_wine",
+        "meal_ember_glazed_ribs"
       ]
     },
     {
@@ -41348,10 +41346,10 @@
       "facing": "down",
       "greeting": "I keep the Deepcallers' stores: the divers' knives, the goblins' brass and the trolls' beads, all on one shelf. Earn a name with us down there and I'll open the good boxes for you.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major",
-        "heavy_arrows",
-        "heavy_bolts"
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "starleaf_arrows",
+        "starleaf_bolts"
       ]
     },
     {
@@ -41371,8 +41369,8 @@
       "facing": "down",
       "greeting": "We don't sell, the way your people sell. We give to those who've given to us, and I keep count, slowly and carefully. Your light's still new to me, but it's getting brighter.",
       "sells": [
-        "healing_potion_major",
-        "mana_potion_major"
+        "healing_potion_sovereign",
+        "mana_potion_sovereign"
       ]
     },
     {
