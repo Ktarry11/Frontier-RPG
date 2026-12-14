@@ -464,8 +464,8 @@ TRASH_EPICS = [
 ]
 TRASH_PROCS = {
     "Spark of Living Lightning": pct("on_damage_cast", 10, 5, "uf_living_spark", "Living Spark", 3,
-                                     {"damage_dealt_pct": 4},
-                                     "Your damaging spells have a 10% chance to wake the Living Spark: 4% more damage "
+                                     {"damage_dealt_pct": 5},
+                                     "Your damaging spells have a 10% chance to wake the Living Spark: 5% more damage "
                                      "and a ward that absorbs 5% of your health for 3 turns. Can't happen again for 5 "
                                      "turns.", absorb_pct_max_health=0.05),
 }
@@ -489,6 +489,10 @@ def _make(row, ta, tw):
         d["attack_speed"] = round(d["attack_speed"] * f, 1)
         for k in ("weapon_damage_min", "weapon_damage_max"):
             d[k] = int(round(d[k] * f))
+    # the curve's own say on armour and on damage for the weapon's speed, so a fast or slow one lands on it exactly
+    sys.path.insert(0, str(ROOT / "tools"))
+    from curve_pass import fix_armour
+    fix_armour(d)
     return d
 
 
