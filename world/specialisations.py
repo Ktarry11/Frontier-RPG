@@ -97,7 +97,8 @@ def choose(character, trade, spec_id, party=None):
         # a switch is paid from the party's shared purse (entities/party.py: copper)
         cost = switch_cost(character)
         if party is None or not party.remove_currency(cost):
-            return False, f"Switching costs {cost // 10000} gold."
+            from entities.coins import coins
+        return False, f"Switching costs {coins(cost)}."
     if not hasattr(character, "profession_specs") or character.profession_specs is None:
         character.profession_specs = {}
     character.profession_specs[trade] = spec_id

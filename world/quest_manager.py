@@ -469,7 +469,8 @@ class QuestManager:
                 return False
             if S.of(player, grant["trade"]) and S.of(player, grant["trade"]) != grant["spec"]:
                 if party is None or getattr(party, "copper", 0) < S.switch_cost(player):
-                    self.last_error = f"Switching costs {S.switch_cost(player) // 10000} gold."
+                    from entities.coins import coins as _coins
+                    self.last_error = f"Switching costs {_coins(S.switch_cost(player))}."
                     return False
 
         from entities.loot_item import remove_loot_items

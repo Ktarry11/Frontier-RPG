@@ -50,7 +50,9 @@ def _balanced(src, start):
 
 def fix(src):
     out, pos, n = [], 0, 0
-    pat = re.compile(r"\.read_text\(\)|\.write_text\(|(?<![\w.])open\(")
+    # (not a method that happens to be called open: `def open(self, log)` in ui/combat_log_viewer.py and
+    # world/conversations.py had encoding="utf-8" added to their signatures, 14 Dec 2026)
+    pat = re.compile(r"\.read_text\(\)|\.write_text\(|(?<![\w.])(?<!def )open\(")
     for m in pat.finditer(src):
         if m.start() < pos:
             continue

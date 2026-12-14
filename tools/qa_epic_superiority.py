@@ -60,6 +60,11 @@ def main():
             ratio = budget_ratio(item)
             if ratio is not None and ratio < FLOOR:
                 bad.append(f"stats {ratio:.2f} of an epic's budget < {FLOOR:.2f}")
+        if armor and item.get("weapon_type") == "shield":
+            # a caster's or healer's shield carries less armour than a tank's, on purpose (Kyle, 4 Dec 2026:
+            # "tank shields carry more armour than caster shields"; tools/curve_pass.shield_role_mult)
+            from curve_pass import shield_role_mult
+            armor = armor * shield_role_mult(item)
         if armor and item.get("armor_value") is not None:
             if item["armor_value"] < armor * FLOOR:
                 bad.append(f"armor {item['armor_value']} < {armor * FLOOR:.0f}")

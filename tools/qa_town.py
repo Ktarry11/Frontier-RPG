@@ -2337,7 +2337,7 @@ def _settlers():
     # crafting halls (world/town/halls.py): a hall for every profession; the bonus only in your own town
     from world.town import halls as Ha
     import json as _json
-    profs = _json.loads((ROOT / "data/professions/professions.json").read_text())["professions"]
+    profs = _json.loads((ROOT / "data/professions/professions.json").read_text(encoding="utf-8"))["professions"]
     for prof in profs:
         if prof in ("mining", "herbalism", "woodcutting", "skinning", "fishing") and not Ha.hall_kinds(prof):
             continue

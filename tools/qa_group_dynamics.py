@@ -227,7 +227,7 @@ def findings():
                 if not reply:
                     bad.append(f"talk: {rid} has no reply to {approach} in {kind}/{sub}")
                     break
-        for conv in g.lines and (json.loads(Path("data/npcs/group_lines.json").read_text())["history"].get(rid) or []):
+        for conv in g.lines and (json.loads(Path("data/npcs/group_lines.json").read_text(encoding="utf-8"))["history"].get(rid) or []):
             if len(conv.get("options", [])) < 2:
                 bad.append(f"talk: {rid} history {conv['id']} has fewer than two options")
 

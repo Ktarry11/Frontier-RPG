@@ -901,8 +901,14 @@ class QuestDialogScreen(BaseScreen):
     def render(self, screen):
         _bd.fill(screen, self._backdrop_key(), (10, 10, 15))
 
-        # NPC name banner
-        self.renderer.draw_text(screen, self.npc.name, (40, 30), size="large", color=COLOR_GOLD)
+        # NPC name banner, kept clear of the service buttons that share the header row (an innkeeper who sells and banks
+        # has four: a long name like "Quartermaster Horg of the Long Supply Line" ran under Shop)
+        name_w = SCREEN_WIDTH - 80
+        side = self._side_service_buttons()
+        if side:
+            name_w = side[0][2].x - 40 - 16
+        self.renderer.draw_text(screen, self.renderer.truncate(self.npc.name, name_w, size="large"), (40, 30),
+                                size="large", color=COLOR_GOLD)
 
         if self.mode == "menu" and self.is_board:
             self._render_board(screen)
