@@ -34408,6 +34408,394 @@
         "health": 1.0,
         "damage": 1.0
       }
+    },
+    "The Chorus of Nine": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sun_the_chorus_of_nine",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "boat",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.0,
+        "damage": 9.0
+      }
+    },
+    "Tidewarden Ssarath": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sun_tidewarden_ssarath",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.1,
+        "damage": 11.0
+      }
+    },
+    "The Drowning Hand": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sun_the_drowning_hand",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "descent",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.2,
+        "damage": 12.0
+      }
+    },
+    "High Tidecaller Ysandra": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sun_high_tidecaller_ysandra",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "floor",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.2,
+        "damage": 13.0
+      }
+    },
+    "Shadow of Tethys": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sun_shadow_of_tethys",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "hush",
+      "raid_boss": true,
+      "boss_multiplier": 5.0,
+      "tune": {
+        "health": 1.3,
+        "damage": 23.0
+      }
+    },
+    "Chorus Siren, the Low Voice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_chorus_siren_the_low_voice",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1,
+        "damage": 1
+      }
+    },
+    "Chorus Siren, the High Voice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_chorus_siren_the_high_voice",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1,
+        "damage": 1
+      }
+    },
+    "Chorus Siren, the Broken Voice": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_chorus_siren_the_broken_voice",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "add",
+      "tune": {
+        "health": 1,
+        "damage": 1
+      }
+    },
+    "Sunless Myrmidon": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_sunless_myrmidon",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": [
+        "rim",
+        "floor"
+      ],
+      "tune": {
+        "health": 2.4,
+        "damage": 10.8
+      }
+    },
+    "Sunless Wavecaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_sunless_wavecaller",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "tune": {
+        "health": 2.2,
+        "damage": 10.8
+      }
+    },
+    "Tide Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_tide_hound",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "tune": {
+        "health": 2.0,
+        "damage": 11.0
+      }
+    },
+    "Breakwater Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_breakwater_golem",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "raid_elite": true,
+      "tune": {
+        "health": 6.0,
+        "damage": 11.5
+      }
+    },
+    "Dragged-Down Deckhand": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_dragged_down_deckhand",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "tune": {
+        "health": 2.2,
+        "damage": 10.0
+      }
+    },
+    "Spume Elemental": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_spume_elemental",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "rim",
+      "tune": {
+        "health": 1.8,
+        "damage": 6.5
+      }
+    },
+    "Deepwater Lurker": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_deepwater_lurker",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "descent",
+      "tune": {
+        "health": 2.4,
+        "damage": 11.0
+      }
+    },
+    "Glassfin Shoal": {
+      "template": "vermin_swarm",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_glassfin_shoal",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "descent",
+      "tune": {
+        "health": 1.8,
+        "damage": 12.0
+      }
+    },
+    "Sunless Angler": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_sunless_angler",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "descent",
+      "tune": {
+        "health": 2.2,
+        "damage": 9.5
+      }
+    },
+    "Crushed Wraith": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_crushed_wraith",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": [
+        "descent",
+        "hush"
+      ],
+      "tune": {
+        "health": 2.2,
+        "damage": 5.0
+      }
+    },
+    "Wreck-Crab Matriarch": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_wreck_crab_matriarch",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "descent",
+      "raid_elite": true,
+      "tune": {
+        "health": 6.0,
+        "damage": 12.0
+      }
+    },
+    "Sunless Acolyte": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_sunless_acolyte",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "floor",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.2,
+        "damage": 11.7
+      }
+    },
+    "Pearl-Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_pearl_warden",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "floor",
+      "raid_elite": true,
+      "tune": {
+        "health": 3.4,
+        "damage": 11.7
+      }
+    },
+    "Spawn of the Shadow": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_spawn_of_the_shadow",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "hush",
+      "tune": {
+        "health": 1,
+        "damage": 1
+      }
+    },
+    "Hushed Drowner": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "sun_hushed_drowner",
+      "raid": "sunless_call",
+      "quest_only": true,
+      "where": "hush",
+      "tune": {
+        "health": 2.4,
+        "damage": 11.0
+      }
     }
   }
 }

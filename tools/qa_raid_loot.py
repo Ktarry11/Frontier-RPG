@@ -13,7 +13,9 @@ For each data/loot/raid_*_loot.json:
     (tools/build_epic_drops.drip_floor) and armour where its slot carries it
   * every one of the 11 gear niches (world/spec_gear_needs.niches) has a piece of its own armour and stat line
   * every proc names a chance and a cooldown and says what it does, with no flat number in its effect
-  * every boss is given a T1 token pair in data/items/set_tokens.json
+  * the T1 tokens (Kyle, 13 Dec 2026): only each raid's last boss drops one, guaranteed, for one slot of its own, and no
+    two raids share a slot ("One token drops from Tethys, one drops from final boss in celestial raid, one drops from
+    last boss in underdark, then last 3 from fallen bluffs"); every other raid boss drops none
 """
 import json
 import os
@@ -98,11 +100,24 @@ def check(path):
                    for d in boss_items):
             bad.append(f"{path.name}: nothing for the {arm} {tpl} specs ({wanted_stats(tpl)[0]})")
     tok = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["bosses"]
+    last = _last_boss(path)
     for boss in bosses:
         spec = tok.get(boss) or {}
-        if spec.get("tier") != "T1" or len(spec.get("slots") or []) != 2:
-            bad.append(f"{path.name}: {boss} carries no T1 token pair")
+        if boss == last:
+            if spec.get("tier") != "T1" or len(spec.get("slots") or []) != 1 or not spec.get("guaranteed"):
+                bad.append(f"{path.name}: {boss}, the last boss, should carry one guaranteed T1 token slot")
+        elif spec:
+            bad.append(f"{path.name}: {boss} carries a token, and only the raid's last boss should")
     return bad
+
+
+def _last_boss(path):
+    """The raid's last boss, from data/raids/raids.json, for this loot file."""
+    raids = json.loads((ROOT / "data/raids/raids.json").read_text(encoding="utf-8"))["raids"]
+    for r in raids.values():
+        if Path(r.get("loot", "")).name == path.name and r.get("bosses"):
+            return r["bosses"][-1]
+    return None
 
 
 def findings():
@@ -110,17 +125,28 @@ def findings():
     files = sorted((ROOT / "data/loot").glob("raid_*_loot.json"))
     for path in files:
         bad += check(path)
-    # every raid boss drops a T1 token every kill
+    # each raid's last boss drops a T1 token every kill, and nobody else in a raid drops one
     from world import set_tokens
     import random
+    slots_seen = {}
+    tok = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["bosses"]
     for path in files:
         doc = json.loads(path.read_text(encoding="utf-8"))
+        last = _last_boss(path)
         for boss in (k for k, v in doc.items() if isinstance(v, list) and not k.startswith("_")):
             for seed in range(6):
                 got = set_tokens.roll(boss, random.Random(seed))
-                if len(got) != 1 or not got[0]["item_id"].startswith("t1_token_"):
+                if boss == last and (len(got) != 1 or not got[0]["item_id"].startswith("t1_token_")):
                     bad.append(f"{boss} rolled {got and got[0]['item_id']}, not a T1 token")
                     break
+                if boss != last and got:
+                    bad.append(f"{boss} dropped {got[0]['item_id']}, and only the raid's last boss should")
+                    break
+            if boss == last:
+                for sl in (tok.get(boss) or {}).get("slots") or []:
+                    if sl in slots_seen:
+                        bad.append(f"{boss} and {slots_seen[sl]} both carry the T1 {sl} token")
+                    slots_seen[sl] = boss
     return bad
 
 

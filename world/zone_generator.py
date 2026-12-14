@@ -6498,6 +6498,9 @@ def _build_all_zones():
         zones[_floor] = dpal.generate_floor(_floor)
     from tools import handbuilt_gallery_zero as dgz          # the Underdark raid under Kael's Bastion (world/raid.py)
     zones[dgz.NAME] = dgz.generate_floor()
+    from tools import handbuilt_sunless_call as dsc          # the Tempest raid off the Ashen Reach's north tip
+    for _n in dsc.FLOORS:
+        zones[_n] = dsc.generate_floor(_n)
     from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
     for _floor in dwsd.FLOORS:
         zones[_floor] = dwsd.generate_floor(_floor)

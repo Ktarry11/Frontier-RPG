@@ -267,6 +267,25 @@ def _first(table, name):
     return table[-1][1]
 
 
+#: ONE LINK, ONE LOOK: a link whose frame depends on both ends, where the by-map tables can't tell (a raid whose maps
+#: change what they are on the way down). (src, dest) -> sprite. First in choose().
+PAIRS = {
+    # the Sunless Call (tools/handbuilt_sunless_call.py): a gangplank onto the boat and off it, naga stone on the
+    # way down into their temple, coral on the way back up, and his dark rock round the Hush
+    ("The Ashen Reach", "The Sunless Call"): "ent_exit_gangplank",
+    ("The Sunless Call", "The Ashen Reach"): "ent_exit_gangplank",
+    ("The Sunless Call", "The Sunless Call: The Rim"): "ent_exit_gangplank",
+    ("The Sunless Call: The Rim", "The Sunless Call"): "ent_exit_gangplank",
+    ("The Sunless Call: The Rim", "The Sunless Call: The Descent"): "ent_naga_temple_door",
+    ("The Sunless Call: The Descent", "The Sunless Call: The Rim"): "ent_exit_coral_arch",
+    ("The Sunless Call: The Descent", "The Sunless Call: The Floor"): "ent_naga_temple_door",
+    ("The Sunless Call: The Floor", "The Sunless Call: The Descent"): "ent_exit_coral_arch_b",
+    ("The Sunless Call: The Floor", "The Sunless Call: The Hush"): "ent_sea_cave",
+    ("The Sunless Call: The Hush", "The Sunless Call: The Floor"): "ent_sea_cave",
+    ("The Sunless Call: The Hush", "The Ashen Reach"): "ent_sea_cave",
+}
+
+
 def choose(src, dest, src_cave, dest_cave, boat, src_town, dest_town, src_region, turn=0,
            going_up=False):
     """The sprite (no folder, no extension) for the link src -> dest.
@@ -274,6 +293,8 @@ def choose(src, dest, src_cave, dest_cave, boat, src_town, dest_town, src_region
     going_up: a link between two dungeon maps that leads back TOWARD the surface (hold to
     deck). It is a way out and is drawn as one, not as a door leading deeper.
     """
+    if (src, dest) in PAIRS:
+        return PAIRS[(src, dest)]
     if not (src_cave or dest_cave or boat) and any(re.search(LINE[0], z) for z in (src, dest)):
         return LINE[1]
     if src_cave and (not dest_cave or going_up):
