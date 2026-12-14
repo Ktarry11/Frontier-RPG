@@ -99,7 +99,9 @@
     "The Bakunawa": "hh_moon_eaters_grips",
     "The Umibozu": "hh_sea_monks_bindings",
     "The Taniwha": "hh_taniwha_scale_legguards",
-    "The Bloop": "hh_hush_of_the_hadal_deep"
+    "The Bloop": "hh_hush_of_the_hadal_deep",
+    "Archaedas": "hb_watchers_stoneplate_bracers",
+    "Ghazrath the Patient": "hb_mantle_of_the_long_wait"
   },
   "sets": {
     "fq_starcrossed": {
@@ -9516,17 +9518,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 13
+        "intellect": 21
       },
       "secondary_stats": {
-        "spell_power": 52,
-        "crit_chance_spell": 21
+        "spell_power": 62,
+        "haste": 17
       },
       "armor_value": 149,
       "required_level": 60,
       "sell_price": 28262,
       "flavor_text": "Gloves of gold scale, cut for four hands and taken in for two.",
-      "identity": "caster_crit",
+      "identity": "haste_caster",
       "icon_id": "gear_inv_gauntlets_14",
       "heroic_only": "Lady Iskarra, the Queen's Hand",
       "bound": true
@@ -9564,17 +9566,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 36
+        "stamina": 33
       },
       "secondary_stats": {
-        "defense_rating": 24,
-        "dodge_rating": 17
+        "block_value": 44,
+        "defense_rating": 24
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A ring of black glass the vents squeezed out of nothing. It's warm all the way through.",
-      "identity": "tank_any",
+      "identity": "bulwark",
       "icon_id": "gear_epic_ring_3",
       "heroic_only": "Kettleheart, the Vent's Core",
       "bound": true
@@ -9601,6 +9603,54 @@
       "identity": "spirit_healer",
       "icon_id": "gear_epic_back_cloth_1",
       "heroic_only": "The First Lantern",
+      "bound": true
+    },
+    "hb_watchers_stoneplate_bracers": {
+      "name": "Watcher's Stoneplate Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43,
+        "hit_rating": 16
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 11424,
+      "flavor_text": "Cut from the same grey stone as the watcher himself. They still feel faintly warm, as if something inside is keeping count.",
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_wrist_plate_1",
+      "heroic_only": "Archaedas",
+      "bound": true
+    },
+    "hb_mantle_of_the_long_wait": {
+      "name": "Mantle of the Long Wait",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 23,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Felt and horsehide, stitched by somebody who expected to wear it for a very long time.",
+      "identity": "agility",
+      "icon_id": "gear_epic_shoulder_leather_1",
+      "heroic_only": "Ghazrath the Patient",
       "bound": true
     }
   }
