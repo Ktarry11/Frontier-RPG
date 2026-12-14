@@ -566,9 +566,23 @@ def is_taunt(ability):
 def tank_of(engine):
     """The party's tank: whoever a boss is on, or whoever's in a tank posture."""
     from combat.tank_stance import posture_threat_pct
-    for a in getattr(engine, "allies", []):
-        if a.is_alive() and posture_threat_pct(a):
+    living = [a for a in getattr(engine, "allies", []) if a.is_alive()]
+    for a in living:
+        if posture_threat_pct(a):
             return a
+    # nobody in a tank posture (a warrior who never took Defensive Stance): a sim's declared tank, then whoever the
+    # boss is actually on, as this always said. Without it a stance-less tank read as "no tank", and Gnash swallowed
+    # the warrior holding him (qa_endgame).
+    for a in living:
+        if getattr(a, "_sim_role", None) == "tank":
+            return a
+    top = getattr(engine, "highest_threat_target", None)
+    if top:
+        for e in getattr(engine, "enemies", []) or []:
+            if e.is_alive() and getattr(e, "is_boss", False):
+                t = top(e)
+                if t is not None and t.is_alive():
+                    return t
     return None
 
 

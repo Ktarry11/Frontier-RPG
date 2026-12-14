@@ -35,6 +35,8 @@ M, F = "male", "female"
 
 FOOD = ["bread_and_cheese", "roasted_meat", "meal_trailbread", "drink_waterskin", "cook_flour", "cook_honey",
         "cook_spice", "cook_fruit", "cook_water"]
+#: a starting area's shop (gear level 4) sells what a new character can eat: trailbread and barley beer want level 10
+STARTER_FOOD = [f for f in FOOD if f not in ("meal_trailbread", "drink_barley_beer")]
 GOODS = ["healing_potion_minor", "mana_potion_minor", "vial_empty", "parchment", "small_burlap_sack",
          "worn_leather_satchel", "kit_field_repair"]
 
@@ -125,7 +127,7 @@ AMBIENT = {
 
 #: vendor_id -> (zone module, name, race, gender, variant, facing, gear level, sells gear, stock, greeting)
 VENDORS = {
-    "lr_provisioner": (LR, "Provisioner Ansel Coombe", "aetherian", M, 18, "down", 4, False, FOOD,
+    "lr_provisioner": (LR, "Provisioner Ansel Coombe", "aetherian", M, 18, "down", 4, False, STARTER_FOOD,
                        "Bread from the Brightfurrow's wheat, honey from its hives, and cheese from somewhere the Lens "
                        "won't tell me. Eat something, you look like you need it."),
     "lr_trader": (LR, "Trader Ottilie Marsh", "aetherian", F, 6, "down", 5, True, GOODS,
