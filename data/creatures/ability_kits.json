@@ -148482,6 +148482,840 @@
           "armor": 0
         }
       }
+    ],
+    "sun_the_chorus_of_nine": [
+      {
+        "name": "The First Note",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Song of the Deep",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Drowned Hearing",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": -60,
+          "attack_power": -60
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Undertone",
+        "kind": "heal",
+        "amount": 1400,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "sun_tidewarden_ssarath": [
+      {
+        "name": "Barbed Trident",
+        "kind": "damage",
+        "amount": 420,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Breaker",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Barb Wound",
+        "kind": "dot",
+        "amount": 110,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Turtle-Shell Guard",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 600
+        }
+      }
+    ],
+    "sun_the_drowning_hand": [
+      {
+        "name": "Open Hand",
+        "kind": "damage",
+        "amount": 400,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Churn",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Held Under",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Saltwater Lungs",
+        "kind": "dot",
+        "amount": 100,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      }
+    ],
+    "sun_high_tidecaller_ysandra": [
+      {
+        "name": "Black Water Bolt",
+        "kind": "damage",
+        "amount": 380,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Tide of Black Water",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Ink in the Veins",
+        "kind": "dot",
+        "amount": 110,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Tidecaller's Mending",
+        "kind": "heal",
+        "amount": 1800,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "sun_shadow_of_tethys": [
+      {
+        "name": "A Man's Hand",
+        "kind": "damage",
+        "amount": 460,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Deep Presses",
+        "kind": "damage",
+        "amount": 320,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Unheard",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Sunless Cold",
+        "kind": "dot",
+        "amount": 45,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      }
+    ],
+    "sun_chorus_siren_the_low_voice": [
+      {
+        "name": "Low Note",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Undertone",
+        "kind": "heal",
+        "amount": 900,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Steady Voice",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "spell_power": 60
+        }
+      }
+    ],
+    "sun_chorus_siren_the_high_voice": [
+      {
+        "name": "Piercing Note",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shatter Glass",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Ringing Ears",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -25
+        },
+        "dispel_type": "magic"
+      }
+    ],
+    "sun_chorus_siren_the_broken_voice": [
+      {
+        "name": "Cracked Shriek",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Splitting Scream",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Ragged Voice",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "sun_sunless_myrmidon": [
+      {
+        "name": "Coral Blades",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Black Coral Cut",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Shield Wall of Gold",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 300
+        }
+      }
+    ],
+    "sun_sunless_wavecaller": [
+      {
+        "name": "Dark Wave",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Undertow Bolt",
+        "kind": "damage",
+        "amount": 180,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "haste": -20
+          }
+        }
+      },
+      {
+        "name": "Brine Mending",
+        "kind": "heal",
+        "amount": 800,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "sun_tide_hound": [
+      {
+        "name": "Needle Jaws",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Saltwater Bite",
+        "kind": "dot",
+        "amount": 55,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Pounce from the Surf",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "agility": -25
+          }
+        }
+      }
+    ],
+    "sun_breakwater_golem": [
+      {
+        "name": "Anchor Fist",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Breakwater Stomp",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Barnacled",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 500
+        }
+      },
+      {
+        "name": "Moored",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "sun_dragged_down_deckhand": [
+      {
+        "name": "Boat Hook",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rope Round the Ankle",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -30,
+          "haste": -15
+        }
+      },
+      {
+        "name": "Saltwater Rot",
+        "kind": "dot",
+        "amount": 55,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      }
+    ],
+    "sun_spume_elemental": [
+      {
+        "name": "Spray Lash",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Burst of Foam",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Salt in the Eyes",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -50
+        }
+      }
+    ],
+    "sun_deepwater_lurker": [
+      {
+        "name": "Glass Fangs",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Coil and Strike",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Deep Venom",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "sun_glassfin_shoal": [
+      {
+        "name": "Thousand Fins",
+        "kind": "damage",
+        "amount": 130,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Glass Cuts",
+        "kind": "dot",
+        "amount": 45,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      },
+      {
+        "name": "Flash of Scales",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -45,
+          "spell_power": -45
+        }
+      }
+    ],
+    "sun_sunless_angler": [
+      {
+        "name": "Needle Underbite",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Lure",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -20,
+          "dodge_rating": -40
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Abyssal Bite",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "dispel_type": "bleed"
+      }
+    ],
+    "sun_crushed_wraith": [
+      {
+        "name": "Folded Scream",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The Weight Above",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "stat_mods": {
+          "physical_damage_taken_pct": 15,
+          "magic_damage_taken_pct": 15
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Silent Wail",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "sun_wreck_crab_matriarch": [
+      {
+        "name": "Crushing Claw",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sweeping Claws",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Into the Wreck",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 700
+        }
+      },
+      {
+        "name": "Pinned",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "sun_sunless_acolyte": [
+      {
+        "name": "Black Water",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Prayer to the Wrong God",
+        "kind": "heal",
+        "amount": 1000,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Veiled",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Hymn of Pressure",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "sun_pearl_warden": [
+      {
+        "name": "Short Spear",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Black Pearl Shield",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {},
+        "absorb": 1100,
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Shield Bash",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "sun_spawn_of_the_shadow": [
+      {
+        "name": "Cold Hand",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Black Water Grip",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Hush",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        },
+        "dispel_type": "magic"
+      }
+    ],
+    "sun_hushed_drowner": [
+      {
+        "name": "Seeping Touch",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Swallowed Sound",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 2,
+        "stat_mods": {
+          "silenced": 1
+        },
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Black Water in the Lungs",
+        "kind": "dot",
+        "amount": 65,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      }
     ]
   }
 }

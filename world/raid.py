@@ -176,6 +176,20 @@ def refusal(zone_name, player=None, tm=None, from_zone=None):
     return r.get("sealed") or f"The way into {r.get('name', zone_name)} is sealed to you."
 
 
+def door_refusal(zone_name, x, y, tm=None):
+    """A raid door that opens only once a boss is down this week, or None. A raid's "doors" in raids.json:
+    {"<map>|<x>,<y>": {"after": "<boss>", "sealed": "what you're told until then"}}."""
+    rid = raid_of_zone(zone_name)
+    if rid is None:
+        return None
+    door = ((get(rid) or {}).get("doors") or {}).get(f"{zone_name}|{x},{y}")
+    if not door:
+        return None
+    if door.get("after") in bosses_down(rid, tm):
+        return None
+    return door.get("sealed") or "That way isn't open yet."
+
+
 KEY_PREFIX = "raid_key_"
 
 

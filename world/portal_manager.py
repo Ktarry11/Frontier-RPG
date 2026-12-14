@@ -1382,6 +1382,30 @@ class PortalManager:
                 (176, 156): ("Tempest Shallows", 176, 6),
                 (176, 98): ("Cinderwharf", 5, 44),       # moved inland 14 Nov: the gate stood in the sea
                 (115, 132): ("The Emberdeep", 85, 8),
+                (78, 8): ("The Sunless Call", 94, 35),      # the boat at the end of the north jetty (world/raid.py)
+            },
+
+            # The Sunless Call, the Tempest raid (tools/handbuilt_sunless_call.py): the boat, the rim, the descent, the
+            # naga's floor and his Hush. Each way on opens once that map's boss is down (raids.json "doors").
+            "The Sunless Call": {
+                (94, 35): ("The Ashen Reach", 78, 11),             # back off the boat onto the jetty
+                (18, 35): ("The Sunless Call: The Rim", 85, 124),  # over the bow, onto the landing
+            },
+            "The Sunless Call: The Rim": {
+                (85, 131): ("The Sunless Call", 20, 35),           # back aboard
+                (84, 2): ("The Sunless Call: The Descent", 14, 7), # over the Lip, into the vortex
+            },
+            "The Sunless Call: The Descent": {
+                (14, 0): ("The Sunless Call: The Rim", 84, 6),
+                (75, 149): ("The Sunless Call: The Floor", 80, 3),
+            },
+            "The Sunless Call: The Floor": {
+                (80, 0): ("The Sunless Call: The Descent", 75, 145),
+                (80, 131): ("The Sunless Call: The Hush", 75, 3),
+            },
+            "The Sunless Call: The Hush": {
+                (75, 0): ("The Sunless Call: The Floor", 80, 127),
+                (75, 131): ("The Ashen Reach", 78, 11),            # the fast way out, past him
             },
 
             "The Emberdeep": {

@@ -69,8 +69,9 @@ RU = "assets/tiles/ruins/"
 PORTALS = {(58, 156): "Tempest Shallows",
            (176, 156): "Tempest Shallows",
            (176, 98): "Cinderwharf",
-           (115, 132): "The Emberdeep"}
-ARRIVALS = [(58, 153), (176, 153), (173, 98), (115, 129)]
+           (115, 132): "The Emberdeep",
+           (78, 8): "The Sunless Call"}
+ARRIVALS = [(58, 153), (176, 153), (173, 98), (115, 129), (78, 11)]
 START = (58, 150)
 
 # ---- the coast: NOT DEFINED HERE ------------------------------------------------------------------
@@ -96,9 +97,17 @@ def sea_field(gx, gy):
     return -land_field(gx, gy)
 
 
+#: THE NORTH JETTY (13 Dec 2026): Kyle put the Sunless Call's entrance "on the northern part of the isle". The wharf
+#: proper is inside Cinderwharf, which is its own map; this is one plank jetty off the north tip, where the boat for
+#: the vortex ties up. (x0, x1, y0, y1)
+JETTY = (76.6, 79.4, 6.5, 19.5)
+
+
 def deck_field(gx, gy):
-    """No jetty in this zone - the wharf is inside Cinderwharf, which is its own map."""
-    return np.full(np.shape(gx), -99.0)
+    x0, x1, y0, y1 = JETTY
+    gx = np.asarray(gx, float)
+    gy = np.asarray(gy, float)
+    return np.minimum(np.minimum(gx - x0, x1 - gx), np.minimum(gy - y0, y1 - gy))
 
 
 # ---- roads ------------------------------------------------------------------------------------------
@@ -111,6 +120,7 @@ ROADS = {
     "volcano": ([(112, 82), (114, 106), (115, 128)], 2.6),        # in to the Emberdeep's door
     "works":   ([(62, 112), (80, 122), (96, 128)], 2.4),          # the smelter and the mine head
     "coast":   ([(54, 134), (42, 110), (44, 82), (56, 58)], 2.2),  # out to the scoured coast
+    "jetty":   ([(56, 58), (64, 40), (78, 22)], 2.0),             # on up to the north jetty (the Sunless Call)
 }
 _RS = K.RoadSet(ROADS)
 road_dist = _RS.dist

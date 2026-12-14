@@ -19,6 +19,49 @@
       "loot": "data/loot/raid_gallery_zero_loot.json",
       "trash_epic_chance": 0.01,
       "material_chance": 0.15
+    },
+    "sunless_call": {
+      "name": "The Sunless Call",
+      "maps": [
+        "The Sunless Call",
+        "The Sunless Call: The Rim",
+        "The Sunless Call: The Descent",
+        "The Sunless Call: The Floor",
+        "The Sunless Call: The Hush"
+      ],
+      "bosses": [
+        "The Chorus of Nine",
+        "Tidewarden Ssarath",
+        "The Drowning Hand",
+        "High Tidecaller Ysandra",
+        "Shadow of Tethys"
+      ],
+      "unlock_quest": "sun_the_drowned_call",
+      "sealed": "No boatman in Cinderwharf will take you out to the vortex. They say the sea up there sings, and nobody who goes to listen comes back.",
+      "key_name": "Conch of the Drowned Call",
+      "key_text": "A black conch, found where the Shadow stood. Blow it on the north jetty and a boat will come for you, whoever you are.",
+      "key_icon": "raid_key_tempest",
+      "loot": "data/loot/raid_sunless_call_loot.json",
+      "trash_epic_chance": 0.01,
+      "material_chance": 0.15,
+      "doors": {
+        "The Sunless Call|18,35": {
+          "after": "The Chorus of Nine",
+          "sealed": "The Chorus is still singing round the boat. Nobody's going over the side while it is."
+        },
+        "The Sunless Call: The Rim|84,2": {
+          "after": "Tidewarden Ssarath",
+          "sealed": "Tidewarden Ssarath holds the Lip. You won't get over the edge past him."
+        },
+        "The Sunless Call: The Descent|75,149": {
+          "after": "The Drowning Hand",
+          "sealed": "The Drowning Hand fills the bottom of the wall. There's no way past it while it's moving."
+        },
+        "The Sunless Call: The Floor|80,131": {
+          "after": "High Tidecaller Ysandra",
+          "sealed": "The naga's wards still hold the way down. Ysandra is keeping them up."
+        }
+      }
     }
   }
 }

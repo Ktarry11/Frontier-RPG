@@ -152,6 +152,15 @@ PORTAL_NEEDS_QUEST = {
 
 def door_refusal(zone_name, x, y):
     """The message for a story-gated portal tile that hasn't opened yet, or None."""
+    # a RAID's door that waits on a boss this week (world/raid.door_refusal: the Sunless Call's boat sails on once
+    # the Chorus is dead)
+    try:
+        from world.raid import door_refusal as _raid_door
+        r = _raid_door(zone_name, x, y)
+        if r:
+            return r
+    except Exception:                       # noqa: BLE001
+        pass
     gate = PORTAL_NEEDS_QUEST.get((zone_name, x, y))
     if not gate:
         return None

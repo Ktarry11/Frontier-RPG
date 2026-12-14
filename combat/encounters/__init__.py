@@ -57,6 +57,7 @@ def _load():
     from combat.encounters import leviathans  # noqa: F401  (the sea's four leviathans, raid level, item level 75)
     from combat.encounters import unmapped_originals  # noqa: F401  (the Unmapped's twenty originals)
     from combat.encounters import gallery_zero  # noqa: F401  (Gallery Zero, the Underdark raid)
+    from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
 
 
 def scripted(name):

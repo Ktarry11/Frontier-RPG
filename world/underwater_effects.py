@@ -137,9 +137,52 @@ LOOKS = {
 }
 
 
+#: THE SUNLESS CALL's two looks at the bottom of the vortex (tools/handbuilt_sunless_call.py). Kyle, 13 Dec 2026: "One
+#: thing I'd strongly preserve is the change in atmosphere between the naga summoning chamber and Tethys's domain."
+#: Both sit on the abyss's depth art; what changes is the water.
+#:   temple   the naga's: the abyss, but lived in. Their braziers burn warm, their pearls glow, the water still moves
+#:            and fish still come by. It looks like a place someone built and keeps.
+#:   sunless  his: nothing alive and nothing lit. No fish, no bubbles, nothing passing over. The few motes there are
+#:            sink instead of rising, pressed down by the weight of the water, and the only light is a cold one
+#:            round the black stone. The quiet is the point.
+NAGA_GLOWS = [
+    (("brazier", "drum", "standard"), (255, 150, 70), 2.8, 0.6),
+    (("pearl", "reliquary", "crown_mould"), (150, 230, 255), 2.4, 0.55),
+    (("altar", "idol"), (90, 255, 200), 2.2, 0.45),
+]
+SUNLESS_GLOWS = [
+    (("black_column", "vault_stone", "summoning_circle"), (90, 110, 170), 2.0, 0.28),
+]
+LOOKS["temple"] = dict(
+    LOOKS["abyss"],
+    shade=[{"layer": "shade_underwater", "strength": 0.42}, {"layer": "shade_water_depth", "strength": 0.62},
+           {"layer": "shade_night", "strength": 0.22}],
+    particles={"sprites": ["p_bubble", "p_bubbles", "p_wisp_light"], "size": 0.42, "count": 9,
+               "fall": -18, "wind": 4, "sway": 16, "spin": 0},
+    life={"flyers": ["life_fish"] * 3 + ["life_fish_big"] * 2 + ["life_jellyfish"], "size": 1.3, "speed": 26.0,
+          "every": (14, 28)},
+    light={"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.22},
+    glows={"strength": 1.0, "kinds": NAGA_GLOWS + ABYSS_GLOWS},
+)
+LOOKS["sunless"] = {
+    "shade": [{"layer": "shade_underwater", "strength": 0.20}, {"layer": "shade_water_depth", "strength": 0.95},
+              {"layer": "shade_night", "strength": 0.85}, {"layer": "shade_haunted", "strength": 0.30}],
+    "weather": [{"layer": "uw_bio_motes", "strength": 0.08, "floor": 0.0, "tile": 16, "speed": (0, 2),
+                 "parallax": 1.0}],
+    "particles": {"sprites": ["p_wisp_light"], "size": 0.32, "count": 4, "fall": 5, "wind": 0, "sway": 3,
+                  "spin": 0},
+    "life": None,
+    "light": None,
+    "glows": {"strength": 0.5, "kinds": SUNLESS_GLOWS},
+    "overhead": None,
+}
+#: which depth art a look sits on
+SKY_OF = {"temple": "abyss", "sunless": "abyss"}
+
+
 def apply(zone, tier):
     """Put one tier's whole look on a map: its depth below and its water over everything."""
-    zone.sky = sky(tier)
+    zone.sky = sky(SKY_OF.get(tier, tier))
     for k, v in LOOKS[tier].items():
         setattr(zone, k, v)
     zone.underwater = tier

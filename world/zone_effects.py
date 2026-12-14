@@ -288,7 +288,7 @@ for _p, _maps, _towns in (
      ("Grom'gol", "Booty Bay", "Grom'gol Zeppelin Tower", "Camp Mojache", "Feathermoon Stronghold",
       "The Great Settlement")),
     (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ("Pearlwatch",)),
-    (STORM, ("Tempest Shallows",), ()),
+    (STORM, ("Tempest Shallows", "The Sunless Call", "The Sunless Call: The Rim"), ()),   # the raid's boat and rim
     (EMBERS, ("The Ashen Reach", "The Cauldron"), ("Cinderwharf",)),
     (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
     (STEPPES, ("The East Steppes", "The West Steppes"), ("Flame Crest",)),
