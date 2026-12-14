@@ -63,6 +63,12 @@ def main():
     gen = LootGenerator()
     classes = ["Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid"]
     made, empty_suffixed, with_secondary = 0, 0, 0
+    # a suffix that is all armour ("of the Tortoise") shows as armour, not a stat line: that is rule 4 working
+    import json as _json
+    _suf = _json.loads(Path("data/items/gear_suffixes.json").read_text(encoding="utf-8"))
+    _suf = _suf.get("suffixes", _suf) if isinstance(_suf, dict) else {}
+    armour_only = {k for k, v in _suf.items()
+                   if isinstance(v, dict) and set((v.get("stats") or {})) == {"armor"}}
     for i in range(4000):
         lvl = random.randint(5, 60)
         rarity = random.choice(["uncommon", "uncommon", "rare", "epic"])
@@ -78,7 +84,8 @@ def main():
         check(not problems, f"generated {item.name} (lvl {lvl} {rarity}): " + "; ".join(problems))
         if item.secondary_stats:
             with_secondary += 1
-        if not item.primary_stats and not item.secondary_stats and " of " in item.name:
+        if (not item.primary_stats and not item.secondary_stats and " of " in item.name
+                and not (any(item.name.endswith(" " + k) for k in armour_only) and item.armor_value)):
             empty_suffixed += 1
     check(made > 3000, f"rig: only {made} items generated")
     check(empty_suffixed <= made * 0.01,

@@ -24,6 +24,7 @@ from entities.item import whole_stats  # noqa: E402
 DIRS = ("data/loot", "data/quests", "data/professions", "data/vendors", "data/crafting",
         "data/recruits", "data/starting_gear")
 EXTRA = ("data/items/spec_gear.json",)
+HANDS_OFF = {"azshara.json", "secret_uniques.json"}
 
 
 def fix(node, changed):
@@ -55,7 +56,8 @@ def files():
     for d in DIRS:
         out.extend(sorted((ROOT / d).rglob("*.json")) if (ROOT / d).exists() else [])
     out.extend(ROOT / e for e in EXTRA if (ROOT / e).exists())
-    return out
+    # Kyle's two files nobody rewrites, whatever a sweep finds in them
+    return [f for f in out if f.name not in HANDS_OFF]
 
 
 def main():

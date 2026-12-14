@@ -594,7 +594,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.5,
           "label": "Mace 1H (Crit/AP/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 4,
             "crit_chance_physical": 5
@@ -699,7 +699,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.7,
           "label": "Sword 1H",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         }
@@ -773,7 +773,7 @@
             "healing_power": 10
           },
           "label": "Necklace (HP)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }
@@ -857,7 +857,7 @@
           "weapon_damage_max": 45,
           "attack_speed": 2.2,
           "label": "Sword 1H (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -869,7 +869,7 @@
           "required_level": 19,
           "primary_stats": {},
           "label": "Necklace (SP)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 9
           },
@@ -1159,7 +1159,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 3.5,
           "label": "Mace 2H (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         },
@@ -1478,7 +1478,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 3.7,
           "label": "Axe 2H (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -1492,7 +1492,7 @@
             "strength": 2
           },
           "label": "Ring (AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 8
           },
@@ -1561,7 +1561,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 3.8,
           "label": "Mace 2H (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -1650,7 +1650,7 @@
           "weapon_damage_max": 44,
           "attack_speed": 1.8,
           "label": "Dagger",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank",
           "stat_template": "str_physical"
         },
@@ -1667,7 +1667,7 @@
             "attack_power": 8
           },
           "label": "Ring (AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }
@@ -1747,7 +1747,7 @@
             "healing_power": 9
           },
           "label": "Necklace (HP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -1808,7 +1808,7 @@
             "attack_power": 5
           },
           "label": "Necklace (Str/AP)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_crit",
           "stat_template": "str_physical"
         },
@@ -1830,7 +1830,7 @@
           "weapon_damage_max": 44,
           "attack_speed": 2.9,
           "label": "Mace 1H (AP/Haste/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }
@@ -1938,7 +1938,7 @@
           "weapon_damage_max": 38,
           "attack_speed": 2.6,
           "label": "Gun (AP/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         }
@@ -2315,7 +2315,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.5,
           "label": "Sword 1H (Hit/AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         },
@@ -2559,7 +2559,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.3,
           "label": "Sword 1H",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         },
@@ -2644,7 +2644,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 3.1,
           "label": "Polearm (AP/Sta/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "physical",
           "stat_template": "agi_physical"
         },
@@ -2658,7 +2658,7 @@
             "strength": 2
           },
           "label": "Ring (AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "attack_power": 7
           },
@@ -2745,7 +2745,7 @@
           "weapon_damage_max": 44,
           "attack_speed": 1.8,
           "label": "Fist Weapon (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         }
@@ -2830,7 +2830,7 @@
           "weapon_damage_max": 45,
           "attack_speed": 1.6,
           "label": "Dagger (AP/Agi/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "agility",
           "stat_template": "agi_physical"
         }
@@ -2896,7 +2896,7 @@
           "weapon_damage_max": 63,
           "attack_speed": 3.3,
           "label": "Polearm (AP/Agi/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         },
@@ -2927,7 +2927,7 @@
             "attack_power": 9
           },
           "label": "Necklace (AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }
@@ -3009,7 +3009,7 @@
           "weapon_damage_max": 38,
           "attack_speed": 2.5,
           "label": "Bow (AP)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "physical",
           "stat_template": "agi_physical"
         }
@@ -3079,7 +3079,7 @@
           "weapon_damage_max": 47,
           "attack_speed": 2.5,
           "label": "Mace 1H (AP/Crit/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_crit",
           "stat_template": "str_physical"
         },
@@ -3096,7 +3096,7 @@
             "nature_spell_power": 11
           },
           "label": "Necklace (Nature/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "storm",
           "stat_template": "int_caster"
         }
@@ -3162,7 +3162,7 @@
           "weapon_damage_max": 40,
           "attack_speed": 2.9,
           "label": "Crossbow (AP/Agi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "hunter",
           "stat_template": "agi_int_hybrid"
         },
@@ -3251,7 +3251,7 @@
           "weapon_damage_max": 47,
           "attack_speed": 1.8,
           "label": "Dagger (AP/Crit/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         },
@@ -3267,7 +3267,7 @@
             "crit_chance_spell": 5
           },
           "label": "Ring (Crit/SP)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -3289,7 +3289,7 @@
           "weapon_damage_max": 40,
           "attack_speed": 2.7,
           "label": "Bow (AP/Agi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "hunter",
           "stat_template": "agi_int_hybrid"
         }
@@ -3370,7 +3370,7 @@
           "weapon_damage_max": 57,
           "attack_speed": 3.4,
           "label": "Polearm (AP/Agi/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "assassin",
           "stat_template": "agi_physical"
         }
@@ -3432,7 +3432,7 @@
             "spell_power": 7
           },
           "label": "Necklace (SP/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         },
@@ -3515,7 +3515,7 @@
           },
           "attack_speed": 0.0,
           "label": "Totem",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         },
@@ -3530,7 +3530,7 @@
             "healing_power": 10
           },
           "label": "Ring (HP)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }
@@ -3603,7 +3603,7 @@
           "weapon_damage_max": 63,
           "attack_speed": 3.6,
           "label": "Mace 2H (AP/Str/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         },
@@ -3634,7 +3634,7 @@
           "required_level": 20,
           "primary_stats": {},
           "label": "Necklace (Crit/SP)",
-          "armor_value": null,
+          "armor_value": 0,
           "secondary_stats": {
             "spell_power": 4,
             "crit_chance_spell": 5

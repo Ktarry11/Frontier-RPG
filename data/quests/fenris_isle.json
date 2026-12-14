@@ -329,7 +329,7 @@
           },
           "label": "Tome (SP/Int)",
           "attack_speed": 0.0,
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         }
@@ -492,7 +492,7 @@
           "weapon_damage_max": 77,
           "attack_speed": 3.0,
           "label": "Polearm (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         },
@@ -903,7 +903,7 @@
           "weapon_damage_max": 50,
           "attack_speed": 2.1,
           "label": "Wand (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster",
           "stat_template": "int_caster"
         },
@@ -944,7 +944,7 @@
           "weapon_damage_max": 56,
           "attack_speed": 1.8,
           "label": "Thrown (AP/Agi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "hunter",
           "stat_template": "agi_int_hybrid"
         }
@@ -1174,7 +1174,7 @@
             "healing_power": 5
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         },
@@ -1196,7 +1196,7 @@
           "weapon_damage_max": 61,
           "attack_speed": 2.0,
           "label": "Fist (Sta/Def/Dodge)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_any",
           "stat_template": "str_physical"
         }
@@ -1283,7 +1283,7 @@
           "weapon_damage_max": 59,
           "attack_speed": 1.7,
           "label": "Dagger (AP/Crit/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         },
@@ -1485,7 +1485,7 @@
           "weapon_damage_max": 36,
           "attack_speed": 2.1,
           "label": "Wand (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "sturdy_caster",
           "stat_template": "int_caster"
         }
@@ -1570,7 +1570,7 @@
             "healing_power": 5
           },
           "label": "Ring (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         }
@@ -1652,7 +1652,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.4,
           "label": "Axe (Sta/Def)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         }
@@ -1740,7 +1740,7 @@
           "weapon_damage_max": 59,
           "attack_speed": 2.4,
           "label": "Sword (Sta/Hit/Def)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         },
@@ -1931,7 +1931,7 @@
           "weapon_damage_max": 42,
           "attack_speed": 2.7,
           "label": "Mace (Crit/AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_crit",
           "stat_template": "str_physical"
         }
@@ -2016,7 +2016,7 @@
           "weapon_damage_max": 49,
           "attack_speed": 3.0,
           "label": "Bow (AP/Agi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "hunter_precise",
           "stat_template": "agi_physical"
         },
@@ -2118,7 +2118,7 @@
           "weapon_damage_max": 50,
           "attack_speed": 2.1,
           "label": "Wand (SP/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "haste_caster",
           "stat_template": "int_caster"
         },
@@ -2421,7 +2421,7 @@
             "attack_power": 8
           },
           "label": "Necklace (AP/Str)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }

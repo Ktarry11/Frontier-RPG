@@ -190,6 +190,8 @@ def build_layout():
     dress(L)
     E.seal_unreachable(L, START)
     E.register_subzones(L, SUBZONES)
+    # a town, like Pearlwatch above it: you wake here after a wipe, the inn's doors are a town's, nothing is gathered
+    L.z.is_town = True
     return L
 
 

@@ -26,6 +26,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 os.chdir(ROOT)
 
 CLUSTER_RADIUS = 12
+#: stands alone on purpose. The Current-Keeper of the Shallows waits at the foot of the Anchor Line, under Pearlwatch's
+#: diving platform: the sea's currents never reach the surface (claude/underwater_zone_brief.md), and the Pearl Lagoon
+#: has no town below the waves, so the first current starts where the dive lands.
+ALONE_BY_DESIGN = {"cur_anchor_line"}
 CLUSTER_SIZE = 4         # counting itself
 
 
@@ -51,9 +55,14 @@ def main():
                     walk(v)
         walk(json.loads(Path(f).read_text(encoding="utf-8")))
     towns = set(hubs)
+    # an inn kept by a vendor is an inn too (Bellmoor's is its Bell-Cook, kb_bell_cook, keyed vendor_id)
+    _vend = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))
+    _vl = _vend.get("vendors", _vend)
+    vendor_zone = {v["vendor_id"]: v["zone"] for v in (_vl.values() if isinstance(_vl, dict) else _vl)
+                   if isinstance(v, dict) and v.get("vendor_id") and v.get("zone")}
     for nid, kinds in services.items():
-        if "inn" in kinds and nid in npcs:
-            towns.add(zone_key(npcs[nid]["zone"]))
+        if "inn" in kinds and (nid in npcs or nid in vendor_zone):
+            towns.add(zone_key(npcs[nid]["zone"] if nid in npcs else vendor_zone[nid]))
     towns |= {zone_key(o["zone"]) for nid, o in npcs.items() if nid.startswith("ct_")}
 
     role = {}
@@ -82,6 +91,8 @@ def main():
                    and x is not None and abs(o["x"] - x) + abs(o["y"] - y) <= CLUSTER_RADIUS)
         if near >= CLUSTER_SIZE:
             where["cluster"] += 1
+            continue
+        if nid in ALONE_BY_DESIGN:
             continue
         bad.append(f"{role[nid]} {nid} ({npcs[nid].get('name')}) stands alone on {z} at ({x},{y})")
     print(f"{len(placed)} service NPCs: {where}")

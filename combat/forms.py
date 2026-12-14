@@ -120,6 +120,7 @@ FORMS = {
     "cryotherapy": {
         "name": "Cryotherapy",
         "class": "Mage",
+        "no_art": True,   # a stance: world/collection.class_form_path finds no picture and the mage walks as himself
         "level_req": 10,
         "resource_type": ResourceType.MANA,
         "description": ("A healer's stance. Your Frostbolt (and Ice Lance, with Cryolance) heals your neediest ally, "

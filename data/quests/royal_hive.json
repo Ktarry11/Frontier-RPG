@@ -77,7 +77,7 @@
             "crit_chance_spell": 10
           },
           "label": "Ring (SP/Sta/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         },
@@ -185,7 +185,7 @@
             "crit_chance_spell": 8
           },
           "label": "Ring (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         },
@@ -297,7 +297,7 @@
             "healing_power": 28
           },
           "label": "Necklace (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         },
@@ -405,7 +405,7 @@
           "weapon_damage_max": 85,
           "attack_speed": 1.6,
           "label": "Wand (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "sturdy_caster",
           "stat_template": "int_caster"
         }
@@ -490,7 +490,7 @@
             "healing_power": 27
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         },

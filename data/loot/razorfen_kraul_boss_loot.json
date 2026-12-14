@@ -18,7 +18,7 @@
       "weapon_damage_min": 58,
       "weapon_damage_max": 79,
       "attack_speed": 2.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "agility",
       "stat_template": "agi_physical"
     },
@@ -87,7 +87,7 @@
       },
       "label": "Tome (SP/Hit/Int)",
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -128,7 +128,7 @@
       "weapon_damage_min": 33,
       "weapon_damage_max": 45,
       "attack_speed": 3.2,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -163,7 +163,7 @@
       "secondary_stats": {
         "healing_power": 15
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer"
     }
@@ -204,7 +204,7 @@
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -243,7 +243,7 @@
       "weapon_damage_min": 61,
       "weapon_damage_max": 83,
       "attack_speed": 2.4,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_weapon",
       "stat_template": "str_physical"
     }
@@ -285,7 +285,7 @@
       "weapon_damage_min": 87,
       "weapon_damage_max": 118,
       "attack_speed": 3.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -324,7 +324,7 @@
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
       "attack_speed": 2.6,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical",
       "stat_template": "agi_physical"
     }
@@ -347,7 +347,7 @@
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -425,7 +425,7 @@
       "weapon_damage_min": 37,
       "weapon_damage_max": 50,
       "attack_speed": 3.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -482,7 +482,7 @@
       "weapon_damage_min": 68,
       "weapon_damage_max": 92,
       "attack_speed": 2.5,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_weapon",
       "stat_template": "str_physical"
     }
@@ -505,7 +505,7 @@
       "weapon_damage_min": 51,
       "weapon_damage_max": 69,
       "attack_speed": 2.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "agility",
       "stat_template": "agi_physical"
     },
@@ -541,7 +541,7 @@
         "spell_power": 12,
         "spell_hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     }
@@ -582,7 +582,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 2.6,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
     },
@@ -616,7 +616,7 @@
       "weapon_damage_max": 86,
       "attack_speed": 2.1,
       "label": "Fist (AP/Str/Haste)",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     }
@@ -658,7 +658,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     },
@@ -675,7 +675,7 @@
       "secondary_stats": {
         "healing_power": 17
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
@@ -698,7 +698,7 @@
       "weapon_damage_max": 72,
       "attack_speed": 1.8,
       "label": "Thrown (AP/Hit/Agi)",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     }

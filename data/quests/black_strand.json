@@ -191,7 +191,7 @@
             "healing_power": 19
           },
           "label": "Ring (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -279,7 +279,7 @@
           "weapon_damage_max": 79,
           "attack_speed": 2.1,
           "label": "Wand (SP/Int/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "haste_caster",
           "stat_template": "int_caster"
         }
@@ -368,7 +368,7 @@
             "haste": 5
           },
           "label": "Necklace (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }
@@ -454,7 +454,7 @@
           "weapon_damage_max": 79,
           "attack_speed": 1.7,
           "label": "Wand (SP/Int/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "haste_caster",
           "stat_template": "int_caster"
         }
@@ -543,7 +543,7 @@
           "weapon_damage_max": 95,
           "attack_speed": 1.6,
           "label": "Dagger (AP/Agi/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "rogue_crit",
           "stat_template": "agi_physical"
         }
@@ -632,7 +632,7 @@
           "weapon_damage_max": 80,
           "attack_speed": 1.8,
           "label": "Wand (SP/Int/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "sturdy_caster",
           "stat_template": "int_caster"
         }
@@ -832,7 +832,7 @@
             "crit_chance_spell": 6
           },
           "label": "Ring (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         }
@@ -916,7 +916,7 @@
             "healing_power": 14
           },
           "label": "Necklace (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         }
@@ -1019,7 +1019,7 @@
             "healing_power": 19
           },
           "label": "Necklace (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         }
@@ -1203,7 +1203,7 @@
             "hit_rating": 5
           },
           "label": "Necklace (AP/Str/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         }
@@ -1293,7 +1293,7 @@
             "hit_rating": 5
           },
           "label": "Ring (AP/Str/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_hit",
           "stat_template": "str_physical"
         }
@@ -1397,7 +1397,7 @@
           "weapon_damage_max": 95,
           "attack_speed": 2.4,
           "label": "Axe (Sta/Def/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         }
@@ -1485,7 +1485,7 @@
           "weapon_damage_max": 128,
           "attack_speed": 3.0,
           "label": "Polearm (AP/Str/Sta)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength",
           "stat_template": "str_physical"
         }
@@ -1582,7 +1582,7 @@
           "weapon_damage_max": 82,
           "attack_speed": 1.7,
           "label": "Wand (SP/Sta/Crit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "battlemage",
           "stat_template": "int_caster"
         }
@@ -1671,7 +1671,7 @@
           "weapon_damage_max": 82,
           "attack_speed": 2.0,
           "label": "Wand (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         }
@@ -1763,7 +1763,7 @@
             "haste": 6
           },
           "label": "Necklace (SP/Int/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "haste_caster",
           "stat_template": "int_caster"
         }
@@ -1948,7 +1948,7 @@
           "weapon_damage_max": 96,
           "attack_speed": 1.6,
           "label": "Dagger (Sta/Def/Dodge)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_any",
           "stat_template": "str_physical"
         }
@@ -2030,7 +2030,7 @@
             "haste": 6
           },
           "label": "Necklace (SP/Int/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "haste_caster",
           "stat_template": "int_caster"
         }
@@ -2240,7 +2240,7 @@
             "healing_power": 19
           },
           "label": "Ring (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }
@@ -2329,7 +2329,7 @@
           "weapon_damage_max": 96,
           "attack_speed": 1.8,
           "label": "Dagger (AP/Sta/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "physical",
           "stat_template": "agi_physical"
         }
@@ -2528,7 +2528,7 @@
           "weapon_damage_max": 96,
           "attack_speed": 2.7,
           "label": "Sword (Sta/Def/Hit)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "tank_weapon",
           "stat_template": "str_physical"
         }
@@ -2626,7 +2626,7 @@
           "weapon_damage_max": 96,
           "attack_speed": 2.7,
           "label": "Axe (AP/Str/Haste)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "strength_haste",
           "stat_template": "str_physical"
         }
@@ -2716,7 +2716,7 @@
             "crit_chance_spell": 6
           },
           "label": "Ring (SP/Crit/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "caster_crit",
           "stat_template": "int_caster"
         }
@@ -2892,7 +2892,7 @@
           "weapon_damage_max": 71,
           "attack_speed": 3.3,
           "label": "Staff (HP/Int/Spi)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "high_healer",
           "stat_template": "spi_healer"
         },
@@ -2997,7 +2997,7 @@
             "healing_power": 15
           },
           "label": "Ring (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "spirit_healer",
           "stat_template": "spi_healer"
         }
@@ -3100,7 +3100,7 @@
           "weapon_damage_max": 54,
           "attack_speed": 3.4,
           "label": "Staff (HP/Spi/Int)",
-          "armor_value": null,
+          "armor_value": 0,
           "identity": "healer",
           "stat_template": "spi_healer"
         }

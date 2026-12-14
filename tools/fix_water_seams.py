@@ -45,6 +45,9 @@ NAMES = [
     "stv_ocean", "tf_sewer_water", "ud_pool_shallow", "den_water_shallow", "den_water_deep",
     # These three had the sliver cut off already and only needed steps 2 and 3 - no trim.
     "tmp_sea_shallow", "tmp_sea_deep", "tmp_pool_shallow",
+    # 14 Dec 2026 (qa_water_tiles_wrap): the Shardcut's cyan pool, cut from the CS22 sheet with its edges in; its
+    # caves' deep water is a dimmed copy, remade from this after the fix (bake_durotar_caves.dim)
+    "cs_cyan_pool",
 ]
 NO_TRIM = {"tmp_sea_shallow", "tmp_sea_deep", "tmp_pool_shallow"}
 #: Already done by hand on 12 Nov (same two steps); listed so the QA covers them.

@@ -18,7 +18,7 @@
       "weapon_damage_min": 79,
       "weapon_damage_max": 106,
       "attack_speed": 3.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_crit",
       "stat_template": "str_physical"
     },
@@ -73,7 +73,7 @@
         "attack_power": 11,
         "hit_rating": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     }
@@ -96,7 +96,7 @@
       "weapon_damage_min": 51,
       "weapon_damage_max": 69,
       "attack_speed": 1.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
     },
@@ -150,7 +150,7 @@
         "spell_power": 12,
         "crit_chance_spell": 5
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     }
@@ -219,7 +219,7 @@
       "secondary_stats": {
         "defense_rating": 7
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank",
       "stat_template": "str_physical"
     },
@@ -241,7 +241,7 @@
       "weapon_damage_max": 82,
       "attack_speed": 1.8,
       "label": "Fist (Sta/Def/Dodge)",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_any",
       "stat_template": "str_physical"
     }
@@ -264,7 +264,7 @@
       "weapon_damage_min": 33,
       "weapon_damage_max": 45,
       "attack_speed": 3.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
     },
@@ -340,7 +340,7 @@
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 2.7,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_weapon",
       "stat_template": "str_physical"
     },
@@ -392,7 +392,7 @@
       "secondary_stats": {
         "spell_power": 14
       },
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     }
@@ -434,7 +434,7 @@
       "weapon_damage_min": 35,
       "weapon_damage_max": 48,
       "attack_speed": 3.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
     },
@@ -473,7 +473,7 @@
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
       "attack_speed": 1.6,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "agility",
       "stat_template": "agi_physical"
     }

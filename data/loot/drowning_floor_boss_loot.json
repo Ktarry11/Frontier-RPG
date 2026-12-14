@@ -18,7 +18,7 @@
       "weapon_damage_min": 69,
       "weapon_damage_max": 94,
       "attack_speed": 2.1,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength",
       "stat_template": "str_physical"
     },
@@ -95,7 +95,7 @@
       "weapon_damage_max": 80,
       "attack_speed": 1.6,
       "label": "Thrown (AP/Str/Haste)",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste",
       "stat_template": "str_physical"
     }
@@ -118,7 +118,7 @@
       "weapon_damage_min": 68,
       "weapon_damage_max": 92,
       "attack_speed": 1.8,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin",
       "stat_template": "agi_physical"
     },
@@ -187,7 +187,7 @@
       "weapon_damage_max": 92,
       "attack_speed": 2.1,
       "label": "Fist (AP/Str/Sta)",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength",
       "stat_template": "str_physical"
     }
@@ -210,7 +210,7 @@
       "weapon_damage_min": 37,
       "weapon_damage_max": 50,
       "attack_speed": 2.9,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "battlemage",
       "stat_template": "int_caster"
     },
@@ -283,7 +283,7 @@
       },
       "label": "Tome (SP/Int)",
       "attack_speed": 0.0,
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster",
       "stat_template": "int_caster"
     }
