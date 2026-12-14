@@ -135,6 +135,13 @@ def creature_forms():
     raw = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))
     creatures = raw.get("creatures", raw)
     used = {sprite.split("/")[-1][:-4] for *_x, sprite in CURATED_FORMS}
+    # a look the Unmapped Outpost already sells for Charted Fragments (world/unmapped/curios.py) is that one look; no
+    # second charm of it (14 Dec 2026)
+    try:
+        from world.unmapped.curios import collectables as _outpost
+        used |= {(c["effect"].get("sprite") or "").split("/")[-1][:-4] for c in _outpost() if c["kind"] == "form"}
+    except Exception:                                             # noqa: BLE001
+        pass
     by, wearers = {}, {}
     for name, c in creatures.items():
         if not isinstance(c, dict):
@@ -192,6 +199,10 @@ for cid, name, label, gold, rar, blurb, sprite, worn_by, secret in creature_form
     if secret:
         ITEMS[-1]["found_only"] = True
         ITEMS[-1]["secret"] = True
+    # the Unmapped's own creatures (um_*) drop their looks in the Unmapped, but no trader sells them: the Outpost is
+    # where its looks are bought, for Charted Fragments (14 Dec 2026)
+    elif sprite.split("/")[-1].startswith("um_"):
+        ITEMS[-1]["found_only"] = True
 for _i in ITEMS:
     _sp = (_i["effect"].get("sprite") or "").split("/")[-1][:-4]
     if _i["kind"] == "form" and _sp in curated_wearers:

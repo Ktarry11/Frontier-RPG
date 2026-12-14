@@ -24,6 +24,9 @@ def collection_lines(item):
         out.append(("Learned for every character. Still needs the riding skill.", GREY))
     elif e.get("kind") == "form":
         out.append(("The party leader walks the map in this form. Looks only.", GREY))
+    elif (e.get("effect") or {}).get("raid"):
+        out.append((f"Learn it and {e['effect']['raid_name']} opens for every character on your account, with no "
+                    "need to do the quests that unlock it.", GREY))
     elif e.get("kind") == "heirloom":
         out.append(("Any character can take a copy from the Collection.", GREY))
     if e.get("needs_art") and not art_ready(cid):
