@@ -567,6 +567,13 @@ def main():
     args = ap.parse_args()
 
     out, report = build()
+    # AUTHORED SPECS WIN (data/items/spec_gear_authored.json): gear set by hand after this derived it, kept whole
+    authored_path = ROOT / "data/items/spec_gear_authored.json"
+    if authored_path.exists():
+        authored = json.loads(authored_path.read_text(encoding="utf-8"))
+        for spec, entry in authored.items():
+            if not spec.startswith("_") and spec in out:
+                out[spec] = entry
     if not args.quiet:
         print(f"{'spec':30}{'role':12}{'src':16}{'derived':12}{'template':16}"
               f"{'school':8}main/off/ranged")

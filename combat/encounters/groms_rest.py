@@ -69,6 +69,8 @@ class CorruptionSpreads(BossRule):
 @boss("Satyr Warlord")
 class SatyrWarlord(Encounter):
     OWNS = ("Fel Rampage", "Warlord's Roar")
+    #: what the rampage is, for tools/audit_boss_turns.py: about a fifth of a tank's health a hit, at whoever it likes
+    DANGERS = ("random hits",)
     NORMAL = {"every": 4, "turns": 2, "maul": 0.218, "roar": 0}
     HEROIC = {"every": 4, "turns": 2, "maul": 0.3, "roar": 0.25}
     ATLAS = (

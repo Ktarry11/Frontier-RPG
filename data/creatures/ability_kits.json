@@ -8062,6 +8062,15 @@
         "stat_mods": {
           "attack_power": 19
         }
+      },
+      {
+        "name": "Bone-Breaker",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "cinderfang": [
@@ -14003,6 +14012,15 @@
         "stat_mods": {
           "attack_power": 46
         }
+      },
+      {
+        "name": "Brutal Cleave",
+        "kind": "damage",
+        "amount": 517,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "turns_pass"
       }
     ],
     "charlga_razorflank": [
@@ -22804,16 +22822,18 @@
       },
       {
         "name": "Plague's Ward",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 157,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 369,
-        "authored_mechanic": "shield"
+        "rider": {
+          "effect": "buff",
+          "duration": 4,
+          "stat_mods": {},
+          "absorb": 369
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Call the Worms",
@@ -73968,6 +73988,15 @@
         "stat_mods": {
           "attack_power": 156
         }
+      },
+      {
+        "name": "Shatter",
+        "kind": "damage",
+        "amount": 702,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "boss_rework": "turns_pass"
       }
     ],
     "ramstein_the_gorger": [
@@ -94818,15 +94847,18 @@
       },
       {
         "name": "Reflecting Shield",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 314,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 3,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 518
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb": 518
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Returned to Sender",
@@ -99255,16 +99287,20 @@
       },
       {
         "name": "Out of Alignment",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 332,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -24,
-          "armor": -40
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -24,
+            "armor": -40
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Counterweight",
@@ -99276,16 +99312,19 @@
       },
       {
         "name": "Brass Under Crystal",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 332,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 100
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 100
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       }
     ],
     "hidden_the_pale_moon": [
@@ -114449,15 +114488,19 @@
       },
       {
         "name": "Hedged In",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 161,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -26
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -26
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Thorns Grown Through",
@@ -114470,16 +114513,19 @@
       },
       {
         "name": "Three Centuries Thick",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 161,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 100
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 100
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       }
     ],
     "hidden_lady_imelda_delacorte_who_planted_it": [
@@ -125286,16 +125332,20 @@
       },
       {
         "name": "Follow Me",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 293,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -24,
-          "agility": -24
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -24,
+            "agility": -24
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Feeds on the Lost",
@@ -128136,15 +128186,18 @@
       },
       {
         "name": "Forged Plate",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 314,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "fire",
-        "duration": 3,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 481
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {},
+          "absorb": 481
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Molten Swing",
@@ -133550,29 +133603,36 @@
       },
       {
         "name": "Half-Man's Howl",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 342,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -22,
-          "strength": -22
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -22,
+            "strength": -22
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Hair Like Felt",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 342,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 120
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 120
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Out of the Cave",
@@ -137786,29 +137846,36 @@
       },
       {
         "name": "Plated Back",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 140
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 140
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Stirs the Sand",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "agility": -24,
-          "intellect": -24
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -24,
+            "intellect": -24
+          }
+        },
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Rolls Over the Reef",
@@ -138718,28 +138785,35 @@
       },
       {
         "name": "Soft as Glass",
-        "kind": "buff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3,
-        "stat_mods": {
-          "armor": 110
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 110
+          }
         },
-        "self_only": true
+        "boss_rework": "turns_pass"
       },
       {
         "name": "Crush Depth",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "armor": -90
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": -90
+          }
+        },
+        "boss_rework": "turns_pass"
       }
     ],
     "hidden_the_deepest_light": [
@@ -138778,16 +138852,20 @@
       },
       {
         "name": "You Can't Look Away",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -28,
-          "spirit": -28
-        }
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -28,
+            "spirit": -28
+          }
+        },
+        "boss_rework": "turns_pass"
       }
     ],
     "bosun_corrigan,_the_barnacle_bound": [
