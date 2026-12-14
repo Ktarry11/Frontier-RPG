@@ -10,6 +10,8 @@ Every `tools/build_*.py` was run ALONE on a clean copy of the repo (`tools/dev/b
 
 **AFTER A FACTION BUILDER** (anything made on `build_faction_rewards.py`, which writes rep patterns on stand-in inputs), run `PYTHONPATH=. python3 tools/fix_rep_stand_ins.py` so the Revered and Exalted patterns get their level-60 materials.
 
+**AFTER ANY QUEST BUILDER**, run `PYTHONPATH=. python3 tools/set_quest_drop_rates.py`: quest builders write their drops at 40 to 60%, and Kyle's rule is 75% for any item a quest wants more than one of (114 had slipped under again by 14 Dec 2026).
+
 Totals: 73 safe, 276 drifted, 45 broken (of 394).
 
 ## DRIFTED (276): re-running changes committed data

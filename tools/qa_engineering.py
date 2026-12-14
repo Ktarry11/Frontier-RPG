@@ -37,7 +37,8 @@ def main():
     ct = json.loads((ROOT / "data/consumables/consumable_types.json").read_text(encoding="utf-8"))
     made = {}
     for rid, r in R.items():
-        check(r.get("source") in ("trainer", "vendor", "drop", "quest"), f"{rid}: no recipe source ({r.get('source')!r})")
+        # "heroic": the Master patterns heroic bosses drop (tools/build_master_crafting.py)
+        check(r.get("source") in ("trainer", "vendor", "drop", "quest", "heroic"), f"{rid}: no recipe source ({r.get('source')!r})")
         check(isinstance(r.get("skill_range"), list) and len(r["skill_range"]) == 4, f"{rid}: no skill-up range")
         o = r.get("output") or {}
         if o.get("kind") == "consumable":
@@ -80,6 +81,13 @@ def main():
         elif kind == "gadget":
             ok = c.use(hero, log)
             check(ok, f"{cid}: a gadget that does nothing")
+        elif kind == "status_potion":
+            # the X-29 barrier generators: a shield on the one who sets it off
+            before = len(list(hero._effects()))
+            ok = c.use(hero, log)
+            check(ok and len(list(hero._effects())) > before, f"{cid}: a barrier that puts nothing on you ({log})")
+            for e in list(hero._effects()):
+                hero._discard_effect(e)
         elif kind == "revive":
             check((c.effect_value or 0) > 0, f"{cid}: a revive that restores nothing")
         else:

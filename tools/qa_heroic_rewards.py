@@ -89,7 +89,10 @@ def main():
 
     # 2. the quartermasters and their shelf
     vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
-    fq = [v for v in vendors if v.get("shelf") == "frontier"]
+    fq = [v for v in vendors if v.get("shelf") == "frontier" and (v.get("barter") or {}).get("currency") == "frontier_mark"]
+    # the Crafters' Guild's quartermasters once wore the Frontier shelf too, and so the Frontier glyph on the map
+    check(not [v["vendor_id"] for v in vendors if v.get("shelf") == "frontier" and v not in fq],
+          "a shelf tagged Frontier that doesn't trade for marks")
     check(sorted(zone_key(v["zone"]) for v in fq) == sorted(zone_key(z) for z in ("Orgrimmar", "Undercity",
                                                                                   "Aurelion")),
           f"quartermasters stand in {sorted(v['zone'] for v in fq)}, not the three capitals")
@@ -188,9 +191,13 @@ def main():
         check(name in only, f"{key}: its last boss {name} has no heroic-only item")
     extra = set(only) - set(finals.values())
     check(not extra, f"heroic-only items for bosses that aren't a dungeon's last: {sorted(extra)}")
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_heroic_rewards import SEA_HEROIC_ONLY as SEA_ONLY
     for boss, iid in only.items():
         d = items.get(iid) or {}
-        check(d.get("item_level") == 66 and d.get("heroic_only") == boss, f"{iid} isn't a 66 heroic-only for {boss}")
+        # the sea's five heroic-only dungeons give an epic at their own level, 69 (build_heroic_rewards.SEA_HEROIC_ONLY)
+        lvl = 69 if boss in SEA_ONLY else 66
+        check(d.get("item_level") == lvl and d.get("heroic_only") == boss, f"{iid} isn't a {lvl} heroic-only for {boss}")
     rng = random.Random(4)
     boss = next(iter(only))
     got = sum(HR.roll_heroic_only(boss, rng) is not None for _ in range(4000)) / 4000
