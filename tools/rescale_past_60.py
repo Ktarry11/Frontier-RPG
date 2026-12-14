@@ -101,7 +101,7 @@ def walk(o, hits):
 def main():
     dry = "--dry" in sys.argv
     if STAMP.exists() and not dry:
-        print(f"already done ({STAMP.read_text().strip()}); refusing to scale twice")
+        print(f"already done ({STAMP.read_text(encoding="utf-8").strip()}); refusing to scale twice")
         return 1
     total, per = 0, {}
     for d in DIRS:

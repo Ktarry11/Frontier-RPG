@@ -575,7 +575,7 @@ def rep_price(copper, zone=None):
     pct, _f = discount(zone)
     if not pct:
         return copper
-    return max(1, int(round(copper * (100 - pct) / 100)))
+    return max(1, int(round(copper * (1.0 - pct / 100.0))))
 
 
 def discount_note(zone=None):

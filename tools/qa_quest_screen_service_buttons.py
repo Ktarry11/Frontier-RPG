@@ -87,7 +87,9 @@ def main():
         n += 1
         buttons = scr._side_service_buttons()
         labels = {b[0] for b in buttons}
-        if not check(len(buttons) == 3, f"rig: {len(buttons)} service buttons, wanted Shop, Bind and Bank"):
+        # an innkeeper always offers a rest as well as the bind now (quest_dialog_screen._offered), so four
+        if not check(labels == {"Shop", "Rest at the Inn", "Bind Hearthstone", "Bank"},
+                     f"rig: service buttons {sorted(labels)}, wanted Shop, Rest, Bind and Bank"):
             break
         for label, _action, rect in buttons:
             check(surf.get_rect().contains(rect), f"{label} button {tuple(rect)} is off screen")

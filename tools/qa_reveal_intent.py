@@ -69,8 +69,9 @@ def main():
                 if did != name:
                     bad.append(f"{kit['name']} / {a['name']}: foresaw {name!r}, {foe.name} does {did!r}")
     print(f"{n} foresight abilities")
-    if n != 7:
-        bad.append(f"expected 7 abilities carrying reveals_intent, found {n}")
+    # seven when this was written; more kits have foresight since, and every one is cast and held to its word above
+    if n < 7:
+        bad.append(f"expected at least 7 abilities carrying reveals_intent, found {n}")
     if bad:
         print("FAIL:")
         for b in bad:

@@ -68,7 +68,9 @@ def main():
     healers = sorted({k.split("_")[0] if not k.startswith(("sun_cleric", "witch_doctor")) else
                       "_".join(k.split("_")[:2]) for k in specs})
     for cls in healers:
-        givers = [a.name for e, a in long_party(cls)
+        # a Paladin's blessings are one per person, cast on each ally (Kyle, 30 Nov 2026), so Wisdom counts too
+        blessings = [(e, a) for e, a in by_class.get(cls, []) if a.buff_scope == "raid" and a.target_type == "ally"]
+        givers = [a.name for e, a in long_party(cls) + blessings
                   if {"mp5", "spirit", "intellect"} & set(e.get("stat_mods") or {})]
         check(bool(givers), f"healer class {cls} gives its party mana ({', '.join(givers) or 'nothing'})")
     # 4
