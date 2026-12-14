@@ -126,6 +126,11 @@ class CollectionScreen(BaseScreen):
             if not C.learned(cid):
                 return f"Something personal. {who} gives it to you when they swear to you.", DIM, []
             return f"Given to you by {e['effect']['from']}.", GREEN, []
+        if e["effect"].get("raid"):
+            # a raid's key (world/raid.py): its final boss drops it, and learning it opens the raid for everyone
+            if not C.learned(cid):
+                return (f"Not learned. {e['effect']['from']} drops it in {e['effect']['raid_name']}.", DIM, [])
+            return f"Learned. {e['effect']['raid_name']} is open to all your characters.", GREEN, []
         if not C.learned(cid):
             return "Not learned. Look for it on the auction house.", DIM, []
         tm = self._travel()

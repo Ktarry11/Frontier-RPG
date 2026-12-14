@@ -607,7 +607,7 @@ class CombatScreen(BaseScreen):
                 engine = self.combat_engine
                 party = self.state_manager.get_party()
                 if engine.victory:
-                    # A RAID remembers the week's kills, and a final boss's first kill gives its key (world/raid.py)
+                    # A RAID remembers the week's kills, and its final boss gives the account's key until it's learned (world/raid.py)
                     try:
                         zm = self.state_manager._live_zone_manager()
                         if zm is not None and getattr(zm, "pending_spawn", None) is not None:
@@ -617,8 +617,8 @@ class CombatScreen(BaseScreen):
                                     self.state_manager.player.add_to_inventory(item) \
                                         if hasattr(self.state_manager.player, "add_to_inventory") \
                                         else self.state_manager.player.inventory.append(item)
-                                    self.message_log.append(f"{item.name} drops for you. Another of your "
-                                                            "characters can use it to open the raid.")
+                                    self.message_log.append(f"{item.name} drops for you. Learn it from your "
+                                                            "bags and the raid opens for all your characters.")
                     except Exception as exc:        # noqa: BLE001
                         print(f"WARNING: raid kill not recorded: {exc}")
                 if not engine.victory:
