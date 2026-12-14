@@ -341,7 +341,22 @@
         "spell_power": 15
       },
       "stat_template": "int_caster",
-      "item_id": "ffi_one_last_step_charm"
+      "item_id": "ffi_one_last_step_charm",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "one_last_step",
+          "name": "One Last Step",
+          "effect_type": "buff",
+          "duration": 3,
+          "absorb_pct_max_health": 0.1,
+          "stat_mods": {},
+          "on_target": false
+        },
+        "describe": "When struck, a 12% chance of One Last Step: a shield absorbing damage equal to 10% of your maximum health for 3 turns. Can't happen again for 6 turns."
+      }
     }
   ],
   "Siegemaster Varek Toll": [
@@ -626,7 +641,18 @@
       },
       "secondary_stats": {},
       "stat_template": "agi_physical",
-      "item_id": "ffi_every_ship_at_once"
+      "item_id": "ffi_every_ship_at_once",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "splash_damage": {
+          "pct": 0.6,
+          "school": "same",
+          "max_targets": 3
+        },
+        "describe": "Your critical strikes have a 20% chance to fire a Broadside, hitting up to three other enemies for 60% of the blow. Can't happen again for 4 turns."
+      }
     }
   ]
 }

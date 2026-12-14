@@ -95,7 +95,18 @@
         "spell_power": 12
       },
       "stat_template": "int_caster",
-      "item_id": "afi_shard_of_starfall"
+      "item_id": "afi_shard_of_starfall",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "splash_damage": {
+          "pct": 0.5,
+          "school": "arcane",
+          "max_targets": 3
+        },
+        "describe": "Your damaging spells have a 10% chance to call down Starfall, striking up to three other enemies for half the spell's damage as Arcane. Can't happen again for 4 turns."
+      }
     },
     {
       "name": "Star-Scorched Mantle",
@@ -230,7 +241,14 @@
       },
       "secondary_stats": {},
       "stat_template": "agi_physical",
-      "item_id": "afi_engine_sevens_governor"
+      "item_id": "afi_engine_sevens_governor",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 4,
+        "extra_attack": true,
+        "describe": "Your attacks have a 12% chance to slip the Governor: a free attack at once. Can't happen again for 4 turns."
+      }
     }
   ],
   "Anchor-Marshal Corvan Sael": [

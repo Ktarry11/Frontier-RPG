@@ -227,7 +227,23 @@
         "healing_power": 25
       },
       "stat_template": "spi_healer",
-      "item_id": "fci_the_unsungs_song"
+      "item_id": "fci_the_unsungs_song",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "unsungs_song",
+          "name": "The Unsung's Song",
+          "effect_type": "hot",
+          "duration": 4,
+          "heal_total": 0,
+          "heal_power_coef": 0.5,
+          "on_healed": true,
+          "on_target": false
+        },
+        "describe": "Your heals have a 15% chance to leave the Unsung's Song on the ally, healing them again over 4 turns, growing with your healing power. Can't happen again for 3 turns."
+      }
     },
     {
       "name": "Wind-Way Hauberk",
@@ -364,7 +380,17 @@
         "spell_power": 13
       },
       "stat_template": "int_caster",
-      "item_id": "fci_black_lattice_shard"
+      "item_id": "fci_black_lattice_shard",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 25,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.05
+        },
+        "describe": "Your critical strikes have a 25% chance to draw through the Lattice, returning 5% of your mana. Can't happen again for 4 turns."
+      }
     },
     {
       "name": "Dead Core Chestguard",

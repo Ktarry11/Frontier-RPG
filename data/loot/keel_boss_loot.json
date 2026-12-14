@@ -96,7 +96,14 @@
         "spell_power": 12
       },
       "stat_template": "int_caster",
-      "item_id": "kli_keel_heart_crystal"
+      "item_id": "kli_keel_heart_crystal",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 12,
+        "icd": 5,
+        "heal_flat": 120,
+        "describe": "When struck, a 12% chance for the Keel-Heart to pulse, healing you by an amount that grows with your power. Can't happen again for 5 turns."
+      }
     },
     {
       "name": "Keel-Forged Chestguard",

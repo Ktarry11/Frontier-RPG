@@ -3395,7 +3395,23 @@
           "required_level": 58,
           "sell_price": 13555,
           "identity": "physical",
-          "icon_id": "gear_inv_jewelry_talisman_12"
+          "icon_id": "gear_inv_jewelry_talisman_12",
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 15,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "coutos_cut",
+              "name": "Couto's Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 16,
+              "damage_school": "physical",
+              "power_coef": 0.3,
+              "on_target": true
+            },
+            "describe": "Your attacks have a 15% chance to open Couto's Cut, bleeding the target over 3 turns for damage that grows with your attack power. Can't happen again for 4 turns."
+          }
         }
       ],
       "gear_reward_gear_level": 61,
