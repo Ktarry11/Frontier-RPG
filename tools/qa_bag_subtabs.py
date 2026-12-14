@@ -67,7 +67,9 @@ def main():
         cell = scr.inventory_rects[0]
         if scr._get_hovered_item(cell.center, p) is not first_ring:
             BAD.append("hovering the first Jewellery cell shows a different item")
+        # a press arms a drag and the release equips (Kyle, 27 Nov 2026: drag or click), so a click is both
         scr.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, {"pos": cell.center, "button": 1}))
+        scr.handle_event(pygame.event.Event(pygame.MOUSEBUTTONUP, {"pos": cell.center, "button": 1}))
         worn = [s for s, it in p.equipment.slots.items() if it is first_ring]
         if not worn:
             BAD.append("clicking the first Jewellery cell didn't equip that ring "
