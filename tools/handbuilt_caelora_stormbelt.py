@@ -45,9 +45,9 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(199, 88): "The Tilting Fields", (174, 104): "Rodhaven", (41, 99): "Strikeglass Hollow",
-           (36, 46): "The Flooded Adit", (100, 82): "The Thunderwell"}
-ARRIVALS = [(194, 88), (171, 105), (41, 102), (36, 49), (100, 85)]
-LATER_PORTALS = {(0, 88): "The Veyrward March"}
+           (36, 46): "The Flooded Adit", (100, 82): "The Thunderwell", (0, 88): "The Veyrward March"}
+ARRIVALS = [(194, 88), (171, 105), (41, 102), (36, 49), (100, 85), (5, 88)]
+LATER_PORTALS = {}
 START = (194, 88)
 
 # ---------------------------------------------------------------- the spiral

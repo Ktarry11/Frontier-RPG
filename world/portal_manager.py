@@ -821,6 +821,7 @@ class PortalManager:
                 (70, 128): ("The Snapped Chain", 4, 44),         # down where the chain tore out
                 (40, 26): ("Vorgrun Hall: The Upper Hall", 75, 132),    # through the great doors
                 (26, 66): ("Vorgrun Hall: The Frozen Deep", 75, 6),     # down the Breath's mouth under the hall
+                (1, 46): ("The Veyrward March", 226, 44),         # west down the road to the March
             },
             "The Sleeping Tomb": {(44, 84): ("The Stonefallen", 150, 22)},
             # Vorgrun Hall (tools/handbuilt_vorgrun_upper.py, tools/handbuilt_vorgrun_deep.py): two wings, two doors
@@ -1209,6 +1210,12 @@ class PortalManager:
                 (41, 99): ("Strikeglass Hollow", 48, 4),            # down the bolt's hole into the glass
                 (36, 46): ("The Flooded Adit", 2, 7),              # into the drowned mine
                 (100, 82): ("The Thunderwell", 3, 112),            # down the Eye into the Ascendancy's well
+                (0, 88): ("The Veyrward March", 226, 140),          # west off the outer arm to the March
+            },
+            # ===== THE VEYRWARD MARCH (claude/caelora_24_48_brief.md): the siege line, 36-41 =====
+            "The Veyrward March": {
+                (231, 44): ("The Stonefallen", 6, 46),           # back east up the road into the cold
+                (231, 140): ("The Stormbelt", 5, 88),            # back east into the storm
             },
             "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
             "Strikeglass Hollow": {(48, 1): ("The Stormbelt", 41, 102)},

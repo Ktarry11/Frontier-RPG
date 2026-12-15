@@ -44,11 +44,12 @@ _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(247, 112): "The Rootdark", (160, 112): "Kindlewatch", (150, 18): "The Sleeping Tomb",
            (176, 196): "The Rime Cellars", (70, 128): "The Snapped Chain",
-           (40, 26): "Vorgrun Hall: The Upper Hall", (26, 66): "Vorgrun Hall: The Frozen Deep"}
-ARRIVALS = [(242, 112), (160, 117), (150, 22), (176, 192), (70, 124), (40, 31), (26, 70)]
+           (40, 26): "Vorgrun Hall: The Upper Hall", (26, 66): "Vorgrun Hall: The Frozen Deep",
+           (1, 46): "The Veyrward March"}
+ARRIVALS = [(242, 112), (160, 117), (150, 22), (176, 192), (70, 124), (40, 31), (26, 70), (6, 46)]
 #: the Frozen Deep's own door, where the Breath comes out of the rock under the hall (tools/handbuilt_vorgrun_deep.py)
 VORGRUN_DEEP_DOOR = (26, 66)
-LATER_PORTALS = {(1, 46): "The Veyrward March"}
+LATER_PORTALS = {}
 START = (242, 112)
 
 # ---------------------------------------------------------------- the islands
@@ -73,6 +74,7 @@ NECKS = [
     ([(196, 22), (214, 12)], 1.8),
     ([(198, 196), (228, 204)], 1.8),
     ([(36, 108), (10, 100)], 1.8),
+    ([(10, 46), (-4, 46)], 3.0),                 # the road west to the Veyrward March, run out to the map's edge
 ]
 #: the giants' spans, iced over
 BRIDGES = [

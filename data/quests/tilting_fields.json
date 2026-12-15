@@ -3819,16 +3819,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 3
+            "spirit": 4,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 14
           },
           "armor_value": 0,
           "required_level": 29,
           "sell_price": 2763,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_mace_08",
           "weapon_damage_min": 43,
           "weapon_damage_max": 58,
@@ -3865,16 +3865,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 2
+            "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 6,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 29,
           "sell_price": 1745,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_jewelry_necklace_08"
         }
       ],

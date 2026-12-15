@@ -28,6 +28,7 @@ BROKEN = [
     "sky/ground/kh_relief_wall",
     "sky/ground/kh_white_marble",
     "sky/ground/kh_gravity_paving",
+    "sky/ground/vy_parade_ground",            # found 15 Dec building the Veyrward March: a stone border top and bottom
 ]
 
 

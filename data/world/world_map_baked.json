@@ -3917,6 +3917,12 @@
      ],
      "next": [
       {
+       "to": "The Veyrward March",
+       "x": 1,
+       "y": 46,
+       "continent": "caelora"
+      },
+      {
        "to": "The Rootdark",
        "x": 247,
        "y": 112,
@@ -3960,9 +3966,39 @@
      ],
      "next": [
       {
+       "to": "The Veyrward March",
+       "x": 0,
+       "y": 88,
+       "continent": "caelora"
+      },
+      {
        "to": "The Tilting Fields",
        "x": 199,
        "y": 88,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Veyrward March": {
+     "w": 232,
+     "h": 196,
+     "levels": [
+      36,
+      41
+     ],
+     "thumb": "the_veyrward_march.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Stonefallen",
+       "x": 231,
+       "y": 44,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Stormbelt",
+       "x": 231,
+       "y": 140,
        "continent": "caelora"
       }
      ]
