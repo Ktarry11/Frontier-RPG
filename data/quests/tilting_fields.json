@@ -1,0 +1,3754 @@
+{
+  "quests": [
+    {
+      "quest_id": "tfx_carts_under_attack",
+      "title": "Carts Under Attack",
+      "giver_npc_id": "tf_gate_sergeant",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "Toll's paid at the West Gate, and lately more carts go out than come in, because the families on the leaning islands are leaving. The Gatefield Kestrel has learned that a frightened carter drops things. They stoop on the carts as they come off the span, and the horses bolt, and somebody's whole life ends up in a ditch. I'm here to collect tolls, not to fight birds, but nobody else is going to do it. Clear the kestrels off the Gatefield.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gatefield Kestrel",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They hover before they stoop. If one's hanging still above you, it's chosen you.",
+      "turn_in_text": "That's a quieter road than I've seen all season.\n\nYou'll want to see the Reeve in Bracewell, the town on the slope in the middle of the Fields. She's the one trying to keep these people here. Take her my toll book for the week, and she'll know you came from me.",
+      "next_quest_id": "tfx_the_reeves_town",
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Sergeant's Cap",
+          "slot": "head",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 53,
+          "required_level": 24,
+          "sell_price": 1587,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Sergeant's Band",
+          "slot": "ring",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2
+          },
+          "secondary_stats": {
+            "healing_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 1190,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        },
+        {
+          "name": "Sergeant's Gauntlets",
+          "slot": "hands",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 69,
+          "required_level": 24,
+          "sell_price": 1289,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_reeves_town",
+      "title": "The Reeve's Town",
+      "giver_npc_id": "tf_gate_sergeant",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "Bracewell's been growing the capital's grain for a thousand years, and Reeve Hester Dunmore keeps its books the way her family always has. She asks me every week how many carts went out, and every week I wish the number were smaller. This is the toll book. Cross the bridge west from the Gatefield to the island in the middle, and go in through the gatehouse. The town's built down a slope, so watch your footing once you're inside.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_toll_book",
+          "count": 1,
+          "label": "Take Lirra's toll book to Reeve Hester Dunmore in Bracewell"
+        }
+      ],
+      "accept_text": "The stair road goes down through every wall. Don't cut across the grass, it's steeper than it looks.",
+      "turn_in_text": "Forty-one carts out this week and six in, in Lirra's hand. She writes the numbers small, as if that helps.\n\nWelcome to Bracewell. My family's kept this town's grain books for six hundred years, and we've never missed a harvest. If the islands keep leaning, this'll be the first year we do, and I'd be glad of your help to stop it.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "tfq_toll_book",
+            "name": "Lirra's Toll Book",
+            "description": "A thin toll book in a soldier's small, tidy hand, counting the carts through the West Gate this week.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "bw_reeve",
+      "requires_quests": [
+        "tfx_carts_under_attack"
+      ],
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Sergeant's Staff",
+          "slot": "main_hand",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2479,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 20,
+          "weapon_damage_max": 27,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Sergeant's Jerkin",
+          "slot": "chest",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 62,
+          "required_level": 24,
+          "sell_price": 1983,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Sergeant's Waistguard",
+          "slot": "waist",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 104,
+          "required_level": 24,
+          "sell_price": 1091,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_08"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_bulbs_in_the_rows",
+      "title": "Bulbs in the Rows",
+      "giver_npc_id": "tf_wheat_farmer",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The tulips go up to the capital's markets every morning, and they pay for all the grain we can't sell. The Bulb-Robbing Hare has worked that out too. They dig up the bulbs at night and carry them off in their cheeks to bury somewhere else, as if they're planning a farm of their own. A bulb in a hare's burrow doesn't flower for anybody. Get my bulbs back off them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_stolen_bulb",
+          "count": 8
+        }
+      ],
+      "accept_text": "They're slower with their cheeks full. That's the only time you'll catch one.",
+      "turn_in_text": "That's my reds back, and a few yellows I didn't know I'd lost.\n\nThey'll go back in the ground tonight. My mother planted these strips, and her mother before her, and they've never once missed a market. I don't intend to be the one who breaks that.",
+      "next_quest_id": null,
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Flower-Farmer's Mantle",
+          "slot": "shoulder",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Flower-Farmer's Breeches",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 65,
+          "required_level": 24,
+          "sell_price": 2154,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Flower-Farmer's Vambraces",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 108,
+          "required_level": 24,
+          "sell_price": 1077,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_wasps_in_the_tulips",
+      "title": "Wasps in the Tulips",
+      "giver_npc_id": "tf_wheat_farmer",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The Tulip Wasp nests in the hedges at the end of the strips, and it's never been a trouble before. This year they've gone strange. They sting the flowers, the pickers and the cart horses, and they've driven my pickers off the rows twice this week. Nobody can tell me why, and I can't afford to lose another morning's cut. Clear the wasps out of the Gatefield.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tulip Wasp",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're drunk on something. Watch them weave before they come at you.",
+      "turn_in_text": "My pickers are back on the rows, and nobody's been stung since noon.\n\nThe nests you broke were full of grit, fine and blue, the way crystal goes when it's cut. I don't know where it's coming from, but the wind's been blowing it in off the west for a month.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_bulbs_in_the_rows"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Flower-Farmer's Shield",
+          "slot": "off_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 121,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 14
+        },
+        {
+          "name": "Flower-Farmer's Greaves",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 72,
+          "required_level": 24,
+          "sell_price": 1400,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Flower-Farmer's Robe",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 32,
+          "required_level": 24,
+          "sell_price": 2154,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_purple_01"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_scarecrow_that_walked",
+      "title": "The Scarecrow That Walked",
+      "giver_npc_id": "tf_wheat_farmer",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "My husband stuffed that scarecrow when our daughter was born, and it stood in the same row for twenty years. Last week it got down off its pole and walked into the barn. Now there's more of them, every scarecrow on the Gatefield up and wandering, and the Bolted Scarecrow doesn't know its own farm from anybody else's. They knock down the strips and frighten the horses. Put them down, and bring me back whatever's in their straw.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bolted Scarecrow",
+          "count": 5,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're only straw and old coats, so don't feel badly about it.",
+      "turn_in_text": "I opened one up on the table, and look at this. There's crystal dust packed all through the straw, blue and fine, the same as in the wasps' nests.\n\nSomebody's cutting anchor crystal upwind of us, a lot of it, and the dust is blowing across the whole Gatefield. Take this to the Reeve. She'll want to know before the Plumbwarden does.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_wasps_in_the_tulips"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Flower-Farmer's Spear",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2692,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_03",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 70,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Flower-Farmer's Hood",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 27,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_32"
+        },
+        {
+          "name": "Flower-Farmer's Grips",
+          "slot": "hands",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 45,
+          "required_level": 24,
+          "sell_price": 1400,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_goats_at_the_gate",
+      "title": "Goats at the Gate",
+      "giver_npc_id": "bw_gate_ward",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "The harvest fair's on in the Long Furrows, and somebody left the goat pens open, and now the Fairground Goat has the run of the whole island. They've eaten a prize marrow, two straw hats and most of a banner. Barnabas the miller says they're lovely animals. Barnabas doesn't have to stand at a gate while they butt it. Go up the stair road and over the bridge north to the Furrows, and round them up the hard way.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fairground Goat",
+          "count": 5,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "Don't turn your back on one. They wait for that.",
+      "turn_in_text": "No goats at my gate this afternoon, and I've still got both my hats.\n\nBarnabas will tell you they were only playing. You tell him a goat that plays like that would have my job off me in a week.",
+      "next_quest_id": null,
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Gate-Ward's Legguards",
+          "slot": "legs",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 14,
+            "haste": 5
+          },
+          "armor_value": 100,
+          "required_level": 24,
+          "sell_price": 1983,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Gate-Ward's Cloak",
+          "slot": "back",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 19,
+          "required_level": 24,
+          "sell_price": 1091,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Gate-Ward's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 127,
+          "required_level": 24,
+          "sell_price": 1587,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_29"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_lean",
+      "title": "The Lean",
+      "giver_npc_id": "bw_reeve",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "Every dawn Plumbwarden Ossian Tell reads the Plumb in the square, the great weight on its frame, and chalks the lean on the board beside it. My family's grain book has his family's readings in it for six hundred years, and the line never moved. This year it's moving every week. Take him the grain book, so he can put this year's readings beside the old ones. He'll want to show you what the numbers say, and I think you should see it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_grain_book",
+          "count": 1,
+          "label": "Take the grain book to Plumbwarden Ossian Tell at the Plumb"
+        }
+      ],
+      "accept_text": "Carry it flat. The binding's older than the town hall.",
+      "turn_in_text": "Six hundred years of my grandfathers' chalk, and not one reading out of true.\n\nNow look at this year's, and look where they're leaning. The Gatefield's level. The Long Furrows are level. The islands that lean are the ones the crown's surveyors measured last spring, and I don't think the Gnawers read survey reports.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "tfq_grain_book",
+            "name": "The Grain Book of Bracewell",
+            "description": "A heavy grain book bound in old leather, six hundred years of harvests and plumb readings in two families' hands.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "bw_plumbwarden",
+      "requires_quests": [
+        "tfx_the_reeves_town"
+      ],
+      "reward_exp": 1460,
+      "reward_gold": 5600,
+      "unique_item_defs": [
+        {
+          "name": "Reeve's Staff",
+          "slot": "main_hand",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2479,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_06",
+          "weapon_damage_min": 20,
+          "weapon_damage_max": 27,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Reeve's Belt",
+          "slot": "waist",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 43,
+          "required_level": 24,
+          "sell_price": 1091,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_17"
+        },
+        {
+          "name": "Reeve's Band",
+          "slot": "ring",
+          "item_level": 25,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 1190,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_27"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_reading_the_islands",
+      "title": "Reading the Islands",
+      "giver_npc_id": "bw_plumbwarden",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "Every island in the Fields was set on its anchor a thousand years ago, and the old wardens cut a mark into each anchor's stone to read it by. If I'm going to stand in front of the council and say the islands are being tipped on purpose, I need more than my own board. Go and read the anchor stones on the three nearest islands for me: the Gatefield's by the farm road, the Long Furrows' at the island's north-east corner, and the Leaning Acre's on its low edge. Tell me what the marks say.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tilting_fields",
+          "target_x": 174,
+          "target_y": 102,
+          "radius": 4,
+          "label": "Read the Gatefield's anchor stone"
+        },
+        {
+          "type": "explore",
+          "target": "tilting_fields",
+          "target_x": 176,
+          "target_y": 26,
+          "radius": 4,
+          "label": "Read the Long Furrows' anchor stone"
+        },
+        {
+          "type": "explore",
+          "target": "tilting_fields",
+          "target_x": 206,
+          "target_y": 168,
+          "radius": 4,
+          "label": "Read the Leaning Acre's anchor stone"
+        }
+      ],
+      "accept_text": "Look for the warden's line cut in the stone. If it's still level with the horizon, the anchor's sound.",
+      "turn_in_text": "The Gatefield and the Furrows true to a hair, and the Acre's line tipped past anything I've got a word for.\n\nAnd you say the Acre's anchor is snapped clean, with no tooth marks on it. The Acre tore a crack in itself as it went, down by the low edge. I want to know what's in that crack.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_the_lean"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Plumbwarden's Breastplate",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 156,
+          "required_level": 24,
+          "sell_price": 2154,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Plumbwarden's Slippers",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 22,
+          "required_level": 24,
+          "sell_price": 1400,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Plumbwarden's Wristguards",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 72,
+          "required_level": 24,
+          "sell_price": 1077,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_teeth_in_the_furrows",
+      "title": "Teeth in the Furrows",
+      "giver_npc_id": "bw_reeve",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The whole Fields says it's the Gnawers, and I won't pretend there aren't any. The Furrow Gnawer has started coming up through the soil in the Long Furrows, right under the wheat, and the reapers won't go into a field that might open under them. Whatever's tipping the islands, the harvest has to come in. Go up the stair road and over the bridge north, and clear the Gnawers out of the Furrows so my reapers can work.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Furrow Gnawer",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They come up where the ground's soft. Stand on a cart track, and they'll have to come to you.",
+      "turn_in_text": "The reapers are back in the wheat, and the first carts are coming down the bridge.\n\nI've had four families tell me this morning they're staying another week because of you. Another week's all I'm asking for, every week, until we know what's happening.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_the_reeves_town"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Reeve's Longbow",
+          "slot": "ranged",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 32,
+          "weapon_damage_max": 44,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Reeve's Coif",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 88,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_42"
+        },
+        {
+          "name": "Reeve's Leggings",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 32,
+          "required_level": 24,
+          "sell_price": 2154,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_weevils_in_the_sheaves",
+      "title": "Weevils in the Sheaves",
+      "giver_npc_id": "tf_furrow_miller",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The Long Furrows have never leaned a hair, and the mills are turning, and the fair's on, and I'd call it a good year if it weren't for the Grain Weevil. They've got into the stooks, and every sheaf they've touched goes to dust in the stones. A mill can grind through anything but an empty sack. Clear the weevils out of the Furrows before the whole harvest's hollow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grain Weevil",
+          "count": 8,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "Stamp, don't swat. They come back from a swat.",
+      "turn_in_text": "The stooks are clean, and the stones are grinding flour instead of dust.\n\nThe fair's still on tonight, if you've a mind. There's cider, and a pig the size of a cart that's won every ribbon for six years, though I haven't seen him since the pens came open.",
+      "next_quest_id": null,
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Miller's Knife",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2046,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 38,
+          "weapon_damage_max": 52,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Miller's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 55,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Miller's Sabatons",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 108,
+          "required_level": 24,
+          "sell_price": 1400,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_middle_of_the_maze",
+      "title": "The Middle of the Maze",
+      "giver_npc_id": "tf_furrow_miller",
+      "zone": "tilting_fields",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "Every harvest fair has a hedge maze, and every year somebody bets they can't be beaten by it. This year the maze has had three children and a goat, and the children came out by supper but the goat's still in there somewhere. My daughter dared me to find the middle, and I'm too old to be lost in a hedge. Go into the maze at the fair, east of the bridge, and find the middle for me. Then I can tell her somebody did.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tilting_fields",
+          "target_x": 140,
+          "target_y": 52,
+          "radius": 4,
+          "label": "Find the middle of the hedge maze"
+        }
+      ],
+      "accept_text": "Keep your right hand on the hedge. It's slower, but you won't go in circles.",
+      "turn_in_text": "You found it, and you came out with all your fingers, which is more than the goat managed.\n\nMy daughter's going to say you cheated. I'm going to say you're a better man than her father, and she'll have to agree with one of us.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_weevils_in_the_sheaves"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Miller's Tome",
+          "slot": "off_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 1292,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Miller's Handguards",
+          "slot": "hands",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 108,
+          "required_level": 24,
+          "sell_price": 1400,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Miller's Girdle",
+          "slot": "waist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 72,
+          "required_level": 24,
+          "sell_price": 1184,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_22"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_smokehouse_stock",
+      "title": "Smokehouse Stock",
+      "giver_npc_id": "pt_bracewell_cook",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The smokehouse feeds the whole terrace through the winter, and this winter there'll be more mouths than usual, because the families off the leaning islands are sleeping on our floors. The Furrow Boar has grown fat on the Long Furrows' grain, and a boar that eats our wheat can pay for it. Hunt them on the Furrows and bring me the haunches. I'll have them hanging over the fire by tonight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_boar_haunch",
+          "count": 6
+        }
+      ],
+      "accept_text": "Go for the fat ones. The thin ones are too fast, and they taste of nothing anyway, so they're not worth the chase.",
+      "turn_in_text": "That's a good week's smoking, and the families on the Stilts will eat well this winter.\n\nMy sister keeps the Seedvault under the Furrows, the old seed bank. She was meant to send up the planting seed a week ago, and she hasn't, and she isn't answering the hatch.",
+      "next_quest_id": "tfx_the_seedvault_gone_quiet",
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Smokemaster's Mace",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2046,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 38,
+          "weapon_damage_max": 52,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Smokemaster's Jerkin",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 65,
+          "required_level": 24,
+          "sell_price": 2154,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Smokemaster's Pendant",
+          "slot": "neck",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 1292,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_seedvault_gone_quiet",
+      "title": "The Seedvault Gone Quiet",
+      "giver_npc_id": "pt_bracewell_cook",
+      "zone": "bracewell",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "The Seedvault holds a thousand years of seed, every grain the Fields has ever planted, in drawers under the Long Furrows. My sister's kept it for twenty years, and she's never once missed the planting. The hatch is by the granary on the Furrows. Go down and find out what's happened. If the Seedgrub and the Seedvault Borer have got into the drawers, clear them out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seedgrub",
+          "count": 6,
+          "zone": "seedvault"
+        },
+        {
+          "type": "kill",
+          "target": "Seedvault Borer",
+          "count": 4,
+          "zone": "seedvault"
+        }
+      ],
+      "accept_text": "It's dark down there and it's cold at the back. Take a lamp and a coat.",
+      "turn_in_text": "She's alive, thank the light. She hid in the cold store when the drawers broke, and she's frozen half to death, and she's fine.\n\nShe says one of the old drawers spilled in the far room, and the seed grew in the dark. She says it's still growing, and it moved.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_smokehouse_stock"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Smokemaster's Greatsword",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 2692,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_18",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 70,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Smokemaster's Bracers",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 45,
+          "required_level": 24,
+          "sell_price": 1077,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Smokemaster's Hood",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 24,
+          "sell_price": 1723,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_61"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_pale_shoot",
+      "title": "The Pale Shoot (Elite)",
+      "giver_npc_id": "pt_bracewell_cook",
+      "zone": "bracewell",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "My sister says a drawer split in the Sprouting Room at the Seedvault's north-west corner, and the seed went everywhere. Seed that's waited a thousand years for the light doesn't care whose light it gets. It's grown into something pale and enormous, and it's feeding on the rest of the vault, drawer by drawer. If it gets into the stacks, it'll eat every grain the Fields has ever kept. Go down and kill the Pale Shoot.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Pale Shoot",
+          "count": 1,
+          "zone": "seedvault"
+        }
+      ],
+      "accept_text": "It roots you where you stand. Keep moving, and don't fight it in its own soil.",
+      "turn_in_text": "It's dead, and the drawers are safe, every one.\n\nMy sister's sent up the planting seed this morning, with a note for you in the top of the sack. It says the Fields will plant again next year because of you. She underlines things when she means them, and she's underlined that twice.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "tfx_the_seedvault_gone_quiet"
+      ],
+      "reward_exp": 2280,
+      "reward_gold": 8775,
+      "unique_item_defs": [
+        {
+          "name": "Seedvault Hauberk",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 141,
+          "required_level": 25,
+          "sell_price": 3497,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Seedvault Sash",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 25,
+          "sell_price": 1923,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Seedvault Sabatons",
+          "slot": "feet",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 147,
+          "required_level": 25,
+          "sell_price": 2273,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tfx_pears_falling_sideways",
+      "title": "Pears Falling Sideways",
+      "giver_npc_id": "tf_orchard_widow",
+      "zone": "tilting_fields",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "My husband planted these trees, and I'll pick them until they slide off the edge, which might be next week. The Pearbore Beetle has found them too. They bore straight through the fruit and leave it hanging, and then the lean shakes it loose. The pears on the low side have started falling sideways, which isn't how pears fall. Bring me the bored ones, and I'll press them before they rot.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_bored_pear",
+          "count": 8
+        }
+      ],
+      "accept_text": "The beetles hide in the fruit. Shake a branch, and they'll drop with it.",
+      "turn_in_text": "That's a press full, and it'll make cider for half of Bracewell.\n\nThe Reeve says we might keep the Acre if someone finds out what's pulling it. I've lived here forty years, and I've never heard of an island being pulled. I'd like to know who thinks they can.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Orchard-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 46,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Orchard-Keeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 91,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Orchard-Keeper's Pendant",
+          "slot": "neck",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 1399,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_mantis_in_the_branches",
+      "title": "The Mantis in the Branches",
+      "giver_npc_id": "tf_orchard_widow",
+      "zone": "tilting_fields",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "The Orchard Mantis has always lived in the trees, and it's always kept the beetles down, and I've never once minded it. This year they're as big as the pickers and twice as hungry. They hang in the branches, still as a twig, and take whatever comes under them, and they've taken my dog. Go into the orchard on the Acre's high side and clear them out of the trees.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Orchard Mantis",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "Watch the branches, not the ground. If a branch moves when there's no wind, that's one.",
+      "turn_in_text": "The orchard's quiet, and I can walk under my own trees again.\n\nI found the dog's collar in a fork of the big pear. I'll hang it on the gate. He liked the gate.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_pears_falling_sideways"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Orchard-Keeper's Staff",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 2914,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Orchard-Keeper's Jerkin",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Orchard-Keeper's Waistguard",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 112,
+          "required_level": 25,
+          "sell_price": 1282,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_burrowers_under_the_stakes",
+      "title": "Burrowers Under the Stakes",
+      "giver_npc_id": "bw_ropewright",
+      "zone": "bracewell",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "Every rope that ties this town to its anchors came through my hands, and I've doubled them twice this season. The Leaning Acre's tied to Bracewell by the same ropes, staked into its high side, and the Acre Burrower has started digging under the stakes. A stake with nothing under it holds as well as a promise. Go to the Leaning Acre, over the bridge south of the Gatefield, and clear the burrowers off my stakes.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Acre Burrower",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They come up under you, so feel for the ground going soft and step off it before it's gone.",
+      "turn_in_text": "The stakes are holding, and I've driven new ones where the old ones went.\n\nI'll tell you something I haven't told the Reeve. The ropes that let go this summer weren't chewed. They were cut, clean, and I've spent forty years telling the one from the other.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Ropewright's Mantle",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 28,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Ropewright's Breeches",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Ropewright's Vambraces",
+          "slot": "wrist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 112,
+          "required_level": 25,
+          "sell_price": 1166,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_roots_that_let_go",
+      "title": "Roots That Let Go",
+      "giver_npc_id": "bw_earthborn",
+      "zone": "bracewell",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "Back home in Ghana my family grew cocoa on a hillside, and the first thing my grandfather taught me was that roots hold a slope together. On the Leaning Acre the roots are letting go. The Slipped Root tears itself out of the tear on the low side and crawls up the slope looking for somewhere to grow, and it strangles whatever it finds. The Acre's losing its trees from the bottom up. Clear the slipped roots off the Acre.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slipped Root",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're slow, and they don't let go once they've got you, so don't let them get you.",
+      "turn_in_text": "The orchard's safe for now, and the widow says you've saved her the best trees.\n\nRoots don't tear out of the ground by themselves, not on any hillside I've farmed. Something's pulling the ground out from under them, and I'd want to see the bottom of that tear before I planted anything there again.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Earthborn Shield",
+          "slot": "off_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 126,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 14
+        },
+        {
+          "name": "Earthborn Greaves",
+          "slot": "feet",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 75,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Earthborn Robe",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 33,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_20"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_into_the_tear",
+      "title": "Into the Tear",
+      "giver_npc_id": "bw_plumbwarden",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 26,
+      "description": "When an island tips, it tears, and the Leaning Acre tore open a crack down its low edge as long as a street. The farmers call it Slip Hollow and won't go near it. The anchor's down there, and so is whatever pulled it, and I want to know which. Go down into Slip Hollow, and follow the tear to the Fallen Acre, the slab of orchard that dropped into the crack. Tell me what you see from there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "slip_hollow",
+          "target_x": 52,
+          "target_y": 30,
+          "radius": 4,
+          "label": "Reach the Fallen Acre in Slip Hollow"
+        }
+      ],
+      "accept_text": "There's a ledge above the tear. If the crack's too narrow, go up and round.",
+      "turn_in_text": "A whole slab of orchard still standing upright in a crack, and the anchor's crystal showing in the walls below it.\n\nAnd you say the crack ends in a room with square walls. Cracks don't end in square rooms. Somebody cut that room, and I'd like to know what they're cutting it for.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_reading_the_islands"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Plumbwarden's Spear",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2914,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Plumbwarden's Hood",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 28,
+          "required_level": 26,
+          "sell_price": 1865,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_18"
+        },
+        {
+          "name": "Plumbwarden's Grips",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 46,
+          "required_level": 26,
+          "sell_price": 1515,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_not_teeth",
+      "title": "Not Teeth",
+      "giver_npc_id": "bw_plumbwarden",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 26,
+      "description": "The council will believe a Plumbwarden's chalk about as far as they can throw the Plumb, which isn't far. I need something I can put on their table. The Post Sapper is working at the far end of Slip Hollow in that square room, cutting the anchor's crystal out in clean chips. A Gnawer's bite leaves a curve, and a saw leaves a face. Go back down into the Hollow and bring me chips with a cut face on them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_cut_crystal",
+          "count": 3
+        }
+      ],
+      "accept_text": "They'll say they're salvage crews. Salvage crews don't work in the dark at the bottom of a crack.",
+      "turn_in_text": "Flat as a tabletop, every one, and not a tooth mark on any of them.\n\nThat's the proof, or the start of it. The man in charge of that room is a sergeant of sappers, and the Earthborn farmer on the Stilts says he's seen him before, out by the Acre's ropes, at night.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_into_the_tear"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Plumbwarden's Legguards",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 14,
+            "haste": 5
+          },
+          "armor_value": 108,
+          "required_level": 26,
+          "sell_price": 2331,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Plumbwarden's Cloak",
+          "slot": "back",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 20,
+          "required_level": 26,
+          "sell_price": 1282,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Plumbwarden's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 137,
+          "required_level": 26,
+          "sell_price": 1865,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_23"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_sapper_sergeant",
+      "title": "Sapper-Sergeant (Elite)",
+      "giver_npc_id": "bw_earthborn",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 26,
+      "description": "I've seen him twice by the Acre's ropes, at night, a big man in a sapper's apron with a lamp he kept low. I thought he was a ropeman doing his rounds. Sapper-Sergeant Rook Hallam is running the cutting at the end of Slip Hollow, in that square room he calls his post, and every chip he takes out of the anchor tips the Acre further. On my grandfather's hill, a man who cut the roots out of a neighbour's slope would answer for it. Go down to the Sapper's Post and make him answer.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sapper-Sergeant Rook Hallam",
+          "count": 1,
+          "zone": "slip_hollow"
+        }
+      ],
+      "accept_text": "He'll bring the roof down rather than lose. Stay away from the walls he's cut.",
+      "turn_in_text": "There was a survey slip in his apron, in the crown's blue, with the Acre's name on it and a date in the spring.\n\nHe didn't cut that anchor because of Gnawers or salvage or anything else. He cut it because somebody wrote the Acre down, months ago, and sent him to do it. The Reeve needs to see this tonight.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "tfx_not_teeth"
+      ],
+      "reward_exp": 2370,
+      "reward_gold": 9150,
+      "unique_item_defs": [
+        {
+          "name": "Slip Hollow Staff",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 4718,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 29,
+          "weapon_damage_max": 39,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Slip Hollow Belt",
+          "slot": "waist",
+          "item_level": 28,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 63,
+          "required_level": 26,
+          "sell_price": 2076,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_16"
+        },
+        {
+          "name": "Slip Hollow Band",
+          "slot": "ring",
+          "item_level": 28,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2265,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tfx_instruments_in_the_spray",
+      "title": "Instruments in the Spray",
+      "giver_npc_id": "tf_surveyor",
+      "zone": "tilting_fields",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "I measure the islands for the crown, every chain and every degree of lean, and I'm not permitted to tell you any of the numbers. I can tell you the Millrace Wisp keeps blowing spray off the mill ponds into my instruments, and a wet level reads crooked. A crooked reading puts a crooked line in a crown survey, and somebody somewhere acts on it. Clear the wisps off the Millwater Isles, so my readings are honest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Millrace Wisp",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're mostly water. Don't stand downwind of one.",
+      "turn_in_text": "My instruments are dry, and the readings are true again.\n\nI'd like you to know that I take my measurements honestly. What the crown does with them afterwards isn't something they tell surveyors, and I've stopped asking, because the last surveyor who asked was posted to the Fading Firmament.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Surveyor's Breastplate",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 168,
+          "required_level": 26,
+          "sell_price": 2516,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Surveyor's Slippers",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 24,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Surveyor's Wristguards",
+          "slot": "wrist",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 77,
+          "required_level": 26,
+          "sell_price": 1258,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_measuring_my_ropes",
+      "title": "Measuring My Ropes",
+      "giver_npc_id": "bw_ropewright",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "The Crown Survey Construct walks the Millwater Isles measuring everything, the islands, the bridges, the mills, and lately my ropes. It measures a rope by pulling on it until it knows how strong it is, and then it writes the number down and walks off. Two of my ropes didn't survive being measured. Go out to the Millwater Isles and stop those constructs measuring my work.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crown Survey Construct",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They stop to take a reading. That's when you hit them.",
+      "turn_in_text": "My ropes are safe, and I've found what one of them wrote down, a tag on a broken rope.\n\nIt says breaking strain, and then it says enough. Enough for what, I'd like to know. A rope's never had to be strong enough for anything but holding an island up.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_burrowers_under_the_stakes"
+      ],
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Ropewright's Longbow",
+          "slot": "ranged",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 47,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Ropewright's Coif",
+          "slot": "head",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 95,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_47"
+        },
+        {
+          "name": "Ropewright's Leggings",
+          "slot": "legs",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 35,
+          "required_level": 26,
+          "sell_price": 2516,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_my_brothers_mill",
+      "title": "My Brother's Mill",
+      "giver_npc_id": "bw_innkeeper",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "My brother runs the watermill on the Millwater Isles, and he grinds the barley for every loaf I serve. The Sluice Construct used to open the mill races once a day and shut them again, and now it opens them whenever it likes. My brother's mill floods, and his stones stop, and I've been buying flour off a cart from the city at twice the price. Go out to the mills and put the sluice constructs down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sluice Construct",
+          "count": 5,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're built to hold back a millrace. Don't let one hold you instead.",
+      "turn_in_text": "The races are shut, the wheel's turning, and my brother's sent up a sack to say thank you.\n\nHe says the sluices started opening the same week the surveyors set up their camp by his pond. He says he isn't saying anything, and then he says it again.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Knife",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2390,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_09",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Innkeeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 59,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Innkeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 116,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_pollen_off_the_drones",
+      "title": "Pollen off the Drones",
+      "giver_npc_id": "pt_bracewell_herbs",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "The drying racks on the Lip catch the best wind in the Fields, and the best thing I dry on them is lavender from the Millwater Isles. The hives out there have gone sour, and the Lavender Drone stings anything that comes near the rows, so my pickers won't go. A drone's pollen sac is worth more than the lavender, if you know what to do with it, and I do. Bring me the pollen sacs off the drones.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_lavender_pollen",
+          "count": 6
+        }
+      ],
+      "accept_text": "Take them on the wing. A drone on the ground's angrier than one in the air.",
+      "turn_in_text": "That's a winter's worth of salve, and the whole Lip will smell of lavender for a week.\n\nThe hives went sour when the Millwater pond turned cloudy, and the pond turned cloudy when the survey camp started washing its saws in it. I'm only a herbwife, but I can count.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Herbwife's Tome",
+          "slot": "off_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1510,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Herbwife's Handguards",
+          "slot": "hands",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 116,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Herbwife's Girdle",
+          "slot": "waist",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 77,
+          "required_level": 26,
+          "sell_price": 1384,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_what_the_survey_measures",
+      "title": "What the Survey Measures",
+      "giver_npc_id": "bw_reeve",
+      "zone": "bracewell",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "Kwame showed me the slip from the sergeant's apron, with the Acre's name and a date in the spring, months before it leaned. If the crown's survey wrote down which islands to tip, then the survey camp on the Millwater Isles has the whole list. The Ascendancy Survey-Engineer carries the ledgers. I've never asked anybody to steal from the crown, and I'm asking you now. Bring me a survey ledger off the engineers at the Millwater camp.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_survey_ledger",
+          "count": 1
+        }
+      ],
+      "accept_text": "They keep the ledgers close. You'll have to take it off one of them.",
+      "turn_in_text": "Every island in the Fields, measured to the chain, and beside six of them a red mark and a date.\n\nThe Acre's marked, and the Pasture, and the farm that fell where the Anchor Yards are now. All three were marked before they leaned. Calloway Brisk has been offering those very families houses in the city all summer, and I'd like to see his face when he reads this.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_sapper_sergeant"
+      ],
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Reeve's Mace",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2390,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Reeve's Jerkin",
+          "slot": "chest",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 70,
+          "required_level": 26,
+          "sell_price": 2516,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Reeve's Pendant",
+          "slot": "neck",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1510,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_flock_that_stayed",
+      "title": "The Flock That Stayed",
+      "giver_npc_id": "tf_shepherd",
+      "zone": "tilting_fields",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The flock went down with the east side of the pasture, and the cold came up to meet it. The ones that didn't go over the edge are still out there on the low side, frozen into their own wool. The Rime-Matted Ram can't lie down, can't eat and can't die, and it walks the frost all night calling for the rest. I raised every one of them from a lamb. Go down to the cold side of the Sinking Pasture and put them out of it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rime-Matted Ram",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They'll charge you. It's the only thing they've got left that's theirs.",
+      "turn_in_text": "They're quiet now, and the cold side's only cold.\n\nI've been a shepherd for sixty years, and I've never seen the ground get colder as it goes down. The Plumbwarden says it's because we're sinking toward the cloud, and under the cloud it's always winter. I'd as soon not find out.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Shepherd's Greatsword",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3386,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_01",
+          "weapon_damage_min": 57,
+          "weapon_damage_max": 77,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Shepherd's Bracers",
+          "slot": "wrist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 27,
+          "sell_price": 1354,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Shepherd's Hood",
+          "slot": "head",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 27,
+          "sell_price": 2167,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_18"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_wool_before_winter",
+      "title": "Wool Before Winter",
+      "giver_npc_id": "bw_earthborn",
+      "zone": "bracewell",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The families sleeping on our floors came off the leaning islands with what they could carry, and nobody carries blankets when the ground's moving. The Cloudwool Ram still grazes the Sinking Pasture's warm side, gone half wild since old Garrow's flock broke up. Their wool's so light it floats, and so warm you can sleep in it on a cloud. In Kumasi we'd say a good neighbour brings a blanket before you ask. Bring me cloudwool off the rams, and the Stilts will sleep warm.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "tfq_cloudwool",
+          "count": 8
+        }
+      ],
+      "accept_text": "Hold it tight once you've got it. It'll blow away if you let it.",
+      "turn_in_text": "That's enough for every family on the Stilts, and some over for the inn.\n\nThe Herbwife's already spinning it. She says it's the best wool she's touched in forty years, and she says it like it annoys her.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Earthborn Hauberk",
+          "slot": "chest",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 116,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Earthborn Sash",
+          "slot": "waist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 25,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Earthborn Sabatons",
+          "slot": "feet",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 120,
+          "required_level": 27,
+          "sell_price": 1761,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_06"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_cold_coming_up",
+      "title": "The Cold Coming Up",
+      "giver_npc_id": "pt_bracewell_herbs",
+      "zone": "bracewell",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The cold's coming up the Sinking Pasture from the low side, and the Rime Wisp is riding it. They drift up the slope at night and settle on anything growing, and by morning it's black and dead. The best herbs in the Fields grow on that pasture's high side, and I've lost half the beds this month. Go out to the Sinking Pasture and break up the wisps before they reach the flowers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rime Wisp",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They're cold enough to burn. Don't let one touch your bare skin.",
+      "turn_in_text": "The beds are safe for now, and the poppies on the high side came through.\n\nIt'll keep coming, though, as long as the pasture keeps going down. I've moved my best roots up to the Lip, where the only thing they have to fear is me.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Herbwife's Grips",
+          "slot": "hands",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 27,
+          "sell_price": 1761,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Herbwife's Spaulders",
+          "slot": "shoulder",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 98,
+          "required_level": 27,
+          "sell_price": 2167,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Herbwife's Pendant",
+          "slot": "neck",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 1625,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_gnawers_on_the_slide",
+      "title": "Gnawers on the Slide",
+      "giver_npc_id": "bw_ropewright",
+      "zone": "bracewell",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The Sinking Pasture tipped further than any island in the Fields, and the slide down its middle is the worst tear I've ever seen. The Slide Gnawer climbs up out of it with hooked legs and drags things back down, fence posts, sheep, my ropes. These ones are real Gnawers, whatever else is going on, and they've learned that a torn island is an open door. Go out to the Sinking Pasture and clear them off the slide.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slide Gnawer",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They hang under the edge of the slide, so look down before you step off it, because they'll be waiting.",
+      "turn_in_text": "The slide's quiet, and my ropes are where I left them.\n\nI'll grant the Reeve this much: the Gnawers are here. But they came up because the island tore, not the other way round. Something cut the door, and they walked through it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_measuring_my_ropes"
+      ],
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Ropewright's Cloak",
+          "slot": "back",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 6,
+            "hit_rating": 5
+          },
+          "armor_value": 22,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Ropewright's Cuffs",
+          "slot": "wrist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 25,
+          "required_level": 27,
+          "sell_price": 1354,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Ropewright's Legplates",
+          "slot": "legs",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 174,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_whats_under_the_hoist",
+      "title": "What's Under the Hoist",
+      "giver_npc_id": "bw_winchmaster",
+      "zone": "bracewell",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "There's an old hoist on the Sinking Pasture's south-west edge, a winch and a chain going over the side into the cloud. Nobody in Bracewell remembers who built it, and nobody's ever been down it. Lately the chain's been moving by itself at night, as if something at the bottom were pulling it. I work the winches for a living, and I don't like a winch with somebody else's hand on it. Go out to the hoist and see where it goes.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tilting_fields",
+          "target_x": 30,
+          "target_y": 154,
+          "radius": 4,
+          "label": "Look over the edge at the Sinking Pasture's hoist"
+        }
+      ],
+      "accept_text": "Don't lean too far. The edge has been going all summer.",
+      "turn_in_text": "Roots and rock all the way down, and the chain going into them, and lights down there where no lights should be.\n\nThat's the underside of the Fields, the part nobody ever sees. The old stories say there's a whole country down there, upside down, and the Gnawers came up out of it. I always thought the old stories were for children.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Winchmaster's Staff",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3386,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 31,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Winchmaster's Jerkin",
+          "slot": "chest",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 72,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Winchmaster's Waistguard",
+          "slot": "waist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 120,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_clearance_order",
+      "title": "The Clearance Order",
+      "giver_npc_id": "bw_assessor",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 28,
+      "description": "I've offered every family on a leaning island a house in the city and a fair price for their land, all summer, and I've meant it every time. The Reeve showed me the survey ledger. The dates on my resettlement papers are the same as the dates beside the red marks, and they were written before any of those islands leaned. I can't make that come out honest, and I've tried all night. Take this clearance order to the Reeve, and tell her I'll say where it came from to anyone who asks.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_clearance_order",
+          "count": 1,
+          "label": "Take Calloway's clearance order to Reeve Hester Dunmore"
+        }
+      ],
+      "accept_text": "I won't be popular at the Admiralty, but I've never much liked the Admiralty.",
+      "turn_in_text": "A clearance order under the Admiralty's seal, naming the farm that fell, the Acre and the Pasture, with the anchor crystal from each to be delivered to the yards.\n\nThey aren't clearing land. They're harvesting anchors, and they needed the families gone first, because an abandoned farm reverts to the crown. Calloway brought me this himself, and I'll not forget it.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "tfq_clearance_order",
+            "name": "The Clearance Order",
+            "description": "A clearance order in the crown's blue under the Admiralty's anchor seal, naming three islands of the Fields.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "bw_reeve",
+      "requires_quests": [
+        "tfx_what_the_survey_measures"
+      ],
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Assessor's Mantle",
+          "slot": "shoulder",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 28,
+          "sell_price": 2167,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Assessor's Breeches",
+          "slot": "legs",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 72,
+          "required_level": 28,
+          "sell_price": 2709,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Assessor's Vambraces",
+          "slot": "wrist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 120,
+          "required_level": 28,
+          "sell_price": 1354,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_salvage_by_order",
+      "title": "Salvage by Order",
+      "giver_npc_id": "bw_trainer",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "The Anchor Yards call themselves salvage works, by order of the crown, and the Yard Sapper says so to anyone who comes near. They've stripped the farm that fell down to its bones, and now they're cutting down round its anchor, and the dust from the cutting is blowing across the whole Fields. In Lagos we had a word for men who start fires and then sell water. Go out to the Anchor Yards in the north-west, and break up the sappers before they finish.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Sapper",
+          "count": 8,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They work in crews. Take the one with the lamp first, and the rest won't know where to dig.",
+      "turn_in_text": "The yards have stopped cutting, for today at least, and half the crews have run for the pit.\n\nThey're not salvaging anything. They're digging down round that anchor in a spiral, and whatever they want is at the bottom. The Reeve has the order now. I think she'll send you down there.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Sergeant's Shield",
+          "slot": "off_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 140,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 16
+        },
+        {
+          "name": "Sergeant's Greaves",
+          "slot": "feet",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 83,
+          "required_level": 28,
+          "sell_price": 1891,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Sergeant's Robe",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 37,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_13"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_fire_drill",
+      "title": "Fire Drill",
+      "giver_npc_id": "bw_trainer",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "I fought fires in Lagos for twelve years before I woke up on a cloud, and I know a fire risk when I see one. The Anchor Cutter works the yards with a cutting torch, scoring the crystal, and the yards are full of dry wood, oil and grit. One spark in the wrong wind, and the Pasture goes up, and then Bracewell. The drill's the same here as anywhere: you take the fire away before it starts. Go out to the Anchor Yards and put out the cutters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Anchor Cutter",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "Stay calm, stay low, and know which way you'll run. That's the whole drill.",
+      "turn_in_text": "No torches in the yards tonight, and the wind's blowing the right way for once.\n\nI've started a bucket line on the Lip, every family on the Stilts takes a turn. Nobody here's ever had to think about fire on a cloud. They're thinking about it now.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Sergeant's Spear",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 3636,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 79,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Sergeant's Hood",
+          "slot": "head",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 31,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_18"
+        },
+        {
+          "name": "Sergeant's Grips",
+          "slot": "hands",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 52,
+          "required_level": 28,
+          "sell_price": 1891,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_saws_on_the_anchor",
+      "title": "Saws on the Anchor",
+      "giver_npc_id": "bw_ropewright",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "I followed the cut ropes back to where they went, and they went to the Anchor Yards. The Sawblade Cutter is a construct with a blade where its hands should be, and it's what cut my ropes on the Acre, and on the Pasture. I've seen the marks, and I know the blade. Go out to the Anchor Yards and break those saws, every one you can find. I've forty years of rope in this town, and I'd like it to stay tied.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Sawblade Cutter",
+          "count": 5,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "The blade spins up before it bites, so when you hear it, step back. It won't wait for you to be ready.",
+      "turn_in_text": "Broken, and I've got one of the blades on my bench, and it fits the cut on my ropes to the hair.\n\nI'll take that blade to the council myself if the Reeve lets me. I'd like to see a lord-warden tell me it was Gnawers.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_gnawers_on_the_slide"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Ropewright's Legguards",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "haste": 5
+          },
+          "armor_value": 120,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Ropewright's Cape",
+          "slot": "back",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 23,
+          "required_level": 28,
+          "sell_price": 1600,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Ropewright's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 152,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_21"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_grit_in_the_beer",
+      "title": "Grit in the Beer",
+      "giver_npc_id": "bw_innkeeper",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "The wind off the Anchor Yards has been blowing grit into my beer all month, and now it's blowing the Yard Dust Devil all the way to the Pasture. The farm that fell lost its topsoil when they stripped it, and the wind took the soil and made weather out of it. My customers say it's a Bracewell speciality. My customers are very kind. Go out to the Anchor Yards and break up those dust devils before they reach my door.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Dust Devil",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "Get inside the spin. It's calm in the middle, my mother always said.",
+      "turn_in_text": "The beer's clear, and the last customer to complain about it was my husband.\n\nThat farm was green once, you know. I bought eggs there as a girl, and now it's a desert on a cloud. I don't think the crown meant to make a desert. I don't think the crown thought about it at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "tfx_my_brothers_mill"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Staff",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 3636,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_17",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 32,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Innkeeper's Belt",
+          "slot": "waist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 52,
+          "required_level": 28,
+          "sell_price": 1600,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Innkeeper's Band",
+          "slot": "ring",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 1745,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_vultures_on_the_lines",
+      "title": "Vultures on the Lines",
+      "giver_npc_id": "bw_winchmaster",
+      "zone": "bracewell",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "The Yard Vulture circles the Anchor Yards waiting for whatever the sappers leave, and lately it's started perching on my winch lines on its way home. A vulture on a line puts a kink in it, and a kink in a winch line is how a skiff ends up in the cloud. I've grounded the skiff twice this week, and the capital's starting to ask why. Go out to the Anchor Yards and thin the vultures out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Vulture",
+          "count": 6,
+          "zone": "tilting_fields"
+        }
+      ],
+      "accept_text": "They'll wait for you to be busy with something else. Don't give them the chance.",
+      "turn_in_text": "The lines are clear, and the skiff flew this morning without a bird on it.\n\nI'll fly you anywhere the wind allows, any time, for nothing. You've kept my skiff in the air, and that's my whole trade.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Winchmaster's Breastplate",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 180,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate12"
+        },
+        {
+          "name": "Winchmaster's Slippers",
+          "slot": "feet",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 26,
+          "required_level": 28,
+          "sell_price": 1891,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Winchmaster's Wristguards",
+          "slot": "wrist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 83,
+          "required_level": 28,
+          "sell_price": 1454,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_a_crumpled_slip",
+      "title": "A Crumpled Survey Slip",
+      "giver_npc_id": "item:tfq_survey_slip",
+      "zone": "tilting_fields",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "A survey slip in the crown's blue, crumpled into a ball and stained with grit from the Anchor Yards. It lists three islands of the Fields with a date beside each, and every date is in the spring. It's signed by Surveyor Ilse Varrick, who keeps her camp on the Millwater Isles. Somebody in the yards was carrying it as a work order. She might want to know what her survey's being used for.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_survey_slip",
+          "count": 1,
+          "label": "Take the slip to Surveyor Ilse Varrick at the Millwater camp"
+        }
+      ],
+      "accept_text": "It's her own hand on it. She'll know it the moment she sees it.",
+      "turn_in_text": "That's my survey, my hand and my readings, and somebody's used it as a list of what to cut.\n\nI measured those islands honestly, and I wrote down which anchors were weakest because I thought someone would shore them up. I'll write to the council tonight, and I'll sign it, and they can post me to the Firmament if they like.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Slip Longbow",
+          "slot": "ranged",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_01",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Slip Coif",
+          "slot": "head",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 101,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_48"
+        },
+        {
+          "name": "Slip Leggings",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 37,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_the_anchor_pit",
+      "title": "The Anchor Pit (Elite)",
+      "giver_npc_id": "bw_reeve",
+      "zone": "bracewell",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "The clearance order says the anchor crystal from each of those farms is to be delivered to the yards, and the yards are cutting down round the fallen farm's anchor in a spiral, and at the bottom is the Anchor Root. Master Sapper Venna Crale runs the works, and she's cutting that root out whole. If it comes out, everything tied to it goes, and Bracewell's tied to it. Go down the works under the Anchor Yards into the Anchor Pit, and stop her before she cuts it through.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Master Sapper Venna Crale",
+          "count": 1,
+          "zone": "anchor_pit"
+        }
+      ],
+      "accept_text": "She'll cut the root through sooner than give it up. Don't let the fight run long.",
+      "turn_in_text": "The saws are stopped, and the root's still holding, and the Plumbwarden says the chalk didn't move this morning for the first time in a year.\n\nShe had her orders on her, under the Admiralty's anchor seal, and they say where the crystal was going: the drydocks, for the keels of the new fleet. Bracewell's safe for now. The Admiralty isn't going to stop, and someday somebody will have to go and ask them why.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "tfx_the_clearance_order",
+        "tfx_salvage_by_order"
+      ],
+      "reward_exp": 2640,
+      "reward_gold": 10275,
+      "unique_item_defs": [
+        {
+          "name": "Anchor Knife",
+          "slot": "main_hand",
+          "item_level": 31,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 4440,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_22",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 79,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Anchor Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 31,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 86,
+          "required_level": 29,
+          "sell_price": 3739,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Anchor Sabatons",
+          "slot": "feet",
+          "item_level": 31,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 169,
+          "required_level": 29,
+          "sell_price": 3038,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "tfx_the_chalk_holds",
+      "title": "The Chalk Holds",
+      "giver_npc_id": "bw_plumbwarden",
+      "zone": "bracewell",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "I read the Plumb at dawn this morning, the way my family's read it every morning for six hundred years, and the line hadn't moved. It's the first morning in a year it hasn't. I chalked it on the board, and then I chalked it again to be sure, and then I sat down on the step and laughed like a fool. The Reeve should hear it from me, not from the board. Take her this morning's reading.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_dawn_reading",
+          "count": 1,
+          "label": "Take the dawn reading to Reeve Hester Dunmore"
+        }
+      ],
+      "accept_text": "Tell her it's in my hand, and I didn't round it.",
+      "turn_in_text": "The line held, in Ossian's hand, and he's underlined it twice.\n\nWe'll bring in the harvest this year. The families on the Stilts are talking about going home to the Pasture in the spring, cold side and all. If you're ever in the Fields again, there's a bed at the Level Best, and there always will be.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "tfq_dawn_reading",
+            "name": "The Dawn Reading",
+            "description": "A slate with this morning's plumb reading chalked on it, underlined twice in the Plumbwarden's hand.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "bw_reeve",
+      "requires_quests": [
+        "tfx_the_anchor_pit"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Plumbwarden's Tome",
+          "slot": "off_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 1745,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_3",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Plumbwarden's Handguards",
+          "slot": "hands",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 125,
+          "required_level": 29,
+          "sell_price": 1891,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Plumbwarden's Girdle",
+          "slot": "waist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 83,
+          "required_level": 29,
+          "sell_price": 1600,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}
