@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 2
+        "stamina": 8
       },
       "secondary_stats": {
-        "attack_power": 12
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "tfi_bulbnoses_lucky_foot",
       "armor_value": null,
-      "identity": "agility"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Tulip-Grower's Gloves",
@@ -85,16 +86,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "strength": 3
+        "spirit": 3,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 8,
-        "crit_chance_physical": 5
+        "healing_power": 14
       },
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "tfi_hogsworths_blue_ribbon",
       "armor_value": null,
-      "identity": "strength_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Prize-Pen Breastplate",
@@ -426,16 +428,17 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "agility": 4
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "crit_chance_physical": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "tfi_tithe_wind_pendant",
       "armor_value": null,
-      "identity": "hunter_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Scoured Plate Greaves",

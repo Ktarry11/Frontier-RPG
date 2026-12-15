@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 4
+        "stamina": 9,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "hit_rating": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 63,
       "stat_template": "agi_physical",
       "item_id": "rdi_netsnares_coil",
-      "identity": "assassin"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Catchkeeper's Mittens",
@@ -89,16 +90,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 3
+        "stamina": 8
       },
       "secondary_stats": {
-        "attack_power": 9,
-        "crit_chance_physical": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "stat_template": "str_physical",
       "item_id": "rdi_severed_strand_cord",
       "armor_value": null,
-      "identity": "strength_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Weave-Walker Boots",
@@ -328,17 +330,18 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
+        "stamina": 11,
         "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "defense_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 213,
       "stat_template": "str_physical",
       "item_id": "rdi_brood_plate_shoulders",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Skrell's Tooth",
