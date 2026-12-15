@@ -197,7 +197,7 @@ def dress(L):
     J("stv_wreck_bow", 10, 15, 7, shore_ok=True)
     L.prop("boat_orc", 12, 27, 6, shore_ok=True, path_dir=CPD)
     L.prop("stv_outrigger", 11, 22, 4, shore_ok=True, path_dir=SP)
-    L.prop("stv_bollard", 13, 30, 3, shore_ok=True, path_dir=SP)
+    L.prop("stv_bollard", 9, 30, 3, shore_ok=True, path_dir=SP)
     J("stv_tide_pool", 9, 46, 3, solid=False, shore_ok=True)
     J("stv_shells", 10, 11, 3, solid=False, shore_ok=True)
     L.prop("stv_driftwood", 12, 50, 3, shore_ok=True, path_dir=SP)

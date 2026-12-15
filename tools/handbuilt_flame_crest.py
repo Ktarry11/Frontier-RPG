@@ -133,7 +133,7 @@ def dress(L):
     A("war_banner", 32, 34, 5)
     A("war_banner", 46, 34, 5)
     # ---- the Ridge Market: the inn, the bank, the store, the smithy, the stalls
-    B("orc_inn", 46, 62, 11)
+    B("orc_inn", 48, 58, 11)
     B("orc_bank", 86, 42, 10)
     B("orc_general_store", 60, 40, 9)
     B("orc_war_forge", 90, 58, 9)
@@ -155,9 +155,9 @@ def dress(L):
     A("sn_cook_fire", 106, 90, 3)
     A("war_banner", 98, 84, 5)
     # ---- the town filling out along the ridge
-    B("orc_house_medium", 100, 64, 8)
+    B("orc_house_medium", 97, 59, 8)
     B("orc_house_small", 50, 100, 7)
-    B("orc_storehouse", 88, 100, 8)
+    B("orc_storehouse", 95, 93, 8)
     A("sn_spear_bundle", 80, 94, 3)
     # ---- the ridge's edge: rock along the rim
     L.edge_canopy(8801, names=(("sn_rock_spire", 9), ("sn_layered_stack", 7), ("sn_boulder_red", 4)),

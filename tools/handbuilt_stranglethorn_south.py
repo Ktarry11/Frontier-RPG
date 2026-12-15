@@ -376,7 +376,7 @@ def dress(L):
     # ---- the Kundaraz ford, where the road and the river argue about who was there first -------------
     A("stv_gangplank", 86, 54, 4, solid=False, road_ok=True, shore_ok=True)
     A("stv_tide_pool", 93, 52, 3, solid=False, shore_ok=True)
-    A("stv_stone_pile", 80, 58, 5)
+    A("stv_stone_pile", 81, 62, 5)
     L.prop("stv_boulder_mossy", 91, 60, 5, path_dir=SP)
     L.prop("stv_tree_buttress", 76, 48, 11, path_dir=SP)
 
@@ -387,7 +387,7 @@ def dress(L):
     A("stv_driftwood", 66, 113, 4)
     L.prop("stv_troll_cookfire", 54, 112, 4, path_dir=SP)
     A("stv_troll_hide_rack", 64, 116, 4)
-    L.prop("stv_bamboo", 70, 104, 8, path_dir=SP)
+    L.prop("stv_bamboo", 70, 109, 8, path_dir=SP)
 
     # ---- the west coast on the way down: headland, mangrove, one boat nobody came back for ---------
     L.prop("stv_mangrove", 29, 84, 7, shore_ok=True, path_dir=SP)
@@ -470,7 +470,7 @@ def dress(L):
     L.prop("stv_coral_outcrop", 186, 130, 6, shore_ok=True, path_dir=SP)
 
     # ---- odd things in the jungle between the roads, so the middle is not just trees -------------
-    L.prop("stv_troll_hut", 112, 100, 9, path_dir=SP)
+    L.prop("stv_troll_hut", 116, 97, 9, path_dir=SP)
     L.prop("stv_troll_hut", 108, 106, 9, path_dir=SP)
     J("stv_troll_ziggurat_block", 118, 64, 8)
     L.prop("stv_banana_clump", 104, 48, 6, path_dir=SP)

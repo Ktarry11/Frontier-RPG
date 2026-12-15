@@ -595,7 +595,7 @@ def _dress(L):
     ep("palm_lean_b", 114, 48, 6)
 
     # ---------------- The Lost Fleet (north-east)
-    ep("shipwreck_full", 141, 24, 9, solid="core", shore_ok=True)
+    ep("shipwreck_full", 138, 22, 9, solid="core", shore_ok=True)
     ep("shipwreck_fragment", 152, 17, 5, shore_ok=True)
     cp("rowboat_wreck", 148, 28, 3, shore_ok=True)
     cp("buried_treasure_chest", 152, 24, 2)
@@ -635,7 +635,7 @@ def _dress(L):
     dp("grotto_naga_column", 20, 51, 5, solid="core")
     dp("grotto_naga_column", 30, 51, 5, solid="core")
     dp("grotto_naga_priestess_statue", 21, 45, 5, solid="core")
-    dp("grotto_naga_warrior_statue", 29, 45, 5, solid="core")
+    dp("grotto_naga_warrior_statue", 26, 45, 5, solid="core")
     dp("grotto_shell_altar", 25, 46, 3, solid="core")
     dp("grotto_naga_rune_stone", 17, 49, 4, solid="core")
     dp("grotto_serpent_skeleton", 33, 56, 4)
