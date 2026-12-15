@@ -46058,6 +46058,60 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "bw_provisioner",
+      "name": "Provisioner Nell Haverstock",
+      "zone": "bracewell",
+      "x": 76,
+      "y": 40,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 26,
+      "sells_gear": false,
+      "race": "aetherian",
+      "gender": "female",
+      "appearance_variant": 22,
+      "facing": "down",
+      "greeting": "Barley bread, cheese from the Pasture while it lasted, honey off the Millwater hives and the first cider of the fair. Take what you need, the harvest's still coming in.",
+      "sells": [
+        "bread_and_cheese",
+        "roasted_meat",
+        "meal_trailbread",
+        "drink_waterskin",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_fruit",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "bw_trader",
+      "name": "Trader Osric Wendell",
+      "zone": "bracewell",
+      "x": 86,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 27,
+      "sells_gear": true,
+      "race": "aetherian",
+      "gender": "male",
+      "appearance_variant": 16,
+      "facing": "down",
+      "greeting": "Rope by the fathom, lamp oil, bandages and a few good blades. I'll buy what you bring back from the islands, and I won't ask which ones are still level.",
+      "sells": [
+        "healing_potion_minor",
+        "mana_potion_minor",
+        "vial_empty",
+        "parchment",
+        "small_burlap_sack",
+        "worn_leather_satchel",
+        "kit_field_repair"
+      ]
     }
   ]
 }
