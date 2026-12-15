@@ -178,7 +178,7 @@ POOLS = {
         ("Matron's Egg-Tooth", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
         ("Brood-Warm Robes", "chest", "of the Restorer", ("a", "cloth"), "spi_healer"),
         ("Acid-Etched Greaves", "legs", "of the Gorilla", ("a", "plate"), "str_physical"),
-        ("Ssiv's Hatching Totem", "ranged", "of the Owl", ("w", "totem"), "agi_int_hybrid")],
+        ("Ssiv's Hatching Grips", "hands", "of the Owl", ("a", "leather"), "agi_int_hybrid")],
     "Warden-Captain Orrin Vale, Broodbound": [
         ("Orrin Vale's Ward-Blade", "main_hand", "of the Champion", ("w", "sword_1h"), "str_physical"),
         ("Captain's Oath-Signet", "ring", "of the Physician", None, "spi_healer"),
