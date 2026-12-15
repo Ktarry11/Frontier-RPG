@@ -47,7 +47,9 @@ def _reach(walk, start):
 
 
 def findings():
-    bad = []
+    # The two checks that run in a process of their own go first, while this one holds almost nothing: run after the
+    # world was loaded here, a second world-sized process on top ran the machine out of memory (15 Dec 2026)
+    bad = _recipe_routes() + _content_invariants()
     import pygame
     pygame.init()
     if pygame.display.get_surface() is None:
@@ -387,8 +389,6 @@ def findings():
     bad += _hosted_parties()
     bad += _house()
     bad += _staged_below_cap()
-    bad += _recipe_routes()
-    bad += _content_invariants()
     return bad
 
 
