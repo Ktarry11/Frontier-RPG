@@ -94,7 +94,8 @@ def main():
     # ---- 3/4: pools exist, are four deep, and are levelled correctly
     print("\n== loot pools")
     bosses = sorted(n for n in referenced if cre.get(n, {}).get("is_boss"))
-    nopool = [n for n in bosses if n not in pools]
+    # a raid's bosses (Gallery Zero, under the Underdark) drop from the raid's own tables, not a boss pool
+    nopool = [n for n in bosses if n not in pools and not cre.get(n, {}).get("raid")]
     print(f"  {len(bosses)} bosses/rares, {len(nopool)} without a pool")
     if nopool:
         fails.append(f"no loot pool: {nopool}")
