@@ -9,12 +9,17 @@
       "required_level": 26,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 13
+        "strength": 5,
+        "stamina": 3
       },
-      "armor_value": 295,
-      "block_value": 34,
+      "armor_value": 177,
+      "block_value": 20,
       "stat_template": "str_physical",
-      "item_id": "rdb_overgrown_wardens_shield"
+      "item_id": "rdb_overgrown_wardens_shield",
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "identity": "strength"
     },
     {
       "name": "Bloom-Choked Robe",
@@ -23,16 +28,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 5,
+        "spirit": 4
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 22
       },
       "armor_type": "cloth",
       "armor_value": 47,
       "stat_template": "spi_healer",
-      "item_id": "rdb_bloom_choked_robe"
+      "item_id": "rdb_bloom_choked_robe",
+      "identity": "high_healer"
     },
     {
       "name": "Burn-It-Out Torch",
@@ -42,17 +48,19 @@
       "required_level": 26,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 10,
+        "spell_hit_rating": 5
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 63,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "rdb_burn_it_out_torch"
+      "item_id": "rdb_burn_it_out_torch",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Sporebound Leggings",
@@ -61,14 +69,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 11,
-        "spirit": 11
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
       "armor_value": 95,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "rdb_sporebound_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "rdb_sporebound_leggings",
+      "identity": "hunter_crit"
     }
   ],
   "Old Linkjaw": [
@@ -80,17 +91,19 @@
       "required_level": 27,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 18,
-        "stamina": 23
+        "strength": 15
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "attack_power": 40,
+        "haste": 13
       },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "rdb_last_link_maul"
+      "item_id": "rdb_last_link_maul",
+      "armor_value": null,
+      "identity": "strength_haste"
     },
     {
       "name": "Linkjaw Grips",
@@ -100,15 +113,16 @@
       "required_level": 27,
       "primary_stats": {
         "agility": 6,
-        "intellect": 6
+        "stamina": 3
       },
       "secondary_stats": {
-        "attack_power": 10
+        "attack_power": 13
       },
       "armor_type": "mail",
       "armor_value": 109,
       "stat_template": "agi_physical",
-      "item_id": "rdb_linkjaw_grips"
+      "item_id": "rdb_linkjaw_grips",
+      "identity": "agility"
     },
     {
       "name": "Socket-Keeper's Belt",
@@ -117,16 +131,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 7
+        "spell_power": 14,
+        "haste": 6
       },
       "armor_type": "cloth",
       "armor_value": 34,
       "stat_template": "int_caster",
-      "item_id": "rdb_socket_keepers_belt"
+      "item_id": "rdb_socket_keepers_belt",
+      "identity": "haste_caster"
     },
     {
       "name": "Chain-Rung Signet",
@@ -135,12 +150,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "strength": 4,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "rdb_chain_rung_signet"
+      "item_id": "rdb_chain_rung_signet",
+      "armor_value": null,
+      "identity": "crusader"
     }
   ],
   "Hesk the Wardenbane": [
@@ -152,17 +171,19 @@
       "required_level": 31,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 9
+        "agility": 6
       },
       "secondary_stats": {
-        "hit_rating": 7,
-        "crit_chance_physical": 7
+        "attack_power": 14,
+        "crit_chance_physical": 6
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
-      "item_id": "rdb_wardenbane_fang"
+      "item_id": "rdb_wardenbane_fang",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Oath-Breaker's Breastplate",
@@ -171,16 +192,17 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "stamina": 15
+        "strength": 7
       },
       "secondary_stats": {
-        "defense_rating": 10,
-        "dodge_rating": 7
+        "attack_power": 20,
+        "hit_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_physical",
-      "item_id": "rdb_oath_breakers_breastplate"
+      "item_id": "rdb_oath_breakers_breastplate",
+      "identity": "strength_hit"
     },
     {
       "name": "Hollow-Root Staff",
@@ -190,17 +212,18 @@
       "required_level": 31,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 25
+        "spirit": 20
       },
       "secondary_stats": {
-        "spell_power": 31,
-        "crit_chance_spell": 8
+        "nature_spell_power": 54
       },
       "weapon_damage_min": 34,
       "weapon_damage_max": 47,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "rdb_hollow_root_staff"
+      "item_id": "rdb_hollow_root_staff",
+      "armor_value": null,
+      "identity": "nature"
     },
     {
       "name": "Last Stand Pendant",
@@ -208,13 +231,17 @@
       "item_level": 34,
       "rarity": "rare",
       "required_level": 31,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
       "secondary_stats": {
-        "healing_power": 16,
-        "mp5": 1
+        "healing_power": 15
       },
       "stat_template": "spi_healer",
-      "item_id": "rdb_last_stand_pendant"
+      "item_id": "rdb_last_stand_pendant",
+      "armor_value": null,
+      "identity": "high_healer"
     }
   ]
 }

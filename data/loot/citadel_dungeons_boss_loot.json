@@ -8,17 +8,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "spirit": 10,
-        "intellect": 8
+        "spirit": 13,
+        "intellect": 13
       },
       "secondary_stats": {
-        "healing_power": 43
+        "healing_power": 35
       },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "spi_healer",
       "item_id": "cit_intake_wardens_coat",
-      "identity": "healer",
+      "identity": "spirit_healer",
       "spread_role": "heal"
     },
     {
@@ -50,10 +50,10 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 11
+        "strength": 14
       },
       "secondary_stats": {
-        "attack_power": 28,
+        "attack_power": 24,
         "haste": 9
       },
       "armor_type": "plate",
@@ -90,17 +90,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "stamina": 17,
-        "strength": 7
+        "stamina": 17
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
       "item_id": "cit_slagborn_greaves",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

@@ -8,17 +8,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "stamina": 25,
-        "strength": 10
+        "stamina": 23
       },
       "secondary_stats": {
-        "defense_rating": 20
+        "dodge_rating": 14,
+        "defense_rating": 17
       },
       "armor_type": "plate",
       "armor_value": 448,
       "stat_template": "str_physical",
       "item_id": "plc_szaraks_carapace",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {
@@ -148,17 +148,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "stamina": 17,
-        "strength": 7
+        "stamina": 19
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "defense_rating": 11,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 310,
       "stat_template": "str_physical",
       "item_id": "plc_silk_bound_girdle",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     }
   ],

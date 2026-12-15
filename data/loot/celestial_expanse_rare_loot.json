@@ -156,10 +156,10 @@
       "required_level": 50,
       "primary_stats": {
         "spirit": 12,
-        "intellect": 12
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 35
+        "healing_power": 36
       },
       "armor_type": "cloth",
       "armor_value": 86,
@@ -276,17 +276,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 8
+        "spirit": 7,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 28,
-        "mp5": 2
+        "healing_power": 31
       },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "spi_healer",
       "item_id": "cei_citadel_stone_treads",
-      "identity": "plate_healer",
+      "identity": "healer",
       "spread_role": "heal"
     },
     {

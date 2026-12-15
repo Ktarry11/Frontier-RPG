@@ -47,15 +47,15 @@
       "rarity": "rare",
       "required_level": 35,
       "primary_stats": {
-        "stamina": 18,
-        "strength": 7
+        "stamina": 18
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 299,
-      "identity": "tank",
+      "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
     },
