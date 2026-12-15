@@ -1147,6 +1147,10 @@ class PortalManager:
                 # tiles south of where you land, as the towers' own entries are)
                 (237, 60): ("Zeppelin Tower", 9, 34),               # to Orgrimmar's tower, its west berth
                 (236, 70): ("Undercity Zeppelin Tower", 55, 34),    # to the Undercity's tower, its east berth
+                (1, 176): ("The Tilting Fields", 213, 106),         # out of the West Gate: arrive (213,104) on the Gatefield
+            },
+            "The Tilting Fields": {
+                (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)
             },
             "The Ascendant Bastions": {
                 (4, 206): ("Aurelion", 224, 88),                    # the free skiff home: arrive (224,86) on the Skydocks

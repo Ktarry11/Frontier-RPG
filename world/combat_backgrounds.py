@@ -269,6 +269,7 @@ ZONE_BACKGROUND = {
     "The North Shardcut": "crystal", "Low Hoist": "crystal", "The South Shardcut": "crystal",   # the gem quarries
     "The Old Workings": "crystal", "The Seam Heart": "crystal",
     "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
+    "The Tilting Fields": "sky",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
     "Loftwood": "mythical_forest",                # its hanging village (no fights)
     "The Severed Vein": "crystal",                # the crack down the anchor's root
@@ -684,6 +685,10 @@ ZONE_BACKGROUND.update({
     "The Cutting Ledges": "cb_cutting_ledges", "The Haul Road": "cb_haul_road",
     "The Splitstone Camp": "cb_splitstone_camp", "The Brightvein": "cb_brightvein",
     "The Old Workings": "cb_old_workings", "The Seam Heart": "cb_seam_heart",
+    # the Tilting Fields (14 Dec 2026): borrowed from the route's own sheets, nearest in kind, until it has its own
+    "The Tilting Fields": "cb_white_expanse", "The Gatefield": "cb_white_expanse", "Bracewell Isle": "cb_white_expanse",
+    "The Long Furrows": "cb_pylon_fields", "The Leaning Acre": "cb_hanging_gardens",
+    "The Millwater Isles": "cb_sun_road", "The Sinking Pasture": "cb_gnawed_rim", "The Anchor Yards": "cb_tithe_yards",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",
