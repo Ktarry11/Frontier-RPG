@@ -1,0 +1,402 @@
+{
+  "_notes": "Boss loot for Vorgrun Hall: The Frozen Deep (37-39), the Stonefallen's dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_vorgrun_hall_content.py.",
+  "Skaldi the Unthawed": [
+    {
+      "name": "Unthawed Hymnal",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vhd_unthawed_hymnal",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Chain-Wound Bracers",
+      "slot": "wrist",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "haste": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 218,
+      "stat_template": "str_physical",
+      "item_id": "vhd_chain_wound_bracers",
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Frozen Song Robe",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 65,
+      "stat_template": "int_caster",
+      "item_id": "vhd_frozen_song_robe",
+      "identity": "battlemage"
+    },
+    {
+      "name": "Skaldi's Link Belt",
+      "slot": "waist",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 90,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_skaldis_link_belt",
+      "identity": "hunter_precise"
+    }
+  ],
+  "Fenrok": [
+    {
+      "name": "Fenrok's Twin Fang",
+      "slot": "main_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_fenroks_twin_fang",
+      "armor_value": null,
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Blizzard-Pelt Mantle",
+      "slot": "shoulder",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 182,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_blizzard_pelt_mantle",
+      "identity": "hunter_crit"
+    },
+    {
+      "name": "Hound-Collar Choker",
+      "slot": "neck",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "vhd_hound_collar_choker",
+      "armor_value": null,
+      "identity": "tank_any",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Howl-Frozen Slippers",
+      "slot": "feet",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 46,
+      "stat_template": "spi_healer",
+      "item_id": "vhd_howl_frozen_slippers",
+      "identity": "spirit_healer"
+    }
+  ],
+  "The Shiver-Wyrm": [
+    {
+      "name": "Shiver-Scale Hauberk",
+      "slot": "chest",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 215,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_shiver_scale_hauberk",
+      "identity": "physical"
+    },
+    {
+      "name": "Wyrm-Frill Circlet",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 24
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "int_caster",
+      "item_id": "vhd_wyrm_frill_circlet",
+      "identity": "caster"
+    },
+    {
+      "name": "Icicle-Fang Glaive",
+      "slot": "two_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 20,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 52
+      },
+      "weapon_damage_min": 100,
+      "weapon_damage_max": 135,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "vhd_icicle_fang_glaive",
+      "armor_value": null,
+      "identity": "strength"
+    },
+    {
+      "name": "Coil-Scale Boots",
+      "slot": "feet",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 93,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_coil_scale_boots",
+      "identity": "hunter_precise"
+    }
+  ],
+  "Ulvgrim the First Thrall": [
+    {
+      "name": "First Thrall's Club",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 55,
+        "hit_rating": 13
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.6,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_first_thralls_club",
+      "armor_value": null,
+      "identity": "physical"
+    },
+    {
+      "name": "Cracked Manacle Gauntlets",
+      "slot": "hands",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "haste": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "vhd_cracked_manacle_gauntlets",
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Spike-Crown Helm",
+      "slot": "head",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 8,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 186,
+      "stat_template": "str_int_hybrid",
+      "item_id": "vhd_spike_crown_helm",
+      "identity": "crusader_crit"
+    },
+    {
+      "name": "Thrall-Bound Ring",
+      "slot": "ring",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vhd_thrall_bound_ring",
+      "armor_value": null,
+      "identity": "healer"
+    }
+  ],
+  "Hrimthal, the Bound Winter": [
+    {
+      "name": "Bound Winter's Staff",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "frost_spell_power": 65
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 56,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "vhd_bound_winters_staff",
+      "armor_value": null,
+      "identity": "frost"
+    },
+    {
+      "name": "Snapped-Chain Girdle",
+      "slot": "waist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 6
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "vhd_snapped_chain_girdle",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Hrimthal's Heartlight",
+      "slot": "neck",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vhd_hrimthals_heartlight",
+      "armor_value": null,
+      "identity": "high_healer"
+    },
+    {
+      "name": "Blizzard-Shoulder Spaulders",
+      "slot": "shoulder",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 116,
+      "stat_template": "agi_physical",
+      "item_id": "vhd_blizzard_shoulder_spaulders",
+      "identity": "rogue_crit"
+    }
+  ]
+}
