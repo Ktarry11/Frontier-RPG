@@ -39,6 +39,7 @@ ZONES = {
     "camp_taurajo": "tools.handbuilt_camp_taurajo",
     "white_expanse": "tools.handbuilt_caelora_white_expanse",
     "tilting_fields": "tools.handbuilt_caelora_tilting_fields",
+    "bracewell": "tools.handbuilt_caelora_bracewell",
     "aurelion": "tools.handbuilt_worldtree_aurelion",
     "shattered_reaches": "tools.handbuilt_caelora_shattered_reaches",
     "anchorhold": "tools.handbuilt_caelora_anchorhold",

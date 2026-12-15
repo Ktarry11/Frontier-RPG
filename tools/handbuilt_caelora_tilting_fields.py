@@ -45,9 +45,9 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 #: live now; the town and the caves join PORTALS as each is built (LATER_PORTALS keeps their spots clear meanwhile)
-PORTALS = {(219, 104): "Aurelion"}
-ARRIVALS = [(213, 104)]
-LATER_PORTALS = {(126, 100): "Bracewell", (150, 30): "The Seedvault", (196, 176): "Slip Hollow",
+PORTALS = {(219, 104): "Aurelion", (126, 100): "Bracewell"}
+ARRIVALS = [(213, 104), (126, 105)]
+LATER_PORTALS = {(150, 30): "The Seedvault", (196, 176): "Slip Hollow",
                  (30, 24): "The Anchor Pit", (1, 44): "The Stormbelt", (30, 160): "The Rootdark"}
 START = (213, 104)
 
@@ -448,7 +448,7 @@ SPEC = _Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SHR
 
 #: the people out in the fields (tools/build_tilting_fields_people.py writes their records); most live in Bracewell
 NPC_POSITIONS = {
-    "tf_gate_sergeant":  (204, 98),    # the West Gate's toll sergeant, Ascendancy, bored
+    "tf_gate_sergeant":  (206, 108),    # the West Gate's toll sergeant, Ascendancy, bored
     "tf_wheat_farmer":   (184, 94),    # a Gatefield farmer who won't stop working
     "tf_furrow_miller":  (112, 34),    # the Long Furrows' miller
     "tf_orchard_widow":  (176, 160),   # the Leaning Acre's orchard keeper, still picking
