@@ -36851,6 +36851,424 @@
       "is_boss": true,
       "ability_kit": "hrimthal,_the_bound_winter",
       "boss_multiplier": 3.0
+    },
+    "Breakwater Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        29,
+        30
+      ],
+      "is_boss": false,
+      "ability_kit": "breakwater_gull"
+    },
+    "Breakwater Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        29,
+        30
+      ],
+      "is_boss": false,
+      "ability_kit": "breakwater_eel"
+    },
+    "Breakwater Squall": {
+      "template": "elemental_caster",
+      "level_range": [
+        29,
+        30
+      ],
+      "is_boss": false,
+      "ability_kit": "breakwater_squall"
+    },
+    "Glass-Back Crawler": {
+      "template": "beast_large",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "glass_back_crawler"
+    },
+    "Glassborn": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "glassborn"
+    },
+    "Charged Boar": {
+      "template": "beast_large",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "charged_boar"
+    },
+    "Terrace Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "terrace_eel"
+    },
+    "Pool Squall": {
+      "template": "elemental_caster",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "pool_squall"
+    },
+    "Drowned-Feather Harpy": {
+      "template": "humanoid_caster",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "drowned_feather_harpy"
+    },
+    "Press Yard Enforcer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "press_yard_enforcer"
+    },
+    "Press Yard Overseer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "press_yard_overseer"
+    },
+    "Ore-Hauler Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "ore_hauler_construct"
+    },
+    "Rod-Struck Elemental": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "rod_struck_elemental"
+    },
+    "Rod Forest Thunderbird": {
+      "template": "beast_fast",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "rod_forest_thunderbird"
+    },
+    "Rod Sprite": {
+      "template": "elemental_caster",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "rod_sprite"
+    },
+    "Eyewall Roc": {
+      "template": "beast_large",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "eyewall_roc"
+    },
+    "Gale Fury": {
+      "template": "elemental_caster",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "gale_fury"
+    },
+    "Eyewall Harpy": {
+      "template": "humanoid_caster",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "eyewall_harpy"
+    },
+    "Eye Sentinel": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "eye_sentinel"
+    },
+    "Storm-Caller of the Eye": {
+      "template": "humanoid_caster",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "storm_caller_of_the_eye"
+    },
+    "Old Brine-Coil": {
+      "template": "beast_large",
+      "level_range": [
+        30,
+        30
+      ],
+      "is_boss": true,
+      "ability_kit": "old_brine_coil",
+      "boss_multiplier": 1.8
+    },
+    "The Glassblower": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": true,
+      "ability_kit": "the_glassblower",
+      "boss_multiplier": 1.8
+    },
+    "The Poolmother": {
+      "template": "elemental_caster",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": true,
+      "ability_kit": "the_poolmother",
+      "boss_multiplier": 1.8
+    },
+    "Yardboss Merrit Hale": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        32,
+        32
+      ],
+      "is_boss": true,
+      "ability_kit": "yardboss_merrit_hale",
+      "boss_multiplier": 1.8
+    },
+    "Crackle-Crest": {
+      "template": "beast_fast",
+      "level_range": [
+        32,
+        32
+      ],
+      "is_boss": true,
+      "ability_kit": "crackle_crest",
+      "boss_multiplier": 1.8
+    },
+    "The Eyewall Matriarch": {
+      "template": "beast_large",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "the_eyewall_matriarch",
+      "boss_multiplier": 1.8
+    },
+    "Strikeglass Shardling": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "strikeglass_shardling"
+    },
+    "Hollow Spark": {
+      "template": "elemental_caster",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_spark"
+    },
+    "Pocket Crawler": {
+      "template": "beast_large",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "pocket_crawler"
+    },
+    "The Fulgurite": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": true,
+      "ability_kit": "the_fulgurite",
+      "boss_multiplier": 2.3
+    },
+    "Adit Enforcer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "adit_enforcer"
+    },
+    "Flooded-Shaft Eel": {
+      "template": "beast_fast",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "flooded_shaft_eel"
+    },
+    "Pump Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "pump_construct"
+    },
+    "Adit Shift-Boss": {
+      "template": "humanoid_caster",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "adit_shift_boss"
+    },
+    "Overseer Kalla Venn": {
+      "template": "humanoid_caster",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "overseer_kalla_venn",
+      "boss_multiplier": 2.5
+    },
+    "Press-Ganger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        30,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "press_ganger"
+    },
+    "Ascendancy Artificer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        30,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "ascendancy_artificer"
+    },
+    "Storm Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "storm_construct"
+    },
+    "Loose Spark": {
+      "template": "elemental_caster",
+      "level_range": [
+        30,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_spark"
+    },
+    "Charged Elemental": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        32,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "charged_elemental"
+    },
+    "Press-Captain Orrel Dask": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        31,
+        31
+      ],
+      "is_boss": true,
+      "ability_kit": "press_captain_orrel_dask",
+      "boss_multiplier": 2.5
+    },
+    "The Bottled Tempest": {
+      "template": "elemental_caster",
+      "level_range": [
+        32,
+        32
+      ],
+      "is_boss": true,
+      "ability_kit": "the_bottled_tempest",
+      "boss_multiplier": 2.5
+    },
+    "Chief Artificer Maren Coyle": {
+      "template": "humanoid_caster",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "chief_artificer_maren_coyle",
+      "boss_multiplier": 2.5
+    },
+    "Stormwright Ilsabeth Quist": {
+      "template": "humanoid_caster",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "stormwright_ilsabeth_quist",
+      "boss_multiplier": 2.5
+    },
+    "The Thunderwell's Heart": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        34,
+        34
+      ],
+      "is_boss": true,
+      "ability_kit": "the_thunderwells_heart",
+      "boss_multiplier": 2.8
     }
   }
 }

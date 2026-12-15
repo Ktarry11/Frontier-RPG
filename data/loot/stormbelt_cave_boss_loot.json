@@ -1,0 +1,163 @@
+{
+  "_notes": "Boss loot for the Stormbelt's caves: the Fulgurite (Strikeglass Hollow, 31, item level + 2) and Overseer Kalla Venn (the Flooded Adit, 33, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_stormbelt_content.py.",
+  "The Fulgurite": [
+    {
+      "name": "Branched-Glass Rod",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "haste": 7
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "sbb_branched_glass_rod",
+      "armor_value": 0,
+      "identity": "haste_caster"
+    },
+    {
+      "name": "Fulgurite Hauberk",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "sbb_fulgurite_hauberk",
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Crater-Fused Sabatons",
+      "slot": "feet",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "haste": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "sbb_crater_fused_sabatons",
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Strikeglass Loop",
+      "slot": "ring",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 3,
+        "spirit": 2
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sbb_strikeglass_loop",
+      "armor_value": 0,
+      "identity": "high_healer"
+    }
+  ],
+  "Overseer Kalla Venn": [
+    {
+      "name": "Venn's Charged Rod",
+      "slot": "two_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "sbb_venns_charged_rod",
+      "armor_value": 0,
+      "identity": "high_healer"
+    },
+    {
+      "name": "Sluice-Gate Girdle",
+      "slot": "waist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 5
+      },
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_physical",
+      "item_id": "sbb_sluice_gate_girdle",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Overseer's Oilskin Hood",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "sbb_overseers_oilskin_hood",
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Pump-Room Gloves",
+      "slot": "hands",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "int_caster",
+      "item_id": "sbb_pump_room_gloves",
+      "identity": "caster"
+    }
+  ]
+}

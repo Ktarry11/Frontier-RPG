@@ -44,10 +44,10 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(199, 88): "The Tilting Fields", (174, 104): "Rodhaven"}
-ARRIVALS = [(194, 88), (171, 105)]
-LATER_PORTALS = {(41, 99): "Strikeglass Hollow", (36, 46): "The Flooded Adit",
-                 (100, 82): "The Thunderwell", (0, 88): "The Veyrward March"}
+PORTALS = {(199, 88): "The Tilting Fields", (174, 104): "Rodhaven", (41, 99): "Strikeglass Hollow",
+           (36, 46): "The Flooded Adit", (100, 82): "The Thunderwell"}
+ARRIVALS = [(194, 88), (171, 105), (41, 102), (36, 49), (100, 85)]
+LATER_PORTALS = {(0, 88): "The Veyrward March"}
 START = (194, 88)
 
 # ---------------------------------------------------------------- the spiral
@@ -222,12 +222,12 @@ def _tile(rel, rec=None):
 
 
 GROUNDS = {
-    "glass":   "sky/ground/vy_lightning_glass",       # the Glass Fields: sand fused by the lightning
+    "glass":   "sky/ground/vy_lightning_glass_clean",       # the Glass Fields: sand fused by the lightning
     "cracks":  "sky/ground/vy_lightning_cracks",      # where the bolts land: the Rod Forest, the Glass Fields
-    "pools":   "sky/ground/vy_rain_pool",             # the Drowned Terraces
+    "pools":   "sky/ground/vy_rain_pool_clean",             # the Drowned Terraces
     "puddle":  "tirisfal/materials/tf_mud_puddles",   # the Drowned Terraces, between the pools
     "slate":   "caelora/ground/cs_blue_slate",        # the Press Yards' spoil
-    "gravel":  "sky/ground/vy_slate_gravel",          # the Press Yards' tracks and heaps
+    "gravel":  "sky/ground/vy_slate_gravel_clean",          # the Press Yards' tracks and heaps
     "scorch":  "underforge/ground/uf_storm_scorch",   # the Eyewall
     "eye":     "sky/ground/sk_dew_grass",             # the Eye: dry grass in the sun
     "eyestone": "sky/ground/sk_ancient_slabs",        # the Eye: the old paving round the engine

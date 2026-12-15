@@ -43,6 +43,9 @@ OUT_OF = [
     (r"^The Snapped Chain$", ["ent_exit_ice_tunnel"]),
     (r"^Vorgrun Hall: The Upper Hall$", ["ent_exit_kharad_stair"]),
     (r"^Vorgrun Hall: The Frozen Deep$", ["ent_exit_ice_tunnel"]),
+    (r"^Strikeglass Hollow$", ["ent_exit_crystal"]),                # the Stormbelt (15 Dec 2026)
+    (r"^The Flooded Adit$", ["ent_exit_mine_adit"]),
+    (r"^The Thunderwell$", ["ent_exit_ae_stair_up"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -90,6 +93,9 @@ INTO = [
     (r"^The Snapped Chain$", ["ent_door_ice_steps"]),
     (r"^Vorgrun Hall: The Upper Hall$", ["ent_gate_kharad"]),
     (r"^Vorgrun Hall: The Frozen Deep$", ["ent_door_ice_steps_b"]),
+    (r"^Strikeglass Hollow$", ["ent_door_crystal_rift"]),           # the Stormbelt (15 Dec 2026)
+    (r"^The Flooded Adit$", ["ent_collapsed_mine"]),
+    (r"^The Thunderwell$", ["ent_door_bronze_pipe"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),

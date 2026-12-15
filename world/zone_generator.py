@@ -6473,6 +6473,9 @@ def _build_all_zones():
         zones[_cave] = _gen()
     from tools import handbuilt_caelora_rootdark_caves as cardc   # the Rootdark's three caves
     from tools import handbuilt_caelora_stonefallen_caves as casfc   # the Stonefallen's three caves
+    from tools import handbuilt_caelora_stormbelt_caves as casbc    # the Stormbelt's two caves
+    for _cave, _gen in casbc.CAVES.items():
+        zones[_cave] = _gen()
     for _cave, _gen in casfc.CAVES.items():
         zones[_cave] = _gen()
     for _cave, _gen in cardc.CAVES.items():
@@ -6515,6 +6518,8 @@ def _build_all_zones():
     zones[dvgu.NAME] = dvgu.generate()
     from tools import handbuilt_vorgrun_deep as dvgd
     zones[dvgd.NAME] = dvgd.generate()
+    from tools import handbuilt_thunderwell as dthw              # the Stormbelt's dungeon, 31-34, five bosses
+    zones[dthw.NAME] = dthw.generate()
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

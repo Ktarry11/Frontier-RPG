@@ -1,0 +1,483 @@
+{
+  "_notes": "The Stormbelt's open-world rares (29-33). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_stormbelt_content.py.",
+  "Old Brine-Coil": [
+    {
+      "name": "Brine-Coil Hide Jerkin",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 108,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_brine_coil_hide_jerkin",
+      "identity": "assassin"
+    },
+    {
+      "name": "Eel-Spine Wand",
+      "slot": "ranged",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "spell_hit_rating": 5
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sbi_eel_spine_wand",
+      "armor_value": 0,
+      "identity": "precise_caster"
+    },
+    {
+      "name": "Salt-Rimed Gauntlets",
+      "slot": "hands",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 5
+      },
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "sbi_salt_rimed_gauntlets",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Shore-Tide Pendant",
+      "slot": "neck",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sbi_shore_tide_pendant",
+      "armor_value": 0,
+      "identity": "spirit_healer"
+    }
+  ],
+  "The Glassblower": [
+    {
+      "name": "Glassblower's Pipe",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 15
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sbi_glassblowers_pipe",
+      "armor_value": 0,
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Fused-Sand Pauldrons",
+      "slot": "shoulder",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "strength": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 226,
+      "stat_template": "str_physical",
+      "item_id": "sbi_fused_sand_pauldrons",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Bubble-Glass Band",
+      "slot": "ring",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sbi_bubble_glass_band",
+      "armor_value": 0,
+      "identity": "healer"
+    },
+    {
+      "name": "Glass-Studded Belt",
+      "slot": "waist",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_glass_studded_belt",
+      "identity": "hunter_precise"
+    }
+  ],
+  "The Poolmother": [
+    {
+      "name": "Spillway Robe",
+      "slot": "chest",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "sbi_spillway_robe",
+      "identity": "healer"
+    },
+    {
+      "name": "Terrace-Wader Boots",
+      "slot": "feet",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_terrace_wader_boots",
+      "identity": "assassin"
+    },
+    {
+      "name": "Book of the Spillways",
+      "slot": "off_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "sbi_book_of_the_spillways",
+      "armor_value": 0,
+      "identity": "battlemage"
+    },
+    {
+      "name": "Rain-Heavy Helm",
+      "slot": "head",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "strength": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 226,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sbi_rain_heavy_helm",
+      "identity": "crusader"
+    }
+  ],
+  "Yardboss Merrit Hale": [
+    {
+      "name": "Hale's Charged Cudgel",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sbi_hales_charged_cudgel",
+      "armor_value": 0,
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Quota Ledger",
+      "slot": "off_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sbi_quota_ledger",
+      "armor_value": 0,
+      "identity": "healer"
+    },
+    {
+      "name": "Yardboss's Leather Coat",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 114,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_yardbosss_leather_coat",
+      "identity": "hunter_precise"
+    },
+    {
+      "name": "Press-Gang Shackle Key",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 5
+      },
+      "stat_template": "agi_physical",
+      "item_id": "sbi_press_gang_shackle_key",
+      "armor_value": 0,
+      "identity": "physical"
+    }
+  ],
+  "Crackle-Crest": [
+    {
+      "name": "Crackle-Crest Plume Hood",
+      "slot": "head",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "int_caster",
+      "item_id": "sbi_crackle_crest_plume_hood",
+      "identity": "battlemage"
+    },
+    {
+      "name": "Rod-Perch Talon",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "hit_rating": 5
+      },
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_rod_perch_talon",
+      "armor_value": 0,
+      "identity": "physical"
+    },
+    {
+      "name": "Stormfeather Cloak",
+      "slot": "back",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 3
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sbi_stormfeather_cloak",
+      "armor_value": 0,
+      "identity": "high_healer"
+    },
+    {
+      "name": "Arc-Scorched Bracers",
+      "slot": "wrist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "haste": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190,
+      "stat_template": "str_physical",
+      "item_id": "sbi_arc_scorched_bracers",
+      "identity": "strength_haste"
+    }
+  ],
+  "The Eyewall Matriarch": [
+    {
+      "name": "Matriarch's Hooked Glaive",
+      "slot": "two_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 45,
+        "hit_rating": 12
+      },
+      "weapon_damage_min": 89,
+      "weapon_damage_max": 121,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_matriarchs_hooked_glaive",
+      "armor_value": 0,
+      "identity": "physical"
+    },
+    {
+      "name": "Hurricane-Down Leggings",
+      "slot": "legs",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "spirit": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "armor_type": "cloth",
+      "armor_value": 59,
+      "stat_template": "spi_healer",
+      "item_id": "sbi_hurricane_down_leggings",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Eyewall Feather Shoulders",
+      "slot": "shoulder",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "sbi_eyewall_feather_shoulders",
+      "identity": "hunter_crit"
+    },
+    {
+      "name": "Roc-Bone Greatshield",
+      "slot": "off_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "strength": 7
+      },
+      "armor_value": 220,
+      "block_value": 25,
+      "stat_template": "str_physical",
+      "item_id": "sbi_roc_bone_greatshield",
+      "secondary_stats": {
+        "attack_power": 17,
+        "haste": 6
+      },
+      "identity": "strength_haste"
+    }
+  ]
+}
