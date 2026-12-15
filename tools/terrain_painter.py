@@ -43,6 +43,25 @@ def smoothstep(e0, e1, x):
     return t * t * (3 - 2 * t)
 
 
+
+def _save_unless_same(img, fn, **kw):
+    """Write a chunk only if it LOOKS different from the one on disk (Kyle, 14 Dec 2026: "any way we can reduce download
+    size?"). A rebake used to rewrite every chunk of a map, and the lossy re-encode of a near-identical picture is new
+    bytes, so a fix to five tiles sent all 64 chunks of a map down the wire again. Unchanged to the eye: average
+    difference under 2 levels and 99.5% of pixels within 12 of what's there. Anything a person could see is written."""
+    import numpy as _np
+    if fn.exists():
+        try:
+            old = Image.open(fn).convert(img.mode)
+            if old.size == img.size:
+                d = _np.abs(_np.asarray(old, _np.int16) - _np.asarray(img, _np.int16)).max(axis=-1)
+                if d.mean() < 2.0 and _np.percentile(d, 99.5) <= 12:
+                    return False
+        except Exception:
+            pass
+    img.save(fn, "WEBP", **kw)
+    return True
+
 class Painter:
     def __init__(self, width_tiles, height_tiles, tex_dir, seed=7):
         self.W, self.H = width_tiles, height_tiles
@@ -244,7 +263,7 @@ class Painter:
                     rgba = np.dstack([np.clip(rgb, 0, 255), np.clip(alpha * 255, 0, 255)]).astype(np.uint8)
                     img = Image.fromarray(rgba, "RGBA")
                     fn = out_dir / f"{prefix}_{cx}_{cy}.webp"
-                    img.save(fn, "WEBP", quality=88, method=6, alpha_quality=90)
+                    _save_unless_same(img, fn, quality=88, method=6, alpha_quality=90)
                     for ext in ("jpg", "png"):
                         stale = out_dir / f"{prefix}_{cx}_{cy}.{ext}"
                         if stale.exists():
@@ -254,7 +273,7 @@ class Painter:
                     # JPEGs they replaced at the same look
                     img = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8))
                     fn = out_dir / f"{prefix}_{cx}_{cy}.webp"
-                    img.save(fn, "WEBP", quality=88, method=4)
+                    _save_unless_same(img, fn, quality=88, method=4)
                     for ext in ("jpg", "png"):
                         stale = out_dir / f"{prefix}_{cx}_{cy}.{ext}"
                         if stale.exists():
