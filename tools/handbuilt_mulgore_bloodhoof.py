@@ -386,7 +386,7 @@ def dress(L):
     K("mw_shrouded_bier", 60, 110, 3, solid="core", nudge=2)
     # ---- the open plain: the Quillboar Ground's pieces, reused
     N("mu_kodo_ribcage", 44, 84, 4, solid="core", nudge=3)
-    N("mu_sinew_bone_heap", 116, 70, 4, solid="core", nudge=3)
+    N("mu_sinew_bone_heap", 121, 71, 4, solid="core", nudge=3)
     N("mu_fused_column", 30, 60, 4, solid="core", nudge=3)
     N("mu_overturned_cart", 104, 94, 4, solid="core", nudge=3)
     N("mu_handprint_marker", 84, 90, 4, solid="core", nudge=3)

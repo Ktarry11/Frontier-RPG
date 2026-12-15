@@ -266,7 +266,7 @@ def dress(L):
         D("vot_fire_pit", x, y, 3, solid=False)
     B("mw_mourning_totem", 18, 35, 4, nudge=2)
     # Eligor's Argent camp, by the pyres: the tent, Bertrand's altar, the biers waiting their turn
-    B("mw_argent_tent", 21, 50, 6, nudge=2)
+    B("mw_argent_tent", 21, 45, 6, nudge=2)
     B("mw_argent_altar", 15, 48, 3, nudge=2)
     B("mw_shrouded_bier", 13, 52, 3, nudge=2)
     B("mw_shrouded_bier", 10, 49, 3, nudge=2)

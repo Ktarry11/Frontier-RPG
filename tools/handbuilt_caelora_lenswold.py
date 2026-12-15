@@ -490,7 +490,7 @@ def dress(L):
     P("ae_supply_crates", 112, 14, 3)
     # ---- the Orrery Gardens: the great orrery at the centre, geometric beds, giant hanging instruments, the reflecting
     # basin, the constructs' cradles, the broken flight on the east (the mesa)
-    P("cs_orrery", 100, 58, 7, nudge=0)
+    P("cs_orrery", 98, 56, 7, nudge=0)
     P("ae_astrolabe", 84, 52, 5)
     P("ae_great_telescope", 132, 54, 9)
     P("cs_crystal_sundial", 76, 70, 3)
@@ -560,7 +560,7 @@ def dress(L):
     P("ae_guard_statue", 92, 176, 5)
     P("ae_guard_statue", 108, 176, 5)
     P("cs_scholar_statue", 66, 180, 5)
-    P("sk_dome_fragment", 140, 186, 4)
+    P("sk_dome_fragment", 137, 185, 4)
     P("cs_chained_gate", 58, 184, 4, nudge=0, road_ok=True)
     # ---- the Crown Stair: lanterns down the last bridge
     P("sk_lantern_pillar", 126, 208, 4, solid=False)

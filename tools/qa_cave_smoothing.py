@@ -34,7 +34,9 @@ def main():
             bad.append(f"{name}: no such map")
             continue
         opened += len(tiles)
-        shut = [t for t in tiles if z.collision_layer[t[1]][t[0]] is not None]
+        # a prop standing on painted floor (a boulder on the opened tile) blocks as a prop does: the player sees what
+        # stops them. Only rock where the painting shows floor is wrong.
+        shut = [t for t in tiles if z.collision_layer[t[1]][t[0]] not in (None, "landmark")]
         if shut:
             bad.append(f"{name}: {len(shut)} painted-open tiles are rock in the game, e.g. {shut[:3]}")
         near = [t for t in tiles if tuple(t) in secret_guard(name)]

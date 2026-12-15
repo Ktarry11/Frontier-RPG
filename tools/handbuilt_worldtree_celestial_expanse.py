@@ -564,7 +564,7 @@ def dress(L):
     S("sk_fallen_column", 168, 112, 4)
     S("sk_ruin_tree", 132, 140, 7)
     # ---- the Broad Isle's east lobe: Tethertown moved up to the Rest; the chain they tied on with is still in the rock
-    B("kh_chain_anchor", 212, 126, 4)
+    B("kh_chain_anchor", 207, 131, 4)
     # ---- the Whale Shallows: rock islets the whales rub on, standing out of the cloud
     S("sk_float_rock", 238, 206, 5)
     S("sk_cloud_bank", 220, 168, 5, solid=False)

@@ -212,7 +212,7 @@ def dress(L):
     P("cs_keepers_lodge", 118, 30, 7)
     P("cs_note_board", 106, 38, 3)
     P("cs_chalkboard", 106, 56, 3)
-    P("cs_tiered_fountain", 112, 60, 4)
+    P("cs_tiered_fountain", 109, 60, 4)
     P("ae_lamp_post", 102, 40, 4, solid=False)
     P("ae_lamp_post", 102, 50, 4, solid=False)
     P("ae_bench", 118, 62, 2, solid=False)
@@ -231,11 +231,11 @@ def dress(L):
     # ---- the Quad: the Provost's hall at the top, the lecture hall and the artificers' hall below, the long pool,
     # the physic garden, the old masters' statues
     P("ae_magister_hall", 49, 8, 11)
-    P("cs_college_wing", 40, 34, 8)
-    P("cs_research_hall", 60, 34, 8)
+    P("cs_college_wing", 38, 36, 8)
+    P("cs_research_hall", 61, 36, 8)
     P("cs_trainers_hall", 56, 76, 9)
     P("ae_laboratory", 40, 78, 8)
-    P("cs_scholar_statue", 44, 45, 4, nudge=0)
+    P("cs_scholar_statue", 44, 42, 4, nudge=0)
     P("cs_scholar_statue", 54, 45, 4, nudge=0)
     P("cs_herb_stall", 60, 22, 3)
     P("cs_marble_planter", 42, 20, 2, solid=False)
@@ -251,7 +251,7 @@ def dress(L):
     P("cs_floating_books", 28, 60, 3, solid=False)
     P("ab_lectern", 22, 64, 3)
     P("sk_lantern_pillar", 6, 22, 4, solid=False)
-    P("ae_light_fountain", 17, 54, 4)
+    P("ae_light_fountain", 14, 54, 4)
 
 
 def register_baked(zone):

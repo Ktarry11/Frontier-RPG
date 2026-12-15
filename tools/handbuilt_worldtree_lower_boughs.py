@@ -283,7 +283,7 @@ def dress(L):
     B = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=BLD, **kw)                      # noqa: E731
 
     # ---- the trunk: the stair up from the island, the lift to the city, the loa's face in the bark
-    B("wt_root_stair", 40, 14, 9, solid="core", road_ok=True, nudge=2)
+    B("wt_root_stair", 35, 19, 9, solid="core", road_ok=True, nudge=2)
     B("wt_great_lift", 130, 14, 12, solid="core", road_ok=True, nudge=2)
     B("wt_loa_face", 92, 12, 12, solid="core", allow_overlap=True, nudge=2)
     G("wt_stair_landing", 46, 20, 4, solid="core", nudge=3)
@@ -308,9 +308,9 @@ def dress(L):
     G("wt_pool_reeds", 99, 58, 3, solid=False, nudge=4)
     G("wt_pool_reeds", 92, 100, 3, solid=False, nudge=4)
     G("wt_bark_pool", 80, 76, 4, solid="core", nudge=4)
-    G("wt_branch_falls", 93, 144, 8, solid="core", allow_overlap=True, nudge=3)
-    G("wt_sap_drip", 82, 58, 4, solid="core", nudge=4)
-    G("wt_sap_blister", 80, 108, 5, solid="core", nudge=4)
+    G("wt_branch_falls", 93, 149, 8, solid="core", allow_overlap=True, nudge=3)
+    G("wt_sap_drip", 87, 58, 4, solid="core", nudge=4)
+    G("wt_sap_blister", 85, 108, 5, solid="core", nudge=4)
     G("wt_seed_pod", 102, 86, 4, solid="core", nudge=4)
     # ---- the Howling Bough: the apes' feeding ground and the old troll shrine they've taken
     G("wt_fallen_branch", 18, 96, 6, solid="core", nudge=5)
@@ -327,7 +327,7 @@ def dress(L):
     G("wt_dead_stub", 166, 120, 5, solid="core", nudge=4)
     # ---- the Climbers' Cut: the Bloodscalp's ropes up from the jungle, and their camp on the bough's end
     G("wt_climber_camp", 90, 130, 7, solid="core", nudge=4)
-    G("wt_bloodscalp_tent", 80, 136, 6, solid="core", nudge=4)
+    G("wt_bloodscalp_tent", 86, 140, 6, solid="core", nudge=4)
     G("wt_war_totem", 100, 132, 6, solid="core", nudge=4)
     G("wt_skull_rack", 84, 126, 5, solid="core", nudge=4)
     G("wt_skull_bonfire", 92, 138, 4, solid="core", nudge=4)
