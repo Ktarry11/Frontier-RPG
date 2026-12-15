@@ -407,6 +407,8 @@ def main():
         path.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     import subprocess
     subprocess.run([sys.executable, str(ROOT / "tools/whole_number_gear.py")], check=True, stdout=subprocess.DEVNULL)
+    # onto the game's one curve (the push's own check holds every item to it)
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)
     print(f"{len(ROSTER)} open-world creatures ({len(RARES)} rares), {len(SEED_ROSTER)} in the Seedvault, "
           f"{len(SLIP_ROSTER)} in Slip Hollow, {len(PIT_ROSTER)} in the Anchor Pit; "
           f"{len(rows) + len(srow) + len(lrow) + len(prow)} items; gathering, fishing")
