@@ -767,6 +767,16 @@
         170
       ],
       "continent": "sea"
+    },
+    "bracewell": {
+      "name": "Bracewell",
+      "zone": "Bracewell",
+      "master": "bw_winchmaster",
+      "pos": [
+        -30,
+        116
+      ],
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1255,6 +1265,12 @@
     ],
     "td_guest_keeper": [
       "inn"
+    ],
+    "bw_innkeeper": [
+      "inn"
+    ],
+    "bw_winchmaster": [
+      "flight"
     ]
   }
 }

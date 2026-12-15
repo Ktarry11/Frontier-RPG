@@ -522,11 +522,10 @@ def dress(L):
     B("ae_trainers_hall", 50, 160, 10)
     B("ae_forge", 34, 150, 7)
     B("ae_laboratory", 64, 190, 8)
-    # ---- the West Gate: lantern pillars either side of the span's foot, and a wall tower on the terrace's south side
-    #      (the north side is the engineers' guildhall's)
+    # ---- the West Gate: lantern pillars either side of the span's foot (the terrace itself is the engineers' guildhall
+    #      and the woodwright's)
     S("sk_lantern_pillar", 24, 172, 4, solid=False, nudge=0)
     S("sk_lantern_pillar", 24, 181, 4, solid=False, nudge=0)
-    B("ae_wall_tower", 30, 185, 8, nudge=0)
     B("ae_engineer_guildhall", 30, 168, 9)
 
     # ---- the city lived in (look-dev, 21 Nov 2026): lamps down the avenue, benches and planters round the plaza,

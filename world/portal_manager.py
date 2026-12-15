@@ -1151,6 +1151,10 @@ class PortalManager:
             },
             "The Tilting Fields": {
                 (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)
+                (126, 100): ("Bracewell", 60, 7),                   # through Bracewell's gate: arrive (60,5)
+            },
+            "Bracewell": {
+                (60, 1): ("The Tilting Fields", 126, 107),          # back out of the gate: arrive (126,105)
             },
             "The Ascendant Bastions": {
                 (4, 206): ("Aurelion", 224, 88),                    # the free skiff home: arrive (224,86) on the Skydocks
