@@ -1200,7 +1200,10 @@ class PortalManager:
                 (150, 30): ("The Seedvault", 48, 71),               # down the hatch: arrive (48,69) on the stair
                 (196, 176): ("Slip Hollow", 5, 30),                 # into the tear: arrive (5,28)
                 (30, 24): ("The Anchor Pit", 50, 7),                # down the works: arrive (50,5)
+                (1, 44): ("The Stormbelt", 194, 88),                # west over the span into the storm
             },
+            # ===== THE STORMBELT (claude/caelora_24_48_brief.md): a hurricane of islands, 29-33 =====
+            "The Stormbelt": {(199, 88): ("The Tilting Fields", 5, 44)},   # back east out of the storm
             "The Seedvault": {
                 (48, 71): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
             },
