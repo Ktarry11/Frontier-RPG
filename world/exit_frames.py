@@ -41,6 +41,8 @@ OUT_OF = [
     (r"^The Sleeping Tomb$", ["ent_exit_kharad_stair"]),           # the Stonefallen (15 Dec 2026)
     (r"^The Rime Cellars$", ["ent_exit_stone_stairs"]),
     (r"^The Snapped Chain$", ["ent_exit_ice_tunnel"]),
+    (r"^Vorgrun Hall: The Upper Hall$", ["ent_exit_kharad_stair"]),
+    (r"^Vorgrun Hall: The Frozen Deep$", ["ent_exit_ice_tunnel"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -86,6 +88,8 @@ INTO = [
     (r"^The Sleeping Tomb$", ["ent_door_kharad_vault"]),           # the Stonefallen (15 Dec 2026)
     (r"^The Rime Cellars$", ["ent_flagstone_trapdoor"]),
     (r"^The Snapped Chain$", ["ent_door_ice_steps"]),
+    (r"^Vorgrun Hall: The Upper Hall$", ["ent_gate_kharad"]),
+    (r"^Vorgrun Hall: The Frozen Deep$", ["ent_door_ice_steps_b"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),

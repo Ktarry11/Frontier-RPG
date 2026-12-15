@@ -819,8 +819,19 @@ class PortalManager:
                 (150, 18): ("The Sleeping Tomb", 44, 81),        # down into the giants' tomb off the Steps
                 (176, 196): ("The Rime Cellars", 45, 4),         # down into the grain cellars under the Rimefields
                 (70, 128): ("The Snapped Chain", 4, 44),         # down where the chain tore out
+                (40, 26): ("Vorgrun Hall: The Upper Hall", 75, 132),    # through the great doors
+                (26, 66): ("Vorgrun Hall: The Frozen Deep", 75, 6),     # down the Breath's mouth under the hall
             },
             "The Sleeping Tomb": {(44, 84): ("The Stonefallen", 150, 22)},
+            # Vorgrun Hall (tools/handbuilt_vorgrun_upper.py, tools/handbuilt_vorgrun_deep.py): two wings, two doors
+            "Vorgrun Hall: The Upper Hall": {
+                (75, 137): ("The Stonefallen", 40, 31),          # back out of the great doors
+                (148, 26): ("The Stonefallen", 40, 31),          # the fast exit past Queen Asvra
+            },
+            "Vorgrun Hall: The Frozen Deep": {
+                (75, 1): ("The Stonefallen", 26, 70),            # back up the Breath's throat
+                (75, 89): ("The Stonefallen", 26, 70),           # the fast exit from the Binding, past Hrimthal
+            },
             "The Rime Cellars": {(45, 1): ("The Stonefallen", 176, 192)},
             "The Snapped Chain": {(1, 44): ("The Stonefallen", 70, 124)},
             "Kindlewatch": {(127, 64): ("The Stonefallen", 160, 117)},   # back out of the gate

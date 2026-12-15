@@ -114,6 +114,9 @@ DUNGEONS = [
     "The Hanging Deep",
     # Added 2026-12-15: the Rootdark's dungeon, bored up to the island's marrow (tools/handbuilt_marrow_shaft.py)
     "The Marrow Shaft",
+    # Added 2026-12-15: the Stonefallen's dungeon in two wings (tools/handbuilt_vorgrun_upper.py, _deep.py)
+    "Vorgrun Hall: The Upper Hall",
+    "Vorgrun Hall: The Frozen Deep",
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.

@@ -20,7 +20,7 @@
       "attack_speed": 3.6,
       "stat_template": "str_physical",
       "item_id": "sfi_grisks_furnace_tongs",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength"
     },
     {
@@ -117,7 +117,7 @@
       },
       "stat_template": "int_caster",
       "item_id": "sfi_kneeling_kings_signet",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "sturdy_caster"
     },
     {
@@ -181,7 +181,7 @@
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
       "item_id": "sfi_barleywights_sickle",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "agility"
     },
     {
@@ -241,7 +241,7 @@
       "attack_speed": 3.2,
       "stat_template": "int_caster",
       "item_id": "sfi_scarecrows_stake",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster"
     }
   ],
@@ -261,7 +261,7 @@
       },
       "stat_template": "int_caster",
       "item_id": "sfi_pale_skimmer_cloak",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster_crit"
     },
     {
@@ -283,7 +283,7 @@
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
       "item_id": "sfi_barbed_tail_crossbow",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
@@ -341,7 +341,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "sfi_humming_link",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer",
       "spread_role": "heal"
     },
@@ -365,7 +365,7 @@
       "attack_speed": 2.6,
       "stat_template": "str_int_hybrid",
       "item_id": "sfi_shackle_head_flail",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "crusader_crit"
     },
     {
@@ -427,7 +427,7 @@
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
       "item_id": "sfi_whitejaws_grin",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit"
     },
     {
@@ -475,16 +475,16 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "stamina": 11
+        "stamina": 11,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 7,
-        "dodge_rating": 5
+        "defense_rating": 8
       },
       "stat_template": "str_physical",
       "item_id": "sfi_icicle_fur_band",
-      "armor_value": null,
-      "identity": "tank_any",
+      "armor_value": 0,
+      "identity": "tank",
       "spread_role": "tank"
     }
   ]

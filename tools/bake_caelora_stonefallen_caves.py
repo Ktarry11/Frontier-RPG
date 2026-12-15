@@ -4,12 +4,12 @@ like the rest (Kyle, 14 Dec 2026: "zones in zones").
 
     PYTHONPATH=. python3 tools/bake_caelora_stonefallen_caves.py [sleeping_tomb rime_cellars snapped_chain] [--preview DIR]
 
-  THE SLEEPING TOMB  frosted stone down the landings, temple floor in the Sleeping Chamber, citadel walls;
+  THE SLEEPING TOMB  frosted stone down the landings, temple floor in the Sleeping Chamber, old dressed-stone walls;
                      the Ice Breach in cracked ice with ice walls, where the giants' work stops
   THE RIME CELLARS   frosted stone in the cellars and the cross halls, vault floor in the Granary Hall, cut stone
                      walls; the Bored Warren in clear ice and frozen water with frost-rock walls
   THE SNAPPED CHAIN  glacier ice down the channel, cracked ice and frost rock in the grottoes, ice walls throughout;
-                     the Torn Anchor in the Kharad's gravity paving, broken, with citadel stone round the socket
+                     the Torn Anchor in the Kharad's gravity-cracked stone, with dressed stone round the socket
 """
 import sys
 import types
@@ -37,7 +37,7 @@ def spec_tomb():
         materials={"floor": M(dim(CL + "cl_stone_frost", 0.74)),
                    "chamber": M(dim(SK + "kh_temple_floor", 0.7)),
                    "breach": M(dim(UD + "ud_ice_cracked", 0.72), dim(UD + "ud_ice_floor", 0.72)),
-                   "wall": M(dim(SK + "kh_citadel_wall", 0.36)),
+                   "wall": M(dim(SK + "sk_ancient_wall", 0.36)),
                    "ice_w": M(dim(UD + "ud_ice_wall", 0.55))},
         floor_keys=["floor", "chamber", "breach"],
         wall_keys=["wall", "ice_w"],
@@ -78,7 +78,7 @@ def spec_chain():
                    "grotto": M(dim(UD + "ud_ice_cracked", 0.7), dim(UD + "ud_frost_rock", 0.66)),
                    "anchor": M(dim(SK + "kh_gravity_cracks", 0.68)),
                    "wall": M(dim(UD + "ud_ice_wall", 0.55)),
-                   "stone_w": M(dim(SK + "kh_citadel_wall", 0.5))},
+                   "stone_w": M(dim(SK + "sk_ancient_wall", 0.42))},
         floor_keys=["floor", "grotto", "anchor"],
         wall_keys=["wall", "stone_w"],
         floors={"grotto": [_room(R, n, 1) for n in CC.GROTTOES], "anchor": [_room(R, "The Torn Anchor", 0)]},

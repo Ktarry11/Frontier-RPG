@@ -1,0 +1,327 @@
+{
+  "_notes": "Boss loot for Vorgrun Hall: The Upper Hall (35-37), the Stonefallen's dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_vorgrun_hall_content.py.",
+  "Hallwarden Bjarnok": [
+    {
+      "name": "Hallwarden's Maul",
+      "slot": "two_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 15
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "crit_chance_physical": 15
+      },
+      "weapon_damage_min": 94,
+      "weapon_damage_max": 127,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "vhu_hallwardens_maul",
+      "armor_value": null,
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Icicle-Beard Clasp",
+      "slot": "neck",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vhu_icicle_beard_clasp",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Gatehall Vambraces",
+      "slot": "wrist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 138,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "vhu_gatehall_vambraces",
+      "identity": "hunter"
+    },
+    {
+      "name": "Frozen-Post Sash",
+      "slot": "waist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "frost_spell_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "int_caster",
+      "item_id": "vhu_frozen_post_sash",
+      "identity": "frost"
+    }
+  ],
+  "The Tomb-Choir": [
+    {
+      "name": "Choirsong Vestments",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "spi_healer",
+      "item_id": "vhu_choirsong_vestments",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Three-Voiced Wand",
+      "slot": "ranged",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "vhu_three_voiced_wand",
+      "armor_value": null,
+      "identity": "caster"
+    },
+    {
+      "name": "Mourner's Hood",
+      "slot": "head",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 108,
+      "stat_template": "agi_physical",
+      "item_id": "vhu_mourners_hood",
+      "identity": "assassin"
+    },
+    {
+      "name": "Wrong-Note Girdle",
+      "slot": "waist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "vhu_wrong_note_girdle",
+      "identity": "strength"
+    }
+  ],
+  "Keeper Saldrun": [
+    {
+      "name": "Saldrun's Chain Hammer",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 7,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "vhu_saldruns_chain_hammer",
+      "armor_value": null,
+      "identity": "crusader_crit"
+    },
+    {
+      "name": "Forge-Apron Leggings",
+      "slot": "legs",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 16,
+        "agility": 11
+      },
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "vhu_forge_apron_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Cold Anvil Pauldrons",
+      "slot": "shoulder",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "hit_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_physical",
+      "item_id": "vhu_cold_anvil_pauldrons",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Chain-Smith's Gloves",
+      "slot": "hands",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "spi_healer",
+      "item_id": "vhu_chain_smiths_gloves",
+      "identity": "high_healer"
+    }
+  ],
+  "Queen Asvra the Frostcrowned": [
+    {
+      "name": "Frostcrown Sceptre",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 24
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "vhu_frostcrown_sceptre",
+      "armor_value": null,
+      "identity": "caster"
+    },
+    {
+      "name": "Queen's Glacier Train",
+      "slot": "back",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vhu_queens_glacier_train",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Throne-Guard Breastplate",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 315,
+      "stat_template": "str_physical",
+      "item_id": "vhu_throne_guard_breastplate",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Asvra's Hunting Bow",
+      "slot": "ranged",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 5
+      },
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 61,
+      "weapon_damage_max": 83,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "vhu_asvras_hunting_bow",
+      "armor_value": null,
+      "identity": "rogue_crit"
+    }
+  ]
+}
