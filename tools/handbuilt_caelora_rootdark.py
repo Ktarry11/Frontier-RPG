@@ -46,10 +46,10 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(218, 168): "The Tilting Fields", (30, 166): "The Underhang", (118, 198): "Lanternhang"}
-ARRIVALS = [(214, 172), (30, 171), (118, 193)]
-LATER_PORTALS = {(24, 80): "The Spore Gallery", (228, 120): "The Chain Socket", (80, 19): "The Wardens' Deep",
-                 (108, 12): "The Marrow Shaft", (1, 40): "The Stonefallen"}
+PORTALS = {(218, 168): "The Tilting Fields", (30, 166): "The Underhang", (118, 198): "Lanternhang",
+           (24, 80): "The Spore Gallery", (228, 120): "The Chain Socket", (80, 19): "The Wardens' Deep"}
+ARRIVALS = [(214, 172), (30, 171), (118, 193), (28, 81), (224, 120), (80, 23)]
+LATER_PORTALS = {(108, 12): "The Marrow Shaft", (1, 40): "The Stonefallen"}
 START = (214, 172)
 
 # ---------------------------------------------------------------- inside the rock
@@ -694,7 +694,7 @@ def dress(L):
     P("cs_lantern_fungus", 44, 104, 6)
     P("cs_lantern_fungus", 76, 112, 6)
     # ---- the Chainwood: the old anchor chains hanging out of the rock, their sockets, the roots grown through
-    for (x, y, h) in [(160, 106, 12), (174, 114, 10), (190, 106, 13), (206, 112, 11), (220, 104, 12), (184, 136, 10),
+    for (x, y, h) in [(160, 106, 12), (174, 114, 10), (190, 106, 13), (206, 112, 11), (214, 100, 12), (184, 136, 10),
                       (214, 134, 11), (166, 128, 9)]:
         P("sk_sky_chain", x, y, h)
     P("cs_chain_anchor", 196, 132, 5)

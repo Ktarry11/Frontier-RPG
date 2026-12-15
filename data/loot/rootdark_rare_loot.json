@@ -1,0 +1,428 @@
+{
+  "_notes": "The Rootdark's open-world rares (25-31). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_rootdark_content.py.",
+  "Old Netsnare": [
+    {
+      "name": "Netsnare's Coil",
+      "slot": "waist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 63,
+      "stat_template": "agi_physical",
+      "item_id": "rdi_netsnares_coil"
+    },
+    {
+      "name": "Catchkeeper's Mittens",
+      "slot": "hands",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 31,
+      "stat_template": "spi_healer",
+      "item_id": "rdi_catchkeepers_mittens"
+    },
+    {
+      "name": "Fifty-Leg Greaves",
+      "slot": "legs",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 220,
+      "stat_template": "str_physical",
+      "item_id": "rdi_fifty_leg_greaves"
+    },
+    {
+      "name": "Netweight Sling",
+      "slot": "ranged",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "weapon_damage_min": 45,
+      "weapon_damage_max": 61,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "rdi_netweight_sling"
+    }
+  ],
+  "Weavebiter": [
+    {
+      "name": "Severed-Strand Cord",
+      "slot": "neck",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "rdi_severed_strand_cord"
+    },
+    {
+      "name": "Weave-Walker Boots",
+      "slot": "feet",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "agility": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 105,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rdi_weave_walker_boots"
+    },
+    {
+      "name": "Mat-Mender's Needle",
+      "slot": "main_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "hit_rating": 5,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "rdi_mat_menders_needle"
+    },
+    {
+      "name": "Underweave Bracers",
+      "slot": "wrist",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 105,
+      "stat_template": "str_int_hybrid",
+      "item_id": "rdi_underweave_bracers"
+    }
+  ],
+  "Mossgill the Overgrown": [
+    {
+      "name": "Overgrown Capstaff",
+      "slot": "two_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 44,
+        "mp5": 4
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "rdi_overgrown_capstaff"
+    },
+    {
+      "name": "Glowcap Mantle",
+      "slot": "shoulder",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 83,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rdi_glowcap_mantle"
+    },
+    {
+      "name": "Spore-Thick Gauntlets",
+      "slot": "hands",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "strength": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 163,
+      "stat_template": "str_physical",
+      "item_id": "rdi_spore_thick_gauntlets"
+    },
+    {
+      "name": "Moss-Grown Band",
+      "slot": "ring",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "rdi_moss_grown_band"
+    }
+  ],
+  "Severa Cut-Rope": [
+    {
+      "name": "Frayed-End Wraps",
+      "slot": "hands",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 35,
+      "stat_template": "int_caster",
+      "item_id": "rdi_frayed_end_wraps"
+    },
+    {
+      "name": "Cut-Rope Cleaver",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "rdi_cut_rope_cleaver"
+    },
+    {
+      "name": "Severa's Unmooring Charm",
+      "slot": "trinket",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rdi_severas_unmooring_charm"
+    },
+    {
+      "name": "Loose-Chain Hauberk",
+      "slot": "chest",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 162,
+      "stat_template": "str_physical",
+      "item_id": "rdi_loose_chain_hauberk"
+    }
+  ],
+  "Broodkeeper Skrell": [
+    {
+      "name": "Brood-Plate Shoulders",
+      "slot": "shoulder",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 213,
+      "stat_template": "str_physical",
+      "item_id": "rdi_brood_plate_shoulders"
+    },
+    {
+      "name": "Skrell's Tooth",
+      "slot": "main_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "rdi_skrells_tooth"
+    },
+    {
+      "name": "Warren-Lit Circlet",
+      "slot": "head",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "int_caster",
+      "item_id": "rdi_warren_lit_circlet"
+    },
+    {
+      "name": "Broodkeeper's Hide",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "agility": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 105,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rdi_broodkeepers_hide"
+    }
+  ],
+  "The Last Watch": [
+    {
+      "name": "Last Watch Lantern",
+      "slot": "off_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rdi_last_watch_lantern"
+    },
+    {
+      "name": "Warden's Unrelieved Blade",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "weapon_damage_min": 85,
+      "weapon_damage_max": 115,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "rdi_wardens_unrelieved_blade"
+    },
+    {
+      "name": "Watchman's Cloak",
+      "slot": "back",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "rdi_watchmans_cloak"
+    },
+    {
+      "name": "Oath-Worn Coif",
+      "slot": "head",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 151,
+      "stat_template": "str_int_hybrid",
+      "item_id": "rdi_oath_worn_coif"
+    }
+  ]
+}

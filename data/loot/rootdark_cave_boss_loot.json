@@ -1,0 +1,220 @@
+{
+  "_notes": "Boss loot for the Rootdark's caves: the Sporebound Warden (the Spore Gallery, 27, item level + 2), Old Linkjaw (the Chain Socket, 28, + 2) and Hesk the Wardenbane (the Wardens' Deep, 31, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_rootdark_content.py.",
+  "The Sporebound Warden": [
+    {
+      "name": "Overgrown Warden's Shield",
+      "slot": "off_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "armor_value": 295,
+      "block_value": 34,
+      "stat_template": "str_physical",
+      "item_id": "rdb_overgrown_wardens_shield"
+    },
+    {
+      "name": "Bloom-Choked Robe",
+      "slot": "chest",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "rdb_bloom_choked_robe"
+    },
+    {
+      "name": "Burn-It-Out Torch",
+      "slot": "ranged",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "weapon_damage_min": 47,
+      "weapon_damage_max": 63,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "rdb_burn_it_out_torch"
+    },
+    {
+      "name": "Sporebound Leggings",
+      "slot": "legs",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "agility": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 95,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "rdb_sporebound_leggings"
+    }
+  ],
+  "Old Linkjaw": [
+    {
+      "name": "Last-Link Maul",
+      "slot": "two_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "rdb_last_link_maul"
+    },
+    {
+      "name": "Linkjaw Grips",
+      "slot": "hands",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 109,
+      "stat_template": "agi_physical",
+      "item_id": "rdb_linkjaw_grips"
+    },
+    {
+      "name": "Socket-Keeper's Belt",
+      "slot": "waist",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 34,
+      "stat_template": "int_caster",
+      "item_id": "rdb_socket_keepers_belt"
+    },
+    {
+      "name": "Chain-Rung Signet",
+      "slot": "ring",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "rdb_chain_rung_signet"
+    }
+  ],
+  "Hesk the Wardenbane": [
+    {
+      "name": "Wardenbane Fang",
+      "slot": "main_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 9
+      },
+      "secondary_stats": {
+        "hit_rating": 7,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 85,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "rdb_wardenbane_fang"
+    },
+    {
+      "name": "Oath-Breaker's Breastplate",
+      "slot": "chest",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "item_id": "rdb_oath_breakers_breastplate"
+    },
+    {
+      "name": "Hollow-Root Staff",
+      "slot": "two_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 31,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 47,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "rdb_hollow_root_staff"
+    },
+    {
+      "name": "Last Stand Pendant",
+      "slot": "neck",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 16,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "rdb_last_stand_pendant"
+    }
+  ]
+}
