@@ -270,7 +270,7 @@ ZONE_BACKGROUND = {
     "The Old Workings": "crystal", "The Seam Heart": "crystal",
     "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
     "The Rootdark": "fungal", "Lanternhang": "fungal", "The Spore Gallery": "fungal", "The Chain Socket": "crystal",
-    "The Wardens' Deep": "crystal",
+    "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
     "The Tilting Fields": "sky", "Bracewell": "sky", "The Seedvault": "crystal", "Slip Hollow": "crystal",
     "The Anchor Pit": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
@@ -696,7 +696,7 @@ ZONE_BACKGROUND.update({
     # the Rootdark (15 Dec 2026): borrowed, nearest in kind, until it has its own
     "The Rootdark": "cb_underhang", "The Hoist Foot": "cb_underhang", "The Catch": "cb_underhang",
     "Lanternhang": "cb_rootmothers_hollow", "The Spore Gallery": "cb_glimmerpools", "The Chain Socket": "cb_old_workings",
-    "The Wardens' Deep": "cb_undercroft",
+    "The Wardens' Deep": "cb_undercroft", "The Marrow Shaft": "cb_severed_vein",
     "The Rootmat": "cb_rootmothers_hollow", "The Glowcap Shelves": "cb_glimmerpools", "The Chainwood": "cb_rootward",
     "The Warrens": "cb_severed_vein", "The Crystal Heart": "cb_severed_vein", "Wardens' Hollow": "cb_old_workings",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
