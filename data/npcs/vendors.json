@@ -46166,6 +46166,60 @@
         "worn_leather_satchel",
         "kit_field_repair"
       ]
+    },
+    {
+      "vendor_id": "kw_provisioner",
+      "name": "Provisioner Yusuf Demir",
+      "zone": "kindlewatch",
+      "x": 87,
+      "y": 92,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 33,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 16,
+      "facing": "down",
+      "greeting": "Bread, salt meat, dried cloudfish and broth in a jar. The steward sets the prices so nobody starves, so please don't haggle with me, because I'm not allowed to.",
+      "sells": [
+        "bread_and_cheese",
+        "roasted_meat",
+        "meal_trailbread",
+        "drink_waterskin",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_fruit",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "kw_tinker",
+      "name": "Tinker Sela Quarrow",
+      "zone": "kindlewatch",
+      "x": 49,
+      "y": 78,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 34,
+      "sells_gear": true,
+      "race": "aetherian",
+      "gender": "female",
+      "appearance_variant": 12,
+      "facing": "right",
+      "greeting": "Every heater in the camp runs off the furnace's pipes, and every pipe leaks. I'll sell what I can spare, and I'll buy any scrap you drag back, the more iron in it the better.",
+      "sells": [
+        "healing_potion_minor",
+        "mana_potion_minor",
+        "vial_empty",
+        "parchment",
+        "small_burlap_sack",
+        "worn_leather_satchel",
+        "kit_field_repair"
+      ]
     }
   ]
 }

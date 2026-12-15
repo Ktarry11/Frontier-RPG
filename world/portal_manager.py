@@ -813,7 +813,11 @@ class PortalManager:
                 (1, 40): ("The Stonefallen", 242, 112),          # up the hollow stair into the cold
             },
             # ===== THE STONEFALLEN (claude/caelora_24_48_brief.md): the giants' islands frozen, 31-38 =====
-            "The Stonefallen": {(247, 112): ("The Rootdark", 5, 40)},    # back down the hollow stair
+            "The Stonefallen": {
+                (247, 112): ("The Rootdark", 5, 40),             # back down the hollow stair
+                (160, 112): ("Kindlewatch", 121, 64),            # through the camp's gate: arrive inside the cut
+            },
+            "Kindlewatch": {(127, 64): ("The Stonefallen", 160, 117)},   # back out of the gate
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
             "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},
             "The Chain Socket": {(1, 46): ("The Rootdark", 224, 121)},

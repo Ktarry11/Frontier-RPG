@@ -5925,6 +5925,7 @@ def _build_all_zones():
     from tools import handbuilt_caelora_tilting_fields as catf
     from tools import handbuilt_caelora_rootdark as card
     from tools import handbuilt_caelora_stonefallen as casf
+    from tools import handbuilt_caelora_kindlewatch as cakw
     from tools import handbuilt_caelora_lanternhang as calh_t
     from tools import handbuilt_caelora_bracewell as cabw
     from tools import handbuilt_caelora_ardenhall as caad
@@ -6205,6 +6206,7 @@ def _build_all_zones():
         "Bracewell": cabw.generate_bracewell(),                     # its town, on a slope that's still getting steeper
         "The Rootdark": card.generate_rootdark(),                   # the low road: under the islands and into them, 25-31
         "The Stonefallen": casf.generate_stonefallen(),             # the low road on: the giants' islands frozen, 31-38
+        "Kindlewatch": cakw.generate_kindlewatch(),                 # the Stonefallen's thaw camp round the furnace
         "Lanternhang": calh_t.generate_lanternhang(),               # its town, hung off the Mother Root
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
