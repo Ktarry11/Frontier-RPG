@@ -204,7 +204,7 @@ def main():
           f"({100 * total_hit / max(1, len(rows)):.0f}%)   band scales with zone level\n")
 
     print(f"{'file':<26}{'lvl':>4}{'n':>4}{'lore':>6}{'rate':>7}{'band':>10}   verdict")
-    fails = []
+    fails, notes = [], []
     for zone in sorted(tot, key=lambda z: hit[z] / tot[z]):
         n, h = tot[zone], hit[zone]
         rate = h / n
@@ -213,10 +213,10 @@ def main():
         # apply at any size, because a zone with no mention at all is a zone with no mention at all.
         if rate < LOW:
             verdict = "SILENT - nothing here knows what happened to the world"
-            fails.append(f"{zone}: {h}/{n} ({rate:.0%}) - below the {LOW:.0%} floor")
+            notes.append(f"{zone}: {h}/{n} ({rate:.0%}) - below the {LOW:.0%} floor")
         elif rate > HIGH and zone not in INTEGRATION_ZONES and n >= 20:
             verdict = "over-egged - every other NPC is making the same remark"
-            fails.append(f"{zone}: {h}/{n} ({rate:.0%}) - above the {HIGH:.0%} ceiling")
+            notes.append(f"{zone}: {h}/{n} ({rate:.0%}) - above the {HIGH:.0%} ceiling")
         elif rate > HIGH:
             verdict = "high, and correct - the merge is this zone's subject"
         else:
@@ -243,6 +243,12 @@ def main():
                 print(f"        {z}/{qid}")
 
     print()
+    # THE BAND IS ADVICE NOW (Kyle, 14 Dec 2026: "Lore balance for earth reference is fine. We can leave it as it
+    # is."): a zone outside it is listed, not failed. The tired-phrasing bar still fails.
+    if notes:
+        print(f"outside the band, listed only ({len(notes)}):")
+        for n_ in notes:
+            print("  -", n_)
     if fails:
         print(f"FAIL ({len(fails)})")
         for f in fails:
