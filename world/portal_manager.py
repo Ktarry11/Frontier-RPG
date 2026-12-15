@@ -1206,8 +1206,18 @@ class PortalManager:
             "The Stormbelt": {
                 (199, 88): ("The Tilting Fields", 5, 44),          # back east out of the storm
                 (174, 104): ("Rodhaven", 7, 22),                   # through Rodhaven's gate
+                (41, 99): ("Strikeglass Hollow", 48, 4),            # down the bolt's hole into the glass
+                (36, 46): ("The Flooded Adit", 2, 7),              # into the drowned mine
+                (100, 82): ("The Thunderwell", 3, 112),            # down the Eye into the Ascendancy's well
             },
             "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
+            "Strikeglass Hollow": {(48, 1): ("The Stormbelt", 41, 102)},
+            "The Flooded Adit": {(2, 4): ("The Stormbelt", 36, 49)},
+            # The Thunderwell (tools/handbuilt_thunderwell.py): the Stormbelt's dungeon, a fast exit past the Heart
+            "The Thunderwell": {
+                (0, 112): ("The Stormbelt", 100, 85),            # back up into the Eye
+                (149, 40): ("The Stormbelt", 100, 85),           # the fast exit past the Thunderwell's Heart
+            },
             "The Seedvault": {
                 (48, 71): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
             },

@@ -1,0 +1,408 @@
+{
+  "_notes": "Boss loot for the Thunderwell (30-34), the Stormbelt's dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_thunderwell_content.py.",
+  "Press-Captain Orrel Dask": [
+    {
+      "name": "Dask's Hooked Cudgel",
+      "slot": "main_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "haste": 7
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 85,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "thw_dasks_hooked_cudgel",
+      "armor_value": null,
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Muster-Floor Boots",
+      "slot": "feet",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 9,
+        "agility": 6
+      },
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 77,
+      "stat_template": "agi_physical",
+      "item_id": "thw_muster_floor_boots",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Captain's Ledger Satchel",
+      "slot": "waist",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 38,
+      "stat_template": "spi_healer",
+      "item_id": "thw_captains_ledger_satchel",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Press-Gang Net Gauntlets",
+      "slot": "hands",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 123,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "thw_press_gang_net_gauntlets",
+      "identity": "hunter"
+    }
+  ],
+  "The Bottled Tempest": [
+    {
+      "name": "Stopper of the Tempest",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "spell_hit_rating": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "thw_stopper_of_the_tempest",
+      "armor_value": null,
+      "identity": "precise_caster"
+    },
+    {
+      "name": "Bottled-Storm Breastplate",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 275,
+      "stat_template": "str_physical",
+      "item_id": "thw_bottled_storm_breastplate",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Capacitor-Coil Bow",
+      "slot": "ranged",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 5
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "thw_capacitor_coil_bow",
+      "armor_value": null,
+      "identity": "physical"
+    },
+    {
+      "name": "Rain-in-Glass Mantle",
+      "slot": "shoulder",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "spi_healer",
+      "item_id": "thw_rain_in_glass_mantle",
+      "identity": "spirit_healer"
+    }
+  ],
+  "Chief Artificer Maren Coyle": [
+    {
+      "name": "Coyle's Arc Welder",
+      "slot": "ranged",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 76,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "thw_coyles_arc_welder",
+      "armor_value": null,
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Artificer's Rivet Hammer",
+      "slot": "two_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 45
+      },
+      "weapon_damage_min": 89,
+      "weapon_damage_max": 121,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "thw_artificers_rivet_hammer",
+      "armor_value": null,
+      "identity": "strength"
+    },
+    {
+      "name": "Insulated Work Leggings",
+      "slot": "legs",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 118,
+      "stat_template": "agi_physical",
+      "item_id": "thw_insulated_work_leggings",
+      "identity": "hunter_precise"
+    },
+    {
+      "name": "Schematic-Stitched Bracers",
+      "slot": "wrist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "spi_healer",
+      "item_id": "thw_schematic_stitched_bracers",
+      "identity": "healer"
+    }
+  ],
+  "Stormwright Ilsabeth Quist": [
+    {
+      "name": "Stormwright's Calling Staff",
+      "slot": "two_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 33,
+        "crit_chance_spell": 16
+      },
+      "weapon_damage_min": 36,
+      "weapon_damage_max": 49,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "thw_stormwrights_calling_staff",
+      "armor_value": null,
+      "identity": "battlemage"
+    },
+    {
+      "name": "Relay-Tender Coif",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "agi_physical",
+      "item_id": "thw_relay_tender_coif",
+      "identity": "agility"
+    },
+    {
+      "name": "Quist's Charged Signet",
+      "slot": "ring",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "thw_quists_charged_signet",
+      "armor_value": null,
+      "identity": "crusader"
+    },
+    {
+      "name": "Rodweave Cloak",
+      "slot": "back",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "thw_rodweave_cloak",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    }
+  ],
+  "The Thunderwell's Heart": [
+    {
+      "name": "Heart of the Well",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "thw_heart_of_the_well",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Thunderhead Greathelm",
+      "slot": "head",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "hit_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 246,
+      "stat_template": "str_physical",
+      "item_id": "thw_thunderhead_greathelm",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Bolt-Fused Longblade",
+      "slot": "main_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 6
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "thw_bolt_fused_longblade",
+      "armor_value": null,
+      "identity": "assassin"
+    },
+    {
+      "name": "Stormcore Robe",
+      "slot": "chest",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "int_caster",
+      "item_id": "thw_stormcore_robe",
+      "identity": "caster"
+    }
+  ]
+}

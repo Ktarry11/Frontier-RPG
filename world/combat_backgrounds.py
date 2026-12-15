@@ -273,6 +273,7 @@ ZONE_BACKGROUND = {
     "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
     "The Stonefallen": "sky", "Kindlewatch": "sky", "The Stormbelt": "sky", "Rodhaven": "sky", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
+    "Strikeglass Hollow": "crystal", "The Flooded Adit": "crystal", "The Thunderwell": "crystal",
     "The Tilting Fields": "sky", "Bracewell": "sky", "The Seedvault": "crystal", "Slip Hollow": "crystal",
     "The Anchor Pit": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
@@ -706,6 +707,7 @@ ZONE_BACKGROUND.update({
     "The Stormbelt": "cb_crownlands", "Rodhaven": "cb_crownlands",   # borrowed, nearest in kind, until it has its own
     "The Sleeping Tomb": "cb_undercroft", "The Rime Cellars": "cb_bonded_stores", "The Snapped Chain": "cb_glimmerpools",
     "Vorgrun Hall: The Upper Hall": "cb_undercroft", "Vorgrun Hall: The Frozen Deep": "cb_glimmerpools",
+    "Strikeglass Hollow": "cb_glimmerpools", "The Flooded Adit": "cb_bonded_stores", "The Thunderwell": "cb_undercroft",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",
