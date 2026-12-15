@@ -195,7 +195,7 @@ def dress(L):
         P(SEA, "dc_naga_barracks", x, y, 7)
     for (x, y) in [(112, 66), (128, 68)]:
         P(SEA, "dc_weapon_rack", x, y, 4)
-    P(SEA, "dc_sythara_statue", 120, 58, 6)
+    P(SEA, "dc_sythara_statue", 120, 61, 6)
     # ---- the Crowned Way: ancient columns down the avenue to the throne, older than the Court
     for y in (68, 82, 96):
         P(SEA, "kf_ancient_column", 72, y, 7)
