@@ -59,7 +59,7 @@
       "attack_speed": 1.9,
       "stat_template": "int_caster",
       "item_id": "rdb_burn_it_out_torch",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "precise_caster"
     },
     {
@@ -102,7 +102,7 @@
       "attack_speed": 3.6,
       "stat_template": "str_physical",
       "item_id": "rdb_last_link_maul",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_haste"
     },
     {
@@ -150,16 +150,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "stamina": 7
+        "stamina": 8,
+        "strength": 3
       },
       "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
+        "defense_rating": 7
       },
       "stat_template": "str_physical",
       "item_id": "rdb_chain_rung_signet",
-      "armor_value": null,
-      "identity": "tank_any",
+      "armor_value": 0,
+      "identity": "tank",
       "spread_role": "tank"
     }
   ],
@@ -183,7 +183,7 @@
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
       "item_id": "rdb_wardenbane_fang",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit"
     },
     {
@@ -223,7 +223,7 @@
       "attack_speed": 3.2,
       "stat_template": "int_caster",
       "item_id": "rdb_hollow_root_staff",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "nature"
     },
     {
@@ -241,7 +241,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "rdb_last_stand_pendant",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer"
     }
   ]

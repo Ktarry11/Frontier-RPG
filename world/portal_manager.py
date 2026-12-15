@@ -816,7 +816,13 @@ class PortalManager:
             "The Stonefallen": {
                 (247, 112): ("The Rootdark", 5, 40),             # back down the hollow stair
                 (160, 112): ("Kindlewatch", 121, 64),            # through the camp's gate: arrive inside the cut
+                (150, 18): ("The Sleeping Tomb", 44, 81),        # down into the giants' tomb off the Steps
+                (176, 196): ("The Rime Cellars", 45, 4),         # down into the grain cellars under the Rimefields
+                (70, 128): ("The Snapped Chain", 4, 44),         # down where the chain tore out
             },
+            "The Sleeping Tomb": {(44, 84): ("The Stonefallen", 150, 22)},
+            "The Rime Cellars": {(45, 1): ("The Stonefallen", 176, 192)},
+            "The Snapped Chain": {(1, 44): ("The Stonefallen", 70, 124)},
             "Kindlewatch": {(127, 64): ("The Stonefallen", 160, 117)},   # back out of the gate
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
             "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},

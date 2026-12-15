@@ -1,0 +1,248 @@
+{
+  "_notes": "Boss loot for the Stonefallen's caves: Tombwarden Askar (the Sleeping Tomb, 33, item level + 2), the Cellar Queen (the Rime Cellars, 34, + 2) and Linkbreaker (the Snapped Chain, 36, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_stonefallen_content.py.",
+  "Tombwarden Askar": [
+    {
+      "name": "Askar's Tomb Halberd",
+      "slot": "two_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 43
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 118,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "sfb_askars_tomb_halberd",
+      "armor_value": null,
+      "identity": "strength"
+    },
+    {
+      "name": "Ancestor-Marked Robe",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "int_caster",
+      "item_id": "sfb_ancestor_marked_robe",
+      "identity": "sturdy_caster"
+    },
+    {
+      "name": "Sleeping Guard's Bracers",
+      "slot": "wrist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 79,
+      "stat_template": "agi_physical",
+      "item_id": "sfb_sleeping_guards_bracers",
+      "identity": "hunter_precise"
+    },
+    {
+      "name": "Tombwarden's Oath Book",
+      "slot": "off_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sfb_tombwardens_oath_book",
+      "armor_value": null,
+      "identity": "healer"
+    }
+  ],
+  "The Cellar Queen": [
+    {
+      "name": "Queen's Mandible",
+      "slot": "main_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "sfb_queens_mandible",
+      "armor_value": null,
+      "identity": "agility"
+    },
+    {
+      "name": "Egg-Clutch Girdle",
+      "slot": "waist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 40,
+      "stat_template": "spi_healer",
+      "item_id": "sfb_egg_clutch_girdle",
+      "identity": "healer"
+    },
+    {
+      "name": "Clear-Ice Carapace",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "hit_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 283,
+      "stat_template": "str_physical",
+      "item_id": "sfb_clear_ice_carapace",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Cellar-Cold Wand",
+      "slot": "ranged",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "haste": 5
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 76,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sfb_cellar_cold_wand",
+      "armor_value": null,
+      "identity": "haste_caster"
+    }
+  ],
+  "Linkbreaker": [
+    {
+      "name": "Linkbreaker's Shackle",
+      "slot": "wrist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "sfb_linkbreakers_shackle",
+      "identity": "strength"
+    },
+    {
+      "name": "Snapped-Chain Greaves",
+      "slot": "legs",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "sfb_snapped_chain_greaves",
+      "identity": "assassin"
+    },
+    {
+      "name": "Torn Anchor Staff",
+      "slot": "two_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "healing_power": 57
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "sfb_torn_anchor_staff",
+      "armor_value": null,
+      "identity": "high_healer"
+    },
+    {
+      "name": "Breath-Frozen Circlet",
+      "slot": "head",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "frost_spell_power": 28
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "int_caster",
+      "item_id": "sfb_breath_frozen_circlet",
+      "identity": "frost"
+    }
+  ]
+}
