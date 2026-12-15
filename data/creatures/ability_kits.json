@@ -156246,6 +156246,1198 @@
         "is_aoe": true,
         "hp_below": 0.25
       }
+    ],
+    "vorgrun_honour_guard": [
+      {
+        "name": "Ancestor-Faced Shield",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spear Through the Line",
+        "kind": "damage",
+        "amount": 139,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Frozen Fast",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 444
+        },
+        "self_only": true
+      }
+    ],
+    "tomb_chanter": [
+      {
+        "name": "Funeral Note",
+        "kind": "damage",
+        "amount": 162,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Chant of the Cold",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Mourning Frost",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "hall_sentinel": [
+      {
+        "name": "Bronze-Plated Fist",
+        "kind": "damage",
+        "amount": 166,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Rune-Burst",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Warded Off",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -78
+        }
+      }
+    ],
+    "hall_shardling": [
+      {
+        "name": "Shard Claws",
+        "kind": "damage",
+        "amount": 166,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Burst of Splinters",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Frostbitten",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -78
+        }
+      }
+    ],
+    "hallwarden_bjarnok": [
+      {
+        "name": "Two-Handed Maul",
+        "kind": "damage",
+        "amount": 275,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stamp the Floor",
+        "kind": "damage",
+        "amount": 343,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Gate Holds",
+        "kind": "damage",
+        "amount": 192,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Frozen Solid",
+        "kind": "damage",
+        "amount": 247,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Stamp the Floor, Lingering",
+        "kind": "dot",
+        "amount": 96,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 82
+        }
+      },
+      {
+        "name": "Frozen Solid",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Stamp the Floor",
+        "kind": "damage",
+        "amount": 275,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Gate Holds",
+        "kind": "damage",
+        "amount": 440,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "the_tomb_choir": [
+      {
+        "name": "Three Voices",
+        "kind": "damage",
+        "amount": 282,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Wrong Song",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Last Verse",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Silenced",
+        "kind": "damage",
+        "amount": 253,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "The Wrong Song, Lingering",
+        "kind": "dot",
+        "amount": 98,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 84
+        }
+      },
+      {
+        "name": "The Wrong Song",
+        "kind": "dot",
+        "amount": 98,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Silenced",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": -12,
+            "haste": -10
+          }
+        }
+      },
+      {
+        "name": "The Last Verse",
+        "kind": "damage",
+        "amount": 479,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "keeper_saldrun": [
+      {
+        "name": "Smith's Hammer",
+        "kind": "damage",
+        "amount": 282,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Chained to the Anvil",
+        "kind": "damage",
+        "amount": 352,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Chain Comes Down",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bound",
+        "kind": "damage",
+        "amount": 253,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Chained to the Anvil, Lingering",
+        "kind": "dot",
+        "amount": 98,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 84
+        }
+      },
+      {
+        "name": "Chained to the Anvil",
+        "kind": "damage",
+        "amount": 169,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "To the Forge",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Hall Sentinel",
+          "template": "elemental_bruiser",
+          "kit": "hall_sentinel",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      },
+      {
+        "name": "The Chain Comes Down",
+        "kind": "damage",
+        "amount": 479,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "queen_asvra_the_frostcrowned": [
+      {
+        "name": "Glacier Sceptre",
+        "kind": "damage",
+        "amount": 289,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Crown of Shards",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Kneel",
+        "kind": "damage",
+        "amount": 202,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Frozen Court",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Crown of Shards, Lingering",
+        "kind": "dot",
+        "amount": 101,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 86
+        }
+      },
+      {
+        "name": "Honour Guard, to Me",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Vorgrun Honour Guard",
+          "template": "undead_warrior",
+          "kit": "vorgrun_honour_guard",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      },
+      {
+        "name": "Crown of Shards",
+        "kind": "damage",
+        "amount": 317,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "The Throne's Cold",
+        "kind": "heal",
+        "amount": 289,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Kneel",
+        "kind": "damage",
+        "amount": 520,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "shard_knight": [
+      {
+        "name": "Ice Sword",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Shard Guard",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Frostbitten",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 468
+        },
+        "self_only": true
+      }
+    ],
+    "rime_oracle": [
+      {
+        "name": "Orbiting Shards",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Cold Foresight",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Frozen Blood",
+        "kind": "dot",
+        "amount": 45,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "rime_colossus": [
+      {
+        "name": "Glacier Stride",
+        "kind": "damage",
+        "amount": 174,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Shoulder of Ruins",
+        "kind": "damage",
+        "amount": 142,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Buried in Ice",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -82
+        }
+      }
+    ],
+    "deep_stalker": [
+      {
+        "name": "Icicle Fangs",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Round the Bend",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Frostbitten",
+        "kind": "dot",
+        "amount": 45,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "skaldi_the_unthawed": [
+      {
+        "name": "Frozen Hymn",
+        "kind": "damage",
+        "amount": 289,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Sing the Chains",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Chains Sing Back",
+        "kind": "damage",
+        "amount": 202,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Bound in Song",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Sing the Chains, Lingering",
+        "kind": "dot",
+        "amount": 101,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 86
+        }
+      },
+      {
+        "name": "Bound in Song",
+        "kind": "dot",
+        "amount": 144,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Frozen Hymn",
+        "kind": "damage",
+        "amount": 289,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "The Chains Sing Back",
+        "kind": "damage",
+        "amount": 491,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "fenrok": [
+      {
+        "name": "Twin Bite",
+        "kind": "damage",
+        "amount": 296,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Howl",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Both Heads Breathe",
+        "kind": "damage",
+        "amount": 207,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Frozen with Fear",
+        "kind": "damage",
+        "amount": 266,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Howl, Lingering",
+        "kind": "dot",
+        "amount": 103,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 88
+        }
+      },
+      {
+        "name": "Second Head",
+        "kind": "damage",
+        "amount": 236,
+        "cooldown": 2,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Frozen with Fear",
+        "kind": "damage",
+        "amount": 148,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Both Heads Breathe",
+        "kind": "damage",
+        "amount": 532,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "the_shiver_wyrm": [
+      {
+        "name": "Icicle Fangs",
+        "kind": "damage",
+        "amount": 296,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Frost Breath",
+        "kind": "damage",
+        "amount": 370,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Strike Everything",
+        "kind": "damage",
+        "amount": 207,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Coiled",
+        "kind": "damage",
+        "amount": 266,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Frost Breath, Lingering",
+        "kind": "dot",
+        "amount": 103,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 88
+        }
+      },
+      {
+        "name": "Coiled",
+        "kind": "damage",
+        "amount": 207,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Shed the Scales",
+        "kind": "heal",
+        "amount": 266,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Frost Breath",
+        "kind": "damage",
+        "amount": 325,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Strike Everything",
+        "kind": "damage",
+        "amount": 503,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "ulvgrim_the_first_thrall": [
+      {
+        "name": "Frozen Stone Club",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Break the Floor",
+        "kind": "damage",
+        "amount": 378,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tear Off the Manacles",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Fallen Through",
+        "kind": "damage",
+        "amount": 272,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Break the Floor, Lingering",
+        "kind": "dot",
+        "amount": 106,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      },
+      {
+        "name": "Fallen Through",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Knights of the Winter",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Shard-Knight",
+          "template": "elemental_bruiser",
+          "kit": "shard_knight",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      },
+      {
+        "name": "Tear Off the Manacles",
+        "kind": "damage",
+        "amount": 545,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
+    ],
+    "hrimthal,_the_bound_winter": [
+      {
+        "name": "Glacier Fist",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Bound Winter",
+        "kind": "damage",
+        "amount": 378,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "One More Chain",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Frozen in the Ice",
+        "kind": "damage",
+        "amount": 272,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "The Bound Winter, Lingering",
+        "kind": "dot",
+        "amount": 106,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 90
+        }
+      },
+      {
+        "name": "Frozen in the Ice",
+        "kind": "damage",
+        "amount": 272,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "frost",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "The Bound Winter",
+        "kind": "damage",
+        "amount": 363,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Draw on the Chains",
+        "kind": "heal",
+        "amount": 303,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Colossus, Rise",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Rime Colossus",
+          "template": "elemental_bruiser",
+          "kit": "rime_colossus",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 1,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "One More Chain",
+        "kind": "damage",
+        "amount": 575,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true,
+        "hp_below": 0.25
+      }
     ]
   }
 }

@@ -32184,6 +32184,66 @@
       }
     },
     {
+      "quest_id": "cbt_vorgrun_hall:_the_upper_hall",
+      "title": "Back Through Vorgrun Hall: The Upper Hall",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "vorgrun_hall:_the_upper_hall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Vorgrun Hall: The Upper Hall could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 37 for the run. Clear it to Queen Asvra the Frostcrowned and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Queen Asvra the Frostcrowned",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Queen Asvra the Frostcrowned on a timewalking run of Vorgrun Hall: The Upper Hall"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Vorgrun Hall: The Upper Hall. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Queen Asvra the Frostcrowned at level 37, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Vorgrun Hall: The Upper Hall",
+        "level": 37,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_vorgrun_hall:_the_frozen_deep",
+      "title": "Back Through Vorgrun Hall: The Frozen Deep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "vorgrun_hall:_the_frozen_deep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Vorgrun Hall: The Frozen Deep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 39 for the run. Clear it to Hrimthal, the Bound Winter and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Hrimthal, the Bound Winter",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Hrimthal, the Bound Winter on a timewalking run of Vorgrun Hall: The Frozen Deep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Vorgrun Hall: The Frozen Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Hrimthal, the Bound Winter at level 39, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Vorgrun Hall: The Frozen Deep",
+        "level": 39,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_mother_vein",
       "title": "Back Through The Mother Vein",
       "giver_npc_id": "callboard",

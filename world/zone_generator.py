@@ -6507,6 +6507,10 @@ def _build_all_zones():
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     from tools import handbuilt_marrow_shaft as dmarrow          # the Rootdark's dungeon, 26-30, five bosses
     zones[dmarrow.NAME] = dmarrow.generate()
+    from tools import handbuilt_vorgrun_upper as dvgu             # the Stonefallen's dungeon, two wings, 35-39
+    zones[dvgu.NAME] = dvgu.generate()
+    from tools import handbuilt_vorgrun_deep as dvgd
+    zones[dvgd.NAME] = dvgd.generate()
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

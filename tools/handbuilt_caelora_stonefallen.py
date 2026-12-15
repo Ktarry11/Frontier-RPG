@@ -24,8 +24,8 @@ gives way to thawed mud and grass in a ring, as far as the furnace's heat reache
 HARD CONTRACTS (world/portal_manager.py)
   portals  the Rootdark (247,112), the Hollow Stair's tunnel; Kindlewatch (160,112), the camp's gate
   portals  the Sleeping Tomb (150,18); the Rime Cellars (176,196); the Snapped Chain (70,128)
-  later   
-           Vorgrun Hall (40,26); the Veyrward March (1,46)
+  portals  Vorgrun Hall: the Upper Hall (40,26), the great doors; the Frozen Deep (26,66), the Breath's mouth
+  later    the Veyrward March (1,46)
 """
 import os
 
@@ -43,9 +43,12 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(247, 112): "The Rootdark", (160, 112): "Kindlewatch", (150, 18): "The Sleeping Tomb",
-           (176, 196): "The Rime Cellars", (70, 128): "The Snapped Chain"}
-ARRIVALS = [(242, 112), (160, 117), (150, 22), (176, 192), (70, 124)]
-LATER_PORTALS = {(40, 26): "Vorgrun Hall", (1, 46): "The Veyrward March"}
+           (176, 196): "The Rime Cellars", (70, 128): "The Snapped Chain",
+           (40, 26): "Vorgrun Hall: The Upper Hall", (26, 66): "Vorgrun Hall: The Frozen Deep"}
+ARRIVALS = [(242, 112), (160, 117), (150, 22), (176, 192), (70, 124), (40, 31), (26, 70)]
+#: the Frozen Deep's own door, where the Breath comes out of the rock under the hall (tools/handbuilt_vorgrun_deep.py)
+VORGRUN_DEEP_DOOR = (26, 66)
+LATER_PORTALS = {(1, 46): "The Veyrward March"}
 START = (242, 112)
 
 # ---------------------------------------------------------------- the islands
@@ -639,6 +642,9 @@ def dress(L):
     P("kh_throne", 18, 54, 7)
     P("ashx_ice_stalagmites", 50, 44, 5)
     P("ashx_frost_sarcophagus", 76, 50, 4)
+    # the Breath's mouth, the Frozen Deep's door: ice spikes round a crack in the rock under the hall
+    P("ashx_ice_stalagmites", 21, 64, 5)
+    P("ud_ice_stalagmites", 31, 63, 4)
 
 
 def register_baked(zone):
