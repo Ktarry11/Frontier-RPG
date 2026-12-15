@@ -1203,7 +1203,11 @@ class PortalManager:
                 (1, 44): ("The Stormbelt", 194, 88),                # west over the span into the storm
             },
             # ===== THE STORMBELT (claude/caelora_24_48_brief.md): a hurricane of islands, 29-33 =====
-            "The Stormbelt": {(199, 88): ("The Tilting Fields", 5, 44)},   # back east out of the storm
+            "The Stormbelt": {
+                (199, 88): ("The Tilting Fields", 5, 44),          # back east out of the storm
+                (174, 104): ("Rodhaven", 7, 22),                   # through Rodhaven's gate
+            },
+            "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
             "The Seedvault": {
                 (48, 71): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
             },

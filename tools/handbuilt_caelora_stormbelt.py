@@ -24,8 +24,8 @@ the one quiet place in the zone, and the engine that makes the storm stands in i
     The Eye .............. the middle: calm, dry, the sun out, the Thunderwell (33)
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  the Tilting Fields (199,88), from the Fields' west exit
-  later    Rodhaven (174,104); Strikeglass Hollow (41,99); the Flooded Adit (36,46); the Thunderwell (100,82);
+  portals  the Tilting Fields (199,88), from the Fields' west exit; Rodhaven (174,104), its gate
+  later    Strikeglass Hollow (41,99); the Flooded Adit (36,46); the Thunderwell (100,82);
            the Veyrward March (0,88)
 """
 import math
@@ -44,9 +44,9 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(199, 88): "The Tilting Fields"}
-ARRIVALS = [(194, 88)]
-LATER_PORTALS = {(174, 104): "Rodhaven", (41, 99): "Strikeglass Hollow", (36, 46): "The Flooded Adit",
+PORTALS = {(199, 88): "The Tilting Fields", (174, 104): "Rodhaven"}
+ARRIVALS = [(194, 88), (171, 105)]
+LATER_PORTALS = {(41, 99): "Strikeglass Hollow", (36, 46): "The Flooded Adit",
                  (100, 82): "The Thunderwell", (0, 88): "The Veyrward March"}
 START = (194, 88)
 
