@@ -1,0 +1,4216 @@
+{
+  "quests": [
+    {
+      "quest_id": "sfx_shardlings_at_the_mouth",
+      "title": "Shardlings at the Mouth",
+      "giver_npc_id": "sf_tunnel_warden",
+      "zone": "stonefallen",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Most people come up out of that tunnel half frozen and asking where the fire is, and I'm the one who points. The trouble is the Rimeborn Shardling. They gather round the tunnel mouth like they're waiting for warm things to come out of it, and lately they've got bolder. I watched one take a fuel runner's legs out from under him last week. I'd like the people coming up from below to reach the smoke alive. Clear the shardlings off the Hollow Stair.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rimeborn Shardling",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Break the light inside them and they fall apart, but they'll try to cut you on the way down.",
+      "turn_in_text": "The mouth's clear, and the next lot up the stair walked straight past without a scratch.\n\nYou didn't come up half frozen, I'll give you that. Stay a while before you go west. I've got more for someone who can fight.",
+      "next_quest_id": "sfx_lynx_on_the_stair",
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Daria's Cap",
+          "slot": "head",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 67,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Daria's Band",
+          "slot": "ring",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 1998,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        },
+        {
+          "name": "Daria's Gauntlets",
+          "slot": "hands",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_lynx_on_the_stair",
+      "title": "Lynx on the Stair",
+      "giver_npc_id": "sf_tunnel_warden",
+      "zone": "stonefallen",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Snowdrift Lynx used to hunt the rams on the terraces, and they didn't bother people. Since the Breath came down the rams have gone thin, and the lynx have learned that something warm and slow comes up the stair every day. They lie in the drifts with only their ears showing, and they don't make a sound until they're on you. I've lost a runner to them already this winter. Thin them out before they learn any more.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Snowdrift Lynx",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Watch the drifts, not the open snow, because the open snow's where they want you looking.",
+      "turn_in_text": "That's fewer of them watching the stair tonight, and I'll sleep better for it.\n\nKeep the pelts if you like. The tentwarden in Kindlewatch will take every one you bring her, because the outer ring's tents are patched with whatever's warm.",
+      "next_quest_id": "sfx_stairwell_wraiths",
+      "requires_quests": [
+        "sfx_shardlings_at_the_mouth"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Daria's Staff",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4163,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Daria's Jerkin",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 80,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Daria's Waistguard",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 133,
+          "required_level": 31,
+          "sell_price": 1832,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_stairwell_wraiths",
+      "title": "Stairwell Wraiths",
+      "giver_npc_id": "sf_tunnel_warden",
+      "zone": "stonefallen",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "There's a cold that comes up the stair from the west at night, and some nights it has a face. The Stairwell Wraith is what the old Kharad call a piece of the titan's breath that's wandered off on its own and forgotten it was ever breath. They don't hunt, exactly. They drift into you and the cold gets in, and you feel it in your chest for days. Put them down before they drift into the tunnel and down into the Rootdark.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stairwell Wraith",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Don't stand in the middle of one when it whirls, because that's when the cold gets inside you.",
+      "turn_in_text": "The air on the stair's only freezing now, which up here counts as warm.\n\nIf you're going on, follow the smoke across the span. I'll give you something to carry, so the steward knows you're worth feeding.",
+      "next_quest_id": "sfx_follow_the_smoke",
+      "requires_quests": [
+        "sfx_lynx_on_the_stair"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Daria's Mantle",
+          "slot": "shoulder",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 33,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Daria's Breeches",
+          "slot": "legs",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 80,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Daria's Vambraces",
+          "slot": "wrist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 133,
+          "required_level": 31,
+          "sell_price": 1665,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_follow_the_smoke",
+      "title": "Follow the Smoke",
+      "giver_npc_id": "sf_tunnel_warden",
+      "zone": "stonefallen",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Kindlewatch is west of here across the span, and you'll know it by the smoke over the furnace. Steward Ingrid Halvorsen decides who eats and who gets coal, and she doesn't take strangers on trust. Take her my lookout report. It says how many came up the stair this month and how many reached the fire, and it says you cleared the mouth. Give it to her yourself, and don't let anyone at the gate take it off you.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_lookout_report",
+          "count": 1,
+          "label": "Take Daria's lookout report to Steward Ingrid Halvorsen in Kindlewatch"
+        }
+      ],
+      "accept_text": "Go straight there, and don't stop to look at the statues, because they're bigger than they look.",
+      "turn_in_text": "Daria's report, her writing, and her numbers are never good ones.\n\nShe says you cleared the stair. That buys you a bed by the furnace and a bowl from Rosa's pot, and nobody in this camp gets either for free. Sit down and get warm, and then we'll talk about what you can do for us.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_lookout_report",
+            "name": "Daria's Lookout Report",
+            "description": "A folded page of lookout tallies in a neat, cold hand, with a line at the bottom about you.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "kw_steward",
+      "requires_quests": [
+        "sfx_stairwell_wraiths"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Daria's Shield",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 8,
+            "haste": 5
+          },
+          "armor_value": 149,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 17
+        },
+        {
+          "name": "Daria's Greaves",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Daria's Robe",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 40,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_32"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_ration",
+      "title": "The Ration",
+      "giver_npc_id": "kw_steward",
+      "zone": "stonefallen",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I grew up in Tromso, and I know what a real winter does to a town that runs out of fuel. Every lump of coal in Kindlewatch is counted, and every ring gets its share by the furnace's need, not by who shouts. The Coal Thief doesn't care about shares. They raid the yard at night, they take what's meant for the infirmary and the cookhouse, and they sell it back to the outer ring for whatever's left in people's pockets. Go out past the braziers on Kindlewatch Isle and stop them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Coal Thief",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Some of them were ours once. Don't let that slow your hands down, because it won't slow theirs.",
+      "turn_in_text": "The yard's had a quiet night, and the scale came out right this morning for the first time in a week.\n\nDon't think I enjoy any of this. I'd rather be teaching school than counting coal. Somebody has to count it, and I'm the one they made do it.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Ingrid's Spear",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4441,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_11",
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Ingrid's Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 35,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_25"
+        },
+        {
+          "name": "Ingrid's Grips",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_firestarters",
+      "title": "Firestarters",
+      "giver_npc_id": "kw_coal_boss",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I'm from Norilsk, so I thought I knew cold, and I was wrong about that and about people. The Coal Thief Firestarter carries a burning brazier on a pole, and when the yard guard catches them they swing it into the heaps and run while we put it out. Burning coal on the ground is coal nobody gets to burn in the furnace. They've done it twice this month. Out past the thaw ring on Kindlewatch Isle, find the firestarters and put their fires out for good.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Coal Thief Firestarter",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Keep out of the brazier's swing, and kick the coals into the snow when it falls.",
+      "turn_in_text": "No fires in the yard this week, and no burnt coal on my scale.\n\nThe thieves will run short of people willing to carry a brazier now. I'm not sorry, and I'll say so to anyone who asks.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Dmitri's Legguards",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 18,
+            "haste": 6
+          },
+          "armor_value": 132,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Dmitri's Cloak",
+          "slot": "back",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 25,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Dmitri's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 168,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_09"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_stolen_coal",
+      "title": "Stolen Coal",
+      "giver_npc_id": "kw_coal_boss",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Every sack that leaves my yard without being weighed is a sack I've got to explain to the steward. The Coal Thief carries them off on his shoulder and stashes them out on Kindlewatch Isle, and he hasn't burned them yet because he's waiting for a price. I want them back on my scale. Bring me every stolen sack you can take off them, and I'll weigh them in front of the whole yard so people see it come home.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_coal_sack",
+          "count": 6
+        }
+      ],
+      "accept_text": "The sacks have the yard's mark in soot. If it hasn't got the mark, it isn't ours, so leave it.",
+      "turn_in_text": "Every sack's here, every one with the mark, and the whole yard watched them go on the scale.\n\nThat's a day of heat for the infirmary. The tinker will say it's two, because she's an optimist.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_the_ration"
+      ],
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Dmitri's Staff",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4441,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_06",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 35,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Dmitri's Belt",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_18"
+        },
+        {
+          "name": "Dmitri's Band",
+          "slot": "ring",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_outer_ring",
+      "title": "The Outer Ring",
+      "giver_npc_id": "kw_tentwarden",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I speak for the outer ring, the tents and lean-tos out past the houses, because somebody has to. The braziers out here go cold first, and when the coal runs short it's always our ring that waits for it. We can't burn what we haven't got, so we keep warm the old way. The Snowdrift Lynx has the thickest pelt on these islands, and one sewn into a tent's lining keeps the wind off a sleeping child. Bring me pelts, as many as you can carry.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_lynx_pelt",
+          "count": 6
+        }
+      ],
+      "accept_text": "The ones out on the Hollow Stair are the fattest, because they've been eating well, and you know what on.",
+      "turn_in_text": "Those'll line four tents tonight, and four families will sleep through till morning.\n\nThe steward calls this making do. I call it the outer ring keeping itself alive because nobody else will.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Grace's Breastplate",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 198,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Grace's Slippers",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 28,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Grace's Wristguards",
+          "slot": "wrist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 1777,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_lost_tent",
+      "title": "The Lost Tent",
+      "giver_npc_id": "kw_tentwarden",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "The ice took the north-west of the outer ring in a week, and it took the Brandts' tent with it. They got out, the five of them, with what they could carry, and they left the rest frozen into the wall. The youngest girl keeps asking for her mother's music box, which I promised her I'd look for. I'm too old to climb the ice. Go to the edge of the wall on the north-west side of the camp and see if anything's left of that tent.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kindlewatch",
+          "target_x": 34,
+          "target_y": 53,
+          "radius": 3,
+          "label": "Find the Brandts' tent at the foot of the ice wall"
+        }
+      ],
+      "accept_text": "It's the torn one, half in the ice. Mind your feet, because the ice there's still moving.",
+      "turn_in_text": "You found the box, then. It's frozen shut, but it'll thaw by the furnace, and it'll play.\n\nThe girl's going to scream when she sees it. I'll let her. There's not much screaming for good reasons out here.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Grace's Longbow",
+          "slot": "ranged",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_02",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 54,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Grace's Coif",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 112,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Grace's Leggings",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 41,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_a_note_in_soot",
+      "title": "A Note in Soot",
+      "giver_npc_id": "item:sfq_grisks_note",
+      "zone": "stonefallen",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Steward Halvorsen, you let the outer ring freeze to keep your houses warm, and everybody in the tents knows it. You count our coal on your scale and send it to the inner ring, and you call it need. I take it back, and you call it theft. When the tents are empty, you'll find out what need is, and I'll be watching from somewhere warm. Coalmother Grisk, who used to live in your outer ring.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_grisks_note",
+          "count": 1,
+          "label": "Take Grisk's note to Steward Ingrid Halvorsen in Kindlewatch"
+        }
+      ],
+      "accept_text": "This was written to the steward, and you're going to have to decide whether to give it to her.",
+      "turn_in_text": "So Grisk finally wrote it down.\n\nShe's right, and I won't pretend she isn't. I give the inner ring more, because the infirmary and the cookhouse and the furnace crew keep everybody alive, and if they freeze we all do. I made that choice with my eyes open, and I'd make it again tomorrow. I'm not asking you to like it. I'm asking you to understand why somebody had to.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "kw_steward",
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Grisk's Knife",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3375,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_08",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Grisk's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 70,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Grisk's Sabatons",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 137,
+          "required_level": 32,
+          "sell_price": 2310,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_cold_fingers",
+      "title": "Cold Fingers",
+      "giver_npc_id": "kw_healer",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Most of what comes through my door is frostbite, and I've run out of everything that treats it. The old Kharad showed me a trick their grandmothers used. The light inside a Rimeborn Shardling is the titan's cold, and if you wrap its core in cloth and warm it slowly, it draws the frost back out of skin the way a poultice draws a splinter. It sounds mad, and it works. Bring me shardling cores from the Hollow Stair.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_shardling_core",
+          "count": 5
+        }
+      ],
+      "accept_text": "Take the core as it breaks, and don't hold it in your bare hand, or you'll be my next patient.",
+      "turn_in_text": "Those'll treat a ward full of fingers. Two runners kept their hands this week because of the last batch, and they've no idea who to thank.\n\nI'll tell them. They'll buy you a drink at the Last Coal, and you'll have to drink it, because it's rude not to.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Isolde's Tome",
+          "slot": "off_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Isolde's Handguards",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 137,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_17"
+        },
+        {
+          "name": "Isolde's Girdle",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_broth_for_the_runner",
+      "title": "Broth for the Runner",
+      "giver_npc_id": "kw_innkeeper",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Matt Delgado runs crystal and coal into this camp six times a day, and he hasn't sat down at my table since the Breath came. He eats on his feet out on the islands, and he's got thinner every week. I've filled a jar of Rosa's broth and sealed it hot, and if it goes out in your pack it'll still be warm when you find him. He's usually between the Hollow Stair and the camp, hauling. Take it to him, and tell him the Last Coal misses him.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_broth_jar",
+          "count": 1,
+          "label": "Take the jar of broth to Fuel Runner Matt Delgado"
+        }
+      ],
+      "accept_text": "Don't let him tell you he's not hungry. He's from Texas, and they say that to be polite.",
+      "turn_in_text": "Broth from the Last Coal, still hot? Corwin sent this?\n\nI haven't had anything hot since I don't remember when. Tell him I'll come in for supper when the runs are done. Tell him it might be a while, because they're never done.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_broth_jar",
+            "name": "Jar of Hot Broth",
+            "description": "A sealed jar of Rosa's broth, wrapped in a scarf to keep it warm. It's heavier than it looks.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sf_fuel_runner",
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Corwin's Mace",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 3375,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Corwin's Jerkin",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 82,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Corwin's Pendant",
+          "slot": "neck",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_dead_walk",
+      "title": "The Dead Walk",
+      "giver_npc_id": "kw_furnace_warden",
+      "zone": "kindlewatch",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "My grandfathers are buried on the Giants' Steps, under the statues they carved of their own grandfathers. Since the Breath came down they've been standing up out of the snow. The Frostbound Kharad is one of my own dead with the titan's cold where his heart used to be, and he doesn't know me when I call his name. I can't leave the furnace to do what needs doing. Go to the Giants' Steps, north of the camp, and put my dead back down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Frostbound Kharad",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "They're slow, but they hit like the stone they're carved from, so don't stand in front of the hammer.",
+      "turn_in_text": "They're lying down again, and the snow's covering them.\n\nWhen this winter's done, if it ends, I'll go up and say their names over them properly, because somebody should. They weren't asked whether they wanted to get up.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Durmok's Greatsword",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4729,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_04",
+          "weapon_damage_min": 65,
+          "weapon_damage_max": 88,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Durmok's Bracers",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 32,
+          "sell_price": 1891,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Durmok's Hood",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_38"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_shieldbearers",
+      "title": "The Shieldbearers",
+      "giver_npc_id": "kw_furnace_warden",
+      "zone": "kindlewatch",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "The Rimebound Shieldbearer was a guard of the Steps when he was alive, and he's guarding them still. He stands between the statues with a slab shield frozen to his arm, and he won't let anyone warm through. A fuel runner tried to go round one yesterday and came back with a broken arm. My grandfather's brother stood guard on those steps for a hundred years. I'd like him to stop now. Go up to the Giants' Steps and relieve the guard.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rimebound Shieldbearer",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Go round the shield, because nothing you've got will go through it.",
+      "turn_in_text": "The guard's relieved. That's what we called it, when a guard's long watch was over.\n\nI'll carve the word over the Steps' gate when the cold lets me. It's the right word for it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_the_dead_walk"
+      ],
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Durmok's Hauberk",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 136,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Durmok's Sash",
+          "slot": "waist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 29,
+          "required_level": 32,
+          "sell_price": 2081,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Durmok's Sabatons",
+          "slot": "feet",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 141,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_torguns_statue",
+      "title": "Torgun's Statue",
+      "giver_npc_id": "sf_step_mason",
+      "zone": "stonefallen",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "My grandfather's grandfather carved the kneeling statue with the broken hand, the big one on the west side of the Steps. The elders say all the statues are praying, and I used to believe them. Last night I watched it from here, and I'd swear it moved. Its head was down when I went to sleep, and this morning it's looking at the camp. I'm not brave enough to go close. Go and look at it, and tell me I'm wrong.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stonefallen",
+          "target_x": 124,
+          "target_y": 27,
+          "radius": 4,
+          "label": "Go up to the kneeling statue with the broken hand"
+        }
+      ],
+      "accept_text": "If it's moving, don't let it get its other hand on you.",
+      "turn_in_text": "So it really did move, then? It's looking at the camp, and there are cracks in the ice round its knees.\n\nThe elders will say it's praying harder. I think it's waking up. I think the cold's getting into the stone the way it got into our dead, and I don't know what a statue does when it wakes.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Torgun's Grips",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Torgun's Spaulders",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 115,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Torgun's Pendant",
+          "slot": "neck",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_step_stalkers",
+      "title": "Step Stalkers",
+      "giver_npc_id": "kw_trainer",
+      "zone": "kindlewatch",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "I trained lancers for the Ascendancy before I decided I'd rather keep people alive than send them off cliffs. The Step Stalker hunts among the statues on the Giants' Steps, and it's clever. It leaps from the statues' shoulders onto whoever's walking below, and it's always on the one at the back. I've lost two runners to them. I'll teach you what I can, but you'll learn faster up there. Go to the Steps and hunt the stalkers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Step Stalker",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Walk with a statue at your back, and don't forget to look up.",
+      "turn_in_text": "You came back, which puts you ahead of the last two I sent up there.\n\nYou've got a good habit of looking up, so hold on to that habit. Up here, most things that kill you come from above.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Halden's Cloak",
+          "slot": "back",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
+          "armor_value": 26,
+          "required_level": 32,
+          "sell_price": 2081,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Halden's Cuffs",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 29,
+          "required_level": 32,
+          "sell_price": 1891,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Halden's Legplates",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 204,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_breath_on_the_steps",
+      "title": "Breath on the Steps",
+      "giver_npc_id": "kw_kharad_elder",
+      "zone": "kindlewatch",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "I was young when Vorgrun's fires were still lit, and the chains were sung over every winter. Nobody has sung in a long while, and the titan's breath has been coming out between the links. The Breath Wraith is a piece of that breath with a shape to it, drifting up the Giants' Steps toward the camp. They're not clever. They're cold, and they go where it's warm. Go to the Steps and break them before they reach the furnace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breath Wraith",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Strike when they whirl, because that's when they're thinnest.",
+      "turn_in_text": "That's fewer of them drifting toward us tonight. You've done the camp a kindness, and most of it will never know.\n\nThe breath keeps coming, though, and it'll keep coming till somebody sings the chains again. I'm too old, and I'm the last who knows the song.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Haskarn's Cap",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Haskarn's Band",
+          "slot": "ring",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        },
+        {
+          "name": "Haskarn's Gauntlets",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 94,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_sleeping_tomb",
+      "title": "The Sleeping Tomb (Elite)",
+      "giver_npc_id": "kw_kharad_elder",
+      "zone": "kindlewatch",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "Under the Giants' Steps is the Sleeping Tomb, where we buried those who sang the chains. Tombwarden Askar kept it when I was young, and he was old even then. He's woken in the cold the way the rest of our dead have, and he's walking them up out of the niches and onto the Steps. Every dead Kharad you've put down came out of that tomb. The door's at the top of the Steps, on the north. Go down into the Sleeping Tomb and let him sleep.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Tombwarden Askar",
+          "count": 1,
+          "zone": "sleeping_tomb"
+        }
+      ],
+      "accept_text": "He'll pin you where you stand, so keep moving, and don't let him call the niches down on you at the end.",
+      "turn_in_text": "Askar's at rest, and the niches are quiet.\n\nHe kept that tomb for longer than your people have had a word for giant. I'll say his name at the furnace tonight, where the Kharad still say names.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "sfx_breath_on_the_steps"
+      ],
+      "reward_exp": 3000,
+      "reward_gold": 11775,
+      "unique_item_defs": [
+        {
+          "name": "Haskarn's Staff",
+          "slot": "main_hand",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "spell_power": 44
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 7538,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_18",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Haskarn's Jerkin",
+          "slot": "chest",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 114,
+          "required_level": 33,
+          "sell_price": 6031,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Haskarn's Waistguard",
+          "slot": "waist",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 190,
+          "required_level": 33,
+          "sell_price": 3317,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_15"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sfx_what_the_tomb_held",
+      "title": "What the Tomb Held",
+      "giver_npc_id": "kw_kharad_elder",
+      "zone": "kindlewatch",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "You came out of the tomb with frost on your coat and a rubbing of the carving over the singers' niches. I can't read it any more. My eyes went with my youth. Durmok can, because the hearthwardens learn the old letters to read the forge's marks. Take the rubbing to him at the furnace. Whatever it says, I'd like to hear it from somebody who isn't guessing.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_tomb_rubbing",
+          "count": 1,
+          "label": "Take the tomb rubbing to Hearthwarden Durmok at the furnace"
+        }
+      ],
+      "accept_text": "Keep it dry, because the charcoal runs, and I don't want to send you back down there.",
+      "turn_in_text": "The singers' carving. I haven't seen this since I was a boy.\n\nIt says the chains under Vorgrun hold the winter only while they're sung, and that the song was given to the hearthwardens to keep. To my family. I've fed this furnace my whole life and nobody told me I was meant to be singing.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_tomb_rubbing",
+            "name": "Tomb Rubbing",
+            "description": "A charcoal rubbing of the carving over the singers' niches, in letters older than anyone in the camp.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "kw_furnace_warden",
+      "requires_quests": [
+        "sfx_the_sleeping_tomb"
+      ],
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Haskarn's Mantle",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 33,
+          "sell_price": 3026,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Haskarn's Breeches",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 85,
+          "required_level": 33,
+          "sell_price": 3783,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Haskarn's Vambraces",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 141,
+          "required_level": 33,
+          "sell_price": 1891,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_crawlers_in_the_rows",
+      "title": "Crawlers in the Rows",
+      "giver_npc_id": "sf_rime_farmer",
+      "zone": "stonefallen",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "I kept sheep in Wales before all this, and I've farmed these terraces since. The barley froze in the ground the night the Breath came, standing in its rows like it's waiting, and under the snow it's still good to eat. The Icevein Crawler has found that out too. They come up out of the ground at night and bore along the rows, and they eat what the camp should be eating. Clear the crawlers off the Rimefields.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Icevein Crawler",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "They rear up before they bite, so when you see the underside, you've got time to step back.",
+      "turn_in_text": "The rows are clear, and I dug out a whole sack of barley this morning without anything coming up under me.\n\nThey're coming from somewhere under the terraces, though. I've an idea where, and I don't like it.",
+      "next_quest_id": "sfx_the_cellar_stair",
+      "reward_exp": 2060,
+      "reward_gold": 8100,
+      "unique_item_defs": [
+        {
+          "name": "Owen's Shield",
+          "slot": "off_hand",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 10,
+            "haste": 5
+          },
+          "armor_value": 163,
+          "required_level": 33,
+          "sell_price": 3216,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 19
+        },
+        {
+          "name": "Owen's Greaves",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 97,
+          "required_level": 33,
+          "sell_price": 2613,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Owen's Robe",
+          "slot": "chest",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 43,
+          "required_level": 33,
+          "sell_price": 4020,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_blue_01"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_cellar_stair",
+      "title": "The Cellar Stair",
+      "giver_npc_id": "sf_rime_farmer",
+      "zone": "stonefallen",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "The Kharad dug their grain cellars under these terraces, long cellars side by side with halls between them, and the stair down is at the south end of the fields. I've been down once, with a lamp, to see if there was seed grain left. There was, and there was something else, scratching in the dark at the far end. The crawlers are coming up that stair. Go and look at it, and tell me how bad it is.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stonefallen",
+          "target_x": 176,
+          "target_y": 191,
+          "radius": 4,
+          "label": "Go to the cellar stair at the south end of the Rimefields"
+        }
+      ],
+      "accept_text": "Don't go down on your own. Look, and come back.",
+      "turn_in_text": "Frost all down the stair, and bored ice where the crawlers have been coming up it.\n\nThere's a nest down there, then. The herbalist in the camp has been asking about those cellars. Go and talk to her, because she'll want them cleared more than I do.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_crawlers_in_the_rows"
+      ],
+      "reward_exp": 2060,
+      "reward_gold": 8100,
+      "unique_item_defs": [
+        {
+          "name": "Owen's Spear",
+          "slot": "main_hand",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 35
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 5026,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_07",
+          "weapon_damage_min": 66,
+          "weapon_damage_max": 90,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Owen's Hood",
+          "slot": "head",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 37,
+          "required_level": 33,
+          "sell_price": 3216,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_47"
+        },
+        {
+          "name": "Owen's Grips",
+          "slot": "hands",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 60,
+          "required_level": 33,
+          "sell_price": 2613,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_furrow_shardlings",
+      "title": "Furrow Shardlings",
+      "giver_npc_id": "pt_kindlewatch_herbs",
+      "zone": "kindlewatch",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "Nothing grows out there anymore, so I dry what's left over the pipes before it freezes. The last good herbs on the islands come up through the snow on the Rimefields, where the giants' soil is deep. The Furrow Shardling has started gathering in the rows, and wherever it stands the ground freezes so hard nothing will ever come up through it again. I can't afford to lose those rows. Break the shardlings out on the Rimefields.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Furrow Shardling",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Get them off the rows before you break them, if you can, because they'll freeze whatever they fall on.",
+      "turn_in_text": "The rows are clear. I went out myself and found goldthorn coming up through the snow where I'd given up on it.\n\nI'll make the infirmary a batch of salve tonight, and Isolde will pretend she isn't pleased.",
+      "next_quest_id": null,
+      "reward_exp": 2060,
+      "reward_gold": 8100,
+      "unique_item_defs": [
+        {
+          "name": "Petra's Legguards",
+          "slot": "legs",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 20,
+            "haste": 6
+          },
+          "armor_value": 140,
+          "required_level": 33,
+          "sell_price": 4020,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Petra's Cloak",
+          "slot": "back",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 33,
+          "sell_price": 2211,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Petra's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 178,
+          "required_level": 33,
+          "sell_price": 3216,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_21"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_rime_cellars",
+      "title": "The Rime Cellars (Elite)",
+      "giver_npc_id": "pt_kindlewatch_herbs",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 34,
+      "description": "The Kharad kept more than grain in those cellars. They kept their herb stores down there, dried and sealed, the best of a hundred harvests, and Haskarn says some of it might still be good. The crawlers have made a nest at the far end of the cellars, and Owen saw the thing they come from. The Cellar Queen, he calls her, is a crawler the size of a cart, full of eggs. Go down into the Rime Cellars and kill her.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Cellar Queen",
+          "count": 1,
+          "zone": "rime_cellars"
+        }
+      ],
+      "accept_text": "She'll encase you in ice and feed on her clutch, so kill her before the whole nest hatches round you.",
+      "turn_in_text": "She's dead, and the nest's gone quiet. Owen went down behind you with a lamp and came back with a sack of Kharad herbs, sealed in wax, and older than his grandmother.\n\nThey're still good. I nearly cried, which isn't like me.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "sfx_the_cellar_stair"
+      ],
+      "reward_exp": 3090,
+      "reward_gold": 12150,
+      "unique_item_defs": [
+        {
+          "name": "Petra's Staff",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 43
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 7998,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 36,
+          "weapon_damage_max": 49,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Petra's Belt",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 81,
+          "required_level": 34,
+          "sell_price": 3519,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Petra's Band",
+          "slot": "ring",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 3839,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sfx_hoarfrost_stalkers",
+      "title": "Hoarfrost Stalkers",
+      "giver_npc_id": "kw_trainer",
+      "zone": "kindlewatch",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "The Hoarfrost Stalker is the bigger cousin of the ones on the Steps, and it hunts the Rimefields through the frozen barley. It's made of the titan's cold, so it doesn't need to eat. It hunts because it likes it, and the farmers can't work the rows while it's out there. You've got the habit of looking up now. Out on the Rimefields you'll need the habit of looking down, because they come through the stalks low.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hoarfrost Stalker",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Listen for the barley. They're quiet, but the stalks aren't.",
+      "turn_in_text": "Owen sent word the rows are safe to work, and he never sends word about anything.\n\nYou're getting good at this. I'd hate to see what you'd have been in a lancer's coat.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_step_stalkers"
+      ],
+      "reward_exp": 2060,
+      "reward_gold": 8100,
+      "unique_item_defs": [
+        {
+          "name": "Halden's Breastplate",
+          "slot": "chest",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 210,
+          "required_level": 33,
+          "sell_price": 4020,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Halden's Slippers",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 33,
+          "sell_price": 2613,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Halden's Wristguards",
+          "slot": "wrist",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 97,
+          "required_level": 33,
+          "sell_price": 2010,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_cookpot",
+      "title": "The Cookpot",
+      "giver_npc_id": "pt_kindlewatch_cook",
+      "zone": "kindlewatch",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "The pot never leaves the fire, so the soup's never cold, and that's the only promise I make in this camp. Keeping it full is another thing. The Terrace Ram still grazes the Rimefields, digging under the snow for the frozen barley, and one ram feeds the whole inner ring for a day. They're mean, and they'll knock you off a terrace if you let them. Bring me shanks, and I'll make something that tastes like home for a hundred people.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_ram_shank",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll charge downhill, so stand uphill of them and let them come to you.",
+      "turn_in_text": "Look at those. That's a week of pot for the inner ring and a good bone for the outer.\n\nYes, I said the outer ring. I put bones in Grace's pot every week and the steward doesn't ask. Don't tell her.",
+      "next_quest_id": null,
+      "reward_exp": 2060,
+      "reward_gold": 8100,
+      "unique_item_defs": [
+        {
+          "name": "Rosa's Longbow",
+          "slot": "ranged",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 3216,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Rosa's Coif",
+          "slot": "head",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 118,
+          "required_level": 33,
+          "sell_price": 3216,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Rosa's Leggings",
+          "slot": "legs",
+          "item_level": 35,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 43,
+          "required_level": 33,
+          "sell_price": 4020,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_skimmer_fillets",
+      "title": "Skimmer Fillets",
+      "giver_npc_id": "pt_kindlewatch_cook",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "Everyone in this camp is sick of ram, and I don't blame them, because so am I. Senna the cloudwalker told me the Frozen-Cloud Skimmer has flesh like cold rain, pale and sweet, and that the Aetherians used to fry it in fat as a treat. I've never cooked one. I'd like to try, because a treat in a winter like this is worth more than a meal. Go out on the Frozen Cloud and bring me fillets from the skimmers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_skimmer_fillet",
+          "count": 5
+        }
+      ],
+      "accept_text": "Senna says you'll want to watch the tail, because it whips round faster than the rest of it.",
+      "turn_in_text": "They smell like the sea, which is strange this far up.\n\nI'm frying them tonight, and I'll say they were caught by somebody brave. That's not a lie, and the camp likes a story with its supper.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_the_cookpot"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Rosa's Knife",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 4052,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_05",
+          "weapon_damage_min": 50,
+          "weapon_damage_max": 68,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Rosa's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 76,
+          "required_level": 34,
+          "sell_price": 3412,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Rosa's Sabatons",
+          "slot": "feet",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 150,
+          "required_level": 34,
+          "sell_price": 2773,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_skimmers_on_the_cloud",
+      "title": "Skimmers on the Cloud",
+      "giver_npc_id": "sf_cloud_walker",
+      "zone": "stonefallen",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "The cloud froze the same night the barley did, and I've walked it ever since, because it's the shortest way to anywhere. The Frozen-Cloud Skimmer used to swim in the cloud like fish in water. Now the cloud's hard and they skim over it, and they've learned that walkers are slower than fish. They come in low with that tail, and you're off your feet before you see them. Thin them out, so I can walk my own road again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Frozen-Cloud Skimmer",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Step where it's white, and never where it's grey, because the grey's thin.",
+      "turn_in_text": "I walked across this morning and nothing came at me. I'd forgotten what that was like.\n\nThe big one's still out there, the pale one. Don't go looking for her unless you've got friends.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Senna's Tome",
+          "slot": "off_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 2559,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Senna's Handguards",
+          "slot": "hands",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 150,
+          "required_level": 34,
+          "sell_price": 2773,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Senna's Girdle",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 100,
+          "required_level": 34,
+          "sell_price": 2346,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_cloudbreath",
+      "title": "Cloudbreath",
+      "giver_npc_id": "kw_skiffmaster",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "The skiffs run on sled rails over the ice and lift off at the edge, and they're the only way anything gets into this camp from outside. The Cloudbreath Wraith drifts over the Frozen Cloud where the rails come off the island, and wherever it passes the runners freeze to the rails. I lost a skiff last week that way, frozen to the rail with its sail full. Go out on the Frozen Cloud and break the wraiths before they freeze another.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cloudbreath Wraith",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "They follow the warm. If you've just eaten, they'll find you first.",
+      "turn_in_text": "The rails ran clean this morning, and the first skiff out came back the same day.\n\nThat's the first time since the Breath came down. Thank you, and I mean it.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Orrin's Mace",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 4052,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 50,
+          "weapon_damage_max": 68,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Orrin's Jerkin",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 90,
+          "required_level": 34,
+          "sell_price": 4265,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Orrin's Pendant",
+          "slot": "neck",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 2559,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_heralds_on_the_cloud",
+      "title": "Heralds on the Cloud",
+      "giver_npc_id": "kw_skiffmaster",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "The Winter Herald is a different thing to the wraiths. It wears a crown of icicles and carries a staff of frozen storm, and it stands out on the Frozen Cloud like it's waiting to make an announcement. The old Kharad say they're the titan's voice. Whatever they are, they freeze anything that flies near them, and the skiffs have to fly near them to land. Go out on the cloud and silence the heralds.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Winter Herald",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Get in close quickly, because they'd rather throw ice at you from a distance.",
+      "turn_in_text": "The cloud's quiet, and the skiffs are landing without a crust of ice on the sails.\n\nHaskarn says if the heralds are out, the titan's talking. I'd like to know what it's saying, and I'd like more to never find out.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_cloudbreath"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Orrin's Greatsword",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 34,
+          "sell_price": 5332,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_18",
+          "weapon_damage_min": 68,
+          "weapon_damage_max": 92,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Orrin's Bracers",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 62,
+          "required_level": 34,
+          "sell_price": 2133,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Orrin's Hood",
+          "slot": "head",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 38,
+          "required_level": 34,
+          "sell_price": 3412,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_56"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_skiff_down",
+      "title": "Skiff Down",
+      "giver_npc_id": "kw_skiffmaster",
+      "zone": "kindlewatch",
+      "level_min": 34,
+      "level_max": 35,
+      "description": "The skiff I lost last week came down on the Frozen Cloud, south of the Chainfall, and her pilot walked out. Her cargo didn't. She was carrying lamp oil and medicine from the World Tree, and if the crates are whole, they're worth more to this camp than the skiff. I can't send a crew out there with the heralds about. Go and find where she came down, and tell me what's left.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stonefallen",
+          "target_x": 62,
+          "target_y": 178,
+          "radius": 4,
+          "label": "Find the downed skiff on the Frozen Cloud"
+        }
+      ],
+      "accept_text": "She'll be frozen into the cloud by now. Look for the crates, not the hull.",
+      "turn_in_text": "The crates are whole, frozen in, but whole. I'll send the sled out tonight while the heralds are quiet.\n\nThat's medicine for the infirmary for a month. Isolde's going to kiss you, and she isn't the kissing kind.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_heralds_on_the_cloud"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Orrin's Hauberk",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 144,
+          "required_level": 34,
+          "sell_price": 4265,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Orrin's Sash",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 31,
+          "required_level": 34,
+          "sell_price": 2346,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Orrin's Sabatons",
+          "slot": "feet",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 150,
+          "required_level": 34,
+          "sell_price": 2773,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_counting_links",
+      "title": "Counting Links",
+      "giver_npc_id": "kw_furnace_warden",
+      "zone": "kindlewatch",
+      "level_min": 35,
+      "level_max": 35,
+      "description": "The rubbing says the chains hold only while they're sung, and the song was ours to keep. Chain-Keeper Vohrd's line has kept the chains on the Chainfall for longer than the Aetherians have kept books. If anybody alive knows how many links are left, it's him. I can't leave the furnace, and he won't leave the chains. Go west to the Chainfall, find him at the old anchor, and ask him how long we've got.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stonefallen",
+          "target_x": 66,
+          "target_y": 110,
+          "radius": 4,
+          "label": "Find Chain-Keeper Vohrd at the old anchor on the Chainfall"
+        }
+      ],
+      "accept_text": "He's huge and he's grumpy, and he'll be counting. Wait till he's done before you speak.",
+      "turn_in_text": "Durmok sent you? The furnace boy finally read the carving, then.\n\nI'll tell you what I'll tell him. Every link I count tonight is one fewer than I counted last winter, and the ones that are left have started to hum. Sit down, and I'll tell you what's breaking them.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "sf_chain_keeper",
+      "requires_quests": [
+        "sfx_what_the_tomb_held"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8350,
+      "unique_item_defs": [
+        {
+          "name": "Durmok's Grips",
+          "slot": "hands",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 62,
+          "required_level": 35,
+          "sell_price": 2773,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Durmok's Spaulders",
+          "slot": "shoulder",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 122,
+          "required_level": 35,
+          "sell_price": 3412,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Durmok's Pendant",
+          "slot": "neck",
+          "item_level": 36,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 2559,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_hulks_at_the_anchors",
+      "title": "Hulks at the Anchors",
+      "giver_npc_id": "sf_chain_keeper",
+      "zone": "stonefallen",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "The Glacier Hulk comes up out of the cracks round the anchors, where the cold's leaking through. They're the titan's muscle, and they go straight for the chains. One of them pulled a link loose from the north anchor last night while I watched, and I couldn't stop it, because I'm old and it's a glacier. Every link they pull is a link I'll never get back. Go out on the Chainfall and break the hulks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glacier Hulk",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Keep moving when they slam the ground, because the ice'll come up under you.",
+      "turn_in_text": "No hulks at the anchors tonight, and no links pulled.\n\nThat's the first quiet night I've had in a month. I'll count them in the morning, and for once I think the number won't be smaller.",
+      "next_quest_id": null,
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Vohrd's Cloak",
+          "slot": "back",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10,
+            "hit_rating": 5
+          },
+          "armor_value": 28,
+          "required_level": 35,
+          "sell_price": 2485,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Vohrd's Cuffs",
+          "slot": "wrist",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 32,
+          "required_level": 35,
+          "sell_price": 2259,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Vohrd's Legplates",
+          "slot": "legs",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 222,
+          "required_level": 35,
+          "sell_price": 4518,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_hulk_cores",
+      "title": "Hulk Cores",
+      "giver_npc_id": "kw_stoker",
+      "zone": "kindlewatch",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "I ran a blast furnace in Gary, Indiana, for nineteen years, and I know when a furnace is starving. Coal alone won't keep this one hot enough much longer. The Kharad say the core of a Glacier Hulk is the titan's cold packed tight, and that if you bed it in the furnace's floor it burns slow and blue and twice as long. It's crazy, and Durmok swears by it. Bring me hulk cores from the Chainfall, and I'll bed them in tonight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sfq_hulk_core",
+          "count": 5
+        }
+      ],
+      "accept_text": "Pick them up with tongs or gloves, because I've lost a thumbnail finding out.",
+      "turn_in_text": "Look at that blue. I bedded the first one in and the gauge didn't move for six hours.\n\nThat's more coal for the outer ring tonight. Don't tell the steward it was my idea. Let her think it was hers.",
+      "next_quest_id": null,
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Joe's Cap",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 78,
+          "required_level": 35,
+          "sell_price": 3614,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_36"
+        },
+        {
+          "name": "Joe's Band",
+          "slot": "ring",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 2711,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_27"
+        },
+        {
+          "name": "Joe's Gauntlets",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 102,
+          "required_level": 35,
+          "sell_price": 2937,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_chained_dead",
+      "title": "The Chained Dead",
+      "giver_npc_id": "kw_stoker",
+      "zone": "kindlewatch",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "Durmok won't talk about this, so I will. The Chainbound Kharad were the ones who sang the chains, and when the singing stopped, the cold wrapped them in the very chains they kept. They walk the Chainfall now, dragging the links behind them, and the hulks follow them like they're leading the way. Durmok can't do this, and he shouldn't have to. Go to the Chainfall and put them down, for him.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chainbound Kharad",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Don't let them get the chain round you. They don't let go.",
+      "turn_in_text": "Durmok asked me where I'd sent you, and I told him.\n\nHe didn't say anything for a long time. Then he said thank you, and fed the furnace, and I left him alone. That's a big thing for him to say.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_hulk_cores"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Joe's Staff",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 35
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 5648,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 28,
+          "weapon_damage_max": 38,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Joe's Jerkin",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 92,
+          "required_level": 35,
+          "sell_price": 4518,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Joe's Waistguard",
+          "slot": "waist",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 154,
+          "required_level": 35,
+          "sell_price": 2485,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_crawlers_from_the_crack",
+      "title": "Crawlers from the Crack",
+      "giver_npc_id": "kw_icewatch",
+      "zone": "kindlewatch",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "I drive a stake at the foot of the wall every morning and see how far the ice has moved by night. It's moving faster where the cracks are wide, and the widest cracks are on the Chainfall. The Chainfall Crawler comes up out of them, bigger than the ones on the Rimefields, and wherever they bore, the crack opens wider and the cold comes through. Go to the Chainfall and kill the crawlers before they open the ground any further.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chainfall Crawler",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "They'll come up out of the crack, so stand back from the edge and let them come to you.",
+      "turn_in_text": "The stake moved less last night than any night this month.\n\nIt's only a little, but I'll take a little. A little's the difference between the outer ring being there in spring or not.",
+      "next_quest_id": null,
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Mantle",
+          "slot": "shoulder",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 39,
+          "required_level": 35,
+          "sell_price": 3614,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Pell's Breeches",
+          "slot": "legs",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 92,
+          "required_level": 35,
+          "sell_price": 4518,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Pell's Vambraces",
+          "slot": "wrist",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 154,
+          "required_level": 35,
+          "sell_price": 2259,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_rime_heralds",
+      "title": "Rime Heralds",
+      "giver_npc_id": "kw_icewatch",
+      "zone": "kindlewatch",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "The heralds on the cloud were bad, and the Rime Herald on the Chainfall is worse. They stand at the anchors with their staffs raised, and the old Kharad say they're calling the titan's cold up through the rock. I've watched one do it. The frost spreads out from where it stands like water spilling, and the stake I drove there was buried by morning. Go to the Chainfall and stop them calling.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rime Herald",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "When the shards start circling its hands, hit it before it's thrown them.",
+      "turn_in_text": "The frost's stopped spreading from the anchors. I went out and found my stake again.\n\nIt's buried to the top, but I found it. I'll drive a new one tomorrow, and I'll measure from that.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_crawlers_from_the_crack"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Shield",
+          "slot": "off_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 12,
+            "haste": 5
+          },
+          "armor_value": 173,
+          "required_level": 35,
+          "sell_price": 3614,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 20
+        },
+        {
+          "name": "Pell's Greaves",
+          "slot": "feet",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 102,
+          "required_level": 35,
+          "sell_price": 2937,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Pell's Robe",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 46,
+          "required_level": 35,
+          "sell_price": 4518,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_40"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_snapped_chain",
+      "title": "The Snapped Chain (Elite)",
+      "giver_npc_id": "kw_furnace_warden",
+      "zone": "kindlewatch",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "Vohrd sent a runner in the night. One of the great chains tore out of its anchor on the Chainfall, and the titan's breath poured down the hole after it and froze into a river of ice under the rock. He says there's something down at the torn socket, breaking links one at a time on purpose. He calls it Linkbreaker, a servant of the titan with our shackles still on its wrists, which means my grandfathers chained it once too. Go down into the Snapped Chain and stop it, because I can't leave this fire.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Linkbreaker",
+          "count": 1,
+          "zone": "snapped_chain"
+        }
+      ],
+      "accept_text": "It'll wrap you in the chains on its wrists, and when it's losing it'll break them over everyone.",
+      "turn_in_text": "It's dead, and Vohrd's runner says the breaking's stopped.\n\nHe says something else, too. The last link it was holding is still humming, and Vohrd won't let anyone else carry it. Go and see him at the anchor. He wants you to hear it.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "sfx_counting_links"
+      ],
+      "reward_exp": 3270,
+      "reward_gold": 12900,
+      "unique_item_defs": [
+        {
+          "name": "Durmok's Shield",
+          "slot": "off_hand",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 7
+          },
+          "armor_value": 387,
+          "required_level": 36,
+          "sell_price": 5734,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 45
+        },
+        {
+          "name": "Durmok's Breeches",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 124,
+          "required_level": 36,
+          "sell_price": 7167,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Durmok's Gloves",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 22
+          },
+          "armor_value": 43,
+          "required_level": 36,
+          "sell_price": 4659,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sfx_the_hum",
+      "title": "The Hum",
+      "giver_npc_id": "sf_chain_keeper",
+      "zone": "stonefallen",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "This is the last link Linkbreaker was holding, and it won't stop humming. I've kept chains my whole life, and I know the sound a chain makes under strain. This isn't that. It's a voice, and it's saying the same word over and over, and I don't know the word. Haskarn might, because he's the oldest of us and he remembers the song. Take it to him at the furnace, and ask him what it's saying.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_humming_link",
+          "count": 1,
+          "label": "Take the humming link to Elder Haskarn in Kindlewatch"
+        }
+      ],
+      "accept_text": "Carry it wrapped. It's cold enough to take your skin off if you hold it.",
+      "turn_in_text": "Give it here, and let an old man listen.\n\nIt's saying Hrimthal, and that's the name the singers never said out loud. Hrimthal, the Bound Winter. It's under Vorgrun, it's awake, and it knows its own name again. That's how it'll get loose, if nobody stops it.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_humming_link",
+            "name": "Humming Link",
+            "description": "A link of Kharad chain as long as your arm, rimed in frost, humming a single low note that never stops.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "kw_kharad_elder",
+      "requires_quests": [
+        "sfx_the_snapped_chain"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Vohrd's Spear",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5648,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Vohrd's Hood",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 39,
+          "required_level": 36,
+          "sell_price": 3614,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_37"
+        },
+        {
+          "name": "Vohrd's Grips",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 64,
+          "required_level": 36,
+          "sell_price": 2937,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_doors",
+      "title": "The Doors",
+      "giver_npc_id": "sf_hall_watcher",
+      "zone": "stonefallen",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "I watch Vorgrun's doors because the steward asked me to, and because somebody ought to see it when they open. They're open now, a crack, wide enough to put your arm through. The cold that comes out is worse every night, and some nights something knocks from the inside. I haven't been close since the knocking started. Go to the doors, and look through the crack, and tell me what's on the other side.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stonefallen",
+          "target_x": 40,
+          "target_y": 32,
+          "radius": 4,
+          "label": "Go up to Vorgrun's doors and look through the crack"
+        }
+      ],
+      "accept_text": "Don't put your arm through. I'm not joking, and I've seen what the cold does to an arm.",
+      "turn_in_text": "Halls, you say, going down, with the dead standing in rows and frost on everything.\n\nAnd the knocking isn't coming from the doors. It's coming from under the floor, a long way down. That's worse, isn't it. That's much worse.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Ilsabet's Legguards",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 20,
+            "haste": 7
+          },
+          "armor_value": 152,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Ilsabet's Cloak",
+          "slot": "back",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 29,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Ilsabet's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 193,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_18"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_breath_hardened",
+      "title": "Breath-Hardened",
+      "giver_npc_id": "sf_hall_watcher",
+      "zone": "stonefallen",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "The Breath-Hardened Hulk is what a glacier hulk becomes when it's stood in the breath outside Vorgrun long enough. They're bigger, slower and harder than the ones on the Chainfall, and they stand in front of the doors like they're guarding them. I don't think they're guarding them, though. I think they're waiting for the doors to open all the way. Go out in front of Vorgrun and break them, before they get what they're waiting for.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breath-Hardened Hulk",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Hit them where the cracks are. The breath's made them hard, but it's made them brittle too.",
+      "turn_in_text": "The doors are clear, and I could see them properly this morning for the first time.\n\nThe crack's wider, though. I'd swear it's wider.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Ilsabet's Staff",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5973,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_13",
+          "weapon_damage_min": 29,
+          "weapon_damage_max": 39,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Ilsabet's Belt",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 66,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Ilsabet's Band",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 2867,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_doorwatch",
+      "title": "Doorwatch",
+      "giver_npc_id": "kw_steward",
+      "zone": "kindlewatch",
+      "level_min": 36,
+      "level_max": 38,
+      "description": "Ilsabet watches Vorgrun's doors for me, and she's the bravest person in this camp, and she's alone out there. The Doorwatch Stalker hunts the ground in front of the hall, and it's learned where she sits. She's had to move twice this week. I can't spare anyone from the camp to stand with her. I can spare you, if you're willing. Go out to Vorgrun and kill the stalkers that hunt her.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Doorwatch Stalker",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "They come out of the whiteout, so stay where you can see her, and she'll see them first.",
+      "turn_in_text": "Ilsabet sent word she slept last night, sitting up, with her back to a stone.\n\nThat's the first she's slept since the knocking started. I owe you for that, and I don't owe many people anything.",
+      "next_quest_id": null,
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Ingrid's Breastplate",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 234,
+          "required_level": 36,
+          "sell_price": 5046,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate03"
+        },
+        {
+          "name": "Ingrid's Slippers",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 33,
+          "required_level": 36,
+          "sell_price": 3280,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Ingrid's Wristguards",
+          "slot": "wrist",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 108,
+          "required_level": 36,
+          "sell_price": 2523,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_hall_dead",
+      "title": "Hall-Dead",
+      "giver_npc_id": "kw_trainer",
+      "zone": "kindlewatch",
+      "level_min": 36,
+      "level_max": 38,
+      "description": "The Hall-Dead Shieldbearer came out of Vorgrun through the crack in the doors, one at a time, and they stand in the breath outside the hall in rows. They're the hall's own guard, Durmok says, older than the ones on the Steps. They're forming up, and I've stood in enough lines to know what forming up means. Something wants a guard at the door when it comes out. Go to Vorgrun and break the line.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hall-Dead Shieldbearer",
+          "count": 6,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "Break the end of the line first. They're slow to turn, and the end can't see the middle.",
+      "turn_in_text": "The line's broken. They'll form another, but it'll take them longer.\n\nI've trained a lot of soldiers. You're the first I'd follow, and I'd rather you didn't tell the steward I said so.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_hoarfrost_stalkers"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Halden's Longbow",
+          "slot": "ranged",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 4037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 46,
+          "weapon_damage_max": 62,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Halden's Coif",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 132,
+          "required_level": 36,
+          "sell_price": 4037,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_60"
+        },
+        {
+          "name": "Halden's Leggings",
+          "slot": "legs",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 48,
+          "required_level": 36,
+          "sell_price": 5046,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_heralds_of_the_breath",
+      "title": "Heralds of the Breath",
+      "giver_npc_id": "kw_icewatch",
+      "zone": "kindlewatch",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "The Breath Herald stands at Vorgrun's doors, and when it raises its staff, the cold comes out of the crack in a wave that reaches as far as our wall. I measured it. Every time one of them speaks, my stake moves a hand's width overnight. The heralds on the cloud were the titan's voice. These are the titan's voice at the door, and they're saying the same word Haskarn heard in the link. Go to Vorgrun and stop them saying it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breath Herald",
+          "count": 5,
+          "zone": "stonefallen"
+        }
+      ],
+      "accept_text": "When it says the word, get out of the way of the wave, and hit it while it's breathing in.",
+      "turn_in_text": "The stake didn't move last night.\n\nNot a hand, not a finger, not at all. I measured it three times, and then I sat down at the foot of the wall and laughed till the guard came to see if I'd gone mad.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sfx_rime_heralds"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Knife",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 4794,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_02",
+          "weapon_damage_min": 54,
+          "weapon_damage_max": 73,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Pell's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 82,
+          "required_level": 37,
+          "sell_price": 4037,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Pell's Sabatons",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 162,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_how_far",
+      "title": "How Far",
+      "giver_npc_id": "kw_icewatch",
+      "zone": "kindlewatch",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I'm the icewatch, which means I measure the ice. Every morning I drive a stake at the foot of the wall on the north-west side of the camp, where the ice took the outer ring, and every night I see how far it's moved. Nobody believes me when I say it's speeding up, because nobody else looks. I'd like somebody else to look. Go to my stake at the foot of the wall, and see where the ice has got to.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kindlewatch",
+          "target_x": 39,
+          "target_y": 38,
+          "radius": 3,
+          "label": "Go to Pell's stake at the foot of the ice wall"
+        }
+      ],
+      "accept_text": "It's on the north-west side of the camp, past the last of the houses. You'll see the ice before you see the stake.",
+      "turn_in_text": "You saw it, then. The ice was past my stake by the length of your foot, and I drove it this morning.\n\nThat's faster than last week, and last week was faster than the week before. Now two of us know. I feel a little better and a lot worse.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Tome",
+          "slot": "off_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Pell's Handguards",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 137,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Pell's Girdle",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_furnace_cant_hold",
+      "title": "The Furnace Can't Hold",
+      "giver_npc_id": "kw_steward",
+      "zone": "kindlewatch",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "Haskarn told me the name, and Pell told me the ice stopped for one night, and Ilsabet told me the knocking's coming from under the floor. I've done the sums. The furnace holds the ice back as long as the chains hold the titan, and the chains are failing, so the furnace can't hold forever. I won't move the camp. There's nowhere warmer to move it to. Take my word to Ilsabet at Vorgrun's doors: we hold, and when the doors open, somebody goes in.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_stewards_word",
+          "count": 1,
+          "label": "Take the steward's word to Watcher Ilsabet Fenn at Vorgrun's doors"
+        }
+      ],
+      "accept_text": "Tell her I'm sorry it's her who has to hear it first, and that I know she'll understand.",
+      "turn_in_text": "We hold, and somebody goes in. She wrote that down herself, didn't she.\n\nThen I'll keep watching, and when the doors open all the way, I'll send for you, because I know who's going in, and it's you. You knew that already, I think.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_stewards_word",
+            "name": "The Steward's Word",
+            "description": "A folded page in Ingrid Halvorsen's hand, short and plain, with the camp's seal pressed into the wax.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sf_hall_watcher",
+      "requires_quests": [
+        "sfx_the_hum",
+        "sfx_the_doors"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Ingrid's Mace",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 4794,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 54,
+          "weapon_damage_max": 73,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Ingrid's Jerkin",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 97,
+          "required_level": 38,
+          "sell_price": 5046,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Ingrid's Pendant",
+          "slot": "neck",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 3028,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}
