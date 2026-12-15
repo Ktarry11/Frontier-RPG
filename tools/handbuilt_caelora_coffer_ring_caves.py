@@ -18,6 +18,7 @@ square labs and a rift with stations bolted on).
 
 HARD CONTRACTS (world/portal_manager.py)
   the Underhang       (40,77) <-> the Coffer Ring (16,112)
+                      (42,46) <-> the Rootdark (30,166), the rope down through the Drop
   the Bonded Vaults   (6,40)  <-> the Coffer Ring (48,160)
 """
 from world.tilemap import Tilemap
@@ -58,6 +59,8 @@ def _rect(b, x0, y0, x1, y1):
 # ============================================================================================ THE UNDERHANG
 HANG_SIZE = (84, 80)
 HANG_PORTAL = (40, 77)
+#: the under-folk's rope, hung off the west neck where it crosses the Drop: down to the Rootdark (15 Dec 2026)
+HANG_ROPE = (42, 46)
 HANG_BAKED = "assets/tiles/caelora/baked_underhang"
 HANG_BOSSES = {}
 HANG_CHESTS = []
@@ -109,6 +112,9 @@ def build_underhang():
         tube(b, pts, w, w, ph=2.8 + i)
     zone.collision_layer[py][px] = None
     L.mark("portal", px, py)
+    rx_, ry_ = HANG_ROPE
+    zone.collision_layer[ry_][rx_] = None
+    L.mark("portal", rx_, ry_)
     rooms = {n: (int(cx - rx), int(cy - ry), int(2 * rx), int(2 * ry)) for n, (cx, cy, rx, ry, _r) in POCKETS.items()}
     rooms["The Drop"] = (dx0 - rx, dy0 - ry, 2 * rx, 2 * ry)
     _place(zone, L, UNDERHANG, "The Rim-Eater", (68, 28), [(10, 48), (24, 14), (66, 62)],
@@ -136,7 +142,7 @@ def dress_underhang(zone, L):
 def build_underhang_full():
     zone, L = build_underhang()
     dress_underhang(zone, L)
-    L.finish([HANG_PORTAL] + list(HANG_BOSSES.values()) + HANG_CHESTS)
+    L.finish([HANG_PORTAL, HANG_ROPE] + list(HANG_BOSSES.values()) + HANG_CHESTS)
     return zone, L
 
 
