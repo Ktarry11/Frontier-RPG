@@ -38,6 +38,9 @@ OUT_OF = [
     (r"^The Spore Gallery$", ["ent_exit_fern_cavern"]),            # the Rootdark (15 Dec 2026)
     (r"^The Chain Socket$", ["ent_exit_dwarven_vault"]),
     (r"^The Wardens' Deep$", ["ent_exit_crypt_stairs"]),
+    (r"^The Sleeping Tomb$", ["ent_exit_kharad_stair"]),           # the Stonefallen (15 Dec 2026)
+    (r"^The Rime Cellars$", ["ent_exit_stone_stairs"]),
+    (r"^The Snapped Chain$", ["ent_exit_ice_tunnel"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -80,6 +83,9 @@ INTO = [
     (r"^The Spore Gallery$", ["ent_exit_root_hollow"]),            # the Rootdark (15 Dec 2026)
     (r"^The Chain Socket$", ["ent_dwarven_vault"]),
     (r"^The Wardens' Deep$", ["ent_door_stairs_down"]),
+    (r"^The Sleeping Tomb$", ["ent_door_kharad_vault"]),           # the Stonefallen (15 Dec 2026)
+    (r"^The Rime Cellars$", ["ent_flagstone_trapdoor"]),
+    (r"^The Snapped Chain$", ["ent_door_ice_steps"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),

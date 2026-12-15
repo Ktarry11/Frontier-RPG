@@ -8,16 +8,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "stamina": 7
+        "stamina": 8,
+        "strength": 3
       },
       "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
+        "defense_rating": 7
       },
       "stat_template": "str_physical",
       "item_id": "tfi_bulbnoses_lucky_foot",
-      "armor_value": null,
-      "identity": "tank_any",
+      "armor_value": 0,
+      "identity": "tank",
       "spread_role": "tank"
     },
     {
@@ -86,16 +86,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "spirit": 3,
-        "intellect": 3
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 14
+        "healing_power": 11
       },
       "stat_template": "spi_healer",
       "item_id": "tfi_hogsworths_blue_ribbon",
-      "armor_value": null,
-      "identity": "healer",
+      "armor_value": 0,
+      "identity": "spirit_healer",
       "spread_role": "heal"
     },
     {
@@ -136,7 +136,7 @@
       "attack_speed": 2.6,
       "stat_template": "agi_physical",
       "item_id": "tfi_fairground_cudgel",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
@@ -198,7 +198,7 @@
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
       "item_id": "tfi_pear_pickers_hook",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
@@ -260,7 +260,7 @@
       "attack_speed": 3.2,
       "stat_template": "int_caster",
       "item_id": "tfi_surveyors_plumb_staff",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "caster"
     },
     {
@@ -298,7 +298,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "tfi_crown_survey_seal",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer"
     },
     {
@@ -337,7 +337,7 @@
       },
       "stat_template": "str_physical",
       "item_id": "tfi_rimefleece_cloak",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_hit"
     },
     {
@@ -359,7 +359,7 @@
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
       "item_id": "tfi_frostbitten_shepherds_crook",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer"
     },
     {
@@ -436,7 +436,7 @@
       },
       "stat_template": "str_physical",
       "item_id": "tfi_tithe_wind_pendant",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_any",
       "spread_role": "tank"
     },
@@ -478,7 +478,7 @@
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
       "item_id": "tfi_whirlwind_shortbow",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin"
     }
   ]

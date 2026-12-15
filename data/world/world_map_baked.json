@@ -3867,16 +3867,34 @@
      "w": 248,
      "h": 220,
      "levels": [
-      1,
-      1
+      31,
+      38
      ],
      "thumb": "the_stonefallen.png",
      "ways": [
+      {
+       "to": "The Snapped Chain",
+       "x": 70,
+       "y": 128,
+       "kind": "cave"
+      },
+      {
+       "to": "The Sleeping Tomb",
+       "x": 150,
+       "y": 18,
+       "kind": "cave"
+      },
       {
        "to": "Kindlewatch",
        "x": 160,
        "y": 112,
        "kind": "town"
+      },
+      {
+       "to": "The Rime Cellars",
+       "x": 176,
+       "y": 196,
+       "kind": "cave"
       }
      ],
      "next": [
@@ -4840,10 +4858,28 @@
    "y": 96,
    "continent": "caelora"
   },
+  "The Snapped Chain": {
+   "zone": "The Stonefallen",
+   "x": 70,
+   "y": 128,
+   "continent": "caelora"
+  },
+  "The Sleeping Tomb": {
+   "zone": "The Stonefallen",
+   "x": 150,
+   "y": 18,
+   "continent": "caelora"
+  },
   "Kindlewatch": {
    "zone": "The Stonefallen",
    "x": 160,
    "y": 112,
+   "continent": "caelora"
+  },
+  "The Rime Cellars": {
+   "zone": "The Stonefallen",
+   "x": 176,
+   "y": 196,
    "continent": "caelora"
   },
   "Spearhold": {

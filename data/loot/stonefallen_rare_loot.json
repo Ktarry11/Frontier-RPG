@@ -1,0 +1,491 @@
+{
+  "_notes": "The Stonefallen's open-world rares (31-38). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_stonefallen_content.py.",
+  "Coalmother Grisk": [
+    {
+      "name": "Grisk's Furnace Tongs",
+      "slot": "two_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 43
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 118,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sfi_grisks_furnace_tongs",
+      "armor_value": null,
+      "identity": "strength"
+    },
+    {
+      "name": "Soot-Black Furs",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 14,
+        "agility": 9
+      },
+      "secondary_stats": {
+        "dodge_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 114,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_soot_black_furs",
+      "identity": "bear",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Stolen Steward's Gloves",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 39,
+      "stat_template": "spi_healer",
+      "item_id": "sfi_stolen_stewards_gloves",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Coal-Sack Cinch",
+      "slot": "waist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 3
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_coal_sack_cinch",
+      "identity": "agility"
+    }
+  ],
+  "The Kneeling King": [
+    {
+      "name": "Broken Stone Crown",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 6
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 239,
+      "stat_template": "str_physical",
+      "item_id": "sfi_broken_stone_crown",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Kneeling King's Signet",
+      "slot": "ring",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "sfi_kneeling_kings_signet",
+      "armor_value": null,
+      "identity": "sturdy_caster"
+    },
+    {
+      "name": "Prayer-Worn Shoulders",
+      "slot": "shoulder",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 49,
+      "stat_template": "spi_healer",
+      "item_id": "sfi_prayer_worn_shoulders",
+      "identity": "high_healer"
+    },
+    {
+      "name": "Statue-Hand Buckler",
+      "slot": "off_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "strength": 6,
+        "intellect": 3
+      },
+      "armor_value": 220,
+      "block_value": 25,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sfi_statue_hand_buckler",
+      "secondary_stats": {
+        "attack_power": 13,
+        "crit_chance_physical": 5
+      },
+      "identity": "crusader_crit"
+    }
+  ],
+  "The Barleywight": [
+    {
+      "name": "Barleywight's Sickle",
+      "slot": "main_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_barleywights_sickle",
+      "armor_value": null,
+      "identity": "agility"
+    },
+    {
+      "name": "Frozen Furrow Leggings",
+      "slot": "legs",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 60,
+      "stat_template": "spi_healer",
+      "item_id": "sfi_frozen_furrow_leggings",
+      "identity": "high_healer"
+    },
+    {
+      "name": "Sack-Cloth Hood",
+      "slot": "head",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "armor_type": "leather",
+      "armor_value": 102,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sfi_sack_cloth_hood",
+      "identity": "hunter"
+    },
+    {
+      "name": "Scarecrow's Stake",
+      "slot": "two_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "spell_hit_rating": 16
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 50,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sfi_scarecrows_stake",
+      "armor_value": null,
+      "identity": "precise_caster"
+    }
+  ],
+  "The Pale Skimmer": [
+    {
+      "name": "Pale Skimmer Cloak",
+      "slot": "back",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "sfi_pale_skimmer_cloak",
+      "armor_value": null,
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Barbed-Tail Crossbow",
+      "slot": "ranged",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 5
+      },
+      "weapon_damage_min": 59,
+      "weapon_damage_max": 80,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_barbed_tail_crossbow",
+      "armor_value": null,
+      "identity": "physical"
+    },
+    {
+      "name": "Rimed Wing Bracers",
+      "slot": "wrist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "armor_type": "plate",
+      "armor_value": 207,
+      "stat_template": "str_physical",
+      "item_id": "sfi_rimed_wing_bracers",
+      "identity": "strength"
+    },
+    {
+      "name": "Cloudglide Boots",
+      "slot": "feet",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "spi_healer",
+      "item_id": "sfi_cloudglide_boots",
+      "identity": "spirit_healer"
+    }
+  ],
+  "The Hum": [
+    {
+      "name": "Humming Link",
+      "slot": "neck",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sfi_humming_link",
+      "armor_value": null,
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Shackle-Head Flail",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 8,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sfi_shackle_head_flail",
+      "armor_value": null,
+      "identity": "crusader_crit"
+    },
+    {
+      "name": "Frost-Sung Coif",
+      "slot": "head",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_frost_sung_coif",
+      "identity": "hunter_precise"
+    },
+    {
+      "name": "Chainfall Wraps",
+      "slot": "hands",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 44,
+      "stat_template": "int_caster",
+      "item_id": "sfi_chainfall_wraps",
+      "identity": "battlemage"
+    }
+  ],
+  "Old Whitejaw": [
+    {
+      "name": "Whitejaw's Grin",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "sfi_whitejaws_grin",
+      "armor_value": null,
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Torn-Ear Mantle",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "sfi_torn_ear_mantle",
+      "identity": "healer"
+    },
+    {
+      "name": "Matriarch's Pelt Hauberk",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 210,
+      "stat_template": "str_physical",
+      "item_id": "sfi_matriarchs_pelt_hauberk",
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Icicle-Fur Band",
+      "slot": "ring",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "sfi_icicle_fur_band",
+      "armor_value": null,
+      "identity": "tank_any",
+      "spread_role": "tank"
+    }
+  ]
+}

@@ -78,7 +78,7 @@
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
       "item_id": "rdi_netweight_sling",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit"
     }
   ],
@@ -98,7 +98,7 @@
       },
       "stat_template": "str_physical",
       "item_id": "rdi_severed_strand_cord",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "tank_any",
       "spread_role": "tank"
     },
@@ -140,7 +140,7 @@
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
       "item_id": "rdi_mat_menders_needle",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "agility"
     },
     {
@@ -183,7 +183,7 @@
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
       "item_id": "rdi_overgrown_capstaff",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer"
     },
     {
@@ -238,7 +238,7 @@
       },
       "stat_template": "int_caster",
       "item_id": "rdi_moss_grown_band",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "nature"
     }
   ],
@@ -281,7 +281,7 @@
       "attack_speed": 2.6,
       "stat_template": "agi_physical",
       "item_id": "rdi_cut_rope_cleaver",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
@@ -299,7 +299,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "rdi_severas_unmooring_charm",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer"
     },
     {
@@ -330,17 +330,17 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "stamina": 11,
-        "strength": 5
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 8,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 213,
       "stat_template": "str_physical",
       "item_id": "rdi_brood_plate_shoulders",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {
@@ -362,7 +362,7 @@
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
       "item_id": "rdi_skrells_tooth",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "assassin"
     },
     {
@@ -421,7 +421,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "rdi_last_watch_lantern",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer"
     },
     {
@@ -443,7 +443,7 @@
       "attack_speed": 3.3,
       "stat_template": "str_physical",
       "item_id": "rdi_wardens_unrelieved_blade",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength_hit"
     },
     {
@@ -461,7 +461,7 @@
       },
       "stat_template": "agi_physical",
       "item_id": "rdi_watchmans_cloak",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
