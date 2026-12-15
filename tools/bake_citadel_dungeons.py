@@ -62,7 +62,7 @@ def spec_keel():
     return dict(
         build="build_keel_baked", seed=562, slug="keelworks", lava=True, mod=GF, floor=F,
         materials={"floor": M(G + "ab_iron_plates"), "hazard_f": M(G + "ab_hazard_bronze"),
-                   "deck_f": M(G + "sk_deck_grating"), "gravity_f": M(G + "kh_gravity_paving"),
+                   "deck_f": M(G + "sk_deck_grating"), "gravity_f": M(G + "kh_gravity_paving_clean"),
                    "grate_f": M(G + "ab_forge_grate"), "rail_f": M(G + "ab_rail_floor"),
                    "wall": M(dim(G + "ab_wall_gearwork", 0.75)), "pipe_w": M(dim(G + "ab_wall_foundry_pipes", 0.75)),
                    "lava": M(G + "sk_sky_deep")},
