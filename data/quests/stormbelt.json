@@ -1,0 +1,3165 @@
+{
+  "quests": [
+    {
+      "quest_id": "sbx_gulls_on_the_breakwater",
+      "title": "Gulls on the Breakwater",
+      "giver_npc_id": "sb_stormwarden",
+      "zone": "stormbelt",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "Everyone who comes in off the span walks along the Breakwater, and the Breakwater Gull has learned that most of them are too wet and too tired to fight back. They come out of the rain in a pack, hook at your eyes, and go for whatever you're carrying. A girl came through last week with her face cut to ribbons over a loaf of bread. I've got a post to keep and a lamp to keep lit, so I can't chase them myself. Clear them off the Breakwater so the next lot in arrive with their eyes.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breakwater Gull",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Keep your hood up and your back to the rocks, because they'll always come out of the rain at your face.",
+      "turn_in_text": "The Breakwater's quiet, apart from the rain, which is never quiet.\n\nYou'll do nicely, I think. Most people who come in off that span want to know where the dry is, not how they can help. Stay a moment, and I'll write you a line for Rodhaven.",
+      "next_quest_id": "sbx_under_the_rods",
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Brennick's Cap",
+          "slot": "head",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 63,
+          "required_level": 29,
+          "sell_price": 2327,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_59"
+        },
+        {
+          "name": "Brennick's Band",
+          "slot": "ring",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 1745,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Brennick's Gauntlets",
+          "slot": "hands",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 83,
+          "required_level": 29,
+          "sell_price": 1891,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_under_the_rods",
+      "title": "Under the Rods",
+      "giver_npc_id": "sb_stormwarden",
+      "zone": "stormbelt",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "Rodhaven is the town at the end of the Breakwater, behind the gate with the rods on it, and it's the only place in the Stormbelt you can sleep without the lightning finding you. Rodmaster Elin Harrowgate keeps the rods, and she keeps a tally of who comes in and what they can do. I write her a line for everyone who's worth a bed. Take her mine, and tell her the Breakwater's clear for once. She won't believe it, so you'll have to.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sbq_stormwarden_line",
+          "count": 1,
+          "label": "Take the stormwarden's line to Rodmaster Elin Harrowgate in Rodhaven"
+        }
+      ],
+      "accept_text": "Walk under the rods, not between them, and don't touch the cables, whatever they look like.",
+      "turn_in_text": "Hale's writing, and Hale doesn't write for just anybody.\n\nHe says you cleared the gulls off the Breakwater, which I've been asking someone to do for a year. You've got a bed at the Dry Bed, and you'll want it, because this storm doesn't stop, and nobody can stay out in it forever.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sbq_stormwarden_line",
+            "name": "The Stormwarden's Line",
+            "description": "A strip of oilcloth with three lines on it in grease pencil, rolled tight and tied with wire.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "rh_rodmaster",
+      "requires_quests": [
+        "sbx_gulls_on_the_breakwater"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Brennick's Staff",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 3636,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_28",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 32,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Brennick's Jerkin",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 75,
+          "required_level": 29,
+          "sell_price": 2909,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Brennick's Waistguard",
+          "slot": "waist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 125,
+          "required_level": 29,
+          "sell_price": 1600,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_rain_at_the_gate",
+      "title": "Rain at the Gate",
+      "giver_npc_id": "rh_gatewarden",
+      "zone": "rodhaven",
+      "level_min": 29,
+      "level_max": 30,
+      "description": "I keep Rodhaven's gate, and lately the rain's been trying to come through it with everybody else. The Breakwater Squall is the storm with a shape to it, a knot of rain and wind that walks up the Breakwater and throws itself at the gate. The rods take its lightning, but they can't take its weight, and it's bent two of the gate's bars already. I'd rather not explain a bent gate to the rodmaster. Go out on the Breakwater and break them up before they reach me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breakwater Squall",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Hit them while they're gathering themselves, because that's when there's the least wind in them.",
+      "turn_in_text": "The gate's dry, or as dry as anything is out here, and the bars are where they're meant to be.\n\nIf you ever find your own name on an Ascendancy list, let me know. I've got a very bad memory for lists.",
+      "next_quest_id": null,
+      "reward_exp": 1820,
+      "reward_gold": 7100,
+      "unique_item_defs": [
+        {
+          "name": "Teodor's Mantle",
+          "slot": "shoulder",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 32,
+          "required_level": 29,
+          "sell_price": 2493,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Teodor's Breeches",
+          "slot": "legs",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 77,
+          "required_level": 29,
+          "sell_price": 3116,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Teodor's Vambraces",
+          "slot": "wrist",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 129,
+          "required_level": 29,
+          "sell_price": 1558,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_eels_under_the_gate",
+      "title": "Eels Under the Gate",
+      "giver_npc_id": "rh_gatewarden",
+      "zone": "rodhaven",
+      "level_min": 29,
+      "level_max": 30,
+      "description": "The canal runs out under Rodhaven's gate to the sea, and at high water the Breakwater Eel swims straight up it. They wait in the channel under the gatehouse, and when one of my guards puts a foot in the water, they shock him off it. I've had a guard fall in twice this week, and the second one nearly didn't come back out. The rods keep the lightning off us, but they can't do anything about eels. Go out on the Breakwater where they breed and thin them out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breakwater Eel",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Keep your feet out of the water while you're doing it, or you'll be the third one I've had to fish out.",
+      "turn_in_text": "Nobody fell in today, and the guard who nearly drowned has stopped shaking.\n\nAmbrose is going to complain that you've thinned out his supper. Ignore him, because he'll complain about anything.",
+      "next_quest_id": null,
+      "reward_exp": 1820,
+      "reward_gold": 7100,
+      "unique_item_defs": [
+        {
+          "name": "Teodor's Shield",
+          "slot": "off_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 7,
+            "haste": 5
+          },
+          "armor_value": 145,
+          "required_level": 29,
+          "sell_price": 2493,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_18",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 16
+        },
+        {
+          "name": "Teodor's Greaves",
+          "slot": "feet",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 86,
+          "required_level": 29,
+          "sell_price": 2025,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Teodor's Robe",
+          "slot": "chest",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 38,
+          "required_level": 29,
+          "sell_price": 3116,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_14"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_forty_ways_with_an_eel",
+      "title": "Forty Ways with an Eel",
+      "giver_npc_id": "pt_rodhaven_cook",
+      "zone": "rodhaven",
+      "level_min": 29,
+      "level_max": 30,
+      "description": "The canals bring the eels in with the rain, but the fat ones stay out on the Breakwater, where the waves throw the fish up onto the rocks. The Breakwater Eel bites, and it bites with a shock, so most of the town won't go near them. I've got a pot on the stove for the Dry Bed and nothing to put in it but rain-bread. Bring me eel fillets from the Breakwater. I'll cook them one of the two good ways, and you can have the first bowl.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_eel_fillet",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll twitch for a while after you take them. Don't drop them, and don't let them touch bare skin.",
+      "turn_in_text": "Look at the size of those, and they're still twitching, which means they're fresh.\n\nThis is number seventeen of my forty ways, which is one of the good ones. Sit down, and don't tell Marta I gave you the first bowl before the paying guests.",
+      "next_quest_id": null,
+      "reward_exp": 1820,
+      "reward_gold": 7100,
+      "unique_item_defs": [
+        {
+          "name": "Ambrose's Spear",
+          "slot": "main_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 3895,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_10",
+          "weapon_damage_min": 60,
+          "weapon_damage_max": 81,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Ambrose's Hood",
+          "slot": "head",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 32,
+          "required_level": 29,
+          "sell_price": 2493,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_43"
+        },
+        {
+          "name": "Ambrose's Grips",
+          "slot": "hands",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 53,
+          "required_level": 29,
+          "sell_price": 2025,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_haunch_for_the_pot",
+      "title": "A Haunch for the Pot",
+      "giver_npc_id": "pt_rodhaven_cook",
+      "zone": "rodhaven",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "Eel's fine for a week, and after that people start looking at me the way they look at the rain. The Charged Boar roots in the Glass Fields, eating whatever the lightning's cooked in the sand. Its meat's got a prickle to it, but it's meat, and nobody in Rodhaven's had any since the skiffs stopped bringing pork. Bring me haunches from the Glass Fields, south of the Breakwater. I'll roast them, and the whole town will eat on the same night for once.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_boar_haunch",
+          "count": 6
+        }
+      ],
+      "accept_text": "The bristles spark when they charge, so you'd better stand to one side and let them run past you.",
+      "turn_in_text": "That's a roast for every table in the Dry Bed, and a few for the miners' widows on the East Bank.\n\nThe prickle goes away if you cook it long enough. I didn't cook it long enough the first time, and I couldn't feel my tongue for a day.",
+      "next_quest_id": null,
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Ambrose's Legguards",
+          "slot": "legs",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16,
+            "haste": 6
+          },
+          "armor_value": 128,
+          "required_level": 30,
+          "sell_price": 3331,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Ambrose's Cloak",
+          "slot": "back",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 24,
+          "required_level": 30,
+          "sell_price": 1832,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_09"
+        },
+        {
+          "name": "Ambrose's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 163,
+          "required_level": 30,
+          "sell_price": 2665,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_harpies_on_the_lines",
+      "title": "Harpies on the Lines",
+      "giver_npc_id": "rh_innkeeper",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I hang the Dry Bed's linen on the terraces to the north, because it's the only place the wind's strong enough to dry anything between showers. The Drowned-Feather Harpy has started nesting up there. They tear the sheets off the lines for their nests, and when Ansel's boy went up to get them back, they cut him so badly he's still in bed. A dry bed is all this inn has. Go up to the Drowned Terraces and drive the harpies off my lines.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned-Feather Harpy",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "They shriek before they dive. When you hear it, duck, because there's nothing else to do.",
+      "turn_in_text": "The lines are clear, and I've got sheets that are actually white again.\n\nAnsel's boy is going to be fine. He's asked to meet whoever cleared the terraces, and I said you'd come by when you can. Don't make a liar of me.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Marta's Staff",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4441,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_13",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 35,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Marta's Belt",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Marta's Band",
+          "slot": "ring",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_supper_for_the_terraces",
+      "title": "Supper for the Terraces",
+      "giver_npc_id": "rh_innkeeper",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Drummonds are the last family on the terraces, and Ansel won't come down into town, however bad it gets. He's too proud to ask for food, and I'm too stubborn to let him starve, so every week I send a basket up. This week I haven't got anyone to carry it, because the harpies have frightened off the boys who usually go. It's eel pie, a loaf and a jar of plum preserve for the little ones. Take it up to Ansel Drummond on the Drowned Terraces.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sbq_terrace_basket",
+          "count": 1,
+          "label": "Take Marta's basket to Ansel Drummond on the Drowned Terraces"
+        }
+      ],
+      "accept_text": "Tell him it's leftovers. He knows it isn't, but he'll take it if you say it is.",
+      "turn_in_text": "That's Marta's basket. She knows I can't pay her for this.\n\nTell her the preserve is the first sweet thing the little ones have had since spring. I'll pay her back when the terraces dry out, and she can laugh at me for saying so.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sbq_terrace_basket",
+            "name": "Marta's Basket",
+            "description": "A covered basket wrapped in oilcloth, warm in the middle. It smells of eel pie and plums.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sb_terrace_keeper",
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Marta's Breastplate",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 192,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate16"
+        },
+        {
+          "name": "Marta's Slippers",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Marta's Wristguards",
+          "slot": "wrist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 1665,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_bread_for_the_spoil_heap",
+      "title": "Bread for the Spoil Heap",
+      "giver_npc_id": "rh_innkeeper",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "There's a man hiding in the spoil heaps at the edge of the Press Yards. He got out of the mines, and he's been waiting for the press-gang to move on so he can make a run for town. Kasimir heard about him from a skiff captain, and Kasimir hasn't slept since, because he knows exactly what it's like in there. I can't send a boy into the yards. Take this bundle to Gideon Marsh in the spoil heap, and tell him there's a bed waiting here.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sbq_spoil_bundle",
+          "count": 1,
+          "label": "Take Marta's bundle to Gideon Marsh in the Press Yards"
+        }
+      ],
+      "accept_text": "Keep low and keep quiet, and if the press-gang sees you, they'll wonder why you're carrying bread.",
+      "turn_in_text": "Bread, and it's dry. You don't know what that means, and I hope you never do.\n\nTell her I'll come once the gang moves its shift. If I don't, tell her I tried, and that I'm grateful anyway. Rodhaven's the first place in two years that's done anything for me.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sbq_spoil_bundle",
+            "name": "Marta's Bundle",
+            "description": "A tight bundle in waxed cloth with a loaf, a twist of salt and a dry pair of socks inside.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sb_escaped_miner",
+      "requires_quests": [
+        "sbx_enforcers_in_the_yards"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Marta's Longbow",
+          "slot": "ranged",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 52,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Marta's Coif",
+          "slot": "head",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 108,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_42"
+        },
+        {
+          "name": "Marta's Leggings",
+          "slot": "legs",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 40,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_crawlers_under_the_glass",
+      "title": "Crawlers Under the Glass",
+      "giver_npc_id": "sb_glass_picker",
+      "zone": "stormbelt",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "I pick the glass the lightning makes out of the sand here, and it's the best living in the Stormbelt if you don't mind being struck at. The Glass-Back Crawler has started living under the glass, and it comes up through the crust when it feels my footsteps. One took a bite out of my boot yesterday, and the boot was my last good one. I can't pick glass if I can't walk on it. Clear the crawlers out of the Glass Fields.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glass-Back Crawler",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Listen for the crust cracking, because you'll hear them a moment before you see them.",
+      "turn_in_text": "I walked from one end of the fields to the other this morning, and nothing bit me at all.\n\nI've already found three clear pieces. That's a month's rent in Aurelion, if I ever get there.",
+      "next_quest_id": "sbx_boars_in_the_glass",
+      "reward_exp": 1820,
+      "reward_gold": 7100,
+      "unique_item_defs": [
+        {
+          "name": "Odette's Knife",
+          "slot": "main_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 2960,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_20",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Odette's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 65,
+          "required_level": 30,
+          "sell_price": 2493,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Odette's Sabatons",
+          "slot": "feet",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 129,
+          "required_level": 30,
+          "sell_price": 2025,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_boars_in_the_glass",
+      "title": "Boars in the Glass",
+      "giver_npc_id": "sb_glass_picker",
+      "zone": "stormbelt",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "The Charged Boar roots through the glass beds for whatever the lightning's cooked in the sand, and it smashes every good piece it treads on. They've learned that the freshest strikes have the most to eat, so they come running every time a bolt lands. That's exactly where the clear glass is. I've lost the best piece I ever saw to a boar's hoof. Thin them out on the Glass Fields, and I'll have something left to pick.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Charged Boar",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "They charge in a straight line and can't turn, so step aside and hit them as they pass.",
+      "turn_in_text": "That's the best week I've had in the fields since the storm started.\n\nIf you're heading to Rodhaven, tell the engineer from your world that I've got some glass for her. She keeps asking about it, and she keeps not coming out in the rain to fetch it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_crawlers_under_the_glass"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Odette's Tome",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 1998,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_3",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Odette's Handguards",
+          "slot": "hands",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 133,
+          "required_level": 30,
+          "sell_price": 2165,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Odette's Girdle",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 88,
+          "required_level": 30,
+          "sell_price": 1832,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_where_the_bolts_land",
+      "title": "Where the Bolts Land",
+      "giver_npc_id": "rh_earthborn",
+      "zone": "rodhaven",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "In Chennai I worked on substations, and I know what a field looks like when something's pulling current through it. The lightning out here doesn't land at random. It lands in the same places in the Glass Fields again and again, and the glass in those places is clearer than anywhere else, as if it's been fused a hundred times. The Glassborn are the fused glass that's stood up and started walking. Bring me clear pieces off them, and I'll find out what's pulling the bolts down.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_clear_glass",
+          "count": 5
+        }
+      ],
+      "accept_text": "The glass will be warm and humming. That's normal, or at least it's normal here.",
+      "turn_in_text": "Look at the branching in that. It's a Lichtenberg figure, frozen in glass, and it's pointing straight at the middle of the storm.\n\nWhatever is under the Eye, it isn't just attracting lightning. It's pulling it down, the way a ground pulls current, and the pull's strong enough to bend the bolts on the way.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_boars_in_the_glass"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Priya's Mace",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 3164,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 62,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Priya's Jerkin",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 80,
+          "required_level": 30,
+          "sell_price": 3331,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Priya's Pendant",
+          "slot": "neck",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 1998,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_crater",
+      "title": "The Crater (Elite)",
+      "giver_npc_id": "rh_earthborn",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Odette says there's a hole in the Glass Fields where the biggest bolt anyone's seen came down, and that the glass under it goes on for a long way. She went down once and came back out without a word, and she won't go down again. She says the bolt is still down there, and that it moves. The Fulgurite is what she calls it. Go down into Strikeglass Hollow and find it, and if it's what I think it is, stop it before it walks out.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Fulgurite",
+          "count": 1,
+          "zone": "strikeglass_hollow"
+        }
+      ],
+      "accept_text": "If it's made of charge, it'll want to discharge, so don't let it catch you standing near the others.",
+      "turn_in_text": "A bolt that landed and didn't stop. I thought I'd seen everything a current can do.\n\nThe glass at the bottom of the crater is the clearest I've ever seen. It's all pointing toward the Eye, like every bolt in the storm is trying to get there.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "sbx_where_the_bolts_land"
+      ],
+      "reward_exp": 2820,
+      "reward_gold": 11025,
+      "unique_item_defs": [
+        {
+          "name": "Priya's Greatsword",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 6662,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_23",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Priya's Bracers",
+          "slot": "wrist",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 74,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Priya's Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 45,
+          "required_level": 31,
+          "sell_price": 4264,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_22"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sbx_enforcers_in_the_yards",
+      "title": "Enforcers in the Yards",
+      "giver_npc_id": "rh_widow",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "My husband went down the Ascendancy's mine with a press-gang's hand on his collar, and they sent his boots back. The Press Yard Enforcer is the one with the hand on the collar. They walk the skiff landings and the canals at night, and anyone who's alone and doesn't look important goes into the yards. I can't bring him back, and I've stopped asking anyone to try. I'm asking you to go to the Press Yards and make the gang smaller.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Press Yard Enforcer",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Their batons carry a shock, so take it on your shield and don't take it on your head.",
+      "turn_in_text": "There are fewer of them on the canals tonight. People on the East Bank noticed, and somebody left a candle in my window.\n\nIt doesn't bring him back. I knew it wouldn't. It helps more than I thought it would.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Hannelore's Hauberk",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 132,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Hannelore's Sash",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 28,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Hannelore's Sabatons",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 137,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_haulers",
+      "title": "The Haulers",
+      "giver_npc_id": "rh_widow",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Kasimir says the mines can only run as fast as the ore comes out, and the ore comes out on the Ascendancy's constructs. The Ore-Hauler Construct carries a full cart up the incline every few minutes, all day and all night, and the miners have to keep it full. If the haulers stop, the shifts stop, and if the shifts stop, people get to sleep. Go to the Press Yards and break the haulers. I'd like the men in there to have one night's rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ore-Hauler Construct",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Go for the joints in the arms, because the plate on the front is too thick for anything you're carrying.",
+      "turn_in_text": "Kasimir heard the yard bell stop ringing for the shift change last night. It's never stopped before.\n\nOne night of sleep for every man down there. I'll take that, and I'll thank you for it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_enforcers_in_the_yards"
+      ],
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Hannelore's Grips",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Hannelore's Spaulders",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 112,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Hannelore's Pendant",
+          "slot": "neck",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_press_roster",
+      "title": "The Press Roster",
+      "giver_npc_id": "item:sbq_press_roster",
+      "zone": "stormbelt",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Shift roster, the yards, second incline. Workers on the list are to be kept to the shift and tallied on the hour. Workers who fail the tally twice are to be put on the flooded galleries. Workers lost in the flooded galleries are to be struck off, and their effects returned to their families as a courtesy of the Ascendancy. The fourth name crossed out on this page is Matthias Brisk, with a line beside it that says boots returned.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sbq_press_roster",
+          "count": 1,
+          "label": "Take the roster to Hannelore Brisk in Rodhaven"
+        }
+      ],
+      "accept_text": "Hannelore Brisk on the East Bank is the one person in Rodhaven who'll want to read this.",
+      "turn_in_text": "That's Matthias, his name in their hand, with a line through it.\n\nThe flooded galleries. He hated water, and he couldn't swim. They knew that, because it'd be on some other list. I'm going to keep this, and when the Ascendancy comes to Rodhaven, I'll read every crossed-out name on it to their faces.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "rh_widow",
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Hannelore's Cloak",
+          "slot": "back",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
+          "armor_value": 25,
+          "required_level": 32,
+          "sell_price": 1954,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Hannelore's Cuffs",
+          "slot": "wrist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 28,
+          "required_level": 32,
+          "sell_price": 1777,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Hannelore's Legplates",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 198,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_overseers",
+      "title": "Overseers",
+      "giver_npc_id": "rh_runaway",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "I woke up on these islands two years ago, and by the end of the week I was down a mine with a tally next to my name. The Press Yard Overseer is the one who keeps the tally. They don't carry a baton, they carry a lash that's charged off the rods, and they decide who goes down to the flooded galleries. I've seen them do it with a nod. Go to the Press Yards, find the overseers, and make sure they don't nod at anyone else.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Press Yard Overseer",
+          "count": 5,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "They'll stay behind the enforcers if they can, so go through the line to get at them.",
+      "turn_in_text": "No more overseers on the yard floor. The shifts will be chaos for days, and I hope it's longer.\n\nI didn't think I'd ever be glad to hear that place mentioned. You've managed it, and I'd like you to know that.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Kasimir's Cap",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 70,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Kasimir's Band",
+          "slot": "ring",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        },
+        {
+          "name": "Kasimir's Gauntlets",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_way_i_got_out",
+      "title": "The Way I Got Out",
+      "giver_npc_id": "rh_runaway",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "I got out through a flooded shaft on the west side of the Press Yards, with two others, and only I came up the other end. The Ascendancy call it the Flooded Adit. They say it's played out, and they put the miners who fail the tally on its galleries anyway. I've told everyone in Rodhaven where it is, and nobody believes me that people are still down there. Go and look at the shaft mouth on the west of the yards, and tell me if the pumps are running.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stormbelt",
+          "target_x": 37,
+          "target_y": 50,
+          "radius": 3,
+          "label": "Find the mouth of the Flooded Adit in the Press Yards"
+        }
+      ],
+      "accept_text": "You'll hear the pumps before you see the mouth. If they're running, somebody's keeping it dry for a reason.",
+      "turn_in_text": "The pumps are running. Of course they are.\n\nThey don't pump a played-out mine. They pump one with people in it, people they've written off and still want the ore from. I'm going to have to ask you to go down there, and I'm sorry, because I know exactly what it's like.",
+      "next_quest_id": "sbx_the_pump",
+      "requires_quests": [
+        "sbx_overseers"
+      ],
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Kasimir's Staff",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 31
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4441,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 35,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Kasimir's Jerkin",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 82,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Kasimir's Waistguard",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 137,
+          "required_level": 32,
+          "sell_price": 1954,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_pump",
+      "title": "The Pump (Elite)",
+      "giver_npc_id": "rh_runaway",
+      "zone": "rodhaven",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "Overseer Kalla Venn runs the Flooded Adit, and she's the one who signs the line that says the galleries are played out. She keeps the pumps at the bottom running, and when a shift fails the tally, she opens the sluice and lets the water have them. That's what happened to the two who came out with me. She's still down there at the pump, because she won't leave it to anybody else. Go down the Flooded Adit and stop her for good.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Overseer Kalla Venn",
+          "count": 1,
+          "zone": "flooded_adit"
+        }
+      ],
+      "accept_text": "She'll open the sluice when she's losing. Get off the floor if you can, and don't stay under the water.",
+      "turn_in_text": "Venn's gone, and the pump's quiet. The galleries will drain out on their own now, slowly.\n\nA skiff came in this morning with eleven people off the adit's lower shifts, and every one of them asked who'd done it. I told them. You've got friends in Rodhaven now, whatever you do next.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "sbx_the_way_i_got_out"
+      ],
+      "reward_exp": 3000,
+      "reward_gold": 11775,
+      "unique_item_defs": [
+        {
+          "name": "Kasimir's Mantle",
+          "slot": "shoulder",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 48,
+          "required_level": 33,
+          "sell_price": 4824,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Kasimir's Breeches",
+          "slot": "legs",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 114,
+          "required_level": 33,
+          "sell_price": 6031,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Kasimir's Vambraces",
+          "slot": "wrist",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 190,
+          "required_level": 33,
+          "sell_price": 3015,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "sbx_eels_in_the_spillways",
+      "title": "Eels in the Spillways",
+      "giver_npc_id": "sb_terrace_keeper",
+      "zone": "stormbelt",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "My family's farmed these terraces for nine generations, and the rain's drowned every one of them in three years. The spillways used to carry the water off, and now they're full of the Terrace Eel. They nest in the channels, they block them with their bodies, and the water backs up over the beds. My daughter put her hand in a spillway to clear it, and the shock knocked her flat. Clear the eels out of the Drowned Terraces, and let the water run.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Terrace Eel",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Stand on the walls, not in the channels, because the water carries the shock further than you'd think.",
+      "turn_in_text": "I can hear the spillways running for the first time this year.\n\nThe bottom terrace might even dry out before planting. That's the first time I've said that out loud in a long while.",
+      "next_quest_id": "sbx_pool_squalls",
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Ansel's Shield",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 8,
+            "haste": 5
+          },
+          "armor_value": 149,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 17
+        },
+        {
+          "name": "Ansel's Greaves",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Ansel's Robe",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 40,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_45"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_pool_squalls",
+      "title": "Pool Squalls",
+      "giver_npc_id": "sb_terrace_keeper",
+      "zone": "stormbelt",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Where the water stands too long on the terraces, the storm gets into it, and something gets up out of the pool. The Pool Squall is a downpour that's decided to stay, and every time one bursts, it floods the next terrace down. I've rebuilt the same wall four times this month. I'm out of stone, and I'm out of temper. Go across the Drowned Terraces and break them before they burst on their own.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pool Squall",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "When the pool under them starts to rise, they're about to burst, so hit them before then or step back.",
+      "turn_in_text": "The walls are standing, and the pools are just pools again.\n\nTell Marta the terraces will grow plums next year if the rain ever lets up. She'll laugh at me, and I'll have earned it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_eels_in_the_spillways"
+      ],
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Ansel's Spear",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4441,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Ansel's Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 35,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_03"
+        },
+        {
+          "name": "Ansel's Grips",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_charged_rainwater",
+      "title": "Charged Rainwater",
+      "giver_npc_id": "pt_rodhaven_herbs",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "Things grow in the wet up here that won't grow anywhere else, and the best of them only grow when they're watered from the storm itself. The Pool Squall on the Drowned Terraces holds rain that's been through the lightning, and it does something to a seedling that I can't explain and don't need to. I've got trays of stormroot that won't take in canal water. Bring me charged rainwater from the squalls on the terraces, and I'll have a crop by the next moon.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_charged_rainwater",
+          "count": 5
+        }
+      ],
+      "accept_text": "Seal the flask the moment you've filled it, because it'll go flat in a few minutes in the open.",
+      "turn_in_text": "These are fizzing nicely. The stormroot will drink it tonight, and it'll be a hand high by morning.\n\nIt's good for burns, and it's good for anyone who's been in the mines and can't stop shaking. I'll be using a lot of it, I think.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Wren's Legguards",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 18,
+            "haste": 6
+          },
+          "armor_value": 132,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Wren's Cloak",
+          "slot": "back",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 25,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Wren's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 168,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_crawler_glands",
+      "title": "Crawler Glands",
+      "giver_npc_id": "pt_rodhaven_herbs",
+      "zone": "rodhaven",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "Every cut that comes in from the mines goes bad in a day, because there's nothing clean in the Stormbelt except the rain, and the rain isn't clean. The Glass-Back Crawler carries a gland behind its mandibles that kills whatever's festering in a wound, and it doesn't hurt more than the wound does. I learned that from a miner who'd learned it the hard way. Bring me glands from the crawlers in the Glass Fields.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_crawler_gland",
+          "count": 6
+        }
+      ],
+      "accept_text": "Cut the gland out whole. If it bursts, it'll burn your fingers, and then I'll have two patients.",
+      "turn_in_text": "Those'll treat every cut on the East Bank for a month.\n\nIf you ever get cut down there, come straight to me, and don't let anyone stitch you without one of these on it first.",
+      "next_quest_id": null,
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Wren's Staff",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 4163,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Wren's Belt",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 55,
+          "required_level": 30,
+          "sell_price": 1832,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Wren's Band",
+          "slot": "ring",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 1998,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_rod_struck",
+      "title": "The Rod-Struck",
+      "giver_npc_id": "sb_rodkeeper",
+      "zone": "stormbelt",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "My people raised these towers to keep the storms off our islands, and they did for longer than anyone remembers. Now the old well under the Eye pulls the storm down instead, and every bolt that misses it lands on my towers. The Rod-Struck Elemental is a bolt that's landed and stayed. They walk between the towers and ground themselves on the cables, and every one of them cracks a little more of the old stone. Break them in the Rod Forest before they bring my towers down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rod-Struck Elemental",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Don't fight one under a tower, because it'll pull the next bolt straight down on both of you.",
+      "turn_in_text": "The towers held through the night, and not one of them cracked further.\n\nYou're small, but you hit like you mean it. My grandfathers would have liked you, and they didn't like anyone.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Ghorvald's Breastplate",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 198,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate04"
+        },
+        {
+          "name": "Ghorvald's Slippers",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 28,
+          "required_level": 32,
+          "sell_price": 2310,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Ghorvald's Wristguards",
+          "slot": "wrist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 91,
+          "required_level": 32,
+          "sell_price": 1777,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_sprites_on_the_cables",
+      "title": "Sprites on the Cables",
+      "giver_npc_id": "rh_rodmaster",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "Ghorvald's towers in the Rod Forest carry the lightning down old bronze cables into the rock, and while they carry, the bolts stay off my roofs. The Rod Sprite is a spark that's learned to eat. They leap from tower to tower along the cables, and they chew the bronze to get at the charge inside. A cable they've chewed through can't carry a bolt, and the bolt comes looking for a roof instead. Clear the sprites off the towers in the Rod Forest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rod Sprite",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Wait for them to jump between towers, because they're slow in the air and quick everywhere else.",
+      "turn_in_text": "The towers are carrying again. I counted the strikes on my rods this morning, and there were half as many.\n\nGhorvald won't thank you, because he doesn't thank anyone. He sent word that you can come back to his towers whenever you like, and from him that's a medal.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_the_rod_struck"
+      ],
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Elin's Longbow",
+          "slot": "ranged",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_05",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Elin's Coif",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 115,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_35"
+        },
+        {
+          "name": "Elin's Leggings",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 42,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_the_cable_roots",
+      "title": "The Cable Roots",
+      "giver_npc_id": "rh_earthborn",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "The rods on Rodhaven's roofs all run into the rock, and Elin knows where every one of them goes. What she doesn't know is where the old towers in the Rod Forest go, and neither do I. If I'm right, they don't just ground into the rock. They're connected to something, and it's the same thing that's pulling the bolts. Go to the Rod Forest and find where the oldest cables go down into the stone. Tell me which way they point.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "stormbelt",
+          "target_x": 162,
+          "target_y": 77,
+          "radius": 3,
+          "label": "Find where the old towers' cables go into the rock in the Rod Forest"
+        }
+      ],
+      "accept_text": "The Kharad rodkeeper won't like you poking at his cables. Ask him nicely, and don't touch anything.",
+      "turn_in_text": "Toward the Eye. All of them, every cable, bending the same way under the stone.\n\nThe towers weren't built to keep the storm off. They were built to carry it to whatever is under the Eye. Somebody's turned that thing round, and now it's pulling the storm in instead of drawing it off.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_the_crater"
+      ],
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Priya's Knife",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3375,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_05",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Priya's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 70,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Priya's Sabatons",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 137,
+          "required_level": 32,
+          "sell_price": 2310,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_birds_on_the_rods",
+      "title": "Birds on the Rods",
+      "giver_npc_id": "rh_rodmaster",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Every rod on every roof in Rodhaven runs into the rock, and I check each one of them every morning. The Rod Forest Thunderbird has started roosting on the towers to the north-east, and when it flies it drags a bolt behind it. Twice this month one's come down over town with the lightning on its tail, and the bolt went into a roof instead of a rod. Nobody was killed, but that was luck. Go to the Rod Forest and bring the birds down before my luck runs out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rod Forest Thunderbird",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "When the feathers start to crackle, it's about to dive, so get under something that isn't a rod.",
+      "turn_in_text": "No birds over the town this week, and every bolt went down a rod where it belonged.\n\nTen years without anybody killed by the lightning. I'd like to make it eleven, and you've helped.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Elin's Tome",
+          "slot": "off_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2132,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Elin's Handguards",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 137,
+          "required_level": 32,
+          "sell_price": 2310,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Elin's Girdle",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 91,
+          "required_level": 32,
+          "sell_price": 1954,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_18"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_feathers_for_the_rudders",
+      "title": "Feathers for the Rudders",
+      "giver_npc_id": "rh_skiffwright",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "The skiffs launch off the spillway with the falls and climb out of the storm before the lightning finds them, mostly. A Rod Forest Thunderbird feather laced into a rudder takes the charge off the skiff and throws it back into the air, and the bolt goes round you instead of through you. I've got three skiffs on the slip without them, and three crews waiting. Bring me flight feathers from the thunderbirds in the Rod Forest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "sbq_thunder_feather",
+          "count": 6
+        }
+      ],
+      "accept_text": "Only the long flight feathers will do. The little ones crackle, but they don't carry.",
+      "turn_in_text": "That's three rudders laced, and three crews who'll come home tonight.\n\nIf you ever need a skiff out of here in a hurry, you've got one. I don't say that to many.",
+      "next_quest_id": null,
+      "reward_exp": 1940,
+      "reward_gold": 7600,
+      "unique_item_defs": [
+        {
+          "name": "Doran's Mace",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3375,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Doran's Jerkin",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 82,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Doran's Pendant",
+          "slot": "neck",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_harpies_over_the_eyewall",
+      "title": "Harpies over the Eyewall",
+      "giver_npc_id": "rh_skiffwright",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "The fastest way out of the Stormbelt is straight up from the Eyewall, where the storm's so bad the lightning can't pick a target. The Eyewall Harpy rides the gusts up there, and it's learned to wait for skiffs. They tear the sail, the skiff drops, and the harpies take whatever falls out. I lost a skiff and two crew to them last month. Go to the Eyewall and clear the sky above it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Eyewall Harpy",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "They ride the wind, so fight with it at your back, and they'll have to come at you the hard way.",
+      "turn_in_text": "The skiffs went up through the Eyewall this morning without a scratch on the sails.\n\nI'll name the next skiff off the slip after you, if you like. It's unlucky, but I'm not superstitious.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Doran's Greatsword",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4729,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_31",
+          "weapon_damage_min": 65,
+          "weapon_damage_max": 88,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Doran's Bracers",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 32,
+          "sell_price": 1891,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Doran's Hood",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_rocs_of_the_eyewall",
+      "title": "Rocs of the Eyewall",
+      "giver_npc_id": "rh_trainer",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "I flew escort for the skiffs before the storm closed in, and the Eyewall Roc is the reason I stopped. They're big enough to take a skiff in their claws and patient enough to follow one for an hour. They nest in the worst of the storm, on the south side of the Eye, where nothing else can fly. I've taught every fighter in Rodhaven to stay away from them. You're not from Rodhaven, so go to the Eyewall and bring them down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Eyewall Roc",
+          "count": 5,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "When it spreads its wings, it's going to buffet you flat, so brace yourself or get behind something.",
+      "turn_in_text": "The rocs are down, and nobody got fed to the birds.\n\nI'll stop telling my students to stay away from the Eyewall. I'll tell them to watch you instead, if you'll let them.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Rhys's Hauberk",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 136,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Rhys's Sash",
+          "slot": "waist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 29,
+          "required_level": 32,
+          "sell_price": 2081,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Rhys's Sabatons",
+          "slot": "feet",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 141,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_gale_furies",
+      "title": "Gale Furies",
+      "giver_npc_id": "rh_trainer",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "The wind round the Eye never stops, and in the worst of it the storm has started to stand up and fight. The Gale Fury is a gust with a temper, and it knocks anybody walking the Eyewall clean off the island. Two of my students went out to the Eyewall to prove they could, and only one came back. I'd like no more of them to try. Go to the Eyewall and put the furies down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gale Fury",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "Keep your feet wide and your weight low. They're trying to knock you off balance, and after that they'll try to knock you off the edge.",
+      "turn_in_text": "The Eyewall's only a hurricane again, and nobody's being thrown off it.\n\nThe student who came back wants to know how you did it. I told him you didn't fall off, which is most of the trick.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Rhys's Grips",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_04"
+        },
+        {
+          "name": "Rhys's Spaulders",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 115,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Rhys's Pendant",
+          "slot": "neck",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_sentinels_of_the_eye",
+      "title": "Sentinels of the Eye",
+      "giver_npc_id": "sb_eye_watcher",
+      "zone": "stormbelt",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "In here it's quiet and the sun's out, and I hate it, because the quiet is the engine drawing everything in. The Ascendancy's guarding the middle of the Eye, and I want to know what they're guarding. The Eye Sentinel stands in a ring round the hole in the middle, and nobody walks past them who isn't wearing their colours. I've watched them change the guard every hour for a month. Break the ring, and let me get close enough to see.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Eye Sentinel",
+          "count": 6,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "They'll hold their ground and wait for you to come to them, so make them come to you instead.",
+      "turn_in_text": "The ring's broken, and I walked right up to the edge of the hole.\n\nThere's a stair going down, and the humming's coming up it. Whatever's at the bottom of that stair is what's making the storm.",
+      "next_quest_id": null,
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Lysa's Cloak",
+          "slot": "back",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
+          "armor_value": 26,
+          "required_level": 33,
+          "sell_price": 2081,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Lysa's Cuffs",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 29,
+          "required_level": 33,
+          "sell_price": 1891,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Lysa's Legplates",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 204,
+          "required_level": 33,
+          "sell_price": 3783,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_storm_callers",
+      "title": "Storm-Callers",
+      "giver_npc_id": "rh_earthborn",
+      "zone": "rodhaven",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "Lysa's sent word from the Eye that the Ascendancy have people standing in the calm with their staves up, and every time they call, the clouds turn and come in toward the middle. That's what a current does when something gives it a path to ground. The Storm-Caller of the Eye is the path, or part of it, and the engine under the Eye is the ground. If I'm right, taking the callers away should slow the storm down. Go to the Eye, put the storm-callers down, and I'll watch the clouds from here.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Storm-Caller of the Eye",
+          "count": 5,
+          "zone": "stormbelt"
+        }
+      ],
+      "accept_text": "When they raise their staves, they're about to call a bolt on you, so break their stance before they finish.",
+      "turn_in_text": "The clouds slowed. Only a little, and only for an hour, but I watched them slow.\n\nThat's enough to prove it. The storm isn't weather. It's being pulled, and the pull comes from whatever's at the bottom of Lysa's stair.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "sbx_sentinels_of_the_eye"
+      ],
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Priya's Cap",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 33,
+          "sell_price": 3026,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_54"
+        },
+        {
+          "name": "Priya's Band",
+          "slot": "ring",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 2270,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Priya's Gauntlets",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 94,
+          "required_level": 33,
+          "sell_price": 2459,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sbx_where_the_storm_comes_from",
+      "title": "Where the Storm Comes From",
+      "giver_npc_id": "rh_rodmaster",
+      "zone": "rodhaven",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "Priya says the cables all bend toward the Eye, Ghorvald says the old well under it pulls the storm down, and the watcher in the Eye has sent word that there's a stair. I've kept Rodhaven alive for ten years by sending the lightning somewhere else, and I can't do it forever. If the storm's being pulled, somebody can stop whatever's pulling it. Take my word to Watcher Lysa Corran in the Eye, and tell her Rodhaven is behind whoever goes down.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sbq_rodmasters_word",
+          "count": 1,
+          "label": "Take the rodmaster's word to Watcher Lysa Corran in the Eye"
+        }
+      ],
+      "accept_text": "Tell her I'd go myself if the rods could spare me. They can't, and she knows it.",
+      "turn_in_text": "Elin's word, in her own hand, and she's put the town's seal on it.\n\nThen it's decided. The stair goes down to a place the Kharad called the Thunderwell, and the Ascendancy has it running. When you're ready, the door's in the middle of the Eye. Take a group, because you'll need one.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sbq_rodmasters_word",
+            "name": "The Rodmaster's Word",
+            "description": "A short letter on oilcloth in Elin Harrowgate's hand, sealed with a twist of copper wire and Rodhaven's mark.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sb_eye_watcher",
+      "requires_quests": [
+        "sbx_the_cable_roots",
+        "sbx_storm_callers"
+      ],
+      "reward_exp": 2000,
+      "reward_gold": 7850,
+      "unique_item_defs": [
+        {
+          "name": "Elin's Staff",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 4729,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 26,
+          "weapon_damage_max": 36,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Elin's Jerkin",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 85,
+          "required_level": 33,
+          "sell_price": 3783,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Elin's Waistguard",
+          "slot": "waist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 141,
+          "required_level": 33,
+          "sell_price": 2081,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

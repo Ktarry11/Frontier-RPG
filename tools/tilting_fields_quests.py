@@ -573,4 +573,19 @@ def build():
         grant_items=carry("tfq_dawn_reading", "The Dawn Reading", "A slate with this morning's plumb reading chalked "
                           "on it, underlined twice in the Plumbwarden's hand."),
         turn_in_npc_id=REEVE, zone=TOWN, requires_quests=["tfx_the_anchor_pit"]))
+    A(Q("tfx_west_into_the_storm", "West into the Storm", TOBIN, 29, 29, "Tobin's",
+        "There's a span off the west edge of the Fields that nobody from Bracewell has crossed in three years, because "
+        "the storm on the far side of it never lifts. A man came over it yesterday, soaked to the bone and singed down "
+        "one sleeve, and he said there's a town out there called Rodhaven that lives under lightning rods. He left "
+        "a coil of good Bracewell rope for the stormwarden who pulled him off the Breakwater, because he'd promised "
+        "him one. I can't leave the gate, and he's gone on down the stair. Take the rope over the west span to the "
+        "stormwarden for him.",
+        [deliver("tfq_coil_of_rope", "Take the coil of rope over the west span to the stormwarden on the Breakwater")],
+        "You'll be wet from the first step, so keep the rope under your coat if you'd like it to arrive dry.",
+        "Is that Bracewell rope? He remembered, then, and he sent it with you.\n\nYou've walked into the Stormbelt, and "
+        "it's going to rain on you every minute you're here. Rodhaven's along the Breakwater, under the rods, and "
+        "it's the only dry roof for a long way.",
+        grant_items=carry("tfq_coil_of_rope", "Coil of Bracewell Rope", "A tight coil of tarred rope with the "
+                          "ropewright's knot on the end. It's the best rope anyone's seen out here in years."),
+        zone=TOWN, turn_in_npc_id="sb_stormwarden", requires_quests=["tfx_vultures_on_the_lines"]))
     return out
