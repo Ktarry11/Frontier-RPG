@@ -21,8 +21,9 @@ rest is what lives in a storm that never stops: eels, harpies, rocs and thunderb
       Strikeglass Hollow (cave, 31)                                                             boss: The Fulgurite
       The Flooded Adit (cave, 32-33), the Stormbelt's story cave                                boss: Overseer Kalla Venn
 
-SPRITES: meant sb_* art (the SB1 sheet, claude/stormbelt_art_prompts.md) with stand-ins from the sky, the Aetherians,
-the coast and the eels until it lands.
+SPRITES: meant sb_* art (the SB1 sheet, claude/stormbelt_art_prompts.md) with stand-ins from the sky, the Aetherians
+and the coast until it lands. The gull, the eels, the thunderbird, the roc, the eyewall harpy, the Eye's sentinels and
+the storm-callers keep the art they have: it's already what they are.
 
 THE NUMBERS are the route's: rares at x1.8, the Fulgurite x2.3, Kalla Venn x2.5; ONE item per kill from four, item level
 the creature's level + 3 (+ 2 for the Hollow, + 3 for the Adit).
@@ -48,9 +49,9 @@ GLASS, ADIT = "Strikeglass Hollow", "The Flooded Adit"
 #: name -> (template, lo, hi, rare/boss multiplier or None, art, stand-in, kit shape, school, [ability names])
 ROSTER = {
     # ---- the Breakwater (29): where the storm starts
-    "Breakwater Gull":          ("beast_fast", 29, 30, None, "sb_stormcrest_gull", "cs_stormcrest_gull", "beast",
+    "Breakwater Gull":          ("beast_fast", 29, 30, None, "cs_stormcrest_gull", "cs_stormcrest_gull", "beast",
                                  "physical", ["Hooked Beak", "Dive Out of the Rain", "Pecked Raw"]),
-    "Breakwater Eel":           ("beast_fast", 29, 30, None, "sb_breakwater_eel", "eel_electric_1", "beast",
+    "Breakwater Eel":           ("beast_fast", 29, 30, None, "eel_electric_1", "eel_electric_1", "beast",
                                  "nature", ["Shocking Bite", "Coil Round the Ankle", "Jolted"]),
     "Breakwater Squall":        ("elemental_caster", 29, 30, None, "sb_squall", "sk_storm_elemental", "caster",
                                  "nature", ["Sheet of Rain", "Gust Off the Sea", "Soaked Through"]),
@@ -62,7 +63,7 @@ ROSTER = {
     "Charged Boar":             ("beast_large", 30, 31, None, "sb_charged_boar", "sk_crystal_boar", "bruiser",
                                  "nature", ["Sparking Tusks", "Bristling Charge", "Static Shock"]),
     # ---- the Drowned Terraces (31-32): pools and spillways
-    "Terrace Eel":              ("beast_fast", 31, 32, None, "sb_terrace_eel", "eel_electric_2", "beast",
+    "Terrace Eel":              ("beast_fast", 31, 32, None, "eel_electric_2", "eel_electric_2", "beast",
                                  "nature", ["Shocking Bite", "Out of the Spillway", "Jolted"]),
     "Pool Squall":              ("elemental_caster", 31, 32, None, "sb_squall", "sk_storm_elemental", "caster",
                                  "nature", ["Downpour", "Burst the Pool", "Soaked Through"]),
@@ -78,21 +79,21 @@ ROSTER = {
     # ---- the Rod Forest (32): the Kharad's old lightning towers
     "Rod-Struck Elemental":     ("elemental_bruiser", 32, 33, None, "sb_rod_struck", "sk_lightning_elemental",
                                  "bruiser", "nature", ["Grounding Fist", "Arc Between the Rods", "Static Shock"]),
-    "Rod Forest Thunderbird":   ("beast_fast", 32, 33, None, "sb_thunderbird", "sk_thunderbird", "beast",
+    "Rod Forest Thunderbird":   ("beast_fast", 32, 33, None, "sk_thunderbird", "sk_thunderbird", "beast",
                                  "nature", ["Charged Talons", "Thunderclap Wings", "Deafened"]),
     "Rod Sprite":               ("elemental_caster", 32, 33, None, "sb_rod_sprite", "cs_storm_imp", "caster",
                                  "nature", ["Spark Toss", "Leap Rod to Rod", "Jolted"]),
     # ---- the Eyewall (32-33): the storm at its worst
-    "Eyewall Roc":              ("beast_large", 32, 33, None, "sb_eyewall_roc", "cs_storm_roc", "bruiser",
+    "Eyewall Roc":              ("beast_large", 32, 33, None, "cs_storm_roc", "cs_storm_roc", "bruiser",
                                  "physical", ["Storm-Hooked Beak", "Buffet of Wings", "Knocked Flat"]),
     "Gale Fury":                ("elemental_caster", 32, 33, None, "sb_gale_fury", "sk_gale_elemental", "caster",
                                  "nature", ["Shearing Wind", "Wall of Rain", "Off Balance"]),
-    "Eyewall Harpy":         ("humanoid_caster", 32, 33, None, "sb_stormreach_harpy", "cs_stormreach_harpy",
+    "Eyewall Harpy":         ("humanoid_caster", 32, 33, None, "cs_stormreach_harpy", "cs_stormreach_harpy",
                                  "caster", "nature", ["Raking Talons", "Ride the Gust", "Deafened"]),
     # ---- the Eye (33): calm and dry, the Ascendancy's own
-    "Eye Sentinel":             ("humanoid_warrior", 33, 33, None, "sb_eye_sentinel", "ae_sentinel", "warrior",
+    "Eye Sentinel":             ("humanoid_warrior", 33, 33, None, "ae_sentinel", "ae_sentinel", "warrior",
                                  "physical", ["Storm-Halberd", "Hold the Calm", "Pinned"]),
-    "Storm-Caller of the Eye":  ("humanoid_caster", 33, 33, None, "sb_storm_caller", "ae_storm_caller", "caster",
+    "Storm-Caller of the Eye":  ("humanoid_caster", 33, 33, None, "ae_storm_caller", "ae_storm_caller", "caster",
                                  "nature", ["Called Bolt", "Draw the Storm", "Static Shock"]),
     # ---- the rares
     "Old Brine-Coil":           ("beast_large", 30, 30, 1.8, "sb_rare_brine_coil", "eel_electric_2", "rare",
@@ -128,7 +129,7 @@ GLASS_ROSTER = {
 ADIT_ROSTER = {
     "Adit Enforcer":            ("humanoid_warrior", 32, 33, None, "sb_yard_enforcer", "ae_legionary", "warrior",
                                  "physical", ["Shock Baton", "Down the Incline", "Dazed"]),
-    "Flooded-Shaft Eel":        ("beast_fast", 32, 33, None, "sb_terrace_eel", "eel_electric_1", "beast",
+    "Flooded-Shaft Eel":        ("beast_fast", 32, 33, None, "eel_electric_1", "eel_electric_1", "beast",
                                  "nature", ["Shocking Bite", "Up Out of the Sump", "Jolted"]),
     "Pump Construct":           ("elemental_bruiser", 32, 33, None, "sb_pump_construct", "ae_repair_drone", "bruiser",
                                  "physical", ["Piston Arm", "Blow the Valve", "Scalded"]),

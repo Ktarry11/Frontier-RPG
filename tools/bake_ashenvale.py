@@ -1554,12 +1554,12 @@ KEELSTONE_SHEET.update({
 ASC_SHEET = dict(EXPANSE_SHEET)
 ASC_SHEET.update({
     "av_forest_floor":   _sk("sk_wind_grass"),
-    "av_forest_grass":   _sk("vy_slate_gravel"),
+    "av_forest_grass":   _sk("vy_slate_gravel_clean"),
     "av_fern_floor":     _sk("sk_storm_rock"),
-    "av_root_earth":     _sk("vy_slate_gravel"),
+    "av_root_earth":     _sk("vy_slate_gravel_clean"),
     "av_needle_mulch":   _sk("sk_wind_grass"),
     "av_rocky_ground":   _sk("sk_storm_rock"),
-    "av_lake_mud":       _sk("vy_slate_gravel"),
+    "av_lake_mud":       _sk("vy_slate_gravel_clean"),
     "av_bluebell":       _sk("sk_wind_grass"),
     "av_canopy":         _sk("sk_wind_grass", extra="canopy"),
     "av_road_centre":    _sk("ae_marble_cobbles"),
@@ -1569,7 +1569,7 @@ ASC_SHEET.update({
     "av_plaza_stone":    _sk("ae_engine_plates"),
     "av_scorched":       _sk("ff_burnt_bronze"),
     "av_burned_forest":  _sk("ff_burnt_bronze"),
-    "av_corrupt_ground": _sk("vy_slate_gravel"),
+    "av_corrupt_ground": _sk("vy_slate_gravel_clean"),
     "av_moon_rim":       _sk("sk_storm_rock"),
 })
 #: Aurelion (sheet AE): a city of white and gold. Slabs with gold lines and white marble everywhere underfoot (the

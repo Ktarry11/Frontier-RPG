@@ -34,7 +34,7 @@ def hearthdeep():
                    "forge_f": M(SK + "ae_forge_floor"), "talon_f": M(SK + "vy_talon_stone"),
                    "heat_f": M(SK + "ae_hot_metal"),
                    "water_s": M(SK + "sk_sky_pool"), "water_d": M(SK + "sk_sky_deep"),
-                   "wall": M(SK + "kh_citadel_wall"), "veyr_w": M(SK + "vy_carved_wall")},
+                   "wall": M(SK + "kh_citadel_wall_clean"), "veyr_w": M(SK + "vy_carved_wall")},
         floor_keys=["floor", "granite_f", "forge_f", "talon_f", "heat_f"],
         wall_keys=["wall", "veyr_w"],
         floors={"granite_f": [_e(HD.FLUE)], "forge_f": [_e(HD.WORKS)], "talon_f": [_e(HD.GALLERY)],
@@ -52,10 +52,10 @@ def wellspring():
     WS.build_wellspring_baked()
     return dict(
         build="build_wellspring_baked", seed=5913, slug="wellspring", tile_water=True,
-        materials={"floor": M(SK + "kh_temple_floor"), "bed_f": M(SK + "kh_mineral_mosaic"),
+        materials={"floor": M(SK + "kh_temple_floor_clean"), "bed_f": M(SK + "kh_mineral_mosaic"),
                    "rune_f": M(SK + "vy_rune_platform"), "vein_f": M(SK + "sk_crystal_veins"),
                    "water_s": M(SK + "sk_sky_pool"), "water_d": M(SK + "sk_sky_deep"),
-                   "wall": M(SK + "kh_relief_wall"), "veyr_w": M(SK + "vy_carved_wall")},
+                   "wall": M(SK + "kh_relief_wall_clean"), "veyr_w": M(SK + "vy_carved_wall")},
         floor_keys=["floor", "bed_f", "rune_f", "vein_f"],
         wall_keys=["wall", "veyr_w"],
         floors={"bed_f": [_e(WS.BEDS_W), _e(WS.BEDS_E)], "rune_f": [(44, 86, 20, 5), (44, 10, 5, 10)],

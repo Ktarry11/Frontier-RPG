@@ -82,7 +82,7 @@ def spec_pit():
     return dict(
         build="build_pit_full", seed=905, slug="anchor_pit",
         materials={"floor": M(dim(TN + "tan_hardpan_orange", 0.72), dim(TN + "tan_scrub_sand", 0.7)),
-                   "root": M(dim("sky/ground/kh_gravity_paving", 0.75)),
+                   "root": M(dim("sky/ground/kh_gravity_paving_clean", 0.75)),
                    "cut": M(dim(CS + "cs_sawn_crystal_floor", 0.72)),
                    "bay": M(dim(TN + "tan_sand_pebble", 0.72)),
                    "wall": M(dim(CS + "cs_wall_cut_face", 0.55)),
