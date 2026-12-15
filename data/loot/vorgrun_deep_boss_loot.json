@@ -17,7 +17,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "vhd_unthawed_hymnal",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "spirit_healer"
     },
     {
@@ -98,7 +98,7 @@
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
       "item_id": "vhd_fenroks_twin_fang",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "rogue_crit"
     },
     {
@@ -127,16 +127,16 @@
       "rarity": "rare",
       "required_level": 38,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 10,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 7,
-        "dodge_rating": 5
+        "defense_rating": 8
       },
       "stat_template": "str_physical",
       "item_id": "vhd_hound_collar_choker",
-      "armor_value": null,
-      "identity": "tank_any",
+      "armor_value": 0,
+      "identity": "tank",
       "spread_role": "tank"
     },
     {
@@ -216,7 +216,7 @@
       "attack_speed": 3.3,
       "stat_template": "str_physical",
       "item_id": "vhd_icicle_fang_glaive",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "strength"
     },
     {
@@ -259,7 +259,7 @@
       "attack_speed": 3.6,
       "stat_template": "agi_physical",
       "item_id": "vhd_first_thralls_club",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "physical"
     },
     {
@@ -316,7 +316,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "vhd_thrall_bound_ring",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "healer"
     }
   ],
@@ -339,7 +339,7 @@
       "attack_speed": 3.2,
       "stat_template": "int_caster",
       "item_id": "vhd_bound_winters_staff",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "frost"
     },
     {
@@ -376,7 +376,7 @@
       },
       "stat_template": "spi_healer",
       "item_id": "vhd_hrimthals_heartlight",
-      "armor_value": null,
+      "armor_value": 0,
       "identity": "high_healer"
     },
     {

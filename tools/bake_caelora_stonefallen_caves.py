@@ -35,7 +35,7 @@ def spec_tomb():
     return dict(
         build="build_tomb_full", seed=931, slug="sleeping_tomb",
         materials={"floor": M(dim(CL + "cl_stone_frost", 0.74)),
-                   "chamber": M(dim(SK + "kh_temple_floor", 0.7)),
+                   "chamber": M(dim(SK + "kh_temple_floor_clean", 0.7)),
                    "breach": M(dim(UD + "ud_ice_cracked", 0.72), dim(UD + "ud_ice_floor", 0.72)),
                    "wall": M(dim(SK + "sk_ancient_wall", 0.36)),
                    "ice_w": M(dim(UD + "ud_ice_wall", 0.55))},

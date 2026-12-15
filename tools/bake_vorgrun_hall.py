@@ -37,7 +37,7 @@ def spec_upper():
     return dict(
         build="build_baked", seed=941, slug="vorgrun_upper",
         materials={"floor": M(dim(CL + "cl_stone_frost", 0.72)),
-                   "tombs": M(dim(SK + "kh_temple_floor", 0.68)),
+                   "tombs": M(dim(SK + "kh_temple_floor_clean", 0.68)),
                    "forge": M(dim(SK + "kh_gravity_cracks", 0.6)),
                    "throne": M(dim(SK + "kh_gold_marble", 0.66)),
                    "wall": M(dim(SK + "sk_ancient_wall", 0.38)),
@@ -64,7 +64,7 @@ def spec_deep():
     return dict(
         build="build_baked", seed=943, slug="vorgrun_deep",
         materials={"floor": M(dim(CL + "cl_glacier_ice", 0.74), dim(UD + "ud_ice_cracked", 0.72)),
-                   "halls": M(dim(SK + "kh_frost_stone", 0.66)),
+                   "halls": M(dim(SK + "kh_frost_stone_clean", 0.66)),
                    "binding": M(dim(UD + "ud_ice_floor", 0.76), dim(SK + "kh_gravity_cracks", 0.7)),
                    "wall": M(dim(UD + "ud_ice_wall", 0.55)),
                    "stone_w": M(dim(SK + "sk_ancient_wall", 0.4))},

@@ -12822,6 +12822,116 @@
           }
         }
       }
+    },
+    "The Stormbelt": {
+      "name": "The Stormbelt",
+      "open_zone": {
+        "name": "The Stormbelt",
+        "creatures": {
+          "Breakwater Gull": 3,
+          "Breakwater Squall": 3,
+          "Glass-Back Crawler": 2
+        }
+      },
+      "subzones": {
+        "The Breakwater": {
+          "name": "The Breakwater",
+          "creatures": {
+            "Breakwater Gull": 5,
+            "Breakwater Eel": 4,
+            "Breakwater Squall": 4,
+            "Old Brine-Coil": 0
+          }
+        },
+        "The Glass Fields": {
+          "name": "The Glass Fields",
+          "creatures": {
+            "Glass-Back Crawler": 5,
+            "Glassborn": 4,
+            "Charged Boar": 4,
+            "The Glassblower": 0
+          }
+        },
+        "The Drowned Terraces": {
+          "name": "The Drowned Terraces",
+          "creatures": {
+            "Terrace Eel": 5,
+            "Pool Squall": 4,
+            "Drowned-Feather Harpy": 4,
+            "The Poolmother": 0
+          }
+        },
+        "The Press Yards": {
+          "name": "The Press Yards",
+          "creatures": {
+            "Press Yard Enforcer": 5,
+            "Press Yard Overseer": 3,
+            "Ore-Hauler Construct": 4,
+            "Yardboss Merrit Hale": 0
+          }
+        },
+        "The Rod Forest": {
+          "name": "The Rod Forest",
+          "creatures": {
+            "Rod-Struck Elemental": 5,
+            "Rod Forest Thunderbird": 4,
+            "Rod Sprite": 4,
+            "Crackle-Crest": 0
+          }
+        },
+        "The Eyewall": {
+          "name": "The Eyewall",
+          "creatures": {
+            "Eyewall Roc": 4,
+            "Gale Fury": 5,
+            "Eyewall Harpy": 4,
+            "The Eyewall Matriarch": 0
+          }
+        },
+        "The Eye": {
+          "name": "The Eye",
+          "creatures": {
+            "Eye Sentinel": 4,
+            "Storm-Caller of the Eye": 4
+          }
+        }
+      },
+      "caves": {
+        "Strikeglass Hollow": {
+          "name": "Strikeglass Hollow",
+          "creatures": {
+            "Strikeglass Shardling": 4,
+            "Hollow Spark": 4,
+            "Pocket Crawler": 4,
+            "The Fulgurite": 0
+          }
+        },
+        "The Flooded Adit": {
+          "name": "The Flooded Adit",
+          "creatures": {
+            "Adit Enforcer": 4,
+            "Flooded-Shaft Eel": 4,
+            "Pump Construct": 4,
+            "Adit Shift-Boss": 4,
+            "Overseer Kalla Venn": 0
+          }
+        },
+        "The Thunderwell": {
+          "name": "The Thunderwell",
+          "creatures": {
+            "Press-Ganger": 4,
+            "Ascendancy Artificer": 4,
+            "Storm Construct": 4,
+            "Loose Spark": 4,
+            "Charged Elemental": 4,
+            "Press-Captain Orrel Dask": 0,
+            "The Bottled Tempest": 0,
+            "Chief Artificer Maren Coyle": 0,
+            "Stormwright Ilsabeth Quist": 0,
+            "The Thunderwell's Heart": 0
+          }
+        }
+      }
     }
   }
 }

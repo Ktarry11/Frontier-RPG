@@ -32244,6 +32244,36 @@
       }
     },
     {
+      "quest_id": "cbt_thunderwell",
+      "title": "Back Through The Thunderwell",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "thunderwell",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Thunderwell could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 34 for the run. Clear it to The Thunderwell's Heart and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Thunderwell's Heart",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Thunderwell's Heart on a timewalking run of The Thunderwell"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Thunderwell. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to The Thunderwell's Heart at level 34, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Thunderwell",
+        "level": 34,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_mother_vein",
       "title": "Back Through The Mother Vein",
       "giver_npc_id": "callboard",
