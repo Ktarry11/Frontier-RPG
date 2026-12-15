@@ -3773,6 +3773,113 @@
       ],
       "gear_reward_gear_level": 30,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "tfx_west_into_the_storm",
+      "title": "West into the Storm",
+      "giver_npc_id": "bw_gate_ward",
+      "zone": "bracewell",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "There's a span off the west edge of the Fields that nobody from Bracewell has crossed in three years, because the storm on the far side of it never lifts. A man came over it yesterday, soaked to the bone and singed down one sleeve, and he said there's a town out there called Rodhaven that lives under lightning rods. He left a coil of good Bracewell rope for the stormwarden who pulled him off the Breakwater, because he'd promised him one. I can't leave the gate, and he's gone on down the stair. Take the rope over the west span to the stormwarden for him.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "tfq_coil_of_rope",
+          "count": 1,
+          "label": "Take the coil of rope over the west span to the stormwarden on the Breakwater"
+        }
+      ],
+      "accept_text": "You'll be wet from the first step, so keep the rope under your coat if you'd like it to arrive dry.",
+      "turn_in_text": "Is that Bracewell rope? He remembered, then, and he sent it with you.\n\nYou've walked into the Stormbelt, and it's going to rain on you every minute you're here. Rodhaven's along the Breakwater, under the rods, and it's the only dry roof for a long way.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "tfq_coil_of_rope",
+            "name": "Coil of Bracewell Rope",
+            "description": "A tight coil of tarred rope with the ropewright's knot on the end. It's the best rope anyone's seen out here in years.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sb_stormwarden",
+      "requires_quests": [
+        "tfx_vultures_on_the_lines"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Tobin's Mace",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 2763,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 43,
+          "weapon_damage_max": 58,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Tobin's Jerkin",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 75,
+          "required_level": 29,
+          "sell_price": 2909,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Tobin's Pendant",
+          "slot": "neck",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 29,
+          "sell_price": 1745,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
