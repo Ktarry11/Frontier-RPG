@@ -22,8 +22,8 @@ gives way to thawed mud and grass in a ring, as far as the furnace's heat reache
     Vorgrun ............... north-west: the hall's island, Vorgrun Hall's doors, the Breath strongest (36-38)
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  the Rootdark (247,112), the Hollow Stair's tunnel
-  later    Kindlewatch (160,112); the Sleeping Tomb (150,18); the Rime Cellars (176,196); the Snapped Chain (70,128);
+  portals  the Rootdark (247,112), the Hollow Stair's tunnel; Kindlewatch (160,112), the camp's gate
+  later    the Sleeping Tomb (150,18); the Rime Cellars (176,196); the Snapped Chain (70,128);
            Vorgrun Hall (40,26); the Veyrward March (1,46)
 """
 import os
@@ -41,9 +41,9 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(247, 112): "The Rootdark"}
-ARRIVALS = [(242, 112)]
-LATER_PORTALS = {(160, 112): "Kindlewatch", (150, 18): "The Sleeping Tomb", (176, 196): "The Rime Cellars",
+PORTALS = {(247, 112): "The Rootdark", (160, 112): "Kindlewatch"}
+ARRIVALS = [(242, 112), (160, 117)]
+LATER_PORTALS = {(150, 18): "The Sleeping Tomb", (176, 196): "The Rime Cellars",
                  (70, 128): "The Snapped Chain", (40, 26): "Vorgrun Hall", (1, 46): "The Veyrward March"}
 START = (242, 112)
 
