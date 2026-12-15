@@ -43,6 +43,7 @@ ZONES = {
     "stonefallen": "tools.handbuilt_caelora_stonefallen",
     "kindlewatch": "tools.handbuilt_caelora_kindlewatch",
     "stormbelt": "tools.handbuilt_caelora_stormbelt",
+    "rodhaven": "tools.handbuilt_caelora_rodhaven",
     "lanternhang": "tools.handbuilt_caelora_lanternhang",
     "bracewell": "tools.handbuilt_caelora_bracewell",
     "aurelion": "tools.handbuilt_worldtree_aurelion",

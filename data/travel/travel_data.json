@@ -797,6 +797,16 @@
         104
       ],
       "continent": "caelora"
+    },
+    "rodhaven": {
+      "name": "Rodhaven",
+      "zone": "Rodhaven",
+      "master": "rh_skiffwright",
+      "pos": [
+        -40,
+        118
+      ],
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1302,6 +1312,12 @@
       "inn"
     ],
     "kw_skiffmaster": [
+      "flight"
+    ],
+    "rh_innkeeper": [
+      "inn"
+    ],
+    "rh_skiffwright": [
       "flight"
     ]
   }

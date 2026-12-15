@@ -3932,7 +3932,14 @@
       1
      ],
      "thumb": "the_stormbelt.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Rodhaven",
+       "x": 174,
+       "y": 104,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "The Tilting Fields",
@@ -4928,6 +4935,12 @@
    "zone": "The Stonefallen",
    "x": 176,
    "y": 196,
+   "continent": "caelora"
+  },
+  "Rodhaven": {
+   "zone": "The Stormbelt",
+   "x": 174,
+   "y": 104,
    "continent": "caelora"
   },
   "Spearhold": {
