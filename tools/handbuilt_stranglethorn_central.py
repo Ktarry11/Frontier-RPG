@@ -355,7 +355,7 @@ def dress(L):
     J("stv_troll_ziggurat_block", 50, 64, 7)
     A("stv_troll_ziggurat_block", 34, 56, 7)
     A("stv_troll_arch", 46, 58, 8, solid=False, road_ok=True)
-    J("stv_palm_young", 27, 44, 9)
+    J("stv_palm_young", 26, 42, 9)       # clear of a hidden way in to its west (qa_secrets)
     J("stv_screw_pine", 26, 64, 8)
     L.prop("stv_hibiscus", 36, 54, 3, solid=False, path_dir=SP)
 
