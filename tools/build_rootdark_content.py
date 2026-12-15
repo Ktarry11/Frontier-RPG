@@ -265,10 +265,10 @@ POOLS = {
         ("Fifty-Leg Greaves", "legs", "of the Defender", ("a", "plate"), "str_physical"),
         ("Netweight Sling", "ranged", "of the Hunt", ("w", "crossbow"), "agi_physical")],
     "Weavebiter": [
-        ("Severed-Strand Cord", "neck", "of the Sorcerer", None, "int_caster"),
+        ("Severed-Strand Cord", "neck", "of the Defender", None, "str_physical"),
         ("Weave-Walker Boots", "feet", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Mat-Mender's Needle", "main_hand", "of the Assassin", ("w", "dagger"), "agi_physical"),
-        ("Underweave Bracers", "wrist", "of the Eagle", ("a", "mail"), "str_int_hybrid")],
+        ("Underweave Bracers", "wrist", "of the Prophet", ("a", "cloth"), "spi_healer")],
     "Mossgill the Overgrown": [
         ("Overgrown Capstaff", "two_hand", "of the Restorer", ("w", "staff"), "spi_healer"),
         ("Glowcap Mantle", "shoulder", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
@@ -277,7 +277,7 @@ POOLS = {
     "Severa Cut-Rope": [
         ("Frayed-End Wraps", "hands", "of the Invoker", ("a", "cloth"), "int_caster"),
         ("Cut-Rope Cleaver", "main_hand", "of the Tiger", ("w", "axe_1h"), "agi_physical"),
-        ("Severa's Unmooring Charm", "trinket", "of the Prophet", None, "spi_healer"),
+        ("Severa's Unmooring Charm", "neck", "of the Prophet", None, "spi_healer"),
         ("Loose-Chain Hauberk", "chest", "of the Champion", ("a", "mail"), "str_physical")],
     "Broodkeeper Skrell": [
         ("Brood-Plate Shoulders", "shoulder", "of the Defender", ("a", "plate"), "str_physical"),

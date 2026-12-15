@@ -82,13 +82,13 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 6
+        "defense_rating": 5,
+        "dodge_rating": 4
       },
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "item_id": "rdi_severed_strand_cord"
     },
     {
@@ -134,13 +134,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 5,
+        "spirit": 5
       },
-      "secondary_stats": {},
-      "armor_type": "mail",
-      "armor_value": 105,
-      "stat_template": "str_int_hybrid",
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 32,
+      "stat_template": "spi_healer",
       "item_id": "rdi_underweave_bracers"
     }
   ],
@@ -251,7 +253,7 @@
     },
     {
       "name": "Severa's Unmooring Charm",
-      "slot": "trinket",
+      "slot": "neck",
       "item_level": 31,
       "rarity": "rare",
       "required_level": 28,
