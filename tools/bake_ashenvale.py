@@ -1359,6 +1359,35 @@ STORMBELT_SHEET.update({
     "av_wet_sand":       _sk("sk_storm_rock"),
     "av_moon_rim":       _sk("sk_storm_rock"),
 })
+#: The Veyrward March (claude/caelora_24_48_brief.md): a siege line. Behind the wall, wind-flattened grass and trodden
+#: tracks; the rock is storm-grey; the wall-walks and spans are timber decks ("plaza"); the roads are rutted dirt from
+#: the carts. The rampart, the trenches, the craters and the Veyr camps are the map's own (EXTRA_MATERIALS).
+VEYRWARD_MARCH_SHEET = dict(STORMBELT_SHEET)
+VEYRWARD_MARCH_SHEET.update({
+    "av_forest_floor":   _sk("sk_rain_grass"),
+    "av_forest_grass":   _sk("sk_rain_grass", rec=(70, 0.30, 0.86)),
+    "av_fern_floor":     any_tile("plaguelands/ground/pl_grass_ash"),
+    "av_root_earth":     any_tile("deadwind/ground/dw_camp_mud"),
+    "av_needle_mulch":   any_tile("plaguelands/ground/pl_grass_ash"),
+    "av_rocky_ground":   _sk("vy_storm_rock"),
+    "av_bluebell":       _sk("sk_rain_grass"),
+    "av_road_centre":    _sk("sk_dirt_trail"),
+    "av_road_edge":      any_tile("deadwind/ground/dw_camp_mud"),
+    "av_elven_paving":   any_tile("plaguelands/ground/pl_cobble_road"),
+    "av_mossy_cobble":   any_tile("plaguelands/ground/pl_cobble_road"),
+    "av_plaza_stone":    _sk("sk_deck_planks", rec=(30, 0.20, 0.80)),
+    "av_corrupt_ground": any_tile("azshara/ground/az_scorched"),
+    "av_fel_earth":      any_tile("azshara/ground/az_scorched"),
+    "av_scorched":       any_tile("azshara/ground/az_scorched"),
+    "av_burned_forest":  any_tile("azshara/ground/az_scorched"),
+    "av_lake_mud":       any_tile("deadwind/ground/dw_camp_mud"),
+    "av_cliff_a":        _sk("vy_storm_rock"),
+    "av_cliff_b":        _sk("vy_spire_rock"),
+    "av_canopy":         _sk("sk_rain_grass", extra="canopy"),
+    "av_beach":          _sk("vy_storm_rock"),
+    "av_wet_sand":       _sk("vy_storm_rock"),
+    "av_moon_rim":       _sk("vy_storm_rock"),
+})
 #: Rodhaven, the Stormbelt's town: the Stormbelt's wet ground, the canals' water rain-grey; the streets, the quays and
 #: the Rodyard's slate are the map's own (EXTRA_MATERIALS in handbuilt_caelora_rodhaven)
 RODHAVEN_SHEET = dict(STORMBELT_SHEET)
@@ -2088,6 +2117,7 @@ ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEE
                "caelora_rootdark": ROOTDARK_SHEET,
                "caelora_stonefallen": STONEFALLEN_SHEET,
                "caelora_stormbelt": STORMBELT_SHEET,
+               "caelora_veyrward_march": VEYRWARD_MARCH_SHEET,
                "caelora_rodhaven": RODHAVEN_SHEET,
                "caelora_kindlewatch": KINDLEWATCH_SHEET,
                "caelora_lanternhang": LANTERNHANG_SHEET,
@@ -2704,7 +2734,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_veyrward_march", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))
