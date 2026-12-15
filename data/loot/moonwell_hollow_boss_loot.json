@@ -135,14 +135,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 5
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 12
+        "spell_power": 7,
+        "crit_chance_spell": 5
       },
-      "identity": "caster",
+      "identity": "battlemage",
       "stat_template": "int_caster",
-      "spread_role": "cast"
+      "spread_role": "cast",
+      "armor_value": null
     }
   ]
 }

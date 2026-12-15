@@ -209,17 +209,17 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "stamina": 7,
-        "strength": 3
+        "stamina": 5
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 119,
       "stat_template": "str_physical",
       "item_id": "lzi_hollow_chitin_boots",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

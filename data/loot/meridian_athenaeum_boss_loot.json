@@ -519,17 +519,17 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 10,
-        "strength": 4
+        "stamina": 10
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 7,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 196,
       "stat_template": "str_physical",
       "item_id": "mai_underclimbers_leggings",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

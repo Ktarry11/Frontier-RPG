@@ -9,17 +9,19 @@
       "required_level": 24,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 8,
+        "spell_hit_rating": 5
       },
       "weapon_damage_min": 44,
       "weapon_damage_max": 59,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "tfb_seedvault_keepers_wand"
+      "item_id": "tfb_seedvault_keepers_wand",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Sprouting Girdle",
@@ -28,14 +30,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 7,
-        "spirit": 7
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 61,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "tfb_sprouting_girdle"
+      "stat_template": "agi_physical",
+      "item_id": "tfb_sprouting_girdle",
+      "identity": "hunter_precise"
     },
     {
       "name": "Cold-Store Gauntlets",
@@ -44,14 +49,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 7
+        "strength": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
       "armor_value": 98,
       "stat_template": "str_physical",
-      "item_id": "tfb_cold_store_gauntlets"
+      "item_id": "tfb_cold_store_gauntlets",
+      "identity": "strength_crit"
     },
     {
       "name": "Thousand-Year Seed",
@@ -60,14 +68,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 8
+        "healing_power": 13
       },
       "stat_template": "spi_healer",
-      "item_id": "tfb_thousand_year_seed"
+      "item_id": "tfb_thousand_year_seed",
+      "armor_value": null,
+      "identity": "healer"
     }
   ],
   "Sapper-Sergeant Rook Hallam": [
@@ -79,17 +89,19 @@
       "required_level": 25,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 18,
-        "stamina": 20
+        "strength": 14
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "attack_power": 38,
+        "haste": 12
       },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "tfb_sapper_sergeants_pick"
+      "item_id": "tfb_sapper_sergeants_pick",
+      "armor_value": null,
+      "identity": "strength_haste"
     },
     {
       "name": "Hallam's Tool Belt",
@@ -98,14 +110,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 63,
       "stat_template": "agi_physical",
-      "item_id": "tfb_hallams_tool_belt"
+      "item_id": "tfb_hallams_tool_belt",
+      "identity": "assassin"
     },
     {
       "name": "Crack-Walker Boots",
@@ -114,14 +129,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "strength": 4,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "mail",
       "armor_value": 101,
       "stat_template": "str_int_hybrid",
-      "item_id": "tfb_crack_walker_boots"
+      "item_id": "tfb_crack_walker_boots",
+      "identity": "crusader"
     },
     {
       "name": "Cut-Crystal Signet",
@@ -130,14 +148,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 9
       },
       "stat_template": "int_caster",
-      "item_id": "tfb_cut_crystal_signet"
+      "item_id": "tfb_cut_crystal_signet",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     }
   ],
   "Master Sapper Venna Crale": [
@@ -149,17 +169,19 @@
       "required_level": 29,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 18,
-        "stamina": 26
+        "strength": 13
       },
       "secondary_stats": {
-        "defense_rating": 15
+        "attack_power": 35,
+        "hit_rating": 13
       },
       "weapon_damage_min": 81,
       "weapon_damage_max": 109,
       "attack_speed": 3.4,
       "stat_template": "str_physical",
-      "item_id": "tfb_crales_anchor_saw"
+      "item_id": "tfb_crales_anchor_saw",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Master Sapper's Hauberk",
@@ -168,14 +190,17 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "agility": 13,
-        "spirit": 13
+        "agility": 7,
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "mail",
       "armor_value": 168,
       "stat_template": "agi_int_hybrid",
-      "item_id": "tfb_master_sappers_hauberk"
+      "item_id": "tfb_master_sappers_hauberk",
+      "identity": "hunter"
     },
     {
       "name": "Crale's Sealed Orders",
@@ -185,14 +210,15 @@
       "required_level": 29,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 9
+        "spell_power": 15
       },
       "stat_template": "int_caster",
-      "item_id": "tfb_crales_sealed_orders"
+      "item_id": "tfb_crales_sealed_orders",
+      "armor_value": null,
+      "identity": "caster"
     },
     {
       "name": "Root-Crystal Pendant",
@@ -201,14 +227,16 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "stamina": 6,
-        "intellect": 6
+        "intellect": 3,
+        "spirit": 3
       },
       "secondary_stats": {
-        "healing_power": 9
+        "healing_power": 15
       },
       "stat_template": "spi_healer",
-      "item_id": "tfb_root_crystal_pendant"
+      "item_id": "tfb_root_crystal_pendant",
+      "armor_value": null,
+      "identity": "high_healer"
     }
   ]
 }
