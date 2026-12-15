@@ -75,7 +75,7 @@ faction art, caelora start and canopy, and mulgore art.
 | `moonglade_art_prompts.md`, `faction_art_prompts.md`, `background_prompts.md` | Moonglade, the faction pages, the fight backgrounds | Nov |
 | `epic_icon_prompts.md`, `icon_prompts.md` | the epic gear icons; the ability and passive icons | early Nov |
 
-Where the sources live: Kyle's full sheets go to the `art-sources` branch (`tools/*_sheets/`, `assets/**/_src/`);
+Where the sources live: Kyle's full sheets go to the `art-sources` branch (`tools/*_sheets/`, `assets/**/_src/`, and since 14 Dec 2026 `assets/source_art/` and `assets/sheets/`);
 everything sliced from them is on `main`, which is what the game loads.
 
 ## Mulgore Act 3 (prompts written 5 Dec 2026, `docs/mulgore_act3_art_prompts.md`)

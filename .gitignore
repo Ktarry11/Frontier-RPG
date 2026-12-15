@@ -18,6 +18,9 @@ data/_saves_qa_backup/
 # some old useless bloat"). The generated sheets the slicers cut from, and the material previews, are never read by
 # the game; they stay on disk for the slicers and are kept, all of them, on the art-sources branch.
 tools/building_sheets/
+# and, since 14 Dec 2026 ("any way we can reduce download size?"), the two folders of sheets that were still on main
+assets/source_art/
+assets/sheets/
 tools/icon_sheets/
 tools/tile_sheets/
 tools/prop_sheets/
