@@ -190,6 +190,7 @@ def clear_props_through_props(tilemap):
     if copies:
         remove_landmarks(tilemap, copies)
     doomed = []
+    hidden = _secret_passages(getattr(tilemap, "name", None))
     for (_share, a, b) in shared_ground(tilemap):
         if any(a is d or b is d for d in doomed):
             continue                      # one of them is already going; the pair is settled
@@ -199,5 +200,37 @@ def clear_props_through_props(tilemap):
             loser = a
         else:
             loser = a if footprint(a)[1] <= footprint(b)[1] else b
+        # a prop standing over a secret's hidden passage is the rock that passage is drawn as (world/secrets.py):
+        # take it away and the way in shows. It wins the pair; if both are hiding one, both stay.
+        if hidden and _covers(loser, hidden):
+            other = b if loser is a else a
+            if _covers(other, hidden) or is_building(other):
+                continue
+            loser = other
         doomed.append(loser)
     return remove_landmarks(tilemap, doomed)
+
+
+_PASSAGES = None
+
+
+def _secret_passages(zone_name):
+    """The hidden passage tiles of every glade on this map (data/world/secrets.json), read once."""
+    global _PASSAGES
+    if _PASSAGES is None:
+        import json
+        from pathlib import Path
+        _PASSAGES = {}
+        path = Path(__file__).resolve().parent.parent / "data/world/secrets.json"
+        try:
+            for s in json.loads(path.read_text(encoding="utf-8"))["secrets"]:
+                if s.get("kind", "glade") == "glade":
+                    _PASSAGES.setdefault(s["zone"], set()).update(tuple(p) for p in s.get("passage") or [])
+        except (OSError, ValueError, KeyError):
+            _PASSAGES = {}
+    return _PASSAGES.get(zone_name) or set()
+
+
+def _covers(lm, tiles):
+    ax, ay, w, h = lm["anchor_x"], lm["anchor_y"], lm["width_tiles"], lm["height_tiles"]
+    return any(ax <= x < ax + w and ay <= y < ay + h for (x, y) in tiles)
