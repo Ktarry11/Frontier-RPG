@@ -57,7 +57,7 @@ def spec_socket():
     return dict(
         build="build_socket_full", seed=913, slug="chain_socket",
         materials={"floor": M(dim(CS + "cs_tooth_etched_stone", 0.66), dim(CS + "cs_vault_floor", 0.66)),
-                   "socket": M(dim(SK + "kh_gravity_paving", 0.75)),
+                   "socket": M(dim(SK + "kh_gravity_paving_clean", 0.75)),
                    "breach": M(dim(CS + "cs_chewed_crystal", 0.72), dim(CS + "cs_gnawer_slime", 0.72)),
                    "wall": M(dim(CS + "cs_wall_cut_face", 0.5)),
                    "bored_w": M(dim(CS + "cs_bored_rock", 0.55))},

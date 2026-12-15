@@ -3928,11 +3928,29 @@
      "w": 200,
      "h": 176,
      "levels": [
-      1,
-      1
+      29,
+      33
      ],
      "thumb": "the_stormbelt.png",
      "ways": [
+      {
+       "to": "The Flooded Adit",
+       "x": 36,
+       "y": 46,
+       "kind": "cave"
+      },
+      {
+       "to": "Strikeglass Hollow",
+       "x": 41,
+       "y": 99,
+       "kind": "cave"
+      },
+      {
+       "to": "The Thunderwell",
+       "x": 100,
+       "y": 82,
+       "kind": "dungeon"
+      },
       {
        "to": "Rodhaven",
        "x": 174,
@@ -4935,6 +4953,24 @@
    "zone": "The Stonefallen",
    "x": 176,
    "y": 196,
+   "continent": "caelora"
+  },
+  "The Flooded Adit": {
+   "zone": "The Stormbelt",
+   "x": 36,
+   "y": 46,
+   "continent": "caelora"
+  },
+  "Strikeglass Hollow": {
+   "zone": "The Stormbelt",
+   "x": 41,
+   "y": 99,
+   "continent": "caelora"
+  },
+  "The Thunderwell": {
+   "zone": "The Stormbelt",
+   "x": 100,
+   "y": 82,
    "continent": "caelora"
   },
   "Rodhaven": {
