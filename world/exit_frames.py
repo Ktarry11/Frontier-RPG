@@ -200,16 +200,10 @@ SIZES_POST = [(2, 4), (2, 3)]
 
 #: Caelora's skiff links: the two ends are landings (DOCK), not a road gate.
 SKIFFS = {frozenset(("Lenswatch", "The Celestial Expanse")), frozenset(("Aurelion", "The Ascendant Bastions"))}
-#: THE SEA (claude/underwater_zone_brief.md): a dive isn't a door. Going down off Pearlwatch's Diving Platform, back up
-#: the anchor line and out through the lagoon's mouth onto the reef are swims, marked by the divers' buoys and the
-#: anchor, so no frame stands over them.
-UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef")),
-            frozenset(("The Outer Reef", "The Sunlit Canopy")), frozenset(("The Sunlit Canopy", "The Kelp Halls")),
-            frozenset(("The Kelp Halls", "The Holdfasts")), frozenset(("The Holdfasts", "The Reef Wall")),
-            frozenset(("The Reef Wall", "The Coral Gardens")), frozenset(("The Reef Wall", "The Brine Marches")),
-            frozenset(("The Coral Gardens", "The Glow Plains")), frozenset(("The Glow Plains", "The Lantern Trench")),
-            frozenset(("The Sunlit Canopy", "Bellmoor")), frozenset(("The Coral Gardens", "Tidelight")),
-            frozenset(("The Glow Plains", "Lastglow"))}
+#: THE SEA (claude/underwater_zone_brief.md). The swims between the sea's zones were left bare at first ("a dive isn't
+#: a door"); Kyle, 14 Dec 2026: "Same with sea zone, we need this", and sheet SE1 (docs/sea_entrance_art_prompt.md)
+#: gives each zone's water its own way through (SEA_PAIRS below, folded into PAIRS). Nothing is left unframed.
+UNFRAMED = set()
 
 
 def side_posts(look):
@@ -269,6 +263,32 @@ def _first(table, name):
 
 #: ONE LINK, ONE LOOK: a link whose frame depends on both ends, where the by-map tables can't tell (a raid whose maps
 #: change what they are on the way down). (src, dest) -> sprite. First in choose().
+#: the sea's ways through (sheet SE1)
+SEA_PAIRS = {
+    ("Pearlwatch", "The Pearl Lagoon"): "ent_sea_dive_platform",
+    ("The Pearl Lagoon", "Pearlwatch"): "ent_sea_anchor_line",
+    ("The Pearl Lagoon", "The Outer Reef"): "ent_sea_lagoon_mouth",
+    ("The Outer Reef", "The Pearl Lagoon"): "ent_sea_reef_gap",
+    ("The Outer Reef", "The Sunlit Canopy"): "ent_sea_drop_off",
+    ("The Sunlit Canopy", "The Outer Reef"): "ent_sea_canopy_arch",
+    ("The Sunlit Canopy", "Bellmoor"): "ent_sea_bell_post",
+    ("The Sunlit Canopy", "The Kelp Halls"): "ent_sea_kelp_tunnel",
+    ("The Kelp Halls", "The Sunlit Canopy"): "ent_sea_kelp_hall_door",
+    ("The Kelp Halls", "The Holdfasts"): "ent_sea_holdfast_way",
+    ("The Holdfasts", "The Kelp Halls"): "ent_sea_holdfast_arch",
+    ("The Holdfasts", "The Reef Wall"): "ent_sea_cliff_foot",
+    ("The Reef Wall", "The Holdfasts"): "ent_sea_ledge_crack",
+    ("The Reef Wall", "The Coral Gardens"): "ent_sea_coral_window",
+    ("The Reef Wall", "The Brine Marches"): "ent_sea_brine_crevice",
+    ("The Brine Marches", "The Reef Wall"): "ent_sea_brine_gate",
+    ("The Coral Gardens", "The Reef Wall"): "ent_sea_pillar_corals",
+    ("The Coral Gardens", "Tidelight"): "ent_sea_lantern_coral",
+    ("The Coral Gardens", "The Glow Plains"): "ent_sea_dimming_gate",
+    ("The Glow Plains", "The Coral Gardens"): "ent_sea_glow_ring",
+    ("The Glow Plains", "Lastglow"): "ent_sea_vigil_marker",
+    ("The Glow Plains", "The Lantern Trench"): "ent_sea_trench_edge",
+    ("Lastglow", "The Glow Plains"): "ent_sea_lastglow_gate",
+}
 PAIRS = {
     # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
     ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
@@ -297,6 +317,7 @@ PAIRS = {
     ("The Sunless Call: The Hush", "The Sunless Call: The Floor"): "ent_sea_cave",
     ("The Sunless Call: The Hush", "The Ashen Reach"): "ent_sea_cave",
 }
+PAIRS.update(SEA_PAIRS)
 
 
 def choose(src, dest, src_cave, dest_cave, boat, src_town, dest_town, src_region, turn=0,
