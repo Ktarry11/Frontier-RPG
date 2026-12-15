@@ -777,6 +777,16 @@
         116
       ],
       "continent": "caelora"
+    },
+    "lanternhang": {
+      "name": "Lanternhang",
+      "zone": "Lanternhang",
+      "master": "lh_basketmaster",
+      "pos": [
+        -32,
+        108
+      ],
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1270,6 +1280,12 @@
       "inn"
     ],
     "bw_winchmaster": [
+      "flight"
+    ],
+    "lh_innkeeper": [
+      "inn"
+    ],
+    "lh_basketmaster": [
       "flight"
     ]
   }
