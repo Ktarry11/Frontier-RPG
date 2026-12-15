@@ -270,6 +270,8 @@ def _first(table, name):
 #: ONE LINK, ONE LOOK: a link whose frame depends on both ends, where the by-map tables can't tell (a raid whose maps
 #: change what they are on the way down). (src, dest) -> sprite. First in choose().
 PAIRS = {
+    # the Aetherian skyship berth on the Undercity's zeppelin tower: a gangway, not Aurelion's ceremonial gate
+    ("Undercity Zeppelin Tower", "Aurelion"): "ent_dock_ae_gangway",
     # the Underforge (tools/handbuilt_underforge.py): Kharad stone on the way in and up to the Watch, the sky smiths'
     # foundry doors east, their vault door south, and the stair back up to the seal
     ("The Sunward Crown", "The Underforge of the First House"): "ent_door_kharad_vault",
