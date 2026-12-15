@@ -40,6 +40,7 @@ ZONES = {
     "white_expanse": "tools.handbuilt_caelora_white_expanse",
     "tilting_fields": "tools.handbuilt_caelora_tilting_fields",
     "rootdark": "tools.handbuilt_caelora_rootdark",
+    "stonefallen": "tools.handbuilt_caelora_stonefallen",
     "lanternhang": "tools.handbuilt_caelora_lanternhang",
     "bracewell": "tools.handbuilt_caelora_bracewell",
     "aurelion": "tools.handbuilt_worldtree_aurelion",

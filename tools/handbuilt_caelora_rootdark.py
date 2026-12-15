@@ -48,9 +48,9 @@ _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(218, 168): "The Tilting Fields", (30, 166): "The Underhang", (118, 198): "Lanternhang",
            (24, 80): "The Spore Gallery", (228, 120): "The Chain Socket", (80, 19): "The Wardens' Deep",
-           (108, 12): "The Marrow Shaft"}
-ARRIVALS = [(214, 172), (30, 171), (118, 193), (28, 81), (224, 120), (80, 23), (108, 16)]
-LATER_PORTALS = {(1, 40): "The Stonefallen"}
+           (108, 12): "The Marrow Shaft", (1, 40): "The Stonefallen"}
+ARRIVALS = [(214, 172), (30, 171), (118, 193), (28, 81), (224, 120), (80, 23), (108, 16), (5, 40)]
+LATER_PORTALS = {}
 START = (214, 172)
 
 # ---------------------------------------------------------------- inside the rock
