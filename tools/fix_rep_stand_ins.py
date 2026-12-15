@@ -30,6 +30,7 @@ def main(write=True):
         for rid, r in book.items():
             if not (rid.startswith("rep_") and r.get("_rare_ingredients_todo")):
                 continue
+            old_inputs = dict(r.get("inputs") or {})
             out = r.get("output") or {}
             slot = out.get("slot")
             made = out.get("item") if isinstance(out.get("item"), dict) else out
@@ -40,6 +41,9 @@ def main(write=True):
             else:
                 pin, ptier = F.PLACEHOLDER[trade]
                 r["inputs"], r["skill_required"], out["material_tier"] = M.scaled(dict(pin), slot), 300, ptier
+            # a creature's material the pattern asked for (the Magma-Set Pendant's scorchglass scale) is its flavour,
+            # not a stand-in: it stays
+            r["inputs"].update({m: n for m, n in old_inputs.items() if m.startswith("mob_")})
             s = r["skill_required"]
             r["skill_range"] = [s + 3, s + 8, s + 13, s + 18] if s > 300 else [300, 305, 310, 315]
             del r["_rare_ingredients_todo"]
