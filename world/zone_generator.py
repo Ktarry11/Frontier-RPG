@@ -6456,6 +6456,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_crownlands_caves as caclc   # the Crownlands' two caves
     zones[caclc.GROTTOES] = caclc.generate_grottoes()
     zones[caclc.VAULTS] = caclc.generate_vaults()
+    from tools import handbuilt_caelora_tilting_fields_caves as catfc   # the Tilting Fields' three caves
+    for _cave, _gen in catfc.CAVES.items():
+        zones[_cave] = _gen()
     from tools import handbuilt_mulgore_survivors_cave as dmsc   # under Narache: the five survivors (Act 3)
     zones[dmsc.NAME] = dmsc.generate()
     from tools import handbuilt_mulgore_venture_mine as dmvm     # under the western mountains: Gazzik's mine (Act 6)

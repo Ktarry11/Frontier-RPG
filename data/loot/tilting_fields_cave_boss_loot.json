@@ -1,0 +1,214 @@
+{
+  "_notes": "Boss loot for the Tilting Fields' caves: the Pale Shoot (the Seedvault, 25, item level + 2), Sapper-Sergeant Rook Hallam (Slip Hollow, 26, + 2) and Master Sapper Venna Crale (the Anchor Pit, 29, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_tilting_fields_content.py.",
+  "The Pale Shoot": [
+    {
+      "name": "Seedvault Keeper's Wand",
+      "slot": "ranged",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 59,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "tfb_seedvault_keepers_wand"
+    },
+    {
+      "name": "Sprouting Girdle",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 61,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tfb_sprouting_girdle"
+    },
+    {
+      "name": "Cold-Store Gauntlets",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 98,
+      "stat_template": "str_physical",
+      "item_id": "tfb_cold_store_gauntlets"
+    },
+    {
+      "name": "Thousand-Year Seed",
+      "slot": "trinket",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 8
+      },
+      "stat_template": "spi_healer",
+      "item_id": "tfb_thousand_year_seed"
+    }
+  ],
+  "Sapper-Sergeant Rook Hallam": [
+    {
+      "name": "Sapper-Sergeant's Pick",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "tfb_sapper_sergeants_pick"
+    },
+    {
+      "name": "Hallam's Tool Belt",
+      "slot": "waist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 63,
+      "stat_template": "agi_physical",
+      "item_id": "tfb_hallams_tool_belt"
+    },
+    {
+      "name": "Crack-Walker Boots",
+      "slot": "feet",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 101,
+      "stat_template": "str_int_hybrid",
+      "item_id": "tfb_crack_walker_boots"
+    },
+    {
+      "name": "Cut-Crystal Signet",
+      "slot": "ring",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "tfb_cut_crystal_signet"
+    }
+  ],
+  "Master Sapper Venna Crale": [
+    {
+      "name": "Crale's Anchor-Saw",
+      "slot": "two_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "weapon_damage_min": 81,
+      "weapon_damage_max": 109,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "tfb_crales_anchor_saw"
+    },
+    {
+      "name": "Master Sapper's Hauberk",
+      "slot": "chest",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "agility": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 168,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tfb_master_sappers_hauberk"
+    },
+    {
+      "name": "Crale's Sealed Orders",
+      "slot": "off_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "tfb_crales_sealed_orders"
+    },
+    {
+      "name": "Root-Crystal Pendant",
+      "slot": "neck",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "tfb_root_crystal_pendant"
+    }
+  ]
+}

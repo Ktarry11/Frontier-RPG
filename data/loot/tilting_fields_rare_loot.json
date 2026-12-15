@@ -1,0 +1,418 @@
+{
+  "_notes": "The Tilting Fields' open-world rares (24-29). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_tilting_fields_content.py.",
+  "Old Bulbnose": [
+    {
+      "name": "Bulbnose's Lucky Foot",
+      "slot": "trinket",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "tfi_bulbnoses_lucky_foot"
+    },
+    {
+      "name": "Tulip-Grower's Gloves",
+      "slot": "hands",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 63,
+      "stat_template": "spi_healer",
+      "item_id": "tfi_tulip_growers_gloves"
+    },
+    {
+      "name": "Gatefield Toll Cord",
+      "slot": "waist",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 101,
+      "stat_template": "str_int_hybrid",
+      "item_id": "tfi_gatefield_toll_cord"
+    },
+    {
+      "name": "Hare-Quick Boots",
+      "slot": "feet",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 63,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tfi_hare_quick_boots"
+    }
+  ],
+  "Champion Hogsworth": [
+    {
+      "name": "Hogsworth's Blue Ribbon",
+      "slot": "neck",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "tfi_hogsworths_blue_ribbon"
+    },
+    {
+      "name": "Prize-Pen Breastplate",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 220,
+      "stat_template": "str_physical",
+      "item_id": "tfi_prize_pen_breastplate"
+    },
+    {
+      "name": "Fairground Cudgel",
+      "slot": "main_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "tfi_fairground_cudgel"
+    },
+    {
+      "name": "Fair Judge's Circlet",
+      "slot": "head",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 38,
+      "stat_template": "int_caster",
+      "item_id": "tfi_fair_judges_circlet"
+    }
+  ],
+  "The Orchard Mother": [
+    {
+      "name": "Amber-Wing Mantle",
+      "slot": "shoulder",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "agility": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 80,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tfi_amber_wing_mantle"
+    },
+    {
+      "name": "Pear-Picker's Hook",
+      "slot": "main_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "tfi_pear_pickers_hook"
+    },
+    {
+      "name": "Orchard Mother's Shell",
+      "slot": "off_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 13
+      },
+      "armor_value": 59,
+      "block_value": 73,
+      "stat_template": "str_physical",
+      "item_id": "tfi_orchard_mothers_shell"
+    },
+    {
+      "name": "Windfall Robe",
+      "slot": "chest",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "spi_healer",
+      "item_id": "tfi_windfall_robe"
+    }
+  ],
+  "Chief Surveyor Ilvo Hask": [
+    {
+      "name": "Surveyor's Plumb Staff",
+      "slot": "two_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "weapon_damage_min": 31,
+      "weapon_damage_max": 42,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "tfi_surveyors_plumb_staff"
+    },
+    {
+      "name": "Chainmeasure Bracers",
+      "slot": "wrist",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 109,
+      "stat_template": "str_int_hybrid",
+      "item_id": "tfi_chainmeasure_bracers"
+    },
+    {
+      "name": "Crown Survey Seal",
+      "slot": "ring",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "tfi_crown_survey_seal"
+    },
+    {
+      "name": "Hask's Measuring Gauntlets",
+      "slot": "hands",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 163,
+      "stat_template": "str_physical",
+      "item_id": "tfi_hasks_measuring_gauntlets"
+    }
+  ],
+  "The Rimefleece": [
+    {
+      "name": "Rimefleece Cloak",
+      "slot": "back",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "str_physical",
+      "item_id": "tfi_rimefleece_cloak"
+    },
+    {
+      "name": "Frostbitten Shepherd's Crook",
+      "slot": "two_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "weapon_damage_min": 32,
+      "weapon_damage_max": 43,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "tfi_frostbitten_shepherds_crook"
+    },
+    {
+      "name": "Ram-Horn Helm",
+      "slot": "head",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 137,
+      "stat_template": "agi_physical",
+      "item_id": "tfi_ram_horn_helm"
+    },
+    {
+      "name": "Woolwrapped Leggings",
+      "slot": "legs",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 50,
+      "stat_template": "int_caster",
+      "item_id": "tfi_woolwrapped_leggings"
+    }
+  ],
+  "The Whirling Tithe": [
+    {
+      "name": "Dustbowl Wraps",
+      "slot": "hands",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 36,
+      "stat_template": "int_caster",
+      "item_id": "tfi_dustbowl_wraps"
+    },
+    {
+      "name": "Tithe-Wind Pendant",
+      "slot": "neck",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "agility": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "tfi_tithe_wind_pendant"
+    },
+    {
+      "name": "Scoured Plate Greaves",
+      "slot": "legs",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 252,
+      "stat_template": "str_physical",
+      "item_id": "tfi_scoured_plate_greaves"
+    },
+    {
+      "name": "Whirlwind Shortbow",
+      "slot": "ranged",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 51,
+      "weapon_damage_max": 69,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "tfi_whirlwind_shortbow"
+    }
+  ]
+}

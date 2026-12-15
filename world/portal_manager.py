@@ -1152,6 +1152,18 @@ class PortalManager:
             "The Tilting Fields": {
                 (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)
                 (126, 100): ("Bracewell", 60, 7),                   # through Bracewell's gate: arrive (60,5)
+                (150, 30): ("The Seedvault", 48, 71),               # down the hatch: arrive (48,69) on the stair
+                (196, 176): ("Slip Hollow", 5, 30),                 # into the tear: arrive (5,28)
+                (30, 24): ("The Anchor Pit", 50, 7),                # down the works: arrive (50,5)
+            },
+            "The Seedvault": {
+                (48, 71): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
+            },
+            "Slip Hollow": {
+                (3, 28): ("The Tilting Fields", 192, 178),          # out of the tear: arrive (192,176)
+            },
+            "The Anchor Pit": {
+                (50, 3): ("The Tilting Fields", 30, 30),            # up out of the works: arrive (30,28)
             },
             "Bracewell": {
                 (60, 1): ("The Tilting Fields", 126, 107),          # back out of the gate: arrive (126,105)
