@@ -1,0 +1,3843 @@
+{
+  "quests": [
+    {
+      "quest_id": "rdx_skitters_on_the_chain",
+      "title": "Skitters on the Chain",
+      "giver_npc_id": "rd_hoist_hand",
+      "zone": "rootdark",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "I work the bottom of the Fields' hoist, and I've never been this far down before today. The Underside Skitter lives on the underside of everything, and they've found the hoist chain. They climb it at night and come up over the edge of the Sinking Pasture, and the farmers up there think it's ghosts. I'd like to send one load up that doesn't have something clinging to it. Clear the skitters off the Hoist Foot.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Underside Skitter",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They'll drop on you from the mat above, so look up before you look anywhere else.",
+      "turn_in_text": "The chain's clean, and the last load went up with nothing on it but grain sacks.\n\nThose lights past the edge of the mat are a town, you know. I've been staring at them all morning. Nobody up top ever told me there was a town down here.",
+      "next_quest_id": "rdx_the_lights_below",
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Bram's Staff",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 2692,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 28,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Bram's Jerkin",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 65,
+          "required_level": 25,
+          "sell_price": 2154,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Bram's Waistguard",
+          "slot": "waist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 108,
+          "required_level": 25,
+          "sell_price": 1184,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_05"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_lights_below",
+      "title": "The Lights Below",
+      "giver_npc_id": "rd_hoist_hand",
+      "zone": "rootdark",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "The town's down a ladder off the south edge of the big mat, the Rootmat, past the root as thick as a tower. Winchmaster Abel up in Bracewell gave me a hoist token to hand to whoever answers for the bottom of the chain. I think that's whoever keeps that ladder, and I'm not brave enough to go and find out. Take it down for me. If they ask, tell them Bracewell would like to say hello, a few hundred years late.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "rdq_hoist_token",
+          "count": 1,
+          "label": "Take Bram's hoist token to the Ladderwarden in Lanternhang"
+        }
+      ],
+      "accept_text": "Follow the planks west off the Hoist Foot. They'll take you right to the ladder.",
+      "turn_in_text": "A hoist token from Bracewell. I've heard of Bracewell the way you've heard of the moon.\n\nWelcome to Lanternhang. You're either lost or brave, and either way you've climbed down to a town nobody up top remembers. Go and see the Root Speaker on the collar. She'll want to look at you.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "rdq_hoist_token",
+            "name": "Bracewell Hoist Token",
+            "description": "A brass hoist token stamped with Bracewell's winch, warm from Bram's pocket.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lh_ladderwarden",
+      "requires_quests": [
+        "rdx_skitters_on_the_chain"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Bram's Mantle",
+          "slot": "shoulder",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 25,
+          "sell_price": 1723,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Bram's Breeches",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 65,
+          "required_level": 25,
+          "sell_price": 2154,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Bram's Vambraces",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 108,
+          "required_level": 25,
+          "sell_price": 1077,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_pickers_in_the_catch",
+      "title": "Pickers in the Catch",
+      "giver_npc_id": "rd_catch_keeper",
+      "zone": "rootdark",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "Everything that falls through the Drop lands in my net, and I've sorted it into piles for thirty years. Now the Cut-Rope Picker comes down the net at night and picks the piles over before I can. They're Hangfolk, or they were, until they cut themselves loose from the town and decided whatever falls belongs to them. I've no quarrel with them taking a boot. They're taking the ropes I sort for Lanternhang. Drive them out of the Catch.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cut-Rope Picker",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They've a hook in each hand, so keep out of reach of both.",
+      "turn_in_text": "The piles are where I left them, and the rope's still in them.\n\nI knew some of those faces once. They used to come to the Catch with me. Now they come with knives, and I don't know which of us changed.",
+      "next_quest_id": "rdx_word_from_the_catch",
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Nim's Shield",
+          "slot": "off_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 121,
+          "required_level": 25,
+          "sell_price": 1723,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 14
+        },
+        {
+          "name": "Nim's Greaves",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 72,
+          "required_level": 25,
+          "sell_price": 1400,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Nim's Robe",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 32,
+          "required_level": 25,
+          "sell_price": 2154,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_24"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_word_from_the_catch",
+      "title": "Word from the Catch",
+      "giver_npc_id": "rd_catch_keeper",
+      "zone": "rootdark",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "Lanternhang should know the Cut-Ropes are working the Catch, and the Root Speaker should hear it from somebody who's seen it. I can't leave the net, or the pickers will be back before I'm up the ladder. Take her my sorting book, with the ropes they took written down in it. The town's off the south edge of the Rootmat, east of here across the bridge. Mind the bridge, it sways.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "rdq_sorting_book",
+          "count": 1,
+          "label": "Take Nim's sorting book to Root Speaker Ysolde in Lanternhang"
+        }
+      ],
+      "accept_text": "Walk the middle of the bridge, because the rails are older than I'm willing to admit.",
+      "turn_in_text": "Thirty years of everything that's fallen, in Nim's crooked hand, and the last page all ropes taken.\n\nThey cut themselves loose and now they're cutting ours. I'm Ysolde Fennarc, and I speak for Lanternhang, which mostly means talking to a root that doesn't answer. You climbed down on purpose. Nobody's done that in my lifetime.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "rdq_sorting_book",
+            "name": "Nim's Sorting Book",
+            "description": "A fat book of rope-paper in a crooked hand, thirty years of what fell through the Drop and where it was put.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lh_root_speaker",
+      "requires_quests": [
+        "rdx_pickers_in_the_catch"
+      ],
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Nim's Spear",
+          "slot": "main_hand",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 2692,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 70,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Nim's Hood",
+          "slot": "head",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 27,
+          "required_level": 25,
+          "sell_price": 1723,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_05"
+        },
+        {
+          "name": "Nim's Grips",
+          "slot": "hands",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 45,
+          "required_level": 25,
+          "sell_price": 1400,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_lowest_rungs",
+      "title": "The Lowest Rungs",
+      "giver_npc_id": "lh_ladderwarden",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "The lowest three rungs of the ladder have been chewed, and I know who chewed them. The Mat Gnawer runs the Hoist Foot and the edge of the Rootmat, chewing anything woven, and lately it's learned the ladder's woven too. I keep the ladder, and I count who comes down it. I'd like the count to stay above zero. Go out to the Hoist Foot and thin the gnawers before they get to the fourth rung.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mat Gnawer",
+          "count": 8,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They'll come up through the weave from underneath, so listen for the chewing.",
+      "turn_in_text": "Not a fresh tooth mark on the ladder this evening.\n\nI'll twist new rungs tonight. Kell won't like me taking his rope, but Kell doesn't like anybody taking his rope, and he'd like a broken ladder even less.",
+      "next_quest_id": null,
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Corvin's Legguards",
+          "slot": "legs",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 13,
+            "haste": 5
+          },
+          "armor_value": 104,
+          "required_level": 25,
+          "sell_price": 2154,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Corvin's Cloak",
+          "slot": "back",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 20,
+          "required_level": 25,
+          "sell_price": 1184,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Corvin's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 132,
+          "required_level": 25,
+          "sell_price": 1723,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_12"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_a_long_war",
+      "title": "A Long War",
+      "giver_npc_id": "lh_root_speaker",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "My grandmother's grandmother fought the Gnawers, and so did every Root Speaker before her. We've held them back for longer than anybody's counted, and lately we've stopped holding. The Weave Gnawer hangs under the Rootmat and chews the strands from below, and every strand it cuts is one more the mat-weavers can't replace. The Rootmat is the only floor most of us have ever stood on. Go out onto the Rootmat and cut them down before they cut it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Weave Gnawer",
+          "count": 8,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They hang by their hooked legs. Knock them off the strand, and they're slow on the flat.",
+      "turn_in_text": "The weavers say it's the first quiet night under the mat in a month.\n\nI won't pretend that wins the war, because it doesn't. But a town that's losing needs a good night now and then, so it remembers what it's fighting for.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Staff",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 2914,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Ysolde's Belt",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 46,
+          "required_level": 25,
+          "sell_price": 1282,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_17"
+        },
+        {
+          "name": "Ysolde's Band",
+          "slot": "ring",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 1399,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_lights_out",
+      "title": "Lights Out",
+      "giver_npc_id": "lh_lamplighter",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "I light every lantern in Lanternhang each night, and lately I've been lighting them twice. The Hoist-Lantern Moth comes up from the Hoist Foot drawn by the light, settles on a lantern, and drinks the oil out of it until it goes dark. A dark lantern on a rope bridge means somebody's going to walk off it. I haven't lost anybody yet, and I'd like to keep saying that. Go out to the Hoist Foot and clear the moths away from the light.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hoist-Lantern Moth",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Carry a light and they'll come to you. That's how I'd do it, if I could fight.",
+      "turn_in_text": "Every lantern burned till morning, and I only lit them the once.\n\nYou'd think something that loves the light that much would be gentler with it, but it isn't, and it just wants it for itself.",
+      "next_quest_id": null,
+      "reward_exp": 1520,
+      "reward_gold": 5850,
+      "unique_item_defs": [
+        {
+          "name": "Tamsin's Breastplate",
+          "slot": "chest",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 156,
+          "required_level": 25,
+          "sell_price": 2154,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Tamsin's Slippers",
+          "slot": "feet",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 22,
+          "required_level": 25,
+          "sell_price": 1400,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Tamsin's Wristguards",
+          "slot": "wrist",
+          "item_level": 26,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 72,
+          "required_level": 25,
+          "sell_price": 1077,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 26,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_oil_for_the_lamps",
+      "title": "Oil for the Lamps",
+      "giver_npc_id": "lh_lamplighter",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "We haven't had lamp oil from up top in four hundred years, so we make our own. The Mat Moth carries a sac of glowing powder under each wing, and pressed and strained, it burns cleaner than anything. The moths have been thick on the Rootmat this season, and my jars have been empty. Bring me the sacs, and I'll have every lantern full by the next dark.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "rdq_glow_sac",
+          "count": 8
+        }
+      ],
+      "accept_text": "The sac's under the wing, not the body. Don't crush it getting it out.",
+      "turn_in_text": "That's a good season's oil, and it's glowing in the jar already.\n\nMy mother used to say the moths were the town's other lamplighters. She meant it kindly. I think she'd have changed her mind if she'd had to fill the jars herself.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_lights_out"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Tamsin's Longbow",
+          "slot": "ranged",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_09",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Tamsin's Coif",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 91,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Tamsin's Leggings",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 33,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_snuffing_the_spores",
+      "title": "Snuffing the Spores",
+      "giver_npc_id": "lh_lamplighter",
+      "zone": "lanternhang",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "The Shelf Sporeling grows on the Glowcap Shelves and breathes out glowing spores, and the wind brings them down here. They settle in my lanterns and gum up the wicks, and a gummed wick gutters out halfway through the night. I've scraped more spore off wicks this month than in my whole life before it. Go up to the Glowcap Shelves in the west and put the sporelings out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Shelf Sporeling",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Hold your breath when they puff. You don't want those spores in you either.",
+      "turn_in_text": "Clean wicks all night, and not a lantern guttered.\n\nThe Capwife says the Shelves have never grown so much so fast. Something's feeding them, and I'd rather it stopped.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_oil_for_the_lamps"
+      ],
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Tamsin's Knife",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2390,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_04",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Tamsin's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 59,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Tamsin's Sabatons",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 116,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_two_for_one",
+      "title": "Two for One",
+      "giver_npc_id": "lh_ropewright",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "Every rope in this town came off my walk, and the Gnawers chew through two for every one I twist. I've stopped counting the days and started counting the rope, and I'm losing. The Rootmat Crawler grows the longest, cleanest root fibre anywhere under the island, and it's walking around on the Rootmat right now. Bring me its fibre, and I'll twist rope the Gnawers will break their teeth on.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "rdq_root_fibre",
+          "count": 8
+        }
+      ],
+      "accept_text": "Pull the fibre with the grain, because torn fibre twists crooked and I'll know.",
+      "turn_in_text": "That's good fibre, long and clean, and there's enough for a new line on every basket.\n\nI'll be up all night on the walk, and that's fine by me. I'd rather be up all night twisting than up all night listening to a rope creak.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Kell's Tome",
+          "slot": "off_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 1399,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Kell's Handguards",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 112,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Kell's Girdle",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 75,
+          "required_level": 25,
+          "sell_price": 1282,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_who_cut_the_ropes",
+      "title": "Who Cut the Ropes",
+      "giver_npc_id": "lh_ropewright",
+      "zone": "lanternhang",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "I thought the Gnawers were taking my ropes. Then I looked at the ends. A Gnawer leaves a ragged end, chewed and wet, and these were cut clean with a blade. The Cut-Rope Chainbreaker has been coming in at night from the Chainwood and cutting the town's lines, the old Hangfolk way, a knife across the strand. They're our own people, and they're cutting us down. Go to the Chainwood and stop them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cut-Rope Chainbreaker",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They swing a hammer made from a chain link, so get inside the swing before it's coming down.",
+      "turn_in_text": "No cut lines this morning, and two of mine came back with their knives in their belts.\n\nI don't hate them. I knew them. I just don't understand how you cut a rope somebody's hanging from.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_two_for_one"
+      ],
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Kell's Mace",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 2573,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Kell's Jerkin",
+          "slot": "chest",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 72,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Kell's Pendant",
+          "slot": "neck",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 1625,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_rust",
+      "title": "Rust",
+      "giver_npc_id": "lh_ropewright",
+      "zone": "lanternhang",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The old anchor chains in the Chainwood are older than the town, and the Rustlink Crawler has been living in them so long it's the colour of rust itself. It coils round the chain and grinds, and the rust it grinds off drifts down onto my rope-walk and stains every strand. A stained strand rots. Go to the Chainwood and get those crawlers off the chains.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rustlink Crawler",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "It's armoured like the chain it lives on. Hit it where the links of its body meet.",
+      "turn_in_text": "The rust's stopped falling, and my strands are pale again.\n\nThe Chainwatch says the chains are moving more this year than any year he remembers. I'd tell him to stop watching them, but somebody has to.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Kell's Greatsword",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3386,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_08",
+          "weapon_damage_min": 57,
+          "weapon_damage_max": 77,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Kell's Bracers",
+          "slot": "wrist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 27,
+          "sell_price": 1354,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Kell's Hood",
+          "slot": "head",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 27,
+          "sell_price": 2167,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_03"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_holes_in_the_net",
+      "title": "Holes in the Net",
+      "giver_npc_id": "lh_netmender",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "The baskets hang from nets, and I mend the nets, and lately I can't mend fast enough. The Rootmat Spawn grows up through the mat and knots itself into the net strands, and when it pulls loose it takes the knots with it. I find holes in the morning I could put my head through. Don't tell anybody in the Cradle that, they sleep over those nets. Go out onto the Rootmat and clear the spawn away from the weave.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rootmat Spawn",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They're only roots with a temper. Cut them low, where they grow out of the mat.",
+      "turn_in_text": "Not a fresh hole all night. I mended the old ones while the town slept, and nobody's any the wiser.\n\nI'll tell the Root Speaker. I won't tell the Cradle. Some things a town's better off not lying awake over.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Wren's Hauberk",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 108,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Wren's Sash",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 23,
+          "required_level": 25,
+          "sell_price": 1282,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Wren's Sabatons",
+          "slot": "feet",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 112,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_thin_places",
+      "title": "Thin Places",
+      "giver_npc_id": "lh_netmender",
+      "zone": "lanternhang",
+      "level_min": 26,
+      "level_max": 26,
+      "description": "The Rootmat's thick in the middle and thin at the edges, and the edges are where everyone walks, because that's where the roads are. Sabine the mat-weaver keeps it woven, but she can't be everywhere, and I need to know which edges to send her to first. Go out and look at the three places the roads come onto the mat: where the Catch's road comes in from the west, where the hoist road comes in from the east, and where the chain road leaves it northward. Tell me how thin they've got.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "rootdark",
+          "target_x": 96,
+          "target_y": 166,
+          "radius": 4,
+          "label": "Look at the Rootmat where the Catch's road comes onto it"
+        },
+        {
+          "type": "explore",
+          "target": "rootdark",
+          "target_x": 140,
+          "target_y": 170,
+          "radius": 4,
+          "label": "Look at the Rootmat where the hoist road comes onto it"
+        },
+        {
+          "type": "explore",
+          "target": "rootdark",
+          "target_x": 150,
+          "target_y": 150,
+          "radius": 4,
+          "label": "Look at the Rootmat where the chain road leaves it"
+        }
+      ],
+      "accept_text": "If you can see cloud through the weave, step back off it and tell me where it's thinnest.",
+      "turn_in_text": "The west's holding, the east is thin, and the north is worse than I thought.\n\nI'll send Sabine north first thing. If that edge goes, the chain road goes with it, and then the Chainwood's an island on its own.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_holes_in_the_net"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Wren's Grips",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 46,
+          "required_level": 26,
+          "sell_price": 1515,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Wren's Spaulders",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 91,
+          "required_level": 26,
+          "sell_price": 1865,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Wren's Pendant",
+          "slot": "neck",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1399,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_soup_by_the_hour",
+      "title": "Soup by the Hour",
+      "giver_npc_id": "lh_innkeeper",
+      "zone": "lanternhang",
+      "level_min": 26,
+      "level_max": 26,
+      "description": "We've no sun down here to tell the hours by, so we keep them by the soup, and the soup says I'm out of gills. The Glowcap Walker wanders the Glowcap Shelves with a cap full of the best gills under the island, and it won't stand still for picking. Glowcap gill soup is what Lanternhang eats when it's tired, and Lanternhang's very tired. Go up to the Shelves and bring me the gills, and the whole town eats tonight.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "rdq_glowcap_gill",
+          "count": 8
+        }
+      ],
+      "accept_text": "Take them from under the cap, where they're softest. The outside ones are tough as rope.",
+      "turn_in_text": "That's a full pot's worth, and they're glowing already.\n\nSit down when it's done and eat. You'll have earned it, and nobody in this town turns down soup they didn't have to pick themselves.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Hobb's Staff",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2914,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_28",
+          "weapon_damage_min": 21,
+          "weapon_damage_max": 29,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Hobb's Jerkin",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 26,
+          "sell_price": 2331,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Hobb's Waistguard",
+          "slot": "waist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 112,
+          "required_level": 26,
+          "sell_price": 1282,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_my_ladle",
+      "title": "My Ladle",
+      "giver_npc_id": "pt_lanternhang_cook",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "I've stirred the Cradle's pot with the same ladle for sixty years, and my mother stirred it before me. The Net-Tangled Harpy flies up from the Catch with half a net still hanging off her, and she steals anything that shines, and my ladle shines from all the stirring. Four generations have eaten off that ladle. Go down to the Catch and get it back off them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "rdq_stolen_ladle",
+          "count": 6
+        }
+      ],
+      "accept_text": "They're tangled in old net, so they fly badly. Catch them when they're low.",
+      "turn_in_text": "That's my ladle, and these other ones belong to half the Cradle.\n\nI'll give them all back with a bowl of something in them. Nobody in the Cradle's going to believe a topsider went down to the Catch for their spoons.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Mantle",
+          "slot": "shoulder",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 28,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Pell's Breeches",
+          "slot": "legs",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Pell's Vambraces",
+          "slot": "wrist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 112,
+          "required_level": 25,
+          "sell_price": 1166,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_chewing_the_cradle",
+      "title": "Chewing the Cradle",
+      "giver_npc_id": "pt_lanternhang_cook",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "The Catch Gnawer has started coming up the ropes from the Catch to the Cradle at night, and it chews the netting under the houses while the children sleep. I've four generations of this town sleeping in my Cradle, and I've sat up the last three nights with a pot lid to bang. I'm too old for that, and the pot lid's too dented. Go down to the Catch and deal with those gnawers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Catch Gnawer",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They dig into the piles to hide, so kick a pile and one'll come out.",
+      "turn_in_text": "I slept through the night, and the pot lid's back on the pot.\n\nThe children wanted to know where the chewing went. I told them a topsider ate it. They're terrified of you now, which is the right way round.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_my_ladle"
+      ],
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Shield",
+          "slot": "off_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 126,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 14
+        },
+        {
+          "name": "Pell's Greaves",
+          "slot": "feet",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 75,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Pell's Robe",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 33,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_40"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_knots",
+      "title": "Knots",
+      "giver_npc_id": "lh_topsider",
+      "zone": "lanternhang",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "I rode the Fields' hoist down two years ago thinking it went to the capital, and these people fed me before they asked my name. I learned to tie knots from a Cut-Rope, before she cut loose, and now her friends sit up in the Catch with blowpipes. The Cut-Rope Lookout shoots spore darts at anybody who comes down the rope from the Drop. In Oaxaca we'd have called them the welcome committee, and not kindly. Go to the Catch and stop them shooting.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cut-Rope Lookout",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They dart and then they whistle for help, so it's the whistle you stop first.",
+      "turn_in_text": "Nobody got darted coming down the rope today. Nim says it's the first quiet day he's had since spring.\n\nThe one who taught me knots wasn't up there. I'm glad of that, and I'm not sure why.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Dolores' Spear",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 25,
+          "sell_price": 2914,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_07",
+          "weapon_damage_min": 53,
+          "weapon_damage_max": 72,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Dolores' Hood",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 28,
+          "required_level": 25,
+          "sell_price": 1865,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_38"
+        },
+        {
+          "name": "Dolores' Grips",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 46,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_dark_rope",
+      "title": "Dark Rope",
+      "giver_npc_id": "lh_topsider",
+      "zone": "lanternhang",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The Cut-Rope Hexer works the Chainwood, and the curses they use are the old Hangfolk rope-magic turned inside out. Where a warden would bind a thing to keep it safe, they unbind it, so it falls. They put that on the Chainwatch's lines last week, and he nearly went over. My knot teacher's with them now, I'm sure of it. Go to the Chainwood and stop the hexers, and if one's carrying anything written, bring it to the Root Speaker.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cut-Rope Hexer",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Their curses unbind things. Keep your feet on something that can't fall.",
+      "turn_in_text": "The Chainwatch's lines held all night, and he's stopped flinching every time the wind blows.\n\nI keep thinking about what she said when she left. She said she'd rather fall free than hang waiting. I still don't know what I'd have told her.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_knots"
+      ],
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Dolores' Legguards",
+          "slot": "legs",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16,
+            "haste": 5
+          },
+          "armor_value": 116,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Dolores' Cloak",
+          "slot": "back",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 22,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_11"
+        },
+        {
+          "name": "Dolores' Pauldrons",
+          "slot": "shoulder",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 147,
+          "required_level": 27,
+          "sell_price": 2167,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_05"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_nobody_comes_for_us",
+      "title": "Nobody Comes for Us",
+      "giver_npc_id": "item:rdq_severas_letter",
+      "zone": "rootdark",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "A letter on rope-paper, its edges frayed, written in a hard, clear hand and signed with a cut rope end. It's addressed to the Root Speaker, and it was in a Cut-Rope hexer's coat. It says the island is settling, that nobody up top has come in four hundred years and nobody is going to, and that the Cut-Ropes would rather fall free than hang waiting. It's signed Severa. Ysolde Fennarc should read it herself.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "rdq_severas_letter",
+          "count": 1,
+          "label": "Take Severa's letter to Root Speaker Ysolde in Lanternhang"
+        }
+      ],
+      "accept_text": "It's addressed to her by name. Whoever Severa is, she knows the Speaker well.",
+      "turn_in_text": "Severa was my apprentice. She'd have been Root Speaker after me.\n\nShe's not wrong about the island, and she's not wrong that nobody came. She's wrong about what to do about it, and I've no better answer than rope and lanterns and you. Thank you for bringing it. I'd rather read it than hear about it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "lh_root_speaker",
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Severa's Staff",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3386,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 31,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Severa's Belt",
+          "slot": "waist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Severa's Band",
+          "slot": "ring",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 1625,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_moths_in_the_weave",
+      "title": "Moths in the Weave",
+      "giver_npc_id": "rd_mat_weaver",
+      "zone": "rootdark",
+      "level_min": 25,
+      "level_max": 26,
+      "description": "The Rootmat's older than the town, and I'm the one who keeps it woven. The Mat Moth lays its eggs in the weave, and when the grubs hatch they eat their way out, strand by strand, and leave the mat like lace. Lace is pretty on a dress and deadly underfoot. Clear the moths off the Rootmat before they lay again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Mat Moth",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They rest on the thick parts in the dark. Walk the thick parts and you'll find them.",
+      "turn_in_text": "No fresh eggs in the weave this evening.\n\nWren will tell you I'm too careful. Wren mends nets. Nets you can see through on purpose.",
+      "next_quest_id": null,
+      "reward_exp": 1580,
+      "reward_gold": 6100,
+      "unique_item_defs": [
+        {
+          "name": "Sabine's Breastplate",
+          "slot": "chest",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 162,
+          "required_level": 25,
+          "sell_price": 2331,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Sabine's Slippers",
+          "slot": "feet",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 23,
+          "required_level": 25,
+          "sell_price": 1515,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Sabine's Wristguards",
+          "slot": "wrist",
+          "item_level": 27,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "armor_value": 75,
+          "required_level": 25,
+          "sell_price": 1166,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_grazers",
+      "title": "Grazers",
+      "giver_npc_id": "rd_capfarmer",
+      "zone": "rootdark",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "These shelves feed Lanternhang, every cap and every spore of them. The Cap-Grazing Gnawer never used to come out this far, and now I find its teeth marks on the stalks every morning, and whole beds grazed down to the mat. The Gnawers are hungry, and something's driven them out of the rock to feed. Clear them off the Glowcap Shelves before there's nothing left to farm.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Cap-Grazing Gnawer",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They graze with their heads down. You'll have a moment before they look up.",
+      "turn_in_text": "The beds are whole this evening, and I'll have caps for the town by the end of the week.\n\nThey weren't just eating. They were running. Whatever's deep in the rock, it's pushing them out ahead of it.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Ilse's Longbow",
+          "slot": "ranged",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_06",
+          "weapon_damage_min": 34,
+          "weapon_damage_max": 47,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Ilse's Coif",
+          "slot": "head",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 95,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Ilse's Leggings",
+          "slot": "legs",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 35,
+          "required_level": 26,
+          "sell_price": 2516,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_spore_drift",
+      "title": "Spore Drift",
+      "giver_npc_id": "pt_lanternhang_herbs",
+      "zone": "lanternhang",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "The glowcaps dry best on the Drop Basket's racks, and the Spore Drift is spoiling every batch. It drifts down off the Glowcap Shelves like weather, a cloud of loose spore, and settles on the racks, and the drying caps rot under it overnight. I've thrown out three batches this month. Go up to the Shelves and break up the drifts before they come down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spore Drift",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Breathe out when you hit one, not in. That's the whole of my advice.",
+      "turn_in_text": "The racks are clear, and the caps are drying the way they should.\n\nThe drifts are coming from deeper in than the Shelves. There's a gallery off the west end where the old spore beds were, and nobody's farmed there in a hundred years. I think it's growing on its own.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Briony's Knife",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 2390,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_20",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Briony's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 59,
+          "required_level": 26,
+          "sell_price": 2013,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Briony's Sabatons",
+          "slot": "feet",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": 116,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_gathering_fadeleaf",
+      "title": "Fadeleaf in the Dark",
+      "giver_npc_id": "pt_lanternhang_herbs",
+      "zone": "lanternhang",
+      "level_min": 26,
+      "level_max": 27,
+      "description": "Fadeleaf grows where the light's thinnest, under the mats and in the mouths of the rock, and it's what keeps a Hangfolk warden on their feet through a long night. We haven't had wardens for a generation, but the herb still matters. Edric drinks it, the Chainwatch drinks it, and so does anybody who sits up with a sick child. Bring me fadeleaf from anywhere in the Rootdark, and I'll brew for the whole town.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_fadeleaf",
+          "count": 6
+        }
+      ],
+      "accept_text": "It hides in the shadow of the bigger plants, so look where nothing else wants to grow and you'll find it.",
+      "turn_in_text": "That's enough for the whole Cradle and some left over for Edric, who'll drink it all.\n\nIt's an old warden's brew, this. My grandmother made it for the last of them. I make it now for people who just can't sleep.",
+      "next_quest_id": null,
+      "reward_exp": 1640,
+      "reward_gold": 6350,
+      "unique_item_defs": [
+        {
+          "name": "Briony's Tome",
+          "slot": "off_hand",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 26,
+          "sell_price": 1510,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Briony's Handguards",
+          "slot": "hands",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 5
+          },
+          "armor_value": 116,
+          "required_level": 26,
+          "sell_price": 1636,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Briony's Girdle",
+          "slot": "waist",
+          "item_level": 28,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 77,
+          "required_level": 26,
+          "sell_price": 1384,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 28,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_bloom_below",
+      "title": "The Bloom Below (Elite)",
+      "giver_npc_id": "pt_lanternhang_herbs",
+      "zone": "lanternhang",
+      "level_min": 27,
+      "level_max": 27,
+      "description": "The old spore beds off the west end of the Glowcap Shelves have gone wild, and the drift that spoils my racks is coming out of them. A warden went in there to burn it out, years ago, with a torch in one hand and his blade in the other, and he never came back. The bloom took him. The Sporebound Warden is what's left, still carrying the torch. Go into the Spore Gallery and put him to rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Sporebound Warden",
+          "count": 1,
+          "zone": "spore_gallery"
+        }
+      ],
+      "accept_text": "He's still trying to burn it. At the end, he'll manage it, so stay well back when he does.",
+      "turn_in_text": "The gallery's quiet, and the drift's stopped coming down.\n\nHis name was Teague. My grandmother brewed fadeleaf for him the night before he went in. I'll tell Merrit. She'll want to light a lantern for him too.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "rdx_spore_drift"
+      ],
+      "reward_exp": 2460,
+      "reward_gold": 9525,
+      "unique_item_defs": [
+        {
+          "name": "Briony's Mace",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3860,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 55,
+          "weapon_damage_max": 74,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Briony's Jerkin",
+          "slot": "chest",
+          "item_level": 29,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 95,
+          "required_level": 27,
+          "sell_price": 4063,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Briony's Pendant",
+          "slot": "neck",
+          "item_level": 29,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 2438,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "rdx_the_loose_chains",
+      "title": "The Loose Chains",
+      "giver_npc_id": "rd_chainwatch",
+      "zone": "rootdark",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "Those chains used to hold the island above us steady. Half of them hang loose now, and the Tether-Chewer has been climbing the rest and chewing through the links where they meet the rock. I watch them because if they all go at once, I'd like somebody to have been looking. I'd rather they didn't go at all. Clear the chewers off the Chainwood's chains.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Tether-Chewer",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They climb fast and drop faster. Don't stand under one.",
+      "turn_in_text": "The chains have stopped ringing, and that's the first quiet I've had out here in a year.\n\nI'll write it in the watch book. Not that anybody reads the watch book, and not that anybody up top ever has.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Dunstan's Greatsword",
+          "slot": "main_hand",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 27,
+          "sell_price": 3386,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_38",
+          "weapon_damage_min": 57,
+          "weapon_damage_max": 77,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Dunstan's Bracers",
+          "slot": "wrist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 50,
+          "required_level": 27,
+          "sell_price": 1354,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Dunstan's Hood",
+          "slot": "head",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 30,
+          "required_level": 27,
+          "sell_price": 2167,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_11"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_bats_on_the_basket",
+      "title": "Bats on the Basket",
+      "giver_npc_id": "lh_basketmaster",
+      "zone": "lanternhang",
+      "level_min": 27,
+      "level_max": 28,
+      "description": "The lift basket goes out under the islands on the old chains, and the Link Bat roosts in the chains and comes off them in a cloud whenever the basket passes. They shriek, and the passengers panic, and somebody always tries to lean over the side and wave them off. I've lost two hats and nearly a passenger. Go to the Chainwood and clear the bats out of the chains.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Link Bat",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They ring like the chains when they shriek. If your ears hurt, you're close.",
+      "turn_in_text": "The basket went out and back this morning without a single bat.\n\nI'll take you anywhere the chains go, for nothing, whenever you like. Just don't lean over the side to wave.",
+      "next_quest_id": null,
+      "reward_exp": 1700,
+      "reward_gold": 6600,
+      "unique_item_defs": [
+        {
+          "name": "Orla's Hauberk",
+          "slot": "chest",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 116,
+          "required_level": 27,
+          "sell_price": 2709,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Orla's Sash",
+          "slot": "waist",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 25,
+          "required_level": 27,
+          "sell_price": 1490,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Orla's Sabatons",
+          "slot": "feet",
+          "item_level": 29,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 120,
+          "required_level": 27,
+          "sell_price": 1761,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 29,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_last_link",
+      "title": "The Last Link (Elite)",
+      "giver_npc_id": "lh_basketmaster",
+      "zone": "lanternhang",
+      "level_min": 28,
+      "level_max": 28,
+      "description": "The lift runs on the old anchor chains, and one of the chains is anchored in a socket bored into the rock off the Chainwood's east end. Something's been chewing that chain from the inside for a hundred years, and the basket jerks every time it passes the socket. The Gnawers call it Old Linkjaw, if Gnawers call things anything. Go into the Chain Socket and kill it before it chews through the last link.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Linkjaw",
+          "count": 1,
+          "zone": "chain_socket"
+        }
+      ],
+      "accept_text": "It wraps itself in the chain it's been chewing. When it drops the last link, get clear.",
+      "turn_in_text": "The basket ran smooth past the socket this morning, and I nearly fell out of it from the surprise.\n\nThat chain holds up a corner of the island over us. I don't like to think how close it came, so I'm not going to.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "rdx_bats_on_the_basket"
+      ],
+      "reward_exp": 2550,
+      "reward_gold": 9900,
+      "unique_item_defs": [
+        {
+          "name": "Orla's Grips",
+          "slot": "hands",
+          "item_level": 30,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 68,
+          "required_level": 28,
+          "sell_price": 2836,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Orla's Spaulders",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 133,
+          "required_level": 28,
+          "sell_price": 3490,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Orla's Pendant",
+          "slot": "neck",
+          "item_level": 30,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 2618,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "rdx_digging_the_same_way",
+      "title": "Digging the Same Way",
+      "giver_npc_id": "rd_warren_scout",
+      "zone": "rootdark",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "I go into the Warrens so the town doesn't have to, and I've learned to read their tunnels. They used to dig out and down, after root and rock. This year every tunnel I've mapped goes up, and they all go the same way, toward the Crystal Heart. The Warren Drone does the digging, and there's more of them than I've ever counted. Thin them out, so I can get far enough in to see where they're going.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warren Drone",
+          "count": 8,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They swarm in the tunnels. Fight them in the chambers, where there's room.",
+      "turn_in_text": "I got in further than I ever have, and I wish I hadn't.\n\nThere's a bore at the top of the Heart, chewed straight up into the rock, wide enough to walk. They're not digging for food. They're digging for the island's heart.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Ferra's Cloak",
+          "slot": "back",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 7,
+            "hit_rating": 5
+          },
+          "armor_value": 23,
+          "required_level": 28,
+          "sell_price": 1600,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Ferra's Cuffs",
+          "slot": "wrist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 26,
+          "required_level": 28,
+          "sell_price": 1454,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Ferra's Legplates",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 180,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_spit_and_scuttle",
+      "title": "Spit and Scuttle",
+      "giver_npc_id": "rd_warren_scout",
+      "zone": "rootdark",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "The Warrens have guards now, which they never used to. The Warren Spitter sits at the mouth of every chamber and spits acid at anything that comes near, and the Warren Burrower comes up through the floor behind you while you're dodging. I need the chambers clear to map them, and I'm only one scout. Go into the Warrens and break their guard.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warren Spitter",
+          "count": 6,
+          "zone": "rootdark"
+        },
+        {
+          "type": "kill",
+          "target": "Warren Burrower",
+          "count": 4,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Kill the spitters first. You'll feel the burrowers coming, the floor goes soft.",
+      "turn_in_text": "The chambers are clear enough to map, and I've mapped them.\n\nEvery chamber's a step up. They've built themselves a stair to the Heart, a chamber at a time, and they've been at it for years.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_digging_the_same_way"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Ferra's Cap",
+          "slot": "head",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 63,
+          "required_level": 28,
+          "sell_price": 2327,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Ferra's Band",
+          "slot": "ring",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 1745,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_16"
+        },
+        {
+          "name": "Ferra's Gauntlets",
+          "slot": "hands",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 83,
+          "required_level": 28,
+          "sell_price": 1891,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_broodguard",
+      "title": "The Broodguard",
+      "giver_npc_id": "lh_trainer",
+      "zone": "lanternhang",
+      "level_min": 28,
+      "level_max": 29,
+      "description": "The Gnawer Broodguard is new. They're bigger than any Gnawer I fought as a warden, plated in crystal they've chewed, and they stand in the Warrens' chambers like soldiers on a gate. A Gnawer that guards something has something to guard. That's the first thing a warden learns. Go into the Warrens and break their line, and we'll find out what's behind it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Broodguard",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Their plates turn a blade, so hit them where the plates meet, under the jaw, where they're soft.",
+      "turn_in_text": "Their line's broken, and Ferra's already gone past it with her map.\n\nI took the warden's oath the year before the Hollow fell. I never thought I'd use what they taught me. I'm glad somebody's using it.",
+      "next_quest_id": null,
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Edric's Staff",
+          "slot": "main_hand",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 28,
+          "sell_price": 3636,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 23,
+          "weapon_damage_max": 32,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Edric's Jerkin",
+          "slot": "chest",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 75,
+          "required_level": 28,
+          "sell_price": 2909,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Edric's Waistguard",
+          "slot": "waist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 125,
+          "required_level": 28,
+          "sell_price": 1600,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_14"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_toward_the_heart",
+      "title": "Toward the Heart",
+      "giver_npc_id": "lh_root_speaker",
+      "zone": "lanternhang",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "Ferra says the Gnawers are digging toward the Crystal Heart, all of them, and she's never been wrong about the Warrens. Every island has a heart crystal at its core, the marrow, and it's what keeps the island in the sky. If the Gnawers are going for ours, they're going for the floor under Lanternhang. Go up through the Warrens to the Crystal Heart and see it for yourself, so I can tell the town something better than a scout's guess.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "rootdark",
+          "target_x": 108,
+          "target_y": 24,
+          "radius": 4,
+          "label": "Go to the Crystal Heart, at the foot of the Gnawers' bore"
+        }
+      ],
+      "accept_text": "It's at the top of the Warrens, past the last chamber. You'll know it from the glow.",
+      "turn_in_text": "A bore chewed straight up through the heart crystal, wide enough to walk, and the crystal around it chewed to grit.\n\nThe islands up top have been settling for a generation. I always thought it was age, and it isn't. Something's been eating them from the inside, and it's been eating ours.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_spit_and_scuttle"
+      ],
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Mantle",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 31,
+          "required_level": 29,
+          "sell_price": 2327,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_20"
+        },
+        {
+          "name": "Ysolde's Breeches",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 75,
+          "required_level": 29,
+          "sell_price": 2909,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Ysolde's Vambraces",
+          "slot": "wrist",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 125,
+          "required_level": 29,
+          "sell_price": 1454,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_heart_chewers",
+      "title": "Heart-Chewers",
+      "giver_npc_id": "lh_ladderwarden",
+      "zone": "lanternhang",
+      "level_min": 29,
+      "level_max": 30,
+      "description": "The Root Speaker's told the town what's in the Heart, and the town wants something done about it before supper. The Heart-Chewer bores into the crystal round the foot of the Gnawers' shaft, and where it chews, the crystal wakes up angry, and the Chewed-Crystal Elemental comes off it in pieces. I count who comes down the ladder, and I'd like to start counting fewer Gnawers. Go to the Crystal Heart and clear its foot.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Heart-Chewer",
+          "count": 8,
+          "zone": "rootdark"
+        },
+        {
+          "type": "kill",
+          "target": "Chewed-Crystal Elemental",
+          "count": 4,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "The crystal ones are only angry, and the chewers are hungry, so it's the hungry ones you kill first.",
+      "turn_in_text": "The foot of the bore's clear, and the crystal's quiet.\n\nThat's the most I've ever done from the bottom of a ladder. I'll tell the Root Speaker the bore's open. You'll want to go up it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_toward_the_heart"
+      ],
+      "reward_exp": 1820,
+      "reward_gold": 7100,
+      "unique_item_defs": [
+        {
+          "name": "Corvin's Shield",
+          "slot": "off_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 7,
+            "haste": 5
+          },
+          "armor_value": 145,
+          "required_level": 29,
+          "sell_price": 2493,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 16
+        },
+        {
+          "name": "Corvin's Greaves",
+          "slot": "feet",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 86,
+          "required_level": 29,
+          "sell_price": 2025,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Corvin's Robe",
+          "slot": "chest",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 38,
+          "required_level": 29,
+          "sell_price": 3116,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_orange_01"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_marrow_shaft",
+      "title": "The Marrow Shaft (Elite)",
+      "giver_npc_id": "lh_root_speaker",
+      "zone": "lanternhang",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "The bore at the top of the Crystal Heart is the Marrow Shaft, and at the top of the Shaft is the marrow, and something's been eating it. Ferra's heard it, a grinding so deep you feel it in your teeth. They call it The Marrowmaw, and it's the reason the islands have been settling for a generation. Go up the Marrow Shaft, past whatever they've built on the way, and kill the Marrowmaw before there's no marrow left.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Marrowmaw",
+          "count": 1,
+          "zone": "marrow_shaft"
+        }
+      ],
+      "accept_text": "It swallows whoever's in front of it. Don't all stand in front of it.",
+      "turn_in_text": "The grinding's stopped. Ferra came down the ladder this morning crying, which I've never seen, and said she couldn't hear it any more.\n\nThe marrow's half eaten, and it'll never grow back, but what's left will hold. Lanternhang will hang a long while yet. I don't know how to thank you, so I'm going to tell the root, and then I'm going to sleep.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "rdx_heart_chewers"
+      ],
+      "reward_exp": 2730,
+      "reward_gold": 10650,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Spear",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 6245,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_10",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Ysolde's Hood",
+          "slot": "head",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 44,
+          "required_level": 30,
+          "sell_price": 3997,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_28"
+        },
+        {
+          "name": "Ysolde's Grips",
+          "slot": "hands",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 72,
+          "required_level": 30,
+          "sell_price": 3247,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "rdx_the_oath",
+      "title": "The Oath",
+      "giver_npc_id": "lh_grandmother",
+      "zone": "lanternhang",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "I was a girl when the last warden swore his oath on the root, and I remember every word of it. He promised to hold the Hollow till the islands came looking for us. They never did, and the Hollow fell, and the wardens with it. Lately the lantern-carriers who go near the Hollow say there's a light in the ward-hall again. I'm too old to go and look. Go to Wardens' Hollow, in the rock to the north-west, and see who's carrying it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "rootdark",
+          "target_x": 46,
+          "target_y": 42,
+          "radius": 4,
+          "label": "Go into the ward-hall in Wardens' Hollow"
+        }
+      ],
+      "accept_text": "Go through the Shelves and up into the rock. The hall's square, people cut it, you'll know it.",
+      "turn_in_text": "You found me, then. I'm Halric Moss, the last of the wardens, and I've held this hall alone since the others fell.\n\nDon't tell them in Lanternhang. They'd come for me, and the Hollow isn't safe for them yet. I'd rather they remembered me as I was than came down here to see what I've become.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "rd_last_warden",
+      "reward_exp": 1760,
+      "reward_gold": 6850,
+      "unique_item_defs": [
+        {
+          "name": "Aster's Legguards",
+          "slot": "legs",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "haste": 5
+          },
+          "armor_value": 120,
+          "required_level": 29,
+          "sell_price": 2909,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Aster's Cloak",
+          "slot": "back",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 10
+          },
+          "armor_value": 23,
+          "required_level": 29,
+          "sell_price": 1600,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Aster's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 30,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 152,
+          "required_level": 29,
+          "sell_price": 2327,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_26"
+        }
+      ],
+      "gear_reward_gear_level": 30,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_holding_alone",
+      "title": "Holding Alone",
+      "giver_npc_id": "rd_last_warden",
+      "zone": "rootdark",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "I've held this hall alone for twenty years, and I'm tired. The Wardenbane Gnawer comes up through the floor of the Hollow with a head like a battering ram and warden armour still stuck in its plates, and every one I kill, two come back. They're not here for me. They're here because the Hollow's the shortest way to the town. Help me hold it, a while, and I'll sleep tonight for the first time in years.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wardenbane Gnawer",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They come through the walls, not the doors, so stand with your back to a pillar and they can't surprise you.",
+      "turn_in_text": "The Hollow's quiet, and I sat down. I'd forgotten how.\n\nThat armour in their plates is ours. Every piece of it was a warden I knew.",
+      "next_quest_id": null,
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Halric's Staff",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 4163,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_13",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Halric's Belt",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 55,
+          "required_level": 30,
+          "sell_price": 1832,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Halric's Band",
+          "slot": "ring",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 1998,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_33"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_let_them_rest",
+      "title": "Let Them Rest",
+      "giver_npc_id": "lh_warden_widow",
+      "zone": "lanternhang",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "My husband carried the last warden's lantern into the Hollow, and the lantern came back up the rope on its own, still lit. I've kept it lit since. The lantern-carriers say the Hollow Echo walks the ward-hall with a lantern of its own, a warden's ghost going through the last order over and over. If one of them's my husband, I'd like him to stop. Go to Wardens' Hollow and let them rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollow Echo",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "They'll give you an order. You don't have to follow it.",
+      "turn_in_text": "The hall's dark, and nobody's giving orders in it any more.\n\nI don't know if one of them was him. I've decided it was, and that he's resting. I'll keep the lantern lit anyway. It's a habit now, and I like the light.",
+      "next_quest_id": null,
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Merrit's Breastplate",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 192,
+          "required_level": 30,
+          "sell_price": 3331,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate04"
+        },
+        {
+          "name": "Merrit's Slippers",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 30,
+          "sell_price": 2165,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Merrit's Wristguards",
+          "slot": "wrist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 88,
+          "required_level": 30,
+          "sell_price": 1665,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_ward_constructs",
+      "title": "Ward-Constructs",
+      "giver_npc_id": "lh_trainer",
+      "zone": "lanternhang",
+      "level_min": 30,
+      "level_max": 31,
+      "description": "The wardens built the Ward-Construct to stand the gates of the Hollow when there weren't enough of us, carved stone bound with living root and a ward-rune to tell it who to stop. The runes have gone wrong in the years since. They stop everybody now, Hangfolk and Gnawer the same, and they've killed two lantern-carriers this year. I helped carve some of them. Go to Wardens' Hollow and put them down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ward-Construct",
+          "count": 6,
+          "zone": "rootdark"
+        }
+      ],
+      "accept_text": "Break the rune on its chest and the root lets go. That's how we made them, and how we'd unmake them.",
+      "turn_in_text": "They're stone again, and the roots have gone slack.\n\nWe made them to keep people safe. It's strange to be glad they're broken. I'm glad anyway.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "rdx_the_broodguard"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Edric's Longbow",
+          "slot": "ranged",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 2665,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_01",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 52,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Edric's Coif",
+          "slot": "head",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 108,
+          "required_level": 30,
+          "sell_price": 2665,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_37"
+        },
+        {
+          "name": "Edric's Leggings",
+          "slot": "legs",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 40,
+          "required_level": 30,
+          "sell_price": 3331,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_the_wardens_deep",
+      "title": "The Wardens' Deep (Elite)",
+      "giver_npc_id": "lh_trainer",
+      "zone": "lanternhang",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Under the ward-hall is the wardens' deep, the processional where we swore our oaths, and past it lies the place where the floor gave way and the Gnawers came up. That's where the wardens made their last stand, all of them together, and it's where they died. The thing that broke them is still down there. We called it Hesk the Wardenbane, and it's grown fat on twenty years of nobody coming. Go down into the Wardens' Deep and finish what they started.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Hesk the Wardenbane",
+          "count": 1,
+          "zone": "wardens_deep"
+        }
+      ],
+      "accept_text": "It'll pin you the way it pinned them, so keep moving, and keep each other moving.",
+      "turn_in_text": "It's dead after twenty years, and I can hardly say it out loud.\n\nI'll take the warden's oath again tonight, on the root, out loud, so the town can hear it. Somebody should be a warden. It may as well be the one who's still alive to try.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "rdx_ward_constructs"
+      ],
+      "reward_exp": 2820,
+      "reward_gold": 11025,
+      "unique_item_defs": [
+        {
+          "name": "Edric's Knife",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 5063,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_13",
+          "weapon_damage_min": 61,
+          "weapon_damage_max": 83,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Edric's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 4264,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Edric's Sabatons",
+          "slot": "feet",
+          "item_level": 33,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 179,
+          "required_level": 31,
+          "sell_price": 3464,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "rdx_tell_them",
+      "title": "Tell Them",
+      "giver_npc_id": "rd_last_warden",
+      "zone": "rootdark",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Hesk is dead. I heard it go from the hall, and I sat down on the floor and wept like a boy. I told you not to tell them in Lanternhang that I'm still down here. I was wrong, and I'm too old to be stubborn about it. Take them my oath-token, the one I swore on the root with, so they know it's me. I'll come up the rope when I've said goodbye to the hall.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "rdq_oath_token",
+          "count": 1,
+          "label": "Take Halric's oath-token to Root Speaker Ysolde in Lanternhang"
+        }
+      ],
+      "accept_text": "Give it to the Speaker. She'll know what it is, even if she's never seen one.",
+      "turn_in_text": "A warden's oath-token, the root knot cut in the old way, with Halric Moss's mark on it.\n\nHe's alive after all this time. Aster will cry, and then she'll scold him for twenty years of not writing. I'll light every lantern in the town myself tonight, and Tamsin can rest.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "rdq_oath_token",
+            "name": "Halric's Oath-Token",
+            "description": "A knot of old root cut in the warden's way, smooth from twenty years in one man's hand.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "lh_root_speaker",
+      "requires_quests": [
+        "rdx_holding_alone",
+        "rdx_the_wardens_deep"
+      ],
+      "reward_exp": 1880,
+      "reward_gold": 7350,
+      "unique_item_defs": [
+        {
+          "name": "Halric's Tome",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 1998,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Halric's Handguards",
+          "slot": "hands",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 133,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Halric's Girdle",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 1832,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "rdx_his_sash",
+      "title": "His Sash (Elite)",
+      "giver_npc_id": "lh_grandmother",
+      "zone": "lanternhang",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "My son Orrin was the warden-captain when the Hollow fell. They never found him, and I've waited twenty years to bury something. Ferra came back from the Warrens with a scrap of captain's sash she found at the foot of the Marrow Shaft, and she says something up the Shaft is wearing the rest of it. She calls it Warden-Captain Orrin Vale, Broodbound, because the Gnawers took him alive and kept him. I'm asking you to go up the Shaft and let my son go.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Warden-Captain Orrin Vale, Broodbound",
+          "count": 1,
+          "zone": "marrow_shaft"
+        }
+      ],
+      "accept_text": "At the very end he'll remember his oath, so let him, because it's the last thing he has.",
+      "turn_in_text": "You brought back his sash. It's torn, and it smells of the Gnawers, and it's his.\n\nI'll bury it under the root tomorrow, and the whole town will come, because that's what we do for wardens. Thank you for letting him go. I couldn't have done it, and he deserved somebody who could.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "rdx_the_oath"
+      ],
+      "reward_exp": 2730,
+      "reward_gold": 10650,
+      "unique_item_defs": [
+        {
+          "name": "Aster's Mace",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 4746,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 60,
+          "weapon_damage_max": 81,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Aster's Jerkin",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 105,
+          "required_level": 30,
+          "sell_price": 4996,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Aster's Pendant",
+          "slot": "neck",
+          "item_level": 32,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 2998,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}
