@@ -29,24 +29,25 @@ os.chdir(ROOT)
 def main():
     import audit_quest_directions as A
     done = json.load(open("tools/quest_overhaul_done.json", encoding="utf-8"))
-    # The five's lock runs first: it loads the whole world for one map and frees it again, which only fits in
-    # memory before the rest of the gate is holding its own copy (tools/qa_five_lock.py)
+    # The checks that run in a process of their own go FIRST, while this one still holds almost nothing: the in-process
+    # world loads below (the five's lock, your town) are let go, but Python keeps the memory, and with the raid's
+    # subprocess on top the machine ran out (15 Dec 2026, after the Stonefallen and Kindlewatch went in).
+    # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
+    from qa_unmapped import findings as unmapped_findings
+    early = [f"unmapped: {x}" for x in unmapped_findings()]
+    # The raid system: sealed way in, weekly saves, wipes, the key, trash drops (Kyle, 13 Dec 2026; tools/qa_raid.py)
+    from qa_raid import findings as raid_findings
+    early += [f"raid: {x}" for x in raid_findings()]
+    # The Collection (tools/qa_collection.py): learn once for every character, each thing's effect, the AH shelf
+    from qa_collection import findings as collection_findings
+    early += [f"collection: {x}" for x in collection_findings()]
+    # The five's lock: it loads the whole world for one map and frees it again, which only fits in memory before the
+    # rest of the gate is holding its own copy (tools/qa_five_lock.py)
     from qa_five_lock import findings as five_lock_findings
-    early = [f"five lock: {x}" for x in five_lock_findings()]
+    early += [f"five lock: {x}" for x in five_lock_findings()]
     # Your town (tools/qa_town.py): early too, for the same reason (it loads the world and lets it go)
     from qa_town import findings as town_findings
     early += [f"town: {x}" for x in town_findings()]
-    # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
-    from qa_unmapped import findings as unmapped_findings
-    early += [f"unmapped: {x}" for x in unmapped_findings()]
-    # The raid system: sealed way in, weekly saves, wipes, the key, trash drops (Kyle, 13 Dec 2026; tools/qa_raid.py),
-    # early and in its own process, like the Unmapped's, before the gate holds much
-    from qa_raid import findings as raid_findings
-    early += [f"raid: {x}" for x in raid_findings()]
-    # The Collection (tools/qa_collection.py): learn once for every character, each thing's effect, the AH shelf; in
-    # its own process, early
-    from qa_collection import findings as collection_findings
-    early += [f"collection: {x}" for x in collection_findings()]
     # Flasks hold both elixir slots, and every raid brew and meal is in the game (tools/qa_flasks.py, 14 Dec 2026)
     from qa_flasks import findings as flask_findings
     early += [f"flasks: {x}" for x in flask_findings()]
