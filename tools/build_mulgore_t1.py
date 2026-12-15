@@ -132,8 +132,9 @@ NODE_ZONES = {"the_quillboar_ground": 34, "narache": 30, "bloodhoof_approach": 2
               "the_fallen_bluff_approach": 32}
 
 #: Umbrite veins: (gem, chance a swing) - one gem at most a swing, the way every vein works
-GEM_DROPS = {"ore_umbrite": [["gem_eclipse_garnet", 0.04], ["gem_gloam_sapphire", 0.04],
-                             ["gem_sunscar_topaz", 0.04], ["gem_bloodmoon_diamond", 0.01]]}
+#: (0.038, not 0.04: the four came to a gem on 12.4% of swings, over the 12% every other vein keeps under)
+GEM_DROPS = {"ore_umbrite": [["gem_eclipse_garnet", 0.038], ["gem_gloam_sapphire", 0.038],
+                             ["gem_sunscar_topaz", 0.038], ["gem_bloodmoon_diamond", 0.01]]}
 
 #: raw gem -> (colour, [(cut name, stats)]). A shade over the level 60 cuts (11 of a stat), as T1 should be.
 CUTS = {

@@ -51,7 +51,7 @@ PINNED = {
     "wyatt_ranger": (120, 94),       # the slot canyons, near Priya Natarajan's survey
     "gilberto_paladin": (120, 120),  # his family's chapel among the hoodoos, near Lorraine Pike
     "mathieu_primalist": (18, 74),   # the freed people's yard, between Freed Kerra and Jory Coalsack
-    "einar_tinker": (98, 32),        # with Helga Sveinsdottir's forward vent team
+    "einar_tinker": (95, 28),        # with Helga Sveinsdottir's forward vent team
     "jack_warrior": (60, 96),        # the Herders' Yard, by Herd-Master Ganbold
     "saif_hunter": (56, 40),         # the Banners' camp, by Aigerim
 }

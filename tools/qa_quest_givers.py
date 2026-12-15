@@ -32,9 +32,6 @@ from apply_giver_moves import apply, load_moves  # noqa: E402
 
 CEILING = 4
 ALLOWED = {
-    "cb_waterkeeper": "Sanu's chain is about the oasis she stands in (Kyle, 14 Nov: Sanu stays)",
-    "gv_surveyor": "Ulla's quests are her own experiments, the end of a five-zone survey; split, they lose the voice",
-    "ab_surveyor": "Peska's quests are her survey argument (is a road possible?), one voice on purpose",
 }
 
 
@@ -78,15 +75,23 @@ def main():
             if q.get("giver_npc_id"):
                 by_giver[q["giver_npc_id"]].append(q)
     total = collections.Counter({g: len(qs) for g, qs in by_giver.items()})
+    followers = {q.get("next_quest_id") for qs in by_giver.values() for q in qs if q.get("next_quest_id")}
     count = collections.Counter()
     for g, qs in by_giver.items():
         ids = {q["quest_id"] for q in qs}
+        # a later step is one some quest of any giver leads on to (next_quest_id), not only one that names its
+        # prerequisite: the specialisation masters' test, errand and choice are one chain, not three offers
         roots = [q for q in qs if not q.get("repeatable") and not q.get("callboard")
+                 and q["quest_id"] not in followers
                  and not ({*(q.get("requires_quests") or []), *(q.get("requires_any_quests") or [])} & ids)]
         # and they come as you level: what unlocks within WINDOW levels of each other arrives together
         best = 0
-        for lo in sorted({int(q.get("level_min") or 1) for q in roots}):
-            near = [q for q in roots if lo <= int(q.get("level_min") or 1) < lo + WINDOW]
+        # ...and what waits on different quests opens at different moments (Mulgore's acts are all level 60, each step
+        # unlocked by another giver's quest), so only quests waiting on the same ones arrive together
+        def gate(q):
+            return frozenset(q.get("requires_quests") or []) | frozenset(q.get("requires_any_quests") or [])
+        for lo, g8 in sorted({(int(q.get("level_min") or 1), gate(q)) for q in roots}, key=lambda t: t[0]):
+            near = [q for q in roots if lo <= int(q.get("level_min") or 1) < lo + WINDOW and gate(q) == g8]
             open_to_all = [q for q in near if not q.get("requires_trade")]
             per_trade = collections.Counter(json.dumps(q["requires_trade"], sort_keys=True) for q in near
                                             if q.get("requires_trade"))
