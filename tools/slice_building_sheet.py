@@ -211,6 +211,13 @@ _set("orc_town", 6, 5, "assets/buildings", """
     orc_house_small_b orc_house_medium_b orc_town_well orc_covered_market orc_fighting_pit orc_elder_house
     orc_stone_watch_tower orc_wall_tower orc_town_gate orc_granary orc_trading_post orc_storehouse""")
 
+#: the sea's ways through, sheet SE1 (docs/sea_entrance_art_prompt.md, 14 Dec 2026: "Same with sea zone, we need this")
+_set("sea_ent1", 6, 4, "assets/tiles/cave_entrances", """
+    ent_sea_dive_platform ent_sea_anchor_line ent_sea_lagoon_mouth ent_sea_reef_gap ent_sea_drop_off ent_sea_canopy_arch
+    ent_sea_kelp_tunnel ent_sea_bell_post ent_sea_kelp_hall_door ent_sea_holdfast_way ent_sea_holdfast_arch ent_sea_cliff_foot
+    ent_sea_ledge_crack ent_sea_coral_window ent_sea_brine_crevice ent_sea_brine_gate ent_sea_pillar_corals ent_sea_lantern_coral
+    ent_sea_dimming_gate ent_sea_glow_ring ent_sea_vigil_marker ent_sea_trench_edge ent_sea_lastglow_gate ent_sea_deep_arch""")
+
 #: SIDE-ON ROAD GATES (claude/side_gate_prompts.md): single gateposts, A and B of each style. A road
 #: leaving east or west gets one post either side of it (world/exit_frames.py), because an image model
 #: draws a whole gate face-on whatever it is asked.
