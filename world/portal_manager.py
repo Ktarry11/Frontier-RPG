@@ -806,8 +806,14 @@ class PortalManager:
                 (218, 168): ("The Tilting Fields", 30, 158),    # up the hoist: arrive (30,156) on the Sinking Pasture
                 (30, 166): ("The Underhang", 41, 50),           # up the rope into the Drop: arrive on the neck
                 (118, 198): ("Lanternhang", 60, 7),             # down the ladder off the Rootmat: arrive (60,5)
+                (24, 80): ("The Spore Gallery", 87, 36),        # into the spore beds off the Shelves
+                (228, 120): ("The Chain Socket", 4, 46),        # into the old anchor socket off the Chainwood
+                (80, 19): ("The Wardens' Deep", 48, 67),        # down the wardens' stair: arrive on it
             },
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
+            "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},
+            "The Chain Socket": {(1, 46): ("The Rootdark", 224, 121)},
+            "The Wardens' Deep": {(48, 69): ("The Rootdark", 80, 24)},
             "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
             # ===== THE SHARDCUT (docs/shardcut_brief.md): the crystal quarries, 9-17, cut in half by Low Hoist =====
             "The North Shardcut": {
