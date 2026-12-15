@@ -6468,6 +6468,9 @@ def _build_all_zones():
     for _cave, _gen in catfc.CAVES.items():
         zones[_cave] = _gen()
     from tools import handbuilt_caelora_rootdark_caves as cardc   # the Rootdark's three caves
+    from tools import handbuilt_caelora_stonefallen_caves as casfc   # the Stonefallen's three caves
+    for _cave, _gen in casfc.CAVES.items():
+        zones[_cave] = _gen()
     for _cave, _gen in cardc.CAVES.items():
         zones[_cave] = _gen()
     from tools import handbuilt_mulgore_survivors_cave as dmsc   # under Narache: the five survivors (Act 3)
