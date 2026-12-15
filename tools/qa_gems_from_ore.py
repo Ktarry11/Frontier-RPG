@@ -43,17 +43,32 @@ def main():
     ores = {k: v for k, v in mats.items() if v.get("material_type") == "ore"}
     table = gm.gem_table()
 
-    check(len(gems) == 53, f"{len(gems)} gems, wanted 53 (50, plus Azurite, Garnet and Amethyst for jewelcrafting colours)")
+    check(len(gems) >= 53, f"{len(gems)} gems, wanted at least 53 (50, plus Azurite, Garnet and Amethyst for jewelcrafting "
+                           f"colours; Mulgore's and the sea's came after)")
+    # THE SEA (tools/build_sea_materials.py, Kyle 10 Dec 2026: "Pearls can be a mining node"): its stones are CUT from
+    # what's mined (Abalone Inlay from Abalone Shell...), not found in it, and only the Giant Clam gives pearls, at a
+    # clam's rate. Its other ores are metal and shell and give no stone.
+    import json as _json
+    cut = set()
+    for _f in (ROOT / "data").glob("*/recipes.json"):
+        _d = _json.loads(_f.read_text(encoding="utf-8"))
+        _books = [p.get("recipes", {}) for p in _d.get("professions", {}).values()] if "professions" in _d else [_d.get("recipes", {})]
+        for _b in _books:
+            for _r in _b.values():
+                if (_r.get("output") or {}).get("material_id") in gems and not any(i in gems for i in _r.get("inputs", {})):
+                    cut.add(_r["output"]["material_id"])
+    SEA_NO_STONE = {"ore_abalone", "ore_brinesilver", "ore_deepfire", "ore_deepglass", "ore_red_coral", "ore_reefiron"}
+    CLAM = {"ore_giant_clam"}
     names = [g["name"] for g in gems.values()]
     check(len(set(names)) == len(names), "two gems share a name")
     listed = {g for rows in table.values() for g, _c in rows}
-    check(listed == set(gems), f"gems with no source ore: {sorted(set(gems) - listed)}; unknown gems in the table: {sorted(listed - set(gems))}")
+    check(listed | cut == set(gems), f"gems with no source ore: {sorted(set(gems) - listed - cut)}; unknown gems in the table: {sorted(listed - set(gems))}")
     for gid, g in gems.items():
         check(g.get("name") and len(g.get("description", "")) > 20 and g.get("sell_price", 0) > 0 and g.get("icon_id"),
               f"{gid} is missing a name, description, price or icon id")
     for ore in table:
         check(ore in ores, f"gem table names {ore}, which is not an ore")
-    check(not (set(ores) - set(table)), f"ores with no gem: {sorted(set(ores) - set(table))}")
+    check(not (set(ores) - set(table) - SEA_NO_STONE), f"ores with no gem: {sorted(set(ores) - set(table) - SEA_NO_STONE)}")
 
     rng = random.Random(3)
     N = 20000
@@ -71,7 +86,7 @@ def main():
             check(abs(rate - want) <= max(0.006, want * 0.3), f"{mats[gid]['name']} from {ores[ore]['name']}: {rate:.2%}, stated {want:.2%}")
             skip *= (1 - chance)
         total = sum(got.values()) / N
-        check(0.01 <= total <= 0.12, f"{ores[ore]['name']}: a gem on {total:.1%} of swings")
+        check(0.01 <= total <= (0.45 if ore in CLAM else 0.12), f"{ores[ore]['name']}: a gem on {total:.1%} of swings")
     for other in [k for k, v in mats.items() if v.get("material_type") in ("herb", "wood", "cloth", "bar")][:40]:
         check(gm.roll_vein_gem(other, rng=random.Random(1)) is None or False, f"{other} gave a gem")
         for _ in range(200):

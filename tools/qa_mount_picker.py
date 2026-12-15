@@ -38,6 +38,10 @@ def main():
     shot = sys.argv[sys.argv.index("--shot") + 1] if "--shot" in sys.argv else None
     pygame.init()
     screen = pygame.display.set_mode((1280, 720))
+    # an empty account collection of its own: mounts other checks taught the real one would ride along otherwise
+    import tempfile
+    from entities import account_collection as AC
+    AC.use_path(Path(tempfile.mkdtemp()) / "account_collection.json")
     from core.game_state import GameStateManager, GameState
     from entities.character import Character
     from ui.screens.overworld_screen import OverworldScreen

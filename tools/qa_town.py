@@ -1376,7 +1376,13 @@ def _achievements():
     got, of = A.score()
     if of != sum(A.points(a) for a in A.all_achievements()) or got > of:
         return ["achievement score doesn't add up"]
-    secret = [e for e in A.entries() if e.get("secret")]
+    # read against an empty account: other checks earn feats into the real data/saves file, and an earned one is shown
+    from entities import account_collection as _AC
+    _old = _AC.use_path(Path(tempfile.mkdtemp()) / "account_collection.json")
+    try:
+        secret = [e for e in A.entries() if e.get("secret")]
+    finally:
+        _AC.use_path(_old)
     if len(secret) < 50 or any(e["name"] != "???" or "???" in e["blurb"] for e in secret):
         return ["hidden feats aren't hidden"]
     if any(A.get(e["ach"]).get("title") for e in secret):

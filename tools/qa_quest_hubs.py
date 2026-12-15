@@ -117,7 +117,9 @@ REGIONS = {
     # map: Kyle, "a small town ... near the entrance between duskfall and amberleaf"), and Amberwatch, the Conclave's
     # camp in the Glade's ruined gatehouse where new arrivals start.
     "Dawnhaven": (["amberleaf_glade", "duskfall_woods", "firstlight_spire"], ["firstlight_spire", "dawnrest"],
-                  {"amberleaf_glade": [(75, 88, 12)]}),
+                  # Amberwatch is the builder's camp box, 13 tiles either side of (75, 88) and 9 up or down
+                  # (tools/handbuilt_dawnhaven_amberleaf.py): 12 steps left Rosa and her helper, who stand in it, outside
+                  {"amberleaf_glade": [(75, 88, 22)]}),
 }
 #: the share of a region's quests that must come from town. Never lower one.
 FLOORS = {"Durotar": 0.70, "Tirisfal": 0.70, "Silverpine": 0.70, "Barrens": 0.70, "Hillsbrad": 0.70,
@@ -151,6 +153,11 @@ def main():
                 continue
             g = q.get("giver_npc_id") or ""
             if g.startswith("item:"):
+                continue
+            if g == "callboard":           # the town's notice board (world/callboard.py): every board stands in a town
+                town += 1
+                continue
+            if g.startswith("rq_"):        # a recruit's own story, given where the recruit stands: not the zone's hub plan
                 continue
             n = people.get(g)
             if n is None:

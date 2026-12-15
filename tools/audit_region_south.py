@@ -70,6 +70,9 @@ def main():
         for part in [z.get("open_zone", {})] + list(z.get("subzones", {}).values()) \
                 + list(z.get("caves", {}).values()):
             spawn_anywhere |= set((part or {}).get("creatures", {}))
+    # a world chain's monster walks only while its quest wants it (data/creatures/quest_spawns.json)
+    _qs = json.loads(Path("data/creatures/quest_spawns.json").read_text(encoding="utf-8"))
+    spawn_anywhere |= set(_qs.get("spawns", _qs))
     quests = []
     for f in sorted(Path("data/quests").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
