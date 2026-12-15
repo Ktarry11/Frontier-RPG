@@ -50,9 +50,11 @@ BLD = "assets/buildings/"
 C = (130.0, 120.0)
 #: the north gate opens on the Crownlands (Kyle, 29 Nov 2026: the Aetherian start route's end), and the Skydocks' rim
 #: moors the two airships down to the Horde's towers outside Orgrimmar and the Undercity
+#: the West Gate (Kyle, 14 Dec 2026: the high road of Caelora's middle route) runs off the Trainers' Ring's terrace
+#: over a span to the Tilting Fields
 PORTALS = {(130, 246): "The Celestial Expanse", (230, 87): "The Ascendant Bastions", (130, 4): "The Crownlands",
-           (237, 60): "Zeppelin Tower", (236, 70): "Undercity Zeppelin Tower"}
-ARRIVALS = [(130, 241), (224, 86), (130, 8), (232, 60), (231, 70)]
+           (237, 60): "Zeppelin Tower", (236, 70): "Undercity Zeppelin Tower", (1, 176): "The Tilting Fields"}
+ARRIVALS = [(130, 241), (224, 86), (130, 8), (232, 60), (231, 70), (6, 176)]
 LATER_PORTALS = {}
 START = (130, 241)        # the sky-bridge's landing: everything must be reachable from here
 
@@ -83,6 +85,7 @@ SPANS += [
     ([(130, 249), (130, OUTER[1] + C[1] - 4)], 5.0),            # the sky-bridge's last stretch, onto the Bridgefoot
     ([(130, 0), (130, C[1] - OUTER[1] + 4)], 4.6),              # the north road's stub, past the ring-gate
     ([_pt(OUTER[1] - 4, 214), _pt(120, 214)], 4.0),             # the old span out to the Eighth Ring's stub
+    ([(0, 176), (26, 176)], 4.0),                               # the West Gate's span, out to the Tilting Fields
 ]
 
 
@@ -243,6 +246,7 @@ ROADS = {
     "avenue_out":  ([(130, 244), (130, 202)], 3.0),
     "avenue_in":   ([(130, 190), (130, 150)], 3.0),
     "palace_stair": ([(130, 140), (130, 126)], 2.6),
+    "west_gate":   ([(4, 176), (34, 176), (52, 166)], 2.4),
 }
 
 
@@ -518,6 +522,11 @@ def dress(L):
     B("ae_trainers_hall", 50, 160, 10)
     B("ae_forge", 34, 150, 7)
     B("ae_laboratory", 64, 190, 8)
+    # ---- the West Gate: lantern pillars either side of the span's foot, and a wall tower on the terrace's south side
+    #      (the north side is the engineers' guildhall's)
+    S("sk_lantern_pillar", 24, 172, 4, solid=False, nudge=0)
+    S("sk_lantern_pillar", 24, 181, 4, solid=False, nudge=0)
+    B("ae_wall_tower", 30, 185, 8, nudge=0)
     B("ae_engineer_guildhall", 30, 168, 9)
 
     # ---- the city lived in (look-dev, 21 Nov 2026): lamps down the avenue, benches and planters round the plaza,
