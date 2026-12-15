@@ -181,14 +181,14 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "spirit": 8,
-        "intellect": 6
+        "intellect": 8,
+        "spirit": 6
       },
       "secondary_stats": {
         "healing_power": 35
       },
       "armor_value": 141,
-      "identity": "healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -277,14 +277,14 @@
       "required_level": 33,
       "armor_type": "mail",
       "primary_stats": {
-        "intellect": 5
+        "spirit": 5,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 18,
-        "mp5": 1
+        "healing_power": 19
       },
       "armor_value": 130,
-      "identity": "tide_healer",
+      "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -327,14 +327,14 @@
       "required_level": 33,
       "armor_type": "plate",
       "primary_stats": {
-        "intellect": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 22,
-        "mp5": 1
+        "healing_power": 23
       },
       "armor_value": 239,
-      "identity": "plate_healer",
+      "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -346,14 +346,14 @@
       "required_level": 33,
       "armor_type": "mail",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 20,
-        "crit_chance_spell": 5
+        "spell_power": 19,
+        "crit_chance_spell": 7
       },
       "armor_value": 159,
-      "identity": "mail_caster",
+      "identity": "caster_crit",
       "stat_template": "int_caster",
       "spread_role": "cast"
     },
@@ -497,14 +497,14 @@
       "required_level": 33,
       "armor_type": "plate",
       "primary_stats": {
-        "intellect": 5
+        "intellect": 5,
+        "spirit": 3
       },
       "secondary_stats": {
-        "healing_power": 18,
-        "mp5": 1
+        "healing_power": 19
       },
       "armor_value": 196,
-      "identity": "plate_healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -775,14 +775,14 @@
       "required_level": 37,
       "armor_type": "leather",
       "primary_stats": {
-        "spirit": 6,
-        "intellect": 5
+        "intellect": 6,
+        "spirit": 5
       },
       "secondary_stats": {
         "healing_power": 26
       },
       "armor_value": 111,
-      "identity": "healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -872,14 +872,14 @@
       "required_level": 40,
       "armor_type": "mail",
       "primary_stats": {
-        "intellect": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 20,
-        "mp5": 1
+        "healing_power": 21
       },
       "armor_value": 156,
-      "identity": "tide_healer",
+      "identity": "healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -1006,14 +1006,14 @@
       "required_level": 39,
       "armor_type": "mail",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 7,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 28,
-        "mp5": 2
+        "healing_power": 31
       },
       "armor_value": 220,
-      "identity": "tide_healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -1249,14 +1249,14 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "spirit": 5,
-        "intellect": 4
+        "spirit": 6,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 21
+        "healing_power": 19
       },
       "armor_value": 0,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     }

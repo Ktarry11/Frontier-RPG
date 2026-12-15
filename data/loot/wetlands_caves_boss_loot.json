@@ -110,17 +110,17 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "stamina": 13,
-        "strength": 5
+        "stamina": 13
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "defense_rating": 9,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 233,
       "stat_template": "str_physical",
       "item_id": "wetc_dig_foremans_helm",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {
@@ -351,17 +351,17 @@
       "rarity": "rare",
       "required_level": 35,
       "primary_stats": {
-        "stamina": 13,
-        "strength": 4
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 8,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 207,
       "stat_template": "str_physical",
       "item_id": "wetc_handlers_chain_girdle",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

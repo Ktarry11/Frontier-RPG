@@ -148,17 +148,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "stamina": 17,
-        "strength": 7
+        "stamina": 17
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 316,
       "stat_template": "str_physical",
       "item_id": "azc_broken_fetter_girdle",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     }
   ],

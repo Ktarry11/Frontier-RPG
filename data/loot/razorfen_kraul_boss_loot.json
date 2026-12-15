@@ -256,15 +256,15 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "intellect": 6
+        "intellect": 5,
+        "spirit": 4
       },
       "secondary_stats": {
-        "healing_power": 22,
-        "mp5": 1
+        "healing_power": 23
       },
       "armor_type": "plate",
       "armor_value": 233,
-      "identity": "plate_healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -669,14 +669,14 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "spirit": 4,
-        "intellect": 3
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 17
+        "healing_power": 14
       },
       "armor_value": 0,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },

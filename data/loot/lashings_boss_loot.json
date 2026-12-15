@@ -185,11 +185,11 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "stamina": 21,
+        "stamina": 22,
         "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 17
+        "defense_rating": 15
       },
       "armor_type": "plate",
       "armor_value": 385,
@@ -262,15 +262,15 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "stamina": 23,
-        "strength": 9
+        "stamina": 22
       },
       "secondary_stats": {
-        "defense_rating": 18
+        "defense_rating": 16,
+        "dodge_rating": 11
       },
       "armor_type": "plate",
       "armor_value": 385,
-      "identity": "tank",
+      "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
     },
@@ -340,15 +340,15 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "stamina": 23,
-        "strength": 9
+        "stamina": 23
       },
       "secondary_stats": {
-        "defense_rating": 19
+        "defense_rating": 16,
+        "dodge_rating": 11
       },
       "armor_type": "plate",
       "armor_value": 401,
-      "identity": "tank",
+      "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
     },

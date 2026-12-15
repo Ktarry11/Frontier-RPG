@@ -317,16 +317,15 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 6
+        "spirit": 8
       },
       "secondary_stats": {
-        "spell_power": 16,
-        "crit_chance_spell": 5
+        "nature_spell_power": 22
       },
       "armor_value": 137,
       "required_level": 29,
       "sell_price": 3739,
-      "identity": "mail_caster",
+      "identity": "nature",
       "icon_id": "gear_inv_helmet_13",
       "item_id": "st_grove_runners_coif",
       "spread_role": "cast"
@@ -390,16 +389,16 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 14,
-        "strength": 6
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 11
+        "defense_rating": 10,
+        "dodge_rating": 7
       },
       "armor_value": 252,
       "required_level": 30,
       "sell_price": 4996,
-      "identity": "tank",
+      "identity": "tank_any",
       "icon_id": "gear_inv_chest_plate02",
       "item_id": "st_bloodhorn_breastplate",
       "spread_role": "tank"
@@ -488,11 +487,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 14,
-        "strength": 6
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "defense_rating": 11
+        "defense_rating": 13
       },
       "armor_value": 252,
       "required_level": 30,

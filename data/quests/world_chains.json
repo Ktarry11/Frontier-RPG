@@ -405,18 +405,18 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "intellect": 5
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 16,
+            "hit_rating": 5
           },
           "armor_value": 141,
           "required_level": 37,
           "sell_price": 4920,
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_boots_04"
         },
         {
@@ -428,16 +428,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15,
-            "strength": 6
+            "stamina": 15
           },
           "secondary_stats": {
-            "defense_rating": 12
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_value": 259,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_shoulder_03"
         },
         {
@@ -449,8 +449,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "intellect": 6,
+            "spirit": 5
           },
           "secondary_stats": {
             "healing_power": 26
@@ -458,7 +458,7 @@
           "armor_value": 54,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_helmet_53"
         }
       ]
@@ -647,16 +647,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "crit_chance_physical": 5
+            "attack_power": 15,
+            "hit_rating": 5
           },
           "armor_value": 75,
           "required_level": 21,
           "sell_price": 2497,
-          "identity": "rogue_crit",
+          "identity": "physical",
           "icon_id": "gear_inv_pants_03"
         },
         {
@@ -869,11 +869,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "agility": 8,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 24
           },
           "armor_value": 113,
           "required_level": 48,
@@ -890,16 +890,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "crit_chance_spell": 5
+            "nature_spell_power": 30,
+            "haste": 9
           },
           "armor_value": 181,
           "required_level": 48,
           "sell_price": 6377,
-          "identity": "mail_caster",
+          "identity": "storm",
           "icon_id": "gear_inv_bracer_11"
         }
       ]
@@ -2505,15 +2505,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 27
+            "spell_power": 24,
+            "crit_chance_spell": 10
           },
           "armor_value": 65,
           "required_level": 56,
           "sell_price": 9580,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_belt_18"
         }
       ]
@@ -5642,16 +5643,16 @@
           "weapon_type": "staff",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 22,
-            "intellect": 22
+            "intellect": 16,
+            "spirit": 13
           },
           "secondary_stats": {
-            "healing_power": 59
+            "healing_power": 72
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 17296,
-          "identity": "spirit_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_staff_13",
           "weapon_damage_min": 51,
           "weapon_damage_max": 70,
@@ -6038,15 +6039,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 40
+            "spell_power": 35,
+            "crit_chance_spell": 13
           },
           "armor_value": 97,
           "required_level": 50,
           "sell_price": 20788,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_helmet_36",
           "flavor_text": "Brass spectacles and a felt cap with a pencil behind the ear. Innkeepers tell the wearer the truth, and then regret it."
         },
@@ -6059,16 +6061,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 19,
-            "strength": 8
+            "stamina": 20
           },
           "secondary_stats": {
-            "defense_rating": 16
+            "defense_rating": 12,
+            "dodge_rating": 9
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 15591,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_jewelry_ring_15",
           "flavor_text": "A plain copper ring that once held a ladle to its hook at the Last Water. It smells faintly of lizard, and faintly of goat."
         }
@@ -7059,16 +7061,16 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 13,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "crit_chance_physical": 10
+            "attack_power": 33
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 19277,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_weapon_shortblade_15",
           "weapon_damage_min": 110,
           "weapon_damage_max": 149,
@@ -7335,16 +7337,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
             "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 18,
+            "hit_rating": 5
           },
           "armor_value": 44,
           "required_level": 30,
           "sell_price": 5410,
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_inv_misc_cape_13",
           "flavor_text": "A long black concert coat from the Cluj Quartet's tour wardrobe, worn every Sunday at dusk. Its pockets hold rosin and a folded set list."
         },
@@ -7357,8 +7359,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 20
@@ -7366,7 +7368,7 @@
           "armor_value": 0,
           "required_level": 30,
           "sell_price": 5901,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_jewelry_ring_27",
           "flavor_text": "A thin silver ring found in the lining of Elena's violin case. Held near a string, it hums an A that's exactly in tune."
         }
@@ -7623,16 +7625,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 21,
-            "strength": 9
+            "stamina": 22
           },
           "secondary_stats": {
-            "defense_rating": 18
+            "defense_rating": 14,
+            "dodge_rating": 10
           },
           "armor_value": 381,
           "required_level": 50,
           "sell_price": 16890,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_boots_plate_06",
           "flavor_text": "Heavy plate boots from the survey's stores, each with a little clock face set in the heel. The hands go backwards until the wearer's needed."
         },
@@ -7645,15 +7647,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 28
+            "spell_power": 25,
+            "crit_chance_spell": 10
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 15591,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_jewelry_ring_29",
           "flavor_text": "A silver ring with twelve tiny notches round the band, made by a watchmaker in La Chaux-de-Fonds for a granddaughter going away to Zurich."
         }
@@ -7888,8 +7891,8 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 5
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 23
@@ -7897,7 +7900,7 @@
           "armor_value": 0,
           "required_level": 24,
           "sell_price": 6215,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_mace_05",
           "weapon_damage_min": 69,
           "weapon_damage_max": 94,
@@ -8168,15 +8171,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 21
+            "spell_power": 19,
+            "crit_chance_spell": 7
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 8302,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_jewelry_ring_31",
           "flavor_text": "A ring of gold and rust-red eggshell set in silver by a Taurajo jeweller, from the egg that hatched on the Gurubashi flats."
         }
@@ -8401,16 +8405,16 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 30,
-            "stamina": 18
+            "strength": 30
           },
           "secondary_stats": {
-            "attack_power": 73
+            "attack_power": 81,
+            "haste": 25
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 25364,
-          "identity": "strength",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_hammer_03",
           "weapon_damage_min": 149,
           "weapon_damage_max": 202,
@@ -8427,16 +8431,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 15,
-            "stamina": 8
+            "agility": 12
           },
           "secondary_stats": {
-            "attack_power": 39
+            "attack_power": 32,
+            "crit_chance_physical": 12
           },
           "armor_value": 203,
           "required_level": 44,
           "sell_price": 20291,
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_chest_leather_09",
           "flavor_text": "A palaeontologist's canvas-and-leather field jacket with nineteen pockets, every one holding a brush, a label or a bone."
         },
@@ -8449,16 +8453,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 5
+            "spirit": 9,
+            "intellect": 9
           },
           "secondary_stats": {
-            "healing_power": 28
+            "healing_power": 23
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 12175,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_33",
           "flavor_text": "A stone ring from the troggs' filing stone, cut with a long number in the oldest runes in the world. Somebody, somewhere, knows exactly where it belongs."
         }
@@ -8904,16 +8908,16 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 12
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 32,
+            "haste": 10
           },
           "armor_value": 0,
           "required_level": 40,
           "sell_price": 16057,
-          "identity": "strength",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_weapon_shortblade_23",
           "weapon_damage_min": 102,
           "weapon_damage_max": 138,
@@ -8952,15 +8956,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 23
+            "spell_power": 21,
+            "spell_hit_rating": 8
           },
           "armor_value": 0,
           "required_level": 40,
           "sell_price": 10142,
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_jewelry_amulet_04",
           "flavor_text": "A tauren carving of linked hands in pale horn on a cord, cut from the binding of the watch-horn. Every promise made near it gets kept."
         }

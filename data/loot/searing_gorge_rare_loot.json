@@ -187,17 +187,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "stamina": 18,
-        "strength": 7
+        "stamina": 18
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 339,
       "stat_template": "str_physical",
       "item_id": "sg_firewatch_commanders_helm",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {
@@ -349,17 +349,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "stamina": 18,
-        "strength": 7
+        "stamina": 18
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "str_physical",
       "item_id": "sg_slag_plated_girdle",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

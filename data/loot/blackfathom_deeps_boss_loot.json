@@ -98,15 +98,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 6
+        "intellect": 5,
+        "spirit": 4
       },
       "secondary_stats": {
-        "healing_power": 20,
-        "mp5": 1
+        "healing_power": 21
       },
       "armor_type": "mail",
       "armor_value": 152,
-      "identity": "tide_healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -329,15 +329,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "spirit": 5,
-        "intellect": 4
+        "spirit": 7,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 22
+        "healing_power": 17
       },
       "armor_type": "leather",
       "armor_value": 95,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },

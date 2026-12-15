@@ -83,9 +83,10 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 5
           },
           "secondary_stats": {
+            "dodge_rating": 5,
             "defense_rating": 5
           },
           "armor_value": 112,
@@ -1376,10 +1377,10 @@
           "stat_template": "int_caster",
           "primary_stats": {
             "intellect": 4,
-            "stamina": 4
+            "stamina": 3
           },
           "secondary_stats": {
-            "spell_power": 7
+            "spell_power": 9
           },
           "armor_value": 22,
           "required_level": 28,
@@ -1417,11 +1418,10 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 5
+            "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 5,
-            "dodge_rating": 5
+            "defense_rating": 5
           },
           "armor_value": 120,
           "required_level": 28,

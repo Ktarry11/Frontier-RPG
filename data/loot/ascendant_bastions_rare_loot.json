@@ -201,17 +201,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 10
+        "intellect": 9,
+        "spirit": 7
       },
       "secondary_stats": {
-        "healing_power": 36,
-        "mp5": 2
+        "healing_power": 38
       },
       "armor_type": "mail",
       "armor_value": 262,
       "stat_template": "spi_healer",
       "item_id": "abi_proving_grounds_spaulders",
-      "identity": "tide_healer",
+      "identity": "high_healer",
       "spread_role": "heal"
     },
     {
@@ -243,11 +243,11 @@
       "required_level": 56,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 7
+        "strength": 13
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 34,
+        "haste": 11
       },
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
@@ -255,7 +255,7 @@
       "stat_template": "str_physical",
       "item_id": "abi_censors_redacting_rod",
       "armor_value": 0,
-      "identity": "strength",
+      "identity": "strength_haste",
       "spread_role": "phys"
     },
     {

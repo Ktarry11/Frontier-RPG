@@ -47,15 +47,15 @@
       "rarity": "rare",
       "required_level": 33,
       "primary_stats": {
-        "intellect": 5
+        "intellect": 5,
+        "spirit": 4
       },
       "secondary_stats": {
-        "healing_power": 19,
-        "mp5": 1
+        "healing_power": 19
       },
       "armor_type": "mail",
       "armor_value": 130,
-      "identity": "tide_healer",
+      "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -133,15 +133,15 @@
       "rarity": "rare",
       "required_level": 33,
       "primary_stats": {
-        "intellect": 4,
-        "spirit": 4
+        "spirit": 6,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 16
       },
       "armor_type": "cloth",
       "armor_value": 40,
-      "identity": "high_healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     }
@@ -193,15 +193,15 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "stamina": 17,
-        "strength": 7
+        "stamina": 19
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "defense_rating": 11,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 291,
-      "identity": "tank",
+      "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
     },
@@ -424,16 +424,16 @@
       "rarity": "rare",
       "required_level": 36,
       "primary_stats": {
-        "agility": 9,
-        "intellect": 7
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 27
+        "attack_power": 22,
+        "crit_chance_physical": 8
       },
       "armor_type": "mail",
       "armor_value": 204,
-      "identity": "hunter",
-      "stat_template": "agi_int_hybrid",
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical",
       "spread_role": "phys"
     },
     {
@@ -593,15 +593,15 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "spirit": 7,
-        "intellect": 6
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 32
+        "healing_power": 26
       },
       "armor_type": "leather",
       "armor_value": 131,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -646,15 +646,15 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 6
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 34
+        "healing_power": 28
       },
       "armor_type": "cloth",
       "armor_value": 65,
-      "identity": "high_healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -1019,14 +1019,14 @@
       "rarity": "rare",
       "required_level": 38,
       "primary_stats": {
-        "stamina": 12
+        "stamina": 11,
+        "strength": 5
       },
       "secondary_stats": {
-        "defense_rating": 8,
-        "dodge_rating": 5
+        "defense_rating": 9
       },
       "armor_value": 0,
-      "identity": "tank_any",
+      "identity": "tank",
       "stat_template": "str_physical",
       "spread_role": "tank"
     }

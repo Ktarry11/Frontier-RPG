@@ -286,8 +286,8 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "stamina": 14,
-        "agility": 9
+        "stamina": 11,
+        "agility": 12
       },
       "secondary_stats": {
         "dodge_rating": 7
@@ -326,17 +326,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "stamina": 15,
-        "strength": 6
+        "stamina": 15
       },
       "secondary_stats": {
-        "defense_rating": 12
+        "defense_rating": 10,
+        "dodge_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
       "item_id": "sci_seal_wardens_girdle",
-      "identity": "tank",
+      "identity": "tank_any",
       "spread_role": "tank"
     },
     {

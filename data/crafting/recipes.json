@@ -19954,17 +19954,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 12
+                "stamina": 11
               },
               "secondary_stats": {
-                "spell_power": 31,
-                "haste": 9
+                "spell_power": 21,
+                "crit_chance_spell": 11
               },
               "armor_value": 75,
               "required_level": 56,
               "sell_price": 16606,
               "flavor_text": "A cloak of windwool that billows in still rooms.",
-              "identity": "haste_caster",
+              "identity": "battlemage",
               "icon_id": "gear_epic_crafted_windwool_cloak"
             }
           }
@@ -20097,17 +20097,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 11,
-                "intellect": 11
+                "spirit": 8,
+                "intellect": 6
               },
               "secondary_stats": {
-                "healing_power": 28
+                "healing_power": 35
               },
               "armor_value": 77,
               "required_level": 57,
               "sell_price": 17213,
               "flavor_text": "Imperial silk, heavy as a promise and twice as fine.",
-              "identity": "spirit_healer",
+              "identity": "healer",
               "icon_id": "gear_epic_crafted_imperial_silk_cloak"
             }
           }
@@ -29850,10 +29850,10 @@
               "stat_template": "spi_healer",
               "primary_stats": {
                 "intellect": 8,
-                "spirit": 6
+                "spirit": 7
               },
               "secondary_stats": {
-                "healing_power": 36
+                "healing_power": 35
               },
               "armor_value": 0,
               "required_level": 57,

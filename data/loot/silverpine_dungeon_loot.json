@@ -482,17 +482,17 @@
       "required_level": 21,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "spirit": 4,
-        "intellect": 3
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 16
+        "healing_power": 12
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
       "attack_speed": 2.6,
       "armor_value": 0,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -611,13 +611,13 @@
       "required_level": 22,
       "primary_stats": {
         "spirit": 3,
-        "intellect": 2
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 12
       },
       "armor_value": 0,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     }
@@ -651,15 +651,15 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 4,
-        "spirit": 3
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 15
       },
       "armor_type": "cloth",
       "armor_value": 36,
-      "identity": "high_healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
@@ -777,17 +777,17 @@
       "required_level": 25,
       "weapon_type": "staff",
       "primary_stats": {
-        "spirit": 9,
-        "intellect": 7
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 41
+        "healing_power": 33
       },
       "weapon_damage_min": 29,
       "weapon_damage_max": 39,
       "attack_speed": 3.0,
       "armor_value": 0,
-      "identity": "healer",
+      "identity": "spirit_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
     },
