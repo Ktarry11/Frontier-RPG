@@ -12544,6 +12544,127 @@
           }
         }
       }
+    },
+    "The Rootdark": {
+      "name": "The Rootdark",
+      "open_zone": {
+        "name": "The Rootdark",
+        "creatures": {
+          "Underside Skitter": 3,
+          "Mat Gnawer": 3,
+          "Rootmat Crawler": 2
+        }
+      },
+      "subzones": {
+        "The Hoist Foot": {
+          "name": "The Hoist Foot",
+          "creatures": {
+            "Underside Skitter": 5,
+            "Hoist-Lantern Moth": 4,
+            "Mat Gnawer": 4
+          }
+        },
+        "The Catch": {
+          "name": "The Catch",
+          "creatures": {
+            "Cut-Rope Picker": 5,
+            "Cut-Rope Lookout": 3,
+            "Net-Tangled Harpy": 3,
+            "Catch Gnawer": 4,
+            "Old Netsnare": 0
+          }
+        },
+        "The Rootmat": {
+          "name": "The Rootmat",
+          "creatures": {
+            "Rootmat Crawler": 4,
+            "Weave Gnawer": 4,
+            "Mat Moth": 3,
+            "Rootmat Spawn": 3,
+            "Weavebiter": 0
+          }
+        },
+        "The Glowcap Shelves": {
+          "name": "The Glowcap Shelves",
+          "creatures": {
+            "Glowcap Walker": 4,
+            "Shelf Sporeling": 3,
+            "Spore Drift": 3,
+            "Cap-Grazing Gnawer": 4,
+            "Mossgill the Overgrown": 0
+          }
+        },
+        "The Chainwood": {
+          "name": "The Chainwood",
+          "creatures": {
+            "Rustlink Crawler": 4,
+            "Link Bat": 3,
+            "Tether-Chewer": 4,
+            "Cut-Rope Chainbreaker": 3,
+            "Cut-Rope Hexer": 3,
+            "Severa Cut-Rope": 0
+          }
+        },
+        "The Warrens": {
+          "name": "The Warrens",
+          "creatures": {
+            "Warren Drone": 5,
+            "Warren Spitter": 4,
+            "Warren Burrower": 4,
+            "Gnawer Broodguard": 3,
+            "Broodkeeper Skrell": 0
+          }
+        },
+        "The Crystal Heart": {
+          "name": "The Crystal Heart",
+          "creatures": {
+            "Heart-Chewer": 5,
+            "Chewed-Crystal Elemental": 3,
+            "Heart Mite": 4
+          }
+        },
+        "Wardens' Hollow": {
+          "name": "Wardens' Hollow",
+          "creatures": {
+            "Hollow Echo": 4,
+            "Ward-Construct": 3,
+            "Wardenbane Gnawer": 4,
+            "The Last Watch": 0
+          }
+        }
+      },
+      "caves": {
+        "The Spore Gallery": {
+          "name": "The Spore Gallery",
+          "creatures": {
+            "Gallery Sporeling": 4,
+            "Weeping Drift": 4,
+            "Black Bloom Horror": 4,
+            "Gallery Moth": 4,
+            "The Sporebound Warden": 0
+          }
+        },
+        "The Chain Socket": {
+          "name": "The Chain Socket",
+          "creatures": {
+            "Socket Gnawer": 4,
+            "Linkworm": 4,
+            "Socket Mite": 4,
+            "Keeper's Echo": 4,
+            "Old Linkjaw": 0
+          }
+        },
+        "The Wardens' Deep": {
+          "name": "The Wardens' Deep",
+          "creatures": {
+            "Breach Broodling": 4,
+            "Deep Spitter": 4,
+            "Breach Hulk": 4,
+            "Oathbound Echo": 4,
+            "Hesk the Wardenbane": 0
+          }
+        }
+      }
     }
   }
 }

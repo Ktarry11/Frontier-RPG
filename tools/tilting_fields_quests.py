@@ -68,7 +68,7 @@ FETCH_DROPS = {
                                     "blue, every island of the Fields measured to the chain. Some of the islands have a "
                                     "red mark beside them.", 0.5)],
     "Post Sapper": [("tfq_cut_crystal", "Clean-Cut Crystal Chip", "A chip of anchor crystal with one face as flat as a "
-                     "tabletop. Nothing with teeth ever cut a face like that.", 0.6)],
+                     "tabletop. Nothing with teeth ever cut a face like that.", 0.75)],
 }
 STARTER_DROPS = {
     "Yard Sapper": [("tfq_survey_slip", "A Crumpled Survey Slip", "A survey slip in the crown's blue, crumpled into a "
