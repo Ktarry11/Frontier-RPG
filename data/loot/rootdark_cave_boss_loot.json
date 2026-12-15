@@ -150,16 +150,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 4,
-        "intellect": 4
+        "stamina": 7
       },
       "secondary_stats": {
-        "attack_power": 10
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "rdb_chain_rung_signet",
       "armor_value": null,
-      "identity": "crusader"
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Hesk the Wardenbane": [

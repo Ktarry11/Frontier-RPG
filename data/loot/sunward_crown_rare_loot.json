@@ -267,17 +267,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 8
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 24,
-        "crit_chance_physical": 8
+        "spell_power": 28,
+        "crit_chance_spell": 5
       },
       "armor_type": "mail",
       "armor_value": 231,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "item_id": "sci_lance_captains_pauldrons",
-      "identity": "hunter_crit"
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Rider's Crystal Bracers",

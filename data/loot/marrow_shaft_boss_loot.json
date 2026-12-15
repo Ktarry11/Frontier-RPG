@@ -30,17 +30,18 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "hit_rating": 6
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 98,
       "stat_template": "agi_physical",
       "item_id": "msi_borers_chitin_vest",
-      "identity": "assassin"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Bore-Lamp Circlet",
@@ -89,17 +90,18 @@
       "required_level": 27,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 5
+        "stamina": 7,
+        "strength": 3
       },
       "armor_value": 183,
       "block_value": 21,
       "stat_template": "str_physical",
       "item_id": "msi_millstone_buckler",
       "secondary_stats": {
-        "attack_power": 12,
-        "hit_rating": 5
+        "block_value": 6
       },
-      "identity": "strength_hit"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Grit-Packed Gloves",
@@ -208,17 +210,18 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 8
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "haste": 7
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 244,
       "stat_template": "str_physical",
       "item_id": "msi_acid_etched_greaves",
-      "identity": "strength_haste"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Ssiv's Hatching Grips",
