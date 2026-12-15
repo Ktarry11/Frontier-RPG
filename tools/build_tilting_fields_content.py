@@ -85,7 +85,7 @@ ROSTER = {
     "Lavender Drone":          ("beast_fast", 26, 27, None, "tf_lavender_drone", "wasp", "beast", "nature",
                                 ["Lavender Sting", "Hive Alarm", "Drowsy"]),
     # ---- the Sinking Pasture (27-28): the flock left behind, and the cold coming up from below
-    "Cloudwool Ram":           ("beast_large", 27, 28, None, "sk_cloud_sheep", "sk_cloud_sheep", "bruiser",
+    "Cloudwool Ram":           ("beast_large", 27, 28, None, "tf_cloudwool_ram", "sk_cloud_sheep", "bruiser",
                                 "physical", ["Woolly Charge", "Stamp", "Bowled Over"]),
     "Rime-Matted Ram":         ("beast_large", 27, 28, None, "tf_rime_ram", "ram", "bruiser", "frost",
                                 ["Frozen Horns", "Shake off the Rime", "Frostbitten"]),
