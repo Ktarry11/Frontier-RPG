@@ -32154,6 +32154,36 @@
       }
     },
     {
+      "quest_id": "cbt_marrow_shaft",
+      "title": "Back Through The Marrow Shaft",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "marrow_shaft",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Marrow Shaft could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 30 for the run. Clear it to The Marrowmaw and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Marrowmaw",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Marrowmaw on a timewalking run of The Marrow Shaft"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Marrow Shaft. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to The Marrowmaw at level 30, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Marrow Shaft",
+        "level": 30,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_mother_vein",
       "title": "Back Through The Mother Vein",
       "giver_npc_id": "callboard",
