@@ -810,7 +810,10 @@ class PortalManager:
                 (228, 120): ("The Chain Socket", 4, 46),        # into the old anchor socket off the Chainwood
                 (80, 19): ("The Wardens' Deep", 48, 67),        # down the wardens' stair: arrive on it
                 (108, 12): ("The Marrow Shaft", 80, 145),       # up the bore from the Crystal Heart
+                (1, 40): ("The Stonefallen", 242, 112),          # up the hollow stair into the cold
             },
+            # ===== THE STONEFALLEN (claude/caelora_24_48_brief.md): the giants' islands frozen, 31-38 =====
+            "The Stonefallen": {(247, 112): ("The Rootdark", 5, 40)},    # back down the hollow stair
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
             "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},
             "The Chain Socket": {(1, 46): ("The Rootdark", 224, 121)},

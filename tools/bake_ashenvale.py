@@ -1295,6 +1295,39 @@ ROOTDARK_SHEET.update({
     "av_wet_sand":       _cs("cs_root_tangle"),
     "av_moon_rim":       _cs("cs_root_tangle"),
 })
+#: The Stonefallen (claude/caelora_24_48_brief.md): the giants' islands frozen by the titan's breath. Wind snow and
+#: packed snow everywhere, frosted lichen rock, Kharad frost stone on the roads and the giants' paving, iced slabs on
+#: the spans ("plaza"), the Frozen Cloud as storm cloud tinted ice-white ("satyr"), the island sides frost-grey rock.
+#: The Breath's glacier, the thaw ring and each region's own ground are the map's (EXTRA_MATERIALS).
+STONEFALLEN_SHEET = dict(WHITE_EXPANSE_SHEET)
+STONEFALLEN_SHEET.update({
+    "av_forest_floor":   any_tile("cold_lands/ground/cl_snow_wind"),
+    "av_forest_grass":   any_tile("aspen/materials/asp_snow_packed"),
+    "av_fern_floor":     any_tile("cold_lands/ground/cl_snow_trampled"),
+    "av_root_earth":     any_tile("underdark/materials/ud_snow_pack"),
+    "av_needle_mulch":   any_tile("aspen/materials/asp_snow_packed"),
+    "av_rocky_ground":   any_tile("cold_lands/ground/cl_scree_snow"),
+    "av_bluebell":       _cs("cs_ice_heather"),
+    "av_road_centre":    any_tile("sky/ground/kh_frost_stone"),
+    "av_road_edge":      any_tile("cold_lands/ground/cl_snow_trampled"),
+    "av_elven_paving":   any_tile("sky/ground/kh_frost_stone"),
+    "av_mossy_cobble":   _cs("cs_frost_moss"),
+    "av_plaza_stone":    any_tile("underdark/materials/ud_ice_floor"),
+    "av_corrupt_ground": any_tile("cold_lands/ground/cl_glacier_ice"),
+    "av_fel_earth":      any_tile("cold_lands/ground/cl_glacier_ice"),
+    "av_scorched":       any_tile("cold_lands/ground/cl_mud_bank"),
+    "av_burned_forest":  any_tile("cold_lands/ground/cl_mud_bank"),
+    "av_lake_mud":       any_tile("cold_lands/ground/cl_river_ice"),
+    "av_lake_shallow":   any_tile("cold_lands/ground/cl_river_ice"),
+    "av_lake_deep":      any_tile("cold_lands/ground/cl_icehole_water"),
+    "av_cliff_a":        any_tile("cold_lands/ground/cl_stone_frost"),
+    "av_cliff_b":        any_tile("cold_lands/ground/cl_lichen_rock_snow"),
+    "av_canopy":         any_tile("cold_lands/ground/cl_snow_wind", extra="canopy"),
+    "av_beach":          any_tile("cold_lands/ground/cl_stone_frost"),
+    "av_wet_sand":       any_tile("cold_lands/ground/cl_stone_frost"),
+    "av_moon_rim":       any_tile("cold_lands/ground/cl_stone_frost"),
+    "av_satyr_earth":    any_tile("sky/ground/sk_cloud_solid", rec=(200, 0.22, 1.05)),
+})
 #: Lanternhang, the Rootdark's town: the Rootdark's mats, with the Mother Root through the middle painted as root bark
 #: (the cliffs) rather than rock; each basket's floor is the map's own (EXTRA_MATERIALS in handbuilt_caelora_lanternhang)
 LANTERNHANG_SHEET = dict(ROOTDARK_SHEET)
@@ -2005,6 +2038,7 @@ ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEE
                "caelora_crownlands": CROWNLANDS_SHEET,
                "caelora_tilting_fields": TILTING_FIELDS_SHEET,
                "caelora_rootdark": ROOTDARK_SHEET,
+               "caelora_stonefallen": STONEFALLEN_SHEET,
                "caelora_lanternhang": LANTERNHANG_SHEET,
                "caelora_bracewell": TILTING_FIELDS_SHEET,
                "caelora_ardenhall": ARDENHALL_SHEET,
@@ -2596,7 +2630,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
         # Walkable cloud drawn at near scale, its puffs a few tiles across, so it reads as cloud right under your
         # feet and not as the cloud sea a mile below (Kyle, 21 Nov 2026: "if we use cloud tiles they need to LOOK
         # solid"). Only the sky maps; the satyr earth this slot paints elsewhere keeps its scale.
-        mats = dict(MATERIALS)
+        mats = dict(mats)               # keep the map's own materials (the Stonefallen has both)
         a, b, sc_ = mats["satyr"]
         mats["satyr"] = (a, b, sc_ * float(P.sky_spec.get("cloud_scale", 2.6)))
     written = P.bake(mats, scores, out, chunk_tiles=20, post=post, only=only)
@@ -2619,7 +2653,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

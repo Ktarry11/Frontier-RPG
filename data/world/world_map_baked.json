@@ -3620,6 +3620,12 @@
      ],
      "next": [
       {
+       "to": "The Stonefallen",
+       "x": 1,
+       "y": 40,
+       "continent": "caelora"
+      },
+      {
        "to": "The Tilting Fields",
        "x": 218,
        "y": 168,
@@ -3856,6 +3862,24 @@
      ],
      "thumb": "the_cloudbreak.png",
      "ways": []
+    },
+    "The Stonefallen": {
+     "w": 248,
+     "h": 220,
+     "levels": [
+      1,
+      1
+     ],
+     "thumb": "the_stonefallen.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "The Rootdark",
+       "x": 247,
+       "y": 112,
+       "continent": "caelora"
+      }
+     ]
     }
    }
   }
