@@ -137,7 +137,7 @@ NPC_POSITIONS = {
     "et_ingrid": (68, 62), "et_guard_wk_1": (64, 64), "et_guard_wk_2": (72, 63),
     # ---- Act 2 (docs/mulgore_act2_plan.md): the five new allies in their leaders' camps (arriving after the Turn), and
     # Torvah Gloomwalker alone at his burnt tent by the wall (arriving after Hesk falls)
-    "et_grenna": (73, 25), "et_merrit": (27, 31), "et_caelith": (76, 35), "et_keiko": (75, 62),
+    "et_grenna": (73, 25), "et_merrit": (27, 31), "et_caelith": (75, 36), "et_keiko": (75, 62),
     "et_sylvorin": (32, 61), "et_torvah": (13, 22),
     # ---- Act 3 (docs/mulgore_act3_plan.md): Joel by the pyres with Bertrand, if you took him out of the cave, and
     # Rizzik Coinhook's stall by the supply crates (he follows the army in whichever way that went)
@@ -219,7 +219,7 @@ def dress(L):
             lm["after_quest"] = "mq4_the_door_opens"
             lm["after_sprite"] = "assets/buildings/mw_sunreach_portal_lit.png"
     B("be_guard_post", 65, 31, 3, nudge=1)
-    B("tl_mana_cell_rack", 73, 35, 3, nudge=2)       # in front of the door it will light
+    B("tl_mana_cell_rack", 70, 37, 3, nudge=2)       # by the tent, clear of the door and its waystone
     # the services by the east gate: the inn's fire, the bank and mail, the quartermaster's post
     B("tau_bonfire_pavilion", 82, 35, 6, nudge=2)
     B("tau_trading_post", 86, 44, 5, nudge=2)
