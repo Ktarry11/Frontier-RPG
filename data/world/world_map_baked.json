@@ -3559,9 +3559,40 @@
      ],
      "next": [
       {
+       "to": "The Rootdark",
+       "x": 30,
+       "y": 160,
+       "continent": "caelora"
+      },
+      {
        "to": "Aurelion",
        "x": 219,
        "y": 104,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Rootdark": {
+     "w": 236,
+     "h": 212,
+     "levels": [
+      25,
+      31
+     ],
+     "thumb": "the_rootdark.png",
+     "ways": [
+      {
+       "to": "The Underhang",
+       "x": 30,
+       "y": 166,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Tilting Fields",
+       "x": 218,
+       "y": 168,
        "continent": "caelora"
       }
      ]
