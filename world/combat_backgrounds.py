@@ -271,7 +271,7 @@ ZONE_BACKGROUND = {
     "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
     "The Rootdark": "fungal", "Lanternhang": "fungal", "The Spore Gallery": "fungal", "The Chain Socket": "crystal",
     "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
-    "The Stonefallen": "sky", "Kindlewatch": "sky", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
+    "The Stonefallen": "sky", "Kindlewatch": "sky", "The Stormbelt": "sky", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
     "The Tilting Fields": "sky", "Bracewell": "sky", "The Seedvault": "crystal", "Slip Hollow": "crystal",
     "The Anchor Pit": "crystal",
@@ -703,6 +703,7 @@ ZONE_BACKGROUND.update({
     "The Warrens": "cb_severed_vein", "The Crystal Heart": "cb_severed_vein", "Wardens' Hollow": "cb_old_workings",
     # the Stonefallen (15 Dec 2026): borrowed, nearest in kind (white sky stone), until it has its own
     "The Stonefallen": "cb_white_expanse", "Kindlewatch": "cb_white_expanse",
+    "The Stormbelt": "cb_crownlands",   # borrowed, nearest in kind, until it has its own
     "The Sleeping Tomb": "cb_undercroft", "The Rime Cellars": "cb_bonded_stores", "The Snapped Chain": "cb_glimmerpools",
     "Vorgrun Hall: The Upper Hall": "cb_undercroft", "Vorgrun Hall: The Frozen Deep": "cb_glimmerpools",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
