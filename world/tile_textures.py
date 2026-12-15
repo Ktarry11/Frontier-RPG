@@ -401,7 +401,7 @@ ZONE_BIOME = {
     "The North Shardcut": "tropical", "Low Hoist": "tropical", "The South Shardcut": "tropical",   # baked
     "The Crownlands": "tropical", "Ardenhall": "tropical",   # baked
     "The Tilting Fields": "tropical", "Bracewell": "tropical",   # baked
-    "The Rootdark": "tropical",                   # under the islands: painted ground (baked)
+    "The Rootdark": "tropical", "Lanternhang": "tropical",   # under the islands: painted ground (baked)
     "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)

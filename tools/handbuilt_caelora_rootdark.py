@@ -46,9 +46,9 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(218, 168): "The Tilting Fields", (30, 166): "The Underhang"}
-ARRIVALS = [(214, 172), (30, 171)]
-LATER_PORTALS = {(118, 198): "Lanternhang", (24, 80): "The Spore Gallery", (228, 120): "The Chain Socket", (80, 19): "The Wardens' Deep",
+PORTALS = {(218, 168): "The Tilting Fields", (30, 166): "The Underhang", (118, 198): "Lanternhang"}
+ARRIVALS = [(214, 172), (30, 171), (118, 193)]
+LATER_PORTALS = {(24, 80): "The Spore Gallery", (228, 120): "The Chain Socket", (80, 19): "The Wardens' Deep",
                  (108, 12): "The Marrow Shaft", (1, 40): "The Stonefallen"}
 START = (214, 172)
 

@@ -5924,6 +5924,7 @@ def _build_all_zones():
     from tools import handbuilt_caelora_crownlands as cacl
     from tools import handbuilt_caelora_tilting_fields as catf
     from tools import handbuilt_caelora_rootdark as card
+    from tools import handbuilt_caelora_lanternhang as calh_t
     from tools import handbuilt_caelora_bracewell as cabw
     from tools import handbuilt_caelora_ardenhall as caad
     from tools import handbuilt_worldtree_keelstone as dwkl
@@ -6202,6 +6203,7 @@ def _build_all_zones():
         "The Tilting Fields": catf.generate_tilting_fields(),       # the high road out of Aurelion's west gate, 24-29
         "Bracewell": cabw.generate_bracewell(),                     # its town, on a slope that's still getting steeper
         "The Rootdark": card.generate_rootdark(),                   # the low road: under the islands and into them, 25-31
+        "Lanternhang": calh_t.generate_lanternhang(),               # its town, hung off the Mother Root
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
         "Lastlight": dwll.generate_lastlight(),                     # the Firmament's town (inn, flight), 22 Nov 2026
