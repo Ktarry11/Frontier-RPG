@@ -549,4 +549,20 @@ def build():
         "root tomorrow, and the whole town will come, because that's what we do for wardens. Thank you for letting "
         "him go. I couldn't have done it, and he deserved somebody who could.",
         zone=TOWN, elite=True, requires_quests=["rdx_the_oath"]))
+
+    # ============================================================================== ON TO THE STONEFALLEN (30-31)
+    A(Q("rdx_the_cold_tunnel", "The Cold Tunnel", HOBB, 30, 31, "Hobb's",
+        "A trader came down the ladder last night with frost in his beard, and I've never seen frost in Lanternhang in "
+        "my life. He'd come through the old tunnel west of Wardens' Hollow, the one that climbs up out of the rock into "
+        "the giants' islands, and he says it's winter at the top of it. Not a cold snap, he said, a winter that's eating "
+        "the islands, with a camp of survivors round a fire. He left a sack of salt fish for whoever keeps the top of the "
+        "tunnel, to pay for a warm night on his way back. Take it up the cold tunnel for him, and see what he meant.",
+        [deliver("rdq_salt_fish", "Take the trader's salt fish to the lookout at the top of the cold tunnel")],
+        "Wrap up before you go. I'd lend you a coat, but nobody down here owns one.",
+        "Salt fish from a trader in the Rootdark? He kept his word, then, which most of them don't.\n\nYou came up the warm way, "
+        "and you're going to wish you hadn't. Welcome to the Stonefallen. The fire's west, past the statues, and "
+        "you'll want to be near it by nightfall.",
+        grant_items=carry("rdq_salt_fish", "Sack of Salt Fish", "A sack of cloud-cured fish, salted hard, with a "
+                          "trader's knot on the neck."),
+        zone=TOWN, turn_in_npc_id="sf_tunnel_warden", requires_quests=["rdx_holding_alone"]))
     return out

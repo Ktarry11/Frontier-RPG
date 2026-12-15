@@ -220,7 +220,7 @@ def _npc(r, deg):
 NPC_POSITIONS = {
     # the Furnace
     "kw_furnace_warden":  (55, 72),        # the Kharad who keeps the forge-core lit
-    "kw_stoker":          (73, 56),        # the furnace crew's foreman, an Earthborn
+    "kw_stoker":          (78, 65),        # the furnace crew's foreman, an Earthborn
     "kw_kharad_elder":    _npc(12.5, 140), # an old Kharad who sits by the fire and knew Vorgrun when its fires were lit
     "mailbox_kw":         (74, 72),
     # the Inner Ring, each in front of their own door
@@ -237,7 +237,7 @@ NPC_POSITIONS = {
     # the Outer Ring
     "kw_tentwarden":      _npc(45.0, 122), # speaks for the people in the cold
     "kw_coal_boss":       _npc(45.0, 37),  # runs the fuel yard
-    "kw_icewatch":        (38, 36),        # on the ice wall's edge, measuring how far it's come
+    "kw_icewatch":        (46, 30),        # on the ice wall's edge, measuring how far it's come
 }
 RECRUIT_SPOTS = {}
 
