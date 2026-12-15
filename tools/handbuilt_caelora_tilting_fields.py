@@ -45,10 +45,10 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 #: live now; the town and the caves join PORTALS as each is built (LATER_PORTALS keeps their spots clear meanwhile)
-PORTALS = {(219, 104): "Aurelion", (126, 100): "Bracewell"}
-ARRIVALS = [(213, 104), (126, 105)]
-LATER_PORTALS = {(150, 30): "The Seedvault", (196, 176): "Slip Hollow",
-                 (30, 24): "The Anchor Pit", (1, 44): "The Stormbelt", (30, 160): "The Rootdark"}
+PORTALS = {(219, 104): "Aurelion", (126, 100): "Bracewell", (150, 30): "The Seedvault",
+           (196, 176): "Slip Hollow", (30, 24): "The Anchor Pit"}
+ARRIVALS = [(213, 104), (126, 105), (150, 34), (192, 176), (30, 28)]
+LATER_PORTALS = {(1, 44): "The Stormbelt", (30, 160): "The Rootdark"}
 START = (213, 104)
 
 # ---------------------------------------------------------------- the islands
