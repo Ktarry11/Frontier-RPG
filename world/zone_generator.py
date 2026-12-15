@@ -5927,6 +5927,7 @@ def _build_all_zones():
     from tools import handbuilt_caelora_stonefallen as casf
     from tools import handbuilt_caelora_kindlewatch as cakw
     from tools import handbuilt_caelora_stormbelt as casb
+    from tools import handbuilt_caelora_veyrward_march as cavm
     from tools import handbuilt_caelora_rodhaven as carh
     from tools import handbuilt_caelora_lanternhang as calh_t
     from tools import handbuilt_caelora_bracewell as cabw
@@ -6211,6 +6212,7 @@ def _build_all_zones():
         "Kindlewatch": cakw.generate_kindlewatch(),                 # the Stonefallen's thaw camp round the furnace
         "The Stormbelt": casb.generate_stormbelt(),                 # the high road on: a hurricane of islands, 29-33
         "Rodhaven": carh.generate_rodhaven(),                       # the Stormbelt's canal town
+        "The Veyrward March": cavm.generate_veyrward_march(),       # where the two roads meet: the siege line, 36-41
         "Lanternhang": calh_t.generate_lanternhang(),               # its town, hung off the Mother Root
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
