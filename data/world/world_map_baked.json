@@ -3582,16 +3582,40 @@
      "thumb": "the_rootdark.png",
      "ways": [
       {
+       "to": "The Spore Gallery",
+       "x": 24,
+       "y": 80,
+       "kind": "cave"
+      },
+      {
        "to": "The Underhang",
        "x": 30,
        "y": 166,
        "kind": "cave"
       },
       {
+       "to": "The Wardens' Deep",
+       "x": 80,
+       "y": 19,
+       "kind": "cave"
+      },
+      {
+       "to": "The Marrow Shaft",
+       "x": 108,
+       "y": 12,
+       "kind": "dungeon"
+      },
+      {
        "to": "Lanternhang",
        "x": 118,
        "y": 198,
        "kind": "town"
+      },
+      {
+       "to": "The Chain Socket",
+       "x": 228,
+       "y": 120,
+       "kind": "cave"
       }
      ],
      "next": [
@@ -4713,10 +4737,34 @@
    "y": 80,
    "continent": "kalimdor"
   },
+  "The Spore Gallery": {
+   "zone": "The Rootdark",
+   "x": 24,
+   "y": 80,
+   "continent": "caelora"
+  },
+  "The Wardens' Deep": {
+   "zone": "The Rootdark",
+   "x": 80,
+   "y": 19,
+   "continent": "caelora"
+  },
+  "The Marrow Shaft": {
+   "zone": "The Rootdark",
+   "x": 108,
+   "y": 12,
+   "continent": "caelora"
+  },
   "Lanternhang": {
    "zone": "The Rootdark",
    "x": 118,
    "y": 198,
+   "continent": "caelora"
+  },
+  "The Chain Socket": {
+   "zone": "The Rootdark",
+   "x": 228,
+   "y": 120,
    "continent": "caelora"
   },
   "The Ember Clutch": {

@@ -112,6 +112,8 @@ DUNGEONS = [
     # Added 2026-11-28: the Shattered Reaches' dungeon, under the fallen island Veyl (Kyle: "One cave + 5-player
     # dungeon", "10-12 works bro... 5 bosses"; tools/handbuilt_caelora_reaches_caves.py)
     "The Hanging Deep",
+    # Added 2026-12-15: the Rootdark's dungeon, bored up to the island's marrow (tools/handbuilt_marrow_shaft.py)
+    "The Marrow Shaft",
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.

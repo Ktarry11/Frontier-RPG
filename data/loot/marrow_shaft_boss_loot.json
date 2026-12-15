@@ -1,0 +1,352 @@
+{
+  "_notes": "Boss loot for the Marrow Shaft (26-30), the Rootdark's dungeon. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_marrow_shaft_content.py.",
+  "Tunnelmaster Krrik": [
+    {
+      "name": "Tunnelmaster's Auger",
+      "slot": "two_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 14
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "msi_tunnelmasters_auger"
+    },
+    {
+      "name": "Borer's Chitin Vest",
+      "slot": "chest",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 98,
+      "stat_template": "agi_physical",
+      "item_id": "msi_borers_chitin_vest"
+    },
+    {
+      "name": "Bore-Lamp Circlet",
+      "slot": "head",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 41,
+      "stat_template": "spi_healer",
+      "item_id": "msi_bore_lamp_circlet"
+    },
+    {
+      "name": "Krrik's Grinding Band",
+      "slot": "ring",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "msi_krriks_grinding_band"
+    }
+  ],
+  "The Grindstone": [
+    {
+      "name": "Millstone Buckler",
+      "slot": "off_hand",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 14
+      },
+      "armor_value": 306,
+      "block_value": 35,
+      "stat_template": "str_physical",
+      "item_id": "msi_millstone_buckler"
+    },
+    {
+      "name": "Grit-Packed Gloves",
+      "slot": "hands",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "armor_type": "mail",
+      "armor_value": 109,
+      "stat_template": "int_caster",
+      "item_id": "msi_grit_packed_gloves"
+    },
+    {
+      "name": "Grindstone Hauberk",
+      "slot": "chest",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 157,
+      "stat_template": "str_int_hybrid",
+      "item_id": "msi_grindstone_hauberk"
+    },
+    {
+      "name": "Crystal-Dust Cloak",
+      "slot": "back",
+      "item_level": 30,
+      "rarity": "rare",
+      "required_level": 27,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "stat_template": "agi_physical",
+      "item_id": "msi_crystal_dust_cloak"
+    }
+  ],
+  "Brood Matron Ssiv": [
+    {
+      "name": "Matron's Egg-Tooth",
+      "slot": "main_hand",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 10
+      },
+      "secondary_stats": {
+        "hit_rating": 5,
+        "crit_chance_physical": 5
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "msi_matrons_egg_tooth"
+    },
+    {
+      "name": "Brood-Warm Robes",
+      "slot": "chest",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 50,
+      "stat_template": "spi_healer",
+      "item_id": "msi_brood_warm_robes"
+    },
+    {
+      "name": "Acid-Etched Greaves",
+      "slot": "legs",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 244,
+      "stat_template": "str_physical",
+      "item_id": "msi_acid_etched_greaves"
+    },
+    {
+      "name": "Ssiv's Hatching Totem",
+      "slot": "ranged",
+      "item_level": 31,
+      "rarity": "rare",
+      "required_level": 28,
+      "weapon_type": "totem",
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "msi_ssivs_hatching_totem"
+    }
+  ],
+  "Warden-Captain Orrin Vale, Broodbound": [
+    {
+      "name": "Orrin Vale's Ward-Blade",
+      "slot": "main_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "msi_orrin_vales_ward_blade"
+    },
+    {
+      "name": "Captain's Oath-Signet",
+      "slot": "ring",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "stamina": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "msi_captains_oath_signet"
+    },
+    {
+      "name": "Broodbound Pauldrons",
+      "slot": "shoulder",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "primary_stats": {
+        "agility": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "msi_broodbound_pauldrons"
+    },
+    {
+      "name": "Last Warden's Lantern",
+      "slot": "off_hand",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "msi_last_wardens_lantern"
+    }
+  ],
+  "The Marrowmaw": [
+    {
+      "name": "Marrowmaw's Jawbone",
+      "slot": "two_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 26,
+        "agility": 26
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 112,
+      "attack_speed": 3.6,
+      "stat_template": "agi_physical",
+      "item_id": "msi_marrowmaws_jawbone"
+    },
+    {
+      "name": "Heart-Crystal Staff",
+      "slot": "two_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 30,
+        "crit_chance_spell": 8
+      },
+      "weapon_damage_min": 33,
+      "weapon_damage_max": 45,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "msi_heart_crystal_staff"
+    },
+    {
+      "name": "Marrow-Plated Breastplate",
+      "slot": "chest",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 259,
+      "stat_template": "str_physical",
+      "item_id": "msi_marrow_plated_breastplate"
+    },
+    {
+      "name": "Island's Heart Pendant",
+      "slot": "neck",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 15,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "msi_islands_heart_pendant"
+    }
+  ]
+}
