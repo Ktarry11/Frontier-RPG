@@ -26,8 +26,8 @@ dunes. No waterfall sprites (Kyle's sky rules).
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  Aurelion (219,104), over the West Gate's span; Bracewell (126,100); the Seedvault (150,30); Slip Hollow
-           (196,176); the Anchor Pit (30,24)
-  later    the Stormbelt (1,44), off the Anchor Yards' west span; the Rootdark (30,160), the Sinking Pasture's hoist
+           (196,176); the Anchor Pit (30,24); the Rootdark (30,160), down the Sinking Pasture's hoist
+  later    the Stormbelt (1,44), off the Anchor Yards' west span
 """
 import os
 
@@ -46,9 +46,9 @@ _DIRS = (CSP, SKP, BLD)
 
 #: live now; the town and the caves join PORTALS as each is built (LATER_PORTALS keeps their spots clear meanwhile)
 PORTALS = {(219, 104): "Aurelion", (126, 100): "Bracewell", (150, 30): "The Seedvault",
-           (196, 176): "Slip Hollow", (30, 24): "The Anchor Pit"}
-ARRIVALS = [(213, 104), (126, 105), (150, 34), (192, 176), (30, 28)]
-LATER_PORTALS = {(1, 44): "The Stormbelt", (30, 160): "The Rootdark"}
+           (196, 176): "Slip Hollow", (30, 24): "The Anchor Pit", (30, 160): "The Rootdark"}
+ARRIVALS = [(213, 104), (126, 105), (150, 34), (192, 176), (30, 28), (30, 156)]
+LATER_PORTALS = {(1, 44): "The Stormbelt"}
 START = (213, 104)
 
 # ---------------------------------------------------------------- the islands

@@ -799,7 +799,13 @@ class PortalManager:
                 (48, 160): ("The Bonded Vaults", 9, 40),        # down the loading stair under the Tithe Yards
                 (184, 186): ("The Crownlands", 193, 234),       # up the Sunward Causeway: arrive (193,232)
             },
-            "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112)},
+            "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112),
+                              (42, 46): ("The Rootdark", 30, 173)},       # down the rope through the Drop: arrive (30,171)
+            # ===== THE ROOTDARK (claude/caelora_24_48_brief.md): under Caelora and into it, 25-31 =====
+            "The Rootdark": {
+                (218, 168): ("The Tilting Fields", 30, 158),    # up the hoist: arrive (30,156) on the Sinking Pasture
+                (30, 166): ("The Underhang", 41, 50),           # up the rope into the Drop: arrive on the neck
+            },
             "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
             # ===== THE SHARDCUT (docs/shardcut_brief.md): the crystal quarries, 9-17, cut in half by Low Hoist =====
             "The North Shardcut": {
@@ -1152,6 +1158,7 @@ class PortalManager:
             "The Tilting Fields": {
                 (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)
                 (126, 100): ("Bracewell", 60, 7),                   # through Bracewell's gate: arrive (60,5)
+                (30, 160): ("The Rootdark", 214, 174),              # down the Sinking Pasture's hoist: arrive (214,172)
                 (150, 30): ("The Seedvault", 48, 71),               # down the hatch: arrive (48,69) on the stair
                 (196, 176): ("Slip Hollow", 5, 30),                 # into the tear: arrive (5,28)
                 (30, 24): ("The Anchor Pit", 50, 7),                # down the works: arrive (50,5)
