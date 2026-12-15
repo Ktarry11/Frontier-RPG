@@ -32,6 +32,9 @@ ART = "assets/tiles/cave_entrances/"
 #: looks, and a dungeon with more than one exit takes them in turn.
 OUT_OF = [
     # Caelora (docs/archive/caelora_gate_art_prompts.md, sheet CG1)
+    (r"^The Seedvault$", ["ent_exit_stone_stairs"]),               # the Tilting Fields (14 Dec 2026)
+    (r"^Slip Hollow$", ["ent_exit_crystal"]),
+    (r"^The Anchor Pit$", ["ent_exit_mine_adit"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -68,6 +71,9 @@ OUT_OF = [
 #: THE WAY IN, by which dungeon it leads to.
 INTO = [
     # Caelora (sheet CG1)
+    (r"^The Seedvault$", ["ent_flagstone_trapdoor"]),              # the Tilting Fields (14 Dec 2026)
+    (r"^Slip Hollow$", ["ent_door_crystal_rift"]),
+    (r"^The Anchor Pit$", ["ent_sinkhole_stairs"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),
