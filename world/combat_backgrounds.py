@@ -271,7 +271,7 @@ ZONE_BACKGROUND = {
     "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
     "The Rootdark": "fungal", "Lanternhang": "fungal", "The Spore Gallery": "fungal", "The Chain Socket": "crystal",
     "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
-    "The Stonefallen": "sky",
+    "The Stonefallen": "sky", "Kindlewatch": "sky",
     "The Tilting Fields": "sky", "Bracewell": "sky", "The Seedvault": "crystal", "Slip Hollow": "crystal",
     "The Anchor Pit": "crystal",
     "The Meridian Athenaeum: The Sealed Wing": "crystal",
@@ -701,7 +701,7 @@ ZONE_BACKGROUND.update({
     "The Rootmat": "cb_rootmothers_hollow", "The Glowcap Shelves": "cb_glimmerpools", "The Chainwood": "cb_rootward",
     "The Warrens": "cb_severed_vein", "The Crystal Heart": "cb_severed_vein", "Wardens' Hollow": "cb_old_workings",
     # the Stonefallen (15 Dec 2026): borrowed, nearest in kind (white sky stone), until it has its own
-    "The Stonefallen": "cb_white_expanse",
+    "The Stonefallen": "cb_white_expanse", "Kindlewatch": "cb_white_expanse",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",

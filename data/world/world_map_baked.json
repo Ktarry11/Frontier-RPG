@@ -3871,7 +3871,14 @@
       1
      ],
      "thumb": "the_stonefallen.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Kindlewatch",
+       "x": 160,
+       "y": 112,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "The Rootdark",
@@ -4831,6 +4838,12 @@
    "zone": "The South Shardcut",
    "x": 186,
    "y": 96,
+   "continent": "caelora"
+  },
+  "Kindlewatch": {
+   "zone": "The Stonefallen",
+   "x": 160,
+   "y": 112,
    "continent": "caelora"
   },
   "Spearhold": {
