@@ -130,6 +130,7 @@ TOWN = [
     (r"Halcyon Rest", ["ent_town_halcyon_gate"]),
     (r"Lumen Reach", ["ent_town_ae_ceremonial_gate"]),
     (r"Anchorhold", ["ent_town_ae_ceremonial_gate"]),
+    (r"^Wardenrise$", ["ent_town_ae_ceremonial_gate"]),            # the March's fortress (15 Dec 2026)
     (r"Keelstone", ["ent_town_keelstone_gate"]),
     (r"Dawnspear", ["ent_town_dawnspear_gate"]),
     (r"Lastlight", ["ent_town_lastlight_gate"]),

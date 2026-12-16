@@ -1216,6 +1216,13 @@ class PortalManager:
             "The Veyrward March": {
                 (231, 44): ("The Stonefallen", 6, 46),           # back east up the road into the cold
                 (231, 140): ("The Stormbelt", 5, 88),            # back east into the storm
+                (154, 100): ("Wardenrise", 124, 48),            # in at Wardenrise's east gate
+                (124, 100): ("Wardenrise", 5, 48),              # in at the west gate, from the Trenches
+            },
+            # Wardenrise (tools/handbuilt_caelora_wardenrise.py): the fortress in the wall, a gate on each side
+            "Wardenrise": {
+                (129, 48): ("The Veyrward March", 160, 100),     # out of the east gate into the Supply Yards' side
+                (0, 48): ("The Veyrward March", 118, 100),       # out of the west gate onto the Trenches' span
             },
             "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
             "Strikeglass Hollow": {(48, 1): ("The Stormbelt", 41, 102)},
