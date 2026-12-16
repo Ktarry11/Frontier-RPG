@@ -497,4 +497,18 @@ def build():
                           "Harrowgate's hand, sealed with a twist of copper wire and Rodhaven's mark."),
         zone=TOWN, turn_in_npc_id=LYSA,
         requires_quests=["sbx_the_cable_roots", "sbx_storm_callers"]))
+    A(Q("sbx_west_to_the_wall", "West to the Wall", TEODOR, 34, 34, "Teodor's",
+        "There's a road off the Stormbelt's outer arm that runs west to the Veyrward March, where Aurelion's wall faces "
+        "the Veyr across the open sky. The garrison there sends a cart this way once a month for rope and copper, and "
+        "this month the cart didn't come. Their road warden, Ilse Marrow, wrote to ask whether we'd seen it. We "
+        "haven't, and I'd like to tell her so in person, but I've a gate to keep. Take her my answer, and see the "
+        "wall for yourself while you're there.",
+        [deliver("sbq_gate_answer", "Take Teodor's answer to Road Warden Ilse Marrow on the Veyrward March")],
+        "Go west off the outer arm and keep going. You'll know the March by the smoke over the wall.",
+        "No cart through Rodhaven either? Then the war-birds got it, same as the last two.\n\nThank Teodor for "
+        "me. You've come at a bad time for the March, and a good time for anyone who can fight. Welcome to the "
+        "wall.",
+        grant_items=carry("sbq_gate_answer", "Teodor's Answer", "A short note in the gatewarden's hand, folded into "
+                          "oilcloth against the rain."),
+        zone=TOWN, turn_in_npc_id="vm_road_warden", requires_quests=["sbx_where_the_storm_comes_from"]))
     return out
