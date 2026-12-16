@@ -567,7 +567,8 @@ class MenuScreen(BaseScreen):
             if card["zone"]:
                 self.renderer.draw_text(screen, self._fit(card["zone"], room + 18, 12), (tx, rect.y + 52),
                                         color=(160, 170, 150), font_size=12)
-            extra = f"Slot {slot_number}" + (f", {card['companions']} with them" if card["companions"] else "")
+            n = card["companions"]
+            extra = f"Slot {slot_number}" + (f"  ·  {n} {'recruit' if n == 1 else 'recruits'}" if n else "")
             self.renderer.draw_text(screen, self._fit(extra, room + 18, 12), (tx, rect.y + 69),
                                     color=(130, 125, 115), font_size=12)
 
