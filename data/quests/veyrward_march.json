@@ -1,0 +1,3312 @@
+{
+  "quests": [
+    {
+      "quest_id": "vmx_war_birds_on_the_road",
+      "title": "War-Birds on the Road",
+      "giver_npc_id": "vm_road_warden",
+      "zone": "veyrward_march",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "The road in from the Stormbelt is the wall's supply line, and the carts come along it every day. The Runaway War-Bird is a Veyr mount that's thrown its rider or lost it, and it's gone wild in the Supply Yards. They're big enough to knock a cart over and mean enough to eat the driver. I've had two carts lost this week to the same pair of them. Clear the war-birds off the road, and the carts can come through again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway War-Bird",
+          "count": 5,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They'll go for the horses first, so stand between the bird and the cart if you can.",
+      "turn_in_text": "The carts came through this morning without a feather on them.\n\nYou'll want to report to the quartermaster in the yards. He counts everything that comes off that road, and he'll want to count you too.",
+      "next_quest_id": "vmx_the_road_report",
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Ilse's Cap",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 78,
+          "required_level": 36,
+          "sell_price": 3614,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_30"
+        },
+        {
+          "name": "Ilse's Band",
+          "slot": "ring",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 2711,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Ilse's Gauntlets",
+          "slot": "hands",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 102,
+          "required_level": 36,
+          "sell_price": 2937,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_road_report",
+      "title": "The Road Report",
+      "giver_npc_id": "vm_road_warden",
+      "zone": "veyrward_march",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "Quartermaster Halvard Grieg runs the Supply Yards, and nothing gets to the wall without going through his ledger first. He likes a report from the road every day, and I can't leave the road to give him one. This one says how many carts came in, how many didn't, and who cleared the war-birds. Take it to him in the yards. He'll be in the middle of the tents, shouting at somebody about flour.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_road_report",
+          "count": 1,
+          "label": "Take the road warden's report to Quartermaster Halvard Grieg in the Supply Yards"
+        }
+      ],
+      "accept_text": "If he's shouting, wait till he stops, because he won't hear you till then.",
+      "turn_in_text": "Ilse's writing, and the numbers are better than yesterday's.\n\nShe says you cleared the war-birds. Good, because I've got more trouble in these yards than I've got soldiers to deal with it.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_road_report",
+            "name": "The Road Report",
+            "description": "A folded page in a neat hand, every cart on the road counted, with a line at the bottom about you.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_quartermaster",
+      "requires_quests": [
+        "vmx_war_birds_on_the_road"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Ilse's Staff",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 35
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5648,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 28,
+          "weapon_damage_max": 38,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Ilse's Jerkin",
+          "slot": "chest",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 92,
+          "required_level": 36,
+          "sell_price": 4518,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Ilse's Waistguard",
+          "slot": "waist",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 154,
+          "required_level": 36,
+          "sell_price": 2485,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_06"
+        }
+      ],
+      "gear_reward_gear_level": 37,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_cart_robbers",
+      "title": "Cart-Robbers",
+      "giver_npc_id": "vm_quartermaster",
+      "zone": "veyrward_march",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "Two roads bring everything the wall eats, burns and shoots, and the Gnawers come up out of the ground at night and steal it. The Gnawer Cart-Robber chews straight through a sack, a crate or an axle, and drags whatever falls out back down its hole. I lost a week of the hospital's herbs to them the night before last. I'd like to keep the next week's. Go through the Supply Yards and thin them out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Cart-Robber",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They'll come up between the tents, so watch the ground as well as the carts.",
+      "turn_in_text": "The yards had a quiet night, and the sacks are still where I left them.\n\nI've been on the March twenty years, and I've never seen the Gnawers this far up. Something's driving them out of the deep, and I'd like to know what it is.",
+      "next_quest_id": "vmx_the_manifest",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Halvard's Mantle",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 40,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Halvard's Breeches",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 95,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Halvard's Vambraces",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 158,
+          "required_level": 36,
+          "sell_price": 2389,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_manifest",
+      "title": "The Manifest",
+      "giver_npc_id": "vm_quartermaster",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "Wardenrise is the fortress in the middle of the wall, west of here across the span, and it's where the commander and everyone who matters is. Her adjutant, Pell Waverly, takes my manifest every day, so he knows what's coming and what isn't. Today it's short, because of the Gnawers, and he won't like it. Take it to him anyway. Tell him you're the one who cleared the yards, and he'll find you work.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_manifest",
+          "count": 1,
+          "label": "Take the quartermaster's manifest to Adjutant Pell Waverly in Wardenrise"
+        }
+      ],
+      "accept_text": "Go in by the east gate. The west one opens onto the Trenches, and you don't want to walk through it by mistake.",
+      "turn_in_text": "It's short again, and I'd hoped it wouldn't be.\n\nHalvard says you cleared the yards, so you're more use than half the reinforcements we've had this season. Welcome to Wardenrise. Find a bed at the Last Rampart, and come back to me when you've eaten.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_manifest",
+            "name": "The Quartermaster's Manifest",
+            "description": "A long list of supplies in a cramped hand, with the short ones underlined twice.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "wr_adjutant",
+      "requires_quests": [
+        "vmx_cart_robbers"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Halvard's Shield",
+          "slot": "off_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 11,
+            "haste": 5
+          },
+          "armor_value": 177,
+          "required_level": 37,
+          "sell_price": 3823,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 20
+        },
+        {
+          "name": "Halvard's Greaves",
+          "slot": "feet",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 105,
+          "required_level": 37,
+          "sell_price": 3106,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Halvard's Robe",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 47,
+          "required_level": 37,
+          "sell_price": 4778,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_30"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_kites_over_the_carts",
+      "title": "Kites over the Carts",
+      "giver_npc_id": "wr_gatewarden_e",
+      "zone": "wardenrise",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "Everything that comes in my gate has come across the Supply Yards first, and lately half of it arrives pecked open. The Yard Kite circles over the carts, drops on anything soft and flies off with it. They've learned the carts' bells mean food. A carter came in last night with his hand torn open, and he'd only been holding a loaf. Go out into the yards and bring the kites down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Kite",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Wait for one to drop, because they're slow climbing back up with something in their claws.",
+      "turn_in_text": "The carts came in whole today, and the carters are buying their own drinks again.\n\nIf you're staying, you'll find there's always somebody at this gate who needs something done.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Osric's Shield",
+          "slot": "off_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 6
+          },
+          "armor_value": 296,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 34
+        },
+        {
+          "name": "Osric's Breeches",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 95,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Osric's Gloves",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 18
+          },
+          "armor_value": 33,
+          "required_level": 36,
+          "sell_price": 3106,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_rats_in_the_flour",
+      "title": "Rats in the Flour",
+      "giver_npc_id": "pt_wardenrise_cook",
+      "zone": "wardenrise",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "I feed four hundred soldiers twice a day, and that's harder when the rats eat the flour before I can. The Yard Rat came in with the carts and found the stores before I did. They're fat and bold, and they bite anyone who tries to shift them. I've lost three sacks this week. Go out to the Supply Yards and kill every rat you can find near the stores.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Yard Rat",
+          "count": 8,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Shake out the sacks before you stack them, and you'll find the nests.",
+      "turn_in_text": "The stores are clean, and the bread tomorrow won't have anything in it that shouldn't be there.\n\nI'll make you something better than bread tonight, and you can tell the rest of them what you did.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Hamish's Spear",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5973,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_04",
+          "weapon_damage_min": 71,
+          "weapon_damage_max": 97,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Hamish's Hood",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 40,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Hamish's Grips",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 66,
+          "required_level": 36,
+          "sell_price": 3106,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_hospitals_herbs",
+      "title": "The Hospital's Herbs",
+      "giver_npc_id": "pt_wardenrise_herbs",
+      "zone": "wardenrise",
+      "level_min": 36,
+      "level_max": 37,
+      "description": "The field hospital runs on the herbs I grow and the ones that come in on the carts, and the Gnawers have been taking the ones on the carts. The Gnawer Cart-Robber drags the bundles down its burrow and chews on them later, which does neither of us any good. Some of them will still be whole if you're quick. The surgeon's short of everything. Bring me back the stolen bundles from the Supply Yards.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "vmq_herb_bundle",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll have the hospital's twine on them. If the twine's chewed through, bring it anyway.",
+      "turn_in_text": "Most of these are still good, and the ones that aren't will make a poultice.\n\nAldous will stop shouting for an hour, which is the best thing that's happened in the hospital this week.",
+      "next_quest_id": null,
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Marisol's Legguards",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 20,
+            "haste": 7
+          },
+          "armor_value": 152,
+          "required_level": 36,
+          "sell_price": 4778,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Marisol's Cloak",
+          "slot": "back",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 29,
+          "required_level": 36,
+          "sell_price": 2628,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_13"
+        },
+        {
+          "name": "Marisol's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 193,
+          "required_level": 36,
+          "sell_price": 3823,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_a_keg_for_the_bastion",
+      "title": "A Keg for the Bastion",
+      "giver_npc_id": "wr_innkeeper",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "The North Bastion's been climbed every night for a month, and Captain Rowena Lisle hasn't let her people come down off it once. They're drinking rainwater and sleeping on the stones. I can't send them beds, but I can send them this. It's the Last Rampart's best, which isn't saying much, but it's wet. Take it up to Captain Lisle on the North Bastion, north along the wall from here.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_keg",
+          "count": 1,
+          "label": "Take Bettany's keg to Captain Rowena Lisle on the North Bastion"
+        }
+      ],
+      "accept_text": "Don't drop it on the wall-walk, because it'll roll all the way to the Supply Yards.",
+      "turn_in_text": "Is that from the Last Rampart? Bettany's a saint, and I'll tell her so myself when this is over.\n\nMy people will drink to her tonight, and then they'll get back on the wall. You've arrived at a good moment, because I've got more climbers than I've got soldiers.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_keg",
+            "name": "Keg of Rampart Ale",
+            "description": "A small keg of the Last Rampart's ale, strapped to a frame so it can be carried on a back.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_bastion_captain",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Bettany's Staff",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 5973,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 29,
+          "weapon_damage_max": 39,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Bettany's Belt",
+          "slot": "waist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 66,
+          "required_level": 37,
+          "sell_price": 2628,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Bettany's Band",
+          "slot": "ring",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 2867,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_report_to_the_commander",
+      "title": "Report to the Commander",
+      "giver_npc_id": "wr_adjutant",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "Warden-Commander Ysolde Carrow wants to meet everyone who's done something useful on her wall, and she asked about you this morning. She's at the keep, in the north of the Inner Ward, and she'll be busy. Wait till she's finished with whoever's in front of her. She lost the south bastion this season, and she hasn't forgiven herself. Go and introduce yourself.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_adjutants_note",
+          "count": 1,
+          "label": "Take the adjutant's note to Warden-Commander Ysolde Carrow at the keep"
+        }
+      ],
+      "accept_text": "Don't tell her it wasn't her fault. Everyone tells her that, and she doesn't believe any of them.",
+      "turn_in_text": "Pell says you cleared the yards and carried the keg up to Rowena without dropping it.\n\nI held this wall for eleven years without losing a stone, and this season the Veyr took a whole bastion off me through its own cellars. I mean to take it back. Stay, and I'll find a use for you on the way.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_adjutants_note",
+            "name": "The Adjutant's Note",
+            "description": "A short note in Pell Waverly's careful hand, with your name on it and three lines about what you've done.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "wr_commander",
+      "requires_quests": [
+        "vmx_the_manifest"
+      ],
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Breastplate",
+          "slot": "chest",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 228,
+          "required_level": 37,
+          "sell_price": 4778,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Pell's Slippers",
+          "slot": "feet",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 33,
+          "required_level": 37,
+          "sell_price": 3106,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Pell's Wristguards",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 105,
+          "required_level": 37,
+          "sell_price": 2389,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_climbers",
+      "title": "Climbers",
+      "giver_npc_id": "vm_bastion_captain",
+      "zone": "veyrward_march",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "The North Bastion's still ours, and every warband on the March thinks it's next. It isn't only the Veyr climbing it, either. The Gnawer Wall-Climber has started coming up the outside of the bastion at night, chewing handholds into the stone as it goes. Every hole it leaves is a hole a Veyr can put a hook in. Clear them off the North Bastion before the stones give out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Wall-Climber",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Knock them off the edge if you can, because that'll finish the job for you.",
+      "turn_in_text": "The bastion's clean tonight, and my people are sleeping in shifts instead of not at all.\n\nThe wallwarden will want to hear about those holes. He knows every stone in this wall by name, and he'll take it personally.",
+      "next_quest_id": "vmx_wall_scalers",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Rowena's Longbow",
+          "slot": "ranged",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3823,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 61,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Rowena's Coif",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 129,
+          "required_level": 37,
+          "sell_price": 3823,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_31"
+        },
+        {
+          "name": "Rowena's Leggings",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 47,
+          "required_level": 37,
+          "sell_price": 4778,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_wall_scalers",
+      "title": "Wall-Scalers",
+      "giver_npc_id": "vm_bastion_captain",
+      "zone": "veyrward_march",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "The Veyr Wall-Scaler is how the south bastion fell. They come over the parapet at night with grapnels, three or four at once, and while we're fighting them the rest of the warband comes up the ropes behind. We've thrown back every attempt on this bastion so far. I'd like to keep it that way. Go out on the North Bastion and kill the scalers before they get their hooks in.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Veyr Wall-Scaler",
+          "count": 5,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Cut the rope before you fight the one on it, and the rest'll go back down the hard way.",
+      "turn_in_text": "No hooks on the parapet tonight, and nobody's had to sleep with their sword in their hand.\n\nThe commander will hear about this from me. She needs to hear something good.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_climbers"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Rowena's Knife",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 4794,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 54,
+          "weapon_damage_max": 73,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Rowena's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 82,
+          "required_level": 37,
+          "sell_price": 4037,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Rowena's Sabatons",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 162,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_stoop_hawks",
+      "title": "Stoop-Hawks",
+      "giver_npc_id": "wr_wallwarden",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "I keep the wall, which means I keep the people on it as well as the stones. The Bastion Stoop-Hawk comes down out of the smoke at the sentries on the North Bastion, and it knocks them off the parapet before they see it. We've lost two good soldiers that way this month, and neither of them saw what hit them. I'd like the next one to see it. Go up to the North Bastion and bring the hawks down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bastion Stoop-Hawk",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Look up into the smoke, not out at the sky, because that's where they wait.",
+      "turn_in_text": "The sentries can stand up straight again, and that's half of keeping watch.\n\nThere's something else on the bastion I'd like you to see, when you're ready. It's under it, which is worse.",
+      "next_quest_id": "vmx_under_the_bastion",
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Garrick's Tome",
+          "slot": "off_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3028,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Garrick's Handguards",
+          "slot": "hands",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 162,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Garrick's Girdle",
+          "slot": "waist",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 108,
+          "required_level": 37,
+          "sell_price": 2775,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_under_the_bastion",
+      "title": "Under the Bastion (Elite)",
+      "giver_npc_id": "wr_wallwarden",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "There are sally tunnels under the North Bastion, old ones, from when the garrison used to slip out behind the Veyr and burn their camps. Nobody's used them in years. Last week the stones over them started to settle, and I sent a lamp down and it came back with teeth marks on it. The Gnawers are in the Sallyports, and Gnashmother is the reason. Go down under the bastion and kill her before she chews through the wall's feet.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gnashmother",
+          "count": 1,
+          "zone": "sallyports"
+        }
+      ],
+      "accept_text": "The stair down's at the very tip of the North Bastion. Bring friends, because she won't be alone down there.",
+      "turn_in_text": "The stones stopped settling the night you came back up.\n\nYou've saved the north end of my wall, and I don't say that lightly. I'll have the sally doors bricked up properly this time, and I'll put your name on the first brick.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "vmx_climbers",
+        "vmx_stoop_hawks"
+      ],
+      "reward_exp": 3360,
+      "reward_gold": 13275,
+      "unique_item_defs": [
+        {
+          "name": "Garrick's Mace",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 7191,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 71,
+          "weapon_damage_max": 96,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Garrick's Jerkin",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 127,
+          "required_level": 37,
+          "sell_price": 7569,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Garrick's Pendant",
+          "slot": "neck",
+          "item_level": 39,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 4542,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "vmx_trench_rats",
+      "title": "Trench Rats",
+      "giver_npc_id": "vm_trench_sergeant",
+      "zone": "veyrward_march",
+      "level_min": 37,
+      "level_max": 37,
+      "description": "I'm from Leeds, and the last time I saw a trench it was in a history book. Now I live in one, and the Trench Rat lives in it with me. They're in the boards, the dugouts and the rations, and they bite in the night. Two of my lads have fever from the bites already. Kill the rats in the Trenches, as many as you can stand to, and my lads might get a night's sleep.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Rat",
+          "count": 8,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They nest under the duckboards, so lift a board and you'll find a dozen.",
+      "turn_in_text": "That's the first night in a week I haven't woken up with something on my chest.\n\nIf anyone tells you trench warfare's glamorous, send them to me and I'll show them the rats.",
+      "next_quest_id": "vmx_bone_pickers",
+      "reward_exp": 2240,
+      "reward_gold": 8850,
+      "unique_item_defs": [
+        {
+          "name": "Bram's Greatsword",
+          "slot": "main_hand",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 5973,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_46",
+          "weapon_damage_min": 71,
+          "weapon_damage_max": 97,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Bram's Bracers",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 66,
+          "required_level": 37,
+          "sell_price": 2389,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Bram's Hood",
+          "slot": "head",
+          "item_level": 38,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 40,
+          "required_level": 37,
+          "sell_price": 3823,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_21"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_bone_pickers",
+      "title": "Bone-Pickers",
+      "giver_npc_id": "wr_surgeon",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "When someone falls in the Trenches, the Bone-Picker Vulture finds them before the stretcher-bearers do, and sometimes they're not dead yet. I've had soldiers carried in with their eyes pecked out. I can't do anything for that. I can ask you to make sure it doesn't happen again. Go out into the Trenches and kill the vultures, every one of them you see.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bone-Picker Vulture",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They circle before they land. If you see them circling, someone's down, so go there first.",
+      "turn_in_text": "The stretcher-bearers brought two in today, and both of them still have their eyes.\n\nThat's the best news this hospital's had in a month. Go and eat something, and don't bleed on my floor.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_trench_rats"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Aldous's Hauberk",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 156,
+          "required_level": 37,
+          "sell_price": 5046,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_11"
+        },
+        {
+          "name": "Aldous's Sash",
+          "slot": "waist",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 33,
+          "required_level": 37,
+          "sell_price": 2775,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Aldous's Sabatons",
+          "slot": "feet",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 162,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_raiders_over_the_boards",
+      "title": "Raiders over the Boards",
+      "giver_npc_id": "wr_gatewarden_w",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "I shut this gate at dusk whether everyone's back or not, and I hate every night I've got to do it. The Veyr Trench-Raider comes over the boards in the dark and cuts off anyone still in the Trenches. They're how I end up shutting the gate on people. If there were fewer of them, I'd have fewer names to write down. Go out through my gate into the Trenches and kill the raiders.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Veyr Trench-Raider",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Be back before dusk, because I won't wait for you either.",
+      "turn_in_text": "Everyone came back through the gate tonight before I shut it.\n\nThat's never happened before in my time on this gate. I didn't know what to do with my hands.",
+      "next_quest_id": null,
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Mabry's Grips",
+          "slot": "hands",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_17"
+        },
+        {
+          "name": "Mabry's Spaulders",
+          "slot": "shoulder",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 132,
+          "required_level": 37,
+          "sell_price": 4037,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Mabry's Pendant",
+          "slot": "neck",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3028,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_sappers",
+      "title": "Sappers",
+      "giver_npc_id": "wr_trainer",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "The muster ground's where I turn farmers into soldiers, and the Trenches are where they find out if I did it right. The Gnawer Sapper is undermining the trench walls from below. A section caved in yesterday and buried three of my best recruits up to their necks, and they were lucky. Go out into the Trenches and kill the sappers, and I'll count it as your drill for the week.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Sapper",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Stamp on the boards and listen. Where it sounds hollow, there's one under you.",
+      "turn_in_text": "No collapses today, and my recruits came back with their boots on.\n\nThat's the kind of drill I like. Come back to the muster ground whenever you want to learn something new.",
+      "next_quest_id": null,
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Tamsin's Cloak",
+          "slot": "back",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 30,
+          "required_level": 37,
+          "sell_price": 2775,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Tamsin's Cuffs",
+          "slot": "wrist",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 33,
+          "required_level": 37,
+          "sell_price": 2523,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Tamsin's Legplates",
+          "slot": "legs",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 234,
+          "required_level": 37,
+          "sell_price": 5046,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_letters_home",
+      "title": "Letters Home",
+      "giver_npc_id": "wr_adjutant",
+      "zone": "wardenrise",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "The post comes to Wardenrise on the carts, and the soldiers in the Trenches don't get to Wardenrise much. Sergeant Bram Okonkwo is the last sergeant still out there, and he hasn't had his section's letters for two weeks. Some of those letters are the only reason people keep going. This bag's theirs. Take it out to the sergeant in the Trenches, west through the gate.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_letter_bag",
+          "count": 1,
+          "label": "Take the letter bag to Sergeant Bram Okonkwo in the Trenches"
+        }
+      ],
+      "accept_text": "Keep it dry. Nobody wants to read a letter from home that's been in a trench.",
+      "turn_in_text": "Is that the post? You've no idea what you're carrying, have you.\n\nHalf my section's going to cry and the other half's going to pretend they're not. Thank you for bringing it out here yourself.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_letter_bag",
+            "name": "A Bag of Letters",
+            "description": "An oilcloth bag of letters tied with string, every one addressed to someone in the Trenches.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_trench_sergeant",
+      "requires_quests": [
+        "vmx_report_to_the_commander"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Cap",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 82,
+          "required_level": 37,
+          "sell_price": 4037,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_22"
+        },
+        {
+          "name": "Pell's Band",
+          "slot": "ring",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 37,
+          "sell_price": 3028,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        },
+        {
+          "name": "Pell's Gauntlets",
+          "slot": "hands",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 108,
+          "required_level": 37,
+          "sell_price": 3280,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_a_medic_run",
+      "title": "A Medic Run",
+      "giver_npc_id": "wr_earthborn",
+      "zone": "wardenrise",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "I was a paramedic in Lagos before I woke up on these islands, and I still patch people up between shifts. Scout Wren Tallis watches the Fallen Bastion from the end of the old supply span, and she hasn't come in for days. She took a Veyr arrow in the shoulder last week and didn't think it was worth mentioning. I've made her a kit. Take it to her at the span, and tell her to clean the wound properly this time.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_medic_kit",
+          "count": 1,
+          "label": "Take Dele's medic kit to Scout Wren Tallis by the old supply span"
+        }
+      ],
+      "accept_text": "She'll say she's fine. Make her open the kit while you're standing there.",
+      "turn_in_text": "Dele made me a kit? I told him I was fine.\n\nAll right, I'm not fine, and the shoulder's gone hot. Tell him I'll use it, and tell him thank you. Then stay a moment, because I've been watching something over there.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_medic_kit",
+            "name": "Dele's Medic Kit",
+            "description": "A neat roll of bandages, a flask of spirit and a tin of salve, tied up with a note in Dele's handwriting.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_breach_scout",
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Dele's Staff",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 6308,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 29,
+          "weapon_damage_max": 40,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Dele's Jerkin",
+          "slot": "chest",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 97,
+          "required_level": 38,
+          "sell_price": 5046,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Dele's Waistguard",
+          "slot": "waist",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 162,
+          "required_level": 38,
+          "sell_price": 2775,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_bastion_holders",
+      "title": "Bastion-Holders",
+      "giver_npc_id": "vm_breach_scout",
+      "zone": "veyrward_march",
+      "level_min": 38,
+      "level_max": 39,
+      "description": "From here I can see the whole of the Fallen Bastion, and the Veyr can see me if I'm careless. The Veyr Bastion-Holder is a warband veteran set to hold the stones they've taken. They're dug in on our own parapets, behind our own stones, and every night there are more fires. If the commander's going to take it back, there need to be fewer of them first. Cross the span and kill the holders on the Fallen Bastion.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Veyr Bastion-Holder",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They'll try to fight on the stairs where you can only come at them one at a time, so don't let them.",
+      "turn_in_text": "I counted their fires tonight, and there were fewer.\n\nThat's the first time since the bastion fell. I'll send word to the commander, and she'll want to see you.",
+      "next_quest_id": null,
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Wren's Mantle",
+          "slot": "shoulder",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 42,
+          "required_level": 38,
+          "sell_price": 4257,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Wren's Breeches",
+          "slot": "legs",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 100,
+          "required_level": 38,
+          "sell_price": 5322,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Wren's Vambraces",
+          "slot": "wrist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 166,
+          "required_level": 38,
+          "sell_price": 2661,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_war_birds_on_the_bastion",
+      "title": "War-Birds on the Bastion",
+      "giver_npc_id": "wr_ballista_master",
+      "zone": "wardenrise",
+      "level_min": 38,
+      "level_max": 39,
+      "description": "My ballistae can put a bolt through a war-bird at four hundred paces, but not when it's sitting on a bastion we used to own, behind stones we built. The Raptor War-Bird nests on the Fallen Bastion now. The Veyr ride them off its towers and come down on us from the side we never used to have to watch. I'd like to have one side again. Go to the Fallen Bastion and kill the raptors.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Raptor War-Bird",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They pounce from above. When one crouches, it's about to jump, so be somewhere else.",
+      "turn_in_text": "No raptors came over the wall today, and my crews could load without looking over their shoulders.\n\nThat's worth more than a crate of bolts to me. I've got more work for you, if you want it.",
+      "next_quest_id": "vmx_wind_archers",
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Corwen's Shield",
+          "slot": "off_hand",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 12,
+            "haste": 5
+          },
+          "armor_value": 187,
+          "required_level": 38,
+          "sell_price": 4257,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 21
+        },
+        {
+          "name": "Corwen's Greaves",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 111,
+          "required_level": 38,
+          "sell_price": 3459,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Corwen's Robe",
+          "slot": "chest",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 50,
+          "required_level": 38,
+          "sell_price": 5322,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_16"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_wind_archers",
+      "title": "Wind-Archers",
+      "giver_npc_id": "wr_ballista_master",
+      "zone": "wardenrise",
+      "level_min": 38,
+      "level_max": 39,
+      "description": "The Veyr Wind-Archer shoots from the Fallen Bastion's towers, and the wind on the March bends every arrow I've ever fired. Theirs, it doesn't bend. They've learned the wind better than we have, and they pick off my crews at the ballistae from towers we built ourselves. I'd like the towers empty. Go to the Fallen Bastion and kill the archers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Veyr Wind-Archer",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Close the distance fast. Up close, they're just birds with bows.",
+      "turn_in_text": "My crews loaded and fired all day without losing a man.\n\nI'll tell you something I don't tell my crews. I used to think the Veyr were savages. Nobody who shoots like that's a savage.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_war_birds_on_the_bastion"
+      ],
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Corwen's Buckler",
+          "slot": "off_hand",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 6,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 6
+          },
+          "armor_value": 312,
+          "required_level": 38,
+          "sell_price": 4257,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 36
+        },
+        {
+          "name": "Corwen's Breeches",
+          "slot": "legs",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 100,
+          "required_level": 38,
+          "sell_price": 5322,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Corwen's Gloves",
+          "slot": "hands",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 18
+          },
+          "armor_value": 34,
+          "required_level": 38,
+          "sell_price": 3459,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_breach",
+      "title": "The Breach",
+      "giver_npc_id": "wr_wallwarden",
+      "zone": "wardenrise",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "The south bastion didn't fall to the Veyr alone. When they took the undercroft under it, something gave way, and the bastion broke off the wall and dropped a hand's width. There's a gap between it and the rest of the wall now that you could ride a cart through. I need to know how bad it's got before the commander tries to take it back. Go to the stub of wall above the breach and look across it for me.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "veyrward_march",
+          "target_x": 139,
+          "target_y": 130,
+          "radius": 3,
+          "label": "Look across the breach from the stub of wall above it"
+        }
+      ],
+      "accept_text": "Go along the wall-walk south from Wardenrise. Don't lean over the edge, because it's further down than it looks.",
+      "turn_in_text": "As bad as that.\n\nWe can't bridge it, then, not under fire. The only way back onto that bastion is the way the Veyr took it, up through its own undercroft. I'll tell the commander. She won't like it either.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_under_the_bastion"
+      ],
+      "reward_exp": 2300,
+      "reward_gold": 9100,
+      "unique_item_defs": [
+        {
+          "name": "Garrick's Spear",
+          "slot": "main_hand",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 38,
+          "sell_price": 6308,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 73,
+          "weapon_damage_max": 99,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Garrick's Hood",
+          "slot": "head",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 41,
+          "required_level": 38,
+          "sell_price": 4037,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Garrick's Grips",
+          "slot": "hands",
+          "item_level": 39,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 67,
+          "required_level": 38,
+          "sell_price": 3280,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_undercroft",
+      "title": "The Undercroft (Elite)",
+      "giver_npc_id": "wr_commander",
+      "zone": "wardenrise",
+      "level_min": 39,
+      "level_max": 39,
+      "description": "Garrick says we can't bridge the breach, so we go in the way the Veyr did, from underneath. The Bastion Undercroft is two cloisters of stores and a chapel, and the Veyr broke in through the roof of the south one when they took it. Their warleader, Warleader Kaskra Bloodcrest, holds the crossing between the two, and while he holds it, they hold the bastion. The way down is at the bastion's south end. Take a group, go down into the Undercroft, and break him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Warleader Kaskra Bloodcrest",
+          "count": 1,
+          "zone": "bastion_undercroft"
+        }
+      ],
+      "accept_text": "He'll pin whoever reaches him and call his warband at the end. Don't let him hold the crossing long.",
+      "turn_in_text": "Kaskra's dead, and the warband on the bastion ran when they heard.\n\nWe hold the south bastion again. It's broken off the wall and it'll never be what it was, but it's ours. I've waited all season to say that, and I'll say it at supper tonight in front of everyone.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "vmx_the_breach"
+      ],
+      "reward_exp": 3540,
+      "reward_gold": 14025,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Legguards",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 32,
+            "haste": 9
+          },
+          "armor_value": 215,
+          "required_level": 39,
+          "sell_price": 8407,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Ysolde's Cloak",
+          "slot": "back",
+          "item_level": 41,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 41,
+          "required_level": 39,
+          "sell_price": 4624,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Ysolde's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 41,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 273,
+          "required_level": 39,
+          "sell_price": 6726,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_11"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "vmx_a_feather_token",
+      "title": "A Feather Token",
+      "giver_npc_id": "wr_veyr_prisoner",
+      "zone": "wardenrise",
+      "level_min": 39,
+      "level_max": 39,
+      "description": "You're staring at me again. I'm a prisoner here, and I'll be one till your commander decides what to do with me. My warband left me on the wall when the bastion fell, and nobody leaves their own on a wall. I need to know why. There's a deserter out between the lines, Kesh Greyquill, who used to fly with my clan. Take him this feather, so he knows it's me who's asking.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_feather_token",
+          "count": 1,
+          "label": "Take Skirra's feather token to Kesh Greyquill at the edge of the Talon Camps"
+        }
+      ],
+      "accept_text": "He'll want to kill you before he wants to talk. Show him the feather first.",
+      "turn_in_text": "This is Skirra's. I'd know her colours anywhere.\n\nSo she's alive, and she's asking why. I'll tell you what I told nobody. The thunder-priests ordered the warband to leave her. They said the storm wanted it, and nobody argues with a thunder-priest.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_feather_token",
+            "name": "Skirra's Feather Token",
+            "description": "A single banded feather tied with a strip of red cord. Veyr clans mark their own with it.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_veyr_deserter",
+      "reward_exp": 2360,
+      "reward_gold": 9350,
+      "unique_item_defs": [
+        {
+          "name": "Skirra's Staff",
+          "slot": "main_hand",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 39
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 6652,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 30,
+          "weapon_damage_max": 41,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Skirra's Belt",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 69,
+          "required_level": 39,
+          "sell_price": 2927,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_12"
+        },
+        {
+          "name": "Skirra's Band",
+          "slot": "ring",
+          "item_level": 40,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 3193,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_thunder_priests",
+      "title": "Thunder-Priests",
+      "giver_npc_id": "vm_veyr_deserter",
+      "zone": "veyrward_march",
+      "level_min": 39,
+      "level_max": 40,
+      "description": "The Warband Thunder-Priest is why the warbands throw themselves at your wall every season. They say the storm speaks to them, and that it wants the wall. Half of the warband believes them, and the other half's afraid of them. They told my clan to leave Skirra on the wall, and they told me I'd be next if I spoke up. Go into the Talon Camps and kill the priests. Without them, the warbands might start asking questions.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warband Thunder-Priest",
+          "count": 5,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Break their chant before they finish, or you'll be the one the lightning finds.",
+      "turn_in_text": "The camps are quieter tonight. I can hear arguing from the fires, which I haven't heard in years.\n\nTell Skirra the ones who gave the order are dead. She'll know what that means.",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Kesh's Breastplate",
+          "slot": "chest",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 246,
+          "required_level": 39,
+          "sell_price": 5605,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Kesh's Slippers",
+          "slot": "feet",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 35,
+          "required_level": 39,
+          "sell_price": 3643,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Kesh's Wristguards",
+          "slot": "wrist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 113,
+          "required_level": 39,
+          "sell_price": 2802,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_war_chant",
+      "title": "The War-Chant",
+      "giver_npc_id": "item:vmq_war_chant",
+      "zone": "wardenrise",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Painted hide, Veyr marks, a war-chant meant to be sung before an attack. Under the marks is a drawing of the wall, plain as any map, and the south bastion has a red circle round it. Next to the North Bastion there's a second circle, drawn more recently. Whoever wrote this was planning the next attack before the last one was finished. The commander at Wardenrise needs to see it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_war_chant",
+          "count": 1,
+          "label": "Take the war-chant to Warden-Commander Ysolde Carrow in Wardenrise"
+        }
+      ],
+      "accept_text": "The North Bastion's circled. The commander will want to know that tonight, not tomorrow.",
+      "turn_in_text": "They meant the North Bastion next. I knew it, and I hate being right.\n\nI'll double Rowena's people tonight and send Garrick up to look at every stone. You might have just saved the north end of my wall for the second time.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "wr_commander",
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Longbow",
+          "slot": "ranged",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 4484,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_02",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 65,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Ysolde's Coif",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 139,
+          "required_level": 40,
+          "sell_price": 4484,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Ysolde's Leggings",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 51,
+          "required_level": 40,
+          "sell_price": 5605,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_warband_champions",
+      "title": "Warband Champions",
+      "giver_npc_id": "wr_commander",
+      "zone": "wardenrise",
+      "level_min": 39,
+      "level_max": 40,
+      "description": "Every attack on my wall has a Warband Champion at the front of it, the biggest and bravest the warbands have. When one falls, the attack stops, because the rest won't go on without them. They sit in the Talon Camps between attacks, sharpening their axes and waiting. I'd rather they never got to the wall. Go into the camps and kill the champions there.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warband Champion",
+          "count": 5,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They'll call you out one at a time, so answer if you're sure, and bring friends if you're not.",
+      "turn_in_text": "There'll be no attack this week. Their champions are dead, and the warbands won't come without them.\n\nA week without an attack is the longest rest this wall's had since I took it. Thank you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_the_undercroft"
+      ],
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Knife",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 5325,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_08",
+          "weapon_damage_min": 56,
+          "weapon_damage_max": 76,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Ysolde's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 87,
+          "required_level": 39,
+          "sell_price": 4484,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Ysolde's Sabatons",
+          "slot": "feet",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 170,
+          "required_level": 39,
+          "sell_price": 3643,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_talon_steel",
+      "title": "Talon-Steel",
+      "giver_npc_id": "wr_armourer",
+      "zone": "wardenrise",
+      "level_min": 39,
+      "level_max": 40,
+      "description": "Every soldier who goes out the west gate goes out in something I've mended, and the Veyr's blades go through my mending like it isn't there. The Warband Champion carries a talon-steel blade, folded in a way I've never seen. If I can study a few of them, I can learn how they cut, and I can mend against it. Bring me their blades from the Talon Camps.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "vmq_talon_steel",
+          "count": 4
+        }
+      ],
+      "accept_text": "Wrap them before you carry them. They'll cut through a pack as easily as a shirt.",
+      "turn_in_text": "Look at the grain on that. It's folded like a feather, a hundred layers at least.\n\nI'll have to rethink half my rivets. Give me a month and your armour will turn one of these, and I'll owe you for every life it saves.",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Juna's Tome",
+          "slot": "off_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 3363,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Juna's Handguards",
+          "slot": "hands",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 170,
+          "required_level": 39,
+          "sell_price": 3643,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_24"
+        },
+        {
+          "name": "Juna's Girdle",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 113,
+          "required_level": 39,
+          "sell_price": 3083,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_drumsticks",
+      "title": "Drumsticks",
+      "giver_npc_id": "pt_wardenrise_cook",
+      "zone": "wardenrise",
+      "level_min": 39,
+      "level_max": 40,
+      "description": "The Veyr ride war-birds, and the war-birds eat better than my soldiers do. The Camp War-Bird is kept fat in the Talon Camps for the riders, and a drumstick off one would feed a table for a day. My soldiers haven't had fresh meat in a month. They'd fight twice as hard for a proper stew. Bring me drumsticks from the camps' war-birds.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "vmq_drumstick",
+          "count": 6
+        }
+      ],
+      "accept_text": "They're tough, so don't expect them to cook quickly. Expect them to be worth waiting for.",
+      "turn_in_text": "That's a stew for the whole garrison, with some left over for the hospital.\n\nThe soldiers will want to know where it came from, and I'm going to tell them. They'll like that even more than the stew.",
+      "next_quest_id": null,
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Hamish's Mace",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 5325,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 56,
+          "weapon_damage_max": 76,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Hamish's Jerkin",
+          "slot": "chest",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 102,
+          "required_level": 39,
+          "sell_price": 5605,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Hamish's Pendant",
+          "slot": "neck",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 0,
+          "required_level": 39,
+          "sell_price": 3363,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_storm_hawks",
+      "title": "Storm-Hawks",
+      "giver_npc_id": "wr_skymaster",
+      "zone": "wardenrise",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "My skiffs fly east, away from the front, and the Spire Storm-Hawk follows them anyway. They nest on the Roost Spires and hunt anything that flies, and a skiff is slow, loud and full of meat. I lost a skiff and its pilot last week, a mile out of Wardenrise. I'd like to stop losing skiffs. Go out to the Roost Spires and kill the hawks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spire Storm-Hawk",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "They drag lightning off the spires behind them, so don't fight one next to a tall rock.",
+      "turn_in_text": "The skiffs went out today and came back with nothing following them.\n\nYou can fly with me any time you like, for nothing. I don't make that offer to many people.",
+      "next_quest_id": "vmx_dive_bombers",
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Coralie's Greatsword",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7006,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_23",
+          "weapon_damage_min": 76,
+          "weapon_damage_max": 103,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Coralie's Bracers",
+          "slot": "wrist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 71,
+          "required_level": 40,
+          "sell_price": 2802,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Coralie's Hood",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 43,
+          "required_level": 40,
+          "sell_price": 4484,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_26"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_dive_bombers",
+      "title": "Dive-Bombers",
+      "giver_npc_id": "wr_skymaster",
+      "zone": "wardenrise",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "The Roost Dive-Bomber flies off the spires with a fire pot under each arm, and drops them on whatever's below. Mostly that's the supply carts and my skiff landing. Last night they set the landing alight, and I spent till dawn putting it out with buckets. I'd rather spend tonight asleep. Go out to the Roost Spires and kill the dive-bombers before they take off.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Roost Dive-Bomber",
+          "count": 6,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Catch them on the ground. Once they're in the air, they're the ones choosing where you stand.",
+      "turn_in_text": "Not a single fire pot fell on Wardenrise tonight.\n\nI slept till dawn, which I haven't done in a month. There's one more thing out there, if you're up to it, and it's the worst of the lot.",
+      "next_quest_id": "vmx_mother_skreeva",
+      "requires_quests": [
+        "vmx_storm_hawks"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Coralie's Hauberk",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 168,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Coralie's Sash",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Coralie's Sabatons",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 175,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_06"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_mother_skreeva",
+      "title": "Mother Skreeva (Elite)",
+      "giver_npc_id": "wr_skymaster",
+      "zone": "wardenrise",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "Every war-bird on the March comes from the same nest. The tallest of the Roost Spires is hollow, and inside it the Veyr have bred war-birds for generations, and the brood is ruled by one matriarch, Mother Skreeva. While she lives, the warbands never run short of mounts, however many you bring down. The way in is at the foot of the tallest spire. Take a group, go into the Hollow Nest and kill her.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Mother Skreeva",
+          "count": 1,
+          "zone": "hollow_nest"
+        }
+      ],
+      "accept_text": "Her brood will come at you from every cell at once when she's losing, so finish it fast.",
+      "turn_in_text": "Skreeva's dead, and the brood's scattered.\n\nThe warbands will run short of war-birds by spring, and a warband with no mounts is a warband that walks. I'll fly you anywhere on Caelora for this, and I'll never charge you a coin.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "vmx_storm_hawks",
+        "vmx_dive_bombers"
+      ],
+      "reward_exp": 3720,
+      "reward_gold": 14775,
+      "unique_item_defs": [
+        {
+          "name": "Coralie's Grips",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 97,
+          "required_level": 41,
+          "sell_price": 6040,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Coralie's Spaulders",
+          "slot": "shoulder",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 191,
+          "required_level": 41,
+          "sell_price": 7433,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Coralie's Pendant",
+          "slot": "neck",
+          "item_level": 43,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 5575,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "vmx_talon_riders",
+      "title": "Talon-Riders",
+      "giver_npc_id": "wr_ballista_master",
+      "zone": "wardenrise",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "The Spire Talon-Rider comes off the Roost Spires with a lance and charges whatever's on the wall-walk. My ballistae can hit a war-bird, but they can't turn fast enough to hit one that's coming straight at them. That's how the riders get through. I've lost three crews to them this season. Go out to the Roost Spires and kill the riders before they mount.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spire Talon-Rider",
+          "count": 5,
+          "zone": "veyrward_march"
+        }
+      ],
+      "accept_text": "Kill the rider before the bird. Without the rider, the bird's only going to fly home.",
+      "turn_in_text": "Not one rider came off the spires today.\n\nMy crews will drink to you tonight. I'll be drinking with them, and I don't drink, so you'll know it means something.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "vmx_wind_archers"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Corwen's Cloak",
+          "slot": "back",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 32,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Corwen's Cuffs",
+          "slot": "wrist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 2948,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Corwen's Legplates",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 252,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "vmx_the_wall_holds",
+      "title": "The Wall Holds",
+      "giver_npc_id": "wr_commander",
+      "zone": "wardenrise",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "Kaskra's dead and the south bastion's ours. The thunder-priests are dead, the champions are dead, and Skreeva's brood is scattered. For the first time in eleven years I think the wall will hold through the winter. I've written to Aurelion to say so, and I'd like it carried by someone who was here for it. Take my letter to the quartermaster in the yards, and he'll put it on the first cart east.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "vmq_commanders_letter",
+          "count": 1,
+          "label": "Take the commander's letter to Quartermaster Halvard Grieg in the Supply Yards"
+        }
+      ],
+      "accept_text": "Tell him to send it with the fastest driver he's got. I'd like Aurelion to read it before they forget us again.",
+      "turn_in_text": "The commander's seal, on a letter to Aurelion? I've never put one of these on a cart.\n\nIt'll go on the first cart east, with my best driver, and I'll stand at the gate and watch it go. Whatever you're doing next, the March owes you, and the March doesn't forget its debts.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "vmq_commanders_letter",
+            "name": "The Commander's Letter",
+            "description": "A sealed letter to Aurelion in Ysolde Carrow's hand, the Warden-Commander's seal pressed into the wax.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_quartermaster",
+      "requires_quests": [
+        "vmx_the_undercroft",
+        "vmx_mother_skreeva"
+      ],
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Ysolde's Cap",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 89,
+          "required_level": 41,
+          "sell_price": 4717,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Ysolde's Band",
+          "slot": "ring",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 3538,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        },
+        {
+          "name": "Ysolde's Gauntlets",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 116,
+          "required_level": 41,
+          "sell_price": 3832,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

@@ -2832,8 +2832,8 @@
         {
           "type": "explore",
           "target": "stonefallen",
-          "target_x": 66,
-          "target_y": 110,
+          "target_x": 65,
+          "target_y": 109,
           "radius": 4,
           "label": "Find Chain-Keeper Vohrd at the old anchor on the Chainfall"
         }
@@ -4240,6 +4240,112 @@
         }
       ],
       "gear_reward_gear_level": 39,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "sfx_the_road_west",
+      "title": "The Road West",
+      "giver_npc_id": "kw_innkeeper",
+      "zone": "kindlewatch",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "There's a road west from the Stonefallen down to the Veyrward March, where Aurelion's wall faces the Veyr. Their quartermaster, Halvard Grieg, buys our smoked ram for the garrison, and he's paid for a load I haven't been able to send. The runners won't go, because they say the road's full of things that came up out of the ground. You've been further than any runner. Take him the load, and tell him the Last Coal keeps its word.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "sfq_smoked_ram",
+          "count": 1,
+          "label": "Take the smoked ram to Quartermaster Halvard Grieg in the March's Supply Yards"
+        }
+      ],
+      "accept_text": "It's heavier than it looks, so carry it on your back and keep your hands free.",
+      "turn_in_text": "Smoked ram from Kindlewatch, and paid for weeks ago. I'd given up on it.\n\nTell the innkeeper the wall eats tonight because of him. Then come back and talk to me, because I've got more trouble in these yards than I've got soldiers.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "sfq_smoked_ram",
+            "name": "Load of Smoked Ram",
+            "description": "A heavy bundle of smoked ram wrapped in sacking and tied with the Last Coal's knot.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "vm_quartermaster",
+      "requires_quests": [
+        "sfx_the_doors"
+      ],
+      "reward_exp": 2180,
+      "reward_gold": 8600,
+      "unique_item_defs": [
+        {
+          "name": "Corwin's Greatsword",
+          "slot": "main_hand",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 37
+          },
+          "armor_value": 0,
+          "required_level": 36,
+          "sell_price": 5648,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_10",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Corwin's Bracers",
+          "slot": "wrist",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 64,
+          "required_level": 36,
+          "sell_price": 2259,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Corwin's Hood",
+          "slot": "head",
+          "item_level": 37,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 39,
+          "required_level": 36,
+          "sell_price": 3614,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_14"
+        }
+      ],
+      "gear_reward_gear_level": 37,
       "gear_reward_rarity": "uncommon"
     }
   ]
