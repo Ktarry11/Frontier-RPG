@@ -6477,6 +6477,9 @@ def _build_all_zones():
         zones[_cave] = _gen()
     from tools import handbuilt_caelora_rootdark_caves as cardc   # the Rootdark's three caves
     from tools import handbuilt_caelora_stonefallen_caves as casfc   # the Stonefallen's three caves
+    from tools import handbuilt_caelora_veyrward_march_caves as cavmc   # the March's three caves
+    for _cave, _gen in cavmc.CAVES.items():
+        zones[_cave] = _gen()
     from tools import handbuilt_caelora_stormbelt_caves as casbc    # the Stormbelt's two caves
     for _cave, _gen in casbc.CAVES.items():
         zones[_cave] = _gen()
