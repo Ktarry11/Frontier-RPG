@@ -1,0 +1,490 @@
+{
+  "_notes": "The Veyrward March's open-world rares (36-41). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_veyrward_march_content.py.",
+  "The Cartgnawer": [
+    {
+      "name": "Axle-Gnawed Cudgel",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "vmi_axle_gnawed_cudgel",
+      "armor_value": null,
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Quartermaster's Lost Ledger",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vmi_quartermasters_lost_ledger",
+      "armor_value": null,
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Supply-Sack Leggings",
+      "slot": "legs",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_supply_sack_leggings",
+      "identity": "assassin"
+    },
+    {
+      "name": "Gnawed Canvas Mantle",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 26,
+        "haste": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "vmi_gnawed_canvas_mantle",
+      "identity": "haste_caster"
+    }
+  ],
+  "Grapnel": [
+    {
+      "name": "Grapnel's Hook",
+      "slot": "main_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_grapnels_hook",
+      "armor_value": null,
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Climber's Coif",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 182,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "vmi_climbers_coif",
+      "identity": "hunter"
+    },
+    {
+      "name": "Parapet Gauntlets",
+      "slot": "hands",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "stamina": 12,
+        "strength": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 223,
+      "stat_template": "str_physical",
+      "item_id": "vmi_parapet_gauntlets",
+      "identity": "tank",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Wall-Rope Cord",
+      "slot": "waist",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 46,
+      "stat_template": "spi_healer",
+      "item_id": "vmi_wall_rope_cord",
+      "identity": "healer"
+    }
+  ],
+  "Old Mudfather": [
+    {
+      "name": "Mudfather's Hide Vest",
+      "slot": "chest",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 134,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_mudfathers_hide_vest",
+      "identity": "hunter_crit"
+    },
+    {
+      "name": "Trench-Gnawed Staff",
+      "slot": "two_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 45,
+        "spell_hit_rating": 18
+      },
+      "weapon_damage_min": 40,
+      "weapon_damage_max": 55,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "vmi_trench_gnawed_staff",
+      "armor_value": null,
+      "identity": "precise_caster"
+    },
+    {
+      "name": "Duckboard Greaves",
+      "slot": "legs",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 322,
+      "stat_template": "str_physical",
+      "item_id": "vmi_duckboard_greaves",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Rat-King's Ring",
+      "slot": "ring",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "vmi_rat_kings_ring",
+      "armor_value": null,
+      "identity": "healer"
+    }
+  ],
+  "Ironbeak": [
+    {
+      "name": "Ironbeak's Spur",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 8
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 102,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_ironbeaks_spur",
+      "armor_value": null,
+      "identity": "assassin"
+    },
+    {
+      "name": "Breach-Feather Cloak",
+      "slot": "back",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 16,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "vmi_breach_feather_cloak",
+      "armor_value": null,
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Raptor-Hide Bracers",
+      "slot": "wrist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 6,
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "mail",
+      "armor_value": 152,
+      "stat_template": "str_int_hybrid",
+      "item_id": "vmi_raptor_hide_bracers",
+      "identity": "crusader_crit"
+    },
+    {
+      "name": "Iron-Shod Sabatons",
+      "slot": "feet",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 13,
+        "strength": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 229,
+      "stat_template": "str_physical",
+      "item_id": "vmi_iron_shod_sabatons",
+      "identity": "tank",
+      "spread_role": "tank"
+    }
+  ],
+  "Chieftain Grakka Halfwing": [
+    {
+      "name": "Halfwing's War Axe",
+      "slot": "two_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 54
+      },
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "vmi_halfwings_war_axe",
+      "armor_value": null,
+      "identity": "strength"
+    },
+    {
+      "name": "Clan-Chief's Feather Crown",
+      "slot": "head",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "spirit": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 59,
+      "stat_template": "spi_healer",
+      "item_id": "vmi_clan_chiefs_feather_crown",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Warband Hauberk",
+      "slot": "chest",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "agility": 10
+      },
+      "secondary_stats": {
+        "hit_rating": 10,
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 225,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_warband_hauberk",
+      "identity": "assassin"
+    },
+    {
+      "name": "Talon Totem",
+      "slot": "off_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "vmi_talon_totem",
+      "armor_value": null,
+      "identity": "caster_crit"
+    }
+  ],
+  "The Stormfeather Matron": [
+    {
+      "name": "Stormfeather Shoulders",
+      "slot": "shoulder",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "spirit": 6,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_type": "leather",
+      "armor_value": 122,
+      "stat_template": "spi_healer",
+      "item_id": "vmi_stormfeather_shoulders",
+      "identity": "healer",
+      "spread_role": "heal"
+    },
+    {
+      "name": "Matron's Lightning Plume",
+      "slot": "neck",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "vmi_matrons_lightning_plume",
+      "armor_value": null,
+      "identity": "battlemage"
+    },
+    {
+      "name": "Spire-Wind Longbow",
+      "slot": "ranged",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "vmi_spire_wind_longbow",
+      "armor_value": null,
+      "identity": "agility"
+    },
+    {
+      "name": "Thunderclap Girdle",
+      "slot": "waist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 21,
+        "haste": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 239,
+      "stat_template": "str_physical",
+      "item_id": "vmi_thunderclap_girdle",
+      "identity": "strength_haste"
+    }
+  ]
+}

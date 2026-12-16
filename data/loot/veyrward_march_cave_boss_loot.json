@@ -1,0 +1,249 @@
+{
+  "_notes": "Boss loot for the March's caves: Gnashmother (the Sallyports, 37, item level + 2), Warleader Kaskra Bloodcrest (the Bastion Undercroft, 39, + 3) and Mother Skreeva (the Hollow Nest, 41, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_veyrward_march_content.py.",
+  "Gnashmother": [
+    {
+      "name": "Gnashmother's Incisor",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 7
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "vmb_gnashmothers_incisor",
+      "armor_value": null,
+      "identity": "rogue_crit"
+    },
+    {
+      "name": "Warren-Dug Breastplate",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 11
+      },
+      "secondary_stats": {
+        "attack_power": 27,
+        "haste": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 307,
+      "stat_template": "str_physical",
+      "item_id": "vmb_warren_dug_breastplate",
+      "identity": "strength_haste"
+    },
+    {
+      "name": "Burrow-Silk Robe",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 32
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "spi_healer",
+      "item_id": "vmb_burrow_silk_robe",
+      "identity": "healer"
+    },
+    {
+      "name": "Sallyport Signal Wand",
+      "slot": "ranged",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "weapon_damage_min": 60,
+      "weapon_damage_max": 81,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "vmb_sallyport_signal_wand",
+      "armor_value": null,
+      "identity": "sturdy_caster"
+    }
+  ],
+  "Warleader Kaskra Bloodcrest": [
+    {
+      "name": "Bloodcrest Glaive",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 44,
+        "hit_rating": 17
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "vmb_bloodcrest_glaive",
+      "armor_value": null,
+      "identity": "strength_hit"
+    },
+    {
+      "name": "Crossing-Holder's Helm",
+      "slot": "head",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 6
+      },
+      "armor_type": "mail",
+      "armor_value": 186,
+      "stat_template": "agi_physical",
+      "item_id": "vmb_crossing_holders_helm",
+      "identity": "physical"
+    },
+    {
+      "name": "Undercroft Chapel Vestments",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 32
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "vmb_undercroft_chapel_vestments",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Warleader's Feathered Gloves",
+      "slot": "hands",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "leather",
+      "armor_value": 95,
+      "stat_template": "agi_physical",
+      "item_id": "vmb_warleaders_feathered_gloves",
+      "identity": "hunter_crit"
+    }
+  ],
+  "Mother Skreeva": [
+    {
+      "name": "Skreeva's Brood-Talon",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 2.4,
+      "stat_template": "str_int_hybrid",
+      "item_id": "vmb_skreevas_brood_talon",
+      "armor_value": null,
+      "identity": "crusader"
+    },
+    {
+      "name": "Down-Lined Mantle",
+      "slot": "shoulder",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 61,
+      "stat_template": "spi_healer",
+      "item_id": "vmb_down_lined_mantle",
+      "identity": "healer"
+    },
+    {
+      "name": "Matriarch's Hide Boots",
+      "slot": "feet",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 6
+      },
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "vmb_matriarchs_hide_boots",
+      "identity": "assassin"
+    },
+    {
+      "name": "Hollow Spire Orb",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "vmb_hollow_spire_orb",
+      "armor_value": null,
+      "identity": "caster_crit"
+    }
+  ]
+}

@@ -12932,6 +12932,111 @@
           }
         }
       }
+    },
+    "The Veyrward March": {
+      "name": "The Veyrward March",
+      "open_zone": {
+        "name": "The Veyrward March",
+        "creatures": {
+          "Yard Kite": 3,
+          "Gnawer Cart-Robber": 2,
+          "Bone-Picker Vulture": 2
+        }
+      },
+      "subzones": {
+        "The Supply Yards": {
+          "name": "The Supply Yards",
+          "creatures": {
+            "Yard Kite": 5,
+            "Gnawer Cart-Robber": 4,
+            "Yard Rat": 4,
+            "Runaway War-Bird": 3,
+            "The Cartgnawer": 0
+          }
+        },
+        "The North Bastion": {
+          "name": "The North Bastion",
+          "creatures": {
+            "Gnawer Wall-Climber": 5,
+            "Veyr Wall-Scaler": 3,
+            "Bastion Stoop-Hawk": 4,
+            "Grapnel": 0
+          }
+        },
+        "The Wall Gate": {
+          "name": "The Wall Gate",
+          "creatures": {},
+          "safe": true
+        },
+        "The Trenches": {
+          "name": "The Trenches",
+          "creatures": {
+            "Trench Rat": 5,
+            "Bone-Picker Vulture": 4,
+            "Veyr Trench-Raider": 3,
+            "Gnawer Sapper": 4,
+            "Old Mudfather": 0
+          }
+        },
+        "The Fallen Bastion": {
+          "name": "The Fallen Bastion",
+          "creatures": {
+            "Veyr Bastion-Holder": 5,
+            "Veyr Wind-Archer": 4,
+            "Raptor War-Bird": 4,
+            "Ironbeak": 0
+          }
+        },
+        "The Talon Camps": {
+          "name": "The Talon Camps",
+          "creatures": {
+            "Warband Champion": 4,
+            "Warband Thunder-Priest": 4,
+            "Camp War-Bird": 4,
+            "Warband Fledgling": 4,
+            "Chieftain Grakka Halfwing": 0
+          }
+        },
+        "The Roost Spires": {
+          "name": "The Roost Spires",
+          "creatures": {
+            "Spire Talon-Rider": 4,
+            "Roost Dive-Bomber": 4,
+            "Spire Storm-Hawk": 4,
+            "Spire Gale": 4,
+            "The Stormfeather Matron": 0
+          }
+        }
+      },
+      "caves": {
+        "The Sallyports": {
+          "name": "The Sallyports",
+          "creatures": {
+            "Sallyport Tunneler": 4,
+            "Sallyport Spitter": 4,
+            "Sallyport Drone": 4,
+            "Gnashmother": 0
+          }
+        },
+        "The Bastion Undercroft": {
+          "name": "The Bastion Undercroft",
+          "creatures": {
+            "Undercroft Raider": 4,
+            "Warband Hexer": 4,
+            "Nest Raptor": 4,
+            "Warleader Kaskra Bloodcrest": 0
+          }
+        },
+        "The Hollow Nest": {
+          "name": "The Hollow Nest",
+          "creatures": {
+            "Brood War-Bird": 4,
+            "Nest Fledgling": 4,
+            "Brood Keeper": 4,
+            "Mother Skreeva": 0
+          }
+        }
+      }
     }
   }
 }

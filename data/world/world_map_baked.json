@@ -3987,7 +3987,38 @@
       41
      ],
      "thumb": "the_veyrward_march.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Hollow Nest",
+       "x": 24,
+       "y": 14,
+       "kind": "cave"
+      },
+      {
+       "to": "Wardenrise",
+       "x": 124,
+       "y": 100,
+       "kind": "town"
+      },
+      {
+       "to": "The Sallyports",
+       "x": 139,
+       "y": 8,
+       "kind": "cave"
+      },
+      {
+       "to": "The Bastion Undercroft",
+       "x": 139,
+       "y": 188,
+       "kind": "cave"
+      },
+      {
+       "to": "Wardenrise",
+       "x": 154,
+       "y": 100,
+       "kind": "town"
+      }
+     ],
      "next": [
       {
        "to": "The Stonefallen",
@@ -5062,6 +5093,30 @@
    "x": 90,
    "y": 105,
    "continent": "eastern_kingdoms"
+  },
+  "The Hollow Nest": {
+   "zone": "The Veyrward March",
+   "x": 24,
+   "y": 14,
+   "continent": "caelora"
+  },
+  "Wardenrise": {
+   "zone": "The Veyrward March",
+   "x": 124,
+   "y": 100,
+   "continent": "caelora"
+  },
+  "The Sallyports": {
+   "zone": "The Veyrward March",
+   "x": 139,
+   "y": 8,
+   "continent": "caelora"
+  },
+  "The Bastion Undercroft": {
+   "zone": "The Veyrward March",
+   "x": 139,
+   "y": 188,
+   "continent": "caelora"
   },
   "The Kurgan": {
    "zone": "The West Steppes",
