@@ -26,6 +26,20 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 os.chdir(ROOT)
 
 
+def _in_own_process(module):
+    """A check's findings(), run in a child process: the world it loads is freed when the child exits."""
+    import subprocess
+    code = (f"import json, sys; sys.path.insert(0, 'tools'); sys.path.insert(0, '.'); from {module} import findings; "
+            "print('@@FINDINGS@@' + json.dumps([str(x) for x in findings()]))")
+    env = dict(os.environ, SDL_VIDEODRIVER=os.environ.get("SDL_VIDEODRIVER", "dummy"), PYTHONPATH=".")
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, env=env)
+    for line in out.stdout.splitlines():
+        if line.startswith("@@FINDINGS@@"):
+            return json.loads(line[len("@@FINDINGS@@"):])
+    tail = (out.stderr or out.stdout).strip().splitlines()[-3:]
+    return [f"{module} didn't finish (exit {out.returncode}): {' | '.join(tail)}"]
+
+
 def main():
     import audit_quest_directions as A
     done = json.load(open("tools/quest_overhaul_done.json", encoding="utf-8"))
@@ -41,13 +55,11 @@ def main():
     # The Collection (tools/qa_collection.py): learn once for every character, each thing's effect, the AH shelf
     from qa_collection import findings as collection_findings
     early += [f"collection: {x}" for x in collection_findings()]
-    # The five's lock: it loads the whole world for one map and frees it again, which only fits in memory before the
-    # rest of the gate is holding its own copy (tools/qa_five_lock.py)
-    from qa_five_lock import findings as five_lock_findings
-    early += [f"five lock: {x}" for x in five_lock_findings()]
-    # Your town (tools/qa_town.py): early too, for the same reason (it loads the world and lets it go)
-    from qa_town import findings as town_findings
-    early += [f"town: {x}" for x in town_findings()]
+    # The five's lock (tools/qa_five_lock.py) and your town (tools/qa_town.py) each load the whole world. In this
+    # process Python kept that memory after they let it go, and by the Veyrward March (15 Dec 2026) this process
+    # passed 6 GB and was killed. Each runs in a process of its own now, so the memory goes back when it exits.
+    early += [f"five lock: {x}" for x in _in_own_process("qa_five_lock")]
+    early += [f"town: {x}" for x in _in_own_process("qa_town")]
     # Flasks hold both elixir slots, and every raid brew and meal is in the game (tools/qa_flasks.py, 14 Dec 2026)
     from qa_flasks import findings as flask_findings
     early += [f"flasks: {x}" for x in flask_findings()]
