@@ -46,6 +46,9 @@ OUT_OF = [
     (r"^Strikeglass Hollow$", ["ent_exit_crystal"]),                # the Stormbelt (15 Dec 2026)
     (r"^The Flooded Adit$", ["ent_exit_mine_adit"]),
     (r"^The Thunderwell$", ["ent_exit_ae_stair_up"]),
+    (r"^The Sallyports$", ["ent_exit_stone_stairs"]),              # the Veyrward March (15 Dec 2026)
+    (r"^The Bastion Undercroft$", ["ent_exit_crypt_stairs"]),
+    (r"^The Hollow Nest$", ["ent_exit_crystal"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -96,6 +99,9 @@ INTO = [
     (r"^Strikeglass Hollow$", ["ent_door_crystal_rift"]),           # the Stormbelt (15 Dec 2026)
     (r"^The Flooded Adit$", ["ent_collapsed_mine"]),
     (r"^The Thunderwell$", ["ent_door_bronze_pipe"]),
+    (r"^The Sallyports$", ["ent_door_stairs_down"]),               # the Veyrward March (15 Dec 2026)
+    (r"^The Bastion Undercroft$", ["ent_door_stairs_down_b"]),
+    (r"^The Hollow Nest$", ["ent_door_crystal_rift_b"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),

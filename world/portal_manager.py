@@ -1218,7 +1218,13 @@ class PortalManager:
                 (231, 140): ("The Stormbelt", 5, 88),            # back east into the storm
                 (154, 100): ("Wardenrise", 124, 48),            # in at Wardenrise's east gate
                 (124, 100): ("Wardenrise", 5, 48),              # in at the west gate, from the Trenches
+                (139, 8): ("The Sallyports", 44, 4),            # down the North Bastion's sally stair
+                (139, 188): ("The Bastion Undercroft", 44, 4),  # down under the Fallen Bastion
+                (24, 14): ("The Hollow Nest", 44, 85),          # into the foot of the tallest spire
             },
+            "The Sallyports": {(44, 1): ("The Veyrward March", 139, 12)},
+            "The Bastion Undercroft": {(44, 1): ("The Veyrward March", 139, 183)},
+            "The Hollow Nest": {(44, 88): ("The Veyrward March", 24, 18)},
             # Wardenrise (tools/handbuilt_caelora_wardenrise.py): the fortress in the wall, a gate on each side
             "Wardenrise": {
                 (129, 48): ("The Veyrward March", 160, 100),     # out of the east gate into the Supply Yards' side
