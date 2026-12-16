@@ -96,7 +96,7 @@ def Q(qid, title, giver, lo, hi, prefix, desc, objs, accept, done, rewards=None,
 STATUE = (124, 27)             # the Giants' Steps: the kneeling colossus with the broken hand
 CELLAR_DOOR = (176, 191)       # the Rimefields: the cellar stair
 SKIFF_CRASH = (62, 178)        # the Frozen Cloud: where the skiff came down
-ANCHOR = (66, 110)             # the Chainfall: the anchor the first chain came up out of
+ANCHOR = (65, 109)             # the Chainfall: the anchor the first chain came up out of
 DOORS = (40, 32)               # Vorgrun: before the hall's doors
 LOST_TENT = (34, 53)           # Kindlewatch: the last tent the ice took on the north-west
 STAKE = (39, 38)               # Kindlewatch: the icewatch's stake at the foot of the wall
@@ -602,4 +602,17 @@ def build():
                           "short and plain, with the camp's seal pressed into the wax."),
         zone=TOWN, turn_in_npc_id=ILSABET,
         requires_quests=["sfx_the_hum", "sfx_the_doors"]))
+    A(Q("sfx_the_road_west", "The Road West", CORWIN, 36, 36, "Corwin's",
+        "There's a road west from the Stonefallen down to the Veyrward March, where Aurelion's wall faces the Veyr. Their "
+        "quartermaster, Halvard Grieg, buys our smoked ram for the garrison, and he's paid for a load I haven't been "
+        "able to send. The runners won't go, because they say the road's full of things that came up out of the "
+        "ground. You've been further than any runner. Take him the load, and tell him the Last Coal keeps its word.",
+        [deliver("sfq_smoked_ram", "Take the smoked ram to Quartermaster Halvard Grieg in the March's Supply Yards")],
+        "It's heavier than it looks, so carry it on your back and keep your hands free.",
+        "Smoked ram from Kindlewatch, and paid for weeks ago. I'd given up on it.\n\nTell the innkeeper the wall "
+        "eats tonight because of him. Then come back and talk to me, because I've got more trouble in these yards "
+        "than I've got soldiers.",
+        grant_items=carry("sfq_smoked_ram", "Load of Smoked Ram", "A heavy bundle of smoked ram wrapped in sacking and "
+                          "tied with the Last Coal's knot."),
+        zone=TOWN, turn_in_npc_id="vm_quartermaster", requires_quests=["sfx_the_doors"]))
     return out
