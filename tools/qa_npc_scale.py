@@ -7,6 +7,11 @@ sprite_scale 2.0 belongs to ONE character: MerchantTusk, the troll banker who is
 enormous in Orgrimmar, Undercity and Freewind Post. Girzzik was made from a copy of him - he
 was once a goblin "banker" wearing MerchantTusk's name - and when that was corrected the size
 came along. A size override is allowed only on an NPC that is a banker; anything else fails.
+
+One other exception, on purpose (15 Dec 2026): the Kharad are cloud giants, and the few who live among the people
+(Kindlewatch, the Stonefallen, the Stormbelt's rodkeeper) are drawn as themselves from their creature figure
+(assets/npcs/leaders/<npc_id>) at GIANT = 1.55. Exactly that scale, on exactly such a figure, passes; any other size on
+anyone else still fails.
 """
 import json
 import sys
@@ -27,7 +32,8 @@ def main():
                     scale = node.get("sprite_scale")
                     if scale not in (None, 1, 1.0):
                         sized += 1
-                        if not node.get("is_banker"):
+                        giant = scale == 1.55 and (ROOT / "assets/npcs/leaders" / str(node.get("npc_id"))).is_dir()
+                        if not node.get("is_banker") and not giant:
                             bad.append(f"{node['name']} ({node.get('zone')}): sprite_scale {scale} "
                                        f"and not a banker")
                 stack.extend(node.values())
@@ -42,7 +48,7 @@ def main():
         for b in bad:
             print("  ", b)
         return 1
-    print("NPC sizes OK - only the bankers are oversized.")
+    print("NPC sizes OK - only the bankers and the Kharad giants are oversized.")
     return 0
 
 

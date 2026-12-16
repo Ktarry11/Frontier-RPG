@@ -22,7 +22,7 @@ spires they ride out from. Every island west of the wall looks like it's been fo
     The Roost Spires ....... north-west: the spires the Veyr fly out from (40-41)
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  the Stonefallen (231,44); the Stormbelt (231,140); Wardenrise's east gate (156,100) and west gate (122,100)
+  portals  the Stonefallen (231,44); the Stormbelt (231,140); Wardenrise's east gate (154,100) and west gate (124,100), one map
   portals  the Sallyports (139,14); the Undercroft (139,186); the Hollow Nest (24,16)
   later    the Drydock Reach (196,0)
 """
@@ -41,10 +41,11 @@ CSP = "assets/tiles/caelora/props/"
 BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
-PORTALS = {(231, 44): "The Stonefallen", (231, 140): "The Stormbelt"}
-ARRIVALS = [(226, 44), (226, 140)]
-#: built next: Wardenrise's two gates, the three caves; then the Drydock Reach
-LATER_PORTALS = {(154, 100): "Wardenrise", (124, 100): "Wardenrise: The West Gate", (139, 8): "The Sallyports",
+PORTALS = {(231, 44): "The Stonefallen", (231, 140): "The Stormbelt", (154, 100): "Wardenrise",
+           (124, 100): "Wardenrise"}
+ARRIVALS = [(226, 44), (226, 140), (160, 100), (118, 100)]
+#: built next: the three caves; then the Drydock Reach
+LATER_PORTALS = {(139, 8): "The Sallyports",
                  (139, 188): "The Undercroft", (24, 14): "The Hollow Nest", (196, 0): "The Drydock Reach"}
 START = (226, 44)
 
@@ -375,7 +376,7 @@ SUBZONES = [
 ]
 
 #: trees only behind the wall, where there's anything left to grow
-TREES = {"The Supply Yards": [("ps_frozen_dead_tree", 6)], None: [("ps_frozen_dead_tree", 6)]}
+TREES = {"The Supply Yards": [("sk_wind_tree", 6), ("cs_young_tree", 6)], None: [("sk_wind_tree", 6)]}
 NO_TREES = {"The North Bastion", "The Wall Gate", "The Fallen Bastion", "The Trenches", "The Talon Camps",
             "The Roost Spires"}
 
@@ -463,7 +464,7 @@ def _dir(name):
 
 
 def place_trees(L, seed=9401):
-    """A few windbreak groves behind the wall, never west of it."""
+    """A few wind-bent windbreaks behind the wall, never west of it."""
     import math
     import random
     from scipy import ndimage
@@ -556,8 +557,8 @@ def chests(L):
 #: what stands in front of each lobe's cache (tools/build_veyrward_march_secrets.py)
 COVERS = [("ae_crystal_crates", 220, 188, 3), ("vy_clan_totem", 9, 76, 6), ("ff_barricade", 91, 174, 3)]
 
-#: hanging off the islands over the drop: the wall's broken chains and the breach's fallen stone (deco)
-HANGING = [("sk_sky_chain", 128, 138, 9), ("sk_sky_chain", 152, 142, 8), ("sk_sky_chain", 62, 72, 8)]
+#: nothing hangs off these islands: a chain over the drop reads as floating (the Stormbelt's lesson)
+HANGING = []
 
 
 def dress(L):
