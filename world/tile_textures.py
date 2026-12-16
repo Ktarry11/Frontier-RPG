@@ -402,7 +402,7 @@ ZONE_BIOME = {
     "The Crownlands": "tropical", "Ardenhall": "tropical",   # baked
     "The Tilting Fields": "tropical", "Bracewell": "tropical",   # baked
     "The Rootdark": "tropical", "Lanternhang": "tropical",   # under the islands: painted ground (baked)
-    "The Stonefallen": "tropical", "Kindlewatch": "tropical", "The Stormbelt": "tropical", "Rodhaven": "tropical", "The Veyrward March": "tropical",  # the frozen islands and the camp: painted ground
+    "The Stonefallen": "tropical", "Kindlewatch": "tropical", "The Stormbelt": "tropical", "Rodhaven": "tropical", "The Veyrward March": "tropical", "Wardenrise": "tropical",  # the frozen islands and the camp: painted ground
     "Loftwood": "tropical",                       # its hanging village: painted ground (baked)
     "Keelstone": "tropical",                      # the Anchorfields' town: painted ground (baked)
     "Dawnspear Wreck": "tropical",                # the Bastions' town: painted ground (baked)

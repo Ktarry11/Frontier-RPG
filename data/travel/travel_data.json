@@ -807,6 +807,16 @@
         118
       ],
       "continent": "caelora"
+    },
+    "wardenrise": {
+      "name": "Wardenrise",
+      "zone": "Wardenrise",
+      "master": "wr_skymaster",
+      "pos": [
+        -58,
+        112
+      ],
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1318,6 +1328,12 @@
       "inn"
     ],
     "rh_skiffwright": [
+      "flight"
+    ],
+    "wr_innkeeper": [
+      "inn"
+    ],
+    "wr_skymaster": [
       "flight"
     ]
   }

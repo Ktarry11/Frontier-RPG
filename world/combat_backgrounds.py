@@ -271,7 +271,7 @@ ZONE_BACKGROUND = {
     "The Crownlands": "sky", "Ardenhall": "sky", "The Folly Grottoes": "crystal", "The Levy Vaults": "crystal",
     "The Rootdark": "fungal", "Lanternhang": "fungal", "The Spore Gallery": "fungal", "The Chain Socket": "crystal",
     "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
-    "The Stonefallen": "sky", "Kindlewatch": "sky", "The Stormbelt": "sky", "Rodhaven": "sky", "The Veyrward March": "sky", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
+    "The Stonefallen": "sky", "Kindlewatch": "sky", "The Stormbelt": "sky", "Rodhaven": "sky", "The Veyrward March": "sky", "Wardenrise": "sky", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
     "Strikeglass Hollow": "crystal", "The Flooded Adit": "crystal", "The Thunderwell": "crystal",
     "The Tilting Fields": "sky", "Bracewell": "sky", "The Seedvault": "crystal", "Slip Hollow": "crystal",
@@ -704,7 +704,7 @@ ZONE_BACKGROUND.update({
     "The Warrens": "cb_severed_vein", "The Crystal Heart": "cb_severed_vein", "Wardens' Hollow": "cb_old_workings",
     # the Stonefallen (15 Dec 2026): borrowed, nearest in kind (white sky stone), until it has its own
     "The Stonefallen": "cb_white_expanse", "Kindlewatch": "cb_white_expanse",
-    "The Stormbelt": "cb_crownlands", "Rodhaven": "cb_crownlands", "The Veyrward March": "cb_crownlands",   # borrowed, nearest in kind, until it has its own
+    "The Stormbelt": "cb_crownlands", "Rodhaven": "cb_crownlands", "The Veyrward March": "cb_crownlands", "Wardenrise": "cb_crownlands",   # borrowed, nearest in kind, until it has its own
     "The Sleeping Tomb": "cb_undercroft", "The Rime Cellars": "cb_bonded_stores", "The Snapped Chain": "cb_glimmerpools",
     "Vorgrun Hall: The Upper Hall": "cb_undercroft", "Vorgrun Hall: The Frozen Deep": "cb_glimmerpools",
     "Strikeglass Hollow": "cb_glimmerpools", "The Flooded Adit": "cb_bonded_stores", "The Thunderwell": "cb_undercroft",
