@@ -15,7 +15,8 @@ which world/zone_manager.heroic_boss_positions reads for a zone with no list of 
 combat/encounters/old_heroic_bosses.py. Each boss: a lean kit (basic and one heavier hit, and the summon an adds or fixate
 mechanic needs), "heroic_only" in creatures.json (a normal clear doesn't count it), four items (ONE a kill, item level =
 level + 3, rebuilt at 66 on heroic like every heroic drop), Atlas lore through tools/atlas_lore.py, a weight-0 row in its
-dungeon's encounter table, and a sprite: its own "hb_" art when the heroic boss sheet lands, a stand-in until then.
+dungeon's encounter table, and a sprite: its own "hb_" art when sheet HB1 lands (project doc claude/route_heroic_bosses_art_prompt.md), a stand-in
+until then.
 """
 import json
 import re
@@ -59,16 +60,16 @@ ROSTER = {
                      "Cross-Reference", "The Deep Bloom", (99, 31), ("Further Reading", "Spore Scribe", 3)),
     "Custodian Tabulus": ("elemental_bruiser", 45, "hb_tabulus", "kh_temple_guardian", "physical", "Tablet Slam",
                           "Weight of Record", "Uldaman", (69, 104), None),
-    "Bilge-Mother Hettie Crane": ("humanoid_rogue", 49, "hb_hettie", "pirate_cutthroat_1", "nature", "Gutting Knife",
+    "Bilge-Mother Hettie Crane": ("humanoid_warrior", 49, "hb_hettie", "pirate_cutthroat_1", "physical", "Gutting Knife",
                                   "Bilge Bucket", "The Lashings", (79, 66), None),
-    "The Mason Who Stayed": ("undead_warrior", 54, "hb_mason", "dark_iron_digger", "shadow", "Mason's Maul",
+    "The Mason Who Stayed": ("undead_warrior", 54, "hb_mason", "dark_iron_digger", "physical", "Mason's Maul",
                              "Mortar and Stone", "Khaz Varun, the Black Hollow", (54, 84), None),
-    "Mor'vash the Gatekeeper": ("demon_caster", 55, "hb_morvash", "fw_felguard", "fire", "Gatekeeper's Glaive",
+    "Mor'vash the Gatekeeper": ("demon_caster", 55, "hb_morvash", "fw_felguard", "physical", "Gatekeeper's Glaive",
                                 "Black Gate Slam", "Jaedenar", (37, 58),
                                 ("Feed the Summoning", "Shadow Council Acolyte", 3)),
     "The Firstborn Ember": ("elemental_caster", 58, "hb_firstborn_ember", "elemental_fire_1", "fire", "Ember Lash",
                             "Magma Gout", "The Emberdeep", (113, 140), None),
-    "Smokewing, Keeper of the Bargain": ("beast_large", 57, "hb_smokewing", "black_drake", "fire", "Raking Talons",
+    "Smokewing, Keeper of the Bargain": ("beast_large", 57, "hb_smokewing", "black_drake", "physical", "Raking Talons",
                                          "Wing Buffet", "The Black Ordu", (66, 72), None),
     "Lecturer Morlaine Vosk": ("humanoid_caster", 58, "hb_vosk", "pl_cult_lieutenant", "shadow", "Pointer of Bone",
                                "Graded Harshly", "Scholomance", (58, 79),
@@ -177,8 +178,8 @@ LORE_TEXT = {
                              "the dark to stand with him, each of them making him bolder. When the vents roar the whole "
                              "chasm shakes, and it's far easier to stand through together than alone.",
     "The Dreamed Serpent": "Naralex dreamed a serpent, and on a heroic run it has crawled out of the dream and into the "
-                           "great cavern. It sings a lullaby that puts a whole party to sleep unless someone cuts it "
-                           "short. The longer it's left, the deeper the dream gets, and the harder everything in it "
+                           "great cavern. It sings a lullaby that drags the whole party into a dream of drowning "
+                           "unless someone cuts it short. The longer it's left, the deeper the dream gets, and the harder everything in it "
                            "bites.",
     "Ashenmaw, Mother of the Pack": "Ashenmaw was the first of Pyrewood's people to come out of Arugal's door on four "
                                     "legs, and every worgen in the valley is her get. On a heroic run she's in a "
@@ -216,8 +217,9 @@ LORE_TEXT = {
                     "back at its caster.",
     "Custodian Tabulus": "Tabulus kept the dig's ledger in stone, and on a heroic run it stands at the dig's mouth "
                          "cataloguing everyone who comes in. It writes someone into its tablets a line at a time, and "
-                         "the stone creeps over them until a dispel scrapes it off. When it closes its own stone skin, "
-                         "there's little point hitting it until it opens again.",
+                         "the stone creeps over them until a dispel scrapes it off. Now and then it brings every "
+                         "tablet in the dig down at once, and the party that's braced for it shares the weight far "
+                         "better.",
     "Bilge-Mother Hettie Crane": "Hettie Crane has kept the Lashings' bilges for thirty years, and on a heroic run "
                                  "she's in the fourth hull with her buckets. She passes a bilge rot round the party "
                                  "that has to be cured before it spreads. The hull is taking on water the whole time, "
