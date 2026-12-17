@@ -49,8 +49,9 @@ MAPS = {
     SQ.AU: ("tools.handbuilt_worldtree_aurelion", "START", None),
     SQ.AF: ("tools.handbuilt_worldtree_anchorfields", "START", ("The Anchorfields",)),
     SQ.KL: (None, None, ("The Anchorfields", "The Keel")),
+    SQ.ER: (None, None, ("Aurelion", "The Eighth Ring")),      # Aurelion's first dungeon (17 Dec 2026)
 }
-CAVES = {SQ.KL}
+CAVES = {SQ.KL, SQ.ER}
 
 XP = lambda lvl: 80 * lvl - 360        # noqa: E731  (the scale every pass uses: 4040 at 55, 4440 at 60)
 GOLD = lambda lvl: 300 * lvl - 600     # noqa: E731

@@ -40,6 +40,45 @@ PARTY = (("tank", "warrior_protection"), ("healer", "priest_holy"), ("dps", "rog
          ("dps", "mage_fire"), ("dps", "paladin_retribution"))     # no pets: a plain party of five
 
 
+
+_IRREGULAR = {"man": "men", "woman": "women", "colossus": "colossi", "wolf": "wolves", "elf": "elves", "dwarf": "dwarves",
+              "child": "children", "mouse": "mice", "goose": "geese", "louse": "lice", "ox": "oxen", "foot": "feet",
+              "tooth": "teeth", "thief": "thieves", "self": "selves", "wife": "wives", "knife": "knives", "leaf": "leaves",
+              "sheep": "sheep", "deer": "deer", "fish": "fish", "moose": "moose", "swine": "swine", "kin": "kin"}
+
+
+def _plural_word(w):
+    low = w.lower()
+    for one, many in _IRREGULAR.items():
+        if low == one or low.endswith("-" + one) or (len(one) > 3 and low.endswith(one)):
+            out = w[:len(w) - len(one)] + many
+            return out[0].upper() + out[1:] if w[0].isupper() else out
+    if low.endswith("man") and not low.endswith(("shaman", "human", "talisman", "caiman", "ottoman")):
+        return w[:-3] + "men"                          # Watchman, Footman, Swordsman
+    if low.endswith(("s", "sh", "ch", "x", "z")):
+        return w + "es"
+    if low.endswith("y") and low[-2:-1] not in "aeiou":
+        return w[:-1] + "ies"
+    return w + "s"
+
+
+def plural(name):
+    """'Splinter of the Eighth' -> 'Splinters of the Eighth', 'Molten Thane' -> 'Molten Thanes'."""
+    for cut in (" of ", ", "):
+        if cut in name:
+            head, tail = name.split(cut, 1)
+            return plural(head) + cut + tail
+    words = name.split(" ")
+    words[-1] = _plural_word(words[-1])
+    return " ".join(words)
+
+
+def some(count, name):
+    """'a Rime Colossus', '3 Splinters of the Eighth': player text, so never '3 Splinter'."""
+    if count == 1:
+        return ("an " if name[:1].lower() in "aeiou" else "a ") + name if not name.startswith("The ") else name
+    return f"{count} {plural(name)}"
+
 def quiet():
     return contextlib.redirect_stdout(io.StringIO())
 
@@ -141,7 +180,7 @@ def kit_text(foe, ab):
     elif kind == "summon":
         s = ab.summon or {}
         cnt, cap = s.get("count", 1), s.get("max_alive")
-        out.append(f"Summons {cnt} {s.get('name', 'ally')}" + (f", up to {cap} at once." if cap else "."))
+        out.append(f"Summons {some(cnt, s.get('name', 'ally'))}" + (f", up to {cap} at once." if cap else "."))
     if ab.is_stun and kind != "debuff":
         out.append("Stuns the target for 1 turn.")
     r = ab.rider or {}
@@ -259,7 +298,7 @@ def pattern_text(enc, m):
         t.append(f"After {turns(p('after', 14))}, damage dealt increases by {n(p('per', 10))}% every turn, up to "
                  f"{p('cap', 8)} times.")
     elif k == "summon":
-        t.append(f"Summons {p('count', 2)} {m.kw['creature']}.")
+        t.append(f"Summons {some(p('count', 2), m.kw['creature'])}.")
     elif k == "drain":
         t.append(f"Deals {n(sd(p('power')))} {sc} damage to {AT.get(m.kw.get('at', 'lowest'))} and heals "
                  f"{enc.boss.name} for the damage dealt.")

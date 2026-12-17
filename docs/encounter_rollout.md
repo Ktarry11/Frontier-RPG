@@ -741,6 +741,44 @@ overwrote each other, and the dungeon page now has Normal and Heroic tabs (Kyle:
 heroic tab for each dungeon as they drop different stuff"). Fifteen older dungeon rules still have no Atlas text
 written; they're on the audit too.
 
+### The Eighth Ring (49-52), Aurelion's first dungeon, 17 Dec 2026
+
+The last arc of the fallen Eighth Ring, caught in the cloud on the anchor-roots under the city
+(tools/handbuilt_eighth_ring.py, tools/build_eighth_ring_content.py, combat/encounters/eighth_ring.py). Entered down
+the old hoist line off the tip of the Eighth's stub past the Rest (Aurelion (35,38)); one floor, a broken crescent
+with walkable cloud between its pieces. No dungeon rule; two mechanics a boss on normal, no answer repeated except in
+the last boss's three phases. Four elite quests lead in from the Rest and the Skydocks (Garret, Ysolde, Corrin).
+
+| Boss | Normal | Heroic adds | Normal careless / smart | Heroic careless / smart |
+|---|---|---|---|---|
+| Salvage-Captain Ottilie Brand | kill the rigs, brace the grapple's row | someone hauled off (burst) | 6/8 / 7/8 | 0/8 / 6/8 |
+| The Old Bellwether | taunt the rams off the healer, brace the shared stampede | a race | 5/8 / 8/8 | 2/8 / 5/8 |
+| The Last Ringwarden | hold burst through the seal, interrupt the Bell | a tank stack (magic) | 7/8 / 8/8 | 1/8 / 8/8 |
+| Magistrate Odile Ashlane | dispel a jumping writ, hold spells in court | a row | 6/8 / 7/8 | 0/8 / 5/8 |
+| The Eighth Anchor (last) | brace the tank blow, kill the Splinters, a race at the end | a shared soak | 6/8 / 8/8 | 2/8 / 6/8 |
+| Sorrowgill, the Cloud Eel | heroic only: burst to free, cure the poison | | | 0/8 / 5/8 |
+
+The Eighth Anchor drops the Crest-Staff of the Eighth (caster) or the Legguards of the Last Socket (strength) at 5%.
+
+**What tuning it taught.**
+- A soak's damage is split across the party and then armoured, so its power has to be big to matter: the Bellwether's
+  heroic Stampede went 3.0 to 9.0 before careless parties stopped winning every run. A KIT change barely moved it.
+- A caster boss's kit lands on anyone, past armour: Odile at KIT 1.5 wiped every party in 13 turns. 0.8 now.
+- The Anchor's kit was arcane and named its basic after its own script mechanic: physical now, and renamed.
+- The Ringwarden's danger is an interruptible cast, which the boss audit doesn't count, so the script names it.
+
+**Fixed on the way.**
+- The callboard's dungeon daily took the Atlas's last boss, which is the heroic-only one where a dungeon has one: 24
+  dungeons would have sent people after a boss that isn't there on the daily's own run. It takes the last one every
+  run has now; five dungeons that had no heroic daily at all have one.
+- The callboard rebuild deleted the Horn's Bounty Board in Bloodhoof (it's a board too). It's left alone now.
+- Rebuilding the epic table dropped four final bosses other builders had written in, and rolled ten hand-fixed world
+  epics back (the 14 Dec sweep's drip and icons). The table holds the four now; existing world epics keep their
+  numbers and icons.
+- A dungeon's fast exit and its way in both lead to the parent map, so only one of them ever got a frame: every cave
+  and dungeon with two doors has a frame on each now (24 more).
+- The Atlas said "Summons 3 Splinter of the Eighth": it says Splinters now, everywhere (71 lines).
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

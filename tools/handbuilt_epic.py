@@ -116,10 +116,14 @@ def _icon_key(o):
     return (o.get("slot"), o.get("armor_type") or "accessory")
 
 
-def assign_icons(items, own_prefix):
+def assign_icons(items, own_prefix, keep=None):
     """Give each built item the least-used icon among those the game already draws for its slot and type, none twice
     in this batch. Usage is counted over every item in data/ except this builder's own (`own_prefix`), so the other
-    hand-built epics count too. Deterministic: ties go by a hash of the item's name."""
+    hand-built epics count too. Deterministic: ties go by a hash of the item's name.
+
+    `keep` (name -> icon): an item keeps the icon it already has while at most one other item draws it. Without this, every new
+    item anywhere moved some of these onto another icon on the next rebuild (17 Dec 2026: ten world epics drifted
+    onto crafted epics' art and undid a QA sweep's picks)."""
     import collections
     import json
     import zlib
@@ -145,6 +149,12 @@ def assign_icons(items, own_prefix):
             pass
     taken = set()
     for it in items:
+        mine = (keep or {}).get(it["name"])
+        if mine and use[mine] <= 1 and mine not in taken:      # two may share, never three (qa_epic_drops)
+            it["icon_id"] = mine
+            taken.add(mine)
+            use[mine] += 1
+            continue
         cands = [c for c in pool.get(_icon_key(it), ()) if c not in taken] or [it.get("icon_id")]
         best = min(cands, key=lambda c: (use[c], zlib.crc32(f"{it['name']}|{c}".encode())))
         it["icon_id"] = best
