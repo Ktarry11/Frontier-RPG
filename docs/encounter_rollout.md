@@ -609,6 +609,35 @@ against 8/8 (0.6), the Faceter 8/8 (1.1) against 8/8 (0.0), the Slurry 7/8 (1.8)
 against 8/8 (1.1), Maud 5/8 (3.2) against 8/8 (0.0). Heroic in heroic gear with consumables: careless wins 0-2 of 8 on
 every boss but the Slurry and Krick at 1-2 of 6-8; smart wins 6-8 of 8 (Ness 6/8, the Lens-Warden 7/8, Krick 6/8).
 
+### The Founders' Deep (21-25), under the Crownlands' Founders' Isles
+
+File: `combat/encounters/founders_deep.py`; map `tools/handbuilt_founders_deep.py` (a cross: nave, transept, a chapel
+at each arm, the apse); sim `tools/sim_founders_deep.py`.
+
+**The rule: Restless Dead.** A Founders' Guard, Restless Shade or Marble Sentinel that falls rises again once, at 30%
+of its health (40% heroic), while any of its company stands, unless fire or holy brought it down. It rises as a fresh
+summon through the engine's reinforcement path, never by raising the dead monster.
+
+| Boss | Normal | Answer | Heroic: stronger, plus |
+|---|---|---|---|
+| Excavation-Master Dorran Teague (21) | Set the Hounds: his hounds fix on the healer and savage them every turn | taunt them off | Blast the Seal across a row |
+| The Bound Herald (22) | The Charge Laid: a curse that jumps to someone new every turn | curse removal (mages and druids from 18) | Hear Ye, a proclamation to interrupt |
+| The Pallbearers (23) | Shared Weight: damage on one bearer is shared by all four; the procession moves through the party | area attacks | the Bearers' Dirge, a heal to interrupt |
+| Lady Ermina Vael (24) | The Vigil Ends: harder every turn after a while | a race | sooner, and Held in Grief (magic dispel) |
+| Founder Casimir Ardenne (25, last) | Founder's Judgement on the tank; from half health, shades who shield him | brace, then kill the shades | the Charter's Weight, a shared soak |
+| The Sexton (heroic only) | | | Buried Alive, the Sexton's Spade, Last Rites (a heal to interrupt) |
+
+**Measured (17 Dec 2026).** Normal, 8 fights a policy, careless against smart: Teague 8/8 (1.6 deaths) against 8/8
+(0.6), the Herald 8/8 (1.6) against 8/8 (1.1), the Pallbearers 8/8 (0.8) against 8/8 (0.2), Ermina 8/8 (1.5) against
+8/8 (1.2), Casimir 6/8 (2.1) against 8/8 (1.0). Heroic, 6 fights a policy: careless wins 0-2 of 6 and smart 4-6 of 6 on
+every boss but **the Sexton**, who comes out the same careless or smart (6/8 against 7/8 at his settled numbers): his
+mechanics don't separate careful play from careless in the sim. He's a gear check as he stands, and he's first on the
+list for the heroic audit.
+
+**Two bugs the sim caught while tuning.** `damage_taken_pct` is a FRACTION: Casimir's shield was first written as 25
+(meaning 25%), which made him take no damage at all while his shades stood. And a hand-written script has to declare
+its threat (`DANGERS`), or tools/qa_dungeon_boss_turns.py judges the boss on its lean kit alone.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

@@ -121,6 +121,7 @@ DUNGEONS = [
     "The Thunderwell",
     "The Admiralty Yards: The Slipways",
     "The Lapidary",
+    "The Founders' Deep",
     "The Admiralty Yards: The Flagship",
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode

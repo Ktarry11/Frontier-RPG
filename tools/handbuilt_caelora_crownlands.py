@@ -17,7 +17,8 @@ on their own islands, each a different shape, each on its own bridge.
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  the Lenswold (100,2), up the Crown Stair; Ardenhall (194,114); the Folly Grottoes (20,86); the Levy Vaults
-           (28,214); Aurelion (100,258), through the north gate; the Coffer Ring (198,232), along the Sunward Causeway
+           (28,214); Aurelion (100,258), through the north gate; the Coffer Ring (198,232), along the Sunward Causeway;
+           the Founders' Deep (184,196), the Ascendancy's dig on the middle founder's islet (17 Dec 2026)
 """
 import os
 
@@ -35,8 +36,9 @@ BLD = "assets/buildings/"
 _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(100, 2): "The Lenswold", (194, 114): "Ardenhall", (20, 86): "The Folly Grottoes",
-           (28, 214): "The Levy Vaults", (100, 258): "Aurelion", (198, 232): "The Coffer Ring"}
-ARRIVALS = [(100, 5), (189, 114), (22, 90), (30, 210), (100, 253), (193, 232)]
+           (28, 214): "The Levy Vaults", (100, 258): "Aurelion", (198, 232): "The Coffer Ring",
+           (184, 196): "The Founders' Deep"}
+ARRIVALS = [(100, 5), (189, 114), (22, 90), (30, 210), (100, 253), (193, 232), (184, 192)]
 LATER_PORTALS = {}
 START = (100, 5)
 

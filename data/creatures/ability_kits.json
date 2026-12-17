@@ -164612,6 +164612,432 @@
         "duration": 4,
         "dispel_type": "bleed"
       }
+    ],
+    "ascendancy_digger": [
+      {
+        "name": "Pick Swing",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Break Ground",
+        "kind": "damage",
+        "amount": 98,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Battered",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 300
+        },
+        "self_only": true
+      }
+    ],
+    "ascendancy_archivist": [
+      {
+        "name": "Ledger Bolt",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Catalogue",
+        "kind": "damage",
+        "amount": 95,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Filed",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "crypt_hound": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Run Down",
+        "kind": "damage",
+        "amount": 98,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mauled",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "founders_guard": [
+      {
+        "name": "Guard's Halberd",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hold the Line",
+        "kind": "damage",
+        "amount": 98,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bruised",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 300
+        },
+        "self_only": true
+      }
+    ],
+    "restless_shade": [
+      {
+        "name": "Cold Touch",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Mourn",
+        "kind": "damage",
+        "amount": 95,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Chilled",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "marble_sentinel": [
+      {
+        "name": "Marble Fist",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stand Fast",
+        "kind": "damage",
+        "amount": 95,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Cracked",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -54
+        }
+      }
+    ],
+    "pallbearer": [
+      {
+        "name": "Bier Pole",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Carry On",
+        "kind": "damage",
+        "amount": 91,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bruised",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 276
+        },
+        "self_only": true
+      }
+    ],
+    "shade_of_a_founder": [
+      {
+        "name": "Founder's Rebuke",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Stand With Him",
+        "kind": "damage",
+        "amount": 95,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Rebuked",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "excavation_master_dorran_teague": [
+      {
+        "name": "Excavator's Mattock",
+        "kind": "damage",
+        "amount": 221,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Mattock to the Knee",
+        "kind": "damage",
+        "amount": 283,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Set the Hounds",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Crypt Hound",
+          "template": "beast_fast",
+          "kit": "crypt_hound",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 4,
+          "max_casts": 3
+        }
+      }
+    ],
+    "the_bound_herald": [
+      {
+        "name": "Herald's Rebuke",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Sentence Passed",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Silence the Gallery",
+        "kind": "damage",
+        "amount": 110,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "hit_chance_spell": -20
+          }
+        }
+      }
+    ],
+    "the_pallbearers": [
+      {
+        "name": "Bier Pole",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bier Swing",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Set Down Hard",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
+    ],
+    "lady_ermina_vael": [
+      {
+        "name": "Mourner's Touch",
+        "kind": "damage",
+        "amount": 247,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Grieving Blow",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Weeping",
+        "kind": "dot",
+        "amount": 89,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "magic"
+      }
+    ],
+    "founder_casimir_ardenne": [
+      {
+        "name": "Founder's Blade",
+        "kind": "damage",
+        "amount": 256,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Founder's Reproach",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "holy"
+      },
+      {
+        "name": "Light of the Founders",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "holy",
+        "is_aoe": true
+      }
+    ],
+    "the_sexton": [
+      {
+        "name": "Grave Spade",
+        "kind": "damage",
+        "amount": 247,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spade Across the Back",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shovelful of Earth",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      }
     ]
   }
 }

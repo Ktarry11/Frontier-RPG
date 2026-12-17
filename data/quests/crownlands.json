@@ -3771,6 +3771,292 @@
       ],
       "gear_reward_gear_level": 24,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cwx_the_dig_under_the_isles",
+      "title": "The Dig Under the Isles (Elite)",
+      "giver_npc_id": "ad_archivist",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "I know why the founders woke. The Lord-Warden's people have dug a trench into the middle islet, right through the founders' crypt, and they're digging for the Founders' Charter in the apse. If he holds the Charter, he can say what the houses are owed and nobody in council can prove him wrong. The dig's run by an excavation master who keeps crypt hounds. Go down the trench and stop Excavation-Master Dorran Teague.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Excavation-Master Dorran Teague",
+          "count": 1,
+          "zone": "founders_deep"
+        }
+      ],
+      "accept_text": "His hounds will go for whoever's keeping you on your feet. Someone has to pull them off.",
+      "turn_in_text": "The dig's stopped, and the trench is full of the Lord-Warden's tools with nobody to swing them.\n\nThe Charter's still down there. I'd rather it stayed where the founders put it than came up in the wrong hands.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_woken_founders"
+      ],
+      "elite": true,
+      "reward_exp": 2100,
+      "reward_gold": 8025,
+      "unique_item_defs": [
+        {
+          "name": "Archivist's Mantle",
+          "slot": "shoulder",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 34,
+          "required_level": 22,
+          "sell_price": 2380,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Archivist's Breeches",
+          "slot": "legs",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 82,
+          "required_level": 22,
+          "sell_price": 2975,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Archivist's Vambraces",
+          "slot": "wrist",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 136,
+          "required_level": 22,
+          "sell_price": 1488,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cwx_the_heralds_charge",
+      "title": "The Herald's Charge (Elite)",
+      "giver_npc_id": "ad_steward",
+      "zone": "ardenhall",
+      "level_min": 22,
+      "level_max": 23,
+      "description": "My grandmother used to say the founders were buried with a herald to read out their charges, and I always thought it was a story. The diggers who ran back up the trench say a herald's still reading them, in the west chapel, and that whatever he lays on you jumps from one of you to the next. I'd like it to be a story again. Go down into the Founders' Deep and silence The Bound Herald.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bound Herald",
+          "count": 1,
+          "zone": "founders_deep"
+        }
+      ],
+      "accept_text": "His charge is a curse. Get it off whoever's carrying it before it moves on.",
+      "turn_in_text": "Silent, after all this time. Grandmother would have wanted to hear it once, I think.\n\nI've written down what the diggers heard him say, all of it, for the house records. Some of it's about us.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_woken_founders"
+      ],
+      "elite": true,
+      "reward_exp": 2100,
+      "reward_gold": 8025,
+      "unique_item_defs": [
+        {
+          "name": "Steward's Shield",
+          "slot": "off_hand",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 9,
+            "haste": 5
+          },
+          "armor_value": 153,
+          "required_level": 22,
+          "sell_price": 2380,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 17
+        },
+        {
+          "name": "Steward's Greaves",
+          "slot": "feet",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 90,
+          "required_level": 22,
+          "sell_price": 1934,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_04"
+        },
+        {
+          "name": "Steward's Robe",
+          "slot": "chest",
+          "item_level": 25,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 41,
+          "required_level": 22,
+          "sell_price": 2975,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_46"
+        }
+      ],
+      "gear_reward_gear_level": 25,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cwx_lay_him_down",
+      "title": "Lay Him Down (Elite)",
+      "giver_npc_id": "ad_matriarch",
+      "zone": "ardenhall",
+      "level_min": 24,
+      "level_max": 25,
+      "description": "Casimir Ardenne founded this house, and he's lain under the middle islet for nine hundred years beside the Charter he signed. Now he's walking, because the Lord-Warden's diggers broke his rest. He'll take anyone who comes near the Charter for a thief, and I can't blame him for that. I won't send my own people to fight him. Go down to the apse and lay Founder Casimir Ardenne to rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Founder Casimir Ardenne",
+          "count": 1,
+          "zone": "founders_deep"
+        }
+      ],
+      "accept_text": "When he calls the other founders up, they'll stand with him. Put them down first.",
+      "turn_in_text": "He's at rest, and the Charter's where he left it.\n\nI went down myself afterwards and put the seal of our house on the bier. He'd have wanted it there, I think, and the Lord-Warden can dig for it if he dares.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cwx_the_dig_under_the_isles"
+      ],
+      "elite": true,
+      "reward_exp": 2280,
+      "reward_gold": 8775,
+      "unique_item_defs": [
+        {
+          "name": "Matriarch's Spear",
+          "slot": "main_hand",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 4371,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Matriarch's Hood",
+          "slot": "head",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 37,
+          "required_level": 24,
+          "sell_price": 2798,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Matriarch's Grips",
+          "slot": "hands",
+          "item_level": 27,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 61,
+          "required_level": 24,
+          "sell_price": 2273,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 27,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

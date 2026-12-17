@@ -32511,6 +32511,65 @@
         "dungeon": "The Lapidary",
         "marks": 6
       }
+    },
+    {
+      "quest_id": "cbt_founders_deep",
+      "title": "Timewalking: The Founders' Deep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "founders_deep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Founders' Deep wants walking the way it was, at level 25, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Founder Casimir Ardenne down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Founder Casimir Ardenne",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Founder Casimir Ardenne on a timewalking run of The Founders' Deep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Founders' Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Founder Casimir Ardenne is down, the old way, and The Founders' Deep remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Founders' Deep",
+        "level": 25,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbd_founders_deep",
+      "title": "The Heart of The Founders' Deep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "founders_deep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Founders' Deep has filled up again. They want Founder Casimir Ardenne brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Founder Casimir Ardenne",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Founder Casimir Ardenne on a heroic run of The Founders' Deep"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Founders' Deep. Only a heroic run counts, and only Founder Casimir Ardenne, at the end of it.",
+      "turn_in_text": "Founder Casimir Ardenne is dead again, and The Founders' Deep is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Founders' Deep",
+        "marks": 6
+      }
     }
   ]
 }
