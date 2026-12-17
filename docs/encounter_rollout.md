@@ -638,6 +638,41 @@ list for the heroic audit.
 (meaning 25%), which made him take no damage at all while his shades stood. And a hand-written script has to declare
 its threat (`DANGERS`), or tools/qa_dungeon_boss_turns.py judges the boss on its lean kit alone.
 
+### The Caelora route's six wings (26-47), scripted 17 Dec 2026
+
+File: `combat/encounters/caelora_route.py`; lean kits `tools/lean_boss_kits.py` (the four builders call it after
+their curve pass); sim `tools/sim_dungeon_bosses.py "<dungeon>" ...` (any dungeon, careless against smart, normal and
+heroic, the general form of sim_lapidary). The Marrow Shaft, the Thunderwell, Vorgrun Hall's Upper Hall and Frozen Deep,
+and the Admiralty Yards' Slipways and Flagship were built 14-17 Dec with no scripts, so their 28 bosses all fought
+from the generic boss kit. Each now has a lean kit and a script, and the table at the top of the file lists every
+boss's signature, answer and heroic twist.
+
+**The rules.** The Marrow Shaft: *the Heart Pulses*, a warned two-turn window where everyone in the fight, both sides,
+hits harder. The Thunderwell: *Lightning Rod*, a warned bolt on whoever has the most health (shield them). Vorgrun
+Hall, both wings: *the Cold Deepens*, a slowing chill that a heal or a shield clears. The Admiralty Yards, both wings:
+*Overtime*, a deadline after which everything the party takes grows every turn. 40+ bosses carry two mechanics on
+normal.
+
+**Four things the sims taught (worth keeping for the next dungeons).**
+- A script mechanic that shares a name with a kit ability silences that ability. Eighteen of these bosses had their
+  only heavier hit silenced that way, so on normal they swung a basic attack and nothing else. The kit heavies were
+  renamed (`RENAME` in lean_boss_kits) and six more clashes on the script side were renamed too.
+- Damage into the tank alone never kills anyone, however large: the healer keeps up. Deaths come from spikes on the
+  rest of the party. `soak` splits its power across the party (2.0 there is about 40% of a health bar each), and a
+  grab (`remove`) on heroic needs its damage near a level-60 health pool to matter.
+- A `hold` (a stun a magic dispel clears) costs a careless party almost nothing, so the smart party that spends healer
+  turns dispelling comes out worse. Ash's became a jumping mark and Dask's heroic one a shackle line to brace.
+- Adds that shield the boss and respawn when killed punish the party that kills them: a careless party leaves two up
+  and never sees the third cast. Ash and Coyle now get two constructs a fight (`SUMMON_CASTS`), with a stronger shield.
+
+**Measured (17 Dec 2026), 6-12 fights a policy.** Normal: careless parties win almost every fight and lose 0.3 to 2.5
+people; smart parties lose fewer, usually finish faster, and the interrupt and kill fights separate most (Quist, the
+Tomb-Choir, the Anchor Heart, Vantry). Heroic: most bosses sit at careless 0-3 of 8 and smart 5-8 of 8. Three are
+softer or flatter than the target and go on the heroic audit list with the Sexton: **Tunnelmaster Krrik** (careless
+8/8 with 1.4 deaths against smart 8/8 with none: it separates, but the wing's opener is forgiving), **Hallwarden
+Bjarnok** and **Gantry-Captain Sefton Morrow** (5-6 of 8 either way). **Queen Asvra** is the hardest heroic boss on the
+route (careless 1/8, smart 3/8).
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
