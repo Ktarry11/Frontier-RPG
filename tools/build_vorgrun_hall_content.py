@@ -399,6 +399,8 @@ def main():
     import subprocess
     subprocess.run([sys.executable, str(ROOT / "tools/whole_number_gear.py")], check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)
+    # the bosses keep lean kits (Kyle, 17 Dec 2026, on one-note dungeons): tools/lean_boss_kits.py
+    subprocess.run([sys.executable, str(ROOT / "tools/lean_boss_kits.py")], check=True, stdout=subprocess.DEVNULL)
     print(f"{len(ROSTER)} creatures ({len(BOSSES)} bosses) over two wings; "
           f"{sum(len(v) for loot in loots.values() for v in loot.values())} boss items")
     return 0
