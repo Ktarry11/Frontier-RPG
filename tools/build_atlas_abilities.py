@@ -313,8 +313,11 @@ def describe(eng, foe):
         if getattr(s, "boss", None) is not foe:
             continue
         from combat.encounters.base import BossRule
-        if isinstance(s, BossRule):
-            if s.active and hasattr(s, "atlas_entries"):
+        from combat.encounters import RULES
+        # a dungeon's rule, however it's written (the Lapidary's, the Founders' Deep's, the Broodspiral's and the
+        # Gravity Foundry's are plain Encounters, and were filed as their first boss's abilities until 17 Dec 2026)
+        if isinstance(s, BossRule) or type(s) in set(RULES.values()):
+            if getattr(s, "active", True) and hasattr(s, "atlas_entries"):
                 rules += [{"name": nm, "text": tx} for nm, tx in s.atlas_entries()]
             continue
         if isinstance(s, Patterned):
@@ -355,7 +358,9 @@ def main():
                 abil, rules = describe(eng, foe)
                 entry[diff] = abil
                 if rules:
-                    book["_rules"].setdefault(run, {})[diff] = rules
+                    # a run with wings has a rule per wing: gather them, don't let the last boss's overwrite the rest
+                    have = book["_rules"].setdefault(run, {}).setdefault(diff, [])
+                    have += [r for r in rules if r["name"] not in {h["name"] for h in have}]
             except Exception as exc:                       # noqa: BLE001
                 bad.append(f"{boss} ({diff}): {type(exc).__name__}: {exc}")
                 entry[diff] = []

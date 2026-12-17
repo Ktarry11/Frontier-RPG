@@ -1,0 +1,1294 @@
+{
+  "_notes": "Boss loot for eighteen older dungeons' heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3 (a heroic run rebuilds it at 66). Hand-authored in tools/build_old_heroic_bosses.py.",
+  "Grokk the Pit-Drummer": [
+    {
+      "name": "Pit-Drummer's Mallet",
+      "slot": "main_hand",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 4
+      },
+      "weapon_damage_min": 41,
+      "weapon_damage_max": 55,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_pit_drummers_mallet"
+    },
+    {
+      "name": "Vent-Scorched Wraps",
+      "slot": "wrist",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 22,
+      "stat_template": "int_caster",
+      "item_id": "ohb_vent_scorched_wraps"
+    },
+    {
+      "name": "Drumskin Jerkin",
+      "slot": "chest",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 65,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_drumskin_jerkin"
+    },
+    {
+      "name": "Trogg-Bone Fetish",
+      "slot": "neck",
+      "item_level": 20,
+      "rarity": "rare",
+      "required_level": 17,
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 6
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_trogg_bone_fetish"
+    }
+  ],
+  "The Dreamed Serpent": [
+    {
+      "name": "Dreamscale Leggings",
+      "slot": "legs",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_dreamscale_leggings"
+    },
+    {
+      "name": "Sleepwalker's Staff",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_sleepwalkers_staff"
+    },
+    {
+      "name": "Coil-Patterned Hauberk",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_type": "mail",
+      "armor_value": 141,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_coil_patterned_hauberk"
+    },
+    {
+      "name": "Waking Fang",
+      "slot": "main_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "weapon_damage_min": 52,
+      "weapon_damage_max": 70,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "ohb_waking_fang"
+    }
+  ],
+  "Ashenmaw, Mother of the Pack": [
+    {
+      "name": "Den-Mother's Mantle",
+      "slot": "shoulder",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "strength": 9,
+        "agility": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 77,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_den_mothers_mantle"
+    },
+    {
+      "name": "Pack-Hide Cloak",
+      "slot": "back",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 3
+      },
+      "stat_template": "str_physical",
+      "item_id": "ohb_pack_hide_cloak"
+    },
+    {
+      "name": "Moonlit Fang Pendant",
+      "slot": "neck",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_moonlit_fang_pendant"
+    },
+    {
+      "name": "Ashen Pelt Gauntlets",
+      "slot": "hands",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 101,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_ashen_pelt_gauntlets"
+    }
+  ],
+  "The Deep Mandible": [
+    {
+      "name": "Spiral-Digger's Cleaver",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 95,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_spiral_diggers_cleaver"
+    },
+    {
+      "name": "Resin-Sealed Girdle",
+      "slot": "waist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 14,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_resin_sealed_girdle"
+    },
+    {
+      "name": "Chitin-Plated Boots",
+      "slot": "feet",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 98,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_chitin_plated_boots"
+    },
+    {
+      "name": "Spiral Ring",
+      "slot": "ring",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_spiral_ring"
+    }
+  ],
+  "Tidecaller Nessara": [
+    {
+      "name": "Tidecaller's Scepter",
+      "slot": "main_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "weapon_damage_min": 55,
+      "weapon_damage_max": 74,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_tidecallers_scepter"
+    },
+    {
+      "name": "Drowned Temple Robe",
+      "slot": "chest",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 47,
+      "stat_template": "int_caster",
+      "item_id": "ohb_drowned_temple_robe"
+    },
+    {
+      "name": "Naga-Scale Greaves",
+      "slot": "legs",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 228,
+      "stat_template": "str_physical",
+      "item_id": "ohb_naga_scale_greaves"
+    },
+    {
+      "name": "Undertow Bracers",
+      "slot": "wrist",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 65,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_undertow_bracers"
+    }
+  ],
+  "The Ridge Thorn": [
+    {
+      "name": "Thornheart Shield",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "armor_value": 377,
+      "block_value": 44,
+      "stat_template": "str_physical",
+      "item_id": "ohb_thornheart_shield"
+    },
+    {
+      "name": "Barbed Vine Belt",
+      "slot": "waist",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 84,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_barbed_vine_belt"
+    },
+    {
+      "name": "Ridge-Grown Bow",
+      "slot": "ranged",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 6,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 78,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_ridge_grown_bow"
+    },
+    {
+      "name": "Bramblewoven Hood",
+      "slot": "head",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 51,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_bramblewoven_hood"
+    }
+  ],
+  "The First Trial": [
+    {
+      "name": "Trial Subject's Shackles",
+      "slot": "wrist",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "strength": 9,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 201,
+      "stat_template": "str_physical",
+      "item_id": "ohb_trial_subjects_shackles"
+    },
+    {
+      "name": "Apothecary's Vial Belt",
+      "slot": "waist",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 42,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_apothecarys_vial_belt"
+    },
+    {
+      "name": "Stitched Leather Leggings",
+      "slot": "legs",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "hit_rating": 8,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "leather",
+      "armor_value": 121,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_stitched_leather_leggings"
+    },
+    {
+      "name": "Plaguewater Wand",
+      "slot": "ranged",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 78,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "ohb_plaguewater_wand"
+    }
+  ],
+  "Ambrose Vell, the Writ-Forger": [
+    {
+      "name": "Forged Seal Ring",
+      "slot": "ring",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_forged_seal_ring"
+    },
+    {
+      "name": "Writ-Forger's Ledger",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_writ_forgers_ledger"
+    },
+    {
+      "name": "Syndicate Courier Boots",
+      "slot": "feet",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 84,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_syndicate_courier_boots"
+    },
+    {
+      "name": "Counterfeit Crest Spaulders",
+      "slot": "shoulder",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 164,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_counterfeit_crest_spaulders"
+    }
+  ],
+  "Pyre-Abbess Margarethe Strand": [
+    {
+      "name": "Pyre-Abbess's Censer",
+      "slot": "main_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "weapon_damage_min": 80,
+      "weapon_damage_max": 109,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_pyre_abbesss_censer"
+    },
+    {
+      "name": "Pale Flame Vestments",
+      "slot": "chest",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 73,
+      "stat_template": "int_caster",
+      "item_id": "ohb_pale_flame_vestments"
+    },
+    {
+      "name": "Zealot's Iron Sabatons",
+      "slot": "feet",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 245,
+      "stat_template": "str_physical",
+      "item_id": "ohb_zealots_iron_sabatons"
+    },
+    {
+      "name": "Kindling Gloves",
+      "slot": "hands",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 102,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_kindling_gloves"
+    }
+  ],
+  "The Appendix": [
+    {
+      "name": "Footnoted Grimoire",
+      "slot": "off_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "crit_chance_spell": 5
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_footnoted_grimoire"
+    },
+    {
+      "name": "Mycelium-Bound Spaulders",
+      "slot": "shoulder",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 286,
+      "stat_template": "str_physical",
+      "item_id": "ohb_mycelium_bound_spaulders"
+    },
+    {
+      "name": "Margin-Inked Wraps",
+      "slot": "wrist",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 97,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_margin_inked_wraps"
+    },
+    {
+      "name": "Spore-Stitched Gloves",
+      "slot": "hands",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_spore_stitched_gloves"
+    }
+  ],
+  "Custodian Tabulus": [
+    {
+      "name": "Ledger-Stone Maul",
+      "slot": "two_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "weapon_damage_min": 115,
+      "weapon_damage_max": 156,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_ledger_stone_maul"
+    },
+    {
+      "name": "Catalogue Keeper's Belt",
+      "slot": "waist",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 174,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_catalogue_keepers_belt"
+    },
+    {
+      "name": "Petrified Tablet",
+      "slot": "off_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_petrified_tablet"
+    },
+    {
+      "name": "Custodian's Signet",
+      "slot": "ring",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_custodians_signet"
+    }
+  ],
+  "Bilge-Mother Hettie Crane": [
+    {
+      "name": "Bilge-Mother's Ladle",
+      "slot": "main_hand",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 124,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_bilge_mothers_ladle"
+    },
+    {
+      "name": "Tar-Stiffened Coat",
+      "slot": "chest",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 170,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_tar_stiffened_coat"
+    },
+    {
+      "name": "Lashing Rope Belt",
+      "slot": "waist",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 189,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_lashing_rope_belt"
+    },
+    {
+      "name": "Barnacled Greathelm",
+      "slot": "head",
+      "item_level": 52,
+      "rarity": "rare",
+      "required_level": 49,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 346,
+      "stat_template": "str_physical",
+      "item_id": "ohb_barnacled_greathelm"
+    }
+  ],
+  "The Mason Who Stayed": [
+    {
+      "name": "Mason's Last Chisel",
+      "slot": "main_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "hit_rating": 10,
+        "crit_chance_physical": 10
+      },
+      "weapon_damage_min": 99,
+      "weapon_damage_max": 135,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_masons_last_chisel"
+    },
+    {
+      "name": "Mason's Mortar Gauntlets",
+      "slot": "hands",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 310,
+      "stat_template": "str_physical",
+      "item_id": "ohb_masons_mortar_gauntlets"
+    },
+    {
+      "name": "Hollow-Dark Hood",
+      "slot": "head",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 79,
+      "stat_template": "int_caster",
+      "item_id": "ohb_hollow_dark_hood"
+    },
+    {
+      "name": "Sixth Day Cloak",
+      "slot": "back",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "intellect": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_sixth_day_cloak"
+    }
+  ],
+  "Mor'vash the Gatekeeper": [
+    {
+      "name": "Black Gate Glaive",
+      "slot": "two_hand",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 26
+      },
+      "weapon_damage_min": 136,
+      "weapon_damage_max": 185,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "ohb_black_gate_glaive"
+    },
+    {
+      "name": "Pactbinder's Wraps",
+      "slot": "wrist",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 30,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 65,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_pactbinders_wraps"
+    },
+    {
+      "name": "Gatekeeper's Chain Leggings",
+      "slot": "legs",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 304,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_gatekeepers_chain_leggings"
+    },
+    {
+      "name": "Fel-Bound Amulet",
+      "slot": "neck",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "stat_template": "int_caster",
+      "item_id": "ohb_fel_bound_amulet"
+    }
+  ],
+  "The Firstborn Ember": [
+    {
+      "name": "Firstborn Cinder Staff",
+      "slot": "two_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 48
+      },
+      "secondary_stats": {
+        "spell_power": 55,
+        "crit_chance_spell": 15
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 79,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "ohb_firstborn_cinder_staff"
+    },
+    {
+      "name": "Lake-Glass Pauldrons",
+      "slot": "shoulder",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 24
+      },
+      "armor_type": "mail",
+      "armor_value": 282,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_lake_glass_pauldrons"
+    },
+    {
+      "name": "Cooled Basalt Girdle",
+      "slot": "waist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 346,
+      "stat_template": "str_physical",
+      "item_id": "ohb_cooled_basalt_girdle"
+    },
+    {
+      "name": "Ember-Heart Charm",
+      "slot": "neck",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "ohb_ember_heart_charm"
+    }
+  ],
+  "Smokewing, Keeper of the Bargain": [
+    {
+      "name": "Smokewing's Talon",
+      "slot": "main_hand",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 104,
+      "weapon_damage_max": 141,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_smokewings_talon"
+    },
+    {
+      "name": "Black Horsehair Mantle",
+      "slot": "shoulder",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "stamina": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_black_horsehair_mantle"
+    },
+    {
+      "name": "Bargain-Branded Vest",
+      "slot": "chest",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 196,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "ohb_bargain_branded_vest"
+    },
+    {
+      "name": "Ash-Scaled Legplates",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "primary_stats": {
+        "strength": 20,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 472,
+      "stat_template": "str_physical",
+      "item_id": "ohb_ash_scaled_legplates"
+    }
+  ],
+  "Lecturer Morlaine Vosk": [
+    {
+      "name": "Lecturer's Bone Pointer",
+      "slot": "ranged",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "ohb_lecturers_bone_pointer"
+    },
+    {
+      "name": "Graded Exam Robes",
+      "slot": "chest",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 48,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 104,
+      "stat_template": "spi_healer",
+      "item_id": "ohb_graded_exam_robes"
+    },
+    {
+      "name": "Darrowmere Chain Boots",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "str_int_hybrid",
+      "item_id": "ohb_darrowmere_chain_boots"
+    },
+    {
+      "name": "Demonstrator's Gloves",
+      "slot": "hands",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "ohb_demonstrators_gloves"
+    }
+  ],
+  "Bellringer Aldous": [
+    {
+      "name": "Bell-Rope Flail",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "weapon_damage_min": 107,
+      "weapon_damage_max": 145,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "ohb_bell_rope_flail"
+    },
+    {
+      "name": "Tolling Bell Shield",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "armor_value": 687,
+      "block_value": 80,
+      "stat_template": "str_physical",
+      "item_id": "ohb_tolling_bell_shield"
+    },
+    {
+      "name": "Belfry Silk Leggings",
+      "slot": "legs",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 110,
+      "stat_template": "int_caster",
+      "item_id": "ohb_belfry_silk_leggings"
+    },
+    {
+      "name": "Purge-Day Cloak",
+      "slot": "back",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "stat_template": "agi_physical",
+      "item_id": "ohb_purge_day_cloak"
+    }
+  ]
+}

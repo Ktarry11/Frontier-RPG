@@ -60,6 +60,18 @@ def findings():
     if stray:
         bad.append(f"atlas: {len(stray)} lore entries at the top of lore.json, where the Atlas can't see them "
                    f"(e.g. {stray[0]}): run tools/atlas_lore.py")
+    # 1c. a dungeon rule that declares its Atlas text gets it (17 Dec 2026: rules written on the plain Encounter base,
+    # and every wing's rule but the last, were dropped by tools/build_atlas_abilities.py)
+    from combat.encounters import RULES, _load
+    _load()
+    book = atlas.ability_text().get("_rules") or {}
+    for d in atlas.catalogue():
+        want = {line[0] for p in d.get("parts") or [] if p in RULES for line in (getattr(RULES[p], "ATLAS", None) or ())}
+        have = {e["name"] for e in (book.get(d["run"]) or {}).get("normal", []) + (book.get(d["run"]) or {}).get(
+            "heroic", [])}
+        if want - have:
+            bad.append(f"atlas: {d['run']}'s rule text is missing ({sorted(want - have)}): run "
+                       f"tools/build_atlas_abilities.py")
     for d in atlas.catalogue():
         if d.get("hidden"):
             continue
