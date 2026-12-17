@@ -241,6 +241,9 @@ def main():
                 z = MP.generate()
                 extra = {n for (_x, _y, n) in z.heroic_boss_positions}
                 check(len(extra) >= 1, f"{MP.NAME} lists no heroic-only bosses")
+                unflagged = sorted(n for n in extra if not cm.creatures.get(n, {}).get("heroic_only"))
+                check(not unflagged, f"{MP.NAME}'s heroic-only bosses aren't flagged heroic_only in creatures.json "
+                                     f"(a normal clear would ask for them): {unflagged}")
                 for on in (False, True):
                     H.active = lambda *a, _on=on, **k: _on
                     pos = ZM.heroic_boss_positions(z) or []

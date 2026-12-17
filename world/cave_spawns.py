@@ -158,7 +158,12 @@ class CaveSpawnManager:
 
         boss_positions_placed = []
         if bosses and (pinned_chambers or unpinned_chambers):
-            available_bosses = list(bosses)
+            # a heroic-only boss stands only in its own pinned chamber, which joins the list on a heroic run alone
+            # (world/zone_manager.heroic_boss_positions); an unpinned chamber never draws one on a normal run
+            pinned_names = {c[2] for c in pinned_chambers}
+            available_bosses = [b for b in bosses
+                                if b in pinned_names
+                                or not self.creature_manager.creatures.get(b, {}).get("heroic_only")]
 
             # Pinned chambers first: place the named boss exactly where
             # its generator put it, and take it out of the pool so an
