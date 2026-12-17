@@ -60,18 +60,35 @@ class AtlasScreen(BaseScreen):
             return f"Beneath {atlas.display_name(atlas.run_of_zone(parent) or parent)}" if parent else "Hidden"
         return d.get("parent") or "Unknown"
 
-    def _drops_found(self, d, rec):
+    def _drops_found(self, d, rec, diff):
         from world import atlas
         have = total = 0
-        for b in d["bosses"]:
-            owner = b if not atlas.hoard_of(b) else None
-            if owner is None:
+        for b in atlas.bosses_for(d, diff):
+            if atlas.hoard_of(b):
                 continue
-            for diff in ("normal", "heroic"):
-                poss = atlas.possible_drops(b, diff)
-                total += len(poss)
-                have += len(set(poss) & set(rec.seen_drops(b, diff)))
+            poss = atlas.possible_drops(b, diff)
+            total += len(poss)
+            have += len(set(poss) & set(rec.seen_drops(b, diff)))
         return have, total
+
+    def _diffs(self, d):
+        """The difficulties a run has: a heroic-only dungeon (world/heroic.HEROIC_ONLY) has no Normal."""
+        from world.heroic import HEROIC_ONLY
+        return ("heroic",) if any(p in HEROIC_ONLY for p in d.get("parts") or [d["run"]]) else ("normal", "heroic")
+
+    def _tabs(self, screen, x, y, diffs):
+        """Normal / Heroic. Kyle, 17 Dec 2026: "for atlas we likely need a basic and heroic tab for each dungeon as
+        they drop different stuff". One choice for the dungeon page and its boss pages."""
+        if self.diff not in diffs:
+            self.diff = diffs[0]
+        tx = x
+        for diff in diffs:
+            r = pygame.Rect(tx, y, 130, 36)
+            self.renderer.draw_button(screen, r, diff.capitalize(),
+                                      color=(70, 90, 130) if self.diff == diff else (36, 40, 56))
+            self.tab_rects.append((r, diff))
+            tx += 138
+        return y + 50
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
@@ -215,36 +232,35 @@ class AtlasScreen(BaseScreen):
         story = (atlas.lore().get("dungeons") or {}).get(d["run"])
         y = self._wrap(screen, story or "Its story hasn't been written into the Atlas yet.", x, y, w,
                        color=COLOR_WHITE if story else DIM) + 10
+        y = self._tabs(screen, x, y, self._diffs(d))
         rules = rec.rules.get(d["run"]) or []
         if rules:
             text = atlas.ability_text().get("_rules", {}).get(d["run"], {})
-            entries = {e["name"]: e["text"] for diff in ("normal", "heroic") for e in text.get(diff, [])}
+            entries = {e["name"]: e["text"] for e in text.get(self.diff, [])}
             for name in rules:
                 self.renderer.draw_text(screen, name, (x, y), color=GOLD)
                 y += 24
                 if entries.get(name):
                     y = self._wrap(screen, entries[name], x + 14, y, w - 14, color=GREY, size="small", gap=19)
                 y += 6
-        have, total = self._drops_found(d, rec)
+        have, total = self._drops_found(d, rec, self.diff)
         y += 6
-        self.renderer.draw_text(screen, f"Bosses   ({have} of {total} drops found)", (x, y), color=GOLD)
+        self.renderer.draw_text(screen, f"{self.diff.capitalize()} bosses   ({have} of {total} drops found)", (x, y),
+                                color=GOLD)
         y += 30
-        for b in d["bosses"]:
-            fought = rec.has_fought(b)
+        heroic_only = atlas.heroic_only()
+        for b in atlas.bosses_for(d, self.diff):
+            met = rec.has_fought(b)                    # on either difficulty: the name is known
             r = pygame.Rect(x, y, w, 40)
             self.renderer.draw_rect(screen, r, (26, 26, 36))
             self.renderer.draw_rect(screen, r, PANEL_EDGE, fill=False)
-            self.renderer.draw_text(screen, b if fought else "???", (r.x + 12, r.y + 9),
-                                    color=COLOR_WHITE if fought else DIM)
-            marks = []
-            if rec.has_fought(b, "normal"):
-                marks.append("Normal")
-            if rec.has_fought(b, "heroic"):
-                marks.append("Heroic")
-            if marks:
-                self.renderer.draw_text(screen, "  ".join(marks), (r.right - 170, r.y + 11), size="small",
-                                        color=GREEN)
-            if fought:
+            self.renderer.draw_text(screen, b if met else "???", (r.x + 12, r.y + 9),
+                                    color=COLOR_WHITE if met else DIM)
+            if b in heroic_only:
+                self.renderer.draw_text(screen, "Heroic only", (r.right - 290, r.y + 11), size="small", color=GOLD)
+            if rec.has_fought(b, self.diff):
+                self.renderer.draw_text(screen, "Defeated", (r.right - 120, r.y + 11), size="small", color=GREEN)
+            if met:
                 self.boss_rects.append((r, b))
             y += 46
         return y
@@ -261,14 +277,8 @@ class AtlasScreen(BaseScreen):
         story = (atlas.lore().get("bosses") or {}).get(self.boss)
         y = self._wrap(screen, story or "Their story hasn't been written into the Atlas yet.", x, y, w,
                        color=COLOR_WHITE if story else DIM) + 12
-        # Normal / Heroic
-        tx = x
-        for diff, label in (("normal", "Normal"), ("heroic", "Heroic")):
-            r = pygame.Rect(tx, y, 130, 36)
-            self.renderer.draw_button(screen, r, label, color=(70, 90, 130) if self.diff == diff else (36, 40, 56))
-            self.tab_rects.append((r, diff))
-            tx += 138
-        y += 50
+        # Normal / Heroic (a heroic-only boss has only the one)
+        y = self._tabs(screen, x, y, ("heroic",) if self.boss in atlas.heroic_only() else self._diffs(d))
         # abilities
         texts = {e["name"]: e["text"] for e in (atlas.ability_text().get(self.boss) or {}).get(self.diff, [])}
         seen = rec.seen_abilities(self.boss, self.diff)

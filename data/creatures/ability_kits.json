@@ -162656,6 +162656,474 @@
           "max_casts": 3
         }
       }
+    ],
+    "grokk_the_pit_drummer": [
+      {
+        "name": "Drumstick Smash",
+        "kind": "damage",
+        "amount": 186,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pit Drum Crash",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drum Up the Deep",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Ragefire Trogg",
+          "template": "humanoid_warrior",
+          "kit": "ragefire_trogg",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "the_dreamed_serpent": [
+      {
+        "name": "Dream-Fang",
+        "kind": "damage",
+        "amount": 247,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Coil of Sleep",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "ashenmaw,_mother_of_the_pack": [
+      {
+        "name": "Rending Claws",
+        "kind": "damage",
+        "amount": 256,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pounce",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Feed the Pups",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Keep Worg",
+          "template": "beast_fast",
+          "kit": "keep_worg",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "the_deep_mandible": [
+      {
+        "name": "Mandible Snap",
+        "kind": "damage",
+        "amount": 247,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Burrow Strike",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Carapace Wall",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Silithid Guardian",
+          "template": "vermin_sneaky",
+          "kit": "silithid_guardian",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      }
+    ],
+    "tidecaller_nessara": [
+      {
+        "name": "Tidal Lash",
+        "kind": "damage",
+        "amount": 265,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Undertow Bolt",
+        "kind": "damage",
+        "amount": 339,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "the_ridge_thorn": [
+      {
+        "name": "Thorn Lash",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Briar Crush",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "the_first_trial": [
+      {
+        "name": "Stitched Fist",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Vat Slam",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Feed the Vats",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Plague Zombie",
+          "template": "undead_warrior",
+          "kit": "pd_plague_zombie",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "ambrose_vell,_the_writ_forger": [
+      {
+        "name": "Inked Quill",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Sealing Wax Burn",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "pyre_abbess_margarethe_strand": [
+      {
+        "name": "Censer Swing",
+        "kind": "damage",
+        "amount": 405,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Brand of Purity",
+        "kind": "damage",
+        "amount": 518,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Zealots, Seize Them",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Scarlet Monk",
+          "template": "humanoid_rogue",
+          "kit": "scarlet_monk",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "the_appendix": [
+      {
+        "name": "Spore Footnote",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Cross-Reference",
+        "kind": "damage",
+        "amount": 496,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Further Reading",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Spore Scribe",
+          "template": "humanoid_caster",
+          "kit": "spore_scribe",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "custodian_tabulus": [
+      {
+        "name": "Tablet Slam",
+        "kind": "damage",
+        "amount": 431,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Weight of Record",
+        "kind": "damage",
+        "amount": 552,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "bilge_mother_hettie_crane": [
+      {
+        "name": "Gutting Knife",
+        "kind": "damage",
+        "amount": 466,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Bilge Bucket",
+        "kind": "damage",
+        "amount": 596,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "the_mason_who_stayed": [
+      {
+        "name": "Mason's Maul",
+        "kind": "damage",
+        "amount": 510,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Mortar and Stone",
+        "kind": "damage",
+        "amount": 652,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "morvash_the_gatekeeper": [
+      {
+        "name": "Gatekeeper's Glaive",
+        "kind": "damage",
+        "amount": 518,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Black Gate Slam",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Feed the Summoning",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Shadow Council Acolyte",
+          "template": "humanoid_caster",
+          "kit": "shadow_council_acolyte",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "the_firstborn_ember": [
+      {
+        "name": "Ember Lash",
+        "kind": "damage",
+        "amount": 545,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Magma Gout",
+        "kind": "damage",
+        "amount": 697,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "smokewing,_keeper_of_the_bargain": [
+      {
+        "name": "Raking Talons",
+        "kind": "damage",
+        "amount": 536,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Wing Buffet",
+        "kind": "damage",
+        "amount": 686,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "lecturer_morlaine_vosk": [
+      {
+        "name": "Pointer of Bone",
+        "kind": "damage",
+        "amount": 545,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Graded Harshly",
+        "kind": "damage",
+        "amount": 697,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Practical Demonstration",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Reanimated Corpse",
+          "template": "undead_basic",
+          "kit": "reanimated_corpse",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "bellringer_aldous": [
+      {
+        "name": "Bell-Rope Lash",
+        "kind": "damage",
+        "amount": 553,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Toll",
+        "kind": "damage",
+        "amount": 708,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Answer the Bell",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Ghostly Citizen",
+          "template": "undead_caster",
+          "kit": "ghostly_citizen",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      }
     ]
   }
 }
