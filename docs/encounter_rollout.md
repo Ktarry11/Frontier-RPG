@@ -692,6 +692,55 @@ separate careful play from careless any more than a hold does. Skrrath and the C
 and came out the same either way; both were rewritten. tools/qa_heroic.py section 9 now checks every map that lists a
 heroic-only boss (eight), not just the Lapidary.
 
+### Heroic-only bosses in eighteen older dungeons, 17 Dec 2026
+
+docs/heroic_design.md's stage 3 always meant "now and then a heroic-only boss", and none of the older dungeons got one.
+One each now, in eighteen dungeons outside Caelora (`tools/build_old_heroic_bosses.py`,
+`combat/encounters/old_heroic_bosses.py`). Their maps are generated or baked, so the positions live in
+`data/dungeons/heroic_only_bosses.json`, which `world/zone_manager.heroic_boss_positions` reads for a zone with no list
+of its own; `tools/qa_heroic_only_spots.py` loads the world and checks each spot. Every older boss already carries a
+heroic trick from `combat/boss_tricks.py` (interrupt, brace or dispel), so these lean on the other answers.
+
+| Boss | Dungeon | Asks for | Heroic: careless / smart |
+|---|---|---|---|
+| Grokk the Pit-Drummer | Ragefire Chasm | kill the troggs, a shared soak | 2/6 / 6/6 |
+| The Dreamed Serpent | Wailing Caverns | interrupt, a race | 0/8 / 8/8 |
+| Ashenmaw, Mother of the Pack | Shadowfang Keep | taunt the pups, burst to free | 5/10 / 8/10 |
+| The Deep Mandible | the Broodspiral | brace a row, kill the guards | 2/6 / 4/6 |
+| Tidecaller Nessara | Blackfathom Deeps | remove a jumping curse, hold spells | 0/6 / 4/6 |
+| The Ridge Thorn | Razorfen Kraul | hold burst, cure the tank's poison | 0/6 / 6/6 |
+| The First Trial | the Plague Depths | cure a jumping disease, kill the zombies | 2/6 / 5/6 |
+| Ambrose Vell, the Writ-Forger | Stromgarde Keep | interrupt, burst to free | 1/8 / 3/8 |
+| Pyre-Abbess Margarethe Strand | Scarlet Monastery: Cathedral | interrupt, taunt the zealots | 0/6 / 4/6 |
+| The Appendix | the Deep Bloom | kill the scribes, hold spells | 0/6 / 6/6 |
+| Custodian Tabulus | Uldaman | dispel a stack, a shared soak | 1/8 / 5/8 |
+| Bilge-Mother Hettie Crane | the Lashings | cure a jumping disease, a race | 1/10 / 4/10 |
+| The Mason Who Stayed | Khaz Varun | burst to free, a race | 2/8 / 4/8 |
+| Mor'vash the Gatekeeper | Jaedenar | hold burst, kill the acolytes | 2/6 / 6/6 |
+| The Firstborn Ember | the Emberdeep | a shared soak, hold spells | 1/6 / 5/6 |
+| Smokewing, Keeper of the Bargain | the Black Ordu | brace a row, dispel the tank's brand | 2/6 / 5/6 |
+| Lecturer Morlaine Vosk | Scholomance | kill the corpses, interrupt | 0/6 / 6/6 |
+| Bellringer Aldous | Stratholme | dispel a jumping toll, kill the ghosts | 1/8 / 3/8 |
+
+**What tuning them taught.**
+- A melee boss's attacks must be physical. Hettie's knife, the Mason's maul, Smokewing's talons and Mor'vash's glaive
+  were written in their spell schools and went straight through armour.
+- tools/calibrate_heroic_bosses.py (and its hits_on) reuses one measuring tank for every boss. Once a boss kills it,
+  every boss measured after reads low or not at all. A fit run here showed it; the full heroic table may carry the
+  same skew. **First on the heroic audit.**
+- Refitting a boss's heroic row cancels any kit-weight change made before it (the fit normalises measured damage,
+  kit weight included). Fit once, then tune KIT.
+- Hettie (and Fenrok on the route) measure far lighter on a lone tank than they hit a party, so their rows over-fit.
+- Soft or hard, on the audit list: Ashenmaw (careless parties still win half), Vell and Bellringer (smart parties win
+  three in eight).
+
+**Fixed on the way.** "Cleared" achievements asked for heroic-only bosses on a normal run (the Lapidary's "all 7" could
+never be done): they're flagged `heroic_only` now and a normal clear counts the rest. And the Atlas: 55 dungeons and
+bosses had lore it couldn't show, rules on the plain Encounter base were filed as boss abilities, wings' rules
+overwrote each other, and the dungeon page now has Normal and Heroic tabs (Kyle: "for atlas we likely need a basic and
+heroic tab for each dungeon as they drop different stuff"). Fifteen older dungeon rules still have no Atlas text
+written; they're on the audit too.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
