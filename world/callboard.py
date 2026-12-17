@@ -180,13 +180,51 @@ def info(quest):
     return getattr(quest, "callboard", None) or {}
 
 
+_BY_TAB = {"key": None, "tabs": {}}
+
+
 def _by(tab):
-    return [q for q in data().get("quests", []) if (q.get("callboard") or {}).get("tab") == tab]
+    # Indexed once per load of the table: the quest markers ask every frame, and a scan of every notice per call
+    # cost Booty Bay 3.7 seconds a frame (Kyle, 16 Dec 2026: "booty bay is too laggy to play").
+    quests = data().get("quests", [])
+    key = (id(quests), len(quests))
+    if _BY_TAB["key"] != key:
+        tabs = {}
+        for q in quests:
+            tabs.setdefault((q.get("callboard") or {}).get("tab"), []).append(q)
+        _BY_TAB["key"], _BY_TAB["tabs"] = key, tabs
+    return _BY_TAB["tabs"].get(tab, [])
+
+
+_TODAY = {}
+
+
+def _envoy_on(d):
+    try:
+        from world.town.visitors import envoy_here
+        return envoy_here(d * DAY_HOURS + 12.0)
+    except Exception:                                   # noqa: BLE001 - a board must open whatever the town does
+        return None
 
 
 def today(on_day=None):
-    """The quest ids every board shows today."""
+    """The quest ids every board shows today. Worked out once per day (and per envoy), then remembered."""
+    return set(_today_frozen(on_day))
+
+
+def _today_frozen(on_day=None):
     d = day() if on_day is None else on_day
+    _by("zone")                                         # makes sure the index (and its key) is current
+    key = (d, _envoy_on(d), _BY_TAB["key"])
+    hit = _TODAY.get(key)
+    if hit is None:
+        if len(_TODAY) > 8:
+            _TODAY.clear()
+        hit = _TODAY[key] = frozenset(_work_out_today(d))
+    return hit
+
+
+def _work_out_today(d):
     out = set()
     zone_sets = {}
     for q in _by("zone"):
@@ -243,12 +281,19 @@ def today(on_day=None):
     return out
 
 
+_HELD = {"key": None, "infos": ()}
+
+
 def _held(qm, pred):
-    from world.quest import QuestStatus
-    for q in qm.quests.values():
-        if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN) and info(q) and pred(info(q)):
-            return True
-    return False
+    """True if a daily you're holding matches pred. The held dailies are found once per change to any quest's status
+    (Quest.STATUS_VERSION), not by walking every quest in the game on every ask."""
+    from world.quest import Quest, QuestStatus
+    key = (id(qm), len(qm.quests), Quest.STATUS_VERSION)
+    if _HELD["key"] != key:
+        _HELD["infos"] = tuple(info(q) for q in qm.quests.values()
+                               if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN) and info(q))
+        _HELD["key"] = key
+    return any(pred(i) for i in _HELD["infos"])
 
 
 def times_today(qm, quest_id, on_day=None):
@@ -266,7 +311,7 @@ def why_not(qm, quest):
     if not cb:
         return None
     d = day()
-    if quest.quest_id not in today(d):
+    if quest.quest_id not in _today_frozen(d):
         return "That isn't on the board today."
     tab = cb.get("tab")
     if cb.get("commendations") and commendations_left(qm, d) <= 0:
