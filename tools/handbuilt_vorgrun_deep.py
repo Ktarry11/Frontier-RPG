@@ -61,6 +61,7 @@ SPEC = dict(
             (*POSTS["south-east"], "The Shiver-Wyrm"), (*POSTS["south-west"], "Ulvgrim the First Thrall"),
             (C[0], C[1], "Hrimthal, the Bound Winter")],
     final="Hrimthal, the Bound Winter",
+    heroic_bosses=[(74, 9, "The Titan's Breath")],              # heroic only (tools/build_route_heroic_bosses.py)
     doors=[DOOR, FAST_EXIT],
     dressing=[("ashx_ice_stalagmites", 70, 14, 4, True), ("ud_ice_stalagmites", 82, 16, 4, True),
               ("kh_chain_anchor", 98, 50, 6, True), ("kh_chain_anchor", 52, 50, 6, True),
@@ -172,14 +173,22 @@ def build():
         if not zone.is_walkable(x, y):
             raise AssertionError((NAME, "boss standing in rock", n, x, y))
         fixed.append((x, y, n))
+    # heroic-only bosses (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons" on heroic): they join the boss list
+    # only on a heroic run (world/zone_manager.heroic_boss_positions)
+    heroic = []
+    for (x, y, n) in spec.get("heroic_bosses", ()):
+        if not zone.is_walkable(x, y):
+            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
+        heroic.append((x, y, n))
+    zone.heroic_boss_positions = heroic
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
+    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
     final = next(f for f in fixed if f[2] == spec["final"])
     zone.boss_position = final[:2]
     zone.boss_positions = list(fixed)
     zone.chest_spots = [HOLLOWS["north-east"], HOLLOWS["south-west"], (cx, 18)]
     seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
+    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
                + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
     if missing:
         raise AssertionError((NAME, "unreachable", missing))
@@ -251,7 +260,7 @@ EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
 def generate():
     zone, _b = build()
     from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions]
+    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
     attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
     from tools.handbuilt_vot_caves import register_baked
     register_baked(zone, BAKED)

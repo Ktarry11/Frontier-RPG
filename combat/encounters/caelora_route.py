@@ -42,6 +42,13 @@ THE ADMIRALTY YARDS rule: Overtime (the deadline: the longer it runs, the harder
   Ensign Commander Vellan Shrike Marked for the Lancers (dispel) and Lancer's Riposte (brace)       heroic: For the Fleet
   The Anchor Heart         Throw Off Shards (adds) and Dragging Weight (curse)               heroic: Every Anchor
   Rear Admiral Corvina Sallow (wing last) Irons for the Lot (dispel), Clearance (brace), Marines (adds), Broadside (soak); heroic: Midsummer
+HEROIC ONLY, one a wing (tools/build_route_heroic_bosses.py), each asking for what no normal boss in its wing does:
+  Elder Skrrath, Half-Moulted (the Marrow Shaft)   Shed the Shell (brace a row), Hard New Shell (reflect)
+  Railmaster Odo Pryce (the Thunderwell)            Lock the Couplings (hold burst), Overcharged (a tank stack, magic)
+  The Coldhearth (the Upper Hall)                  Banked Embers (hold burst), The Hearth Goes Out (a race)
+  The Titan's Breath (the Frozen Deep)             Mirror of Rime (reflect), Frostbite (a stack, magic)
+  Shipwright Dorcas Fenn (the Slipways)            Pinned Under the Frame (burst), Launch the Hull (interrupt)
+  Master-at-Arms Brannoc Teale (the Flagship)      Muster the Watch (taunt), Close Ranks (hold burst)
 """
 from combat.encounters import boss, rule
 from combat.encounters.base import BossRule, warn, unwarn
@@ -453,3 +460,65 @@ class RearAdmiralSallow(RouteBoss):
                hp=(0.05, 0.06), damage=(0.75, 0.6)),
              M("soak", "Signal the Broadside", phase=3, every=(4, 4), turns=2, power=(1.6, 3.0), school="fire"),
              M("cast", "Sail by Midsummer", heroic=True, every=(0, 6), window=2, power=(0.0, 0.8), school="arcane")]
+
+
+# ============================================================================================ heroic only, one a wing
+# tools/build_route_heroic_bosses.py places them (each map's SPEC["heroic_bosses"]) and writes their kits, loot and
+# lore. They only ever fight on heroic, so the normal halves of their numbers are placeholders the sim never sees.
+@boss("Elder Skrrath, Half-Moulted")
+class ElderSkrrath(RouteBoss):
+    """Heroic only, in the Shed Hall. Shed the Shell: the old shell comes off in pieces across a row (brace it). Hard
+    New Shell: while the new one sets, spells glance off it and come back (hold them)."""
+    KIT = (1.0, 2.5)
+    MECHS = [M("row", "Shed the Shell", every=(5, 4), first=2, turns=2, power=(0.2, 1.1)),
+             M("reflect", "Hard New Shell", every=(5, 4), first=4, turns=(2, 2), power=(0.15, 0.8))]
+
+
+@boss("Railmaster Odo Pryce")
+class RailmasterPryce(RouteBoss):
+    """Heroic only, on the Charging Rail. Lock the Couplings: the rail takes his blows (hold your burst). Overcharged:
+    the charge builds in whoever's holding him until a magic dispel clears it."""
+    KIT = (1.0, 1.2)
+    MECHS = [M("wall", "Lock the Couplings", every=(6, 5), power=(-0.6, -0.7), turns=2),
+             M("stack", "Overcharged", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.03, 0.2),
+               dispel="magic", school="nature", answer="dispel it (magic)")]
+
+
+@boss("The Coldhearth")
+class TheColdhearth(RouteBoss):
+    """Heroic only, in the Long Hall: the hall's great fire, gone blue and cold. Banked Embers: it banks itself down
+    and blows glance off (hold your burst). The Hearth Goes Out: it's burning down, and harder every turn once it starts
+    (a race)."""
+    KIT = (1.0, 1.7)
+    MECHS = [M("wall", "Banked Embers", every=(6, 5), power=(-0.6, -0.7), turns=2),
+             M("timer", "The Hearth Goes Out", after=(14, 11), per=(10, 13), cap=(8, 8))]
+
+
+@boss("The Titan's Breath")
+class TheTitansBreath(RouteBoss):
+    """Heroic only, in the Breath's Throat. Mirror of Rime: spells come back on their casters (hold them). Frostbite:
+    a chill that deepens on someone until a magic dispel thaws it."""
+    KIT = (1.0, 1.2)
+    MECHS = [M("reflect", "Mirror of Rime", every=(5, 4), turns=(2, 2), power=(0.15, 0.8)),
+             M("stack", "Frostbite", at="other", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.03, 0.18),
+               dispel="magic", school="frost", answer="dispel it (magic)")]
+
+
+@boss("Shipwright Dorcas Fenn")
+class ShipwrightFenn(RouteBoss):
+    """Heroic only, on the West Slip. Pinned Under the Frame: someone out of the fight until the party hurts her enough
+    to let them up (burst). Launch the Hull: the whole slip comes down the ways unless she's stopped (interrupt)."""
+    DANGERS = ("killing DoT", "party blast")
+    KIT = (1.0, 0.55)
+    MECHS = [M("remove", "Pinned Under the Frame", every=(6, 4), first=3, turns=(3, 3), free=(0.1, 0.25),
+               dot=(0.17, 1.2)),
+             M("cast", "Launch the Hull", every=(6, 5), first=4, window=2, power=(0.16, 0.7))]
+
+
+@boss("Master-at-Arms Brannoc Teale")
+class MasterAtArmsTeale(RouteBoss):
+    """Heroic only, in the Waist. Muster the Watch: his marines go for the healer until someone taunts them off. Close
+    Ranks: the shields go up round him (hold your burst)."""
+    KIT = (1.0, 2.1)
+    MECHS = [M("fixate", "Muster the Watch", every=(5, 4), first=3, creatures=["Rootcutter Marine"]),
+             M("wall", "Close Ranks", every=(6, 5), power=(-0.6, -0.7), turns=2)]
