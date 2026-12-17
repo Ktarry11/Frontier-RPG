@@ -2259,15 +2259,27 @@ class OverworldScreen(BaseScreen):
         quest_mgr = get_quest_manager()
         quest_mgr.refresh_gather_progress(player)       # FETCH / DELIVER quests flip to "?" as soon as the bag is full enough
         quest_mgr.viewer = player                       # specialisation quests show for the player's own trades
-        quest_indicators = {}
-        for npc in list(vendors_in_zone) + list(ambient_npcs_in_zone):
-            npc_id = getattr(npc, "vendor_id", None) or getattr(npc, "npc_id", None)
-            if npc_id:
-                indicator = quest_mgr.get_indicator_for_npc(npc_id, player.level)
-                if indicator:
-                    quest_indicators[npc_id] = indicator
-                elif "flight" in services_for_npc(npc):
-                    quest_indicators[npc_id] = "green_exclaim"   # flight masters wear a green "!"
+        # Kyle, 16 Dec 2026: "booty bay is too laggy to play". Asking every giver every frame was most of the frame in a
+        # busy town. The markers are now worked out again the moment any quest changes status (a kill finishing one,
+        # a hand-in, a bag filling: Quest.STATUS_VERSION), the zone changes or you level, and otherwise once a
+        # second for the slow things (reputation, the day's board), so a "!" still turns "?" at once.
+        from world.quest import Quest
+        qi_key = (zone.name, player.level, Quest.STATUS_VERSION, len(quest_mgr.quests))
+        now_ms = pygame.time.get_ticks()
+        qi = getattr(self, "_quest_indicator_cache", None)
+        if qi is not None and qi[0] == qi_key and now_ms - qi[1] < 1000:
+            quest_indicators = qi[2]
+        else:
+            quest_indicators = {}
+            for npc in list(vendors_in_zone) + list(ambient_npcs_in_zone):
+                npc_id = getattr(npc, "vendor_id", None) or getattr(npc, "npc_id", None)
+                if npc_id:
+                    indicator = quest_mgr.get_indicator_for_npc(npc_id, player.level)
+                    if indicator:
+                        quest_indicators[npc_id] = indicator
+                    elif "flight" in services_for_npc(npc):
+                        quest_indicators[npc_id] = "green_exclaim"   # flight masters wear a green "!"
+            self._quest_indicator_cache = (qi_key, now_ms, quest_indicators)
         
         # Draw tilemap with camera follow (includes vendors and recruits with npc_color)
         cave_spawn_positions = None

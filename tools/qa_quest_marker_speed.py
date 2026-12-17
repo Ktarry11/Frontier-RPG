@@ -9,6 +9,11 @@ giver's quests is unlocked. That check walked all of the game's quests to find a
 full of givers ran at 8 fps once Winterspring took the count past a few thousand. The lookup is built once now
 (world/quest_manager._find_predecessor). This times the unlock check over every quest in the game and fails if it
 creeps back toward a walk.
+
+Kyle, 16 Dec 2026: "booty bay is too laggy to play....i noticed a lot of zones are stuttering badly". Two more walks
+had crept in. Every callboard daily asked for the day's whole board, worked out from scratch (Booty Bay: 3.7 seconds
+a frame at 60), and the achievement check every four seconds counted every quest once per zone achievement (half a
+second each time, anywhere in the world). Both are remembered now; this times them too.
 """
 import os
 import sys
@@ -21,6 +26,10 @@ os.chdir(ROOT)
 
 #: microseconds an unlock check may take on average; the walk took about 140, the lookup takes well under 10
 LIMIT_US = 40
+#: microseconds a callboard daily's "can I take this?" may take; working out the board each time took about 4000
+WHY_NOT_LIMIT_US = 100
+#: milliseconds one achievement check may take; it took about 500
+ACH_LIMIT_MS = 60
 
 
 def findings():
@@ -34,10 +43,36 @@ def findings():
     for qid in ids:
         qm._is_unlocked(qid)
     us = (time.perf_counter() - t) / len(ids) * 1e6
+    bad = []
     if us > LIMIT_US:
-        return [f"an unlock check takes {us:.0f} microseconds over {len(ids)} quests (limit {LIMIT_US}): "
-                f"quest markers will drag the frame rate in the capitals"]
-    return []
+        bad.append(f"an unlock check takes {us:.0f} microseconds over {len(ids)} quests (limit {LIMIT_US}): "
+                   f"quest markers will drag the frame rate in the capitals")
+
+    from world import callboard
+    boards = [q for q in qm.quests.values() if callboard.info(q)]
+    if boards:
+        callboard.why_not(qm, boards[0])
+        t = time.perf_counter()
+        for q in boards:
+            callboard.why_not(qm, q)
+        us = (time.perf_counter() - t) / len(boards) * 1e6
+        if us > WHY_NOT_LIMIT_US:
+            bad.append(f"a callboard daily's check takes {us:.0f} microseconds over {len(boards)} dailies "
+                       f"(limit {WHY_NOT_LIMIT_US}): every board in town will drag the frame rate")
+
+    from entities.character import Character
+    from world import achievements
+    hero = Character(name="Tester", char_class="warrior", level=60)
+    achievements.progress(achievements.all_achievements()[0], hero, None)
+    t = time.perf_counter()
+    for a in achievements.all_achievements():
+        if not achievements.done(a["id"]):
+            achievements.progress(a, hero, None)
+    ms = (time.perf_counter() - t) * 1000
+    if ms > ACH_LIMIT_MS:
+        bad.append(f"working out every achievement's progress takes {ms:.0f} ms (limit {ACH_LIMIT_MS}): the "
+                   f"overworld does it every four seconds, so the game will hitch that often")
+    return bad
 
 
 if __name__ == "__main__":

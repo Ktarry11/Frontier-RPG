@@ -671,16 +671,54 @@ def done_at(aid):
         return None
 
 
+_ZONE_DONE = {"key": None, "counts": {}}
+
+
+def _zone_done_counts():
+    """Quests finished in each zone, counted in one pass and kept until a quest's status changes. Counting it again
+    for each of the 266 zone achievements made every check half a second, a stutter every four seconds anywhere in the
+    world (Kyle, 16 Dec 2026: "a lot of zones are stuttering badly")."""
+    from world.quest_manager import get_quest_manager
+    from world.quest import Quest, QuestStatus
+    qm = get_quest_manager()
+    key = (id(qm), len(qm.quests), Quest.STATUS_VERSION)
+    if _ZONE_DONE["key"] != key:
+        counts = {}
+        for q in qm.quests.values():
+            if q.status == QuestStatus.COMPLETED:
+                z = getattr(q, "zone", None)
+                counts[z] = counts.get(z, 0) + 1
+        _ZONE_DONE["key"], _ZONE_DONE["counts"] = key, counts
+    return _ZONE_DONE["counts"]
+
+
+_LEARNED = {"key": None, "by_kind": {}}
+
+
+def _learned_of_kind(kind):
+    """The Collection's learned entries of one kind, sorted once per change to the Collection rather than once per
+    achievement that counts them."""
+    from world.collection import entries
+    col = _col()
+    key = (id(col), len(col.learned))
+    if _LEARNED["key"] != key:
+        by_kind = {}
+        for e in entries():
+            if col.has(e["id"]):
+                by_kind.setdefault(e["kind"], []).append(e)
+        _LEARNED["key"], _LEARNED["by_kind"] = key, by_kind
+    if kind is None:
+        return [e for group in _LEARNED["by_kind"].values() for e in group]
+    return _LEARNED["by_kind"].get(kind, [])
+
+
 def progress(a, player=None, party=None):
     """How far along you are: a number to compare with a["need"]."""
     m = a["measure"]
     k = m[0]
     try:
         if k == "zone":
-            from world.quest_manager import get_quest_manager
-            from world.quest import QuestStatus
-            return sum(1 for q in get_quest_manager().quests.values()
-                       if getattr(q, "zone", None) == m[1] and q.status == QuestStatus.COMPLETED)
+            return _zone_done_counts().get(m[1], 0)
         if k == "stories":
             return sum(1 for x in all_achievements() if x["id"].startswith("zone_") and
                        not x["id"].startswith("zone_all_") and done(x["id"]))
@@ -705,11 +743,9 @@ def progress(a, player=None, party=None):
             from world.faction_manager import get_faction_manager
             return sum(1 for f in get_faction_manager().factions.values() if f.tier_id() == "exalted")
         if k == "col":
-            from world.collection import learned_entries
-            return len(learned_entries(m[1]))
+            return len(_learned_of_kind(m[1]))
         if k == "col_rarity":
-            from world.collection import learned_entries
-            return sum(1 for e in learned_entries(m[1]) if e.get("rarity") == m[2])
+            return sum(1 for e in _learned_of_kind(m[1]) if e.get("rarity") == m[2])
         if k == "riding":
             from world.travel_manager import get_travel_manager
             return int(getattr(get_travel_manager(), "riding_rank", 0) or 0)

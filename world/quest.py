@@ -233,6 +233,7 @@ class QuestRewardGearChoice:
 
 
 class Quest:
+    STATUS_VERSION = 0
     """One quest definition + its live per-character progress state.
 
     A single Quest object represents both the authored template (title,
@@ -332,6 +333,19 @@ class Quest:
         self.turn_in_text = turn_in_text
 
         self.status = QuestStatus.NOT_STARTED
+
+    # Every status change bumps STATUS_VERSION, so a question asked of every held quest (world/callboard._held) can
+    # be answered once and remembered until something is taken, handed in or dropped. Booty Bay spent most of each
+    # frame walking every quest in the game for the few in your log (Kyle, 16 Dec 2026).
+    @property
+    def status(self):
+        return self._status
+
+    @status.setter
+    def status(self, value):
+        if getattr(self, "_status", None) is not value:
+            Quest.STATUS_VERSION += 1
+        self._status = value
 
     @property
     def collector_npc_id(self):
