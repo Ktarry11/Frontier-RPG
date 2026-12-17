@@ -162532,6 +162532,130 @@
           "stat_mods": {}
         }
       }
+    ],
+    "elder_skrrath,_half_moulted": [
+      {
+        "name": "Old Chitin Rake",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Half-Shed Slam",
+        "kind": "damage",
+        "amount": 384,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "railmaster_odo_pryce": [
+      {
+        "name": "Coupling Spanner",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Rail Spike",
+        "kind": "damage",
+        "amount": 428,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "the_coldhearth": [
+      {
+        "name": "Cold Flame",
+        "kind": "damage",
+        "amount": 361,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Gout of Blue Fire",
+        "kind": "damage",
+        "amount": 462,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "the_titans_breath": [
+      {
+        "name": "Freezing Gust",
+        "kind": "damage",
+        "amount": 378,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Whiteout",
+        "kind": "damage",
+        "amount": 484,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "shipwright_dorcas_fenn": [
+      {
+        "name": "Adze Cut",
+        "kind": "damage",
+        "amount": 431,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drive the Treenail",
+        "kind": "damage",
+        "amount": 552,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "master_at_arms_brannoc_teale": [
+      {
+        "name": "Boarding Cutlass",
+        "kind": "damage",
+        "amount": 448,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pommel to the Jaw",
+        "kind": "damage",
+        "amount": 574,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Muster the Watch",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Rootcutter Marine",
+          "template": "humanoid_warrior",
+          "kit": "rootcutter_marine",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
     ]
   }
 }

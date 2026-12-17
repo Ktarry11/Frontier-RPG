@@ -673,6 +673,25 @@ softer or flatter than the target and go on the heroic audit list with the Sexto
 Bjarnok** and **Gantry-Captain Sefton Morrow** (5-6 of 8 either way). **Queen Asvra** is the hardest heroic boss on the
 route (careless 1/8, smart 3/8).
 
+**Heroic-only bosses, one a wing** (`tools/build_route_heroic_bosses.py`; the four route builders call it last, after
+lean_boss_kits, so a builder rerun can't drop them from its encounter rows). Each stands in a room that had no boss, and
+asks for two things no normal boss in its wing does. On stand-in art until RH1 lands (project doc
+`claude/route_heroic_bosses_art_prompt.md`).
+
+| Boss | Wing, room | Mechanics | Heroic, 8-10 fights: careless / smart |
+|---|---|---|---|
+| Elder Skrrath, Half-Moulted (30) | the Marrow Shaft, the Shed Hall | Shed the Shell (brace a row), Hard New Shell (reflect) | 4/8 / 6/8 |
+| Railmaster Odo Pryce (34) | the Thunderwell, the Charging Rail | Lock the Couplings (hold burst), Overcharged (tank stack, magic) | 2/8 / 6/8 |
+| The Coldhearth (37) | Vorgrun's Upper Hall, the Long Hall | Banked Embers (hold burst), The Hearth Goes Out (a race) | 2/10 / 9/10 |
+| The Titan's Breath (39) | Vorgrun's Frozen Deep, the Breath's Throat | Mirror of Rime (reflect), Frostbite (a stack, magic) | 0/8 / 8/8 |
+| Shipwright Dorcas Fenn (45) | the Slipways, the West Slip | Pinned Under the Frame (burst), Launch the Hull (interrupt) | 0/8 / 4/8 |
+| Master-at-Arms Brannoc Teale (47) | the Flagship, the Waist | Muster the Watch (taunt), Close Ranks (hold burst) | 3/10 / 7/10 |
+
+A fifth lesson: a **drain** (the boss heals off whoever's lowest) gives the party nothing to act on, so it doesn't
+separate careful play from careless any more than a hold does. Skrrath and the Coldhearth were first written with one
+and came out the same either way; both were rewritten. tools/qa_heroic.py section 9 now checks every map that lists a
+heroic-only boss (eight), not just the Lapidary.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

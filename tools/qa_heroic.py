@@ -49,6 +49,7 @@ def main():
     from world import zone_manager as ZM
     from world.travel_manager import TravelManager, get_travel_manager
 
+    checked_heroic_only = []
     tm = get_travel_manager()
     saved = (tm.heroic_run, dict(tm.heroic_locks))
     old_live = getattr(ZM, "LIVE", None)
@@ -225,35 +226,44 @@ def main():
         check('getattr(item, "material_id", None)' in ow, "the overworld can't loot materials from a chest")
         # 9. HEROIC-ONLY BOSSES (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons"): a map's
         # heroic_boss_positions join its boss list on a heroic run, really spawn, and stay away on a normal one
-        from tools import handbuilt_lapidary as LP
+        # every map that lists heroic-only bosses (the Lapidary, the Founders' Deep, and one in each of the Caelora
+        # route's six wings, tools/build_route_heroic_bosses.py), so a new one can't pass by not being looked at
+        import importlib
         from world.creature_manager import CreatureManager
         from world.cave_spawns import CaveSpawnManager
-        z = LP.generate()
-        extra = {n for (_x, _y, n) in z.heroic_boss_positions}
-        check(len(extra) >= 1, "the Lapidary lists no heroic-only bosses")
         real_active = H.active
         try:
             cm = CreatureManager()
-            for on in (False, True):
-                H.active = lambda *a, _on=on, **k: _on
-                pos = ZM.heroic_boss_positions(z) or []
-                names = {p[2] for p in pos if len(p) == 3}
-                csm = CaveSpawnManager(cm)
-                csm.populate(z, z.region, boss_position=z.boss_position, boss_positions=pos, place_trash=False)
-                spawned = {s.creature_name for s in csm.spawns if getattr(s, "is_boss", False)}
-                if on:
-                    check(extra <= names and extra <= spawned,
-                          f"a heroic run of the Lapidary doesn't place its heroic-only bosses ({sorted(extra - spawned)})")
-                else:
-                    check(not (extra & names) and not (extra & spawned),
-                          f"a normal run of the Lapidary places heroic-only bosses ({sorted(extra & spawned)})")
+            for mod in ("handbuilt_lapidary", "handbuilt_founders_deep", "handbuilt_marrow_shaft",
+                        "handbuilt_thunderwell", "handbuilt_vorgrun_upper", "handbuilt_vorgrun_deep",
+                        "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship"):
+                MP = importlib.import_module(f"tools.{mod}")
+                z = MP.generate()
+                extra = {n for (_x, _y, n) in z.heroic_boss_positions}
+                check(len(extra) >= 1, f"{MP.NAME} lists no heroic-only bosses")
+                for on in (False, True):
+                    H.active = lambda *a, _on=on, **k: _on
+                    pos = ZM.heroic_boss_positions(z) or []
+                    names = {p[2] for p in pos if len(p) == 3}
+                    csm = CaveSpawnManager(cm)
+                    csm.populate(z, z.region, boss_position=z.boss_position, boss_positions=pos, place_trash=False)
+                    spawned = {s.creature_name for s in csm.spawns if getattr(s, "is_boss", False)}
+                    if on:
+                        check(extra <= names and extra <= spawned,
+                              f"a heroic run of {MP.NAME} doesn't place its heroic-only bosses "
+                              f"({sorted(extra - spawned)})")
+                    else:
+                        check(not (extra & names) and not (extra & spawned),
+                              f"a normal run of {MP.NAME} places heroic-only bosses ({sorted(extra & spawned)})")
+                checked_heroic_only.append(MP.NAME)
         finally:
             H.active = real_active
     finally:
         tm.heroic_run, tm.heroic_locks = saved
         ZM.LIVE = old_live
 
-    print("heroic doors, lockouts, monsters, loot, trash, chests, rep and materials checked")
+    print("heroic doors, lockouts, monsters, loot, trash, chests, rep and materials checked; heroic-only bosses on "
+          f"{len(checked_heroic_only)} maps")
     if fails:
         print(f"FAIL {len(fails)}:")
         for x in fails[:25]:
