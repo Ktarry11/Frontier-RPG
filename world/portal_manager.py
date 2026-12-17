@@ -860,9 +860,15 @@ class PortalManager:
                 (1, 40): ("Low Hoist", 114, 74),                # back to town: arrive (114,72)
                 (152, 148): ("The Lenswold", 5, 34),            # over the Hoist Bridge: arrive (5,32)
                 (186, 96): ("The Seam Heart", 80, 12),          # down along the vein under the Brightvein
+                (110, 56): ("The Lapidary", 12, 106),           # down the crews' blast hole under the camp
             },
             "The Old Workings": {(4, 40): ("The North Shardcut", 29, 160)},
             "The Seam Heart": {(80, 8): ("The South Shardcut", 183, 96)},
+            # the Lapidary (tools/handbuilt_lapidary.py): the Shardcut's dungeon, a fast exit past Maud Varrow
+            "The Lapidary": {
+                (12, 111): ("The South Shardcut", 110, 52),
+                (149, 56): ("The South Shardcut", 110, 52),     # the fast exit past the Crew-Boss
+            },
             # ===== THE CROWNLANDS (docs/crownlands_brief.md): the route's last map, 18-24, on to Aurelion =====
             "The Crownlands": {
                 (100, 2): ("The Lenswold", 130, 216),           # back up the Crown Stair: arrive (130,214)

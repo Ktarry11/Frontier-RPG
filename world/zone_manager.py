@@ -21,6 +21,23 @@ from world.zone_keys import zone_key as _zk
 #: the most recently made ZoneManager (the game makes one)
 LIVE = None
 
+
+def heroic_boss_positions(zone):
+    """A dungeon's boss chambers for this run. Kyle, 17 Dec 2026: "heroics continue mechanisms of regular dungeon but an
+    extra boss or two in Dungeons and old bosses have stronger + new mechanics." A map lists its heroic-only bosses in
+    zone.heroic_boss_positions, [(x, y, name)], and they join the boss list only when the party walks in on a heroic run
+    (world/heroic.active). On a normal run those chambers stay empty."""
+    base = list(getattr(zone, "boss_positions", None) or [])
+    extra = list(getattr(zone, "heroic_boss_positions", None) or [])
+    if not extra:
+        return base or None
+    try:
+        from world.heroic import active
+        on = active(getattr(zone, "name", None))
+    except Exception:                      # noqa: BLE001
+        on = False
+    return (base + extra) if on else (base or None)
+
 class ZoneManager:
     """Manages all zones and player movement."""
     
@@ -790,7 +807,7 @@ class ZoneManager:
                     new_zone,
                     new_zone.region,
                     boss_position=getattr(new_zone, "boss_position", None),
-                    boss_positions=getattr(new_zone, "boss_positions", None),
+                    boss_positions=heroic_boss_positions(new_zone),
                     place_trash=self.has_fixed_spawns(),
                 )
                 # A RAID keeps the week's kills (world/raid.py): what's dead stays dead until the reset
