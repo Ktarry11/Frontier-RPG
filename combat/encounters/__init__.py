@@ -60,6 +60,7 @@ def _load():
     from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
     from combat.encounters import underforge  # noqa: F401  (the Underforge of the First House, the Celestial raid)
     from combat.encounters import lapidary  # noqa: F401  (the Lapidary, the Shardcut's dungeon, 13-16)
+    from combat.encounters import founders_deep  # noqa: F401  (the Founders' Deep, the Crownlands' dungeon, 21-25)
 
 
 def scripted(name):

@@ -864,6 +864,11 @@ class PortalManager:
             },
             "The Old Workings": {(4, 40): ("The North Shardcut", 29, 160)},
             "The Seam Heart": {(80, 8): ("The South Shardcut", 183, 96)},
+            # the Founders' Deep (tools/handbuilt_founders_deep.py): the Crownlands' dungeon, a fast exit past the founder
+            "The Founders' Deep": {
+                (76, 129): ("The Crownlands", 184, 192),
+                (76, 0): ("The Crownlands", 184, 192),          # up the apse's stair, past Casimir Ardenne
+            },
             # the Lapidary (tools/handbuilt_lapidary.py): the Shardcut's dungeon, a fast exit past Maud Varrow
             "The Lapidary": {
                 (12, 111): ("The South Shardcut", 110, 52),
@@ -877,6 +882,7 @@ class PortalManager:
                 (28, 214): ("The Levy Vaults", 48, 77),         # down the stair under the Valcrest Bastide
                 (100, 258): ("Aurelion", 130, 10),               # through the north gate: arrive (130,8)
                 (198, 232): ("The Coffer Ring", 180, 185),      # down the Sunward Causeway: arrive (180,183)
+                (184, 196): ("The Founders' Deep", 76, 124),    # down the Ascendancy's dig on the middle founder's islet
             },
             "Ardenhall": {(1, 50): ("The Crownlands", 189, 116)},
             "The Folly Grottoes": {(4, 36): ("The Crownlands", 22, 90)},
