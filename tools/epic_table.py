@@ -670,6 +670,13 @@ FINAL_BOSSES = {
     "Captain Ardessa Rake": ("The Lashings", 0.05),
     "Glassmaw": ("The Mother Vein", 0.05),
     "Admiral Hedessa Crane": ("The Captain's Cabin", 0.05),
+    # these four were written into epic_drops.json by their content builders, so a rebuild from this table dropped
+    # them; the table is now the one place they live (17 Dec 2026)
+    "The Marrowmaw": ("The Marrow Shaft", 0.02),
+    "Queen Asvra the Frostcrowned": ("Vorgrun Hall: The Upper Hall", 0.02),
+    "Hrimthal, the Bound Winter": ("Vorgrun Hall: The Frozen Deep", 0.02),
+    "The Thunderwell's Heart": ("The Thunderwell", 0.02),
+    "The Eighth Anchor": ("The Eighth Ring", 0.05),          # Aurelion's first dungeon (17 Dec 2026)
     "The Thirst": ("The Cistern", 0.05),
     "Thane Morrun the Unmade": ("Khaz Varun, the Black Hollow", 0.05),
     "Zar'gothrax the Unbound": ("Jaedenar", 0.05),
@@ -849,6 +856,15 @@ DUNGEON = [
     ("Midsummer Signal Gun", "ranged", "weapon", "gun", 50, "agi_physical",
      "The gun Sallow meant to fire from the Rootcutter's stern on the day the fleet sailed for the World Tree.",
      "gear_wow_gun_rifle_02", "Rear Admiral Corvina Sallow"),
+    # ---- the Eighth Ring (The Eighth Anchor, 52)
+    ("Crest-Staff of the Eighth", "main_hand", "weapon", "staff", 55, "int_caster",
+     "The Eighth Ring's sun crest once hung over the Magistracy door. A salvager bound it to a cable spar and the "
+     "Anchor's light has run up the wood ever since.",
+     "gear_wow_staff_goldfeathered_01", "The Eighth Anchor"),
+    ("Legguards of the Last Socket", "legs", "armor", "plate", 55, "str_physical",
+     "The warden who stood in the Anchor's socket when the Ring fell wore these. The plates are still pale where "
+     "the crystal's light struck them and never quite went out.",
+     "gear_wow_plate_legs_argent", "The Eighth Anchor"),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

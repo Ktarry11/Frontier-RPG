@@ -55,6 +55,7 @@ OUT_OF = [
     (r"^The Admiralty Yards: The Slipways$", ["ent_exit_foundry"]),
     (r"^The Lapidary$", ["ent_exit_mine_adit"]),                      # the Shardcut (17 Dec 2026)
     (r"^The Founders' Deep$", ["ent_exit_crypt_stairs_b"]),          # the Crownlands (17 Dec 2026)
+    (r"^The Eighth Ring$", ["ent_exit_ae_stair_up"]),                 # Aurelion (17 Dec 2026)
     (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
@@ -115,6 +116,7 @@ INTO = [
     (r"^The Admiralty Yards: The Slipways$", ["ent_dock_slipway"]),
     (r"^The Lapidary$", ["ent_collapsed_mine"]),
     (r"^The Founders' Deep$", ["ent_sunken_crypt_stairs"]),
+    (r"^The Eighth Ring$", ["ent_dock_ae_skiff_platform"]),         # the hoist line off the stub's tip
     (r"^The Admiralty Yards: The Flagship$", ["ent_door_ship_hatch_down"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
@@ -531,6 +533,23 @@ def _place_posts(tilemap, tiles, others, posts, dest):
     return a
 
 
+def _clusters(tiles, gap=4):
+    """Group door tiles that sit within `gap` of each other (a border strip is one exit, not forty)."""
+    left, out = sorted(tiles), []
+    while left:
+        group = [left.pop(0)]
+        grew = True
+        while grew:
+            grew = False
+            for t in list(left):
+                if any(abs(t[0] - g[0]) <= gap and abs(t[1] - g[1]) <= gap for g in group):
+                    group.append(t)
+                    left.remove(t)
+                    grew = True
+        out.append(group)
+    return out
+
+
 def frame_exits(zones, portal_manager, cave_names):
     """Frame every bare exit on every map. `zones` is {name: tilemap}. Returns
     {"placed": n, "skipped": [(src, dest, why), ...]}."""
@@ -542,9 +561,22 @@ def frame_exits(zones, portal_manager, cave_names):
         if secrets.is_door(src, x, y):
             continue        # a secret door is a room in the wall: no frame, nothing that says "way out"
         by_src.setdefault(src, {}).setdefault(dest[0], []).append((x, y))
+    # Two doors far apart that lead to the same place are two exits, each with its own frame: a dungeon's way in
+    # and its fast exit past the last boss both go back to the parent map, and framing them as one group stood a
+    # single frame over whichever sorted to the middle, so every dungeon had one bare door (17 Dec 2026).
+    # Only inside caves and dungeons, where every door is a way out.
+    for src in by_src:
+        if src not in cave_names:
+            continue        # out of doors a second way to the same map may be meant to be found, so it stays bare
+        split = {}
+        for dest, tiles in by_src[src].items():
+            for n, cl in enumerate(_clusters(tiles)):
+                split[dest if n == 0 else (dest, n)] = cl
+        by_src[src] = split
 
     # A dungeon map you can walk into from the open world is the dungeon's top level.
-    surface = {dest for src, dests in by_src.items() if src not in cave_names for dest in dests}
+    surface = {(d[0] if isinstance(d, tuple) else d) for src, dests in by_src.items() if src not in cave_names
+               for d in dests}
 
     for src in sorted(by_src):
         tilemap = zones.get(src)
@@ -554,8 +586,9 @@ def frame_exits(zones, portal_manager, cave_names):
         src_region = getattr(tilemap, "region", "") or ""
         all_tiles = {t for tiles in by_src[src].values() for t in tiles}
         turn = {}
-        for dest in sorted(by_src[src]):
+        for dest in sorted(by_src[src], key=str):
             tiles = by_src[src][dest]
+            dest = dest[0] if isinstance(dest, tuple) else dest       # a second cluster is keyed (dest, n)
             if _framed(tilemap, tiles) or frozenset((src, dest)) in UNFRAMED:
                 continue
             dest_map = zones.get(dest)

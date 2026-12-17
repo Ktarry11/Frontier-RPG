@@ -47,22 +47,22 @@
           "rarity": "uncommon",
           "armor_type": null,
           "weapon_type": "bow",
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "crit_chance_physical": 5
+            "attack_power": 18
           },
           "armor_value": 0,
           "required_level": 54,
           "sell_price": 8310,
-          "identity": "hunter_crit",
+          "identity": "hunter",
           "icon_id": "gear_inv_weapon_bow_10",
           "weapon_damage_min": 62,
           "weapon_damage_max": 85,
-          "attack_speed": 2.5,
+          "attack_speed": 2.7,
           "block_value": 0
         },
         {
@@ -151,20 +151,20 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "agility": 10,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 8
+            "attack_power": 25
           },
           "armor_value": 0,
           "required_level": 54,
           "sell_price": 9868,
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_weapon_shortblade_16",
           "weapon_damage_min": 73,
           "weapon_damage_max": 100,
-          "attack_speed": 1.9,
+          "attack_speed": 1.7,
           "block_value": 0
         },
         {
@@ -258,11 +258,11 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
+            "spirit": 6,
             "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 26
           },
           "armor_value": 0,
           "required_level": 54,
@@ -283,16 +283,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 11,
-            "dodge_rating": 7
+            "defense_rating": 11
           },
           "armor_value": 229,
           "required_level": 54,
           "sell_price": 6752,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_gauntlets_31"
         },
         {
@@ -302,19 +302,19 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 6
+            "attack_power": 19
           },
           "armor_value": 152,
           "required_level": 54,
           "sell_price": 5713,
-          "identity": "hunter_crit",
-          "icon_id": "gear_inv_belt_25"
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_08"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -353,20 +353,20 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
+            "spirit": 6,
             "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 28
+            "healing_power": 29
           },
           "armor_value": 0,
           "required_level": 54,
           "sell_price": 10248,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_mace_08",
           "weapon_damage_min": 75,
           "weapon_damage_max": 101,
-          "attack_speed": 2.9,
+          "attack_speed": 2.8,
           "block_value": 0
         },
         {
@@ -378,11 +378,11 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 10
+            "agility": 13,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 24
           },
           "armor_value": 140,
           "required_level": 54,
@@ -399,17 +399,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "hit_rating": 5
+            "attack_power": 18
           },
           "armor_value": 0,
           "required_level": 54,
           "sell_price": 6473,
-          "identity": "strength_hit",
-          "icon_id": "gear_inv_jewelry_necklace_04"
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_10"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -452,20 +452,20 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 14
+            "strength": 20,
+            "stamina": 13
           },
           "secondary_stats": {
-            "attack_power": 49,
-            "crit_chance_physical": 17
+            "attack_power": 56
           },
           "armor_value": 0,
           "required_level": 55,
           "sell_price": 13484,
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_inv_sword_42",
           "weapon_damage_min": 101,
           "weapon_damage_max": 137,
-          "attack_speed": 3.6,
+          "attack_speed": 3.3,
           "block_value": 0
         },
         {
@@ -477,16 +477,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6
+            "agility": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 5
+            "attack_power": 21
           },
           "armor_value": 97,
           "required_level": 55,
           "sell_price": 5394,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_bracer_13"
         },
         {
@@ -498,16 +498,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "spell_hit_rating": 9
+            "spell_power": 26
           },
           "armor_value": 59,
           "required_level": 55,
           "sell_price": 8630,
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_helmet_53"
         }
       ],
@@ -565,17 +564,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "haste": 7
+            "spell_power": 21
           },
           "armor_value": 48,
           "required_level": 54,
           "sell_price": 5933,
-          "identity": "haste_caster",
-          "icon_id": "gear_inv_belt_02"
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_35"
         },
         {
           "name": "Lensgrinder's Sabatons",
@@ -688,17 +686,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "crit_chance_spell": 6
+            "spell_power": 18
           },
           "armor_value": 0,
           "required_level": 55,
           "sell_price": 6473,
-          "identity": "caster_crit",
-          "icon_id": "gear_inv_jewelry_necklace_06"
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -756,16 +753,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "crit_chance_physical": 6
+            "attack_power": 18,
+            "hit_rating": 5
           },
           "armor_value": 43,
           "required_level": 54,
           "sell_price": 5933,
-          "identity": "rogue_crit",
+          "identity": "physical",
           "icon_id": "gear_inv_misc_cape_02"
         },
         {
@@ -777,16 +774,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 7
+            "spirit": 6,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 21
+            "healing_power": 24
           },
           "armor_value": 48,
           "required_level": 54,
           "sell_price": 5394,
-          "identity": "spirit_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_bracer_09"
         },
         {
@@ -798,16 +795,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "hit_rating": 9
+            "attack_power": 28
           },
           "armor_value": 337,
           "required_level": 54,
           "sell_price": 10788,
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_pants_08"
         }
       ],
@@ -902,16 +899,15 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 7,
-            "intellect": 3
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 5
+            "attack_power": 19
           },
           "armor_value": 155,
           "required_level": 55,
           "sell_price": 7012,
-          "identity": "crusader_crit",
+          "identity": "earthen",
           "icon_id": "gear_inv_gauntlets_09"
         }
       ],
@@ -972,7 +968,7 @@
           "icon_id": "gear_inv_staff_25",
           "weapon_damage_min": 40,
           "weapon_damage_max": 55,
-          "attack_speed": 3.3,
+          "attack_speed": 3.2,
           "block_value": 0
         },
         {
@@ -1062,16 +1058,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 9
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "crit_chance_spell": 7
+            "spell_power": 25
           },
           "armor_value": 58,
           "required_level": 54,
           "sell_price": 8310,
-          "identity": "battlemage",
+          "identity": "caster",
           "icon_id": "gear_inv_shoulder_11"
         },
         {
@@ -1083,16 +1078,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "agility": 11,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "crit_chance_physical": 10
+            "attack_power": 29
           },
           "armor_value": 138,
           "required_level": 54,
           "sell_price": 10387,
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_pants_12"
         },
         {
@@ -1104,16 +1099,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 9,
-            "dodge_rating": 5
+            "defense_rating": 11
           },
           "armor_value": 229,
           "required_level": 54,
           "sell_price": 5193,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_bracer_01"
         }
       ],
@@ -1153,20 +1148,20 @@
           "weapon_type": "staff",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 18
+            "agility": 20,
+            "stamina": 13
           },
           "secondary_stats": {
-            "attack_power": 47,
-            "hit_rating": 18
+            "attack_power": 56
           },
           "armor_value": 0,
           "required_level": 54,
           "sell_price": 13484,
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_staff_24",
           "weapon_damage_min": 41,
           "weapon_damage_max": 55,
-          "attack_speed": 3.6,
+          "attack_speed": 3.7,
           "block_value": 0
         },
         {
@@ -1178,16 +1173,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 5
+            "agility": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "hit_rating": 5
+            "attack_power": 21
           },
           "armor_value": 97,
           "required_level": 54,
           "sell_price": 5933,
-          "identity": "physical",
+          "identity": "agility",
           "icon_id": "gear_inv_belt_03"
         },
         {
@@ -1245,16 +1240,16 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8,
-            "stamina": 8
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 19,
+            "haste": 6
           },
           "armor_value": 262,
           "required_level": 54,
           "sell_price": 8630,
-          "identity": "sturdy_caster",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_shield_13",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -1268,18 +1263,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "hit_rating": 6
+            "attack_power": 20
           },
           "armor_value": 155,
           "required_level": 54,
           "sell_price": 7012,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_boots_plate_02"
         },
         {
@@ -1291,16 +1286,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 5
+            "spirit": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 27
           },
           "armor_value": 70,
           "required_level": 54,
           "sell_price": 10788,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shirt_grey_01"
         }
       ],
@@ -1406,11 +1401,385 @@
           "required_level": 55,
           "sell_price": 7012,
           "identity": "arcane",
-          "icon_id": "gear_inv_gauntlets_18"
+          "icon_id": "gear_inv_gauntlets_15"
         }
       ],
       "gear_reward_gear_level": 56,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "auq_salvage_rights",
+      "title": "Salvage Rights (Elite)",
+      "giver_npc_id": "au_dockmaster",
+      "zone": "aurelion",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "The Ascendancy's salvage ships drop into the cloud off the end of the Eighth's stub and come back heavy. Dockmaster Garret Lune wants their salvage stopped at the source.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Salvage-Captain Ottilie Brand",
+          "count": 1,
+          "zone": "eighth_ring"
+        }
+      ],
+      "accept_text": "The Ascendancy's salvage ships don't put in at my docks any more. They drop straight into the cloud off the end of the Eighth's stub, and they come back up so heavy they can barely make the rim. One of my skiff captains followed one down last month, and she swore she saw streets under the cloud with crystal being cut out of them by the cartload. The crews answer to Salvage-Captain Ottilie Brand, who's rigged the whole wreck with winches. Go down the old hoist line off the stub and put an end to her salvage.",
+      "turn_in_text": "Brand's ships came up empty this morning, and two of her crews asked my clerk for passage home.\n\nI didn't want to believe the captain, but she was right. The Eighth is still down there. I've told nobody but Corrin, and he sat on my step for a long while before he said a word.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5460,
+      "reward_gold": 21600,
+      "unique_item_defs": [
+        {
+          "name": "Dockwarden's Spear",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 25,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 65
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 17312,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_07",
+          "weapon_damage_min": 124,
+          "weapon_damage_max": 167,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Dockwarden's Hood",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 72,
+          "required_level": 49,
+          "sell_price": 11079,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_50"
+        },
+        {
+          "name": "Dockwarden's Grips",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 118,
+          "required_level": 49,
+          "sell_price": 9002,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_herd_under_the_cloud",
+      "title": "The Herd Under the Cloud (Elite)",
+      "giver_npc_id": "au_soup_cook",
+      "zone": "aurelion",
+      "level_min": 50,
+      "level_max": 51,
+      "description": "Mother Ysolde Marsh has heard that there are goat bells ringing in the cloud under the city. Her father kept the Eighth's old lead ram, and she wants it put to rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Old Bellwether",
+          "count": 1,
+          "zone": "eighth_ring"
+        }
+      ],
+      "accept_text": "Garret's skiff captain says she heard bells down in the cloud, the same goat bells we hung on the Eighth's herds. My father kept the old lead ram, and it wore the biggest bell of all, so you could hear the whole herd coming from the far side of the pasture. If he's still down there, he's been leading those animals through the dark for longer than you've been alive. They'll have gone wild by now, and he'll be the wildest of them. His herders always called him The Old Bellwether. Find him and let him rest.",
+      "turn_in_text": "So he's gone at last. My father would have wanted it done by someone kind, and I think you were.\n\nI'll light a lamp for him at the memorial tonight. Nobody up here will understand why, and I don't mind that at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_salvage_rights"
+      ],
+      "elite": true,
+      "reward_exp": 5580,
+      "reward_gold": 22050,
+      "unique_item_defs": [
+        {
+          "name": "Souper's Legguards",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "nature_spell_power": 39,
+            "haste": 12
+          },
+          "armor_value": 278,
+          "required_level": 50,
+          "sell_price": 14414,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Souper's Cloak",
+          "slot": "back",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 53,
+          "required_level": 50,
+          "sell_price": 7928,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Souper's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 53,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 353,
+          "required_level": 50,
+          "sell_price": 11532,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_09"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_census_of_the_dead",
+      "title": "The Census of the Dead (Elite)",
+      "giver_npc_id": "au_eighth_elder",
+      "zone": "aurelion",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "Elder Corrin Ashlane's grandmother kept the Eighth's rolls and wouldn't leave the magistracy when the ring began to go. He believes she's still down there, keeping them.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Magistrate Odile Ashlane",
+          "count": 1,
+          "zone": "eighth_ring"
+        }
+      ],
+      "accept_text": "Garret told me what his captain saw under the cloud, and I've hardly slept since. My grandmother kept the Eighth's rolls, every birth and every death, and she wouldn't leave the magistracy when the ring began to go. If the dead are walking down there, she'll be writing them into her books, because she never could stand a name going unrecorded. I can't go down myself, and I couldn't bear to see her like that if I could. Go to the magistracy hall and give Magistrate Odile Ashlane her rest.",
+      "turn_in_text": "So she's at rest. Thank you for doing what I couldn't.\n\nShe always told me the ring was older than the council, and I thought it was the sort of thing grandmothers say. Now I wonder what else she wrote in those rolls that nobody up here ever read.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_salvage_rights"
+      ],
+      "elite": true,
+      "reward_exp": 5700,
+      "reward_gold": 22500,
+      "unique_item_defs": [
+        {
+          "name": "Eighthsworn Staff",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 25,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 69
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 18739,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_27",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 70,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Eighthsworn Belt",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 122,
+          "required_level": 51,
+          "sell_price": 8245,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Eighthsworn Band",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 8995,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_eighth_anchor",
+      "title": "The Eighth Anchor (Elite)",
+      "giver_npc_id": "au_eighth_elder",
+      "zone": "aurelion",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "Every ring of Aurelion hangs from an anchor crystal. Elder Corrin Ashlane always believed the Eighth's shattered when the ring fell, and he's just learned that it didn't.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Eighth Anchor",
+          "count": 1,
+          "zone": "eighth_ring"
+        }
+      ],
+      "accept_text": "Every ring of this city hangs from an anchor crystal, and the Eighth's cracked for a hundred years before it let go. I always thought it shattered when the ring fell. Garret says the Ascendancy's crews woke it trying to cut it loose, and now it's splitting apart and turning on anything that comes near. If it tears itself to pieces, whatever's left of the Eighth goes down the rest of the way, and our dead go with it. Go to the socket at the far end of the arc and quiet the Eighth Anchor.",
+      "turn_in_text": "Garret's captain went down this morning to look. The arc's still there, resting on the roots where it's rested all these years, and the anchor's quiet.\n\nI keep coming back to what my grandmother said. Whoever built these rings knew how to keep them up, and none of us do. The council could stand to learn that before the next one goes.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_the_census_of_the_dead"
+      ],
+      "elite": true,
+      "reward_exp": 5700,
+      "reward_gold": 22500,
+      "unique_item_defs": [
+        {
+          "name": "Eighthsworn Breastplate",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 46
+          },
+          "armor_value": 425,
+          "required_level": 52,
+          "sell_price": 14992,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate09"
+        },
+        {
+          "name": "Eighthsworn Slippers",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 26
+          },
+          "armor_value": 61,
+          "required_level": 52,
+          "sell_price": 9744,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Eighthsworn Wristguards",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 196,
+          "required_level": 52,
+          "sell_price": 7496,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
     },
     {
       "quest_id": "auq_fewer_every_year",
@@ -1443,71 +1812,69 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Dockwarden's Spear",
-          "slot": "main_hand",
+          "name": "Dockwarden's Longbow",
+          "slot": "ranged",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": null,
-          "weapon_type": "polearm",
-          "stat_template": "str_physical",
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 17
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 46,
-            "crit_chance_physical": 17
+            "attack_power": 18
           },
           "armor_value": 0,
           "required_level": 54,
-          "sell_price": 13484,
-          "identity": "strength_crit",
-          "icon_id": "gear_inv_spear_07",
-          "weapon_damage_min": 101,
-          "weapon_damage_max": 137,
-          "attack_speed": 3.1,
+          "sell_price": 8630,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_04",
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 2.9,
           "block_value": 0
         },
         {
-          "name": "Dockwarden's Hood",
+          "name": "Dockwarden's Coif",
           "slot": "head",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 190,
+          "required_level": 54,
+          "sell_price": 8630,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Dockwarden's Leggings",
+          "slot": "legs",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "cloth",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 9
+            "intellect": 14
           },
           "secondary_stats": {
-            "healing_power": 24
+            "spell_power": 30
           },
-          "armor_value": 59,
+          "armor_value": 70,
           "required_level": 54,
-          "sell_price": 8630,
-          "identity": "spirit_healer",
-          "icon_id": "gear_inv_helmet_50"
-        },
-        {
-          "name": "Dockwarden's Grips",
-          "slot": "hands",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "leather",
-          "weapon_type": null,
-          "stat_template": "agi_physical",
-          "primary_stats": {
-            "agility": 7,
-            "stamina": 6
-          },
-          "secondary_stats": {
-            "attack_power": 20
-          },
-          "armor_value": 97,
-          "required_level": 54,
-          "sell_price": 7012,
-          "identity": "feral",
-          "icon_id": "gear_inv_gauntlets_24"
+          "sell_price": 10788,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_05"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -1550,67 +1917,71 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Skiff-Runner's Legguards",
-          "slot": "legs",
+          "name": "Skiff-Runner's Knife",
+          "slot": "main_hand",
           "item_level": 56,
           "rarity": "uncommon",
-          "armor_type": "mail",
-          "weapon_type": null,
-          "stat_template": "int_caster",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "intellect": 17
+            "agility": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "nature_spell_power": 31,
-            "haste": 10
+            "attack_power": 24
           },
-          "armor_value": 224,
+          "armor_value": 0,
           "required_level": 55,
-          "sell_price": 10788,
-          "identity": "storm",
-          "icon_id": "gear_inv_pants_09"
+          "sell_price": 10248,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_01",
+          "weapon_damage_min": 75,
+          "weapon_damage_max": 101,
+          "attack_speed": 1.8,
+          "block_value": 0
         },
         {
-          "name": "Skiff-Runner's Cloak",
-          "slot": "back",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "cloth",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 4
-          },
-          "secondary_stats": {
-            "spell_power": 16,
-            "spell_hit_rating": 6
-          },
-          "armor_value": 43,
-          "required_level": 55,
-          "sell_price": 5933,
-          "identity": "precise_caster",
-          "icon_id": "gear_inv_misc_cape_20"
-        },
-        {
-          "name": "Skiff-Runner's Pauldrons",
+          "name": "Skiff-Runner's Shoulderpads",
           "slot": "shoulder",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 118,
+          "required_level": 55,
+          "sell_price": 8630,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Skiff-Runner's Sabatons",
+          "slot": "feet",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 8
+            "attack_power": 21
           },
-          "armor_value": 285,
+          "armor_value": 233,
           "required_level": 55,
-          "sell_price": 8630,
-          "identity": "strength_hit",
-          "icon_id": "gear_inv_shoulder_06"
+          "sell_price": 7012,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_07"
         }
       ],
       "gear_reward_gear_level": 56,

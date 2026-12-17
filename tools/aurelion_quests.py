@@ -33,9 +33,11 @@ objective word.
 """
 from tools.build_durotar_quests import kill, fetch  # noqa: F401
 from tools.moonglade_quests import CYCLE
+from tools.shattered_reaches_quests import boss  # noqa: E402
 
 AU = "aurelion"
 AF = "anchorfields"
+ER = "eighth_ring"             # Aurelion's first dungeon, under the cloud (17 Dec 2026)
 KL = "keel"
 
 # ---- the Bridgefoot and the Grand Plaza
@@ -305,6 +307,63 @@ def build():
         "said the ring was older than the council, and that whoever built it knew how to keep it up. Nobody up here "
         "knows any more.",
         requires_quests=["auq_soup_for_the_eighth"]))
+
+    # =================================================================================== 6b. THE EIGHTH RING (dungeon)
+    # the wreck of the Eighth under the cloud (tools/handbuilt_eighth_ring.py, 49-52, 17 Dec 2026). The Rest's own
+    # quests above are 54-55, so these stand on their own and chain only to each other.
+    A(Q("auq_salvage_rights", "Salvage Rights", GARRET, 49, 50, "Dockwarden's",
+        "The Ascendancy's salvage ships drop into the cloud off the end of the Eighth's stub and come back heavy. "
+        "Dockmaster Garret Lune wants their salvage stopped at the source.",
+        [boss("Salvage-Captain Ottilie Brand", ER)],
+        "The Ascendancy's salvage ships don't put in at my docks any more. They drop straight into the cloud off the "
+        "end of the Eighth's stub, and they come back up so heavy they can barely make the rim. One of my skiff "
+        "captains followed one down last month, and she swore she saw streets under the cloud with crystal being cut "
+        "out of them by the cartload. The crews answer to Salvage-Captain Ottilie Brand, who's rigged the whole wreck "
+        "with winches. Go down the old hoist line off the stub and put an end to her salvage.",
+        "Brand's ships came up empty this morning, and two of her crews asked my clerk for passage home.\n\nI didn't "
+        "want to believe the captain, but she was right. The Eighth is still down there. I've told nobody but Corrin, "
+        "and he sat on my step for a long while before he said a word.",
+        zone=AU, elite=True))
+    A(Q("auq_the_herd_under_the_cloud", "The Herd Under the Cloud", YSOLDE, 50, 51, "Souper's",
+        "Mother Ysolde Marsh has heard that there are goat bells ringing in the cloud under the city. Her father kept "
+        "the Eighth's old lead ram, and she wants it put to rest.",
+        [boss("The Old Bellwether", ER)],
+        "Garret's skiff captain says she heard bells down in the cloud, the same goat bells we hung on the Eighth's "
+        "herds. My father kept the old lead ram, and it wore the biggest bell of all, so you could hear the whole herd "
+        "coming from the far side of the pasture. If he's still down there, he's been leading those animals through "
+        "the dark for longer than you've been alive. They'll have gone wild by now, and he'll be the wildest of them. "
+        "His herders always called him The Old Bellwether. Find him and let him rest.",
+        "So he's gone at last. My father would have wanted it done by someone kind, and I think you were.\n\nI'll "
+        "light a lamp for him at the memorial tonight. Nobody up here will understand why, and I don't mind that at "
+        "all.",
+        requires_quests=["auq_salvage_rights"], zone=AU, elite=True))
+    A(Q("auq_the_census_of_the_dead", "The Census of the Dead", CORRIN, 51, 52, "Eighthsworn",
+        "Elder Corrin Ashlane's grandmother kept the Eighth's rolls and wouldn't leave the magistracy when the ring "
+        "began to go. He believes she's still down there, keeping them.",
+        [boss("Magistrate Odile Ashlane", ER)],
+        "Garret told me what his captain saw under the cloud, and I've hardly slept since. My grandmother kept the "
+        "Eighth's rolls, every birth and every death, and she wouldn't leave the magistracy when the ring began to go. "
+        "If the dead are walking down there, she'll be writing them into her books, because she never could stand a "
+        "name going unrecorded. I can't go down myself, and I couldn't bear to see her like that if I could. Go to the "
+        "magistracy hall and give Magistrate Odile Ashlane her rest.",
+        "So she's at rest. Thank you for doing what I couldn't.\n\nShe always told me the ring was older than the "
+        "council, and I thought it was the sort of thing grandmothers say. Now I wonder what else she wrote in those "
+        "rolls that nobody up here ever read.",
+        requires_quests=["auq_salvage_rights"], zone=AU, elite=True))
+    A(Q("auq_the_eighth_anchor", "The Eighth Anchor", CORRIN, 52, 52, "Eighthsworn",
+        "Every ring of Aurelion hangs from an anchor crystal. Elder Corrin Ashlane always believed the Eighth's "
+        "shattered when the ring fell, and he's just learned that it didn't.",
+        [boss("The Eighth Anchor", ER)],
+        "Every ring of this city hangs from an anchor crystal, and the Eighth's cracked for a hundred years before it "
+        "let go. I always thought it shattered when the ring fell. Garret says the Ascendancy's crews woke it trying to "
+        "cut it loose, and now it's splitting apart and turning on anything that comes near. If it tears itself to "
+        "pieces, whatever's left of the Eighth goes down the rest of the way, and our dead go with it. Go to the socket "
+        "at the far end of the arc and quiet the Eighth Anchor.",
+        "Garret's captain went down this morning to look. The arc's still there, resting on the roots where it's "
+        "rested all these years, and the anchor's quiet.\n\nI keep coming back to what my grandmother said. Whoever "
+        "built these rings knew how to keep them up, and none of us do. The council could stand to learn that before "
+        "the next one goes.",
+        requires_quests=["auq_the_census_of_the_dead"], zone=AU, elite=True))
 
     # =================================================================================== 7. THE SKYDOCKS
     A(Q("auq_fewer_every_year", "Fewer Every Year", GARRET, 54, 55, "Dockwarden's",

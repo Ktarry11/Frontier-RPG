@@ -63,6 +63,7 @@ def _load():
     from combat.encounters import founders_deep  # noqa: F401  (the Founders' Deep, the Crownlands' dungeon, 21-25)
     from combat.encounters import caelora_route  # noqa: F401  (the route's six wings, 26-47, scripted 17 Dec 2026)
     from combat.encounters import old_heroic_bosses  # noqa: F401  (eighteen older dungeons' heroic-only bosses)
+    from combat.encounters import eighth_ring  # noqa: F401  (Aurelion's first dungeon, 49-52)
 
 
 def scripted(name):

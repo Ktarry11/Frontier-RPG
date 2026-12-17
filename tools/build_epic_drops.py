@@ -405,6 +405,9 @@ def main():
                 d.pop("proc", None)
             out[key if icon else "pending"].append(d)
 
+    # world epics other builders own (tools/build_world_epics.py's wepic60_) ride through untouched, so that builder,
+    # run below, finds them and keeps their numbers and icons instead of rolling them again (17 Dec 2026)
+    out["world"] += [d for d in existing.get("world", []) if not str(d.get("item_id", "")).startswith("epic_")]
     if not out["pending"]:
         del out["pending"]
     p.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

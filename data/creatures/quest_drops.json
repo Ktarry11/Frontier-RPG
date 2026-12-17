@@ -3869,6 +3869,13 @@
         "starts_quest_id": "tmp_the_tide_chart"
       },
       {
+        "item_id": "sun_calling_conch",
+        "name": "Stormscale Calling Conch",
+        "category": "quest",
+        "description": "A conch carved with naga script all the way round its spiral. There's a black pearl set deep in its throat, and it hums when you hold it to the north.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ar_pearl",
         "name": "Black Pearl",
         "category": "quest",
@@ -3876,13 +3883,6 @@
         "description": "A pearl as black as wet ash, with a faint green sheen when it catches the light.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sun_calling_conch",
-        "name": "Stormscale Calling Conch",
-        "category": "quest",
-        "description": "A conch carved with naga script all the way round its spiral. There's a black pearl set deep in its throat, and it hums when you hold it to the north.",
-        "chance": 0.75
       }
     ],
     "Scourcoast Crab": [
@@ -6406,6 +6406,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "sun_siren_voicestone",
+        "name": "Siren's Voice-Stone",
+        "category": "quest",
+        "description": "A smooth stone from a siren's throat, the size of a thumb. It's silent now, and you can feel that it wasn't.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_ca_pearl",
         "name": "Storm Pearl",
         "category": "quest",
@@ -6413,13 +6420,6 @@
         "description": "A grey pearl with a white line through it like frozen lightning. It's cold, and it stays cold in your hand.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sun_siren_voicestone",
-        "name": "Siren's Voice-Stone",
-        "category": "quest",
-        "description": "A smooth stone from a siren's throat, the size of a thumb. It's silent now, and you can feel that it wasn't.",
-        "chance": 0.75
       }
     ],
     "Bitter Reaches Raider": [
@@ -10355,6 +10355,13 @@
         "chance": 0.75
       },
       {
+        "item_id": "sun_black_call_pearl",
+        "name": "Black Call-Pearl",
+        "category": "quest",
+        "description": "A black pearl from the Brine Court's beds, drilled through and strung for carrying. It's cold, and it stays cold in your hand.",
+        "chance": 0.75
+      },
+      {
         "item_id": "cb_bm_shell_order",
         "name": "Court Shell-Order",
         "category": "quest",
@@ -10362,13 +10369,6 @@
         "description": "A thin plate of shell scratched with the Brine Court's script and stamped with the crowned eel.",
         "chance": 0.75,
         "callboard": true
-      },
-      {
-        "item_id": "sun_black_call_pearl",
-        "name": "Black Call-Pearl",
-        "category": "quest",
-        "description": "A black pearl from the Brine Court's beds, drilled through and strung for carrying. It's cold, and it stays cold in your hand.",
-        "chance": 0.75
       }
     ],
     "Abyssal Lanternfish": [
@@ -10415,6 +10415,408 @@
         "category": "quest",
         "description": "A waterproofed sketchbook, very slightly digested. The drawings inside are beautiful, and one of them is of the eel that swallowed it.",
         "chance": 0.5
+      }
+    ],
+    "Hollowed Digger": [
+      {
+        "item_id": "gz_dig_tag",
+        "name": "Dig Tag",
+        "category": "quest",
+        "description": "A small brass tag stamped with a shift number from Dig Site Zero. It's warm, and it shouldn't be.",
+        "chance": 1.0
+      }
+    ],
+    "Fallen Watcher": [
+      {
+        "item_id": "gz_watcher_seal_link",
+        "name": "Watcher Seal-Link",
+        "category": "quest",
+        "description": "A heavy link of the Watchers' seal, scored with the knotwork they bound it with. It still pulls a little toward the rift.",
+        "chance": 0.75
+      }
+    ],
+    "The Bound Watcher": [
+      {
+        "item_id": "gz_bound_watcher_chain",
+        "name": "The Bound Watcher's Chain",
+        "category": "quest",
+        "description": "A length of the chain that held the gorge's seal for ten thousand years. It came away from her arm when she fell.",
+        "chance": 1.0
+      }
+    ],
+    "Mazthoril Crystal Guardian": [
+      {
+        "item_id": "gz_mazthoril_ward_crystal",
+        "name": "Mazthoril Ward Crystal",
+        "category": "quest",
+        "description": "Blue crystal cut from a Mazthoril guardian. The flight grows it to hold a shape, and it holds whatever you teach it.",
+        "chance": 0.75
+      }
+    ],
+    "Tidelord Vashj'ren": [
+      {
+        "item_id": "sun_rite_of_the_calling_tide",
+        "name": "Rite of the Calling Tide",
+        "category": "quest",
+        "description": "Three tablets of black coral, cut with the old court script of Zin-Azshari and bound in gold wire. The last tablet is newer than the other two.",
+        "chance": 1.0
+      }
+    ],
+    "Archivist-Censor Mallen Roe": [
+      {
+        "item_id": "uf_struck_pages",
+        "name": "The Struck Pages",
+        "category": "quest",
+        "description": "Eleven pages cut out of a bound record with a fine blade. The Hall of Memory's stamp is on every one of them, and every one has been marked, in red, \"never written\".",
+        "chance": 1.0
+      }
+    ],
+    "Foundry-Master Cassor Vane": [
+      {
+        "item_id": "uf_kharad_gate_rune",
+        "name": "Kharad Gate-Rune",
+        "category": "quest",
+        "description": "A slab of granite the size of a tile, cut with one rune that's deeper than the stone is thick. It's heavy, and it gets heavier the further you carry it from the Crown.",
+        "chance": 1.0
+      }
+    ],
+    "Forge-Ash Wisp": [
+      {
+        "item_id": "uf_storm_charged_ash",
+        "name": "Storm-Charged Ash",
+        "category": "quest",
+        "description": "Grey ash that clings to your fingers and crackles when you rub it. It smells of a forge after rain.",
+        "chance": 0.75
+      }
+    ],
+    "Bulb-Robbing Hare": [
+      {
+        "item_id": "tfq_stolen_bulb",
+        "name": "Stolen Tulip Bulb",
+        "category": "quest",
+        "description": "A fat red tulip bulb with a hare's toothmarks in its skin. It's still good, and the capital pays for every one.",
+        "chance": 0.75
+      }
+    ],
+    "Furrow Boar": [
+      {
+        "item_id": "tfq_boar_haunch",
+        "name": "Furrow Boar Haunch",
+        "category": "quest",
+        "description": "A haunch off a boar that grew fat on the Long Furrows' grain. The smokehouse will make it last the winter.",
+        "chance": 0.75
+      }
+    ],
+    "Pearbore Beetle": [
+      {
+        "item_id": "tfq_bored_pear",
+        "name": "Bored Pear",
+        "category": "quest",
+        "description": "A golden pear with a neat round hole through the middle. The rest of it is sound, and the cider press doesn't mind holes.",
+        "chance": 0.75
+      }
+    ],
+    "Lavender Drone": [
+      {
+        "item_id": "tfq_lavender_pollen",
+        "name": "Lavender Pollen Sac",
+        "category": "quest",
+        "description": "A drone's pollen sac, packed tight and purple. It smells strongly enough to make your eyes water.",
+        "chance": 0.75
+      }
+    ],
+    "Cloudwool Ram": [
+      {
+        "item_id": "tfq_cloudwool",
+        "name": "Hank of Cloudwool",
+        "category": "quest",
+        "description": "A hank of wool so light it tries to float out of your hand. It's warm enough to sleep in on a cloud.",
+        "chance": 0.75
+      }
+    ],
+    "Ascendancy Survey-Engineer": [
+      {
+        "item_id": "tfq_survey_ledger",
+        "name": "Crown Survey Ledger",
+        "category": "quest",
+        "description": "A survey ledger bound in the crown's blue, every island of the Fields measured to the chain. Some of the islands have a red mark beside them.",
+        "chance": 0.5
+      }
+    ],
+    "Post Sapper": [
+      {
+        "item_id": "tfq_cut_crystal",
+        "name": "Clean-Cut Crystal Chip",
+        "category": "quest",
+        "description": "A chip of anchor crystal with one face as flat as a tabletop. Nothing with teeth ever cut a face like that.",
+        "chance": 0.75
+      }
+    ],
+    "Yard Sapper": [
+      {
+        "item_id": "tfq_survey_slip",
+        "name": "A Crumpled Survey Slip",
+        "category": "quest",
+        "description": "A survey slip in the crown's blue, crumpled into a ball and stained with grit. It lists three islands of the Fields and a date beside each, and it's signed by Surveyor Ilse Varrick.",
+        "chance": 0.15,
+        "starts_quest_id": "tfx_a_crumpled_slip"
+      }
+    ],
+    "Mat Moth": [
+      {
+        "item_id": "rdq_glow_sac",
+        "name": "Mat Moth Glow Sac",
+        "category": "quest",
+        "description": "A soft sac of glowing powder from under a mat moth's wing. Pressed and strained, it burns in a lantern for a week.",
+        "chance": 0.75
+      }
+    ],
+    "Rootmat Crawler": [
+      {
+        "item_id": "rdq_root_fibre",
+        "name": "Hank of Root Fibre",
+        "category": "quest",
+        "description": "A hank of long, clean root fibre pulled from a crawler's body. Twisted tight, it makes rope stronger than anything up top.",
+        "chance": 0.75
+      }
+    ],
+    "Glowcap Walker": [
+      {
+        "item_id": "rdq_glowcap_gill",
+        "name": "Glowcap Gills",
+        "category": "quest",
+        "description": "A handful of soft blue gills from a walking cap. They taste of earth and smoke, and they glow faintly in the pot.",
+        "chance": 0.75
+      }
+    ],
+    "Net-Tangled Harpy": [
+      {
+        "item_id": "rdq_stolen_ladle",
+        "name": "Stolen Cradle Ladle",
+        "category": "quest",
+        "description": "A long-handled ladle of carved root, worn smooth by a hundred years of stirring. A harpy carried it off for the shine.",
+        "chance": 0.75
+      }
+    ],
+    "Cut-Rope Hexer": [
+      {
+        "item_id": "rdq_severas_letter",
+        "name": "A Letter Cut Loose",
+        "category": "quest",
+        "description": "A letter on rope-paper, its edges frayed, written in a hard, clear hand and signed with a single cut rope end. It's addressed to the Root Speaker.",
+        "chance": 0.15,
+        "starts_quest_id": "rdx_nobody_comes_for_us"
+      }
+    ],
+    "Coal Thief": [
+      {
+        "item_id": "sfq_coal_sack",
+        "name": "Stolen Coal Sack",
+        "category": "quest",
+        "description": "A sack of the camp's coal, stamped with the yard's mark in soot. Somebody carried it a long way to get it this far from the fire.",
+        "chance": 0.75
+      }
+    ],
+    "Snowdrift Lynx": [
+      {
+        "item_id": "sfq_lynx_pelt",
+        "name": "Snowdrift Lynx Pelt",
+        "category": "quest",
+        "description": "A thick white pelt, frost still in the tips. Sewn into a tent's lining, it keeps the wind off a sleeping child.",
+        "chance": 0.75
+      }
+    ],
+    "Rimeborn Shardling": [
+      {
+        "item_id": "sfq_shardling_core",
+        "name": "Shardling Core",
+        "category": "quest",
+        "description": "A fist of cold blue light that used to hold a shardling together. Wrapped in cloth and warmed slowly, it draws the frost out of skin.",
+        "chance": 0.75
+      }
+    ],
+    "Terrace Ram": [
+      {
+        "item_id": "sfq_ram_shank",
+        "name": "Terrace Ram Shank",
+        "category": "quest",
+        "description": "A heavy shank of ram, frozen hard. It'll feed the cookhouse pot for a day once it thaws.",
+        "chance": 0.75
+      }
+    ],
+    "Frozen-Cloud Skimmer": [
+      {
+        "item_id": "sfq_skimmer_fillet",
+        "name": "Skimmer Fillet",
+        "category": "quest",
+        "description": "A pale, flat fillet that tastes like cold rain. Fried in ram fat, it's the closest thing Kindlewatch has to a treat.",
+        "chance": 0.75
+      }
+    ],
+    "Glacier Hulk": [
+      {
+        "item_id": "sfq_hulk_core",
+        "name": "Glacier Hulk Core",
+        "category": "quest",
+        "description": "A cold, heavy crystal from the middle of a hulk. Packed into the furnace's bed, it burns slow and blue for hours.",
+        "chance": 0.75
+      }
+    ],
+    "Coal Thief Firestarter": [
+      {
+        "item_id": "sfq_grisks_note",
+        "name": "A Note in Soot",
+        "category": "quest",
+        "description": "A scrap of tent canvas written on in soot, in a big, angry hand. It's signed with a pair of furnace tongs and addressed to the steward.",
+        "chance": 0.15,
+        "starts_quest_id": "sfx_a_note_in_soot"
+      }
+    ],
+    "Breakwater Eel": [
+      {
+        "item_id": "sbq_eel_fillet",
+        "name": "Breakwater Eel Fillet",
+        "category": "quest",
+        "description": "A long, grey fillet that still twitches when the lightning's close. Ambrose swears it stops once it's in the pan.",
+        "chance": 0.75
+      }
+    ],
+    "Charged Boar": [
+      {
+        "item_id": "sbq_boar_haunch",
+        "name": "Charged Boar Haunch",
+        "category": "quest",
+        "description": "A heavy haunch with the bristles singed off. The meat has a faint prickle to it that stays on the tongue for an hour.",
+        "chance": 0.75
+      }
+    ],
+    "Glassborn": [
+      {
+        "item_id": "sbq_clear_glass",
+        "name": "Clear Fulgurite",
+        "category": "quest",
+        "description": "A branching tube of glass the lightning fused out of the sand, clear right through. It's warm to hold, and it hums very quietly.",
+        "chance": 0.75
+      }
+    ],
+    "Glass-Back Crawler": [
+      {
+        "item_id": "sbq_crawler_gland",
+        "name": "Crawler Venom Gland",
+        "category": "quest",
+        "description": "A small, hard sac from behind a crawler's mandibles. Wren says it cleans a wound better than anything she can brew.",
+        "chance": 0.75
+      }
+    ],
+    "Pool Squall": [
+      {
+        "item_id": "sbq_charged_rainwater",
+        "name": "Flask of Charged Rainwater",
+        "category": "quest",
+        "description": "Rainwater from the heart of a squall, sealed in a flask. The surface never quite settles, and it fizzes against the glass.",
+        "chance": 0.75
+      }
+    ],
+    "Rod Forest Thunderbird": [
+      {
+        "item_id": "sbq_thunder_feather",
+        "name": "Thunderbird Flight Feather",
+        "category": "quest",
+        "description": "A long, stiff feather that crackles when it's stroked the wrong way. Skiffwrights lace them into the rudders.",
+        "chance": 0.75
+      }
+    ],
+    "Press Yard Overseer": [
+      {
+        "item_id": "sbq_press_roster",
+        "name": "The Press Roster",
+        "category": "quest",
+        "description": "A waxed page of names in a clerk's hand, each with a shift and a tally beside it. Some of the names have been crossed out, and next to those it just says boots returned.",
+        "chance": 0.15,
+        "starts_quest_id": "sbx_the_press_roster"
+      }
+    ],
+    "Gnawer Cart-Robber": [
+      {
+        "item_id": "vmq_herb_bundle",
+        "name": "Stolen Herb Bundle",
+        "category": "quest",
+        "description": "A bundle of dried herbs in the hospital's twine, chewed at one end. The Gnawers take anything that smells like it might be food.",
+        "chance": 0.75
+      }
+    ],
+    "Camp War-Bird": [
+      {
+        "item_id": "vmq_drumstick",
+        "name": "War-Bird Drumstick",
+        "category": "quest",
+        "description": "A drumstick the size of a man's forearm, tough as old boots. Stewed for a day, it'll feed a whole table.",
+        "chance": 0.75
+      }
+    ],
+    "Warband Champion": [
+      {
+        "item_id": "vmq_talon_steel",
+        "name": "Talon-Steel Blade",
+        "category": "quest",
+        "description": "A curved Veyr blade, folded steel with a feather pattern in the grain. Their smiths are better than anyone on the wall likes to admit.",
+        "chance": 0.75
+      }
+    ],
+    "Warband Thunder-Priest": [
+      {
+        "item_id": "vmq_war_chant",
+        "name": "A Thunder-Priest's War-Chant",
+        "category": "quest",
+        "description": "A strip of painted hide covered in Veyr marks, with a crude drawing of the wall and the south bastion circled in red.",
+        "chance": 0.15,
+        "starts_quest_id": "vmx_the_war_chant"
+      }
+    ],
+    "Lumber Bark-Chewer": [
+      {
+        "item_id": "ddq_chewer_meat",
+        "name": "Bark-Chewer Meat",
+        "category": "quest",
+        "description": "A pale slab of beetle meat that smells of sawdust and sap. Fried in butter, the crews swear it tastes of crab.",
+        "chance": 0.75
+      }
+    ],
+    "Breakyard Salvager": [
+      {
+        "item_id": "ddq_sailcloth",
+        "name": "Stolen Sailcloth",
+        "category": "quest",
+        "description": "A folded length of sailcloth with the Keel Guild's stitch along one edge, taken from the loft and never paid for.",
+        "chance": 0.75
+      }
+    ],
+    "Academy Cadet": [
+      {
+        "item_id": "ddq_lesson_notes",
+        "name": "A Cadet's Lesson Notes",
+        "category": "quest",
+        "description": "A few pages of notes in a careful young hand: landing troops on a broad branch, holding a bridge of living wood, burning a canopy from above.",
+        "chance": 0.75
+      }
+    ],
+    "Academy Storm-Caller": [
+      {
+        "item_id": "ddq_cadets_chart",
+        "name": "A Cadet's Chart",
+        "category": "quest",
+        "description": "A chart of something enormous drawn in rings, like a cross-section of a tree, with a settlement marked on its middle tier and the words FIRST OBJECTIVE underlined twice.",
+        "chance": 0.15,
+        "starts_quest_id": "ddx_the_cadets_chart"
+      }
+    ],
+    "Slip Enforcer": [
+      {
+        "item_id": "ddq_drawing_tube",
+        "name": "A Sealed Drawing Tube",
+        "category": "quest",
+        "description": "A leather tube under the Admiralty's seal, holding a fitting drawing that the Guild was never meant to read.",
+        "chance": 0.75
       }
     ],
     "Haldarr Felsworn": [
@@ -11694,408 +12096,6 @@
         "description": "A sealed jar of clear, very thick slime. The doctor says it's medicine.",
         "chance": 0.75,
         "callboard": true
-      }
-    ],
-    "Hollowed Digger": [
-      {
-        "item_id": "gz_dig_tag",
-        "name": "Dig Tag",
-        "category": "quest",
-        "description": "A small brass tag stamped with a shift number from Dig Site Zero. It's warm, and it shouldn't be.",
-        "chance": 1.0
-      }
-    ],
-    "Fallen Watcher": [
-      {
-        "item_id": "gz_watcher_seal_link",
-        "name": "Watcher Seal-Link",
-        "category": "quest",
-        "description": "A heavy link of the Watchers' seal, scored with the knotwork they bound it with. It still pulls a little toward the rift.",
-        "chance": 0.75
-      }
-    ],
-    "The Bound Watcher": [
-      {
-        "item_id": "gz_bound_watcher_chain",
-        "name": "The Bound Watcher's Chain",
-        "category": "quest",
-        "description": "A length of the chain that held the gorge's seal for ten thousand years. It came away from her arm when she fell.",
-        "chance": 1.0
-      }
-    ],
-    "Mazthoril Crystal Guardian": [
-      {
-        "item_id": "gz_mazthoril_ward_crystal",
-        "name": "Mazthoril Ward Crystal",
-        "category": "quest",
-        "description": "Blue crystal cut from a Mazthoril guardian. The flight grows it to hold a shape, and it holds whatever you teach it.",
-        "chance": 0.75
-      }
-    ],
-    "Tidelord Vashj'ren": [
-      {
-        "item_id": "sun_rite_of_the_calling_tide",
-        "name": "Rite of the Calling Tide",
-        "category": "quest",
-        "description": "Three tablets of black coral, cut with the old court script of Zin-Azshari and bound in gold wire. The last tablet is newer than the other two.",
-        "chance": 1.0
-      }
-    ],
-    "Archivist-Censor Mallen Roe": [
-      {
-        "item_id": "uf_struck_pages",
-        "name": "The Struck Pages",
-        "category": "quest",
-        "description": "Eleven pages cut out of a bound record with a fine blade. The Hall of Memory's stamp is on every one of them, and every one has been marked, in red, \"never written\".",
-        "chance": 1.0
-      }
-    ],
-    "Foundry-Master Cassor Vane": [
-      {
-        "item_id": "uf_kharad_gate_rune",
-        "name": "Kharad Gate-Rune",
-        "category": "quest",
-        "description": "A slab of granite the size of a tile, cut with one rune that's deeper than the stone is thick. It's heavy, and it gets heavier the further you carry it from the Crown.",
-        "chance": 1.0
-      }
-    ],
-    "Forge-Ash Wisp": [
-      {
-        "item_id": "uf_storm_charged_ash",
-        "name": "Storm-Charged Ash",
-        "category": "quest",
-        "description": "Grey ash that clings to your fingers and crackles when you rub it. It smells of a forge after rain.",
-        "chance": 0.75
-      }
-    ],
-    "Bulb-Robbing Hare": [
-      {
-        "item_id": "tfq_stolen_bulb",
-        "name": "Stolen Tulip Bulb",
-        "category": "quest",
-        "description": "A fat red tulip bulb with a hare's toothmarks in its skin. It's still good, and the capital pays for every one.",
-        "chance": 0.75
-      }
-    ],
-    "Furrow Boar": [
-      {
-        "item_id": "tfq_boar_haunch",
-        "name": "Furrow Boar Haunch",
-        "category": "quest",
-        "description": "A haunch off a boar that grew fat on the Long Furrows' grain. The smokehouse will make it last the winter.",
-        "chance": 0.75
-      }
-    ],
-    "Pearbore Beetle": [
-      {
-        "item_id": "tfq_bored_pear",
-        "name": "Bored Pear",
-        "category": "quest",
-        "description": "A golden pear with a neat round hole through the middle. The rest of it is sound, and the cider press doesn't mind holes.",
-        "chance": 0.75
-      }
-    ],
-    "Lavender Drone": [
-      {
-        "item_id": "tfq_lavender_pollen",
-        "name": "Lavender Pollen Sac",
-        "category": "quest",
-        "description": "A drone's pollen sac, packed tight and purple. It smells strongly enough to make your eyes water.",
-        "chance": 0.75
-      }
-    ],
-    "Cloudwool Ram": [
-      {
-        "item_id": "tfq_cloudwool",
-        "name": "Hank of Cloudwool",
-        "category": "quest",
-        "description": "A hank of wool so light it tries to float out of your hand. It's warm enough to sleep in on a cloud.",
-        "chance": 0.75
-      }
-    ],
-    "Ascendancy Survey-Engineer": [
-      {
-        "item_id": "tfq_survey_ledger",
-        "name": "Crown Survey Ledger",
-        "category": "quest",
-        "description": "A survey ledger bound in the crown's blue, every island of the Fields measured to the chain. Some of the islands have a red mark beside them.",
-        "chance": 0.5
-      }
-    ],
-    "Post Sapper": [
-      {
-        "item_id": "tfq_cut_crystal",
-        "name": "Clean-Cut Crystal Chip",
-        "category": "quest",
-        "description": "A chip of anchor crystal with one face as flat as a tabletop. Nothing with teeth ever cut a face like that.",
-        "chance": 0.75
-      }
-    ],
-    "Yard Sapper": [
-      {
-        "item_id": "tfq_survey_slip",
-        "name": "A Crumpled Survey Slip",
-        "category": "quest",
-        "description": "A survey slip in the crown's blue, crumpled into a ball and stained with grit. It lists three islands of the Fields and a date beside each, and it's signed by Surveyor Ilse Varrick.",
-        "chance": 0.15,
-        "starts_quest_id": "tfx_a_crumpled_slip"
-      }
-    ],
-    "Mat Moth": [
-      {
-        "item_id": "rdq_glow_sac",
-        "name": "Mat Moth Glow Sac",
-        "category": "quest",
-        "description": "A soft sac of glowing powder from under a mat moth's wing. Pressed and strained, it burns in a lantern for a week.",
-        "chance": 0.75
-      }
-    ],
-    "Rootmat Crawler": [
-      {
-        "item_id": "rdq_root_fibre",
-        "name": "Hank of Root Fibre",
-        "category": "quest",
-        "description": "A hank of long, clean root fibre pulled from a crawler's body. Twisted tight, it makes rope stronger than anything up top.",
-        "chance": 0.75
-      }
-    ],
-    "Glowcap Walker": [
-      {
-        "item_id": "rdq_glowcap_gill",
-        "name": "Glowcap Gills",
-        "category": "quest",
-        "description": "A handful of soft blue gills from a walking cap. They taste of earth and smoke, and they glow faintly in the pot.",
-        "chance": 0.75
-      }
-    ],
-    "Net-Tangled Harpy": [
-      {
-        "item_id": "rdq_stolen_ladle",
-        "name": "Stolen Cradle Ladle",
-        "category": "quest",
-        "description": "A long-handled ladle of carved root, worn smooth by a hundred years of stirring. A harpy carried it off for the shine.",
-        "chance": 0.75
-      }
-    ],
-    "Cut-Rope Hexer": [
-      {
-        "item_id": "rdq_severas_letter",
-        "name": "A Letter Cut Loose",
-        "category": "quest",
-        "description": "A letter on rope-paper, its edges frayed, written in a hard, clear hand and signed with a single cut rope end. It's addressed to the Root Speaker.",
-        "chance": 0.15,
-        "starts_quest_id": "rdx_nobody_comes_for_us"
-      }
-    ],
-    "Coal Thief": [
-      {
-        "item_id": "sfq_coal_sack",
-        "name": "Stolen Coal Sack",
-        "category": "quest",
-        "description": "A sack of the camp's coal, stamped with the yard's mark in soot. Somebody carried it a long way to get it this far from the fire.",
-        "chance": 0.75
-      }
-    ],
-    "Snowdrift Lynx": [
-      {
-        "item_id": "sfq_lynx_pelt",
-        "name": "Snowdrift Lynx Pelt",
-        "category": "quest",
-        "description": "A thick white pelt, frost still in the tips. Sewn into a tent's lining, it keeps the wind off a sleeping child.",
-        "chance": 0.75
-      }
-    ],
-    "Rimeborn Shardling": [
-      {
-        "item_id": "sfq_shardling_core",
-        "name": "Shardling Core",
-        "category": "quest",
-        "description": "A fist of cold blue light that used to hold a shardling together. Wrapped in cloth and warmed slowly, it draws the frost out of skin.",
-        "chance": 0.75
-      }
-    ],
-    "Terrace Ram": [
-      {
-        "item_id": "sfq_ram_shank",
-        "name": "Terrace Ram Shank",
-        "category": "quest",
-        "description": "A heavy shank of ram, frozen hard. It'll feed the cookhouse pot for a day once it thaws.",
-        "chance": 0.75
-      }
-    ],
-    "Frozen-Cloud Skimmer": [
-      {
-        "item_id": "sfq_skimmer_fillet",
-        "name": "Skimmer Fillet",
-        "category": "quest",
-        "description": "A pale, flat fillet that tastes like cold rain. Fried in ram fat, it's the closest thing Kindlewatch has to a treat.",
-        "chance": 0.75
-      }
-    ],
-    "Glacier Hulk": [
-      {
-        "item_id": "sfq_hulk_core",
-        "name": "Glacier Hulk Core",
-        "category": "quest",
-        "description": "A cold, heavy crystal from the middle of a hulk. Packed into the furnace's bed, it burns slow and blue for hours.",
-        "chance": 0.75
-      }
-    ],
-    "Coal Thief Firestarter": [
-      {
-        "item_id": "sfq_grisks_note",
-        "name": "A Note in Soot",
-        "category": "quest",
-        "description": "A scrap of tent canvas written on in soot, in a big, angry hand. It's signed with a pair of furnace tongs and addressed to the steward.",
-        "chance": 0.15,
-        "starts_quest_id": "sfx_a_note_in_soot"
-      }
-    ],
-    "Breakwater Eel": [
-      {
-        "item_id": "sbq_eel_fillet",
-        "name": "Breakwater Eel Fillet",
-        "category": "quest",
-        "description": "A long, grey fillet that still twitches when the lightning's close. Ambrose swears it stops once it's in the pan.",
-        "chance": 0.75
-      }
-    ],
-    "Charged Boar": [
-      {
-        "item_id": "sbq_boar_haunch",
-        "name": "Charged Boar Haunch",
-        "category": "quest",
-        "description": "A heavy haunch with the bristles singed off. The meat has a faint prickle to it that stays on the tongue for an hour.",
-        "chance": 0.75
-      }
-    ],
-    "Glassborn": [
-      {
-        "item_id": "sbq_clear_glass",
-        "name": "Clear Fulgurite",
-        "category": "quest",
-        "description": "A branching tube of glass the lightning fused out of the sand, clear right through. It's warm to hold, and it hums very quietly.",
-        "chance": 0.75
-      }
-    ],
-    "Glass-Back Crawler": [
-      {
-        "item_id": "sbq_crawler_gland",
-        "name": "Crawler Venom Gland",
-        "category": "quest",
-        "description": "A small, hard sac from behind a crawler's mandibles. Wren says it cleans a wound better than anything she can brew.",
-        "chance": 0.75
-      }
-    ],
-    "Pool Squall": [
-      {
-        "item_id": "sbq_charged_rainwater",
-        "name": "Flask of Charged Rainwater",
-        "category": "quest",
-        "description": "Rainwater from the heart of a squall, sealed in a flask. The surface never quite settles, and it fizzes against the glass.",
-        "chance": 0.75
-      }
-    ],
-    "Rod Forest Thunderbird": [
-      {
-        "item_id": "sbq_thunder_feather",
-        "name": "Thunderbird Flight Feather",
-        "category": "quest",
-        "description": "A long, stiff feather that crackles when it's stroked the wrong way. Skiffwrights lace them into the rudders.",
-        "chance": 0.75
-      }
-    ],
-    "Press Yard Overseer": [
-      {
-        "item_id": "sbq_press_roster",
-        "name": "The Press Roster",
-        "category": "quest",
-        "description": "A waxed page of names in a clerk's hand, each with a shift and a tally beside it. Some of the names have been crossed out, and next to those it just says boots returned.",
-        "chance": 0.15,
-        "starts_quest_id": "sbx_the_press_roster"
-      }
-    ],
-    "Gnawer Cart-Robber": [
-      {
-        "item_id": "vmq_herb_bundle",
-        "name": "Stolen Herb Bundle",
-        "category": "quest",
-        "description": "A bundle of dried herbs in the hospital's twine, chewed at one end. The Gnawers take anything that smells like it might be food.",
-        "chance": 0.75
-      }
-    ],
-    "Camp War-Bird": [
-      {
-        "item_id": "vmq_drumstick",
-        "name": "War-Bird Drumstick",
-        "category": "quest",
-        "description": "A drumstick the size of a man's forearm, tough as old boots. Stewed for a day, it'll feed a whole table.",
-        "chance": 0.75
-      }
-    ],
-    "Warband Champion": [
-      {
-        "item_id": "vmq_talon_steel",
-        "name": "Talon-Steel Blade",
-        "category": "quest",
-        "description": "A curved Veyr blade, folded steel with a feather pattern in the grain. Their smiths are better than anyone on the wall likes to admit.",
-        "chance": 0.75
-      }
-    ],
-    "Warband Thunder-Priest": [
-      {
-        "item_id": "vmq_war_chant",
-        "name": "A Thunder-Priest's War-Chant",
-        "category": "quest",
-        "description": "A strip of painted hide covered in Veyr marks, with a crude drawing of the wall and the south bastion circled in red.",
-        "chance": 0.15,
-        "starts_quest_id": "vmx_the_war_chant"
-      }
-    ],
-    "Lumber Bark-Chewer": [
-      {
-        "item_id": "ddq_chewer_meat",
-        "name": "Bark-Chewer Meat",
-        "category": "quest",
-        "description": "A pale slab of beetle meat that smells of sawdust and sap. Fried in butter, the crews swear it tastes of crab.",
-        "chance": 0.75
-      }
-    ],
-    "Breakyard Salvager": [
-      {
-        "item_id": "ddq_sailcloth",
-        "name": "Stolen Sailcloth",
-        "category": "quest",
-        "description": "A folded length of sailcloth with the Keel Guild's stitch along one edge, taken from the loft and never paid for.",
-        "chance": 0.75
-      }
-    ],
-    "Academy Cadet": [
-      {
-        "item_id": "ddq_lesson_notes",
-        "name": "A Cadet's Lesson Notes",
-        "category": "quest",
-        "description": "A few pages of notes in a careful young hand: landing troops on a broad branch, holding a bridge of living wood, burning a canopy from above.",
-        "chance": 0.75
-      }
-    ],
-    "Academy Storm-Caller": [
-      {
-        "item_id": "ddq_cadets_chart",
-        "name": "A Cadet's Chart",
-        "category": "quest",
-        "description": "A chart of something enormous drawn in rings, like a cross-section of a tree, with a settlement marked on its middle tier and the words FIRST OBJECTIVE underlined twice.",
-        "chance": 0.15,
-        "starts_quest_id": "ddx_the_cadets_chart"
-      }
-    ],
-    "Slip Enforcer": [
-      {
-        "item_id": "ddq_drawing_tube",
-        "name": "A Sealed Drawing Tube",
-        "category": "quest",
-        "description": "A leather tube under the Admiralty's seal, holding a fitting drawing that the Guild was never meant to read.",
-        "chance": 0.75
       }
     ]
   }

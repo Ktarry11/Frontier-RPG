@@ -32,6 +32,9 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 from handbuilt_epic import A, W, buff, make  # noqa: E402
 
 EPICS = ROOT / "data/loot/epic_drops.json"
+#: what an existing epic keeps across a rebuild
+STAT_KEYS = ("primary_stats", "secondary_stats", "armor_value", "weapon_damage_min", "weapon_damage_max",
+             "attack_speed", "block_value")
 PREFIX = "wepic60_"
 ILVL, REQ = 62, 60
 
@@ -80,7 +83,7 @@ ROWS = [
      {"healing_power": .5, "intellect": .3, "haste": .2}, None),
     ("Lantern of the Long Night", "off_hand", W, "tome", "healer",
      "A shuttered lantern carried by the last night-warden of a town that's not on any map now.",
-     {"healing_power": .55, "intellect": .25, "mp5": .2},
+     {"healing_power": .55, "intellect": .25, "mp5": .2},   # first roll; the 14 Dec sweep moved the mp5 into healing
      {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 110},
       "describe": "Your heals have a chance to draw on the Kept Light, restoring 110 mana."}),
     # ---- casters (two schools a class casts together)
@@ -180,8 +183,17 @@ def main():
     for row in ROWS:
         built.append(make(row, ILVL, PREFIX, bad, names, required_level=REQ))
     from handbuilt_epic import assign_icons
-    assign_icons(built, PREFIX)
     data = json.loads(EPICS.read_text(encoding="utf-8"))
+    prev = {i["name"]: i for i in data["world"] if str(i.get("item_id", "")).startswith(PREFIX)}
+    assign_icons(built, PREFIX, keep={n: i.get("icon_id") for n, i in prev.items()})
+    # An epic already in the file keeps its numbers, as tools/build_epic_drops.py keeps its own: fixes made to the
+    # item itself (the 14 Dec QA sweep's drips) used to be rolled back by every rebuild. A new row is rolled.
+    for it in built:
+        old = prev.get(it["name"])
+        if old:
+            for k in STAT_KEYS:
+                if k in old:
+                    it[k] = old[k]
     old = {i["name"] for i in data["world"] if not str(i.get("item_id", "")).startswith(PREFIX)}
     old |= {i["name"] for i in data.get("dungeon", [])}
     bad += [f"{n}: already a world or dungeon epic" for n in names & old]

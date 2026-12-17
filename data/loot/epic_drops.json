@@ -41,6 +41,14 @@
       "dungeon": "Scarlet Monastery: Cathedral",
       "chance": 0.05
     },
+    "Commodore Ilona Sarth": {
+      "dungeon": "The Admiralty Yards: The Slipways",
+      "chance": 0.05
+    },
+    "Rear Admiral Corvina Sallow": {
+      "dungeon": "The Admiralty Yards: The Flagship",
+      "chance": 0.05
+    },
     "Captain Ruel Scuttler": {
       "dungeon": "The Bloodsail Raider",
       "chance": 0.05
@@ -55,6 +63,26 @@
     },
     "Admiral Hedessa Crane": {
       "dungeon": "The Captain's Cabin",
+      "chance": 0.05
+    },
+    "The Marrowmaw": {
+      "dungeon": "The Marrow Shaft",
+      "chance": 0.02
+    },
+    "Queen Asvra the Frostcrowned": {
+      "dungeon": "Vorgrun Hall: The Upper Hall",
+      "chance": 0.02
+    },
+    "Hrimthal, the Bound Winter": {
+      "dungeon": "Vorgrun Hall: The Frozen Deep",
+      "chance": 0.02
+    },
+    "The Thunderwell's Heart": {
+      "dungeon": "The Thunderwell",
+      "chance": 0.02
+    },
+    "The Eighth Anchor": {
+      "dungeon": "The Eighth Ring",
       "chance": 0.05
     },
     "The Thirst": {
@@ -103,30 +131,6 @@
     },
     "Exarch Lucan Thessaly": {
       "dungeon": "The Ascendant Spire: The Command Spire",
-      "chance": 0.05
-    },
-    "The Marrowmaw": {
-      "dungeon": "The Marrow Shaft",
-      "chance": 0.02
-    },
-    "Queen Asvra the Frostcrowned": {
-      "dungeon": "Vorgrun Hall: The Upper Hall",
-      "chance": 0.02
-    },
-    "Hrimthal, the Bound Winter": {
-      "dungeon": "Vorgrun Hall: The Frozen Deep",
-      "chance": 0.02
-    },
-    "The Thunderwell's Heart": {
-      "dungeon": "The Thunderwell",
-      "chance": 0.02
-    },
-    "Commodore Ilona Sarth": {
-      "dungeon": "The Admiralty Yards: The Slipways",
-      "chance": 0.05
-    },
-    "Rear Admiral Corvina Sallow": {
-      "dungeon": "The Admiralty Yards: The Flagship",
       "chance": 0.05
     }
   },
@@ -16504,6 +16508,121 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Rear Admiral Corvina Sallow"
+    },
+    {
+      "item_id": "epic_crest-staff_of_the_eighth",
+      "name": "Crest-Staff of the Eighth",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 32,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "mp5": 8
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 93,
+      "attack_speed": 3.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_staff_goldfeathered_01",
+      "required_level": 53,
+      "sell_price": 33758,
+      "flavor_text": "The Eighth Ring's sun crest once hung over the Magistracy door. A salvager bound it to a cable spar and the Anchor's light has run up the wood ever since.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Eighth Anchor"
+    },
+    {
+      "item_id": "epic_legguards_of_the_last_socket",
+      "name": "Legguards of the Last Socket",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 19,
+        "agility": 18,
+        "stamina": 18
+      },
+      "secondary_stats": {},
+      "armor_value": 560,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_plate_legs_argent",
+      "required_level": 53,
+      "sell_price": 27006,
+      "flavor_text": "The warden who stood in the Anchor's socket when the Ring fell wore these. The plates are still pale where the crystal's light struck them and never quite went out.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Eighth Anchor"
     }
   ]
 }
