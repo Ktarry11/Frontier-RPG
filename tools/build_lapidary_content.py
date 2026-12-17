@@ -295,6 +295,8 @@ def main():
         e = {"template": template, "level_range": [lo, hi], "is_boss": bool(mult), "ability_kit": kit_slug(name)}
         if mult:
             e["boss_multiplier"] = mult
+        if name in HEROIC_ONLY:
+            e["heroic_only"] = True                 # world/atlas.heroic_only: a normal clear doesn't count it
         creatures[name] = e
     merge_json(CREATURES, "creatures", creatures, "creatures.json")
     merge_json(KITS, "kits", {kit_slug(n): kit(n) for n in ROSTER}, "ability_kits.json")
