@@ -286,10 +286,8 @@ def main():
     ep = json.loads(raw)
     ep["final_bosses"][FINAL] = {"dungeon": TW.NAME, "chance": 0.02}
     GCC._write(EPICS, ep, raw)
-    raw = LORE.read_text(encoding="utf-8")
-    lo = json.loads(raw)
-    lo.update(LORE_TEXT)
-    GCC._write(LORE, lo, raw)
+    from tools.atlas_lore import write_lore      # into "dungeons"/"bosses", where the Atlas reads it
+    write_lore(LORE_TEXT)
     out = {"_notes": ("Boss loot for the Thunderwell (30-34), the Stormbelt's dungeon. ONE item per kill from the "
                       "boss's four; item_level = boss level + 3. Hand-authored in tools/build_thunderwell_content.py.")}
     out.update(loot)

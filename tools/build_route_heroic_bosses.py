@@ -237,10 +237,8 @@ def main():
             return 1
         rows_[0]["creatures"][name] = 0           # a boss: never rolled as trash
     GCC._write(ENCOUNTERS, enc, raw)
-    raw = LORE.read_text(encoding="utf-8")
-    lo = json.loads(raw)
-    lo.update(LORE_TEXT)
-    GCC._write(LORE, lo, raw)
+    from tools.atlas_lore import write_lore      # into "dungeons"/"bosses", where the Atlas reads it
+    write_lore(LORE_TEXT)
     out = {"_notes": ("Boss loot for the Caelora route's six heroic-only bosses, one a wing. ONE item per kill from "
                       "the boss's four; item_level = boss level + 3. Hand-authored in "
                       "tools/build_route_heroic_bosses.py.")}

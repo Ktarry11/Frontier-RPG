@@ -52,6 +52,21 @@ def findings():
     for b in _boss_dungeons():
         if b not in where:
             bad.append(f"atlas: dungeon boss {b} isn't in the Atlas")
+    # 1b. the lore is where the screen reads it (ui/screens/atlas_screen.py: lore["dungeons"][run], lore["bosses"][boss]).
+    # From 14 to 17 Dec 2026 seven builders wrote theirs at the file's top level, where nothing shows it
+    # (tools/atlas_lore.py). Hidden places keep their lore back on purpose, so only the visible runs are held to it.
+    L = atlas.lore()
+    stray = [k for k, v in L.items() if isinstance(v, str) and k != "_notes"]
+    if stray:
+        bad.append(f"atlas: {len(stray)} lore entries at the top of lore.json, where the Atlas can't see them "
+                   f"(e.g. {stray[0]}): run tools/atlas_lore.py")
+    for d in atlas.catalogue():
+        if d.get("hidden"):
+            continue
+        if d["run"] not in (L.get("dungeons") or {}):
+            bad.append(f"atlas: {d['run']} has no story in lore.json's dungeons")
+        bad += [f"atlas: {b} ({d['run']}) has no lore in lore.json's bosses" for b in d["bosses"]
+                if b not in (L.get("bosses") or {})]
 
     # 2 and 3. hidden stays hidden; the record learns
     real = atlas.PATH

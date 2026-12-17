@@ -385,10 +385,8 @@ def main():
     for wing, w in WINGS.items():
         ep["final_bosses"][w["final"]] = {"dungeon": wing, "chance": 0.02}
     GCC._write(EPICS, ep, raw)
-    raw = LORE.read_text(encoding="utf-8")
-    lo = json.loads(raw)
-    lo.update(LORE_TEXT)
-    GCC._write(LORE, lo, raw)
+    from tools.atlas_lore import write_lore      # into "dungeons"/"bosses", where the Atlas reads it
+    write_lore(LORE_TEXT)
     for wing, w in WINGS.items():
         lo_, hi_ = w["levels"]
         out = {"_notes": (f"Boss loot for {wing} ({lo_}-{hi_}), the Stonefallen's dungeon. ONE item per kill from the "
