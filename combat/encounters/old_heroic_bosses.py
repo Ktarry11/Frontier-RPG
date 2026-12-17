@@ -10,7 +10,7 @@ bursting someone free, holding burst or spells, sharing a soak, racing. Two each
 fight on heroic, so the normal halves of their numbers are placeholders no fight reads.
 
   Grokk the Pit-Drummer (Ragefire Chasm)         Drum Up the Deep (kill the troggs), The Vents Roar (shared soak)
-  The Dreamed Serpent (Wailing Caverns)          Lull to Sleep (interrupt), The Dream Deepens (a race)
+  The Dreamed Serpent (Wailing Caverns)          Drowning Dream (interrupt), The Dream Deepens (a race)
   Ashenmaw, Mother of the Pack (Shadowfang)      Feed the Pups (taunt), Dragged to the Den (burst)
   The Deep Mandible (the Broodspiral)            Mandible Sweep (brace a row), Carapace Wall (kill the guards)
   Tidecaller Nessara (Blackfathom Deeps)         Drowning Curse (curse removal), Tidal Mirror (hold spells)
@@ -19,7 +19,7 @@ fight on heroic, so the normal halves of their numbers are placeholders no fight
   Ambrose Vell, the Writ-Forger (Stromgarde)     Seal the Writ (interrupt), Written Out (burst)
   Pyre-Abbess Margarethe Strand (the Cathedral)  Light the Pyre (interrupt), Zealots, Seize Them (taunt)
   The Appendix (the Deep Bloom)                  Further Reading (kill the scribes), Marginal Note (hold spells)
-  Custodian Tabulus (Uldaman)                    Catalogued in Stone (a stack, magic), Stoneskin (hold burst)
+  Custodian Tabulus (Uldaman)                    Catalogued in Stone (a stack, magic), The Weight of the Ledger (shared soak)
   Bilge-Mother Hettie Crane (the Lashings)       Bilge Rot (disease), Taking On Water (a race)
   The Mason Who Stayed (Khaz Varun)              Walled In (burst), The Hollow Closes (a race)
   Mor'vash the Gatekeeper (Jaedenar)             Pact Shield (hold burst), Feed the Summoning (kill the acolytes)
@@ -46,10 +46,10 @@ class GrokkThePitDrummer(HeroicOnly):
 
 @boss("The Dreamed Serpent")
 class TheDreamedSerpent(HeroicOnly):
-    """Lull to Sleep: a lullaby that puts the party to sleep unless someone cuts it short. The Dream Deepens: harder
-    every turn once the dream takes hold (a race)."""
-    MECHS = [M("cast", "Lull to Sleep", every=(6, 5), first=3, window=2, power=(0.1, 0.4), effect="sleep",
-               school="nature"),
+    """Drowning Dream: a lullaby that drags the whole party into a dream of drowning unless someone cuts it short
+    (interrupt). The Dream Deepens: harder every turn once the dream takes hold (a race)."""
+    KIT = (1.0, 2.0)
+    MECHS = [M("cast", "Drowning Dream", every=(6, 5), first=3, window=2, power=(0.1, 0.9), school="nature"),
              M("timer", "The Dream Deepens", after=(14, 11), per=(10, 13), cap=(8, 8))]
 
 
@@ -57,14 +57,16 @@ class TheDreamedSerpent(HeroicOnly):
 class AshenmawMotherOfThePack(HeroicOnly):
     """Feed the Pups: her pups go for the healer until someone taunts them off. Dragged to the Den: someone out of the
     fight until the party hurts her enough to make her drop them."""
+    KIT = (1.0, 3.2)
     MECHS = [M("fixate", "Feed the Pups", every=(5, 4), first=3, creatures=["Keep Worg"]),
-             M("remove", "Dragged to the Den", every=(6, 5), first=4, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.2))]
+             M("remove", "Dragged to the Den", every=(6, 5), first=4, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.6))]
 
 
 @boss("The Deep Mandible")
 class TheDeepMandible(HeroicOnly):
     """Mandible Sweep: a whole row at once, warned (brace that row). Carapace Wall: its guardians shield it while they
     stand (kill them)."""
+    KIT = (1.0, 1.8)
     MECHS = [M("row", "Mandible Sweep", every=(5, 4), first=2, turns=2, power=(0.2, 0.9)),
              M("adds", "Carapace Wall", creatures=("Silithid Guardian",), guard=(-0.3, -0.3))]
 
@@ -73,8 +75,9 @@ class TheDeepMandible(HeroicOnly):
 class TidecallerNessara(HeroicOnly):
     """Drowning Curse: a curse that jumps to someone new every turn it's left (remove it). Tidal Mirror: spells come back
     on their casters while the tide is up (hold them)."""
-    MECHS = [M("spread", "Drowning Curse", every=(4, 3), first=2, power=(0.1, 0.35), dispel="curse", school="frost"),
-             M("reflect", "Tidal Mirror", every=(5, 4), first=4, turns=(2, 2), power=(0.15, 0.8))]
+    KIT = (1.0, 1.1)
+    MECHS = [M("spread", "Drowning Curse", every=(4, 4), first=2, power=(0.1, 0.35), dispel="curse", school="frost"),
+             M("reflect", "Tidal Mirror", every=(5, 6), first=4, turns=(2, 2), power=(0.15, 0.8))]
 
 
 @boss("The Ridge Thorn")
@@ -90,9 +93,10 @@ class TheRidgeThorn(HeroicOnly):
 class TheFirstTrial(HeroicOnly):
     """Weeping Plague: passes from one of the party to the next until cured (disease). Feed the Vats: every zombie that
     climbs out drives it harder (kill them)."""
+    KIT = (1.0, 1.2)
     MECHS = [M("spread", "Weeping Plague", every=(4, 3), first=2, power=(0.1, 0.35), dispel="disease",
                school="nature"),
-             M("adds", "Feed the Vats", creatures=("Plague Zombie",), per=(12, 25))]
+             M("adds", "Feed the Vats", creatures=("Plague Zombie",), per=(12, 35))]
 
 
 @boss("Ambrose Vell, the Writ-Forger")
@@ -100,6 +104,7 @@ class AmbroseVell(HeroicOnly):
     """Seal the Writ: a writ against the whole party unless someone stops his hand (interrupt). Written Out: someone out
     of the keep until the party makes him regret it (burst)."""
     DANGERS = ("party blast", "killing DoT")
+    KIT = (1.0, 0.5)
     MECHS = [M("cast", "Seal the Writ", every=(6, 5), first=3, window=2, power=(0.16, 0.75), school="arcane"),
              M("remove", "Written Out", every=(6, 5), first=5, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.2),
                school="arcane")]
@@ -125,18 +130,20 @@ class TheAppendix(HeroicOnly):
 @boss("Custodian Tabulus")
 class CustodianTabulus(HeroicOnly):
     """Catalogued in Stone: the stone creeps over someone a line at a time until a dispel scrapes it off (magic).
-    Stoneskin: little point hitting it until it opens again (hold your burst)."""
+    The Weight of the Ledger: every tablet in the dig comes down at once, shared, and everyone braced shrinks it."""
+    KIT = (1.0, 2.8)
     MECHS = [M("stack", "Catalogued in Stone", at="other", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8),
-               power=(0.03, 0.18), dispel="magic", answer="dispel it (magic)"),
-             M("wall", "Stoneskin", every=(6, 5), power=(-0.6, -0.7), turns=2)]
+               power=(0.03, 0.45), dispel="magic", answer="dispel it (magic)"),
+             M("soak", "The Weight of the Ledger", every=(5, 4), first=3, turns=2, power=(1.5, 4.2))]
 
 
 @boss("Bilge-Mother Hettie Crane")
 class BilgeMotherHettie(HeroicOnly):
     """Bilge Rot: passes round the party until cured (disease). Taking On Water: worse every turn once the hull starts
     to go (a race)."""
-    MECHS = [M("spread", "Bilge Rot", every=(4, 3), first=2, power=(0.1, 0.35), dispel="disease", school="nature"),
-             M("timer", "Taking On Water", after=(14, 11), per=(10, 13), cap=(8, 8))]
+    KIT = (1.0, 0.32)
+    MECHS = [M("spread", "Bilge Rot", every=(4, 3), first=2, power=(0.1, 0.45), dispel="disease", school="nature"),
+             M("timer", "Taking On Water", after=(14, 14), per=(10, 12), cap=(8, 8))]
 
 
 @boss("The Mason Who Stayed")
@@ -144,7 +151,8 @@ class TheMasonWhoStayed(HeroicOnly):
     """Walled In: someone bricked in where they stand until the party breaks him off it (burst). The Hollow Closes:
     harder every turn while he builds (a race)."""
     DANGERS = ("killing DoT", "ramp")
-    MECHS = [M("remove", "Walled In", every=(6, 5), first=3, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.2),
+    KIT = (1.0, 0.8)
+    MECHS = [M("remove", "Walled In", every=(6, 5), first=3, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 0.9),
                school="shadow"),
              M("timer", "The Hollow Closes", after=(14, 12), per=(10, 12), cap=(8, 8))]
 
@@ -161,7 +169,8 @@ class MorvashTheGatekeeper(HeroicOnly):
 class TheFirstbornEmber(HeroicOnly):
     """The Lake Rises: the whole party takes the heat together, and everyone braced shrinks it. Glass Skin: spells come
     back on their casters while it's glass (hold them)."""
-    MECHS = [M("soak", "The Lake Rises", every=(5, 4), first=2, turns=2, power=(1.5, 3.2), school="fire"),
+    KIT = (1.0, 0.9)
+    MECHS = [M("soak", "The Lake Rises", every=(5, 4), first=2, turns=2, power=(1.5, 2.6), school="fire"),
              M("reflect", "Glass Skin", every=(5, 4), first=4, turns=(2, 2), power=(0.15, 0.8))]
 
 
@@ -169,6 +178,7 @@ class TheFirstbornEmber(HeroicOnly):
 class Smokewing(HeroicOnly):
     """Breath Over the Grass: ash across a row, warned (brace that row). Branded: the bargain's mark burns hotter on
     whoever's holding it until someone dispels it (magic)."""
+    KIT = (1.0, 1.8)
     MECHS = [M("row", "Breath Over the Grass", every=(5, 4), first=2, turns=2, power=(0.2, 0.9), school="fire"),
              M("stack", "Branded", at="tank", every=(3, 2), first=3, cap=(4, 5), lasts=(8, 8), power=(0.03, 0.2),
                dispel="magic", school="fire", answer="dispel it (magic)")]
@@ -187,5 +197,6 @@ class LecturerVosk(HeroicOnly):
 class BellringerAldous(HeroicOnly):
     """The Tolling: passes from one of the party to the next until dispelled (magic). Answer the Bell: the city's ghosts
     stand round him and take his blows while they stand (kill them)."""
-    MECHS = [M("spread", "The Tolling", every=(4, 3), first=2, power=(0.1, 0.35), dispel="magic", school="shadow"),
-             M("adds", "Answer the Bell", creatures=("Ghostly Citizen",), guard=(-0.3, -0.3))]
+    KIT = (1.0, 0.75)
+    MECHS = [M("spread", "The Tolling", every=(4, 3), first=2, power=(0.1, 0.25), dispel="magic", school="shadow"),
+             M("adds", "Answer the Bell", creatures=("Ghostly Citizen",), guard=(-0.3, -0.2))]
