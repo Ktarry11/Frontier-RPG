@@ -1206,6 +1206,12 @@ class PortalManager:
                 (237, 60): ("Zeppelin Tower", 9, 34),               # to Orgrimmar's tower, its west berth
                 (236, 70): ("Undercity Zeppelin Tower", 55, 34),    # to the Undercity's tower, its east berth
                 (1, 176): ("The Tilting Fields", 213, 106),         # out of the West Gate: arrive (213,104) on the Gatefield
+                (35, 38): ("The Eighth Ring", 6, 108),              # down the Rest's old hoist line off the stub's tip
+            },
+            # the Eighth Ring (tools/handbuilt_eighth_ring.py): Aurelion's first dungeon, a fast exit past the Anchor
+            "The Eighth Ring": {
+                (0, 110): ("Aurelion", 35, 41),
+                (199, 92): ("Aurelion", 35, 41),           # back up the cable, past the Eighth Anchor
             },
             "The Tilting Fields": {
                 (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)

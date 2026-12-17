@@ -123,6 +123,7 @@ DUNGEONS = [
     "The Lapidary",
     "The Founders' Deep",
     "The Admiralty Yards: The Flagship",
+    "The Eighth Ring",                       # Aurelion's first dungeon (17 Dec 2026)
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.

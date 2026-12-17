@@ -236,7 +236,7 @@ def main():
             cm = CreatureManager()
             for mod in ("handbuilt_lapidary", "handbuilt_founders_deep", "handbuilt_marrow_shaft",
                         "handbuilt_thunderwell", "handbuilt_vorgrun_upper", "handbuilt_vorgrun_deep",
-                        "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship"):
+                        "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship", "handbuilt_eighth_ring"):
                 MP = importlib.import_module(f"tools.{mod}")
                 z = MP.generate()
                 extra = {n for (_x, _y, n) in z.heroic_boss_positions}

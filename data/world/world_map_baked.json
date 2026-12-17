@@ -3495,7 +3495,14 @@
       57
      ],
      "thumb": "aurelion.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Eighth Ring",
+       "x": 35,
+       "y": 38,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "The Tilting Fields",
@@ -4236,6 +4243,12 @@
    "x": 110,
    "y": 160,
    "continent": "kalimdor"
+  },
+  "The Eighth Ring": {
+   "zone": "Aurelion",
+   "x": 35,
+   "y": 38,
+   "continent": "caelora"
   },
   "Uldaman": {
    "zone": "Badlands North",

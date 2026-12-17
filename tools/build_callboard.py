@@ -42,6 +42,8 @@ VENDORS = ROOT / "data/npcs/vendors.json"
 MATS = ROOT / "data/gathering/materials.json"
 LEVEL = 60
 MARK = "callboard_mark"
+#: boards other builders place, left alone here (tools/build_mulgore_bounties.py)
+OTHER_BOARDS = {"callboard_bloodhoof"}
 #: THE WAYMARK (Kyle, 3 Dec 2026: "We also need to name the marks related to Frontier. We currently have frontier marks
 #: from heroics, so we need a better name" - he chose Waymark). The id stays callboard_mark, so saves keep their marks.
 MARK_DEF = {"name": "Waymark", "material_type": "reagent", "profession": "trade_goods", "tier": "endgame",
@@ -563,9 +565,11 @@ def dungeon_dailies(bad, gold, exp):
     for run in build_catalogue():
         if run.get("hidden") or not run.get("bosses") or not heroic.is_heroic_dungeon(run["run"]):
             continue
-        boss = run["bosses"][-1]
-        if not (cre.get(boss) or {}).get("is_boss"):
+        # the last boss the run always has: a heroic-only boss is listed after it and isn't the end of the run
+        ends = [b for b in run["bosses"] if (cre.get(b) or {}).get("is_boss") and not (cre.get(b) or {}).get("heroic_only")]
+        if not ends:
             continue
+        boss = ends[-1]
         dname = run["run"]
         title_p, notice_p, done_p = rng.choice(C.DUNGEON_NOTICES)
         desc = notice_p.format(dungeon=dname, boss=boss)
@@ -596,7 +600,8 @@ def timewalk_dailies(bad, gold, exp):
     by_run = {r["run"]: r for r in build_catalogue()}
     for dname, level in sorted(timewalking.pool().items()):
         run = by_run.get(dname) or {}
-        bosses = [b for b in (run.get("bosses") or []) if (cre.get(b) or {}).get("is_boss")]
+        bosses = [b for b in (run.get("bosses") or [])
+                  if (cre.get(b) or {}).get("is_boss") and not (cre.get(b) or {}).get("heroic_only")]   # never on a timewalk
         if not bosses:
             bad.append(f"timewalking {dname}: no boss to end on")
             continue
@@ -839,7 +844,9 @@ def main():
     fd["fights"] = {k: v for k, v in fd["fights"].items() if not v.get("callboard")}
     fd["fights"].update(fights)
     FIGHTS.write_text(json.dumps(fd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    keep = [r for r in amb["npcs"] if not r.get("callboard")]
+    # only the town boards this script places: another system's board (the Horn's Bounty Board in Bloodhoof, built by
+    # tools/build_mulgore_bounties.py) is a board too, and this line used to delete it (restored 11 and 17 Dec 2026)
+    keep = [r for r in amb["npcs"] if not r.get("callboard") or r.get("npc_id") in OTHER_BOARDS]
     amb["npcs"] = keep + placed
     AMBIENT.write_text(json.dumps(amb, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     vd = json.loads(VENDORS.read_text(encoding="utf-8"))
