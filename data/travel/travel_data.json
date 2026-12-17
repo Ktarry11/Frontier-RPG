@@ -817,6 +817,16 @@
         112
       ],
       "continent": "caelora"
+    },
+    "ribhold": {
+      "name": "Ribhold",
+      "zone": "Ribhold",
+      "master": "rb_skymaster",
+      "pos": [
+        -47,
+        126
+      ],
+      "continent": "caelora"
     }
   },
   "flight_cost": {
@@ -1334,6 +1344,12 @@
       "inn"
     ],
     "wr_skymaster": [
+      "flight"
+    ],
+    "rb_innkeeper": [
+      "inn"
+    ],
+    "rb_skymaster": [
       "flight"
     ]
   }

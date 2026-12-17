@@ -49,6 +49,11 @@ OUT_OF = [
     (r"^The Sallyports$", ["ent_exit_stone_stairs"]),              # the Veyrward March (15 Dec 2026)
     (r"^The Bastion Undercroft$", ["ent_exit_crypt_stairs"]),
     (r"^The Hollow Nest$", ["ent_exit_crystal"]),
+    (r"^The Hollow Bole$", ["ent_exit_root_hollow"]),               # the Drydock Reach (16 Dec 2026)
+    (r"^The Ballast Hold$", ["ent_exit_wreck_hull"]),
+    (r"^The Slag Run$", ["ent_exit_lava_fissure"]),
+    (r"^The Admiralty Yards: The Slipways$", ["ent_exit_foundry"]),
+    (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -102,6 +107,11 @@ INTO = [
     (r"^The Sallyports$", ["ent_door_stairs_down"]),               # the Veyrward March (15 Dec 2026)
     (r"^The Bastion Undercroft$", ["ent_door_stairs_down_b"]),
     (r"^The Hollow Nest$", ["ent_door_crystal_rift_b"]),
+    (r"^The Hollow Bole$", ["ent_hollow_tree"]),                    # the Drydock Reach (16 Dec 2026)
+    (r"^The Ballast Hold$", ["ent_shipwreck_hull"]),
+    (r"^The Slag Run$", ["ent_door_foundry"]),
+    (r"^The Admiralty Yards: The Slipways$", ["ent_dock_slipway"]),
+    (r"^The Admiralty Yards: The Flagship$", ["ent_door_ship_hatch_down"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),
@@ -137,6 +147,7 @@ TOWN = [
     (r"Lumen Reach", ["ent_town_ae_ceremonial_gate"]),
     (r"Anchorhold", ["ent_town_ae_ceremonial_gate"]),
     (r"^Wardenrise$", ["ent_town_ae_ceremonial_gate"]),            # the March's fortress (15 Dec 2026)
+    (r"^Ribhold$", ["ent_town_whalerib_gate"]),                    # the Reach's town, inside a hull's ribs (16 Dec 2026)
     (r"Keelstone", ["ent_town_keelstone_gate"]),
     (r"Dawnspear", ["ent_town_dawnspear_gate"]),
     (r"Lastlight", ["ent_town_lastlight_gate"]),

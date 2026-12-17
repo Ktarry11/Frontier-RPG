@@ -1,0 +1,3932 @@
+{
+  "quests": [
+    {
+      "quest_id": "ddx_lumber_thieves",
+      "title": "Lumber-Thieves",
+      "giver_npc_id": "yd_tally_clerk",
+      "zone": "drydock_reach",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Every log that comes off the Felling gets counted here before it goes down to the slips, and every night the count comes up short. The Gnawer Lumber-Thief comes up out of the stacks after dark and carries the planks off whole, and I don't know where they take them. The Admiralty blames the crews for the shortfall, and the crews get docked for it. I'd like the count to be right for once. Clear the lumber-thieves out of the Timberyards.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Lumber-Thief",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They nest under the oldest stacks, so start with the ones that haven't moved in a month.",
+      "turn_in_text": "The count was right this morning, to the plank, for the first time this season.\n\nYou'll want a bed, and the Guild will want to know who you are. Let me write you into the tally before you go.",
+      "next_quest_id": "ddx_counted_in",
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Prudence's Cap",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 87,
+          "required_level": 40,
+          "sell_price": 4484,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Prudence's Band",
+          "slot": "ring",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 3363,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        },
+        {
+          "name": "Prudence's Gauntlets",
+          "slot": "hands",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 113,
+          "required_level": 40,
+          "sell_price": 3643,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_20"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_counted_in",
+      "title": "Counted In",
+      "giver_npc_id": "yd_tally_clerk",
+      "zone": "drydock_reach",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "Everyone who works the Reach is in a tally somewhere, and the Keel Guild keeps the one that matters. I've written you into mine, and I'd like Steward Wynn Farrow to see it, because she'll want to know who's been doing the Guild's work for nothing. Ribhold's at the root of the Long Slips, east along the spine, up the gangway into the old hull. Take her my tally. She'll find you a bunk.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_prudences_tally",
+          "count": 1,
+          "label": "Take Prudence's tally to Steward Wynn Farrow in Ribhold"
+        }
+      ],
+      "accept_text": "If the bow-warden asks, tell her Prudence sent you, and she'll let you up.",
+      "turn_in_text": "Prudence's hand, and she's written a line about you at the bottom that I don't see her write often.\n\nWelcome to Ribhold. You're standing inside the biggest hull the Reach ever laid, and the only one that never went down the slip. I'll explain that, and a good deal else, if you stay.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ddq_prudences_tally",
+            "name": "Prudence's Tally",
+            "description": "A page torn from the Timberyards' tally book, every log of the day counted, with a line about you at the bottom.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "rb_guild_steward",
+      "requires_quests": [
+        "ddx_lumber_thieves"
+      ],
+      "reward_exp": 2420,
+      "reward_gold": 9600,
+      "unique_item_defs": [
+        {
+          "name": "Prudence's Staff",
+          "slot": "main_hand",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 33,
+            "spell_hit_rating": 13
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7006,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 31,
+          "weapon_damage_max": 42,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Prudence's Jerkin",
+          "slot": "chest",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "haste": 7
+          },
+          "armor_value": 102,
+          "required_level": 40,
+          "sell_price": 5605,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Prudence's Waistguard",
+          "slot": "waist",
+          "item_level": 41,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 170,
+          "required_level": 40,
+          "sell_price": 3083,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 41,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_runaway_haulers",
+      "title": "Runaway Haulers",
+      "giver_npc_id": "rb_bow_warden",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "The Runaway Log-Hauler is a construct the Admiralty sent to haul timber, and some of them stopped answering their crews and kept hauling. They drag whole stacks off the Timberyards and drop them wherever they stop, and two of them have tried to come up my gangway. I've watched this bow for twenty years and I've never had to hold it against a machine. Go down to the Timberyards and break the runaway haulers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Runaway Log-Hauler",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Hit them in the haul arm. Without it, they'll just stand there and hum.",
+      "turn_in_text": "Nothing came up the gangway last night, and I slept the whole watch through, which I'm not supposed to admit.\n\nThank you. The Admiralty would've sent more haulers to fetch the broken ones. You saved us that, too.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Ottilie's Mantle",
+          "slot": "shoulder",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 44,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Ottilie's Breeches",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 5
+          },
+          "armor_value": 105,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "physical",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Ottilie's Vambraces",
+          "slot": "wrist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 175,
+          "required_level": 40,
+          "sell_price": 2948,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_eight_hulls",
+      "title": "Eight Hulls",
+      "giver_npc_id": "rb_guild_steward",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I speak for the Keel Guild, and the Guild builds what the Admiralty orders. We always have, and we've always been proud of it. This year they've ordered more hulls than the Reach has ever laid at once, and they won't say why, and the crews have started to ask me. I'd like someone who isn't Guild to see it with fresh eyes. Go out to the middle of the Long Slips, where you can see every cradle, and count what's on them.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drydock_reach",
+          "target_x": 115,
+          "target_y": 100,
+          "radius": 4,
+          "label": "Stand in the middle of the Long Slips and count the hulls in their cradles"
+        }
+      ],
+      "accept_text": "Count the ones that are only ribs as well. They're hulls too, or they will be.",
+      "turn_in_text": "There are eight, and every one of them is a warship. You've counted what I've been counting.\n\nAnd the Admiralty's ordered eight more for the spring. There hasn't been a war in the sky in a hundred years. You don't build sixteen warships for a war you aren't planning.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Wynn's Shield",
+          "slot": "off_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "haste": 5
+          },
+          "armor_value": 196,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 22
+        },
+        {
+          "name": "Wynn's Greaves",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 116,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Wynn's Robe",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 52,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_green_01"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_docked_pay",
+      "title": "Docked Pay",
+      "giver_npc_id": "rb_tallyman",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I keep the Guild's tallies, which means I know what every crew's earned and what they've been paid, and the difference is getting larger. The Admiralty's Slip Enforcer walks the spine with an iron cosh, and every time a crew falls behind, the enforcer docks a day's pay on the spot. Nobody's allowed to argue. The crews can't fight them, because the Guild would lose its charter. You're not Guild. Go out on the Long Slips and deal with the slip enforcers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slip Enforcer",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They work in pairs, and the second one's always waiting behind the gantry posts.",
+      "turn_in_text": "No pay was docked on the spine today, not a copper, and three crews came to my table to ask why.\n\nI told them the enforcers had a bad day. The numbers don't lie, but I've learned when to round them.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Josiah's Shield",
+          "slot": "off_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 7
+          },
+          "armor_value": 327,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 38
+        },
+        {
+          "name": "Josiah's Breeches",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 105,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Josiah's Gloves",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 19
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_gulls_in_the_frames",
+      "title": "Gulls in the Frames",
+      "giver_npc_id": "rb_bunkmother",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "There are six hundred bunks between these frames, and the hull's open to the sky, so the gulls come straight in. The Timberyard Gull nests on the log stacks and comes up here to steal, and it'll take bread out of a sleeping man's hand. Last night one took a riveter's spectacles, and he can't work without them. I can't keep the gulls out of a hull with no sides. Go down to the Timberyards and thin the timberyard gulls.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Timberyard Gull",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They nest on top of the stacks, so look for the ones with something shiny in the nest. That's a gull that's been in the bunks.",
+      "turn_in_text": "There wasn't a gull in the bunks last night, and the riveter's spectacles came back, found in a nest on the Timberyards.\n\nHe asked me to thank whoever it was. I told him it was you, and he's going to buy you a drink, so let him.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Rosalind's Spear",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7370,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_03",
+          "weapon_damage_min": 78,
+          "weapon_damage_max": 106,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Rosalind's Hood",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 44,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Rosalind's Grips",
+          "slot": "hands",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 72,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_bark_chewer_stew",
+      "title": "Bark-Chewer Stew",
+      "giver_npc_id": "pt_ribhold_cook",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I feed three shifts a day out of one kitchen, and the Admiralty's sent us salt pork for a month, which is about as much as anybody can stand. The Lumber Bark-Chewer is a beetle the size of a dog that lives in the timber stacks, and the crews swear its meat tastes of crab when it's fried. I'd like to find out if they're right. Go down to the Timberyards and bring me bark-chewer meat.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ddq_chewer_meat",
+          "count": 6
+        }
+      ],
+      "accept_text": "Cut it from the tail. The front end tastes of whatever it ate last, and that's usually varnish.",
+      "turn_in_text": "It does taste of crab. I don't know how, and I've decided not to ask.\n\nThe crews will eat well tonight. If you're in the Dry Berth at the second bell, there'll be a bowl with your name on it.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Ambrose's Legguards",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "nature_spell_power": 24,
+            "haste": 7
+          },
+          "armor_value": 168,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Ambrose's Cloak",
+          "slot": "back",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "armor_value": 32,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_09"
+        },
+        {
+          "name": "Ambrose's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "haste": 6
+          },
+          "armor_value": 214,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_keel_i_laid",
+      "title": "The Keel I Laid",
+      "giver_npc_id": "rb_old_wright",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I laid this keel forty years ago, when I was younger than most of the crews out there now. The Admiralty wanted the biggest ship the sky had ever seen, and we gave them her frames, and then one morning the work stopped and nobody would tell us why. The crews moved in because the hull was there and the bunks weren't. I've never been back to the stern post where I drove the first spike. Go and stand there for me, and tell me if my mark's still on it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "ribhold",
+          "target_x": 20,
+          "target_y": 42,
+          "radius": 3,
+          "label": "Find the old wright's mark on Ribhold's stern post"
+        }
+      ],
+      "accept_text": "It's an E and an M, cut deep, about knee height. I was kneeling when I did it.",
+      "turn_in_text": "It's still there, after forty years. I thought the crews would have carved over it by now.\n\nI'll tell you what nobody told us. The money went to the Academy that year, to train officers for ships we hadn't built. I think they knew then what they're doing now, and they've just been waiting.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Elias's Staff",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 43,
+            "hit_rating": 10
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7370,
+          "identity": "physical",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 31,
+          "weapon_damage_max": 43,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Elias's Belt",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 40,
+          "sell_price": 3243,
+          "identity": "assassin",
+          "icon_id": "gear_inv_belt_30"
+        },
+        {
+          "name": "Elias's Band",
+          "slot": "ring",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 3538,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_pay_chest",
+      "title": "The Pay Chest",
+      "giver_npc_id": "rb_overseer",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I'm the Admiralty's representative in Ribhold, and part of that's paying the Timberyards their wages. I'd carry it down myself, but the crews have taken to standing round me when I go out, and it slows the work. You're not one of them, and you're not one of us, so nobody will mind you. Take the pay chest to Tally Clerk Prudence Holt on the Timberyards. It's sealed, so there's no need to count it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_pay_chest",
+          "count": 1,
+          "label": "Take the Admiralty's pay chest to Tally Clerk Prudence Holt on the Timberyards"
+        }
+      ],
+      "accept_text": "Don't open it. The seal's the Admiralty's, and breaking it would be very hard to explain.",
+      "turn_in_text": "It's sealed, and it's heavy enough, and it's short by a third. I don't need to count it, I can tell by the weight.\n\nHe sends it with you so there's nobody for me to argue with. That's clever of him. Tell the tallyman in Ribhold what I said, because he'll want it in his book.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ddq_pay_chest",
+            "name": "The Admiralty's Pay Chest",
+            "description": "A small iron chest under the Admiralty's anchor seal. It's lighter than a month's wages for a whole yard ought to be.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "yd_tally_clerk",
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Lucan's Breastplate",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 252,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Lucan's Slippers",
+          "slot": "feet",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "haste": 6
+          },
+          "armor_value": 36,
+          "required_level": 40,
+          "sell_price": 3832,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_plate_09"
+        },
+        {
+          "name": "Lucan's Wristguards",
+          "slot": "wrist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 116,
+          "required_level": 40,
+          "sell_price": 2948,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_last_windwood",
+      "title": "The Last Windwood",
+      "giver_npc_id": "yd_feller_boss",
+      "zone": "drydock_reach",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "This is the last windwood on the Reach, and the Admiralty wants every tree of it for keels. My grandfather planted half of these, so I'm slow with the saw, and I'm not ashamed of it. The forest knows what we're doing. The Windwood Treant comes up out of the stumps at night and pulls the camp's saws apart, and two of my fellers are in the herbalist's care. I hate it, and it's still my crew. Drive the windwood treants back from the camp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Windwood Treant",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They don't like fire, but the Admiralty doesn't like us burning the timber, so you'll have to use a blade.",
+      "turn_in_text": "The saws were whole this morning, and my fellers went back to work.\n\nI don't feel good about it. The trees were only doing what I'd do, if somebody came for my family with a saw.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Garth's Longbow",
+          "slot": "ranged",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 4717,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_bow_05",
+          "weapon_damage_min": 49,
+          "weapon_damage_max": 66,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Garth's Coif",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 142,
+          "required_level": 41,
+          "sell_price": 4717,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_60"
+        },
+        {
+          "name": "Garth's Leggings",
+          "slot": "legs",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 52,
+          "required_level": 41,
+          "sell_price": 5896,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_pants_02"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_sap_wraiths",
+      "title": "Sap-Wraiths",
+      "giver_npc_id": "yd_feller_boss",
+      "zone": "drydock_reach",
+      "level_min": 41,
+      "level_max": 42,
+      "description": "When a windwood's cut, the sap runs out of the stump for a day and a night, and some of it gets up and walks. The Felling Sap-Wraith is what my grandfather called the tree's anger, and it's scalding hot, and it sticks. One of them caught a feller across the back yesterday, and he'll carry the burn for the rest of his life. They come out of the fresh stumps. Go into the Felling and put the sap-wraiths down before they find someone else.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Felling Sap-Wraith",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Stay out of the sap on the ground. It's the same stuff, and it'll hold your boots like glue.",
+      "turn_in_text": "There were no burns today, and the herbalist sent up a jar of salve in case.\n\nThere's something else I need to tell you. The biggest windwood on the Reach fell on its own last spring, before we ever got a saw to it, and it's hollow, and the wraiths are coming out of it. Tell the herbalist in Ribhold, would you? The burns all come from it, and she ought to know.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Garth's Knife",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 0,
+          "required_level": 41,
+          "sell_price": 5885,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_weapon_shortblade_23",
+          "weapon_damage_min": 59,
+          "weapon_damage_max": 80,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Garth's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 91,
+          "required_level": 41,
+          "sell_price": 4956,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Garth's Sabatons",
+          "slot": "feet",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "haste": 5
+          },
+          "armor_value": 179,
+          "required_level": 41,
+          "sell_price": 4026,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_grandfather_pith",
+      "title": "Grandfather Pith (Elite)",
+      "giver_npc_id": "pt_ribhold_herbs",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Garth says the biggest windwood on the Reach came down at the Felling's foot before anyone could cut it, and it's hollow from end to end. The fellers call what lives in its root ball Grandfather Pith, and every sap-wraith that's burned one of them crawled out of that trunk. The rot's spreading into the trees round it, and the salve I make can only cool what's already burning. I'd rather nobody got burned at all. Go into the Hollow Bole at the Felling's foot and kill Grandfather Pith.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grandfather Pith",
+          "count": 1,
+          "zone": "hollow_bole"
+        }
+      ],
+      "accept_text": "When it breathes out, the whole root ball fills with spores, so get clear of the tangle before you're breathing them.",
+      "turn_in_text": "Garth sent word that it's quiet in there now, quiet like a forest ought to be.\n\nHe's taking what's left of that tree for the Guild's hall, not for a keel. I think some of it ought to stay on the Reach, and so does he.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "ddx_sap_wraiths"
+      ],
+      "reward_exp": 3810,
+      "reward_gold": 15150,
+      "unique_item_defs": [
+        {
+          "name": "Linnet's Tome",
+          "slot": "off_hand",
+          "item_level": 44,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 5851,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Linnet's Handguards",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 6
+          },
+          "armor_value": 239,
+          "required_level": 42,
+          "sell_price": 6338,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Linnet's Girdle",
+          "slot": "waist",
+          "item_level": 44,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 6
+          },
+          "armor_value": 159,
+          "required_level": 42,
+          "sell_price": 5363,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_08"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ddx_gale_hawks",
+      "title": "Gale-Hawks",
+      "giver_npc_id": "rb_trainer",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "I train the crews to look after themselves, because nobody else out here will. The Felling Gale-Hawk hunts the open ground the fellers have cleared, and it's learned that a man up a ladder can't fight back. It doesn't eat them, it just knocks them off, which is somehow worse. I've lost two good fellers to broken legs this month. Go into the Felling and thin out the gale-hawks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Felling Gale-Hawk",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Watch the sky, not the trees. They stoop from straight above, and you'll only see the shadow.",
+      "turn_in_text": "The fellers went up their ladders today without looking over their shoulders, and nobody fell.\n\nI'll tell the crews you did it. They'll ask you to teach them how, and you'll say no, because that's my job.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Corin's Mace",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 5601,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 78,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Corin's Jerkin",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 105,
+          "required_level": 40,
+          "sell_price": 5896,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Corin's Pendant",
+          "slot": "neck",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "haste": 5
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 3538,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_burn_salve",
+      "title": "Burn Salve",
+      "giver_npc_id": "pt_ribhold_herbs",
+      "zone": "ribhold",
+      "level_min": 40,
+      "level_max": 41,
+      "description": "Every bunkhouse roof in Ribhold has a box of herbs on it, and I tend them all, and none of them are enough for the burns coming in from the Felling. The sap-wraiths' sap sticks to the skin and keeps burning, and the only cure is more of the same sap, once the anger's gone out of it. I need it from a Felling Sap-Wraith that's been put down. Go into the Felling and bring me sap, and I'll make a salve the fellers can carry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Felling Sap-Wraith",
+          "count": 5,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Let it cool before you touch it. A minute is enough, and a minute's a long time when you're burning.",
+      "turn_in_text": "That's enough for a jar for every feller on the Felling, and one for Garth, who won't use it.\n\nI'll send them up tonight. Thank you. Burns are the worst thing I treat, because they hurt the whole time they heal.",
+      "next_quest_id": null,
+      "reward_exp": 2480,
+      "reward_gold": 9850,
+      "unique_item_defs": [
+        {
+          "name": "Linnet's Greatsword",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 40,
+          "sell_price": 7370,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_46",
+          "weapon_damage_min": 78,
+          "weapon_damage_max": 106,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Linnet's Bracers",
+          "slot": "wrist",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 40,
+          "sell_price": 2948,
+          "identity": "physical",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Linnet's Hood",
+          "slot": "head",
+          "item_level": 42,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 44,
+          "required_level": 40,
+          "sell_price": 4717,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_52"
+        }
+      ],
+      "gear_reward_gear_level": 42,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_constructs_on_the_slips",
+      "title": "Constructs on the Slips",
+      "giver_npc_id": "rb_wright",
+      "zone": "ribhold",
+      "level_min": 41,
+      "level_max": 42,
+      "description": "Every hull on the Long Slips came off my drawing board, and for thirty years they were built by Guild crews. This year the Admiralty sent the Hull Construct, and they work through the night, and they don't ask questions, which I think is the point. They've started shoving the crews off the scaffolds when they get in the way. I won't have my people hurt by a machine that's taking their work. Go out on the Long Slips and break the hull constructs.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hull Construct",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Their joints are the weak point. A construct that can't bend can't lift a frame.",
+      "turn_in_text": "The crews worked the slips today with nobody shoving them, and they finished a frame ahead of the constructs.\n\nThat's the Guild's pride, and it matters more than I can explain. There's something I'd like you to look at, though, now the constructs aren't watching.",
+      "next_quest_id": "ddx_the_drawings",
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Adair's Hauberk",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 172,
+          "required_level": 41,
+          "sell_price": 6195,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Adair's Sash",
+          "slot": "waist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 37,
+          "required_level": 41,
+          "sell_price": 3407,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Adair's Sabatons",
+          "slot": "feet",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 7,
+            "dodge_rating": 5
+          },
+          "armor_value": 179,
+          "required_level": 41,
+          "sell_price": 4026,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_drawings",
+      "title": "The Drawings",
+      "giver_npc_id": "rb_wright",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "I draw the hulls, but I don't draw the fittings any more. The Admiralty sends those already drawn, and the Slip Enforcer carries them out to the cradles under seal. Last week one of the crews saw a drawing for a fitting that wasn't a gun and wasn't a sail, and the enforcer took it off him before he could read it. I'd like to read it. Go out on the Long Slips, take the drawings off the slip enforcers, and bring them to me.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ddq_drawing_tube",
+          "count": 4
+        }
+      ],
+      "accept_text": "They keep the drawings in a leather tube on the belt. Bring me the tube, and don't open it in the open.",
+      "turn_in_text": "They're troop decks, with hammocks for two hundred, racks for pikes, and a drop-door under the keel.\n\nThose aren't warships, they're troop carriers. You don't land troops on a sky island. You land them on something big enough to walk on, and I can't think of anything big enough but one.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ddx_eight_hulls",
+        "ddx_constructs_on_the_slips"
+      ],
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Adair's Grips",
+          "slot": "hands",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 74,
+          "required_level": 42,
+          "sell_price": 4026,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_24"
+        },
+        {
+          "name": "Adair's Spaulders",
+          "slot": "shoulder",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 146,
+          "required_level": 42,
+          "sell_price": 4956,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Adair's Pendant",
+          "slot": "neck",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 3717,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_repair_drones",
+      "title": "Repair Drones",
+      "giver_npc_id": "yd_slipmaster",
+      "zone": "drydock_reach",
+      "level_min": 41,
+      "level_max": 42,
+      "description": "Eight slips, eight hulls, and every one of them due before the season turns. The Slip Repair Drone was sent to weld the seams, and it does, and then it goes back and welds the scaffolds to the hulls as well, so the crews can't get them down. I've lost a day on every slip this week cutting scaffolds loose. Go out on the spine and bring the slip repair drones down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slip Repair Drone",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They fly low over the cradles. Throw something at one and the rest'll come to see what happened.",
+      "turn_in_text": "The scaffolds came down this morning, every one of them, and I got my day back.\n\nI shouldn't be glad. Every day I get back is a day sooner those hulls are finished, and I'm starting to wish they never were.",
+      "next_quest_id": null,
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Odette's Cloak",
+          "slot": "back",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 33,
+          "required_level": 41,
+          "sell_price": 3407,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Odette's Cuffs",
+          "slot": "wrist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 37,
+          "required_level": 41,
+          "sell_price": 3097,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Odette's Legplates",
+          "slot": "legs",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 258,
+          "required_level": 41,
+          "sell_price": 6195,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_storm_hawks_in_the_rigging",
+      "title": "Storm-Hawks in the Rigging",
+      "giver_npc_id": "rb_sailmaker",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 43,
+      "description": "The sails on a ship that flies on crystal aren't really sails, but they steer, and every one of them is stitched in this hull. The Slip Storm-Hawk nests in the rigging on the finished hulls, and it shreds the sails to line the nest. I've stitched the same mainsail three times this month. I'd rather stitch it once and have it stay stitched. Go out on the Long Slips and clear the storm-hawks out of the rigging.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slip Storm-Hawk",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They come down out of the rigging when they hear a needle, so you'll hear them before you see them.",
+      "turn_in_text": "The mainsail held all day, and the hawks are gone from the rigging.\n\nI'll be honest with you. I've started stitching slower. Every sail I finish takes one of those hulls closer to wherever they're going.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Ione's Cap",
+          "slot": "head",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 93,
+          "required_level": 42,
+          "sell_price": 5201,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_55"
+        },
+        {
+          "name": "Ione's Band",
+          "slot": "ring",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 3901,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_15"
+        },
+        {
+          "name": "Ione's Gauntlets",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 5,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 122,
+          "required_level": 42,
+          "sell_price": 4226,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_15"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_a_riveters_hammer",
+      "title": "A Riveter's Hammer",
+      "giver_npc_id": "rb_riveter",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "The flagship took my hand when a plate came loose off the gantry, and the Admiralty sent me a letter and a month's pay. I've still got my old riveting hammer, the one I used with both hands. Master Founder Agnes Coldridge on the Foundry poured the plate that fell, and she wrote to me when it happened, which the Admiralty never did. I'd like her to have the hammer. Take it to her on the Foundry, east along the spine.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_riveting_hammer",
+          "count": 1,
+          "label": "Take Sabine's riveting hammer to Master Founder Agnes Coldridge on the Foundry"
+        }
+      ],
+      "accept_text": "Tell her I don't blame her. She'll know what I mean.",
+      "turn_in_text": "That's Sabine's hammer. I'd know the grip anywhere.\n\nThat plate was poured right, I'd stake my life on it, and somebody loosened it on the gantry to make the deadline. I'll hang this over my furnace, and every time I look at it, I'll remember who's paying for the hurry.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ddq_riveting_hammer",
+            "name": "Sabine's Riveting Hammer",
+            "description": "A heavy riveting hammer worn smooth by two hands, the grip wrapped in leather and the head nicked from twenty years of plate.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "yd_founder",
+      "reward_exp": 2540,
+      "reward_gold": 10100,
+      "unique_item_defs": [
+        {
+          "name": "Sabine's Staff",
+          "slot": "main_hand",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 44,
+            "haste": 12
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 7743,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_staff_17",
+          "weapon_damage_min": 32,
+          "weapon_damage_max": 44,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Sabine's Jerkin",
+          "slot": "chest",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 107,
+          "required_level": 42,
+          "sell_price": 6195,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Sabine's Waistguard",
+          "slot": "waist",
+          "item_level": 43,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 179,
+          "required_level": 42,
+          "sell_price": 3407,
+          "identity": "healer",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 43,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_not_our_breakers",
+      "title": "Not Our Breakers",
+      "giver_npc_id": "yd_breaker_foreman",
+      "zone": "drydock_reach",
+      "level_min": 42,
+      "level_max": 43,
+      "description": "We take the old hulls apart for their fittings, and every breaker in this yard is Guild. The Breakyard Salvager isn't. They came over the north end a month ago with cutting hooks, and they strip a hull in a night and carry the fittings off somewhere we never see. Nobody hired them that I know of, and nobody's stopped them either, which is what bothers me. Clear the breakyard salvagers out of my yard.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breakyard Salvager",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They work at night and sleep inside the hulls by day, so you'll want to check the holds before the deck.",
+      "turn_in_text": "The yard's ours again, for now, and my breakers went back to work.\n\nThe hulls they were stripping, though. Go and look at the big one at the east end, and tell me what's painted on her bow.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Silas's Mantle",
+          "slot": "shoulder",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 46,
+          "required_level": 42,
+          "sell_price": 5201,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Silas's Breeches",
+          "slot": "legs",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 8
+          },
+          "armor_value": 110,
+          "required_level": 42,
+          "sell_price": 6501,
+          "identity": "assassin",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Silas's Vambraces",
+          "slot": "wrist",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 8
+          },
+          "armor_value": 183,
+          "required_level": 42,
+          "sell_price": 3250,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_names_on_the_bows",
+      "title": "The Names on the Bows",
+      "giver_npc_id": "yd_breaker_foreman",
+      "zone": "drydock_reach",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "The breakers get the old hulls, the ones that are too tired to fly. The salvagers have been stripping a different kind. The big hull at the east end of my yard came in last month under an Admiralty seal, condemned, and she isn't old. She's barely been flown. Go and stand beside her, and read the name and the house mark on her bow, because I'd like to be told I'm wrong.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drydock_reach",
+          "target_x": 132,
+          "target_y": 38,
+          "radius": 4,
+          "label": "Read the name and the house mark on the condemned hull's bow"
+        }
+      ],
+      "accept_text": "The paint's scraped, but the carving under it isn't. Run your hand over it if you have to.",
+      "turn_in_text": "She's a merchant house's ship. She isn't a warship, not even an old one. She's a working ship that somebody owned.\n\nThe Admiralty's seizing ships, then, and condemning them so they can strip them. The salvage-master who runs that crew holds a hull in the north of the yard. Tell the steward in Ribhold. She'll want to know before anyone else does.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ddx_not_our_breakers"
+      ],
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Silas's Shield",
+          "slot": "off_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "haste": 5
+          },
+          "armor_value": 205,
+          "required_level": 43,
+          "sell_price": 5201,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 24
+        },
+        {
+          "name": "Silas's Greaves",
+          "slot": "feet",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 122,
+          "required_level": 43,
+          "sell_price": 4226,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Silas's Robe",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 55,
+          "required_level": 43,
+          "sell_price": 6501,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shirt_09"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_scrap_brutes",
+      "title": "Scrap Brutes",
+      "giver_npc_id": "rb_overseer",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 43,
+      "description": "The Breakers' Yard is the Guild's business, and the Guild's managing it badly. The Scrap Brute carries off fittings the Admiralty has already paid for, and every one that goes missing comes out of the Reach's budget, which means it comes out of the wages. I'd rather it didn't. I'm told you're good at this sort of thing. Go to the Breakers' Yard and deal with the scrap brutes.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scrap Brute",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "I don't need to know how you do it, and I'd prefer not to.",
+      "turn_in_text": "The fittings are back on the inventory, and the budget balances, which is all I've ever asked of anyone.\n\nThe Guild thinks I'm the enemy, you know, and I'm not. I'm the one who makes sure there's a budget at all.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Lucan's Shield",
+          "slot": "off_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 7
+          },
+          "armor_value": 343,
+          "required_level": 42,
+          "sell_price": 5201,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 40
+        },
+        {
+          "name": "Lucan's Breeches",
+          "slot": "legs",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 110,
+          "required_level": 42,
+          "sell_price": 6501,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Lucan's Gloves",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 20
+          },
+          "armor_value": 38,
+          "required_level": 42,
+          "sell_price": 4226,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_lookouts",
+      "title": "Lookouts",
+      "giver_npc_id": "rb_earthborn",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 43,
+      "description": "I ran cranes in the port at Valparaiso before I woke up on a sky island, so the Guild sends me up the Breakers' cranes when they need rigging. The Breakyard Lookout sits on top of the hulls with a crossbow, and every time I go up a crane, he takes a shot at me. In Valparaiso, the worst I had to worry about was the wind. Go to the Breakers' Yard and get the lookouts off the hulls.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breakyard Lookout",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They whistle before they shoot, and when you hear it, you'll want something made of metal between you.",
+      "turn_in_text": "I went up the big crane this morning and nobody shot at me.\n\nI sat at the top for an hour afterwards, just looking at the sky. It's not the sea, but from up there it's close enough.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Mateo's Spear",
+          "slot": "main_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 43
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8126,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_03",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 110,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Mateo's Hood",
+          "slot": "head",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 46,
+          "required_level": 42,
+          "sell_price": 5201,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Mateo's Grips",
+          "slot": "hands",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 76,
+          "required_level": 42,
+          "sell_price": 4226,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_08"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_ballast_hold",
+      "title": "The Ballast Hold (Elite)",
+      "giver_npc_id": "rb_guild_steward",
+      "zone": "ribhold",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Silas told me what's painted on that bow, and I believe him, and I wish I didn't. The salvagers work for someone, and the someone runs them out of a condemned hull in the north of the Breakers' Yard, down in her ballast hold. The crews call him Salvage-Master Idris Kade, and they say he keeps a ledger of every hull he's stripped and who paid him for it. I need that ledger. Go into the Ballast Hold, kill Salvage-Master Idris Kade, and bring me whatever he's written down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Salvage-Master Idris Kade",
+          "count": 1,
+          "zone": "ballast_hold"
+        }
+      ],
+      "accept_text": "He'll try to chain you to the keel. If he does, cut the chain before you cut him.",
+      "turn_in_text": "That's his ledger. It lists every merchant house in Caelora and every ship they owned, seized and stripped, and the money paid out for it under the Admiralty's anchor seal.\n\nThey're not building a fleet from scratch. They're taking everything that flies. I'm going to call the Guild together, and I'd like you there when I do.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "ddx_the_names_on_the_bows"
+      ],
+      "reward_exp": 3990,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Wynn's Legguards",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 36,
+            "haste": 10
+          },
+          "armor_value": 241,
+          "required_level": 44,
+          "sell_price": 10706,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Wynn's Cloak",
+          "slot": "back",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 46,
+          "required_level": 44,
+          "sell_price": 5888,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_misc_cape_22"
+        },
+        {
+          "name": "Wynn's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 306,
+          "required_level": 44,
+          "sell_price": 8564,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ddx_scrap_divers",
+      "title": "Scrap-Divers",
+      "giver_npc_id": "rb_tallyman",
+      "zone": "ribhold",
+      "level_min": 42,
+      "level_max": 43,
+      "description": "The Gnawer Scrap-Diver comes up through the Breakers' Yard and chews through the old hulls from the inside, and they've started on the keels of the new ones too. The breakers have found tooth marks on three of the Long Slips' keels this week. A keel that's been chewed won't hold a full crew, and nobody would know until it gave way. I don't care much for the Admiralty's ships, but I care about the crews who'll fly them. Clear the scrap-divers out of the Breakers' Yard.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gnawer Scrap-Diver",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They come up wherever the ground's softest, so look under the scrap heaps first.",
+      "turn_in_text": "There were no new tooth marks this morning, and the three keels are being mended.\n\nThe Gnawers are everywhere on these islands, aren't they. The breakers say they're coming up from further down every year.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Josiah's Staff",
+          "slot": "main_hand",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 43
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 8126,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_32",
+          "weapon_damage_min": 33,
+          "weapon_damage_max": 45,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Josiah's Belt",
+          "slot": "waist",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 5
+          },
+          "armor_value": 76,
+          "required_level": 42,
+          "sell_price": 3576,
+          "identity": "physical",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Josiah's Band",
+          "slot": "ring",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 42,
+          "sell_price": 3901,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_slag_up_and_walking",
+      "title": "Slag Up and Walking",
+      "giver_npc_id": "yd_founder",
+      "zone": "drydock_reach",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Every plate and every rivet on the Long Slips was poured here, and the furnaces haven't gone cold in two years. The slag's been piling up faster than we can cart it off, and some of it's got up and started walking. The Foundry Slag-Crawler drags itself out of the heaps at night and crawls into the casting floor, and anything it touches comes out scrap. I can't pour plate on a floor full of molten crabs. Clear the foundry slag-crawlers off the Foundry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Foundry Slag-Crawler",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They cool as they die, so don't stand on one till it's gone grey.",
+      "turn_in_text": "We had a clean pour this morning, the first all week, and every plate came out true.\n\nThe slag's getting worse, though, and it's coming up out of the drains under the Foundry. There's something down there that's feeding it.",
+      "next_quest_id": null,
+      "reward_exp": 2600,
+      "reward_gold": 10350,
+      "unique_item_defs": [
+        {
+          "name": "Agnes's Breastplate",
+          "slot": "chest",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 265,
+          "required_level": 43,
+          "sell_price": 6501,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Agnes's Slippers",
+          "slot": "feet",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 38,
+          "required_level": 43,
+          "sell_price": 4226,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Agnes's Wristguards",
+          "slot": "wrist",
+          "item_level": 44,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 122,
+          "required_level": 43,
+          "sell_price": 3250,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 44,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_spatter",
+      "title": "Spatter",
+      "giver_npc_id": "pt_ribhold_herbs",
+      "zone": "ribhold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "Half the burns I see now come off the Foundry, not the Felling. The Foundry Spatter is a gobbet of molten metal that's thrown itself out of a crucible and kept going, and it bursts when it's struck, and it burns whoever's nearest. The founders can't wear enough leather to stop it. I've run out of salve twice this week. Go to the Foundry and put the spatter out before it reaches anyone else.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Foundry Spatter",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Strike it from as far away as you can. If it bursts on you, come straight to me and don't wait.",
+      "turn_in_text": "Nobody came in burned from the Foundry today, which hasn't happened since the summer.\n\nAgnes sent a note to say thank you, and a bar of copper for the herb boxes. I don't know what to do with a bar of copper, but I'll find something.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Linnet's Longbow",
+          "slot": "ranged",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 52,
+          "weapon_damage_max": 71,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Linnet's Coif",
+          "slot": "head",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 152,
+          "required_level": 43,
+          "sell_price": 5452,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Linnet's Leggings",
+          "slot": "legs",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 56,
+          "required_level": 43,
+          "sell_price": 6815,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_clinkerhide",
+      "title": "Clinkerhide (Elite)",
+      "giver_npc_id": "rb_bunkmother",
+      "zone": "ribhold",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "Two of my bunks have been empty for a week. They were drain-keepers on the Foundry, and they went down the Slag Run to see what's feeding the slag, and they didn't come up. Agnes says the drains all run together into the old casting pit at the bottom, where the slag never cools, and the founders call what's grown in it Clinkerhide. Every slag-crawler on the Foundry comes up the drains from where it lies. Go down the Slag Run and kill Clinkerhide, and if you find my two, bring me something of theirs.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Clinkerhide",
+          "count": 1,
+          "zone": "slag_run"
+        }
+      ],
+      "accept_text": "It'll try to encase you in cooling slag. Keep moving, and don't let it set round your feet.",
+      "turn_in_text": "A drain-keeper's whistle, and a tally token with a bunk number on it. That's enough for me to tell their families something true.\n\nAgnes sent word that the drains ran cool this morning. She says the Thunderwell's crystal is poured into the plate down there, and every bit of it goes to one ship on the Great Slip. I'll leave their bunks empty a while longer, I think.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "ddx_slag_up_and_walking"
+      ],
+      "reward_exp": 4080,
+      "reward_gold": 16275,
+      "unique_item_defs": [
+        {
+          "name": "Rosalind's Knife",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 10640,
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_shortblade_04",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 113,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Rosalind's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 130,
+          "required_level": 44,
+          "sell_price": 8960,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Rosalind's Sabatons",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 256,
+          "required_level": 44,
+          "sell_price": 7280,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ddx_forge_golems",
+      "title": "Forge Golems",
+      "giver_npc_id": "rb_trainer",
+      "zone": "ribhold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "The Admiralty put the Forge Golem on the Foundry to stoke the furnaces through the night. Somebody forgot to tell them when to stop. They stoke till the furnaces crack, and when a founder tries to bank the fire, the golem knocks him away from it. I've trained the founders to fight, but you can't fight a furnace that's trying to burst. Go to the Foundry and put the forge golems down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Forge Golem",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They're slow, and the heat makes them slower. Let them chase you away from the furnaces.",
+      "turn_in_text": "The furnaces were banked last night for the first time in a month, and nobody got hurt doing it.\n\nThe founders want to know if you'll come and teach them how you did it. I told them no, because that's my job.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Corin's Tome",
+          "slot": "off_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 4089,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Corin's Handguards",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 187,
+          "required_level": 43,
+          "sell_price": 4430,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Corin's Girdle",
+          "slot": "waist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 6
+          },
+          "armor_value": 125,
+          "required_level": 43,
+          "sell_price": 3748,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_taskmasters",
+      "title": "Taskmasters",
+      "giver_npc_id": "rb_tallyman",
+      "zone": "ribhold",
+      "level_min": 43,
+      "level_max": 44,
+      "description": "The founders have their own enforcers now. The Foundry Taskmaster carries a searing rod, and when a founder slows down, the taskmaster brands him, and then docks his pay for the time he spends at the herbalist. I've got the numbers in my book, and I've got the burns in Linnet's. Neither of us can make it stop. Go to the Foundry and deal with the taskmasters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Foundry Taskmaster",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They stay near the furnaces where it's warm. Founders say they're always cold, and I believe it.",
+      "turn_in_text": "There were no brands today. Linnet's book has a blank page, and so has mine, for the first time this season.\n\nI didn't think I'd ever be glad to see a blank page. That's the job, I suppose.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Josiah's Mace",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 6474,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 61,
+          "weapon_damage_max": 83,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Josiah's Jerkin",
+          "slot": "chest",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 112,
+          "required_level": 43,
+          "sell_price": 6815,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Josiah's Pendant",
+          "slot": "neck",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 0,
+          "required_level": 43,
+          "sell_price": 4089,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_lesson_notes",
+      "title": "Lesson Notes",
+      "giver_npc_id": "yd_academy_porter",
+      "zone": "drydock_reach",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "The Admiralty Academy trains the officers who'll sail what Ribhold builds, and I keep the gate. I hear everything that's said through it, and the lessons have changed this year. They used to teach the cadets about storms and stars, and now they teach them how to land troops and hold a bridge. The Academy Cadet carries the lesson notes everywhere, and drops them when he's frightened. Bring me some of their notes, and I'll show the steward what they're being taught.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ddq_lesson_notes",
+          "count": 5
+        }
+      ],
+      "accept_text": "They drill on the yards to the north of the gate. Wait till they've finished drilling, and they'll be tired.",
+      "turn_in_text": "They're learning to land troops on a broad branch, hold a bridge of living wood, and burn a canopy from above.\n\nThat isn't a sky island, is it. Islands don't have branches. I'm going to take these to the steward myself, tonight, after the gate's shut.",
+      "next_quest_id": null,
+      "reward_exp": 2660,
+      "reward_gold": 10600,
+      "unique_item_defs": [
+        {
+          "name": "Nell's Greatsword",
+          "slot": "main_hand",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18
+          },
+          "secondary_stats": {
+            "attack_power": 48,
+            "haste": 15
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 8519,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_sword_32",
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 112,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Nell's Bracers",
+          "slot": "wrist",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 5
+          },
+          "armor_value": 78,
+          "required_level": 44,
+          "sell_price": 3408,
+          "identity": "physical",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Nell's Hood",
+          "slot": "head",
+          "item_level": 45,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 47,
+          "required_level": 44,
+          "sell_price": 5452,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_helmet_35"
+        }
+      ],
+      "gear_reward_gear_level": 45,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_drill_walkers",
+      "title": "Drill Walkers",
+      "giver_npc_id": "rb_skymaster",
+      "zone": "ribhold",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "The skiffs come up the side of my tower and go wherever the Admiralty isn't looking, and lately that's been harder. The Drill Walker is a construct the Academy uses for gunnery practice, and the cadets have started practising on my skiffs. Nobody's been killed yet. I'd like it to stay that way. Go up to the Academy and break the drill walkers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drill Walker",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They'll only fire when a cadet tells them to, so if you see a cadet, take him first.",
+      "turn_in_text": "A skiff came in last night with no holes in her, and the pilot bought me a drink for it.\n\nI've been flying round the Academy for years. I never thought I'd have to fly round it this carefully.",
+      "next_quest_id": null,
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Bram's Hauberk",
+          "slot": "chest",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 184,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Bram's Sash",
+          "slot": "waist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "spell_hit_rating": 6
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Bram's Sabatons",
+          "slot": "feet",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 6,
+            "defense_rating": 8
+          },
+          "armor_value": 191,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_04"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_duelists",
+      "title": "Duelists",
+      "giver_npc_id": "rb_innkeeper",
+      "zone": "ribhold",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "The Dry Berth is the only inn in the Reach, so the cadets come down from the Academy to drink. The Academy Duelist is the worst of them. He picks a fight with the biggest riveter in the room, and then draws a sword on him, and the riveter can't draw back without losing the Guild its charter. Last week one of my regulars went home with his ear in his hand. Go up to the Academy and teach the duelists some manners.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Academy Duelist",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Don't let them choose the ground. They're trained to fight on a parade ground, and they're worse anywhere else.",
+      "turn_in_text": "There were no cadets in the Dry Berth last night, and the crews sang till the third bell.\n\nThe cadets will be back, I'm sure, but maybe they'll be politer when they come. Your drink's on the house, every night you're in Ribhold.",
+      "next_quest_id": null,
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Maudie's Grips",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 79,
+          "required_level": 44,
+          "sell_price": 4639,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Maudie's Spaulders",
+          "slot": "shoulder",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 156,
+          "required_level": 44,
+          "sell_price": 5710,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Maudie's Pendant",
+          "slot": "neck",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 4282,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_storm_callers",
+      "title": "Storm-Callers",
+      "giver_npc_id": "rb_skymaster",
+      "zone": "ribhold",
+      "level_min": 44,
+      "level_max": 45,
+      "description": "The Academy Storm-Caller practises calling weather out over the drop, and when they get it wrong, the storm comes straight for my tower. I lost a skiff to one of their mistakes last week, and the pilot was lucky to jump. They're supposed to be learning to steer storms at an enemy, they say. I'd like to know which enemy. Go up to the Academy and put a stop to the storm-callers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Academy Storm-Caller",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "When the air starts to taste of copper, one of them's calling. Find them before it breaks.",
+      "turn_in_text": "The skies were clear over the tower all day, and the pilots flew without looking over their shoulders.\n\nOne of them dropped something, by the way. If you find a chart on a storm-caller, take it to the steward. The cadets don't draw maps of nothing.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ddx_drill_walkers"
+      ],
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Bram's Cloak",
+          "slot": "back",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 35,
+          "required_level": 44,
+          "sell_price": 3925,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Bram's Cuffs",
+          "slot": "wrist",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 3
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 39,
+          "required_level": 44,
+          "sell_price": 3569,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Bram's Legplates",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "haste": 8
+          },
+          "armor_value": 277,
+          "required_level": 44,
+          "sell_price": 7137,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_cadets_chart",
+      "title": "The Cadet's Chart",
+      "giver_npc_id": "item:ddq_cadets_chart",
+      "zone": "ribhold",
+      "level_min": 45,
+      "level_max": 45,
+      "description": "It's a chart of something enormous, drawn in rings like a cross-section of a tree. There's a settlement marked on its middle tier, and beside it someone's written FIRST OBJECTIVE and underlined it twice. A cadet drew this in a lesson, carefully, the way you draw something you've been told to learn. The Guild's steward in Ribhold is gathering everything the crews have found about what the fleet's for. Take her the chart.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_cadets_chart",
+          "count": 1,
+          "label": "Take the cadet's chart to Steward Wynn Farrow in Ribhold"
+        }
+      ],
+      "accept_text": "Fold it carefully. Somebody's going to want to look at it very closely.",
+      "turn_in_text": "That's the World Tree, and that's the Great Settlement on its middle bough, and they've written FIRST on it.\n\nSixteen hulls full of troops, the merchant houses' ships, the Fields' anchors and the Thunderwell's crystal, all of it for this. We built it. The Guild built every plank of it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "rb_guild_steward",
+      "reward_exp": 2720,
+      "reward_gold": 10850,
+      "unique_item_defs": [
+        {
+          "name": "Wynn's Cap",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 97,
+          "required_level": 45,
+          "sell_price": 5710,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Wynn's Band",
+          "slot": "ring",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 4282,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_13"
+        },
+        {
+          "name": "Wynn's Gauntlets",
+          "slot": "hands",
+          "item_level": 46,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 6,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 127,
+          "required_level": 45,
+          "sell_price": 4639,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_15"
+        }
+      ],
+      "gear_reward_gear_level": 46,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_marines_at_the_bow",
+      "title": "Marines at the Bow",
+      "giver_npc_id": "rb_bow_warden",
+      "zone": "ribhold",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "The Great Slip Marine came up my gangway last night, four of them, asking after the steward. They said they wanted a word, and they had irons on their belts. I told them she was asleep, and they said they'd come back. They come from the Great Slip, where the flagship sits, and they guard her day and night. Go down to the Great Slip and make sure the marines are too busy to come back.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Great Slip Marine",
+          "count": 8,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They fight in a shield line. Break one end and the whole line's got to turn.",
+      "turn_in_text": "They didn't come back last night, and the steward slept, which she hasn't done in a week.\n\nI'll keep the bow. Whatever the Guild decides, nobody's taking the steward out of this hull while I'm on the gangway.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Ottilie's Staff",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "spell_power": 35
+          },
+          "armor_value": 0,
+          "required_level": 45,
+          "sell_price": 9333,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 47,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Ottilie's Jerkin",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Ottilie's Waistguard",
+          "slot": "waist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 195,
+          "required_level": 45,
+          "sell_price": 4107,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_bombardiers",
+      "title": "Bombardiers",
+      "giver_npc_id": "rb_trainer",
+      "zone": "ribhold",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "The Slip Bombardier stands on the Great Slip's edge with a hand bombard, and he's been told to fire on anything that comes too close to the flagship. A Guild crew carrying timber came too close yesterday, by a yard or two, and one of them won't walk again. I train the crews to defend themselves, and there's no defending against a bombard from fifty paces. Go to the Great Slip and silence the bombardiers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Slip Bombardier",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They need a moment to reload. Close the distance while the smoke's still in the air.",
+      "turn_in_text": "The crews carried timber past the Great Slip this morning, and nobody fired on them.\n\nThat's the third one of these you've done for me. If the Guild ever needs a drillmaster, I'm going to tell them it's you.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Corin's Mantle",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 49,
+          "required_level": 45,
+          "sell_price": 5973,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Corin's Breeches",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 117,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Corin's Vambraces",
+          "slot": "wrist",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 195,
+          "required_level": 45,
+          "sell_price": 3733,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_sentinels",
+      "title": "Sentinels",
+      "giver_npc_id": "rb_riveter",
+      "zone": "ribhold",
+      "level_min": 45,
+      "level_max": 46,
+      "description": "The Great Slip Sentinel stands round the flagship's cradle, and it's made of the same crystal as the plate I used to rivet. It doesn't sleep, it doesn't eat, and it doesn't let anyone near her who isn't on the Admiralty's rolls. I'd like to see her one more time, the ship that took my hand. I can't, with the sentinels there. Go to the Great Slip and break the sentinels round her cradle.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Great Slip Sentinel",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "Crystal cracks along the grain. Hit it where you can see the grain change, and it'll split.",
+      "turn_in_text": "I went down last night and stood under her, where the plate fell.\n\nShe's beautiful, and I'd hoped she wouldn't be. It would be easier if she were ugly, given what she's for.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Sabine's Shield",
+          "slot": "off_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 219,
+          "required_level": 45,
+          "sell_price": 5973,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 25
+        },
+        {
+          "name": "Sabine's Greaves",
+          "slot": "feet",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
+          "armor_value": 130,
+          "required_level": 45,
+          "sell_price": 4853,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Sabine's Robe",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 58,
+          "required_level": 45,
+          "sell_price": 7467,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_08"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_flagship_hounds",
+      "title": "Flagship Hounds",
+      "giver_npc_id": "rb_earthborn",
+      "zone": "ribhold",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "The Flagship Hound is a construct the Admiralty lets loose on the Great Slip at night, and it hunts anyone who isn't wearing an Admiralty badge. I went down to rig a crane on the Great Slip's edge, because the Guild asked me to, and one of them chased me up it and sat at the bottom till morning. I'm not going down there again with those things loose. Go to the Great Slip and put the flagship hounds down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Flagship Hound",
+          "count": 6,
+          "zone": "drydock_reach"
+        }
+      ],
+      "accept_text": "They track by smell. Stand downwind of the cradle and they won't know you're there till you're on them.",
+      "turn_in_text": "I rigged the crane this morning and came back down it by the ladder, like a normal person.\n\nIn Chile, the dogs at the port were friendly. I miss that more than I thought I would.",
+      "next_quest_id": null,
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Mateo's Shield",
+          "slot": "off_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 7
+          },
+          "armor_value": 366,
+          "required_level": 46,
+          "sell_price": 5973,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 42
+        },
+        {
+          "name": "Mateo's Breeches",
+          "slot": "legs",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 117,
+          "required_level": 46,
+          "sell_price": 7467,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Mateo's Gloves",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 22
+          },
+          "armor_value": 40,
+          "required_level": 46,
+          "sell_price": 4853,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_name_on_her_keel",
+      "title": "The Name on Her Keel",
+      "giver_npc_id": "rb_old_wright",
+      "zone": "ribhold",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "I laid a keel forty years ago, and the Admiralty stopped the work before she was named. They've named this one already. The crews say it's carved on the flagship's stern, under the windows, and nobody who's read it will say it out loud in Ribhold. I'm too old to get past the sentinels. Go down to the Great Slip, stand under her stern, and read me her name.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drydock_reach",
+          "target_x": 140,
+          "target_y": 192,
+          "radius": 4,
+          "label": "Stand under the flagship's stern on the Great Slip and read her name"
+        }
+      ],
+      "accept_text": "It'll be in gold. The Admiralty always puts the names in gold.",
+      "turn_in_text": "They've named her the Rootcutter.\n\nThey named her for what she's for before they'd finished building her. Forty years ago they waited. This time, they aren't waiting.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ddx_the_cadets_chart"
+      ],
+      "reward_exp": 2780,
+      "reward_gold": 11100,
+      "unique_item_defs": [
+        {
+          "name": "Elias's Spear",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14
+          },
+          "secondary_stats": {
+            "attack_power": 39,
+            "crit_chance_physical": 14
+          },
+          "armor_value": 0,
+          "required_level": 46,
+          "sell_price": 9333,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_spear_03",
+          "weapon_damage_min": 86,
+          "weapon_damage_max": 117,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Elias's Hood",
+          "slot": "head",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 49,
+          "required_level": 46,
+          "sell_price": 5973,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_50"
+        },
+        {
+          "name": "Elias's Grips",
+          "slot": "hands",
+          "item_level": 47,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 81,
+          "required_level": 46,
+          "sell_price": 4853,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 47,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_the_guild_decides",
+      "title": "The Guild Decides",
+      "giver_npc_id": "rb_guild_steward",
+      "zone": "ribhold",
+      "level_min": 46,
+      "level_max": 47,
+      "description": "I called the Keel Guild together last night, in the hall at the stern, every crew on the Reach. I showed them Kade's ledger, and the cadet's chart, and I told them her name. They voted, and it wasn't close. No Guild hand will drive another rivet into the Rootcutter, and if the Admiralty finishes her with constructs and press-gangs, somebody has to go into the Admiralty Yards under the Great Slip and stop her ever leaving the cradle. Take the Guild's word to Slipmaster Odette Fairley on the spine. She knows the doors.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_guilds_word",
+          "count": 1,
+          "label": "Take the Keel Guild's word to Slipmaster Odette Fairley on the Long Slips"
+        }
+      ],
+      "accept_text": "It's signed by every crew boss on the Reach. Don't let the overseer see it before she does.",
+      "turn_in_text": "Every crew boss on the Reach has signed it, with Wynn's name at the top. They really did it.\n\nThere are two doors under the Great Slip. The furnace hall on the west end goes down into the Admiralty's own slips, and the gangway at the flagship's foot goes up into the Rootcutter. Take a group, because the Admiralty won't let her go without a fight, and neither will her crew.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ddq_guilds_word",
+            "name": "The Keel Guild's Word",
+            "description": "A single sheet signed by every crew boss on the Reach, under the Guild's old stamp: no Guild hand will finish the Rootcutter.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "yd_slipmaster",
+      "requires_quests": [
+        "ddx_the_ballast_hold",
+        "ddx_the_name_on_her_keel"
+      ],
+      "reward_exp": 2840,
+      "reward_gold": 11350,
+      "unique_item_defs": [
+        {
+          "name": "Wynn's Kilt",
+          "slot": "legs",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 28,
+            "haste": 8
+          },
+          "armor_value": 192,
+          "required_level": 46,
+          "sell_price": 7804,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Wynn's Cape",
+          "slot": "back",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 37,
+          "required_level": 46,
+          "sell_price": 4292,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Wynn's Shoulderplates",
+          "slot": "shoulder",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 244,
+          "required_level": 46,
+          "sell_price": 6243,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_12"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ddx_word_to_the_rest",
+      "title": "Word to the Rest",
+      "giver_npc_id": "rb_guild_steward",
+      "zone": "ribhold",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "The Guild's done what it can, and now the rest of the sky needs to know. The road east off the Foundry comes out at the Silent Forge on the Celestial Expanse, and Halcyon Rest is the waystation on the river beyond it. There's a man there who walked off the Ascendancy's line rather than fire on a parley. Dace Morrow, his name is. His brother keeps the Rootcutter's cradle, and he's the only Admiralty man I know of who said no. Take him the Guild's letter, and tell him what his brother's guarding.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ddq_letter_to_dace",
+          "count": 1,
+          "label": "Take the Keel Guild's letter to Dace Morrow at Halcyon Rest"
+        }
+      ],
+      "accept_text": "Go east off the Foundry, onto the Expanse. He'll be the one who won't look at the Ascendancy's banners.",
+      "turn_in_text": "So it's Sefton keeping her cradle. Of course it is.\n\nHe always did what he was told, my brother, even when we were boys. I'll take the Guild's letter to the keeper, and the keeper will take it to the houses. And then, if I can find a way, I'll go and talk to Sefton before somebody has to kill him.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ddq_letter_to_dace",
+            "name": "The Keel Guild's Letter",
+            "description": "A letter in Wynn Farrow's hand, sealed with the Keel Guild's stamp, addressed to Dace Morrow at Halcyon Rest.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "ce_deserter",
+      "requires_quests": [
+        "ddx_the_guild_decides"
+      ],
+      "reward_exp": 2840,
+      "reward_gold": 11350,
+      "unique_item_defs": [
+        {
+          "name": "Wynn's Staff",
+          "slot": "main_hand",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 47
+          },
+          "armor_value": 0,
+          "required_level": 47,
+          "sell_price": 9755,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 35,
+          "weapon_damage_max": 48,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Wynn's Belt",
+          "slot": "waist",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 83,
+          "required_level": 47,
+          "sell_price": 4292,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Wynn's Ring",
+          "slot": "ring",
+          "item_level": 48,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 47,
+          "sell_price": 4683,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        }
+      ],
+      "gear_reward_gear_level": 48,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

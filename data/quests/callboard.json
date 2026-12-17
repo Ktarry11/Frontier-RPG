@@ -32274,6 +32274,66 @@
       }
     },
     {
+      "quest_id": "cbt_admiralty_yards:_the_slipways",
+      "title": "Back Through The Admiralty Yards: The Slipways",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "admiralty_yards:_the_slipways",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Admiralty Yards: The Slipways could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 45 for the run. Clear it to Commodore Ilona Sarth and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Commodore Ilona Sarth",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Commodore Ilona Sarth on a timewalking run of The Admiralty Yards: The Slipways"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Admiralty Yards: The Slipways. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Commodore Ilona Sarth at level 45, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Admiralty Yards: The Slipways",
+        "level": 45,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_admiralty_yards:_the_flagship",
+      "title": "Back Through The Admiralty Yards: The Flagship",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "admiralty_yards:_the_flagship",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Admiralty Yards: The Flagship could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 47 for the run. Clear it to Rear Admiral Corvina Sallow and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Rear Admiral Corvina Sallow",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Rear Admiral Corvina Sallow on a timewalking run of The Admiralty Yards: The Flagship"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Admiralty Yards: The Flagship. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Rear Admiral Corvina Sallow at level 47, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Admiralty Yards: The Flagship",
+        "level": 47,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_mother_vein",
       "title": "Back Through The Mother Vein",
       "giver_npc_id": "callboard",
