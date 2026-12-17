@@ -45,6 +45,8 @@ ZONES = {
     "stormbelt": "tools.handbuilt_caelora_stormbelt",
     "rodhaven": "tools.handbuilt_caelora_rodhaven",
     "veyrward_march": "tools.handbuilt_caelora_veyrward_march",
+    "drydock_reach": "tools.handbuilt_caelora_drydock_reach",
+    "ribhold": "tools.handbuilt_caelora_ribhold",
     "wardenrise": "tools.handbuilt_caelora_wardenrise",
     "lanternhang": "tools.handbuilt_caelora_lanternhang",
     "bracewell": "tools.handbuilt_caelora_bracewell",

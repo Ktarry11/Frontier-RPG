@@ -5929,6 +5929,8 @@ def _build_all_zones():
     from tools import handbuilt_caelora_stormbelt as casb
     from tools import handbuilt_caelora_veyrward_march as cavm
     from tools import handbuilt_caelora_wardenrise as cawr
+    from tools import handbuilt_caelora_drydock_reach as cadr
+    from tools import handbuilt_caelora_ribhold as carb
     from tools import handbuilt_caelora_rodhaven as carh
     from tools import handbuilt_caelora_lanternhang as calh_t
     from tools import handbuilt_caelora_bracewell as cabw
@@ -6215,6 +6217,8 @@ def _build_all_zones():
         "Rodhaven": carh.generate_rodhaven(),                       # the Stormbelt's canal town
         "The Veyrward March": cavm.generate_veyrward_march(),       # where the two roads meet: the siege line, 36-41
         "Wardenrise": cawr.generate_wardenrise(),                   # the March's fortress, built into the wall
+        "The Drydock Reach": cadr.generate_drydock_reach(),        # the Admiralty's shipyards, 40-47
+        "Ribhold": carb.generate_ribhold(),                         # the yard workers' town, inside a hull never launched
         "Lanternhang": calh_t.generate_lanternhang(),               # its town, hung off the Mother Root
         "Keelstone": dwkl.generate_keelstone(),                     # the Anchorfields' town (inn, flight), 22 Nov 2026
         "Dawnspear Wreck": dwdw.generate_dawnspear_wreck(),         # the Bastions' town (inn, flight), 22 Nov 2026
@@ -6480,6 +6484,9 @@ def _build_all_zones():
     from tools import handbuilt_caelora_veyrward_march_caves as cavmc   # the March's three caves
     for _cave, _gen in cavmc.CAVES.items():
         zones[_cave] = _gen()
+    from tools import handbuilt_caelora_drydock_reach_caves as caddc   # the Drydock Reach's three caves
+    for _cave, _gen in caddc.CAVES.items():
+        zones[_cave] = _gen()
     from tools import handbuilt_caelora_stormbelt_caves as casbc    # the Stormbelt's two caves
     for _cave, _gen in casbc.CAVES.items():
         zones[_cave] = _gen()
@@ -6527,6 +6534,10 @@ def _build_all_zones():
     zones[dvgd.NAME] = dvgd.generate()
     from tools import handbuilt_thunderwell as dthw              # the Stormbelt's dungeon, 31-34, five bosses
     zones[dthw.NAME] = dthw.generate()
+    from tools import handbuilt_admiralty_slipways as dadsw       # the Drydock Reach's dungeon, two wings, 43-47
+    zones[dadsw.NAME] = dadsw.generate()
+    from tools import handbuilt_admiralty_flagship as dadfs
+    zones[dadfs.NAME] = dadfs.generate()
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone
