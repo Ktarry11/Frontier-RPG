@@ -113,13 +113,17 @@ def all_achievements():
         runs = [r for r in catalogue() if not r["hidden"] and r["bosses"]]
     except Exception:          # noqa: BLE001
         runs = []
+    from world.atlas import bosses_for
     for r in runs:
-        nb = len(r["bosses"])
+        # a normal clear is the bosses a normal run meets; the heroic-only ones count on heroic (17 Dec 2026: the
+        # Lapidary's "all 7" on normal could never be done, with two of the seven only there on heroic)
+        nb = len(bosses_for(r, "normal"))
         _a(out, f"dungeon_{_slug(r['run'])}", "Dungeons", f"Cleared: {r['run']}",
            f"Beat every boss in {r['run']}, all {nb} of them.", "uncommon", nb, ("dungeon", r["run"], "normal"))
         if r["levels"][1] >= 55:
             _a(out, f"heroic_{_slug(r['run'])}", "Dungeons", f"Heroic: {r['run']}",
-               f"Beat every boss in {r['run']} on heroic.", "epic", nb, ("dungeon", r["run"], "heroic"))
+               f"Beat every boss in {r['run']} on heroic.", "epic", len(bosses_for(r, "heroic")),
+               ("dungeon", r["run"], "heroic"))
     for n, title in ((5, None), (15, "the Delver"), (30, "the Unbroken")):
         _a(out, f"dungeons_{n}", "Dungeons", f"{n} Dungeons Cleared", f"Clear {n} different dungeons.",
            "rare", n, ("dungeons",), title)
@@ -729,10 +733,10 @@ def progress(a, player=None, party=None):
         if k == "prof_count":
             return sum(1 for v in (getattr(player, "profession_skills", None) or {}).values() if v >= m[1])
         if k == "dungeon":
-            from world.atlas import catalogue, record
+            from world.atlas import catalogue, record, bosses_for
             run = next((r for r in catalogue() if r["run"] == m[1]), None)
             rec = record()
-            return sum(1 for b in (run or {}).get("bosses", []) if rec.has_killed(b, m[2]))
+            return sum(1 for b in bosses_for(run, m[2]) if rec.has_killed(b, m[2]))
         if k == "dungeons":
             return sum(1 for x in all_achievements() if x["id"].startswith("dungeon_") and done(x["id"]))
         if k == "bond":

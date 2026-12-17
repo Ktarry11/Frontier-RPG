@@ -408,6 +408,28 @@ def hoard_of(boss):
     return SHARED_HOARD.get(boss)
 
 
+_HEROIC_ONLY = None
+
+
+def heroic_only():
+    """The bosses that fight only on a heroic run ("heroic_only" in creatures.json; Kyle, 17 Dec 2026: "an extra boss or
+    two in Dungeons" on heroic). A normal clear doesn't count them: a normal run never meets them."""
+    global _HEROIC_ONLY
+    if _HEROIC_ONLY is None:
+        try:
+            cre = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+            _HEROIC_ONLY = frozenset(n for n, d in cre.items() if isinstance(d, dict) and d.get("heroic_only"))
+        except (OSError, ValueError, KeyError):
+            _HEROIC_ONLY = frozenset()
+    return _HEROIC_ONLY
+
+
+def bosses_for(run, diff):
+    """A run's bosses on this difficulty: a normal run's leave out the heroic-only ones."""
+    bosses = list((run or {}).get("bosses") or [])
+    return bosses if diff == "heroic" else [b for b in bosses if b not in heroic_only()]
+
+
 # ------------------------------------------------------------------ abilities and lore
 _ABIL = None
 _LORE = None
@@ -436,8 +458,8 @@ def lore():
 
 
 def reset_caches():
-    global _CAT, _ABIL, _LORE
-    _CAT = _ABIL = _LORE = None
+    global _CAT, _ABIL, _LORE, _HEROIC_ONLY
+    _CAT = _ABIL = _LORE = _HEROIC_ONLY = None
 
 
 # ====================================================================== HOOKS (called by the engine; never raise)

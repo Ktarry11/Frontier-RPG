@@ -225,7 +225,7 @@ def main():
         print("\n".join(bad) if bad else f"dry run clean: {len(ROSTER)} heroic-only bosses")
         return 1 if bad else 0
     creatures = {n: {"template": r[0], "level_range": [r[1], r[2]], "is_boss": True, "ability_kit": kit_slug(n),
-                     "boss_multiplier": r[3]} for n, r in ROSTER.items()}
+                     "boss_multiplier": r[3], "heroic_only": True} for n, r in ROSTER.items()}
     merge_json(CREATURES, "creatures", creatures, "creatures.json")
     merge_json(KITS, "kits", {kit_slug(n): kit(n) for n in ROSTER}, "ability_kits.json")
     raw = ENCOUNTERS.read_text(encoding="utf-8")
