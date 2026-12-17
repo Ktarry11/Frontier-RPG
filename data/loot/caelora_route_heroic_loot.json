@@ -1,0 +1,429 @@
+{
+  "_notes": "Boss loot for the Caelora route's six heroic-only bosses, one a wing. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_route_heroic_bosses.py.",
+  "Elder Skrrath, Half-Moulted": [
+    {
+      "name": "Shed Shell Buckler",
+      "slot": "off_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 15
+      },
+      "armor_value": 336,
+      "block_value": 39,
+      "stat_template": "str_physical",
+      "item_id": "crh_shed_shell_buckler"
+    },
+    {
+      "name": "Moult-Soft Leggings",
+      "slot": "legs",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 108,
+      "stat_template": "agi_physical",
+      "item_id": "crh_moult_soft_leggings"
+    },
+    {
+      "name": "Marrow-Fed Mantle",
+      "slot": "shoulder",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 45,
+      "stat_template": "spi_healer",
+      "item_id": "crh_marrow_fed_mantle"
+    },
+    {
+      "name": "Husk-Plated Coif",
+      "slot": "head",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 146,
+      "stat_template": "str_int_hybrid",
+      "item_id": "crh_husk_plated_coif"
+    }
+  ],
+  "Railmaster Odo Pryce": [
+    {
+      "name": "Railmaster's Coupling Hammer",
+      "slot": "two_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 17
+      },
+      "weapon_damage_min": 91,
+      "weapon_damage_max": 124,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "crh_railmasters_coupling_hammer"
+    },
+    {
+      "name": "Insulated Rail Gloves",
+      "slot": "hands",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 84,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "crh_insulated_rail_gloves"
+    },
+    {
+      "name": "Charged Crystal Wand",
+      "slot": "ranged",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "weapon_damage_min": 57,
+      "weapon_damage_max": 78,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "crh_charged_crystal_wand"
+    },
+    {
+      "name": "Pryce's Rail Ledger",
+      "slot": "off_hand",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "crh_pryces_rail_ledger"
+    }
+  ],
+  "The Coldhearth": [
+    {
+      "name": "Banked-Ember Staff",
+      "slot": "two_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 38
+      },
+      "weapon_damage_min": 40,
+      "weapon_damage_max": 54,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "crh_banked_ember_staff"
+    },
+    {
+      "name": "Cold Hearth Pendant",
+      "slot": "neck",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "crh_cold_hearth_pendant"
+    },
+    {
+      "name": "Ash-Grey Bracers",
+      "slot": "wrist",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 218,
+      "stat_template": "str_physical",
+      "item_id": "crh_ash_grey_bracers"
+    },
+    {
+      "name": "Soot-Black Jerkin",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "crh_soot_black_jerkin"
+    }
+  ],
+  "The Titan's Breath": [
+    {
+      "name": "Whiteout Cloak",
+      "slot": "back",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "crh_whiteout_cloak"
+    },
+    {
+      "name": "Rime-Glazed Greaves",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 330,
+      "stat_template": "str_physical",
+      "item_id": "crh_rime_glazed_greaves"
+    },
+    {
+      "name": "Breath-Frozen Robe",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 68,
+      "stat_template": "spi_healer",
+      "item_id": "crh_breath_frozen_robe"
+    },
+    {
+      "name": "Deep Throat Gauntlets",
+      "slot": "hands",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 152,
+      "stat_template": "str_int_hybrid",
+      "item_id": "crh_deep_throat_gauntlets"
+    }
+  ],
+  "Shipwright Dorcas Fenn": [
+    {
+      "name": "Shipwright's Adze",
+      "slot": "main_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 16,
+        "agility": 16
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 85,
+      "weapon_damage_max": 115,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "crh_shipwrights_adze"
+    },
+    {
+      "name": "Keel-Line Girdle",
+      "slot": "waist",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 174,
+      "stat_template": "str_int_hybrid",
+      "item_id": "crh_keel_line_girdle"
+    },
+    {
+      "name": "Pitch-Stained Apron",
+      "slot": "chest",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 78,
+      "stat_template": "int_caster",
+      "item_id": "crh_pitch_stained_apron"
+    },
+    {
+      "name": "Frame-Lifter's Spaulders",
+      "slot": "shoulder",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 319,
+      "stat_template": "str_physical",
+      "item_id": "crh_frame_lifters_spaulders"
+    }
+  ],
+  "Master-at-Arms Brannoc Teale": [
+    {
+      "name": "Teale's Boarding Cutlass",
+      "slot": "main_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 120,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "crh_teales_boarding_cutlass"
+    },
+    {
+      "name": "Muster-Roll Ring",
+      "slot": "ring",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "stat_template": "spi_healer",
+      "item_id": "crh_muster_roll_ring"
+    },
+    {
+      "name": "Watch-Captain's Hauberk",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 14,
+        "dodge_rating": 10
+      },
+      "armor_type": "mail",
+      "armor_value": 262,
+      "stat_template": "str_physical",
+      "item_id": "crh_watch_captains_hauberk"
+    },
+    {
+      "name": "Waist-Deck Cord",
+      "slot": "waist",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 20,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "int_caster",
+      "item_id": "crh_waist_deck_cord"
+    }
+  ]
+}
