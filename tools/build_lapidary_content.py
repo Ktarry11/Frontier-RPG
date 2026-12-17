@@ -305,10 +305,8 @@ def main():
     # bosses and the scripts' adds at weight 0 (never rolled as trash), the map's trash at 4
     caves[LP.NAME] = {"name": LP.NAME, "creatures": {n: (4 if n in TRASH else 0) for n in ROSTER}}
     GCC._write(ENCOUNTERS, enc, raw)
-    raw = LORE.read_text(encoding="utf-8")
-    lo = json.loads(raw)
-    lo.update(LORE_TEXT)
-    GCC._write(LORE, lo, raw)
+    from tools.atlas_lore import write_lore      # into "dungeons"/"bosses", where the Atlas reads it
+    write_lore(LORE_TEXT)
     out = {"_notes": ("Boss loot for the Lapidary (13-16), the South Shardcut's dungeon, including its two heroic-only "
                       "bosses. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in "
                       "tools/build_lapidary_content.py.")}
