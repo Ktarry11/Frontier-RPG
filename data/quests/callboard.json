@@ -32452,6 +32452,65 @@
         "level": 19,
         "marks": 8
       }
+    },
+    {
+      "quest_id": "cbt_lapidary",
+      "title": "Timewalking: The Lapidary",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "lapidary",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Lapidary wants walking the way it was, at level 16, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Crew-Boss Maud Varrow down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Crew-Boss Maud Varrow",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Crew-Boss Maud Varrow on a timewalking run of The Lapidary"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Lapidary. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Crew-Boss Maud Varrow is down, the old way, and The Lapidary remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Lapidary",
+        "level": 16,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbd_lapidary",
+      "title": "The Heart of The Lapidary",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "lapidary",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Lapidary has filled up again. They want Crew-Boss Maud Varrow brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Crew-Boss Maud Varrow",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Crew-Boss Maud Varrow on a heroic run of The Lapidary"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Lapidary. Only a heroic run counts, and only Crew-Boss Maud Varrow, at the end of it.",
+      "turn_in_text": "Crew-Boss Maud Varrow is dead again, and The Lapidary is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 33930,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Lapidary",
+        "marks": 6
+      }
     }
   ]
 }

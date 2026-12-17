@@ -563,6 +563,52 @@ and 60-70% at 50+", "We don't need to change heroics. Just normals."
   The per-boss tables in the batch sections above were measured before this retune; their normal columns now read
   harder by about these margins.
 
+## New dungeons, 17 Dec 2026: no one-note themes, and heroic-only bosses
+
+Kyle, 17 Dec 2026: "Make the Dungeons fun, memorable, not boring tank and spanks. Use ideas from current Dungeons
+etc. But don't make them monotone... Currently Dungeons are 'themes' which feels like every boss is the same. If the
+theme is disease, every boss drops a disease." Then: "Then after that I feel we should audit old Dungeons + heroics",
+and "Generally heroics continue mechanisms of regular dungeon but an extra boss or two in Dungeons and old bosses have
+stronger + new mechanics."
+
+So every new dungeon from here holds to these:
+
+- **The theme is the place and the story, never the mechanic.** No two bosses in a dungeon share a mechanic or an
+  answer, and none of them repeats the rule. Across a run the answers cover different class tools: defensives, an
+  interrupt or stun, a dispel, kill priority, a taunt.
+- **Lean boss kits.** The generic boss kit (tools/build_gilded_canopy_content.kit's "boss" shape) gives every boss the
+  same heavy hit, area hit, stun, lingering damage and last stand. New bosses get a basic attack, one heavier hit with
+  its own name, and one signature danger, and the script makes the fight.
+- **Heroic: an extra boss or two, and the old ones stronger with something new.** A map lists its heroic-only bosses
+  in `heroic_boss_positions`; `world/zone_manager.heroic_boss_positions` adds them to the boss list only when the party
+  walks in on a heroic run (checked in tools/qa_heroic.py, section 9, with a negative control). Each normal boss keeps
+  its mechanic on heroic, harder, and gains a new one.
+- **Measured, not guessed.** Each dungeon gets its own sim (careless against smart, normal at the boss's level and
+  heroic at 60 after the heroic rows are calibrated), and the content builder spawns every creature so a bad template
+  fails the build, not the fight.
+
+### The Lapidary (13-16), under the South Shardcut
+
+File: `combat/encounters/lapidary.py`; map `tools/handbuilt_lapidary.py`; sim `tools/sim_lapidary.py`.
+
+**The rule: Ringing Stone.** The halls are cut crystal: when an enemy dies, every other enemy in the fight takes a share
+of its health (25% normal, 15% heroic). Every trash pack becomes a question of kill order, and adds chip their boss.
+
+| Boss | Normal | Answer | Heroic: stronger, plus |
+|---|---|---|---|
+| Shotfirer Ness Callow (13) | Fire in the Hole: a blast on the fuller row, 2 turns' warning | brace the row | Powder Monkeys lobbing charges at the back row |
+| The Old Faceter (14) | Polishing Wheel: hits harder every turn; at full speed, grit on everyone | stun or interrupt | Change of Blade on the tank from half health |
+| The Slurry (15) | Settling: silt crawls back and heals it | kill the silt | every silt it takes back makes it grow for good |
+| Glass-Singer Ilsa Moor (15) | Glass Voice: a resonance that shatters its target and their row at 3 | magic dispel | her Echo sings a second resonance |
+| Crew-Boss Maud Varrow (16, last) | Got Your Healer: a hostage who takes a share of every blow on her; late twist, Blow the Seam at 30% | taunt or stun | the hostage bleeds, the seam at 50%, her crew comes |
+| The Lens-Warden (heroic only) | | | Mirror Facets (spells reflected) and Seal Strike on the tank |
+| Tunnel-Mother Krick (heroic only) | | | Cave-In (a shared soak, braced shrinks it) and a festering bite |
+
+**Measured (17 Dec 2026, 8 fights a policy).** Normal, careless against smart, wins and average deaths: Ness 8/8 (0.9)
+against 8/8 (0.6), the Faceter 8/8 (1.1) against 8/8 (0.0), the Slurry 7/8 (1.8) against 8/8 (0.2), Ilsa 8/8 (1.8)
+against 8/8 (1.1), Maud 5/8 (3.2) against 8/8 (0.0). Heroic in heroic gear with consumables: careless wins 0-2 of 8 on
+every boss but the Slurry and Krick at 1-2 of 6-8; smart wins 6-8 of 8 (Ness 6/8, the Lens-Warden 7/8, Krick 6/8).
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

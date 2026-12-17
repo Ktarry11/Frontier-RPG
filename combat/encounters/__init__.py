@@ -59,6 +59,7 @@ def _load():
     from combat.encounters import gallery_zero  # noqa: F401  (Gallery Zero, the Underdark raid)
     from combat.encounters import sunless_call  # noqa: F401  (the Sunless Call, the Tempest raid)
     from combat.encounters import underforge  # noqa: F401  (the Underforge of the First House, the Celestial raid)
+    from combat.encounters import lapidary  # noqa: F401  (the Lapidary, the Shardcut's dungeon, 13-16)
 
 
 def scripted(name):

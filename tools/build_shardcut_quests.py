@@ -30,8 +30,9 @@ B.MAPS = {
     LQ.TOWN: ("tools.handbuilt_caelora_low_hoist", "START", None),          # the camp: reachability only
     LQ.WORKINGS: (None, None, ("The North Shardcut", "The Old Workings")),
     LQ.HEART: (None, None, ("The South Shardcut", "The Seam Heart")),
+    LQ.LAPIDARY: (None, None, ("The South Shardcut", "The Lapidary")),
 }
-B.CAVES = {LQ.WORKINGS, LQ.HEART}
+B.CAVES = {LQ.WORKINGS, LQ.HEART, LQ.LAPIDARY}
 
 if __name__ == "__main__":
     sys.exit(B.main())

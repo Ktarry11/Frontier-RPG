@@ -17,7 +17,8 @@ seam is richest and the Gnawers have broken in.
     Hoistfall ............. the bottom: the gorge's mouth and the bridge on to the Lenswold (16-17)
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  Low Hoist (1,40), back into town; the Lenswold (152,148), over Hoistfall's bridge; the Seam Heart (186,96)
+  portals  Low Hoist (1,40), back into town; the Lenswold (152,148), over Hoistfall's bridge; the Seam Heart (186,96);
+           the Lapidary (110,56), the crews' blast hole in the gorge's north wall under the Splitstone Camp (17 Dec 2026)
 """
 import os
 
@@ -35,8 +36,9 @@ BLD = "assets/buildings/"
 GEM = "assets/tiles/caelora/gems/"
 _DIRS = (CSP, GEM, SKP, BLD)
 
-PORTALS = {(1, 40): "Low Hoist", (152, 148): "The Lenswold", (186, 96): "The Seam Heart"}
-ARRIVALS = [(5, 40), (152, 144), (183, 96)]
+PORTALS = {(1, 40): "Low Hoist", (152, 148): "The Lenswold", (186, 96): "The Seam Heart",
+           (110, 56): "The Lapidary"}
+ARRIVALS = [(5, 40), (152, 144), (183, 96), (110, 52)]
 LATER_PORTALS = {}
 START = (5, 40)
 

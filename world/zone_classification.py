@@ -120,6 +120,7 @@ DUNGEONS = [
     # Added 2026-12-15: the Stormbelt's dungeon, the Ascendancy's storm-well under the Eye (tools/handbuilt_thunderwell.py)
     "The Thunderwell",
     "The Admiralty Yards: The Slipways",
+    "The Lapidary",
     "The Admiralty Yards: The Flagship",
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
