@@ -1808,11 +1808,11 @@ class TilemapRenderer:
         except Exception:
             return
         ts = self.tile_size
-        cache = getattr(self, "_lantern_glow", None)
+        cache = getattr(self, "_pathfinder_light_cache", None)
         if cache is None or cache["ts"] != ts:
             ring = pygame.Surface((ts, ts), pygame.SRCALPHA)
             pygame.draw.rect(ring, (170, 205, 230, 80), (1, 1, ts - 2, ts - 2), 1, border_radius=max(2, ts // 6))
-            self._lantern_glow = cache = {"ts": ts, "ring": ring, "glow": {}}
+            self._pathfinder_light_cache = cache = {"ts": ts, "ring": ring, "glow": {}}
         for x, y, strength in tiles:
             sx, sy = camera.world_to_screen(x, y, ts)
             sx += viewport_rect.x
