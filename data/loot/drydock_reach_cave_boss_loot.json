@@ -1,0 +1,250 @@
+{
+  "_notes": "Boss loot for the Reach's caves: Grandfather Pith (the Hollow Bole, 42, item level + 2), Salvage-Master Idris Kade (the Ballast Hold, 44, + 3) and Clinkerhide (the Slag Run, 45, + 3). ONE item per kill from the boss's four. Hand-authored in tools/build_drydock_reach_content.py.",
+  "Grandfather Pith": [
+    {
+      "name": "Pith-Heart Staff",
+      "slot": "two_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 65
+      },
+      "weapon_damage_min": 43,
+      "weapon_damage_max": 58,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "drb_pith_heart_staff",
+      "armor_value": 0,
+      "identity": "healer"
+    },
+    {
+      "name": "Tangle-Root Vest",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "armor_type": "leather",
+      "armor_value": 144,
+      "stat_template": "agi_physical",
+      "item_id": "drb_tangle_root_vest",
+      "identity": "agility"
+    },
+    {
+      "name": "Hollow Bole Greathelm",
+      "slot": "head",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 293,
+      "stat_template": "str_physical",
+      "item_id": "drb_hollow_bole_greathelm",
+      "identity": "strength_crit"
+    },
+    {
+      "name": "Rotwood Wand",
+      "slot": "ranged",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "spell_power": 16,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 91,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "drb_rotwood_wand",
+      "armor_value": 0,
+      "identity": "caster_crit"
+    }
+  ],
+  "Salvage-Master Idris Kade": [
+    {
+      "name": "Kade's Boarding Cutlass",
+      "slot": "main_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "attack_power": 28
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "drb_kades_boarding_cutlass",
+      "armor_value": 0,
+      "identity": "agility"
+    },
+    {
+      "name": "Salvage-Master's Coat",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "strength": 11,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 26,
+        "crit_chance_physical": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 246,
+      "stat_template": "str_int_hybrid",
+      "item_id": "drb_salvage_masters_coat",
+      "identity": "crusader_crit"
+    },
+    {
+      "name": "Bilge-Stained Gloves",
+      "slot": "hands",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "spirit": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 53,
+      "stat_template": "spi_healer",
+      "item_id": "drb_bilge_stained_gloves",
+      "identity": "spirit_healer"
+    },
+    {
+      "name": "Condemned Hull Buckler",
+      "slot": "off_hand",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 10,
+        "strength": 4
+      },
+      "armor_value": 479,
+      "block_value": 55,
+      "stat_template": "str_physical",
+      "item_id": "drb_condemned_hull_buckler",
+      "secondary_stats": {
+        "block_value": 9
+      },
+      "identity": "shield_tank",
+      "spread_role": "tank"
+    }
+  ],
+  "Clinkerhide": [
+    {
+      "name": "Clinkerhide's Core",
+      "slot": "off_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "drb_clinkerhides_core",
+      "armor_value": 0,
+      "identity": "caster_crit"
+    },
+    {
+      "name": "Slag-Run Sabatons",
+      "slot": "feet",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "stamina": 15,
+        "strength": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 261,
+      "stat_template": "str_physical",
+      "item_id": "drb_slag_run_sabatons",
+      "identity": "tank",
+      "spread_role": "tank"
+    },
+    {
+      "name": "Casting-Pit Leggings",
+      "slot": "legs",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "agility": 10
+      },
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 10
+      },
+      "armor_type": "leather",
+      "armor_value": 157,
+      "stat_template": "agi_physical",
+      "item_id": "drb_casting_pit_leggings",
+      "identity": "hunter_crit"
+    },
+    {
+      "name": "Clinker-Studded Belt",
+      "slot": "waist",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "agility": 8,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 174,
+      "stat_template": "agi_physical",
+      "item_id": "drb_clinker_studded_belt",
+      "identity": "agility"
+    }
+  ]
+}

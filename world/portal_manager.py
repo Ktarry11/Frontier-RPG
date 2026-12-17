@@ -1180,6 +1180,7 @@ class PortalManager:
                 (295, 30): ("The Anchorfields", 10, 76),            # east along the aqueduct arm: arrive (10,74)
                 (226, 2): ("Aurelion", 130, 243),                   # up the sky-bridge: arrive (130,241) at the Bridgefoot
                 (196, 74): ("Halcyon Rest", 7, 50),                 # through the Rest's gate: arrive (7,48) at the Rest Gate
+                (2, 136): ("The Drydock Reach", 220, 96),           # west off the Silent Forge to the Reach's Foundry
             },
             "Halcyon Rest": {
                 (2, 48): ("The Celestial Expanse", 196, 79),        # back out of the gate: arrive (196,77) on the island
@@ -1221,6 +1222,7 @@ class PortalManager:
                 (139, 8): ("The Sallyports", 44, 4),            # down the North Bastion's sally stair
                 (139, 188): ("The Bastion Undercroft", 44, 4),  # down under the Fallen Bastion
                 (24, 14): ("The Hollow Nest", 44, 85),          # into the foot of the tallest spire
+                (196, 0): ("The Drydock Reach", 5, 40),         # north out of the Supply Yards to the shipyards
             },
             "The Sallyports": {(44, 1): ("The Veyrward March", 139, 12)},
             "The Bastion Undercroft": {(44, 1): ("The Veyrward March", 139, 183)},
@@ -1229,6 +1231,31 @@ class PortalManager:
             "Wardenrise": {
                 (129, 48): ("The Veyrward March", 160, 100),     # out of the east gate into the Supply Yards' side
                 (0, 48): ("The Veyrward March", 118, 100),       # out of the west gate onto the Trenches' span
+            },
+            # the Drydock Reach (tools/handbuilt_caelora_drydock_reach.py): the Admiralty's shipyards, 40-47
+            "The Drydock Reach": {
+                (0, 40): ("The Veyrward March", 196, 5),         # back down the road to the March's Supply Yards
+                (225, 96): ("The Celestial Expanse", 5, 136),    # east, off the Foundry, to the Silent Forge
+                (66, 100): ("Ribhold", 137, 42),                # up the bow's gangway into Ribhold
+                (14, 186): ("The Hollow Bole", 6, 5),           # into the fallen trunk at the Felling's foot
+                (110, 4): ("The Ballast Hold", 48, 4),          # up the condemned hull's gangway
+                (219, 126): ("The Slag Run", 44, 4),            # down the drain-keepers' stair
+                (104, 193): ("The Admiralty Yards: The Slipways", 75, 124),    # under the yard's furnace hall
+                (150, 189): ("The Admiralty Yards: The Flagship", 85, 104),    # up into the Rootcutter's cradle
+            },
+            "Ribhold": {(143, 42): ("The Drydock Reach", 71, 100)},  # down the bow's gangway onto the Long Slips
+            "The Hollow Bole": {(6, 2): ("The Drydock Reach", 14, 181)},
+            "The Ballast Hold": {(48, 1): ("The Drydock Reach", 110, 9)},
+            "The Slag Run": {(44, 1): ("The Drydock Reach", 214, 124)},
+            # the Admiralty Yards (tools/handbuilt_admiralty_slipways.py, tools/handbuilt_admiralty_flagship.py):
+            # two wings, two doors on the Great Slip, a fast exit out of each past its last boss
+            "The Admiralty Yards: The Slipways": {
+                (75, 129): ("The Drydock Reach", 104, 188),
+                (0, 116): ("The Drydock Reach", 104, 188),       # the fast exit past Commodore Sarth
+            },
+            "The Admiralty Yards: The Flagship": {
+                (85, 109): ("The Drydock Reach", 150, 193),
+                (0, 55): ("The Drydock Reach", 150, 193),        # out of the stern windows, past the Rear Admiral
             },
             "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
             "Strikeglass Hollow": {(48, 1): ("The Stormbelt", 41, 102)},

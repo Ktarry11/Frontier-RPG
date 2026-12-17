@@ -120,6 +120,14 @@
     "The Thunderwell's Heart": {
       "dungeon": "The Thunderwell",
       "chance": 0.02
+    },
+    "Commodore Ilona Sarth": {
+      "dungeon": "The Admiralty Yards: The Slipways",
+      "chance": 0.05
+    },
+    "Rear Admiral Corvina Sallow": {
+      "dungeon": "The Admiralty Yards: The Flagship",
+      "chance": 0.05
     }
   },
   "world": [
@@ -16275,6 +16283,227 @@
       },
       "power_scale": 3,
       "boss": "The Caldera"
+    },
+    {
+      "item_id": "epic_commodore_sarths_halberd",
+      "name": "Commodore Sarth's Halberd",
+      "slot": "two_hand",
+      "item_level": 48,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 39
+      },
+      "secondary_stats": {},
+      "armor_value": 0,
+      "weapon_damage_min": 149,
+      "weapon_damage_max": 202,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_inv_weapon_halbard_01",
+      "required_level": 46,
+      "sell_price": 25364,
+      "flavor_text": "The halberd Sarth carried on the foundry floor, its haft wrapped in the same leather as the crews' aprons.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Commodore Ilona Sarth"
+    },
+    {
+      "item_id": "epic_girdle_of_the_mistress_of_the_yards",
+      "name": "Girdle of the Mistress of the Yards",
+      "slot": "waist",
+      "item_level": 48,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "stamina": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {},
+      "armor_value": 338,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_waist_91_2",
+      "required_level": 46,
+      "sell_price": 11160,
+      "flavor_text": "The gilded belt the Admiralty gives each Mistress of the Yards when she takes the post. Sarth wore hers to the furnaces every day.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Commodore Ilona Sarth"
+    },
+    {
+      "item_id": "epic_the_rear_admirals_blue_coat",
+      "name": "The Rear Admiral's Blue Coat",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 32,
+        "spell_hit_rating": 9
+      },
+      "armor_value": 106,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_cloth_41",
+      "required_level": 48,
+      "sell_price": 22107,
+      "flavor_text": "Sallow's coat in the Admiralty's blue and gold, with the Tilting Fields' clearance orders still folded in the inside pocket.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Rear Admiral Corvina Sallow"
+    },
+    {
+      "item_id": "epic_midsummer_signal_gun",
+      "name": "Midsummer Signal Gun",
+      "slot": "ranged",
+      "item_level": 50,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 29,
+        "attack_power": 21
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 97,
+      "weapon_damage_max": 132,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_gun_rifle_02",
+      "required_level": 48,
+      "sell_price": 17686,
+      "flavor_text": "The gun Sallow meant to fire from the Rootcutter's stern on the day the fleet sailed for the World Tree.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Rear Admiral Corvina Sallow"
     }
   ]
 }

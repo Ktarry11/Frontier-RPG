@@ -37638,6 +37638,610 @@
       "is_boss": true,
       "ability_kit": "mother_skreeva",
       "boss_multiplier": 2.5
+    },
+    "Timberyard Gull": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "timberyard_gull"
+    },
+    "Runaway Log-Hauler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "runaway_log_hauler"
+    },
+    "Lumber Bark-Chewer": {
+      "template": "beast_basic",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "lumber_bark_chewer"
+    },
+    "Gnawer Lumber-Thief": {
+      "template": "vermin_sneaky",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "gnawer_lumber_thief"
+    },
+    "Windwood Treant": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "windwood_treant"
+    },
+    "Felling Sap-Wraith": {
+      "template": "elemental_caster",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "felling_sap_wraith"
+    },
+    "Felling Gale-Hawk": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "felling_gale_hawk"
+    },
+    "Slip Enforcer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        41,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "slip_enforcer"
+    },
+    "Hull Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        41,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "hull_construct"
+    },
+    "Slip Repair Drone": {
+      "template": "elemental_caster",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "slip_repair_drone"
+    },
+    "Slip Storm-Hawk": {
+      "template": "beast_fast",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "slip_storm_hawk"
+    },
+    "Breakyard Salvager": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        42,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "breakyard_salvager"
+    },
+    "Scrap Brute": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        42,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "scrap_brute"
+    },
+    "Breakyard Lookout": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        42,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "breakyard_lookout"
+    },
+    "Gnawer Scrap-Diver": {
+      "template": "vermin_sneaky",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "gnawer_scrap_diver"
+    },
+    "Foundry Slag-Crawler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "foundry_slag_crawler"
+    },
+    "Foundry Spatter": {
+      "template": "elemental_caster",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "foundry_spatter"
+    },
+    "Forge Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "forge_golem"
+    },
+    "Foundry Taskmaster": {
+      "template": "humanoid_caster",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "foundry_taskmaster"
+    },
+    "Academy Cadet": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "academy_cadet"
+    },
+    "Academy Duelist": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "academy_duelist"
+    },
+    "Academy Storm-Caller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "academy_storm_caller"
+    },
+    "Drill Walker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "drill_walker"
+    },
+    "Great Slip Marine": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "great_slip_marine"
+    },
+    "Slip Bombardier": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "slip_bombardier"
+    },
+    "Great Slip Sentinel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "great_slip_sentinel"
+    },
+    "Flagship Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "flagship_hound"
+    },
+    "Splinterqueen": {
+      "template": "beast_large",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "splinterqueen",
+      "boss_multiplier": 1.8
+    },
+    "Elder Thornbole": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": true,
+      "ability_kit": "elder_thornbole",
+      "boss_multiplier": 1.8
+    },
+    "Foreman Grisholt": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "foreman_grisholt",
+      "boss_multiplier": 1.8
+    },
+    "Rustjaw": {
+      "template": "vermin_sneaky",
+      "level_range": [
+        44,
+        44
+      ],
+      "is_boss": true,
+      "ability_kit": "rustjaw",
+      "boss_multiplier": 1.8
+    },
+    "The Cinder Pour": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        44
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cinder_pour",
+      "boss_multiplier": 1.8
+    },
+    "Drillmaster Ophira Kell": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "drillmaster_ophira_kell",
+      "boss_multiplier": 1.8
+    },
+    "Lancer-Captain Dorne Mercer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "lancer_captain_dorne_mercer",
+      "boss_multiplier": 1.8
+    },
+    "Pith Borer": {
+      "template": "beast_basic",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "pith_borer"
+    },
+    "Hollow Sap-Leech": {
+      "template": "vermin_swarm",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_sap_leech"
+    },
+    "Rot Treant": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "rot_treant"
+    },
+    "Grandfather Pith": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": true,
+      "ability_kit": "grandfather_pith",
+      "boss_multiplier": 2.3
+    },
+    "Hold Salvager": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "hold_salvager"
+    },
+    "Hold Cutthroat": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "hold_cutthroat"
+    },
+    "Bilge Rat": {
+      "template": "vermin_swarm",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "bilge_rat"
+    },
+    "Salvage-Master Idris Kade": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        44,
+        44
+      ],
+      "is_boss": true,
+      "ability_kit": "salvage_master_idris_kade",
+      "boss_multiplier": 2.5
+    },
+    "Run Crawler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "run_crawler"
+    },
+    "Slag Sprite": {
+      "template": "elemental_caster",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "slag_sprite"
+    },
+    "Clinker Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "clinker_golem"
+    },
+    "Clinkerhide": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "clinkerhide",
+      "boss_multiplier": 2.5
+    },
+    "Pressed Yardhand": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        43,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "pressed_yardhand"
+    },
+    "Admiralty Overseer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        43,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "admiralty_overseer"
+    },
+    "Yard Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        43,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "yard_construct"
+    },
+    "Rivet Drone": {
+      "template": "elemental_caster",
+      "level_range": [
+        43,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "rivet_drone"
+    },
+    "Foundry Scald": {
+      "template": "elemental_caster",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "foundry_scald"
+    },
+    "Yard Bosun Harrow Quaile": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "yard_bosun_harrow_quaile",
+      "boss_multiplier": 2.5
+    },
+    "The Riveting Engine": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        44
+      ],
+      "is_boss": true,
+      "ability_kit": "the_riveting_engine",
+      "boss_multiplier": 2.5
+    },
+    "Master Loftsman Severin Ash": {
+      "template": "humanoid_caster",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "master_loftsman_severin_ash",
+      "boss_multiplier": 2.5
+    },
+    "Commodore Ilona Sarth": {
+      "template": "humanoid_caster",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "commodore_ilona_sarth",
+      "boss_multiplier": 2.8
+    },
+    "Rootcutter Marine": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "rootcutter_marine"
+    },
+    "Rootcutter Gunner": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "rootcutter_gunner"
+    },
+    "Academy Lieutenant": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "academy_lieutenant"
+    },
+    "Deck Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "deck_construct"
+    },
+    "Anchor Shard": {
+      "template": "elemental_caster",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "anchor_shard"
+    },
+    "Gantry-Captain Sefton Morrow": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "gantry_captain_sefton_morrow",
+      "boss_multiplier": 2.5
+    },
+    "Battery-Master Ysolde Vantry": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "battery_master_ysolde_vantry",
+      "boss_multiplier": 2.5
+    },
+    "Ensign Commander Vellan Shrike": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "ensign_commander_vellan_shrike",
+      "boss_multiplier": 2.5
+    },
+    "The Anchor Heart": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "the_anchor_heart",
+      "boss_multiplier": 2.5
+    },
+    "Rear Admiral Corvina Sallow": {
+      "template": "humanoid_caster",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "rear_admiral_corvina_sallow",
+      "boss_multiplier": 2.8
     }
   }
 }

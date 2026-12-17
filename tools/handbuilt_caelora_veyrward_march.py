@@ -24,7 +24,7 @@ spires they ride out from. Every island west of the wall looks like it's been fo
 HARD CONTRACTS (world/portal_manager.py)
   portals  the Stonefallen (231,44); the Stormbelt (231,140); Wardenrise's east gate (154,100) and west gate (124,100), one map
   portals  the Sallyports (139,14); the Bastion Undercroft (139,188); the Hollow Nest (24,16)
-  later    the Drydock Reach (196,0)
+  portals  the Drydock Reach (196,0), north out of the Supply Yards (live 16 Dec 2026)
 """
 import os
 
@@ -43,9 +43,9 @@ _DIRS = (CSP, SKP, BLD)
 
 PORTALS = {(231, 44): "The Stonefallen", (231, 140): "The Stormbelt", (154, 100): "Wardenrise",
            (124, 100): "Wardenrise", (139, 8): "The Sallyports", (139, 188): "The Bastion Undercroft",
-           (24, 14): "The Hollow Nest"}
-ARRIVALS = [(226, 44), (226, 140), (160, 100), (118, 100), (139, 12), (139, 183), (24, 18)]
-LATER_PORTALS = {(196, 0): "The Drydock Reach"}
+           (24, 14): "The Hollow Nest", (196, 0): "The Drydock Reach"}
+ARRIVALS = [(226, 44), (226, 140), (160, 100), (118, 100), (139, 12), (139, 183), (24, 18), (196, 5)]
+LATER_PORTALS = {}
 START = (226, 44)
 
 # ---------------------------------------------------------------- the islands

@@ -481,4 +481,20 @@ def build():
         grant_items=carry("vmq_commanders_letter", "The Commander's Letter", "A sealed letter to Aurelion in "
                           "Ysolde Carrow's hand, the Warden-Commander's seal pressed into the wax."),
         zone=TOWN, turn_in_npc_id=HALVARD, requires_quests=["vmx_the_undercroft", "vmx_mother_skreeva"]))
+    # ---- the road on (Kyle, 15 Dec 2026): north out of the yards, to the Drydock Reach
+    A(Q("vmx_the_timber_manifest", "The Timber Manifest", CORALIE, 41, 41, "Coralie's",
+        "Halvard's carts take windwood north to the Drydock Reach, where the Admiralty builds its ships, and I fly his "
+        "manifests up after them so the counts can be checked. The Admiralty's doubled the order this season and "
+        "stopped saying what it's for. Worse, the tally clerk on the Reach's Timberyards says her count and Halvard's "
+        "haven't matched in a month, so somebody's taking timber between his gate and her stacks. My skiff's grounded "
+        "till the landing's mended, and you're walking that way anyway. Take her the manifest, and find out whose "
+        "count is wrong.",
+        [deliver("vmq_timber_manifest", "Take the timber manifest to Tally Clerk Prudence Holt on the Drydock Reach")],
+        "The road north leaves the March at its top. You'll smell the sawdust before you see the slips.",
+        "That's Grieg's manifest, and I've been waiting a month for someone to bring it. His count's right.\n\nThe "
+        "timber's arriving, it's just not staying in my stacks. Something's carrying it off at night, and the "
+        "Admiralty's docking my crews for every log of it.",
+        grant_items=carry("vmq_timber_manifest", "The Timber Manifest", "Halvard Grieg's manifest of every windwood "
+                          "cart that went north this month, signed at the gate."),
+        zone=TOWN, turn_in_npc_id="yd_tally_clerk", requires_quests=["vmx_the_wall_holds"]))
     return out

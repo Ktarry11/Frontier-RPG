@@ -664,6 +664,8 @@ FINAL_BOSSES = {
     "The Deep Bloom": ("The Deep Bloom", 0.02),
     # 40 and up: 5%, each with its own.
     "High Inquisitor Whitemane": ("Scarlet Monastery: Cathedral", 0.05),
+    "Commodore Ilona Sarth": ("The Admiralty Yards: The Slipways", 0.05),
+    "Rear Admiral Corvina Sallow": ("The Admiralty Yards: The Flagship", 0.05),
     "Captain Ruel Scuttler": ("The Bloodsail Raider", 0.05),
     "Captain Ardessa Rake": ("The Lashings", 0.05),
     "Glassmaw": ("The Mother Vein", 0.05),
@@ -833,6 +835,20 @@ DUNGEON = [
      "The wand Flame Oracle Ysmel held when she looked into the caldera.", "gear_epic_wand_2", "The Caldera"),
     ("Serpent's Second Skin", "trinket", "armor", "accessory", 60, "str_physical",
      "A scale the Molten Serpent shed under the lava. It has never fully cooled.", "gear_wow_trinket_aq_4", "The Caldera"),
+    # ---- the Admiralty Yards: the Slipways (Commodore Ilona Sarth, 45)
+    ("Commodore Sarth's Halberd", "two_hand", "weapon", "polearm", 48, "str_physical",
+     "The halberd Sarth carried on the foundry floor, its haft wrapped in the same leather as the crews' aprons.",
+     "gear_inv_weapon_halbard_01", "Commodore Ilona Sarth"),
+    ("Girdle of the Mistress of the Yards", "waist", "armor", "plate", 48, "spi_healer",
+     "The gilded belt the Admiralty gives each Mistress of the Yards when she takes the post. Sarth wore hers to the "
+     "furnaces every day.", "gear_wow_waist_91_2", "Commodore Ilona Sarth"),
+    # ---- the Admiralty Yards: the Flagship (Rear Admiral Corvina Sallow, 47)
+    ("The Rear Admiral's Blue Coat", "chest", "armor", "cloth", 50, "int_caster",
+     "Sallow's coat in the Admiralty's blue and gold, with the Tilting Fields' clearance orders still folded in the "
+     "inside pocket.", "gear_wow_chest_cloth_41", "Rear Admiral Corvina Sallow"),
+    ("Midsummer Signal Gun", "ranged", "weapon", "gun", 50, "agi_physical",
+     "The gun Sallow meant to fire from the Rootcutter's stern on the day the fleet sailed for the World Tree.",
+     "gear_wow_gun_rifle_02", "Rear Admiral Corvina Sallow"),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

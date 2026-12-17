@@ -3746,6 +3746,12 @@
      ],
      "next": [
       {
+       "to": "The Drydock Reach",
+       "x": 2,
+       "y": 136,
+       "continent": "caelora"
+      },
+      {
        "to": "Lenswatch",
        "x": 103,
        "y": 206,
@@ -4021,6 +4027,12 @@
      ],
      "next": [
       {
+       "to": "The Drydock Reach",
+       "x": 196,
+       "y": 0,
+       "continent": "caelora"
+      },
+      {
        "to": "The Stonefallen",
        "x": 231,
        "y": 44,
@@ -4030,6 +4042,67 @@
        "to": "The Stormbelt",
        "x": 231,
        "y": 140,
+       "continent": "caelora"
+      }
+     ]
+    },
+    "The Drydock Reach": {
+     "w": 226,
+     "h": 200,
+     "levels": [
+      40,
+      47
+     ],
+     "thumb": "the_drydock_reach.png",
+     "ways": [
+      {
+       "to": "The Hollow Bole",
+       "x": 14,
+       "y": 186,
+       "kind": "cave"
+      },
+      {
+       "to": "Ribhold",
+       "x": 66,
+       "y": 100,
+       "kind": "town"
+      },
+      {
+       "to": "The Admiralty Yards: The Slipways",
+       "x": 104,
+       "y": 193,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Ballast Hold",
+       "x": 110,
+       "y": 4,
+       "kind": "cave"
+      },
+      {
+       "to": "The Admiralty Yards: The Flagship",
+       "x": 150,
+       "y": 189,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Slag Run",
+       "x": 219,
+       "y": 126,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Veyrward March",
+       "x": 0,
+       "y": 40,
+       "continent": "caelora"
+      },
+      {
+       "to": "The Celestial Expanse",
+       "x": 225,
+       "y": 96,
        "continent": "caelora"
       }
      ]
@@ -4769,6 +4842,42 @@
    "x": 150,
    "y": 62,
    "continent": "eastern_kingdoms"
+  },
+  "The Hollow Bole": {
+   "zone": "The Drydock Reach",
+   "x": 14,
+   "y": 186,
+   "continent": "caelora"
+  },
+  "Ribhold": {
+   "zone": "The Drydock Reach",
+   "x": 66,
+   "y": 100,
+   "continent": "caelora"
+  },
+  "The Admiralty Yards: The Slipways": {
+   "zone": "The Drydock Reach",
+   "x": 104,
+   "y": 193,
+   "continent": "caelora"
+  },
+  "The Ballast Hold": {
+   "zone": "The Drydock Reach",
+   "x": 110,
+   "y": 4,
+   "continent": "caelora"
+  },
+  "The Admiralty Yards: The Flagship": {
+   "zone": "The Drydock Reach",
+   "x": 150,
+   "y": 189,
+   "continent": "caelora"
+  },
+  "The Slag Run": {
+   "zone": "The Drydock Reach",
+   "x": 219,
+   "y": 126,
+   "continent": "caelora"
   },
   "Flame Crest": {
    "zone": "The East Steppes",

@@ -73,6 +73,12 @@ ZONE_POOLS = {
     "ardenhall": ("pool_fresh",),                          # the parterre canal (29 Nov 2026)
     "lenswold": ("pool_fresh",),                           # the old reflecting pools on the terraces (28 Nov 2026)
     "gilded_canopy": ("pool_fresh",),                      # the forest floor's pools and the Sanctuary's (28 Nov 2026)
+    "tilting_fields": ("pool_fresh", "pool_reeds"),        # the Millwater Isles' mill ponds (17 Dec 2026)
+    "rootdark": ("pool_cave", "pool_glowing"),             # the glow pools on the Shelves, under the island (17 Dec 2026)
+    "stormbelt": ("pool_storm", "pool_fresh"),             # the storm's rain pools and the Breakwater (17 Dec 2026)
+    "stonefallen": ("pool_ice_hole", "pool_fresh"),        # frozen pools, and meltwater in the thaw ring (17 Dec 2026)
+    "veyrward_march": ("pool_fresh",),                     # the rain pools behind the wall (17 Dec 2026)
+    "drydock_reach": ("pool_fresh", "pool_brine"),         # the slip basins and the Foundry's quench pools (17 Dec 2026)
     "anchorfields": ("pool_fresh",),                       # the Estates' pool, the coolant pond, Tiltside's spring
     "ascendant_bastions": ("pool_fresh",),                 # the fort's cistern, the Proving Grounds' pool, the rain basin
     "fading_firmament": ("pool_fresh",),                   # the last wellstone pools: Lastlight, the Gardens, the Forge, the Breaking

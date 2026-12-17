@@ -37,7 +37,8 @@ A SKY MAP: the baker cuts the drop out and hangs rock under the islands and soft
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  Lenswatch (103,206) <-> the Skiff Roost; the Golem Vault (90,156); the Anchorfields (295,30), east along
-           the aqueduct arm; Aurelion (226,2), up the sky-bridge
+           the aqueduct arm; Aurelion (226,2), up the sky-bridge; the Drydock Reach (2,136), off the Silent Forge's
+           west point (16 Dec 2026)
 """
 import numpy as np
 
@@ -51,8 +52,8 @@ SKP = "assets/tiles/sky/props/"
 BLD = "assets/buildings/"
 
 PORTALS = {(103, 206): "Lenswatch", (90, 156): "The Golem Vault", (295, 30): "The Anchorfields", (226, 2): "Aurelion",
-           (196, 74): "Halcyon Rest"}
-ARRIVALS = [(96, 206), (90, 159), (290, 30), (226, 7), (196, 77)]
+           (196, 74): "Halcyon Rest", (2, 136): "The Drydock Reach"}
+ARRIVALS = [(96, 206), (90, 159), (290, 30), (226, 7), (196, 77), (5, 136)]
 LATER_PORTALS = {}
 START = (96, 206)        # the skiff landing on Crashfall: everything must be reachable from here
 
@@ -146,6 +147,8 @@ def _rock_raw(gx, gy):
     for (x, y, rx, ry, rot) in ORBIT_ISLETS:
         c = np.minimum(c, _ell(gx, gy, x, y, rx, ry, rot) + 0.4 * edge)
     c = np.minimum(c, _ell(gx, gy, ORBIT_C[0], ORBIT_C[1], 13, 10, 0.4) + 0.5 * edge)
+    # the Silent Forge's west point runs out to the map's edge: the road from the Drydock Reach (16 Dec 2026)
+    c = np.minimum(c, _seg_dist(gx, gy, [(16, 136), (-4, 136)]) - 3.0)
     return c
 
 
@@ -287,6 +290,7 @@ CLEARINGS = [
     (108, 168, 10, 7),          # the Golem Fields
     (90, 158, 5, 4),            # before the Golem Vault's door
     (32, 140, 10, 8),           # the Silent Forge
+    (5, 136, 5, 4),             # the road in from the Drydock Reach
     (186, 134, 11, 8),          # the Broad Isle's east lobe, where Tethertown stood before it moved up to the Rest
     (160, 124, 12, 8),          # the Broad Isle's meadow
     (205, 82, 12, 8),           # Halcyon Rest
@@ -306,7 +310,8 @@ LUSH = 0.3
 GRADE = None
 DROP = None
 
-GAPS = [("ell", 96, 206, 4, 3), ("ell", 64, 204, 7, 5), ("ell", 205, 82, 8, 5), ("ell", 186, 134, 8, 5)]
+GAPS = [("ell", 96, 206, 4, 3), ("ell", 64, 204, 7, 5), ("ell", 205, 82, 8, 5), ("ell", 186, 134, 8, 5),
+        ("ell", 2, 136, 4, 3)]
 
 #: the trails: upriver along the banks from the landing to the sky-bridge, across at the fords, out to the side islands
 ROADS = {
@@ -315,6 +320,7 @@ ROADS = {
     "lastfalls": ([(56, 214), (44, 222), (34, 230)], 2.0),
     "golem":     ([(92, 182), (104, 170), (120, 160), (128, 154)], 2.4),
     "forge":     ([(86, 162), (60, 152), (40, 144)], 2.2),
+    "reach":     ([(5, 136), (20, 138), (32, 140), (40, 144)], 2.0),     # west to the Drydock Reach
     "broad":     ([(140, 150), (152, 138), (162, 124), (176, 116), (198, 114)], 2.6),
     "causeway":  ([(136, 106), (150, 112), (158, 120)], 2.2),
     "halcyon":   ([(204, 110), (210, 96), (206, 82), (220, 72), (232, 66)], 2.6),

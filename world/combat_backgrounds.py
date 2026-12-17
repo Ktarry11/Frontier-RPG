@@ -272,6 +272,9 @@ ZONE_BACKGROUND = {
     "The Rootdark": "fungal", "Lanternhang": "fungal", "The Spore Gallery": "fungal", "The Chain Socket": "crystal",
     "The Wardens' Deep": "crystal", "The Marrow Shaft": "crystal",
     "The Stonefallen": "sky", "Kindlewatch": "sky", "The Stormbelt": "sky", "Rodhaven": "sky", "The Veyrward March": "sky", "Wardenrise": "sky",
+    "The Drydock Reach": "sky", "Ribhold": "sky",
+    "The Hollow Bole": "crystal", "The Ballast Hold": "crystal", "The Slag Run": "crystal",
+    "The Admiralty Yards: The Slipways": "crystal", "The Admiralty Yards: The Flagship": "crystal",
     "The Sallyports": "crystal", "The Bastion Undercroft": "crystal", "The Hollow Nest": "crystal", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
     "Strikeglass Hollow": "crystal", "The Flooded Adit": "crystal", "The Thunderwell": "crystal",
@@ -710,6 +713,12 @@ ZONE_BACKGROUND.update({
     "The Sleeping Tomb": "cb_undercroft", "The Rime Cellars": "cb_bonded_stores", "The Snapped Chain": "cb_glimmerpools",
     "Vorgrun Hall: The Upper Hall": "cb_undercroft", "Vorgrun Hall: The Frozen Deep": "cb_glimmerpools",
     "Strikeglass Hollow": "cb_glimmerpools", "The Flooded Adit": "cb_bonded_stores", "The Thunderwell": "cb_undercroft",
+    # the Drydock Reach (16 Dec 2026): the yards' own crane-and-crate yard for the Reach, the town and the flagship's
+    # open deck; the Felling's logging camp where the windwood's coming down; borrowed, nearest in kind, below ground
+    "The Drydock Reach": "cb_tithe_yards", "Ribhold": "cb_tithe_yards", "The Felling": "cb_felling_camp",
+    "The Timberyards": "cb_felling_camp", "The Hollow Bole": "cb_rootmothers_hollow",
+    "The Ballast Hold": "cb_bonded_vaults", "The Slag Run": "cb_old_workings",
+    "The Admiralty Yards: The Slipways": "cb_bonded_vaults", "The Admiralty Yards: The Flagship": "cb_tithe_yards",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",

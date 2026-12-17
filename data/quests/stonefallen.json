@@ -4287,16 +4287,16 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 15,
-            "stamina": 7
+            "strength": 12
           },
           "secondary_stats": {
-            "attack_power": 37
+            "attack_power": 32,
+            "hit_rating": 12
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 5648,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_sword_10",
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
@@ -4312,16 +4312,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "stamina": 3
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 12,
+            "hit_rating": 5
           },
           "armor_value": 64,
           "required_level": 36,
           "sell_price": 2259,
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_bracer_14"
         },
         {
@@ -4333,15 +4333,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 7,
+            "stamina": 7
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 13
           },
           "armor_value": 39,
           "required_level": 36,
           "sell_price": 3614,
-          "identity": "caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_inv_helmet_14"
         }
       ],
