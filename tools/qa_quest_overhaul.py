@@ -47,25 +47,30 @@ def main():
     # world loads below (the five's lock, your town) are let go, but Python keeps the memory, and with the raid's
     # subprocess on top the machine ran out (15 Dec 2026, after the Stonefallen and Kindlewatch went in).
     # The Unmapped (tools/qa_unmapped.py): a run from the gate to the doors, banking, wipes and the screens
-    from qa_unmapped import findings as unmapped_findings
-    early = [f"unmapped: {x}" for x in unmapped_findings()]
+    # (17 Dec 2026, after the Drydock Reach went in: the in-process loads below still added up past 8 GB, so every
+    # check that loads a world now runs in a process of its own, and this one only ever holds the audit's world.)
+    early = [f"unmapped: {x}" for x in _in_own_process("qa_unmapped")]
     # The raid system: sealed way in, weekly saves, wipes, the key, trash drops (Kyle, 13 Dec 2026; tools/qa_raid.py)
-    from qa_raid import findings as raid_findings
-    early += [f"raid: {x}" for x in raid_findings()]
+    early += [f"raid: {x}" for x in _in_own_process("qa_raid")]
     # The Collection (tools/qa_collection.py): learn once for every character, each thing's effect, the AH shelf
-    from qa_collection import findings as collection_findings
-    early += [f"collection: {x}" for x in collection_findings()]
+    early += [f"collection: {x}" for x in _in_own_process("qa_collection")]
     # The five's lock (tools/qa_five_lock.py) and your town (tools/qa_town.py) each load the whole world. In this
     # process Python kept that memory after they let it go, and by the Veyrward March (15 Dec 2026) this process
     # passed 6 GB and was killed. Each runs in a process of its own now, so the memory goes back when it exits.
     early += [f"five lock: {x}" for x in _in_own_process("qa_five_lock")]
     early += [f"town: {x}" for x in _in_own_process("qa_town")]
     # Flasks hold both elixir slots, and every raid brew and meal is in the game (tools/qa_flasks.py, 14 Dec 2026)
-    from qa_flasks import findings as flask_findings
-    early += [f"flasks: {x}" for x in flask_findings()]
+    early += [f"flasks: {x}" for x in _in_own_process("qa_flasks")]
     # its affixes (tools/qa_unmapped_affixes.py): the rolling rules, and every affix staged in a real fight
-    from qa_unmapped_affixes import findings as affix_findings
-    early += [f"unmapped affixes: {x}" for x in affix_findings()]
+    early += [f"unmapped affixes: {x}" for x in _in_own_process("qa_unmapped_affixes")]
+    # The sea's way in: the letter at 60, the salvage boat, the breath-pearl's dive (tools/qa_sea_shallows.py). It loads
+    # a world of its own, so it runs here, before this process holds the audit's (17 Dec 2026: the two together ran out).
+    early += [f"sea: {x}" for x in _in_own_process("qa_sea_shallows")]
+    # Two more that load a world of their own (17 Dec 2026), for the same reason as the sea's way in above.
+    # the sea's factions: shelves, mounts that only swim, quest rep, the dailies (tools/qa_sea_factions.py)
+    early += [f"sea factions: {x}" for x in _in_own_process("qa_sea_factions")]
+    # the leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
+    early += [f"leviathans: {x}" for x in _in_own_process("qa_leviathans")]
     world = A.World()
     bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))
@@ -228,12 +233,6 @@ def main():
     # Quests that start by mail (tools/qa_quest_mail.py)
     from qa_quest_mail import findings as quest_mail_findings
     bad += [f"quest mail: {x}" for x in quest_mail_findings()]
-    # The sea's way in: the letter at 60, the salvage boat, the breath-pearl's dive (tools/qa_sea_shallows.py)
-    from qa_sea_shallows import findings as sea_findings
-    bad += [f"sea: {x}" for x in sea_findings()]
-    # The sea's factions: shelves, mounts that only swim, quest rep, the faction dailies (tools/qa_sea_factions.py)
-    from qa_sea_factions import findings as sea_faction_findings
-    bad += [f"sea factions: {x}" for x in sea_faction_findings()]
     # Crafted gear sets: 3-4 pieces, never a class, bonuses on in order (tools/qa_crafted_sets.py)
     from qa_crafted_sets import findings as crafted_set_findings
     bad += [f"crafted sets: {x}" for x in crafted_set_findings()]
@@ -243,9 +242,6 @@ def main():
     # Soul resonances, capstone pacts, living runes (tools/qa_rune_resonances.py)
     from qa_rune_resonances import findings as resonance_findings
     bad += [f"rune resonances: {x}" for x in resonance_findings()]
-    # The leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
-    from qa_leviathans import findings as lev_findings
-    bad += [f"leviathans: {x}" for x in lev_findings()]
     # The sea's playability pass: quest floors, boards, weeklies, sets and patterns (tools/qa_sea_playability.py)
     from qa_sea_playability import findings as seaplay_findings
     bad += [f"sea playability: {x}" for x in seaplay_findings()]
