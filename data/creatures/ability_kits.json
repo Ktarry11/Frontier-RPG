@@ -154132,62 +154132,6 @@
       },
       {
         "name": "Drive the Borers",
-        "kind": "damage",
-        "amount": 273,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Bring It Down",
-        "kind": "damage",
-        "amount": 153,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Buried",
-        "kind": "damage",
-        "amount": 197,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Drive the Borers, Lingering",
-        "kind": "dot",
-        "amount": 76,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 65
-        }
-      },
-      {
-        "name": "Drive the Borers",
         "kind": "summon",
         "amount": 0,
         "cooldown": 5,
@@ -154201,31 +154145,6 @@
           "max_alive": 2,
           "max_casts": 4
         }
-      },
-      {
-        "name": "Buried",
-        "kind": "damage",
-        "amount": 131,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Bring It Down",
-        "kind": "damage",
-        "amount": 350,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_grindstone": [
@@ -154244,82 +154163,6 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Spin Up",
-        "kind": "damage",
-        "amount": 153,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Ground Down",
-        "kind": "damage",
-        "amount": 197,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Grind, Lingering",
-        "kind": "dot",
-        "amount": 76,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 65
-        }
-      },
-      {
-        "name": "Ground Down",
-        "kind": "dot",
-        "amount": 109,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "bleed"
-      },
-      {
-        "name": "Mend from the Drifts",
-        "kind": "heal",
-        "amount": 197,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "arcane"
-      },
-      {
-        "name": "Spin Up",
-        "kind": "damage",
-        "amount": 350,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "brood_matron_ssiv": [
@@ -154330,62 +154173,6 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature"
-      },
-      {
-        "name": "Hatch",
-        "kind": "damage",
-        "amount": 282,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Every Egg at Once",
-        "kind": "damage",
-        "amount": 158,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Acid Bath",
-        "kind": "damage",
-        "amount": 203,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Hatch, Lingering",
-        "kind": "dot",
-        "amount": 79,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 67
-        }
       },
       {
         "name": "Hatch",
@@ -154402,26 +154189,6 @@
           "max_alive": 3,
           "max_casts": 4
         }
-      },
-      {
-        "name": "Acid Bath",
-        "kind": "dot",
-        "amount": 101,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Every Egg at Once",
-        "kind": "damage",
-        "amount": 361,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "warden_captain_orrin_vale,_broodbound": [
@@ -154440,111 +154207,6 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "He Remembers",
-        "kind": "damage",
-        "amount": 163,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Held",
-        "kind": "damage",
-        "amount": 209,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Hold the Line, Lingering",
-        "kind": "dot",
-        "amount": 81,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 69
-        }
-      },
-      {
-        "name": "Hold the Line",
-        "kind": "damage",
-        "amount": 139,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Broodbound Curse",
-        "kind": "damage",
-        "amount": 163,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "shadow",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "healing_power": -12,
-            "haste": -10
-          }
-        }
-      },
-      {
-        "name": "Wardens, to Me",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Broodbound Warden",
-          "template": "humanoid_warrior",
-          "kit": "broodbound_warden",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "He Remembers",
-        "kind": "damage",
-        "amount": 396,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "holy",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_marrowmaw": [
@@ -154557,102 +154219,12 @@
         "school": "physical"
       },
       {
-        "name": "Swallow Whole",
+        "name": "Grinding Jaws",
         "kind": "damage",
         "amount": 300,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Bite the Marrow",
-        "kind": "damage",
-        "amount": 168,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Swallowed",
-        "kind": "damage",
-        "amount": 216,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Swallow Whole, Lingering",
-        "kind": "dot",
-        "amount": 84,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 72
-        }
-      },
-      {
-        "name": "Swallow Whole",
-        "kind": "damage",
-        "amount": 216,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Drink the Marrow",
-        "kind": "heal",
-        "amount": 240,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "arcane"
-      },
-      {
-        "name": "Crystal Spray",
-        "kind": "damage",
-        "amount": 264,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
-      },
-      {
-        "name": "Bite the Marrow",
-        "kind": "damage",
-        "amount": 432,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "rimeborn_shardling": [
@@ -156379,94 +155951,12 @@
         "school": "physical"
       },
       {
-        "name": "Stamp the Floor",
+        "name": "Gatebreaker Swing",
         "kind": "damage",
         "amount": 343,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "The Gate Holds",
-        "kind": "damage",
-        "amount": 192,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Frozen Solid",
-        "kind": "damage",
-        "amount": 247,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Stamp the Floor, Lingering",
-        "kind": "dot",
-        "amount": 96,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 82
-        }
-      },
-      {
-        "name": "Frozen Solid",
-        "kind": "damage",
-        "amount": 165,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Stamp the Floor",
-        "kind": "damage",
-        "amount": 275,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "The Gate Holds",
-        "kind": "damage",
-        "amount": 440,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_tomb_choir": [
@@ -156479,96 +155969,12 @@
         "school": "frost"
       },
       {
-        "name": "The Wrong Song",
+        "name": "Grave Chorus",
         "kind": "damage",
         "amount": 352,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "The Last Verse",
-        "kind": "damage",
-        "amount": 197,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Silenced",
-        "kind": "damage",
-        "amount": 253,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "The Wrong Song, Lingering",
-        "kind": "dot",
-        "amount": 98,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 84
-        }
-      },
-      {
-        "name": "The Wrong Song",
-        "kind": "dot",
-        "amount": 98,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Silenced",
-        "kind": "damage",
-        "amount": 197,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "healing_power": -12,
-            "haste": -10
-          }
-        }
-      },
-      {
-        "name": "The Last Verse",
-        "kind": "damage",
-        "amount": 479,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "keeper_saldrun": [
@@ -156581,101 +155987,12 @@
         "school": "physical"
       },
       {
-        "name": "Chained to the Anvil",
+        "name": "Forge Hammer",
         "kind": "damage",
         "amount": 352,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "The Chain Comes Down",
-        "kind": "damage",
-        "amount": 197,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Bound",
-        "kind": "damage",
-        "amount": 253,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Chained to the Anvil, Lingering",
-        "kind": "dot",
-        "amount": 98,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 84
-        }
-      },
-      {
-        "name": "Chained to the Anvil",
-        "kind": "damage",
-        "amount": 169,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "To the Forge",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Hall Sentinel",
-          "template": "elemental_bruiser",
-          "kit": "hall_sentinel",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "The Chain Comes Down",
-        "kind": "damage",
-        "amount": 479,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "queen_asvra_the_frostcrowned": [
@@ -156688,103 +156005,12 @@
         "school": "frost"
       },
       {
-        "name": "Crown of Shards",
+        "name": "Frostcrowned Strike",
         "kind": "damage",
         "amount": 361,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "Kneel",
-        "kind": "damage",
-        "amount": 202,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Frozen Court",
-        "kind": "damage",
-        "amount": 260,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Crown of Shards, Lingering",
-        "kind": "dot",
-        "amount": 101,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 86
-        }
-      },
-      {
-        "name": "Honour Guard, to Me",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Vorgrun Honour Guard",
-          "template": "undead_warrior",
-          "kit": "vorgrun_honour_guard",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "Crown of Shards",
-        "kind": "damage",
-        "amount": 317,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "The Throne's Cold",
-        "kind": "heal",
-        "amount": 289,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "frost"
-      },
-      {
-        "name": "Kneel",
-        "kind": "damage",
-        "amount": 520,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "shard_knight": [
@@ -156922,83 +156148,6 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "The Chains Sing Back",
-        "kind": "damage",
-        "amount": 202,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Bound in Song",
-        "kind": "damage",
-        "amount": 260,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Sing the Chains, Lingering",
-        "kind": "dot",
-        "amount": 101,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 86
-        }
-      },
-      {
-        "name": "Bound in Song",
-        "kind": "dot",
-        "amount": 144,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Frozen Hymn",
-        "kind": "damage",
-        "amount": 289,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "The Chains Sing Back",
-        "kind": "damage",
-        "amount": 491,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "fenrok": [
@@ -157017,87 +156166,6 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "Both Heads Breathe",
-        "kind": "damage",
-        "amount": 207,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Frozen with Fear",
-        "kind": "damage",
-        "amount": 266,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Howl, Lingering",
-        "kind": "dot",
-        "amount": 103,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 88
-        }
-      },
-      {
-        "name": "Second Head",
-        "kind": "damage",
-        "amount": 236,
-        "cooldown": 2,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Frozen with Fear",
-        "kind": "damage",
-        "amount": 148,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Both Heads Breathe",
-        "kind": "damage",
-        "amount": 532,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_shiver_wyrm": [
@@ -157110,102 +156178,12 @@
         "school": "frost"
       },
       {
-        "name": "Frost Breath",
+        "name": "Rime Fang",
         "kind": "damage",
         "amount": 370,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "Strike Everything",
-        "kind": "damage",
-        "amount": 207,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Coiled",
-        "kind": "damage",
-        "amount": 266,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Frost Breath, Lingering",
-        "kind": "dot",
-        "amount": 103,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 88
-        }
-      },
-      {
-        "name": "Coiled",
-        "kind": "damage",
-        "amount": 207,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Shed the Scales",
-        "kind": "heal",
-        "amount": 266,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "frost"
-      },
-      {
-        "name": "Frost Breath",
-        "kind": "damage",
-        "amount": 325,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Strike Everything",
-        "kind": "damage",
-        "amount": 503,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "ulvgrim_the_first_thrall": [
@@ -157226,69 +156204,6 @@
         "school": "physical"
       },
       {
-        "name": "Tear Off the Manacles",
-        "kind": "damage",
-        "amount": 212,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Fallen Through",
-        "kind": "damage",
-        "amount": 272,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Break the Floor, Lingering",
-        "kind": "dot",
-        "amount": 106,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 90
-        }
-      },
-      {
-        "name": "Fallen Through",
-        "kind": "damage",
-        "amount": 212,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
         "name": "Knights of the Winter",
         "kind": "summon",
         "amount": 0,
@@ -157303,16 +156218,6 @@
           "max_alive": 2,
           "max_casts": 3
         }
-      },
-      {
-        "name": "Tear Off the Manacles",
-        "kind": "damage",
-        "amount": 545,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "hrimthal,_the_bound_winter": [
@@ -157325,118 +156230,12 @@
         "school": "frost"
       },
       {
-        "name": "The Bound Winter",
+        "name": "Weight of Winter",
         "kind": "damage",
         "amount": 378,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
-      },
-      {
-        "name": "One More Chain",
-        "kind": "damage",
-        "amount": 212,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Frozen in the Ice",
-        "kind": "damage",
-        "amount": 272,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "The Bound Winter, Lingering",
-        "kind": "dot",
-        "amount": 106,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 90
-        }
-      },
-      {
-        "name": "Frozen in the Ice",
-        "kind": "damage",
-        "amount": 272,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "frost",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "The Bound Winter",
-        "kind": "damage",
-        "amount": 363,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true
-      },
-      {
-        "name": "Draw on the Chains",
-        "kind": "heal",
-        "amount": 303,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "frost"
-      },
-      {
-        "name": "Colossus, Rise",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Rime Colossus",
-          "template": "elemental_bruiser",
-          "kit": "rime_colossus",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 1,
-          "max_casts": 2
-        }
-      },
-      {
-        "name": "One More Chain",
-        "kind": "damage",
-        "amount": 575,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "frost",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "breakwater_gull": [
@@ -158898,75 +157697,12 @@
         "school": "physical"
       },
       {
-        "name": "Shackled",
+        "name": "Belaying Pin",
         "kind": "damage",
         "amount": 308,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Every Hand to the Floor",
-        "kind": "damage",
-        "amount": 172,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Drive the Line",
-        "kind": "damage",
-        "amount": 222,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Shackled, Lingering",
-        "kind": "dot",
-        "amount": 86,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 74
-        }
-      },
-      {
-        "name": "Shackled",
-        "kind": "damage",
-        "amount": 148,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
       },
       {
         "name": "Gang, to Me",
@@ -158983,25 +157719,6 @@
           "max_alive": 2,
           "max_casts": 3
         }
-      },
-      {
-        "name": "Drive the Line",
-        "kind": "damage",
-        "amount": 247,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Every Hand to the Floor",
-        "kind": "damage",
-        "amount": 395,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_bottled_tempest": [
@@ -159014,97 +157731,12 @@
         "school": "nature"
       },
       {
-        "name": "Static Cling",
+        "name": "Arc Lash",
         "kind": "damage",
         "amount": 317,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature"
-      },
-      {
-        "name": "Uncorked",
-        "kind": "damage",
-        "amount": 177,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Crystal Shell",
-        "kind": "damage",
-        "amount": 228,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Static Cling, Lingering",
-        "kind": "dot",
-        "amount": 88,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 76
-        }
-      },
-      {
-        "name": "Chain Lightning",
-        "kind": "damage",
-        "amount": 279,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Static Cling",
-        "kind": "dot",
-        "amount": 101,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Crystal Shell",
-        "kind": "heal",
-        "amount": 228,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Uncorked",
-        "kind": "damage",
-        "amount": 431,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "chief_artificer_maren_coyle": [
@@ -159125,70 +157757,6 @@
         "school": "nature"
       },
       {
-        "name": "Short the Gallery",
-        "kind": "damage",
-        "amount": 182,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Constructs, Forward",
-        "kind": "damage",
-        "amount": 234,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Overload, Lingering",
-        "kind": "dot",
-        "amount": 91,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 78
-        }
-      },
-      {
-        "name": "Overload",
-        "kind": "damage",
-        "amount": 182,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "haste": -12,
-            "armor": -60
-          }
-        }
-      },
-      {
         "name": "Constructs, Forward",
         "kind": "summon",
         "amount": 0,
@@ -159201,28 +157769,8 @@
           "count": 1,
           "level_offset": -1,
           "max_alive": 2,
-          "max_casts": 3
+          "max_casts": 2
         }
-      },
-      {
-        "name": "Arc Welder",
-        "kind": "dot",
-        "amount": 130,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Short the Gallery",
-        "kind": "damage",
-        "amount": 443,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "stormwright_ilsabeth_quist": [
@@ -159235,62 +157783,6 @@
         "school": "nature"
       },
       {
-        "name": "Draw the Storm",
-        "kind": "damage",
-        "amount": 326,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "The Storm Answers",
-        "kind": "damage",
-        "amount": 182,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Feed on the Charge",
-        "kind": "damage",
-        "amount": 234,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Draw the Storm, Lingering",
-        "kind": "dot",
-        "amount": 91,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 78
-        }
-      },
-      {
         "name": "Called Bolt",
         "kind": "damage",
         "amount": 182,
@@ -159304,33 +157796,6 @@
           "is_stun": true,
           "stat_mods": {}
         }
-      },
-      {
-        "name": "Draw the Storm",
-        "kind": "damage",
-        "amount": 287,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Feed on the Charge",
-        "kind": "heal",
-        "amount": 261,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "The Storm Answers",
-        "kind": "damage",
-        "amount": 469,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_thunderwells_heart": [
@@ -159343,118 +157808,12 @@
         "school": "nature"
       },
       {
-        "name": "Struck Senseless",
+        "name": "Pulse of the Well",
         "kind": "damage",
         "amount": 335,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature"
-      },
-      {
-        "name": "Every Bolt at Once",
-        "kind": "damage",
-        "amount": 187,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Another Bolt",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Struck Senseless, Lingering",
-        "kind": "dot",
-        "amount": 93,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "dispel_type": "poison"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 80
-        }
-      },
-      {
-        "name": "Struck Senseless",
-        "kind": "damage",
-        "amount": 214,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "nature",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Thunderhead",
-        "kind": "damage",
-        "amount": 321,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Another Bolt",
-        "kind": "heal",
-        "amount": 268,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Throw Off Sparks",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Loose Spark",
-          "template": "elemental_caster",
-          "kit": "loose_spark",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "Every Bolt at Once",
-        "kind": "damage",
-        "amount": 509,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "yard_kite": [
@@ -162859,75 +161218,12 @@
         "school": "physical"
       },
       {
-        "name": "Whip Crack",
+        "name": "Knotted Rope",
         "kind": "damage",
         "amount": 413,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Every Gang Out",
-        "kind": "damage",
-        "amount": 231,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Lash the Line",
-        "kind": "damage",
-        "amount": 297,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Whip Crack, Lingering",
-        "kind": "dot",
-        "amount": 115,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 99
-        }
-      },
-      {
-        "name": "Whip Crack",
-        "kind": "damage",
-        "amount": 198,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
       },
       {
         "name": "Back to Work",
@@ -162944,25 +161240,6 @@
           "max_alive": 2,
           "max_casts": 3
         }
-      },
-      {
-        "name": "Lash the Line",
-        "kind": "damage",
-        "amount": 331,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Every Gang Out",
-        "kind": "damage",
-        "amount": 529,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_riveting_engine": [
@@ -162975,103 +161252,12 @@
         "school": "physical"
       },
       {
-        "name": "Hammer Down",
+        "name": "Rivet Burst",
         "kind": "damage",
         "amount": 422,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Full Shift",
-        "kind": "damage",
-        "amount": 236,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Brace the Frame",
-        "kind": "damage",
-        "amount": 304,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Hammer Down, Lingering",
-        "kind": "dot",
-        "amount": 118,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 101
-        }
-      },
-      {
-        "name": "Rivet Gun",
-        "kind": "dot",
-        "amount": 169,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "bleed"
-      },
-      {
-        "name": "Hammer Down",
-        "kind": "damage",
-        "amount": 236,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Brace the Frame",
-        "kind": "heal",
-        "amount": 304,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Full Shift",
-        "kind": "damage",
-        "amount": 574,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "master_loftsman_severin_ash": [
@@ -163084,85 +161270,12 @@
         "school": "arcane"
       },
       {
-        "name": "Taking Your Measure",
+        "name": "Loftsman's Rule",
         "kind": "damage",
         "amount": 431,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "arcane"
-      },
-      {
-        "name": "The Last Drawing",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
-      },
-      {
-        "name": "Lofted Lines",
-        "kind": "damage",
-        "amount": 310,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "arcane",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Taking Your Measure, Lingering",
-        "kind": "dot",
-        "amount": 120,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 103
-        }
-      },
-      {
-        "name": "Taking Your Measure",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "haste": -12,
-            "armor": -60
-          }
-        }
-      },
-      {
-        "name": "Lofted Lines",
-        "kind": "damage",
-        "amount": 379,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
       },
       {
         "name": "Draw Up a Construct",
@@ -163177,18 +161290,8 @@
           "count": 1,
           "level_offset": -1,
           "max_alive": 2,
-          "max_casts": 3
+          "max_casts": 2
         }
-      },
-      {
-        "name": "The Last Drawing",
-        "kind": "damage",
-        "amount": 621,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "commodore_ilona_sarth": [
@@ -163201,128 +161304,12 @@
         "school": "fire"
       },
       {
-        "name": "Pour the Plate",
+        "name": "Molten Ladle",
         "kind": "damage",
         "amount": 431,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire"
-      },
-      {
-        "name": "Every Furnace Open",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Quench",
-        "kind": "damage",
-        "amount": 310,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "fire",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Pour the Plate, Lingering",
-        "kind": "dot",
-        "amount": 120,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 103
-        }
-      },
-      {
-        "name": "Commodore's Order",
-        "kind": "damage",
-        "amount": 276,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "fire",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Pour the Plate",
-        "kind": "damage",
-        "amount": 414,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Scalded",
-        "kind": "dot",
-        "amount": 172,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Spatter, Up",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Foundry Scald",
-          "template": "elemental_caster",
-          "kit": "foundry_scald",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "Quench",
-        "kind": "heal",
-        "amount": 345,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "fire"
-      },
-      {
-        "name": "Every Furnace Open",
-        "kind": "damage",
-        "amount": 655,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "rootcutter_marine": [
@@ -163486,75 +161473,12 @@
         "school": "physical"
       },
       {
-        "name": "Kicked Off the Gantry",
+        "name": "Gantry Hook",
         "kind": "damage",
         "amount": 431,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "Drop the Cradle",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Swing the Boom",
-        "kind": "damage",
-        "amount": 310,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Kicked Off the Gantry, Lingering",
-        "kind": "dot",
-        "amount": 120,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 103
-        }
-      },
-      {
-        "name": "Kicked Off the Gantry",
-        "kind": "damage",
-        "amount": 241,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
       },
       {
         "name": "Marines, to the Cradle",
@@ -163571,25 +161495,6 @@
           "max_alive": 2,
           "max_casts": 3
         }
-      },
-      {
-        "name": "Swing the Boom",
-        "kind": "damage",
-        "amount": 379,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Drop the Cradle",
-        "kind": "damage",
-        "amount": 586,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "battery_master_ysolde_vantry": [
@@ -163602,105 +161507,12 @@
         "school": "fire"
       },
       {
-        "name": "Broadside",
+        "name": "Swivel Gun",
         "kind": "damage",
         "amount": 440,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire"
-      },
-      {
-        "name": "Fire as She Bears",
-        "kind": "damage",
-        "amount": 246,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Run Out the Guns",
-        "kind": "damage",
-        "amount": 316,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "fire",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Broadside, Lingering",
-        "kind": "dot",
-        "amount": 123,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "fire",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 105
-        }
-      },
-      {
-        "name": "Broadside",
-        "kind": "damage",
-        "amount": 422,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Grapeshot",
-        "kind": "dot",
-        "amount": 176,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "bleed"
-      },
-      {
-        "name": "Run Out the Guns",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Rootcutter Gunner",
-          "template": "humanoid_ranged",
-          "kit": "rootcutter_gunner",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "Fire as She Bears",
-        "kind": "damage",
-        "amount": 633,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "ensign_commander_vellan_shrike": [
@@ -163713,118 +161525,12 @@
         "school": "physical"
       },
       {
-        "name": "Marked for the Lancers",
+        "name": "Academy Lunge",
         "kind": "damage",
         "amount": 440,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
-      },
-      {
-        "name": "For the Fleet",
-        "kind": "damage",
-        "amount": 246,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Second Wind",
-        "kind": "damage",
-        "amount": 316,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Marked for the Lancers, Lingering",
-        "kind": "dot",
-        "amount": 123,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 105
-        }
-      },
-      {
-        "name": "Academy Riposte",
-        "kind": "damage",
-        "amount": 246,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Marked for the Lancers",
-        "kind": "damage",
-        "amount": 246,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "dodge": -10,
-            "armor": -80
-          }
-        }
-      },
-      {
-        "name": "Clear the Deck",
-        "kind": "damage",
-        "amount": 387,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Second Wind",
-        "kind": "heal",
-        "amount": 352,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "For the Fleet",
-        "kind": "damage",
-        "amount": 633,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "the_anchor_heart": [
@@ -163845,78 +161551,6 @@
         "school": "arcane"
       },
       {
-        "name": "Every Anchor at Once",
-        "kind": "damage",
-        "amount": 251,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
-      },
-      {
-        "name": "Feed the Engine",
-        "kind": "damage",
-        "amount": 323,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "arcane",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "The Pull of Every Anchor, Lingering",
-        "kind": "dot",
-        "amount": 125,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 107
-        }
-      },
-      {
-        "name": "Gravity Well",
-        "kind": "damage",
-        "amount": 287,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "arcane",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "The Pull of Every Anchor",
-        "kind": "damage",
-        "amount": 430,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
-      },
-      {
         "name": "Throw Off Shards",
         "kind": "summon",
         "amount": 0,
@@ -163931,24 +161565,6 @@
           "max_alive": 2,
           "max_casts": 3
         }
-      },
-      {
-        "name": "Feed the Engine",
-        "kind": "heal",
-        "amount": 359,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "arcane"
-      },
-      {
-        "name": "Every Anchor at Once",
-        "kind": "damage",
-        "amount": 682,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "rear_admiral_corvina_sallow": [
@@ -163961,134 +161577,12 @@
         "school": "arcane"
       },
       {
-        "name": "Signal the Broadside",
+        "name": "Admiral's Cutlass",
         "kind": "damage",
         "amount": 448,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "arcane"
-      },
-      {
-        "name": "Sail by Midsummer",
-        "kind": "damage",
-        "amount": 251,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true
-      },
-      {
-        "name": "Clearance Order",
-        "kind": "damage",
-        "amount": 323,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "arcane",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Signal the Broadside, Lingering",
-        "kind": "dot",
-        "amount": 125,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 4,
-        "dispel_type": "magic"
-      },
-      {
-        "name": "Last Stand",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.3,
-        "stat_mods": {
-          "attack_power": 107
-        }
-      },
-      {
-        "name": "Clapped in Irons",
-        "kind": "damage",
-        "amount": 287,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "authored_mechanic": "stun",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        }
-      },
-      {
-        "name": "Signal the Broadside",
-        "kind": "damage",
-        "amount": 430,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Clearance Order",
-        "kind": "damage",
-        "amount": 251,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "arcane",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "haste": -15,
-            "armor": -100
-          }
-        }
-      },
-      {
-        "name": "Marines, Board",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Rootcutter Marine",
-          "template": "humanoid_warrior",
-          "kit": "rootcutter_marine",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 3
-        }
-      },
-      {
-        "name": "Admiral's Resolve",
-        "kind": "heal",
-        "amount": 359,
-        "cooldown": 8,
-        "mana_cost": 0,
-        "school": "arcane"
-      },
-      {
-        "name": "Sail by Midsummer",
-        "kind": "damage",
-        "amount": 718,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "arcane",
-        "is_aoe": true,
-        "hp_below": 0.25
       }
     ],
     "splitstone_breacher": [

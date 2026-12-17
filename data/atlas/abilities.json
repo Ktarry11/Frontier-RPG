@@ -168,6 +168,20 @@
     }
    ]
   },
+  "The Marrow Shaft": {
+   "normal": [
+    {
+     "name": "The Heart Pulses",
+     "text": "Every 5 boss turns, after a 1-turn warning, the crystal heart pulses: for 2 turns everyone in the fight deals 25% more damage."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Heart Pulses",
+     "text": "Every 4 boss turns, after a 1-turn warning, the crystal heart pulses: for 2 turns everyone in the fight deals 30% more damage."
+    }
+   ]
+  },
   "Scarlet Monastery: Graveyard": {
    "normal": [
     {
@@ -210,6 +224,20 @@
     }
    ]
   },
+  "The Thunderwell": {
+   "normal": [
+    {
+     "name": "Lightning Rod",
+     "text": "Every 5 boss turns, after a 1-turn warning, a bolt strikes the party member with the most health for 432 Nature damage, halved if they are braced or shielded."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Lightning Rod",
+     "text": "Every 4 boss turns, after a 1-turn warning, a bolt strikes the party member with the most health for 2,033 Nature damage, halved if they are braced or shielded."
+    }
+   ]
+  },
   "Stromgarde Keep": {
    "normal": [
     {
@@ -235,6 +263,20 @@
     {
      "name": "Heresy",
      "text": "Magic. Every 5 boss turns, brands a party member a heretic for 4 turns: they take 30% more damage."
+    }
+   ]
+  },
+  "Vorgrun Hall: The Upper Hall": {
+   "normal": [
+    {
+     "name": "The Cold Deepens",
+     "text": "Every 4 boss turns every party member takes a stack of Chill: 5 less haste each, up to 4. A heal or a shield on them clears it."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Cold Deepens",
+     "text": "Every 3 boss turns every party member takes a stack of Chill: 8 less haste each, up to 5. A heal or a shield on them clears it."
     }
    ]
   },
@@ -280,6 +322,20 @@
     }
    ]
   },
+  "Vorgrun Hall: The Frozen Deep": {
+   "normal": [
+    {
+     "name": "The Cold Deepens",
+     "text": "Every 4 boss turns every party member takes a stack of Chill: 5 less haste each, up to 4. A heal or a shield on them clears it."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "The Cold Deepens",
+     "text": "Every 3 boss turns every party member takes a stack of Chill: 8 less haste each, up to 5. A heal or a shield on them clears it."
+    }
+   ]
+  },
   "Scarlet Monastery: Cathedral": {
    "normal": [
     {
@@ -322,6 +378,20 @@
     }
    ]
   },
+  "The Admiralty Yards: The Slipways": {
+   "normal": [
+    {
+     "name": "Overtime",
+     "text": "After 14 boss turns, every further turn the party takes 4% more damage from everything, up to 40%."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Overtime",
+     "text": "After 12 boss turns, every further turn the party takes 5% more damage from everything, up to 50%."
+    }
+   ]
+  },
   "The Lashings": {
    "normal": [
     {
@@ -333,6 +403,20 @@
     {
      "name": "Rotten Planks",
      "text": "Every 5 boss turns a plank creaks under a party member. 1 turn later it gives: unless braced or shielded they drop into the bilge, out of the fight for 2 turns, taking 316 Physical damage every turn."
+    }
+   ]
+  },
+  "The Admiralty Yards: The Flagship": {
+   "normal": [
+    {
+     "name": "Overtime",
+     "text": "After 14 boss turns, every further turn the party takes 4% more damage from everything, up to 40%."
+    }
+   ],
+   "heroic": [
+    {
+     "name": "Overtime",
+     "text": "After 12 boss turns, every further turn the party takes 5% more damage from everything, up to 50%."
     }
    ]
   },
@@ -6969,53 +7053,29 @@
   "normal": [
    {
     "name": "Bore Through",
-    "text": "Deals 312 Physical damage to one party member."
-   },
-   {
-    "name": "Drive the Borers, Lingering",
-    "text": "Magic. Deals 326 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 65 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 844 Physical damage to one party member."
    },
    {
     "name": "Drive the Borers",
     "text": "Summons 1 Shaft Borer, up to 2 at once. Cooldown: 5 turns."
    },
    {
-    "name": "Buried",
-    "text": "Deals 561 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Bring It Down",
-    "text": "Deals 899 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Into the Bore",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Tunnelmaster Krrik takes 2,601 damage. Deals 536 Physical damage to them every turn while held."
    }
   ],
   "heroic": [
    {
     "name": "Bore Through",
-    "text": "Deals 908 Physical damage to one party member."
+    "text": "Deals 4,478 Physical damage to one party member."
    },
    {
-    "name": "Drive the Borers, Lingering",
-    "text": "Magic. Deals 943 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 65 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Into the Bore",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Tunnelmaster Krrik takes 43,761 damage. Deals 5,875 Physical damage to them every turn while held."
    },
    {
     "name": "Drive the Borers",
-    "text": "Summons 1 Shaft Borer, up to 2 at once. Cooldown: 5 turns."
-   },
-   {
-    "name": "Buried",
-    "text": "Deals 1,629 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Bring It Down",
-    "text": "Deals 2,612 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Each Shaft Borer alive increases the damage Tunnelmaster Krrik deals by 15%."
    }
   ]
  },
@@ -7023,61 +7083,33 @@
   "normal": [
    {
     "name": "Millstone Fist",
-    "text": "Deals 312 Physical damage to one party member."
+    "text": "Deals 625 Physical damage to one party member."
    },
    {
     "name": "Grind",
-    "text": "Deals 1,170 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,341 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Grind, Lingering",
-    "text": "Magic. Deals 326 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 65 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Ground Down",
-    "text": "Bleed. Deals 466 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Mend from the Drifts",
-    "text": "Heals an ally for 146. Cooldown: 7 turns."
-   },
-   {
-    "name": "Spin Up",
-    "text": "Deals 899 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "The Millrace",
+    "text": "After 2 turns, deals 5,996 Physical damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Millstone Fist",
-    "text": "Deals 815 Physical damage to one party member."
+    "text": "Deals 7,065 Physical damage to one party member."
    },
    {
     "name": "Grind",
-    "text": "Deals 3,048 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 26,398 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Grind, Lingering",
-    "text": "Magic. Deals 847 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "The Millrace",
+    "text": "After 2 turns, deals 20,789 Physical damage shared evenly across the party."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 65 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Ground Down",
-    "text": "Bleed. Deals 1,216 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Mend from the Drifts",
-    "text": "Heals an ally for 193. Cooldown: 7 turns."
-   },
-   {
-    "name": "Spin Up",
-    "text": "Deals 2,346 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Grinding Plates",
+    "text": "Reduces damage taken by 60% for 2 turns."
    }
   ]
  },
@@ -7085,53 +7117,33 @@
   "normal": [
    {
     "name": "Matron's Bite",
-    "text": "Deals 307 Nature damage to one party member."
-   },
-   {
-    "name": "Hatch, Lingering",
-    "text": "Poison. Deals 321 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 67 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 614 Nature damage to one party member."
    },
    {
     "name": "Hatch",
     "text": "Summons 1 Broodling, up to 3 at once. Cooldown: 5 turns."
    },
    {
-    "name": "Acid Bath",
-    "text": "Poison. Deals 412 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Every Egg at Once",
-    "text": "Deals 883 Nature damage to every party member. Used below 25% health. Once per fight."
+    "name": "Every Egg Hatches",
+    "text": "Summons 3 Broodling."
    }
   ],
   "heroic": [
    {
     "name": "Matron's Bite",
-    "text": "Deals 623 Nature damage to one party member."
-   },
-   {
-    "name": "Hatch, Lingering",
-    "text": "Poison. Deals 653 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 67 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 2,198 Nature damage to one party member."
    },
    {
     "name": "Hatch",
     "text": "Summons 1 Broodling, up to 3 at once. Cooldown: 5 turns."
    },
    {
-    "name": "Acid Bath",
-    "text": "Poison. Deals 836 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Every Egg Hatches",
+    "text": "Summons 4 Broodling."
    },
    {
-    "name": "Every Egg at Once",
-    "text": "Deals 1,793 Nature damage to every party member. Used below 25% health. Once per fight."
+    "name": "Acid Bath",
+    "text": "Poison. Deals 2,033 Nature damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -7139,69 +7151,33 @@
   "normal": [
    {
     "name": "Captain's Blade",
-    "text": "Deals 322 Physical damage to one party member."
-   },
-   {
-    "name": "Held",
-    "text": "Deals 867 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Hold the Line, Lingering",
-    "text": "Magic. Deals 337 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 69 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 774 Physical damage to one party member."
    },
    {
     "name": "Hold the Line",
-    "text": "Deals 578 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 2,902 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Broodbound Curse",
-    "text": "Deals 676 Shadow damage to one party member. Also reduces the target's healing power by 12 and haste by 10 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Wardens, to Me",
-    "text": "Summons 1 Broodbound Warden, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "He Remembers",
-    "text": "Deals 986 Holy damage to every party member. Used below 25% health. Once per fight."
+    "name": "Held",
+    "text": "Magic. Stuns 1 party member for 2 turns. Deals 407 Physical damage to that row."
    }
   ],
   "heroic": [
    {
     "name": "Captain's Blade",
-    "text": "Deals 913 Physical damage to one party member."
-   },
-   {
-    "name": "Held",
-    "text": "Deals 2,457 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Hold the Line, Lingering",
-    "text": "Magic. Deals 952 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 69 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 3,740 Physical damage to one party member."
    },
    {
     "name": "Hold the Line",
-    "text": "Deals 1,636 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 14,006 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Broodbound Curse",
-    "text": "Deals 1,916 Shadow damage to one party member. Also reduces the target's healing power by 12 and haste by 10 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Wardens, to Me",
-    "text": "Summons 1 Broodbound Warden, up to 2 at once. Cooldown: 6 turns."
+    "name": "Held",
+    "text": "Magic. Stuns 2 party members for 2 turns. Deals 1,355 Physical damage to that row."
    },
    {
     "name": "He Remembers",
-    "text": "Deals 2,794 Holy damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
    }
   ]
  },
@@ -7209,69 +7185,49 @@
   "normal": [
    {
     "name": "Marrow-Crusted Maw",
-    "text": "Deals 337 Physical damage to one party member."
+    "text": "Deals 844 Physical damage to one party member."
    },
    {
-    "name": "Swallowed",
-    "text": "Deals 911 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Swallow Whole, Lingering",
-    "text": "Magic. Deals 354 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 72 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Grinding Jaws",
+    "text": "Deals 3,164 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Swallow Whole",
-    "text": "Deals 911 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Marks the tank and strikes 2 turns later for 2,278 Physical damage."
    },
    {
     "name": "Drink the Marrow",
-    "text": "Heals an ally for 185. Cooldown: 7 turns."
-   },
-   {
-    "name": "Crystal Spray",
-    "text": "Deals 668 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "From 60% health: Casts for 2 turns, then heals The Marrowmaw for 2,545."
    },
    {
     "name": "Bite the Marrow",
-    "text": "Deals 1,094 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 10% every turn, up to 60%."
    }
   ],
   "heroic": [
    {
     "name": "Marrow-Crusted Maw",
-    "text": "Deals 679 Physical damage to one party member."
+    "text": "Deals 4,905 Physical damage to one party member."
    },
    {
-    "name": "Swallowed",
-    "text": "Deals 1,836 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Swallow Whole, Lingering",
-    "text": "Magic. Deals 714 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 72 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Grinding Jaws",
+    "text": "Deals 18,412 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Swallow Whole",
-    "text": "Deals 1,836 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Marks the tank and strikes 2 turns later for 7,682 Physical damage."
    },
    {
     "name": "Drink the Marrow",
-    "text": "Heals an ally for 235. Cooldown: 7 turns."
-   },
-   {
-    "name": "Crystal Spray",
-    "text": "Deals 1,346 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "From 60% health: Casts for 2 turns, then heals The Marrowmaw for 21,739."
    },
    {
     "name": "Bite the Marrow",
-    "text": "Deals 2,203 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 14% every turn, up to 98%."
+   },
+   {
+    "name": "Crystal Spray",
+    "text": "After 2 turns, deals 16,269 Physical damage shared evenly across the party."
    }
   ]
  },
@@ -8241,285 +8197,177 @@
   "normal": [
    {
     "name": "Hooked Cudgel",
-    "text": "Deals 356 Physical damage to one party member."
+    "text": "Deals 855 Physical damage to one party member."
    },
    {
-    "name": "Shackled, Lingering",
-    "text": "Magic. Deals 372 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 74 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Shackled",
-    "text": "Deals 640 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Belaying Pin",
+    "text": "Deals 3,204 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Gang, to Me",
-    "text": "Summons 1 Press-Ganger, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "Drive the Line",
-    "text": "Deals 641 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Every Hand to the Floor",
-    "text": "Deals 1,027 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Sends every Press-Ganger after the healer."
    }
   ],
   "heroic": [
    {
     "name": "Hooked Cudgel",
-    "text": "Deals 975 Physical damage to one party member."
+    "text": "Deals 7,073 Physical damage to one party member."
    },
    {
-    "name": "Shackled, Lingering",
-    "text": "Magic. Deals 1,019 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 74 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Shackled",
-    "text": "Deals 1,753 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Belaying Pin",
+    "text": "Deals 26,453 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Gang, to Me",
-    "text": "Summons 1 Press-Ganger, up to 2 at once. Cooldown: 6 turns."
+    "text": "Sends every Press-Ganger after the healer."
    },
    {
-    "name": "Drive the Line",
-    "text": "Deals 1,755 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Every Hand to the Floor",
-    "text": "Deals 2,807 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Run the Shackle Line",
+    "text": "Marks one row and strikes it 2 turns later, dealing 4,519 Physical damage to each party member in it."
    }
   ]
  },
  "The Bottled Tempest": {
   "normal": [
    {
-    "name": "Static Cling, Lingering",
-    "text": "Poison. Deals 391 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 76 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Chain Lightning",
-    "text": "Deals 745 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 753 Nature damage to one party member."
    },
    {
-    "name": "Static Cling",
-    "text": "Magic. Deals 450 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Arc Lash",
+    "text": "Deals 2,821 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crystal Shell",
-    "text": "Heals an ally for 178. Cooldown: 8 turns."
-   },
-   {
-    "name": "Uncorked",
-    "text": "Deals 1,150 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "For 2 turns, every offensive spell cast at The Bottled Tempest deals 556 Arcane damage back to its caster."
    }
   ],
   "heroic": [
    {
-    "name": "Static Cling, Lingering",
-    "text": "Poison. Deals 507 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 76 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Chain Lightning",
-    "text": "Deals 964 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,469 Nature damage to one party member."
    },
    {
-    "name": "Static Cling",
-    "text": "Magic. Deals 582 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Arc Lash",
+    "text": "Deals 9,244 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crystal Shell",
-    "text": "Heals an ally for 223. Cooldown: 8 turns."
+    "text": "For 2 turns, every offensive spell cast at The Bottled Tempest deals 2,259 Arcane damage back to its caster."
    },
    {
-    "name": "Uncorked",
-    "text": "Deals 1,490 Nature damage to every party member. Used below 25% health. Once per fight."
+    "name": "Static Cling",
+    "text": "Magic. Deals 1,355 Nature damage every turn. Each turn it moves to another party member."
    }
   ]
  },
  "Chief Artificer Maren Coyle": {
   "normal": [
    {
-    "name": "Overload, Lingering",
-    "text": "Poison. Deals 415 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 78 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Arc Welder",
+    "text": "Deals 557 Nature damage to one party member."
    },
    {
     "name": "Overload",
-    "text": "Deals 832 Nature damage to one party member. Also reduces the target's haste by 12 and armour by 60 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 2,087 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Constructs, Forward",
-    "text": "Summons 1 Storm Construct, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "Arc Welder",
-    "text": "Magic. Deals 593 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Short the Gallery",
-    "text": "Deals 1,214 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "Each Storm Construct alive reduces the damage Chief Artificer Maren Coyle takes by 30%."
    }
   ],
   "heroic": [
    {
-    "name": "Overload, Lingering",
-    "text": "Poison. Deals 643 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 78 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Arc Welder",
+    "text": "Deals 1,580 Nature damage to one party member."
    },
    {
     "name": "Overload",
-    "text": "Deals 1,288 Nature damage to one party member. Also reduces the target's haste by 12 and armour by 60 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 5,921 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Constructs, Forward",
-    "text": "Summons 1 Storm Construct, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "Arc Welder",
-    "text": "Magic. Deals 920 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Each Storm Construct alive reduces the damage Chief Artificer Maren Coyle takes by 20%."
    },
    {
     "name": "Short the Gallery",
-    "text": "Deals 1,881 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 3,163 Nature damage to every party member."
    }
   ]
  },
  "Stormwright Ilsabeth Quist": {
   "normal": [
    {
-    "name": "Draw the Storm, Lingering",
-    "text": "Poison. Deals 415 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 78 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Called Bolt",
-    "text": "Deals 832 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,664 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
    },
    {
     "name": "Draw the Storm",
-    "text": "Deals 787 Nature damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Feed on the Charge",
-    "text": "Heals an ally for 206. Cooldown: 8 turns."
-   },
-   {
-    "name": "The Storm Answers",
-    "text": "Deals 1,286 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 840 Nature damage to every party member."
    }
   ],
   "heroic": [
    {
-    "name": "Draw the Storm, Lingering",
-    "text": "Poison. Deals 494 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 78 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Called Bolt",
-    "text": "Deals 990 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 3,774 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
    },
    {
     "name": "Draw the Storm",
-    "text": "Deals 936 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Casts for 2 turns, then deals 3,615 Nature damage to every party member."
    },
    {
     "name": "Feed on the Charge",
-    "text": "Heals an ally for 255. Cooldown: 8 turns."
-   },
-   {
-    "name": "The Storm Answers",
-    "text": "Deals 1,530 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "Deals 1,807 Nature damage to the most wounded party member and heals Stormwright Ilsabeth Quist for the damage dealt."
    }
   ]
  },
  "The Thunderwell's Heart": {
   "normal": [
    {
-    "name": "Struck Senseless, Lingering",
-    "text": "Poison. Deals 437 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Thunderhead",
+    "text": "Deals 671 Nature damage to one party member."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 80 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Pulse of the Well",
+    "text": "Deals 2,517 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Struck Senseless",
-    "text": "Deals 1,006 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Thunderhead",
-    "text": "Deals 905 Nature damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Another Bolt",
-    "text": "Heals an ally for 213. Cooldown: 8 turns."
+    "text": "Marks the tank and strikes 2 turns later for 1,964 Physical damage. Stuns the target for 1 turn."
    },
    {
     "name": "Throw Off Sparks",
-    "text": "Summons 1 Loose Spark, up to 2 at once. Cooldown: 6 turns."
+    "text": "From 60% health: Summons 3 Loose Spark."
    },
    {
     "name": "Every Bolt at Once",
-    "text": "Deals 1,434 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 10% every turn, up to 60%."
    }
   ],
   "heroic": [
    {
-    "name": "Struck Senseless, Lingering",
-    "text": "Poison. Deals 558 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Thunderhead",
+    "text": "Deals 2,518 Nature damage to one party member."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 80 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Pulse of the Well",
+    "text": "Deals 9,442 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Struck Senseless",
-    "text": "Deals 1,287 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Thunderhead",
-    "text": "Deals 1,158 Nature damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Another Bolt",
-    "text": "Heals an ally for 262. Cooldown: 8 turns."
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage. Stuns the target for 1 turn."
    },
    {
     "name": "Throw Off Sparks",
-    "text": "Summons 1 Loose Spark, up to 2 at once. Cooldown: 6 turns."
+    "text": "From 60% health: Summons 4 Loose Spark."
    },
    {
     "name": "Every Bolt at Once",
-    "text": "Deals 1,837 Nature damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 14% every turn, up to 98%."
+   },
+   {
+    "name": "The Storm Breaks",
+    "text": "After 2 turns, deals 10,846 Nature damage shared evenly across the party."
    }
   ]
  },
@@ -9171,53 +9019,33 @@
   "normal": [
    {
     "name": "Two-Handed Maul",
-    "text": "Deals 442 Physical damage to one party member."
+    "text": "Deals 885 Physical damage to one party member."
    },
    {
-    "name": "Stamp the Floor, Lingering",
-    "text": "Magic. Deals 464 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 82 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Frozen Solid",
-    "text": "Deals 796 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Stamp the Floor",
-    "text": "Deals 796 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Gatebreaker Swing",
+    "text": "Deals 3,316 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Gate Holds",
-    "text": "Deals 1,276 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks the tank and strikes 2 turns later for 2,021 Physical damage."
    }
   ],
   "heroic": [
    {
     "name": "Two-Handed Maul",
-    "text": "Deals 774 Physical damage to one party member."
+    "text": "Deals 5,867 Physical damage to one party member."
    },
    {
-    "name": "Stamp the Floor, Lingering",
-    "text": "Magic. Deals 810 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 82 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Frozen Solid",
-    "text": "Deals 1,394 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Stamp the Floor",
-    "text": "Deals 1,393 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Gatebreaker Swing",
+    "text": "Deals 21,959 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Gate Holds",
-    "text": "Deals 2,230 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks the tank and strikes 2 turns later for 6,779 Physical damage."
+   },
+   {
+    "name": "Stamp the Floor",
+    "text": "Marks one row and strikes it 2 turns later, dealing 3,841 Physical damage to each party member in it."
    }
   ]
  },
@@ -9225,53 +9053,33 @@
   "normal": [
    {
     "name": "Three Voices",
-    "text": "Deals 467 Frost damage to one party member."
+    "text": "Deals 747 Frost damage to one party member."
    },
    {
-    "name": "The Wrong Song, Lingering",
-    "text": "Magic. Deals 487 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 84 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "The Wrong Song",
-    "text": "Magic. Deals 487 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Silenced",
-    "text": "Deals 980 Frost damage to one party member. Also reduces the target's healing power by 12 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "name": "Grave Chorus",
+    "text": "Deals 2,800 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Last Verse",
-    "text": "Deals 1,429 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 707 Frost damage to every party member."
    }
   ],
   "heroic": [
    {
     "name": "Three Voices",
-    "text": "Deals 502 Frost damage to one party member."
+    "text": "Deals 1,647 Frost damage to one party member."
    },
    {
-    "name": "The Wrong Song, Lingering",
-    "text": "Magic. Deals 523 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 84 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "The Wrong Song",
-    "text": "Magic. Deals 523 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Silenced",
-    "text": "Deals 1,052 Frost damage to one party member. Also reduces the target's healing power by 12 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "name": "Grave Chorus",
+    "text": "Deals 6,171 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Last Verse",
-    "text": "Deals 1,534 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 3,615 Frost damage to every party member."
+   },
+   {
+    "name": "The Wrong Song",
+    "text": "Magic. Stuns 2 party members for 2 turns. Deals 1,129 Physical damage to that row."
    }
   ]
  },
@@ -9279,61 +9087,33 @@
   "normal": [
    {
     "name": "Smith's Hammer",
-    "text": "Deals 467 Physical damage to one party member."
+    "text": "Deals 1,168 Physical damage to one party member."
    },
    {
-    "name": "Bound",
-    "text": "Deals 1,257 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Chained to the Anvil, Lingering",
-    "text": "Magic. Deals 487 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 84 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Forge Hammer",
+    "text": "Deals 4,375 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Chained to the Anvil",
-    "text": "Deals 840 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "To the Forge",
-    "text": "Summons 1 Hall Sentinel, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "The Chain Comes Down",
-    "text": "Deals 1,429 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Keeper Saldrun takes 2,705 damage. Deals 707 Physical damage to them every turn while held."
    }
   ],
   "heroic": [
    {
     "name": "Smith's Hammer",
-    "text": "Deals 977 Physical damage to one party member."
+    "text": "Deals 5,972 Physical damage to one party member."
    },
    {
-    "name": "Bound",
-    "text": "Deals 2,630 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Chained to the Anvil, Lingering",
-    "text": "Magic. Deals 1,018 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 84 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Forge Hammer",
+    "text": "Deals 22,370 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Chained to the Anvil",
-    "text": "Deals 1,757 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Keeper Saldrun takes 12,777 damage. Deals 994 Physical damage to them every turn while held."
    },
    {
     "name": "To the Forge",
-    "text": "Summons 1 Hall Sentinel, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "The Chain Comes Down",
-    "text": "Deals 2,987 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Summons 3 Hall Shardling."
    }
   ]
  },
@@ -9341,69 +9121,49 @@
   "normal": [
    {
     "name": "Glacier Sceptre",
-    "text": "Deals 493 Frost damage to one party member."
+    "text": "Deals 592 Frost damage to one party member."
    },
    {
-    "name": "Frozen Court",
-    "text": "Deals 1,330 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Crown of Shards, Lingering",
-    "text": "Magic. Deals 516 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 86 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Honour Guard, to Me",
-    "text": "Summons 1 Vorgrun Honour Guard, up to 2 at once. Cooldown: 6 turns."
+    "name": "Frostcrowned Strike",
+    "text": "Deals 2,216 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crown of Shards",
-    "text": "Deals 973 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Magic. Deals 470 Frost damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "The Throne's Cold",
-    "text": "Heals an ally for 237. Cooldown: 8 turns."
+    "name": "Honour Guard, to Me",
+    "text": "From 60% health: Summons 2 Vorgrun Honour Guard."
    },
    {
-    "name": "Kneel",
-    "text": "Deals 1,596 Frost damage to every party member. Used below 25% health. Once per fight."
+    "name": "The Frozen Court",
+    "text": "From 25% health: Damage dealt increases by 10% every turn, up to 60%."
    }
   ],
   "heroic": [
    {
     "name": "Glacier Sceptre",
-    "text": "Deals 514 Frost damage to one party member."
+    "text": "Deals 750 Frost damage to one party member."
    },
    {
-    "name": "Frozen Court",
-    "text": "Deals 1,388 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
-   },
-   {
-    "name": "Crown of Shards, Lingering",
-    "text": "Magic. Deals 539 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 86 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Honour Guard, to Me",
-    "text": "Summons 1 Vorgrun Honour Guard, up to 2 at once. Cooldown: 6 turns."
+    "name": "Frostcrowned Strike",
+    "text": "Deals 2,815 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crown of Shards",
-    "text": "Deals 1,015 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Magic. Deals 1,355 Frost damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "The Throne's Cold",
-    "text": "Heals an ally for 283. Cooldown: 8 turns."
+    "name": "Honour Guard, to Me",
+    "text": "From 60% health: Summons 3 Vorgrun Honour Guard."
+   },
+   {
+    "name": "The Frozen Court",
+    "text": "From 25% health: Damage dealt increases by 7% every turn, up to 42%."
    },
    {
     "name": "Kneel",
-    "text": "Deals 1,665 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "After 2 turns, deals 13,558 Frost damage shared evenly across the party."
    }
   ]
  },
@@ -10276,54 +10036,34 @@
  "Skaldi the Unthawed": {
   "normal": [
    {
+    "name": "Frozen Hymn",
+    "text": "Deals 542 Frost damage to one party member."
+   },
+   {
     "name": "Sing the Chains",
-    "text": "Deals 1,846 Frost damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Sing the Chains, Lingering",
-    "text": "Magic. Deals 516 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 86 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 2,031 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bound in Song",
-    "text": "Magic. Deals 736 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Frozen Hymn",
-    "text": "Deals 888 Frost damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "The Chains Sing Back",
-    "text": "Deals 1,507 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "Magic. Stacks on a party member other than the tank: deals 256 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    }
   ],
   "heroic": [
    {
+    "name": "Frozen Hymn",
+    "text": "Deals 1,516 Frost damage to one party member."
+   },
+   {
     "name": "Sing the Chains",
-    "text": "Deals 1,805 Frost damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Sing the Chains, Lingering",
-    "text": "Magic. Deals 505 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 86 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 5,685 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bound in Song",
-    "text": "Magic. Deals 719 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Frozen Hymn",
-    "text": "Deals 866 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Magic. Stacks on a party member other than the tank: deals 677 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
     "name": "The Chains Sing Back",
-    "text": "Deals 1,473 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 3,163 Frost damage to every party member."
    }
   ]
  },
@@ -10331,61 +10071,33 @@
   "normal": [
    {
     "name": "Twin Bite",
-    "text": "Deals 520 Frost damage to one party member."
+    "text": "Deals 312 Frost damage to one party member."
    },
    {
     "name": "Howl",
-    "text": "Deals 1,948 Frost damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Howl, Lingering",
-    "text": "Magic. Deals 543 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 88 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Second Head",
-    "text": "Deals 1,242 Physical damage to one party member. Cooldown: 2 turns."
-   },
-   {
-    "name": "Frozen with Fear",
-    "text": "Deals 780 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,169 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Both Heads Breathe",
-    "text": "Deals 1,681 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "After 2 turns, deals 4,843 Frost damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Twin Bite",
-    "text": "Deals 580 Frost damage to one party member."
+    "text": "Deals 1,665 Frost damage to one party member."
    },
    {
     "name": "Howl",
-    "text": "Deals 2,175 Frost damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Howl, Lingering",
-    "text": "Magic. Deals 606 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 88 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Second Head",
-    "text": "Deals 1,388 Physical damage to one party member. Cooldown: 2 turns."
-   },
-   {
-    "name": "Frozen with Fear",
-    "text": "Deals 870 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 6,243 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Both Heads Breathe",
-    "text": "Deals 1,877 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "After 2 turns, deals 13,558 Frost damage shared evenly across the party."
+   },
+   {
+    "name": "Both Jaws Close",
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
    }
   ]
  },
@@ -10393,61 +10105,33 @@
   "normal": [
    {
     "name": "Icicle Fangs",
-    "text": "Deals 520 Frost damage to one party member."
+    "text": "Deals 624 Frost damage to one party member."
    },
    {
-    "name": "Frost Breath, Lingering",
-    "text": "Magic. Deals 543 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 88 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Coiled",
-    "text": "Deals 1,090 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Shed the Scales",
-    "text": "Heals an ally for 220. Cooldown: 8 turns."
+    "name": "Rime Fang",
+    "text": "Deals 2,338 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Frost Breath",
-    "text": "Deals 1,027 Frost damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Strike Everything",
-    "text": "Deals 1,590 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks one row and strikes it 2 turns later, dealing 968 Frost damage to each party member in it."
    }
   ],
   "heroic": [
    {
     "name": "Icicle Fangs",
-    "text": "Deals 481 Frost damage to one party member."
+    "text": "Deals 2,034 Frost damage to one party member."
    },
    {
-    "name": "Frost Breath, Lingering",
-    "text": "Magic. Deals 503 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 88 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Coiled",
-    "text": "Deals 1,010 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "Shed the Scales",
-    "text": "Heals an ally for 260. Cooldown: 8 turns."
+    "name": "Rime Fang",
+    "text": "Deals 7,625 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Frost Breath",
-    "text": "Deals 951 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Marks one row and strikes it 2 turns later, dealing 3,163 Frost damage to each party member in it."
    },
    {
-    "name": "Strike Everything",
-    "text": "Deals 1,473 Frost damage to every party member. Used below 25% health. Once per fight."
+    "name": "Coiled",
+    "text": "Reduces damage taken by 60% for 2 turns."
    }
   ]
  },
@@ -10455,61 +10139,33 @@
   "normal": [
    {
     "name": "Frozen Stone Club",
-    "text": "Deals 548 Physical damage to one party member."
+    "text": "Deals 1,096 Physical damage to one party member."
    },
    {
     "name": "Break the Floor",
-    "text": "Deals 2,051 Physical damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Break the Floor, Lingering",
-    "text": "Magic. Deals 574 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 90 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Fallen Through",
-    "text": "Deals 1,151 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 4,102 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knights of the Winter",
-    "text": "Summons 1 Shard-Knight, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "Tear Off the Manacles",
-    "text": "Deals 1,773 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Each Shard-Knight alive increases the damage Ulvgrim the First Thrall deals by 12%."
    }
   ],
   "heroic": [
    {
     "name": "Frozen Stone Club",
-    "text": "Deals 959 Physical damage to one party member."
+    "text": "Deals 4,853 Physical damage to one party member."
    },
    {
     "name": "Break the Floor",
-    "text": "Deals 3,590 Physical damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Break the Floor, Lingering",
-    "text": "Magic. Deals 1,008 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 90 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Fallen Through",
-    "text": "Deals 2,013 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 18,155 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knights of the Winter",
-    "text": "Summons 1 Shard-Knight, up to 2 at once. Cooldown: 6 turns."
+    "text": "Each Shard-Knight alive increases the damage Ulvgrim the First Thrall deals by 32%."
    },
    {
-    "name": "Tear Off the Manacles",
-    "text": "Deals 3,105 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Fallen Through",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Ulvgrim the First Thrall takes 41,965 damage. Deals 1,626 Physical damage to them every turn while held."
    }
   ]
  },
@@ -10517,69 +10173,49 @@
   "normal": [
    {
     "name": "Glacier Fist",
-    "text": "Deals 548 Frost damage to one party member."
+    "text": "Deals 712 Frost damage to one party member."
    },
    {
-    "name": "The Bound Winter, Lingering",
-    "text": "Magic. Deals 574 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Weight of Winter",
+    "text": "Deals 2,666 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 90 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Frozen in the Ice",
-    "text": "Deals 1,476 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "The Bound Winter",
-    "text": "Deals 1,182 Frost damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Draw on the Chains",
-    "text": "Heals an ally for 254. Cooldown: 8 turns."
+    "name": "Calving Blow",
+    "text": "Marks the tank and strikes 2 turns later for 2,264 Physical damage."
    },
    {
     "name": "Colossus, Rise",
-    "text": "Summons 1 Rime Colossus, up to 1 at once. Cooldown: 8 turns."
+    "text": "From 60% health: Summons 1 Rime Colossus."
    },
    {
     "name": "One More Chain",
-    "text": "Deals 1,871 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 10% every turn, up to 60%."
    }
   ],
   "heroic": [
    {
     "name": "Glacier Fist",
-    "text": "Deals 474 Frost damage to one party member."
+    "text": "Deals 2,639 Frost damage to one party member."
    },
    {
-    "name": "The Bound Winter, Lingering",
-    "text": "Magic. Deals 498 Frost damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Weight of Winter",
+    "text": "Deals 9,873 Frost damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 90 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Frozen in the Ice",
-    "text": "Deals 1,277 Frost damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
-   },
-   {
-    "name": "The Bound Winter",
-    "text": "Deals 1,023 Frost damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Draw on the Chains",
-    "text": "Heals an ally for 297. Cooldown: 8 turns."
+    "name": "Calving Blow",
+    "text": "Marks the tank and strikes 2 turns later for 5,875 Physical damage."
    },
    {
     "name": "Colossus, Rise",
-    "text": "Summons 1 Rime Colossus, up to 1 at once. Cooldown: 8 turns."
+    "text": "From 60% health: Summons 2 Rime Colossus."
    },
    {
     "name": "One More Chain",
-    "text": "Deals 1,620 Frost damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: Damage dealt increases by 14% every turn, up to 98%."
+   },
+   {
+    "name": "The Bound Winter",
+    "text": "After 2 turns, deals 10,846 Frost damage shared evenly across the party."
    }
   ]
  },
@@ -12019,115 +11655,83 @@
   "normal": [
    {
     "name": "Lash",
-    "text": "Deals 607 Physical damage to one party member."
+    "text": "Deals 1,215 Physical damage to one party member."
    },
    {
-    "name": "Whip Crack, Lingering",
-    "text": "Magic. Deals 633 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 99 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Whip Crack",
-    "text": "Deals 1,092 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Knotted Rope",
+    "text": "Deals 4,553 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Back to Work",
-    "text": "Summons 1 Pressed Yardhand, up to 2 at once. Cooldown: 6 turns."
+    "text": "Sends every Pressed Yardhand after the healer."
    },
    {
     "name": "Lash the Line",
-    "text": "Deals 1,093 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Every Gang Out",
-    "text": "Deals 1,748 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks one row and strikes it 2 turns later, dealing 805 Physical damage to each party member in it."
    }
   ],
   "heroic": [
    {
     "name": "Lash",
-    "text": "Deals 5,135 Physical damage to one party member."
+    "text": "Deals 6,185 Physical damage to one party member."
    },
    {
-    "name": "Whip Crack, Lingering",
-    "text": "Magic. Deals 5,352 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 99 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
-    "name": "Whip Crack",
-    "text": "Deals 9,216 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Knotted Rope",
+    "text": "Deals 23,154 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Back to Work",
-    "text": "Summons 1 Pressed Yardhand, up to 2 at once. Cooldown: 6 turns."
+    "text": "Sends every Pressed Yardhand after the healer."
    },
    {
     "name": "Lash the Line",
-    "text": "Deals 9,244 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,711 Physical damage to each party member in it."
    },
    {
-    "name": "Every Gang Out",
-    "text": "Deals 14,774 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Whip Crack",
+    "text": "Magic. Stuns 1 party member for 2 turns. Deals 1,129 Physical damage to that row."
    }
   ]
  },
  "The Riveting Engine": {
   "normal": [
    {
-    "name": "Hammer Down, Lingering",
-    "text": "Magic. Deals 685 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 101 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Rivet Gun",
-    "text": "Bleed. Deals 984 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 1,310 Physical damage to one party member."
    },
    {
-    "name": "Hammer Down",
-    "text": "Deals 1,373 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Rivet Burst",
+    "text": "Deals 4,913 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Brace the Frame",
-    "text": "Heals an ally for 227. Cooldown: 8 turns."
+    "text": "Reduces damage taken by 60% for 2 turns."
    },
    {
-    "name": "Full Shift",
-    "text": "Deals 2,003 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Hammer Down",
+    "text": "Marks the tank and strikes 2 turns later for 1,883 Physical damage. Stuns the target for 1 turn."
    }
   ],
   "heroic": [
    {
-    "name": "Hammer Down, Lingering",
-    "text": "Magic. Deals 6,488 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 101 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Rivet Gun",
-    "text": "Bleed. Deals 9,293 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 4,044 Physical damage to one party member."
    },
    {
-    "name": "Hammer Down",
-    "text": "Deals 12,977 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "name": "Rivet Burst",
+    "text": "Deals 15,149 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Brace the Frame",
-    "text": "Heals an ally for 297. Cooldown: 8 turns."
+    "text": "Reduces damage taken by 70% for 2 turns."
+   },
+   {
+    "name": "Hammer Down",
+    "text": "Marks the tank and strikes 2 turns later for 7,231 Physical damage. Stuns the target for 1 turn."
    },
    {
     "name": "Full Shift",
-    "text": "Deals 18,927 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Damage dealt increases by 20% every turn, up to 140%."
    }
   ]
  },
@@ -12138,128 +11742,96 @@
     "text": "Deals 706 Arcane damage to one party member."
    },
    {
-    "name": "Taking Your Measure, Lingering",
-    "text": "Magic. Deals 737 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Loftsman's Rule",
+    "text": "Deals 2,647 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Taking Your Measure",
-    "text": "Deals 1,480 Arcane damage to one party member. Also reduces the target's haste by 12 and armour by 60 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Lofted Lines",
-    "text": "Deals 1,396 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Magic. Deals 387 Arcane damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Draw Up a Construct",
-    "text": "Summons 1 Yard Construct, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "The Last Drawing",
-    "text": "Deals 2,288 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "text": "Each Yard Construct alive reduces the damage Master Loftsman Severin Ash takes by 30%."
    }
   ],
   "heroic": [
    {
     "name": "Scribed Line",
-    "text": "Deals 2,223 Arcane damage to one party member."
+    "text": "Deals 1,980 Arcane damage to one party member."
    },
    {
-    "name": "Taking Your Measure, Lingering",
-    "text": "Magic. Deals 2,322 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Loftsman's Rule",
+    "text": "Deals 7,423 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Taking Your Measure",
-    "text": "Deals 4,657 Arcane damage to one party member. Also reduces the target's haste by 12 and armour by 60 for 3 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Lofted Lines",
-    "text": "Deals 4,396 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Magic. Deals 1,355 Arcane damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Draw Up a Construct",
-    "text": "Summons 1 Yard Construct, up to 2 at once. Cooldown: 6 turns."
+    "text": "Each Yard Construct alive reduces the damage Master Loftsman Severin Ash takes by 20%."
    },
    {
-    "name": "The Last Drawing",
-    "text": "Deals 7,202 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "name": "Lofted Lines",
+    "text": "For 2 turns, every offensive spell cast at Master Loftsman Severin Ash deals 2,259 Arcane damage back to its caster."
    }
   ]
  },
  "Commodore Ilona Sarth": {
   "normal": [
    {
-    "name": "Pour the Plate, Lingering",
-    "text": "Magic. Deals 737 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Commodore's Order",
-    "text": "Deals 1,696 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 635 Fire damage to one party member."
    },
    {
-    "name": "Pour the Plate",
-    "text": "Deals 1,525 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Molten Ladle",
+    "text": "Deals 2,382 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Scalded",
-    "text": "Magic. Deals 1,056 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Spatter, Up",
-    "text": "Summons 1 Foundry Scald, up to 2 at once. Cooldown: 6 turns."
+    "name": "Strike the Mould",
+    "text": "Marks the tank and strikes 2 turns later for 1,937 Physical damage."
    },
    {
     "name": "Quench",
-    "text": "Heals an ally for 261. Cooldown: 8 turns."
+    "text": "Casts for 2 turns, then heals Commodore Ilona Sarth for 2,240."
+   },
+   {
+    "name": "Spatter, Up",
+    "text": "From 60% health: Summons 3 Foundry Scald."
    },
    {
     "name": "Every Furnace Open",
-    "text": "Deals 2,413 Fire damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: After 2 turns, deals 6,198 Fire damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
-    "name": "Pour the Plate, Lingering",
-    "text": "Magic. Deals 2,393 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Commodore's Order",
-    "text": "Deals 5,497 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,931 Fire damage to one party member."
    },
    {
-    "name": "Pour the Plate",
-    "text": "Deals 4,950 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Molten Ladle",
+    "text": "Deals 7,241 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Scalded",
-    "text": "Magic. Deals 3,430 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Spatter, Up",
-    "text": "Summons 1 Foundry Scald, up to 2 at once. Cooldown: 6 turns."
+    "name": "Strike the Mould",
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
    },
    {
     "name": "Quench",
-    "text": "Heals an ally for 338. Cooldown: 8 turns."
+    "text": "Casts for 2 turns, then heals Commodore Ilona Sarth for 15,162."
+   },
+   {
+    "name": "Spatter, Up",
+    "text": "From 60% health: Summons 4 Foundry Scald."
    },
    {
     "name": "Every Furnace Open",
-    "text": "Deals 7,830 Fire damage to every party member. Used below 25% health. Once per fight."
+    "text": "From 25% health: After 2 turns, deals 13,558 Fire damage shared evenly across the party."
+   },
+   {
+    "name": "Pour the Plate",
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,711 Fire damage to each party member in it."
    }
   ]
  },
@@ -12763,309 +12335,217 @@
   "normal": [
    {
     "name": "Gantry Hook",
-    "text": "Deals 706 Physical damage to one party member."
-   },
-   {
-    "name": "Kicked Off the Gantry, Lingering",
-    "text": "Magic. Deals 737 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 5,030 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Kicked Off the Gantry",
-    "text": "Deals 1,480 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Gantry-Captain Sefton Morrow takes 2,666 damage. Deals 271 Physical damage to them every turn while held."
    },
    {
     "name": "Marines, to the Cradle",
-    "text": "Summons 1 Rootcutter Marine, up to 2 at once. Cooldown: 6 turns."
-   },
-   {
-    "name": "Swing the Boom",
-    "text": "Deals 1,396 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Drop the Cradle",
-    "text": "Deals 2,158 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Each Rootcutter Marine alive increases the damage Gantry-Captain Sefton Morrow deals by 10%."
    }
   ],
   "heroic": [
    {
     "name": "Gantry Hook",
-    "text": "Deals 4,260 Physical damage to one party member."
-   },
-   {
-    "name": "Kicked Off the Gantry, Lingering",
-    "text": "Magic. Deals 4,449 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 103 for 30 turns. Used below 30% health. Once per fight."
+    "text": "Deals 24,047 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Kicked Off the Gantry",
-    "text": "Deals 8,923 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Gantry-Captain Sefton Morrow takes 12,777 damage. Deals 1,536 Physical damage to them every turn while held."
    },
    {
     "name": "Marines, to the Cradle",
-    "text": "Summons 1 Rootcutter Marine, up to 2 at once. Cooldown: 6 turns."
+    "text": "Each Rootcutter Marine alive increases the damage Gantry-Captain Sefton Morrow deals by 15%."
    },
    {
     "name": "Swing the Boom",
-    "text": "Deals 8,424 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Drop the Cradle",
-    "text": "Deals 13,022 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,711 Physical damage to each party member in it."
    }
   ]
  },
  "Battery-Master Ysolde Vantry": {
   "normal": [
    {
-    "name": "Broadside, Lingering",
-    "text": "Magic. Deals 797 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Grapeshot",
+    "text": "Deals 684 Fire damage to one party member."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 105 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Swivel Gun",
+    "text": "Deals 2,565 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Broadside",
-    "text": "Deals 1,640 Fire damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Grapeshot",
-    "text": "Bleed. Deals 1,140 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Run Out the Guns",
-    "text": "Summons 1 Rootcutter Gunner, up to 2 at once. Cooldown: 6 turns."
+    "text": "Marks one row and strikes it 2 turns later, dealing 637 Fire damage to each party member in it."
    },
    {
     "name": "Fire as She Bears",
-    "text": "Deals 2,461 Fire damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 637 Fire damage to every party member."
    }
   ],
   "heroic": [
    {
-    "name": "Broadside, Lingering",
-    "text": "Magic. Deals 2,353 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "name": "Grapeshot",
+    "text": "Deals 1,598 Fire damage to one party member."
    },
    {
-    "name": "Last Stand",
-    "text": "Increases attack power by 105 for 30 turns. Used below 30% health. Once per fight."
+    "name": "Swivel Gun",
+    "text": "Deals 5,989 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Broadside",
-    "text": "Deals 4,851 Fire damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Grapeshot",
-    "text": "Bleed. Deals 3,371 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Run Out the Guns",
-    "text": "Summons 1 Rootcutter Gunner, up to 2 at once. Cooldown: 6 turns."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,937 Fire damage to each party member in it."
    },
    {
     "name": "Fire as She Bears",
-    "text": "Deals 7,276 Fire damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 3,163 Fire damage to every party member."
+   },
+   {
+    "name": "Run Out the Guns",
+    "text": "Summons 2 Rootcutter Gunner."
    }
   ]
  },
  "Ensign Commander Vellan Shrike": {
   "normal": [
    {
-    "name": "Marked for the Lancers, Lingering",
-    "text": "Magic. Deals 797 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 105 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Academy Riposte",
-    "text": "Deals 1,594 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,520 Physical damage to one party member."
+   },
+   {
+    "name": "Academy Lunge",
+    "text": "Deals 5,700 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Marked for the Lancers",
-    "text": "Deals 1,594 Physical damage to one party member. Also reduces the target's dodge by 10 and armour by 80 for 3 turns. Cooldown: 5 turns."
+    "text": "Magic. Stacks on a party member other than the tank: deals 239 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
-    "name": "Clear the Deck",
-    "text": "Deals 1,504 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Second Wind",
-    "text": "Heals an ally for 270. Cooldown: 8 turns."
-   },
-   {
-    "name": "For the Fleet",
-    "text": "Deals 2,461 Physical damage to every party member. Used below 25% health. Once per fight."
+    "name": "Lancer's Riposte",
+    "text": "Marks the tank and strikes 2 turns later for 1,992 Physical damage."
    }
   ],
   "heroic": [
    {
-    "name": "Marked for the Lancers, Lingering",
-    "text": "Magic. Deals 5,033 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 105 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Academy Riposte",
-    "text": "Deals 10,081 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 2,533 Physical damage to one party member."
+   },
+   {
+    "name": "Academy Lunge",
+    "text": "Deals 9,494 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Marked for the Lancers",
-    "text": "Deals 10,081 Physical damage to one party member. Also reduces the target's dodge by 10 and armour by 80 for 3 turns. Cooldown: 5 turns."
+    "text": "Magic. Stacks on a party member other than the tank: deals 677 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
-    "name": "Clear the Deck",
-    "text": "Deals 9,512 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Second Wind",
-    "text": "Heals an ally for 345. Cooldown: 8 turns."
+    "name": "Lancer's Riposte",
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
    },
    {
     "name": "For the Fleet",
-    "text": "Deals 15,561 Physical damage to every party member. Used below 25% health. Once per fight."
+    "text": "After 10 turns, damage dealt increases by 12% every turn, up to 8 times."
    }
   ]
  },
  "The Anchor Heart": {
   "normal": [
    {
-    "name": "The Pull of Every Anchor, Lingering",
-    "text": "Magic. Deals 854 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 107 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Gravity Well",
-    "text": "Deals 1,959 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 817 Arcane damage to one party member."
    },
    {
     "name": "The Pull of Every Anchor",
-    "text": "Deals 1,763 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 3,061 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Throw Off Shards",
-    "text": "Summons 1 Anchor Shard, up to 2 at once. Cooldown: 6 turns."
+    "text": "Each Anchor Shard alive reduces the damage The Anchor Heart takes by 15%."
    },
    {
-    "name": "Feed the Engine",
-    "text": "Heals an ally for 280. Cooldown: 8 turns."
-   },
-   {
-    "name": "Every Anchor at Once",
-    "text": "Deals 2,795 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "name": "Dragging Weight",
+    "text": "Curse. Deals 450 Arcane damage every turn. Each turn it moves to another party member."
    }
   ],
   "heroic": [
    {
-    "name": "The Pull of Every Anchor, Lingering",
-    "text": "Magic. Deals 2,291 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 107 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Gravity Well",
-    "text": "Deals 5,264 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,581 Arcane damage to one party member."
    },
    {
     "name": "The Pull of Every Anchor",
-    "text": "Deals 4,735 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 5,921 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Throw Off Shards",
-    "text": "Summons 1 Anchor Shard, up to 2 at once. Cooldown: 6 turns."
+    "text": "Each Anchor Shard alive reduces the damage The Anchor Heart takes by 20%."
    },
    {
-    "name": "Feed the Engine",
-    "text": "Heals an ally for 351. Cooldown: 8 turns."
+    "name": "Dragging Weight",
+    "text": "Curse. Deals 1,355 Arcane damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Every Anchor at Once",
-    "text": "Deals 7,507 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "text": "After 2 turns, deals 10,846 Arcane damage shared evenly across the party."
    }
   ]
  },
  "Rear Admiral Corvina Sallow": {
   "normal": [
    {
-    "name": "Signal the Broadside, Lingering",
-    "text": "Magic. Deals 854 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 107 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Clapped in Irons",
-    "text": "Deals 1,959 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 735 Arcane damage to one party member."
    },
    {
-    "name": "Signal the Broadside",
-    "text": "Deals 1,763 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Admiral's Cutlass",
+    "text": "Deals 2,755 Arcane damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Irons for the Lot",
+    "text": "Magic. Stuns 1 party member for 2 turns. Deals 491 Physical damage to that row."
    },
    {
     "name": "Clearance Order",
-    "text": "Deals 1,714 Arcane damage to one party member. Also reduces the target's haste by 15 and armour by 100 for 3 turns. Cooldown: 6 turns."
+    "text": "Marks the tank and strikes 2 turns later for 2,048 Physical damage."
    },
    {
     "name": "Marines, Board",
-    "text": "Summons 1 Rootcutter Marine, up to 2 at once. Cooldown: 6 turns."
+    "text": "From 60% health: Summons 2 Rootcutter Marine."
    },
    {
-    "name": "Admiral's Resolve",
-    "text": "Heals an ally for 280. Cooldown: 8 turns."
-   },
-   {
-    "name": "Sail by Midsummer",
-    "text": "Deals 2,942 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "name": "Signal the Broadside",
+    "text": "From 25% health: After 2 turns, deals 6,556 Fire damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
-    "name": "Signal the Broadside, Lingering",
-    "text": "Magic. Deals 2,492 Arcane damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Last Stand",
-    "text": "Increases attack power by 107 for 30 turns. Used below 30% health. Once per fight."
-   },
-   {
     "name": "Clapped in Irons",
-    "text": "Deals 5,724 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 7 turns."
+    "text": "Deals 1,007 Arcane damage to one party member."
    },
    {
-    "name": "Signal the Broadside",
-    "text": "Deals 5,149 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Admiral's Cutlass",
+    "text": "Deals 3,772 Arcane damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Irons for the Lot",
+    "text": "Magic. Stuns 2 party members for 2 turns. Deals 1,355 Physical damage to that row."
    },
    {
     "name": "Clearance Order",
-    "text": "Deals 5,011 Arcane damage to one party member. Also reduces the target's haste by 15 and armour by 100 for 3 turns. Cooldown: 6 turns."
+    "text": "Marks the tank and strikes 2 turns later for 5,423 Physical damage."
    },
    {
     "name": "Marines, Board",
-    "text": "Summons 1 Rootcutter Marine, up to 2 at once. Cooldown: 6 turns."
+    "text": "From 60% health: Summons 3 Rootcutter Marine."
    },
    {
-    "name": "Admiral's Resolve",
-    "text": "Heals an ally for 351. Cooldown: 8 turns."
+    "name": "Signal the Broadside",
+    "text": "From 25% health: After 2 turns, deals 13,558 Fire damage shared evenly across the party."
    },
    {
     "name": "Sail by Midsummer",
-    "text": "Deals 8,596 Arcane damage to every party member. Used below 25% health. Once per fight."
+    "text": "Casts for 2 turns, then deals 3,615 Arcane damage to every party member."
    }
   ]
  },
