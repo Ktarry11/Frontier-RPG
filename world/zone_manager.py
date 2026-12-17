@@ -22,13 +22,35 @@ from world.zone_keys import zone_key as _zk
 LIVE = None
 
 
+_HEROIC_FILE = None
+
+
+def _heroic_file():
+    """data/dungeons/heroic_only_bosses.json: {dungeon: [[x, y, name], ...]}, for the older dungeons, whose maps are
+    generated or baked rather than hand-specced (tools/build_old_heroic_bosses.py writes it). A hand-built map lists
+    its own in zone.heroic_boss_positions instead."""
+    global _HEROIC_FILE
+    if _HEROIC_FILE is None:
+        import json as _json
+        from pathlib import Path as _Path
+        try:
+            raw = _json.loads((_Path(__file__).resolve().parent.parent / "data/dungeons/heroic_only_bosses.json")
+                              .read_text(encoding="utf-8"))
+            _HEROIC_FILE = {k: [tuple(e) for e in v] for k, v in raw.items() if not k.startswith("_")}
+        except (OSError, ValueError):
+            _HEROIC_FILE = {}
+    return _HEROIC_FILE
+
+
 def heroic_boss_positions(zone):
     """A dungeon's boss chambers for this run. Kyle, 17 Dec 2026: "heroics continue mechanisms of regular dungeon but an
     extra boss or two in Dungeons and old bosses have stronger + new mechanics." A map lists its heroic-only bosses in
     zone.heroic_boss_positions, [(x, y, name)], and they join the boss list only when the party walks in on a heroic run
     (world/heroic.active). On a normal run those chambers stay empty."""
     base = list(getattr(zone, "boss_positions", None) or [])
-    extra = list(getattr(zone, "heroic_boss_positions", None) or [])
+    if not base and getattr(zone, "boss_position", None):
+        base = [tuple(zone.boss_position)]          # a single-chamber map keeps its one boss beside the extra
+    extra = list(getattr(zone, "heroic_boss_positions", None) or []) or _heroic_file().get(getattr(zone, "name", None), [])
     if not extra:
         return base or None
     try:
