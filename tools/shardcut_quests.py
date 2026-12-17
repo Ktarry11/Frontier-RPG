@@ -32,6 +32,7 @@ TOWN = "low_hoist"
 SOUTH = "south_shardcut"
 WORKINGS = "old_workings"
 HEART = "seam_heart"
+LAPIDARY = "lapidary"        # the dungeon under the Splitstone Camp (tools/handbuilt_lapidary.py, 17 Dec 2026)
 
 # ---- the Cutters' Post, at the top of the North Shardcut
 HILDE, BRAM, MABLI = "sn_post_foreman", "sn_lift_keeper", "sn_post_cook"
@@ -736,4 +737,38 @@ def build():
         "Their whole code, scratched on the back. I've been guessing at it for a year.\n\nI'll flash one long at "
         "the next lookout I see, and watch him run. It's a small thing, but I've earned a small thing.",
         zone=NORTH, turn_in_npc_id=KASIA))
+
+    # ============================================================================== THE LAPIDARY (13-16, 17 Dec 2026)
+    A(Q("scx_down_the_blast_hole", "Down the Blast Hole", PHILIPPA, 15, 16, "Assayer's",
+        "The crews didn't scatter when the camp fell. Maud Varrow took the rest of them down a blast hole in the gorge "
+        "wall, right under the sheds, and the hole goes into cutting halls nobody's walked since the Aetherians "
+        "sealed them. I've assayed the dust that blew out of it, and it's anchor crystal, cut, older than anything "
+        "on this island. If she carries that out and sells it, there's no telling which island it'll hold up. Go down "
+        "the blast hole and stop Crew-Boss Maud Varrow.",
+        [boss("Crew-Boss Maud Varrow", LAPIDARY)],
+        "She'll go for whoever's keeping you on your feet. Don't let her keep hold of them.",
+        "She's done, then, and the crews are done with her.\n\nThe stone she was after is still down there under "
+        "the lens, uncut. I'll write to Anchorhold tonight. They'll want to know there's a whole hall of their "
+        "history under our feet.",
+        requires_quests=["scx_whats_left_at_the_sheds"], zone=TOWN, elite=True))
+    A(Q("scx_the_engine_that_never_stopped", "The Engine That Never Stopped", COBB, 15, 16, "Liftmaster's",
+        "Ever since the crews blasted into the old halls, my cages have been humming. It comes up through the gorge "
+        "wall and into the cables, a grinding note that never stops, and the cables don't like it. Philippa says "
+        "there's a cutting engine down there the Aetherians built, still turning after nine hundred years. I'd like "
+        "it stopped before it shakes a cage off the line. Go down into the Lapidary and stop The Old Faceter.",
+        [boss("The Old Faceter", LAPIDARY)],
+        "If its wheel gets up to speed, jam it. Anything that'd knock a man senseless will knock it out of gear.",
+        "The cables went quiet at noon. I stood under the main cage and listened to nothing at all.\n\nNine "
+        "hundred years, and it was still cutting. You have to admire that, even if you're glad it's stopped.",
+        requires_quests=["scx_whats_left_at_the_sheds"], zone=TOWN, elite=True))
+    A(Q("scx_the_note_under_the_seam", "The Note Under the Seam", OSRIC, 15, 16, "Anchor-Warden's",
+        "Anchorhold sent me to find out why the crystal's going dull, and I think I've found a piece of it. The crews' "
+        "finder, Ilsa Moor, hears seams by ear, and since she went down into the old halls she's been singing back "
+        "to it. The crystal up here dims a little every time she does. Annis swears she can hear it from the yard. "
+        "Go down into the Lapidary and stop Glass-Singer Ilsa Moor.",
+        [boss("Glass-Singer Ilsa Moor", LAPIDARY)],
+        "Her note builds in whoever she sings at. Clear it off them before it peaks, or they'll shatter.",
+        "The seam stopped dimming the hour she fell silent. Annis heard it too.\n\nShe didn't make the crystal "
+        "go dull, I don't think. She heard what was doing it and sang along. That's what frightens me.",
+        requires_quests=["scx_whats_left_at_the_sheds"], zone=TOWN, elite=True))
     return out

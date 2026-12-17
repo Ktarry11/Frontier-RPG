@@ -1,0 +1,506 @@
+{
+  "_notes": "Boss loot for the Lapidary (13-16), the South Shardcut's dungeon, including its two heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_lapidary_content.py.",
+  "Shotfirer Ness Callow": [
+    {
+      "name": "Shotfirer's Fuse-Pick",
+      "slot": "main_hand",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 46,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_shotfirers_fuse_pick"
+    },
+    {
+      "name": "Blast-Scorched Gloves",
+      "slot": "hands",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 87,
+      "stat_template": "str_physical",
+      "item_id": "lpd_blast_scorched_gloves"
+    },
+    {
+      "name": "Powder-Stained Robe",
+      "slot": "chest",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 26,
+      "stat_template": "int_caster",
+      "item_id": "lpd_powder_stained_robe"
+    },
+    {
+      "name": "Charge-Crimper's Belt",
+      "slot": "waist",
+      "item_level": 16,
+      "rarity": "rare",
+      "required_level": 13,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 36,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lpd_charge_crimpers_belt"
+    }
+  ],
+  "The Old Faceter": [
+    {
+      "name": "Faceting Arm",
+      "slot": "two_hand",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 66,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "lpd_faceting_arm"
+    },
+    {
+      "name": "Clutch-Wire Bracers",
+      "slot": "wrist",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
+      "armor_type": "cloth",
+      "armor_value": 19,
+      "stat_template": "spi_healer",
+      "item_id": "lpd_clutch_wire_bracers"
+    },
+    {
+      "name": "Polished Plate Sabatons",
+      "slot": "feet",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 3,
+        "dodge_rating": 2
+      },
+      "armor_type": "plate",
+      "armor_value": 92,
+      "stat_template": "str_physical",
+      "item_id": "lpd_polished_plate_sabatons"
+    },
+    {
+      "name": "Wheel-Housing Coif",
+      "slot": "head",
+      "item_level": 17,
+      "rarity": "rare",
+      "required_level": 14,
+      "primary_stats": {
+        "agility": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "attack_power": 7
+      },
+      "armor_type": "mail",
+      "armor_value": 75,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_wheel_housing_coif"
+    }
+  ],
+  "The Slurry": [
+    {
+      "name": "Silt-Caked Cudgel",
+      "slot": "main_hand",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "weapon_damage_min": 37,
+      "weapon_damage_max": 51,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "lpd_silt_caked_cudgel"
+    },
+    {
+      "name": "Wash Pit Waders",
+      "slot": "legs",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 94,
+      "stat_template": "str_int_hybrid",
+      "item_id": "lpd_wash_pit_waders"
+    },
+    {
+      "name": "Settled Grit Pendant",
+      "slot": "neck",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "stat_template": "int_caster",
+      "item_id": "lpd_settled_grit_pendant"
+    },
+    {
+      "name": "Runoff Leathers",
+      "slot": "chest",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_runoff_leathers"
+    }
+  ],
+  "Glass-Singer Ilsa Moor": [
+    {
+      "name": "The Glass-Singer's Wand",
+      "slot": "ranged",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 3
+      },
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 2
+      },
+      "weapon_damage_min": 32,
+      "weapon_damage_max": 43,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "lpd_the_glass_singers_wand"
+    },
+    {
+      "name": "Tuning-Fork Mantle",
+      "slot": "shoulder",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 4
+      },
+      "secondary_stats": {
+        "healing_power": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 24,
+      "stat_template": "spi_healer",
+      "item_id": "lpd_tuning_fork_mantle"
+    },
+    {
+      "name": "Resonant Chain Leggings",
+      "slot": "legs",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 94,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_resonant_chain_leggings"
+    },
+    {
+      "name": "Gallery Echo Ring",
+      "slot": "ring",
+      "item_level": 18,
+      "rarity": "rare",
+      "required_level": 15,
+      "primary_stats": {
+        "intellect": 4,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lpd_gallery_echo_ring"
+    }
+  ],
+  "Crew-Boss Maud Varrow": [
+    {
+      "name": "Maud's Cutting Hook",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 5,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "lpd_mauds_cutting_hook"
+    },
+    {
+      "name": "Crew-Boss's Ledger",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 4,
+        "intellect": 4
+      },
+      "secondary_stats": {
+        "healing_power": 7
+      },
+      "stat_template": "spi_healer",
+      "item_id": "lpd_crew_bosss_ledger"
+    },
+    {
+      "name": "Anchor-Stone Harness",
+      "slot": "chest",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 149,
+      "stat_template": "str_physical",
+      "item_id": "lpd_anchor_stone_harness"
+    },
+    {
+      "name": "Splitstone Boss's Boots",
+      "slot": "feet",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 5,
+        "agility": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_splitstone_bosss_boots"
+    }
+  ],
+  "The Lens-Warden": [
+    {
+      "name": "Lens-Warden's Staff",
+      "slot": "two_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "weapon_damage_min": 21,
+      "weapon_damage_max": 29,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "lpd_lens_wardens_staff"
+    },
+    {
+      "name": "Sealed Hall Pauldrons",
+      "slot": "shoulder",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 126,
+      "stat_template": "str_physical",
+      "item_id": "lpd_sealed_hall_pauldrons"
+    },
+    {
+      "name": "Mirror-Facet Shield",
+      "slot": "off_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "armor_value": 193,
+      "block_value": 22,
+      "stat_template": "spi_healer",
+      "item_id": "lpd_mirror_facet_shield"
+    },
+    {
+      "name": "Refracting Wraps",
+      "slot": "wrist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "agility": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 43,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_refracting_wraps"
+    }
+  ],
+  "Tunnel-Mother Krick": [
+    {
+      "name": "Krick's Chewed Spur",
+      "slot": "main_hand",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 4
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 6
+      },
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "lpd_kricks_chewed_spur"
+    },
+    {
+      "name": "Tunnel-Mother's Hide",
+      "slot": "back",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "lpd_tunnel_mothers_hide"
+    },
+    {
+      "name": "Burrow-Dust Gloves",
+      "slot": "hands",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "intellect": 4,
+        "stamina": 4
+      },
+      "secondary_stats": {
+        "spell_power": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 21,
+      "stat_template": "int_caster",
+      "item_id": "lpd_burrow_dust_gloves"
+    },
+    {
+      "name": "Cave-In Girdle",
+      "slot": "waist",
+      "item_level": 19,
+      "rarity": "rare",
+      "required_level": 16,
+      "primary_stats": {
+        "strength": 4,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "defense_rating": 3
+      },
+      "armor_type": "plate",
+      "armor_value": 103,
+      "stat_template": "str_physical",
+      "item_id": "lpd_cave_in_girdle"
+    }
+  ]
+}
