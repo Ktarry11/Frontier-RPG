@@ -6540,6 +6540,8 @@ def _build_all_zones():
     zones[dadfs.NAME] = dadfs.generate()
     from tools import handbuilt_lapidary as dlapi                 # the Shardcut's dungeon, 13-16 (17 Dec 2026)
     zones[dlapi.NAME] = dlapi.generate()
+    from tools import handbuilt_founders_deep as dfdep            # the Crownlands' dungeon, 21-25 (17 Dec 2026)
+    zones[dfdep.NAME] = dfdep.generate()
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

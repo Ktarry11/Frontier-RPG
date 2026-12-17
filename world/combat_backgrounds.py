@@ -276,6 +276,7 @@ ZONE_BACKGROUND = {
     "The Hollow Bole": "crystal", "The Ballast Hold": "crystal", "The Slag Run": "crystal",
     "The Admiralty Yards: The Slipways": "crystal", "The Admiralty Yards: The Flagship": "crystal",
     "The Lapidary": "crystal",
+    "The Founders' Deep": "dark_dungeon",
     "The Sallyports": "crystal", "The Bastion Undercroft": "crystal", "The Hollow Nest": "crystal", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
     "Strikeglass Hollow": "crystal", "The Flooded Adit": "crystal", "The Thunderwell": "crystal",
@@ -722,6 +723,7 @@ ZONE_BACKGROUND.update({
     "The Admiralty Yards: The Slipways": "cb_bonded_vaults", "The Admiralty Yards: The Flagship": "cb_tithe_yards",
     # the Lapidary (17 Dec 2026): the Shardcut's own crystal caverns, the nearest in kind to its cutting halls
     "The Lapidary": "cb_seam_heart",
+    "The Founders' Deep": "cb_undercroft",
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",

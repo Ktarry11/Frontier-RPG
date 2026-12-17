@@ -54,6 +54,7 @@ OUT_OF = [
     (r"^The Slag Run$", ["ent_exit_lava_fissure"]),
     (r"^The Admiralty Yards: The Slipways$", ["ent_exit_foundry"]),
     (r"^The Lapidary$", ["ent_exit_mine_adit"]),                      # the Shardcut (17 Dec 2026)
+    (r"^The Founders' Deep$", ["ent_exit_crypt_stairs_b"]),          # the Crownlands (17 Dec 2026)
     (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
@@ -113,6 +114,7 @@ INTO = [
     (r"^The Slag Run$", ["ent_door_foundry"]),
     (r"^The Admiralty Yards: The Slipways$", ["ent_dock_slipway"]),
     (r"^The Lapidary$", ["ent_collapsed_mine"]),
+    (r"^The Founders' Deep$", ["ent_sunken_crypt_stairs"]),
     (r"^The Admiralty Yards: The Flagship$", ["ent_door_ship_hatch_down"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),

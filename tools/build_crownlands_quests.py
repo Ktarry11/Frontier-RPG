@@ -30,8 +30,9 @@ B.MAPS = {
     LQ.TOWN: ("tools.handbuilt_caelora_ardenhall", "START", None),           # the estate: reachability only
     LQ.GROTTOES: (None, None, ("The Crownlands", "The Folly Grottoes")),
     LQ.VAULTS: (None, None, ("The Crownlands", "The Levy Vaults")),
+    LQ.DEEP: (None, None, ("The Crownlands", "The Founders' Deep")),
 }
-B.CAVES = {LQ.GROTTOES, LQ.VAULTS}
+B.CAVES = {LQ.GROTTOES, LQ.VAULTS, LQ.DEEP}
 
 if __name__ == "__main__":
     sys.exit(B.main())

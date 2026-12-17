@@ -29,6 +29,7 @@ CL = "crownlands"
 TOWN = "ardenhall"
 GROTTOES = "folly_grottoes"
 VAULTS = "levy_vaults"
+DEEP = "founders_deep"        # the dungeon under the Founders' Isles (tools/handbuilt_founders_deep.py, 17 Dec 2026)
 
 # ---- Ardenhall
 MATRIARCH, STEWARD, ARCHIVIST, CAPTAIN, ELDER = "ad_matriarch", "ad_steward", "ad_archivist", "ad_gate_captain", \
@@ -539,4 +540,35 @@ def build():
         "They'll try to pull you off your feet. Keep low, and don't let go of your weapon.",
         "Their spells unwound the moment they fell, and I caught every thread.\n\nThe Aetherians are the Horde's allies now, but the Ascendancy isn't. I'd like the Conclave to understand the difference before somebody gets it wrong.",
         zone=TOWN))
+    # ============================================================================== THE FOUNDERS' DEEP (21-25, 17 Dec 2026)
+    A(Q("cwx_the_dig_under_the_isles", "The Dig Under the Isles", ARCHIVIST, 22, 23, "Archivist's",
+        "I know why the founders woke. The Lord-Warden's people have dug a trench into the middle islet, right through "
+        "the founders' crypt, and they're digging for the Founders' Charter in the apse. If he holds the Charter, he "
+        "can say what the houses are owed and nobody in council can prove him wrong. The dig's run by an excavation "
+        "master who keeps crypt hounds. Go down the trench and stop Excavation-Master Dorran Teague.",
+        [boss("Excavation-Master Dorran Teague", DEEP)],
+        "His hounds will go for whoever's keeping you on your feet. Someone has to pull them off.",
+        "The dig's stopped, and the trench is full of the Lord-Warden's tools with nobody to swing them.\n\nThe "
+        "Charter's still down there. I'd rather it stayed where the founders put it than came up in the wrong hands.",
+        requires_quests=["cwx_woken_founders"], zone=TOWN, elite=True))
+    A(Q("cwx_the_heralds_charge", "The Herald's Charge", STEWARD, 22, 23, "Steward's",
+        "My grandmother used to say the founders were buried with a herald to read out their charges, and I always "
+        "thought it was a story. The diggers who ran back up the trench say a herald's still reading them, in the west "
+        "chapel, and that whatever he lays on you jumps from one of you to the next. I'd like it to be a story again. "
+        "Go down into the Founders' Deep and silence The Bound Herald.",
+        [boss("The Bound Herald", DEEP)],
+        "His charge is a curse. Get it off whoever's carrying it before it moves on.",
+        "Silent, after all this time. Grandmother would have wanted to hear it once, I think.\n\nI've written down "
+        "what the diggers heard him say, all of it, for the house records. Some of it's about us.",
+        requires_quests=["cwx_woken_founders"], zone=TOWN, elite=True))
+    A(Q("cwx_lay_him_down", "Lay Him Down", MATRIARCH, 24, 25, "Matriarch's",
+        "Casimir Ardenne founded this house, and he's lain under the middle islet for nine hundred years beside the "
+        "Charter he signed. Now he's walking, because the Lord-Warden's diggers broke his rest. He'll take anyone "
+        "who comes near the Charter for a thief, and I can't blame him for that. I won't send my own people to fight "
+        "him. Go down to the apse and lay Founder Casimir Ardenne to rest.",
+        [boss("Founder Casimir Ardenne", DEEP)],
+        "When he calls the other founders up, they'll stand with him. Put them down first.",
+        "He's at rest, and the Charter's where he left it.\n\nI went down myself afterwards and put the seal of our "
+        "house on the bier. He'd have wanted it there, I think, and the Lord-Warden can dig for it if he dares.",
+        requires_quests=["cwx_the_dig_under_the_isles"], zone=TOWN, elite=True))
     return out

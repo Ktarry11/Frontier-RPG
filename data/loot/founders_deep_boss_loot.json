@@ -1,0 +1,430 @@
+{
+  "_notes": "Boss loot for the Founders' Deep (21-25), the Crownlands' dungeon, including its heroic-only boss. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_founders_deep_content.py.",
+  "Excavation-Master Dorran Teague": [
+    {
+      "name": "Teague's Excavating Mattock",
+      "slot": "two_hand",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "weapon_damage_min": 63,
+      "weapon_damage_max": 86,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "fdp_teagues_excavating_mattock"
+    },
+    {
+      "name": "Dig-Site Survey Satchel",
+      "slot": "off_hand",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "spell_power": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "fdp_dig_site_survey_satchel"
+    },
+    {
+      "name": "Houndmaster's Leash Gloves",
+      "slot": "hands",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "agility": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "attack_power": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 87,
+      "stat_template": "agi_physical",
+      "item_id": "fdp_houndmasters_leash_gloves"
+    },
+    {
+      "name": "Trench Coat of the Dig",
+      "slot": "chest",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 78,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "fdp_trench_coat_of_the_dig"
+    }
+  ],
+  "The Bound Herald": [
+    {
+      "name": "The Herald's Proclamation",
+      "slot": "off_hand",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "stat_template": "spi_healer",
+      "item_id": "fdp_the_heralds_proclamation"
+    },
+    {
+      "name": "Charge-Bearer's Mantle",
+      "slot": "shoulder",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 34,
+      "stat_template": "int_caster",
+      "item_id": "fdp_charge_bearers_mantle"
+    },
+    {
+      "name": "Gallery Herald's Greaves",
+      "slot": "legs",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_physical",
+      "item_id": "fdp_gallery_heralds_greaves"
+    },
+    {
+      "name": "Bound Oath Signet",
+      "slot": "ring",
+      "item_level": 25,
+      "rarity": "rare",
+      "required_level": 22,
+      "primary_stats": {
+        "agility": 6,
+        "stamina": 6
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "fdp_bound_oath_signet"
+    }
+  ],
+  "The Pallbearers": [
+    {
+      "name": "Bier-Pole Halberd",
+      "slot": "two_hand",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "fdp_bier_pole_halberd"
+    },
+    {
+      "name": "Bearer's Shared Burden",
+      "slot": "back",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "fdp_bearers_shared_burden"
+    },
+    {
+      "name": "Procession Boots",
+      "slot": "feet",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "strength": 7,
+        "agility": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 59,
+      "stat_template": "agi_physical",
+      "item_id": "fdp_procession_boots"
+    },
+    {
+      "name": "Pallbearer's Mail Girdle",
+      "slot": "waist",
+      "item_level": 26,
+      "rarity": "rare",
+      "required_level": 23,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 94,
+      "stat_template": "str_int_hybrid",
+      "item_id": "fdp_pallbearers_mail_girdle"
+    }
+  ],
+  "Lady Ermina Vael": [
+    {
+      "name": "Ermina's Vigil Candle",
+      "slot": "off_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 3
+      },
+      "stat_template": "int_caster",
+      "item_id": "fdp_erminas_vigil_candle"
+    },
+    {
+      "name": "Mourning Veil",
+      "slot": "head",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 5,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 14
+      },
+      "armor_type": "cloth",
+      "armor_value": 37,
+      "stat_template": "spi_healer",
+      "item_id": "fdp_mourning_veil"
+    },
+    {
+      "name": "Vigil-Keeper's Wraps",
+      "slot": "wrist",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 61,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "fdp_vigil_keepers_wraps"
+    },
+    {
+      "name": "Grief-Bound Pauldrons",
+      "slot": "shoulder",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 4
+      },
+      "armor_type": "plate",
+      "armor_value": 179,
+      "stat_template": "str_physical",
+      "item_id": "fdp_grief_bound_pauldrons"
+    }
+  ],
+  "Founder Casimir Ardenne": [
+    {
+      "name": "Blade of the First Ardenne",
+      "slot": "main_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 72,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "fdp_blade_of_the_first_ardenne"
+    },
+    {
+      "name": "Founder's Charter Rod",
+      "slot": "two_hand",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "weapon_damage_min": 29,
+      "weapon_damage_max": 39,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "fdp_founders_charter_rod"
+    },
+    {
+      "name": "Ardenne Founder's Signet",
+      "slot": "ring",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12,
+        "mp5": 1
+      },
+      "stat_template": "spi_healer",
+      "item_id": "fdp_ardenne_founders_signet"
+    },
+    {
+      "name": "Apse-Warden's Hauberk",
+      "slot": "chest",
+      "item_level": 28,
+      "rarity": "rare",
+      "required_level": 25,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_type": "mail",
+      "armor_value": 147,
+      "stat_template": "agi_physical",
+      "item_id": "fdp_apse_wardens_hauberk"
+    }
+  ],
+  "The Sexton": [
+    {
+      "name": "Sexton's Grave Spade",
+      "slot": "two_hand",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 28,
+      "weapon_damage_max": 38,
+      "attack_speed": 3.2,
+      "stat_template": "agi_physical",
+      "item_id": "fdp_sextons_grave_spade"
+    },
+    {
+      "name": "Ossuary Keeper's Gloves",
+      "slot": "hands",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 5,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 30,
+      "stat_template": "spi_healer",
+      "item_id": "fdp_ossuary_keepers_gloves"
+    },
+    {
+      "name": "Grave-Dirt Breastplate",
+      "slot": "chest",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "fdp_grave_dirt_breastplate"
+    },
+    {
+      "name": "Buried Alive Band",
+      "slot": "ring",
+      "item_level": 27,
+      "rarity": "rare",
+      "required_level": 24,
+      "primary_stats": {
+        "intellect": 5,
+        "stamina": 5
+      },
+      "secondary_stats": {
+        "spell_power": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "fdp_buried_alive_band"
+    }
+  ]
+}
