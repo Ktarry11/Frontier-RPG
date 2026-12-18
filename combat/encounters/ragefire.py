@@ -191,7 +191,7 @@ class Bazzalan(Patterned):
 class Grulgash(Encounter):
     OWNS = ('Pit-Hammer', 'Quake Slam')
     NORMAL = {"every": 5, "hammer": 0.4, "quake": 0}
-    HEROIC = {"every": 3, "hammer": 4.5, "quake": 0.4, "kit_damage": 0.75}   # sized at the boss's own level (17)
+    HEROIC = {"every": 3, "hammer": 4.5, "quake": 0.4, "kit_damage": 0.75}
     ATLAS = (
         ('Pit-Hammer', 'Every {v:every} turns, raises the hammer over the tank and brings it down 2 turns later for {dmg:hammer} Physical damage.'),
         ('Quake Slam', 'When the hammer lands, the floor quakes under everyone else for {dmg:quake} Physical damage.', {'when': 'quake', 'seen': ('floor quakes',)}),
