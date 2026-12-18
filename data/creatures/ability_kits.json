@@ -164175,6 +164175,539 @@
         "mana_cost": 0,
         "school": "physical"
       }
+    ],
+    "ascendancy_vanguard": [
+      {
+        "name": "Vanguard's Blade",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hold the Stair",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Driven Back",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 720
+        },
+        "self_only": true
+      }
+    ],
+    "ascendancy_vault_sapper": [
+      {
+        "name": "Blasting Charge",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Mine the Vault",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Scorched",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "undervault_warden": [
+      {
+        "name": "Foundation Fist",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Guard the Vault",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Crushed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "ascendancy_brace_cutter": [
+      {
+        "name": "Cutting Saw",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Score the Brace",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sawn",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 720
+        },
+        "self_only": true
+      }
+    ],
+    "ascendancy_lens_adept": [
+      {
+        "name": "Focused Beam",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Burn the Join",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Seared",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "brace_stone_golem": [
+      {
+        "name": "Stone Arm",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bear the Weight",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Pressed",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "ascendancy_anchor_binder": [
+      {
+        "name": "Binding Bolt",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Tie It Down",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Bound",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "choir_shard": [
+      {
+        "name": "Resonant Note",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Sing Back",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Ringing",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "heart_crystal_elemental": [
+      {
+        "name": "Crystal Fist",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grow Over",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Encased",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "ascendancy_shock_trooper": [
+      {
+        "name": "Shock Baton",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Push Through",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Jolted",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 720
+        },
+        "self_only": true
+      }
+    ],
+    "brace_stone_fist": [
+      {
+        "name": "Knuckle",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grip",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Gripped",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "lens_construct": [
+      {
+        "name": "Lens Flash",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Refocus",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Dazzled",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "anchor_heart_shard": [
+      {
+        "name": "Shard Flick",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Break Away",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Splintered",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "siege_marshal_helmund_bramm": [
+      {
+        "name": "Siege Hammer",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Breach the Door",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "the_root_sentinel": [
+      {
+        "name": "Sentinel's Fist",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Foundation Strike",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "halverd,_the_last_spireguard": [
+      {
+        "name": "Spireguard's Glaive",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "the_stone_hand": [
+      {
+        "name": "Open Palm",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Closing Fist",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Braces Wake",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Brace-Stone Fist",
+          "template": "elemental_bruiser",
+          "kit": "brace_stone_fist",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "grand_artificer_isembard_tolle": [
+      {
+        "name": "Artificer's Bolt",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Cutting Lens",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "cutter_general_odalys_vantren": [
+      {
+        "name": "Cutter's Edge",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "General's Cut",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hierarch_cassius_morvaine": [
+      {
+        "name": "Hierarch's Word",
+        "kind": "damage",
+        "amount": 562,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Weight of the City",
+        "kind": "damage",
+        "amount": 720,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
     ]
   }
 }

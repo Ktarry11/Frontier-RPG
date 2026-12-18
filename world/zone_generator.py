@@ -6547,6 +6547,9 @@ def _build_all_zones():
     from tools import handbuilt_oubliette as doub                # Aurelion's second dungeon, 52-56, two floors (17 Dec 2026)
     for _floor in doub.FLOORS:
         zones[_floor] = doub.generate_floor(_floor)
+    from tools import handbuilt_spires_root as dsroot            # Aurelion's pure-60 dungeon, three floors (17 Dec 2026)
+    for _floor in dsroot.FLOORS:
+        zones[_floor] = dsroot.generate_floor(_floor)
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

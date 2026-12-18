@@ -809,6 +809,28 @@ run's bosses that way and the callboard's daily asks for the last one: alphabeti
 Hollow Warden. The Ponaturi Matriarch's plain debuff became a hit that carries it, the shape the boss-turn fixer uses,
 so she stops sitting on the 30% passive line.
 
+### The Spire's Root (60), Aurelion's pure-60 dungeon, three floors, 17 Dec 2026
+
+The anchor that holds Aurelion in the sky, and the Ascendancy's last push to take it (tools/handbuilt_spires_root.py,
+tools/build_spires_root_content.py, combat/encounters/spires_root.py). In by a crystal rift on the palace isle
+(Aurelion (114,113)). **The Undervaults**: a vaulted nave with vaults off both sides. **The Brace Halls**: a rotunda
+round the anchor's shaft, with the three braces' halls off it; the Veyr hall ends in the cut, and nothing is in it.
+**The Anchor Heart**: a long bridge over the drop to a diamond of crystal round the anchor. Three quests from the Keeper
+of the Spire, Councillor Thalos and the First Speaker; none of them speaks about the braces.
+
+| Boss | Normal | Heroic adds | Normal careless / smart | Heroic careless / smart |
+|---|---|---|---|---|
+| Siege-Marshal Helmund Bramm | kill the second wave, brace the volley | a warned blow on the tank | 6/8 / 7/8 | 1/8 / 6/8 |
+| The Root Sentinel | hold burst through the ward, interrupt the sounding | a race | 5/8 / 8/8 | 0/8 / 8/8 |
+| The Stone Hand | taunt the fists off the healer, burst to free | a shared soak | 5/8 / 6/8 | 0/8 / 5/8 |
+| Grand Artificer Isembard Tolle | cure the tank's poison, hold spells | lens constructs | 7/8 / 8/8 | 0/8 / 5/8 |
+| Cutter-General Odalys Vantren | remove the jumping curse, cure the back row's disease | a row | 6/8 / 6/8 | 0/8 / 5/8 |
+| Hierarch Cassius Morvaine (last) | dispel the healer's binding, kill the shards from 50%, a race from 20% | a shared soak | 5/8 / 6/8 | 0/8 / 5/8 |
+| Halverd, the Last Spireguard | heroic only: brace the glaive, interrupt the call, a race | | | 0/8 / 7/8 |
+
+The Hierarch drops the Vestments of the Bound Hierarch (caster) or the Breastplate of the Anchor-Bearer (strength) at 5%.
+Vantren and the Hierarch separate careful from careless play only a little on normal; both are on the audit list.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

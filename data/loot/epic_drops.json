@@ -89,6 +89,10 @@
       "dungeon": "The Oubliette",
       "chance": 0.05
     },
+    "Hierarch Cassius Morvaine": {
+      "dungeon": "The Spire's Root",
+      "chance": 0.05
+    },
     "The Thirst": {
       "dungeon": "The Cistern",
       "chance": 0.05
@@ -16741,6 +16745,129 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Lord-Keeper Aubrec Thrane"
+    },
+    {
+      "item_id": "epic_vestments_of_the_bound_hierarch",
+      "name": "Vestments of the Bound Hierarch",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "mp5": 5
+      },
+      "armor_value": 151,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_cloth_49",
+      "required_level": 60,
+      "sell_price": 35918,
+      "flavor_text": "Morvaine had these cut to fit the bindings that tied him to the anchor. The violet lining still hums against the skin.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_breastplate_of_the_anchor-bearer",
+      "name": "Breastplate of the Anchor-Bearer",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 24,
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_value": 728,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_plate05",
+      "required_level": 60,
+      "sell_price": 35918,
+      "flavor_text": "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and never meant to carry it back up.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Hierarch Cassius Morvaine"
     }
   ]
 }
