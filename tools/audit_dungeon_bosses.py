@@ -456,8 +456,61 @@ RENAMES = {
     "the_deep_bloom": {"Wild Surge": "Bloom Surge"},
 }
 
-AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE}
+# ============================================================================== THE BLOODSAIL RAIDER (40-42)
+# The powder kegs ran in all four fights and three of the four asked the party to kill swabs; the kegs are Greave's
+# now, and nobody else calls swabs. Each fight answers to something different (cover the tank, brace or decurse, heal
+# a captive free, interrupt and cure), heroic included. The amounts keep the old kits' weight.
+BLOODSAIL = {
+    "bosun_harl_greave": [
+        dmg("Bosun's Starter", 383),
+        stun("Crack of the Rope", 342, cooldown=4),
+        dmg("Lay About You", 302, cooldown=5, is_aoe=True),
+        dmg("Belaying Pin", 330, cooldown=3),
+        phase("All Hands", 40)],
+    "topman_yanni_sear": [
+        dmg("Rigging Hook", 399),
+        dot("Rigging Knife", 69, 3, 3),
+        dmg("Swing Across", 349, cooldown=4),
+        dmg("Cut the Lines", 339, cooldown=5, rider={"effect": "debuff", "duration": 3, "stat_mods": {"agility": -38}}),
+        dmg("Marlinspike", 678, cooldown=5),
+        phase("Nothing Below but Water", 40)],
+    "first_mate_oskar_vane": [
+        dmg("First Mate's Sabre", 404),
+        dmg("Press-Gang Shove", 333, cooldown=3),
+        dot("Sabre Cut", 113, 5, 4),
+        dmg("Hatch Cover", 687, cooldown=5),
+        phase("Hold the Hatch", 40)],
+    "captain_ruel_scuttler": [
+        dmg("Scuttler's Cutlass", 420),
+        dmg("Sweep the Cabin", 323, cooldown=5, is_aoe=True),
+        dmg("Boarding Axe", 358, cooldown=3),
+        dict(name="Ruel's Ward", kind="buff", amount=0, cooldown=6, mana_cost=0, school="physical", duration=4,
+             self_only=True, stat_mods={}, absorb=630, authored_mechanic="shield")],
+}
+BLOODSAIL_LORE = {
+    "Bosun Harl Greave": "Bosun Harl Greave runs the raider's weather deck with a rope's end and a voice that carries "
+        "across two hulls. He lays that rope across whoever stands in front of him, again and again, until someone "
+        "steps in to take it off them. His swabs run powder kegs up from the hold while he works, and they don't much "
+        "care whose row the keg goes off in. There isn't a hand on that ship who hasn't felt the rope. Most of them "
+        "would tell you it made them better sailors, and a few would tell you it made them pirates.",
+    "Topman Yanni Sear": "Topman Yanni Sear lives in the raider's rigging and comes down out of it like a dropped knife. "
+        "He picks someone from above and lands on them, and whoever stands beside them gets the rest of it. He curses "
+        "the ones he hasn't dropped on yet, an old topman's curse that comes down when it's ready. When the deck gets "
+        "too hot he goes back up the mast, out of reach, and waits. He's the first one over the rail in every "
+        "boarding, and he has never once used the plank.",
+    "First Mate Oskar Vane": "First Mate Oskar Vane holds the raider's hatchway, and he holds it the way first mates do, "
+        "as though the ship would sink if he moved. He clears the hatch with his sabre when anyone crowds it. Anyone "
+        "who gets too close he press-gangs, clapped in irons where they stand, and a healer has to work to get them "
+        "back. No one passes him. That isn't a boast, it's the job, and he's been very good at the job for a long time.",
+    "Captain Ruel Scuttler": "Captain Ruel Scuttler commands the raider from a cabin under the quarterdeck, and he took "
+        "the name from the first ship he ever sank. He keeps a pistol at his belt and takes his time aiming it, and "
+        "he'll put it into whoever looks weakest. When the fight starts to go against him he fights for the ship, "
+        "harder every moment, and at the very end the rot on his old blade goes from one of you to the next. She's "
+        "his, and he'll go down with her before he gives her up.",
+}
+
+AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE, **BLOODSAIL}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE, **BLOODSAIL_LORE}
 
 
 def tagged(kit):
