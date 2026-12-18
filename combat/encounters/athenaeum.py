@@ -23,6 +23,19 @@ LESSONS = {
 }
 
 
+def _late_bell(enc, name, line):
+    """A heroic soft enrage (the 17 Dec 2026 audit): a careless party could stall the Masterwork and the Dean for twice
+    as long as a careful one and still win, so past `late` boss turns the boss hits harder every turn."""
+    late = enc.v("late")
+    if not late or enc.turns <= late:
+        return
+    n = min(enc.v("late_cap"), (enc.turns - late) * enc.v("late_per"))
+    enc.effect_on(enc.boss, "enc_late_bell", name, 99, stat_mods={"damage_dealt_pct": n}, kind="buff")
+    if enc.turns == late + 1:
+        enc.say(line)
+    warn(enc.engine, "late_bell", f"{name}: harder every turn (+{n}%). Finish it.")
+
+
 @rule(DUNGEON)
 class Graduation(Encounter):
     """Lessons live on the party object: party.athenaeum_lessons = [names]. Applied at the start of every fight in the
@@ -166,7 +179,7 @@ class AstronomerVenn(Encounter):
 @boss("The Keeper of the Index")
 class KeeperOfTheIndex(Encounter):
     NORMAL = {"every": 6, "turns": 2, "books": 1, "overdue": 0.5}
-    HEROIC = {"every": 5, "turns": 2, "books": 2, "overdue": 0.9}
+    HEROIC = {"every": 4, "turns": 2, "books": 4, "overdue": 2.6}
     ATLAS = (
         ('Filed Away', 'Every {v:every} turns, files a party member other than the tank into the Index for {turns:turns}, and {v:books} Loose Bookswarm come off the shelves.', {'seen': ('files',)}),
         ('Overdue', "A 2-turn cast while they're filed. If it lands, they take {dmg:overdue} Arcane damage when they're shelved."),
@@ -213,9 +226,10 @@ class KeeperOfTheIndex(Encounter):
 class Masterwork(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"every": 6, "heal": 0.015, "armour": 0.25, "fury": 25, "hp": 0.07, "kit_health": 0.86}
-    HEROIC = {"every": 5, "heal": 0.025, "armour": 0.35, "fury": 35, "hp": 0.08}
+    HEROIC = {"every": 5, "heal": 0.04, "armour": 0.45, "fury": 60, "hp": 0.08, "late": 12, "late_per": 15, "late_cap": 200}
     ATLAS = (
         ('Assistants', 'Every {v:every} turns, builds an assistant, in turn: a Welder that repairs it for {hp:heal} every turn, a Calibrator that makes it deal {pctp:fury} more damage, and a Riveter that makes it take {pct:armour} less damage. Up to three at once.', {'seen': ('builds an assistant',)}),
+        ('Past Tolerance', 'After {v:late} boss turns, deals {pctp:late_per} more damage for every boss turn after that.', {'when': 'late', 'seen': ('Past Tolerance',)}),
     )
     BUILDS = (("welder", "Artifice Apprentice", "a Welder: it repairs the Masterwork every turn"),
               ("calibrator", "Waking Rune Golem", "a Calibrator: it makes the Masterwork hit harder"),
@@ -225,6 +239,7 @@ class Masterwork(Encounter):
         self.built = 0
 
     def boss_turn(self):
+        _late_bell(self, "Past Tolerance", f"{self.boss.name}'s seams glow white. It's running past tolerance.")
         if self.every(self.v("every"), 2) and len(self.adds()) < 3:
             role, creature, what = self.BUILDS[self.built % 3]
             self.built += 1
@@ -261,17 +276,21 @@ class Masterwork(Encounter):
 @boss("Dean Aurelian Vey")
 class DeanVey(Encounter):
     NORMAL = {"tongue": 5, "tongue_dmg": 0.1, "fellow_cut": 0.15, "fellow_hp": 0.06, "dismiss": 4, "turns": 2}
-    HEROIC = {"tongue": 4, "tongue_dmg": 0.12, "fellow_cut": 0.15, "fellow_hp": 0.05, "dismiss": 4, "turns": 2, "kit_damage": 0.85}
+    HEROIC = {"tongue": 4, "tongue_dmg": 0.25, "fellow_cut": 0.22, "fellow_hp": 0.05, "dismiss": 4, "turns": 2, "kit_damage": 0.85,
+              "late": 14, "late_per": 15, "late_cap": 200}
     ATLAS = (
         ('Hold Your Tongue', 'Above 60% health, every {v:tongue} turns: deals {dmg:tongue_dmg} Shadow damage to every caster and silences them for 1 turn.', {'seen': ('Hold your tongue',)}),
         ('The Fellows Stayed', "At 60% health, three Fellow's Revenants rise. Each one alive reduces the damage {boss} takes by {pct:fellow_cut}."),
         ('Dismissed', 'Below 25% health, every {v:dismiss} turns: throws a party member out of the court for {turns:turns}.', {'seen': ('dismissed',)}),
+        ('The Hour Is Late', 'After {v:late} boss turns, deals {pctp:late_per} more damage for every boss turn after that.', {'when': 'late', 'seen': ('The Hour Is Late',)}),
     )
 
     def start(self):
         self.say(f"{self.boss.name} raises a hand. \"Sit down. All of you.\"")
 
     def boss_turn(self):
+        _late_bell(self, "The Hour Is Late", f"\"The hour is late,\" {self.boss.name} says, and something in the court "
+                                             f"goes cold.")
         if self.crossed(0.6, "fellows"):
             self.phase = 2
             self.summon("Fellow's Revenant", 3, role="fellow", hp=self.v("fellow_hp"), damage=0.5)
@@ -323,14 +342,16 @@ class DeanVey(Encounter):
 class FoundingSpecimen(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"cases": 5, "feed": 0.12, "hp": 0.03, "kit_health": 0.82}
-    HEROIC = {"cases": 4, "feed": 0.2, "hp": 0.03}
+    HEROIC = {"cases": 4, "feed": 0.2, "hp": 0.03, "late": 7, "late_per": 40, "late_cap": 300}
     ATLAS = (
         ('Burst Cases', 'Every {v:cases} turns, two Sealed Specimens crawl out of the broken glass.'),
         ('Feed on the Cases', 'A 2-turn cast. Eats every Sealed Specimen left and heals {hp:feed} for each one.', {'seen': ('feeds on', 'reaches for its cases')}),
         ('Divided', 'At 25% health, tears itself in two. Both halves have to die, and each deals 35% less damage.', {'seen': ('tears itself in two',)}),
+        ('Grows Restless', 'After {v:late} boss turns, deals {pctp:late_per} more damage for every boss turn after that.', {'when': 'late', 'seen': ('Grows Restless',)}),
     )
 
     def boss_turn(self):
+        _late_bell(self, "Grows Restless", f"{self.boss.name} strains against the bench, and the straps start to give.")
         held = self.gathered()
         if held:
             food = self.adds("food")
@@ -368,7 +389,7 @@ class FoundingSpecimen(Encounter):
 @boss("The Breach-Queen")
 class BreachQueen(Encounter):
     NORMAL = {"every": 5, "late": 4, "turns": 3, "under": 0.04, "free": 0.05}
-    HEROIC = {"every": 3, "late": 3, "turns": 3, "under": 0.15, "free": 0.2}
+    HEROIC = {"every": 3, "late": 3, "turns": 3, "under": 0.35, "free": 0.2}
     ATLAS = (
         ('Dragged Under', 'Every {v:every} turns, the floor gives under a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:under} Physical damage every turn. Two Breach Gnawers climb out of the hole.'),
         ('The Floor Goes', 'Below 25% health, drags someone under every {v:late} turns.'),
@@ -400,7 +421,7 @@ class BreachQueen(Encounter):
 @boss("The Downward Lens")
 class DownwardLens(Encounter):
     NORMAL = {"base": 0.1, "grow": 1.3, "look": 0.1, "look_every": 4}
-    HEROIC = {"base": 0.16, "grow": 1.5, "look": 0.15, "look_every": 3}
+    HEROIC = {"base": 0.22, "grow": 1.8, "look": 0.25, "look_every": 3}
     ATLAS = (
         ('Held in Focus', 'The beam fixes on a party member other than the tank and burns them every turn: {dmg:base} Arcane damage, multiplied by {v:grow} each turn it stays on them.', {'seen': ('beam swings',)}),
         ('Something Looks Back Up', 'Below 25% health, every {v:look_every} turns: deals {dmg:look} Shadow damage to every party member.'),
@@ -459,8 +480,11 @@ class DownwardLens(Encounter):
 
 @boss("Archmagister Solenne")
 class ArchmagisterSolenne(Encounter):
-    NORMAL = {"crush_at": 6, "crush": 0.6, "warden_cut": 0.3, "warden_hp": 0.08, "fall": 0.04}
-    HEROIC = {"crush_at": 6, "crush": 0.6, "warden_cut": 0.25, "warden_hp": 0.1, "fall": 0.04}
+    # eased on normal (the 17 Dec 2026 audit): careless parties lost every fight and careful ones a third of them
+    NORMAL = {"crush_at": 6, "crush": 0.35, "warden_cut": 0.25, "warden_hp": 0.08, "fall": 0.015, "kit_health": 0.85,
+              "kit_damage": 0.85}
+    HEROIC = {"crush_at": 6, "crush": 1.1, "warden_cut": 0.25, "warden_hp": 0.1, "fall": 0.06, "kit_health": 1.0,
+              "kit_damage": 1.0}
     ATLAS = (
         ("The Founders' Seal", 'Magic. Lays the Seal on a party member. It grows heavier every turn, and at weight {v:crush_at} it crushes them for {dmg:crush} Arcane damage and moves on.'),
         ('Wardens, Hold', "At 60% health, two Founder's Wardens take their places at her side. Each one alive reduces the damage {boss} takes by {pct:warden_cut}.", {'seen': ('Wardens, hold',)}),
