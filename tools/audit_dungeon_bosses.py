@@ -445,6 +445,9 @@ RENAMES = {
     "grevan_gatekeeper": {"Crushing Blow": "Gatekeeper's Haft", "Enrage": "The Gate Holds"},
     "lord_falconcrest": {"Enrage": "Pride of Alterac"},
     "sister_mollis": {"Call the Watchmans": "Call the Watchmen"},
+    # Gurbashi Arena (36-38)
+    "rakjan_ribcracker": {"Enrage": "The Crowd Wants More"},
+    "zulgar_hammerfall": {"Enrage": "Three Generations Deep"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}

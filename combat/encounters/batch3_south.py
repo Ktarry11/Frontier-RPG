@@ -2,7 +2,8 @@
 Batch 3, the south (docs/encounter_rollout.md): Gurbashi Arena (36-38), the Deep Bloom (36-40), and the Bloodsail
 Raider with its Hold (40-42, one dungeon: the Hold is a floor reached through the bow hatch).
 
-GURBASHI ARENA. The rule: blood for the crowd. Every few boss turns the crowd picks out whoever's lowest; if they fall
+GURBASHI ARENA. The rule: blood for the crowd, in Jen'shala's fight only since the 18 Dec 2026 audit. Every few boss
+turns the crowd picks out whoever's lowest; if they fall
 while the crowd is watching, the champion feeds on the roar and hits harder. Keep everyone up.
   Vek'tar the Unbeaten      Works the Body: a blow that softens the tank's armour, stacking; a defensive cooldown stops
                             it stacking. Heroic: Plays to the Rim, harder for every stack on the tank.
@@ -10,11 +11,11 @@ while the crowd is watching, the champion feeds on the roar and hits harder. Kee
                             Heroic: Open the Vents, gathered on everyone (interrupt it).
   Rakjan the Ribcracker     Holds You Still: someone held out of the fight until the party hurts him enough. Heroic:
                             Leans On It, the held one takes a crushing hit each turn.
-  Zul'gar Hammerfall        Sets His Feet: a two-handed blow at the tank two turns out (the tank's defensive). Heroic:
-                            Shears the Plate, the blow leaves the tank open.
-  Jen'shala, the House      Three phases: Breaks the Guard at the tank (brace); from 60%, Gives the Rim a Show, she
-  Favourite (last)          plays to the crowd and the house sends in two pit fighters; from 25%, What the House Paid
-                            For, much harder hits, a race.
+  Zul'gar Hammerfall        Sets His Feet: a two-handed blow at someone other than the tank, two turns out (shield
+                            them). Heroic: at the tank instead, and Shears the Plate leaves them open.
+  Jen'shala, the House      Two light phases: from 60%, Gives the Rim a Show, she plays to the crowd and the house
+  Favourite (last)          sends in two pit fighters; from 25%, What the House Paid For, much harder hits, a race.
+                            Heroic: Breaks the Guard at the tank (brace).
 
 THE DEEP BLOOM. The rule: spores. Every few boss turns the bloom breathes spores over one row, a poison that a cure
 takes off.
@@ -62,11 +63,14 @@ def _row_of(a):
 # ====================================================================== GURBASHI ARENA
 @rule("Gurbashi Arena")
 class BloodForTheCrowd(BossRule):
+    # Jen'shala's fight only since the 18 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights max? I do
+    # want variety"): the house favourite is who the crowd came to see
+    ONLY = ("Jen'shala, the House Favourite",)
     NORMAL = {"every": 5, "turns": 2, "roar": 25}
-    HEROIC = {"every": 4, "turns": 2, "roar": 40}
+    HEROIC = {"every": 4, "turns": 2, "roar": 60}
     ATLAS_NAME = 'Blood for the Crowd'
     ATLAS = (
-        ('Blood for the Crowd', 'Every {v:every} boss turns the crowd picks out the most wounded party member for {turns:turns}. If they fall while the crowd is watching, {boss} deals {pctp:roar} more damage for the rest of the fight, for each one.'),
+        ('Blood for the Crowd', "In Jen'shala's fight, every {v:every} boss turns the crowd picks out the most wounded party member for {turns:turns}. If they fall while the crowd is watching, {boss} deals {pctp:roar} more damage for the rest of the fight, for each one."),
     )
 
     def start(self):
@@ -104,7 +108,7 @@ class BloodForTheCrowd(BossRule):
 class VektarUnbeaten(Encounter):
     OWNS = ("Works the Body", "Plays to the Rim")
     NORMAL = {"every": 3, "per": -0.0, "soft": 0.06, "cap": 5, "rim": 0}
-    HEROIC = {"every": 3, "soft": 0.09, "cap": 5, "rim": 8}
+    HEROIC = {"every": 3, "soft": 0.15, "cap": 5, "rim": 20, "kit_damage": 2.0}
     ATLAS = (
         ('Works the Body', "Every {v:every} turns, a blow that softens the tank: each stack makes them take {pct:soft} more damage, up to {v:cap} stacks. Lasts 10 turns. A braced tank isn't hit.", {'seen': ('Worked Over',)}),
         ('Plays to the Rim', 'Each stack on the tank increases the damage {boss} deals by {pctp:rim}.', {'when': 'rim'}),
@@ -135,7 +139,7 @@ class VektarUnbeaten(Encounter):
 class GratewardMoktal(Encounter):
     OWNS = ("The Floor Gets Hot", "Open the Vents")
     NORMAL = {"every": 4, "heat": 0.06, "vents": 0}
-    HEROIC = {"every": 4, "heat": 0.08, "vents": 0.3, "vents_every": 6, "kit_damage": 0.75}
+    HEROIC = {"every": 4, "heat": 0.16, "vents": 0.6, "vents_every": 5, "kit_damage": 1.8}
     ATLAS = (
         ('The Floor Gets Hot', 'Every {v:every} turns the grates open under one row, then the other: {dmg:heat} Fire damage every turn for 3 turns to each party member in it.'),
         ('Open the Vents', 'Every {v:vents_every} turns, a 2-turn cast. Deals {dmg:vents} Fire damage to every party member.', {'when': 'vents'}),
@@ -175,7 +179,7 @@ class GratewardMoktal(Encounter):
 class RakjanRibcracker(Encounter):
     OWNS = ("Holds You Still", "Leans On It")
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "lean": 0.04}
-    HEROIC = {"every": 5, "turns": 3, "free": 0.09, "lean": 0.12}
+    HEROIC = {"every": 5, "turns": 3, "free": 0.09, "lean": 0.3, "kit_damage": 1.8}
     ATLAS = (
         ('Holds You Still', 'Every {v:every} turns, holds a party member other than the tank: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:lean} Physical damage to them every turn while held.', {'seen': ('Held Still',)}),
     )
@@ -194,10 +198,13 @@ class RakjanRibcracker(Encounter):
 @boss("Zul'gar Hammerfall")
 class ZulgarHammerfall(Encounter):
     OWNS = ("Sets His Feet", "Shears the Plate")
-    NORMAL = {"every": 4, "blow": 0.45, "shear": 0}
-    HEROIC = {"every": 4, "blow": 1.0, "shear": 0.25}
+    # on normal he picks someone other than the tank (the 18 Dec 2026 audit): Vek'tar already asks the Arena's tank
+    # for the defensive, so Zul'gar's normal answer is a shield on whoever he picks
+    NORMAL = {"every": 4, "blow": 0.45, "shear": 0, "tank": False}
+    HEROIC = {"every": 4, "blow": 1.8, "shear": 0.4, "tank": True, "kit_damage": 1.8}
     ATLAS = (
-        ('Sets His Feet', 'Every {v:every} turns, marks the tank and brings the hammer down 2 turns later for {dmg:blow} Physical damage.'),
+        ('Sets His Feet', 'Every {v:every} turns, marks a party member other than the tank and brings the hammer down 2 turns later for {dmg:blow} Physical damage.', {'when': 'blow', 'seen': ('sets his feet',)}),
+        ('Sets His Feet', 'On heroic he marks the tank instead.', {'when': 'tank'}),
         ('Shears the Plate', 'The blow leaves the tank taking {pct:shear} more damage for 3 turns.', {'when': 'shear', 'seen': ('Sheared Plate',)}),
     )
 
@@ -212,9 +219,11 @@ class ZulgarHammerfall(Encounter):
                     self.effect_on(t, "enc_sheared", "Sheared Plate", 3, stat_mods={"damage_taken_pct": self.v("shear")})
             return True
         if not self.telegraphed("feet") and self.every(self.v("every"), 2):
-            t = tank_of(self.engine) or self.pick()
+            tank = tank_of(self.engine)
+            t = (tank or self.pick()) if self.v("tank") else self.pick(exclude=(tank,) if tank else ())
             if t:
-                self.telegraph("feet", t, 2, f"{self.boss.name} sets his feet at {t.name}: defensive cooldown")
+                self.telegraph("feet", t, 2, f"{self.boss.name} sets his feet at {t.name}: "
+                                             + ("defensive cooldown" if t is tank else "shield them"))
         return False
 
     def hint(self, out):
@@ -226,10 +235,12 @@ class ZulgarHammerfall(Encounter):
 @boss("Jen'shala, the House Favourite")
 class JenshalaHouseFavourite(Encounter):
     OWNS = ("Breaks the Guard", "Gives the Rim a Show", "What the House Paid For")
-    NORMAL = {"every": 4, "guard": 0.5, "paid": 40, "pit": 0.06, "kit_damage": 1.25}
-    HEROIC = {"every": 3, "guard": 1.1, "paid": 60, "pit": 0.1, "kit_damage": 2.1}
+    # Breaks the Guard only on heroic (the 18 Dec 2026 audit): Vek'tar asks the Arena's tank for the defensive, so the
+    # normal fight is the pit fighters and the race
+    NORMAL = {"every": 4, "guard": 0, "paid": 40, "pit": 0.06, "kit_damage": 1.25}
+    HEROIC = {"every": 3, "guard": 2.0, "paid": 90, "pit": 0.1, "kit_damage": 3.0}
     ATLAS = (
-        ('Breaks the Guard', 'Every {v:every} turns, marks the tank and breaks their guard 1 turn later for {dmg:guard} Physical damage.'),
+        ('Breaks the Guard', 'Every {v:every} turns, marks the tank and breaks their guard 1 turn later for {dmg:guard} Physical damage.', {'when': 'guard'}),
         ('Gives the Rim a Show', 'At 60% health, two Pit-Bound Gladiators join the fight.', {'seen': ('plays to the rim',)}),
         ('What the House Paid For', 'From 25% health: deals {pctp:paid} more damage for the rest of the fight.'),
     )
@@ -251,7 +262,7 @@ class JenshalaHouseFavourite(Encounter):
             self.effect_on(self.boss, "enc_paid", "What the House Paid For", 99,
                            stat_mods={"damage_dealt_pct": self.v("paid")}, kind="buff")
             warn(self.engine, "paid", "What the House Paid For: much harder hits, race her", None, tank_of(self.engine))
-        if not self.telegraphed("guard") and self.every(self.v("every"), 2):
+        if self.v("guard") and not self.telegraphed("guard") and self.every(self.v("every"), 2):
             t = tank_of(self.engine) or self.pick()
             if t:
                 self.telegraph("guard", t, 1, f"Breaks the Guard at {t.name}: brace")
