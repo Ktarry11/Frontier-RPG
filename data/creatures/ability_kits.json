@@ -50629,7 +50629,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -50647,7 +50647,8 @@
         "amount": 478,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Sentence of the Hive",
@@ -50655,7 +50656,8 @@
         "amount": 707,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Sweep the Threshold",
@@ -50664,7 +50666,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Carapace Locks",
@@ -50679,7 +50682,7 @@
           "stat_mods": {},
           "absorb": 680
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "The Warden Will Not Fall",
@@ -50693,16 +50696,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Threshold Cleave",
         "kind": "damage",
         "amount": 979,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_brood_nurse": [
@@ -50713,7 +50717,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Spit Royal Jelly",
@@ -50721,7 +50725,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Smother",
@@ -50729,7 +50734,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Brood Stench",
@@ -50738,23 +50744,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4
-      },
-      {
-        "name": "Wake the Clutch",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Brood Larva",
-          "template": "vermin_swarm",
-          "kit": "brood_larva",
-          "count": 1,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 5
-        }
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Feed on the Clutch",
@@ -50762,7 +50753,8 @@
         "amount": 408,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Every Egg at Once",
@@ -50776,7 +50768,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "resin_mother_vexith": [
@@ -50787,7 +50780,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Pour the Cell Shut",
@@ -50795,7 +50788,8 @@
         "amount": 308,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Seal in Amber",
@@ -50803,7 +50797,8 @@
         "amount": 455,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Acid Rain",
@@ -50812,7 +50807,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Encase",
@@ -50827,7 +50823,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Dissolving Coat",
@@ -50838,7 +50835,8 @@
         "school": "nature",
         "duration": 4,
         "dispel_type": "poison",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "The Mother's Fury",
@@ -50852,17 +50850,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 140
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorn Burst",
+        "name": "Resin Burst",
         "kind": "damage",
         "amount": 332,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "tunnel_king_ruzzak": [
@@ -50873,7 +50872,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Tunnel Collapse",
@@ -50881,7 +50880,8 @@
         "amount": 492,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Burst From Below",
@@ -50889,7 +50889,8 @@
         "amount": 728,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "The Floor Gives Way",
@@ -50898,7 +50899,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Burrow",
@@ -50917,7 +50919,7 @@
           },
           "absorb": 420
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "King of the Deep",
@@ -50931,17 +50933,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 140
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Whirlwind",
+        "name": "Tunnel Spin",
         "kind": "damage",
         "amount": 532,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "hive_mother_ahnthera": [
@@ -51043,7 +51046,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -51061,7 +51064,8 @@
         "amount": 316,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Consort's Verdict",
@@ -51069,7 +51073,8 @@
         "amount": 468,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Cleave the Court",
@@ -51078,7 +51083,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Living Wall",
@@ -51093,7 +51099,8 @@
           "stat_mods": {
             "armor": 700
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "For the Queen",
@@ -51107,16 +51114,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 144
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Scythe Crush",
         "kind": "damage",
         "amount": 648,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "hidden_cinderwell_zealot": [

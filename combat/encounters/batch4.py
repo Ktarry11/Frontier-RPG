@@ -15,7 +15,8 @@ RULES
                       (heroic: and an imp comes through). Remove the curse. Since the 18 Dec 2026 audit it runs in
                       the Doomlord's fight and the sisters' only; no answer comes up more than twice.
   The Royal Hive      The Swarm Rises: silithid swarmers pour in every few turns, each one nibbling the whole party
-                      every boss turn it lives. Area damage clears them.
+                      every boss turn it lives. Area damage clears them. In the Brood Nurse's fight only since the
+                      18 Dec 2026 audit; no normal answer repeats in the hive.
   The Emberdeep       Living Flame: a magma elemental rises and drives the boss while it lives; it bursts on the
                       front row when it dies. Kill it, and brace the front row as it goes.
   The Rotroot Deeps   The Rot Spreads: a stacking disease that cuts the healing its carrier takes. Cure disease.
@@ -115,8 +116,9 @@ class Doom(BossRule):
 
 @rule("The Royal Hive")
 class TheSwarmRises(BossRule):
-    NORMAL = {"every": 5, "count": 3, "nibble": 0.015, "cap": 4}
-    HEROIC = {"every": 4, "count": 3, "nibble": 0.03, "cap": 4}
+    ONLY = ("The Brood Nurse",)                   # her nursery (18 Dec 2026 audit: one fight in six)
+    NORMAL = {"every": 5, "count": 3, "nibble": 0.025, "cap": 4}
+    HEROIC = {"every": 4, "count": 3, "nibble": 0.06, "cap": 4}
 
     def boss_turn(self):
         swarm = self.adds("swarm")
@@ -452,55 +454,67 @@ class ZargothraxTheUnbound(B4):
 # ====================================================================== THE ROYAL HIVE
 @boss("Hive-Warden Kasz'ar")
 class HiveWardenKaszar(B4):
-    KIT = (0.75, 1.4)
+    """Carapace Locks (hold the burst) and Sentence of the Hive, blow after blow on the tank until someone else covers
+    them."""
+    KIT = (1.42, 1.4)
     MECHS = [M("wall", "Carapace Locks", every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("blow", "Sentence of the Hive", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown")]
+             M("vuln", "Sentence of the Hive", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15))]
 
 
 @boss("The Brood Nurse")
 class TheBroodNurse(B4):
-    KIT = (0.6, 0.6)
-    MECHS = [M("adds", "Wake the Clutch", creatures=("Brood Larva",), per=(8, 12), focus=False),
-             M("cast", "Feed on the Clutch", every=(6, 5), effect="heal", power=(0.06, 0.1))]
+    """The swarm (the Royal Hive's rule) rises in her nursery, and Feed on the Clutch, gathered (interrupt it or it
+    heals her)."""
+    KIT = (0.92, 0.6)
+    MECHS = [M("cast", "Feed on the Clutch", every=(6, 5), effect="heal", power=(0.06, 0.1), punish=(8, 12))]
 
 
 @boss("Resin-Mother Vex'ith")
 class ResinMotherVexith(B4):
+    """Seal in Amber: someone sealed in resin until healing softens it (a healing absorb), and Acid Rain on one row
+    (brace)."""
     KIT = (0.7, 0.9)
-    MECHS = [M("remove", "Seal in Amber", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
-             M("row", "Acid Rain", every=(5, 5), power=(0.3, 0.35), school="nature")]
+    MECHS = [M("absorb", "Seal in Amber", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="nature", punish=(8, 15)),
+             M("row", "Acid Rain", every=(5, 5), first=2, turns=2, power=(0.3, 0.4), school="nature")]
 
 
 @boss("Tunnel-King Ruzzak")
 class TunnelKingRuzzak(B4):
-    KIT = (0.95, 1.4)
-    MECHS = [M("row", "The Floor Gives Way", every=(4, 4), turns=2, power=(0.3, 0.6)),
-             M("blow", "Burst From Below", every=(5, 5), at="other", turns=1, power=(0.35, 0.7))]
+    """Burst From Below at someone marked (brace them; unbraced, it carries through their row) and The Floor Gives Way
+    under everyone, shared (all brace)."""
+    KIT = (3.22, 1.4)
+    MECHS = [M("blow", "Burst From Below", every=(5, 5), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               punish=(6, 12)),
+             M("soak", "The Floor Gives Way", every=(5, 5), first=3, turns=(2, 2), power=(1.2, 2.2))]
 
 
 @boss("Royal Consort Zhir'ak")
 class RoyalConsortZhirak(B4):
+    """Consort's Verdict at the tank two turns out (brace) and Consort's Venom, a stacking poison (cure it)."""
     # kit_health on normal: fought together, the pair ran 36-42 actions each (Kyle's cap is 15-20, 5 Dec 2026)
     NORMAL = {"kit_health": 0.42}
-    KIT = (1.0, 1.4)
-    MECHS = [M("blow", "Consort's Verdict", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown"),
-             M("wall", "Living Wall", every=(6, 6), power=(-0.5, -0.5), turns=2)]
+    KIT = (4.8, 1.4)
+    MECHS = [M("blow", "Consort's Verdict", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), spill=(0.3, 0.5),
+               punish=(8, 12), answer="defensive cooldown"),
+             M("stack", "Consort's Venom", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
+               dispel="poison", answer="cure the poison")]
 
 
 @boss("Hive-Mother Ahn'thera")
 class HiveMotherAhnthera(B4):
     # kit_health on normal: fought together, the pair ran 36-42 actions each (Kyle's cap is 15-20, 5 Dec 2026)
     NORMAL = {"kit_health": 0.42}
-    KIT = (0.75, 0.85)
+    KIT = (1.7, 0.85)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Guard your queen!\" The royal guard pours out of the brood cells.",
                    "The hive's song rises to a scream. It will not end.")
     MECHS = [M("cast", "Deafening Screech", every=(5, 4), effect="silence", turns=(1, 2)),
-             M("adds", "Call the Royal Guard", phase=2, creatures=("Royal Hive Guard",), per=(15, 25)),
+             M("adds", "Call the Royal Guard", phase=2, creatures=("Royal Hive Guard",), per=(15, 25), focus=False),
              M("ramp", "The Hive Will Not End", phase=3, per=(6, 9), cap=(6, 6)),
-             M("blow", "The Queen's Judgement", every=(5, 5), at="lowest", turns=1, power=(0.4, 0.8))]
+             M("doom", "The Queen's Judgement", every=(6, 5), first=3, turns=(3, 3), power=(0.6, 1.2),
+               spill=(0.3, 0.5), dispel="magic", school="nature", punish=(8, 15))]
 
 
 # ====================================================================== THE EMBERDEEP
