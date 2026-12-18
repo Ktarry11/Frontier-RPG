@@ -18886,7 +18886,7 @@
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Searing Blast",
+    "name": "Cinder Snap",
     "text": "Deals 1,283 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
@@ -18895,11 +18895,11 @@
    },
    {
     "name": "Tear Out",
-    "text": "Bleed. Stacks on the tank: deals 156 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 5,647 Physical damage, 40% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Pack-Alpha Cinderhound deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Run Them Down",
-    "text": "Marks a party member other than the tank and strikes 1 turn later for 2,196 Physical damage."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 2,196 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, Pack-Alpha Cinderhound deals 6% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -18920,7 +18920,7 @@
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Searing Blast",
+    "name": "Cinder Snap",
     "text": "Deals 2,381 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
@@ -18929,11 +18929,11 @@
    },
    {
     "name": "Tear Out",
-    "text": "Bleed. Stacks on the tank: deals 180 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Pack-Alpha Cinderhound deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Run Them Down",
-    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Physical damage."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Pack-Alpha Cinderhound deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -18965,7 +18965,7 @@
    },
    {
     "name": "Full Pressure",
-    "text": "Casts for 2 turns, then deals 1,255 Fire damage to every party member."
+    "text": "After 2 turns, deals 7,530 Fire damage shared evenly across the party."
    }
   ],
   "heroic": [
@@ -18995,7 +18995,7 @@
    },
    {
     "name": "Full Pressure",
-    "text": "Casts for 2 turns, then deals 1,355 Fire damage to every party member."
+    "text": "After 2 turns, deals 9,942 Fire damage shared evenly across the party."
    }
   ]
  },
@@ -19003,27 +19003,27 @@
   "normal": [
    {
     "name": "Carved Hammer",
-    "text": "Deals 607 Physical damage to one party member."
+    "text": "Deals 2,415 Physical damage to one party member."
    },
    {
     "name": "Hexagon Slam",
-    "text": "Deals 2,369 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 9,415 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Columnar Fall",
-    "text": "Deals 741 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,947 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Columnar",
-    "text": "Deals 1,094 Physical damage to one party member. Also increases Basalt Guardian Vok's armour by 700 and reduces Basalt Guardian Vok's physical damage taken by 20% for 4 turns. Cooldown: 4 turns."
+    "text": "Deals 4,348 Physical damage to one party member. Also increases Basalt Guardian Vok's armour by 700 and reduces Basalt Guardian Vok's physical damage taken by 20% for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 1,040 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Column Spin",
+    "text": "Deals 4,135 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 239 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 951 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Unbroken Stone",
@@ -19037,27 +19037,27 @@
   "heroic": [
    {
     "name": "Carved Hammer",
-    "text": "Deals 1,492 Physical damage to one party member."
+    "text": "Deals 5,252 Physical damage to one party member."
    },
    {
     "name": "Hexagon Slam",
-    "text": "Deals 5,825 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 20,498 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Columnar Fall",
-    "text": "Deals 1,824 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 6,418 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Columnar",
-    "text": "Deals 2,686 Physical damage to one party member. Also increases Basalt Guardian Vok's armour by 700 and reduces Basalt Guardian Vok's physical damage taken by 20% for 4 turns. Cooldown: 4 turns."
+    "text": "Deals 9,451 Physical damage to one party member. Also increases Basalt Guardian Vok's armour by 700 and reduces Basalt Guardian Vok's physical damage taken by 20% for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 2,557 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Column Spin",
+    "text": "Deals 9,002 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 588 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 2,070 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Unbroken Stone",
@@ -19073,77 +19073,77 @@
   "normal": [
    {
     "name": "Attack",
-    "text": "Deals 340 Fire damage to one party member."
+    "text": "Deals 481 Fire damage to one party member."
    },
    {
     "name": "Lava in the Wound",
-    "text": "Deals 898 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,269 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Strike From the Lake",
-    "text": "Deals 1,329 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,878 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lava Wave",
+    "text": "Deals 588 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Submerged",
-    "text": "Deals 867 Physical damage to one party member. Shields The Molten Serpent for 444 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
+    "text": "Deals 1,226 Physical damage to one party member. Shields The Molten Serpent for 444 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
    },
    {
     "name": "Boiling Over",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Flame Lance",
-    "text": "Deals 1,840 Fire damage to one party member. Cooldown: 4 turns."
+    "name": "Magma Spit",
+    "text": "Deals 2,601 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Lingering Embers",
-    "text": "Magic. Deals 133 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Magic. Deals 189 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Coil and Crush",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Molten Serpent takes 4,628 damage. Deals 193 Physical damage to them every turn while held."
-   },
-   {
-    "name": "Lava Wave",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,935 Fire damage to each party member in it."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Fire damage. Each time it lands unanswered, the Molten Serpent deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 643 Fire damage to one party member."
+    "text": "Deals 772 Fire damage to one party member."
    },
    {
     "name": "Lava in the Wound",
-    "text": "Deals 1,696 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,035 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Strike From the Lake",
-    "text": "Deals 2,512 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,013 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lava Wave",
+    "text": "Deals 943 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Submerged",
-    "text": "Deals 1,639 Physical damage to one party member. Shields The Molten Serpent for 444 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
+    "text": "Deals 1,967 Physical damage to one party member. Shields The Molten Serpent for 444 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
    },
    {
     "name": "Boiling Over",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Flame Lance",
-    "text": "Deals 3,476 Fire damage to one party member. Cooldown: 4 turns."
+    "name": "Magma Spit",
+    "text": "Deals 4,171 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Lingering Embers",
-    "text": "Magic. Deals 253 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Magic. Deals 304 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Coil and Crush",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Molten Serpent takes 7,611 damage. Deals 225 Physical damage to them every turn while held."
-   },
-   {
-    "name": "Lava Wave",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Fire damage to each party member in it."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Fire damage. Each time it lands unanswered, the Molten Serpent deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -19151,49 +19151,11 @@
   "normal": [
    {
     "name": "Prophecy of Ash",
-    "text": "Deals 327 Fire damage to one party member."
-   },
-   {
-    "name": "The Ring Answers",
-    "text": "Deals 1,278 Fire damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Everything Burns the Same",
-    "text": "Deals 400 Fire damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Read Every Weakness",
-    "text": "Deals 353 Fire damage to every party member. Also increases the target's magic damage taken by 15% and physical damage taken by 15% for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Flame Wave",
-    "text": "Deals 648 Fire damage to every party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Lingering Embers",
-    "text": "Magic. Deals 128 Fire damage to every party member every turn for 4 turns. Cooldown: 8 turns."
-   },
-   {
-    "name": "Scorching Wave",
-    "text": "Deals 295 Fire damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
-   },
-   {
-    "name": "Read to the Weakest",
-    "text": "Marks the most wounded party member and strikes 1 turn later for 2,320 Fire damage."
-   },
-   {
-    "name": "The Last Prophecy",
-    "text": "Casts for 2 turns, then deals 1,326 Fire damage to every party member."
-   }
-  ],
-  "heroic": [
-   {
-    "name": "Prophecy of Ash",
     "text": "Deals 641 Fire damage to one party member."
    },
    {
     "name": "The Ring Answers",
-    "text": "Deals 2,500 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,502 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Everything Burns the Same",
@@ -19201,11 +19163,11 @@
    },
    {
     "name": "Read Every Weakness",
-    "text": "Deals 691 Fire damage to every party member. Also increases the target's magic damage taken by 15% and physical damage taken by 15% for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 692 Fire damage to every party member. Also increases the target's magic damage taken by 15% and physical damage taken by 15% for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Flame Wave",
-    "text": "Deals 1,269 Fire damage to every party member. Cooldown: 4 turns."
+    "name": "Ash Sermon",
+    "text": "Deals 1,270 Fire damage to every party member. Cooldown: 4 turns."
    },
    {
     "name": "Lingering Embers",
@@ -19213,15 +19175,53 @@
    },
    {
     "name": "Scorching Wave",
-    "text": "Deals 576 Fire damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+    "text": "Deals 577 Fire damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
    },
    {
     "name": "Read to the Weakest",
-    "text": "Marks the most wounded party member and strikes 1 turn later for 3,163 Fire damage."
+    "text": "Casts at the most wounded party member for 2 turns, then deals 2,652 Fire damage. Each time it lands unanswered, Flame Oracle Ysmel deals 6% more damage for the rest of the fight."
    },
    {
     "name": "The Last Prophecy",
-    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 3,978 Fire damage to them, and 30% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Flame Oracle Ysmel deals 8% more damage for the rest of the fight."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Prophecy of Ash",
+    "text": "Deals 1,249 Fire damage to one party member."
+   },
+   {
+    "name": "The Ring Answers",
+    "text": "Deals 4,874 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Everything Burns the Same",
+    "text": "Deals 1,526 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Read Every Weakness",
+    "text": "Deals 1,349 Fire damage to every party member. Also increases the target's magic damage taken by 15% and physical damage taken by 15% for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ash Sermon",
+    "text": "Deals 2,475 Fire damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Lingering Embers",
+    "text": "Magic. Deals 491 Fire damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+   },
+   {
+    "name": "Scorching Wave",
+    "text": "Deals 1,123 Fire damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+   },
+   {
+    "name": "Read to the Weakest",
+    "text": "Casts at the most wounded party member for 2 turns, then deals 3,615 Fire damage. Each time it lands unanswered, Flame Oracle Ysmel deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Last Prophecy",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Fire damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Flame Oracle Ysmel deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -19229,69 +19229,69 @@
   "normal": [
    {
     "name": "Attack",
-    "text": "Deals 332 Fire damage to one party member."
+    "text": "Deals 753 Fire damage to one party member."
    },
    {
     "name": "Shoulder the Floor",
-    "text": "Deals 876 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,987 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Molten Core Exposed",
-    "text": "Deals 1,296 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,939 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Heat of the Deep",
+    "text": "Deals 809 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "The Heart Beats Faster",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Flame Wave",
-    "text": "Deals 568 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Heartbeat Heat",
+    "text": "Deals 1,288 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Lingering Embers",
-    "text": "Magic. Deals 130 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Heat of the Deep",
-    "text": "Casts for 2 turns, then deals 1,326 Fire damage to every party member."
+    "text": "Magic. Deals 296 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Stone Through the Crack",
-    "text": "Marks the tank and strikes 2 turns later for 2,983 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 2,983 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, the Mountain's Heart deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 722 Fire damage to one party member."
+    "text": "Deals 1,212 Fire damage to one party member."
    },
    {
     "name": "Shoulder the Floor",
-    "text": "Deals 1,904 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,198 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Molten Core Exposed",
-    "text": "Deals 2,815 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,729 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Heat of the Deep",
+    "text": "Deals 1,302 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "The Heart Beats Faster",
     "text": "Increases attack power by 152 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Flame Wave",
-    "text": "Deals 1,234 Fire damage to every party member. Cooldown: 5 turns."
+    "name": "Heartbeat Heat",
+    "text": "Deals 2,073 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Lingering Embers",
-    "text": "Magic. Deals 283 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Heat of the Deep",
-    "text": "Casts for 2 turns, then deals 2,033 Fire damage to every party member."
+    "text": "Magic. Deals 476 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Stone Through the Crack",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, the Mountain's Heart deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -19299,19 +19299,19 @@
   "normal": [
    {
     "name": "Attack",
-    "text": "Deals 427 Fire damage to one party member."
+    "text": "Deals 599 Fire damage to one party member."
    },
    {
     "name": "Crater Wall",
-    "text": "Deals 1,128 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,579 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rain of Fire",
-    "text": "Deals 522 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 732 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Lingering Embers",
-    "text": "Magic. Deals 168 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Magic. Deals 235 Fire damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Falling Lava",

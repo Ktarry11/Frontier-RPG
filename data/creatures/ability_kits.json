@@ -47856,7 +47856,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Hamstring",
@@ -47864,7 +47864,8 @@
         "amount": 268,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Tear Out",
@@ -47872,7 +47873,8 @@
         "amount": 397,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Run Them Down",
@@ -47881,7 +47883,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Blood Up",
@@ -47896,7 +47899,8 @@
           "stat_mods": {
             "attack_power": 54
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Pack's Blood",
@@ -47910,16 +47914,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 144
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Searing Blast",
+        "name": "Cinder Snap",
         "kind": "damage",
         "amount": 551,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "thrass_the_geyser_spirit": [
@@ -47961,7 +47966,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Rune Shock",
@@ -47969,7 +47974,8 @@
         "amount": 325,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Hexagon Slam",
@@ -47977,7 +47983,8 @@
         "amount": 481,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Columnar Fall",
@@ -47986,7 +47993,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Columnar",
@@ -48002,7 +48010,8 @@
             "armor": 700,
             "physical_damage_taken_pct": -20
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Unbroken Stone",
@@ -48016,17 +48025,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 148
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Whirlwind",
+        "name": "Column Spin",
         "kind": "damage",
         "amount": 352,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_molten_serpent": [
@@ -48037,7 +48047,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Lava in the Wound",
@@ -48045,7 +48055,8 @@
         "amount": 325,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Strike From the Lake",
@@ -48053,7 +48064,8 @@
         "amount": 481,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Lava Wave",
@@ -48062,7 +48074,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Submerged",
@@ -48081,7 +48094,7 @@
           },
           "absorb": 444
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Boiling Over",
@@ -48095,16 +48108,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 148
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Lance",
+        "name": "Magma Spit",
         "kind": "damage",
         "amount": 666,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "flame_oracle_ysmel": [
@@ -48115,7 +48129,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Read to the Weakest",
@@ -48123,7 +48137,8 @@
         "amount": 334,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "The Ring Answers",
@@ -48131,7 +48146,8 @@
         "amount": 494,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Everything Burns the Same",
@@ -48140,7 +48156,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Read Every Weakness",
@@ -48157,7 +48174,7 @@
             "physical_damage_taken_pct": 15
           }
         },
-        "boss_rework": "turns_pass",
+        "boss_rework": "audit",
         "is_aoe": true
       },
       {
@@ -48172,17 +48189,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 152
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Wave",
+        "name": "Ash Sermon",
         "kind": "damage",
         "amount": 418,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_mountains_heart": [
@@ -48193,7 +48211,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -48213,7 +48231,8 @@
         "amount": 334,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Molten Core Exposed",
@@ -48221,7 +48240,8 @@
         "amount": 494,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Heat of the Deep",
@@ -48230,7 +48250,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "The Heart Beats Faster",
@@ -48244,17 +48265,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 152
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Wave",
+        "name": "Heartbeat Heat",
         "kind": "damage",
         "amount": 361,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_caldera": [

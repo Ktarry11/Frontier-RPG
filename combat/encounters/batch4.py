@@ -18,7 +18,8 @@ RULES
                       every boss turn it lives. Area damage clears them. In the Brood Nurse's fight only since the
                       18 Dec 2026 audit; no normal answer repeats in the hive.
   The Emberdeep       Living Flame: a magma elemental rises and drives the boss while it lives; it bursts on the
-                      front row when it dies. Kill it, and brace the front row as it goes.
+                      front row when it dies. Kill it, and brace the front row as it goes. In the Serpent's and the
+                      Mountain's Heart's fights only since the 18 Dec 2026 audit; no normal answer repeats.
   The Rotroot Deeps   The Rot Spreads: a stacking disease that cuts the healing its carrier takes. Cure disease.
   Scholomance         Taking Notes: a student turns up and takes notes; if he's still writing two boss turns later,
                       the boss has learned the lesson and hits harder for the rest of the fight. Kill or interrupt
@@ -139,6 +140,7 @@ class TheSwarmRises(BossRule):
 
 @rule("The Emberdeep")
 class LivingFlame(BossRule):
+    ONLY = ("The Molten Serpent", "The Mountain's Heart")   # 18 Dec 2026 audit: two fights of seven
     NORMAL = {"every": 6, "hp": 0.05, "drive": 15, "burst": 0.15}
     HEROIC = {"every": 6, "hp": 0.05, "drive": 25, "burst": 0.3}
 
@@ -520,57 +522,71 @@ class HiveMotherAhnthera(B4):
 # ====================================================================== THE EMBERDEEP
 @boss("Pack-Alpha Cinderhound")
 class PackAlphaCinderhound(B4):
+    """Tear Out, again and again on the tank until someone else covers them, and Run Them Down at someone marked
+    (brace them; unbraced, it carries through their row)."""
     KIT = (0.7, 0.65)
-    MECHS = [M("stack", "Tear Out", every=(3, 3), at="tank", cap=(4, 4), power=(0.025, 0.04), cure="bleed",
-               answer="a tourniquet or heal through it"),
-             M("blow", "Run Them Down", every=(4, 4), at="other", turns=1, power=(0.35, 0.7))]
+    MECHS = [M("vuln", "Tear Out", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("blow", "Run Them Down", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               punish=(6, 12))]
 
 
 @boss("Thrass, the Geyser Spirit")
 class ThrassTheGeyserSpirit(B4):
+    """Boiling Column on one row (brace) and Full Pressure, the whole geyser through everyone, shared (all brace)."""
     KIT = (0.75, 0.7)
     MECHS = [M("row", "Boiling Column", every=(4, 4), turns=2, power=(0.3, 0.45), school="fire"),
-             M("cast", "Full Pressure", every=(6, 5), power=(0.2, 0.3), school="fire")]
+             M("soak", "Full Pressure", every=(6, 5), first=3, turns=(2, 2), power=(1.2, 2.2), school="fire")]
 
 
 @boss("Basalt Guardian Vok")
 class BasaltGuardianVok(B4):
+    """Unbroken Stone (hold the burst) and Rune Shock, someone held (a magic dispel)."""
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.7}
-    MECHS = [M("wall", "Unbroken Stone", every=(5, 5), power=(-0.6, -0.7), turns=2),
+    KIT = (2.98, 1.0)
+    MECHS = [M("wall", "Unbroken Stone", every=(7, 6), power=(-0.6, -0.7), turns=2),
              M("hold", "Rune Shock", every=(6, 6), count=(1, 2), turns=(1, 1))]
 
 
 @boss("The Molten Serpent")
 class TheMoltenSerpent(B4):
+    """The Living Flame (the Emberdeep's rule) rises in its lake, and Coil and Crush: someone held in its coils until
+    healing pulls them out (a healing absorb)."""
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.72}
-    MECHS = [M("remove", "Coil and Crush", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05)),
-             M("row", "Lava Wave", every=(5, 5), power=(0.3, 0.4), school="fire")]
+    KIT = (1.06, 1.0)
+    MECHS = [M("absorb", "Coil and Crush", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="fire", punish=(8, 15))]
 
 
 @boss("Flame Oracle Ysmel")
 class FlameOracleYsmel(B4):
-    KIT = (0.7, 0.9)
-    MECHS = [M("blow", "Read to the Weakest", every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7), school="fire",
-               answer="heal them up or shield them"),
-             M("cast", "The Last Prophecy", every=(5, 5), power=(0.2, 0.4), school="fire")]
+    """Read to the Weakest, gathered at whoever's lowest (interrupt it), and The Last Prophecy, a countdown on someone
+    (remove the curse, or brace when it falls)."""
+    KIT = (1.37, 0.9)
+    MECHS = [M("cast", "Read to the Weakest", every=(5, 4), at="lowest", effect="hit", power=(0.4, 0.8), school="fire",
+               punish=(6, 12)),
+             M("doom", "The Last Prophecy", every=(6, 5), first=3, turns=(3, 3), power=(0.6, 1.2), spill=(0.3, 0.5),
+               dispel="curse", school="fire", punish=(8, 15))]
 
 
 @boss("The Mountain's Heart")
 class TheMountainsHeart(B4):
+    """The Living Flame (the Emberdeep's rule) is its own blood, and Stone Through the Crack at the tank two turns out
+    (brace)."""
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.79}
-    MECHS = [M("cast", "Heat of the Deep", every=(5, 4), power=(0.2, 0.45), school="fire"),
-             M("blow", "Stone Through the Crack", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown")]
+    KIT = (1.7, 1.0)
+    MECHS = [M("blow", "Stone Through the Crack", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), spill=(0.3, 0.5),
+               punish=(8, 12), answer="defensive cooldown")]
 
 
 @boss("The Caldera")
 class TheCaldera(B4):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.67}
-    KIT = (0.65, 1.0)
+    KIT = (0.91, 1.0)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("The mountain stirs. Lava lords rise out of the crater lake.",
                    "The volcano wakes. The whole caldera is coming up.")
