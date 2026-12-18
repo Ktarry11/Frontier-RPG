@@ -882,8 +882,44 @@ carries the same generic kit, and the old bosses' heroic sides were never rework
   well (Kyle, "Yes, richer kits").
 - **First:** a dungeon for Caelora's 40-42 gap (none between Vorgrun Hall at 39 and the Admiralty Yards at 43).
 - Also on it: the calibrator's shared-tank bug (first on the heroic side), the soft or hard heroics already listed
-  (Sexton, Krrik, Bjarnok, Morrow, Asvra, Ashenmaw, Vell, Bellringer, Kessa, Vantren, Morvaine, Brunn Halloway), and fifteen rules
+  (Sexton, Krrik, Bjarnok, Morrow, Asvra, Ashenmaw, Vell, Bellringer, Kessa, Vantren, Morvaine, Brunn Halloway, Grulgash), and fifteen rules
   with no Atlas text.
+
+### Audited: Ragefire Chasm (13-17), 17 Dec 2026
+
+- **The rule** (the Searing Blade's chanting Invoker) used to run in all seven fights and Grokk's; it runs in two of
+  eight now, Jergosh's and Grulgash's (`BossRule.ONLY`, new in combat/encounters/base.py).
+- **Seven bosses, seven answers.** Three fights asked for kill priority on top of the rule, and two asked the tank to
+  brace. Now: Oggleflint's troggs go for the healer (taunt), Taragaman's Molten Hide (hold melee), Jergosh's Dark
+  Mending (interrupt), Bazzalan's Venom on the tank (cure the poison), Grulgash's Pit-Hammer (the tank's defensive),
+  Zhurra's Blood Hex jumping person to person (remove the curse), Cinderfang's Cinder Spray on a row (brace).
+  Oggleflint, Bazzalan, Zhurra and Cinderfang are on the pattern library now; the heroic twists are a shared roar,
+  Fire Nova, Searing Chains, a Garrote, the quake, Hex of Weakness and Pyroclasm.
+- **Kits** (tools/audit_dungeon_bosses.py): each boss's own, with the shared generic moves gone (Crushing Blow and
+  Enrage on three bosses, Shadow Rend and Wave of Dread on two, Searing Blast and Inferno Surge on two). Grulgash's and
+  Taragaman's basic attacks shared a name with their own mechanics, so the script had been silencing them.
+- **Heroic rows** refitted with a fresh tank for each boss (the calibrator's shared-tank skew, first on the heroic
+  list, is gone for Ragefire).
+- **Lore**: Bazzalan's shamans, Zhurra's blood mending and Cinderfang's frenzy rewritten to the new fights.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Oggleflint | 8/8 / 8/8 | 6/12 / 9/12 |
+| Taragaman the Hungerer | 8/8 / 8/8 | 0/8 / 8/8 |
+| Jergosh the Invoker | 8/8 / 8/8 | 0/8 / 7/8 |
+| Bazzalan | 8/8 / 8/8 | 3/8 / 8/8 |
+| Grulgash the Pitbreaker | 8/8 / 8/8 | 10/12 / 12/12 (soft) |
+| Acolyte Zhurra Bloodhex | 8/8 / 8/8 | 2/8 / 8/8 |
+| Cinderfang | 12/12 / 12/12 | 1/8 / 6/8 |
+
+Under 20 the normal target is careless about 90%, smart nearly always (the 30 Nov retune), so these are on it.
+
+**Found on the way: heroic set damage is sized at the boss's normal level.** `set_damage` multiplies by a geared tank's
+health at `boss.level`, and on a heroic run an old dungeon's boss keeps its normal level, so Ragefire's heroic hits are
+sized against a level-17 tank (about 1,000 health, against 4,500 at 60). Every heroic below 60 was tuned with this in
+place, so the engine isn't changed; heroic powers in low dungeons simply read about four times larger than at 60.
+Grulgash's heroic still doesn't separate: the smart tank's defensive goes up at the warning and can be gone or on
+cooldown when the next hammer lands. On the audit list.
 
 ## Feedback
 

@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""The old-dungeon audit (docs/encounter_rollout.md, "The old-dungeon audit"): each boss's kit written for who it is,
+and the Atlas lore that describes its fight kept true. Idempotent. Dungeons are added low to high as they're done.
+
+    PYTHONPATH=. python3 tools/audit_dungeon_bosses.py [--dry]
+
+Kyle, 17 Dec 2026: "dont make bosses boring. Each dungeon should be memorable!" and, on dungeon-wide rules, "for
+teaching maybe about 25-30% of the fights max? I do want variety". The fights themselves are in each dungeon's own
+script under combat/encounters/; this file holds what those scripts don't: the kits and the lore.
+
+The old kits came out of tools/generate_creatures.py, tools/rework_boss_kits.py and tools/fix_dungeon_boss_turns.py,
+so neighbouring bosses shared the same generic moves (Crushing Blow, Enrage, Shadow Rend, Wave of Dread, Searing
+Blast, Inferno Surge), and some kits carried a move with the same name as the boss's own mechanic, which the script
+silences (Grulgash's and Taragaman's basic attacks among them). Each kit here is the boss's own: a basic attack, the
+moves that make it who it is, a desperation move late in the fight, and any summon its script needs. The amounts
+keep each boss's old weight, so the fights' tuning still holds; the script's KIT weight tunes the rest.
+
+Every ability is tagged boss_rework "audit", and the kit's cached original is dropped from tools/boss_kits_base.json,
+so tools/rework_boss_kits.py treats it as authored and never rebuilds it from the generic one.
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from tools.build_return_voyage_content import KITS, dmg, dot  # noqa: E402
+from tools.build_tempest_openworld import stun  # noqa: E402
+from tools.build_plaguelands_dungeons_content import heal  # noqa: E402
+
+BASE = ROOT / "tools/boss_kits_base.json"
+TAG = "audit"
+
+
+def phase(name, ap, school="physical", below=0.35):
+    """The desperation move: once, late, the boss hits harder for the rest of the fight."""
+    return dict(name=name, kind="buff", amount=0, cooldown=99, mana_cost=0, school=school, duration=30,
+                self_only=True, hp_below=below, stat_mods={"attack_power": ap})
+
+
+def summon(name, creature, template, kit, count=1, max_alive=2, casts=3, cooldown=6):
+    return dict(name=name, kind="summon", amount=0, cooldown=cooldown, mana_cost=0,
+                summon={"name": creature, "template": template, "kit": kit, "count": count, "level_offset": -1,
+                        "max_alive": max_alive, "max_casts": casts})
+
+
+# ============================================================================== RAGEFIRE CHASM (13-17)
+# The Searing Blade's rule now reaches two fights of eight (Jergosh and Grulgash), and no boss's own fight asks for
+# kill priority any more: Oggleflint's troggs go for the healer (taunt), Bazzalan poisons the tank (cure), Zhurra's
+# hex jumps (remove the curse), Cinderfang sprays a row (brace).
+RAGEFIRE = {
+    "oggleflint": [
+        dmg("Trogg Cleaver", 95), dmg("Boulder Maul", 156, cooldown=3),
+        stun("Thick-Skulled Headbutt", 70, cooldown=6),
+        dot("Filthy Claws", 20, 4, 3, school="nature", dispel_type="disease"),
+        summon("Warband Bellow", "Ragefire Trogg", "humanoid_warrior", "ragefire_trogg", count=2, cooldown=5),
+        phase("Last Trogg Standing", 40)],
+    "taragaman_the_hungerer": [
+        dmg("Infernal Claw", 103, school="fire"), dmg("Lava Burst", 179, cooldown=4, school="fire"),
+        dot("Hungering Flames", 26, 3, 3, school="fire", dispel_type="magic"),
+        dmg("Devour Heat", 120, cooldown=5, school="fire", lifesteal=0.5),
+        phase("Gorged on Fire", 45, school="fire")],
+    "jergosh_the_invoker": [
+        dmg("Shadow Bolt", 92, school="shadow"), dmg("Searing Pain", 150, cooldown=4, school="fire"),
+        dot("Immolate", 24, 3, 3, school="fire", dispel_type="magic"),
+        dot("Curse of Agony", 18, 5, 5, school="shadow", dispel_type="curse"),
+        dmg("Invoker's Pact", 70, cooldown=5, school="shadow", is_aoe=True)],
+    "bazzalan": [
+        dmg("Sinister Strike", 111), dmg("Gouging Cut", 160, cooldown=3),
+        stun("Kidney Shot", 70, cooldown=6),
+        dmg("Void Shroud", 90, cooldown=4, school="shadow"),
+        phase("Blade of the Searing Blade", 45)],
+    "grulgash_pitbreaker": [
+        dmg("Hammer Swing", 108), dmg("Bone-Breaker", 184, cooldown=5),
+        dmg("Miner's Fury", 87, cooldown=4, is_aoe=True),
+        dmg("Thrown Ore", 120, cooldown=4),
+        phase("Seam-Rage", 40)],
+    "zhurra_bloodhex": [
+        dmg("Blood Bolt", 95, school="shadow"), dmg("Sanguine Lash", 150, cooldown=4, school="shadow"),
+        dot("Leeching Rite", 22, 4, 4, school="shadow", dispel_type="magic"),
+        dmg("Bloodletting", 68, cooldown=5, school="shadow", is_aoe=True)],
+    "cinderfang": [
+        dmg("Searing Fangs", 103, school="fire"), dmg("Molten Pounce", 140, cooldown=4, school="fire"),
+        dot("Cinderstorm", 24, 3, 3, school="fire", dispel_type="magic"),
+        dmg("Tail Lash", 90, cooldown=4),
+        phase("Kindled", 40, school="fire")],
+}
+RAGEFIRE_LORE = {
+    "Bazzalan": "Every cult needs a blade, and the Searing Blade's is Bazzalan. He sits on an obsidian throne at the "
+                "far end of the chasm, in a hall that was an orc shrine long before the cult took it, and he waits "
+                "there far more than he moves. He hates the troggs with a patience that frightens his own people. He "
+                "coats his blades in a venom of his own making, and it builds in whoever's standing in front of him "
+                "until somebody cures it. He doesn't shout and he doesn't pose. He waits for you to look at the wrong "
+                "corner of the room.",
+    "Acolyte Zhurra Bloodhex": "The Searing Blade doesn't burn its offerings for show. The ash is a reagent, the "
+                               "reagent is a curse, and Acolyte Zhurra Bloodhex is the hand that lays it. She's the "
+                               "cult's priestess in all but title, and her blood hex doesn't stay where she puts it: "
+                               "it jumps from one of you to the next until somebody lifts it. Zurm, the alchemist who "
+                               "traced the ash back to her, says she's the most careful person in the whole cult. He "
+                               "means it as a warning, because somebody that careful with curses has usually been at "
+                               "it a long time.",
+    "Cinderfang": "Cinderfang is a salamander the size of a wolf, and it wasn't on the lava lake's shore a year ago. "
+                  "Since the lake started burning hotter it has grown fast and mean and taken the whole shore for "
+                  "itself. The troggs named it and give it a wide berth. Rethok, a hunter who only hunts what "
+                  "threatens the herds, has put it on his list of animals he means to bring home. It's a short list, "
+                  "and he'd like to keep it that way. When it rears back, it sprays burning cinders across a whole "
+                  "line of whoever's in front of it.",
+}
+
+AUDITED = {**RAGEFIRE}
+LORE = {**RAGEFIRE_LORE}
+
+
+def tagged(kit):
+    return [dict(a, boss_rework=TAG) for a in kit]
+
+
+def main():
+    dry = "--dry" in sys.argv
+    raw = KITS.read_text(encoding="utf-8")
+    doc = json.loads(raw)
+    missing = [k for k in AUDITED if k not in doc["kits"]]
+    if missing:
+        print("no such kits:", missing)
+        return 1
+    from tools.build_tempest_quests import voice_problems
+    bad = [f"lore {k}: {p}" for k, t in LORE.items() for p in voice_problems(t)]
+    if bad:
+        print("\n".join(bad))
+        return 1
+    if dry:
+        print(f"dry run clean: {len(AUDITED)} kits, {len(LORE)} lore entries")
+        return 0
+    for k, kit in AUDITED.items():
+        doc["kits"][k] = tagged(kit)
+    from tools import build_gilded_canopy_content as GCC
+    GCC._write(KITS, doc, raw)
+    if BASE.exists():
+        base = json.loads(BASE.read_text(encoding="utf-8"))
+        gone = [k for k in AUDITED if base.pop(k, None) is not None]
+        if gone:
+            BASE.write_text(json.dumps(base, indent=1) + "\n", encoding="utf-8")
+    from tools.atlas_lore import write_lore
+    write_lore(LORE)
+    print(f"{len(AUDITED)} boss kits authored, {len(LORE)} lore entries written")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
