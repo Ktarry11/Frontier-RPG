@@ -241,6 +241,28 @@ def pattern_text(enc, m):
             t.append(f"The target takes {n(p('open') * 100)}% more damage for 3 turns.")
         if m.kw.get("stun"):
             t.append("Stuns the target for 1 turn.")
+        if p("spill", 0):
+            t.append(f"If the target isn't braced, {n(p('spill') * 100)}% of the damage carries to everyone else in "
+                     f"their row.")
+    elif k == "slow":
+        c = p("count", 1)
+        who = AT.get(m.kw.get("at", "healer")) if c <= 1 else f"{c} party members"
+        t.append(f"{tag(m.kw.get('dispel', 'curse'))}Slows {who}: Haste reduced by {n(p('power', 40))} for "
+                 f"{turns(p('turns', 4))}.")
+    elif k == "doom":
+        t.append(f"{tag(m.kw.get('dispel', 'magic'))}Dooms {AT.get(m.kw.get('at', 'other'))}. After "
+                 f"{turns(p('turns', 3))} it deals {n(sd(p('power', 0.8)))} {sc} damage to them, and "
+                 f"{n(p('spill', 0.4) * 100)}% of that to everyone else in their row. Halved if they're braced.")
+    elif k == "vuln":
+        t.append(f"Each use adds a stack to the tank: {n(p('per', 0.1) * 100)}% more damage taken per stack. At "
+                 f"{p('cap', 4)} stacks it strikes the tank for {n(sd(p('power', 1.0)))} {sc} damage, "
+                 f"{n(p('spill', 0.5) * 100)}% of which carries to the rest of the front row. At "
+                 f"{p('cap', 4) - 1} stacks, a shield or defensive cast on the tank by someone else removes them all.")
+    elif k == "absorb":
+        t.append(f"Seals a party member other than the tank or healer inside a healing absorb worth "
+                 f"{n(p('fill', 0.25) * 100)}% of their health. They can't act until healing fills it. If it isn't "
+                 f"filled within {turns(p('turns', 4))}, {n(p('burst', 0.6) * 100)}% of what's left strikes the whole "
+                 f"party as {sc} damage.")
     elif k == "row":
         t.append(f"Marks one row and strikes it {turns(p('turns', 2))} later, dealing {n(sd(p('power')))} {sc} damage "
                  f"to each party member in it.")
@@ -310,6 +332,9 @@ def pattern_text(enc, m):
     elif k == "spread":
         t.append(f"{tag(m.kw.get('dispel', 'magic'))}Deals {n(sd(p('power', 0.04)))} {sc} damage every turn. Each "
                  f"turn it moves to another party member.")
+    if p("punish", 0) and k in ("blow", "doom", "vuln", "absorb"):
+        t.append(f"Each time it lands unanswered, {enc.boss.name} deals {n(p('punish'))}% more damage for the rest of "
+                 f"the fight.")
     text = " ".join(t)
     if m.phase == 2 and enc.PHASES:
         text = f"From {n(enc.PHASES[0] * 100)}% health: " + text

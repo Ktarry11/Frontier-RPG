@@ -65,6 +65,16 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
 - Bosses whose kit summons share a mechanic's name in a script with no OWNS can double-summon (the Broodspiral Queen's
   Guardians were one; fixed). Check as each dungeon comes up.
 
+- **Timer bug, fixed 18 Dec 2026.** The `timer` kind counted the boss's turns twice, so timer bosses enraged at half
+  their written `after`, and an odd `first` on their other mechanics never fired. Re-simmed the six audited timer
+  bosses (Cinderfang, Sporeback, Ermina Vael, the Coldhearth, Quell, Shrike): all normals hold. Sporeback and
+  Shrike heroic are near-trivial (careless 12/12), and pulling their enrage earlier changed nothing, so they join the
+  older-heroic tuning list. The unaudited timer bosses (about 38, mostly batch 5, the sea and old heroics) get
+  checked as the audit reaches them.
+- **Playbook mechanics built** (slow, doom, vuln, absorb, spill, punish): docs/boss_mechanics_playbook.md section 5.
+  Kyle, 18 Dec 2026: "Build as you add mechanics", so the rest (towers, tether, bomb, rows, Frenzy, council) get
+  built when an audited boss needs one.
+
 ## Ground rules (same as the pilot)
 
 - Three layers: a dungeon **rule** from its story, a **signature** per boss from its name and kit, a **set piece** for

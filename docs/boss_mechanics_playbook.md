@@ -173,6 +173,45 @@ already do this. *Have it.*
 4. Then the sea's five.
 5. Then raids, which deserve the stacked versions (several families at once).
 
+### Built, 18 Dec 2026
+
+Kyle: "If we have some good mechanics, let's build them so we can slowly introduce some". In
+combat/encounters/patterns.py, the sim (tools/sim_viability.py smart party) and the Atlas text
+(tools/build_atlas_abilities.py):
+
+| Kind / option | Write it as | Answer the smart party gives |
+|---|---|---|
+| `slow` | `M("slow", "Grave Lull", power=(40, 50), turns=(4, 5), dispel="curse", at="healer")` | dispel it |
+| `doom` | `M("doom", "Last Rites", turns=(3, 3), power=(0.8, 1.0), spill=(0.4, 0.5))` | dispel it, or brace on the last turn |
+| `vuln` | `M("vuln", "Weight of Years", every=(2, 2), per=(0.1, 0.15), cap=(4, 4), power=(1.0, 1.4), spill=(0.5, 0.6))` | someone else shields or guards the tank at one short of the cap |
+| `absorb` | `M("absorb", "Shrouded in Grief", fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.7))` | the healer heals the captive free |
+| `spill=` on `blow` | `M("blow", ..., spill=(0.5, 0.6))` | the target braces |
+| `punish=` on blow, doom, vuln, absorb | `punish=(10, 15)` (percent points per miss) | answer it; every miss is a permanent boss stack |
+
+Units: `per` on vuln is a fraction (damage_taken_pct), `punish` is percent points (damage_dealt_pct), `power` on slow
+is Haste points. Engine pieces that came with it: healing absorbs in Character.heal (`heal_absorb` on any effect), and
+a floor on turn speed (a quarter of normal) so no slow can freeze anyone.
+
+Tested on Lady Ermina Vael (level 30s, normal, 8 to 12 fights each), each mechanic alone on top of her own timer.
+These are the mechanics working, not tuned numbers:
+
+| Mechanic | Careless | Smart | What happened |
+|---|---|---|---|
+| none (baseline) | 12/12 | 12/12 | |
+| slow | 7/12 | 11/12 | |
+| doom | 4/8 | 7/8 | careless: 15 of 17 dooms landed; smart: 8 of 18 |
+| vuln | 10/12 | 11/12 | careless crushed 13 times; smart covered the tank 14 times, crushed 0 |
+| absorb | 3/8 | 6/8 | smart heals some captives free; one healer can't always keep up |
+| spill blow | 4/12 | 6/12 | power 1.6 was too high to be fair; tune per boss |
+
+Found on the way: the `timer` kind counted the boss's turns a second time, so every timer boss enraged at half its
+`after` and its other mechanics only saw even turns (an odd `first` never fired at all). Fixed; the timer has its own
+count now.
+
+Not built yet: towers (need a targetable object in the combat UI), tether, bomb, stack/spread rows and shove (need the
+Step Forward / Step Back action), Stop, boss Frenzy that Purge strips (needs the sim to purge), council base, energy
+bar, turn manipulation.
+
 ## 6. Ideas from Kyle's audit doc, sorted for Frontier
 
 Kyle sent "Turn-Based Encounter Mechanics Audit" (FF, Dragon Quest and WoW translated for five characters, 18 Dec

@@ -153,9 +153,10 @@ def hints(engine):
     """What the scripts want a careful party to do right now (for the sim and, later, the UI): a dict of
     {"focus": [enemies to kill first], "hold": "attack"|"spells"|None, "defend": [allies who should defend],
      "dispel": [(ally, school)], "interrupt": [enemies], "hold_for": [allies who must not attack the boss now],
-     "dot": an enemy that needs a damage-over-time kept on it, "taunt": an enemy the tank must taunt now}."""
+     "dot": an enemy that needs a damage-over-time kept on it, "taunt": an enemy the tank must taunt now,
+     "save": [allies someone ELSE should shield or guard now], "mend": [captives the healer must heal free]}."""
     out = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": [], "hold_for": [], "dot": None,
-           "taunt": None}
+           "taunt": None, "save": [], "mend": []}
     for s in _scripts(engine):
         s.hint(out)
     return out
