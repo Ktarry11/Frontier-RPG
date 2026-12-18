@@ -208,6 +208,22 @@ Found on the way: the `timer` kind counted the boss's turns a second time, so ev
 `after` and its other mechanics only saw even turns (an odd `first` never fired at all). Fixed; the timer has its own
 count now.
 
+Added later on 18 Dec (Kyle: "teach the sim walls"):
+
+| Kind / option | Write it as | Answer the smart party gives |
+|---|---|---|
+| `thorns=` on `wall` | `M("wall", "Ledger Closed", power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3))` | stop hitting the boss: hit adds if any, else heal |
+
+A plain wall only slows the kill, and the smart party had no rule for it, so walls tested nothing. With `thorns=`, every
+attack that lands on the walled boss hits the attacker back (arcane by default; physical spikes vanished into plate,
+0 a hit). Opt in: the 46 walls already in the game are unchanged. First use: the Tallyman went from 12/12 both ways to
+careless 3/16, smart 14/16.
+
+Also found: the scheduler started one new mechanic a boss turn and DROPPED anything else due that turn (or any turn a
+telegraph landed or a held cast went off), so a mechanic whose cycle met an earlier one's never ran. A static count
+found 166 of 1,571 mechanic slots on 94 bosses that never fired (many heroic twists). Due mechanics now queue and start
+in order. Re-simming Mazthoril and Darkwhisper under the queue moved most bosses by a fight or so.
+
 Not built yet: towers (need a targetable object in the combat UI), tether, bomb, stack/spread rows and shove (need the
 Step Forward / Step Back action), Stop, boss Frenzy that Purge strips (needs the sim to purge), council base, energy
 bar, turn manipulation.
