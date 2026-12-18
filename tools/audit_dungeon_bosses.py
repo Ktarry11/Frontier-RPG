@@ -572,6 +572,9 @@ BLOODSAIL_LORE = {
 DROPS = {
     "ironaya": ("Custodians, Wake",),
     "archaedas": ("Rise, Stewards",),
+    # the Rotroot Deeps: Mossjaw's clan is the deeps' one kill-the-adds
+    "mother_sporeheart": ("Seed the Air",),
+    "rotwarden_kazthul": ("Open the Cages",),
     # the Royal Hive: the swarm is the Brood Nurse's own now; her larva were a second kill-the-adds
     "the_brood_nurse": ("Wake the Clutch",),
     # the Lashings: Rake's fight answers to a curse and a disease now; her rats were a taunt check

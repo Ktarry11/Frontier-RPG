@@ -1901,6 +1901,24 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Mountain's Heart | 10/12 / 10/12 | 7/12 / 12/12 |
 | The Caldera | 9/12 / 12/12 | 6/12 / 12/12 |
 
+### Audited: The Rotroot Deeps (55-58), 18 Dec 2026
+
+- **The rule** (the Rot, cure the disease) ran in all five fights; it runs in Mother Sporeheart's only now.
+- **Answers**, none repeat on normal: kill the clan and cover the tank (Mossjaw: Bier-Breaker is a vuln); the rule and
+  everyone braces (Sporeheart's Sporestorm; her sporeclouds, a second kill-the-adds, are dropped); heal a captive free
+  and decurse (Kaz'thul: Caged was a removal broken by damage, Fel Brand is a doom, his cage horrors are dropped); a
+  magic dispel and brace the row (Thornblight); Xavras's Seed of Rot is a poison now, so the disease is the rule's.
+- **Open**: Mossjaw's heroic. As with Ahn'thera, raising his damage made careful parties lose more than careless ones
+  (they kill the clan and cover the tank, and run longer), so his numbers sit where both are sane, near trivial.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Old Mossjaw | 8/12 / 11/12 | 10/12 / 10/12 |
+| Mother Sporeheart | 9/12 / 12/12 | 3/12 / 12/12 |
+| Rotwarden Kaz'thul | 9/12 / 11/12 | 3/12 / 11/12 |
+| Thornblight | 7/12 / 11/12 | 4/12 / 8/12 |
+| Xavras the Gloomtender | 8/12 / 12/12 | 3/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

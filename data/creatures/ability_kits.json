@@ -75771,7 +75771,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Fungal Whip",
@@ -75779,7 +75779,8 @@
         "amount": 316,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Crushing Cap",
@@ -75787,7 +75788,8 @@
         "amount": 468,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Spore Burst",
@@ -75796,23 +75798,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Seed the Air",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Drifting Sporecloud",
-          "template": "elemental_caster",
-          "kit": "drifting_sporecloud",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 3,
-          "max_casts": 6
-        }
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Feed on the Garden",
@@ -75820,7 +75807,8 @@
         "amount": 396,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Mycelial Rot",
@@ -75830,7 +75818,8 @@
         "mana_cost": 0,
         "school": "nature",
         "duration": 4,
-        "dispel_type": "disease"
+        "dispel_type": "disease",
+        "boss_rework": "audit"
       },
       {
         "name": "Sporestorm",
@@ -75839,7 +75828,8 @@
         "cooldown": 6,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Full Bloom",
@@ -75853,7 +75843,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 144
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "rotwarden_kazthul": [
@@ -75864,7 +75855,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Chain Whip",
@@ -75872,7 +75863,8 @@
         "amount": 325,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Fel Brand",
@@ -75880,7 +75872,8 @@
         "amount": 481,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Rot Breath",
@@ -75889,7 +75882,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Caged",
@@ -75904,23 +75898,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
-      },
-      {
-        "name": "Open the Cages",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Rootbound Horror",
-          "template": "elemental_bruiser",
-          "kit": "rootbound_horror",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 4
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Warden's Due",
@@ -75928,7 +75907,8 @@
         "amount": 703,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Keys to Every Cage",
@@ -75942,7 +75922,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 148
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "thornblight": [
