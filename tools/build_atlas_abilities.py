@@ -315,6 +315,8 @@ def pattern_text(enc, m):
     elif k == "wall":
         ph = stat_phrase({m.kw.get("stat", "damage_taken_pct"): p("power")})
         t.append(f"{ph[0].upper() + ph[1:]} for {turns(p('turns', 2))}.")
+        if m.kw.get("thorns"):
+            t.append("Every attack that lands on it while it holds hurts the attacker.")
     elif k == "ramp":
         t.append(f"Damage dealt increases by {n(p('per', 6))}% every turn, up to {n(p('per', 6) * p('cap', 6))}%.")
     elif k == "timer":

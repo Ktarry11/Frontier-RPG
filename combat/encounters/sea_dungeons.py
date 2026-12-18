@@ -5,6 +5,9 @@ Every fight here is a heroic fight, so every mechanic below runs, the heroic twi
 NO DUNGEON RULES. Kyle, 11 Dec 2026: "for high end Dungeons we don't need a rule. We can have complexity too. Rules are
 for beginning Dungeons." The complexity is in the bosses instead: each one has three mechanics and a heroic twist,
 and each dungeon's last boss three phases.
+
+The 18 Dec 2026 audit (Kyle): no answer more than twice in a dungeon and never in neighbouring fights; tuned to heroic's
+bar (careless mostly loses, smart mostly wins); walls hit back (thorns=), so the answer is to stop hitting.
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -19,46 +22,42 @@ class SD(Patterned):
 @boss("Bosun Corrigan, the Barnacle-Bound")
 class BosunCorrigan(SD):
     MECHS = [M("blow", "Anchor Chain", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown"),
-             M("adds", "All Hands", creatures=("Drowned Deck-Crewman",), per=(10, 15)),
+               answer="defensive cooldown", punish=(8, 12)),
+             M("fixate", "Boarding Party", every=(5, 5), first=3, creatures=("Drowned Deck-Crewman",)),
              M("stack", "Barnacle Crust", heroic=True, every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045),
                cure="magic"),
-             M("row", "Swab the Deck", every=(5, 5), turns=2, power=(0.25, 0.5))]
+             M("row", "Swab the Deck", every=(5, 5), turns=2, power=(0.25, 0.5), punish=(8, 12))]
 
 
 @boss("The Weeping Figurehead")
 class TheWeepingFigurehead(SD):
     MECHS = [M("cast", "Lament of the Bow", every=(5, 4), power=(0.2, 0.4), school="frost"),
-             M("hold", "Broken Chains", every=(6, 6), count=(1, 2), turns=(1, 1)),
+             M("absorb", "Broken Chains", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="frost", punish=(8, 15)),
              M("reflect", "Her Painted Smile", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
-             M("spread", "Brine Tears", every=(4, 4), power=(0.035, 0.04), school="frost", dispel="magic")]
+             M("spread", "Brine Tears", every=(4, 4), power=(0.035, 0.04), school="frost", dispel="curse")]
 
 
 @boss("Old Grindtooth")
 class OldGrindtooth(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("blow", "Out of the Muzzle", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
+    MECHS = [M("vuln", "Out of the Muzzle", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15)),
              M("spread", "Rusted Teeth", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="bleed"),
-             M("wall", "Back Into the Barrel", heroic=True, every=(5, 5), power=(-0.6, -0.7), turns=2),
+             M("wall", "Back Into the Barrel", heroic=True, every=(5, 5), power=(-0.6, -0.7), turns=2,
+               thorns=(0.25, 0.3)),
              M("drain", "Feeding", every=(4, 4), at="lowest", power=(0.2, 0.45))]
 
 
 @boss("Number Nine")
 class NumberNine(SD):
-    MECHS = [M("row", "Drill Sweep", every=(4, 4), turns=2, power=(0.25, 0.5)),
+    MECHS = [M("soak", "Drill Sweep", every=(6, 6), turns=(2, 2), power=(1.2, 1.54)),
              M("stack", "Pressure Leak", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="nature",
                cure="magic"),
-             M("timer", "The Helmet Glows Brighter", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5)),
-             M("hold", "Grabber Claw", every=(6, 6), count=(1, 2), turns=(1, 1))]
-
-
-@boss("Ezra Vane, the Whaler's Ghost")
-class EzraVane(SD):
-    MECHS = [M("blow", "Harpoon Through", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), school="frost"),
-             M("remove", "Hauled In", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="frost"),
-             M("row", "Try-Pot Steam", heroic=True, every=(5, 5), power=(0.3, 0.4), school="fire"),
-             M("spread", "Flensed", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="bleed")]
+             M("doom", "The Bends", heroic=True, every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6),
+               dispel="disease", school="nature", punish=(8, 12)),
+             M("absorb", "Grabber Claw", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               punish=(8, 15))]
 
 
 @boss("The Drowned Chaplain")
@@ -66,16 +65,27 @@ class TheDrownedChaplain(SD):
     KIT = (0.55, 0.8)
     MECHS = [M("cast", "The Bell Tolls", every=(5, 4), power=(0.2, 0.4), school="shadow"),
              M("drain", "Last Rites", every=(4, 4), at="lowest", power=(0.2, 0.45)),
-             M("cast", "Lantern Snuffed", heroic=True, every=(6, 5), at="healer", effect="silence", turns=(2, 2)),
-             M("spread", "Funeral Water", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="curse")]
+             M("slow", "Lantern Snuffed", heroic=True, every=(5, 5), first=2, at="healer", power=(60, 60),
+               turns=(4, 4), dispel="curse"),
+             M("spread", "Funeral Water", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="poison")]
+
+
+@boss("Ezra Vane, the Whaler's Ghost")
+class EzraVane(SD):
+    MECHS = [M("blow", "Harpoon Through", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), school="frost"),
+             M("doom", "Whale-Rot", every=(6, 6), first=3, turns=(3, 3), power=(0.6, 0.6), dispel="disease",
+               school="nature", punish=(8, 12)),
+             M("soak", "Try-Pot Boils Over", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="fire"),
+             M("spread", "Flensed", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="bleed")]
 
 
 @boss("The Tallyman")
 class TheTallyman(SD):
-    MECHS = [M("spread", "Tally Marks", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="curse"),
-             M("hold", "Counted Out", every=(6, 6), count=(1, 2), turns=(1, 1)),
-             M("ramp", "The Count Goes Down", heroic=True, per=(6, 9), cap=(6, 6)),
-             M("remove", "Struck Off", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05), school="shadow")]
+    MECHS = [M("spread", "Tally Marks", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="poison"),
+             M("wall", "Ledger Closed", every=(5, 5), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
+             M("reflect", "Every Debt Repaid", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
+             M("vuln", "Struck Off", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3), spill=(0.3, 0.5),
+               punish=(8, 15))]
 
 
 @boss("Admiral Halloway Grey")
@@ -84,12 +94,12 @@ class AdmiralGrey(SD):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"All hands to the guns!\" Drowned crewmen climb up out of the floor of the cabin.",
                    "\"If she goes down, she goes down with all of us.\" The hull groans and the water rises.")
-    MECHS = [M("blow", "Admiral's Cutlass", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.25)),
-             M("row", "Broadside", every=(4, 4), turns=2, power=(0.25, 0.5)),
+    MECHS = [M("blow", "Admiral's Cutlass", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.25),
+               punish=(8, 12)),
+             M("row", "Broadside", every=(4, 4), turns=2, power=(0.25, 0.5), punish=(8, 12)),
              M("summon", "All Hands to the Guns", phase=2, every=(1, 1), creature="Barnacled Marine", count=(2, 2),
                hp=(0.05, 0.06), damage=(0.5, 0.6)),
-             M("ramp", "Down With the Ship", phase=3, per=(6, 9), cap=(6, 6)),
-             M("soak", "Fire as She Bears", heroic=True, every=(6, 6), turns=(2, 2), power=(1.4, 1.68))]
+             M("ramp", "Down With the Ship", phase=3, per=(6, 9), cap=(6, 6))]
 
 
 # ====================================================================== THE TIDE-SPIRE

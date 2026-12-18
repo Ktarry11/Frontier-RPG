@@ -27004,6 +27004,10 @@
     "text": "Deals 1,002 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
+    "name": "All Hands",
+    "text": "Summons a Drowned Deck-Crewman, up to 2 at once. Cooldown: 5 turns."
+   },
+   {
     "name": "Belay That",
     "text": "Deals 1,771 Physical damage to every party member. Cooldown: 6 turns."
    },
@@ -27017,37 +27021,41 @@
    },
    {
     "name": "Anchor Chain",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage. Each time it lands unanswered, Bosun Corrigan, the Barnacle-Bound deals 8% more damage for the rest of the fight."
    },
    {
-    "name": "All Hands",
-    "text": "Each Drowned Deck-Crewman alive increases the damage Bosun Corrigan, the Barnacle-Bound deals by 10%."
+    "name": "Boarding Party",
+    "text": "Sends every Drowned Deck-Crewman after the healer."
    },
    {
     "name": "Swab the Deck",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it. Each time it lands unanswered, Bosun Corrigan, the Barnacle-Bound deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Boarding Axe",
-    "text": "Deals 3,653 Physical damage to one party member."
+    "text": "Deals 4,320 Physical damage to one party member."
    },
    {
     "name": "Chain Swing",
-    "text": "Deals 9,646 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 11,407 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Deck Sweep",
-    "text": "Deals 4,468 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 5,283 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "All Hands",
+    "text": "Summons a Drowned Deck-Crewman, up to 2 at once. Cooldown: 5 turns."
    },
    {
     "name": "Belay That",
-    "text": "Deals 7,890 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 9,330 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Keelhaul",
-    "text": "Deals 21,912 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 25,911 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Bosun's Fury",
@@ -27055,11 +27063,11 @@
    },
    {
     "name": "Anchor Chain",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Each time it lands unanswered, Bosun Corrigan, the Barnacle-Bound deals 12% more damage for the rest of the fight."
    },
    {
-    "name": "All Hands",
-    "text": "Each Drowned Deck-Crewman alive increases the damage Bosun Corrigan, the Barnacle-Bound deals by 15%."
+    "name": "Boarding Party",
+    "text": "Sends every Drowned Deck-Crewman after the healer."
    },
    {
     "name": "Barnacle Crust",
@@ -27067,7 +27075,7 @@
    },
    {
     "name": "Swab the Deck",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, Bosun Corrigan, the Barnacle-Bound deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -27103,21 +27111,21 @@
    },
    {
     "name": "Broken Chains",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Frost damage. Each time it lands unanswered, the Weeping Figurehead deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Brine Tears",
-    "text": "Magic. Deals 245 Frost damage every turn. Each turn it moves to another party member."
+    "text": "Curse. Deals 245 Frost damage every turn. Each turn it moves to another party member."
    }
   ],
   "heroic": [
    {
     "name": "Splintered Grasp",
-    "text": "Deals 1,168 Frost damage to one party member."
+    "text": "Deals 934 Frost damage to one party member."
    },
    {
     "name": "Cold Spray",
-    "text": "Deals 1,429 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,143 Frost damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Wept Upon Mends",
@@ -27125,11 +27133,11 @@
    },
    {
     "name": "The Bow Breaks the Water",
-    "text": "Deals 2,523 Frost damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,019 Frost damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Wept Upon",
-    "text": "Deals 7,009 Frost damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 5,607 Frost damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "She Weeps Harder",
@@ -27141,7 +27149,7 @@
    },
    {
     "name": "Broken Chains",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Frost damage. Each time it lands unanswered, the Weeping Figurehead deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Her Painted Smile",
@@ -27149,7 +27157,7 @@
    },
    {
     "name": "Brine Tears",
-    "text": "Magic. Deals 180 Frost damage every turn. Each turn it moves to another party member."
+    "text": "Curse. Deals 180 Frost damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -27181,7 +27189,7 @@
    },
    {
     "name": "Out of the Muzzle",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Old Grindtooth deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Rusted Teeth",
@@ -27195,23 +27203,23 @@
   "heroic": [
    {
     "name": "Snap",
-    "text": "Deals 6,418 Physical damage to one party member."
+    "text": "Deals 3,529 Physical damage to one party member."
    },
    {
     "name": "Gnash",
-    "text": "Deals 16,947 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 9,319 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Thrash",
-    "text": "Deals 7,849 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,316 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rusted Teeth, Hard",
-    "text": "Deals 13,476 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 7,410 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Cannon-Deck Thrash",
-    "text": "Deals 13,862 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 7,623 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Old and Hungry",
@@ -27219,7 +27227,7 @@
    },
    {
     "name": "Out of the Muzzle",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Old Grindtooth deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Rusted Teeth",
@@ -27227,7 +27235,7 @@
    },
    {
     "name": "Back Into the Barrel",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Feeding",
@@ -27267,7 +27275,7 @@
    },
    {
     "name": "Drill Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "After 2 turns, deals 8,406 Physical damage shared evenly across the party."
    },
    {
     "name": "Pressure Leak",
@@ -27275,33 +27283,33 @@
    },
    {
     "name": "Grabber Claw",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Number Nine deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 2,804 Physical damage to one party member."
+    "text": "Deals 2,915 Physical damage to one party member."
    },
    {
     "name": "Drill Bore",
-    "text": "Deals 7,405 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,699 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rivet Spray",
-    "text": "Deals 10,933 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 11,366 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Full Pressure, Hard",
-    "text": "Deals 5,888 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 6,122 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Every Valve Open",
-    "text": "Deals 6,057 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 6,297 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Full Pressure",
-    "text": "Deals 16,822 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 17,488 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Nobody Inside",
@@ -27309,19 +27317,19 @@
    },
    {
     "name": "Drill Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "After 2 turns, deals 6,959 Physical damage shared evenly across the party."
    },
    {
     "name": "Pressure Leak",
     "text": "Stacks on the tank: deals 203 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
-    "name": "The Helmet Glows Brighter",
-    "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
+    "name": "The Bends",
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 2,711 Nature damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Number Nine deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Grabber Claw",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Number Nine deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -27357,17 +27365,17 @@
    },
    {
     "name": "Funeral Water",
-    "text": "Curse. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
    }
   ],
   "heroic": [
    {
     "name": "Bell Clapper",
-    "text": "Deals 1,842 Shadow damage to one party member."
+    "text": "Deals 1,105 Shadow damage to one party member."
    },
    {
     "name": "Drowned Psalm",
-    "text": "Deals 4,865 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,918 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Last Rites Mends",
@@ -27375,7 +27383,7 @@
    },
    {
     "name": "Burial at Sea",
-    "text": "Deals 3,979 Shadow damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,386 Shadow damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Last Sermon",
@@ -27391,11 +27399,11 @@
    },
    {
     "name": "Lantern Snuffed",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Funeral Water",
-    "text": "Curse. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -27434,8 +27442,8 @@
     "text": "Marks the tank and strikes 2 turns later for 3,152 Frost damage."
    },
    {
-    "name": "Hauled In",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Ezra Vane, the Whaler's Ghost takes 3,555 damage. Deals 210 Frost damage to them every turn while held."
+    "name": "Whale-Rot",
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 4,203 Nature damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Ezra Vane, the Whaler's Ghost deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Flensed",
@@ -27476,12 +27484,12 @@
     "text": "Marks the tank and strikes 2 turns later for 4,067 Frost damage."
    },
    {
-    "name": "Hauled In",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Ezra Vane, the Whaler's Ghost takes 8,725 damage. Deals 225 Frost damage to them every turn while held."
+    "name": "Whale-Rot",
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 2,711 Nature damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Ezra Vane, the Whaler's Ghost deals 12% more damage for the rest of the fight."
    },
    {
-    "name": "Try-Pot Steam",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Fire damage to each party member in it."
+    "name": "Try-Pot Boils Over",
+    "text": "After 2 turns, deals 6,959 Fire damage shared evenly across the party."
    },
    {
     "name": "Flensed",
@@ -27517,29 +27525,29 @@
    },
    {
     "name": "Tally Marks",
-    "text": "Curse. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "Counted Out",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "name": "Ledger Closed",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Struck Off",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Tallyman takes 3,555 damage. Deals 210 Shadow damage to them every turn while held."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Tallyman deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Nail Fingers",
-    "text": "Deals 693 Shadow damage to one party member."
+    "text": "Deals 971 Shadow damage to one party member."
    },
    {
     "name": "Scratch a Mark",
-    "text": "Deals 1,831 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,564 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Counted",
-    "text": "Deals 2,703 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,786 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Struck Off Mends",
@@ -27547,7 +27555,7 @@
    },
    {
     "name": "Every Name in the Hold",
-    "text": "Deals 1,497 Shadow damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,097 Shadow damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Count Quickens",
@@ -27555,19 +27563,19 @@
    },
    {
     "name": "Tally Marks",
-    "text": "Curse. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "Counted Out",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "name": "Ledger Closed",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
-    "name": "The Count Goes Down",
-    "text": "Damage dealt increases by 9% every turn, up to 54%."
+    "name": "Every Debt Repaid",
+    "text": "For 2 turns, every offensive spell cast at The Tallyman deals 903 Arcane damage back to its caster."
    },
    {
     "name": "Struck Off",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Tallyman takes 8,725 damage. Deals 225 Shadow damage to them every turn while held."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Tallyman deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -27586,16 +27594,20 @@
     "text": "Deals 1,666 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
+    "name": "Fire as She Bears",
+    "text": "Deals 1,856 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
     "name": "Strike the Colours",
     "text": "Deals 4,760 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Admiral's Cutlass",
-    "text": "Marks the tank and strikes 1 turn later for 2,802 Physical damage. The target takes 20% more damage for 3 turns."
+    "text": "Marks the tank and strikes 1 turn later for 2,802 Physical damage. The target takes 20% more damage for 3 turns. Each time it lands unanswered, Admiral Halloway Grey deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Broadside",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it. Each time it lands unanswered, Admiral Halloway Grey deals 8% more damage for the rest of the fight."
    },
    {
     "name": "All Hands to the Guns",
@@ -27609,27 +27621,31 @@
   "heroic": [
    {
     "name": "Naval Cutlass",
-    "text": "Deals 5,416 Physical damage to one party member."
+    "text": "Deals 2,900 Physical damage to one party member."
    },
    {
     "name": "Spyglass Strike",
-    "text": "Deals 14,300 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,658 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Strike the Colours, Hard",
-    "text": "Deals 11,371 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 6,089 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Fire as She Bears",
+    "text": "Deals 6,783 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Strike the Colours",
-    "text": "Deals 32,483 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 17,396 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Admiral's Cutlass",
-    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. The target takes 25% more damage for 3 turns."
+    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. The target takes 25% more damage for 3 turns. Each time it lands unanswered, Admiral Halloway Grey deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Broadside",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, Admiral Halloway Grey deals 12% more damage for the rest of the fight."
    },
    {
     "name": "All Hands to the Guns",
@@ -27638,10 +27654,6 @@
    {
     "name": "Down With the Ship",
     "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
-   },
-   {
-    "name": "Fire as She Bears",
-    "text": "After 2 turns, deals 7,592 Physical damage shared evenly across the party."
    }
   ]
  },

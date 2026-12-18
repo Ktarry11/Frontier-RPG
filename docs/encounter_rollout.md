@@ -2153,6 +2153,35 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Cutter-General Odalys Vantren | 6/12 / 9/12 | 0/12 / 10/12 |
 | Hierarch Cassius Morvaine | 7/12 / 7/12 | 1/12 / 9/12 |
 
+### Audited: The Drowned Fleet (sea, heroic only), 18 Dec 2026
+
+Kyle's calls for the sea five (18 Dec): no answer more than twice in a dungeon and never in neighbouring fights (file
+order stands in for fight order); difficulty the same as heroic (careless mostly loses, smart mostly wins); and teach
+the sim walls (the `thorns=` wall, see the playbook).
+
+- **Engine**: the scheduler queue (166 mechanic slots on 94 bosses never fired); the thorns wall.
+- **Changes**: the Figurehead's hold is an absorb and her tears a curse; Grindtooth's blow a tank vuln and his wall
+  bites back; Nine's row a soak, his clock the Bends (a disease doom) and his claw an absorb; the Chaplain's silence a
+  curse slow and his water a poison; Vane's haul a disease doom (Whale-Rot) and his row a soak; the Tallyman a thorns
+  wall, a reflect, a tank vuln and a poison; Grey loses his soak (his phases carry him) and his blow and Broadside
+  embolden him when missed; Corrigan's adds are a fixate (Boarding Party).
+- **Open**: Corrigan doesn't separate (careless 8/16, smart 6/16). His fixate fires but changes nothing, and his
+  blow/row/stack are the weak shapes.
+
+| Boss | Heroic: careless / smart (16 fights) |
+|---|---|
+| Bosun Corrigan, the Barnacle-Bound | 8 / 6 |
+| The Weeping Figurehead | 6 / 14 |
+| Old Grindtooth | 3 / 12 |
+| Number Nine | 10 / 14 |
+| The Drowned Chaplain | 0 / 14 |
+| Ezra Vane, the Whaler's Ghost | 3 / 11 |
+| The Tallyman | 3 / 14 |
+| Admiral Halloway Grey | 9 / 14 |
+
+**NEEDS FIXING**: the scheduler queue changes every Patterned fight's timing. Audited dungeons should get a re-check
+sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful party now loses on normal too).
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
