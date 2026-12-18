@@ -882,7 +882,7 @@ carries the same generic kit, and the old bosses' heroic sides were never rework
   well (Kyle, "Yes, richer kits").
 - **First:** a dungeon for Caelora's 40-42 gap (none between Vorgrun Hall at 39 and the Admiralty Yards at 43).
 - Also on it: the calibrator's shared-tank bug (first on the heroic side), the soft or hard heroics already listed
-  (Sexton, Krrik, Bjarnok, Morrow, Asvra, Ashenmaw, Vell, Bellringer, Kessa, Vantren, Morvaine, Brunn Halloway, Grulgash), and fifteen rules
+  (Sexton, Krrik, Bjarnok, Morrow, Asvra, Ashenmaw, Vell, Bellringer, Kessa, Vantren, Morvaine, Grulgash, Corvin Ash), and fifteen rules
   with no Atlas text.
 
 ### Audited: Ragefire Chasm (13-17), 17 Dec 2026
@@ -956,6 +956,29 @@ After: Old Ironshell heroic careless 9/12, smart 12/12; Brunn heroic careless 7/
 doesn't separate (careless 10/12 at any hammer size up to 12): a careless party loses the tank once and still wins,
 so his health and kit need retuning together. On the audit list. Results measured before this change used the
 warrior every fight, so they read a little differently now.
+
+### Audited: The Hanging Deep (10-12), 17 Dec 2026
+
+- **The rule** (the sway) ran in all five fights; it runs only in the Underjaw's now, out over the drop.
+- **Five bosses, five answers.** Galewing and Skarn both asked for an interrupt or stun, and the Anchor-Warden ("burst
+  the shield off") and the Underjaw ("burst them free") both asked for a damage race. Now: kill Ash's lads, interrupt
+  Galewing, hold burst while the Anchor-Warden's Warding Plates hold, cure Skarn's Eaten Alive poison on the tank,
+  burst the Underjaw's victim free. Heroic: Ash's Clear the Site on the front row, Galewing's fledglings, the
+  Anchor-Warden's tenders guarding it, Skarn's drones driving her, the Underjaw's frozen fog.
+- **Kits** were already the pilot's own (no shared generic moves), so they stay.
+- **Ash calls his lads himself on heroic.** His kit's summon hardly ever fired (a boss throws its biggest ready attack
+  first), so the lads that make his fight were mostly never there.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Foreman Corvin Ash | 12/12 / 12/12 | 10/12 / 10/12 (soft) |
+| Old Galewing | 12/12 / 12/12 | 0/12 / 12/12 |
+| The Anchor-Warden | 12/12 / 12/12 | 8/12 / 11/12 |
+| Brood-Mother Skarn | 12/12 / 12/12 | 5/12 / 12/12 |
+| The Underjaw | 12/12 / 12/12 | 5/12 / 9/12 |
+
+Ash's heroic doesn't separate at any setting tried: the smart party's time on the lads costs as much as the lads cost
+a careless one. Kill-the-adds fights may be the next pattern like the tank-busters were; on the audit list.
 
 ## Feedback
 
