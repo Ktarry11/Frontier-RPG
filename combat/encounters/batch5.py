@@ -13,9 +13,9 @@ fight, not one lesson.
 
 RULES
   Stratholme (living)   The Crimson Watch: a rifleman takes the wall and shoots whoever's lowest every boss turn
-                        until he's dead.
+                        until he's dead. Willey's fight only since the 18 Dec 2026 audit.
   Stratholme (dead)     The Plague of the City: a disease that spreads to one more of the party every boss turn
-                        (three at most) until cured.
+                        (three at most) until cured. Barthilas's and Ramstein's fights only since the audit.
   Hearthglen            Brand of the Heretic: a brand that makes its bearer take more; if it's still on them three
                         turns later, their whole row goes to the pyre.
   The Drowned Palace    The Tide: high tide every few turns for two turns: the naga hit harder and the party's healing
@@ -40,6 +40,7 @@ class B5(Patterned):
 # ====================================================================== RULES
 @rule("Stratholme")
 class TheCrimsonWatch(BossRule):
+    ONLY = ("Cannon Master Willey",)              # his gun crews (18 Dec 2026 audit: one fight in seven)
     NORMAL = {"every": 6, "hp": 0.04, "shot": 0.12}
     HEROIC = {"every": 5, "hp": 0.04, "shot": 0.25}
 
@@ -71,6 +72,7 @@ class TheCrimsonWatch(BossRule):
 
 @rule("Stratholme: Service Entrance", "Stratholme: Slaughter Square")
 class PlagueOfTheCity(BossRule):
+    ONLY = ("Magistrate Barthilas", "Ramstein the Gorger")   # one fight a floor (18 Dec 2026 audit)
     NORMAL = {"every": 6, "plague": 0.03, "cap": 3}
     HEROIC = {"every": 5, "plague": 0.05, "cap": 3}
 
@@ -254,6 +256,7 @@ class Exposure(BossRule):
 # ====================================================================== STRATHOLME (living)
 @boss("Skul")
 class Skul(B5):
+    KIT = (2.0, 0.9)
     MECHS = [M("hold", "Frost Nova", every=(5, 5), count=(1, 2), turns=(1, 1)),
              M("row", "Blizzard", every=(4, 4), turns=2, power=(0.25, 0.5), school="frost"),
              M("timer", "Still on Duty", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
@@ -261,40 +264,45 @@ class Skul(B5):
 
 @boss("Hearthsinger Forresten")
 class HearthsingerForresten(B5):
+    KIT = (1.77, 0.9)
     MECHS = [M("cast", "Enchanting Lullaby", every=(5, 4), effect="sleep", count=(2, 3), turns=(1, 1)),
-             M("stack", "Demoralising Shout", every=(4, 4), at="other", cap=(3, 3), stat="damage_dealt_pct",
-               per=(-8, -10), dispel="magic", answer="dispel the magic"),
+             M("slow", "Dirge for the Living", every=(5, 5), first=3, at="healer", power=(45, 60), turns=(4, 4),
+               dispel="curse"),
              M("reflect", "Song of the Dead", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
 
 
 @boss("The Unforgiven")
 class TheUnforgiven(B5):
-    KIT = (0.7, 0.8)
+    KIT = (0.91, 0.8)
     MECHS = [M("adds", "The Court Rises", creatures=("Vengeful Phantom",), per=(10, 15)),
-             M("hold", "Psychic Scream", every=(5, 5), count=(1, 2), turns=(1, 1)),
-             M("soak", "Unforgiving", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="frost")]
+             M("soak", "Unforgiving", every=(6, 6), first=3, turns=(2, 2), power=(1.2, 1.54), school="frost"),
+             M("hold", "Psychic Scream", heroic=True, every=(0, 5), count=(0, 2), turns=(0, 1))]
 
 
 @boss("Timmy the Cruel")
 class TimmyTheCruel(B5):
-    MECHS = [M("stack", "Ravenous Claw", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
+    KIT = (3.0, 0.9)
+    MECHS = [M("vuln", "Ravenous Claw", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
              M("timer", "Feeding Frenzy", after=(12, 10), per=(10, 8), cap=(8, 5)),
              M("blow", "Pounce", heroic=True, every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7))]
 
 
 @boss("Cannon Master Willey")
 class CannonMasterWilley(B5):
-    KIT = (0.6, 0.75)
-    MECHS = [M("adds", "Load the Cannons", creatures=("Crimson Rifleman",), per=(10, 15)),
-             M("row", "Cannon Barrage", every=(4, 4), turns=2, power=(0.3, 0.55), school="fire"),
-             M("blow", "Fire at Will", heroic=True, every=(5, 5), at="other", turns=1, power=(0.35, 0.7),
-               splash=(0.1, 0.2), school="fire")]
+    """The Crimson Watch (the living city's rule) is his: the riflemen are his gun crews. Fire at Will at someone
+    marked (brace them). Heroic: Cannon Barrage on a row."""
+    KIT = (0.9, 0.75)
+    MECHS = [M("blow", "Fire at Will", every=(5, 5), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               school="fire", punish=(6, 12)),
+             M("row", "Cannon Barrage", heroic=True, every=(0, 4), turns=2, power=(0, 0.55), school="fire")]
 
 
 @boss("Archivist Galford")
 class ArchivistGalford(B5):
-    MECHS = [M("cast", "Burn the Records", every=(5, 4), power=(0.2, 0.4), school="fire"),
+    KIT = (1.54, 0.9)
+    MECHS = [M("absorb", "Filed Away", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="fire", punish=(8, 15)),
              M("spread", "Burning Pages", every=(4, 4), power=(0.035, 0.04), school="fire", dispel="magic"),
              M("reflect", "The Archive Burns", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
 
@@ -304,6 +312,7 @@ class GrandCrusaderDathrohan(B5):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("The Grand Crusader's face slides away. Balnazzar stands where he was.",
                    "\"You were never fighting a man.\" The dreadlord stops pretending.")
+    KIT = (1.4, 0.9)
     MECHS = [M("blow", "Crusader's Hammer", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), stun=True),
              M("cast", "Psychic Scream of the Dreadlord", phase=2, every=(5, 4), effect="sleep", count=(2, 3),
                turns=(1, 1)),
@@ -316,29 +325,34 @@ class GrandCrusaderDathrohan(B5):
 # ====================================================================== STRATHOLME (dead): Service Entrance, Slaughter Square
 @boss("Magistrate Barthilas")
 class MagistrateBarthilas(B5):
-    MECHS = [M("blow", "Mighty Blow", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown"),
-             M("drain", "Draining Blow", every=(5, 5), at="lowest", power=(0.2, 0.45)),
+    KIT = (2.31, 0.9)
+    MECHS = [M("blow", "Mighty Blow", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), spill=(0.3, 0.5),
+               punish=(8, 12), answer="defensive cooldown"),
              M("timer", "The Court Is Adjourned", heroic=True, after=(10, 10), per=(10, 8), cap=(8, 5))]
 
 
 @boss("Stonespine")
 class Stonespine(B5):
+    KIT = (3.0, 0.9)
     MECHS = [M("wall", "Stoneskin", every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("stack", "Rend", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
+             M("vuln", "Rend", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
              M("row", "Crushing Dive", heroic=True, every=(5, 5), power=(0.3, 0.4))]
 
 
 @boss("Nerub'enkan")
 class Nerubenkan(B5):
-    MECHS = [M("fixate", "The Scarabs Swarm", every=(5, 5), creatures=("Undead Scarab",)),
-             M("remove", "Encasing Webs", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+    KIT = (0.98, 0.9)
+    MECHS = [M("blow", "The Scarabs Swarm", at="healer", turns=1, every=(5, 4), first=3, power=(0.45, 0.9),
+               spill=(0.3, 0.5), punish=(6, 15)),
+             M("absorb", "Encasing Webs", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="nature", punish=(8, 15)),
              M("row", "Locust Swarm", heroic=True, every=(5, 5), power=(0.3, 0.4), school="nature")]
 
 
 @boss("Baroness Anastari")
 class BaronessAnastari(B5):
+    KIT = (1.96, 0.9)
     MECHS = [M("hold", "Possess", every=(5, 5), count=(1, 1), turns=(1, 2)),
              M("stack", "Banshee Curse", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="shadow",
                dispel="curse", answer="remove the curse"),
@@ -347,14 +361,16 @@ class BaronessAnastari(B5):
 
 @boss("Maleki the Pallid")
 class MalekiThePallid(B5):
-    MECHS = [M("remove", "Ice Tomb", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="frost"),
-             M("cast", "Drain Mana", every=(5, 4), effect="mana", power=(0.2, 0.3)),
-             M("row", "Frostbolt Barrage", heroic=True, every=(5, 5), power=(0.3, 0.4), school="frost")]
+    KIT = (1.25, 0.9)
+    MECHS = [M("cast", "Drain Mana", every=(5, 4), effect="mana", power=(0.2, 0.3), punish=(6, 12)),
+             M("row", "Frostbolt Barrage", every=(5, 5), first=3, turns=2, power=(0.3, 0.4), school="frost"),
+             M("spread", "Frostbite", heroic=True, every=(0, 4), first=2, power=(0, 0.07), school="frost",
+               dispel="magic")]
 
 
 @boss("Ramstein the Gorger")
 class RamsteinTheGorger(B5):
+    KIT = (2.39, 0.9)
     MECHS = [M("blow", "Knockout", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True,
                answer="defensive cooldown"),
              M("soak", "Gorging Trample", every=(6, 6), turns=(2, 2), power=(1.2, 1.54)),
@@ -366,6 +382,7 @@ class BaronRivendare(B5):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Death Pact!\" The Baron reaches for the dead around him.",
                    "Rivendare stops holding anything back.")
+    KIT = (1.12, 0.9)
     MECHS = [M("blow", "Mortal Strike", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.3)),
              M("adds", "Raise the Dead", creatures=("Mindless Undead",), per=(8, 12)),
              M("cast", "Death Pact", phase=2, every=(5, 4), effect="heal", power=(0.08, 0.12)),
