@@ -24,11 +24,11 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Scarlet Monastery.
 - "Hurt it to free them" removals and burst-checks, which careless parties do by simply attacking: Old Hissfang,
   Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil,
-  Tunnelmaster Krrik's bore.
+  Tunnelmaster Krrik's bore, Rakjan the Ribcracker's hold.
 - Verdan the Everliving: his answer is keeping a DoT on him, which every rotation does.
 - Tank-only pressure, which a healer cancels whatever the party does: the Heartrot Queen (a disease stack on the
-  tank) and Topper Kezzik (a saw that speeds up), trivial on heroic even at +160% damage. Their answers need to land
-  on the party.
+  tank) and Topper Kezzik (a saw that speeds up), trivial on heroic even at +160% damage; Vek'tar, Zul'gar and
+  Jen'shala in Gurbashi Arena likewise (Jen'shala at triple kit damage). Their answers need to land on the party.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
 - No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
@@ -1521,6 +1521,26 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Lord Falconcrest | 12/12 / 12/12 | 12/12 / 12/12 |
 | The Vault-Thing | 9/12 / 12/12 | 7/12 / 11/12 |
 | Ambrose Vell, the Writ-Forger (heroic) | | 1/12 / 10/12 |
+
+### Audited: Gurbashi Arena (36-38), 18 Dec 2026
+
+- **The rule** (blood for the crowd: keep everyone up) ran in all five fights; it runs in Jen'shala's, the house
+  favourite the crowd came to see.
+- **Repeats fixed**: three fights asked the tank to brace (Vek'tar, Zul'gar, Jen'shala). Zul'gar's hammer picks
+  someone other than the tank on normal (shield them) and the tank on heroic; Jen'shala's Breaks the Guard is heroic
+  only, so her normal fight is the pit fighters and the race.
+- **Kits**: Enrage renamed on Rakjan and Zul'gar.
+- **Heroic** was trivial (almost no deaths). Mok'tal's vents now cost careless parties the fight. **On the open
+  list**: Vek'tar, Zul'gar and Jen'shala keep their pressure on the tank (no deaths even with Jen'shala's kit tripled)
+  and Rakjan's hold breaks to damage careless parties deal anyway.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Vek'tar the Unbeaten | 12/12 / 12/12 | 12/12 / 12/12 |
+| Grateward Mok'tal | 12/12 / 12/12 | 1/12 / 11/12 |
+| Rakjan the Ribcracker | 12/12 / 12/12 | 12/12 / 12/12 |
+| Zul'gar Hammerfall | 12/12 / 12/12 | 12/12 / 12/12 |
+| Jen'shala, the House Favourite | 12/12 / 12/12 | 12/12 / 12/12 |
 
 ## Feedback
 
