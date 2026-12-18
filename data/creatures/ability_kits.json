@@ -72071,7 +72071,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Call to the Class",
@@ -72079,7 +72079,8 @@
         "amount": 343,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Shadow Bolt",
@@ -72087,7 +72088,8 @@
         "amount": 507,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Shadow Volley",
@@ -72096,23 +72098,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
-      },
-      {
-        "name": "Class Is in Session",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Scholomance Student",
-          "template": "humanoid_caster",
-          "kit": "scholomance_student",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 5
-        }
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Lesson Learned",
@@ -72120,7 +72107,8 @@
         "amount": 429,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Final Examination",
@@ -72129,7 +72117,8 @@
         "cooldown": 6,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Detention",
@@ -72143,7 +72132,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 156
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "doctor_theolen_krastinov": [
