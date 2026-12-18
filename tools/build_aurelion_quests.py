@@ -50,8 +50,10 @@ MAPS = {
     SQ.AF: ("tools.handbuilt_worldtree_anchorfields", "START", ("The Anchorfields",)),
     SQ.KL: (None, None, ("The Anchorfields", "The Keel")),
     SQ.ER: (None, None, ("Aurelion", "The Eighth Ring")),      # Aurelion's first dungeon (17 Dec 2026)
+    SQ.OB: (None, None, ("Aurelion", "The Oubliette")),        # Aurelion's second, both floors (17 Dec 2026)
+    SQ.OBF: (None, None, ("Aurelion", "The Oubliette: The Forgetting")),
 }
-CAVES = {SQ.KL, SQ.ER}
+CAVES = {SQ.KL, SQ.ER, SQ.OB, SQ.OBF}
 
 XP = lambda lvl: 80 * lvl - 360        # noqa: E731  (the scale every pass uses: 4040 at 55, 4440 at 60)
 GOLD = lambda lvl: 300 * lvl - 600     # noqa: E731

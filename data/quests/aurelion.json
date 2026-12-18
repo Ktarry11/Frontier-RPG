@@ -1782,6 +1782,485 @@
       "gear_reward_rarity": "rare"
     },
     {
+      "quest_id": "auq_a_note_in_the_laundry",
+      "title": "A Note in the Laundry (Elite)",
+      "giver_npc_id": "au_embassy_aide",
+      "zone": "aurelion",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "Hamid Sadeghi found a note in Persian sewn into the embassy's laundry. It came from somewhere under the Council Ring, and the man who wrote it says he's been there for two years.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Head Turnkey Jory Crask",
+          "count": 1,
+          "zone": "oubliette"
+        }
+      ],
+      "accept_text": "The embassy's laundry goes out to the same washhouse as the council's, and this came back sewn into a collar. It's Persian, in a hand that shakes. A man called Dariush writes that he woke on a sky island two years ago and has been in a cell under the Council Ring ever since. He says a turnkey called Head Turnkey Jory Crask keeps the keys, and that the Ascendancy blew a hole in the wall last week and the cells are open, but Crask still won't let anyone out. There's a stair beside the Council Hall nobody uses. Go down it, deal with Crask, and find out whether Dariush is still alive.",
+      "turn_in_text": "You found him. He's alive, and he's asking for tea, which I'll take as a good sign.\n\nHe told me there were others down there with him, from all over, and that the houses wrote down everything about them. I think the council's going to have a very bad week, and I intend to translate every minute of it.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5820,
+      "reward_gold": 22950,
+      "unique_item_defs": [
+        {
+          "name": "Interpreter's Longbow",
+          "slot": "ranged",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 12464,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_01",
+          "weapon_damage_min": 82,
+          "weapon_damage_max": 111,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Interpreter's Coif",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 39
+          },
+          "armor_value": 244,
+          "required_level": 52,
+          "sell_price": 12464,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_57"
+        },
+        {
+          "name": "Interpreter's Leggings",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 38
+          },
+          "armor_value": 90,
+          "required_level": 52,
+          "sell_price": 15580,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_14"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_breakers_own",
+      "title": "The Breaker's Own (Elite)",
+      "giver_npc_id": "au_ambassador",
+      "zone": "aurelion",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "Ambassador Tavia Morrane has learned that the Ascendancy broke into the council's own gaol, and she wants the officer who led it stopped before the houses blame the ground for it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Breaker-Captain Isolf Marrak",
+          "count": 1,
+          "zone": "oubliette"
+        }
+      ],
+      "accept_text": "So the council keeps a prison it never mentions, and the Ascendancy found it before the council's guests did. That's a sentence I never wanted to write in a report. An officer called Breaker-Captain Isolf Marrak led the breach to get his own people out, and he opened every cell on the way to cover his escape. If he gets clear, the houses will say the ground helped him, because that's easier than asking why the cells were there. Stop him in the east block before he signals his ships.",
+      "turn_in_text": "Marrak's people won't be signalling anyone now, and I've a sworn account from Dariush that the ground had nothing to do with the breach.\n\nThe First Speaker asked me this morning whether the embassy plans to make this public. I told him it depends on what else we find down there. He didn't like that answer, and I'm glad.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_a_note_in_the_laundry"
+      ],
+      "elite": true,
+      "reward_exp": 5820,
+      "reward_gold": 22950,
+      "unique_item_defs": [
+        {
+          "name": "Ambassador's Knife",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 14801,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_16",
+          "weapon_damage_min": 96,
+          "weapon_damage_max": 130,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Ambassador's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 152,
+          "required_level": 53,
+          "sell_price": 12464,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Ambassador's Sabatons",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 299,
+          "required_level": 53,
+          "sell_price": 10127,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_05"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_proctors_notes",
+      "title": "The Proctor's Notes (Elite)",
+      "giver_npc_id": "au_leandro",
+      "zone": "aurelion",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "Leandro Arrieta has heard what Dariush said about the study at the bottom of the gaol, and he knows the name of the scholar who kept it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Proctor Aldine Sere",
+          "count": 1,
+          "zone": "oubliette"
+        }
+      ],
+      "accept_text": "Dariush says there's a study at the bottom of that place, with a scholar called Proctor Aldine Sere who kept notes on every one of us they found. I met her once, at Lenswatch, when they were still deciding what to do with me. She asked me how long I could go without sleep, and she wrote the answer down. My mother always said you can tell everything about people by what they think is worth writing down. Go to the study and stop her, and bring me whatever she wrote about us.",
+      "turn_in_text": "Her notes go back nine years. Nine years, and the houses told us they'd only found us since the seal cracked.\n\nThere are names in here I don't know, and people from places that I do. I'm going to read every page, and then I'm going to give it all to Hamid, because he'll know who needs to see it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_a_note_in_the_laundry"
+      ],
+      "elite": true,
+      "reward_exp": 5940,
+      "reward_gold": 23400,
+      "unique_item_defs": [
+        {
+          "name": "Arrieta's Tome",
+          "slot": "off_hand",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 9709,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_2",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Arrieta's Handguards",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 305,
+          "required_level": 54,
+          "sell_price": 10518,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Arrieta's Girdle",
+          "slot": "waist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 203,
+          "required_level": 54,
+          "sell_price": 8900,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_05"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_what_chewed_in",
+      "title": "What Chewed In (Elite)",
+      "giver_npc_id": "au_ilaren",
+      "zone": "aurelion",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Ilaren Vey has read the Proctor's notes about the bottom of the shaft, and one line in them frightens her more than the rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Bone-Sow",
+          "count": 1,
+          "zone": "oubliette:_the_forgetting"
+        }
+      ],
+      "accept_text": "There's a line near the end of Sere's notes that I can't stop reading. She writes that the Forgetting has Gnawers in it now, chewed in from below, and that the council decided it was cheaper than feeding the prisoners. The Gnawers have been eating their way up through the islands for years, and nobody up here believed the Hangfolk when they said so. Now they're under the Council Ring. There's a brood-mother down there they call The Bone-Sow. Go down in the Chain Lift and kill her before the brood climbs any higher.",
+      "turn_in_text": "She's dead, and her brood's scattered back into the rock.\n\nI'm sending word to the Hangfolk at Lanternhang today. They've been telling us about the Gnawers for longer than I've been alive, and somebody up here should finally say they were right.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_the_proctors_notes"
+      ],
+      "elite": true,
+      "reward_exp": 6060,
+      "reward_gold": 23850,
+      "unique_item_defs": [
+        {
+          "name": "Vey's Mace",
+          "slot": "main_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 15954,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 99,
+          "weapon_damage_max": 135,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Vey's Jerkin",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 187,
+          "required_level": 55,
+          "sell_price": 16794,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Vey's Pendant",
+          "slot": "neck",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 10076,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_lord_keeper",
+      "title": "The Lord-Keeper (Elite)",
+      "giver_npc_id": "au_councillor_memory",
+      "zone": "aurelion",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Councillor Idrel Marrowell says the House of Long Memory has always known the Oubliette was there. Now she wants the man who keeps it answered for.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lord-Keeper Aubrec Thrane",
+          "count": 1,
+          "zone": "oubliette:_the_forgetting"
+        }
+      ],
+      "accept_text": "My house has always known there was an Oubliette. We wrote it down every time someone went into it, because remembering is what my house is for, and we never once stood up in the council and said so. I'm not proud of that. The man who decides who's forgotten is Lord-Keeper Aubrec Thrane, and he sits in the Chamber of Silences at the bottom of the shaft. He's never been asked to explain himself, and he won't come up to be asked now. Go down and end his keeping, so the council has to talk about it in the open.",
+      "turn_in_text": "It's done, and the First Speaker has called the whole council for tomorrow.\n\nI'll stand up first, and I'll read out every name my house wrote down. Some of them were Aetherians, and some of them weren't. The houses will have to listen to all of them.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_the_proctors_notes"
+      ],
+      "elite": true,
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [
+        {
+          "name": "Long Memory's Greatsword",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "attack_power": 71
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 21773,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_45",
+          "weapon_damage_min": 136,
+          "weapon_damage_max": 185,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Long Memory's Bracers",
+          "slot": "wrist",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 131,
+          "required_level": 56,
+          "sell_price": 8709,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Long Memory's Hood",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 34
+          },
+          "armor_value": 80,
+          "required_level": 56,
+          "sell_price": 13935,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "rare"
+    },
+    {
       "quest_id": "auq_fewer_every_year",
       "title": "Fewer Every Year",
       "giver_npc_id": "au_dockmaster",
@@ -1812,69 +2291,66 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Dockwarden's Longbow",
-          "slot": "ranged",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": null,
-          "weapon_type": "bow",
-          "stat_template": "agi_int_hybrid",
-          "primary_stats": {
-            "agility": 6,
-            "intellect": 5
-          },
-          "secondary_stats": {
-            "attack_power": 18
-          },
-          "armor_value": 0,
-          "required_level": 54,
-          "sell_price": 8630,
-          "identity": "hunter",
-          "icon_id": "gear_inv_weapon_bow_04",
-          "weapon_damage_min": 63,
-          "weapon_damage_max": 86,
-          "attack_speed": 2.9,
-          "block_value": 0
-        },
-        {
-          "name": "Dockwarden's Coif",
-          "slot": "head",
+          "name": "Dockwarden's Hauberk",
+          "slot": "chest",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 7
+            "agility": 10,
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 32
+            "attack_power": 29
           },
-          "armor_value": 190,
+          "armor_value": 224,
           "required_level": 54,
-          "sell_price": 8630,
-          "identity": "tide_healer",
-          "icon_id": "gear_inv_helmet_06"
+          "sell_price": 10788,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_10"
         },
         {
-          "name": "Dockwarden's Leggings",
-          "slot": "legs",
+          "name": "Dockwarden's Sash",
+          "slot": "waist",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "cloth",
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 14
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 30
+            "spell_power": 21
           },
-          "armor_value": 70,
+          "armor_value": 48,
           "required_level": 54,
-          "sell_price": 10788,
+          "sell_price": 5933,
           "identity": "caster",
-          "icon_id": "gear_inv_pants_05"
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Dockwarden's Sabatons",
+          "slot": "feet",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 233,
+          "required_level": 54,
+          "sell_price": 7012,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_07"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -1917,71 +2393,65 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Skiff-Runner's Knife",
-          "slot": "main_hand",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": null,
-          "weapon_type": "dagger",
-          "stat_template": "agi_physical",
-          "primary_stats": {
-            "agility": 10,
-            "stamina": 6
-          },
-          "secondary_stats": {
-            "attack_power": 24
-          },
-          "armor_value": 0,
-          "required_level": 55,
-          "sell_price": 10248,
-          "identity": "agility",
-          "icon_id": "gear_inv_weapon_shortblade_01",
-          "weapon_damage_min": 75,
-          "weapon_damage_max": 101,
-          "attack_speed": 1.8,
-          "block_value": 0
-        },
-        {
-          "name": "Skiff-Runner's Shoulderpads",
-          "slot": "shoulder",
+          "name": "Skiff-Runner's Grips",
+          "slot": "hands",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 6
-          },
-          "secondary_stats": {
-            "healing_power": 29
-          },
-          "armor_value": 118,
-          "required_level": 55,
-          "sell_price": 8630,
-          "identity": "healer",
-          "icon_id": "gear_inv_shoulder_14"
-        },
-        {
-          "name": "Skiff-Runner's Sabatons",
-          "slot": "feet",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "plate",
-          "weapon_type": null,
-          "stat_template": "str_physical",
-          "primary_stats": {
-            "strength": 7,
+            "agility": 7,
             "stamina": 4
           },
           "secondary_stats": {
             "attack_power": 21
           },
-          "armor_value": 233,
+          "armor_value": 97,
           "required_level": 55,
           "sell_price": 7012,
-          "identity": "strength",
-          "icon_id": "gear_inv_boots_plate_07"
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Skiff-Runner's Spaulders",
+          "slot": "shoulder",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 190,
+          "required_level": 55,
+          "sell_price": 8630,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Skiff-Runner's Pendant",
+          "slot": "neck",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 6473,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
         }
       ],
       "gear_reward_gear_level": 56,

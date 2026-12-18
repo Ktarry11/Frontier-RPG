@@ -236,9 +236,13 @@ def main():
             cm = CreatureManager()
             for mod in ("handbuilt_lapidary", "handbuilt_founders_deep", "handbuilt_marrow_shaft",
                         "handbuilt_thunderwell", "handbuilt_vorgrun_upper", "handbuilt_vorgrun_deep",
-                        "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship", "handbuilt_eighth_ring"):
+                        "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship", "handbuilt_eighth_ring",
+                        "handbuilt_oubliette"):
                 MP = importlib.import_module(f"tools.{mod}")
-                z = MP.generate()
+                if hasattr(MP, "FLOORS"):                 # a dungeon with floors: the floor that holds them
+                    z = next(z for z in (MP.generate_floor(f) for f in MP.FLOORS) if z.heroic_boss_positions)
+                else:
+                    z = MP.generate()
                 extra = {n for (_x, _y, n) in z.heroic_boss_positions}
                 check(len(extra) >= 1, f"{MP.NAME} lists no heroic-only bosses")
                 unflagged = sorted(n for n in extra if not cm.creatures.get(n, {}).get("heroic_only"))

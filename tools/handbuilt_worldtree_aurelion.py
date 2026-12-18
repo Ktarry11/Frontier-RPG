@@ -54,8 +54,9 @@ C = (130.0, 120.0)
 #: over a span to the Tilting Fields
 PORTALS = {(130, 246): "The Celestial Expanse", (230, 87): "The Ascendant Bastions", (130, 4): "The Crownlands",
            (237, 60): "Zeppelin Tower", (236, 70): "Undercity Zeppelin Tower", (1, 176): "The Tilting Fields",
-           (35, 38): "The Eighth Ring"}       # down the old hoist line off the stub's tip (17 Dec 2026)
-ARRIVALS = [(130, 241), (224, 86), (130, 8), (232, 60), (231, 70), (6, 176), (35, 41)]
+           (35, 38): "The Eighth Ring",       # down the old hoist line off the stub's tip (17 Dec 2026)
+           (115, 62): "The Oubliette"}        # the houses' stair down, beside the Council Hall (17 Dec 2026)
+ARRIVALS = [(130, 241), (224, 86), (130, 8), (232, 60), (231, 70), (6, 176), (35, 41), (115, 65)]
 LATER_PORTALS = {}
 START = (130, 241)        # the sky-bridge's landing: everything must be reachable from here
 
