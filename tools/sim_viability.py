@@ -249,7 +249,7 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
         from combat import encounters as _enc
         H = _enc.hints(engine)
     except Exception:                                               # noqa: BLE001
-        H = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": []}
+        H = {"focus": [], "hold": None, "defend": [], "dispel": [], "interrupt": [], "save": [], "mend": []}
     actor._sim_hint = H
     # A PREPARED PARTY (29 Nov 2026 crafting expansion): consumables cover what the line-up can't
     if CONSUMABLES and turns - potion_turn.get(id(actor), -99) >= POTION_EVERY:
@@ -294,6 +294,25 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
             if getattr(h, "effect_type", "") in ("absorb", "shield") or getattr(h, "absorb_pct_max_health", 0):
                 if engine.execute_ability(actor, h.ability_id, ally)[0]:
                     return True
+    # vuln (playbook): someone other than the tank shields or guards them at the peak
+    for ally in H.get("save", []):
+        if not ally.is_alive() or ally is actor:
+            continue
+        from combat.encounters.base import is_defensive
+        for a in actor.get_learned_abilities():
+            ally_cast = getattr(a, "target_type", None) == "ally" or getattr(a, "effect_type", "") in ("absorb", "shield") \
+                or getattr(a, "absorb_pct_max_health", 0)
+            if ally_cast and is_defensive(a) and engine.execute_ability(actor, a.ability_id, ally)[0]:
+                return True
+    # absorb (playbook): the healer heals the captive free
+    if getattr(actor, "_sim_role", None) == "healer":
+        for ally in H.get("mend", []):
+            if ally.is_alive():
+                for h in heals:
+                    if getattr(h, "effect_type", "") in ("absorb", "shield"):
+                        continue
+                    if engine.execute_ability(actor, h.ability_id, ally)[0]:
+                        return True
     for ally, school in H.get("dispel", []):
         if ally.is_alive():
             for a in _dispels(actor, school):

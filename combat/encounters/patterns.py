@@ -27,7 +27,23 @@ class M:
     """One mechanic. kind: blow, cast, stack, remove, hold, row, adds, wall, ramp, summon, drain, and (batch 5)
     reflect (spells cast at the boss come back for a window), soak (one big hit shared across the party; everyone
     braced shrinks it), fixate (the kit's adds lock on the healer until taunted), spread (a debuff that jumps to
-    someone new each boss turn until cleansed), timer (a soft enrage: after N boss turns, harder every turn)."""
+    someone new each boss turn until cleansed), timer (a soft enrage: after N boss turns, harder every turn).
+
+    The playbook kinds (docs/boss_mechanics_playbook.md, 18 Dec 2026), each with an answer that isn't in anyone's
+    rotation and a miss that costs the party:
+      slow    Slow / Curse of Tongues: negative Haste on someone (the healer by default), so they slide back on the
+              turn timeline. Answer: dispel it (dispel=, "curse" by default).
+      doom    a countdown on one member. When it runs out it hits them and their row. Answer: dispel it (magic), or
+              be braced on the last turn.
+      vuln    each time it's due the tank takes a stack (damage taken up). At one short of the cap the warning goes
+              up: a shield or guard from SOMEONE ELSE on the tank takes every stack off. At the cap the boss crushes
+              the tank, the blow spills onto the front row, and the stacks start over.
+      absorb  a captive held inside a healing absorb: they can't act until healing fills it. Unfilled when it runs
+              out, the rest bursts across the party. Answer: the healer heals someone at full health.
+    Options:
+      spill=  on blow: unbraced, that share of the damage carries to everyone else in the target's row.
+      punish= on blow, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
+              (a mistake stack, so the cost of a skip is the whole fight, not one member)."""
 
     def __init__(self, kind, name, every=(5, 4), first=2, phase=1, heroic=False, **kw):
         self.kind, self.name, self.every, self.first, self.phase, self.heroic, self.kw = \
@@ -37,6 +53,14 @@ class M:
 
 def _casters(enc):
     return [a for a in enc.allies() if sum(1 for ab in (getattr(a, "abilities", None) or []) if is_spell(ab)) >= 3]
+
+
+def _is_guard(ability):
+    """A shield or a defensive cooldown cast on someone: what covers a tank under vuln stacks."""
+    if ability is None or isinstance(ability, str):
+        return False
+    from combat.encounters.base import is_defensive
+    return is_defensive(ability)
 
 
 def _row(a):
@@ -68,6 +92,8 @@ class Patterned(Encounter):
         self.ramp = 0
         self.turns = 0
         self.carrier = {}                             # spread: mechanic key -> who carries it now
+        self.timer_turns = 0
+        self.misses = 0                               # punish=: answers the party has missed so far
 
     # ---------------------------------------------------------------- helpers
     def p(self, m, k, default=None):
@@ -104,6 +130,21 @@ class Patterned(Encounter):
 
     def strike(self, t, power, school="physical"):
         return self.hit(t, self.set_damage(power) // (2 if braced(t) else 1), school)
+
+    def _spill(self, t, dealt, share, school):
+        """A share of a hit on `t` carries to the rest of their row (halved for anyone braced)."""
+        for a in [a for a in self.allies() if a is not t and _row(a) == _row(t)]:
+            self.hit(a, int(dealt * share) // (2 if braced(a) else 1), school)
+
+    def _missed(self, m):
+        """punish=: a missed answer leaves the boss permanently stronger."""
+        per = self.p(m, "punish", 0)
+        if not per:
+            return
+        self.misses += 1
+        self.effect_on(self.boss, "enc_emboldened", f"Emboldened x{self.misses}", 999,
+                       stat_mods={"damage_dealt_pct": per * self.misses}, kind="buff")
+        self.say(f"{self.boss.name} grows bolder.")
 
     # ---------------------------------------------------------------- the fight
     def boss_turn(self):
@@ -155,6 +196,10 @@ class Patterned(Encounter):
                 if self.p(m, "splash", 0):
                     for a in [a for a in self.allies() if a is not t and _row(a) == _row(t)]:
                         self.strike(a, self.p(m, "splash"), m.kw.get("school", "physical"))
+                if not b and self.p(m, "spill", 0):
+                    self._spill(t, dealt, self.p(m, "spill"), m.kw.get("school", "physical"))
+                if not b:
+                    self._missed(m)
                 if not b and self.p(m, "open", 0):
                     self.effect_on(t, f"enc_{m.key}_open", m.kw.get("open_label", "Opened Up"), 3,
                                    stat_mods={"damage_taken_pct": self.p(m, "open")})
@@ -282,6 +327,83 @@ class Patterned(Encounter):
             self.carrier[m.key] = t
             self._infect(m, t)
             return False
+        if k == "slow":
+            pool = [self.target(m.kw.get("at", "healer"))] if self.p(m, "count", 1) <= 1 else \
+                self.some(self.p(m, "count", 1))
+            pool = [t for t in pool if t is not None and not self.effect(t, f"enc_{m.key}")]
+            if not pool:
+                return False
+            d = m.kw.get("dispel", "curse")
+            for t in pool:
+                self.effect_on(t, f"enc_{m.key}", m.name, self.p(m, "turns", 4),
+                               stat_mods={"haste": -self.p(m, "power", 40)}, dispel=d)
+            names = " and ".join(t.name for t in pool)
+            warn(self.engine, m.key, f"{m.name} on {names}: they fall behind until it's removed ({d})", None,
+                 pool[0])
+            self.say(f"{m.name}! {names} slows.")
+            return True
+        if k == "doom":
+            if self.carrier.get(m.key) is not None:
+                return False
+            t = self.target(m.kw.get("at", "other"))
+            if t is None:
+                return False
+            self.carrier[m.key] = t
+            self.st[m.key] = self.p(m, "turns", 3)
+            self.effect_on(t, f"enc_{m.key}", m.name, 99, dispel=m.kw.get("dispel", "magic"))
+            warn(self.engine, m.key, f"{m.name} on {t.name} ({self.st[m.key]}): dispel it, or brace when it falls",
+                 self.st[m.key], t)
+            self.say(f"{m.name} settles on {t.name}.")
+            return True
+        if k == "vuln":
+            t = self.target("tank")
+            if t is None:
+                return False
+            n = self.st[m.key] + 1
+            cap = self.p(m, "cap", 4)
+            school = m.kw.get("school", "physical")
+            if n >= cap:
+                self.st[m.key] = 0
+                self._strip(t, f"enc_{m.key}")
+                unwarn(self.engine, m.key)
+                b = braced(t)
+                dealt = self.strike(t, self.p(m, "power", 1.0), school)
+                self._spill(t, dealt, self.p(m, "spill", 0.5), school)
+                if not b:
+                    self._missed(m)
+                self.say(f"{m.name} crushes {t.name} ({dealt}) and the blow carries into the front row!")
+                return True
+            self.st[m.key] = n
+            self.effect_on(t, f"enc_{m.key}", f"{m.name} x{n}", 99,
+                           stat_mods={"damage_taken_pct": n * self.p(m, "per", 0.1)})
+            if n == cap - 1:
+                warn(self.engine, m.key, f"{m.name} x{n} on {t.name}: someone else shields or guards them now", None,
+                     t)
+            else:
+                warn(self.engine, m.key, f"{m.name} x{n} on {t.name}", None, t, quiet=True)
+            return False
+        if k == "absorb":
+            if self.carrier.get(m.key) is not None:
+                return False
+            # never the healer: they're the one who heals the captive free
+            h, tank = healer_of(self.engine, self.allies()), tank_of(self.engine)
+            pool = [a for a in self.allies() if a is not h and a is not tank] or \
+                [a for a in self.allies() if a is not h]
+            if not pool:
+                return False
+            t = random.choice(pool)
+            amt = int(t.health * self.p(m, "fill", 0.25))
+            e = self.effect_on(t, f"enc_{m.key}", m.name, 99, is_stun=True)
+            if e is None:                       # stun-immune: still sealed in the absorb, just not held
+                e = self.effect_on(t, f"enc_{m.key}", m.name, 99)
+            if e is None:
+                return False
+            e.heal_absorb = amt
+            self.carrier[m.key] = t
+            self.st[m.key] = self.p(m, "turns", 4)
+            warn(self.engine, m.key, f"{m.name} holds {t.name}: heal them free ({amt})", self.st[m.key], t)
+            self.say(f"{m.name}: {t.name} is sealed away.")
+            return True
         if k == "drain":
             t = self.target(m.kw.get("at", "lowest"))
             if t is None:
@@ -312,8 +434,10 @@ class Patterned(Encounter):
                 self._strip(self.boss, f"enc_{m.key}")
                 unwarn(self.engine, m.key)
         elif k == "timer":
-            self.turns += 1
-            if self.turns > self.p(m, "after", 14):
+            # its own count: this used to add to self.turns, which monster_turn already counts, so every timer
+            # boss enraged at half its `after` and its other mechanics only ever saw even turns (found 18 Dec 2026)
+            self.timer_turns += 1
+            if self.timer_turns > self.p(m, "after", 14):
                 n = self.st[m.key] = min(self.p(m, "cap", 8), self.st[m.key] + 1)
                 self.effect_on(self.boss, f"enc_{m.key}", f"{m.name} x{n}", 99,
                                stat_mods={"damage_dealt_pct": n * self.p(m, "per", 10)}, kind="buff")
@@ -333,6 +457,55 @@ class Patterned(Encounter):
                         self._infect(m, nxt)
                         self.say(f"{m.name} jumps from {t.name} to {nxt.name}.")
 
+        elif k == "doom":
+            t = self.carrier.get(m.key)
+            if t is not None:
+                if not t.is_alive() or not self.effect(t, f"enc_{m.key}"):
+                    self.carrier[m.key] = None
+                    self._strip(t, f"enc_{m.key}")
+                    unwarn(self.engine, m.key)
+                    return
+                self.st[m.key] -= 1
+                if self.st[m.key] > 0:
+                    warn(self.engine, m.key, f"{m.name} on {t.name} ({self.st[m.key]}): dispel it, or brace when it "
+                                             f"falls", self.st[m.key], t)
+                    return
+                self.carrier[m.key] = None
+                self._strip(t, f"enc_{m.key}")
+                unwarn(self.engine, m.key)
+                b = braced(t)
+                school = m.kw.get("school", "shadow")
+                dealt = self.strike(t, self.p(m, "power", 0.8), school)
+                self._spill(t, dealt, self.p(m, "spill", 0.4), school)
+                if not b:
+                    self._missed(m)
+                self.say(f"{m.name} falls on {t.name} ({dealt})!")
+        elif k == "absorb":
+            t = self.carrier.get(m.key)
+            if t is not None:
+                e = self.effect(t, f"enc_{m.key}")
+                left = getattr(e, "heal_absorb", 0) if e is not None else 0
+                if e is None or not t.is_alive() or left <= 0:
+                    self.carrier[m.key] = None
+                    self._strip(t, f"enc_{m.key}")
+                    unwarn(self.engine, m.key)
+                    if t.is_alive() and e is not None:
+                        self.say(f"{t.name} is healed free of {m.name}.")
+                    return
+                self.st[m.key] -= 1
+                if self.st[m.key] > 0:
+                    warn(self.engine, m.key, f"{m.name} holds {t.name}: heal them free ({left})", self.st[m.key], t)
+                    return
+                self.carrier[m.key] = None
+                self._strip(t, f"enc_{m.key}")
+                unwarn(self.engine, m.key)
+                pool = self.allies()
+                for a in pool:
+                    self.hit(a, int(left * self.p(m, "burst", 0.6)) // (2 if braced(a) else 1),
+                             m.kw.get("school", "shadow"))
+                self._missed(m)
+                self.say(f"{m.name} breaks open around {t.name} and floods the party!")
+
     def _infect(self, m, t):
         d = m.kw.get("dispel", "magic")
         self.effect_on(t, f"enc_{m.key}", m.name, 99, kind="dot", potency=self.set_damage(self.p(m, "power", 0.04)),
@@ -348,6 +521,15 @@ class Patterned(Encounter):
                 if self.boss in targets and actor in self.allies():
                     dealt = self.hit(actor, self.set_damage(self.p(m, "power", 0.15)), "arcane")
                     self.say(f"{m.name} throws {actor.name}'s spell back at them ({dealt}).")
+            elif m.kind == "vuln" and self.st.get(m.key, 0) >= self.p(m, "cap", 4) - 1:
+                tank = tank_of(self.engine)
+                targets = target if isinstance(target, (list, tuple)) else [target]
+                if tank is not None and actor is not tank and tank in targets and actor in self.allies() \
+                        and _is_guard(ability):
+                    self.st[m.key] = 0
+                    self._strip(tank, f"enc_{m.key}")
+                    unwarn(self.engine, m.key)
+                    self.say(f"{actor.name} covers {tank.name}, and {m.name} falls away.")
             elif m.kind == "fixate" and self.st.get(m.key) and is_taunt(ability):
                 if not self.kit_adds(*m.kw["creatures"]) or target in self.kit_adds(*m.kw["creatures"]):
                     self.st[m.key] = 0
@@ -400,6 +582,9 @@ class Patterned(Encounter):
                 elif self.effect(self.boss, eid):
                     self._strip(self.boss, eid)
                     unwarn(self.engine, m.key)
+            elif m.kind == "slow" and not any(self.effect(a, f"enc_{m.key}")
+                                              for a in getattr(self.engine, "allies", [])):
+                unwarn(self.engine, m.key)
             elif m.kind in ("stack", "hold") and not any(self.effect(a, f"enc_{m.key}")
                                                          for a in getattr(self.engine, "allies", [])):
                 unwarn(self.engine, m.key)
@@ -443,3 +628,21 @@ class Patterned(Encounter):
                 t = self.carrier.get(m.key)
                 if t is not None:
                     out["dispel"].append((t, m.kw.get("dispel", "magic")))
+            elif m.kind == "slow":
+                for a in self.allies():
+                    if self.effect(a, f"enc_{m.key}"):
+                        out["dispel"].append((a, m.kw.get("dispel", "curse")))
+            elif m.kind == "doom":
+                t = self.carrier.get(m.key)
+                if t is not None:
+                    out["dispel"].append((t, m.kw.get("dispel", "magic")))
+                    if self.st.get(m.key, 0) <= 1:
+                        out["defend"].append(t)
+            elif m.kind == "vuln" and self.st.get(m.key, 0) >= self.p(m, "cap", 4) - 1:
+                tank = tank_of(self.engine)
+                if tank is not None:
+                    out.setdefault("save", []).append(tank)
+            elif m.kind == "absorb":
+                t = self.carrier.get(m.key)
+                if t is not None:
+                    out.setdefault("mend", []).append(t)

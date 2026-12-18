@@ -4437,6 +4437,14 @@ class Character(StatusEffectMixin):
         # healing_received_pct: the always-on version (a recruit's kit passive), as a fraction.
         mult += self.get_talent_effect("healing_received_pct", 0.0) or 0.0
         landed = amount * max(0.0, mult)
+        # A HEALING ABSORB (boss_mechanics_playbook, 18 Dec 2026): an effect carrying heal_absorb eats healing before
+        # any health comes back, and the encounter that set it frees its captive once it's filled.
+        for e in list(self._effects()):
+            left = getattr(e, "heal_absorb", 0) or 0
+            if left > 0 and landed > 0:
+                eat = min(left, landed)
+                e.heal_absorb = left - eat
+                landed -= eat
         spare = self.current_health + landed - self.health
         self.current_health = min(self.health, self.current_health + landed)
         # overheal_to_shield (Hana Tamihana, Never Turn Your Back On It: "any healing beyond
