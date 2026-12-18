@@ -127674,7 +127674,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Arcing Smash",
@@ -127682,7 +127682,8 @@
         "amount": 334,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Knock Away",
@@ -127690,7 +127691,8 @@
         "amount": 494,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "War Stomp",
@@ -127699,7 +127701,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Turned to Stone",
@@ -127714,23 +127717,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
-      },
-      {
-        "name": "Custodians, Wake",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Earthen Custodian",
-          "template": "elemental_bruiser",
-          "kit": "earthen_custodian",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 4
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Every Fist at Once",
@@ -127739,7 +127727,8 @@
         "cooldown": 6,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Ironaya's Verdict",
@@ -127747,7 +127736,8 @@
         "amount": 760,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Shatter the Stair",
@@ -127757,7 +127747,8 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "hp_below": 0.3
+        "hp_below": 0.3,
+        "boss_rework": "audit"
       },
       {
         "name": "The Stair Stays Shut",
@@ -127771,7 +127762,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 152
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "the_obsidian_sentinel": [
@@ -127969,7 +127961,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Ground Tremor",
@@ -127977,7 +127969,8 @@
         "amount": 360,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Stone Wrath",
@@ -127985,7 +127978,8 @@
         "amount": 533,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Wake the Vault",
@@ -127994,7 +127988,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Held in the Stone",
@@ -128009,23 +128004,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
-      },
-      {
-        "name": "Rise, Stewards",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Stone Steward",
-          "template": "elemental_bruiser",
-          "kit": "stone_steward",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 5
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Earthen Judgement",
@@ -128041,7 +128021,8 @@
             "healing_power": -60,
             "haste": -10
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Vault Shakes",
@@ -128050,7 +128031,8 @@
         "cooldown": 6,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Maker's Wrath",
@@ -128058,7 +128040,8 @@
         "amount": 820,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Everything in the Record",
@@ -128068,7 +128051,8 @@
         "mana_cost": 0,
         "school": "arcane",
         "is_aoe": true,
-        "hp_below": 0.3
+        "hp_below": 0.3,
+        "boss_rework": "audit"
       },
       {
         "name": "Every Keeper Wakes",
@@ -128082,7 +128066,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 164
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "hidden_vermilion_coyote": [

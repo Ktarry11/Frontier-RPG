@@ -12357,23 +12357,27 @@
   "normal": [
    {
     "name": "Earthen Rod",
-    "text": "Deals 447 Nature damage to one party member."
+    "text": "Deals 262 Nature damage to one party member."
    },
    {
     "name": "Lightning Bolt",
-    "text": "Deals 1,177 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 691 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Stone Spray",
-    "text": "Deals 545 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 320 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "The Rock Holds You",
+    "text": "Deals 549 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Earthquake",
-    "text": "Deals 966 Nature damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 567 Nature damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Galleries Collapse",
-    "text": "Deals 1,287 Nature damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 756 Nature damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "The Deep Answers",
@@ -12391,23 +12395,27 @@
   "heroic": [
    {
     "name": "Earthen Rod",
-    "text": "Deals 612 Nature damage to one party member."
+    "text": "Deals 827 Nature damage to one party member."
    },
    {
     "name": "Lightning Bolt",
-    "text": "Deals 1,613 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,179 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Stone Spray",
-    "text": "Deals 747 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,009 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "The Rock Holds You",
+    "text": "Deals 1,731 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Earthquake",
-    "text": "Deals 1,323 Nature damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,787 Nature damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Galleries Collapse",
-    "text": "Deals 1,763 Nature damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 2,382 Nature damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "The Deep Answers",
@@ -12422,8 +12430,8 @@
     "text": "Each Stonevault Brute alive increases the damage Revelosh deals by 15%."
    },
    {
-    "name": "The Rock Holds You",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "name": "Lightning Rod",
+    "text": "For 2 turns, every offensive spell cast at Revelosh deals 903 Arcane damage back to its caster."
    }
   ]
  },
@@ -12431,39 +12439,35 @@
   "normal": [
    {
     "name": "Firehammer",
-    "text": "Deals 486 Fire damage to one party member."
+    "text": "Deals 304 Fire damage to one party member."
    },
    {
     "name": "Amplify Flames",
-    "text": "Deals 1,281 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 801 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Fire Nova",
-    "text": "Deals 1,897 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,186 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Flame Spike",
-    "text": "Deals 594 Fire damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Forged Plate",
-    "text": "Deals 1,237 Fire damage to one party member. Shields Galgann Firehammer for 481 damage. Cooldown: 6 turns."
+    "text": "Deals 370 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Molten Swing",
-    "text": "Deals 2,919 Fire damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 1,824 Fire damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Burning Slag",
-    "text": "Magic. Deals 729 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Magic. Deals 456 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Stoke the Forge",
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Hammer on the Anvil",
-    "text": "Marks the tank and strikes 2 turns later for 1,557 Physical damage."
+    "name": "Branded",
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 3,115 Fire damage, 40% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Galgann Firehammer deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Spill the Slag",
@@ -12488,10 +12492,6 @@
     "text": "Deals 793 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Forged Plate",
-    "text": "Deals 1,655 Fire damage to one party member. Shields Galgann Firehammer for 481 damage. Cooldown: 6 turns."
-   },
-   {
     "name": "Molten Swing",
     "text": "Deals 3,901 Fire damage to one party member. Cooldown: 6 turns."
    },
@@ -12504,16 +12504,16 @@
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Hammer on the Anvil",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "name": "Branded",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 7,231 Fire damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Galgann Firehammer deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Spill the Slag",
     "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Fire damage to each party member in it."
    },
    {
-    "name": "Branded",
-    "text": "Magic. Stacks on the tank: deals 203 Fire damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "name": "Forged Plate",
+    "text": "Reduces damage taken by 70% for 2 turns."
    }
   ]
  },
@@ -12521,31 +12521,31 @@
   "normal": [
    {
     "name": "Stone Fist",
-    "text": "Deals 528 Physical damage to one party member."
+    "text": "Deals 759 Physical damage to one party member."
    },
    {
     "name": "Arcing Smash",
-    "text": "Deals 1,393 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,002 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knock Away",
-    "text": "Deals 2,060 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,962 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "War Stomp",
-    "text": "Deals 645 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 927 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Turned to Stone",
-    "text": "Deals 1,188 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,708 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Every Fist at Once",
-    "text": "Deals 1,141 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,640 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Shatter the Stair",
-    "text": "Deals 1,616 Physical damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 2,323 Physical damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "The Stair Stays Shut",
@@ -12553,15 +12553,11 @@
    },
    {
     "name": "Ironaya's Verdict",
-    "text": "Marks the tank and strikes 1 turn later for 1,424 Physical damage. The target takes 20% more damage for 3 turns."
+    "text": "Marks the tank and strikes 1 turn later for 1,424 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, Ironaya deals 6% more damage for the rest of the fight."
    },
    {
-    "name": "Custodians, Wake",
-    "text": "Each Earthen Custodian alive increases the damage Ironaya deals by 10%."
-   },
-   {
-    "name": "The Stair Wakes",
-    "text": "From 60% health: Summons 2 Earthen Custodians."
+    "name": "Sealed in Stone",
+    "text": "From 60% health: Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Ironaya deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Turning to Granite",
@@ -12571,31 +12567,31 @@
   "heroic": [
    {
     "name": "Stone Fist",
-    "text": "Deals 860 Physical damage to one party member."
+    "text": "Deals 2,903 Physical damage to one party member."
    },
    {
     "name": "Arcing Smash",
-    "text": "Deals 2,269 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,656 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knock Away",
-    "text": "Deals 3,356 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 11,321 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "War Stomp",
-    "text": "Deals 1,051 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 3,546 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Turned to Stone",
-    "text": "Deals 1,937 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 6,533 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Every Fist at Once",
-    "text": "Deals 1,858 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 6,268 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Shatter the Stair",
-    "text": "Deals 2,633 Physical damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 8,883 Physical damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "The Stair Stays Shut",
@@ -12603,19 +12599,19 @@
    },
    {
     "name": "Ironaya's Verdict",
-    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. The target takes 25% more damage for 3 turns."
+    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. If the target isn't braced, 60% of the damage carries to everyone else in their row. Each time it lands unanswered, Ironaya deals 22% more damage for the rest of the fight."
    },
    {
-    "name": "Custodians, Wake",
-    "text": "Each Earthen Custodian alive increases the damage Ironaya deals by 15%."
-   },
-   {
-    "name": "The Stair Wakes",
-    "text": "From 60% health: Summons 2 Earthen Custodians."
+    "name": "Sealed in Stone",
+    "text": "From 60% health: Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 100% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Ironaya deals 22% more damage for the rest of the fight."
    },
    {
     "name": "Turning to Granite",
     "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "The Stair's Judgement",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 8,134 Arcane damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Ironaya deals 22% more damage for the rest of the fight."
    }
   ]
  },
@@ -12661,27 +12657,27 @@
   "normal": [
    {
     "name": "Crystal Fist",
-    "text": "Deals 573 Arcane damage to one party member."
+    "text": "Deals 501 Arcane damage to one party member."
    },
    {
     "name": "Shard Spray",
-    "text": "Deals 1,512 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,323 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Obsidian Crush",
-    "text": "Deals 2,234 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,954 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Splinter Burst",
-    "text": "Deals 700 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 613 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Encased",
-    "text": "Deals 1,202 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,052 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "A Thousand Shards",
-    "text": "Deals 1,237 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,082 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Pulled Back Together",
@@ -12699,27 +12695,27 @@
   "heroic": [
    {
     "name": "Crystal Fist",
-    "text": "Deals 718 Arcane damage to one party member."
+    "text": "Deals 1,364 Arcane damage to one party member."
    },
    {
     "name": "Shard Spray",
-    "text": "Deals 1,895 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,599 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Obsidian Crush",
-    "text": "Deals 2,801 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 5,320 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Splinter Burst",
-    "text": "Deals 878 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,668 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Encased",
-    "text": "Deals 1,507 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 2,863 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "A Thousand Shards",
-    "text": "Deals 1,551 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,945 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Pulled Back Together",
@@ -12743,19 +12739,19 @@
   "normal": [
    {
     "name": "Stylus",
-    "text": "Deals 620 Arcane damage to one party member."
+    "text": "Deals 364 Arcane damage to one party member."
    },
    {
     "name": "Entry",
-    "text": "Deals 1,639 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 962 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Correction",
-    "text": "Deals 2,420 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,421 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Reading Aloud",
-    "text": "Deals 760 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 446 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Revise the Record",
@@ -12763,11 +12759,11 @@
    },
    {
     "name": "Filed Away",
-    "text": "Deals 1,452 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 852 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Struck From the Record",
-    "text": "Deals 3,724 Arcane damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 2,188 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Record Is Closed",
@@ -12775,7 +12771,7 @@
    },
    {
     "name": "Pressed Between Pages",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Archivist takes 1,638 damage. Deals 113 Arcane damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Arcane damage. Each time it lands unanswered, the Archivist deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Recite the Index",
@@ -12785,19 +12781,19 @@
   "heroic": [
    {
     "name": "Stylus",
-    "text": "Deals 473 Arcane damage to one party member."
+    "text": "Deals 1,030 Arcane damage to one party member."
    },
    {
     "name": "Entry",
-    "text": "Deals 1,249 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,719 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Correction",
-    "text": "Deals 1,845 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,015 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Reading Aloud",
-    "text": "Deals 578 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,259 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Revise the Record",
@@ -12805,11 +12801,11 @@
    },
    {
     "name": "Filed Away",
-    "text": "Deals 1,107 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,409 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Struck From the Record",
-    "text": "Deals 2,838 Arcane damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 6,177 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Record Is Closed",
@@ -12817,7 +12813,7 @@
    },
    {
     "name": "Pressed Between Pages",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Archivist takes 8,839 damage. Deals 225 Arcane damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Arcane damage. Each time it lands unanswered, the Archivist deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Recite the Index",
@@ -12825,7 +12821,7 @@
    },
    {
     "name": "Written Down",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 4 turns."
    }
   ]
  },
@@ -12833,39 +12829,39 @@
   "normal": [
    {
     "name": "Maker's Fist",
-    "text": "Deals 671 Physical damage to one party member."
+    "text": "Deals 587 Physical damage to one party member."
    },
    {
     "name": "Ground Tremor",
-    "text": "Deals 1,770 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,548 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Stone Wrath",
-    "text": "Deals 2,619 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,292 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Wake the Vault",
-    "text": "Deals 819 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 717 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Held in the Stone",
-    "text": "Deals 1,508 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,319 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Earthen Judgement",
-    "text": "Deals 1,411 Arcane damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 1,234 Arcane damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "The Vault Shakes",
-    "text": "Deals 1,571 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,375 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Maker's Wrath",
-    "text": "Deals 4,028 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 3,524 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Everything in the Record",
-    "text": "Deals 2,175 Arcane damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 1,903 Arcane damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "Every Keeper Wakes",
@@ -12873,11 +12869,7 @@
    },
    {
     "name": "Maker's Hand",
-    "text": "Marks the tank and strikes 1 turn later for 1,549 Physical damage. The target takes 20% more damage for 3 turns."
-   },
-   {
-    "name": "Rise, Stewards",
-    "text": "Each Stone Steward alive increases the damage Archaedas deals by 10%."
+    "text": "Marks the tank and strikes 1 turn later for 1,549 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row."
    },
    {
     "name": "The Vault Stands Up",
@@ -12885,7 +12877,7 @@
    },
    {
     "name": "Read the Other Record",
-    "text": "From 25% health: Casts for 2 turns, then deals 774 Arcane damage to every party member."
+    "text": "From 25% health: After 2 turns, deals 6,198 Arcane damage shared evenly across the party."
    },
    {
     "name": "The Record Hardens",
@@ -12895,39 +12887,39 @@
   "heroic": [
    {
     "name": "Maker's Fist",
-    "text": "Deals 683 Physical damage to one party member."
+    "text": "Deals 1,782 Physical damage to one party member."
    },
    {
     "name": "Ground Tremor",
-    "text": "Deals 1,800 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,696 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Stone Wrath",
-    "text": "Deals 2,665 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,951 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Wake the Vault",
-    "text": "Deals 834 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,175 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Held in the Stone",
-    "text": "Deals 1,535 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 4,003 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Earthen Judgement",
-    "text": "Deals 1,434 Arcane damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 3,742 Arcane damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "The Vault Shakes",
-    "text": "Deals 1,599 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 4,170 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Maker's Wrath",
-    "text": "Deals 4,101 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 10,697 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Everything in the Record",
-    "text": "Deals 2,214 Arcane damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 5,776 Arcane damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "Every Keeper Wakes",
@@ -12935,11 +12927,7 @@
    },
    {
     "name": "Maker's Hand",
-    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. The target takes 25% more damage for 3 turns."
-   },
-   {
-    "name": "Rise, Stewards",
-    "text": "Each Stone Steward alive increases the damage Archaedas deals by 15%."
+    "text": "Marks the tank and strikes 1 turn later for 3,841 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row."
    },
    {
     "name": "The Vault Stands Up",
@@ -12947,11 +12935,15 @@
    },
    {
     "name": "Read the Other Record",
-    "text": "From 25% health: Casts for 2 turns, then deals 1,807 Arcane damage to every party member."
+    "text": "From 25% health: After 2 turns, deals 11,750 Arcane damage shared evenly across the party."
    },
    {
     "name": "The Record Hardens",
     "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "The Maker's Weight",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 7,231 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Archaedas deals 15% more damage for the rest of the fight."
    }
   ]
  },

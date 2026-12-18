@@ -1604,6 +1604,36 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | First Mate Oskar Vane | 9/12 / 11/12 | 4/12 / 12/12 |
 | Captain Ruel Scuttler | 9/12 / 12/12 | 7/12 / 11/12 |
 
+### Audited: Uldaman and the Hall of Records (40-45), 18 Dec 2026
+
+- **The rule** (Catalogued, dispel the magic) ran in all seven fights; it runs in Ironaya's only now (the vault's
+  keeper, one fight in seven).
+- **Normals were never re-measured** after the kits got their weight: Revelosh and the Archivist wiped careless
+  parties outright, at HEAD as well as after the changes (checked by stashing). Every boss has its own KIT now.
+- **Answers**, no repeats on either floor, heroic included. The Excavation: interrupt and kill the brutes (Revelosh;
+  heroic Lightning Rod, casters hold), cover the tank and brace the row (Galgann's Branded, from his lore, is a vuln
+  now; heroic Forged Plate, hold the burst), brace the tank, the rule, heal a captive free and a race (Ironaya; heroic
+  The Stair's Judgement, a doom). The Hall: hold the burst and cleanse (the Sentinel; heroic reflect), heal a captive
+  free and interrupt (the Archivist: Pressed Between Pages was a removal broken by damage and is a healing absorb now,
+  off the open list; heroic Written Down, a slow on the healer), brace the tank, kill the warders, everyone braces for
+  Read the Other Record and a race (Archaedas; heroic The Maker's Weight, a vuln).
+- **Kits**: the handbuilt ones stay. Ironaya's custodians and Archaedas's stewards are dropped (tools/audit_dungeon_bosses.py
+  DROPS, new) so each floor asks for kill priority once. Ironaya's lore rewritten for her fight.
+- **Heroic**: Ironaya and Archaedas refitted (kits changed); the rest hand-tuned in data/balance/heroic_bosses.json.
+  Ironaya's careful parties still lose a quarter of the time, and the careless tank braces for her Verdict as often as
+  a careful one; worth a look later. Custodian Tabulus (heroic only, old_heroic_bosses.py) still dispels a magic stack
+  and shares a soak, which now repeat the rule and Archaedas; it gets its own pass with the old heroics.
+- **Atlas**: the punish line reads "the Archivist", not "The Archivist", mid-sentence.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Revelosh | 10/12 / 12/12 | 2/12 / 12/12 |
+| Galgann Firehammer | 9/12 / 11/12 | 3/12 / 12/12 |
+| Ironaya | 10/12 / 12/12 | 6/12 / 9/12 |
+| The Obsidian Sentinel | 9/12 / 11/12 | 6/12 / 12/12 |
+| The Archivist | 8/12 / 12/12 | 3/12 / 8/12 |
+| Archaedas | 8/12 / 10/12 | 5/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
