@@ -17997,23 +17997,23 @@
   "heroic": [
    {
     "name": "Branding Iron",
-    "text": "Deals 551 Fire damage to one party member."
+    "text": "Deals 1,047 Fire damage to one party member."
    },
    {
     "name": "Burning Lasso",
-    "text": "Deals 1,455 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,764 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Iron to the Hide",
-    "text": "Deals 2,149 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,084 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Ride Them Down",
-    "text": "Deals 1,190 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,261 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Every Horse in the Lines",
-    "text": "Deals 1,587 Physical damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 3,016 Physical damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "The Whole Herd Runs",
@@ -18029,7 +18029,7 @@
    },
    {
     "name": "Branded",
-    "text": "Magic. Stacks on the tank: deals 203 Fire damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Fire damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Ongar the Herd-Burner deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -18037,15 +18037,15 @@
   "normal": [
    {
     "name": "Felting Rod",
-    "text": "Deals 536 Fire damage to one party member."
+    "text": "Deals 419 Fire damage to one party member."
    },
    {
     "name": "Press",
-    "text": "Deals 2,095 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,638 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Smoulder",
-    "text": "Deals 656 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 513 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Grandmother's Poultice",
@@ -18053,11 +18053,11 @@
    },
    {
     "name": "A Whole Roll Alight",
-    "text": "Deals 1,257 Fire damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 982 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Felt Burns Slow",
-    "text": "Magic. Deals 806 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Magic. Deals 630 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "The Felt Takes Fire",
@@ -18065,11 +18065,11 @@
    },
    {
     "name": "Wrapped in Felt",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Mother Saran, the Felt-Presser takes 2,686 damage. Deals 183 Fire damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Fire damage. Each time it lands unanswered, Mother Saran, the Felt-Presser deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Ash Cloud",
-    "text": "Casts for 2 turns, then deals 1,220 Fire damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,220 Fire damage to every party member. Each time it lands unanswered, Mother Saran, the Felt-Presser deals 6% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -18103,15 +18103,15 @@
    },
    {
     "name": "Wrapped in Felt",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Mother Saran, the Felt-Presser takes 8,712 damage. Deals 225 Fire damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Fire damage. Each time it lands unanswered, Mother Saran, the Felt-Presser deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Ash Cloud",
-    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member. Each time it lands unanswered, Mother Saran, the Felt-Presser deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Felt Over the Mouth",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    }
   ]
  },
@@ -18119,15 +18119,19 @@
   "normal": [
    {
     "name": "Horn Bow",
-    "text": "Deals 644 Physical damage to one party member."
+    "text": "Deals 1,527 Physical damage to one party member."
    },
    {
     "name": "Aimed Shot",
-    "text": "Deals 1,696 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,023 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Volley",
-    "text": "Deals 785 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,861 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Pinned",
+    "text": "Deals 3,197 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Marked From the Saddle",
@@ -18135,7 +18139,7 @@
    },
    {
     "name": "Rain of Black Arrows",
-    "text": "Deals 1,390 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 3,298 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Last Quiver",
@@ -18143,25 +18147,25 @@
    },
    {
     "name": "Through the Throat",
-    "text": "Marks the tank and strikes 2 turns later for 2,823 Physical damage."
-   },
-   {
-    "name": "Barbed",
-    "text": "Magic. Deals 219 Physical damage every turn. Each turn it moves to another party member."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 2,510 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, Arslan the Black Bow deals 6% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Horn Bow",
-    "text": "Deals 1,301 Physical damage to one party member."
+    "text": "Deals 4,294 Physical damage to one party member."
    },
    {
     "name": "Aimed Shot",
-    "text": "Deals 3,427 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 11,312 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Volley",
-    "text": "Deals 1,587 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 5,238 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Pinned",
+    "text": "Deals 8,986 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Marked From the Saddle",
@@ -18169,7 +18173,7 @@
    },
    {
     "name": "Rain of Black Arrows",
-    "text": "Deals 2,811 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 9,278 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Last Quiver",
@@ -18177,15 +18181,11 @@
    },
    {
     "name": "Through the Throat",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,615 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Arslan the Black Bow deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Barbed",
-    "text": "Magic. Deals 180 Physical damage every turn. Each turn it moves to another party member."
-   },
-   {
-    "name": "Pinned",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "Poison. Deals 316 Nature damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -18193,23 +18193,23 @@
   "normal": [
    {
     "name": "Burning Talons",
-    "text": "Deals 519 Fire damage to one party member."
+    "text": "Deals 550 Fire damage to one party member."
    },
    {
     "name": "Carried Off",
-    "text": "Deals 2,025 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,147 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knocked Flat",
-    "text": "Deals 1,087 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,152 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Firestorm From Above",
-    "text": "Deals 1,122 Fire damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,189 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Talons Through the Back",
-    "text": "Deals 3,117 Fire damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 3,304 Fire damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "She Won't Land",
@@ -18221,29 +18221,29 @@
    },
    {
     "name": "Stoop",
-    "text": "Marks the tank and strikes 2 turns later for 2,823 Physical damage."
+    "text": "After 2 turns, deals 4,392 Fire damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Burning Talons",
-    "text": "Deals 545 Fire damage to one party member."
+    "text": "Deals 710 Fire damage to one party member."
    },
    {
     "name": "Carried Off",
-    "text": "Deals 2,128 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,769 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Knocked Flat",
-    "text": "Deals 1,142 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,486 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Firestorm From Above",
-    "text": "Deals 1,179 Fire damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,534 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Talons Through the Back",
-    "text": "Deals 3,275 Fire damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 4,261 Fire damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "She Won't Land",
@@ -18255,7 +18255,7 @@
    },
    {
     "name": "Stoop",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "After 2 turns, deals 7,231 Fire damage shared evenly across the party."
    },
    {
     "name": "Wings of Fire",
@@ -18290,12 +18290,12 @@
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "The Sky Answers",
-    "text": "Casts for 2 turns, then deals 1,290 Shadow damage to every party member."
+    "name": "The Drum Splits",
+    "text": "For 2 turns, every offensive spell cast at Tulga the Black Drum deals 1,935 Arcane damage back to its caster."
    },
    {
     "name": "Drummed Out",
-    "text": "Stacks on the tank: deals 193 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 3,870 Shadow damage to them, and 30% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Tulga the Black Drum deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -18324,16 +18324,16 @@
     "text": "Increases attack power by 148 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "The Sky Answers",
-    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member."
+    "name": "The Drum Splits",
+    "text": "For 2 turns, every offensive spell cast at Tulga the Black Drum deals 2,033 Arcane damage back to its caster."
    },
    {
     "name": "Drummed Out",
-    "text": "Stacks on the tank: deals 203 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Tulga the Black Drum deals 15% more damage for the rest of the fight."
    },
    {
-    "name": "The Drum Splits",
-    "text": "For 2 turns, every offensive spell cast at Tulga the Black Drum deals 903 Arcane damage back to its caster."
+    "name": "The Sky Answers",
+    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member. Each time it lands unanswered, Tulga the Black Drum deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -18341,27 +18341,27 @@
   "normal": [
    {
     "name": "Khan's Sabre",
-    "text": "Deals 685 Physical damage to one party member."
+    "text": "Deals 1,237 Physical damage to one party member."
    },
    {
     "name": "Charge",
-    "text": "Deals 1,805 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,261 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Cut Down",
-    "text": "Deals 2,671 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,825 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Riders, Wheel",
-    "text": "Deals 835 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,510 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Ridden Over",
-    "text": "Deals 1,537 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 2,777 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Khan's Judgement",
-    "text": "Deals 1,437 Physical damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 2,597 Physical damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "Khan's Verdict",
@@ -18383,27 +18383,27 @@
   "heroic": [
    {
     "name": "Khan's Sabre",
-    "text": "Deals 663 Physical damage to one party member."
+    "text": "Deals 2,336 Physical damage to one party member."
    },
    {
     "name": "Charge",
-    "text": "Deals 1,749 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,157 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Cut Down",
-    "text": "Deals 2,590 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 9,117 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Riders, Wheel",
-    "text": "Deals 810 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,854 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Ridden Over",
-    "text": "Deals 1,491 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 5,248 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Khan's Judgement",
-    "text": "Deals 1,394 Physical damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
+    "text": "Deals 4,906 Physical damage to one party member. Also reduces the target's healing power by 60 and haste by 10 for 3 turns. Cooldown: 5 turns."
    },
    {
     "name": "Khan's Verdict",
@@ -18469,19 +18469,19 @@
   "normal": [
    {
     "name": "Stoking Bar",
-    "text": "Deals 607 Fire damage to one party member."
+    "text": "Deals 806 Fire damage to one party member."
    },
    {
     "name": "Rake the Coals",
-    "text": "Deals 1,601 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,125 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bellows",
-    "text": "Deals 741 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 984 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Held to the Iron",
-    "text": "Deals 1,275 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,692 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Kiln-Fired Scales",
@@ -18503,19 +18503,19 @@
   "heroic": [
    {
     "name": "Stoking Bar",
-    "text": "Deals 878 Fire damage to one party member."
+    "text": "Deals 1,447 Fire damage to one party member."
    },
    {
     "name": "Rake the Coals",
-    "text": "Deals 2,315 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,815 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bellows",
-    "text": "Deals 1,073 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,768 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Held to the Iron",
-    "text": "Deals 1,844 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 3,040 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Kiln-Fired Scales",
@@ -18535,7 +18535,7 @@
    },
    {
     "name": "Branding",
-    "text": "Magic. Stacks on the tank: deals 203 Fire damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Fire damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Pyrestoker Vaegrim deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -18543,27 +18543,27 @@
   "normal": [
    {
     "name": "Bite",
-    "text": "Deals 586 Fire damage to one party member."
+    "text": "Deals 633 Fire damage to one party member."
    },
    {
     "name": "Tail Sweep",
-    "text": "Deals 1,547 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,671 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crushing Jaws",
-    "text": "Deals 2,289 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,472 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Brood Breath",
-    "text": "Deals 717 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 774 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Swept Off Your Feet",
-    "text": "Deals 1,319 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,425 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Broodguard's Bite",
-    "text": "Deals 3,522 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 3,804 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "For the Clutch",
@@ -18575,33 +18575,33 @@
    },
    {
     "name": "Breath Down the Cells",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,657 Fire damage to each party member in it."
+    "text": "After 2 turns, deals 7,293 Fire damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Bite",
-    "text": "Deals 590 Fire damage to one party member."
+    "text": "Deals 1,152 Fire damage to one party member."
    },
    {
     "name": "Tail Sweep",
-    "text": "Deals 1,558 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,040 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crushing Jaws",
-    "text": "Deals 2,304 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,495 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Brood Breath",
-    "text": "Deals 721 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,408 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Swept Off Your Feet",
-    "text": "Deals 1,329 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 2,594 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Broodguard's Bite",
-    "text": "Deals 3,545 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 6,917 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "For the Clutch",
@@ -18613,11 +18613,11 @@
    },
    {
     "name": "Breath Down the Cells",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Fire damage to each party member in it."
+    "text": "After 2 turns, deals 8,134 Fire damage shared evenly across the party."
    },
    {
     "name": "Fire Down the Cells",
-    "text": "After 2 turns, deals 6,959 Fire damage shared evenly across the party."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Fire damage to each party member in it."
    }
   ]
  },
@@ -18625,27 +18625,27 @@
   "normal": [
    {
     "name": "Scaled Fist",
-    "text": "Deals 645 Physical damage to one party member."
+    "text": "Deals 774 Physical damage to one party member."
    },
    {
     "name": "Half-Remembered Sabre",
-    "text": "Deals 1,702 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,042 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Claws",
-    "text": "Deals 2,518 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,021 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Wings That Don't Work",
-    "text": "Deals 788 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 946 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "He Remembers the Sabre",
-    "text": "Deals 3,874 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 4,649 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Burns Out",
-    "text": "Deals 1,858 Fire damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 2,230 Fire damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "What's Left of Him",
@@ -18653,37 +18653,37 @@
    },
    {
     "name": "Scale Rot",
-    "text": "Stacks on the tank: deals 198 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Disease. Deals 331 Nature damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Dragon's Breath, Badly",
-    "text": "Casts for 2 turns, then deals 1,326 Fire damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,326 Fire damage to every party member. Each time it lands unanswered, the Remade deals 6% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Scaled Fist",
-    "text": "Deals 780 Physical damage to one party member."
+    "text": "Deals 1,053 Physical damage to one party member."
    },
    {
     "name": "Half-Remembered Sabre",
-    "text": "Deals 2,058 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,778 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Claws",
-    "text": "Deals 3,044 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,108 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Wings That Don't Work",
-    "text": "Deals 953 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,287 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "He Remembers the Sabre",
-    "text": "Deals 4,684 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 6,321 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Burns Out",
-    "text": "Deals 2,247 Fire damage to every party member. Used below 30% health. Once per fight."
+    "text": "Deals 3,033 Fire damage to every party member. Used below 30% health. Once per fight."
    },
    {
     "name": "What's Left of Him",
@@ -18691,11 +18691,11 @@
    },
    {
     "name": "Scale Rot",
-    "text": "Stacks on the tank: deals 203 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Disease. Deals 361 Nature damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Dragon's Breath, Badly",
-    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member. Each time it lands unanswered, the Remade deals 12% more damage for the rest of the fight."
    },
    {
     "name": "The Kiln Closes the Wounds",
@@ -18707,19 +18707,19 @@
   "normal": [
    {
     "name": "Fire on the Tongue",
-    "text": "Deals 727 Fire damage to one party member."
+    "text": "Deals 868 Fire damage to one party member."
    },
    {
     "name": "Spoken Flame",
-    "text": "Deals 1,918 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,290 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Dragon Says",
-    "text": "Deals 2,838 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,388 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Word of Burning",
-    "text": "Deals 889 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,061 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "He Keeps Me",
@@ -18727,33 +18727,33 @@
    },
    {
     "name": "Every Word Burns",
-    "text": "Deals 1,702 Fire damage to every party member. Cooldown: 6 turns."
-   },
-   {
-    "name": "Silenced by Smoke",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 1 turn."
+    "text": "Deals 2,032 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Words in the Wound",
-    "text": "Magic. Deals 232 Fire damage every turn. Each turn it moves to another party member."
+    "text": "Magic. Deals 1,303 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Silenced by Smoke",
+    "text": "Curse. Slows the healer: Haste reduced by 45 for 4 turns."
    }
   ],
   "heroic": [
    {
     "name": "Fire on the Tongue",
-    "text": "Deals 347 Fire damage to one party member."
+    "text": "Deals 937 Fire damage to one party member."
    },
    {
     "name": "Spoken Flame",
-    "text": "Deals 916 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,471 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Dragon Says",
-    "text": "Deals 1,355 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,654 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Word of Burning",
-    "text": "Deals 424 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,144 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "He Keeps Me",
@@ -18761,15 +18761,15 @@
    },
    {
     "name": "Every Word Burns",
-    "text": "Deals 813 Fire damage to every party member. Cooldown: 6 turns."
-   },
-   {
-    "name": "Silenced by Smoke",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Deals 2,192 Fire damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Words in the Wound",
-    "text": "Magic. Deals 180 Fire damage every turn. Each turn it moves to another party member."
+    "text": "Magic. Deals 1,404 Fire damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Silenced by Smoke",
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "She Stops Translating",
@@ -18781,23 +18781,23 @@
   "normal": [
    {
     "name": "Claw",
-    "text": "Deals 704 Fire damage to one party member."
+    "text": "Deals 844 Fire damage to one party member."
    },
    {
     "name": "Wing Buffet",
-    "text": "Deals 1,856 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,228 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crushing Bite",
-    "text": "Deals 2,747 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,296 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Fire Breath",
-    "text": "Deals 860 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,032 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Pressed Into the Ash",
-    "text": "Deals 1,583 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,900 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "The Patience Ends",
@@ -18823,23 +18823,23 @@
   "heroic": [
    {
     "name": "Claw",
-    "text": "Deals 712 Fire damage to one party member."
+    "text": "Deals 1,795 Fire damage to one party member."
    },
    {
     "name": "Wing Buffet",
-    "text": "Deals 1,880 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,736 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crushing Bite",
-    "text": "Deals 2,780 Fire damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,003 Fire damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Fire Breath",
-    "text": "Deals 870 Fire damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,193 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Pressed Into the Ash",
-    "text": "Deals 1,604 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 4,041 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "The Patience Ends",
