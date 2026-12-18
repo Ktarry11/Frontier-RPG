@@ -23738,7 +23738,7 @@
         "cooldown": 0,
         "mana_cost": 14,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Frost Nova",
@@ -23747,7 +23747,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Archivist's Hex",
@@ -23762,7 +23763,8 @@
           "stat_mods": {
             "intellect": -20
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Mana Shield",
@@ -23779,10 +23781,11 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Ward Spark",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -23793,7 +23796,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 23
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Spell Rupture",
@@ -23802,7 +23806,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "arcane",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "apothecary_helbrim": [
@@ -23813,7 +23817,7 @@
         "cooldown": 0,
         "mana_cost": 14,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Volatile Mixture",
@@ -23824,7 +23828,8 @@
         "school": "nature",
         "duration": 4,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Rot Flask",
@@ -23833,7 +23838,8 @@
         "cooldown": 3,
         "mana_cost": 12,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Elixir of Fury",
@@ -23848,18 +23854,20 @@
           "stat_mods": {
             "attack_power": 26
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Caustic Lash",
         "kind": "damage",
         "amount": 193,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Second Bottle",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -23870,7 +23878,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Venom Burst",
@@ -23879,7 +23888,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "archmage_atiesh": [
@@ -23890,7 +23899,7 @@
         "cooldown": 0,
         "mana_cost": 14,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Orrery Beam",
@@ -23905,7 +23914,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Void Collapse",
@@ -23914,7 +23924,8 @@
         "cooldown": 3,
         "mana_cost": 12,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Banishing Pulse",
@@ -23929,10 +23940,11 @@
           "stat_mods": {
             "agility": -20
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Orrery Overload",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -23943,7 +23955,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 25
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "keep_worg": [

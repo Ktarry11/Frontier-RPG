@@ -1,7 +1,7 @@
 """
 Ambermill Tower (21-23): the Forsaken-held mage tower. docs/encounter_rollout.md, batch 1.
 
-The rule: unstable magic. Every few boss turns the tower's wards charge someone with Arcane Overload: two turns later it
+The rule: unstable magic, in Magister Hawren's fight only since the 17 Dec 2026 audit. Every few boss turns the tower's wards charge someone with Arcane Overload: two turns later it
 bursts on everyone in their row, unless a magic dispel takes it off first. Ambermill teaches dispelling on a clock.
 Phases (Kyle, 29 Nov 2026): a 20-25 last boss gets two light ones at most. Every heroic (level 60) adds a twist.
 
@@ -21,11 +21,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, is_offensive, i
 
 @rule("Ambermill Tower")
 class UnstableMagic(BossRule):
+    # Magister Hawren's fight only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights
+    # max? I do want variety"): the first fight, where the lesson belongs
+    ONLY = ("Magister Hawren",)
     NORMAL = {"every": 6, "fuse": 2, "burst": 0.15}
-    HEROIC = {"every": 5, "fuse": 2, "burst": 0.4}
+    HEROIC = {"every": 5, "fuse": 2, "burst": 0.3}
     ATLAS_NAME = 'Unstable Magic'
     ATLAS = (
-        ('Arcane Overload', "Magic. Every {v:every} boss turns, the tower's wards charge a party member. {turns:fuse} later it bursts across their row for {dmg:burst} Arcane damage."),
+        ('Arcane Overload', "Magic. In Magister Hawren's fight, every {v:every} boss turns, the tower's wards charge a party member. {turns:fuse} later it bursts across their row for {dmg:burst} Arcane damage."),
     )
 
     def boss_turn(self):
@@ -63,7 +66,7 @@ class UnstableMagic(BossRule):
 class MagisterHawren(Encounter):
     OWNS = ('Spell Rupture', 'Mana Shield')
     NORMAL = {"every": 5, "turns": 2, "burn": 0.15, "silence": 2, "shield": 0}
-    HEROIC = {"every": 4, "turns": 2, "burn": 0.4, "silence": 2, "shield": 0.12}
+    HEROIC = {"every": 4, "turns": 2, "burn": 0.25, "silence": 2, "shield": 0.08, "kit_damage": 0.75}
     ATLAS = (
         ('Spell Rupture', 'Every {v:every} turns, weaves a Spell Rupture for {turns:turns}: anyone who casts a spell at him takes {dmg:burn} Arcane damage and is silenced for {turns:silence}.'),
         ('Mana Shield', 'While the rupture is up, a shield of {hp:shield} covers him.', {'when': 'shield', 'seen': ('Spell Rupture',)}),
@@ -109,7 +112,7 @@ class MagisterHawren(Encounter):
 class ApothecaryHelbrim(Encounter):
     OWNS = ('Elixir of Fury', 'Rot Flask')
     NORMAL = {"every": 6, "turns": 3, "fury": 40, "rot": 0}
-    HEROIC = {"every": 6, "turns": 2, "fury": 35, "rot": 0.03}
+    HEROIC = {"every": 5, "turns": 3, "fury": 80, "rot": 0.05}
     ATLAS = (
         ('Elixir of Fury', 'Every {v:every} turns, drinks an Elixir of Fury: deals {pctp:fury} more damage for {turns:turns}.'),
         ('Rot Flask', 'Poison. Each elixir also splashes the party: {dmg:rot} Nature damage every turn for 4 turns.', {'when': 'rot'}),
@@ -155,7 +158,7 @@ class ApothecaryHelbrim(Encounter):
 class ArchmageAtiesh(Encounter):
     OWNS = ('Banishing Pulse', 'Void Collapse')
     NORMAL = {"every": 5, "banish": 2, "late_targets": 1, "collapse": 0.12, "collapse_every": 3}
-    HEROIC = {"every": 4, "banish": 2, "late_targets": 2, "collapse": 0.3, "collapse_every": 3}
+    HEROIC = {"every": 4, "banish": 3, "late_targets": 2, "collapse": 0.5, "collapse_every": 3}
     ATLAS = (
         ('Banishing Pulse', 'Every {v:every} turns, a 2-turn cast at a party member. Throws them out of the fight for {turns:banish}. Below 40% health it reaches {v:late_targets} at once.'),
         ('Void Collapse', 'At 40% health he tears the orrery open. From then on, every {v:collapse_every} turns: deals {dmg:collapse} Shadow damage to every party member.'),

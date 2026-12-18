@@ -1154,6 +1154,22 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Archmage Arugal | 12/12 / 12/12 | 5/12 / 11/12 |
 | Ashenmaw, Mother of the Pack (heroic) | | 11/12 / 12/12 |
 
+### Audited: Ambermill Tower (21-23), 17 Dec 2026
+
+- **The rule** (unstable magic, dispel the overload before it bursts) ran in all three fights; it runs in Magister
+  Hawren's now, the first fight, where the lesson belongs. The answers were already distinct (casters hold, brace,
+  interrupt and a race), so the mechanics stand.
+- **Kits**: Hawren's and Atiesh's each carried a move called Arcane Overload, the rule's name, and Helbrim had the
+  generic Thorned Lash and Wild Surge. Renamed (Ward Spark, Orrery Overload, Caustic Lash, Second Bottle).
+- **Heroic**: rows refitted. Hawren came down (careful parties lost two in three), Helbrim's elixir hits much harder
+  and longer if no one braces, and Atiesh banishes for longer with a heavier collapse.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Magister Hawren | 12/12 / 12/12 | 1/12 / 10/12 |
+| Apothecary Helbrim | 12/12 / 12/12 | 9/12 / 12/12 |
+| Archmage Atiesh | 12/12 / 12/12 | 6/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
