@@ -89,8 +89,9 @@ def clear_lessons_outside(engine):
 
 @boss("The Proctor")
 class Proctor(Encounter):
-    NORMAL = {"every": 4, "pen": 0.25, "time": 0.07}
-    HEROIC = {"every": 3, "pen": 0.6, "time": 0.11}
+    # normal eased when the careless party changed (17 Dec 2026): careless parties won five in twelve
+    NORMAL = {"every": 4, "pen": 0.2, "time": 0.06, "kit_damage": 0.75}
+    HEROIC = {"every": 3, "pen": 0.6, "time": 0.11, "kit_damage": 1.0}
     ATLAS = (
         ('Pens Down', 'Every {v:every} turns, calls pens down until its next turn: anyone who attacks takes {dmg:pen} Arcane damage from the Red Pen.', {'seen': ('Pens down',)}),
         ('Time Is Up', 'Below 30% health: deals {dmg:time} Arcane damage to every party member every turn.'),
@@ -138,8 +139,8 @@ class Proctor(Encounter):
 
 @boss("Astronomer Venn's Echo")
 class AstronomerVenn(Encounter):
-    NORMAL = {"every": 5, "count": 1, "fuse": 3, "blast": 0.2, "hp": 0.03}
-    HEROIC = {"every": 4, "count": 1, "fuse": 3, "blast": 0.45, "hp": 0.025}
+    NORMAL = {"every": 5, "count": 1, "fuse": 3, "blast": 0.2, "hp": 0.03, "kit_damage": 0.75}
+    HEROIC = {"every": 4, "count": 1, "fuse": 3, "blast": 0.45, "hp": 0.025, "kit_damage": 1.0}
     ATLAS = (
         ('Fallen Starlight', 'Every {v:every} turns, calls {v:count} star down from the dome. If it still burns {turns:fuse} later, it detonates for {dmg:blast} Fire damage on every party member.', {'seen': ('star',)}),
     )
@@ -275,7 +276,8 @@ class Masterwork(Encounter):
 
 @boss("Dean Aurelian Vey")
 class DeanVey(Encounter):
-    NORMAL = {"tongue": 5, "tongue_dmg": 0.1, "fellow_cut": 0.15, "fellow_hp": 0.06, "dismiss": 4, "turns": 2}
+    NORMAL = {"tongue": 5, "tongue_dmg": 0.1, "fellow_cut": 0.15, "fellow_hp": 0.06, "dismiss": 4, "turns": 2,
+              "kit_damage": 0.75}
     HEROIC = {"tongue": 4, "tongue_dmg": 0.25, "fellow_cut": 0.22, "fellow_hp": 0.05, "dismiss": 4, "turns": 2, "kit_damage": 0.85,
               "late": 14, "late_per": 15, "late_cap": 200}
     ATLAS = (

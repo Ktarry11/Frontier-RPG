@@ -63,6 +63,8 @@ def main():
     ap.add_argument("--skip-heroic", action="store_true")
     ap.add_argument("--skip-normal", action="store_true")
     ap.add_argument("--json")
+    ap.add_argument("--policies", default="careless,smart",
+                    help="which parties to run, e.g. careless for a smoketest after the careless party changes")
     ap.add_argument("--tanks", default="all",
                     help="all: each fight is tanked by the next of the game's tank specs in turn (17 Dec 2026, Kyle: "
                          "\"since we dont have just ONE tank in the game...\"); warrior: the old protection warrior "
@@ -80,7 +82,7 @@ def main():
         if only and boss not in only:
             continue
         L.ZONE = dungeon
-        for pol in ("careless", "smart"):
+        for pol in a.policies.split(","):
             V.POLICY = pol
             for mode in ("normal", "heroic"):
                 if (mode == "normal" and a.skip_normal) or (mode == "heroic" and a.skip_heroic):
