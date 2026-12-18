@@ -1805,6 +1805,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Grimbark the Chained | 9/12 / 12/12 | 7/12 / 11/12 |
 | Zar'gothrax the Unbound | 8/12 / 12/12 | 3/12 / 12/12 |
 
+### Audited: The Oubliette and the Forgetting (52-56), 18 Dec 2026
+
+- Built yesterday to the 40+ rules. Fixed: Crask's Lock Them In and the Bone-Sow's heroic Dragged into the Brood were
+  removals broken by damage (now a healing absorb, and Gnawing, a vuln); the Bone-Sow's brood went for the healer
+  until taunted (now a marked charge at the healer, brace or shield them).
+- The timer fix (earlier today) moved the Hollow Warden's and Kessa's heroic enrage back to where it's written; both
+  re-measured. Sere's heroic poison eased (0.2 to 0.12), Thrane's heroic Verdict 4.5 to 3.0.
+- **Weak on normal** (careless and careful parties alike): Sere, Thrane and the Bone-Sow. Their heroics separate.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Head Turnkey Jory Crask | 6/12 / 10/12 | 4/12 / 8/12 |
+| Breaker-Captain Isolf Marrak | 10/12 / 12/12 | 1/12 / 11/12 |
+| Proctor Aldine Sere | 10/12 / 10/12 | 0/12 / 10/12 |
+| The Hollow Warden | 8/12 / 11/12 | 4/12 / 10/12 |
+| The Bone-Sow | 9/12 / 9/12 | 8/12 / 11/12 |
+| Lord-Keeper Aubrec Thrane | 9/12 / 10/12 | 0/12 / 11/12 |
+| Lieutenant Kessa Marrak (heroic) | | 5/12 / 7/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
