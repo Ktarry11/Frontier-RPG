@@ -42,7 +42,7 @@ class M:
               out, the rest bursts across the party. Answer: the healer heals someone at full health.
     Options:
       spill=  on blow: unbraced, that share of the damage carries to everyone else in the target's row.
-      punish= on blow, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
+      punish= on blow, cast, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
               (a mistake stack, so the cost of a skip is the whole fight, not one member)."""
 
     def __init__(self, kind, name, every=(5, 4), first=2, phase=1, heroic=False, **kw):
@@ -537,6 +537,7 @@ class Patterned(Encounter):
 
     def _land_cast(self, m, held):
         unwarn(self.engine, m.key)
+        self._missed(m)                       # punish=: a cast that lands is an interrupt the party missed
         effect = m.kw.get("effect", "aoe")
         if effect == "aoe":
             self.hit_all(self.p(m, "power"), m.kw.get("school", "shadow"))
