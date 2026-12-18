@@ -16,7 +16,8 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
 **Design: the answer doesn't pay in play, so tuning can't fix it**
 - Tank answers careless tanks half give anyway (a taunt in the rotation, a defensive as a panic): Houndmaster Sable,
   Master-at-Arms Pike, Herod, Quartermaster Ellison, Mograine, Ghamoo-ra's trample, Ashenmaw, the Satyr Warlord,
-  the Felguard Overseer, the Doomguard Sentinel (shields and heals on a row).
+  the Felguard Overseer, the Doomguard Sentinel (shields and heals on a row), Grevan the Gatekeeper, Lord
+  Falconcrest (top up the lowest).
 - Answers that cost careful parties more time than they save: Thornjaw (holding melee through Thorn-Hide stretches
   careful fights to 250 turns), Earthcaller Halmgar (killing the totem), Baron Perenolde (bracing at the end), Alpha
   Fenris (decursing costs turns his curse never repays), Brunn Halloway (the levies), Loksey, Mercer and Brennan in
@@ -1497,6 +1498,29 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Old Talonwing (Crown) | 12/12 / 12/12 | 10/12 / 12/12 |
 | Topper Kezzik (Crown) | 12/12 / 12/12 | 12/12 / 12/12 |
 | The Eldest | 9/12 / 11/12 | 4/12 / 12/12 |
+
+### Audited: Stromgarde Keep (31-34), 18 Dec 2026
+
+- **The rule** (the old wards: casters hold through the flare) ran in all four fights; it runs in the Vault-Thing's
+  (the wards are the vault's, and its heroic doubles them).
+- **Repeat fixed**: Sister Mollis and the Vault-Thing both asked for an interrupt. The Vault-Thing's Arcane Storm is
+  heroic only; its normal fight is the two light phases, the grasp and the reclaiming.
+- **Bug fixed**: Sister Mollis's heroic Silence the Choir, promised in the dungeon's notes since batch 2, was switched
+  off in her heroic row from the day it was written. It's on.
+- **Kits**: Enrage and Crushing Blow renamed; Mollis's summon was "Call the Watchmans", from
+  tools/author_boss_mechanics.py adding an s to every name. Renamed to Call the Watchmen, and the tool now makes
+  -man into -men and -y into -ies.
+- **Heroic**: Mollis's uninterrupted heal is much bigger and the others heavier. **On the open list**: Grevan (a
+  taunt; careless parties stall to 156 turns but still win) and Falconcrest (top up the lowest, which a healer does
+  anyway).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Grevan the Gatekeeper | 12/12 / 12/12 | 11/12 / 11/12 |
+| Sister Mollis | 12/12 / 12/12 | 5/12 / 9/12 |
+| Lord Falconcrest | 12/12 / 12/12 | 12/12 / 12/12 |
+| The Vault-Thing | 9/12 / 12/12 | 7/12 / 11/12 |
+| Ambrose Vell, the Writ-Forger (heroic) | | 1/12 / 10/12 |
 
 ## Feedback
 

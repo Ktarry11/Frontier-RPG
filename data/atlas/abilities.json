@@ -284,13 +284,13 @@
    "normal": [
     {
      "name": "The Old Wards",
-     "text": "Every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 954 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
+     "text": "In the Vault-Thing's fight, every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 982 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
     }
    ],
    "heroic": [
     {
      "name": "The Old Wards",
-     "text": "Every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 1,807 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
+     "text": "In the Vault-Thing's fight, every 4 boss turns, after a 1-turn warning, the old Arathi wards flare for a turn: any spell cast at an enemy burns the caster for 1,807 Arcane damage. On heroic, they flare twice as often around the Vault-Thing."
     }
    ]
   },
@@ -8912,11 +8912,11 @@
     "text": "Deals 381 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Gatekeeper's Haft",
     "text": "Deals 1,491 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "The Gate Holds",
     "text": "Increases attack power by 55 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -8935,31 +8935,31 @@
   "heroic": [
    {
     "name": "Gate Halberd",
-    "text": "Deals 1,284 Physical damage to one party member."
+    "text": "Deals 2,569 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 5,024 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Gatekeeper's Haft",
+    "text": "Deals 10,049 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "The Gate Holds",
     "text": "Increases attack power by 55 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Grevan's Ward",
-    "text": "Deals 3,280 Physical damage to one party member. Shields Grevan the Gatekeeper for 670 damage. Cooldown: 6 turns."
+    "text": "Deals 6,561 Physical damage to one party member. Shields Grevan the Gatekeeper for 670 damage. Cooldown: 6 turns."
    },
    {
     "name": "Cleaving Sweep",
-    "text": "Deals 2,197 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,395 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Shove Back",
-    "text": "Every 5 turns, shoves the tank into the back row and turns on the rest of the party until taunted."
+    "text": "Every 4 turns, shoves the tank into the back row and turns on the rest of the party until taunted."
    },
    {
     "name": "Barred Way",
-    "text": "While the tank is shoved back, Grevan the Gatekeeper takes 50% less damage."
+    "text": "While the tank is shoved back, Grevan the Gatekeeper takes 60% less damage."
    }
   ]
  },
@@ -8982,7 +8982,7 @@
     "text": "Deals 349 Holy damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Call the Watchmans",
+    "name": "Call the Watchmen",
     "text": "Summons 2 Syndicate Watchmen, up to 3 at once. Cooldown: 7 turns."
    },
    {
@@ -8993,27 +8993,31 @@
   "heroic": [
    {
     "name": "Censer Swing",
-    "text": "Deals 893 Holy damage to one party member."
+    "text": "Deals 1,787 Holy damage to one party member."
    },
    {
     "name": "Benediction of Ash",
-    "text": "Magic. Deals 603 Holy damage to one party member every turn for 4 turns. Cooldown: 3 turns."
+    "text": "Magic. Deals 1,206 Holy damage to one party member every turn for 4 turns. Cooldown: 3 turns."
    },
    {
     "name": "Holy Smite",
-    "text": "Deals 3,490 Holy damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,980 Holy damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Consecrated Wave",
-    "text": "Deals 1,125 Holy damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,251 Holy damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Call the Watchmans",
+    "name": "Call the Watchmen",
     "text": "Summons 2 Syndicate Watchmen, up to 3 at once. Cooldown: 7 turns."
    },
    {
     "name": "False Absolution",
-    "text": "Every 4 turns, a 2-turn cast. Heals Sister Mollis for 17,031."
+    "text": "Every 4 turns, a 2-turn cast. Heals Sister Mollis for 35,481."
+   },
+   {
+    "name": "Silence the Choir",
+    "text": "Silences every caster for 1 turn."
    }
   ]
  },
@@ -9028,7 +9032,7 @@
     "text": "Deals 1,032 Physical damage to one party member. Also reduces the target's armour by 56 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Pride of Alterac",
     "text": "Increases attack power by 65 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -9047,14 +9051,14 @@
   "heroic": [
    {
     "name": "Falconcrest Blade",
-    "text": "Deals 2,556 Physical damage to one party member."
+    "text": "Deals 4,090 Physical damage to one party member."
    },
    {
     "name": "Noble Disdain",
-    "text": "Deals 4,972 Physical damage to one party member. Also reduces the target's armour by 56 for 3 turns. Cooldown: 3 turns."
+    "text": "Deals 7,956 Physical damage to one party member. Also reduces the target's armour by 56 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Pride of Alterac",
     "text": "Increases attack power by 65 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -9067,11 +9071,11 @@
    },
    {
     "name": "Executioner's Cut",
-    "text": "Every 4 turns, measures the weakest party member and cuts 1 turn later for 3,163 Physical damage."
+    "text": "Every 3 turns, measures the weakest party member and cuts 1 turn later for 6,327 Physical damage."
    },
    {
     "name": "Last Son of Alterac",
-    "text": "At 30% health: deals 45% more damage for the rest of the fight."
+    "text": "At 30% health: deals 80% more damage for the rest of the fight."
    }
   ]
  },
@@ -9108,10 +9112,6 @@
    {
     "name": "Reclaim",
     "text": "Below 60% health, every turn: takes a beneficial effect off a party member and heals for 639."
-   },
-   {
-    "name": "Arcane Storm",
-    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 1,787 Arcane damage to every party member."
    }
   ],
   "heroic": [

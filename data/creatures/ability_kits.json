@@ -40869,7 +40869,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Barred Way",
@@ -40884,7 +40884,8 @@
           "stat_mods": {
             "armor": 86
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Shove Back",
@@ -40892,18 +40893,20 @@
         "amount": 387,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Gatekeeper's Haft",
         "kind": "damage",
         "amount": 447,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "The Gate Holds",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -40914,7 +40917,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 55
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Grevan's Ward",
@@ -40929,7 +40933,7 @@
           "stat_mods": {},
           "absorb": 670
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Cleaving Sweep",
@@ -40939,7 +40943,7 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "sister_mollis": [
@@ -40950,7 +40954,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "holy",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Benediction of Ash",
@@ -40961,7 +40965,8 @@
         "school": "holy",
         "duration": 4,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "False Absolution",
@@ -40969,7 +40974,8 @@
         "amount": 104,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "magic"
+        "school": "magic",
+        "boss_rework": "audit"
       },
       {
         "name": "Silence the Choir",
@@ -40984,7 +40990,8 @@
           "stat_mods": {
             "intellect": -44
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Holy Smite",
@@ -40992,7 +40999,8 @@
         "amount": 376,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "holy"
+        "school": "holy",
+        "boss_rework": "audit"
       },
       {
         "name": "Consecrated Wave",
@@ -41001,10 +41009,11 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "holy",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Call the Watchmans",
+        "name": "Call the Watchmen",
         "kind": "summon",
         "amount": 0,
         "cooldown": 7,
@@ -41020,7 +41029,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "lord_falconcrest": [
@@ -41031,7 +41041,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Noble Disdain",
@@ -41046,7 +41056,8 @@
           "stat_mods": {
             "armor": -56
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Last Son of Alterac",
@@ -41062,7 +41073,8 @@
             "attack_power": 54,
             "armor": 46
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Executioner's Cut",
@@ -41070,10 +41082,11 @@
         "amount": 477,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Pride of Alterac",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -41084,7 +41097,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 65
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Falconcrest's Ward",
@@ -41097,7 +41111,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 716,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Footpads",
@@ -41116,7 +41131,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "the_vault_thing": [
