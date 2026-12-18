@@ -202,6 +202,12 @@ def kit(name):
             dmg("Four Hundred Years", int(b * 2.0), cooldown=6, school="arcane"),
             last_turn("She Lets Go", b, 1.8, "shadow")],
     }[name]
+    # each boss's own desperation move (the 17 Dec 2026 audit): the Canopy shape calls all of them Last Stand
+    own = {"The Proctor": "No Extensions", "Astronomer Venn's Echo": "The Last Clear Night",
+           "The Keeper of the Index": "Closing Time", "The Masterwork": "Out of Spec", "Dean Aurelian Vey": "Emeritus",
+           "The Founding Specimen": "Specimen Rage", "The Breach-Queen": "Queen at Bay",
+           "The Downward Lens": "Aperture Wide Open", "Archmagister Solenne": "Founder's Resolve"}[name]
+    k = [dict(a, name=own) if a.get("name") == "Last Stand" else a for a in k]
     return k + extra
 
 

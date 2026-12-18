@@ -1,7 +1,8 @@
 """
 Widow's Lair (17-19): a spider nest. docs/encounter_rollout.md, batch 1.
 
-The rule: lair venom. Every few boss turns the boss's bite leaves Lair Venom on whoever it's fighting, a poison that
+The rule: lair venom, in Silka's fight only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of
+the fights max? I do want variety"). Every few boss turns the boss's bite leaves Lair Venom on whoever it's fighting, a poison that
 stacks each time it lands again. A poison cure clears it (a paladin's Purify, a druid's or shaman's Cure Poison);
 otherwise the healer heals through it. Widow's Lair teaches cleansing.
 Under level 20 a normal boss gets one mechanic and no phases (Kyle, 29 Nov 2026); the heroic (level 60) adds a twist.
@@ -12,24 +13,24 @@ Under level 20 a normal boss gets one mechanic and no phases (Kyle, 29 Nov 2026)
   Weaver Skitter     Entangling Silk: wraps a caster's hands, silenced for two turns, unless they're shielded or under
                      a defensive when it lands (it's announced a turn ahead). Heroic: Weaver's Curse on two of the
                      party (dispel the curse).
-  Matriarch Velaxis  Widow's Kiss: marks someone, then two turns later bites them with a heavy venom that a poison cure
-                     takes off. Minor twist under 30%: she calls two hatchlings. Heroic: two phases, Brood Wardens who
-                     guard her from 60% (she takes almost nothing while they stand), Necrotic Venom on everyone from
-                     25%.
+  Matriarch Velaxis  Brood Call: her hatchlings go for the healer (the tank taunts them off). Heroic: a Silk Cocoon
+                     from 60% (hold your burst) and Necrotic Venom from 25%, harder every turn (a race).
 """
 import random
 
 from combat.encounters import boss, rule
+from combat.encounters.patterns import M, Patterned
 from combat.encounters.base import BossRule, Encounter, braced, healer_of, shielded, tank_of, warn, unwarn
 
 
 @rule("Widow's Lair")
 class LairVenom(BossRule):
+    ONLY = ("Broodmother Silka",)
     NORMAL = {"every": 4, "venom": 0.02, "turns": 6, "cap": 4}
     HEROIC = {"every": 4, "venom": 0.025, "turns": 8, "cap": 4}
     ATLAS_NAME = 'Lair Venom'
     ATLAS = (
-        ('Lair Venom', "Poison. Every {v:every} boss turns, the boss's bite stacks venom on the tank: {dmg:venom} Nature damage every turn per stack, up to {v:cap} stacks. Lasts {turns:turns}."),
+        ('Lair Venom', "Poison. In Silka's fight, every {v:every} boss turns, her bite stacks venom on the tank: {dmg:venom} Nature damage every turn per stack, up to {v:cap} stacks. Lasts {turns:turns}."),
     )
 
     def boss_turn(self):
@@ -63,7 +64,7 @@ class LairVenom(BossRule):
 class BroodmotherSilka(Encounter):
     OWNS = ('Web Wrap',)
     NORMAL = {"every": 5, "count": 2, "hp": 0.03, "per": 10, "wrap": False}
-    HEROIC = {"every": 5, "count": 2, "hp": 0.025, "per": 12, "wrap": True, "wrap_every": 5, "free": 0.07}
+    HEROIC = {"every": 5, "count": 2, "hp": 0.03, "per": 22, "wrap": True, "wrap_every": 5, "free": 0.07}
     ATLAS = (
         ('Brood Call', 'Every {v:every} turns, calls {v:count} Lair Hatchlings. Each one alive increases the damage {boss} deals by {pctp:per}.'),
         ('Web Wrap', 'Below 50% health, every {v:wrap_every} turns: wraps a party member in silk, out of the fight for 3 turns or until {boss} takes {hp:free} damage.', {'when': 'wrap', 'seen': ('Web Wrapped',)}),
@@ -104,7 +105,7 @@ class BroodmotherSilka(Encounter):
 class WeaverSkitter(Encounter):
     OWNS = ('Entangling Silk', "Weaver's Curse")
     NORMAL = {"every": 5, "silence": 2, "curse": 0}
-    HEROIC = {"every": 5, "silence": 1, "curse": 0.03, "curse_every": 5, "kit_damage": 0.9}
+    HEROIC = {"every": 3, "silence": 3, "curse": 0.07, "curse_every": 5, "kit_damage": 0.8}
     ATLAS = (
         ('Entangling Silk', 'Every {v:every} turns, spins silk at a party member. 1 turn later it binds their hands: no spells for {turns:silence}.'),
         ("Weaver's Curse", 'Curse. Every {v:curse_every} turns, curses two party members for {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
@@ -156,61 +157,14 @@ class WeaverSkitter(Encounter):
 
 
 @boss("Matriarch Velaxis")
-class MatriarchVelaxis(Encounter):
-    OWNS = ('Necrotic Venom', 'Brood Call')
-    NORMAL = {"every": 5, "fuse": 2, "kiss": 0.08, "kiss_turns": 4, "phases": False, "late_brood": True}
-    HEROIC = {"every": 4, "fuse": 2, "kiss": 0.16, "kiss_turns": 4, "phases": True, "guard_hp": 0.06,
-              "guarded": -0.8, "necro": 0.12, "necro_every": 3}
-    ATLAS = (
-        ("Widow's Kiss", 'Every {v:every} turns, fixes her eyes on a party member and bites {turns:fuse} later. Poison: {dmg:kiss} Nature damage every turn for {turns:kiss_turns}.', {'seen': ("Widow's Kiss",)}),
-        ('Brood Call', 'At 30% health, two Lair Hatchlings answer her.', {'when': 'late_brood', 'seen': ('two hatchlings answer',)}),
-        ('Brood Wardens', 'At 60% health, two Brood Wardens close around her. While they stand, she takes {pct:guarded} less damage.', {'when': 'phases', 'seen': ('Brood Wardens',)}),
-        ('Necrotic Venom', 'From 25% health, every {v:necro_every} turns: deals {dmg:necro} Shadow damage to every party member.', {'when': 'phases'}),
-    )
-
-    def boss_turn(self):
-        due = self.tele_due("kiss")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                self.effect_on(t, "enc_kiss", "Widow's Kiss", self.v("kiss_turns"), kind="dot",
-                               potency=self.set_damage(self.v("kiss")), school="nature", dispel="poison")
-                warn(self.engine, "kissed", f"Widow's Kiss on {t.name}: cure the poison", None, t)
-                self.say(f"{self.boss.name} sinks her fangs into {t.name}: Widow's Kiss. Cure the poison, fast.")
-            return True
-        if self.v("late_brood") and self.crossed(0.3, "late_brood"):
-            self.summon("Lair Hatchling", 2, role="hatchling", hp=0.03, damage=0.4)
-            self.say(f"{self.boss.name} shrieks, and two hatchlings answer.")
-        if self.v("phases"):
-            if self.crossed(0.6, "wardens"):
-                self.summon("Brood Warden", 2, role="warden", hp=self.v("guard_hp"), damage=0.6)
-                self.say(f"Two Brood Wardens close around {self.boss.name}. While they stand, she's out of reach.")
-            if self.hp() <= 0.25 and self.every(self.v("necro_every"), 1):
-                for a in self.allies():
-                    self.hit(a, self.set_damage(self.v("necro")), "shadow")
-                self.say("Necrotic Venom mists the whole lair.")
-        if not self.telegraphed("kiss") and self.every(self.v("every"), 2):
-            tank = tank_of(self.engine)
-            t = self.pick(exclude=(tank,) if tank else ())
-            if t:
-                self.telegraph("kiss", t, self.v("fuse"), f"Widow's Kiss coming for {t.name}: be ready to cure it")
-                self.say(f"{self.boss.name} fixes her eyes on {t.name}.")
-                return True
-        return False
-
-    def tick(self, actor):
-        if self.adds("warden"):
-            self.effect_on(self.boss, "enc_guarded", "Guarded by the Brood", 99,
-                           stat_mods={"damage_taken_pct": self.v("guarded")}, kind="buff")
-            warn(self.engine, "wardens", "Brood Wardens guard her: kill them first")
-        elif self.effect(self.boss, "enc_guarded"):
-            self._strip(self.boss, "enc_guarded")
-            unwarn(self.engine, "wardens")
-        if not any(self.effect(a, "enc_kiss") for a in getattr(self.engine, "allies", [])):
-            unwarn(self.engine, "kissed")
-
-    def hint(self, out):
-        out["focus"] += self.adds("warden") + self.adds("hatchling")
-        for a in self.allies():
-            if self.effect(a, "enc_kiss"):
-                out["dispel"].append((a, "poison"))
+class MatriarchVelaxis(Patterned):
+    """Brood Call: her hatchlings come for the healer (taunt them off). Widow's Kiss used to be a poison to cure, the
+    same answer as the lair venom, so it's in her kit now (the 17 Dec 2026 audit). Heroic: from 60% she wraps herself
+    in a Silk Cocoon (hold your burst), and from 25% Necrotic Venom makes her harder every turn (a race)."""
+    KIT = (1.0, 0.85)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("The Matriarch hauls herself up the web, and every eye she has turns on you.",
+                   "Black venom runs from her fangs and spatters the silk.")
+    MECHS = [M("fixate", "Brood Call", every=(5, 5), first=3, creatures=("Lair Hatchling",)),
+             M("wall", "Silk Cocoon", heroic=True, phase=2, every=(0, 5), first=1, power=(0.0, -0.85), turns=2),
+             M("ramp", "Necrotic Venom", heroic=True, phase=3, per=(0, 12), cap=(0, 8))]

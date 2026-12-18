@@ -1031,6 +1031,26 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Sporeback the Bloated (rare) | 12/12 / 12/12 | 5/12 / 12/12 |
 | The Dreamed Serpent (heroic) | | 0/12 / 12/12 |
 
+### Audited: Widow's Lair (17-19), 17 Dec 2026
+
+- **The rule** (lair venom, cure the poison) ran in all three fights; it runs in Silka's now. One fight in three is the
+  closest a three-boss dungeon gets to Kyle's 25 to 30%.
+- **Repeat fixed**: Velaxis's Widow's Kiss asked for the same poison cure as the rule. Her fight is Brood Call now:
+  hatchlings drop in and go for the healer (the tank taunts them off), which no other fight here asks for. The kiss
+  stays in her kit as a plain dot. Her heroic is a Silk Cocoon from 60% (hold your burst) and Necrotic Venom from 25%,
+  harder every turn (a race); the old Brood Wardens and the venom on everyone are gone with the rewrite. Checked in a
+  fight log: the hatchlings lock on the healer, the cocoon goes up, and both phase lines fire.
+- **Kits**: the three shared Crushing Blow, Enrage and two cleaves; each spider has her own in
+  tools/audit_dungeon_bosses.py (WIDOW). Velaxis's lore no longer promises the kiss and the wall.
+- Heroic rows refitted; Silka's brood drives her harder, Skitter's silk comes more often and binds for three turns,
+  and Velaxis's cocoon and venom are stronger. Silka's Web Wrap is sim-blind like Old Hissfang's coil.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Broodmother Silka | 12/12 / 12/12 | 4/12 / 10/12 |
+| Weaver Skitter | 12/12 / 12/12 | 6/12 / 9/12 |
+| Matriarch Velaxis | 12/12 / 12/12 | 5/12 / 9/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
