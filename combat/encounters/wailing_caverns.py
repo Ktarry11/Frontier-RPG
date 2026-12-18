@@ -1,8 +1,10 @@
 """
 Wailing Caverns (16-22, bosses 19-24): the Druids of the Fang's nightmare. docs/encounter_rollout.md, batch 1.
 
-The rule: the dreaming. Every few boss turns the Fanglords' nightmare drags someone (never the tank) into sleep for two
-turns. A magic dispel wakes them early. Wailing Caverns teaches dispelling magic off your friends.
+The rule: the dreaming. In three fights of twelve (Anacondra's, Cobrahn's and Verdan's), every few boss turns the
+Fanglords' nightmare drags someone (never the tank) into sleep for two turns. A magic dispel wakes them early. It used
+to run in every fight; audited 17 Dec 2026 (Kyle: "for teaching maybe about 25-30% of the fights max? I do want
+variety"), and tools/audit_dungeon_bosses.py holds the kits.
 Phases (Kyle, 29 Nov 2026): none under level 20; a 20-25 last boss gets two light ones at most. Every heroic (level 60)
 adds a twist.
 
@@ -20,11 +22,11 @@ adds a twist.
                              petrified. Heroic: two gazes at once.
   Verdan the Everliving (22) Everliving: heals every turn while no damage-over-time effect of yours is on him (keep a dot,
                              bleed or burn ticking). Heroic: Grasping Vines root the healer every few turns.
-  Mutanus the Devourer (24,  Two light phases: Nightmare Sleep, gathered on someone (interrupt it); from 40%, Thundercrack
-  last)                      on everyone every few turns. Heroic: Devour, someone swallowed until he's hurt enough.
+  Mutanus the Devourer (24,  From 40%, Thundercrack on everyone every few turns (a race). Heroic: Nightmare Sleep,
+  last)                      gathered on someone (interrupt it), and Devour, someone swallowed until he's hurt enough.
   Old Hissfang (19, rare)    Crushing Coil: coils someone out of the fight until the party hurts him enough.
-  Drowsyroot (21, rare)      Lullaby: gathered sleep on everyone (interrupt it).
-  Sporeback (22, rare)       Swell: swells harder every turn until a stun or interrupt pops him back.
+  Drowsyroot (21, rare)      Pollen Drowse, a stack on the healer (cure the disease). Heroic: Lullaby (interrupt it).
+  Sporeback (22, rare)       Spore Cloud, a stack on the tank (cure the poison). Heroic: Swell, a race.
 """
 import random
 
@@ -32,6 +34,7 @@ from combat.encounters import boss, rule
 from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_interrupt, is_offensive, shielded,
                                     tank_of, warn, unwarn)
 from combat.status_effects import EffectType
+from combat.encounters.patterns import M, Patterned
 
 
 def _sleep(enc, a, turns, eid="enc_sleep", label="Asleep"):
@@ -40,11 +43,12 @@ def _sleep(enc, a, turns, eid="enc_sleep", label="Asleep"):
 
 @rule("Wailing Caverns")
 class TheDreaming(BossRule):
+    ONLY = ("Lady Anacondra", "Lord Cobrahn", "Verdan the Everliving")
     NORMAL = {"every": 6, "turns": 2}
     HEROIC = {"every": 4, "turns": 2}
     ATLAS_NAME = 'The Dreaming'
     ATLAS = (
-        ('The Dreaming', 'Magic. Every {v:every} boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for {turns:turns}.', {'seen': ('drops into a dream',)}),
+        ('The Dreaming', 'Magic. In Anacondra\'s, Cobrahn\'s and Verdan\'s fights, every {v:every} boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for {turns:turns}.', {'seen': ('drops into a dream',)}),
     )
 
     def boss_turn(self):
@@ -388,11 +392,13 @@ class MutanusDevourer(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle's wipe: "almost 20k health, took a long time to whittle it down"): the
     # last boss is level 24 in a dungeon people run at 18 to 22, and at 18,795 a level-21 party lost nine in ten after
     # 60 to 99 turns. tools/sim_viability's careless five at 0.7: see the commit for the numbers.
-    NORMAL = {"every": 5, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False, "kit_health": 0.7}
+    # no Nightmare Sleep on normal (the 17 Dec 2026 audit): Anacondra already asks for the interrupt, so his normal fight
+    # is the Thundercrack race from 40%; the sleep comes back on heroic
+    NORMAL = {"every": 0, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False, "kit_health": 0.7}
     HEROIC = {"every": 4, "sleep": 2, "crack": 0.25, "crack_every": 3, "devour": True, "devour_every": 6,
               "free": 0.08, "acid": 0.08}
     ATLAS = (
-        ('Nightmare Sleep', 'Every {v:every} turns, a 2-turn cast at a party member other than the tank. Magic: asleep for {turns:sleep}.'),
+        ('Nightmare Sleep', 'Every {v:every} turns, a 2-turn cast at a party member other than the tank. Magic: asleep for {turns:sleep}.', {'when': 'every'}),
         ('Thundercrack', 'Below 40% health, every {v:crack_every} turns: deals {dmg:crack} Nature damage to every party member.'),
         ('Devour', 'Every {v:devour_every} turns, swallows a party member other than the tank: out of the fight for 3 turns or until {boss} takes {hp:free} damage, taking {dmg:acid} Nature damage every turn inside.', {'when': 'devour'}),
     )
@@ -429,7 +435,7 @@ class MutanusDevourer(Encounter):
                 warn(self.engine, "devour", f"{t.name} devoured: deal {need} damage to free them", 3, t)
                 self.say(f"{self.boss.name} devours {t.name}! Hurt him ({need}) to get them back.")
                 return True
-        if not self.casting() and self.every(self.v("every"), 2):
+        if self.v("every") and not self.casting() and self.every(self.v("every"), 2):
             tank = tank_of(self.engine)
             t = self.pick(exclude=(tank,) if tank else ())
             if t:
@@ -475,64 +481,20 @@ class OldHissfang(Encounter):
 
 
 @boss("Drowsyroot the Dreamer")
-class Drowsyroot(Encounter):
-    OWNS = ('Lullaby',)
-    NORMAL = {"every": 5}
-    HEROIC = {"every": 5}
-    ATLAS = (
-        ('Lullaby', 'Every {v:every} turns, a 2-turn cast. Puts every party member to sleep for 1 turn.'),
-    )
-
-    def boss_turn(self):
-        if self.gathered():
-            for a in self.allies():
-                _sleep(self, a, 1, "enc_lullaby", "Lullaby")
-            self.say(f"{self.boss.name}'s Lullaby puts the whole party to sleep for a turn.")
-            unwarn(self.engine, "lullaby")
-            return True
-        if not self.casting() and self.every(self.v("every"), 3):
-            self.gather("Lullaby", window=2)
-            warn(self.engine, "lullaby", "Lullaby: interrupt it or everyone sleeps", 2)
-            return True
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "lullaby")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
+class Drowsyroot(Patterned):
+    """Pollen Drowse: it builds in the healer until it's cured (cure the disease). Heroic: Lullaby, gathered on the
+    whole party (interrupt it)."""
+    KIT = (1.0, 0.8)
+    MECHS = [M("stack", "Pollen Drowse", at="healer", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.05, 0.2),
+               dispel="disease", school="nature", answer="cure the disease"),
+             M("cast", "Lullaby", heroic=True, every=(0, 5), first=3, window=2, power=(0.0, 1.2), school="nature")]
 
 
 @boss("Sporeback the Bloated")
-class Sporeback(Encounter):
-    OWNS = ('Swell',)
-    NORMAL = {"per": 8, "cap": 6}
-    HEROIC = {"per": 12, "cap": 8}
-    ATLAS = (
-        ('Swell', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt pops him back down.'),
-    )
-
-    def start(self):
-        self.swell = 0
-        self.boss._interruptible = True
-
-    def boss_turn(self):
-        self.swell = min(self.v("cap"), self.swell + 1)
-        self.effect_on(self.boss, "enc_swell", f"Swell x{self.swell}", 99,
-                       stat_mods={"damage_dealt_pct": self.swell * self.v("per")}, kind="buff")
-        if self.swell >= 3:
-            warn(self.engine, "swell", f"Swell x{self.swell}: stun or interrupt to pop him back")
-        return False
-
-    def on_ability(self, actor, ability, target, ok):
-        if ok and target is self.boss and is_interrupt(ability) and self.swell:
-            self.swell = 0
-            self._strip(self.boss, "enc_swell")
-            unwarn(self.engine, "swell")
-            self.say(f"{actor.name} knocks the wind out of {self.boss.name} and he deflates!")
-
-    def hint(self, out):
-        if self.swell >= 3:
-            out["interrupt"].append(self.boss)
+class Sporeback(Patterned):
+    """Spore Cloud: his spores build in the tank until they're cured (cure the poison). Heroic: Swell, harder every
+    turn once it starts (a race)."""
+    KIT = (1.0, 0.8)
+    MECHS = [M("stack", "Spore Cloud", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.05, 0.2),
+               dispel="poison", school="nature", answer="cure the poison"),
+             M("timer", "Swell", heroic=True, after=(0, 9), per=(0, 12), cap=(0, 8))]
