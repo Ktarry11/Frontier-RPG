@@ -31,22 +31,24 @@ takes off.
                             from 60%, The Whole Network Answers, spore scribes that shield it; from 25%, What It Has
                             Learned, harder every turn.
 
-THE BLOODSAIL RAIDER. The rule: powder kegs. Every few boss turns a swab runs in with a lit keg; kill him before he
-reaches the party (two turns) or the keg goes off on his row.
-  Bosun Harl Greave         Rally the Watch: while any swab his kit calls stands, he hits harder.
-  Topman Yanni Sear         Drop from the Rigging: picks someone and drops on them a turn later (shield them). Heroic:
-                            Cut the Lines, rigging down on a row as he drops.
-  First Mate Oskar Vane     Clear the Hatchway: a sweep through the front row two turns out (brace). Heroic: No One
-                            Passes, he shoves the tank back and turns on the rest until taunted.
-  Captain Ruel Scuttler     Three phases: Pistol at the Belt, a shot at whoever's lowest every few turns (keep them up);
-  (last)                    from 60%, Fight for the Ship, the swabs his kit calls drive him; from 25%, Sweep the Cabin
-                            through the front row every few turns.
+THE BLOODSAIL RAIDER (audited 18 Dec 2026). The rule, powder kegs, runs in Greave's fight only: every few boss turns
+a swab runs in with a lit keg; kill him before he reaches the party (two turns) or the keg goes off on his row.
+  Bosun Harl Greave         The Rope's End: stacks on the tank; at one short of the cap someone else shields or guards
+                            them, or he crushes the tank and the front row. Heroic: Lay About You (everyone braces).
+  Topman Yanni Sear         Drop from the Rigging (brace the marked) and Topman's Curse, a countdown (decurse or
+                            brace). Heroic: Back Up the Mast (hold the burst).
+  First Mate Oskar Vane     Clear the Hatchway on one row (brace) and Press-Ganged, a healing absorb (heal them
+                            free). Heroic: No One Passes, a slow on the healer (dispel).
+  Captain Ruel Scuttler     Three phases: Pistol at the Belt, an aim at the lowest (interrupt); from 60%, Fight for the
+  (last)                    Ship, harder every turn; from 25%, Rusted Blade jumps between the party (cure disease).
+                            Heroic: The Devil's Own Luck (casters hold).
 """
 import random
 
 from combat.encounters import boss, rule
 from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_interrupt, is_taunt, tank_of, warn,
                                     unwarn)
+from combat.encounters.patterns import M, Patterned
 from combat.encounters.scarlet_monastery import _not_tank, _removal
 
 
@@ -505,6 +507,7 @@ class TheDeepBloomBoss(Encounter):
 # ====================================================================== THE BLOODSAIL RAIDER (and its Hold)
 @rule("The Bloodsail Raider", "The Raider's Hold")
 class PowderKegs(BossRule):
+    ONLY = ("Bosun Harl Greave",)                 # one fight of four (Kyle, 17 Dec 2026: 25-30% at most)
     NORMAL = {"every": 6, "hp": 0.04, "boom": 0.25}
     HEROIC = {"every": 5, "hp": 0.04, "boom": 0.55}
     ATLAS_NAME = 'Powder Kegs'
@@ -543,141 +546,54 @@ class PowderKegs(BossRule):
 
 
 @boss("Bosun Harl Greave")
-class BosunHarlGreave(Encounter):
-    OWNS = ("Rally the Watch",)
-    NORMAL = {"per": 10, "kit_damage": 0.9}
-    HEROIC = {"per": 15, "kit_damage": 0.85}
-    ATLAS = (
-        ('Rally the Watch', 'Each Bloodsail Swab alive increases the damage {boss} deals by {pctp:per}.'),
-    )
-
-    def tick(self, actor):
-        n = len(self.kit_adds("Bloodsail Swab"))
-        if n and self.boss.is_alive():
-            self.effect_on(self.boss, "enc_rally", "Rally the Watch", 99, stat_mods={"damage_dealt_pct": n * self.v("per")},
-                           kind="buff")
-        elif self.effect(self.boss, "enc_rally"):
-            self._strip(self.boss, "enc_rally")
-
-    def hint(self, out):
-        out["focus"] += self.kit_adds("Bloodsail Swab")
+class BosunHarlGreave(Patterned):
+    """The bosun lays his rope's end across the tank until someone else covers him (vuln), and the raider's rule, the
+    powder kegs, runs in his fight. Heroic: Lay About You, one swing shared by the whole deck (everyone braces)."""
+    KIT = (1.7, 0.85)
+    MECHS = [M("vuln", "The Rope's End", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 2.0),
+               spill=(0.4, 0.7), punish=(8, 18)),
+             M("soak", "Lay About You", heroic=True, every=(0, 6), first=4, turns=(0, 2), power=(0, 3.2))]
 
 
 @boss("Topman Yanni Sear")
-class TopmanYanniSear(Encounter):
-    OWNS = ("Drop from the Rigging", "Cut the Lines")
-    NORMAL = {"every": 4, "drop": 0.35, "lines": 0.1}
-    HEROIC = {"every": 4, "drop": 0.6, "lines": 0.15}
-    ATLAS = (
-        ('Drop from the Rigging', 'Every {v:every} turns, marks a party member other than the tank and drops on them 1 turn later for {dmg:drop} Physical damage.'),
-        ('Cut the Lines', 'As he drops, rigging comes down on that row for {dmg:lines} Physical damage to each party member in it.', {'when': 'lines'}),
-    )
-
-    def boss_turn(self):
-        due = self.tele_due("drop")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                dealt = self.hit(t, self.set_damage(self.v("drop")) // (2 if braced(t) else 1))
-                self.say(f"{self.boss.name} drops out of the rigging onto {t.name} ({dealt})!")
-                if self.v("lines"):
-                    self.hit_all(self.v("lines"), pool=[a for a in self.allies() if _row_of(a) == _row_of(t)])
-                    self._atlas("Cut the Lines")
-            return True
-        if not self.telegraphed("drop") and self.every(self.v("every"), 2):
-            t = _not_tank(self)
-            if t:
-                self.telegraph("drop", t, 1, f"Drop from the Rigging at {t.name}: shield them")
-        return False
-
-    def hint(self, out):
-        s = self.telegraphed("drop")
-        if s:
-            out["defend"].append(s["target"])
+class TopmanYanniSear(Patterned):
+    """Drops out of the rigging on someone (brace them; unbraced, it carries through their row) and lays the topman's
+    curse on another, a countdown that falls on them and their row (decurse it, or brace). Heroic: Back Up the Mast,
+    out of reach for two turns (hold the burst)."""
+    KIT = (1.9, 1.0)
+    MECHS = [M("blow", "Drop from the Rigging", at="other", turns=1, every=(4, 4), first=2, power=(0.6, 0.75),
+               spill=(0.3, 0.6), punish=(10, 22)),
+             M("doom", "Topman's Curse", every=(5, 6), first=3, turns=(3, 3), power=(0.8, 1.4), spill=(0.4, 0.6),
+               dispel="curse", school="shadow", punish=(18, 28)),
+             M("wall", "Back Up the Mast", heroic=True, every=(0, 7), first=6, power=(0, -0.7), turns=(0, 2),
+               answer="hold your burst")]
 
 
 @boss("First Mate Oskar Vane")
-class FirstMateOskarVane(Encounter):
-    OWNS = ("Clear the Hatchway", "No One Passes")
-    NORMAL = {"every": 4, "sweep": 0.3, "shove": True}
-    HEROIC = {"every": 4, "sweep": 0.6, "shove": True}
-    ATLAS = (
-        ('Clear the Hatchway', 'Every {v:every} turns, after a 2-turn warning, sweeps the front row for {dmg:sweep} Physical damage.'),
-        ('No One Passes', 'Every 6 turns, shoves the tank back and turns on the rest of the party until taunted.', {'when': 'shove', 'seen': ('Shoved Back',)}),
-    )
-
-    def start(self):
-        self.shoved = None
-
-    def boss_turn(self):
-        if self.tele_due("hatch"):
-            self.hit_all(self.v("sweep"), braced_halves=True,
-                         pool=[a for a in self.allies() if _row_of(a) == "front"])
-            self.say("\"Clear the hatchway!\" The front row is swept.")
-            return True
-        if self.v("shove") and self.shoved is None and self.every(6, 5):
-            t = tank_of(self.engine)
-            if t:
-                self.shoved = t
-                self.effect_on(t, "enc_no_pass", "Shoved Back", 99, stat_mods={"forced_back": 1})
-                self.engine.threat_tables.setdefault(self.boss, {})[t] = 0
-                self.engine._aggro.pop(self.boss, None)
-                warn(self.engine, "nopass", f"{t.name} shoved back: taunt him", None, t)
-                return True
-        if not self.telegraphed("hatch") and self.every(self.v("every"), 2):
-            self.telegraph("hatch", None, 2, "Clear the Hatchway on the front row: brace")
-        return False
-
-    def on_ability(self, actor, ability, target, ok):
-        if ok and self.shoved is not None and is_taunt(ability):
-            self._strip(self.shoved, "enc_no_pass")
-            self.shoved = None
-            unwarn(self.engine, "nopass")
-
-    def hint(self, out):
-        if self.telegraphed("hatch"):
-            out["defend"] += [a for a in self.allies() if _row_of(a) == "front"]
-        if self.shoved is not None:
-            out["taunt"] = self.boss
+class FirstMateOskarVane(Patterned):
+    """Clears the hatchway through one row (brace) and press-gangs someone into irons, a healing absorb the
+    healer has to fill to bring them back. Heroic: No One Passes, a shove that leaves someone behind on the turn
+    order until it's dispelled."""
+    KIT = (1.9, 1.0)
+    MECHS = [M("row", "Clear the Hatchway", every=(5, 4), first=2, turns=2, power=(0.55, 0.7)),
+             M("absorb", "Press-Ganged", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.65, 0.9),
+               punish=(10, 18)),
+             M("slow", "No One Passes", heroic=True, every=(0, 6), first=3, at="healer", power=(0, 60), turns=(0, 4),
+               dispel="magic")]
 
 
 @boss("Captain Ruel Scuttler")
-class CaptainRuelScuttler(Encounter):
-    OWNS = ("Pistol at the Belt", "Fight for the Ship", "Sweep the Cabin")
-    NORMAL = {"shot_every": 4, "shot": 0.3, "per": 15, "sweep": 0.15, "sweep_every": 3}
-    HEROIC = {"shot_every": 3, "shot": 0.65, "per": 25, "sweep": 0.35, "sweep_every": 3}
-    ATLAS = (
-        ('Pistol at the Belt', 'Every {v:shot_every} turns, shoots the most wounded party member for {dmg:shot} Physical damage.', {'seen': ('pistol at his belt',)}),
-        ('Fight for the Ship', 'From 60% health: each Bloodsail Swab alive increases the damage {boss} deals by {pctp:per}.'),
-        ('Sweep the Cabin', 'From 25% health, every {v:sweep_every} turns: deals {dmg:sweep} Physical damage to each party member in the front row.', {'seen': ('sweeps the cabin',)}),
-    )
+class CaptainRuelScuttler(Patterned):
+    """Three phases. He draws the pistol at his belt on whoever's lowest (interrupt the aim); from 60% he fights for
+    the ship, harder every turn; from 25% his rusted blade's rot jumps from one of the party to the next (cure it).
+    Heroic: The Devil's Own Luck, spells cast at him come back for two turns (casters hold)."""
+    KIT = (2.6, 1.0)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("\"Fight for the ship!\"", "\"She's mine. She goes down with me.\"")
+    MECHS = [M("cast", "Pistol at the Belt", effect="hit", at="lowest", every=(3, 3), first=2, window=(2, 2),
+               power=(1.3, 2.4), school="physical", punish=(0, 15)),
+             M("ramp", "Fight for the Ship", phase=2, per=(5, 6), cap=(8, 8)),
+             M("spread", "Rusted Blade", phase=3, every=(3, 3), first=1, power=(0.11, 0.14), dispel="disease",
+               school="nature"),
+             M("reflect", "The Devil's Own Luck", heroic=True, every=(0, 7), first=5, turns=(0, 2), power=(0, 0.4))]
 
-    def boss_turn(self):
-        if self.crossed(0.6, "p2"):
-            self.phase = 2
-            self.say("\"Fight for the ship!\"")
-        if self.crossed(0.25, "p3"):
-            self.phase = 3
-        if self.phase == 3 and self.every(self.v("sweep_every"), 1):
-            self.hit_all(self.v("sweep"), pool=[a for a in self.allies() if _row_of(a) == "front"])
-            self.say(f"{self.boss.name} sweeps the cabin with his cutlass.")
-            return True
-        if self.every(self.v("shot_every"), 2):
-            t = _lowest(self)
-            if t:
-                dealt = self.hit(t, self.set_damage(self.v("shot")) // (2 if braced(t) else 1))
-                self.say(f"{self.boss.name} draws the pistol at his belt and shoots {t.name} ({dealt}).")
-                return True
-        return False
-
-    def tick(self, actor):
-        n = len(self.kit_adds("Bloodsail Swab")) if self.phase >= 2 else 0
-        if n and self.boss.is_alive():
-            self.effect_on(self.boss, "enc_ship", "Fight for the Ship", 99,
-                           stat_mods={"damage_dealt_pct": n * self.v("per")}, kind="buff")
-        elif self.effect(self.boss, "enc_ship"):
-            self._strip(self.boss, "enc_ship")
-
-    def hint(self, out):
-        if self.phase >= 2:
-            out["focus"] += self.kit_adds("Bloodsail Swab")

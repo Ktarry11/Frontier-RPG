@@ -44686,7 +44686,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Crack of the Rope",
@@ -44695,13 +44695,14 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
+        "authored_mechanic": "stun",
         "rider": {
           "effect": "debuff",
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "boss_rework": "audit"
       },
       {
         "name": "Lay About You",
@@ -44710,50 +44711,43 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Rally the Watch",
+        "name": "Belaying Pin",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "All Hands",
         "kind": "buff",
         "amount": 0,
-        "cooldown": 8,
+        "cooldown": 99,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4,
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 34
+          "attack_power": 40
         },
-        "self_only": true
-      },
-      {
-        "name": "Call the Swabs",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Bloodsail Swab",
-          "template": "humanoid_warrior",
-          "kit": "bloodsail_swab",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
-        },
-        "authored_mechanic": "summon"
+        "boss_rework": "audit"
       }
     ],
     "topman_yanni_sear": [
       {
-        "name": "Drop from the Rigging",
+        "name": "Rigging Hook",
         "kind": "damage",
         "amount": 399,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Rigging Knife",
@@ -44762,7 +44756,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
         "name": "Swing Across",
@@ -44770,7 +44765,8 @@
         "amount": 349,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Cut the Lines",
@@ -44786,27 +44782,31 @@
             "agility": -38
           }
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
-        "name": "Topman's Curse",
-        "kind": "dot",
-        "amount": 112,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "shadow",
-        "duration": 4,
-        "dispel_type": "curse",
-        "authored_mechanic": "curse"
-      },
-      {
-        "name": "Bone-Breaker",
+        "name": "Marlinspike",
         "kind": "damage",
         "amount": 678,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Nothing Below but Water",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "first_mate_oskar_vane": [
@@ -44817,7 +44817,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Press-Gang Shove",
@@ -44825,52 +44825,42 @@
         "amount": 333,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Clear the Hatchway",
-        "kind": "damage",
-        "amount": 317,
-        "cooldown": 5,
-        "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "boss_rework": "audit"
       },
       {
-        "name": "No One Passes",
-        "kind": "damage",
-        "amount": 343,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "defense_rating": 44
-          }
-        },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "First's Curse",
+        "name": "Sabre Cut",
         "kind": "dot",
         "amount": 113,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "shadow",
+        "school": "physical",
         "duration": 4,
-        "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Skull Crack",
+        "name": "Hatch Cover",
         "kind": "damage",
         "amount": 687,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Hold the Hatch",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "captain_ruel_scuttler": [
@@ -44881,15 +44871,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Pistol at the Belt",
-        "kind": "damage",
-        "amount": 358,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical"
+        "boss_rework": "audit"
       },
       {
         "name": "Sweep the Cabin",
@@ -44898,29 +44880,17 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Rusted Blade",
-        "kind": "dot",
-        "amount": 77,
-        "cooldown": 4,
+        "name": "Boarding Axe",
+        "kind": "damage",
+        "amount": 358,
+        "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3
-      },
-      {
-        "name": "Fight for the Ship",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "stat_mods": {
-          "attack_power": 50
-        },
-        "self_only": true
+        "boss_rework": "audit"
       },
       {
         "name": "Ruel's Ward",
@@ -44933,26 +44903,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 630,
-        "authored_mechanic": "shield"
-      },
-      {
-        "name": "Call the Swabs",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Bloodsail Swab",
-          "template": "humanoid_warrior",
-          "kit": "bloodsail_swab",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
-        },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       }
     ],
     "shorebreaker_teska_vohl": [

@@ -229,8 +229,9 @@ AT = {"tank": "the tank", "other": "a party member other than the tank", "lowest
 def pattern_text(enc, m):
     p = lambda k, d=None: enc.p(m, k, d)          # noqa: E731
     sd = lambda x: enc.set_damage(x)               # noqa: E731
-    sc = school(m.kw.get("school", "physical"))
     k = m.kind
+    # doom and absorb hit as shadow unless the script says otherwise (patterns.py), everything else as physical
+    sc = school(m.kw.get("school", "shadow" if k in ("doom", "absorb") else "physical"))
     t = []
     if k == "blow":
         t.append(f"Marks {AT.get(m.kw.get('at', 'tank'), 'a party member')} and strikes {turns(p('turns', 1))} later "
@@ -332,7 +333,7 @@ def pattern_text(enc, m):
     elif k == "spread":
         t.append(f"{tag(m.kw.get('dispel', 'magic'))}Deals {n(sd(p('power', 0.04)))} {sc} damage every turn. Each "
                  f"turn it moves to another party member.")
-    if p("punish", 0) and k in ("blow", "doom", "vuln", "absorb"):
+    if p("punish", 0) and k in ("blow", "cast", "doom", "vuln", "absorb"):
         t.append(f"Each time it lands unanswered, {enc.boss.name} deals {n(p('punish'))}% more damage for the rest of "
                  f"the fight.")
     text = " ".join(t)

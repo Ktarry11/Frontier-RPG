@@ -1580,6 +1580,30 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Deep Bloom | 12/12 / 12/12 | 0/12 / 8/12 |
 | The Appendix (heroic) | | 1/12 / 9/12 |
 
+### Audited: The Bloodsail Raider and the Raider's Hold (40-42), 18 Dec 2026
+
+- **The rule** (powder kegs, kill the swab) ran in all four fights; it runs in Greave's only now.
+- **Answers**: three fights asked the party to kill swabs, and the captain's pistol (keep the lowest up) and Vane's
+  shove (taunt) were answers the rotation gives anyway. All four are rebuilt on the new playbook mechanics, and no
+  answer repeats, heroic included: cover the tank (Greave's Rope's End, vuln), brace the marked and decurse or brace
+  (Sear's Drop and Topman's Curse, a doom), brace the row and heal a captive free (Vane's Hatchway and Press-Ganged,
+  a healing absorb), interrupt and cure (Scuttler's Pistol at the Belt, a cast, and Rusted Blade, a disease that
+  jumps). Heroic adds: Lay About You (everyone braces), Back Up the Mast (hold burst), No One Passes (a slow on the
+  healer, dispel it), The Devil's Own Luck (casters hold).
+- **Built for it**: `punish=` now works on casts (a cast that lands is a missed interrupt). The Atlas reads doom and
+  absorb damage as Shadow by default, as the code deals it.
+- **Kits**: written for each boss (tools/audit_dungeon_bosses.py BLOODSAIL); the swab summons, the two generic curses,
+  Bone-Breaker and Skull Crack are gone. Lore rewritten for all four to match the fights.
+- **Heroic**: refitted (kits changed), then hand-tuned; Greave, Sear and Scuttler's damage raised in
+  data/balance/heroic_bosses.json. Sear's careful parties lose a third of the time; worth a look later.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Bosun Harl Greave | 9/12 / 11/12 | 5/12 / 11/12 |
+| Topman Yanni Sear | 10/12 / 11/12 | 5/12 / 8/12 |
+| First Mate Oskar Vane | 9/12 / 11/12 | 4/12 / 12/12 |
+| Captain Ruel Scuttler | 9/12 / 12/12 | 7/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
