@@ -155,6 +155,7 @@ def findings():
             bad.append("a finished workshop didn't finish Somewhere to Work")
         from world.town.build import Builder
         Bd = Builder(t, lambda: None)
+        t.placed = [r for r in t.placed if r["item"] != "unmapped_gate"]      # the one a new town starts with
         r1, _ = Bd.place("unmapped_gate", -6, 4)
         r2, why = Bd.place("unmapped_gate", 6, 6)
         if r1 is None or r2 is not None:
@@ -935,6 +936,9 @@ def _everything_moves():
     tent = next(p for p in t.placed if p["item"] == "first_tent")
     if B.move(tent["uid"], -8, -6) is not None:
         bad.append("the first tent couldn't be moved")
+    if not any(r["item"] == "unmapped_gate" for r in t.placed):
+        bad.append("a new town didn't start with the Unmapped gate")
+    t.placed = [r for r in t.placed if r["item"] != "unmapped_gate"]
     gate, why = B.place("unmapped_gate", -6, 8)
     if gate is None or B.move(gate["uid"], 14, -4) is not None:
         bad.append(f"the Unmapped gate couldn't be placed or moved ({why})")
@@ -1342,7 +1346,7 @@ def _town_mailbox():
         rec["done_at"] = None
         got = town.mailboxes(t)
         from world.town.town_map import to_map
-        if len(got) != 1 or not got[0].get("is_mailbox") or (got[0]["x"], got[0]["y"]) != to_map(4, 5):
+        if not got or not all(g.get("is_mailbox") for g in got) or (got[0]["x"], got[0]["y"]) != to_map(4, 5):
             bad.append(f"a finished town mailbox doesn't open the mail from in front of it: {got}")
         b = Builder(t, on_change=lambda: None)
         why = b.move(rec["uid"], 10, 4)

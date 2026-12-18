@@ -14,6 +14,7 @@ START_CHUNKS = [(cx, cy) for cy in (-1, 0, 1) for cx in (-1, 0, 1)]
 #: Where the first tent goes, and the waystone home (world tiles).
 TENT_AT = (-3, -4)
 WAYSTONE_AT = (2, 2)
+GATE_AT = (-8, 12)
 
 
 class TownState:
@@ -121,6 +122,10 @@ class TownState:
         if not any(p["item"] == "first_tent" for p in self.placed):
             self.place("first_tent", *TENT_AT)
         self._ensure_waystone()
+        # the way into the Unmapped stands from the first day, so people know it's there; it moves like anything else
+        # (Kyle, 18 Dec 2026). Only a new town gets one: an old town is never handed a building it didn't place.
+        if not any(p["item"] == "unmapped_gate" for p in self.placed):
+            self.place("unmapped_gate", *GATE_AT)
 
     def _ensure_waystone(self):
         """Your waystone is a placed thing you can move (an older save's town gets one where it always stood)."""

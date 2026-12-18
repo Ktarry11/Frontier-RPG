@@ -35,7 +35,7 @@ CACHE = ROOT / "data" / "saves" / "town_cache"
 ZONE_PREFIX = "Frontier Claim: inside "
 #: pixels per tile in the baked room picture (it's drawn at the game's tile size, so this is detail, not scale)
 PX = 64
-VERSION = 5
+VERSION = 6
 
 #: which buildings have an inside
 ENTERABLE = {"home", "house", "cabin", "manor", "inn", "first_tent",
@@ -528,10 +528,13 @@ def bake(rec, level=0):
     # the front wall with its doorway in the middle
     front = piece("front").resize((seg_w, PX))
     fy = (y0 + fh) * PX
-    for xx in range((x0 - 1) * PX, (x0 + fw + 1) * PX, seg_w):
-        if dw and xx + seg_w > dx * PX and xx < (dx + dw) * PX:
+    # a tile at a time, so the wall runs right up to the doorway on both sides (it went in two-tile lengths and skipped
+    # any length the door touched, leaving a black gap beside the door: Kyle, 18 Dec 2026)
+    for i, xx in enumerate(range((x0 - 1) * PX, (x0 + fw + 1) * PX, PX)):
+        if dw and dx * PX <= xx < (dx + dw) * PX:
             continue
-        img.alpha_composite(front.crop((0, 0, min(seg_w, (x0 + fw + 1) * PX - xx), PX)), (xx, fy))
+        half = (i % 2) * PX
+        img.alpha_composite(front.crop((half, 0, half + PX, PX)), (xx, fy))
     if dw:
         door = piece("door").resize((dw * PX, int(PX * 1.4)))
         img.alpha_composite(door, (dx * PX, fy - int(PX * 0.4)))
@@ -786,7 +789,7 @@ def layout(rec, floor=0):
             part = pid[2:]
             pid = f"ip_{style}_{part}" if style in _STYLE_NAMES else _STYLE_PLAIN[part]
         out.append({"id": i + 1, "prop": pid, "x": x0 + ox + x, "y": y0 + oy + y})
-    return _snap_to_walls(rec, out, floor)
+    return _snap_to_walls(rec, _touches(rec, out, floor), floor)
 
 
 #: pieces that stand out in the room on purpose, never pushed to a wall
@@ -825,6 +828,62 @@ def _snap_to_walls(rec, pieces, floor=0):
                                            for y in range(mbox[1], mbox[1] + mbox[3])}
             if not new & others:
                 p["x"], p["y"] = moved["x"], moved["y"]
+    return pieces
+
+
+#: A SETTLER'S OWN TOUCHES (Kyle, 18 Dec 2026: "recruits just clutter their house? no difference between them?"): in a
+#: home a recruit lives in, a few generic pieces (TOUCH_SWAP, in order) give way to things that suit their class.
+_T = {
+    "arms": ["ip_weapon_rack", "ip_armour_stand", "ip_shield_wall"],
+    "holy": ["ip_statue", "ip_tapestry", "ip_sconce_stand"],
+    "arcane": ["ip_bookcase", "ip_globe", "ip_enchant_crystal"],
+    "wild": ["ip_hanging_plant", "ip_herb_rack", "ip_potting_bench"],
+    "hunt": ["ip_antlers", "ip_pelt_rack", "ip_arrow_barrel"],
+    "dark": ["ip_dragon_skull", "ip_rune_stones", "ip_cauldron"],
+    "shadow": ["ip_card_table", "ip_strongbox", "ip_map_table"],
+    "tinker": ["ip_engineer_bench", "ip_contraption", "ip_lathe"],
+    "brew": ["ip_apothecary", "ip_potion_shelf", "ip_cauldron"],
+    "rune": ["ip_rune_altar", "ip_rune_stones", "ip_bookcase"],
+}
+CLASS_TOUCH = {"Warrior": "arms", "Guardian": "arms", "Barbarian": "hunt", "Knight of Xoroth": "dark",
+               "Paladin": "holy", "Templar": "holy", "Priest": "holy", "Sun Cleric": "holy",
+               "Mage": "arcane", "Chronomancer": "arcane", "Pyromancer": "arcane", "Starcaller": "arcane",
+               "Stormbringer": "arcane", "Druid": "wild", "Shaman": "wild", "Primalist": "wild",
+               "Hunter": "hunt", "Ranger": "hunt", "Witch Hunter": "hunt",
+               "Warlock": "dark", "Necromancer": "dark", "Cultist": "dark", "Felsworn": "dark", "Reaper": "dark",
+               "Bloodmage": "dark", "Rogue": "shadow", "Tinker": "tinker", "Venomancer": "brew",
+               "Witch Doctor": "brew", "Runemaster": "rune"}
+TOUCH_SWAP = ["ip_plant", "ip_candelabra", "ip_coat_rack", "ip_chest_small", "ip_drawers", "ip_dresser", "ip_vase"]
+
+
+def _touches(rec, pieces, floor=0, state=None):
+    """Swap generic pieces in a settler's home for ones that suit their class, where each fits without clashing."""
+    t = state or get_town()
+    rid = next((r for r, s in t.settlers.items() if s["home"] == rec["uid"]), None)
+    if rid is None:
+        return pieces
+    from world.town.production import _class_of
+    want = list(_T.get(CLASS_TOUCH.get(_class_of(rid) or "", ""), []))
+    if not want:
+        return pieces
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    st = stairs(rec, floor)
+    walls_here = {tuple(w) for w in layout_walls(rec, floor)}
+    for target in TOUCH_SWAP:
+        if not want:
+            break
+        for p in pieces:
+            if p["prop"] != target or p.get("touch"):
+                continue
+            trial = dict(p, prop=want[0], touch=True)
+            ax, ay, w, h = prop_box(trial)
+            others = set(walls_here) | (set(prop_base(st)) if st else set())
+            for q in pieces:
+                if q is not p:
+                    others |= set(prop_base(q))
+            if ax >= x0 and ax + w <= x0 + fw and ay >= y0 - 1 and not (set(prop_base(trial)) & others):
+                p.update(prop=want.pop(0), touch=True)
+            break
     return pieces
 
 

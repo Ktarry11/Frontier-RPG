@@ -115,9 +115,13 @@ def mailboxes(state=None):
     for rec in t.placed:
         if kind_of(rec["item"]) != "mailbox" or status(rec) != "done":
             continue
-        mx, my = to_map(rec["x"], rec["y"] + 1)
-        out.append({"npc_id": f"town_mailbox_{rec['uid']}", "name": "Mailbox", "zone": TOWN_ZONE, "x": mx, "y": my,
-                    "greeting": "Your town's own mailbox.", "is_mailbox": True, "invisible": True})
+        # from in front, the front corners or either side, not only the one tile straight in front (Kyle, 18 Dec 2026:
+        # "mailbox DOES work in town, just finnicky as shit")
+        for i, (dx, dy) in enumerate(((0, 1), (-1, 1), (1, 1), (-1, 0), (1, 0))):
+            mx, my = to_map(rec["x"] + dx, rec["y"] + dy)
+            out.append({"npc_id": f"town_mailbox_{rec['uid']}" + (f"_{i}" if i else ""), "name": "Mailbox",
+                        "zone": TOWN_ZONE, "x": mx, "y": my, "greeting": "Your town's own mailbox.",
+                        "is_mailbox": True, "invisible": True})
     return out
 
 
