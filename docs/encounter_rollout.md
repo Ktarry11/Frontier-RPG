@@ -831,6 +831,60 @@ of the Spire, Councillor Thalos and the First Speaker; none of them speaks about
 The Hierarch drops the Vestments of the Bound Hierarch (caster) or the Breastplate of the Anchor-Bearer (strength) at 5%.
 Vantren and the Hierarch separate careful from careless play only a little on normal; both are on the audit list.
 
+### The Sundered Bastion (39-43), the Veyrward March's dungeon, two wings, 17 Dec 2026
+
+Caelora had no dungeon between Vorgrun Hall (35-39) and the Admiralty Yards (43-47). Kyle: "Gap first", "The fallen
+bastion", "Two wings". The March's story already retakes the south bastion through its Undercroft, so this picks up
+after it: the keep's own garrison was sealed inside when the bastion broke away and has held it against everyone all
+season, and under it, in the footings, the Ascendancy sawed the piers through to drop it and told nobody. The Keep
+(39-41) and the Footings (41-43) are separate runs, each with its own door on the Fallen Bastion, final boss, two
+epics, heroic-only boss, callboard daily and Atlas page (tools/handbuilt_sundered_bastion.py,
+tools/build_sundered_bastion_content.py, combat/encounters/sundered_bastion.py). No dungeon-wide rule. Every boss has
+a full kit of its own on top of its mechanics (Kyle: "dont make bosses boring").
+
+| Boss | Wing | Normal asks for | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|---|---|
+| Sergeant-at-Arms Brunn Halloway | Keep | kill the levies, the tank's defensive | 6/8 / 7/8 | 7/12 / 9/12 (soft) |
+| Quartermaster Wynne Harrow | Keep | cure the poison, taunt the hounds | 5/8 / 8/8 | 0/8 / 8/8 |
+| Skyreaver Talvesh | Keep | remove a jumping curse, hold burst | 7/8 / 8/8 | 0/8 / 6/8 |
+| Castellan Odo Brevard | Keep | dispel the magic, then a race | 5/12 / 12/12 | 0/8 / 8/8 |
+| Brother Anselm Croy (heroic) | Keep | cure the disease, hold spells | | 1/8 / 8/8 |
+| Chief Sapper Maudie Renn | Footings | brace a row, burst to free | 6/12 / 9/12 | 0/8 / 5/8 |
+| The Cistern Keeper | Footings | dispel the magic, hold burst | 5/8 / 8/8 | 0/8 / 7/8 |
+| The Cracked Keystone | Footings | the tank's defensive, hold spells | 3/12 / 9/12 | 3/8 / 8/8 |
+| Engineer-Commander Lysander Quell | Footings | kill the crews, interrupt | 3/8 / 7/8 | 0/8 / 8/8 |
+| The Wind in the Crack (heroic) | Footings | taunt the hounds, keep everyone topped up | | 2/12 / 7/12 |
+
+**What tuning them taught.**
+- A shared soak is a cliff in the sim, not a skill check: Brevard's Last Order at 2.2 killed nobody and at 2.8 killed
+  both parties alike, because bracing shrinks it for careless and smart the same way. On normal it can't tell them
+  apart, so both soaks here are heroic twists and the normal fights lean on answers the smart party actually takes.
+- `hold` in patterns.py is a stun that a magic dispel clears, not "stop attacking". Counting it as its own answer
+  would repeat a dispel in the same wing.
+- Full kits add damage the lean kits never had: the first pass killed smart parties more than careless ones (Brunn,
+  Brevard). The kit weight comes down and the danger moves into the mechanics a smart party answers.
+- Brunn's heroic stays soft: his levies cost the smart party as much time as they save. On the audit list.
+
+## The old-dungeon audit: Kyle's answers, 17 Dec 2026
+
+Nothing scripted in batches 1-5 (29-30 Nov) has been audited yet: 23 encounter files, about 290 bosses. Each boss
+there has its own mechanic, but almost every dungeon has a rule that touches every fight (Ragefire's Invoker chants at
+all seven bosses), some answers repeat inside a dungeon (Bazzalan and Zhurra are both "kill the adds"), every boss
+carries the same generic kit, and the old bosses' heroic sides were never reworked. Kyle's answers:
+
+- **Dungeon rules:** "for teaching maybe about 25-30% of the fights max? I do want variety". A rule may reach at
+  most a quarter to a third of a dungeon's fights; everything else is the bosses' own.
+- **Kits:** "No bro, dont make bosses boring. Each dungeon should be memorable! Dont make things boring". Don't
+  strip kits to the lean shape. Replace the copy-paste generic kit with kits written for each boss, as rich as the
+  fight wants.
+- **Order:** low to high, Ragefire first.
+- **The 17 Dec dungeons too:** the thirteen Caelora dungeons built with lean kits get richer kits in the audit as
+  well (Kyle, "Yes, richer kits").
+- **First:** a dungeon for Caelora's 40-42 gap (none between Vorgrun Hall at 39 and the Admiralty Yards at 43).
+- Also on it: the calibrator's shared-tank bug (first on the heroic side), the soft or hard heroics already listed
+  (Sexton, Krrik, Bjarnok, Morrow, Asvra, Ashenmaw, Vell, Bellringer, Kessa, Vantren, Morvaine, Brunn Halloway), and fifteen rules
+  with no Atlas text.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

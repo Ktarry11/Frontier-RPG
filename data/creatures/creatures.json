@@ -39355,6 +39355,234 @@
       "is_boss": true,
       "ability_kit": "hierarch_cassius_morvaine",
       "boss_multiplier": 2.8
+    },
+    "Bastion Holdout": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "bastion_holdout"
+    },
+    "Holdout Crossbowman": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        39,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "holdout_crossbowman"
+    },
+    "Hungry War-Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "hungry_war_hound"
+    },
+    "Holdout Hedge-Priest": {
+      "template": "humanoid_caster",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "holdout_hedge_priest"
+    },
+    "Trapped Veyr Raider": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "trapped_veyr_raider"
+    },
+    "Ascendancy Sapper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        41,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "ascendancy_sapper"
+    },
+    "Ascendancy Demolitionist": {
+      "template": "humanoid_caster",
+      "level_range": [
+        41,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "ascendancy_demolitionist"
+    },
+    "Cistern Seep": {
+      "template": "elemental_caster",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "cistern_seep"
+    },
+    "Footing Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "footing_golem"
+    },
+    "Wind Shrike": {
+      "template": "beast_fast",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "wind_shrike"
+    },
+    "Bastion Levy": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "bastion_levy"
+    },
+    "Kennel Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "kennel_hound"
+    },
+    "Demolition Crewman": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "demolition_crewman"
+    },
+    "Gale Hound": {
+      "template": "elemental_caster",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "gale_hound"
+    },
+    "Sergeant-at-Arms Brunn Halloway": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        39
+      ],
+      "is_boss": true,
+      "ability_kit": "sergeant_at_arms_brunn_halloway",
+      "boss_multiplier": 2.5
+    },
+    "Quartermaster Wynne Harrow": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": true,
+      "ability_kit": "quartermaster_wynne_harrow",
+      "boss_multiplier": 2.5
+    },
+    "Skyreaver Talvesh": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": true,
+      "ability_kit": "skyreaver_talvesh",
+      "boss_multiplier": 2.5
+    },
+    "Castellan Odo Brevard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "castellan_odo_brevard",
+      "boss_multiplier": 2.8
+    },
+    "Brother Anselm Croy": {
+      "template": "humanoid_caster",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "brother_anselm_croy",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Chief Sapper Maudie Renn": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "chief_sapper_maudie_renn",
+      "boss_multiplier": 2.5
+    },
+    "The Cistern Keeper": {
+      "template": "elemental_caster",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cistern_keeper",
+      "boss_multiplier": 2.5
+    },
+    "The Cracked Keystone": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        42
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cracked_keystone",
+      "boss_multiplier": 2.5
+    },
+    "Engineer-Commander Lysander Quell": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "engineer_commander_lysander_quell",
+      "boss_multiplier": 2.8
+    },
+    "The Wind in the Crack": {
+      "template": "elemental_caster",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "the_wind_in_the_crack",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
     }
   }
 }
