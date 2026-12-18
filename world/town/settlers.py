@@ -160,7 +160,10 @@ def out_on_errand(rid):
 #: there's no work, market or inn to go to, they stay home.
 DAY = [(6, 13, "work"), (13, 17, "market"), (18, 23, "inn")]
 #: where people gather round a building, relative to the middle of its base (the doorstep first)
-SPOTS = [(0, 1), (-1, 1), (1, 1), (-2, 1), (2, 1), (0, 2), (-1, 2), (1, 2), (-2, 2), (2, 2), (-3, 1), (3, 1)]
+#: Two tiles apart, and clear of the building's own worker by its door (townsfolk.WORK_SPOTS): a sprite is wider than a
+#: tile, so one apart drew them on top of each other (Kyle, 18 Dec 2026: "gather by market shouldnt mean to overlap")
+SPOTS = [(-2, 3), (2, 3), (0, 4), (-4, 3), (4, 3), (-2, 5), (2, 5), (-5, 1), (5, 1), (0, 6), (-4, 5), (4, 5),
+         (-6, 3), (6, 3)]
 
 
 def _now(at=None):

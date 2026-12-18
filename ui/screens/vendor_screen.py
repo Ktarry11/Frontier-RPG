@@ -509,6 +509,12 @@ class VendorScreen(BaseScreen):
             return
 
         qty = self.buy_qty if self._stackable(item) else 1
+        left = self._stock_left(item)
+        if left is not None:
+            if left <= 0:
+                self._show_message(f"{self.vendor.name} has sold all of those.", COLOR_RED)
+                return
+            qty = min(qty, left)
         unit = self._unit_price(item)
         price = unit * qty
 
@@ -559,6 +565,23 @@ class VendorScreen(BaseScreen):
                     self.consumable_manager.get_consumable(item.consumable_id, quantity=1))
 
         self._show_message(f"Bought {label} for {format_coins(price)}.", COLOR_GOLD)
+        self._stock_take(item, qty)
+
+    def _stock_left(self, item):
+        """How many more of this a vendor with limited stock will sell (a travelling merchant's wagon,
+        world/town/visitors.py), or None for a vendor whose stock never runs out."""
+        limits = getattr(self.vendor, "stock_limits", None)
+        sid = getattr(item, "_sells_id", None)
+        if not limits or sid not in limits:
+            return None
+        sold = getattr(self.vendor, "stock_sold", None) or {}
+        return max(0, int(limits[sid]) - int(sold.get(sid, 0)))
+
+    def _stock_take(self, item, qty):
+        sold = getattr(self.vendor, "stock_sold", None)
+        sid = getattr(item, "_sells_id", None)
+        if sold is not None and sid in (getattr(self.vendor, "stock_limits", None) or {}):
+            sold[sid] = int(sold.get(sid, 0)) + int(qty)
 
     def _barter_buy(self, item, qty, price):
         """Pay in the vendor's own currency (a rat wants cheese), all or nothing."""
@@ -1221,7 +1244,14 @@ class VendorScreen(BaseScreen):
         lock = getattr(item, "_shelf_lock", None) if mode == "buy" else None
         if lock:
             name_color = tuple(int(c * 0.55) for c in name_color[:3])
-        self.renderer.draw_text(screen, item.name, (text_x, rect.y + 6),
+        shown = item.name
+        left = self._stock_left(item) if mode == "buy" else None
+        if left is not None:
+            # a travelling merchant's wagon: so many left, and none means sold out
+            shown = f"{item.name} ({left})" if left else f"{item.name} (sold out)"
+            if not left:
+                name_color = tuple(int(c * 0.5) for c in name_color[:3])
+        self.renderer.draw_text(screen, shown, (text_x, rect.y + 6),
                                 size="small", color=name_color)
         if lock:
             # a small padlock and the standing it waits on, in red, left of the price

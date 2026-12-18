@@ -13,8 +13,8 @@ Kyle's calls, 12 Dec 2026:
   * no children (Kyle: "Actually no kids"). Nobody walks.
 They don't count towards rank. They pay a little rent (FOLK_RENT, under the same cap as everyone else's).
 
-HOW THEY COME. From FROM_RANK, once a market week (on CALL_DAY of the week), a family comes to look round if a home
-stands empty and there's a building of some trade with nobody working it. They stand by the inn or the waystone from
+HOW THEY COME. From FROM_RANK, on any market day a family comes to look round if a home stands empty and there's a
+building of some trade with nobody working it (it was once a week, on CALL_DAY, until 18 Dec 2026). They stand by the inn or the waystone from
 ARRIVE to LEAVE, and you can talk to them. If the home and the work are still free when the day's over, they move
 in, and the town's news says so. If not, they move on.
 
@@ -166,7 +166,9 @@ def tick(clock, state=None):
             who = trades()[c["trade"]]["title"]
             said.append(f"{full_name(fam)} has moved into a {home['item'].replace('_', ' ')}, and is the town's new "
                         f"{who}.")
-    if t.folk_caller is None and day % WEEK == CALL_DAY and t.folk_day != day and hour_ok(clock):
+    # any market day, not once a week (Kyle, 18 Dec 2026: "building stuff like smith, inn, bakery, etc should bring in
+    # townspeople!"): a building nobody works and an empty home bring a family the next day they're both there
+    if t.folk_caller is None and t.folk_day != day and hour_ok(clock):
         t.folk_day = day
         from world.town.rank import rank
         from world.town.settlers import free_home
