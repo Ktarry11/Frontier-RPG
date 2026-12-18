@@ -1263,6 +1263,50 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Aku'mai | 12/12 / 12/12 | 8/12 / 12/12 |
 | Tidecaller Nessara (heroic) | | 3/12 / 10/12 |
 
+### Audited: Scarlet Monastery, all four wings (30-42), 18 Dec 2026
+
+- **Each wing's rule now runs in the fight it belongs to**: the unquiet graves in the Fallen Champion's (the tomb is
+  his), heresy in Inquisitor Rook's (his brand, which his heroic feeds on), the drill in Sergeant Major Brennan's (he
+  runs it), and the chaplain in the two brothers' (Thorne and Ashe), one or two fights a wing.
+- **Repeats fixed**: the Graveyard and the Library each had two interrupts. Thalnos's Flame Nova is heroic only (his
+  normal fight is the curse, then the boiling, a race), and Doan's Polymorph lands straight away on normal (a magic
+  dispel) with Detonation heroic only (his normal finale is breaking the page shield).
+- **Kits** were already each boss's own; Ashe's Holy Fire, a second one beside Whitemane's, is Censer Fire.
+- **A refit mistake, undone**: I refitted the heroic rows here as for the other dungeons, but these kits hadn't changed,
+  so the refit only threw away earlier hand-tuning (Whitemane wiped both parties in six turns). The committed values
+  were restored before tuning. Refit only after a kit changes.
+- **Heroic tuning**: Azshir, the Fallen Champion and Thorne came down (they beat careful parties); Thalnos's nova,
+  Rook's floor and burn, Loksey's pack, Mercer's hush and shelf, Doan's detonation, and the Armory's crates, slag,
+  riposte and Herod's whole fight went up, with heavier heroic kits on Loksey, Mercer, Brennan, Ellison, Pike, Herod
+  and Mograine. **On the audit list**: the Armory's brace fights (Ellison, Pike, Herod) and Mograine now cost careless
+  parties members, not fights; Loksey, Mercer and Brennan don't separate; the Fallen Champion and Aldric don't either,
+  and Halbrecht's glass is broken by damage careless parties deal anyway.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Interrogator Maelis | 12/12 / 12/12 | 9/12 / 12/12 |
+| Ironspine | 12/12 / 12/12 | 8/12 / 9/12 |
+| Azshir the Sleepless | 12/12 / 12/12 | 6/12 / 11/12 |
+| The Fallen Champion | 12/12 / 12/12 | 5/12 / 5/12 |
+| Bloodmage Thalnos | 12/12 / 12/12 | 5/12 / 11/12 |
+| Inquisitor Vellan Rook | 12/12 / 12/12 | 10/12 / 11/12 |
+| Houndmaster Loksey | 12/12 / 12/12 | 11/12 / 10/12 |
+| Archivist Dana Mercer | 12/12 / 12/12 | 12/12 / 12/12 |
+| Curator Halbrecht | 12/12 / 12/12 | 10/12 / 10/12 |
+| Arcanist Doan | 12/12 / 12/12 | 6/12 / 12/12 |
+| Sergeant Major Cole Brennan | 12/12 / 12/12 | 10/12 / 9/12 |
+| Quartermaster Bram Ellison | 12/12 / 12/12 | 11/12 / 12/12 |
+| Smithmaster Corra Bellweather | 12/12 / 12/12 | 10/12 / 12/12 |
+| Master-at-Arms Dorran Pike | 12/12 / 12/12 | 12/12 / 12/12 |
+| Herod | 12/12 / 12/12 | 12/12 / 12/12 |
+| Brother Garrick Thorne | 12/12 / 12/12 | 0/12 / 9/12 |
+| Captain Elric Stane | 12/12 / 12/12 | 8/12 / 10/12 |
+| High Inquisitor Aldric | 12/12 / 12/12 | 7/12 / 8/12 |
+| Brother Corwin Ashe | 11/12 / 12/12 | 0/12 / 10/12 |
+| Scarlet Commander Mograine | 12/12 / 12/12 | 12/12 / 12/12 |
+| High Inquisitor Whitemane | 12/12 / 12/12 | 2/12 / 11/12 |
+| Pyre-Abbess Margarethe Strand (heroic) | | 0/12 / 10/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

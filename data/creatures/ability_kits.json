@@ -66546,15 +66546,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "holy",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Holy Fire",
+        "name": "Censer Fire",
         "kind": "damage",
         "amount": 325,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "holy"
+        "school": "holy",
+        "boss_rework": "audit"
       },
       {
         "name": "Rebuke",
@@ -66562,7 +66563,8 @@
         "amount": 481,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "holy"
+        "school": "holy",
+        "boss_rework": "audit"
       },
       {
         "name": "Sermon of the Nave",
@@ -66571,7 +66573,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "holy",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Shield of Faith",
@@ -66586,7 +66589,7 @@
           "stat_mods": {},
           "absorb": 592
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Laying On of Hands",
@@ -66594,7 +66597,8 @@
         "amount": 444,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "holy"
+        "school": "holy",
+        "boss_rework": "audit"
       },
       {
         "name": "Wrath of the Pulpit",
@@ -66603,7 +66607,8 @@
         "cooldown": 6,
         "mana_cost": 0,
         "school": "holy",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Every Pew Full",
@@ -66617,7 +66622,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 148
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "high_inquisitor_whitemane": [
