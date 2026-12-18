@@ -509,8 +509,25 @@ BLOODSAIL_LORE = {
         "his, and he'll go down with her before he gives her up.",
 }
 
+# ============================================================================== ULDAMAN (40-45)
+# The kits are the handbuilt ones (Revelosh's Chain Lightning, Ironaya's Knock Away, Galgann's Fire Nova are what they
+# used in Classic) and stay. Ironaya's custodians and Archaedas's stewards go: each floor asks for kill priority once
+# (Revelosh's brutes, the warders), and Ironaya's fight answers to a healing absorb now.
+DROPS = {
+    "ironaya": ("Custodians, Wake",),
+    "archaedas": ("Rise, Stewards",),
+}
+ULDAMAN_LORE = {
+    "Ironaya": "Ironaya was the first thing in Uldaman to wake. She stands at the sealed stair at the top of the dig, and "
+        "she hasn't let anyone past it since the doors opened, not the troggs, not the Dark Irons and not the League. "
+        "She brings her verdict down on whoever stands in front of her, and the vault records the rest of you while "
+        "she does. Pressed hard, she lets the floor run up over one of you and seal them in stone, and the longer it "
+        "goes on the harder her own stone becomes. Whatever she's guarding, she doesn't think anyone who's come so far "
+        "is fit to read it.",
+}
+
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE, **BLOODSAIL}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE, **BLOODSAIL_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE, **BLOODSAIL_LORE, **ULDAMAN_LORE}
 
 
 def tagged(kit):
@@ -521,7 +538,7 @@ def main():
     dry = "--dry" in sys.argv
     raw = KITS.read_text(encoding="utf-8")
     doc = json.loads(raw)
-    missing = [k for k in list(AUDITED) + list(RENAMES) if k not in doc["kits"]]
+    missing = [k for k in list(AUDITED) + list(RENAMES) + list(DROPS) if k not in doc["kits"]]
     if missing:
         print("no such kits:", missing)
         return 1
@@ -535,13 +552,15 @@ def main():
         return 0
     for k, kit in AUDITED.items():
         doc["kits"][k] = tagged(kit)
+    for k, names in DROPS.items():
+        doc["kits"][k] = tagged([a for a in doc["kits"][k] if a["name"] not in names])
     for k, names in RENAMES.items():
         doc["kits"][k] = tagged([dict(a, name=names.get(a["name"], a["name"])) for a in doc["kits"][k]])
     from tools import build_gilded_canopy_content as GCC
     GCC._write(KITS, doc, raw)
     if BASE.exists():
         base = json.loads(BASE.read_text(encoding="utf-8"))
-        gone = [k for k in list(AUDITED) + list(RENAMES) if base.pop(k, None) is not None]
+        gone = [k for k in list(AUDITED) + list(RENAMES) + list(DROPS) if base.pop(k, None) is not None]
         if gone:
             BASE.write_text(json.dumps(base, indent=1) + "\n", encoding="utf-8")
     from tools.atlas_lore import write_lore
