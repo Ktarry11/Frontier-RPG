@@ -914,12 +914,10 @@ carries the same generic kit, and the old bosses' heroic sides were never rework
 
 Under 20 the normal target is careless about 90%, smart nearly always (the 30 Nov retune), so these are on it.
 
-**Found on the way: heroic set damage is sized at the boss's normal level.** `set_damage` multiplies by a geared tank's
-health at `boss.level`, and on a heroic run an old dungeon's boss keeps its normal level, so Ragefire's heroic hits are
-sized against a level-17 tank (about 1,000 health, against 4,500 at 60). Every heroic below 60 was tuned with this in
-place, so the engine isn't changed; heroic powers in low dungeons simply read about four times larger than at 60.
-Grulgash's heroic still doesn't separate: the smart tank's defensive goes up at the warning and can be gone or on
-cooldown when the next hammer lands. On the audit list.
+**Checked, and not a bug: heroic set damage.** A misread fight log (target health after the whole turn, not the
+hammer's own hit) suggested old dungeons' heroic hits were sized at the boss's normal level. They aren't: a heroic
+boss is level 60 inside `set_damage` (Grulgash's 4.5 hammer is about 20,000 against a level-60 tank's 4,500 health
+scale). Grulgash's heroic still doesn't separate, for a reason not yet found; on the audit list.
 
 ## Feedback
 
