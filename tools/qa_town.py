@@ -2167,7 +2167,7 @@ def _settlers():
     for k in Er.ORDER:
         if k not in Er.SUMMARY:
             bad.append(f"errand {k} has no summary")
-    # town rank (world/town/rank.py): points from finished buildings and settlers, and each rank's spokes of land
+    # town rank (world/town/rank.py): points from finished buildings and settlers, and each rank's land round the edge
     from world.town import rank as R
     t = town.reset_town()
     t.deed = True
@@ -2179,8 +2179,12 @@ def _settlers():
         bad.append("a house still on the plans counted towards rank")
     t.placed[-1]["plan"] = False
     t.place("workshop", -8, 6)
-    if R.rank(t) != 2 or not R.settle(t) or not all(c in t.chunks for c in R.spokes(2)):
-        bad.append("reaching rank 2 didn't open its four spokes of land")
+    before = len(t.chunks)
+    if R.rank(t) != 2 or not R.settle(t) or len(t.chunks) != before + R.RANK_LAND:
+        bad.append("reaching rank 2 didn't open its land")
+    if any(not any((cx + dx, cy + dy) in t.chunks for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+           for (cx, cy) in t.chunks):
+        bad.append("a rank opened a chunk cut off from the rest of the town")
     if R.settle(t):
         bad.append("a rank's land opened twice")
     # rent (world/town/rent.py): nothing without settlers, once a market day, never above a level-60 daily

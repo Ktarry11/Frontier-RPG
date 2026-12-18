@@ -33,6 +33,7 @@ class InteriorBuild:
         self.tab = I.TABS[1]
         self.painting = None         # "build" or "take" while dragging walls
         self.picked = None
+        self.moving_stairs = False   # picked the stairs up, to set them down somewhere else
         self.mirror = False
         self.scroll = 0
         self.item_rects, self.tab_rects = [], []
@@ -43,6 +44,8 @@ class InteriorBuild:
         if not self._allowed():
             self.message = "This is a settler's home, and they furnish it themselves."
             self.message_t = 4.0
+        elif I.floors(rec) > 1:
+            self.message, self.message_t = "Click the stairs to move them.", 5.0
 
     def _allowed(self):
         from world.town.catalog import kind_of
@@ -128,6 +131,23 @@ class InteriorBuild:
             self._wall_at(x, y, "take")
             self._rebuild()
             return None
+        if event.button == 1 and self.moving_stairs:
+            bad = I.move_stairs(self.rec, x, y, self.state)
+            self.moving_stairs = bool(bad)
+            self._say(bad or "The stairs are moved, upstairs and down.")
+            self._rebuild()
+            return None
+        if event.button == 3 and self.moving_stairs:
+            self.moving_stairs = False
+            self._say("The stairs stay where they were.")
+            return None
+        st = I.stairs(self.rec, self.floor)
+        if event.button == 1 and not self.picked and st is not None:
+            ax, ay, w, h = I.prop_box(st)
+            if ax <= x < ax + w and ay <= y < ay + h:
+                self.moving_stairs = True
+                self._say("Click where the stairs should go. Right-click keeps them where they are.")
+                return None
         if event.button == 1 and self.picked:
             bad = I.place(self.rec, self.picked, x, y, self.mirror, self.state, self.wallet, self.floor)
             self._say(bad or f"{I.prop(self.picked)[0]} placed.")
@@ -136,7 +156,9 @@ class InteriorBuild:
             q = I.piece_at(self.rec, x, y, self.state, self.floor)
             if q is not None and q.get("id") is not None:
                 I.remove(self.rec, q["id"], self.state, self.wallet, self.floor)
-                self._say(f"{I.prop(q['prop'])[0]} taken away, and its goods are back in your bags.")
+                got = ", ".join(f"{n} {E.GOODS[g]['name']}" for g, n in I.cost(q["prop"]).items() if n)
+                self._say(f"{I.prop(q['prop'])[0]} taken away. You got back {got}." if got
+                          else f"{I.prop(q['prop'])[0]} taken away.")
                 self._rebuild()
         return None
 

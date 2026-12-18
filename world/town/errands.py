@@ -8,7 +8,9 @@ in their own voice, data/town/settlers.json "errand_back"), and they're home aga
 
     gather      4 market hours     a small haul of timber and stone, and a few herbs
     supply      1 market day       cloth, iron fittings and gold from a capital
-    clearing    1 market day       they clear a wild stretch next to your land (no gold), and it pays as usual
+    clearing    1 market day       they clear a wild stretch next to your land for the same gold as clearing it yourself
+                                   (it used to be free, which made paying pointless: Kyle, 18 Dec 2026), and it pays as
+                                   usual
     expedition  2.5 market days    a big haul of every good, herbs and ore, a few Charted Fragments and gold
     venture     7 market days      the biggest haul there is
 
@@ -37,10 +39,31 @@ ORDER = ["gather", "supply", "clearing", "expedition", "venture"]
 #: what each one brings, as the errand list says it
 SUMMARY = {"gather": "timber, stone and a few herbs",
            "supply": "cloth, iron fittings and gold",
-           "clearing": "clears wild land next to yours",
+           "clearing": "clears wild land next to yours, for the usual clearing price",
            "expedition": "every good, herbs, ore and Fragments",
            "venture": "the biggest haul there is"}
 OUT_PER = 3
+
+
+def describe(kind, level=25, state=None):
+    """What an errand can bring back, as ranges (Kyle, 18 Dec 2026: "the description of send for errand is....weird.
+    lets say what can be brought? like a range?")."""
+    from world.town import economy as E
+    k = KINDS[kind]
+    if kind == "clearing":
+        return f"Clears the wild land next to yours for {E.clear_gold(state or get_town())}g, and brings back what " \
+               f"stood on it."
+    parts = []
+    for g, (lo, hi) in k.get("goods", {}).items():
+        name = E.GOODS[g]["name"].replace(" Fittings", "")
+        parts.append(f"{lo} to {hi} {name}" + ("s" if g == "charted_fragment" else ""))
+    for key, word in (("herbs", "herbs"), ("ore", "ore")):
+        if key in k:
+            parts.append(f"{k[key][0]} to {k[key][1]} {word}")
+    if "gold" in k:
+        lo, hi = (int(level) * n * 10 / E.GOLD for n in k["gold"])
+        parts.append(f"{lo:.0f} to {hi:.0f} gold" if hi >= 2 else f"{lo * 100:.0f} to {hi * 100:.0f} silver")
+    return ", ".join(parts)
 
 
 def slots(state=None):
@@ -96,6 +119,12 @@ def why_not(rid, kind, state=None):
         return f"you can only have {n} settler{'s' if n != 1 else ''} out at once for now"
     if kind == "clearing" and clearing_spot(t) is None:
         return "there's no wild land next to yours to clear"
+    if kind == "clearing":
+        from world.town import economy as E
+        from world.town.works import live_wallet
+        w = live_wallet()
+        if w is not None and w.short(gold=E.clear_gold(t)):
+            return f"clearing it costs {E.clear_gold(t)}g, and you're short"
     return None
 
 
@@ -107,6 +136,11 @@ def send(rid, kind, clock):
         return why
     e = {"kind": kind, "back_at": float(clock) + KINDS[kind]["hours"]}
     if kind == "clearing":
+        from world.town import economy as E
+        from world.town.works import live_wallet
+        w = live_wallet()
+        if w is not None:
+            w.pay(gold=E.clear_gold(t))
         cx, cy = clearing_spot(t)
         e["chunk"] = [cx, cy]
         t.clearing[f"{cx},{cy}"] = e["back_at"]       # works.tick clears it and pays, as if you'd paid for it
