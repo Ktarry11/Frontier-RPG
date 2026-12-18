@@ -24,7 +24,8 @@ RULES
                       In Mother Sporeheart's fight only since the 18 Dec 2026 audit; no normal answer repeats.
   Scholomance         Taking Notes: a student turns up and takes notes; if he's still writing two boss turns later,
                       the boss has learned the lesson and hits harder for the rest of the fight. Kill or interrupt
-                      him.
+                      him. In Vectus's and Malicia's fights only since the 18 Dec 2026 audit; no normal answer
+                      repeats on a floor.
 
 FINALES (three phases above level 25): Thane Morrun, Zar'gothrax, Hive-Mother Ahn'thera, the Caldera, Xavras and
 Darkmaster Gandling. Each boss's mechanics, answers and twists are its M lines.
@@ -204,6 +205,7 @@ class TheRotSpreads(BossRule):
 
 @rule("Scholomance")
 class TakingNotes(BossRule):
+    ONLY = ("Vectus", "Instructor Malicia")       # one fight a floor (18 Dec 2026 audit)
     NORMAL = {"every": 6, "hp": 0.035, "lesson": 15, "cap": 4}
     HEROIC = {"every": 5, "hp": 0.04, "lesson": 25, "cap": 4}
 
@@ -651,13 +653,14 @@ class XavrasTheGloomtender(B4):
 # ====================================================================== SCHOLOMANCE (and the Lower Halls)
 @boss("Kirtonos the Herald")
 class KirtonosTheHerald(B4):
+    KIT = (2.13, 1.0)
     MECHS = [M("blow", "Swoop From Above", every=(4, 4), at="other", turns=1, power=(0.35, 0.7)),
              M("hold", "Disarming Shriek", every=(6, 6), count=(1, 2), turns=(1, 1))]
 
 
 @boss("Jandice Barov")
 class JandiceBarov(B4):
-    KIT = (0.6, 0.85)
+    KIT = (1.01, 0.85)
     MECHS = [M("adds", "Mirror Images", creatures=("Spectral Researcher",), per=(12, 20)),
              M("stack", "Curse of the Barovs", every=(4, 4), at="other", cap=(3, 3), power=(0.03, 0.045),
                school="shadow", dispel="curse", answer="remove the curse")]
@@ -665,6 +668,7 @@ class JandiceBarov(B4):
 
 @boss("Rattlegore")
 class Rattlegore(B4):
+    KIT = (2.13, 1.0)
     MECHS = [M("blow", "Grave Slam", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True,
                answer="defensive cooldown"),
              M("wall", "Bone Armour", every=(6, 6), power=(-0.5, -0.5), turns=2)]
@@ -672,64 +676,80 @@ class Rattlegore(B4):
 
 @boss("Marduk Blackpool")
 class MardukBlackpool(B4):
+    KIT = (1.9, 1.0)
     MECHS = [M("cast", "Death Coil", every=(5, 4), at="healer", effect="hit", power=(0.35, 0.7), school="shadow"),
              M("row", "Death and Decay", every=(5, 5), power=(0.3, 0.4), school="shadow")]
 
 
 @boss("Vectus")
 class Vectus(B4):
-    MECHS = [M("row", "Fire on the Floor", every=(4, 4), turns=2, power=(0.3, 0.5), school="fire"),
-             M("cast", "Firestorm", every=(6, 5), power=(0.2, 0.3), school="fire")]
+    """Taking Notes (Scholomance's rule) runs in his fight: top of the class, and the students watch him. Firestorm
+    fills the room, shared by everyone (all brace)."""
+    KIT = (1.21, 1.0)
+    MECHS = [M("soak", "Firestorm", every=(5, 5), first=3, turns=(2, 2), power=(1.2, 2.2), school="fire")]
 
 
 @boss("Ras Frostwhisper")
 class RasFrostwhisper(B4):
-    MECHS = [M("hold", "Freeze", every=(5, 5), count=(1, 2), turns=(1, 1)),
-             M("cast", "Frozen Tomb", every=(6, 6), at="other", effect="hit", power=(0.3, 0.55),
-               school="frost")]
+    """Frozen Tomb: someone sealed in ice until healing thaws them (a healing absorb), and Winter's Grip, again and
+    again on the tank until someone else covers them."""
+    MECHS = [M("absorb", "Frozen Tomb", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="frost", punish=(8, 15)),
+             M("vuln", "Winter's Grip", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), school="frost", punish=(8, 15))]
 
 
 @boss("Instructor Malicia")
 class InstructorMalicia(B4):
-    KIT = (0.7, 0.7)
-    MECHS = [M("adds", "Class Is in Session", creatures=("Scholomance Student",), per=(12, 20)),
-             M("cast", "Final Examination", every=(5, 5), power=(0.2, 0.4), school="shadow")]
+    """Taking Notes (Scholomance's rule) runs in her class, and Final Examination, gathered on everyone (interrupt
+    it)."""
+    KIT = (1.18, 0.7)
+    MECHS = [M("cast", "Final Examination", every=(5, 5), power=(0.2, 0.4), school="shadow", punish=(6, 12))]
 
 
 @boss("Doctor Theolen Krastinov")
 class DoctorTheolenKrastinov(B4):
-    MECHS = [M("stack", "Rend Flesh", every=(3, 3), at="tank", cap=(5, 5), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
-             M("blow", "Hack Apart", every=(4, 4), at="other", turns=1, power=(0.35, 0.7))]
+    """Rend Flesh, again and again on the tank until someone else covers them, and Hack Apart at someone marked
+    (brace them)."""
+    KIT = (2.77, 1.0)
+    MECHS = [M("vuln", "Rend Flesh", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("blow", "Hack Apart", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               punish=(6, 12))]
 
 
 @boss("Lorekeeper Polkelt")
 class LorekeeperPolkelt(B4):
-    KIT = (0.7, 1.0)
+    KIT = (1.4, 1.0)
     MECHS = [M("stack", "Volatile Infection", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045),
                school="nature", dispel="disease", answer="cure the disease"),
-             M("cast", "Catalyst Erupts", every=(5, 5), power=(0.2, 0.4), school="nature")]
+             M("soak", "Catalyst Erupts", every=(5, 5), first=3, turns=(2, 2), power=(1.2, 2.2), school="nature")]
 
 
 @boss("The Ravenian")
 class TheRavenian(B4):
-    KIT = (0.95, 1.4)
+    KIT = (2.16, 1.4)
     MECHS = [M("blow", "Sundering Blow", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.3)),
              M("row", "Great Cleave", every=(5, 5), power=(0.3, 0.4))]
 
 
 @boss("Lord Alexei Barov")
 class LordAlexeiBarov(B4):
-    KIT = (0.7, 1.0)
-    MECHS = [M("cast", "Unholy Nova", every=(5, 4), power=(0.2, 0.45), school="shadow"),
-             M("stack", "Barov Rot", every=(4, 4), at="other", cap=(3, 3), power=(0.03, 0.045),
-               school="nature", dispel="disease", answer="cure the disease")]
+    KIT = (1.0, 1.0)
+    """Unholy Aura: spells cast at him come back (casters hold), and Barov Rot, a poison that jumps from one of the
+    party to the next (cure it)."""
+    MECHS = [M("reflect", "Unholy Aura", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.45)),
+             M("spread", "Barov Rot", every=(4, 3), first=2, power=(0.05, 0.08), dispel="poison", school="nature")]
 
 
 @boss("Lady Illucia Barov")
 class LadyIlluciaBarov(B4):
+    """Dominate Mind, someone held (a magic dispel), and the Lady's Contempt, a slow on the healer (remove the
+    curse)."""
+    KIT = (1.63, 1.0)
     MECHS = [M("hold", "Dominate Mind", every=(5, 5), count=(1, 2), turns=(1, 1)),
-             M("cast", "Silence", every=(6, 6), effect="silence", turns=(1, 1))]
+             M("slow", "The Lady's Contempt", every=(5, 5), first=3, at="healer", power=(45, 60), turns=(4, 4),
+               dispel="curse")]
 
 
 @boss("Darkmaster Gandling")
@@ -738,8 +758,8 @@ class DarkmasterGandling(B4):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"You will learn your place.\" The Darkmaster's curse settles on the class.",
                    "\"School's out!\" The Headmaster's patience is gone.")
-    MECHS = [M("remove", "Shadow Portal", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="shadow"),
+    MECHS = [M("absorb", "Shadow Portal", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
              M("stack", "Curse of the Darkmaster", phase=2, every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045),
                school="shadow", dispel="curse", answer="remove the curse"),
              M("ramp", "The Headmaster's Wrath", phase=3, per=(6, 9), cap=(6, 6)),
