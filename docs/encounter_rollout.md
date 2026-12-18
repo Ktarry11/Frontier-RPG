@@ -1662,6 +1662,24 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Quartermaster Nadd Kell | 8/12 / 10/12 | 6/12 / 12/12 |
 | Captain Ardessa Rake | 8/12 / 12/12 | 4/12 / 12/12 |
 
+### Audited: The Mother Vein (50-51), 18 Dec 2026
+
+- **The rule** (firedamp, hold fire) ran in all three fights; it runs in Vask's only now (his gallery).
+- **Answers**, none repeat on normal: hold fire and cover the tank (Vask's Eleven Months of This, a vuln; heroic THE
+  WAGE BILL, everyone braces); a magic dispel and heal a captive free (the Sump's silt and Held Under, from Sanna's
+  single breath; heroic: the pumps, interrupt); casters hold, brace the marked, kill the hounds and interrupt (Glassmaw:
+  Every Face a Mirror and Glass Lunge; the hounds and Swallow the Light from 60%; Every Edge from 25%; heroic Glass Rain
+  on a row). Glassmaw's stacking bleed on the tank is gone (no class cleanses a bleed, so careless and careful parties
+  answered it alike).
+- **Kits**: Crushing Blow, Enrage, Brutal Cleave, Sweeping Cleave, Frost Lance and Frost Nova renamed. Heroic
+  hand-tuned (no kit numbers changed).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Pitboss Grebble Vask | 8/12 / 12/12 | 5/12 / 11/12 |
+| The Sump | 9/12 / 11/12 | 5/12 / 12/12 |
+| Glassmaw | 7/12 / 12/12 | 6/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
