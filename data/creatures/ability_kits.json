@@ -32681,7 +32681,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Holds You Still",
@@ -32696,7 +32696,8 @@
           "stat_mods": {
             "agility": -36
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Leans On It",
@@ -32704,7 +32705,8 @@
         "amount": 362,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Won't Go Down First",
@@ -32713,10 +32715,11 @@
         "cooldown": 99,
         "mana_cost": 0,
         "school": "physical",
-        "hp_below": 0.3
+        "hp_below": 0.3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "The Crowd Wants More",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -32727,7 +32730,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 60
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "jinsha_bloodcaller": [
@@ -32782,7 +32786,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Shears the Plate",
@@ -32797,7 +32801,8 @@
           "stat_mods": {
             "armor": -220
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Both Hands",
@@ -32805,7 +32810,8 @@
         "amount": 510,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Sets His Feet",
@@ -32820,10 +32826,11 @@
           "stat_mods": {
             "armor": 120
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Three Generations Deep",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -32834,7 +32841,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 77
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Zul'gar's Curse",
@@ -32845,7 +32853,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Savage Rend",
@@ -32854,7 +32863,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "jenshala_house_favourite": [
