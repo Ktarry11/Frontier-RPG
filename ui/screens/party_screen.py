@@ -823,8 +823,7 @@ class PartyScreen(BaseScreen):
 
         # SPELL POWER BY SCHOOL lives in Spell power's hover now, WoW style (Kyle, 16 Nov 2026: "spellpower by
         # school is weird.... lets do it wow style where you HOVER OVER the spell power and it breaks it down").
-        self.renderer.draw_text(screen, "Hover any stat to see what it does for you.", (col2, y2),
-                                font_size=13, color=COLOR_MUTED)
+        # No "hover any stat" line under it (Kyle, 18 Dec 2026: "bro....")
 
         y3 = block("HIT  (your level / boss)", self._hit_rows(member), col3, start)
         y3 = block("FOOD & ELIXIRS", self._consumable_rows(member) or [("none", "")], col3, y3)
@@ -939,7 +938,9 @@ class PartyScreen(BaseScreen):
             return
         x, y = panel.x + 16, top + 4
         width = panel.width - 32
-        bottom = panel.bottom - 120                 # the action buttons sit below this
+        # above the action buttons as they're actually laid out (two or three rows, and the dismiss warning over them):
+        # a fixed panel.bottom - 120 ran the list under the buttons (Kyle, 18 Dec 2026)
+        bottom = min((r.top for _a, r in getattr(self, "action_rects", [])), default=panel.bottom - 120) - 34
         rid = getattr(member, "recruit_id", None)
         in_party = [getattr(m, "recruit_id", None) for m in party.members if getattr(m, "recruit_id", None)]
         if rid and rm.has(rid):
@@ -1012,7 +1013,12 @@ class PartyScreen(BaseScreen):
             for r in rm.rels.values():
                 if rid in (r.a, r.b):
                     others.add(r.other(rid))
-            others = [o for o in others if o and rm.has(o)]
+            # the party, and the recruits they actually know: strangers they've never met aren't a relationship (Kyle,
+            # 18 Dec 2026: "too many relationships")
+            def known(o):
+                r = rm.rels.get(rm.key(rid, o))
+                return o in in_party or (r is not None and (abs(r.affinity) > 0 or r.outings))
+            others = [o for o in others if o and rm.has(o) and known(o)]
             # the party first, then the closest and the bitterest before the strangers
             def order(o):
                 r = rm.rels.get(rm.key(rid, o))

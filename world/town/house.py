@@ -215,11 +215,23 @@ def _front(rec, p, state):
     from world.town import interiors as R
     tm = R.build(rec, state, p.get("floor", 0))
     ax, ay, w, h = R.prop_box(p)
-    for xy in [(p["x"], p["y"] + 1), (ax - 1, p["y"]), (ax + w, p["y"]), (p["x"] + 1, p["y"] + 1),
-               (p["x"] - 1, p["y"] + 1)]:
-        if tm.is_walkable(*xy) and xy not in tm.exit_tiles:
-            return xy
-    return None
+    got = _fronts(rec, p, state)
+    return got[0] if got else None
+
+
+def _fronts(rec, p, state=None):
+    """Every open tile you can use a piece from: along the front of it, and beside it (Kyle, 18 Dec 2026: "you need to
+    click the bed from under it....weird")."""
+    from world.town import interiors as R
+    tm = R.build(rec, state or get_town(), p.get("floor", 0))
+    ax, ay, w, h = R.prop_box(p)
+    near = [(p["x"], p["y"] + 1)] + [(x, p["y"] + 1) for x in range(ax - 1, ax + w + 1)] + \
+        [(ax - 1, y) for y in range(ay, p["y"] + 1)] + [(ax + w, y) for y in range(ay, p["y"] + 1)]
+    out = []
+    for xy in near:
+        if xy not in out and tm.is_walkable(*xy) and xy not in tm.exit_tiles:
+            out.append(xy)
+    return out
 
 
 def npcs(state=None):
@@ -233,12 +245,11 @@ def npcs(state=None):
     for role, p in working(t):
         if role == "guest room":
             continue
-        xy = _front(rec, p, t)
-        if xy is None:
-            continue
-        out.append({"npc_id": f"town_house_{role.replace(' ', '_')}", "name": role.title(),
-                    "zone": R.zone_name(rec["uid"], p.get("floor", 0)), "x": xy[0], "y": xy[1],
-                    "greeting": LINES[role], "house_room": role, "house_piece": p["prop"], "invisible": True})
+        for i, xy in enumerate(_fronts(rec, p, t)):
+            out.append({"npc_id": f"town_house_{role.replace(' ', '_')}" + (f"_{i}" if i else ""),
+                        "name": role.title(), "zone": R.zone_name(rec["uid"], p.get("floor", 0)), "x": xy[0],
+                        "y": xy[1], "greeting": LINES[role], "house_room": role, "house_piece": p["prop"],
+                        "invisible": True})
     return out
 
 

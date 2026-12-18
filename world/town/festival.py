@@ -104,7 +104,7 @@ def gifts(clock, party, mail, rng=None):
             f["gifted"] = True
             return None
         from world.town.events import text as _text
-        body = _text(f["event"], f["day"]).get("gift") or "Everybody brought something, and it's all in here."
+        body = _text(f["event"], f["day"]).get("gift") or "Everyone in town put something in this parcel for you."
     else:
         spec = {"goods": True, "gathered": {"herb": list(GIFT["gathered"]), "ore": list(GIFT["gathered"])},
                 "one_gathered": True}
@@ -112,15 +112,15 @@ def gifts(clock, party, mail, rng=None):
             # A SETTLER'S PARTY (world/town/hosted.py): their toast is the letter, and everybody's gifts are in it
             from world.town.hosted import toast
             body = ("I wrote down what I said tonight, in case you missed any of it, and because I meant every "
-                    "word.\n\n\"" + (toast(f["host"], f["kind"]) or "") + "\"\n\nEverybody brought something, "
-                    "the way you do, and it's all in here with this.")
+                    "word.\n\n\"" + (toast(f["host"], f["kind"]) or "") + "\"\n\nEveryone who came put something "
+                    "in this parcel for you.")
         elif f.get("rank"):
             from world.town.rank import name
-            body = (f"Everybody brought something to the party, the way you do when a town's done well. "
-                    f"It's all in here, from every one of us, to say thank you for {t.name} becoming a "
-                    f"{name(f['rank']).lower()}.")
+            # plain words (Kyle, 18 Dec 2026: "mailbox text is weird")
+            body = (f"{t.name} is a {name(f['rank']).lower()} now, so we threw it a party. Everyone in town put "
+                    f"something in this parcel for you, to say thank you for getting us this far.")
         else:                              # a season's festival planned by an older save
-            body = "Everybody brought something for the first evening of the season. It's all in here, from every one of us."
+            body = "It's the first evening of the season, so everyone in town put something in this parcel for you."
     got = {}
     goods = spec.get("goods")
     kinds = dict(spec.get("gathered") or {})
