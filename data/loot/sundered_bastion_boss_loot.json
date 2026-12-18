@@ -1,0 +1,717 @@
+{
+  "_notes": "Boss loot for the Sundered Bastion (39-43), the Veyrward March's dungeon, both wings and their heroic-only bosses. ONE item per kill from the boss's four; item_level = boss level + 3. Each wing's last boss has two epics in tools/epic_table.py. Hand-authored in tools/build_sundered_bastion_content.py.",
+  "Sergeant-at-Arms Brunn Halloway": [
+    {
+      "name": "Halloway's Gate Halberd",
+      "slot": "two_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "defense_rating": 19
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "sdb_halloways_gate_halberd"
+    },
+    {
+      "name": "Portcullis-Chain Bracers",
+      "slot": "wrist",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 152,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sdb_portcullis_chain_bracers"
+    },
+    {
+      "name": "Drill-Yard Leggings",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 137,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_drill_yard_leggings"
+    },
+    {
+      "name": "Gatehouse Prayer-Beads",
+      "slot": "neck",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sdb_gatehouse_prayer_beads"
+    }
+  ],
+  "Quartermaster Wynne Harrow": [
+    {
+      "name": "Harrow's Ledger",
+      "slot": "off_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "sdb_harrows_ledger"
+    },
+    {
+      "name": "Butcher's Apron of the Bastion",
+      "slot": "chest",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 141,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sdb_butchers_apron_of_the_bastion"
+    },
+    {
+      "name": "Ration-Hook",
+      "slot": "main_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 77,
+      "weapon_damage_max": 104,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_ration_hook"
+    },
+    {
+      "name": "Kennel-Master's Gauntlets",
+      "slot": "hands",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 234,
+      "stat_template": "str_physical",
+      "item_id": "sdb_kennel_masters_gauntlets"
+    }
+  ],
+  "Skyreaver Talvesh": [
+    {
+      "name": "Talvesh's Talon-Axe",
+      "slot": "main_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 77,
+      "weapon_damage_max": 104,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sdb_talveshs_talon_axe"
+    },
+    {
+      "name": "Skyreaver's Feathered Mantle",
+      "slot": "shoulder",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 191,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_skyreavers_feathered_mantle"
+    },
+    {
+      "name": "Stormcrest Plume",
+      "slot": "head",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 59,
+      "stat_template": "int_caster",
+      "item_id": "sdb_stormcrest_plume"
+    },
+    {
+      "name": "War-Bird Tether",
+      "slot": "waist",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 22,
+        "mp5": 2
+      },
+      "armor_type": "leather",
+      "armor_value": 97,
+      "stat_template": "spi_healer",
+      "item_id": "sdb_war_bird_tether"
+    }
+  ],
+  "Castellan Odo Brevard": [
+    {
+      "name": "Brevard's Bastion Shield",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 20
+      },
+      "armor_value": 448,
+      "block_value": 52,
+      "stat_template": "str_physical",
+      "item_id": "sdb_brevards_bastion_shield"
+    },
+    {
+      "name": "Sealed Orders of the South Bastion",
+      "slot": "trinket",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "sdb_sealed_orders_of_the_south_bastion"
+    },
+    {
+      "name": "Castellan's Riding Boots",
+      "slot": "feet",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_castellans_riding_boots"
+    },
+    {
+      "name": "Solar-Hung Tabard Cloak",
+      "slot": "back",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sdb_solar_hung_tabard_cloak"
+    }
+  ],
+  "Brother Anselm Croy": [
+    {
+      "name": "Croy's Infirmary Censer",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "tome",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 26,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sdb_croys_infirmary_censer"
+    },
+    {
+      "name": "Fever-Ward Wraps",
+      "slot": "wrist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 49,
+      "stat_template": "int_caster",
+      "item_id": "sdb_fever_ward_wraps"
+    },
+    {
+      "name": "Chapel-Tower Hauberk",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 231,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sdb_chapel_tower_hauberk"
+    },
+    {
+      "name": "Bonesetter's Mallet",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sdb_bonesetters_mallet"
+    }
+  ],
+  "Chief Sapper Maudie Renn": [
+    {
+      "name": "Renn's Sapping Pick",
+      "slot": "two_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 20
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 144,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sdb_renns_sapping_pick"
+    },
+    {
+      "name": "Fuse-Burnt Gloves",
+      "slot": "hands",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_fuse_burnt_gloves"
+    },
+    {
+      "name": "Blasting Ledger",
+      "slot": "off_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "sdb_blasting_ledger"
+    },
+    {
+      "name": "Shored-Gallery Girdle",
+      "slot": "waist",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "spi_healer",
+      "item_id": "sdb_shored_gallery_girdle"
+    }
+  ],
+  "The Cistern Keeper": [
+    {
+      "name": "Cistern-Cold Staff",
+      "slot": "two_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "spell_power": 41,
+        "crit_chance_spell": 11
+      },
+      "weapon_damage_min": 44,
+      "weapon_damage_max": 60,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sdb_cistern_cold_staff"
+    },
+    {
+      "name": "Still-Water Band",
+      "slot": "ring",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "stamina": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sdb_still_water_band"
+    },
+    {
+      "name": "Overflow Treads",
+      "slot": "feet",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 9,
+        "dodge_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 245,
+      "stat_template": "str_physical",
+      "item_id": "sdb_overflow_treads"
+    },
+    {
+      "name": "Seep-Soaked Jerkin",
+      "slot": "chest",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 147,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_seep_soaked_jerkin"
+    }
+  ],
+  "The Cracked Keystone": [
+    {
+      "name": "Shard of the Bastion's Keystone",
+      "slot": "trinket",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "sdb_shard_of_the_bastions_keystone"
+    },
+    {
+      "name": "Fault-Line Pauldrons",
+      "slot": "shoulder",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sdb_fault_line_pauldrons"
+    },
+    {
+      "name": "Settled Stone Sceptre",
+      "slot": "main_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "weapon_damage_min": 80,
+      "weapon_damage_max": 109,
+      "attack_speed": 2.6,
+      "stat_template": "int_caster",
+      "item_id": "sdb_settled_stone_sceptre"
+    },
+    {
+      "name": "Keystone Dust Mantle",
+      "slot": "shoulder",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 28,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 62,
+      "stat_template": "spi_healer",
+      "item_id": "sdb_keystone_dust_mantle"
+    }
+  ],
+  "Engineer-Commander Lysander Quell": [
+    {
+      "name": "Quell's Demolition Rifle",
+      "slot": "ranged",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_quells_demolition_rifle"
+    },
+    {
+      "name": "Engineer-Commander's Greathelm",
+      "slot": "head",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 306,
+      "stat_template": "str_physical",
+      "item_id": "sdb_engineer_commanders_greathelm"
+    },
+    {
+      "name": "Order-Signet of the Ascendancy",
+      "slot": "ring",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "sdb_order_signet_of_the_ascendancy"
+    },
+    {
+      "name": "Blast-Shield Bracers",
+      "slot": "wrist",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 167,
+      "stat_template": "spi_healer",
+      "item_id": "sdb_blast_shield_bracers"
+    }
+  ],
+  "The Wind in the Crack": [
+    {
+      "name": "Gale-Torn Longbow",
+      "slot": "ranged",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 8,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "weapon_damage_min": 70,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "sdb_gale_torn_longbow"
+    },
+    {
+      "name": "Windward Cord",
+      "slot": "waist",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "int_caster",
+      "item_id": "sdb_windward_cord"
+    },
+    {
+      "name": "Crack-Wind Greaves",
+      "slot": "legs",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 362,
+      "stat_template": "str_physical",
+      "item_id": "sdb_crack_wind_greaves"
+    },
+    {
+      "name": "Updraft Pendant",
+      "slot": "neck",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21,
+        "mp5": 2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "sdb_updraft_pendant"
+    }
+  ]
+}

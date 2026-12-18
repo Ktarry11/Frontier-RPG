@@ -126,6 +126,7 @@ DUNGEONS = [
     "The Eighth Ring",                       # Aurelion's first dungeon (17 Dec 2026)
     "The Oubliette", "The Oubliette: The Forgetting",   # Aurelion's second, two floors (17 Dec 2026)
     "The Spire's Root", "The Spire's Root: The Brace Halls", "The Spire's Root: The Anchor Heart",   # the pure-60 one
+    "The Sundered Bastion: The Keep", "The Sundered Bastion: The Footings",   # the Veyrward March's, two wings (17 Dec 2026)
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode
 # Mine it stays off this list and keeps its ore.

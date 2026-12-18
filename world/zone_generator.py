@@ -6550,6 +6550,9 @@ def _build_all_zones():
     from tools import handbuilt_spires_root as dsroot            # Aurelion's pure-60 dungeon, three floors (17 Dec 2026)
     for _floor in dsroot.FLOORS:
         zones[_floor] = dsroot.generate_floor(_floor)
+    from tools import handbuilt_sundered_bastion as dsbast       # the Veyrward March's dungeon, two wings (17 Dec 2026)
+    for _wing in dsbast.FLOORS:
+        zones[_wing] = dsbast.generate_floor(_wing)
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

@@ -1,6 +1,7 @@
 """
 The Veyrward March's quests (36-41): the roads in, the Supply Yards, Wardenrise, the North Bastion and the Sallyports,
-the Trenches, the Fallen Bastion and its Undercroft, the Talon Camps, the Roost Spires and the Hollow Nest. Read by
+the Trenches, the Fallen Bastion and its Undercroft, the Talon Camps, the Roost Spires and the Hollow Nest, and the
+Sundered Bastion's two wings. Read by
 tools/build_veyrward_march_quests.py, which holds them to every rule before anything is written. The brief is the
 project doc claude/caelora_24_48_brief.md; the writing bar is the giver talking, first person, five or six sentences, a
 short accept beat that adds something, and a turn-in that reacts and moves the story.
@@ -22,6 +23,9 @@ THE STORY
     spires their riders fly from. A Veyr prisoner in the stockade and a Veyr deserter between the lines both want to
     know why the warbands left one of their own on the wall to die. In the tallest spire, Mother Skreeva's brood is
     where every war-bird on the March comes from.
+  THE SUNDERED BASTION (39-43). Retaking the Undercroft put Ysolde's people back on the bastion, but not in its keep:
+    its own garrison was sealed inside when it broke away, and they've held it all season, sure the wall left them to
+    die. Under it, in the footings, the piers were sawn through. The Ascendancy dropped the bastion and told nobody.
 
 VOICE (Kyle): whole sentences the way a person says them, contractions, no dashes, no sentence of one or two words,
 the useful thing first, every kill target named, no count beside an objective word. ASCII only. Earth only in speech.
@@ -35,6 +39,8 @@ TOWN = "wardenrise"
 SALLY = "sallyports"
 CROFT = "bastion_undercroft"
 NEST = "hollow_nest"
+KEEP = "sundered_bastion:_the_keep"          # the March's dungeon, its Keep (17 Dec 2026)
+FOOTINGS = "sundered_bastion:_the_footings"  # and its Footings
 
 # ---- Wardenrise (the hub)
 YSOLDE, PELL, OSRIC, MABRY = "wr_commander", "wr_adjutant", "wr_gatewarden_e", "wr_gatewarden_w"
@@ -497,4 +503,55 @@ def build():
         grant_items=carry("vmq_timber_manifest", "The Timber Manifest", "Halvard Grieg's manifest of every windwood "
                           "cart that went north this month, signed at the gate."),
         zone=TOWN, turn_in_npc_id="yd_tally_clerk", requires_quests=["vmx_the_wall_holds"]))
+    # ============================================================================== THE SUNDERED BASTION (39-43)
+    # Kyle, 17 Dec 2026: "The fallen bastion", "Two wings". The Keep (39-41) and the Footings (41-43) are separate runs.
+    A(Q("vmx_the_sealed_keep", "The Sealed Keep", YSOLDE, 41, 41, "Ysolde's",
+        "We hold the bastion again, and its keep is still shut against us. Castellan Odo Brevard commanded the south "
+        "bastion for "
+        "twenty years, and when it broke off the wall, he and his garrison were sealed inside it. I sent runners to "
+        "his gate all season, and his crossbowmen shot every one of them. He thinks I left him there to die, and "
+        "nothing I've written has reached him. The keep's gate is at the bastion's north end. Take a group in, get to "
+        "him, and if he won't hear you, end it.",
+        [boss("Castellan Odo Brevard", KEEP)],
+        "Tell him I came for him the first night, and every night after that. He won't believe it, but tell him "
+        "anyway.",
+        "So he wouldn't listen, even at the end.\n\nHe was the best officer I ever had, and he died thinking the wall "
+        "had forgotten him. I'll have his name cut into the gate, where the next garrison will see it every morning.",
+        zone=TOWN, elite=True, requires_quests=["vmx_the_undercroft"]))
+    A(Q("vmx_left_in_the_tower", "Left in the Tower", SKIRRA, 40, 40, "Skirra's",
+        "Kesh told me something I didn't want to hear. Skyreaver Talvesh, my clan's war-chief, led the night the "
+        "bastion fell, and he was in its tower when it broke away. The warband flew home without him, the same way it "
+        "left me on your wall. Your people say he's still in there, holding the broken tower against anyone who comes. "
+        "He'll never surrender to an Aetherian, and he'd rather die in that tower than in your stockade. Go into the "
+        "keep and give him the death he'd choose.",
+        [boss("Skyreaver Talvesh", KEEP)],
+        "Don't tell him I sent you. Tell him the warband's ashamed of itself, even if it isn't.",
+        "Then it's done, and he went down fighting, the way he'd want.\n\nI'll sing for him tonight, quietly, so your "
+        "guards don't think I'm calling the warbands. Somebody from his clan ought to, and I'm the only one of us left "
+        "on this side of the sky.",
+        zone=TOWN, elite=True, requires_quests=["vmx_the_undercroft", "vmx_a_feather_token"]))
+    A(Q("vmx_cut_clean_through", "Cut Clean Through", GARRICK, 41, 41, "Garrick's",
+        "I've been down under the bastion since we took the Undercroft back, and I don't like what I found there. The "
+        "piers on the east side of the footings aren't cracked, they're cut, with saw marks as straight as a ruler. "
+        "The Veyr don't use saws. There's a crew still working down there in Ascendancy colours, and their chief "
+        "sapper is Chief Sapper Maudie Renn. The way down to the footings is the stair in the middle of the bastion. "
+        "Go down and stop her before she takes the rest of the piers.",
+        [boss("Chief Sapper Maudie Renn", FOOTINGS)],
+        "Bring me anything with writing on it. I'd like to know who signed the order.",
+        "Renn's done cutting, then, and her orders came back with you.\n\nThe Ascendancy cut the wall out from under "
+        "us, and they never told a soul on it. I'm taking this to the commander tonight, and I'd like you standing "
+        "next to me when I do.",
+        zone=TOWN, elite=True, requires_quests=["vmx_the_undercroft"]))
+    A(Q("vmx_the_order_to_drop_it", "The Order to Drop It", PELL, 43, 43, "Pell's",
+        "Garrick brought Renn's papers to the commander, and she read them twice to be sure. Engineer-Commander Lysander Quell "
+        "signed the order to drop the south bastion, garrison and all, so the Veyr couldn't hold it. Nobody asked the "
+        "commander, and nobody told Brevard either. Quell's still down there, in the works under the keystone, "
+        "finishing what he started. The commander can't arrest an Ascendancy officer, and he knows it. Go down and make "
+        "sure he never signs another order like that one.",
+        [boss("Engineer-Commander Lysander Quell", FOOTINGS)],
+        "If he says he was saving the wall, remind him it's our wall, not his.",
+        "Quell's dead, and the footings will hold now that nobody's cutting them.\n\nThe Ascendancy will send someone "
+        "to ask what happened to him. When they do, the commander will tell them, and she'll write to Aurelion as well. "
+        "Brevard's garrison deserves at least that much.",
+        zone=TOWN, elite=True, requires_quests=["vmx_cut_clean_through"]))
     return out

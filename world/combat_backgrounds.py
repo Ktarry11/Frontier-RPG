@@ -275,6 +275,7 @@ ZONE_BACKGROUND = {
     "The Drydock Reach": "sky", "Ribhold": "sky",
     "The Hollow Bole": "crystal", "The Ballast Hold": "crystal", "The Slag Run": "crystal",
     "The Admiralty Yards: The Slipways": "crystal", "The Admiralty Yards: The Flagship": "crystal",
+    "The Sundered Bastion: The Keep": "crystal", "The Sundered Bastion: The Footings": "crystal",
     "The Lapidary": "crystal",
     "The Founders' Deep": "dark_dungeon",
     "The Eighth Ring": "sky",
@@ -725,6 +726,7 @@ ZONE_BACKGROUND.update({
     "The Timberyards": "cb_felling_camp", "The Hollow Bole": "cb_rootmothers_hollow",
     "The Ballast Hold": "cb_bonded_vaults", "The Slag Run": "cb_old_workings",
     "The Admiralty Yards: The Slipways": "cb_bonded_vaults", "The Admiralty Yards: The Flagship": "cb_tithe_yards",
+    "The Sundered Bastion: The Keep": "cb_undercroft", "The Sundered Bastion: The Footings": "cb_bonded_stores",   # borrowed, nearest in kind
     # the Lapidary (17 Dec 2026): the Shardcut's own crystal caverns, the nearest in kind to its cutting halls
     "The Lapidary": "cb_seam_heart",
     "The Founders' Deep": "cb_undercroft",
