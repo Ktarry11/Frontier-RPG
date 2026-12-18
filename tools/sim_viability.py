@@ -556,7 +556,15 @@ def fight(chars, roles, enemies):
             # Wall. This loop never did (sim_matrix.fight always has), so every solo and group run here measured
             # the squishy classes without the buttons that keep them alive. Same rationing as sim_matrix.
             me = actor.current_health / max(1, actor.health)
-            if not acted and defensives and me < 0.6 and turns - last_def.get(id(actor), -99) >= 4:
+            # A SMART TANK KEEPS ITS BIG COOLDOWN FOR THE HIT IT CAN SEE COMING (17 Dec 2026). Reaching for Shield
+            # Wall at 60% spent the warrior's one brace (a 10-turn cooldown) on ordinary damage, so it was gone when a
+            # warned tank-buster landed: careful play got nothing for it on Grulgash, Ironshell and Brunn. In a boss
+            # fight the smart tank waits for the warning (smart_move) and only panics under 30%.
+            floor = 0.6
+            if POLICY == "smart" and getattr(actor, "_sim_role", None) == "tank" and any(
+                    getattr(e, "is_boss", False) and e.is_alive() for e in enemies):
+                floor = 0.3
+            if not acted and defensives and me < floor and turns - last_def.get(id(actor), -99) >= 4:
                 for d in defensives:
                     if engine.execute_ability(actor, d.ability_id, actor)[0]:
                         acted = True

@@ -1,7 +1,9 @@
 """
 Sunken Grotto of the Deep (7-12): the first dungeon most players see. docs/encounter_rollout.md, batch 1.
 
-The rule: the tide. Every few boss turns the tide comes in and the grotto's dead and naga hit harder while it's high.
+The rule: the tide. In Captain Blackwake's fight, in the flooded wreck, every few boss turns the tide comes in and the
+drowned crew hit harder while it's high. It used to run in all three fights; audited 17 Dec 2026 (Kyle: "for teaching
+maybe about 25-30% of the fights max? I do want variety"), and tools/audit_dungeon_bosses.py holds the kits.
 Under level 20 a normal boss gets one mechanic and no phases (Kyle, 29 Nov 2026); the heroic (level 60) adds a twist.
 
   Old Ironshell            Shell Up: withdraws into its shell and shrugs off most damage for two turns. Heroic: comes out
@@ -17,11 +19,12 @@ from combat.encounters.base import BossRule, Encounter, braced, tank_of, warn, u
 
 @rule("Sunken Grotto of the Deep")
 class TheTide(BossRule):
+    ONLY = ("Captain Silas Blackwake",)
     NORMAL = {"every": 6, "high": 2, "surge": 15}
     HEROIC = {"every": 4, "high": 2, "surge": 25}
     ATLAS_NAME = 'The Tide'
     ATLAS = (
-        ('The Tide', "Every {v:every} boss turns the tide comes in for {turns:high}, after a 1-turn warning: the grotto's drowned things deal {pctp:surge} more damage while it's high."),
+        ('The Tide', "In Captain Blackwake's wreck, every {v:every} boss turns the tide comes in for {turns:high}, after a 1-turn warning: the drowned deal {pctp:surge} more damage while it's high."),
     )
 
     def start(self):
@@ -53,7 +56,7 @@ class TheTide(BossRule):
 class GiantCrab(Encounter):
     OWNS = ('Shell Harden',)
     NORMAL = {"every": 5, "turns": 2, "shell": -0.75, "crush": 0}
-    HEROIC = {"every": 4, "turns": 2, "shell": -0.75, "crush": 1.4}
+    HEROIC = {"every": 4, "turns": 2, "shell": -0.75, "crush": 3.6}
     ATLAS = (
         ('Shell Harden', 'Every {v:every} turns, pulls into its shell for {turns:turns}: takes {pct:shell} less damage.', {'seen': ('Shell Up',)}),
         ('Pincer Crush', 'Bursts out of its shell with a crush on the tank for {dmg:crush} Physical damage.', {'when': 'crush', 'seen': ('Pincer Crush',)}),
@@ -94,7 +97,9 @@ class GiantCrab(Encounter):
     def hint(self, out):
         if self.shell:
             out["hold"] = "attack"
-            if self.v("crush") and self.shell == 1:
+            # from the moment it shells up, not the last turn: a tank's turns come slower than the boss's, and a
+            # one-turn window was usually over before the tank could act (17 Dec 2026 audit)
+            if self.v("crush"):
                 t = tank_of(self.engine)
                 if t:
                     out["defend"].append(t)
@@ -104,7 +109,7 @@ class GiantCrab(Encounter):
 class UndeadPirateCaptain(Encounter):
     OWNS = ('Cursed Blade',)
     NORMAL = {"every": 5, "fuse": 2, "cut": 0.3, "passes": False}
-    HEROIC = {"every": 3, "fuse": 2, "cut": 1.0, "passes": True}
+    HEROIC = {"every": 3, "fuse": 2, "cut": 3.2, "passes": True, "kit_damage": 0.8}
     ATLAS = (
         ('Black Spot', 'Every {v:every} turns, marks a party member with the Black Spot and cuts them down {turns:fuse} later for {dmg:cut} Physical damage.'),
         ('All Hands', 'At 50% health, two Drowned Deckhands climb out of the water to join the fight. An unanswered Black Spot passes to someone new.', {'when': 'passes', 'seen': ('All hands',)}),
@@ -150,7 +155,7 @@ class NagaShrineGuardian(Encounter):
     OWNS = ('Shrine Curse',)
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"every": 6, "heal": 0.03, "speaker_hp": 0.08, "curse": 0, "kit_health": 0.87}
-    HEROIC = {"every": 5, "heal": 0.05, "speaker_hp": 0.06, "curse": 0.5, "curse_every": 4, "curse_from": 0.7}
+    HEROIC = {"every": 5, "heal": 0.08, "speaker_hp": 0.06, "curse": 1.2, "curse_every": 4, "curse_from": 0.7}
     ATLAS = (
         ('Coralspeaker', 'Every {v:every} turns, calls a Naga Coralspeaker to the shrine. While it sings, {boss} heals for {hp:heal} every turn.', {'seen': ('Coralspeaker',)}),
         ('Shrine Curse', 'Below {pct:curse_from} health, every {v:curse_every} turns: a 2-turn cast. Deals {dmg:curse} Shadow damage to every party member.', {'when': 'curse'}),
