@@ -17229,7 +17229,7 @@
    },
    {
     "name": "Lock Them In",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Head Turnkey Jory Crask takes 5,168 damage. Deals 1,965 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Head Turnkey Jory Crask deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Swing the Keys",
@@ -17247,7 +17247,7 @@
    },
    {
     "name": "Lock Them In",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Head Turnkey Jory Crask takes 31,942 damage. Deals 7,231 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Head Turnkey Jory Crask deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Swing the Keys",
@@ -17305,15 +17305,15 @@
   "normal": [
    {
     "name": "Clinical Bolt",
-    "text": "Deals 1,409 Arcane damage to one party member."
+    "text": "Deals 1,197 Arcane damage to one party member."
    },
    {
     "name": "Clinical Trial",
-    "text": "Deals 5,405 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,594 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Sedative Draught",
-    "text": "Poison. Stacks on the healer: deals 237 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Poison. Stacks on the healer: deals 296 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
     "name": "The Study Is Warded",
@@ -17323,15 +17323,15 @@
   "heroic": [
    {
     "name": "Clinical Bolt",
-    "text": "Deals 2,095 Arcane damage to one party member."
+    "text": "Deals 1,570 Arcane damage to one party member."
    },
    {
     "name": "Clinical Trial",
-    "text": "Deals 8,034 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,021 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Sedative Draught",
-    "text": "Poison. Stacks on the healer: deals 903 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+    "text": "Poison. Stacks on the healer: deals 542 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
    },
    {
     "name": "The Study Is Warded",
@@ -17403,11 +17403,11 @@
   "heroic": [
    {
     "name": "Warden's Weight",
-    "text": "Deals 4,984 Physical damage to one party member."
+    "text": "Deals 6,977 Physical damage to one party member."
    },
    {
     "name": "Iron Sentence",
-    "text": "Deals 19,169 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 26,834 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Seal of Silence",
@@ -17435,7 +17435,7 @@
    },
    {
     "name": "The Brood Wakes",
-    "text": "Sends every Bone-Sow Brood after the healer."
+    "text": "Marks the healer and strikes 1 turn later for 2,746 Physical damage. If the target isn't braced, 40% of the damage carries to everyone else in their row. Each time it lands unanswered, the Bone-Sow deals 14% more damage for the rest of the fight."
    },
    {
     "name": "Gnawer Rot",
@@ -17445,23 +17445,23 @@
   "heroic": [
    {
     "name": "Sow's Tusks",
-    "text": "Deals 3,407 Physical damage to one party member."
+    "text": "Deals 5,110 Physical damage to one party member."
    },
    {
     "name": "Root Out",
-    "text": "Deals 13,102 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 19,654 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Brood Wakes",
-    "text": "Sends every Bone-Sow Brood after the healer."
+    "text": "Marks the healer and strikes 1 turn later for 4,067 Physical damage. If the target isn't braced, 60% of the damage carries to everyone else in their row. Each time it lands unanswered, the Bone-Sow deals 20% more damage for the rest of the fight."
    },
    {
     "name": "Gnawer Rot",
     "text": "Disease. Stacks on the tank: deals 903 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
    },
    {
-    "name": "Dragged into the Brood",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Bone-Sow takes 43,761 damage. Deals 5,423 Physical damage to them every turn while held."
+    "name": "Gnawing",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 7,231 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Bone-Sow deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -17487,11 +17487,11 @@
   "heroic": [
    {
     "name": "Keeper's Rebuke",
-    "text": "Deals 831 Shadow damage to one party member."
+    "text": "Deals 706 Shadow damage to one party member."
    },
    {
     "name": "Sentence of Silence",
-    "text": "Deals 3,194 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,715 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Struck From Memory",
@@ -17503,7 +17503,7 @@
    },
    {
     "name": "The Council's Verdict",
-    "text": "After 2 turns, deals 20,337 Shadow damage shared evenly across the party."
+    "text": "After 2 turns, deals 13,558 Shadow damage shared evenly across the party."
    }
   ]
  },
