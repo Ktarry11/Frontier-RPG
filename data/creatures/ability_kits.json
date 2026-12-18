@@ -45030,7 +45030,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Down the Backstay",
@@ -45038,7 +45038,8 @@
         "amount": 208,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Let Fall the Yard",
@@ -45047,7 +45048,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Tangled in the Sheets",
@@ -45063,7 +45065,7 @@
             "agility": -42
           }
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Mastmaster's Curse",
@@ -45074,16 +45076,17 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Topgallant Drop",
         "kind": "damage",
         "amount": 415,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "powdermaster_juno_felk": [
@@ -45163,7 +45166,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Against the Bulkhead",
@@ -45171,7 +45174,8 @@
         "amount": 198,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Shake Her Timbers",
@@ -45180,7 +45184,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Set Against the Door",
@@ -45196,7 +45201,7 @@
             "defense_rating": 52
           }
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Keelwarden's Curse",
@@ -45207,16 +45212,17 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Skull Crack",
+        "name": "Keel Hammer",
         "kind": "damage",
         "amount": 393,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "admiral_hedessa_crane": [
@@ -45312,7 +45318,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Run Him Through",
@@ -45320,7 +45326,8 @@
         "amount": 220,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Across the Cabin",
@@ -45329,16 +45336,18 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Opened Up",
+        "name": "Blackwater Cut",
         "kind": "dot",
         "amount": 67,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
         "name": "Hold Her Cabin",
@@ -45354,16 +45363,16 @@
             "attack_power": 64
           }
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
-        "name": "Savage Rend",
+        "name": "Sabre Flourish",
         "kind": "damage",
         "amount": 430,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "pass_climber_quilboar": [

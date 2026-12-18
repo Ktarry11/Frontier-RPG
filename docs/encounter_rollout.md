@@ -1680,6 +1680,48 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Sump | 9/12 / 11/12 | 5/12 / 12/12 |
 | Glassmaw | 7/12 / 12/12 | 6/12 / 12/12 |
 
+### Audited: The Eighth Ring (49-52), 18 Dec 2026
+
+- Built yesterday to the 40+ rules, so most of it stands. Fixed: the Bellwether's rams went for the healer until
+  taunted (the rotation's answer), and are now The Herd Turns, the healer marked and run down a turn later (brace or
+  shield them, spilling to their row); Brand's Haul Away and Sorrowgill's Swallowed by the Cloud were removals broken
+  by damage (now a slow on the healer, decurse, and a healing absorb); the Ringwarden's Ward-Lamps and Ashlane's Struck
+  Off repeated normal answers on heroic (now a healing absorb and a vuln). Sorrowgill (heroic only, in the Nest) shares
+  its answer with the Ringwarden's heroic.
+- The Bellwether's heroic Stampede was a 9.0 soak; 7.5 now. Lore for the Bellwether and Sorrowgill rewritten.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Salvage-Captain Ottilie Brand | 8/12 / 12/12 | 4/12 / 9/12 |
+| The Old Bellwether | 7/12 / 11/12 | 2/12 / 8/12 |
+| The Last Ringwarden | 8/12 / 12/12 | 1/12 / 12/12 |
+| Magistrate Odile Ashlane | 6/12 / 9/12 | 1/12 / 7/12 |
+| The Eighth Anchor | 9/12 / 11/12 | 6/12 / 10/12 |
+| Sorrowgill (heroic) | | 1/12 / 8/12 |
+
+### Audited: The Galleon (49-52, three floors), 18 Dec 2026
+
+- **The rule** (broadsides, everyone braces) ran in all five fights; it runs in Felk's only now (her guns).
+- **Answers**, none repeat: brace the row and heal a captive free (Ake: Tangled in the Sheets was a magic hold, which
+  repeated Crane's, and is a healing absorb now; heroic Down the Backstay, brace the marked); the broadsides and
+  interrupt (Felk; heroic deckmasters, kill them); cover the tank and hold the burst (Brann: Against the Bulkhead is a
+  vuln, and Set Against the Door, a removal broken by damage, is a wall, as his lore has it; heroic Keelwarden's Curse,
+  a doom); brace the lowest and cure a poison that jumps (Dace: Run Him Through with Blackwater Edge); Crane keeps her
+  magic freeze and her two late phases.
+- **Kits**: a few generic names renamed (Crushing Blow, Skull Crack, Savage Rend; Dace's Opened Up is Blackwater Cut).
+  Heroic hand-tuned. Dace's heroic took the most work (his kit is light, so raw damage swung him from trivial to
+  unwinnable for everyone); careful parties win 8 of 12, worth a look later.
+- **Process note**: the Eighth Ring's gate was stopped mid-run to keep it from committing unfinished galleon work, so
+  both go out in one commit.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Mastmaster Corbin Ake | 6/12 / 9/12 | 6/12 / 10/12 |
+| Powdermaster Juno Felk | 7/12 / 12/12 | 6/12 / 12/12 |
+| Keelwarden Orso Brann | 9/12 / 11/12 | 5/12 / 12/12 |
+| Fleet-Captain Orin Dace | 9/12 / 11/12 | 6/12 / 8/12 |
+| Admiral Hedessa Crane | 7/12 / 9/12 | 5/12 / 8/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

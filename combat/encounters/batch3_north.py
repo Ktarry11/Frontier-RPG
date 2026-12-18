@@ -41,20 +41,20 @@ every caster loses a quarter of their mana (interrupt it).
                             60%, The Table Tips, alternating rows (brace); from 25%, Three Years of Drinking, harder
                             every turn.
 
-THE GALLEON. The rule: broadsides. Every few boss turns the guns run out, two turns' warning; everyone not braced or
-shielded takes the broadside.
-  Mastmaster Corbin Ake     Let Fall the Yard: a spar on a row a turn out (brace). Heroic: Tangled in the Sheets,
-                            someone held fast for a turn (a magic dispel frees them).
-  Powdermaster Juno Felk    The Whole Magazine: gathered on everyone (interrupt it). Heroic: every deckmaster his kit
-                            calls makes him hit harder.
-  Keelwarden Orso Brann     Against the Bulkhead: a slam at the tank two turns out; unbraced, they're stunned. Heroic:
-                            Set Against the Door, someone pinned out of the fight until the party hurts him enough.
-  Fleet-Captain Orin Dace   Run Him Through: a thrust at whoever's lowest a turn out (shield them). Heroic: Opened Up,
-                            a bleed on whoever's run through.
+THE GALLEON (audited 18 Dec 2026; one dungeon of three floors, no answer repeats). The rule, broadsides, runs in
+Felk's fight only: every few boss turns the guns run out, two turns' warning; everyone not braced or shielded takes it.
+  Mastmaster Corbin Ake     Let Fall the Yard on a row (brace) and Tangled in the Sheets, a healing absorb (heal them
+                            free). Heroic: Down the Backstay on someone marked (brace them).
+  Powdermaster Juno Felk    The broadsides, and The Whole Magazine, gathered on everyone (interrupt it). Heroic: the
+                            deckmasters her kit calls drive her (kill them).
+  Keelwarden Orso Brann     Against the Bulkhead, stacks on the tank (someone else covers them), and Set Against the
+                            Door (hold the burst). Heroic: Keelwarden's Curse, a doom (decurse).
+  Fleet-Captain Orin Dace   Run Him Through at the lowest (shield them) and Blackwater Edge, a poison that jumps (cure
+                            it). Heroic: harder, and every miss counts.
   Admiral Hedessa Crane     Three phases: Still the Blood, someone frozen for a turn (a magic dispel frees them; never
   (last)                    the healer on normal); from 60%, The Cold Off the Water, a chill on everyone that deepens
-                            each turn (up to five times); from 25%, The Fleet
-                            Does Not Strike, a ward every few turns and much harder hits.
+                            each turn (up to five times); from 25%, The Fleet Does Not Strike, a ward every few turns
+                            and much harder hits.
 """
 import random
 
@@ -484,6 +484,7 @@ class TheThirst(Encounter):
 # ====================================================================== THE GALLEON
 @rule("The Galleon's Weather Deck", "The Galleon's Hold", "The Captain's Cabin")
 class Broadsides(BossRule):
+    ONLY = ("Powdermaster Juno Felk",)            # her guns (18 Dec 2026 audit: one fight in five)
     NORMAL = {"every": 6, "broadside": 0.15}
     HEROIC = {"every": 6, "broadside": 0.3}
     ATLAS_NAME = 'Broadsides'
@@ -507,147 +508,57 @@ class Broadsides(BossRule):
 
 
 @boss("Mastmaster Corbin Ake")
-class MastmasterCorbinAke(Encounter):
-    OWNS = ("Let Fall the Yard", "Tangled in the Sheets")
-    NORMAL = {"every": 4, "yard": 0.3, "tangle": True, "tangle_every": 7}
-    HEROIC = {"every": 4, "yard": 0.4, "tangle": True, "tangle_every": 6, "kit_damage": 0.75}
-    ATLAS = (
-        ('Let Fall the Yard', 'Every {v:every} turns, marks one row and drops a spar on it 1 turn later for {dmg:yard} Physical damage to each party member in it.'),
-        ('Tangled in the Sheets', 'Magic. Every {v:tangle_every} turns, tangles a party member in the rigging for 1 turn.', {'when': 'tangle'}),
-    )
-
-    def boss_turn(self):
-        if _row_land(self, "yard", self.v("yard")):
-            self.say("The yard comes down!")
-            return True
-        if self.v("tangle") and self.every(self.v("tangle_every"), 3):
-            for t in _some(self, 1):
-                self.effect_on(t, "enc_tangled", "Tangled in the Sheets", 1, is_stun=True, dispel="magic")
-            warn(self.engine, "tangled", "Tangled in the Sheets: a magic dispel frees them", 1)
-        if not self.telegraphed("yard") and self.every(self.v("every"), 2):
-            _row_tele(self, "yard", 1, "Let Fall the Yard")
-        return False
-
-    def hint(self, out):
-        for a in getattr(self.engine, "allies", []):
-            if self.effect(a, "enc_tangled"):
-                out["dispel"].append((a, "magic"))
+class MastmasterCorbinAke(Patterned):
+    """Let Fall the Yard on one row a turn out (brace), and Tangled in the Sheets: someone caught up in the rigging
+    until healing brings them down (a healing absorb). Heroic: Down the Backstay, a drop on someone marked (brace)."""
+    KIT = (2.0, 1.0)
+    MECHS = [M("row", "Let Fall the Yard", every=(4, 4), first=2, turns=1, power=(0.4, 0.5), punish=(10, 12)),
+             M("absorb", "Tangled in the Sheets", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.8, 0.8), school="physical", punish=(14, 15)),
+             M("blow", "Down the Backstay", heroic=True, at="other", turns=1, every=(0, 5), first=3, power=(0, 0.8),
+               spill=(0, 0.5), punish=(0, 12))]
 
 
 @boss("Powdermaster Juno Felk")
-class PowdermasterJunoFelk(Encounter):
-    OWNS = ("The Whole Magazine",)
-    NORMAL = {"every": 5, "mag": 0.22, "per": 8}
-    HEROIC = {"every": 5, "mag": 0.4, "per": 12, "kit_damage": 0.85}
-    ATLAS = (
-        ('The Whole Magazine', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:mag} Fire damage to every party member.'),
-        ('Deckmasters', 'Each Bloodsail Deckmaster alive increases the damage {boss} deals by {pctp:per}.', {'when': 'per'}),
-    )
-
-    def boss_turn(self):
-        if self.gathered():
-            self.hit_all(self.v("mag"), "fire")
-            self.say("The whole magazine goes up!")
-            unwarn(self.engine, "magazine")
-            return True
-        if not self.casting() and self.every(self.v("every"), 2):
-            self.gather("The Whole Magazine", window=2)
-            warn(self.engine, "magazine", "The Whole Magazine: interrupt it", 2)
-            return True
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "magazine")
-        n = len(self.kit_adds("Bloodsail Deckmaster")) if self.v("per") else 0
-        if n and self.boss.is_alive():
-            self.effect_on(self.boss, "enc_deckmasters", "Deckmasters", 99,
-                           stat_mods={"damage_dealt_pct": n * self.v("per")}, kind="buff")
-        elif self.effect(self.boss, "enc_deckmasters"):
-            self._strip(self.boss, "enc_deckmasters")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
-        if self.v("per"):
-            out["focus"] += self.kit_adds("Bloodsail Deckmaster")
+class PowdermasterJunoFelk(Patterned):
+    """The broadsides (the galleon's rule) run in her fight: the guns are hers. The Whole Magazine, gathered on
+    everyone (interrupt it). Heroic: every deckmaster her kit calls makes her hit harder (kill them)."""
+    KIT = (0.9, 1.0)
+    MECHS = [M("cast", "The Whole Magazine", every=(5, 5), first=2, window=(2, 2), power=(0.22, 0.4), school="fire",
+               punish=(6, 12)),
+             M("adds", "Deckmasters", heroic=True, creatures=("Bloodsail Deckmaster",), per=(0, 12))]
 
 
 @boss("Keelwarden Orso Brann")
-class KeelwardenOrsoBrann(Encounter):
-    OWNS = ("Against the Bulkhead", "Set Against the Door")
-    NORMAL = {"every": 4, "slam": 0.4, "pin": True, "pin_every": 7, "free": 0.05}
-    HEROIC = {"every": 4, "slam": 0.85, "pin": True, "pin_every": 6, "free": 0.08}
-    ATLAS = (
-        ('Against the Bulkhead', 'Every {v:every} turns, marks the tank and slams them into the bulkhead 2 turns later for {dmg:slam} Physical damage, stunning them for 1 turn.'),
-        ('Set Against the Door', 'Every {v:pin_every} turns, pins a party member other than the tank: out of the fight for 2 turns, or until {boss} takes {hp:free} damage.', {'when': 'pin'}),
-    )
-
-    def boss_turn(self):
-        due = self.tele_due("bulkhead")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                b = braced(t)
-                dealt = self.hit(t, self.set_damage(self.v("slam")) // (2 if b else 1))
-                if not b:
-                    self.effect_on(t, "enc_bulkhead", "Against the Bulkhead", 1, is_stun=True)
-                self.say(f"{self.boss.name} drives {t.name} into the bulkhead ({dealt})" + ("." if b else ", stunning them."))
-            return True
-        if self.v("pin") and not self.removed and self.every(self.v("pin_every"), 5):
-            t = _not_tank(self)
-            if t:
-                _removal(self, t, 2, "Set Against the Door", "door", self.v("free"), "is pinned against the door")
-                return True
-        if not self.telegraphed("bulkhead") and self.every(self.v("every"), 2):
-            t = tank_of(self.engine) or self.pick()
-            if t:
-                self.telegraph("bulkhead", t, 2, f"Against the Bulkhead at {t.name}: defensive cooldown")
-        return False
-
-    def hint(self, out):
-        s = self.telegraphed("bulkhead")
-        if s:
-            out["defend"].append(s["target"])
+class KeelwardenOrsoBrann(Patterned):
+    """Against the Bulkhead, slam after slam on the tank until someone else covers them, and Set Against the Door:
+    he sets himself against it and blows glance off (hold the burst). Heroic: Keelwarden's Curse, a doom (decurse)."""
+    KIT = (2.0, 1.0)
+    MECHS = [M("vuln", "Against the Bulkhead", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(1.0, 1.6),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("wall", "Set Against the Door", every=(6, 5), first=4, power=(-0.6, -0.7), turns=(2, 2),
+               answer="hold your burst"),
+             M("doom", "Keelwarden's Curse", heroic=True, every=(0, 6), first=3, turns=(0, 3), power=(0, 1.2),
+               spill=(0, 0.5), dispel="curse", school="shadow", punish=(0, 15))]
 
 
 @boss("Fleet-Captain Orin Dace")
-class FleetCaptainOrinDace(Encounter):
-    OWNS = ("Run Him Through", "Opened Up")
-    NORMAL = {"every": 4, "thrust": 0.35, "open": 0.04}
-    HEROIC = {"every": 4, "thrust": 0.75, "open": 0.07}
-    ATLAS = (
-        ('Run Him Through', 'Every {v:every} turns, marks the most wounded party member and runs them through 1 turn later for {dmg:thrust} Physical damage.'),
-        ('Opened Up', 'The thrust leaves them bleeding for {dmg:open} Physical damage every turn for 4 turns.', {'when': 'open'}),
-    )
-
-    def boss_turn(self):
-        due = self.tele_due("thrust")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                b = braced(t)
-                dealt = self.hit(t, self.set_damage(self.v("thrust")) // (2 if b else 1))
-                if self.v("open") and not b:
-                    self.effect_on(t, "enc_opened", "Opened Up", 4, kind="dot", potency=self.set_damage(self.v("open")))
-                self.say(f"{self.boss.name} runs {t.name} through ({dealt}).")
-            return True
-        if not self.telegraphed("thrust") and self.every(self.v("every"), 2):
-            t = _lowest(self)
-            if t:
-                self.telegraph("thrust", t, 1, f"Run Him Through at {t.name}: shield them")
-        return False
-
-    def hint(self, out):
-        s = self.telegraphed("thrust")
-        if s:
-            out["defend"].append(s["target"])
+class FleetCaptainOrinDace(Patterned):
+    """Run Him Through at whoever's lowest a turn out (shield them; unbraced, the thrust carries through their row),
+    and the blackwater on his blade, a poison that jumps from one of the party to the next (cure it). Heroic: the
+    thrust lands much harder and every miss makes him bolder."""
+    KIT = (1.8, 1.0)
+    MECHS = [M("blow", "Run Him Through", at="lowest", turns=1, every=(4, 4), first=2, power=(0.55, 1.2),
+               spill=(0.35, 0.6), punish=(14, 25)),
+             M("spread", "Blackwater Edge", every=(4, 3), first=3, power=(0.07, 0.13), dispel="poison",
+               school="nature")]
 
 
 @boss("Admiral Hedessa Crane")
 class AdmiralHedessaCrane(Encounter):
     OWNS = ("Still the Blood", "The Cold Off the Water", "The Fleet Does Not Strike")
-    NORMAL = {"every": 5, "freeze": 1, "count": 1, "cold": 0.012, "cold_cap": 5, "ward": 0.05, "ward_every": 4, "fleet": 25}
+    NORMAL = {"every": 5, "freeze": 1, "count": 1, "cold": 0.012, "cold_cap": 5, "ward": 0.05, "ward_every": 4, "fleet": 25,
+              "kit_damage": 2.5}
     HEROIC = {"every": 5, "freeze": 1, "count": 1, "cold": 0.022, "cold_cap": 5, "ward": 0.08, "ward_every": 4, "fleet": 35, "kit_damage": 0.9}
     ATLAS = (
         ('Still the Blood', 'Magic. Every {v:every} turns, freezes party members for {turns:freeze}, {v:count} at a time.'),

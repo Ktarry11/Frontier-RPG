@@ -488,7 +488,7 @@
    "normal": [
     {
      "name": "Broadsides",
-     "text": "Every 6 boss turns the guns run out. 2 turns later the broadside goes off: 649 Fire damage to every party member."
+     "text": "Every 6 boss turns the guns run out. 2 turns later the broadside goes off: 796 Fire damage to every party member."
     }
    ],
    "heroic": [
@@ -15035,53 +15035,49 @@
   "normal": [
    {
     "name": "Marlinspike",
-    "text": "Deals 603 Physical damage to one party member."
-   },
-   {
-    "name": "Down the Backstay",
-    "text": "Deals 1,543 Physical damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 1,206 Physical damage to one party member."
    },
    {
     "name": "Mastmaster's Curse",
-    "text": "Curse. Deals 503 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 1,006 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 3,080 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Topgallant Drop",
+    "text": "Deals 6,160 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Let Fall the Yard",
-    "text": "Every 4 turns, marks one row and drops a spar on it 1 turn later for 1,299 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 1 turn later, dealing 1,733 Physical damage to each party member in it. Each time it lands unanswered, Mastmaster Corbin Ake deals 10% more damage for the rest of the fight."
    },
    {
     "name": "Tangled in the Sheets",
-    "text": "Magic. Every 7 turns, tangles a party member in the rigging for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Mastmaster Corbin Ake deals 14% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Marlinspike",
-    "text": "Deals 1,338 Physical damage to one party member."
-   },
-   {
-    "name": "Down the Backstay",
-    "text": "Deals 3,422 Physical damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 2,284 Physical damage to one party member."
    },
    {
     "name": "Mastmaster's Curse",
-    "text": "Curse. Deals 1,120 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 1,911 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 6,833 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Topgallant Drop",
+    "text": "Deals 11,663 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Let Fall the Yard",
-    "text": "Every 4 turns, marks one row and drops a spar on it 1 turn later for 1,807 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 1 turn later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, Mastmaster Corbin Ake deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Tangled in the Sheets",
-    "text": "Magic. Every 6 turns, tangles a party member in the rigging for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Mastmaster Corbin Ake deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Down the Backstay",
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,615 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Mastmaster Corbin Ake deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -15089,15 +15085,15 @@
   "normal": [
    {
     "name": "Scattering Charge",
-    "text": "Deals 411 Fire damage to one party member."
+    "text": "Deals 370 Fire damage to one party member."
    },
    {
     "name": "Slow Match",
-    "text": "Deals 1,018 Fire damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 916 Fire damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Burning Wadding",
-    "text": "Deals 345 Fire damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+    "text": "Deals 311 Fire damage to one party member every turn for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Powdermaster's Ward",
@@ -15109,25 +15105,21 @@
    },
    {
     "name": "The Whole Magazine",
-    "text": "Every 5 turns, a 2-turn cast. Deals 1,168 Fire damage to every party member."
-   },
-   {
-    "name": "Deckmasters",
-    "text": "Each Bloodsail Deckmaster alive increases the damage Powdermaster Juno Felk deals by 8%."
+    "text": "Casts for 2 turns, then deals 1,168 Fire damage to every party member. Each time it lands unanswered, Powdermaster Juno Felk deals 6% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Scattering Charge",
-    "text": "Deals 794 Fire damage to one party member."
+    "text": "Deals 934 Fire damage to one party member."
    },
    {
     "name": "Slow Match",
-    "text": "Deals 1,966 Fire damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 2,314 Fire damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Burning Wadding",
-    "text": "Deals 665 Fire damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+    "text": "Deals 783 Fire damage to one party member every turn for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Powdermaster's Ward",
@@ -15139,7 +15131,7 @@
    },
    {
     "name": "The Whole Magazine",
-    "text": "Every 5 turns, a 2-turn cast. Deals 1,807 Fire damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Fire damage to every party member. Each time it lands unanswered, Powdermaster Juno Felk deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Deckmasters",
@@ -15151,53 +15143,49 @@
   "normal": [
    {
     "name": "Keelwarden's Maul",
-    "text": "Deals 618 Physical damage to one party member."
+    "text": "Deals 1,236 Physical damage to one party member."
    },
    {
     "name": "Shake Her Timbers",
-    "text": "Deals 852 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,705 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Keelwarden's Curse",
-    "text": "Curse. Deals 520 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Skull Crack",
-    "text": "Deals 3,157 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Keel Hammer",
+    "text": "Deals 6,314 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Against the Bulkhead",
-    "text": "Every 4 turns, marks the tank and slams them into the bulkhead 2 turns later for 2,185 Physical damage, stunning them for 1 turn."
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 5,462 Physical damage, 40% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Keelwarden Orso Brann deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Set Against the Door",
-    "text": "Every 7 turns, pins a party member other than the tank: out of the fight for 2 turns, or until Keelwarden Orso Brann takes 3,121 damage."
+    "text": "Reduces damage taken by 60% for 2 turns."
    }
   ],
   "heroic": [
    {
     "name": "Keelwarden's Maul",
-    "text": "Deals 1,564 Physical damage to one party member."
+    "text": "Deals 3,255 Physical damage to one party member."
    },
    {
     "name": "Shake Her Timbers",
-    "text": "Deals 2,157 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,487 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Keelwarden's Curse",
-    "text": "Curse. Deals 1,320 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Skull Crack",
-    "text": "Deals 7,985 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Keel Hammer",
+    "text": "Deals 16,612 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Against the Bulkhead",
-    "text": "Every 4 turns, marks the tank and slams them into the bulkhead 2 turns later for 3,841 Physical damage, stunning them for 1 turn."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 7,231 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Keelwarden Orso Brann deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Set Against the Door",
-    "text": "Every 6 turns, pins a party member other than the tank: out of the fight for 2 turns, or until Keelwarden Orso Brann takes 12,371 damage."
+    "text": "Reduces damage taken by 70% for 2 turns."
+   },
+   {
+    "name": "Keelwarden's Curse",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Keelwarden Orso Brann deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -15205,19 +15193,19 @@
   "normal": [
    {
     "name": "Admiral's Rime",
-    "text": "Deals 379 Frost damage to one party member."
+    "text": "Deals 947 Frost damage to one party member."
    },
    {
     "name": "Hoarfrost Lash",
-    "text": "Deals 990 Frost damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 2,477 Frost damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Hedessa's Ward",
-    "text": "Deals 967 Physical damage to one party member. Shields Admiral Hedessa Crane for 372 damage. Cooldown: 6 turns."
+    "text": "Deals 2,418 Physical damage to one party member. Shields Admiral Hedessa Crane for 372 damage. Cooldown: 6 turns."
    },
    {
     "name": "Glacial Spike",
-    "text": "Deals 1,936 Frost damage to one party member. Cooldown: 5 turns."
+    "text": "Deals 4,841 Frost damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Still the Blood",
@@ -15235,19 +15223,19 @@
   "heroic": [
    {
     "name": "Admiral's Rime",
-    "text": "Deals 771 Frost damage to one party member."
+    "text": "Deals 1,388 Frost damage to one party member."
    },
    {
     "name": "Hoarfrost Lash",
-    "text": "Deals 2,016 Frost damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 3,628 Frost damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Hedessa's Ward",
-    "text": "Deals 1,968 Physical damage to one party member. Shields Admiral Hedessa Crane for 372 damage. Cooldown: 6 turns."
+    "text": "Deals 3,543 Physical damage to one party member. Shields Admiral Hedessa Crane for 372 damage. Cooldown: 6 turns."
    },
    {
     "name": "Glacial Spike",
-    "text": "Deals 3,937 Frost damage to one party member. Cooldown: 5 turns."
+    "text": "Deals 7,086 Frost damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Still the Blood",
@@ -15267,53 +15255,61 @@
   "normal": [
    {
     "name": "Fleet-Captain's Sabre",
-    "text": "Deals 685 Physical damage to one party member."
+    "text": "Deals 1,234 Physical damage to one party member."
    },
    {
     "name": "Across the Cabin",
-    "text": "Deals 994 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,789 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Blackwater Cut",
+    "text": "Deals 979 Physical damage to one party member every turn for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Hold Her Cabin",
-    "text": "Deals 1,747 Physical damage to one party member. Also increases Fleet-Captain Orin Dace's attack power by 64 for 30 turns. Once per fight."
+    "text": "Deals 3,144 Physical damage to one party member. Also increases Fleet-Captain Orin Dace's attack power by 64 for 30 turns. Once per fight."
    },
    {
-    "name": "Savage Rend",
-    "text": "Deals 3,497 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Sabre Flourish",
+    "text": "Deals 6,295 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Run Him Through",
-    "text": "Every 4 turns, marks the most wounded party member and runs them through 1 turn later for 1,965 Physical damage."
+    "text": "Marks the most wounded party member and strikes 1 turn later for 3,089 Physical damage. If the target isn't braced, 35% of the damage carries to everyone else in their row. Each time it lands unanswered, Fleet-Captain Orin Dace deals 14% more damage for the rest of the fight."
    },
    {
-    "name": "Opened Up",
-    "text": "The thrust leaves them bleeding for 224 Physical damage every turn for 4 turns."
+    "name": "Blackwater Edge",
+    "text": "Poison. Deals 393 Nature damage every turn. Each turn it moves to another party member."
    }
   ],
   "heroic": [
    {
     "name": "Fleet-Captain's Sabre",
-    "text": "Deals 1,329 Physical damage to one party member."
+    "text": "Deals 4,135 Physical damage to one party member."
    },
    {
     "name": "Across the Cabin",
-    "text": "Deals 1,929 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 6,002 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Blackwater Cut",
+    "text": "Deals 3,284 Physical damage to one party member every turn for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Hold Her Cabin",
-    "text": "Deals 3,386 Physical damage to one party member. Also increases Fleet-Captain Orin Dace's attack power by 64 for 30 turns. Once per fight."
+    "text": "Deals 10,538 Physical damage to one party member. Also increases Fleet-Captain Orin Dace's attack power by 64 for 30 turns. Once per fight."
    },
    {
-    "name": "Savage Rend",
-    "text": "Deals 6,773 Physical damage to one party member. Cooldown: 5 turns."
+    "name": "Sabre Flourish",
+    "text": "Deals 21,077 Physical damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Run Him Through",
-    "text": "Every 4 turns, marks the most wounded party member and runs them through 1 turn later for 3,389 Physical damage."
+    "text": "Marks the most wounded party member and strikes 1 turn later for 5,423 Physical damage. If the target isn't braced, 60% of the damage carries to everyone else in their row. Each time it lands unanswered, Fleet-Captain Orin Dace deals 25% more damage for the rest of the fight."
    },
    {
-    "name": "Opened Up",
-    "text": "The thrust leaves them bleeding for 316 Physical damage every turn for 4 turns."
+    "name": "Blackwater Edge",
+    "text": "Poison. Deals 587 Nature damage every turn. Each turn it moves to another party member."
    }
   ]
  },
@@ -15354,8 +15350,8 @@
     "text": "Marks one row and strikes it 2 turns later, dealing 3,841 Physical damage to each party member in it."
    },
    {
-    "name": "Haul Away",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Salvage-Captain Ottilie Brand takes 39,928 damage. Deals 5,423 Physical damage to them every turn while held."
+    "name": "Tangled in the Lines",
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    }
   ]
  },
@@ -15363,15 +15359,15 @@
   "normal": [
    {
     "name": "Great Horns",
-    "text": "Deals 1,896 Physical damage to one party member."
+    "text": "Deals 1,390 Physical damage to one party member."
    },
    {
     "name": "Ram Through",
-    "text": "Deals 7,283 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 5,341 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Herd Turns",
-    "text": "Sends every Wreck-Wild Ram after the healer."
+    "text": "Marks the healer and strikes 1 turn later for 2,125 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, the Old Bellwether deals 6% more damage for the rest of the fight."
    },
    {
     "name": "Stampede",
@@ -15381,19 +15377,19 @@
   "heroic": [
    {
     "name": "Great Horns",
-    "text": "Deals 4,686 Physical damage to one party member."
+    "text": "Deals 2,832 Physical damage to one party member."
    },
    {
     "name": "Ram Through",
-    "text": "Deals 17,996 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 10,876 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Herd Turns",
-    "text": "Sends every Wreck-Wild Ram after the healer."
+    "text": "Marks the healer and strikes 1 turn later for 4,067 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, the Old Bellwether deals 20% more damage for the rest of the fight."
    },
    {
     "name": "Stampede",
-    "text": "After 2 turns, deals 40,674 Physical damage shared evenly across the party."
+    "text": "After 2 turns, deals 33,895 Physical damage shared evenly across the party."
    },
    {
     "name": "Lead the Herd",
@@ -15405,11 +15401,11 @@
   "normal": [
    {
     "name": "Gate-Arm",
-    "text": "Deals 2,465 Physical damage to one party member."
+    "text": "Deals 2,270 Physical damage to one party member."
    },
    {
     "name": "District Seal",
-    "text": "Deals 9,479 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 8,730 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Lock the District",
@@ -15438,8 +15434,8 @@
     "text": "Casts for 2 turns, then deals 4,067 Arcane damage to every party member."
    },
    {
-    "name": "Ward-Lamps",
-    "text": "Magic. Stacks on the tank: deals 2,033 Arcane damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+    "name": "Sealed in the District",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Arcane damage. Each time it lands unanswered, the Last Ringwarden deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -15465,11 +15461,11 @@
   "heroic": [
    {
     "name": "Magistrate's Rebuke",
-    "text": "Deals 1,825 Shadow damage to one party member."
+    "text": "Deals 1,642 Shadow damage to one party member."
    },
    {
     "name": "Struck From the Rolls",
-    "text": "Deals 7,014 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,312 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "The Census of the Dead",
@@ -15480,8 +15476,8 @@
     "text": "For 2 turns, every offensive spell cast at Magistrate Odile Ashlane deals 3,615 Arcane damage back to its caster."
    },
    {
-    "name": "Struck Off",
-    "text": "Marks one row and strikes it 2 turns later, dealing 3,841 Shadow damage to each party member in it."
+    "name": "Sentence Passed",
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 4,519 Shadow damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Magistrate Odile Ashlane deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -15511,11 +15507,11 @@
   "heroic": [
    {
     "name": "Weight of the Ring",
-    "text": "Deals 4,656 Physical damage to one party member."
+    "text": "Deals 5,820 Physical damage to one party member."
    },
    {
     "name": "Fault Line",
-    "text": "Deals 17,890 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 22,362 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Crystal Weight",
@@ -15547,7 +15543,7 @@
    },
    {
     "name": "Swallowed by the Cloud",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Sorrowgill, the Cloud Eel takes 4,615 damage. Deals 954 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Sorrowgill, the Cloud Eel deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Cloudvenom",
@@ -15557,15 +15553,15 @@
   "heroic": [
    {
     "name": "Cloud-Eel Bite",
-    "text": "Deals 3,433 Physical damage to one party member."
+    "text": "Deals 2,747 Physical damage to one party member."
    },
    {
     "name": "Coil and Crush",
-    "text": "Deals 13,194 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 10,558 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Swallowed by the Cloud",
-    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Sorrowgill, the Cloud Eel takes 36,099 damage. Deals 5,423 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Sorrowgill, the Cloud Eel deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Cloudvenom",

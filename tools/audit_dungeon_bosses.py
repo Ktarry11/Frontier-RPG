@@ -467,6 +467,10 @@ RENAMES = {
     "pitboss_grebble_vask": {"Crushing Blow": "Shift Hammer", "Enrage": "Eleven Thousand",
                              "Brutal Cleave": "Gallery Sweep"},
     "the_sump": {"Frost Lance": "Drowned Lance", "Frost Nova": "Cold Rising"},
+    # the galleon (49-52)
+    "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
+    "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},
+    "fleet_captain_orin_dace": {"Savage Rend": "Sabre Flourish", "Opened Up": "Blackwater Cut"},
     "glassmaw": {"Crushing Blow": "Crystal Jaw", "Sweeping Cleave": "Facet Sweep", "Enrage": "Glass Hunger",
                  "Brutal Cleave": "Vug Rake"},
 }
@@ -534,6 +538,16 @@ DROPS = {
     # the Lashings: Rake's fight answers to a curse and a disease now; her rats were a taunt check
     "captain_ardessa_rake": ("Call the Rats",),
 }
+EIGHTH_LORE = {
+    "The Old Bellwether": "The Eighth's herds went down with the ring, and the old lead ram has kept them together ever "
+        "since. When he turns the herd, he picks out whoever's keeping the party alive and the rams run them down, and "
+        "anyone standing beside them gets trampled too. When the whole herd stampedes, the party takes it together, and "
+        "it's far kinder to a party that's ready for it.",
+    "Sorrowgill, the Cloud Eel": "Something has been feeding on the wreck from the cloud, and on a heroic run it's "
+        "coiled in its nest off the magistracy's edge. It drags someone off into the cloud and holds them there, and "
+        "only healing pulls them back out before the cloud gives up what it's holding all at once. Its bite leaves a "
+        "venom that builds in whoever's holding it.",
+}
 ULDAMAN_LORE = {
     "Ironaya": "Ironaya was the first thing in Uldaman to wake. She stands at the sealed stair at the top of the dig, and "
         "she hasn't let anyone past it since the doors opened, not the troggs, not the Dark Irons and not the League. "
@@ -544,7 +558,7 @@ ULDAMAN_LORE = {
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE, **BLOODSAIL}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE, **BLOODSAIL_LORE, **ULDAMAN_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE, **BLOODSAIL_LORE, **ULDAMAN_LORE, **EIGHTH_LORE}
 
 
 def tagged(kit):
