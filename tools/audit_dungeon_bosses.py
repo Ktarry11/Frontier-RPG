@@ -467,6 +467,14 @@ RENAMES = {
     "pitboss_grebble_vask": {"Crushing Blow": "Shift Hammer", "Enrage": "Eleven Thousand",
                              "Brutal Cleave": "Gallery Sweep"},
     "the_sump": {"Frost Lance": "Drowned Lance", "Frost Nova": "Cold Rising"},
+    # the Cistern (52-53): Arcane Burst, Overload, Storm and Wave were in all four kits
+    "resonance": {"Arcane Burst": "Struck Too Hard", "Arcane Overload": "Every Scale at Once",
+                  "Arcane Storm": "The Seam Rings"},
+    "the_siphon": {"Arcane Burst": "Pressure Burst", "Arcane Wave": "Backwash", "Arcane Overload": "Full Draw",
+                   "Mana Lance": "Drawn Lance"},
+    "the_standing_wave": {"Frost Lance": "Ice Spine", "Blizzard": "Freezing Spray"},
+    "the_thirst": {"Arcane Burst": "Gulp", "Arcane Wave": "Heat Shimmer", "Arcane Overload": "The Fourth Year",
+                   "Arcane Storm": "Dust Storm"},
     # the galleon (49-52)
     "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
     "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},

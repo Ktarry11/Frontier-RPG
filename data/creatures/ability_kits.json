@@ -38916,7 +38916,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "The Whole Seam Answers",
@@ -38925,7 +38925,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "arcane",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Standing Wave",
@@ -38941,18 +38942,20 @@
             "spell_power": -84,
             "hit_rating": -48
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Burst",
+        "name": "Struck Too Hard",
         "kind": "damage",
         "amount": 404,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "arcane"
+        "school": "arcane",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Every Scale at Once",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -38963,7 +38966,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 161
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Resonance's Hex",
@@ -38974,17 +38978,18 @@
         "school": "arcane",
         "duration": 4,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Storm",
+        "name": "The Seam Rings",
         "kind": "damage",
         "amount": 295,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_siphon": [
@@ -38995,7 +39000,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Lift the Water",
@@ -39004,7 +39009,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Running Dry",
@@ -39013,27 +39019,30 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "arcane",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Burst",
+        "name": "Pressure Burst",
         "kind": "damage",
         "amount": 411,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "arcane"
+        "school": "arcane",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Wave",
+        "name": "Backwash",
         "kind": "damage",
         "amount": 220,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Full Draw",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39044,7 +39053,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 163
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Siphon's Ward",
@@ -39059,16 +39069,16 @@
           "stat_mods": {},
           "absorb": 616
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
-        "name": "Mana Lance",
+        "name": "Drawn Lance",
         "kind": "damage",
         "amount": 632,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "arcane",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_standing_wave": [
@@ -39079,7 +39089,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "frost",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Water Does Not Do This",
@@ -39088,7 +39098,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Held Upright",
@@ -39103,15 +39114,17 @@
           "stat_mods": {
             "armor": 132
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Frost Lance",
+        "name": "Ice Spine",
         "kind": "damage",
         "amount": 422,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "frost"
+        "school": "frost",
+        "boss_rework": "audit"
       },
       {
         "name": "Killing Chill",
@@ -39125,7 +39138,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 168
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Standing's Hex",
@@ -39136,17 +39150,18 @@
         "school": "frost",
         "duration": 4,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Blizzard",
+        "name": "Freezing Spray",
         "kind": "damage",
         "amount": 309,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "frost",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_thirst": [
@@ -39157,7 +39172,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Three Years of Drinking",
@@ -39166,7 +39181,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "The Table Tips",
@@ -39177,27 +39193,30 @@
         "school": "arcane",
         "duration": 3,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Burst",
+        "name": "Gulp",
         "kind": "damage",
         "amount": 430,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "arcane"
+        "school": "arcane",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Wave",
+        "name": "Heat Shimmer",
         "kind": "damage",
         "amount": 231,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "The Fourth Year",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39208,17 +39227,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 174
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Storm",
+        "name": "Dust Storm",
         "kind": "damage",
         "amount": 314,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "southsea_swabbie": [

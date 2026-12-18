@@ -29,17 +29,17 @@ builds, announced; while it hangs in the tunnel any fire spell sets it off on th
                             60%, lattice hounds (kill them) and Swallow the Light (interrupt it); from 25%, Every Edge,
                             harder every turn. Heroic: Glass Rain on one row (brace).
 
-THE CISTERN. The rule: the draw. Every few boss turns the water draws on the room, gathered at the boss; if it lands,
-every caster loses a quarter of their mana (interrupt it).
-  Resonance                 Standing Wave: alternating rows two turns out (brace). Heroic: Resonance's Hex on someone
-                            (remove the curse).
-  The Siphon                Running Dry: a long draw on the healer, gathered (interrupt it); if it lands their mana's
-                            gone. Heroic: Siphon's Ward, a shield as it starts.
-  The Standing Wave         Held Upright: someone held in the water, out of the fight until the party hurts it enough.
-                            Heroic: Killing Chill on whoever's held.
-  The Thirst (last)         Three phases: Thirst, a drink from whoever's lowest every few turns (keep them up); from
-                            60%, The Table Tips, alternating rows (brace); from 25%, Three Years of Drinking, harder
-                            every turn.
+THE CISTERN (audited 18 Dec 2026; no normal answer repeats). The rule, the draw, runs in Resonance's fight only:
+every few boss turns the water draws on the room, gathered at the boss; if it lands, every caster loses a quarter of
+their mana (interrupt it).
+  Resonance                 The draw, and Standing Wave on one row (brace). Heroic: Resonance's Hex, a doom (decurse).
+  The Siphon                Siphon's Ward (hold the burst) and Running Dry, a slow on the healer (magic dispel). Heroic:
+                            Lift the Water, stacks on the tank (someone else covers them).
+  The Standing Wave         Held Upright, a healing absorb (heal them free), and Water Does Not Do This, shared by
+                            everyone (all brace). Heroic: Held Like Glass, spells come back.
+  The Thirst (last)         Three phases: Thirst at the weakest (shield them); from 60%, Dry Rot jumping between the
+                            party (cure the poison); from 25%, Three Years of Drinking, harder every turn. Heroic: Drink
+                            the Room (interrupt it).
 
 THE GALLEON (audited 18 Dec 2026; one dungeon of three floors, no answer repeats). The rule, broadsides, runs in
 Felk's fight only: every few boss turns the guns run out, two turns' warning; everyone not braced or shielded takes it.
@@ -317,6 +317,7 @@ class Glassmaw(Patterned):
 # ====================================================================== THE CISTERN
 @rule("The Cistern")
 class TheDraw(BossRule):
+    ONLY = ("Resonance",)                         # it plays the seam (18 Dec 2026 audit: one fight in four)
     NORMAL = {"every": 6, "draw": 0.25}
     HEROIC = {"every": 5, "draw": 0.3}
     ATLAS_NAME = 'The Draw'
@@ -349,136 +350,56 @@ class TheDraw(BossRule):
 
 
 @boss("Resonance")
-class Resonance(Encounter):
-    OWNS = ("Standing Wave", "Resonance's Hex")
-    NORMAL = {"every": 4, "wave": 0.25, "hex": 0.025, "hex_every": 6}
-    HEROIC = {"every": 4, "wave": 0.45, "hex": 0.04, "hex_every": 5, "kit_damage": 0.75}
-    ATLAS = (
-        ('Standing Wave', 'Every {v:every} turns, marks one row and breaks a wave over it 2 turns later for {dmg:wave} Arcane damage to each party member in it.'),
-        ("Resonance's Hex", 'Curse. Every {v:hex_every} turns, hexes a party member: {dmg:hex} Arcane damage every turn for 5 turns.', {'when': 'hex'}),
-    )
-
-    def boss_turn(self):
-        if _row_land(self, "wave", self.v("wave"), "arcane"):
-            self.say("The standing wave breaks over the row.")
-            return True
-        if self.v("hex") and self.every(self.v("hex_every"), 3):
-            pool = self.allies()
-            for t in random.sample(pool, min(1, len(pool))):
-                self.effect_on(t, "enc_res_hex", "Resonance's Hex", 5, kind="dot",
-                               potency=self.set_damage(self.v("hex")), school="arcane", dispel="curse")
-        if not self.telegraphed("wave") and self.every(self.v("every"), 2):
-            _row_tele(self, "wave", 2, "A standing wave")
-        return False
-
-    def hint(self, out):
-        for a in self.allies():
-            if self.effect(a, "enc_res_hex"):
-                out["dispel"].append((a, "curse"))
+class Resonance(Patterned):
+    """The Draw (the Cistern's rule) runs in its fight: it plays the seam. Standing Wave on one row two turns out
+    (brace). Heroic: Resonance's Hex, a countdown on whoever it hears loudest (decurse it, or brace)."""
+    KIT = (1.1, 1.0)
+    MECHS = [M("row", "Standing Wave", every=(4, 4), first=2, turns=2, power=(0.3, 0.5), school="arcane",
+               punish=(8, 12)),
+             M("doom", "Resonance's Hex", heroic=True, every=(0, 6), first=3, turns=(0, 3), power=(0, 1.2),
+               spill=(0, 0.5), dispel="curse", school="arcane", punish=(0, 15))]
 
 
 @boss("The Siphon")
-class TheSiphon(Encounter):
-    OWNS = ("Running Dry", "Siphon's Ward")
-    NORMAL = {"every": 5, "ward": 0.05}
-    HEROIC = {"every": 4, "ward": 0.1}
-    ATLAS = (
-        ('Running Dry', 'Every {v:every} turns, a 2-turn cast at the healer. When it lands, their mana is gone.'),
-        ("Siphon's Ward", 'As it starts, shields {boss} for {hp:ward} for 3 turns.', {'when': 'ward'}),
-    )
-
-    def boss_turn(self):
-        held = self.gathered()
-        if held:
-            t = held.get("who")
-            if t is not None and t.is_alive() and t in self.allies():
-                t.current_mana = 0
-                self.say(f"{self.boss.name} runs {t.name} dry.")
-            unwarn(self.engine, "dry")
-            return True
-        if not self.casting() and self.every(self.v("every"), 2):
-            t = healer_of(self.engine, self.allies()) or self.pick()
-            if t:
-                self.gather("Running Dry", window=2, who=t)
-                if self.v("ward"):
-                    self.effect_on(self.boss, "enc_siphon_ward", "Siphon's Ward", 3, kind="buff",
-                                   absorb=int(self.boss.max_health * self.v("ward")))
-                warn(self.engine, "dry", f"Running Dry at {t.name}: interrupt it", 2, t)
-                return True
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "dry")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
+class TheSiphon(Patterned):
+    """Siphon's Ward: it wraps itself in the drawn water and blows glance off (hold the burst). Running Dry: it pulls at
+    the healer until they can barely keep up (a magic dispel). Heroic: Lift the Water, stacks on the tank (someone else
+    covers them)."""
+    KIT = (1.45, 1.0)
+    MECHS = [M("wall", "Siphon's Ward", every=(6, 5), first=3, power=(-0.6, -0.7), turns=(2, 2),
+               answer="hold your burst"),
+             M("slow", "Running Dry", every=(5, 5), first=2, at="healer", power=(45, 60), turns=(4, 4), dispel="magic"),
+             M("vuln", "Lift the Water", heroic=True, every=(0, 2), first=2, per=(0, 0.15), cap=(0, 4), power=(0, 1.6),
+               spill=(0, 0.6), school="frost", punish=(0, 15))]
 
 
 @boss("The Standing Wave")
-class TheStandingWave(Encounter):
-    OWNS = ("Held Upright", "Killing Chill")
-    NORMAL = {"every": 6, "turns": 2, "free": 0.05, "chill": 0.02}
-    HEROIC = {"every": 5, "turns": 3, "free": 0.09, "chill": 0.1}
-    ATLAS = (
-        ('Held Upright', 'Every {v:every} turns, holds a party member other than the tank in the water: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage. Deals {dmg:chill} Frost damage to them every turn while held.'),
-    )
-
-    def boss_turn(self):
-        if not self.removed and self.every(self.v("every"), 3):
-            t = _not_tank(self)
-            if t:
-                _removal(self, t, self.v("turns"), "Held Upright", "upright", self.v("free"), "is held in the water",
-                         dot=self.set_damage(self.v("chill")), school="frost")
-                self.say(f"The water stands up around {t.name} and holds them.")
-                return True
-        return False
+class TheStandingWave(Patterned):
+    """Held Upright: someone held in the water until healing brings them out (a healing absorb). Water Does Not Do This:
+    the whole wave leans on the party, shared (everyone braces). Heroic: Held Like Glass, spells come back."""
+    KIT = (0.6, 1.0)
+    MECHS = [M("absorb", "Held Upright", every=(6, 5), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="frost", punish=(8, 15)),
+             M("soak", "Water Does Not Do This", every=(5, 5), first=2, turns=(2, 2), power=(0.9, 1.8), school="frost"),
+             M("reflect", "Held Like Glass", heroic=True, every=(0, 6), first=5, turns=(0, 2), power=(0, 0.3))]
 
 
 @boss("The Thirst")
-class TheThirst(Encounter):
-    OWNS = ("Thirst", "The Table Tips", "Three Years of Drinking")
-    NORMAL = {"drink_every": 4, "drink": 0.3, "tips": 0.3, "tips_every": 3, "years": 6}
-    HEROIC = {"drink_every": 3, "drink": 0.6, "tips": 0.65, "tips_every": 3, "years": 10}
-    ATLAS = (
-        ('Thirst', 'Every {v:drink_every} turns, drinks from the most wounded party member: {dmg:drink} Arcane damage, and heals {boss} for the damage dealt.'),
-        ('The Table Tips', 'From 60% health, every {v:tips_every} turns: marks one row and tips the table 2 turns later for {dmg:tips} Physical damage to each party member in it.'),
-        ('Three Years of Drinking', 'From 25% health: deals {pctp:years} more damage every turn, without limit.'),
-    )
-
-    def start(self):
-        self.years = 0
-
-    def boss_turn(self):
-        if _row_land(self, "tips", self.v("tips")):
-            self.say("The table tips, and the whole row goes with it.")
-            return True
-        if self.crossed(0.6, "p2"):
-            self.phase = 2
-        if self.crossed(0.25, "p3"):
-            self.phase = 3
-            self.say(f"Three years of drinking, and {self.boss.name} is still thirsty.")
-        if self.phase == 3:
-            self.years += 1
-            self.effect_on(self.boss, "enc_years", f"Three Years of Drinking x{self.years}", 99,
-                           stat_mods={"damage_dealt_pct": self.years * self.v("years")}, kind="buff")
-            warn(self.engine, "years", f"Three Years of Drinking: harder every turn ({self.years})")
-        if self.phase >= 2 and not self.telegraphed("tips") and self.every(self.v("tips_every"), 1):
-            _row_tele(self, "tips", 2, "The table tips")
-        if self.every(self.v("drink_every"), 2):
-            t = _lowest(self)
-            if t:
-                dealt = self.hit(t, self.set_damage(self.v("drink")) // (2 if braced(t) else 1), "arcane")
-                self.boss.heal(dealt)
-                self.say(f"{self.boss.name} drinks from {t.name} ({dealt}).")
-                return True
-        return False
-
-    def hint(self, out):
-        t = _lowest(self)
-        if t is not None and t.current_health < t.health * 0.5:
-            out["defend"].append(t)
+class TheThirst(Patterned):
+    """Three phases. Thirst: it marks whoever's weakest and drinks from them a turn later (shield them; unbraced, it
+    pulls from their row too). From 60%, Dry Rot, a rot that jumps from one of the party to the next (cure the
+    poison). From 25%, Three Years of Drinking, harder every turn. Heroic: Drink the Room, gathered (interrupt it)."""
+    PHASES = (0.6, 0.25)
+    KIT = (1.15, 1.0)
+    PHASE_LINES = ("The air goes dry. Something in your mouth starts to rot.",
+                   "Three years of drinking, and it's still thirsty.")
+    MECHS = [M("blow", "Thirst", at="lowest", turns=1, every=(4, 3), first=2, power=(0.4, 0.8), spill=(0.3, 0.5),
+               school="arcane", punish=(8, 15)),
+             M("spread", "Dry Rot", phase=2, every=(4, 3), first=1, power=(0.05, 0.08), dispel="poison",
+               school="nature"),
+             M("ramp", "Three Years of Drinking", phase=3, per=(6, 10), cap=(6, 6)),
+             M("cast", "Drink the Room", heroic=True, every=(0, 6), first=4, window=(0, 2), power=(0, 0.45),
+               school="arcane", punish=(0, 12))]
 
 
 # ====================================================================== THE GALLEON
