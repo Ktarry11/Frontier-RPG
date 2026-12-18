@@ -21,6 +21,7 @@ RULES
                       front row when it dies. Kill it, and brace the front row as it goes. In the Serpent's and the
                       Mountain's Heart's fights only since the 18 Dec 2026 audit; no normal answer repeats.
   The Rotroot Deeps   The Rot Spreads: a stacking disease that cuts the healing its carrier takes. Cure disease.
+                      In Mother Sporeheart's fight only since the 18 Dec 2026 audit; no normal answer repeats.
   Scholomance         Taking Notes: a student turns up and takes notes; if he's still writing two boss turns later,
                       the boss has learned the lesson and hits harder for the rest of the fight. Kill or interrupt
                       him.
@@ -178,6 +179,7 @@ class LivingFlame(BossRule):
 
 @rule("The Rotroot Deeps")
 class TheRotSpreads(BossRule):
+    ONLY = ("Mother Sporeheart",)                 # 18 Dec 2026 audit: one fight in five
     NORMAL = {"every": 4, "rot": 0.025, "heal_cut": -15, "cap": 3}
     HEROIC = {"every": 3, "rot": 0.045, "heal_cut": -20, "cap": 3}
 
@@ -599,40 +601,48 @@ class TheCaldera(B4):
 # ====================================================================== THE ROTROOT DEEPS
 @boss("Old Mossjaw")
 class OldMossjaw(B4):
-    KIT = (0.85, 1.4)
+    """Wake the Clan: every furbolg he calls drives him (kill them), and Bier-Breaker, again and again on the tank until
+    someone else covers them."""
+    KIT = (1.72, 1.4)
     MECHS = [M("adds", "Wake the Clan", creatures=("Rotroot Furbolg",), per=(12, 20)),
-             M("blow", "Bier-Breaker", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown")]
+             M("vuln", "Bier-Breaker", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15))]
 
 
 @boss("Mother Sporeheart")
 class MotherSporeheart(B4):
-    KIT = (0.65, 0.6)
-    MECHS = [M("stack", "Mycelial Rot", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
-               dispel="poison", answer="cure the poison"),
-             M("adds", "Seed the Air", creatures=("Drifting Sporecloud",), per=(10, 15))]
+    """The Rot (the deeps' rule) is hers, and Sporestorm fills the chamber, shared by everyone (all brace)."""
+    KIT = (0.98, 0.6)
+    MECHS = [M("soak", "Sporestorm", every=(5, 5), first=3, turns=(2, 2), power=(1.2, 2.2), school="nature")]
 
 
 @boss("Rotwarden Kaz'thul")
 class RotwardenKazthul(B4):
-    MECHS = [M("remove", "Caged", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
-             M("adds", "Open the Cages", creatures=("Rootbound Horror",), per=(10, 12))]
+    """Caged: someone shut in until healing brings them back (a healing absorb), and Fel Brand, a countdown on someone
+    (remove the curse, or brace when it falls)."""
+    KIT = (1.31, 1.0)
+    MECHS = [M("absorb", "Caged", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
+             M("doom", "Fel Brand", every=(6, 5), first=2, turns=(3, 3), power=(0.6, 1.2), spill=(0.3, 0.5),
+               dispel="curse", school="fire", punish=(8, 15))]
 
 
 @boss("Thornblight")
 class Thornblight(B4):
-    MECHS = [M("hold", "Entangling Roots", every=(5, 5), count=(1, 2), turns=(1, 1)),
+    """Entangling Roots, someone held (a magic dispel), and The Roof Comes Down on one row (brace)."""
+    KIT = (1.56, 1.0)
+    MECHS = [M("hold", "Entangling Roots", every=(5, 5), count=(1, 2), turns=(1, 2)),
              M("row", "The Roof Comes Down", every=(5, 5), power=(0.35, 0.45))]
 
 
 @boss("Xavras the Gloomtender")
 class XavrasTheGloomtender(B4):
-    KIT = (0.65, 0.55)
+    KIT = (0.88, 0.55)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Tenders, to me!\" Satyrs come running through the gloom.",
                    "The garden wakes, and everything in it turns toward you.")
     MECHS = [M("stack", "Seed of Rot", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
-               dispel="disease", answer="cure the disease"),
+               dispel="poison", answer="cure the poison"),
              M("adds", "Tenders, to Me", phase=2, creatures=("Gloomhollow Satyr",), per=(15, 25)),
              M("ramp", "The Garden Wakes", phase=3, per=(6, 9), cap=(6, 6)),
              M("cast", "Fel Tide", every=(5, 5), power=(0.2, 0.45), school="nature")]
