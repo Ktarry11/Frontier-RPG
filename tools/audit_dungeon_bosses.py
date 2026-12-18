@@ -448,6 +448,12 @@ RENAMES = {
     # Gurbashi Arena (36-38)
     "rakjan_ribcracker": {"Enrage": "The Crowd Wants More"},
     "zulgar_hammerfall": {"Enrage": "Three Generations Deep"},
+    # the Deep Bloom (36-40): Arcane Burst, Arcane Overload and Wild Surge were shared
+    "the_index": {"Arcane Burst": "Footnote Flare", "Arcane Overload": "Overdue Notice"},
+    "the_second_copy": {"Thorned Lash": "Smudged Lash", "Wild Surge": "Third Pass"},
+    "the_scriptor": {"Crushing Blow": "Heavy Quill", "Sweeping Cleave": "Margin Sweep"},
+    "errata": {"Arcane Burst": "Misprint Burst", "Arcane Overload": "Running Ink"},
+    "the_deep_bloom": {"Wild Surge": "Bloom Surge"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}

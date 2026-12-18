@@ -17,7 +17,7 @@ while the crowd is watching, the champion feeds on the roar and hits harder. Kee
   Favourite (last)          sends in two pit fighters; from 25%, What the House Paid For, much harder hits, a race.
                             Heroic: Breaks the Guard at the tank (brace).
 
-THE DEEP BLOOM. The rule: spores. Every few boss turns the bloom breathes spores over one row, a poison that a cure
+THE DEEP BLOOM. The rule: spores, in the Deep Bloom's own fight only since the 18 Dec 2026 audit. Every few boss turns the bloom breathes spores over one row, a poison that a cure
 takes off.
   The Index                 See Also: Pain, gathered on someone (interrupt it). Heroic: every thrall its kit calls
                             cross-references the blow onto a second target.
@@ -278,11 +278,14 @@ class JenshalaHouseFavourite(Encounter):
 # ====================================================================== THE DEEP BLOOM
 @rule("The Deep Bloom")
 class Spores(BossRule):
+    # the Deep Bloom's own fight only since the 18 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights
+    # max? I do want variety"): the spores are its breath
+    ONLY = ("The Deep Bloom",)
     NORMAL = {"every": 5, "spore": 0.04}
     HEROIC = {"every": 4, "spore": 0.08}
     ATLAS_NAME = 'Spores'
     ATLAS = (
-        ('Spores', 'Poison. Every {v:every} boss turns, spores settle over one row: {dmg:spore} Nature damage every turn for 5 turns to each party member in it.'),
+        ('Spores', "Poison. In the Deep Bloom's own fight, every {v:every} boss turns, spores settle over one row: {dmg:spore} Nature damage every turn for 5 turns to each party member in it."),
     )
 
     def boss_turn(self):
@@ -309,7 +312,7 @@ class Spores(BossRule):
 class TheIndex(Encounter):
     OWNS = ("See Also: Pain", "Cross-Reference")
     NORMAL = {"every": 5, "pain": 0.3, "cross": False}
-    HEROIC = {"every": 5, "pain": 0.45, "cross": True, "kit_damage": 0.8}
+    HEROIC = {"every": 4, "pain": 0.9, "cross": True, "kit_damage": 1.8}
     ATLAS = (
         ('See Also: Pain', 'Every {v:every} turns, a 2-turn cast at a party member. Deals {dmg:pain} Arcane damage.'),
         ('Cross-Reference', 'While a Bloom Thrall stands, See Also: Pain hits a second party member too.', {'when': 'cross'}),
@@ -347,7 +350,7 @@ class TheIndex(Encounter):
 class TheSecondCopy(Encounter):
     OWNS = ("And Again", "Duplicate the Error")
     NORMAL = {"every": 4, "again": 0.35, "dup": False}
-    HEROIC = {"every": 4, "again": 0.8, "dup": True}
+    HEROIC = {"every": 4, "again": 1.6, "dup": True, "kit_damage": 1.8}
     ATLAS = (
         ('And Again', 'Every {v:every} turns, marks the tank and repeats its blow 1 turn later for {dmg:again} Physical damage.'),
         ('Duplicate the Error', 'At 50% health, a second copy of it joins the fight.', {'when': 'dup', 'seen': ('duplicates the error',)}),
@@ -382,7 +385,7 @@ class TheSecondCopy(Encounter):
 class TheScriptor(Encounter):
     OWNS = ("Strike It Through", "Transcribe the Wound")
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "wound": 0}
-    HEROIC = {"every": 5, "turns": 3, "free": 0.09, "wound": 0.08}
+    HEROIC = {"every": 5, "turns": 3, "free": 0.09, "wound": 0.2, "kit_damage": 1.8}
     ATLAS = (
         ('Strike It Through', 'Every {v:every} turns, strikes a party member other than the tank out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage.', {'seen': ('Struck Through',)}),
         ('Transcribe the Wound', 'Whoever is written back in bleeds for {dmg:wound} Physical damage every turn for 4 turns.', {'when': 'wound', 'seen': ('Transcribed Wound',)}),
@@ -412,7 +415,7 @@ class TheScriptor(Encounter):
 class Errata(Encounter):
     OWNS = ("Compounding Error", "Printed As Written")
     NORMAL = {"per": 8, "cap": 6, "shield": 0}
-    HEROIC = {"per": 10, "cap": 6, "shield": 0.06}
+    HEROIC = {"per": 25, "cap": 8, "shield": 0.08, "kit_damage": 1.8}
     ATLAS = (
         ('Compounding Error', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt resets it.'),
         ('Printed As Written', 'Every 5 turns, shields {boss} for {hp:shield}.', {'when': 'shield'}),
