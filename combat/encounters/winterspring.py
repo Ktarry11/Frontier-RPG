@@ -9,6 +9,7 @@ RULES
                       Shardmother's fight only since the 18 Dec 2026 audit.
   Darkwhisper Gorge   The Whispers: every few boss turns someone hears a voice that isn't there and deals less while it
                       lasts; a curse dispel lifts it (heroic: left on three turns, they freeze in fear and lose a turn).
+                      The Whisperer's fight only since the 18 Dec 2026 audit.
 """
 from combat.encounters import boss, rule
 from combat.encounters.base import BossRule, warn, unwarn
@@ -58,6 +59,7 @@ class Hoarfrost(BossRule):
 
 @rule("Darkwhisper Gorge", "Darkwhisper Gorge: The Rift")
 class TheWhispers(BossRule):
+    ONLY = ("The Whisperer",)   # 18 Dec 2026 audit: one fight of five
     NORMAL = {"every": 5, "weak": -30, "fear": False}
     HEROIC = {"every": 4, "weak": -40, "fear": True}
 
@@ -156,16 +158,21 @@ class Azurmaw(WS):
 # ====================================================================== DARKWHISPER GORGE
 @boss("Gatewarden Zhaarok")
 class GatewardenZhaarok(WS):
-    MECHS = [M("wall", "Seal-Stone Wall", every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("blow", "Through the Seal", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85)),
+    KIT = (1.19, 0.9)
+    MECHS = [M("vuln", "Seal-Stone Weight", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3), spill=(0.3, 0.5),
+               punish=(8, 15)),
+             M("blow", "Through the Seal", every=(5, 4), first=3, at="healer", turns=1, power=(0.45, 0.9),
+               spill=(0.3, 0.5), punish=(6, 15)),
              M("timer", "The Gate Is Mine", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
 
 
 @boss("The Whisperer")
 class TheWhisperer(WS):
-    MECHS = [M("cast", "A Thousand Voices", every=(5, 4), effect="silence", turns=(1, 2)),
-             M("spread", "Whispers in the Dark", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="magic"),
-             M("hold", "You Don't Trust Them", heroic=True, every=(5, 5), count=(1, 2), turns=(1, 1))]
+    KIT = (1.55, 0.9)
+    MECHS = [M("cast", "A Thousand Voices", every=(5, 4), effect="silence", turns=(1, 2), punish=(8, 15)),
+             M("row", "Whispers in the Dark", every=(4, 4), turns=2, power=(0.3, 0.55), school="shadow"),
+             M("absorb", "You Don't Trust Them", heroic=True, every=(0, 6), first=3, fill=(0, 0.3), turns=(0, 4),
+               burst=(0, 0.8), school="shadow", punish=(0, 15))]
 
 
 @boss("Grothak the Pit-Fed")
@@ -179,14 +186,15 @@ class GrothakThePitFed(WS):
              M("soak", "The Pit Erupts", every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="fire"),
              M("fixate", "Felhounds, Feed", phase=2, every=(5, 5), creatures=("Pit Felhound",)),
              M("ramp", "Still Hungry", phase=3, per=(6, 9), cap=(6, 6)),
-             M("row", "Fel Belch", heroic=True, every=(5, 5), power=(0.3, 0.4), school="fire")]
+             M("slow", "Fel Belch", heroic=True, every=(0, 5), first=2, at="healer", power=(0, 60), turns=(0, 4),
+               dispel="poison")]
 
 
 # ====================================================================== THE RIFT
 @boss("The Bound Watcher")
 class TheBoundWatcher(WS):
-    MECHS = [M("remove", "Bound by the Chain", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06),
-               dot=(0.03, 0.05), school="shadow"),
+    MECHS = [M("absorb", "Bound by the Chain", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
              M("stack", "Fel in the Wound", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="fire",
                cure="magic"),
              M("reflect", "Ten Thousand Years", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]

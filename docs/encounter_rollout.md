@@ -2111,6 +2111,27 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Hoardkeeper Rimescale | 10/12 / 12/12 | 4/12 / 10/12 |
 | Azurmaw, Eldest of Mazthoril | 8/12 / 12/12 | 2/12 / 12/12 |
 
+### Audited: Darkwhisper Gorge and the Rift (60), 18 Dec 2026
+
+- **The rule** (the Whispers, a curse that cuts damage) ran in all five fights; it runs in the Whisperer's only now.
+- **Changes**: Zhaarok's wall is Seal-Stone Weight (a tank vuln) and his blow lands on the healer and spills;
+  the Whisperer's magic spread is a row (Whispers in the Dark) and her heroic hold a healing absorb; her silence
+  emboldens her if it lands; the Watcher's chain is a healing absorb; Grothak's heroic Fel Belch is a poison slow
+  on the healer (the row went to the Whisperer).
+- **Finding**: a curse that only cuts damage isn't worth a healer's turn. With the rule and a magic spread both on
+  the Whisperer, the careful healer cleansed while the party died (smart 2/12, careless 7/12); dropping either
+  restored it. Damage-only debuffs want a non-healer answer.
+- **Open**: the Whisperer still separates the wrong way on heroic (careless 14/16, smart 10/16, a cliff either
+  side); Zhaarok and the Whisperer separate weakly on normal.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Gatewarden Zhaarok | 6/12 / 10/12 | 5/12 / 11/12 |
+| The Whisperer | 15/20 / 17/20 | 14/16 / 10/16 |
+| Grothak the Pit-Fed | 9/12 / 12/12 | 6/12 / 11/12 |
+| The Bound Watcher | 10/12 / 12/12 | 8/12 / 10/12 |
+| Lord Ixarath, Breaker of Seals | 6/12 / 11/12 | 8/16 / 16/16 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
