@@ -7,8 +7,8 @@ boss's phases.
 
   Siege-Marshal Helmund Bramm      Second Wave: shock-troopers down the stair (kill them). Siege Volley: a row (brace).
                                    Heroic: the Marshal's Hammer, a warned blow on the tank.
-  The Root Sentinel                Foundation Ward: blows glance off (hold your burst). Sound the Foundations (interrupt).
-                                   Heroic: the Foundations Stir (a race).
+  The Root Sentinel                Sealed in the Stone, a healing absorb (heal it away). Sound the Foundations
+                                   (interrupt). Heroic: the Foundations Stir, a slow on the healer (remove the curse).
   The Stone Hand                   The Braces Wake: stone fists go for the healer (taunt). Held in the Hand: someone
                                    held until the Hand is hurt enough (burst to free). Heroic: the Brace Bears Down, a
                                    shared soak.
@@ -19,8 +19,10 @@ boss's phases.
   Hierarch Cassius Morvaine        The Hierarch's Binding on the healer (dispel the magic). From 50%, Anchor Shards
                                    (kill them). From 20%, Bound to the Anchor (a race). Heroic: the City's Weight, a
                                    shared soak.
-  Halverd, the Last Spireguard     heroic only: the Spireguard's Glaive on the tank (brace), Call the Spireguard
-                                   (interrupt), and the Last Stand (a race).
+  Halverd, the Last Spireguard     heroic only: the Spireguard's Glaive, stacks on the tank (shield them before the
+                                   last), Call the Spireguard, a doom (dispel the magic), and the Last Stand (a race).
+                                   18 Dec 2026 audit: the Sentinel's wall and race and Halverd's blow and interrupt
+                                   repeated answers in the same run.
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -42,14 +44,16 @@ class SiegeMarshalBramm(SpiresRootBoss):
 
 @boss("The Root Sentinel")
 class TheRootSentinel(SpiresRootBoss):
-    """Foundation Ward: most blows glance off while it holds. Sound the Foundations: the whole party feels it unless
-    someone stops it."""
+    """Sealed in the Stone: someone's healing is swallowed until it's healed through. Sound the Foundations: the whole
+    party feels it unless someone stops it."""
     # the Sound is a cast, which the boss audit counts as a fight-shaper, but left alone it lands on the whole party
     DANGERS = ("party blast",)
-    KIT = (1.8, 1.0)
-    MECHS = [M("wall", "Foundation Ward", every=(6, 5), power=(-0.6, -0.7), turns=2),
-             M("cast", "Sound the Foundations", every=(6, 5), first=4, window=2, power=(0.45, 1.0), school="arcane"),
-             M("timer", "The Foundations Stir", heroic=True, after=(0, 9), per=(0, 12), cap=(0, 8))]
+    KIT = (1.45, 1.0)
+    MECHS = [M("absorb", "Sealed in the Stone", every=(6, 5), first=3, fill=(0.2, 0.3), turns=(4, 4),
+               burst=(0.35, 0.9), school="arcane", punish=(4, 15)),
+             M("cast", "Sound the Foundations", every=(6, 5), first=4, window=2, power=(0.38, 1.0), school="arcane"),
+             M("slow", "The Foundations Stir", heroic=True, every=(0, 5), first=2, at="healer", power=(0, 60),
+               turns=(0, 4), dispel="curse")]
 
 
 @boss("The Stone Hand")
@@ -77,7 +81,7 @@ class GrandArtificerTolle(SpiresRootBoss):
 class CutterGeneralVantren(SpiresRootBoss):
     """Cutter's Mark: a curse that moves to someone new every turn until it's removed. Crystal Lung: it builds in the
     back row until it's cured."""
-    KIT = (1.1, 1.0)
+    KIT = (1.0, 1.0)
     MECHS = [M("spread", "Cutter's Mark", every=(4, 3), first=2, power=(0.17, 0.45), dispel="curse",
                school="arcane"),
              M("stack", "Crystal Lung", at="back", every=(3, 2), first=3, cap=(4, 5), lasts=(8, 8),
@@ -103,9 +107,11 @@ class HierarchMorvaine(SpiresRootBoss):
 
 @boss("Halverd, the Last Spireguard")
 class HalverdLastSpireguard(SpiresRootBoss):
-    """Heroic only, in the Treasury Vault. The Spireguard's Glaive: a warned blow on the tank. The Last Stand: harder
+    """Heroic only, in the Treasury Vault. The Spireguard's Glaive: it builds on the tank. The Last Stand: harder
     every turn."""
     KIT = (1.5, 1.2)
-    MECHS = [M("blow", "The Spireguard's Glaive", at="tank", every=(4, 3), first=2, turns=2, power=(1.2, 6.0)),
-             M("cast", "Call the Spireguard", every=(6, 5), first=3, window=2, power=(0.6, 1.2), school="holy"),
+    MECHS = [M("vuln", "The Spireguard's Glaive", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(1.2, 2.0),
+               spill=(0.3, 0.5), punish=(8, 15)),
+             M("doom", "Call the Spireguard", every=(6, 5), first=3, turns=(3, 3), power=(0.6, 1.2), dispel="magic",
+               school="holy", punish=(8, 15)),
              M("timer", "The Last Stand", after=(10, 6), per=(10, 20), cap=(8, 8))]
