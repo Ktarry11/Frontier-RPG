@@ -39330,7 +39330,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Everybody On Deck",
@@ -39339,7 +39339,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Bosun's Call",
@@ -39354,18 +39355,20 @@
           "stat_mods": {
             "attack_speed": 64
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Gangway Shove",
         "kind": "damage",
         "amount": 568,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Thirty Years on the Plank",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39376,7 +39379,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 139
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Grell's Curse",
@@ -39387,7 +39391,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Swabbies",
@@ -39406,7 +39411,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "sailmaker_oona_flay": [
@@ -39417,7 +39423,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Stitched to the Deck",
@@ -39433,7 +39439,8 @@
             "dodge_rating": -96,
             "attack_speed": -48
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Cut Canvas",
@@ -39442,18 +39449,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Bolt of Canvas",
         "kind": "damage",
         "amount": 596,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Twenty Years Idle",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39464,7 +39473,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 146
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Sailmaker's Curse",
@@ -39475,17 +39485,18 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Whirlwind",
+        "name": "Net Spin",
         "kind": "damage",
         "amount": 436,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "powder_master_juss_wick": [
@@ -39496,7 +39507,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "The Whole Hulk Goes Up",
@@ -39505,7 +39516,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Slow Match",
@@ -39514,10 +39526,11 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "fire",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Searing Blast",
+        "name": "Powder Flash",
         "kind": "damage",
         "amount": 561,
         "cooldown": 4,
@@ -39529,19 +39542,21 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Fire Nova",
+        "name": "Barrel Burst",
         "kind": "damage",
         "amount": 301,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Inferno Surge",
+        "name": "Forty-One Barrels",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39552,7 +39567,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 151
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "quartermaster_nadd_kell": [
@@ -39563,7 +39579,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Everything Is Logged",
@@ -39580,7 +39596,8 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Court's Decision",
@@ -39589,18 +39606,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Ledger Slam",
         "kind": "damage",
         "amount": 573,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Articles Enforced",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39611,17 +39630,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 155
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Cleaving Sweep",
+        "name": "Even Shares",
         "kind": "damage",
         "amount": 419,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "captain_ardessa_rake": [
@@ -39632,7 +39652,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Board Them",
@@ -39641,7 +39661,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Twenty Years at Anchor",
@@ -39657,18 +39678,20 @@
             "attack_power": 128,
             "armor": 96
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Captain's Hilt",
         "kind": "damage",
         "amount": 490,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Twenty-Two Years",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -39679,7 +39702,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 165
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Ardessa's Curse",
@@ -39690,26 +39714,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
-      },
-      {
-        "name": "Call the Rats",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Hulk Rat",
-          "template": "vermin_sneaky",
-          "kit": "hulk_rat",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
-        },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       }
     ],
     "syndicate_footpad": [

@@ -13708,11 +13708,11 @@
     "text": "Deals 1,793 Physical damage to one party member. Also increases Bosun Grell Tarpot's attack speed by 64 for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Gangway Shove",
     "text": "Deals 2,909 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Thirty Years on the Plank",
     "text": "Increases attack power by 139 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -13726,27 +13726,23 @@
    {
     "name": "Everybody On Deck",
     "text": "Each Southsea Swabbie alive increases the damage Bosun Grell Tarpot deals by 10%."
-   },
-   {
-    "name": "Grell's Curse",
-    "text": "Curse. Every 5 turns, curses two party members: 99 Shadow damage every turn for 5 turns."
    }
   ],
   "heroic": [
    {
     "name": "Starter's Rope",
-    "text": "Deals 1,058 Physical damage to one party member."
+    "text": "Deals 1,217 Physical damage to one party member."
    },
    {
     "name": "Bosun's Call",
-    "text": "Deals 2,549 Physical damage to one party member. Also increases Bosun Grell Tarpot's attack speed by 64 for 4 turns. Cooldown: 4 turns."
+    "text": "Deals 2,933 Physical damage to one party member. Also increases Bosun Grell Tarpot's attack speed by 64 for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 4,135 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Gangway Shove",
+    "text": "Deals 4,757 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Thirty Years on the Plank",
     "text": "Increases attack power by 139 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -13755,7 +13751,7 @@
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 414 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 477 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Everybody On Deck",
@@ -13763,7 +13759,7 @@
    },
    {
     "name": "Grell's Curse",
-    "text": "Curse. Every 5 turns, curses two party members: 180 Shadow damage every turn for 5 turns."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Bosun Grell Tarpot deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -13771,88 +13767,104 @@
   "normal": [
    {
     "name": "Sailmaker's Needle",
-    "text": "Deals 596 Physical damage to one party member."
+    "text": "Deals 786 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 2,323 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Cut Canvas",
+    "text": "Deals 1,230 Physical damage to every party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Bolt of Canvas",
+    "text": "Deals 3,061 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Twenty Years Idle",
     "text": "Increases attack power by 146 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Sailmaker's Curse",
-    "text": "Curse. Deals 650 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 857 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 1,019 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Net Spin",
+    "text": "Deals 1,343 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 234 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 308 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Stitched to the Deck",
-    "text": "Magic. Every 5 turns, stitches party members to the deck for 1 turn, 1 at a time."
+    "text": "Magic. Stuns 1 party member for 1 turn."
    },
    {
-    "name": "Cut Canvas",
-    "text": "As they're stitched, deals 398 Physical damage to that row."
+    "name": "Boarding Net",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,792 Physical damage to each party member in it."
    }
   ],
   "heroic": [
    {
     "name": "Sailmaker's Needle",
-    "text": "Deals 1,448 Physical damage to one party member."
+    "text": "Deals 1,514 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 5,642 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Cut Canvas",
+    "text": "Deals 2,370 Physical damage to every party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Bolt of Canvas",
+    "text": "Deals 5,901 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Twenty Years Idle",
     "text": "Increases attack power by 146 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Sailmaker's Curse",
-    "text": "Curse. Deals 1,581 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 1,653 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 2,475 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Net Spin",
+    "text": "Deals 2,589 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 567 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 594 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Stitched to the Deck",
-    "text": "Magic. Every 5 turns, stitches party members to the deck for 1 turn, 2 at a time."
+    "text": "Magic. Stuns 1 party member for 2 turns."
    },
    {
-    "name": "Cut Canvas",
-    "text": "As they're stitched, deals 903 Physical damage to that row."
+    "name": "Boarding Net",
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,711 Physical damage to each party member in it. Each time it lands unanswered, Sailmaker Oona Flay deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Weighted Hem",
+    "text": "Magic. Slows the healer: Haste reduced by 70 for 4 turns."
    }
   ]
  },
  "Powder-Master Juss Wick": {
   "normal": [
    {
-    "name": "Linstock",
+    "name": "Attack",
     "text": "Deals 362 Fire damage to one party member."
    },
    {
-    "name": "Searing Blast",
+    "name": "Slow Match",
+    "text": "Deals 212 Fire damage to one party member every turn for 3 turns. Cooldown: 3 turns."
+   },
+   {
+    "name": "Powder Flash",
     "text": "Deals 1,416 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 4 turns."
    },
    {
-    "name": "Fire Nova",
+    "name": "Barrel Burst",
     "text": "Deals 455 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Inferno Surge",
+    "name": "Forty-One Barrels",
     "text": "Increases attack power by 151 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -13861,28 +13873,32 @@
    },
    {
     "name": "The Whole Hulk Goes Up",
-    "text": "Every 5 turns, a 3-turn cast. Deals 819 Fire damage to every party member."
+    "text": "Casts for 3 turns, then deals 819 Fire damage to every party member."
    },
    {
-    "name": "Slow Match",
-    "text": "As he starts, lights a fuse on a party member: 122 Fire damage every turn for 3 turns."
+    "name": "Linstock",
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 3,687 Fire damage, 40% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Powder-Master Juss Wick deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
-    "name": "Linstock",
+    "name": "Attack",
     "text": "Deals 759 Fire damage to one party member."
    },
    {
-    "name": "Searing Blast",
+    "name": "Slow Match",
+    "text": "Deals 444 Fire damage to one party member every turn for 3 turns. Cooldown: 3 turns."
+   },
+   {
+    "name": "Powder Flash",
     "text": "Deals 2,965 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 4 turns."
    },
    {
-    "name": "Fire Nova",
+    "name": "Barrel Burst",
     "text": "Deals 954 Fire damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Inferno Surge",
+    "name": "Forty-One Barrels",
     "text": "Increases attack power by 151 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -13891,11 +13907,15 @@
    },
    {
     "name": "The Whole Hulk Goes Up",
-    "text": "Every 5 turns, a 3-turn cast. Deals 2,259 Fire damage to every party member."
+    "text": "Casts for 3 turns, then deals 2,259 Fire damage to every party member."
    },
    {
-    "name": "Slow Match",
-    "text": "As he starts, lights a fuse on a party member: 271 Fire damage every turn for 3 turns."
+    "name": "Linstock",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 7,231 Fire damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Powder-Master Juss Wick deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Live Powder",
+    "text": "For 2 turns, every offensive spell cast at Powder-Master Juss Wick deals 903 Arcane damage back to its caster."
    }
   ]
  },
@@ -13906,15 +13926,19 @@
     "text": "Deals 991 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Court's Decision",
+    "text": "Deals 1,560 Physical damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Ledger Slam",
     "text": "Deals 3,865 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Articles Enforced",
     "text": "Increases attack power by 155 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Cleaving Sweep",
+    "name": "Even Shares",
     "text": "Deals 1,695 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
@@ -13926,46 +13950,54 @@
     "text": "Deals 889 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
    },
    {
-    "name": "Everything Is Logged",
-    "text": "Every 6 turns he logs every hit he takes for 3 turns, then pays 25% of it back, split evenly across the party."
+    "name": "Held for Court",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Quartermaster Nadd Kell deals 8% more damage for the rest of the fight."
    },
    {
-    "name": "Court's Decision",
-    "text": "Every 5 turns, marks a party member other than the tank and strikes 1 turn later for 1,434 Physical damage."
+    "name": "Everything Is Logged",
+    "text": "Every 6 turns he logs every hit he takes for 3 turns, then pays 25% of it back, split evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 2,439 Physical damage to one party member."
-   },
-   {
-    "name": "Crushing Blow",
-    "text": "Deals 9,509 Physical damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Enrage",
-    "text": "Increases attack power by 155 for 30 turns. Used below 35% health. Once per fight."
-   },
-   {
-    "name": "Cleaving Sweep",
-    "text": "Deals 4,170 Physical damage to every party member. Cooldown: 5 turns."
-   },
-   {
-    "name": "Rending Wounds",
-    "text": "Deals 965 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Mortal Sweep",
-    "text": "Deals 2,191 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
-   },
-   {
-    "name": "Everything Is Logged",
-    "text": "Every 5 turns he logs every hit he takes for 3 turns, then pays 35% of it back, split evenly across the party."
+    "text": "Deals 4,373 Physical damage to one party member."
    },
    {
     "name": "Court's Decision",
-    "text": "Every 4 turns, marks a party member other than the tank and strikes 1 turn later for 3,389 Physical damage."
+    "text": "Deals 6,888 Physical damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Ledger Slam",
+    "text": "Deals 17,049 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Articles Enforced",
+    "text": "Increases attack power by 155 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Even Shares",
+    "text": "Deals 7,477 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Rending Wounds",
+    "text": "Deals 1,731 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Mortal Sweep",
+    "text": "Deals 3,930 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Held for Court",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Physical damage. Each time it lands unanswered, Quartermaster Nadd Kell deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Short Measure",
+    "text": "Poison. Slows the healer: Haste reduced by 55 for 4 turns."
+   },
+   {
+    "name": "Everything Is Logged",
+    "text": "Every 6 turns he logs every hit he takes for 2 turns, then pays 70% of it back, split evenly across the party."
    }
   ]
  },
@@ -13976,74 +14008,70 @@
     "text": "Deals 698 Physical damage to one party member."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Board Them",
+    "text": "Deals 1,107 Physical damage to every party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Captain's Hilt",
     "text": "Deals 2,724 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Twenty-Two Years",
     "text": "Increases attack power by 165 for 30 turns. Used below 35% health. Once per fight."
-   },
-   {
-    "name": "Ardessa's Curse",
-    "text": "Curse. Deals 760 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Call the Rats",
-    "text": "Summons 2 Hulk Rats, up to 3 at once. Cooldown: 7 turns."
    },
    {
     "name": "Rending Wounds",
     "text": "Deals 273 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Board Them",
-    "text": "Every 4 turns, marks a party member other than the tank and crashes into them 1 turn later for 1,299 Physical damage."
+    "name": "Ardessa's Curse",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 3,033 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Captain Ardessa Rake deals 8% more damage for the rest of the fight."
    },
    {
-    "name": "Rats from the Bilge",
-    "text": "From 60% health: her Hulk Rats go after a party member in the back row (the healer, on heroic) until taunted."
+    "name": "Bilge Rot",
+    "text": "From 60% health: Disease. Deals 216 Nature damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Twenty Years at Anchor",
-    "text": "From 25% health: deals 3% more damage every turn, up to 6 times."
+    "text": "From 25% health: Damage dealt increases by 4% every turn, up to 24%."
    }
   ],
   "heroic": [
    {
     "name": "Rake's Cutlass",
-    "text": "Deals 1,771 Physical damage to one party member."
-   },
-   {
-    "name": "Crushing Blow",
-    "text": "Deals 6,905 Physical damage to one party member. Cooldown: 4 turns."
-   },
-   {
-    "name": "Enrage",
-    "text": "Increases attack power by 165 for 30 turns. Used below 35% health. Once per fight."
-   },
-   {
-    "name": "Ardessa's Curse",
-    "text": "Curse. Deals 1,932 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "Call the Rats",
-    "text": "Summons 2 Hulk Rats, up to 3 at once. Cooldown: 7 turns."
-   },
-   {
-    "name": "Rending Wounds",
-    "text": "Deals 693 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 3,224 Physical damage to one party member."
    },
    {
     "name": "Board Them",
-    "text": "Every 4 turns, marks a party member other than the tank and crashes into them 1 turn later for 2,259 Physical damage."
+    "text": "Deals 5,112 Physical damage to every party member. Cooldown: 4 turns."
    },
    {
-    "name": "Rats from the Bilge",
-    "text": "From 60% health: her Hulk Rats go after a party member in the back row (the healer, on heroic) until taunted."
+    "name": "Captain's Hilt",
+    "text": "Deals 12,571 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Twenty-Two Years",
+    "text": "Increases attack power by 165 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Rending Wounds",
+    "text": "Deals 1,261 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Ardessa's Curse",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Shadow damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Captain Ardessa Rake deals 15% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bilge Rot",
+    "text": "From 60% health: Disease. Deals 361 Nature damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Twenty Years at Anchor",
-    "text": "From 25% health: deals 7% more damage every turn, up to 6 times."
+    "text": "From 25% health: Damage dealt increases by 7% every turn, up to 42%."
+   },
+   {
+    "name": "Broadside",
+    "text": "After 2 turns, deals 10,846 Physical damage shared evenly across the party."
    }
   ]
  },

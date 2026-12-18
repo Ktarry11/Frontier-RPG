@@ -1634,6 +1634,34 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Archivist | 8/12 / 12/12 | 3/12 / 8/12 |
 | Archaedas | 8/12 / 10/12 | 5/12 / 11/12 |
 
+### Audited: The Lashings (46-49), 18 Dec 2026
+
+- **The rule** (rotten planks, brace the marked) ran in all five fights; it runs in Grell's only now (he holds the
+  gangway).
+- **Answers**: Grell, Nadd (heroic) and Rake all asked for a brace on someone marked, on top of the rule, and Rake's
+  rats came down to a taunt. No normal answer repeats now: the planks and kill the swabbies (Grell); a magic dispel and
+  brace the row (Oona's Boarding Net, from her lore); interrupt and cover the tank (Juss's Linstock, a vuln); hold the
+  burst and heal a captive free (Nadd's Held for Court); decurse, cure a jumping disease and a race (Rake's Ardessa's
+  Curse, a doom, and Bilge Rot). Heroic adds Grell's Curse (a doom; its decurse matches Rake's, the one overlap),
+  Weighted Hem and Short Measure (slows on the healer, magic and poison), Live Powder (reflect) and Broadside (soak).
+- **Built for it**: `punish=` works on `row` (anyone left unbraced in the row is a miss). The Atlas shows a patterned
+  boss's hand-written rows too (Nadd's ledger had dropped out).
+- **Nadd's ledger was failure shape 3 on heroic**: careful parties held their attacks three turns in five and lost the
+  race. Heroic logs for two turns now and pays back 70%, so holding is worth it.
+- **Oona's heroic** stitched two at once, healer included, while slowing the healer, so the one who dispels was often
+  the one held; one at a time now, for two turns. Still the weakest here (careful parties win 8 of 12).
+- **Kits**: Crushing Blow and Enrage (four kits each), Searing Blast, Fire Nova, Inferno Surge, Whirlwind and Cleaving
+  Sweep renamed; Rake's rats dropped. Rake refitted on heroic, the rest hand-tuned. Bilge-Mother Hettie Crane (heroic
+  only) gets her pass with the old heroics.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Bosun Grell Tarpot | 9/12 / 12/12 | 4/12 / 12/12 |
+| Sailmaker Oona Flay | 7/12 / 10/12 | 6/12 / 8/12 |
+| Powder-Master Juss Wick | 9/12 / 12/12 | 3/12 / 12/12 |
+| Quartermaster Nadd Kell | 8/12 / 10/12 | 6/12 / 12/12 |
+| Captain Ardessa Rake | 8/12 / 12/12 | 4/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

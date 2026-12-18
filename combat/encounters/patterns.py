@@ -42,7 +42,7 @@ class M:
               out, the rest bursts across the party. Answer: the healer heals someone at full health.
     Options:
       spill=  on blow: unbraced, that share of the damage carries to everyone else in the target's row.
-      punish= on blow, cast, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
+      punish= on blow, row, cast, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
               (a mistake stack, so the cost of a skip is the whole fight, not one member)."""
 
     def __init__(self, kind, name, every=(5, 4), first=2, phase=1, heroic=False, **kw):
@@ -207,8 +207,10 @@ class Patterned(Encounter):
                     self.effect_on(t, f"enc_{m.key}_stun", m.name, 1, is_stun=True)
                 self.say(f"{m.name} lands on {t.name} ({dealt})" + (", but they were ready." if b else "!"))
         else:
-            self.hit_all(self.p(m, "power"), m.kw.get("school", "physical"), braced_halves=True,
-                         pool=[a for a in self.allies() if _row(a) == due["row"]])
+            pool = [a for a in self.allies() if _row(a) == due["row"]]
+            if any(not braced(a) for a in pool):
+                self._missed(m)                 # punish=: anyone in the row left unbraced
+            self.hit_all(self.p(m, "power"), m.kw.get("school", "physical"), braced_halves=True, pool=pool)
             self.say(f"{m.name} hits the {due['row']} row!")
         return True
 

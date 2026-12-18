@@ -333,7 +333,7 @@ def pattern_text(enc, m):
     elif k == "spread":
         t.append(f"{tag(m.kw.get('dispel', 'magic'))}Deals {n(sd(p('power', 0.04)))} {sc} damage every turn. Each "
                  f"turn it moves to another party member.")
-    if p("punish", 0) and k in ("blow", "cast", "doom", "vuln", "absorb"):
+    if p("punish", 0) and k in ("blow", "row", "cast", "doom", "vuln", "absorb"):
         who = enc.boss.name[0].lower() + enc.boss.name[1:] if enc.boss.name.startswith("The ") else enc.boss.name
         t.append(f"Each time it lands unanswered, {who} deals {n(p('punish'))}% more damage for the rest of the fight.")
     text = " ".join(t)
@@ -391,6 +391,9 @@ def describe(eng, foe):
                     if m.heroic and not s.heroic:
                         continue
                     out.append({"name": m.name, "text": pattern_text(s, m)})
+            # a patterned boss can carry hand-written rows too (Nadd Kell's ledger)
+            if getattr(s, "ATLAS", None):
+                out += [{"name": nm, "text": tx} for nm, tx in s.atlas_entries()]
         elif hasattr(s, "atlas_entries"):
             out += [{"name": nm, "text": tx} for nm, tx in s.atlas_entries()]
     # a name the script and the kit share is the script's (the script owns it): keep the last one
