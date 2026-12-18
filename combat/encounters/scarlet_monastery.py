@@ -2,7 +2,8 @@
 Scarlet Monastery (30-42): four wings, four dungeons (one entrance each off the grounds). docs/encounter_rollout.md,
 batch 3. Each wing has its own rule and its own finale.
 
-GRAVEYARD (30-32). The rule: the unquiet graves. Every few boss turns the dead claw up out of the ground; leave one
+GRAVEYARD (30-32). The rule: the unquiet graves, in the Fallen Champion's fight (the 17 Dec 2026 audit put each wing's
+rule in one or two fights). Every few boss turns the dead claw up out of the ground; leave one
 standing three turns and it feeds the boss.
   Interrogator Maelis       Tell Me Everything: gathered on someone; if it lands they're on the rack, out of the fight,
                             until the party hurts him enough (interrupt it). Heroic: Searing Brand on whoever's racked.
@@ -12,10 +13,10 @@ standing three turns and it feeds the boss.
                             normal). Heroic: two at a time, and Siphon Soul, gathered (interrupt it).
   The Fallen Champion       Shield of the Tomb: for two turns weapons barely scratch him, spells still burn (casters
                             carry it). Heroic: Executioner's Swing at whoever's lowest a turn later.
-  Bloodmage Thalnos (last)  Three phases: Blood Curse (remove it); from 60%, Flame Nova, gathered (interrupt it); from
-                            25%, The Blood Boils on everyone, hotter every turn.
+  Bloodmage Thalnos (last)  Two light phases: Blood Curse (remove it); from 25%, The Blood Boils on everyone, hotter
+                            every turn (a race). Heroic: from 60%, Flame Nova, gathered (interrupt it).
 
-LIBRARY (33-36). The rule: heresy. Every few boss turns the Inquisition brands someone a heretic, and the whole room
+LIBRARY (33-36). The rule: heresy, in Inquisitor Rook's fight. Every few boss turns the Inquisition brands someone a heretic, and the whole room
 hits them harder until a magic dispel takes the brand off.
   Inquisitor Vellan Rook    Consecrated Floor: the front row burns for two turns, a turn's warning. Heroic: Burn the
                             Heretic, the branded one takes a heavy hit when the brand lands.
@@ -25,11 +26,11 @@ hits them harder until a magic dispel takes the brand off.
                             The Whole Stack Comes Down, a shelf on a row two turns out.
   Curator Halbrecht         Under Glass: someone cased out of the fight until the party breaks it with damage. Heroic:
                             the monks his kit calls guard him while they stand.
-  Arcanist Doan (last)      Three phases: Polymorph on the healer, gathered (interrupt it; a magic dispel ends it);
-                            from 60%, Silence of the Stacks on the casters every few turns; from 25%, Shielded by Pages
-                            then Detonation, gathered (break the shield, interrupt it).
+  Arcanist Doan (last)      Three phases: Polymorph on the healer (a magic dispel ends it); from 60%, Silence of the
+                            Stacks on the casters every few turns; from 25%, Shielded by Pages (break it). Heroic: the
+                            Polymorph is gathered (interrupt it), and Detonation, gathered, from 25%.
 
-ARMORY (36-39). The rule: the drill. Every few boss turns the boss switches stance, announced: Offensive (hits much
+ARMORY (36-39). The rule: the drill, in Sergeant Major Brennan's fight. Every few boss turns the boss switches stance, announced: Offensive (hits much
 harder: defensives up) and Defensive (takes much less: hold the burst).
   Sergeant Major Brennan    Fall In: while any trainee his kit calls stands, he's drilling them and hits harder.
   Quartermaster Ellison     Crate Drop: crates on a row two turns out (brace). Heroic: Pinned Under the Stock, someone
@@ -41,7 +42,7 @@ harder: defensives up) and Defensive (takes much less: hold the burst).
   Herod (last)              Three phases: Rushing Charge at someone a turn out (shield them); from 60%, Whirlwind
                             through the front row every few turns; from 25%, Bladestorm, much harder hits (brace, race).
 
-CATHEDRAL (39-42). The rule: the faithful. Every boss fight a Scarlet Chaplain stands at the boss's side and heals them
+CATHEDRAL (39-42). The rule: the faithful, in the two brothers' fights (Thorne's and Ashe's). In those a Scarlet Chaplain stands at the boss's side and heals them
 every turn while he lives. Kill the chaplain.
   Brother Garrick Thorne    Entangling Roots: someone held fast for a turn (a magic dispel frees them; never the healer
                             on normal). Heroic: two at a time, and Bramble Eruption under a row as they're rooted.
@@ -91,11 +92,14 @@ def _some(enc, n):
 # ====================================================================== GRAVEYARD
 @rule("Scarlet Monastery: Graveyard")
 class UnquietGraves(BossRule):
+    # the Fallen Champion's fight only: the tomb is his
+    # (the 17 Dec 2026 audit; Kyle: "for teaching maybe about 25-30% of the fights max? I do want variety")
+    ONLY = ("The Fallen Champion",)
     NORMAL = {"every": 6, "hp": 0.04, "feed": 15}
     HEROIC = {"every": 6, "hp": 0.04, "feed": 20}
     ATLAS_NAME = 'The Unquiet Graves'
     ATLAS = (
-        ('The Unquiet Graves', "Every {v:every} boss turns an Anguished Dead claws out of the ground. If it's still standing 3 turns later it sinks into {boss}, who deals {pctp:feed} more damage for each one taken, for the rest of the fight."),
+        ('The Unquiet Graves', "In the Fallen Champion's fight, every {v:every} boss turns an Anguished Dead claws out of the ground. If it's still standing 3 turns later it sinks into {boss}, who deals {pctp:feed} more damage for each one taken, for the rest of the fight."),
     )
 
     def start(self):
@@ -211,7 +215,7 @@ class Ironspine(Encounter):
 class AzshirSleepless(Encounter):
     OWNS = ("Terrify", "Siphon Soul")
     NORMAL = {"every": 5, "fear": 1, "count": 1, "siphon": 0}
-    HEROIC = {"every": 6, "fear": 1, "count": 2, "siphon": 0.08, "siphon_every": 6, "kit_damage": 0.75}
+    HEROIC = {"every": 6, "fear": 1, "count": 2, "siphon": 0.08, "siphon_every": 6, "kit_damage": 0.55}
     ATLAS = (
         ('Terrify', 'Magic. Every {v:every} turns, freezes party members in fear for {turns:fear}, {v:count} at a time.'),
         ('Siphon Soul', 'Every {v:siphon_every} turns, a 2-turn cast. Deals {dmg:0.1} Shadow damage to every party member and heals {boss} for {hp:siphon}.', {'when': 'siphon'}),
@@ -255,7 +259,7 @@ class AzshirSleepless(Encounter):
 class FallenChampion(Encounter):
     OWNS = ("Shield of the Tomb", "Executioner's Swing")
     NORMAL = {"every": 5, "turns": 2, "swing": 0}
-    HEROIC = {"every": 4, "turns": 2, "swing": 0.8, "swing_every": 4}
+    HEROIC = {"every": 4, "turns": 2, "swing": 0.8, "swing_every": 4, "kit_damage": 0.7}
     ATLAS = (
         ('Shield of the Tomb', 'Every {v:every} turns, reduces the physical damage he takes by 80% for {turns:turns}.'),
         ("Executioner's Swing", 'Every {v:swing_every} turns, marks the most wounded party member and strikes 1 turn later for {dmg:swing} Physical damage.', {'when': 'swing'}),
@@ -300,11 +304,13 @@ class FallenChampion(Encounter):
 @boss("Bloodmage Thalnos")
 class BloodmageThalnos(Encounter):
     OWNS = ("Blood Curse", "Flame Nova", "The Blood Boils")
-    NORMAL = {"curse_every": 4, "curse": 0.03, "nova": 0.2, "nova_every": 4, "boil": 0.03}
-    HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.3, "nova_every": 4, "boil": 0.06, "kit_damage": 0.65}
+    # Flame Nova only on heroic (the 17 Dec 2026 audit): Maelis already asks the Graveyard for its interrupt, and the
+    # normal fight is the two light phases, the curse and the boiling
+    NORMAL = {"curse_every": 4, "curse": 0.03, "nova": 0, "nova_every": 4, "boil": 0.03}
+    HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.6, "nova_every": 4, "boil": 0.06, "kit_damage": 0.65}
     ATLAS = (
         ('Blood Curse', 'Curse. Every {v:curse_every} turns, stacks on two party members: deals {dmg:curse} Shadow damage every turn per stack, up to 3 stacks. Lasts 6 turns.'),
-        ('Flame Nova', 'From 60% health: a 2-turn cast every {v:nova_every} turns. Deals {dmg:nova} Fire damage to every party member.'),
+        ('Flame Nova', 'From 60% health: a 2-turn cast every {v:nova_every} turns. Deals {dmg:nova} Fire damage to every party member.', {'when': 'nova'}),
         ('The Blood Boils', 'From 25% health: deals Fire damage to every party member every turn, starting at {dmg:boil} and rising by that much each turn, up to five times as much.'),
     )
 
@@ -327,7 +333,7 @@ class BloodmageThalnos(Encounter):
             self.boil += 1
             self.hit_all(self.v("boil") * min(self.boil, 5), "fire")
             warn(self.engine, "boil", f"The Blood Boils: hotter every turn ({self.boil})")
-        if self.phase == 2 and not self.casting() and self.every(self.v("nova_every"), 1):
+        if self.v("nova") and self.phase == 2 and not self.casting() and self.every(self.v("nova_every"), 1):
             self.gather("Flame Nova", window=2)
             warn(self.engine, "nova", "Flame Nova: interrupt it", 2)
             return True
@@ -357,11 +363,14 @@ class BloodmageThalnos(Encounter):
 # ====================================================================== LIBRARY
 @rule("Scarlet Monastery: Library")
 class Heresy(BossRule):
+    # Inquisitor Rook's fight only: it's his brand, and his heroic Burn the Heretic feeds on it
+    # (the 17 Dec 2026 audit; Kyle: "for teaching maybe about 25-30% of the fights max? I do want variety")
+    ONLY = ("Inquisitor Vellan Rook",)
     NORMAL = {"every": 5, "brand": 0.25, "turns": 4}
     HEROIC = {"every": 5, "brand": 0.3, "turns": 4}
     ATLAS_NAME = 'Heresy'
     ATLAS = (
-        ('Heresy', 'Magic. Every {v:every} boss turns, brands a party member a heretic for {turns:turns}: they take {pct:brand} more damage.'),
+        ('Heresy', "Magic. In Inquisitor Rook's fight, every {v:every} boss turns, brands a party member a heretic for {turns:turns}: they take {pct:brand} more damage."),
     )
 
     def boss_turn(self):
@@ -393,7 +402,7 @@ class Heresy(BossRule):
 class InquisitorVellanRook(Encounter):
     OWNS = ("Consecrated Floor", "Burn the Heretic")
     NORMAL = {"every": 4, "floor": 0.06, "burn": 0}
-    HEROIC = {"every": 4, "floor": 0.09, "burn": 0.2}
+    HEROIC = {"every": 4, "floor": 0.18, "burn": 0.5}
     ATLAS = (
         ('Consecrated Floor', 'Every {v:every} turns, after a 1-turn warning, burns the front row for {dmg:floor} Holy damage every turn for 2 turns.'),
         ('Burn the Heretic', 'When a heretic is branded, deals {dmg:burn} Holy damage to them.', {'when': 'burn'}),
@@ -416,7 +425,7 @@ class InquisitorVellanRook(Encounter):
 class HoundmasterLoksey(Encounter):
     OWNS = ("Set the Dogs", "Let Them Feed")
     NORMAL = {"every": 5, "per": 0}
-    HEROIC = {"every": 4, "per": 15}
+    HEROIC = {"every": 3, "per": 35, "kit_damage": 1.5}
     ATLAS = (
         ('Set the Dogs', 'Every {v:every} turns, sends his Scarlet Tracking Hounds after a party member other than the tank.'),
         ('Let Them Feed', 'Each Scarlet Tracking Hound alive increases the damage {boss} deals by {pctp:per}.', {'when': 'per'}),
@@ -462,7 +471,7 @@ class HoundmasterLoksey(Encounter):
 class ArchivistDanaMercer(Encounter):
     OWNS = ("Hush", "The Whole Stack Comes Down")
     NORMAL = {"every": 5, "hush": 2, "stack": 0}
-    HEROIC = {"every": 4, "hush": 2, "stack": 0.45, "stack_every": 5}
+    HEROIC = {"every": 4, "hush": 3, "stack": 0.9, "stack_every": 5, "kit_damage": 1.5}
     ATLAS = (
         ('Hush', 'Every {v:every} turns, a 2-turn cast. Silences every spellcaster in the party for {turns:hush}.'),
         ('The Whole Stack Comes Down', 'Every {v:stack_every} turns, marks one row and brings a shelf down on it 2 turns later for {dmg:stack} Physical damage to each party member in it.', {'when': 'stack'}),
@@ -539,13 +548,15 @@ class CuratorHalbrecht(Encounter):
 @boss("Arcanist Doan")
 class ArcanistDoan(Encounter):
     OWNS = ("Polymorph", "Silence of the Stacks", "Detonation", "Shielded by Pages")
-    NORMAL = {"every": 5, "sheep": 2, "silence_every": 4, "pages": 0.08, "boom": 0.25}
-    HEROIC = {"every": 4, "sheep": 3, "silence_every": 3, "pages": 0.12, "boom": 0.55}
+    # on normal the Polymorph lands without a cast and there's no Detonation (the 17 Dec 2026 audit): Mercer already
+    # asks the Library for its interrupt, so Doan's normal answers are the magic dispel and breaking the pages
+    NORMAL = {"every": 5, "sheep": 2, "silence_every": 4, "pages": 0.08, "boom": 0, "cast": False}
+    HEROIC = {"every": 4, "sheep": 3, "silence_every": 3, "pages": 0.12, "boom": 0.9, "cast": True}
     ATLAS = (
-        ('Polymorph', 'Every {v:every} turns, a 2-turn cast at the healer. Magic. Turns them into a sheep for {turns:sheep}.'),
+        ('Polymorph', 'Every {v:every} turns, turns the healer into a sheep for {turns:sheep}. Magic.', {'seen': ('turned into a sheep',)}),
         ('Silence of the Stacks', 'From 60% health, every {v:silence_every} turns: silences every spellcaster in the party for 1 turn.'),
         ('Shielded by Pages', 'At 25% health, shields {boss} for {hp:pages}.'),
-        ('Detonation', 'From 25% health: a 2-turn cast every 3 turns. Deals {dmg:boom} Arcane damage to every party member.'),
+        ('Detonation', 'From 25% health: a 2-turn cast every 3 turns. Deals {dmg:boom} Arcane damage to every party member.', {'when': 'boom'}),
     )
 
     def boss_turn(self):
@@ -568,8 +579,8 @@ class ArcanistDoan(Encounter):
             self.phase = 3
             self.effect_on(self.boss, "enc_pages", "Shielded by Pages", 99, kind="buff",
                            absorb=int(self.boss.max_health * self.v("pages")))
-            self.say(f"Pages whirl up around {self.boss.name}. He's getting ready to detonate.")
-        if self.phase == 3 and not self.casting() and self.every(3, 1):
+            self.say(f"Pages whirl up around {self.boss.name}." + (" He's getting ready to detonate." if self.v("boom") else ""))
+        if self.v("boom") and self.phase == 3 and not self.casting() and self.every(3, 1):
             self.gather("Detonation", window=2)
             warn(self.engine, "doan", "Detonation: interrupt it", 2)
             return True
@@ -578,7 +589,14 @@ class ArcanistDoan(Encounter):
                 if sum(1 for ab in (getattr(a, "abilities", None) or []) if is_spell(ab)) >= 3:
                     self.effect_on(a, "enc_stacks_silence", "Silence of the Stacks", 1, stat_mods={"silenced": 1})
             self.say("Silence of the Stacks: every caster loses their voice for a turn.")
-        if self.phase == 1 and not self.casting() and self.every(self.v("every"), 2):
+        if not self.v("cast") and self.phase == 1 and self.every(self.v("every"), 2):
+            t = healer_of(self.engine, self.allies()) or self.pick()
+            if t:
+                self.effect_on(t, "enc_sheep", "Polymorphed", self.v("sheep"), is_stun=True, dispel="magic")
+                warn(self.engine, "sheep", f"{t.name} polymorphed: a magic dispel ends it", self.v("sheep"), t)
+                self.say(f"{t.name} is turned into a sheep.")
+                return True
+        if self.v("cast") and self.phase == 1 and not self.casting() and self.every(self.v("every"), 2):
             t = healer_of(self.engine, self.allies()) or self.pick()
             if t:
                 self.gather("Polymorph", window=2, who=t)
@@ -601,11 +619,14 @@ class ArcanistDoan(Encounter):
 # ====================================================================== ARMORY
 @rule("Scarlet Monastery: Armory")
 class TheDrill(BossRule):
+    # Sergeant Major Brennan's fight only: he runs the drill
+    # (the 17 Dec 2026 audit; Kyle: "for teaching maybe about 25-30% of the fights max? I do want variety")
+    ONLY = ("Sergeant Major Cole Brennan",)
     NORMAL = {"every": 4, "off": 30, "def": -0.4}
     HEROIC = {"every": 4, "off": 35, "def": -0.4}
     ATLAS_NAME = 'The Drill'
     ATLAS = (
-        ('The Drill', 'Every {v:every} boss turns the boss switches stance. Offensive Stance: deals {pctp:off} more damage. Defensive Stance: takes {pct:def} less damage.'),
+        ('The Drill', "In Sergeant Major Brennan's fight, every {v:every} boss turns he switches stance. Offensive Stance: deals {pctp:off} more damage. Defensive Stance: takes {pct:def} less damage."),
     )
 
     def start(self):
@@ -637,7 +658,7 @@ class TheDrill(BossRule):
 class SergeantMajorBrennan(Encounter):
     OWNS = ("On Your Feet",)
     NORMAL = {"per": 15}
-    HEROIC = {"per": 25}
+    HEROIC = {"per": 45, "kit_damage": 1.3}
     ATLAS = (
         ('Drilling the Ranks', 'Each Scarlet Trainee alive increases the damage {boss} deals by {pctp:per}.'),
     )
@@ -660,7 +681,7 @@ class SergeantMajorBrennan(Encounter):
 class QuartermasterEllison(Encounter):
     OWNS = ("Crate Drop", "Pinned Under the Stock")
     NORMAL = {"every": 4, "crate": 0.3, "pin": False}
-    HEROIC = {"every": 4, "crate": 0.45, "pin": True, "pin_every": 7, "free": 0.06}
+    HEROIC = {"every": 4, "crate": 0.9, "pin": True, "pin_every": 7, "free": 0.06, "kit_damage": 1.6}
     ATLAS = (
         ('Crate Drop', 'Every {v:every} turns, marks one row and drops crates on it 2 turns later for {dmg:crate} Physical damage to each party member in it.'),
         ('Pinned Under the Stock', 'Every {v:pin_every} turns, pins a party member other than the tank: out of the fight for 2 turns, or until {boss} takes {hp:free} damage.', {'when': 'pin'}),
@@ -690,7 +711,7 @@ class QuartermasterEllison(Encounter):
 class SmithmasterBellweather(Encounter):
     OWNS = ("Temper", "Molten Slag")
     NORMAL = {"every": 5, "turns": 2, "slag": 0, "temper": -60}
-    HEROIC = {"every": 5, "turns": 2, "slag": 0.07, "temper": -55, "kit_damage": 0.9}
+    HEROIC = {"every": 5, "turns": 2, "slag": 0.14, "temper": -55, "kit_damage": 0.9}
     ATLAS = (
         ('Temper', 'Every {v:every} turns, reduces the physical damage she takes by {pctp:temper} for {turns:turns}.'),
         ('Molten Slag', 'As she tempers, burns one row for {dmg:slag} Fire damage every turn for 2 turns.', {'when': 'slag'}),
@@ -726,7 +747,7 @@ class SmithmasterBellweather(Encounter):
 class MasterAtArmsPike(Encounter):
     OWNS = ("Disarm", "Riposte")
     NORMAL = {"every": 4, "weak": -50, "open": 0.2, "riposte": 0}
-    HEROIC = {"every": 4, "weak": -50, "open": 0.3, "riposte": 0.15}
+    HEROIC = {"every": 4, "weak": -50, "open": 0.6, "riposte": 0.3, "kit_damage": 1.5}
     ATLAS = (
         ('Disarm', 'Every {v:every} turns, marks the tank and strikes at their weapon 1 turn later: for 2 turns they deal {pctp:weak} less damage and take {pct:open} more.'),
         ('Riposte', 'While anyone is disarmed, every weapon attack on {boss} is answered with {dmg:riposte} Physical damage.', {'when': 'riposte'}),
@@ -771,7 +792,7 @@ class MasterAtArmsPike(Encounter):
 class Herod(Encounter):
     OWNS = ("Rushing Charge", "Whirlwind", "Bladestorm")
     NORMAL = {"every": 4, "charge": 0.3, "whirl": 0.15, "whirl_every": 3, "storm": 35}
-    HEROIC = {"every": 4, "charge": 0.65, "whirl": 0.35, "whirl_every": 3, "storm": 50}
+    HEROIC = {"every": 4, "charge": 1.2, "whirl": 0.6, "whirl_every": 3, "storm": 80, "kit_damage": 1.5}
     ATLAS = (
         ('Rushing Charge', 'Every {v:every} turns, marks a party member other than the tank and charges them 1 turn later for {dmg:charge} Physical damage.'),
         ('Whirlwind', 'From 60% health, every {v:whirl_every} turns: deals {dmg:whirl} Physical damage to each party member in the front row.'),
@@ -818,12 +839,14 @@ class Herod(Encounter):
 # ====================================================================== CATHEDRAL
 @rule("Scarlet Monastery: Cathedral")
 class TheFaithful(BossRule):
-    SKIP = ("High Inquisitor Whitemane",)        # she's the healer of the cathedral; a chaplain on top is too much
+    # the two brothers' fights only, two of six
+    # (the 17 Dec 2026 audit; Kyle: "for teaching maybe about 25-30% of the fights max? I do want variety")
+    ONLY = ("Brother Garrick Thorne", "Brother Corwin Ashe")
     NORMAL = {"hp": 0.04, "heal": 0.015}
     HEROIC = {"hp": 0.05, "heal": 0.025}
     ATLAS_NAME = 'The Faithful'
     ATLAS = (
-        ('The Faithful', "A Scarlet Chaplain stands at the boss's side and heals it for {hp:heal} every turn while he lives."),
+        ('The Faithful', "In the two brothers' fights, a Scarlet Chaplain stands at the boss's side and heals it for {hp:heal} every turn while he lives."),
     )
 
     def start(self):
@@ -848,7 +871,7 @@ class TheFaithful(BossRule):
 class BrotherGarrickThorne(Encounter):
     OWNS = ("Entangling Roots", "Bramble Eruption")
     NORMAL = {"every": 5, "turns": 1, "count": 1, "bramble": 0}
-    HEROIC = {"every": 5, "turns": 1, "count": 2, "bramble": 0.2, "kit_damage": 0.6}
+    HEROIC = {"every": 5, "turns": 1, "count": 2, "bramble": 0.2, "kit_damage": 0.45}
     ATLAS = (
         ('Entangling Roots', 'Magic. Every {v:every} turns, roots party members in place for {turns:turns}, {v:count} at a time.'),
         ('Bramble Eruption', "As they're rooted, deals {dmg:bramble} Nature damage to that row.", {'when': 'bramble'}),
@@ -992,7 +1015,7 @@ class ScarletCommanderMograine(Encounter):
     OWNS = ("Divine Shield", "Consecration")
     # kit_health on normal for the pair (5 Dec 2026, the dungeon screen): with Whitemane at once, careless 0/8, smart 3/8
     NORMAL = {"cons": 0.06, "cons_every": 4, "kit_health": 0.7, "kit_damage": 0.7}
-    HEROIC = {"cons": 0.13, "cons_every": 3}
+    HEROIC = {"cons": 0.22, "cons_every": 3, "kit_damage": 1.4}
     ATLAS = (
         ('Divine Shield', 'At 50% health, takes no damage for 2 turns.'),
         ('Consecration', 'Every {v:cons_every} turns, burns the front row for {dmg:cons} Holy damage every turn for 2 turns.'),

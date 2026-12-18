@@ -375,6 +375,8 @@ RENAMES = {
     "old_serrakis": {"Crushing Blow": "Jaws of the Deep", "Sweeping Cleave": "Tail Lash", "Enrage": "Deepwater Fury"},
     "twilight_lord_kelris": {"Shadow Rend": "Whispered Ruin", "Dark Frenzy": "The Hammer Falls"},
     "akumai": {"Crushing Blow": "Devourer's Maw", "Sweeping Cleave": "Thrashing Coils", "Enrage": "Fully Awake"},
+    # Scarlet Monastery (30-42): the kits were already each boss's own but for one Holy Fire too many
+    "brother_corwin_ashe": {"Holy Fire": "Censer Fire"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
