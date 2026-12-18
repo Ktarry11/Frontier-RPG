@@ -2132,6 +2132,27 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Bound Watcher | 10/12 / 12/12 | 8/12 / 10/12 |
 | Lord Ixarath, Breaker of Seals | 6/12 / 11/12 | 8/16 / 16/16 |
 
+### Audited: The Spire's Root, the Brace Halls and the Anchor Heart (60), 18 Dec 2026
+
+- No dungeon rule (Kyle, 11 Dec). Built on the answer rule already, so the top floor was the only one with repeats:
+  the Sentinel's race and Halverd's race, Bramm's heroic tank blow and Halverd's, the Sentinel's interrupt and
+  Halverd's.
+- **Changes**: the Sentinel's Foundation Ward wall is Sealed in the Stone (a healing absorb) and his heroic race a
+  curse slow on the healer; Halverd's Glaive is a tank vuln and Call the Spireguard a magic doom. Tolle's heroic
+  eased, Vantren's normal eased a little, Halverd's heroic raised.
+- **Open**: Morvaine's normal doesn't separate (7/12 each; a stack on the healer is the answer), the Stone Hand's
+  normal barely does (7 / 8).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Siege-Marshal Helmund Bramm | 9/12 / 11/12 | 6/12 / 9/12 |
+| The Root Sentinel | 8/12 / 11/12 | 0/12 / 12/12 |
+| Halverd, the Last Spireguard | heroic only | 6/12 / 12/12 |
+| The Stone Hand | 7/12 / 8/12 | 5/12 / 9/12 |
+| Grand Artificer Isembard Tolle | 9/12 / 9/12 | 0/12 / 8/12 |
+| Cutter-General Odalys Vantren | 6/12 / 9/12 | 0/12 / 10/12 |
+| Hierarch Cassius Morvaine | 7/12 / 7/12 | 1/12 / 9/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
