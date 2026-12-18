@@ -17250,8 +17250,17 @@
         "amount": 104,
         "cooldown": 0,
         "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Egg-Sac Slam",
+        "kind": "damage",
+        "amount": 136,
+        "cooldown": 4,
+        "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Brood Poison",
@@ -17260,44 +17269,22 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4
+        "duration": 4,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
       },
       {
-        "name": "Web Wrap",
-        "kind": "damage",
-        "amount": 70,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "agility": -16
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 136,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
+        "name": "Spray of Silk",
         "kind": "damage",
         "amount": 73,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Mother's Fury",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17305,19 +17292,11 @@
         "school": "physical",
         "duration": 30,
         "self_only": true,
-        "hp_below": 0.35,
+        "hp_below": 0.4,
         "stat_mods": {
-          "attack_power": 18
-        }
-      },
-      {
-        "name": "Bone-Breaker",
-        "kind": "damage",
-        "amount": 177,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "weaver_skitter": [
@@ -17328,59 +17307,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Entangling Silk",
-        "kind": "damage",
-        "amount": 74,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "agility": -18
-          }
-        }
-      },
-      {
-        "name": "Skitter Frenzy",
-        "kind": "damage",
-        "amount": 92,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "attack_power": 16
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
+        "name": "Hanging Bite",
         "kind": "damage",
         "amount": 148,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 19
-        }
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Weaver's Curse",
@@ -17391,79 +17327,19 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Skitter Frenzy",
         "kind": "damage",
-        "amount": 192,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
-      }
-    ],
-    "matriarch_velaxis": [
-      {
-        "name": "Widow's Bite",
-        "kind": "damage",
-        "amount": 135,
-        "cooldown": 0,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Necrotic Venom",
-        "kind": "dot",
-        "amount": 30,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "shadow",
-        "duration": 4,
-        "dispel_type": "disease",
-        "authored_mechanic": "curse"
-      },
-      {
-        "name": "Smothering Web",
-        "kind": "damage",
-        "amount": 89,
+        "amount": 92,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "agility": -16
-          }
-        }
+        "boss_rework": "audit"
       },
       {
-        "name": "Brood Call",
-        "kind": "damage",
-        "amount": 107,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 20
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 174,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Enrage",
+        "name": "Larder Hunger",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17473,17 +17349,67 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 23
-        }
+          "attack_power": 45
+        },
+        "boss_rework": "audit"
+      }
+    ],
+    "matriarch_velaxis": [
+      {
+        "name": "Widow's Bite",
+        "kind": "damage",
+        "amount": 135,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Spire-Leg Strike",
         "kind": "damage",
-        "amount": 230,
-        "cooldown": 5,
+        "amount": 174,
+        "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Widow's Kiss",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Smothering Web",
+        "kind": "damage",
+        "amount": 89,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Brood Call",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Lair Hatchling",
+          "template": "vermin_swarm",
+          "kit": "lair_hatchling",
+          "count": 2,
+          "level_offset": -2,
+          "max_alive": 3,
+          "max_casts": 4
+        },
+        "boss_rework": "audit"
       }
     ],
     "forsaken_warrior": [
