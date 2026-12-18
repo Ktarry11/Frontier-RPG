@@ -78,7 +78,7 @@ class CastellanBrevard(BastionBoss):
     Heroic: the Last Order, one great blow on the whole party, shared."""
     PHASES = (0.3,)
     PHASE_LINES = ("Brevard throws down his shield. \"No surrender!\"",)
-    KIT = (1.6, 0.75)
+    KIT = (1.3, 0.75)
     MECHS = [M("stack", "Branded a Deserter", at="back", every=(4, 3), first=2, cap=(3, 4), lasts=(8, 8),
                power=(0.14, 0.25), dispel="magic", school="holy", answer="dispel it (magic)"),
              M("ramp", "No Surrender", phase=2, cap=(6, 6), per=(8, 12)),
@@ -100,7 +100,7 @@ class BrotherCroy(BastionBoss):
 @boss("Chief Sapper Maudie Renn")
 class ChiefSapperRenn(BastionBoss):
     """Bring Down the Gallery: across a row. Buried in Rubble: someone pinned until the party digs them out."""
-    KIT = (1.8, 0.65)
+    KIT = (1.3, 0.65)
     MECHS = [M("row", "Bring Down the Gallery", every=(5, 4), first=2, turns=2, power=(0.6, 1.1)),
              M("remove", "Buried in Rubble", every=(6, 5), first=4, turns=(3, 3), free=(0.08, 0.2), dot=(0.6, 1.4)),
              M("stack", "Blackpowder Lungs", heroic=True, at="tank", every=(0, 2), first=2, cap=(0, 5),
@@ -110,7 +110,7 @@ class ChiefSapperRenn(BastionBoss):
 @boss("The Cistern Keeper")
 class TheCisternKeeper(BastionBoss):
     """Sodden: it builds on the back row until it's dispelled. Still Water: most blows glance off while it holds."""
-    KIT = (1.2, 0.85)          # a caster's hits land past armour
+    KIT = (0.9, 0.85)          # a caster's hits land past armour
     MECHS = [M("stack", "Sodden", at="back", every=(4, 3), first=2, cap=(3, 4), lasts=(8, 8), power=(0.11, 0.25),
                dispel="magic", school="frost", answer="dispel it (magic)"),
              M("wall", "Still Water", every=(6, 5), power=(-0.6, -0.7), turns=2),
@@ -122,9 +122,9 @@ class TheCisternKeeper(BastionBoss):
 class TheCrackedKeystone(BastionBoss):
     """The Keystone Drops: a warned blow on the tank. Crystal Facets: spells come back. Heroic: the Stone Settles, the
     bastion's weight on the whole party, shared."""
-    KIT = (0.85, 0.75)
-    MECHS = [M("blow", "The Keystone Drops", at="tank", every=(5, 4), first=3, turns=2, power=(2.7, 4.2)),
-             M("reflect", "Crystal Facets", every=(5, 4), first=4, turns=(2, 2), power=(0.95, 1.4)),
+    KIT = (0.45, 0.75)
+    MECHS = [M("blow", "The Keystone Drops", at="tank", every=(5, 4), first=3, turns=2, power=(1.4, 4.2)),
+             M("reflect", "Crystal Facets", every=(5, 4), first=4, turns=(2, 2), power=(0.35, 1.4)),
              M("soak", "The Stone Settles", heroic=True, every=(0, 6), turns=2, power=(0.0, 3.8))]
 
 
@@ -132,7 +132,7 @@ class TheCrackedKeystone(BastionBoss):
 class EngineerCommanderQuell(BastionBoss):
     """Demolition Crews: his crews come to finish the job. Detonation Order: the whole party pays if he gets it off.
     Heroic: the Charges Are Set, harder every turn once they are."""
-    KIT = (1.3, 0.7)
+    KIT = (0.9, 0.7)
     MECHS = [M("summon", "Demolition Crews", every=(7, 6), first=2, creature="Demolition Crewman", count=(2, 3),
                hp=(0.05, 0.05), damage=(0.6, 0.6)),
              M("cast", "Detonation Order", every=(6, 5), first=4, window=2, power=(0.3, 1.2), school="fire"),
