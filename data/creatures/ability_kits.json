@@ -46552,7 +46552,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Shield Crack",
@@ -46560,7 +46560,8 @@
         "amount": 393,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Bar the Gate",
@@ -46568,7 +46569,8 @@
         "amount": 582,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Shield Sweep",
@@ -46577,7 +46579,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Warden's Stance",
@@ -46593,7 +46596,8 @@
             "physical_damage_taken_pct": -40,
             "magic_damage_taken_pct": -15
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Gate Holds",
@@ -46607,17 +46611,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 128
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Whirlwind",
+        "name": "Gate Sweep",
         "kind": "damage",
         "amount": 426,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_crusher": [
@@ -46628,7 +46633,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -46646,7 +46651,8 @@
         "amount": 281,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Stamp",
@@ -46654,7 +46660,8 @@
         "amount": 416,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Shrapnel",
@@ -46663,7 +46670,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Overpressure",
@@ -46677,16 +46685,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 128
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Plate Shear",
         "kind": "damage",
         "amount": 576,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "smelter_master_vaud": [
@@ -46763,7 +46772,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -46780,7 +46789,8 @@
         "amount": 290,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Packed in Tight",
@@ -46788,7 +46798,8 @@
         "amount": 429,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Detonation",
@@ -46797,7 +46808,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Last Keg",
@@ -46811,17 +46823,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 132
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Wave",
+        "name": "Blast Wave",
         "kind": "damage",
         "amount": 314,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "overseer_grall": [
@@ -46832,7 +46845,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Docked Pay",
@@ -46840,7 +46853,8 @@
         "amount": 290,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Make an Example",
@@ -46848,7 +46862,8 @@
         "amount": 429,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Reading the Ledger",
@@ -46857,7 +46872,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Same Again",
@@ -46872,7 +46888,8 @@
           "stat_mods": {
             "attack_power": 49
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Nobody Leaves",
@@ -46886,17 +46903,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 132
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Whirlwind",
+        "name": "Round the Hall",
         "kind": "damage",
         "amount": 314,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "forge_lord_darrok": [
@@ -46907,7 +46925,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Bellows Roar",
@@ -46915,7 +46933,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Quenching Strike",
@@ -46923,7 +46942,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Forge Breath",
@@ -46932,7 +46952,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Quenched in Magic",
@@ -46951,7 +46972,7 @@
           },
           "absorb": 340
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "White Heat",
@@ -46965,16 +46986,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Lance",
+        "name": "Anvil Spark",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_iron_mask": [
@@ -46985,7 +47007,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Masked Silence",
@@ -46993,7 +47015,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Iron Brow",
@@ -47001,7 +47024,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Sermon of Rivets",
@@ -47010,7 +47034,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Nothing Gets In",
@@ -47025,7 +47050,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Visor Down",
@@ -47043,7 +47069,7 @@
           },
           "absorb": 272
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Unmasked",
@@ -47057,16 +47083,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Savage Rend",
+        "name": "Rivet Gun",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_ashwretch_brood": [
@@ -47143,7 +47170,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Burrowing Young",
@@ -47151,7 +47178,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Tunnel Charge",
@@ -47159,7 +47187,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Cave-In",
@@ -47168,7 +47197,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Carapace",
@@ -47183,7 +47213,8 @@
           "stat_mods": {
             "armor": 900
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Queen Digs Deep",
@@ -47197,17 +47228,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Cleaving Sweep",
+        "name": "Mandible Sweep",
         "kind": "damage",
         "amount": 323,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "flamespeaker_maud": [
@@ -47218,7 +47250,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -47235,7 +47267,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Kindle",
@@ -47243,7 +47276,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Wreathed",
@@ -47252,7 +47286,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "The Fire Answers",
@@ -47266,16 +47301,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Lance",
+        "name": "Tongue of Fire",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_shadow_of_the_forge": [
@@ -47286,7 +47322,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -47306,7 +47342,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Banked Coals",
@@ -47314,7 +47351,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Choking Smoke",
@@ -47323,7 +47361,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "It Will Not Go Out",
@@ -47337,16 +47376,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Burst",
+        "name": "Soot Burst",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "thane_morrun_the_unmade": [

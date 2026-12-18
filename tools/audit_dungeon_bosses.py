@@ -475,6 +475,16 @@ RENAMES = {
     "the_standing_wave": {"Frost Lance": "Ice Spine", "Blizzard": "Freezing Spray"},
     "the_thirst": {"Arcane Burst": "Gulp", "Arcane Wave": "Heat Shimmer", "Arcane Overload": "The Fourth Year",
                    "Arcane Storm": "Dust Storm"},
+    # Khaz Varun (52-54)
+    "gatewarden_hrun": {"Whirlwind": "Gate Sweep"},
+    "the_crusher": {"Brutal Cleave": "Plate Shear"},
+    "powderkeg_nix": {"Flame Wave": "Blast Wave"},
+    "overseer_grall": {"Whirlwind": "Round the Hall"},
+    "forge_lord_darrok": {"Flame Lance": "Anvil Spark"},
+    "the_iron_mask": {"Savage Rend": "Rivet Gun"},
+    "the_rock_borer_queen": {"Cleaving Sweep": "Mandible Sweep"},
+    "flamespeaker_maud": {"Flame Lance": "Tongue of Fire"},
+    "the_shadow_of_the_forge": {"Shadow Burst": "Soot Burst"},
     # the galleon (49-52)
     "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
     "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},

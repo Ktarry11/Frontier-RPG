@@ -8,7 +8,9 @@ was each boss's heroic twist now runs on normal too, at its normal number: two m
 
 RULES
   Khaz Varun          Forge-Quench: the boss is quenched in a ward every few turns; break it in two turns or it
-                      bursts as fire across the party (burst on time).
+                      bursts as fire across the party (burst on time). Since the 18 Dec 2026 audit it runs at the
+                      smelter, the forge and the fire-rites only (Vaud, Darrok, Maud); with twelve bosses no answer
+                      comes up more than twice, and never in neighbouring fights.
   Jaedenar            Doom: a curse on someone; if it's still on them after three turns it lands as a heavy hit
                       (heroic: and an imp comes through). Remove the curse.
   The Royal Hive      The Swarm Rises: silithid swarmers pour in every few turns, each one nibbling the whole party
@@ -38,6 +40,8 @@ class B4(Patterned):
 # ====================================================================== RULES
 @rule("Khaz Varun, the Black Hollow")
 class ForgeQuench(BossRule):
+    # the city's fire, at the smelter, the forge and the fire-rites (18 Dec 2026 audit: three fights of twelve)
+    ONLY = ("Smelter-Master Vaud", "Forge-Lord Darrok", "Flamespeaker Maud")
     NORMAL = {"every": 6, "ward": 0.05, "burst": 0.18}
     HEROIC = {"every": 5, "ward": 0.07, "burst": 0.38}
 
@@ -236,83 +240,105 @@ class TakingNotes(BossRule):
 # ====================================================================== KHAZ VARUN, THE BLACK HOLLOW
 @boss("Gatewarden Hrun")
 class GatewardenHrun(B4):
+    """Bar the Gate (hold the burst) and Shield Crack, blow after blow on the tank until someone else covers them."""
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"kit_health": 0.69}
-    KIT = (0.95, 1.4)
+    KIT = (1.71, 1.4)
     MECHS = [M("wall", "Bar the Gate", every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("blow", "Shield Crack", every=(4, 4), at="tank", turns=1, power=(0.4, 0.8),
-               open=(0.2, 0.25), answer="defensive cooldown")]
+             M("vuln", "Shield Crack", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15))]
 
 
 @boss("The Crusher")
 class TheCrusher(B4):
-    KIT = (0.95, 1.4)
-    MECHS = [M("blow", "Piston Fall", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True,
-               answer="defensive cooldown"),
+    """Piston Fall at the tank two turns out (brace, or they're stunned) and Shrapnel on one row (brace)."""
+    KIT = (2.48, 1.4)
+    MECHS = [M("blow", "Piston Fall", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True, spill=(0.5, 0.6),
+               punish=(15, 15), answer="defensive cooldown"),
              M("row", "Shrapnel", every=(5, 5), power=(0.3, 0.35))]
 
 
 @boss("Smelter-Master Vaud")
 class SmelterMasterVaud(B4):
-    KIT = (0.7, 0.75)
-    MECHS = [M("row", "Spill the Crucible", every=(4, 4), turns=2, power=(0.3, 0.6), school="fire"),
-             M("adds", "Call the Slag", creatures=("Slag Ooze",), per=(10, 15))]
+    """Forge-Quench (the city's rule) runs in his fight, and the slag he calls drives him (kill it)."""
+    KIT = (1.2, 0.75)
+    MECHS = [M("adds", "Call the Slag", creatures=("Slag Ooze",), per=(10, 15))]
 
 
 @boss("Powderkeg Nix")
 class PowderkegNix(B4):
-    KIT = (0.7, 1.0)
-    MECHS = [M("cast", "Detonation", every=(5, 4), power=(0.2, 0.45), school="fire"),
-             M("blow", "Thrown Charge", every=(4, 4), at="other", turns=1, power=(0.3, 0.6),
-               splash=(0.1, 0.2), school="fire")]
+    """Detonation, gathered on everyone (interrupt it), and Thrown Charge at someone marked (brace them; unbraced, it
+    carries through their row)."""
+    KIT = (0.88, 1.0)
+    MECHS = [M("cast", "Detonation", every=(5, 4), power=(0.2, 0.45), school="fire", punish=(0, 12)),
+             M("blow", "Thrown Charge", every=(4, 4), at="other", turns=1, power=(0.3, 0.6), spill=(0.3, 0.5),
+               school="fire", punish=(0, 12))]
 
 
 @boss("Overseer Grall")
 class OverseerGrall(B4):
-    MECHS = [M("blow", "Make an Example", every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7)),
-             M("stack", "Docked Pay", every=(4, 4), at="other", cap=(3, 3), stat="damage_dealt_pct",
-               per=(-10, -10), dispel="magic", answer="dispel the magic")]
+    """Docked Pay, a stacking weakness (a magic dispel), and Chained to the Line: someone shackled until healing
+    frees them (a healing absorb)."""
+    KIT = (1.93, 1.0)
+    MECHS = [M("stack", "Docked Pay", every=(4, 4), at="other", cap=(3, 3), stat="damage_dealt_pct",
+               per=(-25, -25), dispel="magic", answer="dispel the magic"),
+             M("absorb", "Chained to the Line", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.6, 0.8), school="physical", punish=(8, 15))]
 
 
 @boss("Forge-Lord Darrok")
 class ForgeLordDarrok(B4):
-    MECHS = [M("stack", "White Heat", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="fire",
-               dispel="magic", answer="dispel the magic"),
-             M("cast", "Forge Breath", every=(5, 5), power=(0.2, 0.4), school="fire")]
+    """Forge-Quench (the city's rule) runs at his anvil, and Forge Breath rolls over everyone, shared (all brace)."""
+    KIT = (1.02, 1.0)
+    MECHS = [M("soak", "Forge Breath", every=(5, 5), first=2, turns=(2, 2), power=(1.2, 2.2), school="fire")]
 
 
 @boss("The Iron Mask")
 class TheIronMask(B4):
-    KIT = (0.85, 1.4)
-    MECHS = [M("cast", "Sermon of Rivets", every=(5, 4), effect="silence", turns=(2, 2)),
-             M("wall", "Visor Down", every=(6, 6), power=(-0.5, -0.5), turns=2)]
+    """Sermon of Rivets, gathered (interrupt it or every caster is silenced), and the Polished Visor: spells cast at
+    it come back (casters hold)."""
+    KIT = (2.51, 1.4)
+    MECHS = [M("cast", "Sermon of Rivets", every=(5, 4), effect="silence", turns=(3, 3), punish=(15, 15)),
+             M("reflect", "Polished Visor", every=(6, 6), first=4, turns=(2, 2), power=(0.35, 0.45))]
 
 
 @boss("The Ashwretch Brood")
 class TheAshwretchBrood(B4):
-    KIT = (0.75, 0.75)
+    """More of Them: each ash-wretch alive drives the Brood (kill them), and Ash Lung, a sickness that jumps from one of
+    the party to the next (cure the disease)."""
+    KIT = (1.46, 0.75)
     MECHS = [M("adds", "More of Them", creatures=("Ash-Wretch",), per=(12, 20)),
-             M("row", "Pile On", every=(5, 5), power=(0.3, 0.4))]
+             M("spread", "Ash Lung", every=(4, 3), first=2, power=(0.08, 0.1), dispel="disease", school="nature")]
 
 
 @boss("The Rock-Borer Queen")
 class TheRockBorerQueen(B4):
-    MECHS = [M("remove", "Cave-In", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05)),
-             M("row", "Tunnel Charge", every=(5, 5), power=(0.3, 0.4))]
+    """Cave-In: someone buried until healing digs them out (a healing absorb), and Tunnel Charge through one row
+    (brace)."""
+    KIT = (1.62, 1.0)
+    MECHS = [M("absorb", "Cave-In", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="physical", punish=(8, 15)),
+             M("row", "Tunnel Charge", every=(5, 5), power=(0.3, 0.4), punish=(0, 12))]
 
 
 @boss("Flamespeaker Maud")
 class FlamespeakerMaud(B4):
-    KIT = (0.75, 0.75)
-    MECHS = [M("cast", "The Fire Answers", every=(5, 4), at="healer", effect="hit", power=(0.4, 0.8), school="fire"),
-             M("hold", "Wreathed", every=(6, 6), count=(1, 2), turns=(1, 1))]
+    """Forge-Quench (the city's rule) runs in her fight, and The Fire Answers: a countdown of fire on someone (a magic
+    dispel takes it; brace when it falls)."""
+    KIT = (1.03, 0.75)
+    MECHS = [M("doom", "The Fire Answers", every=(5, 5), first=2, turns=(3, 3), power=(0.45, 1.2), spill=(0.25, 0.5),
+               dispel="magic", school="fire", punish=(5, 15))]
 
 
 @boss("The Shadow of the Forge")
 class TheShadowOfTheForge(B4):
-    KIT = (0.75, 0.5)
-    MECHS = [M("hold", "Soot in the Eyes", every=(5, 5), count=(1, 2), turns=(1, 1)),
-             M("cast", "Choking Smoke", every=(6, 5), power=(0.2, 0.35), school="shadow")]
+    """Soot in the Eyes slows someone (remove the curse), and Smothering, the smoke closing on the tank turn after turn
+    until someone else covers them."""
+    KIT = (0.94, 0.5)
+    MECHS = [M("slow", "Soot in the Eyes", every=(5, 5), first=2, at="healer", power=(45, 60), turns=(4, 4),
+               dispel="curse"),
+             M("vuln", "Smothering", every=(2, 2), first=3, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), school="shadow", punish=(8, 15))]
 
 
 @boss("Thane Morrun the Unmade")
@@ -320,7 +346,9 @@ class ThaneMorrun(B4):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"To me, the garrison!\" Molten shapes climb out of the walls.",
                    "The stone takes more of him. He stops feeling the blows.")
-    MECHS = [M("blow", "Oath-Breaker", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.25)),
+    KIT = (2.36, 1.0)
+    MECHS = [M("blow", "Oath-Breaker", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), open=(0.2, 0.25),
+               spill=(0.3, 0.5), punish=(8, 12)),
              M("summon", "Call the Garrison", phase=2, every=(1, 1), creature="Molten Thane", count=(2, 2),
                hp=(0.05, 0.06), damage=(0.5, 0.6)),
              M("ramp", "Half-Fused with Stone", phase=3, per=(6, 9), cap=(6, 6)),
