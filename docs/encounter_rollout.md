@@ -1824,6 +1824,31 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Lord-Keeper Aubrec Thrane | 9/12 / 10/12 | 0/12 / 11/12 |
 | Lieutenant Kessa Marrak (heroic) | | 5/12 / 7/12 |
 
+### Audited: The Royal Hive (54-56), 18 Dec 2026
+
+- **The rule** (the swarm rises, clear it) ran in all six fights; it runs in the Brood Nurse's only now (her larva,
+  a second kill-the-adds, are dropped). Its normal nibble rose (0.015 to 0.025 a swarmer) so clearing it is worth
+  the time.
+- **Answers**, none repeat on normal: hold the burst and cover the tank (Kasz'ar: Sentence of the Hive is a vuln); the
+  swarm and interrupt (the Nurse); heal a captive free and brace the row (Vex'ith: Seal in Amber was a removal broken
+  by damage); brace the marked and everyone braces (Ruzzak); brace the tank and cure a poison (the Consort: his Living
+  Wall, a second wall, is Consort's Venom); interrupt, the guard, a race and a magic doom (Ahn'thera: The Queen's
+  Judgement at the lowest, the rotation's answer, is a doom).
+- **Open**: Ahn'thera's and the Nurse's careful parties play slower (clearing adds, interrupting) and her last phase
+  is a race, so pushing her damage up made careful parties lose more than careless ones, on both modes. That's a
+  sim limit as much as a fight problem: her numbers sit where both are sane (close to trivial). The Consort's fight is
+  short (about 30 turns) and doesn't separate on either mode. Kasz'ar's heroic separates weakly.
+- **Kits**: Brutal Cleave, Thorn Burst, Whirlwind and Crushing Blow renamed.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Hive-Warden Kasz'ar | 9/12 / 12/12 | 6/12 / 8/12 |
+| The Brood Nurse | 7/12 / 5/12 | 1/12 / 7/12 |
+| Resin-Mother Vex'ith | 7/12 / 11/12 | 1/12 / 10/12 |
+| Tunnel-King Ruzzak | 5/12 / 9/12 | 7/12 / 9/12 |
+| Royal Consort Zhir'ak | 9/12 / 8/12 | 9/12 / 8/12 |
+| Hive-Mother Ahn'thera | 12/12 / 11/12 | 11/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

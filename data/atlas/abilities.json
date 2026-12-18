@@ -17511,27 +17511,27 @@
   "normal": [
    {
     "name": "Warden's Scythe",
-    "text": "Deals 671 Physical damage to one party member. Below 40% health, protects itself."
+    "text": "Deals 1,272 Physical damage to one party member. Below 40% health, protects itself."
    },
    {
     "name": "Barred Way",
-    "text": "Deals 1,771 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,354 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Sweep the Threshold",
-    "text": "Deals 820 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,553 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "The Warden Will Not Fall",
     "text": "Increases attack power by 136 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Brutal Cleave",
-    "text": "Deals 3,628 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Threshold Cleave",
+    "text": "Deals 6,869 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 264 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 500 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Carapace Locks",
@@ -17539,33 +17539,33 @@
    },
    {
     "name": "Sentence of the Hive",
-    "text": "Marks the tank and strikes 2 turns later for 2,671 Physical damage."
+    "text": "Each use adds a stack to the tank: 10% more damage taken per stack. At 4 stacks it strikes the tank for 5,343 Physical damage, 40% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Hive-Warden Kasz'ar deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Warden's Scythe",
-    "text": "Deals 1,401 Physical damage to one party member. Below 40% health, protects itself."
+    "text": "Deals 4,719 Physical damage to one party member. Below 40% health, protects itself."
    },
    {
     "name": "Barred Way",
-    "text": "Deals 3,695 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 12,441 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Sweep the Threshold",
-    "text": "Deals 1,710 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 5,758 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "The Warden Will Not Fall",
     "text": "Increases attack power by 136 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Brutal Cleave",
-    "text": "Deals 7,566 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Threshold Cleave",
+    "text": "Deals 25,475 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 552 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 1,859 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Carapace Locks",
@@ -17573,7 +17573,7 @@
    },
    {
     "name": "Sentence of the Hive",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,779 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Hive-Warden Kasz'ar deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -17581,19 +17581,19 @@
   "normal": [
    {
     "name": "Feeding Tube",
-    "text": "Deals 307 Nature damage to one party member."
+    "text": "Deals 471 Nature damage to one party member."
    },
    {
     "name": "Spit Royal Jelly",
-    "text": "Deals 811 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,244 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Smother",
-    "text": "Deals 1,199 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,839 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Brood Stench",
-    "text": "Deals 331 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 508 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Every Egg at Once",
@@ -17601,23 +17601,19 @@
    },
    {
     "name": "Thunderclap",
-    "text": "Deals 470 Nature damage to every party member. Cooldown: 7 turns."
+    "text": "Deals 721 Nature damage to every party member. Cooldown: 7 turns."
    },
    {
     "name": "Poison Cloud",
-    "text": "Poison. Deals 120 Nature damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Poison. Deals 184 Nature damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Venom Spray",
-    "text": "Deals 276 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
-   },
-   {
-    "name": "Wake the Clutch",
-    "text": "Each Brood Larva alive increases the damage The Brood Nurse deals by 8%."
+    "text": "Deals 423 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
    },
    {
     "name": "Feed on the Clutch",
-    "text": "Casts for 2 turns, then heals The Brood Nurse for 2,033."
+    "text": "Casts for 2 turns, then heals The Brood Nurse for 2,033. Each time it lands unanswered, the Brood Nurse deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -17654,12 +17650,8 @@
     "text": "Deals 592 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
    },
    {
-    "name": "Wake the Clutch",
-    "text": "Each Brood Larva alive increases the damage The Brood Nurse deals by 12%."
-   },
-   {
     "name": "Feed on the Clutch",
-    "text": "Casts for 2 turns, then heals The Brood Nurse for 12,478."
+    "text": "Casts for 2 turns, then heals The Brood Nurse for 12,478. Each time it lands unanswered, the Brood Nurse deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -17686,12 +17678,12 @@
     "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Thorn Burst",
+    "name": "Resin Burst",
     "text": "Deals 555 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Seal in Amber",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Resin-Mother Vex'ith takes 3,224 damage."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Resin-Mother Vex'ith deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Acid Rain",
@@ -17720,16 +17712,16 @@
     "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Thorn Burst",
+    "name": "Resin Burst",
     "text": "Deals 1,537 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Seal in Amber",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Resin-Mother Vex'ith takes 8,991 damage."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Resin-Mother Vex'ith deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Acid Rain",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,581 Nature damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,807 Nature damage to each party member in it."
    }
   ]
  },
@@ -17737,69 +17729,69 @@
   "normal": [
    {
     "name": "Grinding Maw",
-    "text": "Deals 792 Physical damage to one party member."
+    "text": "Deals 2,686 Physical damage to one party member."
    },
    {
     "name": "Tunnel Collapse",
-    "text": "Deals 2,089 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,083 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Burrow",
-    "text": "Deals 2,021 Physical damage to one party member. Shields Tunnel-King Ruzzak for 420 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
+    "text": "Deals 6,850 Physical damage to one party member. Shields Tunnel-King Ruzzak for 420 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
    },
    {
     "name": "King of the Deep",
     "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 1,355 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Tunnel Spin",
+    "text": "Deals 4,594 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 312 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "The Floor Gives Way",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,882 Physical damage to each party member in it."
+    "text": "Deals 1,060 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Burst From Below",
-    "text": "Marks a party member other than the tank and strikes 1 turn later for 2,196 Physical damage."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 2,196 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, Tunnel-King Ruzzak deals 6% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Floor Gives Way",
+    "text": "After 2 turns, deals 7,530 Physical damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Grinding Maw",
-    "text": "Deals 1,805 Physical damage to one party member."
+    "text": "Deals 6,500 Physical damage to one party member."
    },
    {
     "name": "Tunnel Collapse",
-    "text": "Deals 4,759 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 17,133 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Burrow",
-    "text": "Deals 4,604 Physical damage to one party member. Shields Tunnel-King Ruzzak for 420 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
+    "text": "Deals 16,576 Physical damage to one party member. Shields Tunnel-King Ruzzak for 420 damage. Turns 100% of physical damage taken into a shield. Cooldown: 6 turns."
    },
    {
     "name": "King of the Deep",
     "text": "Increases attack power by 140 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Whirlwind",
-    "text": "Deals 3,088 Physical damage to every party member. Cooldown: 5 turns."
+    "name": "Tunnel Spin",
+    "text": "Deals 11,118 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 712 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
-   },
-   {
-    "name": "The Floor Gives Way",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,711 Physical damage to each party member in it."
+    "text": "Deals 2,566 Physical damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Burst From Below",
-    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Physical damage."
+    "text": "Marks a party member other than the tank and strikes 1 turn later for 3,163 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Tunnel-King Ruzzak deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Floor Gives Way",
+    "text": "After 2 turns, deals 9,942 Physical damage shared evenly across the party."
    }
   ]
  },
@@ -17807,23 +17799,23 @@
   "normal": [
    {
     "name": "Royal Talon",
-    "text": "Deals 510 Nature damage to one party member. Hive-Mother Ahn'thera survives the next killing blow."
+    "text": "Deals 1,157 Nature damage to one party member. Hive-Mother Ahn'thera survives the next killing blow."
    },
    {
     "name": "Command the Swarm",
-    "text": "Deals 1,344 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,046 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Hive Song",
-    "text": "Deals 622 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,410 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Poison Cloud",
-    "text": "Poison. Deals 201 Nature damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Poison. Deals 455 Nature damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Venom Spray",
-    "text": "Deals 459 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
+    "text": "Deals 1,041 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
    },
    {
     "name": "Deafening Screech",
@@ -17839,29 +17831,29 @@
    },
    {
     "name": "The Queen's Judgement",
-    "text": "Marks the most wounded party member and strikes 1 turn later for 2,510 Physical damage."
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 3,765 Nature damage to them, and 30% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Hive-Mother Ahn'thera deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Royal Talon",
-    "text": "Deals 1,268 Nature damage to one party member. Hive-Mother Ahn'thera survives the next killing blow."
+    "text": "Deals 2,390 Nature damage to one party member. Hive-Mother Ahn'thera survives the next killing blow."
    },
    {
     "name": "Command the Swarm",
-    "text": "Deals 3,342 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,297 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Hive Song",
-    "text": "Deals 1,547 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,916 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Poison Cloud",
-    "text": "Poison. Deals 500 Nature damage to every party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Poison. Deals 943 Nature damage to every party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Venom Spray",
-    "text": "Deals 1,141 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
+    "text": "Deals 2,151 Nature damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 6 turns."
    },
    {
     "name": "Deafening Screech",
@@ -17877,7 +17869,7 @@
    },
    {
     "name": "The Queen's Judgement",
-    "text": "Marks the most wounded party member and strikes 1 turn later for 3,615 Physical damage."
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 5,423 Nature damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Hive-Mother Ahn'thera deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -17885,77 +17877,85 @@
   "normal": [
    {
     "name": "Twin Scythes",
-    "text": "Deals 762 Physical damage to one party member. Reflects 15% of physical melee damage back at the attacker."
+    "text": "Deals 3,658 Physical damage to one party member. Reflects 15% of physical melee damage back at the attacker."
    },
    {
     "name": "Guard the Queen",
-    "text": "Deals 2,007 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 9,633 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Cleave the Court",
-    "text": "Deals 928 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,459 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Living Wall",
+    "text": "Deals 6,582 Physical damage to one party member. Also increases Royal Consort Zhir'ak's armour by 700 for 4 turns. Cooldown: 4 turns."
    },
    {
     "name": "For the Queen",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 4,114 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Scythe Crush",
+    "text": "Deals 19,747 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 300 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 1,441 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Mortal Sweep",
-    "text": "Deals 685 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+    "text": "Deals 3,292 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
    },
    {
     "name": "Consort's Verdict",
-    "text": "Marks the tank and strikes 2 turns later for 2,823 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 2,823 Physical damage. If the target isn't braced, 30% of the damage carries to everyone else in their row. Each time it lands unanswered, Royal Consort Zhir'ak deals 8% more damage for the rest of the fight."
    },
    {
-    "name": "Living Wall",
-    "text": "Reduces damage taken by 50% for 2 turns."
+    "name": "Consort's Venom",
+    "text": "Poison. Stacks on a party member other than the tank: deals 188 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns."
    }
   ],
   "heroic": [
    {
     "name": "Twin Scythes",
-    "text": "Deals 1,457 Physical damage to one party member. Reflects 15% of physical melee damage back at the attacker."
+    "text": "Deals 6,091 Physical damage to one party member. Reflects 15% of physical melee damage back at the attacker."
    },
    {
     "name": "Guard the Queen",
-    "text": "Deals 3,838 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 16,046 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Cleave the Court",
-    "text": "Deals 1,777 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 7,430 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Living Wall",
+    "text": "Deals 10,968 Physical damage to one party member. Also increases Royal Consort Zhir'ak's armour by 700 for 4 turns. Cooldown: 4 turns."
    },
    {
     "name": "For the Queen",
     "text": "Increases attack power by 144 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 7,867 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Scythe Crush",
+    "text": "Deals 32,888 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Rending Wounds",
-    "text": "Deals 574 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
+    "text": "Deals 2,404 Physical damage to every party member every turn for 4 turns. Cooldown: 8 turns."
    },
    {
     "name": "Mortal Sweep",
-    "text": "Deals 1,311 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
+    "text": "Deals 5,482 Physical damage to every party member. Also reduces the target's healing taken by 20% for 3 turns. Cooldown: 9 turns."
    },
    {
     "name": "Consort's Verdict",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. If the target isn't braced, 50% of the damage carries to everyone else in their row. Each time it lands unanswered, Royal Consort Zhir'ak deals 12% more damage for the rest of the fight."
    },
    {
-    "name": "Living Wall",
-    "text": "Reduces damage taken by 50% for 2 turns."
+    "name": "Consort's Venom",
+    "text": "Poison. Stacks on a party member other than the tank: deals 203 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns."
    }
   ]
  },

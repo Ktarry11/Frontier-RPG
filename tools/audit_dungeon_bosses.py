@@ -493,6 +493,11 @@ RENAMES = {
     "the_entropic_horror": {"Wave of Dread": "Wave of Unmaking"},
     "doomlord_kazrak": {"Flame Wave": "Legion Fire"},
     "grimbark_the_chained": {"Corrosive Spit": "Fel Sap"},
+    # the Royal Hive (54-56)
+    "hive_warden_kaszar": {"Brutal Cleave": "Threshold Cleave"},
+    "resin_mother_vexith": {"Thorn Burst": "Resin Burst"},
+    "tunnel_king_ruzzak": {"Whirlwind": "Tunnel Spin"},
+    "royal_consort_zhirak": {"Crushing Blow": "Scythe Crush"},
     # the galleon (49-52)
     "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
     "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},
@@ -561,6 +566,8 @@ BLOODSAIL_LORE = {
 DROPS = {
     "ironaya": ("Custodians, Wake",),
     "archaedas": ("Rise, Stewards",),
+    # the Royal Hive: the swarm is the Brood Nurse's own now; her larva were a second kill-the-adds
+    "the_brood_nurse": ("Wake the Clutch",),
     # the Lashings: Rake's fight answers to a curse and a disease now; her rats were a taunt check
     "captain_ardessa_rake": ("Call the Rats",),
 }
