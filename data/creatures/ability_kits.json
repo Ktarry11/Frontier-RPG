@@ -161691,6 +161691,30 @@
           "is_stun": true,
           "stat_mods": {}
         }
+      },
+      {
+        "name": "Burning Fuse",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "One Last Charge",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
       }
     ],
     "the_old_faceter": [
@@ -161718,6 +161742,35 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true
+      },
+      {
+        "name": "Grit in the Eyes",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "hit_chance": -15
+          }
+        }
+      },
+      {
+        "name": "Overdriven",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 25
+        }
       }
     ],
     "the_slurry": [
@@ -161750,6 +161803,30 @@
           "stat_mods": {
             "haste": -12
           }
+        }
+      },
+      {
+        "name": "Clinging Silt",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      },
+      {
+        "name": "Swollen with Silt",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 27
         }
       }
     ],
@@ -161784,6 +161861,25 @@
             "hit_chance_spell": -20
           }
         }
+      },
+      {
+        "name": "Shattering Chorus",
+        "kind": "damage",
+        "amount": 94,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Lingering Note",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
       }
     ],
     "crew_boss_maud_varrow": [
@@ -161825,6 +161921,29 @@
         "cooldown": 9,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Crew Swing",
+        "kind": "damage",
+        "amount": 99,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Varrow's Temper",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "the_lens_warden": [
@@ -161852,6 +161971,35 @@
         "mana_cost": 0,
         "school": "arcane",
         "is_aoe": true
+      },
+      {
+        "name": "Blinding Flare",
+        "kind": "damage",
+        "amount": 85,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "arcane",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Nine Hundred Years",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "tunnel_mother_krick": [
@@ -161880,6 +162028,29 @@
         "school": "physical",
         "duration": 4,
         "dispel_type": "bleed"
+      },
+      {
+        "name": "Thrash",
+        "kind": "damage",
+        "amount": 99,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Brood Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "ascendancy_digger": [
