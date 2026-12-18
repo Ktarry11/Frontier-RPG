@@ -428,6 +428,12 @@ RENAMES = {
     "groms_void_handmaiden": {"Shadow Rend": "Hollowing Touch", "Dark Frenzy": "Void Hunger"},
     "groms_felguard_overseer": {"Shadow Rend": "Fel Lash", "Dark Frenzy": "Overseer's Wrath"},
     "groms_lord_nightmare": {"Shadow Rend": "Unmaking", "Dark Frenzy": "The Dream Turns"},
+    # Plague Depths (30-34): Shadow Rend and Dark Frenzy again
+    "pd_plagueweaver_vex": {"Shadow Rend": "Threadbare Touch", "Dark Frenzy": "Weave Faster"},
+    "pd_infected_noble": {"Dark Frenzy": "Noblesse Rots"},
+    "pd_plague_keeper_voss": {"Shadow Rend": "Archivist's Grip"},
+    "pd_vile_plague_abomination": {"Dark Frenzy": "Stitches Pop"},
+    "pd_dark_sorcerer_zulketh": {"Shadow Rend": "Necrotic Lash", "Dark Frenzy": "The Plague Heart Beats"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}

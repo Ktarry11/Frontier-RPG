@@ -29,7 +29,8 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
 - No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
   Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike), Warden-Captain
-  Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile; Sarth and Morrow a little soft.
+  Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile, Plagueweaver Vex, Zul'keth, the First Trial; Sarth and
+  Morrow a little soft.
 
 **Systems**
 - The sim's careless party still keeps DoTs up and taunts in its rotation; a "careless" that drops those would read
@@ -1452,6 +1453,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Vorgrun: Frozen Deep | Skaldi / Fenrok / Shiver-Wyrm / Ulvgrim / Hrimthal / Titan's Breath (heroic) | 0/10, 6/12, 2/10, 9/9, 4/9, 1/10 |
 | Admiralty: Slipways | Quaile / Riveting Engine / Severin Ash / Sarth / Fenn (heroic) | 7/8, 7/9, 6/11, 9/10, 0/10 |
 | Admiralty: Flagship | Morrow / Vantry / Shrike / Anchor Heart / Sallow / Teale (heroic) | 9/11, 0/8, 5/9, 0/12, 3/8, 6/8 |
+
+### Audited: Plague Depths (30-34), 18 Dec 2026
+
+- **The rule** (the plague, cure the disease) ran in all five fights; it runs in Plague Keeper Voss's (his
+  Transmission needs the plague to burst) and Zul'keth's (his power grows with every stack). Two of five, a little
+  over Kyle's 25-30%, because those two fights are built on it.
+- **Answers** were already distinct (interrupt, decurse, cure, shields ahead, magic dispel and a race).
+- **Kits**: Shadow Rend and Dark Frenzy renamed per boss.
+- **Heroic** was trivial; heavier kits and mechanics. **On the open list**: Plagueweaver Vex, Zul'keth and the First
+  Trial (heroic only) sit at a moderate difficulty with no separation.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Plagueweaver Vex | 12/12 / 12/12 | 7/12 / 7/12 |
+| The Infected Noble | 12/12 / 12/12 | 5/12 / 12/12 |
+| Plague Keeper Voss | 12/12 / 12/12 | 3/12 / 11/12 |
+| Vile Plague Abomination | 11/12 / 12/12 | 7/12 / 12/12 |
+| Dark Sorcerer Zul'keth | 12/12 / 12/12 | 8/12 / 8/12 |
+| The First Trial (heroic) | | 7/12 / 8/12 |
 
 ## Feedback
 
