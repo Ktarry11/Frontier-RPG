@@ -2,7 +2,8 @@
 The Eldest Sequoia (30-33, with the Eldest's Crown as its upper floor): the Venture Co. cutting into the oldest tree in
 the world. docs/encounter_rollout.md, batch 2. One dungeon, one entrance: the Crown is only reached from inside.
 
-The rule: falling timber. Every few boss turns the Venture Co.'s cutting brings a branch down on one row, a turn's
+The rule: falling timber, in Rigboss Gazzle's and the Eldest's fights only since the 18 Dec 2026 audit. Every few boss
+turns the Venture Co.'s cutting brings a branch down on one row, a turn's
 warning ahead. A shield or a defensive halves it. The Eldest Sequoia teaches reading the warning and bracing the right
 people.
 Every heroic (level 60) adds a twist.
@@ -17,9 +18,9 @@ Every heroic (level 60) adds a twist.
                              the Branch, the one it dives on can't act for a turn.
   Topper Kezzik (33, Crown)  Overdrive: harder every turn until a stun or interrupt jams the saw. Heroic: Plating Up, a
                              damage shield every few turns.
-  The Eldest (33, last)      Three phases: Rooted, someone held fast (a magic dispel frees them); from 60%, every warden
-                             its kit calls shields it (kill them); from 25%, The Weight of a Thousand Years on everyone,
-                             heavier every turn. Heroic: the timber falls twice as often.
+  The Eldest (33, last)      Two light phases: Rooted, someone held fast (a magic dispel frees them); from 25%, The
+                             Weight of a Thousand Years on everyone, heavier every turn (a race). Heroic: from 60%, every
+                             warden its kit calls shields it (kill them), and the timber falls twice as often.
 """
 import random
 
@@ -29,11 +30,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_i
 
 @rule("The Eldest Sequoia", "The Eldest's Crown")
 class FallingTimber(BossRule):
+    # Gazzle's and the Eldest's fights only since the 18 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the
+    # fights max? I do want variety"): the first fight teaches the warning, and the Eldest's heroic doubles it
+    ONLY = ("Rigboss Gazzle", "The Eldest")
     NORMAL = {"every": 4, "timber": 0.28}
     HEROIC = {"every": 4, "timber": 0.4}
     ATLAS_NAME = 'Falling Timber'
     ATLAS = (
-        ('Falling Timber', 'Every {v:every} boss turns, a saw screams somewhere above. 1 turn later a branch comes down on a row for {dmg:timber} Physical damage. On heroic, it falls twice as often around The Eldest.', {'seen': ('branch the size', 'saw screams')}),
+        ('Falling Timber', "In Rigboss Gazzle's and the Eldest's fights, every {v:every} boss turns, a saw screams somewhere above. 1 turn later a branch comes down on a row for {dmg:timber} Physical damage. On heroic, it falls twice as often around The Eldest.", {'seen': ('branch the size', 'saw screams')}),
     )
 
     def _every(self):
@@ -65,7 +69,7 @@ class FallingTimber(BossRule):
 class RigbossGazzle(Encounter):
     OWNS = ("Hazard Pay", "Cut the Rope")
     NORMAL = {"per": 15, "rope": 0}
-    HEROIC = {"per": 25, "rope": 0.4, "rope_every": 5}
+    HEROIC = {"per": 40, "rope": 1.6, "rope_every": 4, "kit_damage": 1.8}
     ATLAS = (
         ('Hazard Pay', 'Each Venture Co. Trunk Rigger alive increases the damage {boss} deals by {pctp:per}.', {'seen': ('Hazard Pay',)}),
         ('Cut the Rope', 'Every {v:rope_every} turns, after a 2-turn warning, a pulley block swings through a row for {dmg:rope} Physical damage.', {'when': 'rope'}),
@@ -103,7 +107,7 @@ class RigbossGazzle(Encounter):
 class HeartrotQueen(Encounter):
     OWNS = ("Heartrot", "Egg-Sac Bursts")
     NORMAL = {"every": 3, "rot": 0.046, "cap": 4, "burst": 0}
-    HEROIC = {"every": 3, "rot": 0.05, "cap": 4, "burst": 0.15}
+    HEROIC = {"every": 3, "rot": 0.2, "cap": 4, "burst": 0.4, "kit_damage": 1.6}
     ATLAS = (
         ('Heartrot', 'Every {v:every} turns, stacks on the tank: {dmg:rot} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.', {'seen': ('Heartrot',)}),
         ('Egg-Sac Bursts', 'Each Heartrot Borer that hatches bites every party member for {dmg:burst} Physical damage.', {'when': 'burst', 'seen': ('egg sac bursts',)}),
@@ -142,7 +146,7 @@ class HeartrotQueen(Encounter):
 class Ambermaw(Encounter):
     OWNS = ("Engulf", "Hardening Amber")
     NORMAL = {"every": 5, "turns": 2, "free": 0.07, "sap": 0.073, "harden": 0}
-    HEROIC = {"every": 5, "turns": 3, "free": 0.1, "sap": 0.1, "harden": -0.5}
+    HEROIC = {"every": 5, "turns": 3, "free": 0.1, "sap": 0.2, "harden": -0.5, "kit_damage": 2.4}
     ATLAS = (
         ('Engulf', 'Every {v:every} turns, engulfs a party member other than the tank in amber: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:sap} Nature damage every turn inside.'),
         ('Hardening Amber', 'While someone is engulfed, {boss} takes {pct:harden} less damage.', {'when': 'harden', 'seen': ('engulfs',)}),
@@ -175,8 +179,8 @@ class Ambermaw(Encounter):
 @boss("Old Talonwing")
 class OldTalonwing(Encounter):
     OWNS = ("Storm Dive", "Pinned to the Branch")
-    NORMAL = {"every": 3, "dive": 0.546, "pin": False}
-    HEROIC = {"every": 4, "dive": 0.65, "pin": True}
+    NORMAL = {"every": 3, "dive": 0.4, "pin": False}
+    HEROIC = {"every": 4, "dive": 1.2, "pin": True, "kit_damage": 1.4}
     ATLAS = (
         ('Storm Dive', 'Every {v:every} turns, wheels over a party member other than the tank and dives 1 turn later for {dmg:dive} Nature damage.', {'seen': ('storm-dives', 'wheels over')}),
         ('Pinned to the Branch', 'An unbraced dive pins its target: stunned for 1 turn.', {'when': 'pin', 'seen': ('storm-dives',)}),
@@ -210,7 +214,7 @@ class OldTalonwing(Encounter):
 class TopperKezzik(Encounter):
     OWNS = ("Overdrive", "Plating Up")
     NORMAL = {"per": 8, "cap": 8, "plating": 0}
-    HEROIC = {"per": 12, "cap": 8, "plating": 0.08}
+    HEROIC = {"per": 45, "cap": 15, "plating": 0.1, "kit_damage": 1.8}
     ATLAS = (
         ('Overdrive', 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt jams the saw and resets it.', {'seen': ('Overdrive',)}),
         ('Plating Up', 'Every 5 turns, bolts on another plate: a shield of {hp:plating}.', {'when': 'plating'}),
@@ -247,21 +251,26 @@ class TopperKezzik(Encounter):
 @boss("The Eldest")
 class TheEldest(Encounter):
     OWNS = ("Rooted", "The Weight of a Thousand Years")
-    NORMAL = {"root_every": 4, "per_warden": -0.25, "weight": 0.036}
-    HEROIC = {"root_every": 4, "per_warden": -0.3, "weight": 0.045}
+    # the wardens only on heroic (the 18 Dec 2026 audit): Gazzle's riggers already ask the Sequoia to kill adds, so the
+    # normal fight is the two light phases, Rooted (a magic dispel) and the Weight (a race)
+    NORMAL = {"root_every": 4, "per_warden": -0.25, "weight": 0.028, "wardens": False}
+    HEROIC = {"root_every": 4, "per_warden": -0.3, "weight": 0.045, "wardens": True}
     ATLAS = (
         ('Rooted', 'Magic. Every {v:root_every} turns, roots close over the feet of a party member other than the tank: stunned for 2 turns.', {'seen': ('Roots close',)}),
-        ('Wardens of the Eldest', "Below 60% health, each Eldest's Warden alive reduces the damage {boss} takes by {pct:per_warden}.", {'seen': ('wardens step out',)}),
+        ('Wardens of the Eldest', "Below 60% health, each Eldest's Warden alive reduces the damage {boss} takes by {pct:per_warden}.", {'when': 'wardens', 'seen': ('wardens step out',)}),
         ('The Weight of a Thousand Years', 'Below 25% health: deals Nature damage to every party member every turn, {dmg:weight} more each turn than the last.'),
     )
 
     def start(self):
         self.weight = 0
+        if not self.v("wardens"):    # the kit's own summon goes too, or they'd still step out on normal
+            self.boss.abilities = [ab for ab in self.boss.abilities if getattr(ab, "name", None) != "Wardens of the Eldest"]
 
     def boss_turn(self):
         if self.crossed(0.6, "p2"):
             self.phase = 2
-            self.say(f"{self.boss.name}'s wardens step out of the bark to stand between it and the saws.")
+            if self.v("wardens"):
+                self.say(f"{self.boss.name}'s wardens step out of the bark to stand between it and the saws.")
         if self.crossed(0.25, "p3"):
             self.phase = 3
             self.say(f"{self.boss.name} leans, and the Weight of a Thousand Years comes down on everyone.")
