@@ -189,7 +189,6 @@ the combat screen (combat/turn_meter.py timeline()).
 - *Buff purge timing* (Disruptive Wave): a visible purge on a fixed cadence. Buff right after it, not before.
 - *Boss self-buffs you purge*: an enrage or a ward that a shaman's Purge or a priest's dispel strips, or the party
   survives through mitigation instead.
-- *Healing absorb*: a debuff that eats healing before health returns. Fixes the "hurt to free" captives.
 - *Healer adds, commander auras, death effects, enrage-on-ally-death*: proper kill-order puzzles in one wave.
 - *Interrupt priority across several casters, and uninterruptible casts weakened another way.*
 - *Last-attacker counters and "Soul Ledger" marks* (the top damage dealer gets marked): spread damage or protect them.
@@ -200,6 +199,8 @@ the combat screen (combat/turn_meter.py timeline()).
   flat. Fixes failure shape 4 neatly.
 
 **New systems worth building:**
+- *Healing absorb* (`absorb_heal`, section 5): a debuff that eats healing before health returns. Fixes the "hurt to
+  free" captives.
 - *Turn manipulation*: delay a boss's next turn, pull an ally's earlier, and bosses that steal or reverse turns
   ("The Borrowed Turn", "The Hourglass Beast"). The timeline already shows the order, so the player can read it.
 - *Energy bar*: the boss fills a meter per action and fires a major attack at 100. Adds feed it; killing them or a
@@ -219,3 +220,34 @@ the combat screen (combat/turn_meter.py timeline()).
 - Ideas that hinge on movement or arena positions. Rows cover what's worth keeping, once the row action exists.
 - Random multi-status clouds and long action locks: the doc's own cautions, and they read as luck.
 - Long invulnerable intermissions with nothing to do.
+
+## 7. Lift the classics straight across
+
+Kyle, 18 Dec 2026: "Curse of tongues or slow... like we have so much existing ff, DQ, wow content of raid bosses".
+The point: don't invent from scratch when thirty years of raid bosses already worked these out. Most classic debuffs
+map onto Frontier once you ask what they did to the player's *time*.
+
+Checked 18 Dec 2026: Haste changes turn speed live (combat/turn_meter.py `_refresh_turn_speed`) and the timeline shows
+it, so negative Haste is a working Slow today, and our own Haste buffs are its answer.
+
+| Classic | What it did | Frontier version |
+|---|---|---|
+| Slow (FF), Curse of Tongues (WoW), Lag | You act less often | Negative Haste on a target: they slide back on the timeline. Answer: dispel/decurse, or a Haste buff to cancel it |
+| Haste on the boss (FF), Frenzy (WoW) | The boss acts more often | Boss Haste stack; the party sees extra boss turns coming. Answer: purge, or a tranquilize |
+| Stop (FF) | Frozen in time | A short timeline freeze on one ally. Answer: dispel, or accept the lost turn |
+| Doom (FF) | Countdown to death | A countdown on a member. Answer: dispel, or a save cooldown on the last tick |
+| Silence (FF), Spell Lock (WoW) | No spells | A skill seal on the spell category. Answer: decurse, or physical actions |
+| Curse of Weakness / Recklessness | Weaker or reckless hits | Damage down, or armour down with damage up |
+| Mortal Strike, Necrotic Strike | Less healing | A healing reduction on the tank. Answer: shields and mitigation over heals |
+| Mind Control (Lady Vashj, Kel'Thuzad) | An ally fights for the boss | A charmed member attacks the party. Answer: CC them, dispel, or burst the boss |
+| Berserk, Confuse (FF, DQ) | Random targets | A confused member hits whatever. Answer: cleanse |
+| Reflect (FF) | Spells bounce | The boss reflects magic for a stretch. Answer: physical damage, or purge |
+| Mana Burn, Drain Mana | Casters run dry | MP drain on casters. Answer: interrupt the drainer, or pace mana |
+| Disruptive Wave (DQ) | Every buff stripped | A warned purge of all party buffs. Answer: buff after it |
+| Kasumi, Psyche Up (DQ) | Boss charges a double-strength hit | A warned charge. Answer: interrupt, or brace |
+| Double action (DQ), multiple heads | The boss moves twice | Two boss actions per turn, or several boss parts on the timeline |
+| Living Bomb, Burning Adrenaline (WoW) | Carrier explodes | The `bomb` family |
+| Fatal Attraction, Shadow Prison (WoW) | Linked players | The `tether` family |
+
+Rules still apply: the answer can't be in the rotation, a skipped answer hurts the party, and the hint stays subtle.
+Slow and its kin are the best fit we have, since turn speed is the thing our combat is built on.
