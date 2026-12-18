@@ -278,6 +278,7 @@ ZONE_BACKGROUND = {
     "The Lapidary": "crystal",
     "The Founders' Deep": "dark_dungeon",
     "The Eighth Ring": "sky",
+    "The Oubliette": "dark_dungeon", "The Oubliette: The Forgetting": "dark_dungeon",
     "The Sallyports": "crystal", "The Bastion Undercroft": "crystal", "The Hollow Nest": "crystal", "The Sleeping Tomb": "crystal", "The Rime Cellars": "crystal",
     "The Snapped Chain": "crystal", "Vorgrun Hall: The Upper Hall": "crystal", "Vorgrun Hall: The Frozen Deep": "crystal",
     "Strikeglass Hollow": "crystal", "The Flooded Adit": "crystal", "The Thunderwell": "crystal",
@@ -726,6 +727,8 @@ ZONE_BACKGROUND.update({
     "The Lapidary": "cb_seam_heart",
     "The Founders' Deep": "cb_undercroft",
     "The Eighth Ring": "cb_drift_platforms",                 # the wreck in the cloud (17 Dec 2026)
+    "The Oubliette": "cb_bonded_vaults",                     # the houses' gaol (17 Dec 2026)
+    "The Oubliette: The Forgetting": "cb_undercroft",        # the bottom of the shaft
     "The Crownlands": "cb_crownlands", "Ardenhall": "cb_hanging_gardens",   # CB6, 29 Nov 2026: the Crownlands, its subzones, both caves
     "The Hanging Gardens": "cb_hanging_gardens", "The Founders' Isles": "cb_founders_isles", "The Sun Road": "cb_sun_road",
     "The Valcrest Bastide": "cb_valcrest_bastide", "The Gate Approach": "cb_gate_approach",

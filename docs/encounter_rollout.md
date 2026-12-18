@@ -779,6 +779,36 @@ The Eighth Anchor drops the Crest-Staff of the Eighth (caster) or the Legguards 
   and dungeon with two doors has a frame on each now (24 more).
 - The Atlas said "Summons 3 Splinter of the Eighth": it says Splinters now, everywhere (71 lines).
 
+### The Oubliette (52-56), Aurelion's second dungeon, two floors, 17 Dec 2026
+
+The High Houses' hidden gaol under the Council Ring (tools/handbuilt_oubliette.py, tools/build_oubliette_content.py,
+combat/encounters/oubliette.py), entered by the stair beside the Council Hall (Aurelion (115,62)). Kyle: "make bigger
+dungeons multi-floor". **The Gaol** (52-54) is cell galleries round the open shaft, two cell combs, the Ascendancy's
+breach and the scholars' Study; the Chain Lift goes down to **the Forgetting** (54-56), the shaft's bottom, where the
+Gnawers have chewed in. Twelve mechanics on normal and twelve different answers. Five quests from Hamid, Tavia,
+Leandro, Ilaren and Idrel, started by a note in Persian sewn into the embassy's laundry.
+
+| Boss | Normal | Heroic adds | Normal careless / smart | Heroic careless / smart |
+|---|---|---|---|---|
+| Head Turnkey Jory Crask | burst the cell door, brace the keys' row | a warned blow on the tank | 7/8 / 8/8 | 3/8 / 7/8 |
+| Breaker-Captain Isolf Marrak | kill the cutthroats, interrupt the signal | a row | 7/8 / 8/8 | 1/8 / 7/8 |
+| Proctor Aldine Sere | cure the healer's poison, hold spells | loosed specimens | 6/8 / 7/8 | 0/8 / 6/8 |
+| The Hollow Warden | hold burst through the seal, remove the jumping curse | a race | 6/8 / 8/8 | 1/8 / 8/8 |
+| The Bone-Sow | taunt the brood off the healer, cure the tank's disease | burst to free | 6/8 / 7/8 | 2/8 / 8/8 |
+| Lord-Keeper Aubrec Thrane (last) | dispel the back row's magic, a race from 30% | a shared soak | 6/8 / 8/8 | 0/8 / 6/8 |
+| Lieutenant Kessa Marrak | heroic only: brace the maul, a race | | | 4/8 / 7/8 |
+
+The Lord-Keeper drops the Lord-Keeper's Chain of Office (healer) or the Harness of the Last Silence (agility) at 5%.
+
+**What tuning it taught.** The Eighth Ring's lesson held: a KIT change barely moves a heroic fight, and the mechanics
+careless parties skip are what separate them. Kessa is still a little soft on careless parties (four in eight win);
+she's on the heroic audit.
+
+**Fixed on the way.** A floored dungeon's encounter rows must name the bosses in map order, because the Atlas lists a
+run's bosses that way and the callboard's daily asks for the last one: alphabetical order sent the daily after the
+Hollow Warden. The Ponaturi Matriarch's plain debuff became a hit that carries it, the shape the boss-turn fixer uses,
+so she stops sitting on the 30% passive line.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

@@ -138551,15 +138551,18 @@
       },
       {
         "name": "Fear of the Light",
-        "kind": "debuff",
-        "amount": 0,
+        "kind": "damage",
+        "amount": 348,
         "cooldown": 4,
         "mana_cost": 12,
         "school": "magic",
-        "duration": 3,
-        "stat_mods": {
-          "intellect": -26,
-          "spirit": -26
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "intellect": -26,
+            "spirit": -26
+          }
         }
       }
     ],
@@ -163583,6 +163586,591 @@
         "name": "Coil and Crush",
         "kind": "damage",
         "amount": 630,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "gaol_turnkey": [
+      {
+        "name": "Cudgel",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Back in Your Cell",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bruised",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 648
+        },
+        "self_only": true
+      }
+    ],
+    "council_gaoler": [
+      {
+        "name": "Halberd Jab",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hold the Gallery",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pinned",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 648
+        },
+        "self_only": true
+      }
+    ],
+    "loosed_convict": [
+      {
+        "name": "Shiv",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Run for It",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cut",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 648
+        },
+        "self_only": true
+      }
+    ],
+    "ascendancy_breaker": [
+      {
+        "name": "Breaching Hammer",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Clear the Block",
+        "kind": "damage",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Battered",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 648
+        },
+        "self_only": true
+      }
+    ],
+    "ascendancy_lockbreaker": [
+      {
+        "name": "Lock-Splitter",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Open Every Door",
+        "kind": "damage",
+        "amount": 193,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Unbolted",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "study_attendant": [
+      {
+        "name": "Measured Bolt",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Take Notes",
+        "kind": "damage",
+        "amount": 193,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Observed",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "specimen_warden": [
+      {
+        "name": "Containment Pulse",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Restrain the Subject",
+        "kind": "damage",
+        "amount": 193,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Restrained",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "hollow_turnkey": [
+      {
+        "name": "Iron Hand",
+        "kind": "damage",
+        "amount": 242,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lock Down",
+        "kind": "damage",
+        "amount": 199,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Clamped",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -116
+        }
+      }
+    ],
+    "silence_keeper": [
+      {
+        "name": "Hush",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Strike the Name",
+        "kind": "damage",
+        "amount": 199,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Silenced",
+        "kind": "dot",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "forgotten_prisoner": [
+      {
+        "name": "Clutch",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Remember Me",
+        "kind": "damage",
+        "amount": 204,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Held",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 672
+        },
+        "self_only": true
+      }
+    ],
+    "gnawer_bonegnasher": [
+      {
+        "name": "Gnash",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crack the Bone",
+        "kind": "damage",
+        "amount": 204,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gnawed",
+        "kind": "dot",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "gnawer_brood_runner": [
+      {
+        "name": "Nip",
+        "kind": "damage",
+        "amount": 238,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swarm",
+        "kind": "damage",
+        "amount": 204,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bitten",
+        "kind": "dot",
+        "amount": 64,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "ascendancy_cutthroat": [
+      {
+        "name": "Knife Work",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cover the Captain",
+        "kind": "damage",
+        "amount": 194,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Nicked",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 636
+        },
+        "self_only": true
+      }
+    ],
+    "loosed_specimen": [
+      {
+        "name": "Lash Out",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Break Containment",
+        "kind": "damage",
+        "amount": 193,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Unsettled",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "bone_sow_brood": [
+      {
+        "name": "Brood Bite",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Feed",
+        "kind": "damage",
+        "amount": 201,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Chewed",
+        "kind": "dot",
+        "amount": 63,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "head_turnkey_jory_crask": [
+      {
+        "name": "Ring of Keys",
+        "kind": "damage",
+        "amount": 492,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Turn the Key",
+        "kind": "damage",
+        "amount": 630,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "breaker_captain_isolf_marrak": [
+      {
+        "name": "Breaker's Blade",
+        "kind": "damage",
+        "amount": 501,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Captain's Cut",
+        "kind": "damage",
+        "amount": 641,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "proctor_aldine_sere": [
+      {
+        "name": "Clinical Bolt",
+        "kind": "damage",
+        "amount": 510,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Clinical Trial",
+        "kind": "damage",
+        "amount": 652,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "the_hollow_warden": [
+      {
+        "name": "Warden's Weight",
+        "kind": "damage",
+        "amount": 518,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Iron Sentence",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "the_bone_sow": [
+      {
+        "name": "Sow's Tusks",
+        "kind": "damage",
+        "amount": 518,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Root Out",
+        "kind": "damage",
+        "amount": 664,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Brood Wakes",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Bone-Sow Brood",
+          "template": "beast_fast",
+          "kit": "bone_sow_brood",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      }
+    ],
+    "lord_keeper_aubrec_thrane": [
+      {
+        "name": "Keeper's Rebuke",
+        "kind": "damage",
+        "amount": 527,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Sentence of Silence",
+        "kind": "damage",
+        "amount": 675,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "lieutenant_kessa_marrak": [
+      {
+        "name": "Maul Swing",
+        "kind": "damage",
+        "amount": 527,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shoulder Through",
+        "kind": "damage",
+        "amount": 675,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"

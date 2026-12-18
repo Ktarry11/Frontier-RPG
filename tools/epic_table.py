@@ -677,6 +677,7 @@ FINAL_BOSSES = {
     "Hrimthal, the Bound Winter": ("Vorgrun Hall: The Frozen Deep", 0.02),
     "The Thunderwell's Heart": ("The Thunderwell", 0.02),
     "The Eighth Anchor": ("The Eighth Ring", 0.05),          # Aurelion's first dungeon (17 Dec 2026)
+    "Lord-Keeper Aubrec Thrane": ("The Oubliette", 0.05),   # Aurelion's second, its last floor (17 Dec 2026)
     "The Thirst": ("The Cistern", 0.05),
     "Thane Morrun the Unmade": ("Khaz Varun, the Black Hollow", 0.05),
     "Zar'gothrax the Unbound": ("Jaedenar", 0.05),
@@ -865,6 +866,13 @@ DUNGEON = [
      "The warden who stood in the Anchor's socket when the Ring fell wore these. The plates are still pale where "
      "the crystal's light struck them and never quite went out.",
      "gear_wow_plate_legs_argent", "The Eighth Anchor"),
+    # ---- the Oubliette (Lord-Keeper Aubrec Thrane, 56)
+    ("The Lord-Keeper's Chain of Office", "neck", "armor", "accessory", 59, "spi_healer",
+     "The chain the council hangs on each Lord-Keeper. Nobody outside the Oubliette has ever seen one worn.",
+     "gear_epic_neck_4", "Lord-Keeper Aubrec Thrane"),
+    ("Harness of the Last Silence", "chest", "armor", "leather", 59, "agi_physical",
+     "Thrane's own keepers wore these in the Chamber of Silences, so that nothing they did down there made a sound.",
+     "gear_wow_chest_leather_16_1", "Lord-Keeper Aubrec Thrane"),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

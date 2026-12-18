@@ -1,0 +1,507 @@
+{
+  "_notes": "Boss loot for the Oubliette (52-56), Aurelion's second dungeon, both floors and its heroic-only boss. ONE item per kill from the boss's four; item_level = boss level + 3. Lord-Keeper Aubrec Thrane's two epics are in tools/epic_table.py. Hand-authored in tools/build_oubliette_content.py.",
+  "Head Turnkey Jory Crask": [
+    {
+      "name": "Crask's Key-Ring Cudgel",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "oub_crasks_key_ring_cudgel"
+    },
+    {
+      "name": "Turnkey's Leather Apron",
+      "slot": "chest",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 180,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oub_turnkeys_leather_apron"
+    },
+    {
+      "name": "Gaol-Lamp Censer",
+      "slot": "off_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oub_gaol_lamp_censer"
+    },
+    {
+      "name": "Iron Cell-Door Hinge",
+      "slot": "ring",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "oub_iron_cell_door_hinge"
+    }
+  ],
+  "Breaker-Captain Isolf Marrak": [
+    {
+      "name": "Breaker-Captain's Maul",
+      "slot": "two_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 25
+      },
+      "weapon_damage_min": 132,
+      "weapon_damage_max": 179,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "oub_breaker_captains_maul"
+    },
+    {
+      "name": "Ascendancy Breaching Gauntlets",
+      "slot": "hands",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 203,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oub_ascendancy_breaching_gauntlets"
+    },
+    {
+      "name": "Smoke-Charge Bandolier",
+      "slot": "waist",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "oub_smoke_charge_bandolier"
+    },
+    {
+      "name": "Lockbreaker's Focus",
+      "slot": "off_hand",
+      "item_level": 56,
+      "rarity": "rare",
+      "required_level": 53,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 25,
+        "crit_chance_spell": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "oub_lockbreakers_focus"
+    }
+  ],
+  "Proctor Aldine Sere": [
+    {
+      "name": "Proctor's Observation Lens",
+      "slot": "ranged",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "weapon_damage_min": 84,
+      "weapon_damage_max": 114,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "oub_proctors_observation_lens"
+    },
+    {
+      "name": "Sere's Laboratory Gloves",
+      "slot": "hands",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 30,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 64,
+      "stat_template": "spi_healer",
+      "item_id": "oub_seres_laboratory_gloves"
+    },
+    {
+      "name": "Specimen-Case Girdle",
+      "slot": "waist",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "primary_stats": {
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 310,
+      "stat_template": "str_physical",
+      "item_id": "oub_specimen_case_girdle"
+    },
+    {
+      "name": "Scalpel of the Study",
+      "slot": "main_hand",
+      "item_level": 57,
+      "rarity": "rare",
+      "required_level": 54,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "hit_rating": 10,
+        "crit_chance_physical": 10
+      },
+      "weapon_damage_min": 99,
+      "weapon_damage_max": 135,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "oub_scalpel_of_the_study"
+    }
+  ],
+  "The Hollow Warden": [
+    {
+      "name": "Hollow Warden's Seal",
+      "slot": "off_hand",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 26
+      },
+      "armor_value": 591,
+      "block_value": 69,
+      "stat_template": "str_physical",
+      "item_id": "oub_hollow_wardens_seal"
+    },
+    {
+      "name": "Writ-Bound Bracers",
+      "slot": "wrist",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 210,
+      "stat_template": "spi_healer",
+      "item_id": "oub_writ_bound_bracers"
+    },
+    {
+      "name": "Silence-Stone Pendant",
+      "slot": "neck",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "oub_silence_stone_pendant"
+    },
+    {
+      "name": "Sorting-Hall Greaves",
+      "slot": "legs",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "armor_type": "leather",
+      "armor_value": 190,
+      "stat_template": "agi_physical",
+      "item_id": "oub_sorting_hall_greaves"
+    }
+  ],
+  "The Bone-Sow": [
+    {
+      "name": "Bone-Sow's Gnawed Tusk",
+      "slot": "main_hand",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 19,
+        "agility": 19
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 101,
+      "weapon_damage_max": 137,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "oub_bone_sows_gnawed_tusk"
+    },
+    {
+      "name": "Brood-Chewed Mantle",
+      "slot": "shoulder",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 161,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "oub_brood_chewed_mantle"
+    },
+    {
+      "name": "Gnawer-Rot Ward",
+      "slot": "ring",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "stamina": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "stat_template": "spi_healer",
+      "item_id": "oub_gnawer_rot_ward"
+    },
+    {
+      "name": "Warren-Dug Sabatons",
+      "slot": "feet",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 316,
+      "stat_template": "str_physical",
+      "item_id": "oub_warren_dug_sabatons"
+    }
+  ],
+  "Lord-Keeper Aubrec Thrane": [
+    {
+      "name": "Lord-Keeper's Staff of Silences",
+      "slot": "two_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 39,
+        "stamina": 39
+      },
+      "secondary_stats": {
+        "spell_power": 32
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 76,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "oub_lord_keepers_staff_of_silences"
+    },
+    {
+      "name": "Thrane's Council Robes",
+      "slot": "chest",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 44,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "spi_healer",
+      "item_id": "oub_thranes_council_robes"
+    },
+    {
+      "name": "Keeper's Iron Collar",
+      "slot": "neck",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 7
+      },
+      "stat_template": "str_physical",
+      "item_id": "oub_keepers_iron_collar"
+    },
+    {
+      "name": "Oubliette Key-Bow",
+      "slot": "ranged",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 118,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "oub_oubliette_key_bow"
+    }
+  ],
+  "Lieutenant Kessa Marrak": [
+    {
+      "name": "Kessa's Breaching Hammer",
+      "slot": "main_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "weapon_damage_min": 103,
+      "weapon_damage_max": 139,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "oub_kessas_breaching_hammer"
+    },
+    {
+      "name": "Sister's Signal Flare",
+      "slot": "off_hand",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "oub_sisters_signal_flare"
+    },
+    {
+      "name": "West-Block Coif",
+      "slot": "head",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 262,
+      "stat_template": "str_int_hybrid",
+      "item_id": "oub_west_block_coif"
+    },
+    {
+      "name": "Lieutenant's Field Wraps",
+      "slot": "wrist",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "primary_stats": {
+        "stamina": 11,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "leather",
+      "armor_value": 134,
+      "stat_template": "spi_healer",
+      "item_id": "oub_lieutenants_field_wraps"
+    }
+  ]
+}
