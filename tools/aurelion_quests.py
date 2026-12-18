@@ -40,6 +40,9 @@ AF = "anchorfields"
 ER = "eighth_ring"             # Aurelion's first dungeon, under the cloud (17 Dec 2026)
 OB = "oubliette"               # Aurelion's second, the houses' gaol (17 Dec 2026)
 OBF = "oubliette:_the_forgetting"   # its second floor
+SR = "spires_root"             # Aurelion's pure-60 dungeon (17 Dec 2026)
+SRB = "spires_root:_the_brace_halls"
+SRH = "spires_root:_the_anchor_heart"
 KL = "keel"
 
 # ---- the Bridgefoot and the Grand Plaza
@@ -436,6 +439,49 @@ def build():
         "read out every name my house wrote down. Some of them were Aetherians, and some of them weren't. The houses "
         "will have to listen to all of them.",
         requires_quests=["auq_the_proctors_notes"], zone=AU, elite=True))
+
+    # =================================================================================== 6d. THE SPIRE'S ROOT (dungeon)
+    # the anchor under the Spire Palace (tools/handbuilt_spires_root.py, three floors, 60, 17 Dec 2026). The mystery
+    # piece stays in the dungeon: these quests don't speak about the braces.
+    A(Q("auq_the_palace_stair", "The Palace Stair", KEEPER, 60, 60, "Spirekeeper's",
+        "Keeper of the Spire Ulmar Seyth says the Ascendancy has gone down through the palace's own foundations, "
+        "and the keepers can't hold the stair against them.",
+        [boss("Siege-Marshal Helmund Bramm", SR)],
+        "The keepers have tended the Spire's foundations for a thousand years, and we've never once had to defend "
+        "them. Last night an Ascendancy siege column came through the palace's lower gate and went straight down. "
+        "They knew exactly where they were going, which means someone on the council told them. The column answers "
+        "to Siege-Marshal Helmund Bramm, and he's holding the Long Undervault while his crews go deeper. There's a "
+        "rift in the stone on the palace isle that leads down to the foundations. Go down it and break his hold.",
+        "Bramm's column is broken, and my keepers have the stair again.\n\nThey say the Ascendancy's crews were "
+        "already past the Foundation Gate when you reached him. I've told the First Speaker. He went very quiet, "
+        "and then he asked me how deep the foundations go. I told him the truth, which is that nobody knows.",
+        zone=AU, elite=True))
+    A(Q("auq_the_lens_that_cuts", "The Lens That Cuts", THALOS, 60, 60, "Patient Lens's",
+        "Councillor Thalos Wren knows the Ascendancy artificer working under the palace, because his own house "
+        "trained him.",
+        [boss("Grand Artificer Isembard Tolle", SRB)],
+        "My house trained Isembard Tolle, and he was the best lens-cutter we ever had. He left us for the Ascendancy "
+        "because they let him cut whatever he liked. Now he's under the palace with a cutting lens, working on the "
+        "anchor's holds, and he's slow and careful because the Hierarch wants the anchor whole. Careful is the only "
+        "reason the city's still in the sky. My house made this mess, and I'd like it to help clean it up. Stop "
+        "Grand Artificer Isembard Tolle before he finishes his cut.",
+        "His lens is in pieces, and the cut he made will hold. I had the house's best look at it.\n\nI wrote Tolle's "
+        "name out of our rolls this morning. Then I wrote it back in, because the House of Long Memory would tell "
+        "me that forgetting him is exactly how we got here.",
+        requires_quests=["auq_the_palace_stair"], zone=AU, elite=True))
+    A(Q("auq_the_hierarch", "The Hierarch", SPEAKER, 60, 60, "Speaker's",
+        "First Speaker Aldren Sorvaine has learned who leads the Ascendancy's push for the anchor, and what he's "
+        "done to himself to take it.",
+        [boss("Hierarch Cassius Morvaine", SRH)],
+        "The man leading the push is Hierarch Cassius Morvaine. I sat across a table from him for twenty years before "
+        "he left the council for the Ascendancy, and I never once thought he'd do this. The keepers say he's bound "
+        "himself to the anchor so that whoever holds him holds the city. If he finishes the binding, Aurelion "
+        "answers to the Ascendancy, and every house on the council will have let it happen by arguing. I won't let "
+        "that be how this ends. Go down to the anchor's heart and stop him.",
+        "The anchor's free of him, and the city's still where it was this morning.\n\nThe council met an hour ago, "
+        "and for the first time in a hundred years nobody argued. That won't last, so I've written down what it felt "
+        "like. Someone ought to remember it, and the House of Long Memory was too busy crying.",
+        requires_quests=["auq_the_lens_that_cuts"], zone=AU, elite=True))
 
     # =================================================================================== 7. THE SKYDOCKS
     A(Q("auq_fewer_every_year", "Fewer Every Year", GARRET, 54, 55, "Dockwarden's",

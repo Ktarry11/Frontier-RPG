@@ -65,6 +65,7 @@ def _load():
     from combat.encounters import old_heroic_bosses  # noqa: F401  (eighteen older dungeons' heroic-only bosses)
     from combat.encounters import eighth_ring  # noqa: F401  (Aurelion's first dungeon, 49-52)
     from combat.encounters import oubliette  # noqa: F401  (Aurelion's second dungeon, 52-56, two floors)
+    from combat.encounters import spires_root  # noqa: F401  (Aurelion's third dungeon, 60, three floors)
 
 
 def scripted(name):

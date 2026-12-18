@@ -1208,6 +1208,20 @@ class PortalManager:
                 (1, 176): ("The Tilting Fields", 213, 106),         # out of the West Gate: arrive (213,104) on the Gatefield
                 (35, 38): ("The Eighth Ring", 6, 108),              # down the Rest's old hoist line off the stub's tip
                 (115, 62): ("The Oubliette", 85, 6),                # the houses' stair down beside the Council Hall
+                (114, 113): ("The Spire's Root", 85, 6),            # into the palace's foundations
+            },
+            # the Spire's Root (tools/handbuilt_spires_root.py): Aurelion's pure-60 dungeon, three floors, a fast exit
+            "The Spire's Root": {
+                (85, 0): ("Aurelion", 114, 118),           # back up onto the palace isle
+                (85, 123): ("The Spire's Root: The Brace Halls", 90, 6),        # down to the brace halls
+            },
+            "The Spire's Root: The Brace Halls": {
+                (90, 0): ("The Spire's Root", 85, 119),    # back up to the Foundation Gate
+                (179, 71): ("The Spire's Root: The Anchor Heart", 4, 22),       # down to the anchor
+            },
+            "The Spire's Root: The Anchor Heart": {
+                (0, 20): ("The Spire's Root: The Brace Halls", 175, 73),        # back up to the Aetherian brace
+                (169, 95): ("Aurelion", 114, 118),         # the fast exit past the Hierarch
             },
             # the Oubliette (tools/handbuilt_oubliette.py): Aurelion's second dungeon, two floors and a fast exit
             "The Oubliette": {

@@ -57,6 +57,7 @@ OUT_OF = [
     (r"^The Founders' Deep$", ["ent_exit_crypt_stairs_b"]),          # the Crownlands (17 Dec 2026)
     (r"^The Eighth Ring$", ["ent_exit_ae_stair_up"]),                 # Aurelion (17 Dec 2026)
     (r"^The Oubliette", ["ent_exit_ae_stair_up"]),                    # Aurelion (17 Dec 2026), both floors' ways out
+    (r"^The Spire's Root", ["ent_exit_crystal"]),                     # Aurelion (17 Dec 2026), its ways out
     (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
@@ -119,6 +120,7 @@ INTO = [
     (r"^The Founders' Deep$", ["ent_sunken_crypt_stairs"]),
     (r"^The Eighth Ring$", ["ent_dock_ae_skiff_platform"]),         # the hoist line off the stub's tip
     (r"^The Oubliette$", ["ent_door_ae_stair_down"]),               # the houses' stair beside the Council Hall
+    (r"^The Spire's Root$", ["ent_door_crystal_rift"]),             # the rift into the palace's foundations
     (r"^The Admiralty Yards: The Flagship$", ["ent_door_ship_hatch_down"]),
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),

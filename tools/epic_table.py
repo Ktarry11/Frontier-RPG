@@ -678,6 +678,7 @@ FINAL_BOSSES = {
     "The Thunderwell's Heart": ("The Thunderwell", 0.02),
     "The Eighth Anchor": ("The Eighth Ring", 0.05),          # Aurelion's first dungeon (17 Dec 2026)
     "Lord-Keeper Aubrec Thrane": ("The Oubliette", 0.05),   # Aurelion's second, its last floor (17 Dec 2026)
+    "Hierarch Cassius Morvaine": ("The Spire's Root", 0.05),   # Aurelion's pure-60 dungeon (17 Dec 2026)
     "The Thirst": ("The Cistern", 0.05),
     "Thane Morrun the Unmade": ("Khaz Varun, the Black Hollow", 0.05),
     "Zar'gothrax the Unbound": ("Jaedenar", 0.05),
@@ -873,6 +874,13 @@ DUNGEON = [
     ("Harness of the Last Silence", "chest", "armor", "leather", 59, "agi_physical",
      "Thrane's own keepers wore these in the Chamber of Silences, so that nothing they did down there made a sound.",
      "gear_wow_chest_leather_16_1", "Lord-Keeper Aubrec Thrane"),
+    # ---- the Spire's Root (Hierarch Cassius Morvaine, 60)
+    ("Vestments of the Bound Hierarch", "chest", "armor", "cloth", 63, "int_caster",
+     "Morvaine had these cut to fit the bindings that tied him to the anchor. The violet lining still hums against "
+     "the skin.", "gear_wow_chest_cloth_49", "Hierarch Cassius Morvaine"),
+    ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
+     "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
+     "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

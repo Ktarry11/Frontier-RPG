@@ -2261,6 +2261,279 @@
       "gear_reward_rarity": "rare"
     },
     {
+      "quest_id": "auq_the_palace_stair",
+      "title": "The Palace Stair (Elite)",
+      "giver_npc_id": "au_palace_keeper",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keeper of the Spire Ulmar Seyth says the Ascendancy has gone down through the palace's own foundations, and the keepers can't hold the stair against them.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Siege-Marshal Helmund Bramm",
+          "count": 1,
+          "zone": "spires_root"
+        }
+      ],
+      "accept_text": "The keepers have tended the Spire's foundations for a thousand years, and we've never once had to defend them. Last night an Ascendancy siege column came through the palace's lower gate and went straight down. They knew exactly where they were going, which means someone on the council told them. The column answers to Siege-Marshal Helmund Bramm, and he's holding the Long Undervault while his crews go deeper. There's a rift in the stone on the palace isle that leads down to the foundations. Go down it and break his hold.",
+      "turn_in_text": "Bramm's column is broken, and my keepers have the stair again.\n\nThey say the Ascendancy's crews were already past the Foundation Gate when you reached him. I've told the First Speaker. He went very quiet, and then he asked me how deep the foundations go. I told him the truth, which is that nobody knows.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Spirekeeper's Hauberk",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 353,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_10"
+        },
+        {
+          "name": "Spirekeeper's Sash",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 32
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Spirekeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_lens_that_cuts",
+      "title": "The Lens That Cuts (Elite)",
+      "giver_npc_id": "au_councillor_lens",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Councillor Thalos Wren knows the Ascendancy artificer working under the palace, because his own house trained him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grand Artificer Isembard Tolle",
+          "count": 1,
+          "zone": "spires_root:_the_brace_halls"
+        }
+      ],
+      "accept_text": "My house trained Isembard Tolle, and he was the best lens-cutter we ever had. He left us for the Ascendancy because they let him cut whatever he liked. Now he's under the palace with a cutting lens, working on the anchor's holds, and he's slow and careful because the Hierarch wants the anchor whole. Careful is the only reason the city's still in the sky. My house made this mess, and I'd like it to help clean it up. Stop Grand Artificer Isembard Tolle before he finishes his cut.",
+      "turn_in_text": "His lens is in pieces, and the cut he made will hold. I had the house's best look at it.\n\nI wrote Tolle's name out of our rolls this morning. Then I wrote it back in, because the House of Long Memory would tell me that forgetting him is exactly how we got here.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_the_palace_stair"
+      ],
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Patient Lens's Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Patient Lens's Spaulders",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Patient Lens's Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "auq_the_hierarch",
+      "title": "The Hierarch (Elite)",
+      "giver_npc_id": "au_first_speaker",
+      "zone": "aurelion",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "First Speaker Aldren Sorvaine has learned who leads the Ascendancy's push for the anchor, and what he's done to himself to take it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Hierarch Cassius Morvaine",
+          "count": 1,
+          "zone": "spires_root:_the_anchor_heart"
+        }
+      ],
+      "accept_text": "The man leading the push is Hierarch Cassius Morvaine. I sat across a table from him for twenty years before he left the council for the Ascendancy, and I never once thought he'd do this. The keepers say he's bound himself to the anchor so that whoever holds him holds the city. If he finishes the binding, Aurelion answers to the Ascendancy, and every house on the council will have let it happen by arguing. I won't let that be how this ends. Go down to the anchor's heart and stop him.",
+      "turn_in_text": "The anchor's free of him, and the city's still where it was this morning.\n\nThe council met an hour ago, and for the first time in a hundred years nobody argued. That won't last, so I've written down what it felt like. Someone ought to remember it, and the House of Long Memory was too busy crying.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "auq_the_lens_that_cuts"
+      ],
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Speaker's Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 7
+          },
+          "armor_value": 68,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_09"
+        },
+        {
+          "name": "Speaker's Cuffs",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Speaker's Legplates",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 530,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
       "quest_id": "auq_fewer_every_year",
       "title": "Fewer Every Year",
       "giver_npc_id": "au_dockmaster",
@@ -2291,66 +2564,67 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Dockwarden's Hauberk",
-          "slot": "chest",
+          "name": "Dockwarden's Cap",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 118,
+          "required_level": 54,
+          "sell_price": 8630,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_23"
+        },
+        {
+          "name": "Dockwarden's Band",
+          "slot": "ring",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 6473,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Dockwarden's Gauntlets",
+          "slot": "hands",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 8
+            "strength": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 19
           },
-          "armor_value": 224,
-          "required_level": 54,
-          "sell_price": 10788,
-          "identity": "hunter",
-          "icon_id": "gear_inv_chest_chain_10"
-        },
-        {
-          "name": "Dockwarden's Sash",
-          "slot": "waist",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "cloth",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 10
-          },
-          "secondary_stats": {
-            "spell_power": 21
-          },
-          "armor_value": 48,
-          "required_level": 54,
-          "sell_price": 5933,
-          "identity": "caster",
-          "icon_id": "gear_inv_belt_01"
-        },
-        {
-          "name": "Dockwarden's Sabatons",
-          "slot": "feet",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "plate",
-          "weapon_type": null,
-          "stat_template": "str_physical",
-          "primary_stats": {
-            "stamina": 14,
-            "strength": 5
-          },
-          "secondary_stats": {
-            "defense_rating": 11
-          },
-          "armor_value": 233,
+          "armor_value": 155,
           "required_level": 54,
           "sell_price": 7012,
-          "identity": "tank",
-          "icon_id": "gear_inv_boots_plate_07"
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_10"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -2393,65 +2667,69 @@
       "reward_gold": 15900,
       "unique_item_defs": [
         {
-          "name": "Skiff-Runner's Grips",
-          "slot": "hands",
+          "name": "Skiff-Runner's Staff",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "spell_power": 53
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 13484,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_24",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Skiff-Runner's Jerkin",
+          "slot": "chest",
           "item_level": 56,
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 4
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 28
           },
-          "armor_value": 97,
+          "armor_value": 140,
           "required_level": 55,
-          "sell_price": 7012,
-          "identity": "agility",
-          "icon_id": "gear_inv_gauntlets_30"
+          "sell_price": 10788,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_03"
         },
         {
-          "name": "Skiff-Runner's Spaulders",
-          "slot": "shoulder",
+          "name": "Skiff-Runner's Waistguard",
+          "slot": "waist",
           "item_level": 56,
           "rarity": "uncommon",
-          "armor_type": "mail",
+          "armor_type": "plate",
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 32
+            "healing_power": 26
           },
-          "armor_value": 190,
+          "armor_value": 233,
           "required_level": 55,
-          "sell_price": 8630,
-          "identity": "tide_healer",
-          "icon_id": "gear_inv_shoulder_18"
-        },
-        {
-          "name": "Skiff-Runner's Pendant",
-          "slot": "neck",
-          "item_level": 56,
-          "rarity": "uncommon",
-          "armor_type": "accessory",
-          "weapon_type": null,
-          "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 9
-          },
-          "secondary_stats": {
-            "spell_power": 18
-          },
-          "armor_value": 0,
-          "required_level": 55,
-          "sell_price": 6473,
-          "identity": "caster",
-          "icon_id": "gear_inv_jewelry_necklace_05"
+          "sell_price": 5933,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_32"
         }
       ],
       "gear_reward_gear_level": 56,

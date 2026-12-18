@@ -237,7 +237,7 @@ def main():
             for mod in ("handbuilt_lapidary", "handbuilt_founders_deep", "handbuilt_marrow_shaft",
                         "handbuilt_thunderwell", "handbuilt_vorgrun_upper", "handbuilt_vorgrun_deep",
                         "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship", "handbuilt_eighth_ring",
-                        "handbuilt_oubliette"):
+                        "handbuilt_oubliette", "handbuilt_spires_root"):
                 MP = importlib.import_module(f"tools.{mod}")
                 if hasattr(MP, "FLOORS"):                 # a dungeon with floors: the floor that holds them
                     z = next(z for z in (MP.generate_floor(f) for f in MP.FLOORS) if z.heroic_boss_positions)
