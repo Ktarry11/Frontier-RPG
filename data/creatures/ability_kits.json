@@ -1693,16 +1693,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Deadly Poison",
-        "kind": "dot",
-        "amount": 22,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4
+        "boss_rework": "audit"
       },
       {
         "name": "Gouging Cut",
@@ -1710,7 +1701,24 @@
         "amount": 160,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Kidney Shot",
+        "kind": "damage",
+        "amount": 70,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Void Shroud",
@@ -1719,24 +1727,10 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "shadow",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "agility": 22
-          }
-        }
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 146,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Enrage",
+        "name": "Blade of the Searing Blade",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -1746,38 +1740,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 19
-        }
-      },
-      {
-        "name": "Bazzalan's Curse",
-        "kind": "dot",
-        "amount": 45,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "shadow",
-        "duration": 4,
-        "dispel_type": "curse",
-        "authored_mechanic": "curse"
-      },
-      {
-        "name": "Call the Shamans",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Ragefire Shaman",
-          "template": "humanoid_caster",
-          "kit": "ragefire_shaman",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
+          "attack_power": 45
         },
-        "authored_mechanic": "summon"
+        "boss_rework": "audit"
       }
     ],
     "earthborer": [
@@ -7567,28 +7532,13 @@
     ],
     "oggleflint": [
       {
-        "name": "Cleave",
+        "name": "Trogg Cleaver",
         "kind": "damage",
         "amount": 95,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Warband Bellow",
-        "kind": "damage",
-        "amount": 75,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 30
-          }
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Boulder Maul",
@@ -7596,25 +7546,55 @@
         "amount": 156,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Roar",
+        "name": "Thick-Skulled Headbutt",
         "kind": "damage",
-        "amount": 61,
-        "cooldown": 3,
+        "amount": 70,
+        "cooldown": 6,
         "mana_cost": 0,
         "school": "physical",
+        "authored_mechanic": "stun",
         "rider": {
           "effect": "debuff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": -18
-          }
-        }
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Filthy Claws",
+        "kind": "dot",
+        "amount": 20,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Warband Bellow",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Ragefire Trogg",
+          "template": "humanoid_warrior",
+          "kit": "ragefire_trogg",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 3
+        },
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Last Trogg Standing",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -7624,34 +7604,29 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 17
-        }
-      },
-      {
-        "name": "Oggleflint's Ward",
-        "kind": "damage",
-        "amount": 81,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 234
+          "attack_power": 40
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "taragaman_the_hungerer": [
       {
-        "name": "Fire Nova",
+        "name": "Infernal Claw",
         "kind": "damage",
         "amount": 103,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Lava Burst",
+        "kind": "damage",
+        "amount": 179,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Hungering Flames",
@@ -7660,42 +7635,22 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "fire",
-        "duration": 4
+        "duration": 3,
+        "dispel_type": "magic",
+        "boss_rework": "audit"
       },
       {
-        "name": "Molten Hide",
+        "name": "Devour Heat",
         "kind": "damage",
-        "amount": 83,
-        "cooldown": 4,
+        "amount": 120,
+        "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 30,
-            "magic_resistance": 20
-          }
-        }
+        "lifesteal": 0.5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Lava Burst",
-        "kind": "damage",
-        "amount": 179,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "fire"
-      },
-      {
-        "name": "Searing Blast",
-        "kind": "damage",
-        "amount": 134,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "fire"
-      },
-      {
-        "name": "Inferno Surge",
+        "name": "Gorged on Fire",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -7705,117 +7660,61 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 18
-        }
-      },
-      {
-        "name": "Taragaman's Ward",
-        "kind": "damage",
-        "amount": 88,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 268
+          "attack_power": 45
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "jergosh_the_invoker": [
       {
         "name": "Shadow Bolt",
         "kind": "damage",
-        "amount": 117,
+        "amount": 92,
         "cooldown": 0,
-        "mana_cost": 30,
+        "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Searing Pain",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Immolate",
         "kind": "dot",
         "amount": 24,
         "cooldown": 3,
-        "mana_cost": 34,
+        "mana_cost": 0,
         "school": "fire",
-        "duration": 4
+        "duration": 3,
+        "dispel_type": "magic",
+        "boss_rework": "audit"
       },
       {
         "name": "Curse of Agony",
         "kind": "dot",
-        "amount": 20,
-        "cooldown": 4,
-        "mana_cost": 30,
+        "amount": 18,
+        "cooldown": 5,
+        "mana_cost": 0,
         "school": "shadow",
-        "duration": 5
+        "duration": 5,
+        "dispel_type": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Searing Chains",
+        "name": "Invoker's Pact",
         "kind": "damage",
-        "amount": 76,
-        "cooldown": 4,
-        "mana_cost": 26,
-        "school": "fire",
-        "rider": {
-          "effect": "debuff",
-          "duration": 4,
-          "stat_mods": {
-            "agility": -18,
-            "attack_power": -12
-          }
-        }
-      },
-      {
-        "name": "Dark Mending",
-        "kind": "heal",
         "amount": 70,
-        "cooldown": 6,
-        "mana_cost": 45,
-        "school": "magic"
-      },
-      {
-        "name": "Shadow Rend",
-        "kind": "damage",
-        "amount": 151,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "shadow"
-      },
-      {
-        "name": "Wave of Dread",
-        "kind": "damage",
-        "amount": 83,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
-      },
-      {
-        "name": "Jergosh's Ward",
-        "kind": "damage",
-        "amount": 99,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 226
-        },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "Shadow Burst",
-        "kind": "damage",
-        "amount": 199,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "shadow",
-        "boss_rework": "turns_pass"
+        "is_aoe": true,
+        "boss_rework": "audit"
       }
     ],
     "void_construct": [
@@ -7982,28 +7881,22 @@
     ],
     "grulgash_pitbreaker": [
       {
-        "name": "Pit-Hammer",
+        "name": "Hammer Swing",
         "kind": "damage",
         "amount": 108,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Quake Slam",
+        "name": "Bone-Breaker",
         "kind": "damage",
-        "amount": 161,
-        "cooldown": 4,
+        "amount": 184,
+        "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        },
-        "authored_mechanic": "stun"
+        "boss_rework": "audit"
       },
       {
         "name": "Miner's Fury",
@@ -8012,25 +7905,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 22,
-            "armor": 15
-          }
-        }
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Thrown Ore",
         "kind": "damage",
-        "amount": 141,
+        "amount": 120,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Seam-Rage",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -8040,17 +7928,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 19
-        }
-      },
-      {
-        "name": "Bone-Breaker",
-        "kind": "damage",
-        "amount": 184,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "cinderfang": [
@@ -8061,7 +7941,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Molten Pounce",
+        "kind": "damage",
+        "amount": 140,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Cinderstorm",
@@ -8070,45 +7959,21 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "fire",
-        "duration": 4,
+        "duration": 3,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Ember Frenzy",
+        "name": "Tail Lash",
         "kind": "damage",
-        "amount": 83,
+        "amount": 90,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 24,
-            "agility": 12
-          }
-        }
+        "boss_rework": "audit"
       },
       {
-        "name": "Searing Blast",
-        "kind": "damage",
-        "amount": 134,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "fire"
-      },
-      {
-        "name": "Fire Nova",
-        "kind": "damage",
-        "amount": 72,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "is_aoe": true
-      },
-      {
-        "name": "Inferno Surge",
+        "name": "Kindled",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -8118,98 +7983,50 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 18
-        }
-      },
-      {
-        "name": "Pyroclasm",
-        "kind": "damage",
-        "amount": 175,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "fire",
-        "boss_rework": "turns_pass"
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "zhurra_bloodhex": [
       {
-        "name": "Shadow Bolt",
+        "name": "Blood Bolt",
         "kind": "damage",
-        "amount": 105,
+        "amount": 95,
         "cooldown": 0,
-        "mana_cost": 28,
+        "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Bloodhex",
+        "name": "Sanguine Lash",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Leeching Rite",
         "kind": "dot",
         "amount": 22,
-        "cooldown": 3,
-        "mana_cost": 30,
+        "cooldown": 4,
+        "mana_cost": 0,
         "school": "shadow",
-        "duration": 5,
-        "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "duration": 4,
+        "dispel_type": "magic",
+        "boss_rework": "audit"
       },
       {
-        "name": "Hex of Weakness",
+        "name": "Bloodletting",
         "kind": "damage",
         "amount": 68,
-        "cooldown": 4,
-        "mana_cost": 26,
-        "school": "shadow",
-        "rider": {
-          "effect": "debuff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": -18
-          }
-        }
-      },
-      {
-        "name": "Blood Mending",
-        "kind": "heal",
-        "amount": 64,
-        "cooldown": 5,
-        "mana_cost": 42,
-        "school": "magic"
-      },
-      {
-        "name": "Shadow Rend",
-        "kind": "damage",
-        "amount": 136,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "shadow"
-      },
-      {
-        "name": "Wave of Dread",
-        "kind": "damage",
-        "amount": 75,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
-      },
-      {
-        "name": "Call the Diggers",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Ragefire Digger",
-          "template": "humanoid_ranged",
-          "kit": "ragefire_digger",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
-        },
-        "authored_mechanic": "summon"
+        "is_aoe": true,
+        "boss_rework": "audit"
       }
     ],
     "coconut_crab": [

@@ -518,13 +518,17 @@ class Encounter:
 
 class BossRule(Encounter):
     """A dungeon rule that runs only in that dungeon's boss fights, on the boss's turns. SKIP: bosses it leaves alone
-    (one whose own script already does the rule's job)."""
+    (one whose own script already does the rule's job). ONLY: when set, the only bosses it runs for (Kyle, 17 Dec 2026:
+    a teaching rule reaches "about 25-30% of the fights max? I do want variety")."""
     SKIP = ()
+    ONLY = ()
 
     def __init__(self, engine, monster):
         super().__init__(engine, monster)
         self.boss = next((e for e in engine.enemies if getattr(e, "is_boss", False)), None) or monster
-        self.active = bool(getattr(self.boss, "is_boss", False)) and self.boss.name not in self.SKIP
+        name = getattr(self.boss, "name", "")
+        self.active = (bool(getattr(self.boss, "is_boss", False)) and name not in self.SKIP
+                       and (not self.ONLY or name in self.ONLY))
 
     def monster_turn(self, monster):
         return super().monster_turn(monster) if self.active else False
