@@ -38682,7 +38682,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "THE WAGE BILL",
@@ -38691,7 +38691,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Eleven Months of This",
@@ -38706,18 +38707,20 @@
           "stat_mods": {
             "attack_power": 118
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Shift Hammer",
         "kind": "damage",
         "amount": 380,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Eleven Thousand",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -38728,7 +38731,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 146
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Pitboss' Curse",
@@ -38739,16 +38743,17 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Gallery Sweep",
         "kind": "damage",
         "amount": 527,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_sump": [
@@ -38759,7 +38764,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "frost",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "What the Pumps Could Not Hold",
@@ -38768,7 +38773,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Silt and Standing Water",
@@ -38777,10 +38783,11 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Frost Lance",
+        "name": "Drowned Lance",
         "kind": "damage",
         "amount": 394,
         "cooldown": 4,
@@ -38792,16 +38799,18 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Frost Nova",
+        "name": "Cold Rising",
         "kind": "damage",
         "amount": 211,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "frost",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Killing Chill",
@@ -38815,7 +38824,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 151
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "glassmaw": [
@@ -38826,7 +38836,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Swallow the Light",
@@ -38841,7 +38851,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Cut on Every Edge",
@@ -38850,27 +38861,30 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 3
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Crystal Jaw",
         "kind": "damage",
         "amount": 399,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Facet Sweep",
         "kind": "damage",
         "amount": 215,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Glass Hunger",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -38881,16 +38895,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 156
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Vug Rake",
         "kind": "damage",
         "amount": 553,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "resonance": [
