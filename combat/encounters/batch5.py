@@ -21,7 +21,8 @@ RULES
                         18 Dec 2026 audit; no normal answer repeats on a floor.
   The Drowned Palace    The Tide: high tide every few turns for two turns: the naga hit harder and the party's healing
                         is weaker (heroic: someone is pulled under, a dot a magic dispel lifts).
-  The Ascendant Spire   Lattice Wards: every few turns the boss is warded and spells cast at it come back.
+  The Ascendant Spire   Lattice Wards: every few turns the boss is warded and spells cast at it come back. Vash's and
+                        the Aegis Engine's fights only since the 18 Dec 2026 audit.
   The Exclusion Zone    Exposure: every boss turn the whole party gains a stack of a slow burn (five at most); a
                         magic dispel clears one person (heroic: at five, they lose a turn).
 """
@@ -195,6 +196,7 @@ class TheTide(BossRule):
 
 @rule("The Ascendant Spire", "The Ascendant Spire: The Command Spire")
 class LatticeWards(BossRule):
+    ONLY = ("High Inquisitor Seren Vash", "The Aegis Engine")   # one fight a floor (18 Dec 2026 audit)
     NORMAL = {"every": 6, "turns": 2, "back": 0.12}
     HEROIC = {"every": 5, "turns": 2, "back": 0.25}
 
@@ -551,6 +553,7 @@ class EchoOfTheQueen(B5):
 # ====================================================================== THE ASCENDANT SPIRE (and the Command Spire)
 @boss("Drillmaster Kaine Vorr")
 class DrillmasterKaineVorr(B5):
+    KIT = (1.46, 0.9)
     MECHS = [M("adds", "Recruits, Forward", creatures=("Spire Recruit",), per=(10, 15)),
              M("wall", "Shield Wall", every=(6, 6), power=(-0.6, -0.7), turns=2),
              M("timer", "Again, Properly", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
@@ -558,7 +561,7 @@ class DrillmasterKaineVorr(B5):
 
 @boss("Lance-Commander Aris Thane")
 class LanceCommanderArisThane(B5):
-    KIT = (0.6, 0.8)
+    KIT = (0.96, 0.8)
     MECHS = [M("blow", "Lance Through", every=(4, 4), at="other", turns=1, power=(0.35, 0.75)),
              M("soak", "The Grand Charge", every=(6, 6), turns=(2, 2), power=(1.2, 1.54)),
              M("adds", "Wing, Form Up", heroic=True, creatures=("Mounted Spire Lancer",), per=(10, 15))]
@@ -566,7 +569,7 @@ class LanceCommanderArisThane(B5):
 
 @boss("The Storm Choir")
 class TheStormChoir(B5):
-    KIT = (0.7, 0.8)
+    KIT = (1.27, 0.8)
     MECHS = [M("cast", "Deafening", every=(5, 4), effect="silence", turns=(1, 2)),
              M("spread", "Static Charge", every=(4, 4), power=(0.035, 0.04), school="nature", dispel="magic"),
              M("adds", "Call the Storm", heroic=True, creatures=("Bound Storm",), per=(10, 15))]
@@ -574,23 +577,27 @@ class TheStormChoir(B5):
 
 @boss("Archivist-Censor Mallen Roe")
 class ArchivistCensorMallenRoe(B5):
-    MECHS = [M("remove", "Redacted", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+    KIT = (0.82, 0.9)
+    MECHS = [M("absorb", "Redacted", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="arcane", punish=(8, 15)),
              M("row", "Burn the Archive", every=(4, 4), turns=2, power=(0.3, 0.55), school="fire"),
-             M("reflect", "Nothing Left to Read", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
+             M("vuln", "Struck From the Record", heroic=True, every=(0, 2), first=2, per=(0, 0.15), cap=(0, 4),
+               power=(0, 1.5), spill=(0, 0.6), punish=(0, 15))]
 
 
 @boss("High Inquisitor Seren Vash")
 class HighInquisitorSerenVash(B5):
-    MECHS = [M("remove", "To the Cell", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
-             M("cast", "Confession", every=(5, 4), at="healer", effect="hit", power=(0.35, 0.7), school="holy"),
+    KIT = (0.98, 0.9)
+    MECHS = [M("doom", "To the Cell", every=(6, 5), first=2, turns=(3, 3), power=(0.6, 1.2), spill=(0.3, 0.5),
+               dispel="curse", school="holy", punish=(8, 15)),
              M("stack", "Censer Smoke", heroic=True, every=(4, 4), at="other", cap=(3, 3), stat="damage_dealt_pct",
                per=(-8, -10), dispel="magic", answer="dispel the magic")]
 
 
 @boss("The Aegis Engine")
 class TheAegisEngine(B5):
-    MECHS = [M("reflect", "Aegis", every=(6, 6), turns=(2, 2), power=(0.15, 0.3)),
-             M("adds", "Launch Drones", creatures=("Aegis Drone",), guard=(-0.12, -0.15)),
+    KIT = (1.09, 0.9)
+    MECHS = [M("adds", "Launch Drones", creatures=("Aegis Drone",), guard=(-0.12, -0.15)),
              M("soak", "Overcharge the Dome", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54),
                school="arcane")]
 
@@ -606,6 +613,7 @@ class WarmarshalDravinKell(B5):
 
 @boss("Ascendant Guard Corvo")
 class AscendantGuardCorvo(B5):
+    KIT = (2.83, 0.9)
     MECHS = [M("wall", "Interpose", every=(6, 6), power=(-0.6, -0.7), turns=2),
              M("blow", "Bulwark Slam", every=(4, 4), at="tank", turns=1, power=(0.4, 0.85), stun=True),
              M("row", "Shield Sweep", heroic=True, every=(5, 5), power=(0.3, 0.4))]
@@ -613,9 +621,11 @@ class AscendantGuardCorvo(B5):
 
 @boss("Ascendant Guard Lysse")
 class AscendantGuardLysse(B5):
-    MECHS = [M("stack", "Deep Cuts", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
-             M("blow", "Through the Gap", every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7)),
+    KIT = (1.36, 0.9)
+    MECHS = [M("vuln", "Deep Cuts", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("spread", "Through the Gap", every=(4, 3), first=3, power=(0.05, 0.08), dispel="poison",
+               school="nature"),
              M("timer", "Blades Bright", heroic=True, after=(10, 10), per=(10, 8), cap=(8, 5))]
 
 
@@ -624,6 +634,7 @@ class ExarchLucanThessaly(B5):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Honour guard!\" Crystal-armoured knights close ranks around the Exarch.",
                    "\"Ascendant.\" The light around him turns white and hard.")
+    KIT = (1.33, 0.9)
     MECHS = [M("blow", "Judgement of the Sky", every=(4, 4), at="other", turns=1, power=(0.35, 0.75), school="holy"),
              M("cast", "Kneel to the Ascendancy", every=(5, 4), effect="sleep", count=(2, 3), turns=(1, 1)),
              M("adds", "Honour Guard", phase=2, creatures=("Ascendant Honour Guard",), guard=(-0.15, -0.2)),
