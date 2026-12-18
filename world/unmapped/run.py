@@ -4,7 +4,7 @@ THE TRACKS. Below 60 you're on the levelling track; at 60, the level-60 track, w
 keeps its own deepest depth for the character.
 
 A RUN starts at the gate in town, at depth 1 or any checkpoint you've reached (5, 10, 15 and on, up to your best).
-Each depth is a clip of a real place (world/unmapped/clips.py): 3 or 4 pulls of its own zone's trash, scaled to the
+Each depth is a clip of a real place (world/unmapped/clips.py): 2 to 5 groups of its own zone's trash (_group_spots), scaled to the
 party's level and POWER_PER_DEPTH stronger for every depth (flat, so depth 100 is twice as strong), with elites coming
 in from one pull in four to three in four. Every depth ends in a boss from anywhere in the game (bosses.py), standing
 before the gate. Beat it and the gate is the way on: two or three doors, each showing the place and the boss beyond it,
@@ -73,6 +73,58 @@ _NOTICES = []
 
 
 # ---------------------------------------------------------------------- records (kept with the town, per character)
+GROUPS_MIN, GROUPS_MAX = 2, 5
+
+
+def _open_near(tm, x, y, reach=6):
+    """(x, y) if you can stand there, else the nearest tile you can (spiralling out), else (x, y)."""
+    if tm.is_walkable(x, y):
+        return x, y
+    for r in range(1, reach + 1):
+        ring = [(x + dx, y + dy) for dy in range(-r, r + 1) for dx in range(-r, r + 1) if max(abs(dx), abs(dy)) == r]
+        ring.sort(key=lambda p: (abs(p[0] - x) + abs(p[1] - y), p[1], p[0]))
+        for p in ring:
+            if 0 <= p[0] < tm.width and 0 <= p[1] < tm.height and tm.is_walkable(*p):
+                return p
+    return x, y
+
+
+def _reachable(tm, start):
+    from collections import deque
+    seen, q = {start}, deque([start])
+    while q:
+        cx, cy = q.popleft()
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (cx + dx, cy + dy)
+            if n not in seen and 0 <= n[0] < tm.width and 0 <= n[1] < tm.height and tm.is_walkable(*n):
+                seen.add(n)
+                q.append(n)
+    return seen
+
+
+def _group_spots(tm, clip, n, rng):
+    """Where a depth's n groups stand: some of the clip's own pull spots (shuffled), and when it wants more than the
+    clip has, open ground you can walk to that's well away from the start, the boss's arena and the other groups."""
+    own = [tuple(p) for p in clip["pulls"]]
+    rng.shuffle(own)
+    spots = [_open_near(tm, *p) for p in own[:n]]
+    if len(spots) < n:
+        start = _open_near(tm, *clip.get("start", own[0] if own else (1, 1)))
+        open_ = _reachable(tm, start)
+        far = [p for p in sorted(open_) if 1 <= p[0] < tm.width - 1 and 1 <= p[1] < tm.height - 1]
+        ax, ay = clip["arena"]
+        avoid = [start, (ax, ay + 2)] + spots
+        rng.shuffle(far)
+        for p in far:
+            if all(abs(p[0] - a[0]) + abs(p[1] - a[1]) >= 8 for a in avoid) \
+                    and sum(tm.is_walkable(p[0] + dx, p[1] + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)) >= 7:
+                spots.append(p)
+                avoid.append(p)
+                if len(spots) >= n:
+                    break
+    return spots
+
+
 def depth_exp(level, kill):
     """The exp a cleared depth pays at this level: some kills' worth of a same-level kill (`kill`)."""
     if int(level) >= 60:
@@ -288,7 +340,9 @@ class Run:
     def _plan(self, door, rng):
         """The depth behind a door, decided when the door appears: which pulls are elite, and its shrine or event."""
         from world.unmapped import events as E
-        n = len(door["clip"].get("pulls", []))
+        # 2 to 5 groups a depth, not always the clip's 3 or 4 (Kyle, 18 Dec 2026: "not every single unmapped zone
+        # NEEDS 4 groups....randomize it...like 2-5 maybe")
+        n = rng.randint(GROUPS_MIN, GROUPS_MAX)
         elites = [True] * n if door.get("gilded") else [rng.random() < elite_chance(self.depth + 1) for _ in range(n)]
         event = None
         if rng.random() < E.EVENT_CHANCE + self.lval("shrine_sense") / 100:
@@ -325,7 +379,8 @@ class Run:
         names, weights = zip(*trash.items())
         spawns = []
         plan_e = (door.get("plan") or {}).get("elites")
-        for idx, (px, py) in enumerate(clip["pulls"]):
+        want = len(plan_e) if plan_e else rng.randint(GROUPS_MIN, GROUPS_MAX)
+        for idx, (px, py) in enumerate(_group_spots(tm, clip, want, rng)):
             elite = plan_e[idx] if plan_e and idx < len(plan_e) else rng.random() < elite_chance(self.depth)
             size = rng.choice((3, 3, 4))
             spots = [(px, py)] + [(px + dx, py + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1),
@@ -344,6 +399,8 @@ class Run:
             sp = SpawnPoint(px, py, members[0][2], False, level, members)
             sp.unmapped = {"power": power, "elite": 0 if not elite else 1}
             spawns.append(sp)
+        # never inside a wall (Kyle, 18 Dec 2026: "boss stuck in wall"): the nearest open ground to the arena's spot
+        ax, ay = _open_near(tm, ax, ay)
         members = [(ax, ay, boss, level)]
         # CURSE OF ECHOES: the last boss stands beside this one at half health
         if "echoes" in self.curses and self.prev_boss and self.prev_boss != boss and tm.is_walkable(ax - 1, ay):
