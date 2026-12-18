@@ -17313,7 +17313,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Rend",
@@ -17322,7 +17322,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Kennel Frenzy",
@@ -17331,7 +17332,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Howl of Rage",
@@ -17346,18 +17348,20 @@
           "stat_mods": {
             "attack_power": 24
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Kennel-Master's Maul",
         "kind": "damage",
         "amount": 189,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Kennel Rage",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17368,7 +17372,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Rethilgore's Ward",
@@ -17383,7 +17388,7 @@
           "stat_mods": {},
           "absorb": 284
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Skull Crack",
@@ -17392,7 +17397,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "razorclaw": [
@@ -17403,7 +17408,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Gushing Wound",
@@ -17412,7 +17417,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Meat Hook",
@@ -17427,7 +17433,8 @@
           "stat_mods": {
             "armor": -22
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Bloodlust",
@@ -17444,18 +17451,20 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Cleaver Chop",
         "kind": "damage",
         "amount": 191,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Butcher's Temper",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17466,7 +17475,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Bone-Breaker",
@@ -17475,7 +17485,7 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "baron_silverlaine": [
@@ -17486,7 +17496,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Cursed Blood",
@@ -17495,7 +17505,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "shadow",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Banshee Wail",
@@ -17504,7 +17515,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Veil of Shadow",
@@ -17519,18 +17531,20 @@
           "stat_mods": {
             "attack_power": -16
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Lordly Rebuke",
         "kind": "damage",
         "amount": 193,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "The Baron's Grief",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17541,7 +17555,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Silverlaine's Ward",
@@ -17556,7 +17571,7 @@
           "stat_mods": {},
           "absorb": 290
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Wave of Dread",
@@ -17566,7 +17581,7 @@
         "mana_cost": 0,
         "school": "shadow",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "fenrus_devourer": [
@@ -17577,7 +17592,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Toxic Spittle",
@@ -17586,7 +17601,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Devour",
@@ -17601,7 +17617,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Devouring Rage",
@@ -17616,18 +17633,20 @@
           "stat_mods": {
             "attack_power": 26
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Jaws of the Pack",
         "kind": "damage",
         "amount": 214,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Blood in the Water",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17638,7 +17657,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 26
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "archmage_arugal": [
@@ -17649,7 +17669,7 @@
         "cooldown": 0,
         "mana_cost": 12,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Void Bolt",
@@ -17657,7 +17677,8 @@
         "amount": 198,
         "cooldown": 2,
         "mana_cost": 18,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Curse of the Wolf",
@@ -17672,7 +17693,8 @@
           "stat_mods": {
             "agility": -18
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Arugal's Curse",
@@ -17681,18 +17703,20 @@
         "cooldown": 3,
         "mana_cost": 18,
         "school": "shadow",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Void Lash",
         "kind": "damage",
         "amount": 198,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "The Archmage Unbound",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17703,7 +17727,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Arugal's Ward",
@@ -17718,7 +17743,7 @@
           "stat_mods": {},
           "absorb": 297
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Warriors",
@@ -17737,7 +17762,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "hollow_rotlasher": [

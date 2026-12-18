@@ -345,6 +345,17 @@ SHADOWPINE = {
 }
 SHADOWPINE_LORE = {}
 
+# ============================================================================== SHADOWFANG KEEP (21-25)
+# The keep's ghosts haunted all five fights; they haunt Baron Silverlaine's now (his keep, his officers). The kits were
+# already mostly their own; only the generic moves change, by name and nothing else, so the fights' tuning holds.
+RENAMES = {
+    "rethilgore": {"Crushing Blow": "Kennel-Master's Maul", "Enrage": "Kennel Rage"},
+    "razorclaw": {"Crushing Blow": "Cleaver Chop", "Enrage": "Butcher's Temper"},
+    "baron_silverlaine": {"Shadow Rend": "Lordly Rebuke", "Dark Frenzy": "The Baron's Grief"},
+    "fenrus_devourer": {"Crushing Blow": "Jaws of the Pack", "Enrage": "Blood in the Water"},
+    "archmage_arugal": {"Shadow Rend": "Void Lash", "Dark Frenzy": "The Archmage Unbound"},
+}
+
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
 LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE}
 
@@ -357,7 +368,7 @@ def main():
     dry = "--dry" in sys.argv
     raw = KITS.read_text(encoding="utf-8")
     doc = json.loads(raw)
-    missing = [k for k in AUDITED if k not in doc["kits"]]
+    missing = [k for k in list(AUDITED) + list(RENAMES) if k not in doc["kits"]]
     if missing:
         print("no such kits:", missing)
         return 1
@@ -371,16 +382,18 @@ def main():
         return 0
     for k, kit in AUDITED.items():
         doc["kits"][k] = tagged(kit)
+    for k, names in RENAMES.items():
+        doc["kits"][k] = tagged([dict(a, name=names.get(a["name"], a["name"])) for a in doc["kits"][k]])
     from tools import build_gilded_canopy_content as GCC
     GCC._write(KITS, doc, raw)
     if BASE.exists():
         base = json.loads(BASE.read_text(encoding="utf-8"))
-        gone = [k for k in AUDITED if base.pop(k, None) is not None]
+        gone = [k for k in list(AUDITED) + list(RENAMES) if base.pop(k, None) is not None]
         if gone:
             BASE.write_text(json.dumps(base, indent=1) + "\n", encoding="utf-8")
     from tools.atlas_lore import write_lore
     write_lore(LORE)
-    print(f"{len(AUDITED)} boss kits authored, {len(LORE)} lore entries written")
+    print(f"{len(AUDITED)} boss kits authored, {len(RENAMES)} renamed, {len(LORE)} lore entries written")
     return 0
 
 
