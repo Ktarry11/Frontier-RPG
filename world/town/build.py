@@ -88,6 +88,29 @@ def why_not(state, rec, ignore=()):
     return None
 
 
+def _residents(state, uid):
+    """Who lives in a home, as a short phrase ("Beau Thibodeaux", "Beau and two others")."""
+    from world.town.settlers import _name
+    who = [_name(rid) for rid, s in state.settlers.items() if s["home"] == uid]
+    from world.town.townsfolk import full_name
+    who += [full_name(f) if f.get("adult") else "a townsperson" for f in state.folk if f["home"] == uid]
+    if not who:
+        return "Somebody"
+    return who[0] if len(who) == 1 else f"{who[0]} and {len(who) - 1} more"
+
+
+def _rehouse(state, uid):
+    """Everybody living in home `uid` moves to another free home. True if they all could (or nobody lived there)."""
+    from world.town.settlers import homes, lived_in
+    spare = [r for r in homes(state) if r["uid"] != uid and not lived_in(r["uid"], state)]
+    movers = [s for s in state.settlers.values() if s["home"] == uid] + [f for f in state.folk if f["home"] == uid]
+    if len(spare) < len(movers):
+        return False
+    for m, home in zip(movers, spare):
+        m["home"] = home["uid"]
+    return True
+
+
 class Builder:
     """Changes to the town, with undo and redo. on_change() is called after every change (rebuild the map).
 
@@ -216,8 +239,10 @@ class Builder:
             return False
         from world.town.settlers import lived_in
         if lived_in(uid, self.state):
-            self.last_note = "somebody lives there"
-            return False
+            # move them into another empty home if there is one; otherwise say who it is and what to do
+            if not _rehouse(self.state, uid):
+                self.last_note = f"{_residents(self.state, uid)} lives there. Build them another home and they'll move"
+                return False
         self._do(("remove", dict(rec)))
         return True
 

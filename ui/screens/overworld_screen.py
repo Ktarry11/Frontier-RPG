@@ -1179,6 +1179,44 @@ class OverworldScreen(BaseScreen):
             set_rate(party, 1.0)
             self._notify("Everything is back to 1x: experience, monster health and monster damage.", (230, 200, 120))
 
+    def _render_town_calendar(self, screen, zone):
+        """In your town, the season, the day, the year and what's on, top right of the map (Kyle, 18 Dec 2026: "We
+        could likely have season/year/event in to top right of the map in the claim"). On an event's day it also says
+        the decorations round the waystone are the event's, since they look like things nobody placed."""
+        try:
+            from world.town import TOWN_ZONE
+            if getattr(zone, "name", None) != TOWN_ZONE:
+                return
+            from world.town.state import get_town
+            from world.town.works import now
+            from world.town.seasons import LENGTH, NAMES
+            from world.town.events import today
+            t = get_town()
+            if not t.founded:
+                return
+            clock = now()
+            day = int(clock // 24)
+            season = NAMES[(day // LENGTH) % 4].title()
+            year = day // (LENGTH * 4) + 1
+            lines = [(f"{season}, day {day % LENGTH + 1} of {LENGTH}", (236, 214, 150)), (f"Year {year}", (190, 190, 200))]
+            got = today(clock, t)
+            if got:
+                ev = got[1].get("name", "a town event")
+                lines.append((ev[:1].upper() + ev[1:], (150, 210, 240)))
+                lines.append(("Its decorations are up round the waystone today", (160, 160, 170)))
+        except Exception:                                   # noqa: BLE001
+            return
+        r = self.renderer
+        w = max(r.font_small.size(text)[0] for text, _c in lines) + 24
+        h = 10 + 18 * len(lines)
+        x, y = VIEWPORT_X + VIEWPORT_WIDTH - w - 10, VIEWPORT_Y + 52      # under the town's name banner
+        card = pygame.Surface((w, h), pygame.SRCALPHA)
+        card.fill((10, 14, 28, 190))
+        screen.blit(card, (x, y))
+        pygame.draw.rect(screen, (150, 125, 70), (x, y, w, h), 1)
+        for i, (text, col) in enumerate(lines):
+            r.draw_text(screen, text, (x + 12, y + 6 + 18 * i), color=col, size="small")
+
     def _render_status_badges(self, screen):
         """New mail (a gold badge that breathes, with the raised flag and how many letters are waiting) and the
         encounter switch beside it. The encounter badge never moves, mail or no mail, so it's always where you
@@ -2334,6 +2372,8 @@ class OverworldScreen(BaseScreen):
                 screen.blit(mark, (_cx - w // 2 - (mw + 8) * (i + 1), VIEWPORT_Y + 8))
                 screen.blit(mark, (_cx + w // 2 + 8 + (mw + 8) * i, VIEWPORT_Y + 8))
         
+        self._render_town_calendar(screen, zone)
+
         # MAIL AND ENCOUNTERS, bottom left under the action buttons (Kyle, 16 Nov 2026: "Lets make the new mail
         # icon a bit more noticable this can be both moved to the bottom left. The Mail icon in the bottom left and
         # the Encounters icon moved beside it."). They used to sit in small text over the corner of the world view.
@@ -2395,14 +2435,17 @@ class OverworldScreen(BaseScreen):
 
         # under the zone's name banner, on a dark band, so the two never print over each other
         if self.recruit_message:
+            # wrapped to the map's width (Kyle, 18 Dec 2026: a long rest message ran off the map and over the party)
             _f = self.renderer._get_font("normal", None)
-            _w, _h = _f.size(self.recruit_message)
-            _band = pygame.Surface((min(_w + 24, VIEWPORT_WIDTH - 24), _h + 10), pygame.SRCALPHA)
-            _band.fill((8, 8, 16, 170))
+            _lines = self.renderer.wrap_text(self.recruit_message, VIEWPORT_WIDTH - 72) or [self.recruit_message]
+            _h = _f.get_height()
+            _w = max(_f.size(_l)[0] for _l in _lines)
+            _band = pygame.Surface((min(_w + 24, VIEWPORT_WIDTH - 24), _h * len(_lines) + 10), pygame.SRCALPHA)
+            _band.fill((8, 8, 16, 190))
             screen.blit(_band, (VIEWPORT_X + 12, VIEWPORT_Y + 58))
-            self.renderer.draw_text(screen, self.recruit_message,
-                                    (VIEWPORT_X + 24, VIEWPORT_Y + 63),
-                                    color=self.recruit_message_color)
+            for _i, _l in enumerate(_lines):
+                self.renderer.draw_text(screen, _l, (VIEWPORT_X + 24, VIEWPORT_Y + 63 + _i * _h),
+                                        color=self.recruit_message_color)
 
         # Drawn last so it always sits on top of everything else on this
         # screen, same "modal is always the topmost thing" convention as

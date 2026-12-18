@@ -7,9 +7,10 @@ a ring, and the in-between chunks are cleared by hand or by errands."
 POINTS. Each finished building is worth something (POINTS), each settler is worth SETTLER_POINTS, and the total sets
 the rank (THRESHOLDS). Plans and buildings still going up count for nothing until they're done. Props don't count.
 
-LAND. Reaching rank N opens the four chunks straight out from the middle at distance N (north, south, east and west),
-so each new rank reaches a ring further out. The chunks between those spokes stay wild until you clear them by hand
-or send a settler to.
+LAND. Reaching a new rank opens RANK_LAND chunks touching the land you already have, nearest the middle first with a
+little jitter, so the town grows out in a rough round shape. (It used to open the four chunks straight out from the
+middle at distance N, which left lone spokes: Kyle, 18 Dec 2026, "my thing auto cleared these weird pieces of land into
+a cross".)
 
 The names are working names (Kyle: "no name treated as final").
 """
@@ -76,9 +77,29 @@ def next_at(r):
     return THRESHOLDS[r] if r < len(THRESHOLDS) else None
 
 
-def spokes(r):
-    """The four chunks a rank opens."""
-    return [(r, 0), (-r, 0), (0, r), (0, -r)]
+RANK_LAND = 4
+
+
+def spokes(r, state=None):
+    """The chunks a new rank opens: RANK_LAND wild chunks touching your land, nearest the middle (with a steady jitter
+    so the edge isn't a perfect diamond), and never one already being cleared."""
+    import random
+    t = state or get_town()
+    have = set(t.chunks)
+    out = []
+    for _ in range(RANK_LAND):
+        edge = {(cx + dx, cy + dy) for (cx, cy) in have for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))}
+        edge = {c for c in edge if c not in have and f"{c[0]},{c[1]}" not in t.clearing}
+        if not edge:
+            break
+
+        def score(c):
+            jitter = random.Random(f"{c[0]},{c[1]},{r}").random()
+            return (c[0] * c[0] + c[1] * c[1]) ** 0.5 + 0.9 * jitter
+        best = min(edge, key=score)
+        have.add(best)
+        out.append(best)
+    return out
 
 
 def settle(state=None):
@@ -93,11 +114,9 @@ def settle(state=None):
         r = t.rank_reached
         if r <= 1:
             continue
-        for c in spokes(r):
+        for c in spokes(r, t):
             t.chunks.add(c)
-            t.clearing.pop(f"{c[0]},{c[1]}", None)
-        said.append(f"Your town is now rank {r}, a {name(r).lower()}. New land has opened to the north, south, "
-                    f"east and west.")
+        said.append(f"Your town is now rank {r}, a {name(r).lower()}. New land has opened round its edge.")
         # word of the town spreads further, and raiders from further off can come (world/town/raids.py)
         from world.town.raids import opened_at, KINDS as _RK
         new = [_RK[k]["name"].lower() for k in opened_at(t.biome, r)]

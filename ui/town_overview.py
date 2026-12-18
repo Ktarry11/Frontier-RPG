@@ -155,7 +155,8 @@ class TownOverview:
         pygame.draw.rect(screen, (30, 28, 24), bar, border_radius=7)
         pygame.draw.rect(screen, (196, 160, 82), (bar.x, bar.y, int(bar.w * frac), bar.h), border_radius=7)
         pygame.draw.rect(screen, (150, 125, 75), bar, 1, border_radius=7)
-        tail = f"{nxt - pts} points to rank {rk + 1}" if nxt is not None else "the highest rank there is"
+        tail = (f"{nxt - pts} point{'s' if nxt - pts != 1 else ''} to rank {rk + 1}" if nxt is not None
+                else "the highest rank there is")
         r.draw_text(screen, f"Rank {rk}, {R.name(rk)}.  {tail}.", (bar.right + 14, 70), color=(215, 230, 180),
                     size="small")
         r.draw_text(screen, f"{land}, {len(self.state.chunks)} stretches of land.", (bar.right + 14, 88),
@@ -257,13 +258,21 @@ class TownOverview:
         if nxt:
             cost = Hs.upgrade_cost(hrec) or {}
             bits = ([f"{cost['gold']}g"] if cost.get("gold") else []) + \
-                   [f"{n} {GOODS[g]['name']}" for g, n in (cost.get("goods") or {}).items()]
+                   [f"{n} {GOODS[g]['name'].replace(' Fittings', '')}" for g, n in (cost.get("goods") or {}).items()] + \
+                   ([f"{cost['fragments']} Fragments"] if cost.get("fragments") else [])
+            short = self.wallet.short(cost.get("gold", 0), cost.get("goods"), cost.get("fragments", 0)) \
+                if getattr(self, "wallet", None) else None
             self.rects["house_up"] = pygame.Rect(card.x + 16, card.bottom - 42, 230, 32)
             r.draw_button(screen, self.rects["house_up"], f"Grow it into a {item_name({'item': nxt}).lower()}")
             caps = f"{Hs.ROOM_CAP[nxt]} rooms. " + (", ".join(bits) or "free")
             for i, line in enumerate(_wrap(r, caps, card.right - 262 - 16, "small")[:2]):
                 r.draw_text(screen, line, (card.x + 262, card.bottom - 44 + i * 17), color=(200, 195, 170),
                             size="small")
+            if short:
+                # what's missing, said in red (Kyle, 18 Dec 2026: "trying to upgrade but not saying whats lacking")
+                short = short.replace(" Fittings", "").replace("Charted ", "")
+                r.draw_text(screen, r.truncate(f"Still need {short}", card.width - 32, size="small"),
+                            (card.x + 16, card.bottom - 62), color=(235, 110, 90), size="small")
         else:
             r.draw_text(screen, "Your house is as big as it gets.", (card.x + 16, card.bottom - 36),
                         color=(190, 200, 170), size="small")

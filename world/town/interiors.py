@@ -44,11 +44,18 @@ ENTERABLE = {"home", "house", "cabin", "manor", "inn", "first_tent",
              "town_hall", "barracks", "bathhouse", "shrine", "schoolhouse", "healer_house", "warehouse", "strongroom",
              "um_hall", "seam_tower"}
 #: (floor tiles wide, floor tiles deep): bigger building, bigger room
-SIZE_OF = {"first_tent": (7, 5), "cabin": (9, 6), "house": (12, 8), "manor": (22, 14), "inn": (18, 12),
+#: Your house's tiers grew on 18 Dec 2026 (Kyle: "improve tent size by 1.5x, cabin size by about 3x, then house and
+#: manor appropriately"; "So a tent has the same space as a cabin? certainly not"): floor area 35, 54, 96, 308 became
+#: 54, 160, 260, 570. Their pre-made layouts were drawn for the old sizes (LAYOUT_SIZE) and sit centred on the back
+#: wall's side of the new floor, so the door still opens onto the same room.
+SIZE_OF = {"first_tent": (9, 6), "cabin": (16, 10), "house": (20, 13), "manor": (30, 19), "inn": (18, 12),
            "town_hall": (20, 13), "barracks": (16, 10), "warehouse": (16, 10), "bathhouse": (14, 10),
            "strongroom": (10, 7), "shrine": (10, 8), "um_hall": (16, 11), "seam_tower": (10, 9),
            "schoolhouse": (13, 9), "healer_house": (12, 9)}
 HOME_SIZES = {1: (9, 6), 2: (12, 8), 3: (14, 9), 4: (17, 11)}
+#: the floor a pre-made layout was drawn for, where that's smaller than the room now (layout() centres it)
+LAYOUT_SIZE = {"first_tent": (7, 5), "home/1": (9, 6), "home/2": (12, 8), "manor": (22, 14), "manor/2": (22, 14),
+               "home/2/2": (12, 8)}
 HALL_SIZE = (12, 9)
 
 STYLE_WALLS = {"timber": "timber", "stone": "stone", "adobe": "adobe", "stilted": "stilted", "frost": "frost",
@@ -282,9 +289,48 @@ def stairs(rec, floor=0):
     if floors(rec) < 2:
         return None
     W, H, x0, y0, fw, fh, dx, dw = frame(rec)
-    x = x0 + int(round(STAIRS_AT[0] * (fw - 1)))
-    y = y0 + int(round(STAIRS_AT[1] * (fh - 1)))
+    at = rec.get("stairs")                 # moved by you (Kyle, 18 Dec 2026: "allow players to move the stairs")
+    if at:
+        x, y = x0 + int(at[0]), y0 + int(at[1])
+    else:
+        x = x0 + int(round(STAIRS_AT[0] * (fw - 1)))
+        y = y0 + int(round(STAIRS_AT[1] * (fh - 1)))
     return {"id": 0, "prop": "ip_stairs_up" if floor == 0 else "ip_stairs_down", "x": x, "y": y, "fixed": True}
+
+
+def move_stairs(rec, x, y, state=None):
+    """Move the stairs (both floors: they stand in the same place on each) so their foot is at map tile (x, y).
+    None if done, else why not."""
+    t = state or get_town()
+    if floors(rec) < 2:
+        return "There are no stairs here."
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    old = rec.get("stairs")
+    rec["stairs"] = [x - x0, y - y0]
+    why = None
+    for fl in (0, 1):
+        st = stairs(rec, fl)
+        ax, ay, w, h = prop_box(st)
+        tx, ty = stairs_tile(rec, fl)
+        if ax < x0 or ax + w > x0 + fw or ay < y0 - 1 or not (x0 <= tx < x0 + fw and y0 <= ty < y0 + fh):
+            why = "The stairs need to stand on the floor, with room in front of them."
+            break
+        if ty >= y0 + fh - 1 and dx - 1 <= tx <= dx + dw:
+            why = "Keep the doorway clear."
+            break
+        taken = set(map(tuple, walls(rec, t, fl)))
+        for p in furniture(rec, t, fl):
+            if not p.get("fixed"):
+                taken |= set(prop_base(p))
+        if (set(prop_base(st)) | {(tx, ty)}) & taken:
+            why = "Something's in the way there" + (" upstairs." if fl else ".")
+            break
+    if why:
+        if old is None:
+            rec.pop("stairs", None)
+        else:
+            rec["stairs"] = old
+    return why
 
 
 def stairs_tile(rec, floor=0):
@@ -586,7 +632,7 @@ L["home/2"] = [
     ("S_bed", 1, 2), ("ip_nightstand", 2, 2), ("ip_washstand", 3, 1), ("S_hearth", 6, 1), ("S_wardrobe", 10, 1),
     ("ip_drawers", 11, 2),
     ("ip_armchair", 4, 4), ("S_rug", 6, 4), ("ip_armchair", 8, 4), ("ip_footstool", 6, 3),
-    ("ip_dresser", 11, 5), ("S_table", 9, 6), ("S_chair", 8, 6), ("S_chair", 10, 6),
+    ("ip_dresser", 11, 5), ("S_table", 9, 6), ("S_chair", 7, 6), ("S_chair", 11, 6),
     ("ip_chest", 1, 5), ("ip_plant", 1, 7), ("ip_candelabra", 11, 7), ("ip_coat_rack", 3, 7),
 ]
 # Two-storey house (14 x 9, door x 6 to 7, stairs at the back right): downstairs is the kitchen and the parlour, split by
@@ -729,6 +775,7 @@ def layout(rec, floor=0):
     W, H, x0, y0, fw, fh, dx, dw = frame(rec)
     style = STYLE_WALLS.get((item(rec["item"]) or {}).get("style") or "timber", "timber")
     out = []
+    ox, oy = _layout_shift(rec, floor)
     for i, e in enumerate(LAYOUTS.get(_layout_key(rec, floor), [])):
         if e[0] == "WALL":
             continue
@@ -736,8 +783,16 @@ def layout(rec, floor=0):
         if pid.startswith("S_"):
             part = pid[2:]
             pid = f"ip_{style}_{part}" if style in _STYLE_NAMES else _STYLE_PLAIN[part]
-        out.append({"id": i + 1, "prop": pid, "x": x0 + x, "y": y0 + y})
+        out.append({"id": i + 1, "prop": pid, "x": x0 + ox + x, "y": y0 + oy + y})
     return out
+
+
+def _layout_shift(rec, floor=0):
+    """Floor tiles to move a pre-made layout by, when the room is bigger than the layout was drawn for: centred
+    across, and down against the front wall so the door still opens onto it."""
+    fw, fh = room_size(rec)
+    lw, lh = LAYOUT_SIZE.get(_layout_key(rec, floor), (fw, fh))
+    return max(0, (fw - lw) // 2), max(0, fh - lh)
 
 
 def layout_walls(rec, floor=0):
@@ -747,9 +802,10 @@ def layout_walls(rec, floor=0):
         if e[0] != "WALL":
             continue
         _w, xa, ya, xb, yb = e
+        ox, oy = _layout_shift(rec, floor)
         for x in range(min(xa, xb), max(xa, xb) + 1):
             for y in range(min(ya, yb), max(ya, yb) + 1):
-                out.append([x0 + x, y0 + y])
+                out.append([x0 + ox + x, y0 + oy + y])
     return out
 
 

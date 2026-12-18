@@ -20,8 +20,10 @@ TABS = ["buildings", "street", "nature", "furniture", "trophies"]
 
 B = "assets/buildings/"
 BUILDINGS = {
+    # one of a kind (Kyle, 18 Dec 2026: "I can drop unlimited free tents but i cant pick them back up"): every extra
+    # tent was a free home a settler moved into, and a home somebody lives in can't be taken down
     "first_tent": {"name": "Your First Tent", "sprite": B + "tb_first_tent.png", "height": 4, "solid": 0.5,
-                   "style": "timber"},
+                   "style": "timber", "unique": True},
     "cabin": {"name": "Cabin", "sprite": B + "tb_cabin.png", "height": 5, "solid": 0.55, "style": "timber"},
     "house": {"name": "House", "sprite": B + "tb_house.png", "height": 6.5, "solid": 0.55, "style": "stone"},
     "manor": {"name": "Manor", "sprite": B + "tb_manor.png", "height": 8, "solid": 0.55, "style": "stone"},
@@ -282,6 +284,47 @@ def in_tab(tab, style=None, search=""):
     return [it for it in items().values()
             if it["tab"] == tab and (style is None or it.get("style") == style) and (not s or s in it["name"].lower())
             and earned(it) and not it.get("fixed")]
+
+
+#: the Build tab in groups, in this order (Kyle, 18 Dec 2026: "building menu needs better sorting....like homes, jobs,
+#: production, etc.")
+GROUPS = [
+    ("Your house", {"first_tent", "cabin", "house", "manor"}),
+    ("Homes for settlers", {"home"}),
+    ("Goods and production", {"farm", "sawmill", "quarry", "mine", "woodcutter", "smithy", "workshop", "dock",
+                              "apiary", "windmill", "granary", "watermill", "bakery", "brewery", "stable",
+                              "warehouse"}),
+    ("Crafting halls", {"alchemist_lab", "tailor_loft", "tannery", "carpenter", "engineer_shop", "jeweller",
+                        "enchanter_tower", "rune_yard", "cookhouse", "smokehouse", "hunting_lodge", "herb_garden"}),
+    ("Trade and services", {"inn", "market", "mailbox", "town_board", "well", "bathhouse", "healer_house",
+                            "schoolhouse", "shrine", "cleared_marker"}),
+    ("Guard and civic", {"town_hall", "watchtower", "barracks", "gatehouse", "strongroom", "lighthouse",
+                         "sparring_ring"}),
+    ("Leisure", {"stage", "bandstand", "festival_pavilion", "gazebo"}),
+    ("The Unmapped", {"unmapped_gate", "unmapped_outpost", "wall_of_runs", "um_hall", "seam_tower",
+                      "floating_shrine", "um_inn"}),
+]
+
+
+def group_of(item_id):
+    """The Build tab's group for a building (the last group, "Other", if none claims it)."""
+    k = kind_of(item_id)
+    it = get(item_id) or {}
+    if it.get("style") == "unmapped" and k == "home":
+        return "Homes for settlers"
+    for name, kinds in GROUPS:
+        if k in kinds or item_id in kinds:
+            return name
+    return "Other"
+
+
+def grouped(items_list):
+    """[(group name, [items])] in GROUPS order, empty groups left out."""
+    order = [g for g, _k in GROUPS] + ["Other"]
+    by = {}
+    for it in items_list:
+        by.setdefault(group_of(it["id"]), []).append(it)
+    return [(g, by[g]) for g in order if g in by]
 
 
 def what_it_does(item_id):

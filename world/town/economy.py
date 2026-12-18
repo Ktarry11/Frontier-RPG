@@ -137,17 +137,32 @@ BUILD.update({
 UNMAPPED_FRAGMENTS = {1: 30, 2: 40, 3: 60, 4: 90}
 
 
+#: Kyle, 18 Dec 2026: "some of the buildings are too expensive? like 20g for a quarry ... maybe half the gold cost".
+#: Every building's gold is halved here (rounded up), goods and Fragments untouched; the tables above stay the record.
+GOLD_SCALE = 0.5
+
+
+def _scaled(cost):
+    if cost is None:
+        return None
+    out = dict(cost)
+    g = int(out.get("gold", 0) or 0)
+    if g:
+        out["gold"] = max(1, -(-g * int(GOLD_SCALE * 100) // 100))
+    return out
+
+
 def build_cost(item_id):
     from world.town.catalog import kind_of, get
     if item_id in BUILD:
-        return BUILD[item_id]
+        return _scaled(BUILD[item_id])
     it = get(item_id) or {}
     if it.get("kind") == "home" and it.get("size") in HOME_BUILD:
         cost = dict(HOME_BUILD[it["size"]])
         if it.get("style") == "unmapped":
             cost["fragments"] = UNMAPPED_FRAGMENTS[it["size"]]
-        return cost
-    return BUILD.get(kind_of(item_id))
+        return _scaled(cost)
+    return _scaled(BUILD.get(kind_of(item_id)))
 
 
 def is_building(item_id):
@@ -168,10 +183,14 @@ CLEAR_PAYS = {"tree": {"town_timber": 6}, "rock": {"town_stone": 5}, "debris": {
 
 
 def clear_gold(state):
-    """Gold to clear the next chunk: a little more for each one already cleared past the first clearing."""
+    """Gold to clear the next chunk: 5g, then 10g, then 5g more for each after that (Kyle, 18 Dec 2026: "start with 5g
+    for first land, then 10g, then go from there slowly up").
+
+    Chunks still being cleared count as well as the ones already done. Before that, the price only rose when a
+    clearing FINISHED, so every chunk round the town could be queued at once for the opening price."""
     from world.town.state import START_CHUNKS
-    extra = max(0, len(state.chunks) - len(START_CHUNKS))
-    return 10 + 5 * extra
+    n = max(0, len(state.chunks) - len(START_CHUNKS)) + len(getattr(state, "clearing", {}) or {})
+    return 5 if n == 0 else 10 + 5 * (n - 1)
 
 
 def clear_pays(kinds):
