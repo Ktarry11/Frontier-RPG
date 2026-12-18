@@ -2200,6 +2200,26 @@ sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful pa
 | The Column-Warden | 7 / 16 |
 | Lady Iskarra, the Queen's Hand | 2 / 15 |
 
+### Audited: The Coral Throne (sea, heroic only), 18 Dec 2026
+
+- **Changes**: Zhaal's and the Sentinel's walls bite back (every 7); Ssorvek's eels are a fixate, his rod a poison
+  stack, his heroic a disease doom (Eel-Rot), his drag an absorb; Nyssa's and Ilvaree's healer silences are curse
+  slows; the Executioner's swing a tank vuln, his chain a soak; Ilvaree's pearl an absorb; the Sentinel's script a
+  disease doom; Thalassar's hold a soak, his heroic wall a drain, his riposte a tank vuln. Three tank blows, three
+  walls and three rows were the repeats.
+- **Open**: Ssorvek separates weakly (8 / 10); Zhaal's careful fight runs long (119 turns at 12 fights).
+
+| Boss | Heroic: careless / smart |
+|---|---|
+| Gate-Captain Zhaal | 0/12 / 8/12 |
+| Eelmaster Ssorvek | 8/16 / 10/16 |
+| Tidecaller Nyssa | 1/12 / 10/12 |
+| The Coral Executioner | 7/16 / 12/16 |
+| Court Sorceress Ilvaree | 1/12 / 11/12 |
+| The First Sentinel | 1/12 / 9/12 |
+| Prince Thalassar | 7/12 / 11/12 |
+| Queen Sythara | 4/12 / 9/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

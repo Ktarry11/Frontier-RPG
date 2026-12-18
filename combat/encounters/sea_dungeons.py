@@ -180,64 +180,71 @@ class LadyIskarra(SD):
 # ====================================================================== THE CORAL THRONE
 @boss("Gate-Captain Zhaal")
 class GateCaptainZhaal(SD):
-    MECHS = [M("wall", "Tower Shield", every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("blow", "Spear Through the Gap", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
+    MECHS = [M("wall", "Tower Shield", every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
+             M("blow", "Spear Through the Gap", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), punish=(8, 12)),
              M("adds", "Close the Gate", heroic=True, creatures=("Throne Royal Guard",), per=(10, 15)),
-             M("row", "Gate Sweep", every=(5, 5), turns=2, power=(0.25, 0.5))]
+             M("row", "Gate Sweep", every=(5, 5), turns=2, power=(0.25, 0.5), punish=(8, 12))]
 
 
 @boss("Eelmaster Ssorvek")
 class EelmasterSsorvek(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("adds", "Loose the Eels", creatures=("Pit Eel",), per=(10, 15)),
-             M("stack", "Hooked Rod", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="physical",
-               cure="magic"),
-             M("fixate", "Kessa Knows Your Smell", heroic=True, creatures=("Pit Eel",)),
-             M("remove", "Dragged Under", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05), school="physical")]
+    MECHS = [M("fixate", "Kessa Knows Your Smell", every=(5, 5), first=3, creatures=("Pit Eel",)),
+             M("stack", "Hooked Rod", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="nature",
+               cure="poison"),
+             M("doom", "Eel-Rot", heroic=True, every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6),
+               dispel="disease", school="nature", punish=(8, 12)),
+             M("absorb", "Dragged Under", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               punish=(8, 15))]
 
 
 @boss("Tidecaller Nyssa")
 class TidecallerNyssa(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("cast", "Song of the Deep Court", every=(5, 4), power=(0.2, 0.4), school="arcane"),
+    MECHS = [M("cast", "Song of the Deep Court", every=(5, 4), power=(0.2, 0.4), school="arcane", punish=(8, 12)),
              M("spread", "A Note That Stays", every=(4, 4), power=(0.035, 0.04), school="arcane", dispel="magic"),
              M("reflect", "The Conch Answers", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
-             M("cast", "Hush of the Court", every=(6, 5), at="healer", effect="silence", turns=(1, 2))]
+             M("slow", "Hush of the Court", every=(5, 5), first=2, at="healer", power=(60, 60), turns=(4, 4),
+               dispel="curse")]
 
 
 @boss("The Coral Executioner")
 class TheCoralExecutioner(SD):
-    MECHS = [M("blow", "The Headsman's Swing", every=(4, 4), at="tank", turns=2, power=(0.5, 0.95)),
-             M("row", "Chain Sweep", every=(5, 5), turns=2, power=(0.25, 0.5)),
+    MECHS = [M("vuln", "The Headsman's Swing", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15)),
+             M("row", "Chain Sweep", every=(5, 5), turns=2, power=(0.25, 0.5), punish=(8, 12)),
              M("drain", "Sentence Carried Out", heroic=True, every=(4, 4), at="lowest", power=(0.2, 0.45)),
-             M("hold", "Chained to the Block", every=(6, 6), count=(1, 2), turns=(1, 1))]
+             M("soak", "Chained to the Block", every=(6, 6), turns=(2, 2), power=(1.2, 1.54))]
 
 
 @boss("Court Sorceress Ilvaree")
 class CourtSorceressIlvaree(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("cast", "Four Pearls", every=(5, 4), power=(0.2, 0.4), school="arcane"),
-             M("remove", "Sealed in a Pearl", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06),
-               dot=(0.03, 0.05), school="arcane"),
-             M("cast", "Court Silence", heroic=True, every=(6, 5), at="healer", effect="silence", turns=(2, 2)),
+    MECHS = [M("cast", "Four Pearls", every=(5, 4), power=(0.2, 0.4), school="arcane", punish=(8, 12)),
+             M("absorb", "Sealed in a Pearl", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.6, 0.8), school="arcane", punish=(8, 15)),
+             M("slow", "Court Silence", heroic=True, every=(5, 5), first=2, at="healer", power=(60, 60), turns=(4, 4),
+               dispel="curse"),
              M("spread", "Pearl Burn", every=(4, 4), power=(0.035, 0.04), school="arcane", dispel="magic")]
 
 
 @boss("The First Sentinel")
 class TheFirstSentinel(SD):
-    MECHS = [M("blow", "Stone Fist", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True),
-             M("row", "The Old Script Burns", every=(5, 5), turns=2, power=(0.3, 0.5), school="arcane"),
+    MECHS = [M("blow", "Stone Fist", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True, punish=(8, 12)),
+             M("doom", "The Old Script Burns", every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6),
+               dispel="disease", school="arcane", punish=(8, 12)),
              M("timer", "It Remembers Its Makers", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5)),
-             M("wall", "Old Stone", every=(5, 5), power=(-0.6, -0.7), turns=2)]
+             M("wall", "Old Stone", every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3))]
 
 
 @boss("Prince Thalassar")
 class PrinceThalassar(SD):
     KIT = (0.55, 0.8)                  # fast blades: two swings for one of anyone else's
     MECHS = [M("spread", "Twin Coral Cuts", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="bleed"),
-             M("hold", "Royal Disdain", every=(6, 6), count=(1, 2), turns=(1, 1)),
-             M("wall", "Too Fast to Hit", heroic=True, every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("blow", "Princely Riposte", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9))]
+             M("soak", "Royal Disdain", every=(6, 6), turns=(2, 2), power=(1.2, 1.54)),
+             M("drain", "Too Fast to Hit", heroic=True, every=(4, 4), at="lowest", power=(0.2, 0.45)),
+             M("vuln", "Princely Riposte", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15))]
 
 
 @boss("Queen Sythara")
