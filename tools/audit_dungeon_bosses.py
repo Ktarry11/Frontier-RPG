@@ -354,6 +354,11 @@ RENAMES = {
     "baron_silverlaine": {"Shadow Rend": "Lordly Rebuke", "Dark Frenzy": "The Baron's Grief"},
     "fenrus_devourer": {"Crushing Blow": "Jaws of the Pack", "Enrage": "Blood in the Water"},
     "archmage_arugal": {"Shadow Rend": "Void Lash", "Dark Frenzy": "The Archmage Unbound"},
+    # Ambermill Tower (21-23): the wards' Arcane Overload runs in Hawren's fight only now; two kits carried a move by
+    # that name, which read as the rule in fights it's no longer part of
+    "magister_hawren": {"Arcane Overload": "Ward Spark"},
+    "apothecary_helbrim": {"Thorned Lash": "Caustic Lash", "Wild Surge": "Second Bottle"},
+    "archmage_atiesh": {"Arcane Overload": "Orrery Overload"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
