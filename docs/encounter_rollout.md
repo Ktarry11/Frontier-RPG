@@ -2092,6 +2092,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Stopped Man | 9/12 / 12/12 | 1/12 / 9/12 |
 | The Wound's Heart | 9/12 / 11/12 | 7/12 / 12/12 |
 
+### Audited: Mazthoril and the Deep Lair (58-60), 18 Dec 2026
+
+- **The rule** (Hoarfrost) ran in all five fights; it runs in the Shardmother's only now.
+- **Changes**: the Shardmother's Reform wall (which tests nothing in the sim) is Shard Lodged, a tank vuln;
+  Neltheria's Drink the Ley drain is a healing absorb and her Spell Shackle emboldens her if it lands; Rimescale's
+  whelps are gone for Frozen into the Gold (an absorb) and his Tail Sweep spills; Ylthas's heroic hold is a curse
+  doom.
+- **Open**: the Shardmother separates in neither mode (the careful party's fight runs a third longer), and
+  Neltheria's careful party did worse than the careless one on normal until she was eased (the open "careful
+  parties fall behind" item).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Frostwarden Ylthas | 10/12 / 12/12 | 3/12 / 10/12 |
+| The Shardmother | 7/12 / 10/12 | 7/12 / 7/12 |
+| Arcanist Neltheria | 9/12 / 11/12 | 7/12 / 12/12 |
+| Hoardkeeper Rimescale | 10/12 / 12/12 | 4/12 / 10/12 |
+| Azurmaw, Eldest of Mazthoril | 8/12 / 12/12 | 2/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
