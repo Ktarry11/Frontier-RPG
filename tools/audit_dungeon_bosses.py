@@ -441,6 +441,10 @@ RENAMES = {
     "pd_plague_keeper_voss": {"Shadow Rend": "Archivist's Grip"},
     "pd_vile_plague_abomination": {"Dark Frenzy": "Stitches Pop"},
     "pd_dark_sorcerer_zulketh": {"Shadow Rend": "Necrotic Lash", "Dark Frenzy": "The Plague Heart Beats"},
+    # Stromgarde Keep (31-34): Enrage was shared, and Mollis's summon was "Call the Watchmans"
+    "grevan_gatekeeper": {"Crushing Blow": "Gatekeeper's Haft", "Enrage": "The Gate Holds"},
+    "lord_falconcrest": {"Enrage": "Pride of Alterac"},
+    "sister_mollis": {"Call the Watchmans": "Call the Watchmen"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
