@@ -294,7 +294,9 @@ def stairs(rec, floor=0):
         x, y = x0 + int(at[0]), y0 + int(at[1])
     else:
         x = x0 + int(round(STAIRS_AT[0] * (fw - 1)))
-        y = y0 + int(round(STAIRS_AT[1] * (fh - 1)))
+        # flush with the back wall (they stood a row or so out from it: Kyle, 18 Dec 2026)
+        from world.town.town_map import footprint
+        y = y0 + footprint(sprite("ip_stairs_up"), _P["ip_stairs_up"][1])[1] - 1
     return {"id": 0, "prop": "ip_stairs_up" if floor == 0 else "ip_stairs_down", "x": x, "y": y, "fixed": True}
 
 
@@ -629,7 +631,7 @@ L["home/1"] = [
 # Family house (12 x 8, door x 5 to 6): a sitting room round the hearth, the bed and washstand on the left, the kitchen
 # and its table on the right.
 L["home/2"] = [
-    ("S_bed", 1, 2), ("ip_nightstand", 2, 2), ("ip_washstand", 3, 1), ("S_hearth", 6, 1), ("S_wardrobe", 10, 1),
+    ("S_bed", 1, 2), ("ip_nightstand", 3, 2), ("ip_washstand", 4, 1), ("S_hearth", 6, 1), ("S_wardrobe", 10, 1),
     ("ip_drawers", 11, 2),
     ("ip_armchair", 4, 4), ("S_rug", 6, 4), ("ip_armchair", 8, 4), ("ip_footstool", 6, 3),
     ("ip_dresser", 11, 5), ("S_table", 9, 6), ("S_chair", 7, 6), ("S_chair", 11, 6),
@@ -638,7 +640,7 @@ L["home/2"] = [
 # Two-storey house (14 x 9, door x 6 to 7, stairs at the back right): downstairs is the kitchen and the parlour, split by
 # a short wall; upstairs is two bedrooms either side of a wall.
 L["home/3"] = [
-    ("WALL", 5, 0, 5, 3),
+    ("WALL", 6, 0, 6, 3),
     ("ip_pantry", 1, 1), ("ip_cook_hearth", 4, 1), ("ip_table_kitchen", 2, 4), ("ip_stool", 0, 4), ("ip_stool", 3, 5),
     ("ip_barrel_stack", 1, 7),
     ("S_hearth", 8, 1), ("ip_armchair", 7, 4), ("S_rug", 9, 4), ("ip_settee", 10, 6), ("ip_tea_table", 9, 5),
@@ -654,12 +656,12 @@ L["home/3/2"] = [
 # Large house (17 x 11, door x 7 to 8, stairs at the back right): a front hall with the kitchen walled off on the left
 # and a dining room on the right; upstairs a main bedroom with a bath, and the children's room with bunks.
 L["home/4"] = [
-    ("WALL", 5, 0, 5, 3), ("WALL", 5, 6, 5, 10), ("WALL", 11, 6, 11, 10),
+    ("WALL", 6, 0, 6, 3), ("WALL", 5, 6, 5, 10), ("WALL", 11, 6, 11, 10),
     ("ip_pantry", 1, 1), ("ip_cook_hearth", 4, 1), ("ip_table_kitchen", 2, 5), ("ip_stool", 0, 5),
     ("ip_dresser", 1, 8), ("ip_barrel_stack", 3, 10),
     ("S_hearth", 8, 1), ("ip_armchair", 7, 4), ("ip_armchair", 10, 4), ("S_rug", 8, 4), ("ip_painting", 11, 1),
     ("ip_coat_rack", 6, 10), ("ip_plant", 10, 10),
-    ("S_table", 14, 7), ("S_chair", 13, 7), ("S_chair", 15, 7), ("ip_dresser", 16, 10), ("ip_candelabra", 12, 10),
+    ("S_table", 14, 7), ("S_chair", 12, 7), ("S_chair", 16, 7), ("ip_dresser", 16, 10), ("ip_candelabra", 12, 10),
 ]
 L["home/4/2"] = [
     ("WALL", 8, 0, 8, 4), ("WALL", 8, 7, 8, 10),
@@ -784,7 +786,46 @@ def layout(rec, floor=0):
             part = pid[2:]
             pid = f"ip_{style}_{part}" if style in _STYLE_NAMES else _STYLE_PLAIN[part]
         out.append({"id": i + 1, "prop": pid, "x": x0 + ox + x, "y": y0 + oy + y})
-    return out
+    return _snap_to_walls(rec, out, floor)
+
+
+#: pieces that stand out in the room on purpose, never pushed to a wall
+_FREESTANDING = ("table", "chair", "stool", "rug", "armchair", "footstool", "bench", "candelabra", "booth", "pelt",
+                 "bar_counter", "counter")
+
+
+def _snap_to_walls(rec, pieces, floor=0):
+    """A pre-made piece that stands one tile short of a wall goes back against it, if nothing is in the way (Kyle,
+    18 Dec 2026: "a lot of these props are too far from the wall bro"). Back wall first, then the side walls."""
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    st = stairs(rec, floor)
+    fixed = set(prop_base(st)) if st else set()
+    if st:
+        fixed.add(stairs_tile(rec, floor))
+    walls_here = {tuple(w) for w in layout_walls(rec, floor)}
+    for p in pieces:
+        if any(k in p["prop"] for k in _FREESTANDING):
+            continue
+        for dxs, dys, test in ((0, -1, lambda ax, ay, w, h: ay == y0 + 1),
+                               (-1, 0, lambda ax, ay, w, h: ax == x0 + 1),
+                               (1, 0, lambda ax, ay, w, h: ax + w == x0 + fw - 1)):
+            ax, ay, w, h = prop_box(p)
+            if not test(ax, ay, w, h):
+                continue
+            moved = dict(p, x=p["x"] + dxs, y=p["y"] + dys)
+            others = set(fixed) | walls_here
+            for q in pieces:
+                if q is not p:
+                    others |= set(prop_base(q))
+                    qa = prop_box(q)
+                    others |= {(x, y) for x in range(qa[0], qa[0] + qa[2]) for y in range(qa[1], qa[1] + qa[3])
+                               if dys and y <= qa[1]}      # nothing tall behind it either
+            mbox = prop_box(moved)
+            new = set(prop_base(moved)) | {(x, y) for x in range(mbox[0], mbox[0] + mbox[2])
+                                           for y in range(mbox[1], mbox[1] + mbox[3])}
+            if not new & others:
+                p["x"], p["y"] = moved["x"], moved["y"]
+    return pieces
 
 
 def _layout_shift(rec, floor=0):

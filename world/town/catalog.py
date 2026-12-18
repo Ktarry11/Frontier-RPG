@@ -37,6 +37,10 @@ BUILDINGS = {
     # town is founded, moved like anything else, never removed or built twice. You use it from its doorstep.
     "waystone": {"name": "Your Waystone", "sprite": B + "tb_waystone.png", "height": 3.2, "solid": 0.3,
                  "style": None, "unique": True, "mirror": False, "fixed": True},
+    # WHERE RAIDS GATHER (Kyle, 18 Dec 2026: "we should be able to make a building that "places" where raids spawn
+    # too"): raiders form up in front of it (world/town/raids.spot). Without one they find open ground to the south.
+    "war_banner": {"name": "War Banner", "sprite": "assets/buildings/ae_war_standard.png", "height": 3.2, "solid": 0.2,
+                   "style": None, "unique": True},
     "cleared_marker": {"name": "Survey Stake", "sprite": B + "tb_cleared_marker.png", "height": 3, "solid": 0.2,
                        "style": None},
 }
@@ -298,7 +302,7 @@ GROUPS = [
                         "enchanter_tower", "rune_yard", "cookhouse", "smokehouse", "hunting_lodge", "herb_garden"}),
     ("Trade and services", {"inn", "market", "mailbox", "town_board", "well", "bathhouse", "healer_house",
                             "schoolhouse", "shrine", "cleared_marker"}),
-    ("Guard and civic", {"town_hall", "watchtower", "barracks", "gatehouse", "strongroom", "lighthouse",
+    ("Guard and civic", {"war_banner", "town_hall", "watchtower", "barracks", "gatehouse", "strongroom", "lighthouse",
                          "sparring_ring"}),
     ("Leisure", {"stage", "bandstand", "festival_pavilion", "gazebo"}),
     ("The Unmapped", {"unmapped_gate", "unmapped_outpost", "wall_of_runs", "um_hall", "seam_tower",
@@ -356,6 +360,7 @@ def what_it_does(item_id):
             "unmapped_outpost": "The outpost at the gate into the Unmapped.",
             "wall_of_runs": "Where your deepest runs into the Unmapped are carved.",
             "town_hall": "The heart of the town, and worth the most rank of any building.",
+            "war_banner": "Raiders gather in front of it. Put it where you want the fights to happen.",
             "first_tent": "Where you slept the first night.", "mailbox": "Your town's own mailbox.",
             "town_board": "The town's notice board.", "unmapped_gate": "The way into the Unmapped.",
             "cleared_marker": "Marks land being cleared."}.get(k) or _rank_line(item_id)

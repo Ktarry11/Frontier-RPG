@@ -60,6 +60,8 @@ class TownState:
         self.festival = None
         #: the last market week a travelling merchant was announced (world/town/visitors.py)
         self.visitor_week = -1
+        #: what the travelling merchant has sold this week: {"merchant id:week": {material id: n}}
+        self.merchant_sold = {}
         #: the last market day the town was told who'd come to look round (world/town/guests.py)
         self.guest_day = -1
         #: townsfolk who've moved in (world/town/townsfolk.py): [{id, trade, surname, adult, home, since}]
@@ -161,6 +163,7 @@ class TownState:
                 "errands": {k: dict(v) for k, v in self.errands.items()},
                 "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
                 "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week,
+                "merchant_sold": {k: dict(v) for k, v in (self.merchant_sold or {}).items()},
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
                 "season_day": self.season_day, "event_day": self.event_day, "raid": dict(self.raid) if self.raid else None,
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
@@ -198,6 +201,7 @@ class TownState:
         self.made_day = int(d.get("made_day", -1))
         self.festival = dict(d["festival"]) if d.get("festival") else None
         self.visitor_week = int(d.get("visitor_week", -1))
+        self.merchant_sold = {k: dict(v) for k, v in (d.get("merchant_sold") or {}).items()}
         self.envoy_week = int(d.get("envoy_week", -1))
         self.envoy_day = int(d.get("envoy_day", -1))
         self.roads = {str(k): str(v) for k, v in (d.get("roads") or {}).items()}

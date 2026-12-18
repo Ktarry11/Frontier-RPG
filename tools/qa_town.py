@@ -2441,8 +2441,12 @@ def _settlers():
             bad.append("the merchant didn't set up anywhere")
         else:
             v = vs[0]
-            if any(g not in v.sells for g in Vi.GOODS_PRICE) or len(v.sells) <= len(Vi.GOODS_PRICE):
-                bad.append(f"the merchant's pack is wrong ({v.sells})")
+            if len(v.sells) < 4 or set(v.sells) != set(getattr(v, "stock_limits", {}) or {}) \
+                    or any(n <= 0 for n in v.stock_limits.values()):
+                bad.append(f"the merchant's wagon is wrong or carries no limited stock ({v.sells})")
+            packs = {tuple(i for i, _q in Vi.pack(0, 40, m)) for m in Vi.MERCHANTS}
+            if len(packs) != len(Vi.MERCHANTS):
+                bad.append("two merchants carry the same wagon")
             if v.sells_gear or v.price_by_id.get("town_timber") != Vi.GOODS_PRICE["town_timber"]:
                 bad.append("the merchant sells gear or doesn't name the goods' prices")
             from world.town.build import occupied, _reserved

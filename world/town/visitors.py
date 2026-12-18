@@ -10,8 +10,8 @@ They first come once the town reaches FROM_RANK, and the town's news says who's 
 
 THE MERCHANT'S PACK. Every merchant carries the four town goods at a premium (GOODS_PRICE: buying a cabin's worth
 costs about as much again as the cabin's own gold, so clearing and working buildings stay the real way to get them),
-plus ROTATING herbs and ore near your level, a different pick each week. Their gear shelf is off: they're not a
-smithy.
+plus what their trade carries (TRADES: herbs, ore, cloth, thread, fish, hides...), picked near your level each week,
+so many of each and no more (stock_limits). Their gear shelf is off: they're not a smithy.
 
 FACTION ENVOYS. From ENVOY_RANK, an envoy from one of the factions you're Honored or better with comes for ENVOY_DAYS
 of each week (days 2 and 3), the factions taking it in turns. Kyle: envoys bring "a small shop of supplies and decor
@@ -38,17 +38,56 @@ ROTATING = 4
 PITCH = [(4, 2), (-4, 2), (4, 4), (-4, 4), (5, 0), (-5, 0), (3, 5), (-3, 5)]
 
 MERCHANTS = [
-    {"id": "visitor_merchant_odile", "name": "Odile Varnay", "race": "human", "gender": "female",
+    {"id": "visitor_merchant_odile", "name": "Odile Varnay", "race": "human", "gender": "female", "trade": "general",
      "greeting": "I go wherever the roads stop, because that's where people need things most and pay least "
                  "attention to the price. Your town's on my round now, so I'll be by every few weeks with whatever "
                  "the wagon's carrying."},
-    {"id": "visitor_merchant_gruk", "name": "Gruk Ironhaul", "race": "orc", "gender": "male",
+    {"id": "visitor_merchant_gruk", "name": "Gruk Ironhaul", "race": "orc", "gender": "male", "trade": "builder",
      "greeting": "I carry timber and iron out to places like this one, and I carry back whatever they've got too "
                  "much of. Don't haggle with me. I've had a long road, and the price is already fair."},
-    {"id": "visitor_merchant_tibbs", "name": "Tibbs Coppercoil", "race": "goblin", "gender": "male",
+    {"id": "visitor_merchant_tibbs", "name": "Tibbs Coppercoil", "race": "goblin", "gender": "male", "trade": "tinker",
      "greeting": "A brand new town, out past every map, and not one other trader on the road! You've no idea how "
                  "happy that makes me. Come and look at what's on the wagon before somebody else does."},
+    # five more (Kyle, 18 Dec 2026: "all 3 "random vendors" sell almost identical shit....also why only 3"), each with
+    # a trade of their own, so the week's wagon is worth walking over to
+    {"id": "visitor_merchant_sylvara", "name": "Sylvara Duskmeadow", "race": "night_elf", "gender": "female",
+     "trade": "herbalist",
+     "greeting": "I pick what grows on the way and sell it at the end of the road. Everything in these baskets was "
+                 "in the ground a week ago, so if it's wilted, tell me and I'll throw it out myself."},
+    {"id": "visitor_merchant_marisol", "name": "Marisol Weft", "race": "human", "gender": "female",
+     "trade": "clothier",
+     "greeting": "Thread, dye and bolts of whatever the mills had spare. I used to sew for a living before I "
+                 "realised selling the cloth paid better and hurt my eyes less. Take your time, the colours don't run."},
+    {"id": "visitor_merchant_hamish", "name": "Hamish Brindlebarrel", "race": "dwarf", "gender": "male",
+     "trade": "cook",
+     "greeting": "Salt, spice and whatever came out of the river this morning. A town that eats well works well, "
+                 "and I've yet to meet a frontier that couldn't use a better stew. The fish won't wait, mind."},
+    {"id": "visitor_merchant_brenna", "name": "Brenna Coalhand", "race": "dwarf", "gender": "female",
+     "trade": "prospector",
+     "greeting": "Ore, bars and the odd stone worth cutting. I dig what I can carry and buy what I can't, and I "
+                 "know the weight of every piece on this cart. Don't bother weighing it again, I've done it twice."},
+    {"id": "visitor_merchant_tahono", "name": "Tahono Riverhide", "race": "tauren", "gender": "male",
+     "trade": "tanner",
+     "greeting": "Hides cured on the trail, and the salt to cure your own. My mother taught me to waste nothing "
+                 "from a hunt, so whatever you see here was something once and is something useful now."},
 ]
+#: what each trade carries: (kind, how many different things, (fewest, most) of each). A kind is "goods" (the town's
+#: four), a material type picked near your level (herb, ore, bar, gem, cloth, bolt, leather, fish, meat, plank), or a
+#: list of fixed supplies. Kyle, 18 Dec 2026: "give them limited stock... like ... Sungrass (5) or something".
+TRADES = {
+    "general": [("goods", 4, (15, 30)), ("herb", 2, (4, 8)), ("ore", 2, (4, 8))],
+    "builder": [("goods", 4, (30, 60)), ("plank", 2, (6, 12)), ("bar", 2, (4, 10)),
+                (["flux_weak", "flux_medium", "flux_strong"], 2, (6, 12))],
+    "tinker": [(["town_iron"], 1, (20, 40)), ("bar", 2, (4, 8)), ("gem", 2, (2, 5)),
+               (["flux_weak", "flux_medium", "part_copper_bolts", "part_copper_tube", "part_wooden_stock"], 4,
+                (4, 10))],
+    "herbalist": [("herb", 5, (4, 12)), (["vial_empty", "vial_leaded", "vial_crystal"], 2, (10, 20))],
+    "clothier": [(["town_cloth"], 1, (20, 40)), ("cloth", 3, (6, 14)), ("bolt", 2, (3, 8)),
+                 (["thread_coarse", "thread_fine", "thread_silken", "dye_mild", "dye_bright"], 4, (8, 16))],
+    "cook": [("fish", 3, (5, 12)), ("meat", 3, (5, 12)), (["cook_spice", "salt"], 2, (10, 20))],
+    "prospector": [(["town_stone"], 1, (25, 50)), ("ore", 4, (5, 12)), ("gem", 3, (2, 5)), ("bar", 1, (4, 8))],
+    "tanner": [("leather", 4, (5, 12)), (["curing_salt", "salt", "thread_coarse", "thread_fine"], 3, (8, 16))],
+}
 
 ENVOY_RANK = 4
 ENVOY_DAYS = (2, 3)
@@ -191,17 +230,40 @@ def envoy_pay(clock, state=None):
     return fid, gained
 
 
-def pack(week, level):
-    """What the merchant sells this week: the town goods and a few herbs and ore near the party's level."""
-    from world.town.errands import _pick_gathered
-    rng = random.Random(zlib.crc32(f"pack:{week}".encode("utf-8")))
-    out = list(GOODS_PRICE)
-    for i in range(ROTATING * 3):
-        if len(out) >= len(GOODS_PRICE) + ROTATING:
-            break
-        pick = _pick_gathered("herb" if i % 2 == 0 else "ore", level, 1, rng)
-        if pick and pick[0] not in out:
-            out.append(pick[0])
+def _near_level(kind, level, n, rng):
+    """n different materials of one type you could use at this level: the best tier you can reach and the one below."""
+    from world.gathering_manager import get_gathering_node_manager
+    gm = get_gathering_node_manager()
+    skill = max(1, int(level) * 5)
+    fits = [(mid, d) for mid, d in gm.materials.items()
+            if d.get("material_type") == kind and d.get("skill_range") and d["skill_range"][0] <= skill]
+    if not fits:
+        return []
+    top = max(d["skill_range"][0] for _m, d in fits)
+    near = sorted(mid for mid, d in fits if d["skill_range"][0] >= top - 60) or sorted(m for m, _d in fits)
+    rng.shuffle(near)
+    return near[:n]
+
+
+def pack(week, level, merchant=None):
+    """What a merchant has on the wagon this week: [(material id, how many)], by their trade (TRADES)."""
+    from world.gathering_manager import get_gathering_node_manager
+    gm = get_gathering_node_manager()
+    m = merchant or merchant_for(week)
+    rng = random.Random(zlib.crc32(f"pack:{m['id']}:{week}".encode("utf-8")))
+    out = []
+    for kind, n, (lo, hi) in TRADES.get(m.get("trade", "general"), TRADES["general"]):
+        if kind == "goods":
+            ids = list(GOODS_PRICE)[:n]
+        elif isinstance(kind, list):
+            ids = [i for i in kind if i in gm.materials or i in GOODS_PRICE]
+            rng.shuffle(ids)
+            ids = ids[:n]
+        else:
+            ids = _near_level(kind, level, n, rng)
+        for i in ids:
+            if all(i != have for have, _q in out):
+                out.append((i, rng.randint(lo, hi)))
     return out
 
 
@@ -247,10 +309,14 @@ def vendors(clock=None, state=None):
         from world.vendor_manager import VendorNPC
         from world.town.town_map import TOWN_ZONE
         if who is not None:
-            v = VendorNPC(who["id"], who["name"], TOWN_ZONE, spot[0], spot[1], "npc", pack(week, level), True,
+            wagon = pack(week, level, who)
+            v = VendorNPC(who["id"], who["name"], TOWN_ZONE, spot[0], spot[1], "npc", [i for i, _q in wagon], True,
                           "neutral", sells_gear=False, race=who["race"], gender=who["gender"],
                           greeting=who["greeting"])
             v.price_by_id = dict(GOODS_PRICE)
+            # limited stock: so many of each this week, counted on the town so it holds between visits to the wagon
+            v.stock_limits = dict(wagon)
+            v.stock_sold = sold_this_week(who["id"], week, t)
         else:
             from world.faction_manager import get_faction_manager
             from world.race_registry import get_zone_default_race
@@ -262,6 +328,17 @@ def vendors(clock=None, state=None):
         _CACHE.clear()
         _CACHE[key] = v
     return [v]
+
+
+def sold_this_week(merchant_id, week, state=None):
+    """{material id: sold} for this merchant this week. One week's record is kept; an older one is dropped."""
+    t = state or get_town()
+    key = f"{merchant_id}:{week}"
+    rec = getattr(t, "merchant_sold", None) or {}
+    if key not in rec:
+        rec = {key: {}}
+        t.merchant_sold = rec
+    return rec[key]
 
 
 def news(clock, state=None):
