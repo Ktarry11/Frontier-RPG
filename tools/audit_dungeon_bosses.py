@@ -372,6 +372,13 @@ GROMS_LORE = {
         "climb up to stand beside it, and at the end it reaches for a dread that consumes the whole party. The "
         "interrogator's only advice is to never look straight at it.",
 }
+SEQUOIA_LORE = {
+    "The Eldest": "The Eldest is the great tree's spirit, and it was awake when it came through the Integration. It has "
+        "been bored, tapped, climbed and cut for so long that it lashes out at anything that moves. Its roots close over "
+        "the feet of anyone who stands still too long, and when it's pressed it leans its whole weight down on the "
+        "party. Spiritwalker Tohana doesn't want it destroyed. The tree will go on standing, and the spirit only needs "
+        "to sleep, but the one way left to give it sleep is to beat it down.",
+}
 BFD_LORE = {
     "Aku'mai": "At the bottom of Blackfathom, under all of it, Aku'mai sleeps. The naga call it the Devourer. They call the "
         "turtle a god, and they don't call this one anything so small. Everything in the Deeps, the garrison, the "
@@ -437,7 +444,7 @@ RENAMES = {
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE, **SEQUOIA_LORE}
 
 
 def tagged(kit):

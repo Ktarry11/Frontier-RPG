@@ -25,6 +25,9 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil,
   Tunnelmaster Krrik's bore.
 - Verdan the Everliving: his answer is keeping a DoT on him, which every rotation does.
+- Tank-only pressure, which a healer cancels whatever the party does: the Heartrot Queen (a disease stack on the
+  tank) and Topper Kezzik (a saw that speeds up), trivial on heroic even at +160% damage. Their answers need to land
+  on the party.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
 - No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
@@ -1472,6 +1475,28 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Vile Plague Abomination | 11/12 / 12/12 | 7/12 / 12/12 |
 | Dark Sorcerer Zul'keth | 12/12 / 12/12 | 8/12 / 8/12 |
 | The First Trial (heroic) | | 7/12 / 8/12 |
+
+### Audited: The Eldest Sequoia and the Eldest's Crown (30-33), 18 Dec 2026
+
+- **The rule** (falling timber, brace the warned row) ran in all six fights; it runs in Rigboss Gazzle's (the first
+  teaches the warning) and the Eldest's (its heroic doubles it).
+- **Repeat fixed**: Gazzle's riggers and the Eldest's wardens both asked the party to kill adds. The wardens are heroic
+  only; on normal the Eldest's script also takes the wardens' summon out of its kit, so they don't step out anyway.
+  Its normal fight is the two light phases (Rooted, a magic dispel; the Weight, a race), and its lore matches.
+- **Kits** were already each boss's own.
+- **Normal**: Old Talonwing's dive and the Eldest's Weight eased (careless 8/12 each, now 12/12 and 9/12).
+- **Heroic** was trivial. **On the open list, a new kind**: the Heartrot Queen and Topper Kezzik put all their
+  pressure on the tank (a disease stack, a saw that speeds up), and a healer keeps one target up whatever the rest of
+  the party does, so even at +160% damage careless parties never lose anyone. Their answers need to land on the party.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Rigboss Gazzle | 12/12 / 12/12 | 9/12 / 12/12 |
+| The Heartrot Queen | 12/12 / 12/12 | 12/12 / 12/12 |
+| Ambermaw | 12/12 / 12/12 | 2/12 / 8/12 |
+| Old Talonwing (Crown) | 12/12 / 12/12 | 10/12 / 12/12 |
+| Topper Kezzik (Crown) | 12/12 / 12/12 | 12/12 / 12/12 |
+| The Eldest | 9/12 / 11/12 | 4/12 / 12/12 |
 
 ## Feedback
 
