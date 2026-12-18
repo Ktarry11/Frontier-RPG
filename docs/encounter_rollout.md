@@ -1132,6 +1132,28 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Curse Keeper Tael | 12/12 / 12/12 | 1/12 / 11/12 |
 | Alpha Fenris | 12/12 / 12/12 | 8/12 / 7/12 |
 
+### Audited: Shadowfang Keep (21-25), 17 Dec 2026
+
+- **The rule** (the keep remembers: a Tormented Officer haunts someone, kill it) ran in all five fights; it runs in
+  Baron Silverlaine's now, one in five. His keep, his officers.
+- **Answers** were already all different on normal (brace, heal through or shield, magic dispel, poison cure,
+  interrupt and decurse), so the mechanics stand.
+- **Kits**: already mostly their own; the generic Crushing Blow, Enrage, Shadow Rend and Dark Frenzy are renamed per
+  boss and nothing else changed (a new RENAMES pass in tools/audit_dungeon_bosses.py, tagged like the authored kits).
+- **Heroic**: rows refitted. Rethilgore's crack, Silverlaine's wail, Fenrus's rage and Arugal's void bolt hit harder;
+  three of those are interrupt or stun answers, which the careless party never gives. **Sim-blind, on the audit
+  list**: Rethilgore (brace, which careless parties half do anyway), Razorclaw (heal through or shield) and Ashenmaw
+  (careless parties still taunt and burst).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Rethilgore | 12/12 / 12/12 | 10/12 / 10/12 |
+| Razorclaw the Butcher | 12/12 / 12/12 | 12/12 / 12/12 |
+| Baron Silverlaine | 12/12 / 12/12 | 1/12 / 10/12 |
+| Fenrus the Devourer | 12/12 / 12/12 | 4/12 / 11/12 |
+| Archmage Arugal | 12/12 / 12/12 | 5/12 / 11/12 |
+| Ashenmaw, Mother of the Pack (heroic) | | 11/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

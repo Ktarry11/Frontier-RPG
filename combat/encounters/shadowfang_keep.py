@@ -1,7 +1,7 @@
 """
 Shadowfang Keep (19-25, bosses 21-25): Arugal's haunted keep. docs/encounter_rollout.md, batch 1.
 
-The rule: the keep remembers. Every few boss turns one of the keep's dead (a Tormented Officer) rises and haunts someone,
+The rule: the keep remembers, in Baron Silverlaine's fight only since the 17 Dec 2026 audit. Every few boss turns one of the keep's dead (a Tormented Officer) rises and haunts someone,
 and while it lingers that person takes more damage. Kill the ghost. Shadowfang teaches watching the whole room.
 Phases (Kyle, 29 Nov 2026): a 20-25 last boss gets two light ones at most. Every heroic (level 60) adds a twist.
 
@@ -27,11 +27,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_i
 
 @rule("Shadowfang Keep")
 class KeepRemembers(BossRule):
+    # Baron Silverlaine's fight only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights
+    # max? I do want variety"): his keep, his officers
+    ONLY = ("Baron Silverlaine",)
     NORMAL = {"every": 6, "haunt": 0.2, "hp": 0.04}
     HEROIC = {"every": 5, "haunt": 0.35, "hp": 0.04}
     ATLAS_NAME = 'The Keep Remembers'
     ATLAS = (
-        ('The Keep Remembers', 'Every {v:every} boss turns, a Tormented Officer rises and haunts a party member: they take {pct:haunt} more damage while it lingers.', {'seen': ('Tormented Officer',)}),
+        ('The Keep Remembers', "In Baron Silverlaine's fight, every {v:every} boss turns, a Tormented Officer rises and haunts a party member: they take {pct:haunt} more damage while it lingers.", {'seen': ('Tormented Officer',)}),
     )
 
     def start(self):
@@ -65,7 +68,7 @@ class KeepRemembers(BossRule):
 class Rethilgore(Encounter):
     OWNS = ('Skull Crack', 'Howl of Rage')
     NORMAL = {"every": 5, "crack": 0.25, "wind": 0}
-    HEROIC = {"every": 4, "crack": 0.6, "wind": 20}
+    HEROIC = {"every": 4, "crack": 1.2, "wind": 35}
     ATLAS = (
         ('Skull Crack', 'Every {v:every} turns, draws back at a party member and swings 1 turn later: {dmg:crack} Physical damage and a 1-turn stun. Half damage and no stun if they brace.'),
         ('Howl of Rage', 'Each Skull Crack that lands clean increases the damage {boss} deals by {pctp:wind}.', {'when': 'wind'}),
@@ -140,7 +143,7 @@ class RazorclawButcher(Encounter):
 class BaronSilverlaine(Encounter):
     OWNS = ('Veil of Shadow', 'Banshee Wail')
     NORMAL = {"every": 5, "veil": -50, "wail": 0}
-    HEROIC = {"every": 4, "veil": -60, "wail": 0.35, "wail_every": 5}
+    HEROIC = {"every": 4, "veil": -60, "wail": 0.7, "wail_every": 5}
     ATLAS = (
         ('Veil of Shadow', 'Magic. Every {v:every} turns, veils a party member for 5 turns: healing taken reduced by {pctp:veil}.'),
         ('Banshee Wail', 'Every {v:wail_every} turns, a 2-turn cast. Deals {dmg:wail} Shadow damage to every party member.', {'when': 'wail'}),
@@ -185,7 +188,7 @@ class BaronSilverlaine(Encounter):
 class FenrusDevourer(Encounter):
     OWNS = ('Toxic Spittle', 'Devouring Rage')
     NORMAL = {"every": 5, "spit": 0.03, "cap": 3, "rage": 0}
-    HEROIC = {"every": 4, "spit": 0.06, "cap": 3, "rage": 10, "rage_cap": 8}
+    HEROIC = {"every": 4, "spit": 0.06, "cap": 3, "rage": 32, "rage_cap": 10}
     ATLAS = (
         ('Toxic Spittle', 'Poison. Every {v:every} turns, spits on two party members: {dmg:spit} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 5 turns.'),
         ('Devouring Rage', 'Deals {pctp:rage} more damage for every boss turn, up to {v:rage_cap} stacks. A stun or interrupt resets it.', {'when': 'rage'}),
@@ -242,7 +245,7 @@ class FenrusDevourer(Encounter):
 class ArchmageArugal(Encounter):
     OWNS = ('Void Bolt', 'Curse of the Wolf')
     NORMAL = {"every": 4, "late_every": 4, "bolt": 0.3, "wolf_every": 5}
-    HEROIC = {"every": 4, "late_every": 3, "bolt": 0.55, "wolf_every": 4}
+    HEROIC = {"every": 4, "late_every": 3, "bolt": 1.1, "wolf_every": 4}
     ATLAS = (
         ('Void Bolt', 'Every {v:every} turns, a 2-turn cast at the healer. Deals {dmg:bolt} Shadow damage. Below 40% health he casts it every {v:late_every} turns.'),
         ('Curse of the Wolf', 'Curse. Below 40% health, every {v:wolf_every} turns: a party member other than the tank is stunned for 3 turns.'),
