@@ -1051,6 +1051,68 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Weaver Skitter | 12/12 / 12/12 | 6/12 / 9/12 |
 | Matriarch Velaxis | 12/12 / 12/12 | 5/12 / 9/12 |
 
+### Audited: The Meridian Athenaeum and the Sealed Wing (18-23), 17 Dec 2026
+
+- **No rule to trim**: Graduation is a reward, not a mechanic, and every fight was built around its own signature.
+  The fights already overlap less than their adds suggest (kill the star before it burns, choose which assistant to
+  break, kill the cases before it feeds), so the mechanics stand.
+- **Kits**: already each boss's own, except the desperation move every one of them called Last Stand. Each has its
+  own name now (No Extensions, The Last Clear Night, Closing Time, Out of Spec, Emeritus, Specimen Rage, Queen at
+  Bay, Aperture Wide Open, Founder's Resolve), set in tools/build_meridian_athenaeum_content.py. Rerunning that
+  builder also rewrites the boss loot file and undoes later loot passes, so it was run for the kits and the loot
+  change was thrown away. Don't rerun it blind.
+- **Stalling**: careless parties beat the Masterwork, the Dean and the Founding Specimen on heroic by stretching the
+  fight to nearly twice the careful party's length. Each now has a heroic soft enrage (Past Tolerance, The Hour Is
+  Late, Grows Restless) a little past where a careful party finishes. The sim's turn count includes every actor;
+  these bosses only get 12 to 14 turns of their own in a careful fight, which is what the thresholds are set to.
+- **Solenne's normal was too hard** before the audit touched it (careless 0/12, careful 8/12, likely since the
+  bracing fix and the tank rotation): the Seal's crush, the weight at the end and her kit are lighter on normal now.
+  Her heroic keeps its own full weights (a key missing from HEROIC falls back to NORMAL, so they're pinned).
+- Heroic: the Keeper's Overdue hits harder and files people more often; the Breach-Queen, the Lens and Solenne are
+  harder. **Sim-blind, on the audit list**: the Keeper (interrupt or lose someone, and careless parties win two
+  down), the Breach-Queen (hurt her to free someone) and the Lens (defend the target, which careless parties half do
+  anyway).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| The Proctor | unchanged | 8/12 / 12/12 |
+| Astronomer Venn's Echo | unchanged | 6/12 / 12/12 |
+| The Keeper of the Index | unchanged | 11/12 / 12/12 |
+| The Masterwork | unchanged | 8/12 / 12/12 |
+| Dean Aurelian Vey | unchanged | 0/12 / 10/12 |
+| The Founding Specimen | 12/12 / 12/12 | 5/12 / 12/12 |
+| The Breach-Queen | 11/12 / 12/12 | 12/12 / 12/12 |
+| The Downward Lens | 12/12 / 12/12 | 12/12 / 12/12 |
+| Archmagister Solenne | 8/12 / 12/12 | 2/12 / 12/12 |
+
+### Audited: The Broodspiral (18-24), 17 Dec 2026
+
+- **The rule** (the hive clock: larvae that drive the boss, kill them) ran in every fight but the Broodguard's; it
+  runs in the Carapace Warden's and Mother Amberwing's now, two fights of eight. It shares its answer with the
+  Broodguard's larval screen on purpose: the rule teaches the brood and the Broodguard examines it.
+- **Repeats cut**: the Broodkeeper's Tenders and the Queen's Royal Guardians were two more "kill the adds" fights
+  beside the screen; both are heroic only now. The Queen's kit also summoned the Guardians by itself, which would
+  have brought them back on normal, so that summon is gone. Two interrupts remain (the Broodkeeper's Mending and
+  Skrix's swarm), kept because the swarm is the whole of an optional rare's fight and no other answer fits it in the
+  sim.
+- **Kits**: the bosses shared Crushing Blow, Enrage, Sweeping Cleave, Thorned Lash, Thrashing Storm and Wild Surge;
+  each has its own in tools/audit_dungeon_bosses.py (BROOD). The Broodkeeper's kit heal had her mechanic's name and
+  is Resin Salve now. The Queen's lore no longer promises the Guardians.
+- **Heroic**: rows refitted. The Broodkeeper's mending and Tenders heal more (careless parties stalled her out), the
+  Broodguard and Queen came down (careful parties lost half), and the Deep Mandible has a soft enrage, The Hive
+  Stirs. **Sim-blind, on the audit list**: Gnash (hurt him to free someone).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Carapace Warden | 12/12 / 12/12 | 5/12 / 9/12 |
+| The Broodkeeper | 12/12 / 12/12 | 3/12 / 12/12 |
+| Larval Broodguard | 12/12 / 12/12 | 2/12 / 11/12 |
+| Broodspiral Queen | 12/12 / 12/12 | 4/12 / 11/12 |
+| Mother Amberwing (rare) | 12/12 / 12/12 | 5/12 / 10/12 |
+| Gnash the Hollow-Maw (rare) | 12/12 / 12/12 | 12/12 / 12/12 |
+| Chitterlord Skrix (rare) | 10/12 / 12/12 | 4/12 / 12/12 |
+| The Deep Mandible (heroic) | | 5/12 / 9/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
