@@ -498,6 +498,12 @@ RENAMES = {
     "resin_mother_vexith": {"Thorn Burst": "Resin Burst"},
     "tunnel_king_ruzzak": {"Whirlwind": "Tunnel Spin"},
     "royal_consort_zhirak": {"Crushing Blow": "Scythe Crush"},
+    # the Emberdeep (55-58)
+    "pack_alpha_cinderhound": {"Searing Blast": "Cinder Snap"},
+    "basalt_guardian_vok": {"Whirlwind": "Column Spin"},
+    "the_molten_serpent": {"Flame Lance": "Magma Spit"},
+    "flame_oracle_ysmel": {"Flame Wave": "Ash Sermon"},
+    "the_mountains_heart": {"Flame Wave": "Heartbeat Heat"},
     # the galleon (49-52)
     "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
     "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},
