@@ -1977,6 +1977,37 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Coreless | 10/12 / 11/12 | 6/12 / 11/12 |
 | The Warheart | 9/12 / 12/12 | 5/12 / 10/12 |
 
+### Audited: Stratholme, living and dead (57-60), 18 Dec 2026
+
+- **The rules**: the Crimson Watch (kill the rifleman) ran in all seven living fights and Willey called his own
+  riflemen as well; it runs in Willey's only (his gun crews), and his adds are gone. The Plague of the City runs in
+  Barthilas's (the Service Entrance) and Ramstein's (Slaughter Square) only.
+- **Changes**: Forresten's Demoralising Shout (the third magic dispel on the floor) is Dirge for the Living, a slow on
+  the healer; the Unforgiven's Unforgiving moved to normal and his Psychic Scream to heroic; Timmy's, Stonespine's and
+  (by name) Rend bleeds, only healing answered, are vulns; Galford's Burn the Records cast is Filed Away, a healing
+  absorb; Barthilas's Draining Blow at the lowest is gone; Nerub'enkan's scarabs were a taunt and are a marked charge at
+  the healer, his webs a healing absorb (they were a removal broken by damage); Maleki's Ice Tomb, another, is gone,
+  leaving Drain Mana and the barrage, with Frostbite, a jumping chill, on heroic.
+- **Open**: Timmy, Galford, Stonespine and Ramstein separate weakly on heroic; Maleki's careful party does a little
+  worse on normal. Bellringer Aldous and Gatekeeper Vorthas aren't part of this pass.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Skul | 8/12 / 10/12 | 7/12 / 11/12 |
+| Hearthsinger Forresten | 9/12 / 12/12 | 2/12 / 11/12 |
+| The Unforgiven | 5/12 / 12/12 | 2/12 / 11/12 |
+| Timmy the Cruel | 8/12 / 9/12 | 8/12 / 10/12 |
+| Cannon Master Willey | 7/12 / 11/12 | 1/12 / 9/12 |
+| Archivist Galford | 5/12 / 8/12 | 9/12 / 10/12 |
+| Grand Crusader Dathrohan | 9/12 / 12/12 | 6/12 / 11/12 |
+| Magistrate Barthilas | 7/12 / 8/12 | 4/12 / 11/12 |
+| Stonespine | 7/12 / 9/12 | 7/12 / 9/12 |
+| Nerub'enkan | 6/12 / 9/12 | 3/12 / 7/12 |
+| Baroness Anastari | 7/12 / 10/12 | 7/12 / 10/12 |
+| Maleki the Pallid | 12/12 / 10/12 | 10/12 / 12/12 |
+| Ramstein the Gorger | 7/12 / 10/12 | 9/12 / 10/12 |
+| Baron Rivendare | 8/12 / 9/12 | 1/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
