@@ -233,16 +233,17 @@
     },
     {
       "name": "Sealed Orders of the South Bastion",
-      "slot": "trinket",
+      "slot": "off_hand",
       "item_level": 44,
       "rarity": "rare",
       "required_level": 41,
+      "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9,
-        "stamina": 9
+        "intellect": 12,
+        "stamina": 12
       },
       "secondary_stats": {
-        "spell_power": 10
+        "spell_power": 12
       },
       "stat_template": "int_caster",
       "item_id": "sdb_sealed_orders_of_the_south_bastion"
@@ -500,8 +501,8 @@
   ],
   "The Cracked Keystone": [
     {
-      "name": "Shard of the Bastion's Keystone",
-      "slot": "trinket",
+      "name": "Keystone-Shard Pendant",
+      "slot": "neck",
       "item_level": 45,
       "rarity": "rare",
       "required_level": 42,
@@ -513,7 +514,7 @@
         "dodge_rating": 5
       },
       "stat_template": "str_physical",
-      "item_id": "sdb_shard_of_the_bastions_keystone"
+      "item_id": "sdb_keystone_shard_pendant"
     },
     {
       "name": "Fault-Line Pauldrons",
