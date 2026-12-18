@@ -52,8 +52,11 @@ MAPS = {
     SQ.ER: (None, None, ("Aurelion", "The Eighth Ring")),      # Aurelion's first dungeon (17 Dec 2026)
     SQ.OB: (None, None, ("Aurelion", "The Oubliette")),        # Aurelion's second, both floors (17 Dec 2026)
     SQ.OBF: (None, None, ("Aurelion", "The Oubliette: The Forgetting")),
+    SQ.SR: (None, None, ("Aurelion", "The Spire's Root")),    # Aurelion's pure-60 dungeon, three floors (17 Dec 2026)
+    SQ.SRB: (None, None, ("Aurelion", "The Spire's Root: The Brace Halls")),
+    SQ.SRH: (None, None, ("Aurelion", "The Spire's Root: The Anchor Heart")),
 }
-CAVES = {SQ.KL, SQ.ER, SQ.OB, SQ.OBF}
+CAVES = {SQ.KL, SQ.ER, SQ.OB, SQ.OBF, SQ.SR, SQ.SRB, SQ.SRH}
 
 XP = lambda lvl: 80 * lvl - 360        # noqa: E731  (the scale every pass uses: 4040 at 55, 4440 at 60)
 GOLD = lambda lvl: 300 * lvl - 600     # noqa: E731

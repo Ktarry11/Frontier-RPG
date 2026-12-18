@@ -31699,6 +31699,35 @@
       }
     },
     {
+      "quest_id": "cbd_spires_root",
+      "title": "The Heart of The Spire's Root",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "spires_root",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Spire's Root has filled up again. They want Hierarch Cassius Morvaine brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Hierarch Cassius Morvaine",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Hierarch Cassius Morvaine on a heroic run of The Spire's Root"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Spire's Root. Only a heroic run counts, and only Hierarch Cassius Morvaine, at the end of it.",
+      "turn_in_text": "Hierarch Cassius Morvaine is dead again, and The Spire's Root is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Spire's Root",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_tide-spire",
       "title": "The Heart of The Tide-Spire",
       "giver_npc_id": "callboard",
