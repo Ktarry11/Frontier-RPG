@@ -342,66 +342,72 @@ class Kettleheart(SD):
 # ====================================================================== THE DROWNED LANTERN
 @boss("The Door-Warden Who Waited")
 class TheDoorWarden(SD):
-    MECHS = [M("blow", "Pale Glaive", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
-             M("wall", "She Doesn't Move", every=(5, 5), power=(-0.6, -0.7), turns=2),
+    MECHS = [M("vuln", "Pale Glaive", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3), spill=(0.3, 0.5),
+               punish=(8, 15)),
+             M("wall", "She Doesn't Move", every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
              M("stack", "Silt of Centuries", heroic=True, every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045),
                school="physical", cure="magic"),
-             M("row", "Silt Storm", every=(5, 5), turns=2, power=(0.25, 0.5))]
+             M("row", "Silt Storm", every=(5, 5), turns=2, power=(0.25, 0.5), punish=(8, 12))]
 
 
 @boss("The Last Lamplighter")
 class TheLamplighter(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("spread", "Wrong Light", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="magic"),
-             M("adds", "Light the Lamps", creatures=("Lantern Wisp",), per=(10, 15)),
-             M("fixate", "Moths to It", heroic=True, creatures=("Lantern Wisp",)),
-             M("cast", "Cage Flare", every=(5, 4), power=(0.2, 0.4), school="shadow")]
+    MECHS = [M("spread", "Wrong Light", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="poison"),
+             M("adds", "Light the Lamps", creatures=("Lantern Wisp",), per=(10, 15), focus=False),
+             M("fixate", "Moths to It", heroic=True, every=(5, 5), first=3, creatures=("Lantern Wisp",)),
+             M("cast", "Cage Flare", every=(5, 4), power=(0.2, 0.4), school="shadow", punish=(8, 12))]
 
 
 @boss("The Dimmed Chorister")
 class TheDimmedChorister(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("cast", "The Stitched Song", every=(5, 4), power=(0.2, 0.4), school="shadow"),
-             M("cast", "Hush, Now", every=(6, 5), at="healer", effect="silence", turns=(1, 2)),
+    MECHS = [M("doom", "The Stitched Song", every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6), dispel="curse",
+               school="shadow", punish=(8, 12)),
+             M("absorb", "Hush, Now", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
              M("reflect", "The Note Comes Back", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
              M("spread", "A Throat Full of Light", every=(4, 4), power=(0.035, 0.04), school="shadow", dispel="magic")]
 
 
 @boss("The Hollow Archivist")
 class TheHollowArchivist(SD):
-    MECHS = [M("remove", "Filed Away", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="arcane"),
-             M("row", "Spilled Script", every=(5, 5), turns=2, power=(0.25, 0.5), school="arcane"),
+    MECHS = [M("slow", "Filed Away", every=(5, 5), first=2, at="healer", power=(60, 60), turns=(4, 4),
+               dispel="disease"),
+             M("row", "Spilled Script", every=(5, 5), turns=2, power=(0.25, 0.5), school="arcane", punish=(8, 12)),
              M("timer", "The Record Is Nearly Full", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5)),
-             M("stack", "Written Into Stone", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="arcane", cure="magic")]
+             M("vuln", "Written Into Stone", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), school="arcane", punish=(8, 15))]
 
 
 @boss("The Keeper Who Stayed")
 class TheKeeperWhoStayed(SD):
     MECHS = [M("drain", "He Keeps Your Light", every=(4, 4), at="lowest", power=(0.2, 0.45)),
              M("soak", "Too Much Light", every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="holy"),
-             M("wall", "Swollen", heroic=True, every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("cast", "The Light Comes Out", every=(5, 4), power=(0.2, 0.4), school="holy")]
+             M("wall", "Swollen", heroic=True, every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
+             M("cast", "The Light Comes Out", every=(5, 4), power=(0.2, 0.4), school="holy", punish=(8, 12))]
 
 
 @boss("The Thrall-Mother")
 class TheThrallMother(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("adds", "More of Them", creatures=("Sealed-City Thrall",), per=(10, 15)),
-             M("hold", "Many Arms", every=(6, 6), count=(1, 2), turns=(1, 1)),
+    MECHS = [M("adds", "More of Them", creatures=("Sealed-City Thrall",), per=(10, 15), focus=False),
+             M("absorb", "Many Arms", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
              M("spread", "The Drowning Spreads", heroic=True, every=(4, 4), power=(0.035, 0.04), school="shadow",
                dispel="disease"),
-             M("drain", "Pulled Under", every=(4, 4), at="lowest", power=(0.2, 0.45))]
+             M("fixate", "Pulled Under", every=(5, 5), first=4, creatures=("Sealed-City Thrall",))]
 
 
 @boss("The Elder of the Unlit Light")
 class TheElderOfTheUnlitLight(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("cast", "The Council Has Decided", every=(5, 4), power=(0.2, 0.4), school="shadow"),
+    MECHS = [M("doom", "The Council Has Decided", every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6),
+               dispel="poison", school="shadow", punish=(8, 12)),
              M("stack", "No Light Left", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="shadow",
-               dispel="magic", answer="dispel the magic"),
-             M("cast", "Silence in Council", heroic=True, every=(6, 5), at="healer", effect="silence", turns=(2, 2)),
-             M("remove", "Unlit", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05), school="shadow")]
+               dispel="curse", answer="remove the curse"),
+             M("timer", "Silence in Council", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5)),
+             M("soak", "Unlit", every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="shadow")]
 
 
 @boss("The First Lantern")

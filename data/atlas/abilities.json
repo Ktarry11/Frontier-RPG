@@ -27693,37 +27693,37 @@
    },
    {
     "name": "Pale Glaive",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Door-Warden Who Waited deals 8% more damage for the rest of the fight."
    },
    {
     "name": "She Doesn't Move",
-    "text": "Reduces damage taken by 60% for 2 turns."
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Silt Storm",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it. Each time it lands unanswered, the Door-Warden Who Waited deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 3,469 Physical damage to one party member."
+    "text": "Deals 2,601 Physical damage to one party member."
    },
    {
     "name": "Sweep of the Door",
-    "text": "Deals 9,161 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,869 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Glaive Through",
-    "text": "Deals 13,524 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 10,141 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Silt of Centuries, Hard",
-    "text": "Deals 7,284 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 5,462 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "None Pass the Door",
-    "text": "Deals 7,493 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 5,619 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "She Waited So Long",
@@ -27731,11 +27731,11 @@
    },
    {
     "name": "Pale Glaive",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Door-Warden Who Waited deals 15% more damage for the rest of the fight."
    },
    {
     "name": "She Doesn't Move",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Silt of Centuries",
@@ -27743,7 +27743,7 @@
    },
    {
     "name": "Silt Storm",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, the Door-Warden Who Waited deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -27767,7 +27767,7 @@
    },
    {
     "name": "Wrong Light",
-    "text": "Magic. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 245 Shadow damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Light the Lamps",
@@ -27775,21 +27775,21 @@
    },
    {
     "name": "Cage Flare",
-    "text": "Casts for 2 turns, then deals 1,401 Shadow damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,401 Shadow damage to every party member. Each time it lands unanswered, the Last Lamplighter deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Lamp-Pole Strike",
-    "text": "Deals 1,354 Shadow damage to one party member."
+    "text": "Deals 1,150 Shadow damage to one party member."
    },
    {
     "name": "Moth Light",
-    "text": "Deals 1,461 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 1,241 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Burned by the Dark",
-    "text": "Deals 8,121 Shadow damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 6,899 Shadow damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Every Lamp at Once",
@@ -27797,7 +27797,7 @@
    },
    {
     "name": "Wrong Light",
-    "text": "Magic. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
+    "text": "Poison. Deals 180 Shadow damage every turn. Each turn it moves to another party member."
    },
    {
     "name": "Light the Lamps",
@@ -27809,7 +27809,7 @@
    },
    {
     "name": "Cage Flare",
-    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member. Each time it lands unanswered, the Last Lamplighter deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -27833,11 +27833,11 @@
    },
    {
     "name": "The Stitched Song",
-    "text": "Casts for 2 turns, then deals 1,401 Shadow damage to every party member."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 4,203 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Dimmed Chorister deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Hush, Now",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, the Dimmed Chorister deals 8% more damage for the rest of the fight."
    },
    {
     "name": "A Throat Full of Light",
@@ -27847,11 +27847,11 @@
   "heroic": [
    {
     "name": "Stitched Hum",
-    "text": "Deals 3,179 Shadow damage to one party member."
+    "text": "Deals 1,429 Shadow damage to one party member."
    },
    {
     "name": "Muffled Chorus",
-    "text": "Deals 3,887 Shadow damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,748 Shadow damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "A Throat Full of Light Mends",
@@ -27863,11 +27863,11 @@
    },
    {
     "name": "The Stitched Song",
-    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member."
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 2,711 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Dimmed Chorister deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Hush, Now",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, the Dimmed Chorister deals 15% more damage for the rest of the fight."
    },
    {
     "name": "The Note Comes Back",
@@ -27899,15 +27899,15 @@
    },
    {
     "name": "Filed Away",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Hollow Archivist takes 3,555 damage. Deals 210 Arcane damage to them every turn while held."
+    "text": "Disease. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Spilled Script",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Arcane damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Arcane damage to each party member in it. Each time it lands unanswered, the Hollow Archivist deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Written Into Stone",
-    "text": "Stacks on the tank: deals 210 Arcane damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Arcane damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Hollow Archivist deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -27929,11 +27929,11 @@
    },
    {
     "name": "Filed Away",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Hollow Archivist takes 8,725 damage. Deals 225 Arcane damage to them every turn while held."
+    "text": "Disease. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Spilled Script",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Arcane damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Arcane damage to each party member in it. Each time it lands unanswered, the Hollow Archivist deals 12% more damage for the rest of the fight."
    },
    {
     "name": "The Record Is Nearly Full",
@@ -27941,7 +27941,7 @@
    },
    {
     "name": "Written Into Stone",
-    "text": "Stacks on the tank: deals 203 Arcane damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Arcane damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Hollow Archivist deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -27977,7 +27977,7 @@
    },
    {
     "name": "The Light Comes Out",
-    "text": "Casts for 2 turns, then deals 1,401 Holy damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,401 Holy damage to every party member. Each time it lands unanswered, the Keeper Who Stayed deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -28011,11 +28011,11 @@
    },
    {
     "name": "Swollen",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "The Light Comes Out",
-    "text": "Casts for 2 turns, then deals 1,807 Holy damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Holy damage to every party member. Each time it lands unanswered, the Keeper Who Stayed deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -28043,25 +28043,25 @@
    },
    {
     "name": "Many Arms",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, the Thrall-Mother deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Pulled Under",
-    "text": "Deals 1,401 Physical damage to the most wounded party member and heals The Thrall-Mother for the damage dealt."
+    "text": "Sends every Sealed-City Thrall after the healer."
    }
   ],
   "heroic": [
    {
     "name": "Many Hands",
-    "text": "Deals 503 Shadow damage to one party member."
+    "text": "Deals 461 Shadow damage to one party member."
    },
    {
     "name": "Grasping Arms",
-    "text": "Deals 1,330 Shadow damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 1,218 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Smothered",
-    "text": "Deals 3,021 Shadow damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 2,767 Shadow damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "All of Them at Once",
@@ -28073,7 +28073,7 @@
    },
    {
     "name": "Many Arms",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, the Thrall-Mother deals 15% more damage for the rest of the fight."
    },
    {
     "name": "The Drowning Spreads",
@@ -28081,7 +28081,7 @@
    },
    {
     "name": "Pulled Under",
-    "text": "Deals 2,033 Physical damage to the most wounded party member and heals The Thrall-Mother for the damage dealt."
+    "text": "Sends every Sealed-City Thrall after the healer."
    }
   ]
  },
@@ -28109,25 +28109,25 @@
    },
    {
     "name": "The Council Has Decided",
-    "text": "Casts for 2 turns, then deals 1,401 Shadow damage to every party member."
+    "text": "Poison. Dooms a party member other than the tank. After 3 turns it deals 4,203 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Elder of the Unlit Light deals 8% more damage for the rest of the fight."
    },
    {
     "name": "No Light Left",
-    "text": "Magic. Stacks on the tank: deals 210 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Curse. Stacks on the tank: deals 210 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
     "name": "Unlit",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Elder of the Unlit Light takes 3,555 damage. Deals 210 Shadow damage to them every turn while held."
+    "text": "After 2 turns, deals 8,406 Shadow damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Council Tablet",
-    "text": "Deals 1,170 Shadow damage to one party member."
+    "text": "Deals 950 Shadow damage to one party member."
    },
    {
     "name": "Grey Pronouncement",
-    "text": "Deals 1,431 Shadow damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,161 Shadow damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Unlit Mends",
@@ -28135,7 +28135,7 @@
    },
    {
     "name": "The Vote Is Taken",
-    "text": "Deals 2,527 Shadow damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 2,052 Shadow damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Council Is Unanimous",
@@ -28143,19 +28143,19 @@
    },
    {
     "name": "The Council Has Decided",
-    "text": "Casts for 2 turns, then deals 1,807 Shadow damage to every party member."
+    "text": "Poison. Dooms a party member other than the tank. After 3 turns it deals 2,711 Shadow damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the Elder of the Unlit Light deals 12% more damage for the rest of the fight."
    },
    {
     "name": "No Light Left",
-    "text": "Magic. Stacks on the tank: deals 203 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Curse. Stacks on the tank: deals 203 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
     "name": "Silence in Council",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
    },
    {
     "name": "Unlit",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until The Elder of the Unlit Light takes 8,725 damage. Deals 225 Shadow damage to them every turn while held."
+    "text": "After 2 turns, deals 6,959 Shadow damage shared evenly across the party."
    }
   ]
  },
@@ -28197,11 +28197,11 @@
   "heroic": [
    {
     "name": "Tendril Lash",
-    "text": "Deals 1,981 Shadow damage to one party member."
+    "text": "Deals 1,586 Shadow damage to one party member."
    },
    {
     "name": "Pulse of Cold Light",
-    "text": "Deals 2,423 Shadow damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,939 Shadow damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Caged Mends",
@@ -28209,7 +28209,7 @@
    },
    {
     "name": "Caged",
-    "text": "Deals 11,886 Shadow damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 9,514 Shadow damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Coral Bars Close",
