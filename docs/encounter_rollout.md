@@ -38,6 +38,9 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Morrow a little soft.
 
 **Coming up**
+- docs/boss_mechanics_playbook.md (18 Dec 2026): WoW and FFXIV mechanic families tailored to Frontier, with every
+  open-list fight above mapped to the family that fixes it, and the engine work each needs. Build the first four
+  (spilling tankbuster, vulnerability stacks, break gauge, towers) before refitting the open list.
 - Kyle, 18 Dec 2026: underwater dungeons (the sea's five: the Drowned Fleet, the Tide-Spire, the Coral Throne, the
   Black Chimneys, the Drowned Lantern) are harder than heroic, the bridge to raiding. Tune them above the heroic bar
   when the audit reaches them, not to it.
