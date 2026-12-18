@@ -459,7 +459,9 @@ class MapScreen(BaseScreen):
 
         # Terrain (cached per zone)
         # keyed on the mask version too, so a secret found mid-zone redraws the truth
-        key = (tilemap.name, getattr(tilemap, "map_mask_version", 0))
+        # and on the map itself: every Unmapped depth (and every room in your town) shares one zone name, so the name
+        # alone showed the first depth's picture on every depth after it (Kyle, 18 Dec 2026)
+        key = (tilemap.name, getattr(tilemap, "map_mask_version", 0), id(tilemap))
         if self._cached_zone != key or self._cached_surface is None:
             self._cached_surface = self._build_terrain_surface(tilemap)
             self._cached_zone = key

@@ -1179,6 +1179,48 @@ class OverworldScreen(BaseScreen):
             set_rate(party, 1.0)
             self._notify("Everything is back to 1x: experience, monster health and monster damage.", (230, 200, 120))
 
+    def _render_unmapped_card(self, screen, zone):
+        """In the Unmapped, top right of the map: the depth, the next checkpoint, and what you're carrying that isn't
+        safe yet (Kyle, 18 Dec 2026: "when inside the unmapped we should have an indicator somehow about what we have
+        collected/stored")."""
+        try:
+            from world.unmapped import UNMAPPED_ZONE
+            if getattr(zone, "name", None) != UNMAPPED_ZONE:
+                return
+            from world.unmapped import run as _R
+            run = _R.current()
+            if run is None:
+                return
+            cp = _R.CHECKPOINT
+            nxt = (run.depth // cp + 1) * cp
+            c = run.carried
+            got = []
+            if c["items"]:
+                got.append(f"{len(c['items'])} piece{'s' if len(c['items']) != 1 else ''} of gear")
+            if c["fragments"]:
+                got.append(f"{c['fragments']} Fragment{'s' if c['fragments'] != 1 else ''}")
+            n_goods = sum(c["goods"].values())
+            if n_goods:
+                got.append(f"{n_goods} goods")
+            lines = [(f"Depth {run.depth}", (236, 214, 150)),
+                     (f"Checkpoint at depth {nxt}", (190, 190, 200)),
+                     ("Carrying: " + (", ".join(got) if got else "nothing yet"),
+                      (240, 190, 120) if got else (160, 160, 170))]
+            if got:
+                lines.append(("Kept once you reach the checkpoint", (160, 160, 170)))
+        except Exception:                                   # noqa: BLE001
+            return
+        r = self.renderer
+        w = max(r.font_small.size(text)[0] for text, _c in lines) + 24
+        h = 10 + 18 * len(lines)
+        x, y = VIEWPORT_X + VIEWPORT_WIDTH - w - 10, VIEWPORT_Y + 52
+        card = pygame.Surface((w, h), pygame.SRCALPHA)
+        card.fill((14, 10, 30, 195))
+        screen.blit(card, (x, y))
+        pygame.draw.rect(screen, (140, 110, 200), (x, y, w, h), 1)
+        for i, (text, col) in enumerate(lines):
+            r.draw_text(screen, text, (x + 12, y + 6 + 18 * i), color=col, size="small")
+
     def _render_town_calendar(self, screen, zone):
         """In your town, the season, the day, the year and what's on, top right of the map (Kyle, 18 Dec 2026: "We
         could likely have season/year/event in to top right of the map in the claim"). On an event's day it also says
@@ -2373,6 +2415,7 @@ class OverworldScreen(BaseScreen):
                 screen.blit(mark, (_cx + w // 2 + 8 + (mw + 8) * i, VIEWPORT_Y + 8))
         
         self._render_town_calendar(screen, zone)
+        self._render_unmapped_card(screen, zone)
 
         # MAIL AND ENCOUNTERS, bottom left under the action buttons (Kyle, 16 Nov 2026: "Lets make the new mail
         # icon a bit more noticable this can be both moved to the bottom left. The Mail icon in the bottom left and
