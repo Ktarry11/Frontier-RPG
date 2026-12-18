@@ -2050,6 +2050,29 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Magistrix Elaria the Undying | 9/12 / 12/12 | 4/12 / 11/12 |
 | Echo of the Queen | 6/12 / 12/12 | 6/12 / 12/12 |
 
+### Audited: The Ascendant Spire and the Command Spire (57-60), 18 Dec 2026
+
+- **The rule** (Lattice Wards, casters hold) ran in all ten fights, and the Aegis Engine had its own reflect besides;
+  it runs in Vash's and the Aegis Engine's only now (one a floor; the Engine's own Aegis is gone).
+- **Changes**: Roe's Redacted and Vash's To the Cell were removals broken by damage (a healing absorb, and a doom);
+  Vash's Confession, the floor's second interrupt, is gone; Roe's heroic reflect (the rule's answer) is Struck From
+  the Record, a vuln; Lysse's Deep Cuts bleed is a vuln and her Through the Gap at the lowest a jumping poison.
+- **Open**: Vorr and Corvo (a wall and a tank blow each) separate weakly in both modes; the Storm Choir's careful
+  party does a little worse on normal.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Drillmaster Kaine Vorr | 10/12 / 10/12 | 9/12 / 10/12 |
+| Lance-Commander Aris Thane | 8/12 / 11/12 | 7/12 / 11/12 |
+| The Storm Choir | 12/12 / 10/12 | 6/12 / 10/12 |
+| Archivist-Censor Mallen Roe | 7/12 / 10/12 | 2/12 / 10/12 |
+| High Inquisitor Seren Vash | 7/12 / 11/12 | 4/12 / 12/12 |
+| The Aegis Engine | 6/12 / 11/12 | 1/12 / 11/12 |
+| Warmarshal Dravin Kell | 7/12 / 11/12 | 6/12 / 11/12 |
+| Ascendant Guard Corvo | 10/12 / 10/12 | 9/12 / 11/12 |
+| Ascendant Guard Lysse | 10/12 / 12/12 | 6/12 / 9/12 |
+| Exarch Lucan Thessaly | 8/12 / 12/12 | 5/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
