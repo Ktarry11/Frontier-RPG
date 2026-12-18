@@ -99,7 +99,7 @@ class ExcavationMasterTeague(Patterned):
     """Runs the Lord-Warden's dig, with his crypt hounds. Set the Hounds: his kit calls the hounds, and they go for the
     healer until someone taunts them off."""
     DANGERS = ("adds",)
-    KIT = (1.6, 1.25)
+    KIT = (1.0, 0.85)
     MECHS = [M("fixate", "Set the Hounds", every=(5, 4), first=3, creatures=["Crypt Hound"]),
              M("row", "Blast the Seal", heroic=True, every=(0, 5), first=4, turns=2, power=(0.0, 0.85), school="fire")]
     SAVAGE = (0.1, 0.28)         # each fixed hound, on the healer, every boss turn
@@ -193,7 +193,7 @@ class LadyErminaVael(Patterned):
     """The founder who keeps a vigil for the others. The Vigil Ends: a while into the fight her grief breaks, and she
     hits harder every turn after it. Heroic: sooner and harder, and Held in Grief on two of the party (magic dispel)."""
     DANGERS = ("ramp",)
-    KIT = (1.4, 1.2)
+    KIT = (1.4, 1.0)
     MECHS = [M("timer", "The Vigil Ends", after=(6, 10), per=(15, 19), cap=(8, 8)),
              M("hold", "Held in Grief", heroic=True, every=(0, 5), first=3, count=(0, 1), turns=(0, 2),
                power=(0.0, 0.3), school="shadow")]
@@ -205,7 +205,7 @@ class FounderCasimirArdenne(Patterned):
     From half health, Call the Founders: shades who shield him while any of them stands (kill them). Heroic: the
     Charter's Weight, shared by the whole party."""
     DANGERS = ("big hit", "adds")
-    KIT = (1.1, 0.75)
+    KIT = (1.1, 0.5)
     PHASES = (0.5,)
     PHASE_LINES = ("\"You'd take the Charter? Then answer to all of us.\" The founders' shades rise round the bier.",)
     MECHS = [M("blow", "Founder's Judgement", at="tank", every=(5, 4), first=2, turns=2, power=(0.34, 1.15),

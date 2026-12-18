@@ -1217,6 +1217,27 @@ boss. The cost of careless play there is a death, not a wipe; raising the hit fu
 parties too, which is what happened to Fenris. Left as they are. Fenris is a design problem rather than a number:
 decursing costs careful parties turns that his curse never repays, so careful play scores worse. On the audit list.
 
+### Audited: The Founders' Deep (21-25), 17 Dec 2026
+
+- **Already built to the audit's rules** the same day: every boss asks for something different (taunt, decurse, area
+  damage, a race, a brace with adds at the end; the Sexton heroic only) and the Restless Dead rule lives in the trash.
+- **Kits**: built lean, now richer per Kyle's "Yes, richer kits", in tools/build_founders_deep_content.py: each boss
+  gains moves that are only theirs (Pick to the Shin, Blasting Powder, Writ of Attainder, Read Aloud, The Bier Sweeps,
+  Dead Weight, Widow's Veil, Kept Vigil, Founder's Rebuke, Charter-Burn, Grave Damp) and a desperation move late in the
+  fight. Rerunning the builder changed only the kits.
+- **Tuning** (measured with the new careless party): Teague's normal was far too hard with the richer kit (careless
+  3/12, careful 5/12) and comes down; heroic rows refitted, then Teague, Casimir and Ermina eased on heroic.
+  Ermina's fight is a race, which careless and careful parties run alike.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Excavation-Master Dorran Teague | 10/12 / 12/12 | 1/12 / 8/12 |
+| The Bound Herald | 10/12 / 12/12 | 0/12 / 12/12 |
+| The Pallbearers | 9/12 / 12/12 | 5/12 / 9/12 |
+| Lady Ermina Vael | 12/12 / 12/12 | 8/12 / 8/12 |
+| Founder Casimir Ardenne | 10/12 / 11/12 | 5/12 / 8/12 |
+| The Sexton (heroic) | | 5/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

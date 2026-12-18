@@ -161848,6 +161848,44 @@
           "max_alive": 4,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Pick to the Shin",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": -12
+          }
+        }
+      },
+      {
+        "name": "Blasting Powder",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Behind Schedule",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 35
+        }
       }
     ],
     "the_bound_herald": [
@@ -161880,6 +161918,38 @@
           "stat_mods": {
             "hit_chance_spell": -20
           }
+        }
+      },
+      {
+        "name": "Writ of Attainder",
+        "kind": "dot",
+        "amount": 46,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      },
+      {
+        "name": "Read Aloud",
+        "kind": "damage",
+        "amount": 128,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "The Last Proclamation",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 36
         }
       }
     ],
@@ -161914,6 +161984,30 @@
           "is_stun": true,
           "stat_mods": {}
         }
+      },
+      {
+        "name": "The Bier Sweeps",
+        "kind": "damage",
+        "amount": 133,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Dead Weight",
+        "kind": "damage",
+        "amount": 114,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": -12
+          }
+        }
       }
     ],
     "lady_ermina_vael": [
@@ -161942,6 +162036,29 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "magic"
+      },
+      {
+        "name": "Widow's Veil",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "rider": {
+          "effect": "debuff",
+          "duration": 2,
+          "stat_mods": {
+            "hit_chance": -15
+          }
+        }
+      },
+      {
+        "name": "Kept Vigil",
+        "kind": "heal",
+        "amount": 158,
+        "cooldown": 9,
+        "mana_cost": 0,
+        "school": "shadow"
       }
     ],
     "founder_casimir_ardenne": [
@@ -161969,6 +162086,45 @@
         "mana_cost": 0,
         "school": "holy",
         "is_aoe": true
+      },
+      {
+        "name": "Founder's Rebuke",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "holy",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Charter-Burn",
+        "kind": "dot",
+        "amount": 51,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Four Hundred Years Ago",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "holy",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 41
+        }
       }
     ],
     "the_sexton": [
@@ -162001,6 +162157,30 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
+        }
+      },
+      {
+        "name": "Grave Damp",
+        "kind": "dot",
+        "amount": 49,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "disease"
+      },
+      {
+        "name": "Digging Faster",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 39
         }
       }
     ],
