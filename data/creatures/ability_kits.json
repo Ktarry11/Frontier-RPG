@@ -26607,7 +26607,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Durnholde Discipline",
@@ -26625,7 +26625,8 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Stillwater's Sundering",
@@ -26640,7 +26641,8 @@
           "stat_mods": {
             "armor": -40
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Bleed Them Out",
@@ -26649,18 +26651,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Warden's Verdict",
         "kind": "damage",
         "amount": 322,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "No Parole",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -26671,7 +26675,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 38
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Whirlwind",
@@ -26681,7 +26686,7 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "nethander_ogre": [
@@ -27420,7 +27425,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Bar the Gate",
@@ -27435,7 +27440,8 @@
           "stat_mods": {
             "armor": 50
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Pike Sweep",
@@ -27450,7 +27456,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Sound the Alarm",
@@ -27465,10 +27472,11 @@
           "stat_mods": {
             "attack_power": -28
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Hold the Gate!",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -27479,7 +27487,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 37
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Spellbinders",
@@ -27498,7 +27507,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "houndmaster_sable": [
@@ -27509,7 +27519,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Set the Pack On",
@@ -27525,7 +27535,8 @@
             "armor": -36,
             "agility": -22
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Kennel Discipline",
@@ -27540,7 +27551,8 @@
           "stat_mods": {
             "attack_power": 36
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Throat-Tearer",
@@ -27549,18 +27561,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Kennel Cudgel",
         "kind": "damage",
         "amount": 325,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Loose the Kennels",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -27571,7 +27585,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 38
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Sable's Curse",
@@ -27582,7 +27597,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Bandits",
@@ -27601,7 +27617,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "magister_yvaine": [
@@ -27706,7 +27723,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Nor Will You Leave",
@@ -27722,7 +27739,8 @@
             "agility": -34,
             "attack_power": -24
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Undercroft Damp",
@@ -27731,7 +27749,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "magic",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Still Turning the Lock",
@@ -27746,18 +27765,20 @@
           "stat_mods": {
             "armor": 60
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Ring of Keys",
         "kind": "damage",
         "amount": 348,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Lock Them All In",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -27768,7 +27789,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 41
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Turnkey's Ward",
@@ -27783,16 +27805,16 @@
           "stat_mods": {},
           "absorb": 522
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Cell-Door Slam",
         "kind": "damage",
         "amount": 538,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "baron_perenolde": [
@@ -27803,7 +27825,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Alterac Treachery",
@@ -27819,7 +27841,8 @@
             "armor": -44,
             "attack_power": -26
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Syndicate",
@@ -27837,7 +27860,8 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Bleed the Lowlands",
@@ -27846,18 +27870,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Baron's Riposte",
         "kind": "damage",
         "amount": 384,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Alterac's Last Lord",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -27868,16 +27894,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 44
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Family Blade",
         "kind": "damage",
         "amount": 592,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "wall_watcher_teague": [
