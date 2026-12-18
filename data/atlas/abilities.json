@@ -340,13 +340,13 @@
    "normal": [
     {
      "name": "Blood for the Crowd",
-     "text": "Every 5 boss turns the crowd picks out the most wounded party member for 2 turns. If they fall while the crowd is watching, Vek'tar the Unbeaten deals 25% more damage for the rest of the fight, for each one."
+     "text": "In Jen'shala's fight, every 5 boss turns the crowd picks out the most wounded party member for 2 turns. If they fall while the crowd is watching, Jen'shala, the House Favourite deals 25% more damage for the rest of the fight, for each one."
     }
    ],
    "heroic": [
     {
      "name": "Blood for the Crowd",
-     "text": "Every 4 boss turns the crowd picks out the most wounded party member for 2 turns. If they fall while the crowd is watching, Vek'tar the Unbeaten deals 40% more damage for the rest of the fight, for each one."
+     "text": "In Jen'shala's fight, every 4 boss turns the crowd picks out the most wounded party member for 2 turns. If they fall while the crowd is watching, Jen'shala, the House Favourite deals 40% more damage for the rest of the fight, for each one."
     }
    ]
   },
@@ -10209,7 +10209,7 @@
   "heroic": [
    {
     "name": "Unbeaten's Opener",
-    "text": "Deals 1,133 Physical damage to one party member."
+    "text": "Deals 2,267 Physical damage to one party member."
    },
    {
     "name": "Takes the Purse",
@@ -10217,7 +10217,7 @@
    },
    {
     "name": "Never Dropped a Round",
-    "text": "Deals 4,268 Physical damage to one party member. Heals Vek'tar the Unbeaten for 35% of the damage dealt. Used below 35% health. Once per fight."
+    "text": "Deals 8,536 Physical damage to one party member. Heals Vek'tar the Unbeaten for 35% of the damage dealt. Used below 35% health. Once per fight."
    },
    {
     "name": "Vek'tar's Ward",
@@ -10225,11 +10225,11 @@
    },
    {
     "name": "Works the Body",
-    "text": "Every 3 turns, a blow that softens the tank: each stack makes them take 9% more damage, up to 5 stacks. Lasts 10 turns. A braced tank isn't hit."
+    "text": "Every 3 turns, a blow that softens the tank: each stack makes them take 15% more damage, up to 5 stacks. Lasts 10 turns. A braced tank isn't hit."
    },
    {
     "name": "Plays to the Rim",
-    "text": "Each stack on the tank increases the damage Vek'tar the Unbeaten deals by 8%."
+    "text": "Each stack on the tank increases the damage Vek'tar the Unbeaten deals by 20%."
    }
   ]
  },
@@ -10263,15 +10263,15 @@
   "heroic": [
    {
     "name": "Stoker's Prod",
-    "text": "Deals 538 Fire damage to one party member."
+    "text": "Deals 1,292 Fire damage to one party member."
    },
    {
     "name": "Rakes the Coals",
-    "text": "Deals 1,939 Fire damage to one party member. Cooldown: 5 turns."
+    "text": "Deals 4,654 Fire damage to one party member. Cooldown: 5 turns."
    },
    {
     "name": "Nowhere Cool to Stand",
-    "text": "Deals 1,216 Fire damage to every party member. Also reduces the target's healing taken by 28% for 4 turns. Cooldown: 6 turns."
+    "text": "Deals 2,920 Fire damage to every party member. Also reduces the target's healing taken by 28% for 4 turns. Cooldown: 6 turns."
    },
    {
     "name": "Inferno Surge",
@@ -10283,11 +10283,11 @@
    },
    {
     "name": "The Floor Gets Hot",
-    "text": "Every 4 turns the grates open under one row, then the other: 361 Fire damage every turn for 3 turns to each party member in it."
+    "text": "Every 4 turns the grates open under one row, then the other: 723 Fire damage every turn for 3 turns to each party member in it."
    },
    {
     "name": "Open the Vents",
-    "text": "Every 6 turns, a 2-turn cast. Deals 1,355 Fire damage to every party member."
+    "text": "Every 5 turns, a 2-turn cast. Deals 2,711 Fire damage to every party member."
    }
   ]
  },
@@ -10302,7 +10302,7 @@
     "text": "Deals 1,821 Physical damage to one party member. Used below 30% health. Once per fight."
    },
    {
-    "name": "Enrage",
+    "name": "The Crowd Wants More",
     "text": "Increases attack power by 60 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -10313,19 +10313,19 @@
   "heroic": [
    {
     "name": "Ribcracker",
-    "text": "Deals 1,251 Physical damage to one party member."
+    "text": "Deals 2,253 Physical damage to one party member."
    },
    {
     "name": "Won't Go Down First",
-    "text": "Deals 4,665 Physical damage to one party member. Used below 30% health. Once per fight."
+    "text": "Deals 8,397 Physical damage to one party member. Used below 30% health. Once per fight."
    },
    {
-    "name": "Enrage",
+    "name": "The Crowd Wants More",
     "text": "Increases attack power by 60 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Holds You Still",
-    "text": "Every 5 turns, holds a party member other than the tank: out of the fight for 3 turns, or until Rakjan the Ribcracker takes 12,823 damage. Deals 542 Physical damage to them every turn while held."
+    "text": "Every 5 turns, holds a party member other than the tank: out of the fight for 3 turns, or until Rakjan the Ribcracker takes 12,823 damage. Deals 1,355 Physical damage to them every turn while held."
    }
   ]
  },
@@ -10340,7 +10340,7 @@
     "text": "Deals 1,582 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Three Generations Deep",
     "text": "Increases attack power by 77 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -10353,37 +10353,37 @@
    },
    {
     "name": "Sets His Feet",
-    "text": "Every 4 turns, marks the tank and brings the hammer down 2 turns later for 1,925 Physical damage."
+    "text": "Every 4 turns, marks a party member other than the tank and brings the hammer down 2 turns later for 1,925 Physical damage."
    }
   ],
   "heroic": [
    {
     "name": "Hammerfall",
-    "text": "Deals 989 Physical damage to one party member."
+    "text": "Deals 1,781 Physical damage to one party member."
    },
    {
     "name": "Both Hands",
-    "text": "Deals 3,666 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 6,600 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Three Generations Deep",
     "text": "Increases attack power by 77 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Zul'gar's Curse",
-    "text": "Curse. Deals 1,027 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 1,849 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Savage Rend",
-    "text": "Deals 5,342 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 9,616 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Sets His Feet",
-    "text": "Every 4 turns, marks the tank and brings the hammer down 2 turns later for 4,519 Physical damage."
+    "text": "On heroic he marks the tank instead."
    },
    {
     "name": "Shears the Plate",
-    "text": "The blow leaves the tank taking 25% more damage for 3 turns."
+    "text": "The blow leaves the tank taking 40% more damage for 3 turns."
    }
   ]
  },
@@ -10402,10 +10402,6 @@
     "text": "Absorbs 702 damage. Cooldown: 6 turns."
    },
    {
-    "name": "Breaks the Guard",
-    "text": "Every 4 turns, marks the tank and breaks their guard 1 turn later for 2,201 Physical damage."
-   },
-   {
     "name": "Gives the Rim a Show",
     "text": "At 60% health, two Pit-Bound Gladiators join the fight."
    },
@@ -10417,7 +10413,7 @@
   "heroic": [
    {
     "name": "Favourite's Jab",
-    "text": "Deals 2,237 Physical damage to one party member."
+    "text": "Deals 3,196 Physical damage to one party member."
    },
    {
     "name": "Takes the House's Cut",
@@ -10429,7 +10425,7 @@
    },
    {
     "name": "Breaks the Guard",
-    "text": "Every 3 turns, marks the tank and breaks their guard 1 turn later for 4,971 Physical damage."
+    "text": "Every 3 turns, marks the tank and breaks their guard 1 turn later for 9,038 Physical damage."
    },
    {
     "name": "Gives the Rim a Show",
@@ -10437,7 +10433,7 @@
    },
    {
     "name": "What the House Paid For",
-    "text": "From 25% health: deals 60% more damage for the rest of the fight."
+    "text": "From 25% health: deals 90% more damage for the rest of the fight."
    }
   ]
  },
