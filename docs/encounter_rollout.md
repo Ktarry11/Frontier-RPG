@@ -1722,6 +1722,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Fleet-Captain Orin Dace | 9/12 / 11/12 | 6/12 / 8/12 |
 | Admiral Hedessa Crane | 7/12 / 9/12 | 5/12 / 8/12 |
 
+### Audited: The Cistern (52-53), 18 Dec 2026
+
+- **The rule** (the draw, interrupt it) ran in all four fights and the Siphon's own Running Dry was a second
+  interrupt; the draw runs in Resonance's fight only now (it plays the seam).
+- **Answers**, none repeat on normal: the draw and brace the row (Resonance; heroic Resonance's Hex, a doom); hold the
+  burst and a magic dispel (the Siphon: Running Dry is a slow on the healer now; heroic Lift the Water, a vuln); heal a
+  captive free and everyone braces (the Standing Wave: Held Upright was a removal broken by damage and is a healing
+  absorb; heroic Held Like Glass, a reflect); shield the weakest, cure a jumping poison, a race (the Thirst: its drink
+  at the lowest was the rotation's answer and is a marked strike now; heroic Drink the Room, interrupt).
+- **Kits**: Arcane Burst, Overload, Storm and Wave were in all four; renamed, with Frost Lance, Blizzard and Mana
+  Lance. The kit weights here are steep (Resonance went from 11 careless wins to 2 between 1.0 and 1.5).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Resonance | 8/12 / 11/12 | 2/12 / 11/12 |
+| The Siphon | 9/12 / 11/12 | 2/12 / 10/12 |
+| The Standing Wave | 9/12 / 12/12 | 2/12 / 9/12 |
+| The Thirst | 8/12 / 10/12 | 4/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
