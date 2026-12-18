@@ -153,6 +153,13 @@ class Patterned(Encounter):
                 self.phase = i + 2
                 if i < len(self.PHASE_LINES):
                     self.say(self.PHASE_LINES[i])
+        # what's due this turn joins the queue before anything else can take the turn (18 Dec 2026): the boss starts
+        # one thing a turn, and a mechanic due on a turn something else took used to be dropped, not delayed, so a
+        # mechanic whose cycle always met an earlier one's never ran at all (166 of 1,571 mechanic slots, 94 bosses)
+        owed = self.__dict__.setdefault("_owed", [])
+        for m in self.MECHS:
+            if self.live(m) and m.kind not in ("adds", "ramp", "timer") and self.due(m) and m not in owed:
+                owed.append(m)
         # a held cast lands first
         held = self.gathered()
         if held:
@@ -168,9 +175,11 @@ class Patterned(Encounter):
         for m in self.MECHS:
             if self.live(m):
                 self._upkeep(m)
-        # start something new (first live mechanic that's due)
-        for m in self.MECHS:
-            if self.live(m) and m.kind not in ("adds", "ramp", "timer") and self.due(m) and self._begin(m):
+        # start something new: the longest-waiting mechanic that can start (one that can't, say a doom already
+        # carried, gives up its place rather than blocking the queue)
+        for m in list(owed):
+            owed.remove(m)
+            if self.live(m) and self._begin(m):
                 return True
         return False
 
@@ -282,7 +291,8 @@ class Patterned(Encounter):
             self.st[m.key] = self.p(m, "turns", 2)
             mods = {m.kw.get("stat", "damage_taken_pct"): self.p(m, "power")}
             self.effect_on(self.boss, f"enc_{m.key}", m.name, 99, stat_mods=mods, kind="buff")
-            warn(self.engine, m.key, f"{m.name}: " + m.kw.get("answer", "hold your burst"), self.st[m.key])
+            default = "stop hitting it" if m.kw.get("thorns") else "hold your burst"
+            warn(self.engine, m.key, f"{m.name}: " + m.kw.get("answer", default), self.st[m.key])
             self.say(f"{self.boss.name}: {m.name}.")
             return True
         if k == "summon":
@@ -518,7 +528,15 @@ class Patterned(Encounter):
         if not ok:
             return
         for m in self.MECHS:
-            if m.kind == "reflect" and self.st.get(m.key) and is_spell(ability) and is_offensive(ability):
+            if m.kind == "wall" and self.st.get(m.key) and m.kw.get("thorns") and is_offensive(ability):
+                # thorns= (18 Dec 2026, Kyle: "teach the sim walls"): a wall that hits back, so swinging into it
+                # costs health rather than only time. The answer is to stop hitting the boss while it's up.
+                targets = target if isinstance(target, (list, tuple)) else [target]
+                if self.boss in targets and actor in self.allies() and actor.is_alive():
+                    # arcane by default: physical spikes vanished into a plate-wearer's armour (0 a hit)
+                    dealt = self.hit(actor, self.set_damage(self.p(m, "thorns")), m.kw.get("thorns_school", "arcane"))
+                    self.say(f"{m.name} bites back at {actor.name} ({dealt}).")
+            elif m.kind == "reflect" and self.st.get(m.key) and is_spell(ability) and is_offensive(ability):
                 targets = target if isinstance(target, (list, tuple)) else [target]
                 if self.boss in targets and actor in self.allies():
                     dealt = self.hit(actor, self.set_damage(self.p(m, "power", 0.15)), "arcane")
@@ -618,7 +636,7 @@ class Patterned(Encounter):
             elif m.kind == "summon":
                 out["focus"] += self.adds(m.key)
             elif m.kind == "wall" and self.st.get(m.key):
-                out["hold"] = out.get("hold") or "burst"
+                out["hold"] = "boss" if m.kw.get("thorns") else (out.get("hold") or "burst")
             elif m.kind == "reflect" and self.st.get(m.key):
                 out["hold"] = "spells"
             elif m.kind == "soak" and self.telegraphed(m.key):

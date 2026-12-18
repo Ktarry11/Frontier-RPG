@@ -622,6 +622,17 @@ def fight(chars, roles, enemies):
                         if not acted:
                             engine.execute_defend(actor)
                         continue
+                    if hint.get("hold") == "boss":
+                        # a wall that hits back (thorns=): leave the boss alone; hit what else is up, or heal
+                        foes = [f for f in foes if not getattr(f, "is_boss", False)]
+                        if not foes:
+                            for h in heals:
+                                if engine.execute_ability(actor, h.ability_id, hurt)[0]:
+                                    acted = True
+                                    break
+                            if not acted:
+                                engine.execute_defend(actor)
+                            continue
                     if hint.get("hold") == "spells":
                         from combat.encounters.base import is_spell as _is_spell
                         attacks = [a for a in attacks if not _is_spell(a)]
