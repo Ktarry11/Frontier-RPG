@@ -352,6 +352,18 @@ RFK_LORE = {
         "cut them down. When she's pressed she calls her spearhides up the hill, and at the end she tears the thorns "
         "themselves loose.",
 }
+DURNHOLDE_LORE = {
+    "Magister Yvaine": "The Syndicate's binders are trained, and training needs a trainer. Magister Yvaine holds the west "
+        "tower with a staff of Alterac work that somebody re-cut with less patience than its first maker, and she's the "
+        "reason a scrap camp in the hills can field wizards at all. Her postings name who the Syndicate sent where. In "
+        "a fight she hexes whoever is keeping the party alive, and on her worst days she pulls the mana out of every "
+        "caster in the room and into herself.",
+    "Baron Aliden Perenolde": "Baron Aliden Perenolde sits in the Lord's Hall of a keep his family never owned, holding "
+        "court for a kingdom that was dissolved fifteen years ago. A smuggler's ledger named who paid, Yvaine's postings "
+        "named who was sent and a remnant in Silverpine named what a dispossessed noble will do to get a country back, "
+        "and all three threads run to him. He bleeds a party slowly, a cut at a time, and at the end he stops holding "
+        "back. Alterac is gone. He doesn't believe it.",
+}
 BFD_LORE = {
     "Aku'mai": "At the bottom of Blackfathom, under all of it, Aku'mai sleeps. The naga call it the Devourer. They call the "
         "turtle a god, and they don't call this one anything so small. Everything in the Deeps, the garrison, the "
@@ -398,10 +410,16 @@ RENAMES = {
     "overlord_ramtusk": {"Crushing Blow": "Overlord's Tusks", "Enrage": "Ramtusk's Pride", "Bone-Breaker": "Hoof Stamp"},
     "agathelos_the_raging": {"Crushing Blow": "Raging Gore", "Enrage": "Beyond Raging", "Brutal Cleave": "Tusk Rake"},
     "charlga_razorflank": {"Thorned Lash": "Chieftain's Lash", "Thrashing Storm": "Storm of Thorns"},
+    # Durnholde Keep (26-30): Crushing Blow, Enrage and Brutal Cleave were shared
+    "warden_stillwater": {"Crushing Blow": "Warden's Verdict", "Enrage": "No Parole"},
+    "sergeant_varth": {"Enrage": "Hold the Gate!"},
+    "houndmaster_sable": {"Crushing Blow": "Kennel Cudgel", "Enrage": "Loose the Kennels"},
+    "the_turnkey": {"Crushing Blow": "Ring of Keys", "Enrage": "Lock Them All In", "Brutal Cleave": "Cell-Door Slam"},
+    "baron_perenolde": {"Crushing Blow": "Baron's Riposte", "Enrage": "Alterac's Last Lord", "Brutal Cleave": "Family Blade"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE}
 
 
 def tagged(kit):

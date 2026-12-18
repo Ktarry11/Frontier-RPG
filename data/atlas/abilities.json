@@ -186,13 +186,13 @@
    "normal": [
     {
      "name": "The Watch",
-     "text": "Every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 30% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
+     "text": "In Warden Stillwater's and Baron Perenolde's fights, every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 30% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
     }
    ],
    "heroic": [
     {
      "name": "The Watch",
-     "text": "Every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 35% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
+     "text": "In Warden Stillwater's and Baron Perenolde's fights, every 5 boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals 35% more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde."
     }
    ]
   },
@@ -6488,11 +6488,11 @@
     "text": "Deals 848 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's armour by 54 and attack power by 30 for 1 turn. Cooldown: 6 turns."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Warden's Verdict",
     "text": "Deals 1,380 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "No Parole",
     "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6507,31 +6507,31 @@
   "heroic": [
    {
     "name": "Warden's Greatsword",
-    "text": "Deals 1,820 Physical damage to one party member."
+    "text": "Deals 2,730 Physical damage to one party member."
    },
    {
     "name": "Durnholde Discipline",
-    "text": "Deals 4,360 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's armour by 54 and attack power by 30 for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 6,540 Physical damage to one party member. Stuns the target for 1 turn. Also increases the target's armour by 54 and attack power by 30 for 1 turn. Cooldown: 6 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 7,087 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Warden's Verdict",
+    "text": "Deals 10,631 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "No Parole",
     "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Whirlwind",
-    "text": "Deals 3,119 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,679 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Bleed Them Out",
-    "text": "Every 3 turns, opens the tank up a little further: 225 Physical damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+    "text": "Every 3 turns, opens the tank up a little further: 406 Physical damage every turn per stack, up to 5 stacks. Lasts 8 turns."
    },
    {
     "name": "Stillwater's Sundering",
-    "text": "Every 5 turns, brings the blade down on the tank 2 turns later for 4,971 Physical damage."
+    "text": "Every 5 turns, brings the blade down on the tank 2 turns later for 9,942 Physical damage."
    }
   ]
  },
@@ -6546,7 +6546,7 @@
     "text": "Deals 664 Physical damage to one party member. Also reduces the target's attack power by 28 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Hold the Gate!",
     "text": "Increases attack power by 37 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6561,14 +6561,14 @@
   "heroic": [
    {
     "name": "Gate-Warden's Halberd",
-    "text": "Deals 2,704 Physical damage to one party member."
+    "text": "Deals 4,056 Physical damage to one party member."
    },
    {
     "name": "Sound the Alarm",
-    "text": "Deals 5,225 Physical damage to one party member. Also reduces the target's attack power by 28 for 3 turns. Cooldown: 3 turns."
+    "text": "Deals 7,838 Physical damage to one party member. Also reduces the target's attack power by 28 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Hold the Gate!",
     "text": "Increases attack power by 37 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6576,12 +6576,16 @@
     "text": "Summons 2 Syndicate Spellbinders, up to 3 at once. Cooldown: 7 turns."
    },
    {
+    "name": "Hold Until Relieved",
+    "text": "After 12 boss turns, deals 25% more damage for every boss turn after that."
+   },
+   {
     "name": "Bar the Gate",
     "text": "While a Syndicate Spellbinder stands, Sergeant-at-Arms Varth takes 60% less damage."
    },
    {
     "name": "Pike Sweep",
-    "text": "While the gate is barred, every 3 turns: deals 1,355 Physical damage to the front row."
+    "text": "While the gate is barred, every 3 turns: deals 2,711 Physical damage to the front row."
    }
   ]
  },
@@ -6596,11 +6600,11 @@
     "text": "Deals 816 Physical damage to one party member. Also increases Houndmaster Sable's attack power by 36 for 4 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Kennel Cudgel",
     "text": "Deals 1,326 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Loose the Kennels",
     "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6619,23 +6623,23 @@
   "heroic": [
    {
     "name": "Houndmaster's Lash",
-    "text": "Deals 1,764 Physical damage to one party member."
+    "text": "Deals 3,763 Physical damage to one party member."
    },
    {
     "name": "Kennel Discipline",
-    "text": "Deals 4,216 Physical damage to one party member. Also increases Houndmaster Sable's attack power by 36 for 4 turns. Cooldown: 3 turns."
+    "text": "Deals 8,996 Physical damage to one party member. Also increases Houndmaster Sable's attack power by 36 for 4 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 6,848 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Kennel Cudgel",
+    "text": "Deals 14,611 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Loose the Kennels",
     "text": "Increases attack power by 38 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Sable's Curse",
-    "text": "Curse. Deals 1,914 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 4,084 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Call the Bandits",
@@ -6643,11 +6647,11 @@
    },
    {
     "name": "Set the Pack On",
-    "text": "Every 5 turns, sets the pack on a party member other than the tank for 2 turns: 361 Physical damage each turn. A taunt on Houndmaster Sable calls them off."
+    "text": "Every 4 turns, sets the pack on a party member other than the tank for 2 turns: 1,355 Physical damage each turn. A taunt on Houndmaster Sable calls them off."
    },
    {
     "name": "Throat-Tearer",
-    "text": "Each mauling leaves a wound: 135 Physical damage every turn for 4 turns."
+    "text": "Each mauling leaves a wound: 451 Physical damage every turn for 4 turns."
    }
   ]
  },
@@ -6678,26 +6682,26 @@
     "text": "Deals 1,095 Arcane damage to one party member. Cooldown: 3 turns."
    },
    {
-    "name": "Leech Arcana",
-    "text": "Every 4 turns, a 2-turn cast. Drains 30% of every caster's mana and heals Magister Yvaine for 615."
+    "name": "Yvaine's Hex",
+    "text": "Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by 40%."
    }
   ],
   "heroic": [
    {
     "name": "Violet Bolt",
-    "text": "Deals 714 Magic damage to one party member."
+    "text": "Deals 1,071 Magic damage to one party member."
    },
    {
     "name": "Syndicate Binding",
-    "text": "Deals 1,386 Magic damage to one party member. Also reduces the target's intellect by 30 and magic resistance by 28 for 3 turns. Cooldown: 3 turns."
+    "text": "Deals 2,079 Magic damage to one party member. Also reduces the target's intellect by 30 and magic resistance by 28 for 3 turns. Cooldown: 3 turns."
    },
    {
     "name": "Mantle of Alterac",
-    "text": "Deals 1,709 Magic damage to one party member. Also increases Magister Yvaine's magic resistance by 46 and intellect by 26 for 4 turns. Cooldown: 4 turns."
+    "text": "Deals 2,564 Magic damage to one party member. Also increases Magister Yvaine's magic resistance by 46 and intellect by 26 for 4 turns. Cooldown: 4 turns."
    },
    {
     "name": "Arcane Burst",
-    "text": "Deals 2,768 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 4,153 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Arcane Overload",
@@ -6705,15 +6709,15 @@
    },
    {
     "name": "Arcane Barrage",
-    "text": "Deals 4,285 Arcane damage to one party member. Cooldown: 3 turns."
+    "text": "Deals 6,428 Arcane damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Leech Arcana",
-    "text": "Every 4 turns, a 2-turn cast. Drains 40% of every caster's mana and heals Magister Yvaine for 12,851."
+    "text": "Every 4 turns, a 2-turn cast. Drains 60% of every caster's mana and heals Magister Yvaine for 19,277."
    },
    {
     "name": "Yvaine's Hex",
-    "text": "Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by 50%."
+    "text": "Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by 60%."
    }
   ]
  },
@@ -6732,11 +6736,11 @@
     "text": "Deals 200 Magic damage to one party member every turn for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Ring of Keys",
     "text": "Deals 1,389 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Lock Them All In",
     "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6744,7 +6748,7 @@
     "text": "Deals 913 Physical damage to one party member. Shields The Turnkey for 522 damage. Cooldown: 6 turns."
    },
    {
-    "name": "Brutal Cleave",
+    "name": "Cell-Door Slam",
     "text": "Deals 2,148 Physical damage to one party member. Cooldown: 3 turns."
    },
    {
@@ -6755,35 +6759,35 @@
   "heroic": [
    {
     "name": "Thirty Keys",
-    "text": "Deals 1,168 Physical damage to one party member."
+    "text": "Deals 3,038 Physical damage to one party member."
    },
    {
     "name": "Nor Will You Leave",
-    "text": "Deals 2,264 Magic damage to one party member. Also reduces the target's agility by 34 and attack power by 24 for 3 turns. Cooldown: 3 turns."
+    "text": "Deals 5,887 Magic damage to one party member. Also reduces the target's agility by 34 and attack power by 24 for 3 turns. Cooldown: 3 turns."
    },
    {
     "name": "Undercroft Damp",
-    "text": "Deals 651 Magic damage to one party member every turn for 4 turns. Cooldown: 4 turns."
+    "text": "Deals 1,693 Magic damage to one party member every turn for 4 turns. Cooldown: 4 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 4,533 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Ring of Keys",
+    "text": "Deals 11,787 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Lock Them All In",
     "text": "Increases attack power by 41 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Turnkey's Ward",
-    "text": "Deals 2,982 Physical damage to one party member. Shields The Turnkey for 522 damage. Cooldown: 6 turns."
+    "text": "Deals 7,754 Physical damage to one party member. Shields The Turnkey for 522 damage. Cooldown: 6 turns."
    },
    {
-    "name": "Brutal Cleave",
-    "text": "Deals 7,006 Physical damage to one party member. Cooldown: 3 turns."
+    "name": "Cell-Door Slam",
+    "text": "Deals 18,216 Physical damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Still Turning the Lock",
-    "text": "Every 4 turns, a 2-turn cast at 2 party member(s). Shuts them out of the fight for 2 turns."
+    "text": "Every 4 turns, a 2-turn cast at 2 party member(s). Shuts them out of the fight for 3 turns."
    }
   ]
  },
@@ -6798,24 +6802,20 @@
     "text": "Deals 671 Physical damage to one party member. Also reduces the target's armour by 44 and attack power by 26 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Crushing Blow",
+    "name": "Baron's Riposte",
     "text": "Deals 1,343 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Alterac's Last Lord",
     "text": "Increases attack power by 44 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Brutal Cleave",
+    "name": "Family Blade",
     "text": "Deals 2,071 Physical damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Bleed the Lowlands",
     "text": "Every 3 turns, opens a cut on every party member: 126 Physical damage every turn for 4 turns."
-   },
-   {
-    "name": "Call the Syndicate",
-    "text": "At 60% health, two Syndicate Bandits pour in."
    },
    {
     "name": "Perenolde's Fury",
@@ -6825,27 +6825,27 @@
   "heroic": [
    {
     "name": "Perenolde's Blade",
-    "text": "Deals 1,403 Physical damage to one party member."
+    "text": "Deals 2,104 Physical damage to one party member."
    },
    {
     "name": "Alterac Treachery",
-    "text": "Deals 2,728 Physical damage to one party member. Also reduces the target's armour by 44 and attack power by 26 for 3 turns. Cooldown: 3 turns."
+    "text": "Deals 4,093 Physical damage to one party member. Also reduces the target's armour by 44 and attack power by 26 for 3 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Crushing Blow",
-    "text": "Deals 5,462 Physical damage to one party member. Cooldown: 4 turns."
+    "name": "Baron's Riposte",
+    "text": "Deals 8,193 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Enrage",
+    "name": "Alterac's Last Lord",
     "text": "Increases attack power by 44 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Brutal Cleave",
-    "text": "Deals 8,418 Physical damage to one party member. Cooldown: 3 turns."
+    "name": "Family Blade",
+    "text": "Deals 12,627 Physical damage to one party member. Cooldown: 3 turns."
    },
    {
     "name": "Bleed the Lowlands",
-    "text": "Every 4 turns, opens a cut on every party member: 203 Physical damage every turn for 4 turns."
+    "text": "Every 4 turns, opens a cut on every party member: 361 Physical damage every turn for 4 turns."
    },
    {
     "name": "Call the Syndicate",
@@ -6853,7 +6853,7 @@
    },
    {
     "name": "Perenolde's Fury",
-    "text": "At 25% health: deals 50% more damage for the rest of the fight."
+    "text": "At 25% health: deals 80% more damage for the rest of the fight."
    }
   ]
  },

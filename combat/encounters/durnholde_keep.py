@@ -1,7 +1,8 @@
 """
 Durnholde Keep (26-30): the Syndicate's hold in the old Alterac fortress. docs/encounter_rollout.md, batch 2.
 
-The rule: the watch. Every few boss turns a Durnholde Watchman takes up a post in the back row; while he watches, the
+The rule: the watch, in Warden Stillwater's and Baron Perenolde's fights only since the 17 Dec 2026 audit. Every few
+boss turns a Durnholde Watchman takes up a post in the back row; while he watches, the
 boss's blows find their mark (they hit harder). He stands where only ranged attacks and spells reach him. Durnholde
 teaches back-row targets.
 Every heroic (level 60) adds a twist.
@@ -12,12 +13,12 @@ Every heroic (level 60) adds a twist.
                                them). Heroic: Pike Sweep through the front row whenever the gate is barred.
   Houndmaster Sable (28)       Set the Pack On: the hounds go for someone for two turns unless the tank taunts Sable off
                                them. Heroic: Throat-Tearer, a bleed on whoever the pack caught.
-  Magister Yvaine (28)         Leech Arcana: gathered; drains the casters' mana and heals her (interrupt it). Heroic:
-                               Yvaine's Hex on the healer (dispel the magic).
+  Magister Yvaine (28)         Yvaine's Hex on the healer (dispel the magic). Heroic: Leech Arcana, gathered; drains the
+                               casters' mana and heals her (interrupt it).
   The Turnkey (29)             Still Turning the Lock: gathered on someone; if it lands they're locked out of the fight for
                                two turns (interrupt it). Heroic: the lock takes two.
-  Baron Aliden Perenolde (30,  Three phases: Bleed the Lowlands on everyone (heal through it); from 60%, Call the
-  last)                        Syndicate (kill them); from 25%, his blade at full fury (the tank braces). Heroic: the
+  Baron Aliden Perenolde (30,  Two light phases: Bleed the Lowlands on everyone (heal through it); from 25%, his blade
+  last)                        at full fury (the tank braces). Heroic: Call the Syndicate at 60% (kill them), and the
                                watchmen come twice as often.
 """
 import random
@@ -29,11 +30,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_s
 
 @rule("Durnholde Keep")
 class TheWatch(BossRule):
+    # Stillwater's and Perenolde's fights only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of
+    # the fights max? I do want variety"): the first fight teaches it, and Perenolde's heroic doubles it
+    ONLY = ("Warden Stillwater", "Baron Aliden Perenolde")
     NORMAL = {"every": 5, "hp": 0.04, "keen": 30}
     HEROIC = {"every": 5, "hp": 0.04, "keen": 35}
     ATLAS_NAME = 'The Watch'
     ATLAS = (
-        ('The Watch', "Every {v:every} boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals {pctp:keen} more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde.", {'seen': ('Durnholde Watchman',)}),
+        ('The Watch', "In Warden Stillwater's and Baron Perenolde's fights, every {v:every} boss turns, a Durnholde Watchman takes his post in the back row and calls the party's moves: the boss deals {pctp:keen} more damage while he stands. On heroic, he posts the watch twice as often against Baron Perenolde.", {'seen': ('Durnholde Watchman',)}),
     )
 
     def _every(self):
@@ -65,7 +69,7 @@ class TheWatch(BossRule):
 class WardenStillwater(Encounter):
     OWNS = ("Bleed Them Out", "Stillwater's Sundering")
     NORMAL = {"every": 3, "bleed": 0.046, "cap": 5, "sunder": 0}
-    HEROIC = {"every": 3, "bleed": 0.05, "cap": 5, "sunder": 1.1, "sunder_every": 5}
+    HEROIC = {"every": 3, "bleed": 0.09, "cap": 5, "sunder": 2.2, "sunder_every": 5, "kit_damage": 1.5}
     ATLAS = (
         ('Bleed Them Out', 'Every {v:every} turns, opens the tank up a little further: {dmg:bleed} Physical damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.', {'seen': ('opens', "bleed doesn't deepen")}),
         ("Stillwater's Sundering", 'Every {v:sunder_every} turns, brings the blade down on the tank 2 turns later for {dmg:sunder} Physical damage.', {'when': 'sunder'}),
@@ -111,13 +115,22 @@ class WardenStillwater(Encounter):
 class SergeantVarth(Encounter):
     OWNS = ("Bar the Gate", "Pike Sweep")
     NORMAL = {"barred": -0.5, "sweep": 0}
-    HEROIC = {"barred": -0.6, "sweep": 0.3}
+    HEROIC = {"barred": -0.6, "sweep": 0.6, "kit_damage": 1.5, "late": 12, "late_per": 25, "late_cap": 250}
     ATLAS = (
+        ('Hold Until Relieved', 'After {v:late} boss turns, deals {pctp:late_per} more damage for every boss turn after that.', {'when': 'late', 'seen': ('Hold Until Relieved',)}),
         ('Bar the Gate', 'While a Syndicate Spellbinder stands, {boss} takes {pct:barred} less damage.', {'seen': ('Bar the Gate',)}),
         ('Pike Sweep', 'While the gate is barred, every 3 turns: deals {dmg:sweep} Physical damage to the front row.', {'when': 'sweep'}),
     )
 
     def boss_turn(self):
+        # heroic soft enrage (the 18 Dec 2026 audit): careless parties stalled behind the barred gate to 144 turns
+        late = self.v("late")
+        if late and self.turns > late:
+            n = min(self.v("late_cap"), (self.turns - late) * self.v("late_per"))
+            self.effect_on(self.boss, "enc_varth_late", "Hold Until Relieved", 99, stat_mods={"damage_dealt_pct": n},
+                           kind="buff")
+            if self.turns == late + 1:
+                self.say(f"\"We hold until we're relieved!\" {self.boss.name} roars, and every swing comes harder.")
         if self.v("sweep") and self.kit_adds("Syndicate Spellbinder") and self.every(3, 2):
             from combat import rows
             self.hit_all(self.v("sweep"), pool=[a for a in self.allies() if rows.row_of(a) == "front"])
@@ -142,7 +155,7 @@ class SergeantVarth(Encounter):
 class HoundmasterSable(Encounter):
     OWNS = ("Set the Pack On", "Throat-Tearer")
     NORMAL = {"every": 4, "turns": 2, "maul": 0.182, "tear": 0}
-    HEROIC = {"every": 5, "turns": 2, "maul": 0.08, "tear": 0.03, "kit_damage": 0.75}  # his bandits hit hard
+    HEROIC = {"every": 4, "turns": 2, "maul": 0.3, "tear": 0.1, "kit_damage": 1.6}
     ATLAS = (
         ('Set the Pack On', 'Every {v:every} turns, sets the pack on a party member other than the tank for {turns:turns}: {dmg:maul} Physical damage each turn. A taunt on {boss} calls them off.', {'seen': ('Set the pack on',)}),
         ('Throat-Tearer', 'Each mauling leaves a wound: {dmg:tear} Physical damage every turn for 4 turns.', {'when': 'tear', 'seen': ('pack savages',)}),
@@ -194,10 +207,12 @@ class HoundmasterSable(Encounter):
 @boss("Magister Yvaine")
 class MagisterYvaine(Encounter):
     OWNS = ("Leech Arcana", "Yvaine's Hex")
-    NORMAL = {"every": 4, "drain": 0.3, "heal": 0.06, "hex": 0}
-    HEROIC = {"every": 4, "drain": 0.4, "heal": 0.1, "hex": -50}
+    # the Hex on normal and Leech Arcana only on heroic (the 17 Dec 2026 audit): the Turnkey asks Durnholde for its
+    # interrupt, so Yvaine's normal answer is the magic dispel
+    NORMAL = {"every": 4, "drain": 0, "heal": 0.06, "hex": -40}
+    HEROIC = {"every": 4, "drain": 0.6, "heal": 0.15, "hex": -60, "kit_damage": 1.5}
     ATLAS = (
-        ('Leech Arcana', "Every {v:every} turns, a 2-turn cast. Drains {pct:drain} of every caster's mana and heals {boss} for {hp:heal}."),
+        ('Leech Arcana', "Every {v:every} turns, a 2-turn cast. Drains {pct:drain} of every caster's mana and heals {boss} for {hp:heal}.", {'when': 'drain'}),
         ("Yvaine's Hex", 'Magic. Every 5 turns, hexes the healer for 4 turns: healing done reduced by {pctp:hex}.', {'when': 'hex'}),
     )
 
@@ -219,7 +234,7 @@ class MagisterYvaine(Encounter):
                                dispel="magic")
                 warn(self.engine, "yhex", f"Yvaine's Hex on {t.name}: dispel the magic", None, t)
                 return True
-        if not self.casting() and self.every(self.v("every"), 2):
+        if self.v("drain") and not self.casting() and self.every(self.v("every"), 2):
             self.gather("Leech Arcana", window=2)
             warn(self.engine, "leech", "Leech Arcana: interrupt it or lose your mana", 2)
             return True
@@ -243,7 +258,7 @@ class MagisterYvaine(Encounter):
 class TheTurnkey(Encounter):
     OWNS = ("Still Turning the Lock",)
     NORMAL = {"every": 4, "turns": 2, "takes": 1}
-    HEROIC = {"every": 4, "turns": 2, "takes": 2}
+    HEROIC = {"every": 4, "turns": 3, "takes": 2, "kit_damage": 2.6}
     ATLAS = (
         ('Still Turning the Lock', 'Every {v:every} turns, a 2-turn cast at {v:takes} party member(s). Shuts them out of the fight for {turns:turns}.'),
     )
@@ -276,16 +291,17 @@ class TheTurnkey(Encounter):
 @boss("Baron Aliden Perenolde")
 class BaronPerenolde(Encounter):
     OWNS = ("Bleed the Lowlands", "Call the Syndicate")
-    NORMAL = {"bleed_every": 3, "bleed": 0.036, "fury": 35}
-    HEROIC = {"bleed_every": 4, "bleed": 0.045, "fury": 50}
+    # the Syndicate only on heroic (the 17 Dec 2026 audit): Varth's spellbinders already ask Durnholde to kill adds
+    NORMAL = {"bleed_every": 3, "bleed": 0.036, "fury": 35, "syndicate": False}
+    HEROIC = {"bleed_every": 4, "bleed": 0.08, "fury": 80, "syndicate": True, "kit_damage": 1.5}
     ATLAS = (
         ('Bleed the Lowlands', 'Every {v:bleed_every} turns, opens a cut on every party member: {dmg:bleed} Physical damage every turn for 4 turns.'),
-        ('Call the Syndicate', 'At 60% health, two Syndicate Bandits pour in.', {'seen': ('Syndicate!',)}),
+        ('Call the Syndicate', 'At 60% health, two Syndicate Bandits pour in.', {'when': 'syndicate', 'seen': ('Syndicate!',)}),
         ("Perenolde's Fury", 'At 25% health: deals {pctp:fury} more damage for the rest of the fight.', {'seen': ('stops holding back',)}),
     )
 
     def boss_turn(self):
-        if self.crossed(0.6, "p2"):
+        if self.crossed(0.6, "p2") and self.v("syndicate"):
             self.phase = 2
             self.summon("Syndicate Bandit", 2, role="syndicate", hp=0.05, damage=0.6, row="front")
             self.say(f"\"Syndicate!\" {self.boss.name}'s men pour in. Cut them down.")

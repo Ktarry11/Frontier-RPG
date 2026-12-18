@@ -1335,6 +1335,30 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Charlga Razorflank | 11/12 / 12/12 | 7/12 / 9/12 |
 | The Ridge Thorn (heroic) | | 10/12 / 12/12 |
 
+### Audited: Durnholde Keep (26-30), 18 Dec 2026
+
+- **The rule** (the watch: a watchman in the back row makes the boss hit harder; ranged and spells reach him) ran in
+  all six fights; it runs in Warden Stillwater's (the first fight teaches it) and Baron Perenolde's (his heroic
+  doubles it).
+- **Repeats fixed**: two interrupts (Yvaine, the Turnkey) and two "kill the adds" (Varth's spellbinders, Perenolde's
+  Syndicate). Yvaine's Hex on the healer (magic dispel) is her normal mechanic now and Leech Arcana is heroic; the
+  Turnkey keeps the lock, which is the whole of him. Perenolde's Syndicate is heroic only, so his normal fight is the
+  two light phases (the bleed, heal through it; the fury, brace). Both lores match.
+- **Kits**: the shared Crushing Blow, Enrage and Brutal Cleave renamed per boss.
+- **Heroic** was trivial (no deaths anywhere). Heavier kits and mechanics throughout, and Varth gets a soft enrage,
+  Hold Until Relieved, since careless parties stalled behind the barred gate. **On the audit list**: Sable (the
+  answer is a taunt, which careless tanks throw anyway) and Perenolde (bracing at the end costs careful parties
+  more than it saves).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Warden Stillwater | 12/12 / 12/12 | 10/12 / 12/12 |
+| Sergeant-at-Arms Varth | 12/12 / 12/12 | 3/12 / 12/12 |
+| Houndmaster Sable | 12/12 / 12/12 | 11/12 / 11/12 |
+| Magister Yvaine | 12/12 / 12/12 | 8/12 / 12/12 |
+| The Turnkey | 12/12 / 12/12 | 7/12 / 12/12 |
+| Baron Aliden Perenolde | 12/12 / 12/12 | 12/12 / 10/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
