@@ -31,6 +31,7 @@ from tools.build_return_voyage_content import (  # noqa: E402
     CREATURES, KITS, ENCOUNTERS, kit_slug, merge_json, loot_audit, dmg, dot)
 from tools.build_plaguelands_dungeons_content import stun_hit, heal, hit_with  # noqa: E402
 from tools.build_white_expanse_content import build_loot  # noqa: E402
+from tools.build_tempest_openworld import enrage  # noqa: E402
 from tools import handbuilt_founders_deep as LP  # noqa: E402
 
 LORE = ROOT / "data/atlas/lore.json"
@@ -111,9 +112,9 @@ HEAVY = {"Excavation-Master Dorran Teague": "Mattock to the Knee", "The Bound He
 
 
 def kit(name):
-    """Trash: the shared kit shapes. Bosses: a LEAN kit, on purpose (Kyle, 17 Dec 2026, on one-note dungeons): a basic
-    attack, one heavier hit and the boss's one signature danger, not the generic boss kit's heavy hit, area hit, stun,
-    lingering damage and last stand that every boss in the game otherwise carries. The script makes the fight."""
+    """Trash: the shared kit shapes. Bosses: built lean on 17 Dec 2026, then richer the same day (Kyle, on the audit:
+    "Yes, richer kits"): a basic attack, a heavier hit, the boss's signature danger, and a few moves that are only
+    theirs (an area hit, a lingering hurt, a desperation move late in the fight), never the generic boss kit's."""
     if not ROSTER[name][3]:
         saved = GCC.ALL
         GCC.ALL = {n: r[:9] for n, r in ROSTER.items()}
@@ -132,13 +133,30 @@ def kit(name):
                                                                       "template": ROSTER["Crypt Hound"][0],
                                                                       "kit": kit_slug("Crypt Hound"), "count": 2,
                                                                       "level_offset": -1, "max_alive": 4,
-                                                                      "max_casts": 3})],
+                                                                      "max_casts": 3}),
+                                            hit_with("Pick to the Shin", int(b * 0.6), {"haste": -12}, 3,
+                                                     school="physical", cooldown=5),
+                                            dmg("Blasting Powder", int(b * 0.7), cooldown=5, school="fire", is_aoe=True),
+                                            enrage("Behind Schedule", int(b * 0.2))],
         "The Bound Herald": [hit_with("Silence the Gallery", int(b * 0.6), {"hit_chance_spell": -20}, 2,
-                                      school="shadow", cooldown=6)],
-        "The Pallbearers": [stun_hit("Set Down Hard", int(b * 0.6), cooldown=7, school="physical")],
-        "Lady Ermina Vael": [dot("Weeping", int(b * 0.45), 5, 4, school="shadow", dispel_type="magic")],
-        "Founder Casimir Ardenne": [dmg("Light of the Founders", int(b * 0.9), cooldown=5, school="holy", is_aoe=True)],
-        "The Sexton": [stun_hit("Shovelful of Earth", int(b * 0.6), cooldown=7, school="physical")],
+                                      school="shadow", cooldown=6),
+                             dot("Writ of Attainder", int(b * 0.25), 5, 3, school="shadow"),
+                             dmg("Read Aloud", int(b * 0.7), cooldown=5, school="shadow", is_aoe=True),
+                             enrage("The Last Proclamation", int(b * 0.2), "shadow")],
+        "The Pallbearers": [stun_hit("Set Down Hard", int(b * 0.6), cooldown=7, school="physical"),
+                            dmg("The Bier Sweeps", int(b * 0.7), cooldown=5, school="physical", is_aoe=True),
+                            hit_with("Dead Weight", int(b * 0.6), {"haste": -12}, 3, school="physical", cooldown=5)],
+        "Lady Ermina Vael": [dot("Weeping", int(b * 0.45), 5, 4, school="shadow", dispel_type="magic"),
+                             hit_with("Widow's Veil", int(b * 0.6), {"hit_chance": -15}, 2, school="shadow",
+                                      cooldown=6),
+                             heal("Kept Vigil", int(b * 0.8), cooldown=9, school="shadow")],
+        "Founder Casimir Ardenne": [dmg("Light of the Founders", int(b * 0.9), cooldown=5, school="holy", is_aoe=True),
+                                    stun_hit("Founder's Rebuke", int(b * 0.6), cooldown=7, school="holy"),
+                                    dot("Charter-Burn", int(b * 0.25), 5, 3, school="holy", dispel_type="magic"),
+                                    enrage("Four Hundred Years Ago", int(b * 0.2), "holy")],
+        "The Sexton": [stun_hit("Shovelful of Earth", int(b * 0.6), cooldown=7, school="physical"),
+                       dot("Grave Damp", int(b * 0.25), 5, 3, school="shadow", dispel_type="disease"),
+                       enrage("Digging Faster", int(b * 0.2))],
     }[name]
     return k + extra
 

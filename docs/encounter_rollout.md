@@ -1181,6 +1181,20 @@ Verdan's vines, the Keeper, Kresh) were under-tuned, not sim-blind, and are retu
 sim-blind are only the fights answered by keeping a DoT up (Verdan's bark) or by hitting the boss (the "hurt it to
 free them" removals), because careless players do those anyway.
 
+### Smoketest with the new careless party, 17 Dec 2026
+
+Every audited dungeon plus the Sundered Bastion, careless parties only (smart parties didn't change), six fights a boss,
+then twelve for anything flagged (tools/sim_dungeon_bosses.py --policies careless). Normal targets are Kyle's: careless
+around 80% from level 20 and around 70% at 40+ (data/balance/encounter_normal.json).
+
+- **Normal, too hard, eased**: the Proctor (5/12 to 11/12), Venn (7 to 10), the Dean (5 to 11) in the Athenaeum, by
+  normal kit weight (each pinned at 1.0 on heroic, since a missing HEROIC key falls back to NORMAL); in the Sundered
+  Bastion, Brevard (6 to 9), Renn (4 to 9), the Cistern Keeper (5 to 12), Quell (4 to 9) by normal kit weight, and the
+  Cracked Keystone (2 to 10), whose killer was careless casters casting into Crystal Facets, by a lighter reflect and
+  blow on normal. Solenne sits at 9/12. The heroic-only bosses' normal rows don't count.
+- **Heroic, still too soft for careless parties** (twelve fights): Kresh 10, Aldric 11, Fenris 9, the Keeper 11, the
+  Masterwork 9, Helbrim 10, Ash 10, Grulgash 10, Rethilgore 9. Retuned in the next section.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
