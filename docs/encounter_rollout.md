@@ -24,17 +24,23 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Scarlet Monastery.
 - "Hurt it to free them" removals and burst-checks, which careless parties do by simply attacking: Old Hissfang,
   Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil,
-  Tunnelmaster Krrik's bore, Rakjan the Ribcracker's hold.
+  Tunnelmaster Krrik's bore, Rakjan the Ribcracker's hold, the Scriptor's Strike It Through.
 - Verdan the Everliving: his answer is keeping a DoT on him, which every rotation does.
 - Tank-only pressure, which a healer cancels whatever the party does: the Heartrot Queen (a disease stack on the
   tank) and Topper Kezzik (a saw that speeds up), trivial on heroic even at +160% damage; Vek'tar, Zul'gar and
-  Jen'shala in Gurbashi Arena likewise (Jen'shala at triple kit damage). Their answers need to land on the party.
+  Jen'shala in Gurbashi Arena likewise (Jen'shala at triple kit damage), and the Second Copy. Their answers need to
+  land on the party.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
 - No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
   Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike), Warden-Captain
   Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile, Plagueweaver Vex, Zul'keth, the First Trial; Sarth and
   Morrow a little soft.
+
+**Coming up**
+- Kyle, 18 Dec 2026: underwater dungeons (the sea's five: the Drowned Fleet, the Tide-Spire, the Coral Throne, the
+  Black Chimneys, the Drowned Lantern) are harder than heroic, the bridge to raiding. Tune them above the heroic bar
+  when the audit reaches them, not to it.
 
 **Systems**
 - The sim's careless party still keeps DoTs up and taunts in its rotation; a "careless" that drops those would read
@@ -1541,6 +1547,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Rakjan the Ribcracker | 12/12 / 12/12 | 12/12 / 12/12 |
 | Zul'gar Hammerfall | 12/12 / 12/12 | 12/12 / 12/12 |
 | Jen'shala, the House Favourite | 12/12 / 12/12 | 12/12 / 12/12 |
+
+### Audited: The Deep Bloom (36-40), 18 Dec 2026
+
+- **The rule** (spores, cure the poison) ran in all five fights; it runs in the Deep Bloom's own (the spores are its
+  breath).
+- **Answers**: already distinct but for two that answer to an interrupt, kept on purpose: the Index's See Also: Pain is
+  a cast, Errata's Compounding Error a ramp any stun or interrupt resets (as with Roogug in Razorfen Kraul).
+- **Kits**: Arcane Burst, Arcane Overload, Wild Surge and two generic hits renamed.
+- **Heroic**: four of five were trivial; the Index, Errata and the Deep Bloom now cost careless parties the fight.
+  **On the open list**: the Second Copy (tank-only pressure) and the Scriptor (a removal broken by damage).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| The Index | 12/12 / 12/12 | 3/12 / 11/12 |
+| The Second Copy | 12/12 / 12/12 | 11/12 / 11/12 |
+| The Scriptor | 12/12 / 12/12 | 12/12 / 12/12 |
+| Errata | 12/12 / 12/12 | 2/12 / 8/12 |
+| The Deep Bloom | 12/12 / 12/12 | 0/12 / 8/12 |
+| The Appendix (heroic) | | 1/12 / 9/12 |
 
 ## Feedback
 
