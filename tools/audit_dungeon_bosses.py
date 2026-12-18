@@ -463,6 +463,12 @@ RENAMES = {
     "quartermaster_nadd_kell": {"Crushing Blow": "Ledger Slam", "Enrage": "Articles Enforced",
                                 "Cleaving Sweep": "Even Shares"},
     "captain_ardessa_rake": {"Crushing Blow": "Captain's Hilt", "Enrage": "Twenty-Two Years"},
+    # the Mother Vein (50-51)
+    "pitboss_grebble_vask": {"Crushing Blow": "Shift Hammer", "Enrage": "Eleven Thousand",
+                             "Brutal Cleave": "Gallery Sweep"},
+    "the_sump": {"Frost Lance": "Drowned Lance", "Frost Nova": "Cold Rising"},
+    "glassmaw": {"Crushing Blow": "Crystal Jaw", "Sweeping Cleave": "Facet Sweep", "Enrage": "Glass Hunger",
+                 "Brutal Cleave": "Vug Rake"},
 }
 
 # ============================================================================== THE BLOODSAIL RAIDER (40-42)

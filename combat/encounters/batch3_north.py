@@ -19,15 +19,15 @@ healer.
   (last)                    party (cure the disease); from 25%, Twenty Years at Anchor, harder every turn. Heroic:
                             Broadside (everyone braces).
 
-THE MOTHER VEIN. The rule: firedamp. Every few boss turns the gas builds, announced; while it hangs in the tunnel any
-fire spell sets it off on the whole party. Hold your fire until it clears.
-  Pitboss Grebble Vask      Eleven Months of This: a hammer at the tank two turns out (the tank's defensive). Heroic:
-                            THE WAGE BILL, the blow hits the tank's whole row.
-  The Sump                  Silt and Standing Water: a cold silt on two of the party that stacks (a magic dispel takes
-                            it). Heroic: What the Pumps Could Not Hold, gathered on everyone (interrupt it).
-  Glassmaw (last)           Three phases: Cut on Every Edge, a stacking bleed on the tank (a tourniquet or heal
-                            through it); from 60%, Swallow the Light, gathered on everyone (interrupt it), and lattice
-                            hounds; from 25%, harder every turn.
+THE MOTHER VEIN (audited 18 Dec 2026). The rule, firedamp, runs in Vask's fight only: every few boss turns the gas
+builds, announced; while it hangs in the tunnel any fire spell sets it off on the whole party. Hold your fire.
+  Pitboss Grebble Vask      The firedamp, and Eleven Months of This, stacks on the tank (someone else covers them).
+                            Heroic: THE WAGE BILL, one blow shared by everyone (all brace).
+  The Sump                  Silt and Standing Water, a stacking silt (magic dispel), and Held Under, a healing absorb
+                            (heal them free). Heroic: What the Pumps Could Not Hold (interrupt it).
+  Glassmaw (last)           Three phases: Every Face a Mirror (casters hold) and Glass Lunge (brace the marked); from
+                            60%, lattice hounds (kill them) and Swallow the Light (interrupt it); from 25%, Every Edge,
+                            harder every turn. Heroic: Glass Rain on one row (brace).
 
 THE CISTERN. The rule: the draw. Every few boss turns the water draws on the room, gathered at the boss; if it lands,
 every caster loses a quarter of their mana (interrupt it).
@@ -234,6 +234,7 @@ class CaptainArdessaRake(Patterned):
 # ====================================================================== THE MOTHER VEIN
 @rule("The Mother Vein")
 class Firedamp(BossRule):
+    ONLY = ("Pitboss Grebble Vask",)              # his gallery (18 Dec 2026 audit: one fight in three)
     NORMAL = {"every": 5, "turns": 2, "boom": 0.15}
     HEROIC = {"every": 5, "turns": 2, "boom": 0.35}
     ATLAS_NAME = 'Firedamp'
@@ -269,138 +270,48 @@ class Firedamp(BossRule):
 
 
 @boss("Pitboss Grebble Vask")
-class PitbossGrebbleVask(Encounter):
-    OWNS = ("Eleven Months of This", "THE WAGE BILL")
-    NORMAL = {"every": 4, "blow": 0.4, "row": True}
-    HEROIC = {"every": 4, "blow": 1.0, "row": True}
-    ATLAS = (
-        ('Eleven Months of This', 'Every {v:every} turns, marks the tank and brings the hammer down 2 turns later for {dmg:blow} Physical damage.'),
-        ('THE WAGE BILL', "The rest of the tank's row takes 40% of the blow too.", {'when': 'row'}),
-    )
-
-    def boss_turn(self):
-        due = self.tele_due("months")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                pool = [a for a in self.allies() if _row_of(a) == _row_of(t)] if self.v("row") else [t]
-                for a in pool:
-                    power = self.v("blow") if a is t else self.v("blow") * 0.4
-                    self.hit(a, self.set_damage(power) // (2 if braced(a) else 1))
-                self.say("\"Eleven months of this!\" The foreman's hammer comes down." +
-                         (" THE WAGE BILL!" if self.v("row") else ""))
-            return True
-        if not self.telegraphed("months") and self.every(self.v("every"), 2):
-            t = tank_of(self.engine) or self.pick()
-            if t:
-                self.telegraph("months", t, 2, f"Eleven Months of This at {t.name}: defensive cooldown")
-        return False
-
-    def hint(self, out):
-        s = self.telegraphed("months")
-        if s:
-            out["defend"].append(s["target"])
+class PitbossGrebbleVask(Patterned):
+    """The firedamp (the Mother Vein's rule) pools in his gallery, and the foreman's hammer comes down on the tank
+    again and again, eleven months of it, until someone else covers them. Heroic: THE WAGE BILL, one blow shared by
+    everyone (all brace)."""
+    KIT = (0.85, 1.0)
+    MECHS = [M("vuln", "Eleven Months of This", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(1.0, 1.6),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("soak", "THE WAGE BILL", heroic=True, every=(0, 6), first=4, turns=(0, 2), power=(0, 2.6))]
 
 
 @boss("The Sump")
-class TheSump(Encounter):
-    OWNS = ("Silt and Standing Water", "What the Pumps Could Not Hold")
-    NORMAL = {"every": 3, "silt": 0.025, "cap": 3, "count": 1, "pumps": 0.2, "pumps_every": 7}
-    HEROIC = {"every": 3, "silt": 0.04, "cap": 3, "count": 2, "pumps": 0.4, "pumps_every": 6}
-    ATLAS = (
-        ('Silt and Standing Water', 'Magic. Every {v:every} turns, stacks on party members ({v:count} at a time): {dmg:silt} Frost damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.'),
-        ('What the Pumps Could Not Hold', 'Every {v:pumps_every} turns, a 2-turn cast. Deals {dmg:pumps} Frost damage to every party member.', {'when': 'pumps'}),
-    )
-
-    def boss_turn(self):
-        if self.gathered():
-            self.hit_all(self.v("pumps"), "frost")
-            self.say("What the pumps could not hold comes in all at once!")
-            unwarn(self.engine, "pumps")
-            return True
-        if self.v("pumps") and not self.casting() and self.every(self.v("pumps_every"), 4):
-            self.gather("What the Pumps Could Not Hold", window=2)
-            warn(self.engine, "pumps", "What the Pumps Could Not Hold: interrupt it", 2)
-            return True
-        if self.every(self.v("every"), 2):
-            pool = self.allies()
-            for t in random.sample(pool, min(self.v("count"), len(pool))):
-                self.stack_on(t, "enc_silt", "Silt", self.v("cap"), 8, power=self.v("silt"), school="frost",
-                              dispel="magic")
-            warn(self.engine, "silt", "Silt and Standing Water: a magic dispel takes it")
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "pumps")
-        if not any(self.effect(a, "enc_silt") for a in getattr(self.engine, "allies", [])):
-            unwarn(self.engine, "silt")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
-        for a in self.allies():
-            e = self.effect(a, "enc_silt")
-            if e is not None and getattr(e, "_stacks", 1) >= 2:
-                out["dispel"].append((a, "magic"))
+class TheSump(Patterned):
+    """Silt and Standing Water, a cold silt that stacks on someone (a magic dispel takes it), and Held Under, someone
+    pulled under the water until healing brings them up (heal them free). Heroic: What the Pumps Could Not Hold,
+    gathered on everyone (interrupt it)."""
+    KIT = (1.35, 1.0)
+    MECHS = [M("stack", "Silt and Standing Water", every=(3, 3), at="other", cap=(3, 3), lasts=(8, 8),
+               power=(0.025, 0.04), school="frost", dispel="magic", answer="a magic dispel takes it"),
+             M("absorb", "Held Under", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="frost", punish=(8, 15)),
+             M("cast", "What the Pumps Could Not Hold", heroic=True, every=(0, 7), first=5, window=(0, 2),
+               power=(0, 0.4), school="frost", punish=(0, 12))]
 
 
 @boss("Glassmaw")
-class Glassmaw(Encounter):
-    OWNS = ("Cut on Every Edge", "Swallow the Light")
-    NORMAL = {"every": 3, "cut": 0.035, "cap": 5, "swallow": 0.25, "swallow_every": 4, "edge": 6}
-    HEROIC = {"every": 3, "cut": 0.055, "cap": 5, "swallow": 0.55, "swallow_every": 3, "edge": 10}
-    ATLAS = (
-        ('Cut on Every Edge', 'Bleed. Every {v:every} turns, stacks on the tank: {dmg:cut} Physical damage every turn per stack, up to {v:cap} stacks. Lasts 8 turns.'),
-        ('Swallow the Light', 'From 60% health: a 2-turn cast every {v:swallow_every} turns. Deals {dmg:swallow} Shadow damage to every party member. Two Lattice Hounds join the fight as the phase begins.'),
-        ('Every Edge', 'From 25% health: deals {pctp:edge} more damage every turn, without limit.'),
-    )
-
-    def start(self):
-        self.edges = 0
-
-    def boss_turn(self):
-        if self.gathered():
-            self.hit_all(self.v("swallow"), "shadow")
-            self.say(f"{self.boss.name} swallows the light. For a moment there's nothing in the vein but the cutting.")
-            unwarn(self.engine, "swallow")
-            return True
-        if self.crossed(0.6, "p2"):
-            self.phase = 2
-            self.summon("Lattice Hound", 2, role="hounds", hp=0.04, damage=0.4, row="front")
-            self.say("Lattice hounds come skittering out of the glass.")
-        if self.crossed(0.25, "p3"):
-            self.phase = 3
-        if self.phase == 3:
-            self.edges += 1
-            self.effect_on(self.boss, "enc_edges", f"Every Edge x{self.edges}", 99,
-                           stat_mods={"damage_dealt_pct": self.edges * self.v("edge")}, kind="buff")
-            warn(self.engine, "edges", f"{self.boss.name} sharpens: harder every turn ({self.edges})")
-        if self.phase >= 2 and not self.casting() and self.every(self.v("swallow_every"), 1):
-            self.gather("Swallow the Light", window=2)
-            warn(self.engine, "swallow", "Swallow the Light: interrupt it", 2)
-            return True
-        if self.every(self.v("every"), 2):
-            t = tank_of(self.engine) or self.pick()
-            if t:
-                n = self.stack_on(t, "enc_every_edge", "Cut on Every Edge", self.v("cap"), 8, power=self.v("cut"))
-                warn(self.engine, "cut", f"Cut on Every Edge x{n} on {t.name}: a tourniquet stops it", None, t)
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "swallow")
-        if not any(self.effect(a, "enc_every_edge") for a in getattr(self.engine, "allies", [])):
-            unwarn(self.engine, "cut")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
-        out["focus"] += self.adds("hounds")
-        t = tank_of(self.engine)
-        e = self.effect(t, "enc_every_edge") if t else None
-        if e is not None and getattr(e, "_stacks", 1) >= 3:
-            out["dispel"].append((t, "bleed"))
+class Glassmaw(Patterned):
+    """Three phases. Every face of the vug is a mirror: for two turns spells cast at it come back (casters hold), and
+    it lunges at someone a turn out (brace them; unbraced, the glass carries through their row). From 60%, lattice
+    hounds come out of the glass (kill them) and it Swallows the Light, gathered on everyone (interrupt it). From 25%,
+    Every Edge, harder every turn. Heroic: Glass Rain on one row (brace)."""
+    KIT = (1.55, 1.0)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("Lattice hounds come skittering out of the glass.", "Every edge in the room seems to sharpen.")
+    MECHS = [M("reflect", "Every Face a Mirror", every=(6, 6), first=3, turns=(2, 2), power=(0.15, 0.4)),
+             M("blow", "Glass Lunge", at="other", turns=1, every=(4, 4), first=2, power=(0.5, 0.9), spill=(0.3, 0.6),
+               punish=(6, 18)),
+             M("summon", "Lattice Hounds", phase=2, every=(1, 1), creature="Lattice Hound", count=(2, 2),
+               hp=(0.04, 0.05), damage=(0.4, 0.5)),
+             M("cast", "Swallow the Light", phase=2, every=(4, 3), first=1, window=(2, 2), power=(0.25, 0.55),
+               school="shadow"),
+             M("ramp", "Every Edge", phase=3, per=(6, 10), cap=(6, 6)),
+             M("row", "Glass Rain", heroic=True, every=(0, 5), first=4, turns=2, power=(0, 0.6), punish=(0, 12))]
 
 
 # ====================================================================== THE CISTERN
