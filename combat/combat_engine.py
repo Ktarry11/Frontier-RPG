@@ -1946,11 +1946,22 @@ class CombatEngine:
         # pulls pay per mob. Coin goes to the party's shared purse (Party.copper, see entities/party.py CURRENCY).
         from entities.vendor_trash import roll_drops
         from entities.loot_item import add_loot_item
+        # THE UNMAPPED pays in Fragments, gear and goods (world/unmapped/run.loot). Its enemies drop no vendor trash, and
+        # their coin, cloth, meat, hides and parts roll at the hero's level, not theirs (Kyle, 18 Dec 2026: "so people
+        # dont get to play as lvl 25 and kill "lvl 60" mobs dropping "lvl 60 cloth / vendor trash""). Their level is
+        # held down for these rolls only and put back after them, below.
+        _um_levels = {}
+        for enemy in self.enemies:
+            if getattr(enemy, "_unmapped", None) is not None:
+                _um_levels[id(enemy)] = enemy.level
+                enemy.level = min(int(enemy.level), int(getattr(self.player, "level", enemy.level) or enemy.level))
         total_copper = 0
         trash_count = 0
         trash_value = 0
         for enemy in self.enemies:
             drop = roll_drops(enemy)
+            if id(enemy) in _um_levels:
+                drop = dict(drop, items=[])
             total_copper += drop["copper"]
             for it in drop["items"]:
                 fit = add_loot_item(self.player, it["item_id"], it["name"], category="trash", amount=1,
@@ -2076,6 +2087,9 @@ class CombatEngine:
                         self.combat_log.append("Skinning skill up!")
         except Exception as exc:  # skinning is a bonus; never let it break victory
             print(f"WARNING: skinning drop failed: {exc}")
+        for enemy in self.enemies:                 # the Unmapped's enemies get their own level back
+            if id(enemy) in _um_levels:
+                enemy.level = _um_levels[id(enemy)]
         self.trash_gained = trash_count
         self.trash_value = trash_value
         total_copper = int(round(total_copper * self.coin_find_multiplier()))

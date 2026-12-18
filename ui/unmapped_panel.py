@@ -163,23 +163,24 @@ class GatePanel:
                  f"Runs through the gate: {rec.get('runs', 0)}.",
                  ("Gear here sits at item level %d at depth 1 and climbs one level every 15 depths, to %d."
                   % (R.LADDER_FROM, R.LADDER_TO)) if track == "60" else
-                 "Gear here is at your level: blue, and now and then purple. At 60 a new track starts from depth 1."]
+                 "Gear here matches your level: mostly blue, sometimes purple. At level 60 you start a separate track "
+                 "from depth 1."]
         for line in lines:
             for part in _wrap(r.font_small, line, left.w - 36):
                 r.draw_text(screen, part, (x, y), color=TEXT, size="small")
                 y += 19
         y += 10
-        r.draw_text(screen, "How it goes", (x, y), color=GOLD, size="small")
+        # plain words (Kyle, 18 Dec 2026: "a lot of this is nonsensical")
+        r.draw_text(screen, "How it works", (x, y), color=GOLD, size="small")
         y += 24
-        for line in ("Every depth is a stretch of somewhere you know, torn loose: three or four groups of enemies, then a boss "
-                     "from anywhere in the world.",
-                     "Beat the boss and the gate behind it opens on two or three doors. Each shows where it goes and "
-                     "who's waiting.",
-                     "Everything's 1% stronger every depth, and more of the enemies are elites as you go down.",
-                     "The boss is stronger for every group of enemies still standing in its depth: 10% more health "
-                     "and damage for each group, and 15% for each elite group.",
-                     "What you find is only yours once you reach a checkpoint, every 5th depth. If you fall, or "
-                     "leave between checkpoints, what you were carrying since the last one stays behind."):
+        for line in ("Each depth is a piece of a real place, with 2 to 5 groups of enemies and a boss at the far end.",
+                     "Kill the boss and the gate behind it opens. Pick one of two or three doors. Each one says the "
+                     "place it leads to and the boss you'll find there.",
+                     "Enemies get 1% stronger every depth, and deeper down more of them are elite.",
+                     "Leaving enemies alive makes the boss stronger: 10% more health and damage for each group still "
+                     "standing, or 15% for an elite group.",
+                     "Loot is only kept at a checkpoint, every 5 depths. Die or leave before one and you lose "
+                     "everything you picked up since the last checkpoint."):
             for i, part in enumerate(_wrap(r.font_small, line, left.w - 50)):
                 if i == 0:
                     pygame.draw.circle(screen, (170, 150, 230), (x + 5, y + 9), 3)
@@ -203,14 +204,14 @@ class GatePanel:
                 r.draw_text(screen, "You haven't been through yet.", (x + 16, y), color=DIM, size="small")
             for run in recent:
                 tr = "60" if run.get("track") == "60" else "levelling"
-                how = "came home" if run.get("why") == "left" else "fell"
+                how = "left" if run.get("why") == "left" else "died there"
                 line = (f"From depth {run.get('from', 1)} to depth {run.get('reached', 0)} on the {tr} track, "
                         f"and {how}.")
                 r.draw_text(screen, line, (x + 16, y), color=DIM, size="small")
                 y += 20
         # the keystone's words fill the foot of the card
         y = max(y + 14, left.bottom - 150)
-        r.draw_text(screen, "Scratched into the keystone, in a hand nobody in town knows", (x, y), color=GOLD,
+        r.draw_text(screen, "Carved into the gate's keystone", (x, y), color=GOLD,
                     size="small")
         y += 24
         for part in _wrap(r.font_small, KEYSTONE, left.w - 50):
@@ -713,9 +714,8 @@ class CursePanel:
 
 
 #: what's cut into the gate's keystone (read by whoever stands at it; nobody in town will say who carved it)
-KEYSTONE = ("I walked off the edge of every map I owned and kept walking. The ground out here remembers being "
-            "somewhere else, and it'll show you where if you let it. Whatever sewed it back together isn't finished, "
-            "and it doesn't like being watched while it works.")
+KEYSTONE = ("I kept walking past the edge of every map I had. Everything out here was part of somewhere else once, "
+            "and the deeper you go, the worse the pieces fit together.")
 
 _COUNTS = None
 _GATE = {}
