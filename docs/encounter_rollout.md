@@ -22,12 +22,14 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Fenris (decursing costs turns his curse never repays), Brunn Halloway (the levies), Loksey, Mercer and Brennan in
   Scarlet Monastery.
 - "Hurt it to free them" removals and burst-checks, which careless parties do by simply attacking: Old Hissfang,
-  Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil.
+  Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil,
+  Tunnelmaster Krrik's bore.
 - Verdan the Everliving: his answer is keeping a DoT on him, which every rotation does.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
 - No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
-  Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike).
+  Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike), Warden-Captain
+  Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile; Sarth and Morrow a little soft.
 
 **Systems**
 - The sim's careless party still keeps DoTs up and taunts in its rotation; a "careless" that drops those would read
@@ -41,6 +43,8 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   blind; check others before rerunning.
 - The heroic refit undoes hand-tuning when kits haven't changed (Scarlet Monastery, 18 Dec, restored). Refit only
   after a kit changes.
+- Route bosses (caelora_route.py RouteBoss) default to KIT = (2.0, 1.0); any KIT line added to one must keep 2.0 as
+  its normal weight unless the normal is meant to change.
 - 15 rules without Atlas text (from before the audit).
 
 **Content**
@@ -1420,6 +1424,34 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Corrupted Ancient | 12/12 / 12/12 | 5/12 / 8/12 |
 | Felguard Overseer | 12/12 / 12/12 | 11/12 / 11/12 |
 | Lord Nightmare | 12/12 / 12/12 | 6/12 / 12/12 |
+
+### Audited: the Caelora route's six wings (26-47), 18 Dec 2026
+
+- **Already scripted to the audit's rules** on 17 Dec (distinct answers inside each wing, rules that never repeat a
+  boss's answer), so no mechanics changed.
+- **Kits**: richer, per Kyle's "Yes, richer kits". tools/lean_boss_kits.py now gives each of the 28 route bosses three
+  moves that are only theirs (an area hit, a lingering hurt nobody has to cure, so no new answer joins a wing whose
+  answers are all taken, and a desperation move under 35%), sized off its basic attack. Every name was checked against
+  every kit in the game and the route scripts. The four route builders call the tool last, so a rerun keeps them. The
+  first cut was too heavy (Keeper Saldrun's careless normal went from 11/12 to 2/12) and was cut to about half.
+- **Normal**: four fights eased by normal kit weight: Quist (careless 2/12 even before the richer kits, now 12/12),
+  the Tomb-Choir (to 10/12), Saldrun (to 10/12) and the Anchor Heart (7/12 before, 4/12 after, now 10/12). Every other
+  route normal sits at 9 to 12 of 12 for careless parties.
+- **Heroic**: rows refitted (the kits changed), then heroic kit weights scaled on sixteen outliers. Note: a route
+  boss with no KIT line defaults to (2.0, 1.0), not (1.0, 1.0); one inserted line briefly halved a normal and was
+  fixed before measuring.
+- **On the open list**: Tunnelmaster Krrik (into the bore, broken by burst: careless parties burst anyway),
+  Ulvgrim (adds), Quaile (a taunt and a brace), Vale and Elder Skrrath (no real separation), Sarth and Morrow (a little
+  soft).
+
+| Wing | Boss | Heroic: careless / smart |
+|---|---|---|
+| Marrow Shaft | Krrik / Grindstone / Ssiv / Vale / Marrowmaw / Skrrath (heroic) | 12/12, 8/12, 7/10, 4/6, 7/11, 5/6 |
+| Thunderwell | Dask / Bottled Tempest / Coyle / Quist / the Heart / Pryce (heroic) | 2/8, 3/8, 0/12, 0/11, 5/11, 4/11 |
+| Vorgrun: Upper Hall | Bjarnok / Tomb-Choir / Saldrun / Asvra / Coldhearth (heroic) | 6/8, 0/8, 1/10, 3/9, 6/9 |
+| Vorgrun: Frozen Deep | Skaldi / Fenrok / Shiver-Wyrm / Ulvgrim / Hrimthal / Titan's Breath (heroic) | 0/10, 6/12, 2/10, 9/9, 4/9, 1/10 |
+| Admiralty: Slipways | Quaile / Riveting Engine / Severin Ash / Sarth / Fenn (heroic) | 7/8, 7/9, 6/11, 9/10, 0/10 |
+| Admiralty: Flagship | Morrow / Vantry / Shrike / Anchor Heart / Sallow / Teale (heroic) | 9/11, 0/8, 5/9, 0/12, 3/8, 6/8 |
 
 ## Feedback
 

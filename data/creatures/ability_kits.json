@@ -153572,6 +153572,38 @@
           "max_alive": 2,
           "max_casts": 4
         }
+      },
+      {
+        "name": "Tailings Slide",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bore-Grit",
+        "kind": "dot",
+        "amount": 26,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Dig Deeper",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 21
+        }
       }
     ],
     "the_grindstone": [
@@ -153590,6 +153622,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Chaff Burst",
+        "kind": "damage",
+        "amount": 76,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Ground Fine",
+        "kind": "dot",
+        "amount": 26,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "The Wheel Spins Faster",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 21
+        }
       }
     ],
     "brood_matron_ssiv": [
@@ -153616,6 +153680,38 @@
           "max_alive": 3,
           "max_casts": 4
         }
+      },
+      {
+        "name": "Ichor Spray",
+        "kind": "damage",
+        "amount": 79,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Mother's Venom",
+        "kind": "dot",
+        "amount": 27,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Matron's Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 22
+        }
       }
     ],
     "warden_captain_orrin_vale,_broodbound": [
@@ -153634,6 +153730,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Sweep of the Halberd",
+        "kind": "damage",
+        "amount": 81,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Brood-Rot",
+        "kind": "dot",
+        "amount": 27,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Last of the Watch",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 23
+        }
       }
     ],
     "the_marrowmaw": [
@@ -153652,6 +153780,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Marrow Spray",
+        "kind": "damage",
+        "amount": 84,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Crushing Gullet",
+        "kind": "dot",
+        "amount": 28,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Bottomless Hunger",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
       }
     ],
     "rimeborn_shardling": [
@@ -155384,6 +155544,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Shieldwall Shove",
+        "kind": "damage",
+        "amount": 96,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Hallwarden's Rime",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "None Pass",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 27
+        }
       }
     ],
     "the_tomb_choir": [
@@ -155402,6 +155594,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Choir of the Barrow",
+        "kind": "damage",
+        "amount": 98,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Echo in the Bones",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      },
+      {
+        "name": "Final Chorus",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "keeper_saldrun": [
@@ -155420,6 +155644,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Sparks Off the Anvil",
+        "kind": "damage",
+        "amount": 98,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Cold Iron Burn",
+        "kind": "dot",
+        "amount": 33,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Strike While It's Hot",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "queen_asvra_the_frostcrowned": [
@@ -155438,6 +155694,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Court of Rime",
+        "kind": "damage",
+        "amount": 101,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Cold Majesty",
+        "kind": "dot",
+        "amount": 34,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "The Queen Commands",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "shard_knight": [
@@ -155575,6 +155863,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Verse of Ice",
+        "kind": "damage",
+        "amount": 101,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Song in the Marrow",
+        "kind": "dot",
+        "amount": 34,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Last Stanza",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
       }
     ],
     "fenrok": [
@@ -155593,6 +155913,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Double Snarl",
+        "kind": "damage",
+        "amount": 103,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Twin Bites",
+        "kind": "dot",
+        "amount": 35,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Both Heads Rage",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 29
+        }
       }
     ],
     "the_shiver_wyrm": [
@@ -155611,6 +155963,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Tail Through the Ice",
+        "kind": "damage",
+        "amount": 103,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Under-Ice Cold",
+        "kind": "dot",
+        "amount": 35,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Wyrm Wakes Fully",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 29
+        }
       }
     ],
     "ulvgrim_the_first_thrall": [
@@ -155645,6 +156029,38 @@
           "max_alive": 2,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Thrall's Sweep",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Winter in the Blood",
+        "kind": "dot",
+        "amount": 36,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "First and Last",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 30
+        }
       }
     ],
     "hrimthal,_the_bound_winter": [
@@ -155663,6 +156079,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "frost"
+      },
+      {
+        "name": "Glacier Calves",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Glacial Grip",
+        "kind": "dot",
+        "amount": 36,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Winter Unbound",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 30
+        }
       }
     ],
     "breakwater_gull": [
@@ -157146,6 +157594,38 @@
           "max_alive": 2,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Press-Gang Rush",
+        "kind": "damage",
+        "amount": 86,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Rope Burn",
+        "kind": "dot",
+        "amount": 29,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "No Deserters",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
       }
     ],
     "the_bottled_tempest": [
@@ -157164,6 +157644,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature"
+      },
+      {
+        "name": "Bottle-Burst",
+        "kind": "damage",
+        "amount": 88,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Ozone Sting",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "The Cork Gives",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 25
+        }
       }
     ],
     "chief_artificer_maren_coyle": [
@@ -157198,6 +157710,38 @@
           "max_alive": 2,
           "max_casts": 2
         }
+      },
+      {
+        "name": "Arc Fault",
+        "kind": "damage",
+        "amount": 91,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Galvanic Burn",
+        "kind": "dot",
+        "amount": 31,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Full Voltage",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 26
+        }
       }
     ],
     "stormwright_ilsabeth_quist": [
@@ -157223,6 +157767,38 @@
           "is_stun": true,
           "stat_mods": {}
         }
+      },
+      {
+        "name": "Chain of Storms",
+        "kind": "damage",
+        "amount": 91,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Storm-Deafened",
+        "kind": "dot",
+        "amount": 31,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Eye of the Storm",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 26
+        }
       }
     ],
     "the_thunderwells_heart": [
@@ -157241,6 +157817,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature"
+      },
+      {
+        "name": "Wellspring Arc",
+        "kind": "damage",
+        "amount": 93,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Burning Static",
+        "kind": "dot",
+        "amount": 32,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "The Well Brims",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 26
+        }
       }
     ],
     "yard_kite": [
@@ -160667,6 +161275,38 @@
           "max_alive": 2,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Clear the Deck",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Bosun's Knot",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "No Shore Leave",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 33
+        }
       }
     ],
     "the_riveting_engine": [
@@ -160685,6 +161325,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Rivet Hail",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Hot Rivets",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Redline",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 33
+        }
       }
     ],
     "master_loftsman_severin_ash": [
@@ -160719,6 +161391,38 @@
           "max_alive": 2,
           "max_casts": 2
         }
+      },
+      {
+        "name": "Chalk Line",
+        "kind": "damage",
+        "amount": 120,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Measured Cut",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Final Draft",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 34
+        }
       }
     ],
     "commodore_ilona_sarth": [
@@ -160737,6 +161441,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire"
+      },
+      {
+        "name": "Ladle Tide",
+        "kind": "damage",
+        "amount": 120,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Commodore's Brand",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Every Furnace Lit",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 34
+        }
       }
     ],
     "rootcutter_marine": [
@@ -160922,6 +161658,38 @@
           "max_alive": 2,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Boom Swing",
+        "kind": "damage",
+        "amount": 120,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Cable Burn",
+        "kind": "dot",
+        "amount": 41,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Hold the Gantry",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 34
+        }
       }
     ],
     "battery_master_ysolde_vantry": [
@@ -160940,6 +161708,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire"
+      },
+      {
+        "name": "Canister Shot",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Touch-Hole Flash",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3
+      },
+      {
+        "name": "Every Gun Primed",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 35
+        }
       }
     ],
     "ensign_commander_vellan_shrike": [
@@ -160958,6 +161758,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical"
+      },
+      {
+        "name": "Lancer Sweep",
+        "kind": "damage",
+        "amount": 123,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Academy Cut",
+        "kind": "dot",
+        "amount": 42,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Graduated With Honours",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 35
+        }
       }
     ],
     "the_anchor_heart": [
@@ -160992,6 +161824,38 @@
           "max_alive": 2,
           "max_casts": 3
         }
+      },
+      {
+        "name": "Pull of the Deep Yard",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Barnacled Grip",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "All Anchors Drop",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 35
+        }
       }
     ],
     "rear_admiral_corvina_sallow": [
@@ -161010,6 +161874,38 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "arcane"
+      },
+      {
+        "name": "Rake the Deck",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Oak Shrapnel",
+        "kind": "dot",
+        "amount": 43,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Never Strike the Colours",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 35
+        }
       }
     ],
     "splitstone_breacher": [
