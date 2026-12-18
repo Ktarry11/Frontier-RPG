@@ -1307,6 +1307,34 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | High Inquisitor Whitemane | 12/12 / 12/12 | 2/12 / 11/12 |
 | Pyre-Abbess Margarethe Strand (heroic) | | 0/12 / 10/12 |
 
+### Audited: Razorfen Kraul (25-34), 18 Dec 2026
+
+- **The rule** (the totems: kill the totemic or the boss's ward keeps refilling) ran in all nine fights; it runs in
+  Roogug's (the first fight teaches it) and Charlga's (the chieftain's tests it, and her heroic brings the totemic back).
+- **Repeats fixed**: three interrupts (Roogug, Jargba, Charlga) and two decurses (Aggem, Charlga). Charlga's Mending
+  and Mighty Cursing are heroic only; her normal fight is the totemic, her spearhides from 60% and Thornwrack from 25%
+  (a race). Her lore matches. Ramtusk and Agathelos both ask for a shield, but on different targets (the back row, one
+  picked person), so both stay.
+- **Kits**: seven shared generic moves renamed per boss; Aggem's kit Spirit Ward, which read as the rule's, is the
+  Boar-Spirit Ward.
+- **Heroic** was trivial almost everywhere (careless 10 to 12 of 12). Two passes with heavier kits and mechanics.
+  **On the audit list**: the Blind Hunter (careful parties don't do better), Thornjaw (holding melee through Thorn-Hide
+  stretches careful fights to 250 turns, so careful play pays nothing), Halmgar (careful parties lose turns on the
+  totem) and Charlga, both left at a moderate middle.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Roogug | 12/12 / 12/12 | 2/12 / 12/12 |
+| Blind Hunter | 12/12 / 12/12 | 9/12 / 10/12 |
+| Aggem Thorncurse | 12/12 / 12/12 | 4/12 / 11/12 |
+| Death Speaker Jargba | 12/12 / 12/12 | 5/12 / 12/12 |
+| Earthcaller Halmgar | 12/12 / 12/12 | 7/12 / 8/12 |
+| Thornjaw the Gorger | 12/12 / 12/12 | 12/12 / 11/12 |
+| Overlord Ramtusk | 10/12 / 11/12 | 9/12 / 11/12 |
+| Agathelos the Raging | 12/12 / 12/12 | 10/12 / 12/12 |
+| Charlga Razorflank | 11/12 / 12/12 | 7/12 / 9/12 |
+| The Ridge Thorn (heroic) | | 10/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
