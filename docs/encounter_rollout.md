@@ -1876,6 +1876,31 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Altani | 8/12 / 11/12 | 5/12 / 10/12 |
 | Ghazrath the Patient | 6/12 / 10/12 | 6/12 / 9/12 |
 
+### Audited: The Emberdeep (55-58), 18 Dec 2026
+
+- **The rule** (Living Flame, kill the elemental and brace the front row) ran in all seven fights; it runs in the
+  Molten Serpent's and the Mountain's Heart's only now. Four bosses asked for an interrupt; Ysmel does, and the
+  Caldera's phases.
+- **Answers**, none repeat on normal: cover the tank and brace the marked (the Cinderhound: Tear Out was a bleed only
+  healing answered); brace the row and everyone braces (Thrass: Full Pressure was a cast); hold the burst and a magic
+  dispel (Vok); the rule and heal a captive free (the Serpent: Coil and Crush was a removal broken by damage);
+  interrupt and decurse (Ysmel: Read to the Weakest at the lowest is a cast, The Last Prophecy a doom); the rule and
+  brace the tank (the Heart).
+- **Sim gap found**: the smart party has no handling for "hold your burst" (out["hold"] == "burst"), so walls have
+  never separated careful from careless play anywhere. Needs a sim change, not a fight change.
+- **Open**: Vok (careful parties lose more on normal, alike on heroic); the Serpent's careful parties run long (128
+  turns) clearing the elemental and healing captives free. The Firstborn Ember (heroic only) goes with the old heroics.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Pack-Alpha Cinderhound | 9/12 / 12/12 | 8/12 / 12/12 |
+| Thrass, the Geyser Spirit | 7/12 / 12/12 | 6/12 / 12/12 |
+| Basalt Guardian Vok | 12/12 / 8/12 | 11/12 / 12/12 |
+| The Molten Serpent | 10/12 / 9/12 | 8/12 / 11/12 |
+| Flame Oracle Ysmel | 5/12 / 12/12 | 1/12 / 11/12 |
+| The Mountain's Heart | 10/12 / 10/12 | 7/12 / 12/12 |
+| The Caldera | 9/12 / 12/12 | 6/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
