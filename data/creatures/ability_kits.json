@@ -21989,7 +21989,7 @@
         "mana_cost": 40,
         "school": "shadow",
         "is_aoe": true,
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Pestilence",
@@ -22000,7 +22000,8 @@
         "school": "shadow",
         "duration": 5,
         "dispel_type": "disease",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Wasting Thread",
@@ -22016,7 +22017,8 @@
             "attack_power": -30,
             "intellect": -30
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Shadow Shield",
@@ -22031,18 +22033,20 @@
           "stat_mods": {
             "armor": 74
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Threadbare Touch",
         "kind": "damage",
         "amount": 226,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "Weave Faster",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -22053,7 +22057,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 27
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "pd_infected_noble": [
@@ -22064,7 +22069,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Corruption Strike",
@@ -22079,7 +22084,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Curse of Nobility",
@@ -22095,7 +22101,8 @@
             "strength": -32,
             "intellect": -32
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Undead Might",
@@ -22110,10 +22117,11 @@
           "stat_mods": {
             "attack_power": 50
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "Noblesse Rots",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -22124,7 +22132,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 30
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "pd_plague_keeper_voss": [
@@ -22135,7 +22144,7 @@
         "cooldown": 0,
         "mana_cost": 40,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Forbidden Knowledge",
@@ -22143,7 +22152,8 @@
         "amount": 246,
         "cooldown": 3,
         "mana_cost": 55,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Plague Transmission",
@@ -22153,7 +22163,8 @@
         "mana_cost": 38,
         "school": "nature",
         "duration": 5,
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Keeper's Vigor",
@@ -22161,15 +22172,17 @@
         "amount": 86,
         "cooldown": 6,
         "mana_cost": 50,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Archivist's Grip",
         "kind": "damage",
         "amount": 242,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Wave of Dread",
@@ -22178,7 +22191,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Plague's Ward",
@@ -22193,7 +22207,7 @@
           "stat_mods": {},
           "absorb": 369
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Worms",
@@ -22212,7 +22226,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "pd_vile_plague_abomination": [
@@ -22223,7 +22238,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Putrid Explosion",
@@ -22232,7 +22247,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Plague Aura",
@@ -22247,7 +22263,8 @@
           "stat_mods": {
             "armor": -42
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Abomination Roar",
@@ -22263,10 +22280,11 @@
             "armor": 90,
             "stamina": 40
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "Stitches Pop",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -22277,7 +22295,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 32
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Vile's Ward",
@@ -22290,7 +22309,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 375,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       }
     ],
     "pd_dark_sorcerer_zulketh": [
@@ -22301,7 +22321,7 @@
         "cooldown": 0,
         "mana_cost": 48,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Plague Heart Power",
@@ -22309,7 +22329,8 @@
         "amount": 281,
         "cooldown": 3,
         "mana_cost": 70,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Corruption Hex",
@@ -22318,7 +22339,8 @@
         "cooldown": 3,
         "mana_cost": 45,
         "school": "shadow",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
         "name": "Sorcerer's Aegis",
@@ -22334,18 +22356,20 @@
             "armor": 84,
             "intellect": 40
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Necrotic Lash",
         "kind": "damage",
         "amount": 260,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "The Plague Heart Beats",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -22356,7 +22380,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 34
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Dark's Ward",
@@ -22369,7 +22394,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 422,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Rats",
@@ -22388,7 +22414,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "farthing_hound": [
