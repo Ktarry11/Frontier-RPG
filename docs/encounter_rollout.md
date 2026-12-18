@@ -1741,6 +1741,43 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | The Standing Wave | 9/12 / 12/12 | 2/12 / 9/12 |
 | The Thirst | 8/12 / 10/12 | 4/12 / 11/12 |
 
+### Audited: Khaz Varun, the Black Hollow (52-54), 18 Dec 2026
+
+- **The rule** (Forge-Quench, burst the ward on time) ran in all twelve fights; it runs at the smelter, the forge and
+  the fire-rites only (Vaud, Darrok, Maud: a quarter).
+- **Twelve bosses** can't each have a unique answer, so the bar here is that no answer comes up more than twice, and
+  never in neighbouring fights. Six bosses asked for an interrupt; two do now (Nix, the Iron Mask), plus the Thane.
+  Changes: Hrun's tank blow is a vuln; Grall's Make an Example is Chained to the Line, a healing absorb, and Docked
+  Pay bites harder (-25%); Darrok's White Heat and Forge Breath cast became one shared Forge Breath (everyone braces);
+  the Iron Mask's Visor Down is a reflect; the Brood's Pile On is Ash Lung, a jumping disease; the Rock-Borer Queen's
+  Cave-In was a removal broken by damage and is a healing absorb; Maud's The Fire Answers is a doom (magic); the
+  Shadow's Soot in the Eyes is a slow (decurse) and its Choking Smoke cast is Smothering, a vuln.
+- **Sim fix**: the careful healer cleansed while someone was dying (the healer-first check covered afflictions but not
+  the mechanics' dispel hints); it triages first now, for every dungeon. Grall and the Brood went from careful parties
+  losing more often than careless ones to the other way round.
+- **Batch 4's November kit cut** ("punishing but not fatal") left most of these trivial at today's targets; every boss
+  has its own normal KIT now.
+- **On the open list**: the Crusher is tank-only (a careless tank braces for Piston Fall about half the time anyway,
+  so careful and careless come out alike). The Iron Mask separates weakly on normal; Hrun, Vaud, Grall and the Queen
+  weakly on heroic. Nothing here adds a heroic family yet; the heroics are numbers and punish= only.
+- **Kits**: Whirlwind (twice), Brutal Cleave, Flame Wave, Flame Lance (twice), Savage Rend, Cleaving Sweep and Shadow
+  Burst renamed. The Mason Who Stayed (heroic only) goes with the old heroics.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Gatewarden Hrun | 9/12 / 12/12 | 6/12 / 8/12 |
+| The Crusher | 9/12 / 8/12 | 9/12 / 11/12 |
+| Smelter-Master Vaud | 8/12 / 10/12 | 6/12 / 8/12 |
+| Powderkeg Nix | 8/12 / 12/12 | 1/12 / 12/12 |
+| Overseer Grall | 6/12 / 9/12 | 6/12 / 8/12 |
+| Forge-Lord Darrok | 8/12 / 11/12 | 4/12 / 12/12 |
+| The Iron Mask | 6/12 / 7/12 | 8/12 / 10/12 |
+| The Ashwretch Brood | 8/12 / 9/12 | 2/12 / 8/12 |
+| The Rock-Borer Queen | 8/12 / 10/12 | 5/12 / 8/12 |
+| Flamespeaker Maud | 5/12 / 12/12 | 4/12 / 11/12 |
+| The Shadow of the Forge | 6/12 / 11/12 | 2/12 / 11/12 |
+| Thane Morrun the Unmade | 8/12 / 12/12 | 10/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

@@ -313,7 +313,11 @@ def smart_move(actor, engine, chars, enemies, ints, potion_turn, turns, plan=Non
                         continue
                     if engine.execute_ability(actor, h.ability_id, ally)[0]:
                         return True
-    for ally, school in H.get("dispel", []):
+    # a healer never trades the heal someone needs for a cleanse (18 Dec 2026: the careful healer was cleansing a
+    # jumping disease while the tank went under, and careful parties lost fights careless ones won)
+    triage = getattr(actor, "_sim_role", None) == "healer" and any(
+        c.is_alive() and c.current_health < c.health * 0.4 for c in chars)
+    for ally, school in ([] if triage else H.get("dispel", [])):
         if ally.is_alive():
             for a in _dispels(actor, school):
                 if engine.execute_ability(actor, a.ability_id, ally)[0]:
