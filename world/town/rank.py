@@ -17,7 +17,7 @@ The names are working names (Kyle: "no name treated as final").
 from world.town.state import get_town
 
 #: rank points for each finished building
-POINTS = {"cabin": 1, "house": 2, "manor": 5, "workshop": 2, "mailbox": 1, "town_board": 1, "unmapped_gate": 1,
+POINTS = {"cabin": 1, "house": 2, "manor": 5, "workshop": 2, "mailbox": 1, "town_board": 1, "unmapped_gate": 0,
           "inn": 3, "farm": 1, "sawmill": 1, "quarry": 1, "smithy": 2, "dock": 1, "market": 1, "well": 1}
 POINTS.update({
     # a hall for every profession, and the working buildings (sheets TB3 and TB4)
