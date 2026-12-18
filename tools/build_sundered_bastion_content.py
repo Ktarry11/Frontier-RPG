@@ -217,7 +217,7 @@ POOLS = {
         ("War-Bird Tether", "waist", "of the Restorer", ("a", "leather"), "spi_healer")],
     "Castellan Odo Brevard": [
         ("Brevard's Bastion Shield", "off_hand", "of the Defender", ("w", "shield"), "str_physical"),
-        ("Sealed Orders of the South Bastion", "trinket", "of the Sorcerer", None, "int_caster"),
+        ("Sealed Orders of the South Bastion", "off_hand", "of the Sorcerer", ("w", "tome"), "int_caster"),
         ("Castellan's Riding Boots", "feet", "of the Monkey", ("a", "leather"), "agi_physical"),
         ("Solar-Hung Tabard Cloak", "back", "of the Physician", None, "spi_healer")],
     "Brother Anselm Croy": [
@@ -236,7 +236,7 @@ POOLS = {
         ("Overflow Treads", "feet", "of the Defender", ("a", "plate"), "str_physical"),
         ("Seep-Soaked Jerkin", "chest", "of the Tiger", ("a", "leather"), "agi_physical")],
     "The Cracked Keystone": [
-        ("Shard of the Bastion's Keystone", "trinket", "of the Defender", None, "str_physical"),
+        ("Keystone-Shard Pendant", "neck", "of the Defender", None, "str_physical"),
         ("Fault-Line Pauldrons", "shoulder", "of the Owl", ("a", "leather"), "agi_int_hybrid"),
         ("Settled Stone Sceptre", "main_hand", "of the Sorcerer", ("w", "mace_1h"), "int_caster"),
         ("Keystone Dust Mantle", "shoulder", "of the Restorer", ("a", "cloth"), "spi_healer")],
