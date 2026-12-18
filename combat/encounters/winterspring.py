@@ -5,7 +5,8 @@ need a single trick either"): two mechanics a boss on normal, a third on heroic,
 
 RULES
   Mazthoril           Hoarfrost: every few boss turns the floor frosts over under the row with the most of the party
-                      on it, and they take cold damage for two turns (heroic: and they're slowed while it lasts).
+                      on it, and they take cold damage for two turns (heroic: and they're slowed while it lasts). The
+                      Shardmother's fight only since the 18 Dec 2026 audit.
   Darkwhisper Gorge   The Whispers: every few boss turns someone hears a voice that isn't there and deals less while it
                       lasts; a curse dispel lifts it (heroic: left on three turns, they freeze in fear and lose a turn).
 """
@@ -22,6 +23,7 @@ class WS(Patterned):
 # ====================================================================== RULES
 @rule("Mazthoril", "Mazthoril: The Deep Lair")
 class Hoarfrost(BossRule):
+    ONLY = ("The Shardmother",)   # 18 Dec 2026 audit: one fight of five
     NORMAL = {"every": 5, "turns": 2, "frost": 0.04, "slow": 0}
     HEROIC = {"every": 5, "turns": 2, "frost": 0.06, "slow": -20}
 
@@ -98,14 +100,18 @@ class TheWhispers(BossRule):
 # ====================================================================== MAZTHORIL
 @boss("Frostwarden Ylthas")
 class FrostwardenYlthas(WS):
+    KIT = (0.8, 0.9)
     MECHS = [M("row", "Runes Underfoot", every=(4, 4), turns=2, power=(0.25, 0.5), school="frost"),
              M("adds", "Frostguard, to Me", creatures=("Mazthoril Frostguard",), per=(10, 15)),
-             M("hold", "Rune of Binding", heroic=True, every=(5, 5), count=(1, 2), turns=(1, 1))]
+             M("doom", "Rune of Binding", heroic=True, every=(0, 6), first=3, turns=(0, 3), power=(0, 0.6), dispel="curse",
+               school="frost", punish=(0, 12))]
 
 
 @boss("The Shardmother")
 class TheShardmother(WS):
-    MECHS = [M("wall", "Reform", every=(5, 5), power=(-0.6, -0.7), turns=2),
+    KIT = (1.33, 0.9)
+    MECHS = [M("vuln", "Shard Lodged", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3), spill=(0.3, 0.5),
+               punish=(8, 15)),
              M("spread", "Splinters", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="magic"),
              M("reflect", "Crystal Facets", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
 
@@ -115,8 +121,10 @@ class ArcanistNeltheria(WS):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Enough of this shape.\" Her arm splits into a blue dragon's claw.",
                    "Wings of light open behind her, and the study goes cold.")
-    MECHS = [M("cast", "Spell Shackle", every=(5, 4), effect="silence", turns=(1, 2)),
-             M("drain", "Drink the Ley", every=(4, 4), at="lowest", power=(0.2, 0.45)),
+    KIT = (1.44, 0.9)
+    MECHS = [M("cast", "Spell Shackle", every=(5, 4), effect="silence", turns=(1, 2), punish=(10, 15)),
+             M("absorb", "Drink the Ley", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="arcane", punish=(8, 15)),
              M("blow", "Claw Under the Sleeve", phase=2, every=(4, 4), at="tank", turns=1, power=(0.4, 0.85)),
              M("row", "Dragon's Breath", phase=3, every=(4, 4), turns=2, power=(0.3, 0.55), school="frost"),
              M("timer", "She Stops Pretending", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5))]
@@ -125,8 +133,9 @@ class ArcanistNeltheria(WS):
 @boss("Hoardkeeper Rimescale")
 class HoardkeeperRimescale(WS):
     KIT = (0.6, 0.75)
-    MECHS = [M("blow", "Tail Sweep", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True),
-             M("adds", "Whelps, Defend", creatures=("Clutch Whelp",), per=(10, 15)),
+    MECHS = [M("blow", "Tail Sweep", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), stun=True, spill=(0.25, 0.4)),
+             M("absorb", "Frozen into the Gold", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.6, 0.8), school="frost", punish=(8, 15)),
              M("soak", "Coin Avalanche", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54))]
 
 
@@ -135,6 +144,7 @@ class Azurmaw(WS):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Wake, little ones.\" Whelps crack out of the ice round the clutch.",
                    "She curls tight round the eggs, and the whole cavern freezes.")
+    KIT = (0.49, 0.9)
     MECHS = [M("row", "Frost Breath", every=(4, 4), turns=2, power=(0.3, 0.55), school="frost"),
              M("cast", "Frozen Solid", every=(5, 4), effect="sleep", count=(2, 3), turns=(1, 1)),
              M("adds", "Wake, Little Ones", phase=2, creatures=("Clutch Whelp",), per=(15, 25)),
