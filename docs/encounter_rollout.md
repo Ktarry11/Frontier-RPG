@@ -2220,6 +2220,26 @@ sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful pa
 | Prince Thalassar | 7/12 / 11/12 |
 | Queen Sythara | 4/12 / 9/12 |
 
+### Audited: The Black Chimneys (sea, heroic only), 18 Dec 2026
+
+- **Changes**: the Mother's eggs are a fixate and her shell bites back; Smoulderheart's smoke an absorb; Sefa's
+  harpoon a tank vuln, her heroic hold a curse slow, her volley an interrupt; the Gulper's swallow an absorb; the
+  Long Chain's sting a disease doom and his coil bites back; the Warden's blade a tank vuln and his storm a soak.
+  Five tank blows and five rows were the repeats.
+- **Sim**: Sefa's careful party chased her adds and lost (4/12); `focus=False` on them took it to 11/16.
+- **Open**: the Deepglass Warden separates the wrong way (careless 14/16, smart 11/16); no single mechanic causes it
+  (each knocked out in turn), so it's the open "careful parties fall behind" item. The Gulper separates weakly.
+
+| Boss | Heroic: careless / smart |
+|---|---|
+| Chimney-Mother | 3/12 / 9/12 |
+| Smoulderheart | 4/12 / 12/12 |
+| Expedition Leader Sefa Tuilagi | 5/16 / 11/16 |
+| The Gulper King | 10/16 / 13/16 |
+| The Long Chain | 1/12 / 11/12 |
+| The Deepglass Warden | 14/16 / 11/16 |
+| Kettleheart, the Vent's Core | 6/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
