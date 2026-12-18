@@ -29974,7 +29974,7 @@
         "cooldown": 0,
         "mana_cost": 16,
         "school": "arcane",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Cross-Reference",
@@ -29990,7 +29990,8 @@
             "armor": -44,
             "dodge_rating": -16
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "See Also: Pain",
@@ -30002,7 +30003,8 @@
         "duration": 5,
         "is_aoe": true,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Entry Expanded",
@@ -30018,18 +30020,20 @@
             "spell_power": 58,
             "armor": 60
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Burst",
+        "name": "Footnote Flare",
         "kind": "damage",
         "amount": 396,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "arcane"
+        "school": "arcane",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Overdue Notice",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -30040,7 +30044,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 59
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Thralls",
@@ -30059,7 +30064,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "the_second_copy": [
@@ -30070,7 +30076,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Second Pass",
@@ -30085,7 +30091,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Duplicate the Error",
@@ -30095,7 +30102,8 @@
         "mana_cost": 0,
         "school": "nature",
         "duration": 5,
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "And Again",
@@ -30111,18 +30119,20 @@
             "attack_power": 52,
             "armor": 56
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Smudged Lash",
         "kind": "damage",
         "amount": 406,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Third Pass",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -30133,7 +30143,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 60
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "the_scriptor": [
@@ -30144,7 +30155,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Transcribe the Wound",
@@ -30155,7 +30166,8 @@
         "school": "shadow",
         "duration": 5,
         "dispel_type": "magic",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Strike It Through",
@@ -30171,7 +30183,8 @@
             "spell_power": -46,
             "attack_power": -40
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Fair Copy",
@@ -30180,24 +30193,27 @@
         "cooldown": 7,
         "mana_cost": 0,
         "school": "nature",
-        "hp_below": 0.5
+        "hp_below": 0.5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Heavy Quill",
         "kind": "damage",
         "amount": 406,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Margin Sweep",
         "kind": "damage",
         "amount": 220,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Whirlwind",
@@ -30207,7 +30223,7 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "errata": [
@@ -30218,7 +30234,7 @@
         "cooldown": 0,
         "mana_cost": 18,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Compounding Error",
@@ -30227,7 +30243,8 @@
         "cooldown": 5,
         "mana_cost": 26,
         "school": "arcane",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Uncorrected",
@@ -30237,7 +30254,8 @@
         "mana_cost": 22,
         "school": "shadow",
         "duration": 5,
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Printed As Written",
@@ -30253,18 +30271,20 @@
             "spell_power": 62,
             "stamina": 54
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Burst",
+        "name": "Misprint Burst",
         "kind": "damage",
         "amount": 400,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "arcane"
+        "school": "arcane",
+        "boss_rework": "audit"
       },
       {
-        "name": "Arcane Overload",
+        "name": "Running Ink",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -30275,7 +30295,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 61
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Errata's Ward",
@@ -30288,7 +30309,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 600,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       }
     ],
     "the_deep_bloom": [
@@ -30299,7 +30321,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "What It Has Learned",
@@ -30308,7 +30330,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "arcane",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Read You Entirely",
@@ -30325,7 +30348,8 @@
             "spell_power": -50,
             "attack_power": -46
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "The Whole Network Answers",
@@ -30344,10 +30368,11 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Bloom Surge",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -30358,7 +30383,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 74
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "seam_struck_kodo": [
