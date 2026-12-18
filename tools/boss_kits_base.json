@@ -1307,90 +1307,6 @@
    }
   }
  ],
- "curse_keeper_tael": [
-  {
-   "name": "Curse Bolt",
-   "kind": "damage",
-   "amount": 44,
-   "cooldown": 0,
-   "mana_cost": 14,
-   "school": "shadow"
-  },
-  {
-   "name": "Curse of Fenris",
-   "kind": "dot",
-   "amount": 19,
-   "cooldown": 3,
-   "mana_cost": 14,
-   "school": "shadow",
-   "duration": 4
-  },
-  {
-   "name": "Moonbane",
-   "kind": "debuff",
-   "amount": 0,
-   "cooldown": 4,
-   "mana_cost": 12,
-   "school": "shadow",
-   "duration": 3,
-   "stat_mods": {
-    "attack_power": -22
-   }
-  },
-  {
-   "name": "Lunar Eruption",
-   "kind": "damage",
-   "amount": 36,
-   "cooldown": 3,
-   "mana_cost": 12,
-   "school": "magic",
-   "is_aoe": true
-  }
- ],
- "alpha_fenris": [
-  {
-   "name": "Cursed Maw",
-   "kind": "damage",
-   "amount": 48,
-   "cooldown": 0,
-   "mana_cost": 0,
-   "school": "physical"
-  },
-  {
-   "name": "Lycan Rend",
-   "kind": "dot",
-   "amount": 20,
-   "cooldown": 3,
-   "mana_cost": 0,
-   "school": "physical",
-   "duration": 4
-  },
-  {
-   "name": "Howl of the Curse",
-   "kind": "debuff",
-   "amount": 0,
-   "cooldown": 4,
-   "mana_cost": 0,
-   "school": "shadow",
-   "duration": 3,
-   "stat_mods": {
-    "armor": -30
-   }
-  },
-  {
-   "name": "Moonfire Frenzy",
-   "kind": "buff",
-   "amount": 0,
-   "cooldown": 6,
-   "mana_cost": 0,
-   "school": "physical",
-   "duration": 3,
-   "self_only": true,
-   "stat_mods": {
-    "attack_power": 32
-   }
-  }
- ],
  "boss_apprentice_plagueweaver": [
   {
    "name": "Shadow Bolt",
@@ -6261,47 +6177,6 @@
    "stat_mods": {
     "attack_power": -20
    }
-  }
- ],
- "bonewarden_aldric": [
-  {
-   "name": "Bone Hammer",
-   "kind": "damage",
-   "amount": 42,
-   "cooldown": 0,
-   "mana_cost": 0,
-   "school": "physical"
-  },
-  {
-   "name": "Grave Rot",
-   "kind": "dot",
-   "amount": 18,
-   "cooldown": 3,
-   "mana_cost": 0,
-   "school": "shadow",
-   "duration": 4
-  },
-  {
-   "name": "Warden's Ward",
-   "kind": "buff",
-   "amount": 0,
-   "cooldown": 6,
-   "mana_cost": 0,
-   "school": "shadow",
-   "duration": 4,
-   "self_only": true,
-   "stat_mods": {
-    "armor": 50
-   }
-  },
-  {
-   "name": "Marrow Shatter",
-   "kind": "damage",
-   "amount": 34,
-   "cooldown": 3,
-   "mana_cost": 0,
-   "school": "physical",
-   "is_aoe": true
   }
  ],
  "field_marshal_calder": [

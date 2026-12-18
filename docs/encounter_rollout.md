@@ -1113,6 +1113,25 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Chitterlord Skrix (rare) | 10/12 / 12/12 | 4/12 / 12/12 |
 | The Deep Mandible (heroic) | | 5/12 / 9/12 |
 
+### Audited: Shadowpine Altar (21-24), 17 Dec 2026
+
+- **The rule** (the Curse of Fenris, decurse) ran in all three fights; it runs in Alpha Fenris's now, where his howl
+  deepens it. Tael's Moonbane still lays it, but his answer is the interrupt. The three fights now ask for a disease
+  cure (Aldric), an interrupt (Tael) and decursing with a brace (Fenris).
+- **Kits**: the three shared Crushing Blow and Enrage, and Tael's kit had a plain curse DoT named after the rule. Each
+  has their own now in tools/audit_dungeon_bosses.py (SHADOWPINE); Tael's DoT is Moonstone Ache, with no curse to
+  remove. Lore already matched the fights.
+- **Heroic**: rows refitted; Aldric's Marrow Shatter and Grave Rot are heavier, and Fenris came down (careful parties
+  lost three in four). **Sim-blind, on the audit list**: Aldric and Fenris. Their answers (cure the disease, decurse,
+  brace) are things the careless party already does, so no tuning separates the two; both are left at a moderate
+  difficulty rather than padded.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Bonewarden Aldric | 12/12 / 12/12 | 11/12 / 11/12 |
+| Curse Keeper Tael | 12/12 / 12/12 | 1/12 / 11/12 |
+| Alpha Fenris | 12/12 / 12/12 | 8/12 / 7/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
