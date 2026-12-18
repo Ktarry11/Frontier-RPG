@@ -57547,7 +57547,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -57564,7 +57564,8 @@
         "amount": 290,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Confession",
@@ -57572,7 +57573,8 @@
         "amount": 429,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Whispers in the Hall",
@@ -57581,7 +57583,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Ward of the Inquisitor",
@@ -57600,7 +57603,7 @@
           },
           "absorb": 330
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Nothing Left to Hide",
@@ -57614,16 +57617,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 132
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Burst",
+        "name": "Penitent Burst",
         "kind": "damage",
         "amount": 594,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "the_duskwhisper_sisters": [
@@ -57634,7 +57638,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Sister's Curse",
@@ -57642,7 +57646,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Soul Fire",
@@ -57650,7 +57655,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Rain of Shadow",
@@ -57659,25 +57665,28 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Drain Life",
+        "name": "Drink of the Sister",
         "kind": "heal",
         "amount": 374,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Curse of Agony",
+        "name": "Whispered Agony",
         "kind": "dot",
         "amount": 115,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
         "duration": 4,
-        "dispel_type": "curse"
+        "dispel_type": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Bound by Blood",
@@ -57691,16 +57700,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Burst",
+        "name": "Twin Burst",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "zethrak_the_pactbound": [
@@ -57711,7 +57721,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -57729,7 +57739,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "The Pact Is Kept",
@@ -57737,7 +57748,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Fel Nova",
@@ -57746,7 +57758,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Seize",
@@ -57761,7 +57774,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Pact of Fury",
@@ -57775,16 +57789,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Searing Blast",
+        "name": "Pactfire",
         "kind": "damage",
         "amount": 612,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "master_summoner_kazreth": [
@@ -57877,7 +57892,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Unravel",
@@ -57885,7 +57900,8 @@
         "amount": 299,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "The Eye Opens",
@@ -57893,7 +57909,8 @@
         "amount": 442,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Entropy",
@@ -57902,7 +57919,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Unmaking Gaze",
@@ -57919,7 +57937,7 @@
             "physical_damage_taken_pct": 12
           }
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Everything Comes Apart",
@@ -57933,17 +57951,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 136
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Wave of Dread",
+        "name": "Wave of Unmaking",
         "kind": "damage",
         "amount": 323,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "shadow",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "doomlord_kazrak": [
@@ -57954,7 +57973,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Burning Cleave",
@@ -57962,7 +57981,8 @@
         "amount": 308,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Execution of the Legion",
@@ -57970,7 +57990,8 @@
         "amount": 455,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Fel Firestorm",
@@ -57979,7 +58000,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Legion Plate",
@@ -57994,7 +58016,8 @@
           "stat_mods": {
             "armor": 900
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Doom Comes",
@@ -58008,17 +58031,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 140
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Wave",
+        "name": "Legion Fire",
         "kind": "damage",
         "amount": 332,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "grimbark_the_chained": [
@@ -58029,7 +58053,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1,
+        "boss_rework": "audit",
         "rider": {
           "effect": "buff",
           "duration": 99,
@@ -58047,7 +58071,8 @@
         "amount": 308,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Uproot",
@@ -58055,7 +58080,8 @@
         "amount": 455,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Fel Spores",
@@ -58064,7 +58090,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Drink the Fel",
@@ -58072,7 +58099,8 @@
         "amount": 455,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "The Chains Break",
@@ -58086,16 +58114,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 140
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Corrosive Spit",
+        "name": "Fel Sap",
         "kind": "damage",
         "amount": 630,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "zargothrax_the_unbound": [

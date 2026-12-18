@@ -71,6 +71,8 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   Shrike heroic are near-trivial (careless 12/12), and pulling their enrage earlier changed nothing, so they join the
   older-heroic tuning list. The unaudited timer bosses (about 38, mostly batch 5, the sea and old heroics) get
   checked as the audit reaches them.
+- **Sim healer triage, 18 Dec 2026.** The careful healer now heals anyone under 40% before answering a mechanic's
+  dispel hint. Smart-party numbers measured before that (the audits up to the Mother Vein) may read a little low.
 - **Playbook mechanics built** (slow, doom, vuln, absorb, spill, punish): docs/boss_mechanics_playbook.md section 5.
   Kyle, 18 Dec 2026: "Build as you add mechanics", so the rest (towers, tether, bomb, rows, Frenzy, council) get
   built when an audited boss needs one.
@@ -1777,6 +1779,31 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Flamespeaker Maud | 5/12 / 12/12 | 4/12 / 11/12 |
 | The Shadow of the Forge | 6/12 / 11/12 | 2/12 / 11/12 |
 | Thane Morrun the Unmade | 8/12 / 12/12 | 10/12 / 12/12 |
+
+### Audited: Jaedenar (53-55), 18 Dec 2026
+
+- **The rule** (Doom, remove the curse) ran in all nine fights; it runs in the Doomlord's and the Duskwhisper
+  Sisters' only now. Six bosses asked for an interrupt; two do (Xel'thas, Grimbark), plus Zar'gothrax's phases. No
+  answer comes up more than twice, and never in neighbouring fights.
+- **Changes**: Gorvash's Sentence at the Gate is a vuln; the Sisters' curse stack and cast became the rule and Rain of
+  Shadow, shared by everyone; Zeth'rak's Seize was a removal broken by damage and is a healing absorb, with Fel Nova on
+  a row instead of a cast; Kaz'reth's cast is a reflect (The Gate Stands Open); the Doomlord's Execution at the
+  lowest (the rotation's answer) is gone, leaving the rule and Fel Firestorm.
+- **Kits**: Shadow Burst (twice), Curse of Agony, Drain Life, Searing Blast, Wave of Dread, Flame Wave and Corrosive
+  Spit renamed. Every boss has its own normal KIT. Heroic is numbers and punish= only. Vor'alith the Turncloak (the
+  outer Jaedenar) and Mor'vash (heroic only) aren't part of this pass.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Hold-Warden Gorvash | 8/12 / 12/12 | 3/12 / 12/12 |
+| Inquisitor Xel'thas | 7/12 / 10/12 | 6/12 / 11/12 |
+| The Duskwhisper Sisters | 8/12 / 12/12 | 5/12 / 12/12 |
+| Zeth'rak the Pactbound | 6/12 / 10/12 | 3/12 / 11/12 |
+| Master Summoner Kaz'reth | 9/12 / 12/12 | 4/12 / 11/12 |
+| The Entropic Horror | 6/12 / 12/12 | 6/12 / 11/12 |
+| Doomlord Kazrak | 7/12 / 12/12 | 4/12 / 12/12 |
+| Grimbark the Chained | 9/12 / 12/12 | 7/12 / 11/12 |
+| Zar'gothrax the Unbound | 8/12 / 12/12 | 3/12 / 12/12 |
 
 ## Feedback
 

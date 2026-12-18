@@ -12,7 +12,8 @@ RULES
                       smelter, the forge and the fire-rites only (Vaud, Darrok, Maud); with twelve bosses no answer
                       comes up more than twice, and never in neighbouring fights.
   Jaedenar            Doom: a curse on someone; if it's still on them after three turns it lands as a heavy hit
-                      (heroic: and an imp comes through). Remove the curse.
+                      (heroic: and an imp comes through). Remove the curse. Since the 18 Dec 2026 audit it runs in
+                      the Doomlord's fight and the sisters' only; no answer comes up more than twice.
   The Royal Hive      The Swarm Rises: silithid swarmers pour in every few turns, each one nibbling the whole party
                       every boss turn it lives. Area damage clears them.
   The Emberdeep       Living Flame: a magma elemental rises and drives the boss while it lives; it bursts on the
@@ -73,6 +74,8 @@ class ForgeQuench(BossRule):
 
 @rule("Jaedenar")
 class Doom(BossRule):
+    # the Doomlord's, and the sisters' (18 Dec 2026 audit: two fights of nine)
+    ONLY = ("Doomlord Kazrak", "The Duskwhisper Sisters")
     NORMAL = {"every": 6, "doom": 0.4, "imp": False}
     HEROIC = {"every": 5, "doom": 0.8, "imp": True}
 
@@ -358,60 +361,73 @@ class ThaneMorrun(B4):
 # ====================================================================== JAEDENAR
 @boss("Hold-Warden Gorvash")
 class HoldWardenGorvash(B4):
+    """Rally to the Banner: felguard brace round him (kill them), and Sentence at the Gate, blow after blow on the tank
+    until someone else covers them."""
+    KIT = (0.94, 1.0)
     MECHS = [M("adds", "Rally to the Banner", creatures=("Jaedenar Felguard",), guard=(-0.15, -0.2)),
-             M("blow", "Sentence at the Gate", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
-               answer="defensive cooldown")]
+             M("vuln", "Sentence at the Gate", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), school="shadow", punish=(8, 15))]
 
 
 @boss("Inquisitor Xel'thas")
 class InquisitorXelthas(B4):
-    MECHS = [M("cast", "Confession", every=(5, 4), at="other", effect="hit", power=(0.4, 0.8), school="shadow"),
+    """Confession, gathered at someone (interrupt it), and Question the Weak, someone held (a magic dispel)."""
+    KIT = (1.89, 1.0)
+    MECHS = [M("cast", "Confession", every=(5, 4), at="other", effect="hit", power=(0.4, 0.8), school="shadow",
+               punish=(8, 12)),
              M("hold", "Question the Weak", every=(6, 6), count=(1, 2), turns=(1, 1))]
 
 
 @boss("The Duskwhisper Sisters")
 class TheDuskwhisperSisters(B4):
-    MECHS = [M("stack", "Sister's Curse", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="shadow",
-               dispel="curse", answer="remove the curse"),
-             M("cast", "Rain of Shadow", every=(5, 5), power=(0.2, 0.4), school="shadow")]
+    """Doom (Jaedenar's rule) runs in their fight, and Rain of Shadow falls on everyone, shared (all brace)."""
+    KIT = (0.86, 1.0)
+    MECHS = [M("soak", "Rain of Shadow", every=(5, 5), first=2, turns=(2, 2), power=(1.2, 2.2), school="shadow")]
 
 
 @boss("Zeth'rak the Pactbound")
 class ZethrakThePactbound(B4):
+    """Seize: someone held in the pact until healing pulls them out (a healing absorb), and Fel Nova on one row
+    (brace)."""
     KIT = (0.7, 0.7)
-    MECHS = [M("remove", "Seize", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="fire"),
-             M("cast", "Fel Nova", every=(5, 5), power=(0.2, 0.4), school="fire")]
+    MECHS = [M("absorb", "Seize", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="fire", punish=(8, 15)),
+             M("row", "Fel Nova", every=(5, 5), first=2, turns=2, power=(0.3, 0.45), school="fire")]
 
 
 @boss("Master Summoner Kaz'reth")
 class MasterSummonerKazreth(B4):
-    KIT = (0.6, 0.6)
+    """Open a Portal: imps and voidwalkers that drive him, and The Gate Stands Open: spells cast at him come back
+    through it (casters hold)."""
+    KIT = (0.96, 0.6)
     MECHS = [M("adds", "Open a Portal", creatures=("Jaedenar Imp", "Bound Voidwalker"), per=(8, 12), focus=False),
-             M("cast", "The Gate Stands Open", every=(5, 5), power=(0.2, 0.35), school="fire")]
+             M("reflect", "The Gate Stands Open", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.45))]
 
 
 @boss("The Entropic Horror")
 class TheEntropicHorror(B4):
+    """Unravel, a stacking weakness on the tank (a magic dispel), and Unmaking Gaze at someone marked (brace them)."""
+    KIT = (1.61, 1.0)
     MECHS = [M("stack", "Unravel", every=(3, 3), at="tank", cap=(4, 4), stat="damage_taken_pct", per=(0.06, 0.08),
                dispel="magic", answer="dispel the magic"),
-             M("blow", "Unmaking Gaze", every=(4, 4), at="other", turns=1, power=(0.35, 0.7),
-               school="shadow")]
+             M("blow", "Unmaking Gaze", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               school="shadow", punish=(6, 12))]
 
 
 @boss("Doomlord Kazrak")
 class DoomlordKazrak(B4):
-    KIT = (0.7, 0.9)
-    MECHS = [M("blow", "Execution of the Legion", every=(4, 4), at="lowest", turns=2, power=(0.45, 0.9),
-               answer="heal them up or shield them"),
-             M("row", "Fel Firestorm", every=(5, 5), power=(0.3, 0.4), school="fire")]
+    """Doom (Jaedenar's rule) is his, and Fel Firestorm on one row (brace)."""
+    KIT = (0.84, 0.9)
+    MECHS = [M("row", "Fel Firestorm", every=(5, 5), first=2, turns=2, power=(0.3, 0.45), school="fire")]
 
 
 @boss("Grimbark the Chained")
 class GrimbarkTheChained(B4):
+    """Fel Spores, a stacking poison (cure it), and Drink the Fel, gathered (interrupt it or it heals him)."""
+    KIT = (1.75, 1.0)
     MECHS = [M("stack", "Fel Spores", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
                dispel="poison", answer="cure the poison"),
-             M("cast", "Drink the Fel", every=(6, 5), effect="heal", power=(0.06, 0.1))]
+             M("cast", "Drink the Fel", every=(6, 5), effect="heal", power=(0.06, 0.1), punish=(10, 12))]
 
 
 @boss("Vor'alith the Turncloak")
@@ -422,7 +438,7 @@ class VoralithTheTurncloak(B4):
 
 @boss("Zar'gothrax the Unbound")
 class ZargothraxTheUnbound(B4):
-    KIT = (0.5, 0.65)
+    KIT = (0.95, 0.65)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"The Legion answers!\" Doomguard step through the burning air.",
                    "The last chain snaps. Zar'gothrax is unbound.")
