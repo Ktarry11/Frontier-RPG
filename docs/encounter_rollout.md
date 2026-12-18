@@ -1238,6 +1238,31 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Founder Casimir Ardenne | 10/12 / 11/12 | 5/12 / 8/12 |
 | The Sexton (heroic) | | 5/12 / 11/12 |
 
+### Audited: Blackfathom Deeps (24-27), 17 Dec 2026
+
+- **The rule** (things in the water: a hydra for the healer, taunt it off) ran in all eight fights; it runs in
+  Ghamoo-ra's and Gelihast's now, two of seven bosses.
+- **Repeats fixed**: Sarevess and Kelris both asked for an interrupt, and Lorgus and Aku'mai both for a poison cure.
+  Kelris's Mind Sleep lands straight away on normal (a magic dispel wakes them) and is only gathered on heroic.
+  Aku'mai's Poison Cloud is heroic only, so his normal fight is the two light phases a last boss at this level gets
+  (the rage, brace; the slams, a race); his lore no longer leads with the poison.
+- **Kits**: the generic Crushing Blow, Sweeping Cleave, Enrage, Thorned Lash and Wild Surge renamed per boss.
+- **Tuning**, with the new careless party: Sarevess's normal was too hard (careless 3/12) and her fork comes down on
+  normal; heroic rows refitted, then Ghamoo-ra, Lorgus, Serra'kis, Kelris and Aku'mai hardened. **On the audit
+  list**: Ghamoo-ra (breaking the shell is burst the careless party deals anyway), Gelihast (hurt him to free
+  someone) and Kelris (a healer asleep for three turns costs careless parties a member, not the fight).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Ghamoo-ra | 12/12 / 12/12 | 11/12 / 11/12 |
+| Lady Sarevess | 12/12 / 12/12 | 7/12 / 12/12 |
+| Gelihast | 12/12 / 12/12 | 10/12 / 9/12 |
+| Lorgus Jett | 12/12 / 12/12 | 8/12 / 12/12 |
+| Old Serra'kis | 12/12 / 11/12 | 9/12 / 11/12 |
+| Twilight Lord Kelris | 12/12 / 12/12 | 12/12 / 12/12 |
+| Aku'mai | 12/12 / 12/12 | 8/12 / 12/12 |
+| Tidecaller Nessara (heroic) | | 3/12 / 10/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
