@@ -780,45 +780,6 @@
    }
   }
  ],
- "groms_lord_nightmare": [
-  {
-   "name": "Nightmare Bolt",
-   "kind": "damage",
-   "amount": 54,
-   "cooldown": 0,
-   "mana_cost": 40,
-   "school": "shadow"
-  },
-  {
-   "name": "Eldritch Horror",
-   "kind": "damage",
-   "amount": 70,
-   "cooldown": 3,
-   "mana_cost": 55,
-   "school": "shadow"
-  },
-  {
-   "name": "Void Corruption",
-   "kind": "debuff",
-   "amount": 0,
-   "cooldown": 4,
-   "mana_cost": 45,
-   "school": "shadow",
-   "duration": 3,
-   "stat_mods": {
-    "armor": -30
-   }
-  },
-  {
-   "name": "Consuming Dread",
-   "kind": "dot",
-   "amount": 22,
-   "cooldown": 5,
-   "mana_cost": 50,
-   "school": "shadow",
-   "duration": 5
-  }
- ],
  "boss_apprentice_plagueweaver": [
   {
    "name": "Shadow Bolt",
@@ -4007,50 +3968,6 @@
    }
   }
  ],
- "groms_void_handmaiden": [
-  {
-   "name": "Void Lance",
-   "kind": "damage",
-   "amount": 48,
-   "cooldown": 0,
-   "mana_cost": 30,
-   "school": "shadow"
-  },
-  {
-   "name": "Enveloping Dark",
-   "kind": "dot",
-   "amount": 19,
-   "cooldown": 3,
-   "mana_cost": 34,
-   "school": "shadow",
-   "duration": 5
-  },
-  {
-   "name": "Siphon Hope",
-   "kind": "debuff",
-   "amount": 0,
-   "cooldown": 5,
-   "mana_cost": 36,
-   "school": "shadow",
-   "duration": 3,
-   "stat_mods": {
-    "intellect": -30
-   }
-  },
-  {
-   "name": "Veil of the Void",
-   "kind": "buff",
-   "amount": 0,
-   "cooldown": 7,
-   "mana_cost": 40,
-   "school": "shadow",
-   "duration": 4,
-   "self_only": true,
-   "stat_mods": {
-    "armor": 60
-   }
-  }
- ],
  "groms_doomguard_sentinel": [
   {
    "name": "Doom Cleave",
@@ -4136,50 +4053,6 @@
    "self_only": true,
    "stat_mods": {
     "armor": 78
-   }
-  }
- ],
- "groms_felguard_overseer": [
-  {
-   "name": "Overseer's Blade",
-   "kind": "damage",
-   "amount": 52,
-   "cooldown": 0,
-   "mana_cost": 0,
-   "school": "physical"
-  },
-  {
-   "name": "Mortal Rend",
-   "kind": "dot",
-   "amount": 21,
-   "cooldown": 4,
-   "mana_cost": 0,
-   "school": "physical",
-   "duration": 5
-  },
-  {
-   "name": "Demoralizing Roar",
-   "kind": "debuff",
-   "amount": 0,
-   "cooldown": 5,
-   "mana_cost": 0,
-   "school": "shadow",
-   "duration": 3,
-   "stat_mods": {
-    "strength": -30
-   }
-  },
-  {
-   "name": "Fel Frenzy",
-   "kind": "buff",
-   "amount": 0,
-   "cooldown": 7,
-   "mana_cost": 0,
-   "school": "shadow",
-   "duration": 4,
-   "self_only": true,
-   "stat_mods": {
-    "attack_power": 42
    }
   }
  ],
