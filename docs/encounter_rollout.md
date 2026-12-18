@@ -1849,6 +1849,33 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Royal Consort Zhir'ak | 9/12 / 8/12 | 9/12 / 8/12 |
 | Hive-Mother Ahn'thera | 12/12 / 11/12 | 11/12 / 12/12 |
 
+### Audited: The Black Ordu and the Kiln Below (55-58), 18 Dec 2026
+
+- **The rule** (the Bargain's Brand, a magic dispel) ran in all eleven fights; it runs in Arslan's (the camp) and
+  Altani's (the kiln) only now.
+- **Answers**, none repeat on normal within a floor. The camp: kill the steeds and brace the row (Ongar; heroic
+  Branded, a vuln); heal a captive free and interrupt (Saran: Wrapped in Felt was a removal broken by damage; heroic a
+  slow on the healer); the brand and brace the marked (Arslan: Through the Throat was the third tank blow on the floor;
+  heroic Barbed, a jumping poison); hold the burst and everyone braces (Burnfeather's Stoop was the second tank blow);
+  casters hold and decurse (Tulga: The Drum Splits moved to normal, Drummed Out is a doom; heroic the interrupt);
+  Temir unchanged. The kiln: Vaegrim unchanged but for heroic Branding (a vuln); Ashmaw's breath is shared by
+  everyone (heroic: a row); the Remade's Scale Rot is a jumping disease; Altani's smoke is a slow on the healer.
+- **Open**: Arslan's heroic separates weakly (6/12 against 7/12).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Ongar the Herd-Burner | 7/12 / 12/12 | 3/12 / 12/12 |
+| Mother Saran | 5/12 / 12/12 | 2/12 / 9/12 |
+| Arslan the Black Bow | 9/12 / 12/12 | 6/12 / 7/12 |
+| Burnfeather | 8/12 / 10/12 | 4/12 / 12/12 |
+| Tulga the Black Drum | 9/12 / 12/12 | 4/12 / 12/12 |
+| Khan Temir | 8/12 / 11/12 | 8/12 / 11/12 |
+| Pyrestoker Vaegrim | 8/12 / 12/12 | 5/12 / 11/12 |
+| Ashmaw the Broodguard | 8/12 / 12/12 | 5/12 / 12/12 |
+| The Remade | 7/12 / 12/12 | 2/12 / 12/12 |
+| Altani | 8/12 / 11/12 | 5/12 / 10/12 |
+| Ghazrath the Patient | 6/12 / 10/12 | 6/12 / 9/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
