@@ -3,21 +3,21 @@ Batch 3, the deep south and the coast (docs/encounter_rollout.md): the Lashings 
 Cistern (52-53), and the galleon (49-52: the Weather Deck, the Hold and the Captain's Cabin are floors of one dungeon,
 one entrance, one rule).
 
-THE LASHINGS. The rule: rotten planks. Every few boss turns a plank creaks under someone, a turn's warning; if they
-aren't braced or shielded when it gives, they drop into the bilge and are out of the fight (a turn on normal, two on
-heroic). On normal the plank never picks the healer.
-  Bosun Grell Tarpot        Everybody On Deck: while any swabbie his kit calls stands, he hits harder. Heroic: Grell's
-                            Curse on two of the party (remove it).
-  Sailmaker Oona Flay       Stitched to the Deck: someone held fast for a turn (a magic dispel frees them; never the
-                            healer on normal). Heroic: two at a time, and Cut Canvas on that row as they're stitched.
-  Powder-Master Juss Wick   The Whole Hulk Goes Up: a long, slow cast on everyone (interrupt it). Heroic: Slow Match, a
-                            fuse burning on someone while he casts.
-  Quartermaster Nadd Kell   Everything Is Logged: for three turns he writes down every hit he takes, then pays a share
-                            of it back across the party (hold the burst while he's logging). Heroic: Court's Decision,
-                            a heavy hit on someone a turn out (shield them).
-  Captain Ardessa Rake      Three phases: Board Them, a charge at someone a turn out (shield them); from 60%, the rats
-  (last)                    her kit calls go for someone in the back row (the healer, on heroic) until the tank taunts
-                            them; from 25%, Twenty Years at Anchor, harder every turn (up to six times).
+THE LASHINGS (audited 18 Dec 2026; no normal answer repeats). The rule, rotten planks, runs in Grell's fight only:
+every few boss turns a plank creaks under someone, a turn's warning; if they aren't braced or shielded when it gives,
+they drop into the bilge and are out of the fight (a turn on normal, two on heroic). On normal it never picks the
+healer.
+  Bosun Grell Tarpot        The planks, and Everybody On Deck: every swabbie his kit calls drives him (kill them).
+                            Heroic: Grell's Curse, a doom (decurse it).
+  Sailmaker Oona Flay       Stitched to the Deck (a magic dispel frees them) and Boarding Net on one row (brace).
+                            Heroic: Weighted Hem, a slow on the healer (magic dispel).
+  Powder-Master Juss Wick   The Whole Hulk Goes Up, a long cast on everyone (interrupt it), and Linstock, stacks on the
+                            tank (someone else covers them). Heroic: Live Powder, spells come back.
+  Quartermaster Nadd Kell   Everything Is Logged (hold the burst while he's logging) and Held for Court, a healing
+                            absorb (heal them free). Heroic: Short Measure, spiked rum slowing the healer (cure it).
+  Captain Ardessa Rake      Three phases: Ardessa's Curse, a doom (decurse it); from 60%, Bilge Rot jumping between the
+  (last)                    party (cure the disease); from 25%, Twenty Years at Anchor, harder every turn. Heroic:
+                            Broadside (everyone braces).
 
 THE MOTHER VEIN. The rule: firedamp. Every few boss turns the gas builds, announced; while it hangs in the tunnel any
 fire spell sets it off on the whole party. Hold your fire until it clears.
@@ -62,6 +62,7 @@ from combat.encounters import boss, rule
 from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_spell, tank_of, warn, unwarn)
 from combat.encounters.scarlet_monastery import _not_tank, _removal, _some
 from combat.encounters.batch3_south import _lowest, _row_of
+from combat.encounters.patterns import M, Patterned
 
 
 def is_fire(ability):
@@ -91,6 +92,7 @@ def _row_land(enc, key, power, school="physical"):
 # ====================================================================== THE LASHINGS
 @rule("The Lashings")
 class RottenPlanks(BossRule):
+    ONLY = ("Bosun Grell Tarpot",)                # his gangway (18 Dec 2026 audit: one fight in five)
     NORMAL = {"every": 7, "turns": 1, "fall": 0.04}
     HEROIC = {"every": 5, "turns": 2, "fall": 0.07}
     ATLAS_NAME = 'Rotten Planks'
@@ -122,135 +124,65 @@ class RottenPlanks(BossRule):
 
 
 @boss("Bosun Grell Tarpot")
-class BosunGrellTarpot(Encounter):
-    OWNS = ("Everybody On Deck", "Grell's Curse")
-    NORMAL = {"per": 10, "curse": 0.025, "curse_every": 5, "kit_damage": 0.8}
-    HEROIC = {"per": 15, "curse": 0.04, "curse_every": 5, "kit_damage": 0.65}
-    ATLAS = (
-        ('Everybody On Deck', 'Each Southsea Swabbie alive increases the damage {boss} deals by {pctp:per}.'),
-        ("Grell's Curse", 'Curse. Every {v:curse_every} turns, curses two party members: {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
-    )
-
-    def boss_turn(self):
-        if self.v("curse") and self.every(self.v("curse_every"), 3):
-            pool = self.allies()
-            for t in random.sample(pool, min(2, len(pool))):
-                self.effect_on(t, "enc_grell_curse", "Grell's Curse", 5, kind="dot",
-                               potency=self.set_damage(self.v("curse")), school="shadow", dispel="curse")
-            warn(self.engine, "gcurse", "Grell's Curse: remove the curse")
-        return False
-
-    def tick(self, actor):
-        n = len(self.kit_adds("Southsea Swabbie"))
-        if n and self.boss.is_alive():
-            self.effect_on(self.boss, "enc_on_deck", "Everybody On Deck", 99,
-                           stat_mods={"damage_dealt_pct": n * self.v("per")}, kind="buff")
-            warn(self.engine, "ondeck", "Everybody On Deck: every swabbie makes him hit harder")
-        elif self.effect(self.boss, "enc_on_deck"):
-            self._strip(self.boss, "enc_on_deck")
-            unwarn(self.engine, "ondeck")
-        if not any(self.effect(a, "enc_grell_curse") for a in getattr(self.engine, "allies", [])):
-            unwarn(self.engine, "gcurse")
-
-    def hint(self, out):
-        out["focus"] += self.kit_adds("Southsea Swabbie")
-        for a in self.allies():
-            if self.effect(a, "enc_grell_curse"):
-                out["dispel"].append((a, "curse"))
+class BosunGrellTarpot(Patterned):
+    """Holds the first gangway, where the planks are rotten (the Lashings' rule runs in his fight), and calls every hand
+    on deck: each swabbie his kit calls makes him hit harder (kill them). Heroic: Grell's Curse, a doom (decurse it)."""
+    KIT = (0.8, 0.65)
+    MECHS = [M("adds", "Everybody On Deck", creatures=("Southsea Swabbie",), per=(10, 15)),
+             M("doom", "Grell's Curse", heroic=True, every=(0, 6), first=3, turns=(0, 3), power=(0, 1.2),
+               spill=(0, 0.5), dispel="curse", school="shadow", punish=(0, 15))]
 
 
 @boss("Sailmaker Oona Flay")
-class SailmakerOonaFlay(Encounter):
-    OWNS = ("Stitched to the Deck", "Cut Canvas")
-    NORMAL = {"every": 5, "turns": 1, "count": 1, "canvas": 0.1, "kit_damage": 0.85}
-    HEROIC = {"every": 5, "turns": 1, "count": 2, "canvas": 0.2, "kit_damage": 0.65}
-    ATLAS = (
-        ('Stitched to the Deck', 'Magic. Every {v:every} turns, stitches party members to the deck for {turns:turns}, {v:count} at a time.'),
-        ('Cut Canvas', "As they're stitched, deals {dmg:canvas} Physical damage to that row.", {'when': 'canvas'}),
-    )
-
-    def boss_turn(self):
-        if self.every(self.v("every"), 2):
-            picked = _some(self, self.v("count"))
-            for t in picked:
-                self.effect_on(t, "enc_stitched", "Stitched to the Deck", self.v("turns"), is_stun=True,
-                               dispel="magic")
-            if self.v("canvas") and picked:
-                row = _row_of(picked[0])
-                self.hit_all(self.v("canvas"), pool=[a for a in self.allies() if _row_of(a) == row])
-                self._atlas("Cut Canvas")
-            warn(self.engine, "stitched", "Stitched to the Deck: a magic dispel frees them", self.v("turns"))
-            self.say(f"{self.boss.name}'s needle flashes, stitching to the deck.")
-            return True
-        return False
-
-    def tick(self, actor):
-        if not any(self.effect(a, "enc_stitched") for a in getattr(self.engine, "allies", [])):
-            unwarn(self.engine, "stitched")
-
-    def hint(self, out):
-        for a in getattr(self.engine, "allies", []):
-            if self.effect(a, "enc_stitched"):
-                out["dispel"].append((a, "magic"))
+class SailmakerOonaFlay(Patterned):
+    """Stitches someone to the deck (a magic dispel frees them; never the healer on normal) and drops a weighted
+    boarding net over one row (brace). Heroic: Weighted Hem, a net over the healer that slows them (magic dispel)."""
+    KIT = (1.12, 0.65)
+    MECHS = [M("hold", "Stitched to the Deck", every=(5, 5), first=2, count=(1, 1), turns=(1, 2)),
+             M("row", "Boarding Net", every=(5, 4), first=4, turns=2, power=(0.45, 0.6), punish=(0, 15)),
+             M("slow", "Weighted Hem", heroic=True, every=(0, 6), first=3, at="healer", power=(0, 70), turns=(0, 4),
+               dispel="magic")]
 
 
 @boss("Powder-Master Juss Wick")
-class PowderMasterJussWick(Encounter):
-    OWNS = ("The Whole Hulk Goes Up", "Slow Match")
-    NORMAL = {"every": 5, "hulk": 0.2, "match": 0.03, "kit_damage": 0.8}
-    HEROIC = {"every": 5, "hulk": 0.5, "match": 0.06, "kit_damage": 0.7}
-    ATLAS = (
-        ('The Whole Hulk Goes Up', 'Every {v:every} turns, a 3-turn cast. Deals {dmg:hulk} Fire damage to every party member.'),
-        ('Slow Match', 'As he starts, lights a fuse on a party member: {dmg:match} Fire damage every turn for 3 turns.', {'when': 'match'}),
-    )
-
-    def boss_turn(self):
-        if self.gathered():
-            self.hit_all(self.v("hulk"), "fire")
-            self.say("The whole hulk goes up!")
-            unwarn(self.engine, "hulk")
-            return True
-        if not self.casting() and self.every(self.v("every"), 2):
-            self.gather("The Whole Hulk Goes Up", window=3)
-            warn(self.engine, "hulk", "The Whole Hulk Goes Up: interrupt it", 3)
-            if self.v("match"):
-                t = self.pick()
-                if t:
-                    self.effect_on(t, "enc_slow_match", "Slow Match", 3, kind="dot",
-                                   potency=self.set_damage(self.v("match")), school="fire")
-            return True
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "hulk")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
+class PowderMasterJussWick(Patterned):
+    """The Whole Hulk Goes Up, a long, slow cast on everyone (interrupt it), and the linstock laid on the tank again
+    and again until someone else covers them. Heroic: Live Powder, spells cast at him come back."""
+    KIT = (0.8, 0.7)
+    MECHS = [M("cast", "The Whole Hulk Goes Up", every=(5, 5), first=2, window=(3, 3), power=(0.2, 0.5),
+               school="fire"),
+             M("vuln", "Linstock", every=(2, 2), first=3, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.6),
+               spill=(0.4, 0.6), school="fire", punish=(8, 15)),
+             M("reflect", "Live Powder", heroic=True, every=(0, 7), first=6, turns=(0, 2), power=(0, 0.2))]
 
 
 @boss("Quartermaster Nadd Kell")
-class QuartermasterNaddKell(Encounter):
-    OWNS = ("Everything Is Logged", "Court's Decision", "The Share-Out")
-    NORMAL = {"every": 6, "turns": 3, "share": 0.25, "court": 0.35, "court_every": 5}
-    HEROIC = {"every": 5, "turns": 3, "share": 0.35, "court": 0.75, "court_every": 4}
+class QuartermasterNaddKell(Patterned):
+    """Everything Is Logged: for three turns he writes down every hit he takes, then pays a share of it back across
+    the party (hold the burst). Held for Court: someone impounded in a healing absorb (heal them free). Heroic: Short
+    Measure, spiked rum that slows the healer (cure the poison)."""
+    NORMAL = {"every": 6, "turns": 3, "share": 0.25}
+    HEROIC = {"every": 6, "turns": 2, "share": 0.7}
     ATLAS = (
         ('Everything Is Logged', 'Every {v:every} turns he logs every hit he takes for {turns:turns}, then pays {pct:share} of it back, split evenly across the party.'),
-        ("Court's Decision", 'Every {v:court_every} turns, marks a party member other than the tank and strikes 1 turn later for {dmg:court} Physical damage.', {'when': 'court'}),
     )
+    MECHS = [M("absorb", "Held for Court", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="physical", punish=(8, 15)),
+             M("slow", "Short Measure", heroic=True, every=(0, 6), first=3, at="healer", power=(0, 55), turns=(0, 4),
+               dispel="poison")]
+
+    def __init__(self, engine, boss):
+        super().__init__(engine, boss)
+        self.OWNS = self.OWNS + ("Everything Is Logged", "The Share-Out")
+
+    def atlas_names(self):
+        return ("Everything Is Logged",) + super().atlas_names()
 
     def start(self):
+        super().start()
         self.logging, self.logged, self.last_hp = 0, 0, self.boss.current_health
 
     def boss_turn(self):
-        due = self.tele_due("court")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                dealt = self.hit(t, self.set_damage(self.v("court")) // (2 if braced(t) else 1))
-                self.say(f"Court's decision: {t.name} pays ({dealt}).")
-            return True
         if self.logging:
             self.logging -= 1
             if not self.logging:
@@ -262,95 +194,41 @@ class QuartermasterNaddKell(Encounter):
                     self.say(f"The share-out: {self.boss.name} pays back what he logged, {each} to each of you.")
                 unwarn(self.engine, "logged")
                 return True
-            return False
-        if self.v("court") and not self.telegraphed("court") and self.every(self.v("court_every"), 3):
-            t = _not_tank(self)
-            if t:
-                self.telegraph("court", t, 1, f"Court's Decision on {t.name}: shield them")
-        if self.every(self.v("every"), 2):
+        elif self.every(self.v("every"), 2):
             self.logging, self.logged = self.v("turns"), 0
             self.last_hp = self.boss.current_health
             warn(self.engine, "logged", "Everything Is Logged: every hit comes back, hold the burst", self.logging)
             self.say(f"{self.boss.name} opens his ledger. Everything is logged.")
             return True
-        return False
+        return super().boss_turn()
 
     def tick(self, actor):
         if self.logging:
-            lost = max(0, self.last_hp - self.boss.current_health)
-            self.logged += lost
+            self.logged += max(0, self.last_hp - self.boss.current_health)
         self.last_hp = self.boss.current_health
+        super().tick(actor)
 
     def hint(self, out):
         if self.logging:
             out["hold"] = "attack"
-        s = self.telegraphed("court")
-        if s:
-            out["defend"].append(s["target"])
+        super().hint(out)
 
 
 @boss("Captain Ardessa Rake")
-class CaptainArdessaRake(Encounter):
-    OWNS = ("Board Them", "Twenty Years at Anchor")
-    NORMAL = {"every": 4, "board": 0.3, "anchor": 3, "cap": 6, "kit_damage": 0.8}
-    HEROIC = {"every": 4, "board": 0.5, "anchor": 7, "cap": 6, "kit_damage": 0.75}
-    ATLAS = (
-        ('Board Them', 'Every {v:every} turns, marks a party member other than the tank and crashes into them 1 turn later for {dmg:board} Physical damage.'),
-        ('Rats from the Bilge', 'From 60% health: her Hulk Rats go after a party member in the back row (the healer, on heroic) until taunted.', {'seen': ('rats come up',)}),
-        ('Twenty Years at Anchor', 'From 25% health: deals {pctp:anchor} more damage every turn, up to {v:cap} times.'),
-    )
-
-    def start(self):
-        self.years = 0
-
-    def boss_turn(self):
-        due = self.tele_due("board")
-        if due:
-            t = due["target"]
-            if t.is_alive() and t in self.allies():
-                dealt = self.hit(t, self.set_damage(self.v("board")) // (2 if braced(t) else 1))
-                self.say(f"\"Board them!\" {self.boss.name} crashes into {t.name} ({dealt}).")
-            return True
-        if self.crossed(0.6, "p2"):
-            self.phase = 2
-            self.say(f"{self.boss.name} whistles, and the hulk's rats come up out of the bilge.")
-        if self.crossed(0.25, "p3"):
-            self.phase = 3
-            self.say("\"Twenty years at anchor. I'm not giving her up now.\"")
-        if self.phase == 3:
-            self.years = min(self.v("cap"), self.years + 1)
-            self.effect_on(self.boss, "enc_anchor", f"Twenty Years at Anchor x{self.years}", 99,
-                           stat_mods={"damage_dealt_pct": self.years * self.v("anchor")}, kind="buff")
-            warn(self.engine, "anchor", f"Twenty Years at Anchor: harder every turn ({self.years})")
-        if not self.telegraphed("board") and self.every(self.v("every"), 2):
-            t = _not_tank(self)
-            if t:
-                self.telegraph("board", t, 1, f"Board Them at {t.name}: shield them")
-        return False
-
-    def tick(self, actor):
-        if self.phase < 2:
-            return
-        rats = self.kit_adds("Hulk Rat")
-        # heroic: the rats go for the healer; normal: for someone in the back row
-        h = healer_of(self.engine, self.allies()) if self.heroic else \
-            next((a for a in self.allies() if _row_of(a) == "back" and a is not healer_of(self.engine, self.allies())), None)
-        if rats and h is not None:
-            for r in rats:
-                if getattr(self.engine, "_aggro", {}).get(r) is None:
-                    self.fixate(r, h)
-            warn(self.engine, "rats", f"The rats are on {h.name}: taunt them off", None, h)
-        else:
-            unwarn(self.engine, "rats")
-
-    def hint(self, out):
-        s = self.telegraphed("board")
-        if s:
-            out["defend"].append(s["target"])
-        rats = self.kit_adds("Hulk Rat") if self.phase >= 2 else []
-        if rats:
-            out["focus"] += rats
-            out["taunt"] = rats[0]
+class CaptainArdessaRake(Patterned):
+    """Three phases. Ardessa's Curse, a countdown on someone (decurse it, or brace); from 60%, Bilge Rot, a sickness
+    from the bilge that jumps from one of the party to the next (cure the disease); from 25%, Twenty Years at Anchor,
+    harder every turn. Heroic: Broadside, one weight shared by everyone (all brace)."""
+    KIT = (0.8, 0.75)
+    PHASES = (0.6, 0.25)
+    PHASE_LINES = ("She whistles, and something comes up out of the bilge with the rats.",
+                   "\"Twenty years at anchor. I'm not giving her up now.\"")
+    MECHS = [M("doom", "Ardessa's Curse", every=(6, 5), first=2, turns=(3, 3), power=(0.7, 1.2), spill=(0.4, 0.5),
+               dispel="curse", school="shadow", punish=(8, 15)),
+             M("spread", "Bilge Rot", phase=2, every=(4, 3), first=1, power=(0.05, 0.08), dispel="disease",
+               school="nature"),
+             M("ramp", "Twenty Years at Anchor", phase=3, per=(4, 7), cap=(6, 6)),
+             M("soak", "Broadside", heroic=True, every=(0, 7), first=5, turns=(0, 2), power=(0, 2.4))]
 
 
 # ====================================================================== THE MOTHER VEIN
