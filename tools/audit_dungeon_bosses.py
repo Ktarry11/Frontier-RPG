@@ -344,6 +344,14 @@ SHADOWPINE = {
         dmg("Bone-Breaker", 324, cooldown=4)],
 }
 SHADOWPINE_LORE = {}
+RFK_LORE = {
+    "Charlga Razorflank": "Charlga Razorflank sits at the top of the Kraul on a platform of bones, in a hut of thorn and "
+        "tusk, and nothing that happens in the hill below her is a secret from her. The hill's heart is hers. The "
+        "ranger has four winters of measurements that say the thorn on that ridge grows because she wants it to, and "
+        "that it'll wither by spring once she's gone. Her totemics plant their wards around her as fast as anyone can "
+        "cut them down. When she's pressed she calls her spearhides up the hill, and at the end she tears the thorns "
+        "themselves loose.",
+}
 BFD_LORE = {
     "Aku'mai": "At the bottom of Blackfathom, under all of it, Aku'mai sleeps. The naga call it the Devourer. They call the "
         "turtle a god, and they don't call this one anything so small. Everything in the Deeps, the garrison, the "
@@ -377,10 +385,23 @@ RENAMES = {
     "akumai": {"Crushing Blow": "Devourer's Maw", "Sweeping Cleave": "Thrashing Coils", "Enrage": "Fully Awake"},
     # Scarlet Monastery (30-42): the kits were already each boss's own but for one Holy Fire too many
     "brother_corwin_ashe": {"Holy Fire": "Censer Fire"},
+    # Razorfen Kraul (25-34): seven generic moves were shared; Aggem's kit Spirit Ward read as the rule's
+    "roogug": {"Brutal Cleave": "Tusk Cleave", "Crushing Blow": "Warren Smash", "Crushing Blow II": "Second Smash",
+               "Enrage": "Roogug Angry"},
+    "blind_hunter": {"Crushing Blow": "Hunter's Haft", "Sweeping Cleave": "Blind Sweep", "Enrage": "Smells Blood",
+                     "Bone-Breaker": "Pinning Shot"},
+    "aggem_thorncurse": {"Spirit Ward": "Boar-Spirit Ward", "Thorned Lash": "Curse-Thorn Lash",
+                         "Wild Surge": "Thorncurse Surge"},
+    "earthcaller_halmgar": {"Thorned Lash": "Root Whip", "Thrashing Storm": "Dust Storm"},
+    "thornjaw_the_gorger": {"Crushing Blow": "Gorger's Bite", "Sweeping Cleave": "Thorn-Back Swipe",
+                            "Enrage": "Still Hungry", "Brutal Cleave": "Gnashing Cleave"},
+    "overlord_ramtusk": {"Crushing Blow": "Overlord's Tusks", "Enrage": "Ramtusk's Pride", "Bone-Breaker": "Hoof Stamp"},
+    "agathelos_the_raging": {"Crushing Blow": "Raging Gore", "Enrage": "Beyond Raging", "Brutal Cleave": "Tusk Rake"},
+    "charlga_razorflank": {"Thorned Lash": "Chieftain's Lash", "Thrashing Storm": "Storm of Thorns"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE}
 
 
 def tagged(kit):
