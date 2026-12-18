@@ -13,8 +13,8 @@ are heroic only (zone.heroic_boss_positions, world/zone_manager.heroic_boss_posi
 halls shut for nine hundred years, and Tunnel-Mother Krick, a Gnawer who has chewed in from below.
 
 THE RULE: RINGING STONE. The halls are cut crystal and every death rings through them: when an enemy dies, every other
-enemy in the fight takes a share of the dead one's health. Kill order matters on every trash pull, and every add that
-drops chips its boss.
+enemy in the fight takes a share of the dead one's health. Kill order matters on every trash pull, and in two boss
+fights of seven, Callow's and the Slurry's, every add that drops chips its boss (the audit, 17 Dec 2026).
 
   Shotfirer Ness Callow   Fire in the Hole: 2 turns' warning, then a blast on the fuller row (brace that row).
                           Heroic: harder and faster, and her Powder Monkeys lob charges at the back row while they live.
@@ -43,24 +43,31 @@ def _row(a):
 
 @rule("The Lapidary")
 class RingingStone(Encounter):
-    """Every fight in the Lapidary, trash included. Watches the living enemies after every turn; each one that died
-    since the last look rings the stone, and every other living enemy takes a share of its health."""
+    """Every trash fight in the Lapidary, and of the boss fights only Callow's and the Slurry's, where enemies dying is
+    part of the fight (her powder monkeys, its silt). Kyle, 17 Dec 2026: "for teaching maybe about 25-30% of the
+    fights max? I do want variety". Watches the living enemies after every turn; each one that died since the last
+    look rings the stone, and every other living enemy takes a share of its health."""
+    BOSS_FIGHTS = ("Shotfirer Ness Callow", "The Slurry")
     NORMAL = {"ring": 0.25}
     HEROIC = {"ring": 0.15}
     ATLAS_NAME = 'Ringing Stone'
     ATLAS = (
-        ('Ringing Stone', 'When an enemy dies the cut crystal rings: every other enemy in the fight takes {pct:ring} of '
-                          'the fallen one\'s health as damage.'),
+        ('Ringing Stone', 'In the halls, and in Callow\'s and the Slurry\'s fights, when an enemy dies the cut crystal '
+                          'rings: every other enemy in the fight takes {pct:ring} of the fallen one\'s health as damage.'),
     )
 
     def start(self):
         self.prev = set(self.engine.living_enemies())
         self._told = False
+        bosses = [e for e in self.engine.enemies if getattr(e, "is_boss", False)]
+        self.on = not bosses or any(b.name in self.BOSS_FIGHTS for b in bosses)
 
     def monster_turn(self, monster):
         return False
 
     def after_turn(self, actor):
+        if not self.on:
+            return
         living = set(self.engine.living_enemies())
         dead = [e for e in self.prev if e not in living]
         self.prev = living
@@ -87,7 +94,7 @@ class ShotfirerNessCallow(Encounter):
     OWNS = ('Fire in the Hole',)
     DANGERS = ("party blast",)
     NORMAL = {"every": 4, "first": 3, "turns": 2, "blast": 0.24, "monkeys": 0}
-    HEROIC = {"every": 4, "first": 2, "turns": 2, "blast": 0.5, "monkeys": 2, "monkey_hp": 0.05, "lob": 0.07, "kit_damage": 0.7}
+    HEROIC = {"every": 4, "first": 2, "turns": 2, "blast": 0.5, "monkeys": 2, "monkey_hp": 0.05, "lob": 0.07, "kit_damage": 0.5}
     ATLAS = (
         ('Fire in the Hole', 'Every {v:every} turns, after a {turns:turns} warning, a blast on whichever row holds more '
                              'of the party: {dmg:blast} Fire damage to each, halved for anyone braced or shielded.'),
@@ -209,7 +216,7 @@ class TheSlurry(Encounter):
     DANGERS = ("adds",)
     NORMAL = {"every": 5, "first": 2, "count": 2, "silt_hp": 0.05, "crawl": 3, "mend": 0.05, "grow": 0,
               "kit_health": 0.85}
-    HEROIC = {"every": 3, "first": 2, "count": 3, "silt_hp": 0.04, "crawl": 2, "mend": 0.08, "grow": 10}
+    HEROIC = {"every": 3, "first": 2, "count": 3, "silt_hp": 0.04, "crawl": 2, "mend": 0.11, "grow": 14}
     ATLAS = (
         ('Settling', 'Every {v:every} turns, sheds {v:count} Settling Silt. Each one that is still alive {turns:crawl} '
                      'later crawls back in and heals {boss} for {hp:mend}.'),
@@ -329,7 +336,7 @@ class CrewBossMaudVarrow(Encounter):
     DANGERS = ("party blast",)
     NORMAL = {"every": 6, "first": 3, "hold": 3, "share": 0.35, "bleed": 0, "seam_at": 0.3, "grit": 0.03, "crew": 0}
     HEROIC = {"every": 5, "first": 2, "hold": 3, "share": 0.55, "bleed": 0.12, "seam_at": 0.5, "grit": 0.22,
-              "crew": 2, "crew_hp": 0.07}
+              "crew": 2, "crew_hp": 0.07, "kit_damage": 0.75}
     ATLAS = (
         ('Got Your Healer', 'Every {v:every} turns, grabs a party member (the healer first) and holds them for up to '
                             '{turns:hold}: they can\'t act, and {pct:share} of the damage the party deals to {boss} '
@@ -427,7 +434,7 @@ class CrewBossMaudVarrow(Encounter):
 class TheLensWarden(Patterned):
     """Kept the halls shut for nine hundred years, and isn't about to let anyone carry the lens out. Mirror Facets:
     spells come back on their casters for two turns, then the facets are open. A heavy blow on the tank besides."""
-    KIT = (1.0, 1.15)
+    KIT = (1.0, 0.85)
     MECHS = [M("reflect", "Mirror Facets", every=(5, 4), turns=(2, 2), power=(0.1, 1.0)),
              M("blow", "Seal Strike", at="tank", turns=2, power=(0.4, 1.6), every=(6, 4), first=3,
                answer="brace or shield the tank")]

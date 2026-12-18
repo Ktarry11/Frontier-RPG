@@ -32,6 +32,7 @@ from tools import build_gilded_canopy_content as GCC  # noqa: E402
 from tools.build_return_voyage_content import (  # noqa: E402
     CREATURES, KITS, ENCOUNTERS, kit_slug, merge_json, loot_audit, dmg, dot)
 from tools.build_plaguelands_dungeons_content import stun_hit, heal, hit_with  # noqa: E402
+from tools.build_tempest_openworld import enrage  # noqa: E402
 from tools.build_white_expanse_content import build_loot  # noqa: E402
 from tools import handbuilt_lapidary as LP  # noqa: E402
 
@@ -119,9 +120,9 @@ HEAVY = {"Shotfirer Ness Callow": "Pick to the Ribs", "The Old Faceter": "Bench 
 
 
 def kit(name):
-    """Trash: the shared kit shapes. Bosses: a LEAN kit, on purpose (Kyle, 17 Dec 2026, on one-note dungeons): a basic
-    attack, one heavier hit and the boss's one signature danger, not the generic boss kit's heavy hit, area hit, stun,
-    lingering damage and last stand that every boss in the game otherwise carries. The script makes the fight."""
+    """Trash: the shared kit shapes. Bosses: their own full kit (Kyle, 17 Dec 2026, on the audit: "dont make bosses
+    boring. Each dungeon should be memorable!"): a basic attack, a heavier hit, the signature danger, a move that's
+    theirs, and a desperation move late in the fight. Built lean first; no two bosses share a move."""
     if not ROSTER[name][3]:
         saved = GCC.ALL
         GCC.ALL = {n: r[:9] for n, r in ROSTER.items()}
@@ -135,15 +136,30 @@ def kit(name):
     k = [dmg(ROSTER[name][8][0], int(b * 1.25), school=s), dmg(HEAVY[name], int(b * 1.6), cooldown=3, school=s)]
     # one dangerous thing each, and no two the same kind (the script carries the fight's mechanic)
     extra = {
-        "Shotfirer Ness Callow": [stun_hit("Concussion Charge", int(b * 0.6), cooldown=7, school="fire")],
-        "The Old Faceter": [dmg("Spray of Grit", int(b * 0.9), cooldown=5, school="physical", is_aoe=True)],
-        "The Slurry": [hit_with("Undertow", int(b * 0.7), {"haste": -12}, 3, school="nature", cooldown=5)],
+        "Shotfirer Ness Callow": [stun_hit("Concussion Charge", int(b * 0.6), cooldown=7, school="fire"),
+                                  dot("Burning Fuse", int(b * 0.25), 5, 3, school="fire", dispel_type="magic"),
+                                  enrage("One Last Charge", int(b * 0.2), "fire")],
+        "The Old Faceter": [dmg("Spray of Grit", int(b * 0.9), cooldown=5, school="physical", is_aoe=True),
+                            hit_with("Grit in the Eyes", int(b * 0.6), {"hit_chance": -15}, 2, school="physical",
+                                     cooldown=6),
+                            enrage("Overdriven", int(b * 0.2))],
+        "The Slurry": [hit_with("Undertow", int(b * 0.7), {"haste": -12}, 3, school="nature", cooldown=5),
+                       dot("Clinging Silt", int(b * 0.25), 5, 3, school="nature", dispel_type="disease"),
+                       enrage("Swollen with Silt", int(b * 0.2), "nature")],
         "Glass-Singer Ilsa Moor": [hit_with("Shrill", int(b * 0.6), {"hit_chance_spell": -20}, 2, school="arcane",
-                                            cooldown=6)],
+                                            cooldown=6),
+                                   dmg("Shattering Chorus", int(b * 0.7), cooldown=6, school="arcane", is_aoe=True),
+                                   dot("Lingering Note", int(b * 0.25), 5, 3, school="arcane", dispel_type="magic")],
         "Crew-Boss Maud Varrow": [stun_hit("Shove", int(b * 0.7), cooldown=7, school="physical"),
-                                  heal("Crew-Boss's Grit", int(b * 0.8), cooldown=9, school="physical")],
-        "The Lens-Warden": [dmg("Refraction", int(b * 1.0), cooldown=5, school="arcane", is_aoe=True)],
-        "Tunnel-Mother Krick": [dot("Chew Through", int(b * 0.5), 5, 4, school="physical", dispel_type="bleed")],
+                                  heal("Crew-Boss's Grit", int(b * 0.8), cooldown=9, school="physical"),
+                                  dmg("Crew Swing", int(b * 0.7), cooldown=5, school="physical", is_aoe=True),
+                                  enrage("Varrow's Temper", int(b * 0.2))],
+        "The Lens-Warden": [dmg("Refraction", int(b * 1.0), cooldown=5, school="arcane", is_aoe=True),
+                            stun_hit("Blinding Flare", int(b * 0.6), cooldown=7, school="arcane"),
+                            enrage("Nine Hundred Years", int(b * 0.2), "arcane")],
+        "Tunnel-Mother Krick": [dot("Chew Through", int(b * 0.5), 5, 4, school="physical", dispel_type="bleed"),
+                                dmg("Thrash", int(b * 0.7), cooldown=5, school="physical", is_aoe=True),
+                                enrage("Brood Fury", int(b * 0.2))],
     }[name]
     return k + extra
 

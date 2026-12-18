@@ -980,6 +980,26 @@ warrior every fight, so they read a little differently now.
 Ash's heroic doesn't separate at any setting tried: the smart party's time on the lads costs as much as the lads cost
 a careless one. Kill-the-adds fights may be the next pattern like the tank-busters were; on the audit list.
 
+### Audited: The Lapidary (13-16), 17 Dec 2026
+
+- **The rule** (Ringing Stone) stays on every trash pull, where it's the dungeon's identity, but of the boss fights only
+  Callow's and the Slurry's ring now, the two where enemies dying is part of the fight. It used to ring in all seven.
+- **Kits**: built lean on 17 Dec (a basic, a heavier hit, one danger); each boss now has its own full kit in
+  tools/build_lapidary_content.py: a move that's theirs (Burning Fuse, Grit in the Eyes, Clinging Silt, Shattering
+  Chorus and Lingering Note, Crew Swing, Blinding Flare, Thrash) and a desperation move late in the fight. In the
+  builder, not the audit tool, because builders are rerun when art lands.
+- The fights already asked for seven different answers; heroic rows refitted, heroic kit weights eased to match.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Shotfirer Ness Callow | 12/12 / 12/12 | 0/12 / 9/12 |
+| The Old Faceter | 11/12 / 12/12 | 0/12 / 12/12 |
+| The Slurry | 10/12 / 12/12 | 0/12 / 11/12 |
+| Glass-Singer Ilsa Moor | 11/12 / 12/12 | 1/12 / 11/12 |
+| Crew-Boss Maud Varrow | 9/12 / 12/12 | 0/12 / 12/12 |
+| The Lens-Warden (heroic) | | 7/12 / 12/12 |
+| Tunnel-Mother Krick (heroic) | | 4/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

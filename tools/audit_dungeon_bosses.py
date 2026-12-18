@@ -133,8 +133,76 @@ GROTTO = {
 }
 GROTTO_LORE = {}
 
-AUDITED = {**RAGEFIRE, **GROTTO}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE}
+# ============================================================================== WAILING CAVERNS (16-24)
+# The dreaming ran in every fight; it runs in Anacondra's, Cobrahn's and Verdan's now. Four fights asked for an
+# interrupt: Mutanus keeps his only on heroic, Drowsyroot's pollen is cured (disease) and Sporeback's spores are
+# cured (poison). The kits shared Thorned Lash (four bosses), Wild Surge (four), Lightning Bolt (three), Crushing
+# Blow and Enrage (three) and Thorn Burst (two); each boss has its own now.
+WAILING = {
+    "lady_anacondra": [
+        dmg("Lightning Bolt", 157, school="nature"), dmg("Serpent's Lash", 200, cooldown=4, school="nature"),
+        heal("Fang Druid's Mending", 90, cooldown=5, school="nature"),
+        stun("Entangling Roots", 80, cooldown=6, school="nature"),
+        dict(name="Call the Broodlings", kind="summon", amount=0, cooldown=7, mana_cost=0,
+             summon={"name": "Deviate Broodling", "template": "vermin_swarm", "kit": "deviate_broodling", "count": 2,
+                     "level_offset": -2, "max_alive": 3, "max_casts": 2})],
+    "lord_cobrahn": [
+        dmg("Venom Spit", 166, school="nature"), dmg("Cobrahn's Lightning", 223, cooldown=4, school="nature"),
+        dot("Cobra's Venom", 38, 4, 4, school="nature", dispel_type="poison"),
+        dmg("Hood Flare", 110, cooldown=5, school="nature", is_aoe=True),
+        phase("Cold-Blooded", 50, school="nature"),
+        dict(name="Call the Pythons", kind="summon", amount=0, cooldown=7, mana_cost=0,
+             summon={"name": "Deviate Python", "template": "vermin_sneaky", "kit": "deviate_python", "count": 2,
+                     "level_offset": -2, "max_alive": 3, "max_casts": 2})],
+    "kresh": [
+        dmg("Shell Slam", 151), dmg("Water Jet", 209, cooldown=4, school="nature"),
+        dot("Barnacle Rend", 34, 5, 3),
+        stun("Shell Bash", 100, cooldown=6),
+        phase("Old Shell's Fury", 50)],
+    "lord_pythas": [
+        dmg("Storm Bolt", 175, school="nature"), dmg("Pythas' Wrath", 226, cooldown=4, school="nature"),
+        dmg("Slumber", 113, cooldown=5, school="nature"),
+        dmg("Thorn Burst", 166, cooldown=5, school="nature", is_aoe=True)],
+    "skum": [
+        dmg("Slam", 124), dmg("Thick Hide", 150, cooldown=3),
+        dmg("Tail Thrash", 100, cooldown=5, is_aoe=True),
+        dot("Deviate Bite", 30, 4, 3, school="nature", dispel_type="poison"),
+        phase("Bloated Rage", 50)],
+    "lord_serpentis": [
+        dmg("Fang Bolt", 182, school="nature"), dmg("Serpentis' Strike", 237, cooldown=4, school="nature"),
+        dot("Wrath of the Fang", 42, 4, 4, school="nature", dispel_type="magic"),
+        dmg("Coil of the Fang", 146, cooldown=6, school="nature"),
+        dmg("Venom Nova", 173, cooldown=5, school="nature", is_aoe=True)],
+    "verdan_the_everliving": [
+        dmg("Root Slam", 184), dmg("Skull Crack", 331, cooldown=4),
+        dmg("Stomp", 140, cooldown=3, is_aoe=True),
+        dmg("Everliving Bark", 147, cooldown=5, school="nature"),
+        phase("Everliving Wrath", 60)],
+    "mutanus_the_devourer": [
+        dmg("Maw", 207), dmg("Gnashing Teeth", 176, cooldown=6),
+        dmg("Terrifying Screech", 135, cooldown=5, school="nature"),
+        dmg("Whirlwind", 197, cooldown=5, is_aoe=True),
+        phase("Devourer's Hunger", 65)],
+    "old_hissfang": [
+        dmg("Hissing Bite", 135), dmg("Savage Rend", 230, cooldown=5),
+        dot("Venom Fangs", 32, 3, 3, school="nature", dispel_type="poison"),
+        dmg("Tail Sweep", 96, cooldown=5, is_aoe=True),
+        phase("Cornered Fury", 45)],
+    "drowsyroot_the_dreamer": [
+        dmg("Dream Thorn", 146, school="nature"), dmg("Briar Lash", 189, cooldown=4, school="nature"),
+        heal("Rootmend", 80, cooldown=5, school="nature"),
+        dot("Drowsyroot's Venom", 53, 5, 3, school="nature", dispel_type="poison"),
+        dmg("Thorn Spray", 139, cooldown=5, school="nature", is_aoe=True)],
+    "sporeback_the_bloated": [
+        dmg("Bloated Slam", 147), dmg("Gorge", 265, cooldown=4),
+        dmg("Belly Flop", 103, cooldown=5, is_aoe=True),
+        stun("Bloated Bash", 110, cooldown=6),
+        phase("Fit to Burst", 55)],
+}
+WAILING_LORE = {}
+
+AUDITED = {**RAGEFIRE, **GROTTO, **WAILING}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE}
 
 
 def tagged(kit):
