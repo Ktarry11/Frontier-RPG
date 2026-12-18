@@ -18577,7 +18577,7 @@
         "cooldown": 0,
         "mana_cost": 30,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Enveloping Dark",
@@ -18586,7 +18586,8 @@
         "cooldown": 3,
         "mana_cost": 34,
         "school": "shadow",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
         "name": "Siphon Hope",
@@ -18601,7 +18602,8 @@
           "stat_mods": {
             "intellect": -30
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Veil of the Void",
@@ -18618,18 +18620,20 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Hollowing Touch",
         "kind": "damage",
         "amount": 246,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "Void Hunger",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -18640,7 +18644,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 29
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Wave of Dread",
@@ -18650,7 +18655,7 @@
         "mana_cost": 0,
         "school": "shadow",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "groms_doomguard_sentinel": [
@@ -18837,7 +18842,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Mortal Rend",
@@ -18846,7 +18851,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
         "name": "Demoralizing Roar",
@@ -18861,7 +18867,8 @@
           "stat_mods": {
             "strength": -30
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Fel Frenzy",
@@ -18876,18 +18883,20 @@
           "stat_mods": {
             "attack_power": 42
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Fel Lash",
         "kind": "damage",
         "amount": 265,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "Overseer's Wrath",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -18898,7 +18907,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 31
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Felguard's Ward",
@@ -18911,7 +18921,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 398,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Treants",
@@ -18930,7 +18941,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "groms_lord_nightmare": [
@@ -18941,7 +18953,7 @@
         "cooldown": 0,
         "mana_cost": 40,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Eldritch Horror",
@@ -18949,7 +18961,8 @@
         "amount": 265,
         "cooldown": 3,
         "mana_cost": 55,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Void Corruption",
@@ -18964,7 +18977,8 @@
           "stat_mods": {
             "armor": -30
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Consuming Dread",
@@ -18973,18 +18987,20 @@
         "cooldown": 5,
         "mana_cost": 50,
         "school": "shadow",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Unmaking",
         "kind": "damage",
         "amount": 265,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "The Dream Turns",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -18995,7 +19011,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 32
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Nightmare's Ward",
@@ -19010,7 +19027,7 @@
           "stat_mods": {},
           "absorb": 398
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Revenants",
@@ -19029,7 +19046,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "plagued_stray": [

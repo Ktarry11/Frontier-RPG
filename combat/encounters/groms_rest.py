@@ -1,24 +1,24 @@
 """
 Grom's Rest (26-32): the fel-soaked grove where the demon blood still seeps. docs/encounter_rollout.md, batch 2.
 
-The rule: the corruption spreads. Every few boss turns fel corruption takes hold of someone, and each boss turn it stays
+The rule: the corruption spreads, in the Satyr Warlord's fight only since the 18 Dec 2026 audit. Every few boss turns fel corruption takes hold of someone, and each boss turn it stays
 it jumps to someone else as well. A magic dispel burns it out; left alone it creeps through the whole party. Grom's Rest
 teaches dispelling early, before one problem is five.
 Every heroic (level 60) adds a twist.
 
   Satyr Warlord (28)        Fel Rampage: for two turns he tears into the party at random instead of the tank; a taunt
                             ends it. Heroic: Warlord's Roar, everyone takes more damage while he rampages.
-  Void Handmaiden (29)      Siphon Hope: gathered; drains every party member and heals her (interrupt it). Heroic: Veil
-                            of the Void, a damage shield as she starts to siphon.
+  Void Handmaiden (29)      Veil of the Void: a shield, and while it holds she drains the party and heals (break it).
+                            Heroic: Siphon Hope instead, gathered (interrupt it), veiling her as she starts.
   Doomguard Sentinel (29)   Burning Ground: sets one row alight for two turns, announced (shields, heals). Heroic:
                             Infernal Plating, a shield that makes him hit harder until broken.
   Corrupted Ancient (30)    Choking Roots: roots the healer in place, unable to act, until a magic dispel. Heroic: Bark
                             of Ages, he regrows every turn the roots hold.
   Felguard Overseer (31)    Mortal Rend: a rend on the tank a turn out; unless they're braced, healing on them is halved
                             for three turns. Heroic: every treant his kit calls drives him harder.
-  Lord Nightmare (32, last) Three phases: Eldritch Horror, someone frozen in terror (a magic dispel frees them); from
-                            60%, Void Corruption on everyone, with his own revenants; from 25%, Consuming Dread, gathered
-                            on the whole party (interrupt it). Heroic: Void Corruption every three turns, and the dread lands harder.
+  Lord Nightmare (32, last) Two light phases: from 60%, Void Corruption on everyone, with his own revenants; from 25%,
+                            Consuming Dread, gathered on the whole party (interrupt it). Heroic: Eldritch Horror from the
+                            start, someone frozen in terror (a magic dispel frees them).
 """
 import random
 
@@ -28,11 +28,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_t
 
 @rule("Grom's Rest")
 class CorruptionSpreads(BossRule):
+    # the Satyr Warlord's fight only since the 18 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights
+    # max? I do want variety"): the first fight teaches the dispel, and the Corrupted Ancient's roots test it
+    ONLY = ("Satyr Warlord",)
     NORMAL = {"every": 5, "fel": 0.035, "max": 3}
     HEROIC = {"every": 5, "fel": 0.04, "max": 3}
     ATLAS_NAME = 'The Corruption Spreads'
     ATLAS = (
-        ('The Corruption Spreads', 'Magic. Every {v:every} boss turns, fel corruption seeps into a party member: {dmg:fel} Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to {v:max} carriers.', {'seen': ('Fel corruption', 'fel corruption')}),
+        ('The Corruption Spreads', "Magic. In the Satyr Warlord's fight, every {v:every} boss turns, fel corruption seeps into a party member: {dmg:fel} Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to {v:max} carriers.", {'seen': ('Fel corruption', 'fel corruption')}),
     )
 
     def boss_turn(self):
@@ -72,7 +75,7 @@ class SatyrWarlord(Encounter):
     #: what the rampage is, for tools/audit_boss_turns.py: about a fifth of a tank's health a hit, at whoever it likes
     DANGERS = ("random hits",)
     NORMAL = {"every": 4, "turns": 2, "maul": 0.218, "roar": 0}
-    HEROIC = {"every": 4, "turns": 2, "maul": 0.3, "roar": 0.25}
+    HEROIC = {"every": 4, "turns": 2, "maul": 0.55, "roar": 0.4, "kit_damage": 1.5}
     ATLAS = (
         ('Fel Rampage', 'Every {v:every} turns, rampages for {turns:turns}: each turn hits a random party member for {dmg:maul} Physical damage. A taunt drags him back.'),
         ("Warlord's Roar", 'Each rampage opens with a roar: every party member takes {pct:roar} more damage while it lasts.', {'when': 'roar', 'seen': ('Fel Rampage',)}),
@@ -126,11 +129,14 @@ class SatyrWarlord(Encounter):
 @boss("Void Handmaiden")
 class VoidHandmaiden(Encounter):
     OWNS = ("Siphon Hope", "Veil of the Void")
-    NORMAL = {"every": 4, "siphon": 0.146, "heal": 1.0, "veil": 0}
-    HEROIC = {"every": 4, "siphon": 0.14, "heal": 1.0, "veil": 0.08}
+    # on normal (the 18 Dec 2026 audit) the Veil is her fight and Siphon Hope a heroic one: Lord Nightmare's Consuming
+    # Dread asks Grom's Rest for its interrupt. Veiled, she drains everyone a little each turn until the veil breaks.
+    NORMAL = {"every": 4, "siphon": 0.146, "heal": 1.0, "veil": 0.1, "cast": False, "drip": 0.03}
+    HEROIC = {"every": 4, "siphon": 0.3, "heal": 1.0, "veil": 0.1, "cast": True, "drip": 0, "kit_damage": 1.5}
     ATLAS = (
-        ('Siphon Hope', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:siphon} Shadow damage to every party member and heals {boss} for the damage dealt.'),
-        ('Veil of the Void', 'Each Siphon Hope also veils her in a shield of {hp:veil} for 3 turns.', {'when': 'veil', 'seen': ('Siphon Hope',)}),
+        ('Siphon Hope', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:siphon} Shadow damage to every party member and heals {boss} for the damage dealt.', {'when': 'cast'}),
+        ('Veil of the Void', 'Every {v:every} turns, veils her in a shield of {hp:veil} for 3 turns. While it holds she drains {dmg:drip} Shadow damage from every party member each turn and heals for it.', {'when': 'drip', 'seen': ('Veil of the Void',)}),
+        ('Veil of the Void', 'Each Siphon Hope also veils her in a shield of {hp:veil} for 3 turns.', {'when': 'cast', 'seen': ('Siphon Hope',)}),
     )
 
     def boss_turn(self):
@@ -140,6 +146,17 @@ class VoidHandmaiden(Encounter):
             self.say(f"{self.boss.name}'s Siphon Hope drains the whole party ({total}) and feeds her.")
             unwarn(self.engine, "siphon")
             return True
+        if not self.v("cast"):
+            if self.effect(self.boss, "enc_veil_void") and getattr(self.effect(self.boss, "enc_veil_void"), "absorb", 1):
+                total = self.hit_all(self.v("drip"), "shadow")
+                self.boss.heal(int(total * self.v("heal")))
+            if self.every(self.v("every"), 2):
+                self.effect_on(self.boss, "enc_veil_void", "Veil of the Void", 3, kind="buff",
+                               absorb=int(self.boss.max_health * self.v("veil")))
+                warn(self.engine, "veil", "Veil of the Void: break it before it drains you", 3)
+                self.say(f"{self.boss.name} draws the Veil of the Void around her and starts to drink.")
+                return True
+            return False
         if not self.casting() and self.every(self.v("every"), 2):
             self.gather("Siphon Hope", window=2)
             if self.v("veil"):
@@ -152,6 +169,8 @@ class VoidHandmaiden(Encounter):
     def tick(self, actor):
         if not self.casting():
             unwarn(self.engine, "siphon")
+        if not self.effect(self.boss, "enc_veil_void"):
+            unwarn(self.engine, "veil")
 
     def hint(self, out):
         if self.casting():
@@ -162,7 +181,7 @@ class VoidHandmaiden(Encounter):
 class DoomguardSentinel(Encounter):
     OWNS = ("Burning Ground", "Infernal Plating")
     NORMAL = {"every": 4, "burn": 0.109, "turns": 2, "plating": 0}
-    HEROIC = {"every": 4, "burn": 0.12, "turns": 2, "plating": 0.12, "plated": 35}
+    HEROIC = {"every": 4, "burn": 0.25, "turns": 2, "plating": 0.12, "plated": 60, "kit_damage": 1.5}
     ATLAS = (
         ('Burning Ground', 'Every {v:every} turns, drives his blade into the ground under a row. 1 turn later it burns: {dmg:burn} Fire damage every turn for {turns:turns}.'),
         ('Infernal Plating', 'Every 6 turns, plates himself in a shield of {hp:plating}. While it holds, {boss} deals {pctp:plated} more damage.', {'when': 'plating'}),
@@ -207,7 +226,7 @@ class DoomguardSentinel(Encounter):
 class CorruptedAncient(Encounter):
     OWNS = ("Choking Roots", "Bark of Ages")
     NORMAL = {"every": 4, "turns": 2, "regrow": 0}
-    HEROIC = {"every": 5, "turns": 2, "regrow": 0.02}
+    HEROIC = {"every": 4, "turns": 3, "regrow": 0.03, "kit_damage": 1.2}
     ATLAS = (
         ('Choking Roots', 'Magic. Every {v:every} turns, roots a party member other than the tank: stunned for {turns:turns}.'),
         ('Bark of Ages', 'While anyone is rooted, {boss} heals {hp:regrow} every turn.', {'when': 'regrow'}),
@@ -243,7 +262,7 @@ class CorruptedAncient(Encounter):
 class FelguardOverseer(Encounter):
     OWNS = ("Mortal Rend",)
     NORMAL = {"every": 3, "rend": 0.273, "mortal": -50, "per_treant": 0}
-    HEROIC = {"every": 4, "rend": 0.4, "mortal": -50, "per_treant": 10}
+    HEROIC = {"every": 4, "rend": 0.6, "mortal": -60, "per_treant": 20, "kit_damage": 1.15}
     ATLAS = (
         ('Mortal Rend', 'Every {v:every} turns, swings at the tank 1 turn later: {dmg:rend} Physical damage and healing taken reduced by {pctp:mortal} for 3 turns. Half damage and no wound if they brace.'),
         ('Overseeing', 'Each Corrupted Treant alive increases the damage {boss} deals by {pctp:per_treant}.', {'when': 'per_treant'}),
@@ -287,10 +306,12 @@ class FelguardOverseer(Encounter):
 @boss("Lord Nightmare")
 class LordNightmare(Encounter):
     OWNS = ("Eldritch Horror", "Void Corruption", "Consuming Dread")
-    NORMAL = {"horror_every": 3, "void": 0.055, "void_every": 3, "dread": 0.455, "dread_every": 3}
-    HEROIC = {"horror_every": 5, "void": 0.035, "void_every": 3, "dread": 0.35, "dread_every": 3}
+    # Eldritch Horror only on heroic (the 18 Dec 2026 audit): the Ancient's roots ask for the magic dispel, so the normal
+    # fight is the two light phases, the void with its revenants and the dread
+    NORMAL = {"horror_every": 3, "void": 0.055, "void_every": 3, "dread": 0.455, "dread_every": 3, "horror": False}
+    HEROIC = {"horror_every": 5, "void": 0.06, "void_every": 3, "dread": 0.7, "dread_every": 3, "horror": True, "kit_damage": 1.15}
     ATLAS = (
-        ('Eldritch Horror', 'Magic. Every {v:horror_every} turns, a party member other than the tank sees something in his face: stunned for 2 turns.', {'seen': ("can't move",)}),
+        ('Eldritch Horror', 'Magic. Every {v:horror_every} turns, a party member other than the tank sees something in his face: stunned for 2 turns.', {'when': 'horror', 'seen': ("can't move",)}),
         ('Void Corruption', 'Below 60% health, every {v:void_every} turns: {dmg:void} Shadow damage to every party member every turn for 4 turns.'),
         ('Consuming Dread', 'Below 25% health, every {v:dread_every} turns: a 2-turn cast. Deals {dmg:dread} Shadow damage to every party member.'),
     )
@@ -316,7 +337,7 @@ class LordNightmare(Encounter):
                 self.effect_on(a, "enc_void_corr", "Void Corruption", 4, kind="dot",
                                potency=self.set_damage(self.v("void")), school="shadow")
             self.say("Void Corruption seeps into every one of you.")
-        if self.every(self.v("horror_every"), 2):
+        if self.v("horror") and self.every(self.v("horror_every"), 2):
             tank = tank_of(self.engine)
             t = self.pick(exclude=(tank,) if tank else ())
             if t:

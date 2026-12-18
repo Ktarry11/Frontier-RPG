@@ -8,6 +8,45 @@ system. This ledger tracks rolling it out to the other dungeons while Kyle playt
 entry here when it lands: its rule, each boss's mechanic and its answer, where the numbers live, sim results, and what's
 open.
 
+## NEEDS FIXING: the open list (kept current during the 17-18 Dec 2026 audit)
+
+Kyle: "make note of anything we might need to fix". One place for everything the dungeon audit left open; each
+dungeon's own section below has the numbers. Strike an item off here when it's fixed.
+
+**Design: the answer doesn't pay in play, so tuning can't fix it**
+- Tank answers careless tanks half give anyway (a taunt in the rotation, a defensive as a panic): Houndmaster Sable,
+  Master-at-Arms Pike, Herod, Quartermaster Ellison, Mograine, Ghamoo-ra's trample, Ashenmaw, the Satyr Warlord,
+  the Felguard Overseer, the Doomguard Sentinel (shields and heals on a row).
+- Answers that cost careful parties more time than they save: Thornjaw (holding melee through Thorn-Hide stretches
+  careful fights to 250 turns), Earthcaller Halmgar (killing the totem), Baron Perenolde (bracing at the end), Alpha
+  Fenris (decursing costs turns his curse never repays), Brunn Halloway (the levies), Loksey, Mercer and Brennan in
+  Scarlet Monastery.
+- "Hurt it to free them" removals and burst-checks, which careless parties do by simply attacking: Old Hissfang,
+  Gnash, the Breach-Queen, Gelihast, Halbrecht's glass, Ghamoo-ra's shell, the Void Handmaiden's normal Veil.
+- Verdan the Everliving: his answer is keeping a DoT on him, which every rotation does.
+- Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
+  Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
+- No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
+  Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike).
+
+**Systems**
+- The sim's careless party still keeps DoTs up and taunts in its rotation; a "careless" that drops those would read
+  the fights above better, but it would no longer be a fair picture of a careless real player. Kyle's call.
+- Scripts without OWNS (the Meridian Athenaeum) let kit moves named after a mechanic fire as ordinary hits as well.
+  Deliberate in that showcase, but worth a look.
+- A key missing from a script's HEROIC row falls back to NORMAL, so a normal-only easing (kit_health, kit_damage)
+  quietly applies on heroic too. Known cases pinned (Solenne, the Proctor, Venn); Mograine's and Whitemane's NORMAL
+  kit weights still leak into heroic as they were tuned.
+- Builders that rewrite loot when rerun: build_meridian_athenaeum_content.py (reverted by hand on 17 Dec). Don't rerun
+  blind; check others before rerunning.
+- The heroic refit undoes hand-tuning when kits haven't changed (Scarlet Monastery, 18 Dec, restored). Refit only
+  after a kit changes.
+- 15 rules without Atlas text (from before the audit).
+
+**Content**
+- Bosses whose kit summons share a mechanic's name in a script with no OWNS can double-summon (the Broodspiral Queen's
+  Guardians were one; fixed). Check as each dungeon comes up.
+
 ## Ground rules (same as the pilot)
 
 - Three layers: a dungeon **rule** from its story, a **signature** per boss from its name and kit, a **set piece** for
@@ -1358,6 +1397,29 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Magister Yvaine | 12/12 / 12/12 | 8/12 / 12/12 |
 | The Turnkey | 12/12 / 12/12 | 7/12 / 12/12 |
 | Baron Aliden Perenolde | 12/12 / 12/12 | 12/12 / 10/12 |
+
+### Audited: Grom's Rest (26-32), 18 Dec 2026
+
+- **The rule** (the corruption spreads, dispel the magic) ran in all six fights, and the Corrupted Ancient's roots and
+  Lord Nightmare's Eldritch Horror asked for the same dispel. The rule runs in the Satyr Warlord's fight now (the
+  first teaches it, the Ancient's roots test it), and Eldritch Horror is heroic only.
+- **Repeat fixed**: two interrupts (the Handmaiden's Siphon Hope, Nightmare's Consuming Dread). The Handmaiden's
+  normal fight is the Veil of the Void now: a shield, and while it holds she drains the party a little each turn and
+  heals for it (break it). Siphon Hope is her heroic. Lord Nightmare's normal fight is two light phases, the void with
+  his revenants and then the dread (interrupt). His lore no longer leads with the freezing gaze.
+- **Kits**: Shadow Rend and Dark Frenzy, shared three ways, renamed.
+- **Heroic** was trivial; heavier kits and mechanics, then the Ancient, the Overseer and Nightmare eased back.
+  **On the open list**: the Satyr Warlord (a taunt), the Doomguard Sentinel (shields and heals on the burning row),
+  the Felguard Overseer (a brace), and the Handmaiden's normal Veil, a burst check the sim reads poorly.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Satyr Warlord | 12/12 / 12/12 | 10/12 / 11/12 |
+| Void Handmaiden | 12/12 / 12/12 | 1/12 / 8/12 |
+| Doomguard Sentinel | 12/12 / 12/12 | 11/12 / 11/12 |
+| Corrupted Ancient | 12/12 / 12/12 | 5/12 / 8/12 |
+| Felguard Overseer | 12/12 / 12/12 | 11/12 / 11/12 |
+| Lord Nightmare | 12/12 / 12/12 | 6/12 / 12/12 |
 
 ## Feedback
 

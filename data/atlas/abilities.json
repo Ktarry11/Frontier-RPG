@@ -200,13 +200,13 @@
    "normal": [
     {
      "name": "The Corruption Spreads",
-     "text": "Magic. Every 5 boss turns, fel corruption seeps into a party member: 114 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
+     "text": "Magic. In the Satyr Warlord's fight, every 5 boss turns, fel corruption seeps into a party member: 114 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
     }
    ],
    "heroic": [
     {
      "name": "The Corruption Spreads",
-     "text": "Magic. Every 5 boss turns, fel corruption seeps into a party member: 180 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
+     "text": "Magic. In the Satyr Warlord's fight, every 5 boss turns, fel corruption seeps into a party member: 180 Shadow damage every turn until dispelled. Every other turn it creeps into someone new, up to 3 carriers."
     }
    ]
   },
@@ -6891,15 +6891,15 @@
   "heroic": [
    {
     "name": "Warlord's Cleave",
-    "text": "Deals 5,589 Physical damage to one party member."
+    "text": "Deals 8,384 Physical damage to one party member."
    },
    {
     "name": "Rend Flesh",
-    "text": "Deals 3,360 Physical damage to one party member every turn for 5 turns. Cooldown: 4 turns."
+    "text": "Deals 5,040 Physical damage to one party member every turn for 5 turns. Cooldown: 4 turns."
    },
    {
     "name": "Crushing Blow",
-    "text": "Deals 21,903 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 32,855 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Enrage",
@@ -6907,19 +6907,19 @@
    },
    {
     "name": "Satyr's Curse",
-    "text": "Curse. Deals 6,149 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Curse. Deals 9,224 Shadow damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Skull Crack",
-    "text": "Deals 30,177 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 45,265 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Fel Rampage",
-    "text": "Every 4 turns, rampages for 2 turns: each turn hits a random party member for 1,355 Physical damage. A taunt drags him back."
+    "text": "Every 4 turns, rampages for 2 turns: each turn hits a random party member for 2,485 Physical damage. A taunt drags him back."
    },
    {
     "name": "Warlord's Roar",
-    "text": "Each rampage opens with a roar: every party member takes 25% more damage while it lasts."
+    "text": "Each rampage opens with a roar: every party member takes 40% more damage while it lasts."
    }
   ]
  },
@@ -6934,11 +6934,11 @@
     "text": "Deals 126 Shadow damage to one party member every turn for 5 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Shadow Rend",
+    "name": "Hollowing Touch",
     "text": "Deals 812 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "Void Hunger",
     "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -6946,38 +6946,38 @@
     "text": "Deals 356 Shadow damage to every party member. Cooldown: 5 turns."
    },
    {
-    "name": "Siphon Hope",
-    "text": "Every 4 turns, a 2-turn cast. Deals 495 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
+    "name": "Veil of the Void",
+    "text": "Every 4 turns, veils her in a shield of 1,319 for 3 turns. While it holds she drains 101 Shadow damage from every party member each turn and heals for it."
    }
   ],
   "heroic": [
    {
     "name": "Void Lance",
-    "text": "Deals 1,080 Shadow damage to one party member."
+    "text": "Deals 1,621 Shadow damage to one party member."
    },
    {
     "name": "Enveloping Dark",
-    "text": "Deals 650 Shadow damage to one party member every turn for 5 turns. Cooldown: 3 turns."
+    "text": "Deals 976 Shadow damage to one party member every turn for 5 turns. Cooldown: 3 turns."
    },
    {
-    "name": "Shadow Rend",
-    "text": "Deals 4,200 Shadow damage to one party member. Cooldown: 4 turns."
+    "name": "Hollowing Touch",
+    "text": "Deals 6,301 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "Void Hunger",
     "text": "Increases attack power by 29 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Wave of Dread",
-    "text": "Deals 1,843 Shadow damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,766 Shadow damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Siphon Hope",
-    "text": "Every 4 turns, a 2-turn cast. Deals 632 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
+    "text": "Every 4 turns, a 2-turn cast. Deals 1,355 Shadow damage to every party member and heals Void Handmaiden for the damage dealt."
    },
    {
     "name": "Veil of the Void",
-    "text": "Each Siphon Hope also veils her in a shield of 10,922 for 3 turns."
+    "text": "Each Siphon Hope also veils her in a shield of 13,653 for 3 turns."
    }
   ]
  },
@@ -7007,15 +7007,15 @@
   "heroic": [
    {
     "name": "Doom Cleave",
-    "text": "Deals 1,251 Fire damage to one party member."
+    "text": "Deals 1,877 Fire damage to one party member."
    },
    {
     "name": "Crushing Stomp",
-    "text": "Deals 2,428 Physical damage to one party member. Also reduces the target's agility by 30 for 3 turns. Cooldown: 4 turns."
+    "text": "Deals 3,643 Physical damage to one party member. Also reduces the target's agility by 30 for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Searing Blast",
-    "text": "Deals 4,864 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 4 turns."
+    "text": "Deals 7,296 Fire damage to one party member. Stuns the target for 1 turn. Cooldown: 4 turns."
    },
    {
     "name": "Inferno Surge",
@@ -7023,11 +7023,11 @@
    },
    {
     "name": "Burning Ground",
-    "text": "Every 4 turns, drives his blade into the ground under a row. 1 turn later it burns: 542 Fire damage every turn for 2 turns."
+    "text": "Every 4 turns, drives his blade into the ground under a row. 1 turn later it burns: 1,129 Fire damage every turn for 2 turns."
    },
    {
     "name": "Infernal Plating",
-    "text": "Every 6 turns, plates himself in a shield of 19,008. While it holds, Doomguard Sentinel deals 35% more damage."
+    "text": "Every 6 turns, plates himself in a shield of 19,008. While it holds, Doomguard Sentinel deals 60% more damage."
    }
   ]
  },
@@ -7065,15 +7065,15 @@
   "heroic": [
    {
     "name": "Rotting Slam",
-    "text": "Deals 1,590 Physical damage to one party member."
+    "text": "Deals 1,908 Physical damage to one party member."
    },
    {
     "name": "Fel Blight",
-    "text": "Deals 957 Nature damage to one party member every turn for 5 turns. Cooldown: 3 turns."
+    "text": "Deals 1,148 Nature damage to one party member every turn for 5 turns. Cooldown: 3 turns."
    },
    {
     "name": "Thorned Lash",
-    "text": "Deals 6,199 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,439 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Wild Surge",
@@ -7081,19 +7081,19 @@
    },
    {
     "name": "Corrupted's Ward",
-    "text": "Deals 4,057 Physical damage to one party member. Shields Corrupted Ancient for 390 damage. Cooldown: 6 turns."
+    "text": "Deals 4,868 Physical damage to one party member. Shields Corrupted Ancient for 390 damage. Cooldown: 6 turns."
    },
    {
     "name": "Thorn Burst",
-    "text": "Deals 2,716 Nature damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 3,259 Nature damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Choking Roots",
-    "text": "Magic. Every 5 turns, roots a party member other than the tank: stunned for 2 turns."
+    "text": "Magic. Every 4 turns, roots a party member other than the tank: stunned for 3 turns."
    },
    {
     "name": "Bark of Ages",
-    "text": "While anyone is rooted, Corrupted Ancient heals 3,210 every turn."
+    "text": "While anyone is rooted, Corrupted Ancient heals 4,816 every turn."
    }
   ]
  },
@@ -7112,11 +7112,11 @@
     "text": "Deals 631 Shadow damage to one party member. Also increases Felguard Overseer's attack power by 42 for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Shadow Rend",
+    "name": "Fel Lash",
     "text": "Deals 1,027 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "Overseer's Wrath",
     "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -7135,22 +7135,22 @@
   "heroic": [
    {
     "name": "Overseer's Blade",
-    "text": "Deals 1,460 Physical damage to one party member."
+    "text": "Deals 1,679 Physical damage to one party member."
    },
    {
     "name": "Demoralizing Roar",
-    "text": "Deals 2,861 Shadow damage to one party member. Also reduces the target's strength by 30 for 3 turns. Cooldown: 4 turns."
+    "text": "Deals 3,290 Shadow damage to one party member. Also reduces the target's strength by 30 for 3 turns. Cooldown: 4 turns."
    },
    {
     "name": "Fel Frenzy",
-    "text": "Deals 3,532 Shadow damage to one party member. Also increases Felguard Overseer's attack power by 42 for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 4,062 Shadow damage to one party member. Also increases Felguard Overseer's attack power by 42 for 4 turns. Cooldown: 5 turns."
    },
    {
-    "name": "Shadow Rend",
-    "text": "Deals 5,744 Shadow damage to one party member. Cooldown: 4 turns."
+    "name": "Fel Lash",
+    "text": "Deals 6,606 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "Overseer's Wrath",
     "text": "Increases attack power by 31 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -7163,11 +7163,11 @@
    },
    {
     "name": "Mortal Rend",
-    "text": "Every 4 turns, swings at the tank 1 turn later: 1,807 Physical damage and healing taken reduced by 50% for 3 turns. Half damage and no wound if they brace."
+    "text": "Every 4 turns, swings at the tank 1 turn later: 2,711 Physical damage and healing taken reduced by 60% for 3 turns. Half damage and no wound if they brace."
    },
    {
     "name": "Overseeing",
-    "text": "Each Corrupted Treant alive increases the damage Felguard Overseer deals by 10%."
+    "text": "Each Corrupted Treant alive increases the damage Felguard Overseer deals by 20%."
    }
   ]
  },
@@ -7178,11 +7178,11 @@
     "text": "Deals 229 Shadow damage to one party member."
    },
    {
-    "name": "Shadow Rend",
+    "name": "Unmaking",
     "text": "Deals 894 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "The Dream Turns",
     "text": "Increases attack power by 32 for 30 turns. Used below 35% health. Once per fight."
    },
    {
@@ -7192,10 +7192,6 @@
    {
     "name": "Call the Revenants",
     "text": "Summons 2 Buried Revenants, up to 3 at once. Cooldown: 7 turns."
-   },
-   {
-    "name": "Eldritch Horror",
-    "text": "Magic. Every 3 turns, a party member other than the tank sees something in his face: stunned for 2 turns."
    },
    {
     "name": "Void Corruption",
@@ -7209,19 +7205,19 @@
   "heroic": [
    {
     "name": "Nightmare Bolt",
-    "text": "Deals 1,498 Shadow damage to one party member."
+    "text": "Deals 1,723 Shadow damage to one party member."
    },
    {
-    "name": "Shadow Rend",
-    "text": "Deals 5,837 Shadow damage to one party member. Cooldown: 4 turns."
+    "name": "Unmaking",
+    "text": "Deals 6,712 Shadow damage to one party member. Cooldown: 4 turns."
    },
    {
-    "name": "Dark Frenzy",
+    "name": "The Dream Turns",
     "text": "Increases attack power by 32 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Nightmare's Ward",
-    "text": "Deals 3,806 Physical damage to one party member. Shields Lord Nightmare for 398 damage. Cooldown: 6 turns."
+    "text": "Deals 4,377 Physical damage to one party member. Shields Lord Nightmare for 398 damage. Cooldown: 6 turns."
    },
    {
     "name": "Call the Revenants",
@@ -7233,11 +7229,11 @@
    },
    {
     "name": "Void Corruption",
-    "text": "Below 60% health, every 3 turns: 158 Shadow damage to every party member every turn for 4 turns."
+    "text": "Below 60% health, every 3 turns: 271 Shadow damage to every party member every turn for 4 turns."
    },
    {
     "name": "Consuming Dread",
-    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 1,581 Shadow damage to every party member."
+    "text": "Below 25% health, every 3 turns: a 2-turn cast. Deals 3,163 Shadow damage to every party member."
    }
   ]
  },

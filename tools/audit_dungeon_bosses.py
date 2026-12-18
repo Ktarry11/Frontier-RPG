@@ -364,6 +364,14 @@ DURNHOLDE_LORE = {
         "and all three threads run to him. He bleeds a party slowly, a cut at a time, and at the end he stops holding "
         "back. Alterac is gone. He doesn't believe it.",
 }
+GROMS_LORE = {
+    "Lord Nightmare": "At the heart of Grom's Rest there's a throne, and Lord Nightmare is what all of this has been "
+        "feeding. The satyrs, the imps, the hounds and the bindings in the eastern hall were never a garrison. They were "
+        "a household keeping something alive. The interrogator calls it an eldritch horror and admits the words are "
+        "imprecise, because the precise ones would take an hour. Its corruption seeps into everyone in reach, the dead "
+        "climb up to stand beside it, and at the end it reaches for a dread that consumes the whole party. The "
+        "interrogator's only advice is to never look straight at it.",
+}
 BFD_LORE = {
     "Aku'mai": "At the bottom of Blackfathom, under all of it, Aku'mai sleeps. The naga call it the Devourer. They call the "
         "turtle a god, and they don't call this one anything so small. Everything in the Deeps, the garrison, the "
@@ -416,10 +424,14 @@ RENAMES = {
     "houndmaster_sable": {"Crushing Blow": "Kennel Cudgel", "Enrage": "Loose the Kennels"},
     "the_turnkey": {"Crushing Blow": "Ring of Keys", "Enrage": "Lock Them All In", "Brutal Cleave": "Cell-Door Slam"},
     "baron_perenolde": {"Crushing Blow": "Baron's Riposte", "Enrage": "Alterac's Last Lord", "Brutal Cleave": "Family Blade"},
+    # Grom's Rest (26-32): Shadow Rend and Dark Frenzy were shared three ways
+    "groms_void_handmaiden": {"Shadow Rend": "Hollowing Touch", "Dark Frenzy": "Void Hunger"},
+    "groms_felguard_overseer": {"Shadow Rend": "Fel Lash", "Dark Frenzy": "Overseer's Wrath"},
+    "groms_lord_nightmare": {"Shadow Rend": "Unmaking", "Dark Frenzy": "The Dream Turns"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE, **RFK_LORE, **DURNHOLDE_LORE, **GROMS_LORE}
 
 
 def tagged(kit):
