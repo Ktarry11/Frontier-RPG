@@ -1265,6 +1265,17 @@ class PortalManager:
                 (139, 188): ("The Bastion Undercroft", 44, 4),  # down under the Fallen Bastion
                 (24, 14): ("The Hollow Nest", 44, 85),          # into the foot of the tallest spire
                 (196, 0): ("The Drydock Reach", 5, 40),         # north out of the Supply Yards to the shipyards
+                (139, 150): ("The Sundered Bastion: The Keep", 80, 6),       # in at the keep's gate
+                (131, 178): ("The Sundered Bastion: The Footings", 75, 6),   # down the stair to the footings
+            },
+            # the Sundered Bastion (tools/handbuilt_sundered_bastion.py): two wings, separate runs, each a fast exit
+            "The Sundered Bastion: The Keep": {
+                (80, 0): ("The Veyrward March", 139, 155),       # back out of the gate
+                (159, 118): ("The Veyrward March", 139, 155),    # the fast exit past the Castellan
+            },
+            "The Sundered Bastion: The Footings": {
+                (75, 0): ("The Veyrward March", 131, 183),       # back up the stair
+                (149, 128): ("The Veyrward March", 131, 183),    # the fast exit past the Engineer-Commander
             },
             "The Sallyports": {(44, 1): ("The Veyrward March", 139, 12)},
             "The Bastion Undercroft": {(44, 1): ("The Veyrward March", 139, 183)},

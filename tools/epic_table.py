@@ -679,6 +679,8 @@ FINAL_BOSSES = {
     "The Eighth Anchor": ("The Eighth Ring", 0.05),          # Aurelion's first dungeon (17 Dec 2026)
     "Lord-Keeper Aubrec Thrane": ("The Oubliette", 0.05),   # Aurelion's second, its last floor (17 Dec 2026)
     "Hierarch Cassius Morvaine": ("The Spire's Root", 0.05),   # Aurelion's pure-60 dungeon (17 Dec 2026)
+    "Castellan Odo Brevard": ("The Sundered Bastion: The Keep", 0.05),       # the March's dungeon, its Keep (17 Dec 2026)
+    "Engineer-Commander Lysander Quell": ("The Sundered Bastion: The Footings", 0.05),   # and its Footings
     "The Thirst": ("The Cistern", 0.05),
     "Thane Morrun the Unmade": ("Khaz Varun, the Black Hollow", 0.05),
     "Zar'gothrax the Unbound": ("Jaedenar", 0.05),
@@ -881,6 +883,20 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- the Sundered Bastion: the Keep (Castellan Odo Brevard, 41)
+    ("Castellan's Bastion Plate", "chest", "armor", "plate", 44, "str_physical",
+     "Brevard wore it on the wall for twenty years, and he slept in it all the season the keep was sealed.",
+     "gear_wow_chest_plate01", "Castellan Odo Brevard"),
+    ("Treads of the Last Watch", "feet", "armor", "mail", 44, "spi_healer",
+     "The boots of the garrison's last watch, who walked the keep's walls every night and called out that all was "
+     "well when it wasn't.", "gear_epic_legs_mail_1", "Castellan Odo Brevard"),
+    # ---- the Sundered Bastion: the Footings (Engineer-Commander Lysander Quell, 43)
+    ("Quell's Blasting Gloves", "hands", "armor", "cloth", 46, "int_caster",
+     "The gloves Quell wore to set the last charge under the bastion's east piers. The fingertips are scorched.",
+     "gear_epic_hands_cloth_1", "Engineer-Commander Lysander Quell"),
+    ("Footing-Cutter's Jerkin", "chest", "armor", "leather", 46, "agi_physical",
+     "Issued to the sappers who cut the footings, with the Ascendancy's mark sewn inside the collar where the wall "
+     "wouldn't see it.", "gear_wow_chest_leather_36", "Engineer-Commander Lysander Quell"),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

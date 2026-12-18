@@ -93,6 +93,14 @@
       "dungeon": "The Spire's Root",
       "chance": 0.05
     },
+    "Castellan Odo Brevard": {
+      "dungeon": "The Sundered Bastion: The Keep",
+      "chance": 0.05
+    },
+    "Engineer-Commander Lysander Quell": {
+      "dungeon": "The Sundered Bastion: The Footings",
+      "chance": 0.05
+    },
     "The Thirst": {
       "dungeon": "The Cistern",
       "chance": 0.05
@@ -16868,6 +16876,242 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_castellans_bastion_plate",
+      "name": "Castellan's Bastion Plate",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_value": 448,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_plate01",
+      "required_level": 42,
+      "sell_price": 16903,
+      "flavor_text": "Brevard wore it on the wall for twenty years, and he slept in it all the season the keep was sealed.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Castellan Odo Brevard"
+    },
+    {
+      "item_id": "epic_treads_of_the_last_watch",
+      "name": "Treads of the Last Watch",
+      "slot": "feet",
+      "item_level": 44,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 18
+      },
+      "secondary_stats": {},
+      "armor_value": 206,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_legs_mail_1",
+      "required_level": 42,
+      "sell_price": 10987,
+      "flavor_text": "The boots of the garrison's last watch, who walked the keep's walls every night and called out that all was well when it wasn't.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Castellan Odo Brevard"
+    },
+    {
+      "item_id": "epic_quells_blasting_gloves",
+      "name": "Quell's Blasting Gloves",
+      "slot": "hands",
+      "item_level": 46,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_value": 67,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hands_cloth_1",
+      "required_level": 44,
+      "sell_price": 12062,
+      "flavor_text": "The gloves Quell wore to set the last charge under the bastion's east piers. The fingertips are scorched.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Engineer-Commander Lysander Quell"
+    },
+    {
+      "item_id": "epic_footing-cutters_jerkin",
+      "name": "Footing-Cutter's Jerkin",
+      "slot": "chest",
+      "item_level": 46,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "strength": 20,
+        "agility": 20
+      },
+      "secondary_stats": {},
+      "armor_value": 195,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_leather_36",
+      "required_level": 44,
+      "sell_price": 18556,
+      "flavor_text": "Issued to the sappers who cut the footings, with the Ascendancy's mark sewn inside the collar where the wall wouldn't see it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Engineer-Commander Lysander Quell"
     }
   ]
 }

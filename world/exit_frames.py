@@ -59,6 +59,8 @@ OUT_OF = [
     (r"^The Oubliette", ["ent_exit_ae_stair_up"]),                    # Aurelion (17 Dec 2026), both floors' ways out
     (r"^The Spire's Root", ["ent_exit_crystal"]),                     # Aurelion (17 Dec 2026), its ways out
     (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
+    (r"^The Sundered Bastion: The Keep$", ["ent_exit_keep_gate"]),      # the March (17 Dec 2026)
+    (r"^The Sundered Bastion: The Footings$", ["ent_exit_stone_stairs"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
@@ -122,6 +124,8 @@ INTO = [
     (r"^The Oubliette$", ["ent_door_ae_stair_down"]),               # the houses' stair beside the Council Hall
     (r"^The Spire's Root$", ["ent_door_crystal_rift"]),             # the rift into the palace's foundations
     (r"^The Admiralty Yards: The Flagship$", ["ent_door_ship_hatch_down"]),
+    (r"^The Sundered Bastion: The Keep$", ["ent_castle_portcullis"]),   # the keep's gate on the Fallen Bastion
+    (r"^The Sundered Bastion: The Footings$", ["ent_door_stairs_down"]),  # the stair down to the footings
     (r"Golem Vault|Storm-Well", ["ent_door_kharad_vault"]),
     (r"^The Keel$|Ascendant Spire|Hanging Deep", ["ent_door_ae_stair_down"]),
     (r"Gravity Foundry", ["ent_door_foundry"]),

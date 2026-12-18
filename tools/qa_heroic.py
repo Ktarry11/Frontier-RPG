@@ -41,6 +41,34 @@ def check(ok, msg):
     return ok
 
 
+
+def _check_heroic_only(MP, z, cm, ZM, CaveSpawnManager, check):
+    """One map's heroic-only bosses: flagged, placed and spawned on a heroic run, absent on a normal one."""
+    import world.heroic as H
+    real_active = H.active
+    try:
+        extra = {n for (_x, _y, n) in z.heroic_boss_positions}
+        check(len(extra) >= 1, f"{MP.NAME} lists no heroic-only bosses")
+        unflagged = sorted(n for n in extra if not cm.creatures.get(n, {}).get("heroic_only"))
+        check(not unflagged, f"{MP.NAME}'s heroic-only bosses aren't flagged heroic_only in creatures.json "
+                             f"(a normal clear would ask for them): {unflagged}")
+        for on in (False, True):
+            H.active = lambda *a, _on=on, **k: _on
+            pos = ZM.heroic_boss_positions(z) or []
+            names = {p[2] for p in pos if len(p) == 3}
+            csm = CaveSpawnManager(cm)
+            csm.populate(z, z.region, boss_position=z.boss_position, boss_positions=pos, place_trash=False)
+            spawned = {s.creature_name for s in csm.spawns if getattr(s, "is_boss", False)}
+            if on:
+                check(extra <= names and extra <= spawned,
+                      f"a heroic run of {z.name} doesn't place its heroic-only bosses ({sorted(extra - spawned)})")
+            else:
+                check(not (extra & names) and not (extra & spawned),
+                      f"a normal run of {z.name} places heroic-only bosses ({sorted(extra & spawned)})")
+    finally:
+        H.active = real_active
+
+
 def main():
     import pygame
     pygame.init()
@@ -237,31 +265,16 @@ def main():
             for mod in ("handbuilt_lapidary", "handbuilt_founders_deep", "handbuilt_marrow_shaft",
                         "handbuilt_thunderwell", "handbuilt_vorgrun_upper", "handbuilt_vorgrun_deep",
                         "handbuilt_admiralty_slipways", "handbuilt_admiralty_flagship", "handbuilt_eighth_ring",
-                        "handbuilt_oubliette", "handbuilt_spires_root"):
+                        "handbuilt_oubliette", "handbuilt_spires_root",
+                        "handbuilt_sundered_bastion"):
                 MP = importlib.import_module(f"tools.{mod}")
-                if hasattr(MP, "FLOORS"):                 # a dungeon with floors: the floor that holds them
-                    z = next(z for z in (MP.generate_floor(f) for f in MP.FLOORS) if z.heroic_boss_positions)
+                if hasattr(MP, "FLOORS"):                 # floors or wings: every one that holds any
+                    maps = [z for z in (MP.generate_floor(f) for f in MP.FLOORS) if z.heroic_boss_positions] or \
+                        [MP.generate_floor(MP.FLOORS[0])]
                 else:
-                    z = MP.generate()
-                extra = {n for (_x, _y, n) in z.heroic_boss_positions}
-                check(len(extra) >= 1, f"{MP.NAME} lists no heroic-only bosses")
-                unflagged = sorted(n for n in extra if not cm.creatures.get(n, {}).get("heroic_only"))
-                check(not unflagged, f"{MP.NAME}'s heroic-only bosses aren't flagged heroic_only in creatures.json "
-                                     f"(a normal clear would ask for them): {unflagged}")
-                for on in (False, True):
-                    H.active = lambda *a, _on=on, **k: _on
-                    pos = ZM.heroic_boss_positions(z) or []
-                    names = {p[2] for p in pos if len(p) == 3}
-                    csm = CaveSpawnManager(cm)
-                    csm.populate(z, z.region, boss_position=z.boss_position, boss_positions=pos, place_trash=False)
-                    spawned = {s.creature_name for s in csm.spawns if getattr(s, "is_boss", False)}
-                    if on:
-                        check(extra <= names and extra <= spawned,
-                              f"a heroic run of {MP.NAME} doesn't place its heroic-only bosses "
-                              f"({sorted(extra - spawned)})")
-                    else:
-                        check(not (extra & names) and not (extra & spawned),
-                              f"a normal run of {MP.NAME} places heroic-only bosses ({sorted(extra & spawned)})")
+                    maps = [MP.generate()]
+                for z in maps:
+                    _check_heroic_only(MP, z, cm, ZM, CaveSpawnManager, check)
                 checked_heroic_only.append(MP.NAME)
         finally:
             H.active = real_active
@@ -282,3 +295,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+

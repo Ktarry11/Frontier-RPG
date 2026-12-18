@@ -31,8 +31,10 @@ B.MAPS = {
     SQ.SALLY: (None, None, ("The Veyrward March", "The Sallyports")),
     SQ.CROFT: (None, None, ("The Veyrward March", "The Bastion Undercroft")),
     SQ.NEST: (None, None, ("The Veyrward March", "The Hollow Nest")),
+    SQ.KEEP: (None, None, ("The Veyrward March", "The Sundered Bastion: The Keep")),          # 17 Dec 2026
+    SQ.FOOTINGS: (None, None, ("The Veyrward March", "The Sundered Bastion: The Footings")),
 }
-B.CAVES = {SQ.SALLY, SQ.CROFT, SQ.NEST}
+B.CAVES = {SQ.SALLY, SQ.CROFT, SQ.NEST, SQ.KEEP, SQ.FOOTINGS}
 
 
 def main():
