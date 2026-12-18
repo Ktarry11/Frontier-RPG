@@ -73763,7 +73763,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Shield Bash",
@@ -73771,7 +73771,8 @@
         "amount": 334,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Hold the Gate",
@@ -73779,7 +73780,8 @@
         "amount": 494,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Hounds on the Gate",
@@ -73788,23 +73790,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Loose the Mastiffs",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Hearthglen Mastiff",
-          "template": "beast_fast",
-          "kit": "hearthglen_mastiff",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 2,
-          "max_casts": 4
-        }
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Shield Wall",
@@ -73819,7 +73806,8 @@
           "stat_mods": {
             "armor": 500
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Crushing Shield",
@@ -73834,7 +73822,8 @@
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "None Shall Pass",
@@ -73848,7 +73837,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 152
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "huntsman_radley": [
@@ -74193,15 +74183,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "fire",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Flame Wave",
+        "name": "Mardenholde Fire",
         "kind": "damage",
         "amount": 343,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Pyroblast",
@@ -74209,7 +74200,8 @@
         "amount": 507,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Flamestrike",
@@ -74218,7 +74210,8 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "fire",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Commander's Ward",
@@ -74230,23 +74223,8 @@
         "duration": 3,
         "self_only": true,
         "stat_mods": {},
-        "absorb": 468
-      },
-      {
-        "name": "To Arms!",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "summon": {
-          "name": "Mardenholde Knight",
-          "template": "humanoid_warrior",
-          "kit": "mardenholde_knight",
-          "count": 1,
-          "level_offset": -1,
-          "max_alive": 1,
-          "max_casts": 3
-        }
+        "absorb": 468,
+        "boss_rework": "audit"
       },
       {
         "name": "Pyroblast",
@@ -74254,7 +74232,8 @@
         "amount": 780,
         "cooldown": 6,
         "mana_cost": 0,
-        "school": "fire"
+        "school": "fire",
+        "boss_rework": "audit"
       },
       {
         "name": "Muster the Yard",
@@ -74268,7 +74247,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 156
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "armsmaster_grell": [

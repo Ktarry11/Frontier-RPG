@@ -2008,6 +2008,31 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Ramstein the Gorger | 7/12 / 10/12 | 9/12 / 10/12 |
 | Baron Rivendare | 8/12 / 9/12 | 1/12 / 12/12 |
 
+### Audited: Hearthglen and Mardenholde Keep (57-60), 18 Dec 2026
+
+- **The rule** (Brand of the Heretic, a magic dispel) ran in all ten fights; it runs in Tarsen's and Marjhan's only now
+  (one a floor). No normal answer repeats on a floor.
+- **Changes**: Tarsen's hounds were a taunt (dropped); Radley's Freezing Trap was a removal broken by damage (a healing
+  absorb now); Maeve's and Grell's bleeds, only healing answered, are a vuln and Envenomed Daggers (a jumping poison);
+  Hendrick's Greater Heal cast is Holy Ward, a reflect; Lorik's Intimidating Shout is a slow on the healer (decurse);
+  Marjhan's knights, a second kill-the-adds, are dropped; Abbendis's Divine Storm moved to normal, shared by everyone,
+  and Hammer of Justice to heroic.
+- **Open**: Tarsen doesn't separate (his wall tests nothing in the sim, and the rule alone carries the fight); Maeve
+  and Pell weakly on normal. High Inquisitor Faulk (Hearthglen Fields) isn't part of this pass.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| High Protector Tarsen | 8/12 / 8/12 | 11/12 / 9/12 |
+| Huntsman Radley | 7/12 / 12/12 | 7/12 / 12/12 |
+| Chirurgeon Maeve Ostrowski | 11/12 / 9/12 | 5/12 / 11/12 |
+| High Clerist Hendrick | 8/12 / 12/12 | 3/12 / 10/12 |
+| High Protector Lorik | 7/12 / 10/12 | 4/12 / 8/12 |
+| Scarlet Commander Marjhan | 8/12 / 11/12 | 5/12 / 11/12 |
+| Armsmaster Grell | 8/12 / 10/12 | 9/12 / 11/12 |
+| Drillmaster Osric Pell | 11/12 / 10/12 | 6/12 / 10/12 |
+| High General Abbendis | 6/12 / 11/12 | 1/12 / 12/12 |
+| Grand Crusader Victor Hale | 7/12 / 11/12 | 5/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
