@@ -5461,83 +5461,13 @@
     ],
     "verdan_the_everliving": [
       {
-        "name": "Crushing Blow",
+        "name": "Root Slam",
         "kind": "damage",
         "amount": 184,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Grasping Vines",
-        "kind": "damage",
-        "amount": 118,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 2,
-          "stat_mods": {
-            "agility": -30,
-            "haste": -15
-          }
-        },
-        "_root": "A root (was agility -999 as a stand-in). Slows the target's turns instead: -30 Agility and -15% haste, 2 turns."
-      },
-      {
-        "name": "Stomp",
-        "kind": "damage",
-        "amount": 140,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Everliving Bark",
-        "kind": "damage",
-        "amount": 147,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 55
-          }
-        }
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 30
-        }
-      },
-      {
-        "name": "Verdan's Ward",
-        "kind": "damage",
-        "amount": 156,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 276
-        },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Skull Crack",
@@ -5546,43 +5476,61 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Stomp",
+        "kind": "damage",
+        "amount": 140,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Everliving Bark",
+        "kind": "damage",
+        "amount": 147,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Everliving Wrath",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 60
+        },
+        "boss_rework": "audit"
       }
     ],
     "mutanus_the_devourer": [
       {
-        "name": "Devour",
+        "name": "Maw",
         "kind": "damage",
         "amount": 207,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Thundercrack",
+        "name": "Gnashing Teeth",
         "kind": "damage",
-        "amount": 165,
-        "cooldown": 3,
+        "amount": 176,
+        "cooldown": 6,
         "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
-      },
-      {
-        "name": "Nightmare Sleep",
-        "kind": "damage",
-        "amount": 135,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "magic",
-        "rider": {
-          "effect": "debuff",
-          "duration": 2,
-          "stat_mods": {},
-          "is_stun": true
-        },
-        "authored_mechanic": "stun",
-        "_sleep": "A real stun (was attack_power -999 as a stand-in, from before monsters could stun; Kyle 26 Nov 2026: 'Likely didn't have stun mechanism when sleep ability was made'). Two turns, not three: a three-turn stun from a boss is a dead healer."
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Terrifying Screech",
@@ -5591,43 +5539,7 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "attack_power": -45,
-            "agility": -30
-          }
-        }
-      },
-      {
-        "name": "Wild Surge",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 33
-        }
-      },
-      {
-        "name": "Mutanus' Ward",
-        "kind": "damage",
-        "amount": 176,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 310
-        },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Whirlwind",
@@ -5637,7 +5549,22 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Devourer's Hunger",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 65
+        },
+        "boss_rework": "audit"
       }
     ],
     "skum": [
@@ -5648,73 +5575,52 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Lightning Nova",
+        "name": "Crackling Bite",
         "kind": "damage",
-        "amount": 146,
+        "amount": 150,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "boss_rework": "audit"
       },
       {
-        "name": "Thick Hide",
+        "name": "Tail Thrash",
         "kind": "damage",
-        "amount": 98,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 24
-          }
-        }
-      },
-      {
-        "name": "Thunder Roar",
-        "kind": "damage",
-        "amount": 80,
+        "amount": 100,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "attack_power": -35
-          }
-        }
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Deviate Bite",
+        "kind": "dot",
+        "amount": 30,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Bloated Rage",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
         "mana_cost": 0,
-        "school": "nature",
+        "school": "physical",
         "duration": 30,
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 20
-        }
-      },
-      {
-        "name": "Skum's Ward",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 4,
-        "self_only": true,
-        "stat_mods": {},
-        "absorb": 219,
-        "authored_mechanic": "shield"
+          "attack_power": 50
+        },
+        "boss_rework": "audit"
       }
     ],
     "bristleback_quilboar": [
@@ -13918,51 +13824,43 @@
         "kind": "damage",
         "amount": 157,
         "cooldown": 0,
-        "mana_cost": 24,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Healing Touch",
+        "name": "Serpent's Lash",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Fang Druid's Mending",
         "kind": "heal",
         "amount": 90,
         "cooldown": 5,
-        "mana_cost": 40,
-        "school": "nature"
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Drowsy Dream",
+        "name": "Entangling Roots",
         "kind": "damage",
-        "amount": 103,
-        "cooldown": 4,
-        "mana_cost": 30,
+        "amount": 80,
+        "cooldown": 6,
+        "mana_cost": 0,
         "school": "nature",
+        "authored_mechanic": "stun",
         "rider": {
           "effect": "debuff",
           "duration": 1,
-          "stat_mods": {
-            "agility": -30
-          },
-          "is_stun": true
+          "is_stun": true,
+          "stat_mods": {}
         },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 203,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Thrashing Storm",
-        "kind": "damage",
-        "amount": 110,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "is_aoe": true
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Broodlings",
@@ -13970,8 +13868,6 @@
         "amount": 0,
         "cooldown": 7,
         "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
         "summon": {
           "name": "Deviate Broodling",
           "template": "vermin_swarm",
@@ -13981,7 +13877,7 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "boss_rework": "audit"
       }
     ],
     "lord_cobrahn": [
@@ -13992,53 +13888,40 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
-      },
-      {
-        "name": "Poison Cloud",
-        "kind": "dot",
-        "amount": 38,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "is_aoe": true,
-        "dispel_type": "poison",
-        "authored_mechanic": "curse"
-      },
-      {
-        "name": "Serpent Form",
-        "kind": "damage",
-        "amount": 133,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 48
-          }
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Cobrahn's Lightning",
         "kind": "damage",
         "amount": 223,
         "cooldown": 4,
-        "mana_cost": 30,
-        "school": "nature"
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 216,
+        "name": "Cobra's Venom",
+        "kind": "dot",
+        "amount": 38,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "duration": 4,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Hood Flare",
+        "kind": "damage",
+        "amount": 110,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Cold-Blooded",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -14048,8 +13931,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 28
-        }
+          "attack_power": 50
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Pythons",
@@ -14057,8 +13941,6 @@
         "amount": 0,
         "cooldown": 7,
         "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
         "summon": {
           "name": "Deviate Python",
           "template": "vermin_sneaky",
@@ -14068,7 +13950,7 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "boss_rework": "audit"
       }
     ],
     "kresh": [
@@ -14079,22 +13961,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Withdraw",
-        "kind": "damage",
-        "amount": 122,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 90
-          }
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Water Jet",
@@ -14103,13 +13970,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "is_stun": true,
-          "stat_mods": {}
-        },
-        "authored_mechanic": "stun"
+        "boss_rework": "audit"
       },
       {
         "name": "Barnacle Rend",
@@ -14118,18 +13979,27 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 3,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Shell Bash",
         "kind": "damage",
-        "amount": 198,
-        "cooldown": 4,
+        "amount": 100,
+        "cooldown": 6,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Old Shell's Fury",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -14139,67 +14009,38 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 25
-        }
+          "attack_power": 50
+        },
+        "boss_rework": "audit"
       }
     ],
     "lord_pythas": [
       {
-        "name": "Lightning Bolt",
+        "name": "Storm Bolt",
         "kind": "damage",
         "amount": 175,
         "cooldown": 0,
-        "mana_cost": 26,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Thunderclap",
+        "name": "Pythas' Wrath",
         "kind": "damage",
-        "amount": 113,
+        "amount": 226,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "attack_power": -40
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Slumber",
         "kind": "damage",
         "amount": 113,
         "cooldown": 5,
-        "mana_cost": 30,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "agility": -38
-          }
-        }
-      },
-      {
-        "name": "Healing Touch",
-        "kind": "heal",
-        "amount": 110,
-        "cooldown": 6,
-        "mana_cost": 45,
-        "school": "nature"
-      },
-      {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 226,
-        "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Thorn Burst",
@@ -14209,159 +14050,68 @@
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "lord_serpentis": [
       {
-        "name": "Lightning Bolt",
+        "name": "Fang Bolt",
         "kind": "damage",
         "amount": 182,
         "cooldown": 0,
-        "mana_cost": 26,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Serpentis' Strike",
+        "kind": "damage",
+        "amount": 237,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Wrath of the Fang",
         "kind": "dot",
         "amount": 42,
         "cooldown": 4,
-        "mana_cost": 28,
+        "mana_cost": 0,
         "school": "nature",
         "duration": 4,
-        "dispel_type": "poison",
-        "authored_mechanic": "curse"
+        "dispel_type": "magic",
+        "boss_rework": "audit"
       },
       {
-        "name": "Serpent's Gaze",
-        "kind": "damage",
-        "amount": 116,
-        "cooldown": 4,
-        "mana_cost": 28,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "armor": -42
-          }
-        }
-      },
-      {
-        "name": "Fangbound Ward",
+        "name": "Coil of the Fang",
         "kind": "damage",
         "amount": 146,
         "cooldown": 6,
         "mana_cost": 0,
         "school": "nature",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "magic_resistance": 50
-          }
-        }
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 237,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Wild Surge",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 30
-        }
-      },
-      {
-        "name": "Thorn Burst",
+        "name": "Venom Nova",
         "kind": "damage",
         "amount": 173,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "old_hissfang": [
       {
-        "name": "Crushing Coil",
+        "name": "Hissing Bite",
         "kind": "damage",
         "amount": 135,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
-      },
-      {
-        "name": "Venom Fangs",
-        "kind": "dot",
-        "amount": 32,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "nature",
-        "duration": 4
-      },
-      {
-        "name": "Hiss",
-        "kind": "damage",
-        "amount": 89,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "attack_power": -30
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 174,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
-        "kind": "damage",
-        "amount": 96,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 23
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Savage Rend",
@@ -14370,7 +14120,43 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Venom Fangs",
+        "kind": "dot",
+        "amount": 32,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Tail Sweep",
+        "kind": "damage",
+        "amount": 96,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Cornered Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 45
+        },
+        "boss_rework": "audit"
       }
     ],
     "drowsyroot_the_dreamer": [
@@ -14379,50 +14165,27 @@
         "kind": "damage",
         "amount": 146,
         "cooldown": 0,
-        "mana_cost": 24,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Lullaby",
+        "name": "Briar Lash",
         "kind": "damage",
-        "amount": 95,
+        "amount": 189,
         "cooldown": 4,
-        "mana_cost": 26,
+        "mana_cost": 0,
         "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 2,
-          "stat_mods": {},
-          "is_stun": true
-        },
-        "authored_mechanic": "stun",
-        "_sleep": "A real stun (was attack_power -999 as a stand-in, from before monsters could stun; Kyle 26 Nov 2026: 'Likely didn't have stun mechanism when sleep ability was made'). Two turns, not three: a three-turn stun from a boss is a dead healer."
+        "boss_rework": "audit"
       },
       {
         "name": "Rootmend",
         "kind": "heal",
         "amount": 80,
         "cooldown": 5,
-        "mana_cost": 36,
-        "school": "nature"
-      },
-      {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 189,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature"
-      },
-      {
-        "name": "Thrashing Storm",
-        "kind": "damage",
-        "amount": 102,
-        "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "boss_rework": "audit"
       },
       {
         "name": "Drowsyroot's Venom",
@@ -14431,19 +14194,19 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4,
+        "duration": 3,
         "dispel_type": "poison",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorn Burst",
+        "name": "Thorn Spray",
         "kind": "damage",
         "amount": 139,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "sporeback_the_bloated": [
@@ -14454,52 +14217,45 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Spore Cloud",
-        "kind": "dot",
-        "amount": 35,
+        "name": "Gorge",
+        "kind": "damage",
+        "amount": 265,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature",
-        "duration": 4,
-        "is_aoe": true
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Swell",
-        "kind": "damage",
-        "amount": 118,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 55
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 191,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
+        "name": "Belly Flop",
         "kind": "damage",
         "amount": 103,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Bloated Bash",
+        "kind": "damage",
+        "amount": 110,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Fit to Burst",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -14509,32 +14265,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 24
-        }
-      },
-      {
-        "name": "Sporeback's Ward",
-        "kind": "damage",
-        "amount": 125,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 286
+          "attack_power": 55
         },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "Savage Rend",
-        "kind": "damage",
-        "amount": 265,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "deviate_python": [
