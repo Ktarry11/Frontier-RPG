@@ -195,7 +195,16 @@ class BuildMode:
                 return self._left_down(event.pos, mods)
         elif event.type == pygame.MOUSEBUTTONUP:
             if event.button == 3:
+                start = self.panning[0] if self.panning else event.pos
                 self.panning = None
+                # a right-click that didn't drag: let go of what's in hand, or take down what's under the mouse
+                # (Kyle, 18 Dec 2026: "why is del to delete in open world but right click is in a hut?")
+                if abs(event.pos[0] - start[0]) + abs(event.pos[1] - start[1]) < 6 \
+                        and self._map_rect().collidepoint(event.pos):
+                    if self.picked:
+                        self.picked = None
+                    else:
+                        self._remove_here()
             elif event.button == 1 and self.road_stroke is not None:
                 self._finish_road()
             elif event.button == 1 and self.box_start:
@@ -369,11 +378,32 @@ class BuildMode:
     def _remove_here(self):
         uids = self._targets()
         self.builder.last_note = ""
-        n = sum(1 for u in uids if self.builder.remove(u))
+        back = {}
+        names = []
+        n = 0
+        for u in uids:
+            rec = self.builder.find(u)
+            cost = E.build_cost(rec["item"]) if rec and not rec.get("plan") else None
+            if not self.builder.remove(u):
+                continue
+            n += 1
+            names.append((C.get(rec["item"]) or {}).get("name", "it"))
+            if cost:
+                if cost.get("gold"):
+                    back["gold"] = back.get("gold", 0) + cost["gold"]
+                for g, k in (cost.get("goods") or {}).items():
+                    back[g] = back.get(g, 0) + k
+                if cost.get("fragments"):
+                    back["charted_fragment"] = back.get("charted_fragment", 0) + cost["fragments"]
         self.selected = set()
         self.moving = None
         if n:
-            self._say(f"Removed {n}. Ctrl+Z brings it back.")
+            # say what came back (Kyle, 18 Dec 2026: "goods back in bag? Should say how much")
+            got = ([f"{back.pop('gold')}g"] if back.get("gold") else []) + \
+                [f"{k} {E.GOODS[g]['name']}" for g, k in back.items()]
+            what = names[0] if n == 1 else f"{n} things"
+            self._say(f"Took down {what}" + (f", and got back {', '.join(got)}." if got else ".") +
+                      " Ctrl+Z puts it back.")
         else:
             self._say(f"Can't remove that: {self.builder.last_note}." if self.builder.last_note
                       else "Nothing to remove there.")
@@ -514,6 +544,17 @@ class BuildMode:
             elif st == "building":
                 left = (float(hover_rec["done_at"]) - W.now()) / 24.0
                 line += f": being built, {max(0.0, left):.1f} market days left"
+            else:
+                # who lives there (Kyle, 18 Dec 2026: "when we hover over a cottage it should say WHO lives there")
+                from world.town.settlers import lived_in
+                from world.town.house import is_house
+                if is_house(hover_rec, self.state):
+                    line += ": your house"
+                elif lived_in(hover_rec["uid"], self.state):
+                    from world.town.build import _residents
+                    line += f": {_residents(self.state, hover_rec['uid'])} lives here"
+                elif C.kind_of(hover_rec["item"]) in ("home", "cabin", "house"):
+                    line += ": empty, ready for someone to move in"
             self.renderer.draw_text(screen, line, (16, 14), color=(240, 230, 200))
         for key, done_at in self.state.clearing.items():
             cx, cy = map(int, key.split(","))
@@ -610,15 +651,18 @@ class BuildMode:
         # what you have
         have = (f"{self.wallet.gold()}g   Timber {self.wallet.count('town_timber')}   Stone {self.wallet.count('town_stone')}"
                 f"   Cloth {self.wallet.count('town_cloth')}   Iron {self.wallet.count('town_iron')}")
-        r.draw_text(screen, have, (p.x + 12, SCREEN_HEIGHT - 128), color=(210, 200, 170), size="small")
+        r.draw_text(screen, have, (p.x + 12, SCREEN_HEIGHT - 150), color=(210, 200, 170), size="small")
         r.draw_text(screen, f"Charted Fragments {self.wallet.count('charted_fragment')}",
-                    (p.x + 12, SCREEN_HEIGHT - 110), color=(170, 190, 230), size="small")
+                    (p.x + 12, SCREEN_HEIGHT - 133), color=(170, 190, 230), size="small")
         # the town's rank (world/town/rank.py)
         from world.town import rank as R
         rk, pts = R.rank(self.state), R.points(self.state)
         nxt = R.next_at(rk)
-        rank_line = f"Rank {rk}, {R.name(rk)}" + (f"  ({pts}/{nxt})" if nxt is not None else "")
-        r.draw_text(screen, rank_line, (p.right - 12 - r.font_small.size(rank_line)[0], SCREEN_HEIGHT - 110),
+        # "Rank 1, Claim (1/3)" read as a count of claims (Kyle, 18 Dec 2026). Claim is the rank's NAME, the numbers
+        # are points towards the next rank.
+        rank_line = f"Town rank {rk}: {R.name(rk)}" + (f", {pts} of {nxt} points to rank {rk + 1}"
+                                                       if nxt is not None else "")
+        r.draw_text(screen, r.truncate(rank_line, p.width - 24, size="small"), (p.x + 12, SCREEN_HEIGHT - 116),
                     color=(200, 225, 170), size="small")
         # what the thing in hand (or under the mouse) costs
         focus = self.picked
@@ -627,7 +671,7 @@ class BuildMode:
                 focus = iid
         if focus:
             self._draw_cost(screen, p, focus)
-        self.clear_rect = pygame.Rect(p.x + 10, SCREEN_HEIGHT - 40 + 4, 150, 30)
+        self.clear_rect = pygame.Rect(p.x + 8, SCREEN_HEIGHT - 38, 140, 32)
         from world.unmapped import plots as _PL
         _claims = _PL.claims(self.state)
         r.draw_button(screen, self.clear_rect, f"Open a plot ({_claims} left)" if _claims else
@@ -653,15 +697,40 @@ class BuildMode:
         # the list
         items = C.in_tab(self.tab, self.style, self.search)
         cols = 4
-        rows_fit = (SCREEN_HEIGHT - top - 170) // (THUMB + 22)
-        rows = (len(items) + cols - 1) // cols
-        self.scroll = max(0, min(self.scroll, max(0, rows - rows_fit)))
-        for n, it in enumerate(items[self.scroll * cols:(self.scroll + rows_fit) * cols]):
-            rect = pygame.Rect(p.x + 10 + (n % cols) * (THUMB + 12), top + (n // cols) * (THUMB + 22), THUMB, THUMB)
-            self._draw_thumb(screen, rect, it["id"])
-            name = it["name"] if len(it["name"]) <= 11 else it["name"][:10] + "."
-            r.draw_text(screen, name, (rect.x, rect.bottom + 2), color=(200, 200, 200), size="small")
-            self.item_rects.append((rect, it["id"]))
+        row_h = THUMB + 36                  # room for a name on two lines (names used to be cut at 10 letters)
+        head_h = 24
+        # the Build tab comes in groups, each under its own heading (catalog.GROUPS); other tabs are one list
+        groups = C.grouped(items) if self.tab == "buildings" and not self.search else [(None, items)]
+        rows = []                           # ("head", name) or ("items", [item, ...])
+        for g, its in groups:
+            if g:
+                rows.append(("head", g))
+            for i in range(0, len(its), cols):
+                rows.append(("items", its[i:i + cols]))
+        bottom = SCREEN_HEIGHT - 268
+        # scroll by rows, and fit as many as the space holds
+        self.scroll = max(0, min(self.scroll, max(0, len(rows) - 1)))
+        y = top
+        for kind, val in rows[self.scroll:]:
+            h = head_h if kind == "head" else row_h
+            if y + h > bottom:
+                break
+            if kind == "head":
+                r.draw_text(screen, val, (p.x + 12, y + 4), color=(225, 195, 120), size="small")
+                pygame.draw.line(screen, (90, 78, 50), (p.x + 12 + r.font_small.size(val)[0] + 8, y + 12),
+                                 (p.right - 12, y + 12), 1)
+            else:
+                for n, it in enumerate(val):
+                    rect = pygame.Rect(p.x + 10 + n * (THUMB + 12), y, THUMB, THUMB)
+                    self._draw_thumb(screen, rect, it["id"])
+                    lines = r.wrap_text(it["name"], THUMB + 10, size="small")
+                    if len(lines) > 2:
+                        lines = [lines[0], r.truncate(" ".join(lines[1:]), THUMB + 10, size="small")]
+                    for k, line in enumerate(lines):
+                        r.draw_text(screen, line, (rect.x, rect.bottom + 2 + k * 15), color=(200, 200, 200),
+                                    size="small")
+                    self.item_rects.append((rect, it["id"]))
+            y += h
         if not items:
             msg = {"furniture": "Furniture comes with interiors.", "trophies": "Trophies come from your victories."}
             r.draw_text(screen, msg.get(self.tab, "Nothing matches."), (p.x + 14, top + 10), color=(150, 150, 150))
@@ -670,15 +739,19 @@ class BuildMode:
 
     def _draw_footer(self, screen, p):
         r = self.renderer
-        hint = "Click to place. M mirror, Esc let go." if self.picked else \
-            "Click a thing to move it. Shift-drag to select."
-        r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86 - 0), color=(170, 170, 170), size="small")
-        r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   B blueprint", (p.x + 12, SCREEN_HEIGHT - 66),
+        hint = "Click to place. M mirrors, Esc lets go." if self.picked else \
+            "Click a thing to move it. Shift-drag selects several."
+        r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 98), color=(170, 170, 170), size="small")
+        # removing is the thing people couldn't find (Kyle, 18 Dec 2026): said in its own colour, and right-click
+        # removes here the same as inside a building
+        r.draw_text(screen, "Right-click or Del removes it, and its goods come back.", (p.x + 12, SCREEN_HEIGHT - 80),
+                    color=(235, 160, 120), size="small")
+        r.draw_text(screen, "Ctrl+Z undo   F star   B blueprint", (p.x + 12, SCREEN_HEIGHT - 62),
                     color=(140, 140, 140), size="small")
-        self.town_rect = pygame.Rect(self.clear_rect.right + 8, SCREEN_HEIGHT - 40 + 4, 90, 30)
-        r.draw_button(screen, self.town_rect, "Town (T)")
-        self.done_rect = pygame.Rect(SCREEN_WIDTH - 110, SCREEN_HEIGHT - 40 + 4, 96, 30)
-        r.draw_button(screen, self.done_rect, "Done (Z)")
+        self.town_rect = pygame.Rect(p.x + 154, SCREEN_HEIGHT - 38, 92, 32)
+        r.draw_button(screen, self.town_rect, "Town (T)", color=(70, 80, 120), text_color=(240, 230, 200))
+        self.done_rect = pygame.Rect(p.x + 252, SCREEN_HEIGHT - 38, 100, 32)
+        r.draw_button(screen, self.done_rect, "Done (Z)", color=(110, 85, 35), text_color=(255, 235, 180))
         self.item_rects_prev = list(self.item_rects)
 
     def _draw_road_row(self, screen, p, top):
@@ -746,7 +819,7 @@ class BuildMode:
 
     def _draw_cost(self, screen, p, iid):
         r = self.renderer
-        x0, y = p.x + 12, SCREEN_HEIGHT - 186
+        x0, y = p.x + 12, SCREEN_HEIGHT - 262
         x = x0
         parts = self._cost_parts(iid)
         for i, (text, ok) in enumerate(parts):
@@ -757,8 +830,11 @@ class BuildMode:
             r.draw_text(screen, piece, (x, y), color=(240, 215, 150) if ok else (235, 90, 80), size="small")
             x += w
         about = C.what_it_does(iid)
-        if about and y < SCREEN_HEIGHT - 150:
-            r.draw_text(screen, r.truncate(about, p.width - 24), (x0, y + 18), color=(165, 165, 175), size="small")
+        if about:
+            # wrapped, not cut off (Kyle, 18 Dec 2026: "Words are cut off in descriptions")
+            for line in r.wrap_text(about, p.width - 24, size="small")[:max(0, (SCREEN_HEIGHT - 152 - y - 18) // 16)]:
+                y += 16
+                r.draw_text(screen, line, (x0, y + 2), color=(165, 165, 175), size="small")
 
     def _cost_line(self, iid):
         it = C.get(iid)

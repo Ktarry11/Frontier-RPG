@@ -402,13 +402,16 @@ class RecruitDialogScreen(BaseScreen):
         from world.town import errands as _E
         self.errand_rects = []
         rid = self.recruit.recruit_id
-        top = self.home_button.y - 12 - len(_E.ORDER) * 42
-        panel = pygame.Rect(SCREEN_WIDTH // 2 - 330, top - 14, 660, len(_E.ORDER) * 42 + 18)
+        row = 48
+        top = self.home_button.y - 12 - len(_E.ORDER) * row
+        panel = pygame.Rect(SCREEN_WIDTH // 2 - 450, top - 14, 900, len(_E.ORDER) * row + 18)
+        hero = getattr(self.state_manager, "player", None)
+        level = int(getattr(hero, "level", 25) or 25)
         pygame.draw.rect(screen, (14, 16, 26), panel, border_radius=6)
         pygame.draw.rect(screen, (120, 100, 60), panel, 1, border_radius=6)
         for i, kind in enumerate(_E.ORDER):
             k = _E.KINDS[kind]
-            rect = pygame.Rect(panel.x + 10, top + i * 42, 300, 34)
+            rect = pygame.Rect(panel.x + 10, top + i * row, 300, 34)
             why = _E.why_not(rid, kind)
             hours = k["hours"]
             when = f"{hours:g} hours" if hours < 24 else f"{hours / 24:g} day{'s' if hours != 24 else ''}"
@@ -418,8 +421,10 @@ class RecruitDialogScreen(BaseScreen):
                 self.renderer.draw_text(screen, why, (rect.right + 14, rect.y + 7), color=(200, 140, 120))
             else:
                 self.renderer.draw_button(screen, rect, f"{k['name']} ({when})")
-                self.renderer.draw_text(screen, _E.SUMMARY[kind], (rect.right + 14, rect.y + 7),
-                                        color=(170, 170, 180))
+                lines = self.renderer.wrap_text(_E.describe(kind, level), panel.right - rect.right - 24, size="small")
+                for j, line in enumerate(lines[:2]):
+                    self.renderer.draw_text(screen, line, (rect.right + 14, rect.y + 1 + j * 17),
+                                            color=(170, 170, 180), size="small")
                 self.errand_rects.append((kind, rect))
 
     def _render_joined(self, screen):

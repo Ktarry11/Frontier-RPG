@@ -154,7 +154,9 @@ def upgrade(rec, wallet, at=None, state=None):
     old = R.frame(rec)
     trial = dict(rec, item=nxt)
     if not start(trial, wallet, now() if at is None else at):
-        return False, "You can't pay for it yet."
+        cost = upgrade_cost(rec) or {}
+        short = wallet.short(cost.get("gold", 0), cost.get("goods"), cost.get("fragments", 0)) if wallet else None
+        return False, f"You still need {short}." if short else "You can't pay for it yet."
     new = R.frame(trial)
     dx, dy = new[2] - old[2], new[3] - old[3]
     for f in range(old_floors):
