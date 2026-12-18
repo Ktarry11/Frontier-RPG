@@ -164,7 +164,7 @@ WAILING = {
         dmg("Slumber", 113, cooldown=5, school="nature"),
         dmg("Thorn Burst", 166, cooldown=5, school="nature", is_aoe=True)],
     "skum": [
-        dmg("Slam", 124), dmg("Thick Hide", 150, cooldown=3),
+        dmg("Slam", 124), dmg("Crackling Bite", 150, cooldown=3, school="nature"),
         dmg("Tail Thrash", 100, cooldown=5, is_aoe=True),
         dot("Deviate Bite", 30, 4, 3, school="nature", dispel_type="poison"),
         phase("Bloated Rage", 50)],
@@ -199,7 +199,25 @@ WAILING = {
         stun("Bloated Bash", 110, cooldown=6),
         phase("Fit to Burst", 55)],
 }
-WAILING_LORE = {}
+WAILING_LORE = {
+    "Skum": "Skum is an old thunder lizard who holds the north end of the ring, and he's simpler than the druids around "
+        "him in every way that matters. He doesn't serve the Fang and he doesn't dream. He took the north end because "
+        "it was warm and wet and nobody stopped him, and the nightmare in the water has made him bigger and louder ever "
+        "since. The storm lives in his hide now. When it's crackling, any spell thrown at him snaps straight back at "
+        "whoever threw it, and the casters who've fought him learned to wait it out.",
+    "Drowsyroot the Dreamer": "Drowsyroot the Dreamer was one of the Druids of the Fang, and of all of them he went "
+        "furthest into Naralex's dream without ever coming out. He's asleep, and he has been for years. He walks the "
+        "dark between the pools anyway, eyes shut and murmuring, and a yellow pollen drifts off him wherever he goes. "
+        "Breathe enough of it and your hands get slow and your eyes get heavy, and a healer who breathes it can't keep "
+        "anyone standing. On a bad night he sings the lullaby the dream taught him, and anyone who hears the end of it "
+        "goes down where they stand. He may think the party is only something he's dreaming.",
+    "Sporeback the Bloated": "Sporeback the Bloated is a fungal grazer that wandered into the warren's dampest hollow "
+        "and fed on the nightmare-soaked water until it couldn't stop growing. Now it barely fits the hollow. The "
+        "spores it sheds settle into whoever stands closest and fester there, and they hang in the air for hours after "
+        "a fight. When it's really angry it starts to swell with every breath, heavier and meaner the longer the fight "
+        "goes on. It doesn't belong to the Fang or to the dream. It's simply the worst thing that can happen to a "
+        "mushroom that drinks from the wrong pool.",
+}
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING}
 LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE}

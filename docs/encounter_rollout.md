@@ -1000,6 +1000,37 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | The Lens-Warden (heroic) | | 7/12 / 12/12 |
 | Tunnel-Mother Krick (heroic) | | 4/12 / 11/12 |
 
+### Audited: Wailing Caverns (19-24), 17 Dec 2026
+
+- **The rule** (the dreaming, a magic dispel) ran in all twelve fights; it runs in Anacondra's, Cobrahn's and Kresh's
+  now. It was going to be Verdan's, but his vines already ask for a magic dispel.
+- **Repeats fixed**: four fights asked for an interrupt and three for a brace. Mutanus keeps Nightmare Sleep only on
+  heroic (his normal fight is the Thundercrack race), Drowsyroot's pollen is cured (a disease stack on the healer),
+  Sporeback's spores are cured (a poison stack on the tank, with Swell as his heroic race), and Skum's roar became
+  Static Hide (spells come straight back for two turns, casters hold) with Lightning Nova as his heroic interrupt.
+- **Kits**: the bosses shared Thorned Lash, Wild Surge, Lightning Bolt, Crushing Blow, Enrage and Thorn Burst. Each
+  has its own now in tools/audit_dungeon_bosses.py (WAILING), with a desperation move late in most fights. Lore
+  rewritten for Skum, Drowsyroot and Sporeback, whose fights changed.
+- Heroic rows refitted, then Kresh, Pythas, Skum, Verdan, Mutanus, Hissfang and Sporeback hardened and Cobrahn eased.
+- **Sim-blind, on the audit list**: Kresh (top up the target), Verdan (keep a dot on him, dispel the healer) and Old
+  Hissfang (hurt him to free someone) ask for things the careless party already does (it heals, dispels and keeps its
+  dots rolling), so the sim can't tell careful from careless there. Not padded with raw damage.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Lady Anacondra | 12/12 / 12/12 | 0/12 / 12/12 |
+| Lord Cobrahn | 12/12 / 12/12 | 7/12 / 10/12 |
+| Kresh | 12/12 / 12/12 | 11/12 / 11/12 |
+| Lord Pythas | 12/12 / 12/12 | 5/12 / 10/12 |
+| Skum | 12/12 / 12/12 | 2/12 / 12/12 |
+| Lord Serpentis | 12/12 / 12/12 | 5/12 / 12/12 |
+| Verdan the Everliving | 12/12 / 12/12 | 12/12 / 12/12 |
+| Mutanus the Devourer | 12/12 / 12/12 | 8/12 / 12/12 |
+| Old Hissfang (rare) | 12/12 / 12/12 | 10/12 / 11/12 |
+| Drowsyroot the Dreamer (rare) | 12/12 / 12/12 | 0/12 / 12/12 |
+| Sporeback the Bloated (rare) | 12/12 / 12/12 | 5/12 / 12/12 |
+| The Dreamed Serpent (heroic) | | 0/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
