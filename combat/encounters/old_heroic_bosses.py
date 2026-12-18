@@ -65,10 +65,12 @@ class AshenmawMotherOfThePack(HeroicOnly):
 @boss("The Deep Mandible")
 class TheDeepMandible(HeroicOnly):
     """Mandible Sweep: a whole row at once, warned (brace that row). Carapace Wall: its guardians shield it while they
-    stand (kill them)."""
+    stand (kill them). The Hive Stirs: a soft enrage for a fight left to drag behind the wall."""
     KIT = (1.0, 1.8)
     MECHS = [M("row", "Mandible Sweep", every=(5, 4), first=2, turns=2, power=(0.2, 0.9)),
-             M("adds", "Carapace Wall", creatures=("Silithid Guardian",), guard=(-0.3, -0.3))]
+             M("adds", "Carapace Wall", creatures=("Silithid Guardian",), guard=(-0.3, -0.3)),
+             # careless parties won by stalling behind the wall (the 17 Dec 2026 audit): the hive's patience runs out
+             M("timer", "The Hive Stirs", after=(13, 13), per=(25, 25), cap=(8, 8))]
 
 
 @boss("Tidecaller Nessara")

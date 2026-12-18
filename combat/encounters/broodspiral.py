@@ -9,21 +9,26 @@ from combat.encounters import boss, rule
 from combat.encounters.base import Encounter, is_interrupt, tank_of, warn, unwarn
 
 
+#: the fights the hive clock runs in
+ONLY = ("Carapace Warden", "Mother Amberwing")
+
+
 @rule("The Broodspiral")
 class HiveWakes(Encounter):
     NORMAL = {"every": 6, "count": 1, "per_larva": 6, "larva_hp": 0.025, "larva_damage": 0.5}
     HEROIC = {"every": 4, "count": 2, "per_larva": 10, "larva_hp": 0.03, "larva_damage": 0.6}
     ATLAS_NAME = 'The Hive Wakes'
     ATLAS = (
-        ('The Hive Wakes', 'Every {v:every} boss turns, the wall splits and {v:count} Gorged Larva spill out. Each one alive increases the damage the boss deals by {pctp:per_larva}.', {'seen': ('larva',)}),
+        ('The Hive Wakes', "In the Carapace Warden's and Mother Amberwing's fights, every {v:every} boss turns, the wall splits and {v:count} Gorged Larva spill out. Each one alive increases the damage the boss deals by {pctp:per_larva}.", {'seen': ('larva',)}),
     )
 
     def __init__(self, engine, monster):
         super().__init__(engine, monster)
         # the clock runs on the fight's boss; a trash pull has no clock
         self.boss = next((e for e in engine.enemies if getattr(e, "is_boss", False)), None) or monster
-        # the Larval Broodguard's screen IS its hatching; the clock would stack a second endless brood on top
-        self.active = getattr(self.boss, "is_boss", False) and self.boss.name not in ("Larval Broodguard",)
+        # two fights of eight since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights max? I
+        # do want variety"): the Warden's and Amberwing's, where the brood is the lesson the Broodguard's screen tests
+        self.active = getattr(self.boss, "is_boss", False) and self.boss.name in ONLY
 
     def start(self):
         if self.active:
@@ -99,11 +104,12 @@ class CarapaceWarden(Encounter):
 
 @boss("The Broodkeeper")
 class Broodkeeper(Encounter):
-    NORMAL = {"every": 5, "heal": 0.12, "tender_heal": 0.02, "tender_hp": 0.05}
-    HEROIC = {"every": 4, "heal": 0.12, "tender_heal": 0.02, "tender_hp": 0.06}
+    # the Tenders only on heroic (the 17 Dec 2026 audit): the Broodguard's screen already asks the party to kill adds
+    NORMAL = {"every": 5, "heal": 0.12, "tender_heal": 0.02, "tender_hp": 0.05, "tenders": False}
+    HEROIC = {"every": 4, "heal": 0.2, "tender_heal": 0.035, "tender_hp": 0.06, "tenders": True}
     ATLAS = (
         ('Brood Mending', 'Every {v:every} turns, a 2-turn cast. Heals {boss} for {hp:heal}.'),
-        ('Brood Tenders', 'At 66% health, two Brood Tenders arrive. Each one alive heals {boss} for {hp:tender_heal} every turn.', {'seen': ('Brood Tenders',)}),
+        ('Brood Tenders', 'At 66% health, two Brood Tenders arrive. Each one alive heals {boss} for {hp:tender_heal} every turn.', {'when': 'tenders', 'seen': ('Brood Tenders',)}),
     )
 
     def boss_turn(self):
@@ -118,7 +124,7 @@ class Broodkeeper(Encounter):
             self.gather("Brood Mending", window=2)
             warn(self.engine, "mend", "Brood Mending: interrupt it", 2, self.boss)
             return True
-        if self.crossed(0.66, "tenders"):
+        if self.v("tenders") and self.crossed(0.66, "tenders"):
             self.summon("Brood Tender", 2, role="tender", hp=self.v("tender_hp"), damage=0.4)
             self.say(f"{self.boss.name} calls her Brood Tenders. While they live, they pour healing into her.")
         return False
@@ -139,7 +145,7 @@ class Broodkeeper(Encounter):
 @boss("Larval Broodguard")
 class LarvalBroodguard(Encounter):
     NORMAL = {"every": 4, "count": 2, "cut": 50, "hp": 0.025}
-    HEROIC = {"every": 4, "count": 3, "cut": 65, "hp": 0.025}
+    HEROIC = {"every": 4, "count": 2, "cut": 55, "hp": 0.025, "kit_damage": 0.92}
     ATLAS = (
         ('Larval Screen', 'Hides behind {v:count} Gorged Larva: takes {pctp:cut} less damage while any of them live. The screen returns after it has stood bare for {v:every} of its turns.', {'seen': ('writhing screen',)}),
     )
@@ -182,11 +188,14 @@ class LarvalBroodguard(Encounter):
 @boss("Broodspiral Queen")
 class BroodspiralQueen(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
-    NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6, "kit_health": 0.67}
-    HEROIC = {"screech": 5, "screech_dmg": 0.15, "guard_hp": 0.07, "guard_cut": 0.75, "frenzy": 8}
+    # the Royal Guardians only on heroic (the 17 Dec 2026 audit): the Broodguard's screen is the same answer
+    NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6, "kit_health": 0.67,
+              "guards": False}
+    HEROIC = {"screech": 5, "screech_dmg": 0.15, "guard_hp": 0.07, "guard_cut": 0.5, "frenzy": 6, "guards": True,
+              "kit_damage": 0.85}
     ATLAS = (
         ('Hivemind Screech', 'Above 60% health, every {v:screech} turns: deals {dmg:screech_dmg} Nature damage to every party member and silences them for 1 turn.'),
-        ('Royal Guardians', 'At 60% health, two Silithid Guardians close over her. While any stand, she takes {pct:guard_cut} less damage.', {'seen': ('Royal Guardians',)}),
+        ('Royal Guardians', 'At 60% health, two Silithid Guardians close over her. While any stand, she takes {pct:guard_cut} less damage.', {'when': 'guards', 'seen': ('Royal Guardians',)}),
         ('Brood Frenzy', 'Below 25% health: deals {pctp:frenzy} more damage for every boss turn.'),
     )
 
@@ -197,6 +206,9 @@ class BroodspiralQueen(Encounter):
     def boss_turn(self):
         if self.crossed(0.6, "guard"):
             self.phase = 2
+            if not self.v("guards"):
+                self.say(f"{self.boss.name} stops screeching and drops low over her brood, mandibles wide.")
+                return False
             self.summon("Silithid Guardian", 2, role="guard", hp=self.v("guard_hp"), damage=0.6)
             self.say(f"{self.boss.name} draws back into the brood! Two Royal Guardians close over her. "
                      f"While they live, she takes almost nothing.")

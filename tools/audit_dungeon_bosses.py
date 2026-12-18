@@ -252,8 +252,64 @@ WIDOW_LORE = {
         "arranging them.",
 }
 
-AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE}
+# ============================================================================== THE BROODSPIRAL (18-24)
+# The hive clock ran in every fight; it runs in the Warden's and Amberwing's now. The Broodkeeper's Tenders and the
+# Queen's Royal Guardians are heroic only, since the Broodguard's screen already asks for the adds to die. The kits
+# shared Crushing Blow (four), Enrage (four), Sweeping Cleave, Thorned Lash, Thrashing Storm and Wild Surge (two each).
+# The Queen's kit no longer calls the Guardians itself (that brought them back on normal), and the Warden's drones
+# went with the hive clock coming to her fight. The Broodkeeper's kit heal had her mechanic's name; it's her own now.
+BROOD = {
+    "carapace_warden": [
+        dmg("Chitin Slam", 157), dmg("Mandible Clamp", 203, cooldown=4),
+        dot("Rending Mandibles", 30, 4, 4),
+        dot("Carapace's Curse", 57, 5, 4, school="shadow", dispel_type="curse"),
+        dmg("Plated Sweep", 110, cooldown=5, is_aoe=True),
+        phase("Shell Splits", 40)],
+    "the_broodkeeper": [
+        dmg("Venom Bolt", 175, school="nature"), dmg("Hatching Call", 226, cooldown=4, school="nature"),
+        heal("Resin Salve", 95, cooldown=6, school="nature"),
+        dot("Caustic Cloud", 38, 4, 4, school="nature", dispel_type="poison"),
+        dmg("Egg-Burst", 124, cooldown=5, school="nature", is_aoe=True),
+        phase("Mother of the Clutch", 45, school="nature")],
+    "larval_broodguard": [
+        dmg("Acid Spit", 191, school="nature"), dmg("Venom Barrage", 250, cooldown=4, school="nature"),
+        stun("Paralytic Ichor", 125, cooldown=6, school="nature"),
+        dmg("Larval Molt", 155, cooldown=5),
+        phase("Last of the Screen", 50)],
+    "broodspiral_queen": [
+        dmg("Queen's Rend", 233), dmg("Royal Mandible", 305, cooldown=4),
+        dot("Corrosive Ichor", 47, 4, 4, school="nature", dispel_type="poison"),
+        dmg("Resin Spray", 150, cooldown=4, school="nature", is_aoe=True),
+        dmg("Hive-Shaker", 188, cooldown=5, is_aoe=True)],
+    "mother_amberwing": [
+        dmg("Amberwing Lash", 151), dmg("Egg-Mother's Rage", 198, cooldown=4),
+        dmg("Wingbeat Gale", 122, cooldown=4, school="nature", is_aoe=True),
+        dmg("Amber Sting", 143, cooldown=5, school="nature"),
+        phase("Mother's Wrath", 40)],
+    "gnash_hollow_maw": [
+        dmg("Hollow Maw", 184), dmg("Gnash Frenzy", 239, cooldown=4),
+        dot("Bone-Crunch", 35, 3, 4),
+        dmg("Thrashing Tail", 129, cooldown=5, is_aoe=True),
+        phase("Still Hungry", 50)],
+    "chitterlord_skrix": [
+        dmg("Chitter Bolt", 193, school="nature"), dmg("Corrosive Spit", 347, cooldown=5, school="nature"),
+        dot("Skrix's Swarm", 42, 3, 4, school="nature"),
+        dmg("Chitin Veil", 156, cooldown=4),
+        dmg("Buzzing Storm", 134, cooldown=5, school="nature", is_aoe=True),
+        phase("Lord of the Cloud", 45, school="nature")],
+}
+BROOD_LORE = {
+    "Broodspiral Queen": "Something massive rules the centre of the spiral, and everything down there answers to her. "
+        "That's what turns a nest into a problem. An unorganised hive eats what's near it and grows where the ground "
+        "allows, and people can live beside one for a generation if they're careful about which fields they plant. The "
+        "Broodspiral Queen has dug a spiral toward something, tended her eggs and armoured her workers against a "
+        "threat she saw coming, and nobody knows what she was expecting. Her screech goes straight through a "
+        "caster's concentration, and at the end she goes into a frenzy that grows worse for every moment it lasts. "
+        "Kill her and the hive loses its reason to keep growing.",
+}
+
+AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE}
 
 
 def tagged(kit):

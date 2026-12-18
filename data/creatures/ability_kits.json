@@ -12169,22 +12169,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Carapace Hardening",
+        "name": "Mandible Clamp",
         "kind": "damage",
-        "amount": 125,
+        "amount": 203,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 52
-          }
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Rending Mandibles",
@@ -12193,38 +12187,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 203,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
-        "kind": "damage",
-        "amount": 110,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 26
-        }
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Carapace's Curse",
@@ -12235,26 +12199,32 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Call the Drones",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
+        "name": "Plated Sweep",
+        "kind": "damage",
+        "amount": 110,
+        "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Hive Drone",
-          "template": "vermin_swarm",
-          "kit": "hive_drone",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Shell Splits",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 40
         },
-        "authored_mechanic": "summon"
+        "boss_rework": "audit"
       }
     ],
     "the_broodkeeper": [
@@ -12263,82 +12233,63 @@
         "kind": "damage",
         "amount": 175,
         "cooldown": 0,
-        "mana_cost": 28,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
-      },
-      {
-        "name": "Brood Mending",
-        "kind": "heal",
-        "amount": 95,
-        "cooldown": 6,
-        "mana_cost": 34,
-        "school": "nature"
+        "boss_rework": "audit"
       },
       {
         "name": "Hatching Call",
         "kind": "damage",
-        "amount": 138,
+        "amount": 226,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 32
-          }
-        }
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Resin Salve",
+        "kind": "heal",
+        "amount": 95,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Caustic Cloud",
         "kind": "dot",
         "amount": 38,
         "cooldown": 4,
-        "mana_cost": 30,
-        "school": "nature",
-        "duration": 4
-      },
-      {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 226,
-        "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "duration": 4,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thrashing Storm",
+        "name": "Egg-Burst",
         "kind": "damage",
         "amount": 124,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Broodkeeper's Ward",
-        "kind": "damage",
-        "amount": 149,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 339
-        },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "Venom Burst",
-        "kind": "damage",
-        "amount": 315,
-        "cooldown": 4,
+        "name": "Mother of the Clutch",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": "turns_pass"
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 45
+        },
+        "boss_rework": "audit"
       }
     ],
     "larval_broodguard": [
@@ -12349,7 +12300,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Venom Barrage",
@@ -12358,28 +12309,23 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Paralytic Ichor",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
         "rider": {
           "effect": "debuff",
           "duration": 1,
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Paralytic Ichor",
-        "kind": "damage",
-        "amount": 125,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 4,
-          "stat_mods": {
-            "agility": -30
-          }
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Larval Molt",
@@ -12388,27 +12334,22 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 5,
-          "stat_mods": {
-            "armor": 46
-          }
-        }
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Last of the Screen",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
         "mana_cost": 0,
-        "school": "nature",
+        "school": "physical",
         "duration": 30,
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 31
-        }
+          "attack_power": 50
+        },
+        "boss_rework": "audit"
       }
     ],
     "broodspiral_queen": [
@@ -12419,39 +12360,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Hivemind Screech",
+        "name": "Royal Mandible",
         "kind": "damage",
-        "amount": 150,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": -32
-          }
-        }
-      },
-      {
-        "name": "Brood Frenzy",
-        "kind": "damage",
-        "amount": 188,
+        "amount": 305,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "attack_power": 42
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
+        "boss_rework": "audit"
       },
       {
         "name": "Corrosive Ichor",
@@ -12460,48 +12378,29 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4
+        "duration": 4,
+        "dispel_type": "poison",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Resin Spray",
         "kind": "damage",
-        "amount": 305,
+        "amount": 150,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "nature",
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
+        "name": "Hive-Shaker",
+        "kind": "damage",
+        "amount": 188,
+        "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 37
-        }
-      },
-      {
-        "name": "Call the Guardians",
-        "kind": "summon",
-        "amount": 0,
-        "cooldown": 7,
-        "mana_cost": 0,
-        "school": "physical",
-        "duration": 0,
-        "summon": {
-          "name": "Silithid Guardian",
-          "template": "vermin_sneaky",
-          "kit": "silithid_guardian",
-          "count": 2,
-          "level_offset": -2,
-          "max_alive": 3,
-          "max_casts": 2
-        },
-        "authored_mechanic": "summon"
+        "is_aoe": true,
+        "boss_rework": "audit"
       }
     ],
     "mother_amberwing": [
@@ -12512,50 +12411,38 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Egg-Mother's Rage",
         "kind": "damage",
-        "amount": 122,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "attack_power": 30
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Sticky Web",
-        "kind": "damage",
-        "amount": 97,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "agility": -26
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
         "amount": 198,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Wingbeat Gale",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Amber Sting",
+        "kind": "damage",
+        "amount": 143,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Mother's Wrath",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -12565,18 +12452,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 25
-        }
-      },
-      {
-        "name": "Cleaving Sweep",
-        "kind": "damage",
-        "amount": 143,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "boss_rework": "turns_pass"
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "gnash_hollow_maw": [
@@ -12587,7 +12465,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Gnash Frenzy",
+        "kind": "damage",
+        "amount": 239,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Bone-Crunch",
@@ -12596,42 +12483,21 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
-        "name": "Gnash Frenzy",
-        "kind": "damage",
-        "amount": 147,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "attack_power": 34
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 239,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
+        "name": "Thrashing Tail",
         "kind": "damage",
         "amount": 129,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Still Hungry",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -12641,33 +12507,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 30
-        }
-      },
-      {
-        "name": "Gnash's Ward",
-        "kind": "damage",
-        "amount": 156,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 358
+          "attack_power": 50
         },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "Whirlwind",
-        "kind": "damage",
-        "amount": 175,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "chitterlord_skrix": [
@@ -12676,55 +12518,50 @@
         "kind": "damage",
         "amount": 193,
         "cooldown": 0,
-        "mana_cost": 30,
+        "mana_cost": 0,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Corrosive Spit",
+        "kind": "damage",
+        "amount": 347,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Skrix's Swarm",
         "kind": "dot",
         "amount": 42,
         "cooldown": 3,
-        "mana_cost": 28,
+        "mana_cost": 0,
         "school": "nature",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Chitin Veil",
         "kind": "damage",
         "amount": 156,
         "cooldown": 4,
-        "mana_cost": 26,
-        "school": "nature",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "magic_resistance": 40
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Thorned Lash",
-        "kind": "damage",
-        "amount": 253,
-        "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thrashing Storm",
+        "name": "Buzzing Storm",
         "kind": "damage",
         "amount": 134,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Lord of the Cloud",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -12734,17 +12571,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 31
-        }
-      },
-      {
-        "name": "Corrosive Spit",
-        "kind": "damage",
-        "amount": 347,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "nature",
-        "boss_rework": "turns_pass"
+          "attack_power": 45
+        },
+        "boss_rework": "audit"
       }
     ],
     "razorfen_spearhide": [
@@ -107365,7 +107194,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "No Extensions",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -107463,7 +107292,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "The Last Clear Night",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -107555,7 +107384,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "Closing Time",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -107645,7 +107474,7 @@
         "dispel_type": "poison"
       },
       {
-        "name": "Last Stand",
+        "name": "Out of Spec",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -107737,7 +107566,7 @@
         "dispel_type": "curse"
       },
       {
-        "name": "Last Stand",
+        "name": "Emeritus",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -108047,7 +107876,7 @@
         "dispel_type": "poison"
       },
       {
-        "name": "Last Stand",
+        "name": "Specimen Rage",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -108141,7 +107970,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "Queen at Bay",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -108243,7 +108072,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "Aperture Wide Open",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -108342,7 +108171,7 @@
         "dispel_type": "magic"
       },
       {
-        "name": "Last Stand",
+        "name": "Founder's Resolve",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
