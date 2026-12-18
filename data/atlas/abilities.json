@@ -26389,15 +26389,15 @@
    },
    {
     "name": "Tower Shield",
-    "text": "Reduces damage taken by 60% for 2 turns."
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Spear Through the Gap",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage. Each time it lands unanswered, Gate-Captain Zhaal deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Gate Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it. Each time it lands unanswered, Gate-Captain Zhaal deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
@@ -26423,11 +26423,11 @@
    },
    {
     "name": "Tower Shield",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Spear Through the Gap",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Each time it lands unanswered, Gate-Captain Zhaal deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Close the Gate",
@@ -26435,7 +26435,7 @@
    },
    {
     "name": "Gate Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, Gate-Captain Zhaal deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -26454,6 +26454,10 @@
     "text": "Deals 808 Physical damage to every party member. Cooldown: 5 turns."
    },
    {
+    "name": "Loose the Eels",
+    "text": "Summons a Pit Eel, up to 2 at once. Cooldown: 5 turns."
+   },
+   {
     "name": "Feeding Time",
     "text": "Deals 1,428 Physical damage to every party member. Cooldown: 6 turns."
    },
@@ -26466,58 +26470,62 @@
     "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Loose the Eels",
-    "text": "Each Pit Eel alive increases the damage Eelmaster Ssorvek deals by 10%."
+    "name": "Kessa Knows Your Smell",
+    "text": "Sends every Pit Eel after the healer."
    },
    {
     "name": "Hooked Rod",
-    "text": "Stacks on the tank: deals 210 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+    "text": "Stacks on the tank: deals 210 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
    },
    {
     "name": "Dragged Under",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Eelmaster Ssorvek takes 4,740 damage. Deals 210 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Eelmaster Ssorvek deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 3,563 Physical damage to one party member."
+    "text": "Deals 2,280 Physical damage to one party member."
    },
    {
     "name": "Kessa Bites",
-    "text": "Deals 9,408 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,021 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Eel Frenzy",
-    "text": "Deals 4,357 Physical damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 2,788 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Loose the Eels",
+    "text": "Summons a Pit Eel, up to 2 at once. Cooldown: 5 turns."
    },
    {
     "name": "Feeding Time",
-    "text": "Deals 7,696 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 4,924 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Coiled Crush",
-    "text": "Deals 21,372 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 13,677 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Kessa, Kill",
     "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Loose the Eels",
-    "text": "Each Pit Eel alive increases the damage Eelmaster Ssorvek deals by 15%."
-   },
-   {
-    "name": "Hooked Rod",
-    "text": "Stacks on the tank: deals 203 Physical damage every turn per stack, up to 4 stacks. Lasts 8 turns."
-   },
-   {
     "name": "Kessa Knows Your Smell",
     "text": "Sends every Pit Eel after the healer."
    },
    {
+    "name": "Hooked Rod",
+    "text": "Stacks on the tank: deals 203 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Eel-Rot",
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 2,711 Nature damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Eelmaster Ssorvek deals 12% more damage for the rest of the fight."
+   },
+   {
     "name": "Dragged Under",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Eelmaster Ssorvek takes 9,508 damage. Deals 225 Physical damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Eelmaster Ssorvek deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -26549,7 +26557,7 @@
    },
    {
     "name": "Song of the Deep Court",
-    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member. Each time it lands unanswered, Tidecaller Nyssa deals 8% more damage for the rest of the fight."
    },
    {
     "name": "A Note That Stays",
@@ -26557,7 +26565,7 @@
    },
    {
     "name": "Hush of the Court",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 1 turn."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    }
   ],
   "heroic": [
@@ -26587,7 +26595,7 @@
    },
    {
     "name": "Song of the Deep Court",
-    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member. Each time it lands unanswered, Tidecaller Nyssa deals 12% more damage for the rest of the fight."
    },
    {
     "name": "A Note That Stays",
@@ -26599,7 +26607,7 @@
    },
    {
     "name": "Hush of the Court",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    }
   ]
  },
@@ -26627,33 +26635,33 @@
    },
    {
     "name": "The Headsman's Swing",
-    "text": "Marks the tank and strikes 2 turns later for 3,502 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Coral Executioner deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Chain Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Physical damage to each party member in it. Each time it lands unanswered, the Coral Executioner deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Chained to the Block",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "After 2 turns, deals 8,406 Physical damage shared evenly across the party."
    }
   ],
   "heroic": [
    {
     "name": "Coral Axe",
-    "text": "Deals 5,584 Physical damage to one party member."
+    "text": "Deals 4,607 Physical damage to one party member."
    },
    {
     "name": "Chain Lash",
-    "text": "Deals 14,745 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 12,165 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Off With It, Hard",
-    "text": "Deals 11,725 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 9,673 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Off With It",
-    "text": "Deals 33,494 Physical damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 27,634 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Block Is Waiting",
@@ -26661,11 +26669,11 @@
    },
    {
     "name": "The Headsman's Swing",
-    "text": "Marks the tank and strikes 2 turns later for 4,293 Physical damage."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, the Coral Executioner deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Chain Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Physical damage to each party member in it. Each time it lands unanswered, the Coral Executioner deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Sentence Carried Out",
@@ -26673,7 +26681,7 @@
    },
    {
     "name": "Chained to the Block",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "After 2 turns, deals 6,959 Physical damage shared evenly across the party."
    }
   ]
  },
@@ -26705,11 +26713,11 @@
    },
    {
     "name": "Four Pearls",
-    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member. Each time it lands unanswered, Court Sorceress Ilvaree deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Sealed in a Pearl",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Court Sorceress Ilvaree takes 3,555 damage. Deals 210 Arcane damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Arcane damage. Each time it lands unanswered, Court Sorceress Ilvaree deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Pearl Burn",
@@ -26719,11 +26727,11 @@
   "heroic": [
    {
     "name": "Pearl Bolt",
-    "text": "Deals 1,323 Arcane damage to one party member."
+    "text": "Deals 661 Arcane damage to one party member."
    },
    {
     "name": "Pearl Storm",
-    "text": "Deals 1,618 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 808 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Arcane Pressure Mends",
@@ -26731,11 +26739,11 @@
    },
    {
     "name": "Every Pearl in the Library",
-    "text": "Deals 2,858 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 1,429 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Arcane Pressure",
-    "text": "Deals 7,937 Arcane damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 3,968 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Library Burns",
@@ -26743,15 +26751,15 @@
    },
    {
     "name": "Four Pearls",
-    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member. Each time it lands unanswered, Court Sorceress Ilvaree deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Sealed in a Pearl",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Court Sorceress Ilvaree takes 8,725 damage. Deals 225 Arcane damage to them every turn while held."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Arcane damage. Each time it lands unanswered, Court Sorceress Ilvaree deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Court Silence",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Pearl Burn",
@@ -26787,15 +26795,15 @@
    },
    {
     "name": "Stone Fist",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage. Stuns the target for 1 turn."
+    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage. Stuns the target for 1 turn. Each time it lands unanswered, the First Sentinel deals 8% more damage for the rest of the fight."
    },
    {
     "name": "The Old Script Burns",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,101 Arcane damage to each party member in it."
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 4,203 Arcane damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the First Sentinel deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Old Stone",
-    "text": "Reduces damage taken by 60% for 2 turns."
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    }
   ],
   "heroic": [
@@ -26825,11 +26833,11 @@
    },
    {
     "name": "Stone Fist",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Stuns the target for 1 turn."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Stuns the target for 1 turn. Each time it lands unanswered, the First Sentinel deals 12% more damage for the rest of the fight."
    },
    {
     "name": "The Old Script Burns",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Arcane damage to each party member in it."
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 2,711 Arcane damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, the First Sentinel deals 12% more damage for the rest of the fight."
    },
    {
     "name": "It Remembers Its Makers",
@@ -26837,7 +26845,7 @@
    },
    {
     "name": "Old Stone",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    }
   ]
  },
@@ -26873,33 +26881,33 @@
    },
    {
     "name": "Royal Disdain",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "After 2 turns, deals 8,406 Physical damage shared evenly across the party."
    },
    {
     "name": "Princely Riposte",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Prince Thalassar deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Attack",
-    "text": "Deals 3,660 Physical damage to one party member."
+    "text": "Deals 2,928 Physical damage to one party member."
    },
    {
     "name": "Flourish",
-    "text": "Deals 9,664 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 7,731 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Blade Dance",
-    "text": "Deals 3,949 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 3,159 Physical damage to one party member every turn for 4 turns. Cooldown: 5 turns."
    },
    {
     "name": "Royal Disdain, Hard",
-    "text": "Deals 7,685 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 6,148 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Heir to the Throne",
-    "text": "Deals 7,905 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 6,324 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Mother's Son",
@@ -26911,15 +26919,15 @@
    },
    {
     "name": "Royal Disdain",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "After 2 turns, deals 6,959 Physical damage shared evenly across the party."
    },
    {
     "name": "Too Fast to Hit",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Deals 2,033 Physical damage to the most wounded party member and heals Prince Thalassar for the damage dealt."
    },
    {
     "name": "Princely Riposte",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Prince Thalassar deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -26957,15 +26965,15 @@
   "heroic": [
    {
     "name": "Trident Strike",
-    "text": "Deals 2,081 Frost damage to one party member."
+    "text": "Deals 1,353 Frost damage to one party member."
    },
    {
     "name": "Frozen Court",
-    "text": "Deals 2,545 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,654 Frost damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Crowned in Ice",
-    "text": "Deals 12,482 Frost damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 8,115 Frost damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Trident of the Court",
