@@ -73,6 +73,12 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   checked as the audit reaches them.
 - **Sim healer triage, 18 Dec 2026.** The careful healer now heals anyone under 40% before answering a mechanic's
   dispel hint. Smart-party numbers measured before that (the audits up to the Mother Vein) may read a little low.
+- **Careful parties fall behind under heavy damage in long, add-heavy fights** (Ahn'thera, Mossjaw, the Molten
+  Serpent, the Brood Nurse). Checked 18 Dec 2026 on Mossjaw's heroic: switching off any one hint (focus, save,
+  dispel), the tank's taunt-back, or letting the smart tank brace sooner changed nothing. The smart party runs 10 to
+  15 turns longer either way. Unsolved; those bosses sit at numbers where both policies are sane.
+- **Walls test nothing in the sim**: the smart party has no "hold your burst" behaviour, and in a turn-based fight
+  holding only matters for big cooldowns, which the sim doesn't value. Needs a design decision.
 - **Playbook mechanics built** (slow, doom, vuln, absorb, spill, punish): docs/boss_mechanics_playbook.md section 5.
   Kyle, 18 Dec 2026: "Build as you add mechanics", so the rest (towers, tether, bomb, rows, Frenzy, council) get
   built when an audited boss needs one.
@@ -1918,6 +1924,36 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Rotwarden Kaz'thul | 9/12 / 11/12 | 3/12 / 11/12 |
 | Thornblight | 7/12 / 11/12 | 4/12 / 8/12 |
 | Xavras the Gloomtender | 8/12 / 12/12 | 3/12 / 12/12 |
+
+### Audited: Scholomance and the Lower Halls (57-60), 18 Dec 2026
+
+- **The rule** (Taking Notes, kill or interrupt the student) ran in all thirteen fights; it runs in Vectus's and
+  Malicia's only now (one a floor; Malicia's own students, a second kill-the-adds, are dropped). Eight bosses asked for
+  an interrupt; two do (Marduk, Malicia), plus Gandling's phases. No normal answer repeats on a floor.
+- **Changes**: Vectus is the rule and Firestorm, shared; Ras's Frozen Tomb is a healing absorb and Winter's Grip a vuln
+  (Freeze and the tomb cast repeated Kirtonos and Marduk); Krastinov's Rend Flesh, a bleed only healing answered, is a
+  vuln; Polkelt's Catalyst is shared by everyone; Alexei's Unholy Aura is a reflect and Barov Rot a jumping poison;
+  Illucia's Silence is a slow on the healer; Gandling's Shadow Portal was a removal broken by damage and is a healing
+  absorb. The kits are Classic Scholomance's and stay.
+- **Open**: Rattlegore and the Ravenian are tank-only (a careless tank braces for their blows as often as a careful
+  one); Kirtonos and Illucia separate weakly; Illucia's fight is short (about 25 turns). Lecturer Morlaine Vosk has no
+  script yet.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Kirtonos the Herald | 9/12 / 10/12 | 9/12 / 9/12 |
+| Jandice Barov | 10/12 / 11/12 | 6/12 / 12/12 |
+| Rattlegore | 7/12 / 7/12 | 9/12 / 9/12 |
+| Marduk Blackpool | 6/12 / 11/12 | 8/12 / 11/12 |
+| Vectus | 7/12 / 11/12 | 4/12 / 11/12 |
+| Ras Frostwhisper | 10/12 / 12/12 | 4/12 / 10/12 |
+| Instructor Malicia | 9/12 / 12/12 | 2/12 / 12/12 |
+| Doctor Theolen Krastinov | 10/12 / 11/12 | 8/12 / 12/12 |
+| Lorekeeper Polkelt | 8/12 / 10/12 | 6/12 / 11/12 |
+| The Ravenian | 8/12 / 9/12 | 10/12 / 8/12 |
+| Lord Alexei Barov | 10/12 / 12/12 | 7/12 / 12/12 |
+| Lady Illucia Barov | 11/12 / 9/12 | 10/12 / 12/12 |
+| Darkmaster Gandling | 6/12 / 12/12 | 3/12 / 12/12 |
 
 ## Feedback
 

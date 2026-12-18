@@ -572,6 +572,8 @@ BLOODSAIL_LORE = {
 DROPS = {
     "ironaya": ("Custodians, Wake",),
     "archaedas": ("Rise, Stewards",),
+    # Scholomance: the student rule is Malicia's class; her own students were a second kill-the-adds
+    "instructor_malicia": ("Class Is in Session",),
     # the Rotroot Deeps: Mossjaw's clan is the deeps' one kill-the-adds
     "mother_sporeheart": ("Seed the Air",),
     "rotwarden_kazthul": ("Open the Cages",),
