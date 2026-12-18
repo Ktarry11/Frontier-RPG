@@ -1,7 +1,8 @@
 """
 Shadowpine Altar (18-24, bosses 21-24): the worgen cult's moon altar. docs/encounter_rollout.md, batch 1.
 
-The rule: the Curse of Fenris. Every few boss turns the altar lays the worgen curse on someone who isn't the tank, and
+The rule: the Curse of Fenris, in Alpha Fenris's fight only since the 17 Dec 2026 audit (Tael's Moonbane still lays
+it). Every few boss turns the altar lays the worgen curse on someone who isn't the tank, and
 it stacks if it lands again. Each stack bites every turn; at three stacks the wolf takes them for a turn. A curse
 removal clears it (a mage's Remove Lesser Curse, a druid's Remove Curse). Shadowpine teaches decursing.
 Phases (Kyle, 29 Nov 2026): a 20-25 last boss gets two light ones at most. Every heroic (level 60) adds a twist.
@@ -39,11 +40,14 @@ def curse(enc, a, add=1, power=None):
 
 @rule("Shadowpine Altar")
 class CurseOfFenris(BossRule):
+    # Fenris's fight only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the fights max? I do
+    # want variety"): his howl deepens the curse, so his is the fight it belongs to. Tael's Moonbane still lays it.
+    ONLY = ("Alpha Fenris",)
     NORMAL = {"every": 5, "bite": 0.02}
     HEROIC = {"every": 4, "bite": 0.04}
     ATLAS_NAME = 'The Curse of Fenris'
     ATLAS = (
-        ('The Curse of Fenris', 'Curse. Every {v:every} boss turns, a party member other than the tank gains a stack: {dmg:bite} Shadow damage every turn per stack for 6 turns. At three stacks the wolf takes them: stunned for 1 turn.', {'seen': ('Curse of Fenris',)}),
+        ('The Curse of Fenris', "Curse. In Alpha Fenris's fight, every {v:every} boss turns, a party member other than the tank gains a stack: {dmg:bite} Shadow damage every turn per stack for 6 turns. At three stacks the wolf takes them: stunned for 1 turn.", {'seen': ('Curse of Fenris',)}),
     )
 
     def boss_turn(self):
@@ -70,7 +74,7 @@ class CurseOfFenris(BossRule):
 class BonewardenAldric(Encounter):
     OWNS = ('Grave Rot', 'Marrow Shatter')
     NORMAL = {"every": 4, "rot": -15, "cap": 4, "shatter": 0}
-    HEROIC = {"every": 3, "rot": -20, "cap": 4, "shatter": 1.2, "shatter_every": 5}
+    HEROIC = {"every": 3, "rot": -30, "cap": 4, "shatter": 2.2, "shatter_every": 4}
     ATLAS = (
         ('Grave Rot', 'Disease. Every {v:every} turns, stacks on the tank: each stack reduces healing taken by {pctp:rot}, up to {v:cap} stacks. Lasts 8 turns.'),
         ('Marrow Shatter', 'Every {v:shatter_every} turns, lifts the bone hammer over the tank and brings it down 2 turns later for {dmg:shatter} Physical damage.', {'when': 'shatter'}),
@@ -171,7 +175,7 @@ class CurseKeeperTael(Encounter):
 class AlphaFenris(Encounter):
     OWNS = ('Howl of the Curse', 'Moonfire Frenzy')
     NORMAL = {"every": 5, "frenzy": 35, "extra": 0}
-    HEROIC = {"every": 5, "frenzy": 40, "extra": 2}
+    HEROIC = {"every": 5, "frenzy": 30, "extra": 1, "kit_damage": 0.85}
     ATLAS = (
         ('Moonfire Frenzy', 'At 40% health: deals {pctp:frenzy} more damage for the rest of the fight.'),
         ('Howl of the Curse', 'Every {v:every} turns, deepens the Curse of Fenris on everyone already carrying it and calls a Moonhowl Worgen.', {'seen': ('Howl of the Curse',)}),

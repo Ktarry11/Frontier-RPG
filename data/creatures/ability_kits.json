@@ -24825,7 +24825,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Grave Rot",
@@ -24836,7 +24836,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "disease",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Warden's Ward",
@@ -24851,7 +24852,8 @@
           "stat_mods": {
             "armor": 50
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Marrow Shatter",
@@ -24860,29 +24862,17 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Ossuary Blow",
         "kind": "damage",
         "amount": 200,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
         "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 25
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Ground Slam",
@@ -24892,7 +24882,22 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
+      },
+      {
+        "name": "The Circle Leans In",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 40
+        },
+        "boss_rework": "audit"
       }
     ],
     "curse_keeper_tael": [
@@ -24901,27 +24906,26 @@
         "kind": "damage",
         "amount": 162,
         "cooldown": 0,
-        "mana_cost": 14,
+        "mana_cost": 0,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Curse of Fenris",
+        "name": "Moonstone Ache",
         "kind": "dot",
         "amount": 36,
         "cooldown": 3,
-        "mana_cost": 14,
+        "mana_cost": 0,
         "school": "shadow",
         "duration": 4,
-        "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
         "name": "Moonbane",
         "kind": "damage",
         "amount": 107,
         "cooldown": 3,
-        "mana_cost": 12,
+        "mana_cost": 0,
         "school": "shadow",
         "rider": {
           "effect": "debuff",
@@ -24929,24 +24933,37 @@
           "stat_mods": {
             "attack_power": -22
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Lunar Eruption",
         "kind": "damage",
         "amount": 132,
         "cooldown": 3,
-        "mana_cost": 12,
-        "school": "magic",
-        "is_aoe": true
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Keeper's Lash",
         "kind": "damage",
         "amount": 210,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Grave Vigil",
+        "kind": "damage",
+        "amount": 154,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Dark Frenzy",
@@ -24960,17 +24977,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 26
-        }
-      },
-      {
-        "name": "Wave of Dread",
-        "kind": "damage",
-        "amount": 154,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "shadow",
-        "is_aoe": true,
-        "boss_rework": "turns_pass"
+        },
+        "boss_rework": "audit"
       }
     ],
     "alpha_fenris": [
@@ -24981,7 +24989,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Lycan Rend",
@@ -24990,7 +24998,8 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Howl of the Curse",
@@ -25005,7 +25014,8 @@
           "stat_mods": {
             "armor": -30
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Moonfire Frenzy",
@@ -25022,29 +25032,17 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "First Bite",
         "kind": "damage",
         "amount": 233,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Enrage",
-        "kind": "buff",
-        "amount": 0,
-        "cooldown": 99,
-        "mana_cost": 0,
         "school": "physical",
-        "duration": 30,
-        "self_only": true,
-        "hp_below": 0.35,
-        "stat_mods": {
-          "attack_power": 29
-        }
+        "boss_rework": "audit"
       },
       {
         "name": "Bone-Breaker",
@@ -25053,7 +25051,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "hillsbrad_farmhand": [

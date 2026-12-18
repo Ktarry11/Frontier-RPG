@@ -308,7 +308,44 @@ BROOD_LORE = {
         "Kill her and the hive loses its reason to keep growing.",
 }
 
-AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD}
+# ============================================================================== SHADOWPINE ALTAR (21-24)
+# The Curse of Fenris ran in all three fights; it runs in Fenris's now, where his howl feeds on it. Tael's Moonbane
+# still lays it, but his answer is the interrupt. The three shared Crushing Blow and Enrage, and Tael's kit carried a
+# plain curse DoT named after the rule, which asked for decursing in a fight that's no longer about it.
+SHADOWPINE = {
+    "bonewarden_aldric": [
+        dmg("Bone Hammer", 153),
+        dict(dot("Grave Rot", 34, 3, 4, school="shadow", dispel_type="disease"), authored_mechanic="curse"),
+        dmg("Warden's Ward", 124, cooldown=4, school="shadow",
+            rider={"effect": "buff", "duration": 4, "stat_mods": {"armor": 50}}),
+        dmg("Marrow Shatter", 124, cooldown=3, is_aoe=True),
+        dmg("Ossuary Blow", 200, cooldown=4),
+        dmg("Ground Slam", 145, cooldown=5, is_aoe=True),
+        phase("The Circle Leans In", 40)],
+    "curse_keeper_tael": [
+        dmg("Curse Bolt", 162, school="shadow"),
+        dot("Moonstone Ache", 36, 3, 4, school="shadow"),
+        dmg("Moonbane", 107, cooldown=3, school="shadow",
+            rider={"effect": "debuff", "duration": 3, "stat_mods": {"attack_power": -22}}),
+        dmg("Lunar Eruption", 132, cooldown=3, school="arcane", is_aoe=True),
+        dmg("Keeper's Lash", 210, cooldown=4, school="shadow"),
+        dmg("Grave Vigil", 154, cooldown=5, school="shadow", is_aoe=True),
+        dict(name="Dark Frenzy", kind="buff", amount=0, cooldown=99, mana_cost=0, school="shadow", duration=30,
+             self_only=True, hp_below=0.35, stat_mods={"attack_power": 26})],
+    "alpha_fenris": [
+        dmg("Cursed Maw", 180),
+        dot("Lycan Rend", 39, 3, 4),
+        dmg("Howl of the Curse", 117, cooldown=3, school="shadow",
+            rider={"effect": "debuff", "duration": 3, "stat_mods": {"armor": -30}}),
+        dict(dmg("Moonfire Frenzy", 143, cooldown=4,
+                 rider={"effect": "debuff", "duration": 1, "stat_mods": {"attack_power": 32}, "is_stun": True}),
+             authored_mechanic="stun"),
+        dmg("First Bite", 233, cooldown=4),
+        dmg("Bone-Breaker", 324, cooldown=4)],
+}
+SHADOWPINE_LORE = {}
+
+AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
 LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE}
 
 
