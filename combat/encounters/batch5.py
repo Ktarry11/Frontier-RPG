@@ -24,7 +24,8 @@ RULES
   The Ascendant Spire   Lattice Wards: every few turns the boss is warded and spells cast at it come back. Vash's and
                         the Aegis Engine's fights only since the 18 Dec 2026 audit.
   The Exclusion Zone    Exposure: every boss turn the whole party gains a stack of a slow burn (five at most); a
-                        magic dispel clears one person (heroic: at five, they lose a turn).
+                        magic dispel clears one person (heroic: at five, they lose a turn). The Reactor Hall's two
+                        fights only since the 18 Dec 2026 audit.
 """
 import random
 
@@ -231,6 +232,7 @@ class LatticeWards(BossRule):
 
 @rule("The Exclusion Zone", "The Exclusion Zone: The Reactor Hall", "The Exclusion Zone: The Foot")
 class Exposure(BossRule):
+    ONLY = ("The Glow-Eater", "The Stopped Man")   # the Reactor Hall (18 Dec 2026 audit: two fights of six)
     NORMAL = {"burn": 0.006, "cap": 5, "stop": False}
     HEROIC = {"burn": 0.008, "cap": 5, "stop": True}
 
@@ -646,6 +648,7 @@ class ExarchLucanThessaly(B5):
 # ====================================================================== THE EXCLUSION ZONE (the Reactor Hall, the Foot)
 @boss("Gristlemaw")
 class Gristlemaw(B5):
+    KIT = (2.55, 0.9)
     MECHS = [M("adds", "Pulled from the Heap", creatures=("Exclusion Ogre",), per=(10, 15)),
              M("soak", "The Heap Falls on You", every=(6, 6), turns=(2, 2), power=(1.2, 1.4)),
              M("blow", "Rolling Crush", heroic=True, every=(4, 4), at="lowest", turns=1, power=(0.35, 0.7))]
@@ -653,40 +656,45 @@ class Gristlemaw(B5):
 
 @boss("Broodmother Vexis")
 class BroodmotherVexis(B5):
-    KIT = (0.7, 0.8)
-    MECHS = [M("fixate", "Every Egg Opens", every=(5, 5), creatures=("Brood Hatchling Swarm",)),
+    KIT = (1.43, 0.8)
+    MECHS = [M("blow", "Every Egg Opens", at="healer", turns=1, every=(5, 4), first=3, power=(0.45, 0.9),
+               spill=(0.3, 0.5), punish=(6, 15)),
              M("stack", "Brood Venom", every=(3, 3), at="other", cap=(3, 3), power=(0.03, 0.045), school="nature",
                dispel="poison", answer="cure the poison"),
-             M("remove", "Webbed to the Wall", heroic=True, every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06))]
+             M("absorb", "Webbed to the Wall", heroic=True, every=(0, 6), first=3, fill=(0, 0.3), turns=(0, 4),
+               burst=(0, 0.8), school="nature", punish=(0, 15))]
 
 
 @boss("Archivist Nine")
 class ArchivistNine(B5):
+    KIT = (1.82, 0.9)
     MECHS = [M("cast", "Your Own Death, Read to You", every=(5, 4), at="other", effect="hit", power=(0.4, 0.8),
                school="shadow"),
-             M("remove", "Filed Under Never", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+             M("absorb", "Filed Under Never", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="shadow", punish=(8, 15)),
              M("reflect", "Every Page Turns", heroic=True, every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
 
 
 @boss("The Glow-Eater")
 class TheGlowEater(B5):
-    MECHS = [M("remove", "Swallow Whole", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.04, 0.06),
-               school="nature"),
-             M("cast", "Drinks from the Pool", every=(5, 4), effect="heal", power=(0.07, 0.11)),
+    KIT = (1.36, 0.9)
+    MECHS = [M("absorb", "Swallow Whole", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="nature", punish=(8, 15)),
+             M("cast", "Drinks from the Pool", every=(5, 4), effect="heal", power=(0.07, 0.11), punish=(6, 12)),
              M("timer", "Gorged", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
 
 
 @boss("The Stopped Man")
 class TheStoppedMan(B5):
-    KIT = (0.7, 0.8)
-    MECHS = [M("hold", "Stopped", every=(5, 5), count=(1, 2), turns=(1, 1)),
+    KIT = (1.46, 0.8)
+    MECHS = [M("slow", "Stopped", every=(5, 5), first=2, at="healer", power=(50, 65), turns=(4, 4), dispel="curse"),
              M("timer", "Ninety Seconds", after=(14, 12), per=(10, 8), cap=(8, 5)),
              M("soak", "The Moment Breaks", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="arcane")]
 
 
 @boss("The Wound's Heart")
 class TheWoundsHeart(B5):
-    KIT = (0.6, 0.75)
+    KIT = (0.93, 0.75)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("The Wound breathes out, and shapes that remember being people stand up in the glow.",
                    "It remembers everything. All of it at once.")
