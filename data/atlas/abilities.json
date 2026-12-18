@@ -28551,7 +28551,7 @@
    },
    {
     "name": "Four-Armed Rend",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage. Each time it lands unanswered, Spire-Captain Nethiss deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Myrmidons, Hold",
@@ -28565,15 +28565,15 @@
   "heroic": [
    {
     "name": "Coral Sword",
-    "text": "Deals 3,626 Physical damage to one party member."
+    "text": "Deals 3,264 Physical damage to one party member."
    },
    {
     "name": "Second Blade",
-    "text": "Deals 9,575 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 8,619 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Hold the Spire",
-    "text": "Deals 7,832 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 7,050 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Captain's Rage",
@@ -28581,7 +28581,7 @@
    },
    {
     "name": "Four-Armed Rend",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage. Each time it lands unanswered, Spire-Captain Nethiss deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Myrmidons, Hold",
@@ -28604,8 +28604,16 @@
     "text": "Deals 661 Nature damage to one party member."
    },
    {
+    "name": "Egg-Sac Burst",
+    "text": "Deals 2,578 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
     "name": "Spawning Cloud",
     "text": "Deals 713 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Wake the Brood",
+    "text": "Summons a Coilspawn Broodling, up to 2 at once. Cooldown: 5 turns."
    },
    {
     "name": "Wake the Whole Brood",
@@ -28620,54 +28628,62 @@
     "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Wake the Brood",
-    "text": "Each Coilspawn Broodling alive increases the damage Hisska the Brood-Tender deals by 10%."
+    "name": "The Hatchlings Are Hungry",
+    "text": "Sends every Coilspawn Broodling after the healer."
    },
    {
     "name": "Brood Venom",
     "text": "Poison. Deals 245 Nature damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "Egg-Sac Burst",
-    "text": "Casts for 2 turns, then deals 1,401 Nature damage to every party member."
+    "name": "Wrapped in Egg-Silk",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Hisska the Brood-Tender deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Hooked Staff",
-    "text": "Deals 1,433 Nature damage to one party member."
+    "text": "Deals 429 Nature damage to one party member."
+   },
+   {
+    "name": "Egg-Sac Burst",
+    "text": "Deals 1,673 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Spawning Cloud",
-    "text": "Deals 1,546 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+    "text": "Deals 463 Nature damage to one party member every turn for 4 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Wake the Brood",
+    "text": "Summons a Coilspawn Broodling, up to 2 at once. Cooldown: 5 turns."
    },
    {
     "name": "Wake the Whole Brood",
-    "text": "Deals 3,096 Nature damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 927 Nature damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "Mother's Sting",
-    "text": "Deals 8,597 Nature damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 2,575 Nature damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "For the Brood",
     "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
    },
    {
-    "name": "Wake the Brood",
-    "text": "Each Coilspawn Broodling alive increases the damage Hisska the Brood-Tender deals by 15%."
+    "name": "The Hatchlings Are Hungry",
+    "text": "Sends every Coilspawn Broodling after the healer."
    },
    {
     "name": "Brood Venom",
     "text": "Poison. Deals 180 Nature damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "The Hatchlings Are Hungry",
-    "text": "Sends every Coilspawn Broodling after the healer."
+    "name": "Brood-Rot",
+    "text": "Disease. Dooms a party member other than the tank. After 3 turns it deals 2,711 Nature damage to them, and 40% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Hisska the Brood-Tender deals 12% more damage for the rest of the fight."
    },
    {
-    "name": "Egg-Sac Burst",
-    "text": "Casts for 2 turns, then deals 1,807 Nature damage to every party member."
+    "name": "Wrapped in Egg-Silk",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Hisska the Brood-Tender deals 15% more damage for the rest of the fight."
    }
   ]
  },
@@ -28699,11 +28715,11 @@
    },
    {
     "name": "Frond Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Nature damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Nature damage to each party member in it. Each time it lands unanswered, the Holdfast Colossus deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Bladders Fill",
-    "text": "Reduces damage taken by 60% for 2 turns."
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Rooted",
@@ -28713,23 +28729,23 @@
   "heroic": [
    {
     "name": "Root Slam",
-    "text": "Deals 1,624 Nature damage to one party member."
+    "text": "Deals 877 Nature damage to one party member."
    },
    {
     "name": "Frond Lash",
-    "text": "Deals 4,289 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 2,316 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Holdfast Crush",
-    "text": "Deals 6,332 Nature damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 3,420 Nature damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Bladder Burst, Hard",
-    "text": "Deals 3,411 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 1,842 Nature damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Bladder Burst",
-    "text": "Deals 9,743 Nature damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 5,262 Nature damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Forest Floor Moves",
@@ -28737,11 +28753,11 @@
    },
    {
     "name": "Frond Sweep",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Nature damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Nature damage to each party member in it. Each time it lands unanswered, the Holdfast Colossus deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Bladders Fill",
-    "text": "Reduces damage taken by 70% for 2 turns."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "The Roots Let Go",
@@ -28781,11 +28797,11 @@
    },
    {
     "name": "Drowning Song",
-    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,401 Arcane damage to every party member. Each time it lands unanswered, Siren Lyssara deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Lured Away",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Siren Lyssara takes 3,555 damage. Deals 210 Arcane damage to them every turn while held."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Echo of the Song",
@@ -28795,15 +28811,15 @@
   "heroic": [
    {
     "name": "Conch Note",
-    "text": "Deals 1,478 Arcane damage to one party member."
+    "text": "Deals 3,844 Arcane damage to one party member."
    },
    {
     "name": "High Note",
-    "text": "Deals 5,763 Arcane damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 14,985 Arcane damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Chorus",
-    "text": "Deals 1,807 Arcane damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 4,701 Arcane damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Lured Away Mends",
@@ -28811,7 +28827,7 @@
    },
    {
     "name": "A Song for Drowning",
-    "text": "Deals 3,193 Arcane damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 8,302 Arcane damage to every party member. Cooldown: 6 turns."
    },
    {
     "name": "The Last Verse",
@@ -28819,15 +28835,15 @@
    },
    {
     "name": "Drowning Song",
-    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member."
+    "text": "Casts for 2 turns, then deals 1,807 Arcane damage to every party member. Each time it lands unanswered, Siren Lyssara deals 12% more damage for the rest of the fight."
    },
    {
     "name": "Lured Away",
-    "text": "Takes a party member other than the tank out of the fight for 2 turns, or until Siren Lyssara takes 8,725 damage. Deals 225 Arcane damage to them every turn while held."
+    "text": "Curse. Slows the healer: Haste reduced by 60 for 4 turns."
    },
    {
     "name": "Hush",
-    "text": "Casts for 2 turns, then silences every spellcaster in the party for 2 turns."
+    "text": "Deals 2,033 Arcane damage to the most wounded party member and heals Siren Lyssara for the damage dealt."
    },
    {
     "name": "Echo of the Song",
@@ -28854,38 +28870,46 @@
     "text": "Deals 1,771 Physical damage to every party member. Cooldown: 6 turns."
    },
    {
+    "name": "Gutting Strike",
+    "text": "Deals 4,919 Physical damage to one party member. Cooldown: 6 turns."
+   },
+   {
     "name": "Smells Blood",
     "text": "Increases attack power by 160 for 30 turns. Used below 35% health. Once per fight."
    },
    {
     "name": "Weighted Net",
-    "text": "Magic. Stuns 1 party member for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 25% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 60% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Tidehunter Vashaal deals 8% more damage for the rest of the fight."
    },
    {
     "name": "Harpoon Throw",
-    "text": "Marks the tank and strikes 2 turns later for 3,152 Physical damage."
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,304 Physical damage, 30% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Tidehunter Vashaal deals 8% more damage for the rest of the fight."
    },
    {
-    "name": "Gutting Strike",
-    "text": "Deals 1,401 Physical damage to the most wounded party member and heals Tidehunter Vashaal for the damage dealt."
+    "name": "Blood in the Water",
+    "text": "After 12 turns, damage dealt increases by 10% every turn, up to 8 times."
    }
   ],
   "heroic": [
    {
     "name": "Barbed Harpoon",
-    "text": "Deals 3,565 Physical damage to one party member."
+    "text": "Deals 2,452 Physical damage to one party member."
    },
    {
     "name": "Net Toss",
-    "text": "Deals 9,413 Physical damage to one party member. Cooldown: 4 turns."
+    "text": "Deals 6,474 Physical damage to one party member. Cooldown: 4 turns."
    },
    {
     "name": "Gutting Strike, Hard",
-    "text": "Deals 7,485 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 5,148 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "The Hunt Is Called",
-    "text": "Deals 7,699 Physical damage to every party member. Cooldown: 6 turns."
+    "text": "Deals 5,296 Physical damage to every party member. Cooldown: 6 turns."
+   },
+   {
+    "name": "Gutting Strike",
+    "text": "Deals 14,707 Physical damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "Smells Blood",
@@ -28893,19 +28917,19 @@
    },
    {
     "name": "Weighted Net",
-    "text": "Magic. Stuns 2 party members for 1 turn."
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 80% of what's left strikes the whole party as Shadow damage. Each time it lands unanswered, Tidehunter Vashaal deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Harpoon Throw",
-    "text": "Marks the tank and strikes 2 turns later for 4,067 Physical damage."
+    "text": "Each use adds a stack to the tank: 20% more damage taken per stack. At 4 stacks it strikes the tank for 5,875 Physical damage, 50% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Tidehunter Vashaal deals 15% more damage for the rest of the fight."
    },
    {
     "name": "Shark-Tooth Bleed",
     "text": "Bleed. Deals 180 Physical damage every turn. Each turn it moves to another party member."
    },
    {
-    "name": "Gutting Strike",
-    "text": "Deals 2,033 Physical damage to the most wounded party member and heals Tidehunter Vashaal for the damage dealt."
+    "name": "Blood in the Water",
+    "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
    }
   ]
  },
@@ -28937,21 +28961,21 @@
    },
    {
     "name": "Column Fall",
-    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Arcane damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,751 Arcane damage to each party member in it. Each time it lands unanswered, the Column-Warden deals 8% more damage for the rest of the fight."
    }
   ],
   "heroic": [
    {
     "name": "Stone Palm",
-    "text": "Deals 959 Arcane damage to one party member."
+    "text": "Deals 1,247 Arcane damage to one party member."
    },
    {
     "name": "Pressed Into the Stone, Hard",
-    "text": "Deals 2,015 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+    "text": "Deals 2,618 Arcane damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
    },
    {
     "name": "Pressed Into the Stone",
-    "text": "Deals 5,756 Arcane damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 7,480 Arcane damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "It Remembers",
@@ -28967,11 +28991,11 @@
    },
    {
     "name": "Older Than the Court",
-    "text": "After 10 turns, damage dealt increases by 8% every turn, up to 5 times."
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
    },
    {
     "name": "Column Fall",
-    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Arcane damage to each party member in it."
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,259 Arcane damage to each party member in it. Each time it lands unanswered, the Column-Warden deals 12% more damage for the rest of the fight."
    }
   ]
  },
@@ -29013,11 +29037,11 @@
   "heroic": [
    {
     "name": "Eel-Staff Strike",
-    "text": "Deals 2,061 Frost damage to one party member."
+    "text": "Deals 1,237 Frost damage to one party member."
    },
    {
     "name": "Cold Current",
-    "text": "Deals 2,520 Frost damage to every party member. Cooldown: 5 turns."
+    "text": "Deals 1,513 Frost damage to every party member. Cooldown: 5 turns."
    },
    {
     "name": "Frozen Brine Mends",
@@ -29025,7 +29049,7 @@
    },
    {
     "name": "Frozen Brine",
-    "text": "Deals 12,363 Frost damage to one party member. Cooldown: 6 turns."
+    "text": "Deals 7,422 Frost damage to one party member. Cooldown: 6 turns."
    },
    {
     "name": "The Queen's Hand",

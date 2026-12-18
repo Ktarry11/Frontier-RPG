@@ -105,7 +105,7 @@ class AdmiralGrey(SD):
 # ====================================================================== THE TIDE-SPIRE
 @boss("Spire-Captain Nethiss")
 class SpireCaptainNethiss(SD):
-    MECHS = [M("blow", "Four-Armed Rend", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
+    MECHS = [M("blow", "Four-Armed Rend", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), punish=(8, 12)),
              M("adds", "Myrmidons, Hold", creatures=("Spire Myrmidon",), per=(10, 15)),
              M("hold", "Shield Bash", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1)),
              M("spread", "Whirling Blades", every=(4, 4), power=(0.035, 0.04), school="physical", dispel="bleed")]
@@ -114,16 +114,18 @@ class SpireCaptainNethiss(SD):
 @boss("Hisska the Brood-Tender")
 class HisskaTheBroodTender(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("adds", "Wake the Brood", creatures=("Coilspawn Broodling",), per=(10, 15)),
+    MECHS = [M("fixate", "The Hatchlings Are Hungry", every=(5, 5), first=3, creatures=("Coilspawn Broodling",)),
              M("spread", "Brood Venom", every=(4, 4), power=(0.035, 0.04), school="nature", dispel="poison"),
-             M("fixate", "The Hatchlings Are Hungry", heroic=True, creatures=("Coilspawn Broodling",)),
-             M("cast", "Egg-Sac Burst", every=(5, 4), power=(0.2, 0.4), school="nature")]
+             M("doom", "Brood-Rot", heroic=True, every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6),
+               dispel="disease", school="nature", punish=(8, 12)),
+             M("absorb", "Wrapped in Egg-Silk", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.6, 0.8), school="nature", punish=(8, 15))]
 
 
 @boss("The Holdfast Colossus")
 class TheHoldfastColossus(SD):
-    MECHS = [M("row", "Frond Sweep", every=(4, 4), turns=2, power=(0.25, 0.5), school="nature"),
-             M("wall", "Bladders Fill", every=(5, 5), power=(-0.6, -0.7), turns=2),
+    MECHS = [M("row", "Frond Sweep", every=(4, 4), turns=2, power=(0.25, 0.5), school="nature", punish=(8, 12)),
+             M("wall", "Bladders Fill", every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
              M("soak", "The Roots Let Go", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54),
                school="nature"),
              M("hold", "Rooted", every=(6, 6), count=(1, 2), turns=(1, 1))]
@@ -132,29 +134,32 @@ class TheHoldfastColossus(SD):
 @boss("Siren Lyssara")
 class SirenLyssara(SD):
     KIT = (0.55, 0.8)
-    MECHS = [M("cast", "Drowning Song", every=(5, 4), power=(0.2, 0.4), school="arcane"),
-             M("remove", "Lured Away", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05),
-               school="arcane"),
-             M("cast", "Hush", heroic=True, every=(6, 5), at="healer", effect="silence", turns=(2, 2)),
+    MECHS = [M("cast", "Drowning Song", every=(5, 4), power=(0.2, 0.4), school="arcane", punish=(8, 12)),
+             M("slow", "Lured Away", every=(5, 5), first=2, at="healer", power=(60, 60), turns=(4, 4),
+               dispel="curse"),
+             M("drain", "Hush", heroic=True, every=(4, 4), at="lowest", power=(0.2, 0.45), school="arcane"),
              M("reflect", "Echo of the Song", every=(6, 6), turns=(2, 2), power=(0.1, 0.2))]
 
 
 @boss("Tidehunter Vashaal")
 class TidehunterVashaal(SD):
-    MECHS = [M("hold", "Weighted Net", every=(6, 6), count=(1, 2), turns=(1, 1)),
-             M("blow", "Harpoon Throw", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
+    MECHS = [M("absorb", "Weighted Net", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               punish=(8, 15)),
+             M("vuln", "Harpoon Throw", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15)),
              M("spread", "Shark-Tooth Bleed", heroic=True, every=(4, 4), power=(0.035, 0.04), school="physical",
                dispel="bleed"),
-             M("drain", "Gutting Strike", every=(4, 4), at="lowest", power=(0.2, 0.45))]
+             M("timer", "Blood in the Water", after=(12, 10), per=(10, 8), cap=(8, 5))]
 
 
 @boss("The Column-Warden")
 class TheColumnWarden(SD):
     MECHS = [M("stack", "Spiral Weight", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="arcane",
-               cure="magic"),
+               cure="curse"),
              M("reflect", "The Carvings Wake", every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
-             M("timer", "Older Than the Court", heroic=True, after=(12, 10), per=(10, 8), cap=(8, 5)),
-             M("row", "Column Fall", every=(5, 5), turns=2, power=(0.25, 0.5), school="arcane")]
+             M("wall", "Older Than the Court", heroic=True, every=(8, 8), first=4, power=(-0.6, -0.7), turns=2,
+               thorns=(0.25, 0.3)),
+             M("row", "Column Fall", every=(5, 5), turns=2, power=(0.25, 0.5), school="arcane", punish=(8, 12))]
 
 
 @boss("Lady Iskarra, the Queen's Hand")

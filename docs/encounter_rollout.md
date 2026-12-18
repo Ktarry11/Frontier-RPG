@@ -2182,6 +2182,24 @@ the sim walls (the `thorns=` wall, see the playbook).
 **NEEDS FIXING**: the scheduler queue changes every Patterned fight's timing. Audited dungeons should get a re-check
 sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful party now loses on normal too).
 
+### Audited: The Tide-Spire (sea, heroic only), 18 Dec 2026
+
+- **Changes**: Hisska's adds are a fixate, her cast an absorb (Wrapped in Egg-Silk), her heroic a disease doom; the
+  Colossus's wall bites back (every 7); Lyssara's removal is a curse slow on the healer, her heroic silence a drain;
+  Vashaal's net an absorb, his harpoon a tank vuln, his drain a timer; the Column-Warden's stack a curse, his heroic
+  timer a thorned wall (every 8); punish on Nethiss's blow, the Colossus's and Warden's rows and Lyssara's song.
+- **Open**: Lyssara separates weakly (careless 9/16); the Colossus's careful fight runs long (112 turns).
+
+| Boss | Heroic: careless / smart (16 fights) |
+|---|---|
+| Spire-Captain Nethiss | 7 / 11 |
+| Hisska the Brood-Tender | 1 / 11 |
+| The Holdfast Colossus | 0 / 12 |
+| Siren Lyssara | 9 / 15 |
+| Tidehunter Vashaal | 5 / 10 |
+| The Column-Warden | 7 / 16 |
+| Lady Iskarra, the Queen's Hand | 2 / 15 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
