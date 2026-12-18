@@ -491,30 +491,35 @@ class GrandCrusaderVictorHale(B5):
 # ====================================================================== THE DROWNED PALACE (and the Queen's Vault)
 @boss("Lady Ssiriss")
 class LadySsiriss(B5):
+    KIT = (1.49, 0.9)
     MECHS = [M("cast", "Enthralling Song", every=(5, 4), effect="sleep", count=(2, 3), turns=(1, 1)),
              M("adds", "Sisters, Sing", creatures=("Zin-Azshari Siren",), per=(10, 15)),
-             M("remove", "Drown", heroic=True, every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06),
-               dot=(0.03, 0.05), school="frost")]
+             M("doom", "Drown", heroic=True, every=(0, 6), first=3, turns=(0, 3), power=(0, 1.2), spill=(0, 0.5),
+               dispel="curse", school="frost", punish=(0, 15))]
 
 
 @boss("The Drowned Chamberlain")
 class TheDrownedChamberlain(B5):
+    KIT = (1.09, 0.9)
     MECHS = [M("stack", "Interest", every=(3, 3), at="tank", cap=(5, 5), stat="damage_taken_pct", per=(0.05, 0.07),
                dispel="magic", answer="dispel the magic"),
-             M("remove", "Locked In", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06)),
+             M("absorb", "Locked In", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="physical", punish=(8, 15)),
              M("timer", "Ten Thousand Years Overdue", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
 
 
 @boss("Tidelord Vashj'ren")
 class TidelordVashjren(B5):
-    KIT = (0.6, 0.75)
+    KIT = (0.32, 0.75)
     MECHS = [M("soak", "Tsunami", every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="frost"),
-             M("fixate", "Guard, to Me", every=(5, 5), creatures=("Zin-Azshari Royal Guard",)),
+             M("blow", "Guard, to Me", at="healer", turns=1, every=(5, 4), first=3, power=(0.3, 0.9),
+               spill=(0.3, 0.5), punish=(6, 15)),
              M("row", "Riptide", heroic=True, every=(5, 5), power=(0.3, 0.4), school="frost")]
 
 
 @boss("The Moonguard Revenant")
 class TheMoonguardRevenant(B5):
+    KIT = (1.82, 0.9)
     MECHS = [M("wall", "Shield Wall", every=(6, 6), power=(-0.6, -0.7), turns=2),
              M("blow", "Drowned Charge", every=(4, 4), at="other", turns=1, power=(0.35, 0.75)),
              M("timer", "Last of the Moonguard", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
@@ -522,7 +527,7 @@ class TheMoonguardRevenant(B5):
 
 @boss("Magistrix Elaria the Undying")
 class MagistrixElaria(B5):
-    KIT = (0.7, 0.8)
+    KIT = (1.43, 0.8)
     MECHS = [M("reflect", "Spell Shackle", every=(6, 6), turns=(2, 2), power=(0.15, 0.3)),
              M("cast", "Drink the Well", every=(5, 4), effect="heal", power=(0.07, 0.11)),
              M("spread", "Blue Flame", heroic=True, every=(4, 4), power=(0.035, 0.04), school="arcane",
@@ -534,6 +539,7 @@ class EchoOfTheQueen(B5):
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"My court!\" Her handmaidens rise out of the water to stand beside her.",
                    "\"Ten thousand years. I remember every one of them.\"")
+    KIT = (1.26, 0.9)
     MECHS = [M("cast", "Kneel Before Me", every=(5, 4), effect="sleep", count=(2, 3), turns=(1, 1)),
              M("blow", "Moonlit Lash", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), school="arcane"),
              M("adds", "My Court", phase=2, creatures=("Queen's Handmaiden",), per=(15, 25)),

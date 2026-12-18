@@ -2033,6 +2033,23 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | High General Abbendis | 6/12 / 11/12 | 1/12 / 12/12 |
 | Grand Crusader Victor Hale | 7/12 / 11/12 | 5/12 / 12/12 |
 
+### Audited: The Drowned Palace and the Queen's Vault (57-60), 18 Dec 2026
+
+- **The rule** (the tide) has no answer on normal, like the Foundry's gravity, so it stays in every fight.
+- **Changes**: the Chamberlain's Locked In and Ssiriss's heroic Drown were removals broken by damage (a healing absorb,
+  and a doom); Vashj'ren's guard went for the healer until taunted (now a marked charge at the healer).
+- **Open**: the Moonguard Revenant doesn't separate on heroic (his wall tests nothing in the sim); Vashj'ren weakly on
+  normal.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Lady Ssiriss | 7/12 / 12/12 | 0/12 / 12/12 |
+| The Drowned Chamberlain | 8/12 / 9/12 | 8/12 / 11/12 |
+| Tidelord Vashj'ren | 9/12 / 9/12 | 3/12 / 12/12 |
+| The Moonguard Revenant | 8/12 / 9/12 | 7/12 / 7/12 |
+| Magistrix Elaria the Undying | 9/12 / 12/12 | 4/12 / 11/12 |
+| Echo of the Queen | 6/12 / 12/12 | 6/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
