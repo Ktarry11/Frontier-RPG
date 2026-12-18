@@ -454,6 +454,15 @@ RENAMES = {
     "the_scriptor": {"Crushing Blow": "Heavy Quill", "Sweeping Cleave": "Margin Sweep"},
     "errata": {"Arcane Burst": "Misprint Burst", "Arcane Overload": "Running Ink"},
     "the_deep_bloom": {"Wild Surge": "Bloom Surge"},
+    # the Lashings (46-49): Crushing Blow and Enrage were in four kits, with Searing Blast, Fire Nova, Inferno Surge,
+    # Whirlwind and Cleaving Sweep besides
+    "bosun_grell_tarpot": {"Crushing Blow": "Gangway Shove", "Enrage": "Thirty Years on the Plank"},
+    "sailmaker_oona_flay": {"Crushing Blow": "Bolt of Canvas", "Enrage": "Twenty Years Idle", "Whirlwind": "Net Spin"},
+    "powder_master_juss_wick": {"Searing Blast": "Powder Flash", "Fire Nova": "Barrel Burst",
+                                "Inferno Surge": "Forty-One Barrels"},
+    "quartermaster_nadd_kell": {"Crushing Blow": "Ledger Slam", "Enrage": "Articles Enforced",
+                                "Cleaving Sweep": "Even Shares"},
+    "captain_ardessa_rake": {"Crushing Blow": "Captain's Hilt", "Enrage": "Twenty-Two Years"},
 }
 
 # ============================================================================== THE BLOODSAIL RAIDER (40-42)
@@ -516,6 +525,8 @@ BLOODSAIL_LORE = {
 DROPS = {
     "ironaya": ("Custodians, Wake",),
     "archaedas": ("Rise, Stewards",),
+    # the Lashings: Rake's fight answers to a curse and a disease now; her rats were a taunt check
+    "captain_ardessa_rake": ("Call the Rats",),
 }
 ULDAMAN_LORE = {
     "Ironaya": "Ironaya was the first thing in Uldaman to wake. She stands at the sealed stair at the top of the dig, and "
