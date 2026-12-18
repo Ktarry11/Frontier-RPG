@@ -15,7 +15,7 @@ straight away, and nothing you do can leave a settler stuck unhappy.
     a well                       +3
     expectations                 a growing town is expected to have these: from rank 3 no inn costs -12,
                                  from rank 4 no market -8, from rank 5 no well -5
-    their favourite work         +6   if the kind of building their class likes best is standing (production.FITS)
+    their favourite work         +6   if a kind of building their class likes is standing (production.FITS)
     comforts                     a bakery, brewery, bathhouse, healer's house, schoolhouse, shrine, bandstand,
                                  stage, festival pavilion, gazebo, apiary or sparring ring, each counted once
                                  (COMFORTS), up to +12
@@ -122,7 +122,9 @@ def parts(rid, state=None):
         out.append((kind, pts if kind in standing else -MISSING[kind] if r >= EXPECT[kind] else 0))
     likes = FITS.get(_class_of(rid) or "", [])
     if likes:
-        out.append(("favourite", FAVOURITE if likes[0] in standing else 0))
+        # any of the kinds they like counts, not only the first (Kyle, 18 Dec 2026: "everyone just says no work in town
+        # all the time")
+        out.append(("favourite", FAVOURITE if any(k in standing for k in likes) else 0))
     out.append(("comforts", min(COMFORT_CAP, sum(p for k, p in COMFORTS.items() if k in standing))))
     out.append(("rank", min(RANK_CAP, PER_RANK * r)))
     from world.town.works import now as _now

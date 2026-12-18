@@ -341,18 +341,48 @@ def _day(clock):
 
 
 def spot(state=None):
-    """Where raiders gather: just south of everything you've built, on your land, in line with the waystone (world
-    tiles). A town that's only its clearing has them at the clearing's southern edge."""
+    """Where raiders gather (world tiles): in front of your War Banner if you've put one up, else the southernmost open
+    ground near the waystone's line with room round it for the whole band. They used to stand on whatever was there,
+    houses included (Kyle, 18 Dec 2026)."""
     t = state or get_town()
-    from world.town.state import CHUNK
-    wx0, wy0 = t.waystone_at()
-    x = wx0
-    built = [r["y"] for r in t.placed]
-    y = max(built + [CHUNK + CHUNK // 2]) + 5
+    from world.town.town_map import box, to_map
     from world.town.roads import is_water
-    while y > wy0 + 3 and (not t.is_open(x, y) or is_water(t, x, y)):
-        y -= 1
-    return x, y
+    banner = next((r for r in t.placed if r["item"] == "war_banner"), None)
+    blocked = set()
+    for rec in t.placed:
+        try:
+            ax, ay, w, h = box(rec)
+        except Exception:                   # noqa: BLE001
+            continue
+        blocked |= {(x, y) for x in range(ax, ax + w) for y in range(ay, ay + h)}
+
+    def clear(x, y):
+        for dx in range(-3, 4):
+            for dy in range(-4, 2):
+                wx, wy = x + dx, y + dy
+                if not t.is_open(wx, wy) or is_water(t, wx, wy) or to_map(wx, wy) in blocked:
+                    return False
+        return True
+
+    if banner is not None:
+        for dy in range(2, 6):
+            for dx in (0, -1, 1, -2, 2):
+                if clear(banner["x"] + dx, banner["y"] + dy):
+                    return banner["x"] + dx, banner["y"] + dy
+    wx0, wy0 = t.waystone_at()
+    from world.town.state import CHUNK
+    best = None
+    for (cx, cy) in t.chunks:
+        for y in range(cy * CHUNK, cy * CHUNK + CHUNK):
+            for x in range(cx * CHUNK, cx * CHUNK + CHUNK):
+                if y < wy0 + 3:
+                    continue
+                score = (y, -abs(x - wx0))
+                if (best is None or score > best[0]) and clear(x, y):
+                    best = (score, (x, y))
+    if best:
+        return best[1]
+    return wx0, wy0 + 4
 
 
 def armed(state=None):
@@ -399,7 +429,9 @@ def roll(clock, in_town, state=None, rng=random):
             t.raid = {"kind": kind, "leader": leader, "day": day, "at": list(spot(t)), "state": "coming",
                       "level": _party_level()}
             t.raid_last = day
-            said = KINDS[kind]["news"] + " They've gathered at the southern edge of your land."
+            said = KINDS[kind]["news"] + (" They've gathered in front of your war banner."
+                                          if any(r["item"] == "war_banner" for r in t.placed)
+                                          else " They've gathered at the southern edge of your land.")
     _register(t)
     return said
 
