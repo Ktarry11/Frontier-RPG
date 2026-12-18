@@ -2240,6 +2240,26 @@ sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful pa
 | The Deepglass Warden | 14/16 / 11/16 |
 | Kettleheart, the Vent's Core | 6/12 / 11/12 |
 
+### Audited: The Drowned Lantern (sea, heroic only), 18 Dec 2026
+
+- **Changes**: the Door-Warden's glaive a tank vuln and her stillness bites back; the Lamplighter's light a poison and
+  her wisps unfocused for the sim; the Chorister's song a curse doom and her hush an absorb; the Archivist's filing a
+  disease slow on the healer and his stone a tank vuln; the Keeper's swelling bites back; the Thrall-Mother's arms an
+  absorb and her pull a fixate; the Elder's council a poison doom, his stack a curse, his silence a timer and his
+  unlighting a soak. The interrupt ran in four fights and the magic cleanse in five.
+- **Open**: the Elder separates weakly (9/16, 13/16).
+
+| Boss | Heroic: careless / smart |
+|---|---|
+| The Door-Warden Who Waited | 3/12 / 11/12 |
+| The Last Lamplighter | 0/12 / 11/12 |
+| The Dimmed Chorister | 4/12 / 11/12 |
+| The Hollow Archivist | 3/12 / 10/12 |
+| The Keeper Who Stayed | 1/12 / 11/12 |
+| The Thrall-Mother | 7/16 / 12/16 |
+| The Elder of the Unlit Light | 9/16 / 13/16 |
+| The First Lantern | 6/12 / 11/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
