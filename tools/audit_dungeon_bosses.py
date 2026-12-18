@@ -219,8 +219,41 @@ WAILING_LORE = {
         "mushroom that drinks from the wrong pool.",
 }
 
-AUDITED = {**RAGEFIRE, **GROTTO, **WAILING}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE}
+# ============================================================================== WIDOW'S LAIR (17-19)
+# The lair venom ran in all three fights; it runs in Silka's now. Velaxis's Widow's Kiss asked for the same poison
+# cure, so her fight is Brood Call (hatchlings on the healer, taunt them off) and the kiss is in her kit. The three
+# kits shared Crushing Blow, Enrage and two cleaves; each spider has her own now.
+WIDOW = {
+    "broodmother_silka": [
+        dmg("Venomous Fang", 104, school="nature"), dmg("Egg-Sac Slam", 136, cooldown=4),
+        dot("Brood Poison", 24, 3, 4, school="nature", dispel_type="poison"),
+        dmg("Spray of Silk", 73, cooldown=5, is_aoe=True),
+        phase("Mother's Fury", 40, below=0.4)],
+    "weaver_skitter": [
+        dmg("Silk Lash", 113), dmg("Hanging Bite", 148, cooldown=4, school="nature"),
+        dot("Weaver's Curse", 41, 5, 4, school="shadow", dispel_type="curse"),
+        dmg("Skitter Frenzy", 92, cooldown=4),
+        phase("Larder Hunger", 45)],
+    "matriarch_velaxis": [
+        dmg("Widow's Bite", 135, school="nature"), dmg("Spire-Leg Strike", 174, cooldown=4),
+        dot("Widow's Kiss", 30, 4, 4, school="nature", dispel_type="poison"),
+        dmg("Smothering Web", 89, cooldown=4, school="nature", is_aoe=True),
+        dict(name="Brood Call", kind="summon", amount=0, cooldown=5, mana_cost=0,
+             summon={"name": "Lair Hatchling", "template": "vermin_swarm", "kit": "lair_hatchling", "count": 2,
+                     "level_offset": -2, "max_alive": 3, "max_casts": 4})],
+}
+WIDOW_LORE = {
+    "Matriarch Velaxis": "Matriarch Velaxis nests in the spire above the Web Heart. She's older than Silka, larger "
+        "than Skitter and not fond of company, which in anything else would be a personality and in her is a warning. "
+        "She's the head of the hive. Silka is its source and Skitter its keeper, and both of them answer upward to her, "
+        "which Corvane didn't believe spiders could do until he watched it happen. The spire is lit by her eyes. She "
+        "doesn't fight alone if she can help it. Her hatchlings drop from the dark and go for whoever is keeping the "
+        "party alive, because she taught them to. Cut her off and the hive is a great many legs with nothing left "
+        "arranging them.",
+}
+
+AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE}
 
 
 def tagged(kit):
