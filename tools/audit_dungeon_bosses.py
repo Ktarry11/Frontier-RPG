@@ -475,6 +475,8 @@ RENAMES = {
     "the_standing_wave": {"Frost Lance": "Ice Spine", "Blizzard": "Freezing Spray"},
     "the_thirst": {"Arcane Burst": "Gulp", "Arcane Wave": "Heat Shimmer", "Arcane Overload": "The Fourth Year",
                    "Arcane Storm": "Dust Storm"},
+    # Hearthglen (57-60)
+    "scarlet_commander_marjhan": {"Flame Wave": "Mardenholde Fire"},
     # Khaz Varun (52-54)
     "gatewarden_hrun": {"Whirlwind": "Gate Sweep"},
     "the_crusher": {"Brutal Cleave": "Plate Shear"},
@@ -572,6 +574,9 @@ BLOODSAIL_LORE = {
 DROPS = {
     "ironaya": ("Custodians, Wake",),
     "archaedas": ("Rise, Stewards",),
+    # Hearthglen: Tarsen's hounds were a taunt check, Marjhan's knights a second kill-the-adds
+    "high_protector_tarsen": ("Loose the Mastiffs",),
+    "scarlet_commander_marjhan": ("To Arms!",),
     # Scholomance: the student rule is Malicia's class; her own students were a second kill-the-adds
     "instructor_malicia": ("Class Is in Session",),
     # the Rotroot Deeps: Mossjaw's clan is the deeps' one kill-the-adds

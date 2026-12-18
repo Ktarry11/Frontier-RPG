@@ -17,7 +17,8 @@ RULES
   Stratholme (dead)     The Plague of the City: a disease that spreads to one more of the party every boss turn
                         (three at most) until cured. Barthilas's and Ramstein's fights only since the audit.
   Hearthglen            Brand of the Heretic: a brand that makes its bearer take more; if it's still on them three
-                        turns later, their whole row goes to the pyre.
+                        turns later, their whole row goes to the pyre. Tarsen's and Marjhan's fights only since the
+                        18 Dec 2026 audit; no normal answer repeats on a floor.
   The Drowned Palace    The Tide: high tide every few turns for two turns: the naga hit harder and the party's healing
                         is weaker (heroic: someone is pulled under, a dot a magic dispel lifts).
   The Ascendant Spire   Lattice Wards: every few turns the boss is warded and spells cast at it come back.
@@ -113,6 +114,7 @@ class PlagueOfTheCity(BossRule):
 
 @rule("Hearthglen", "Hearthglen: Mardenholde Keep")
 class BrandOfTheHeretic(BossRule):
+    ONLY = ("High Protector Tarsen", "Scarlet Commander Marjhan")   # one fight a floor (18 Dec 2026 audit)
     NORMAL = {"every": 6, "brand": 0.15, "pyre": 0.05}
     HEROIC = {"every": 5, "brand": 0.25, "pyre": 0.09}
 
@@ -393,30 +395,35 @@ class BaronRivendare(B5):
 # ====================================================================== HEARTHGLEN (and Mardenholde Keep)
 @boss("High Protector Tarsen")
 class HighProtectorTarsen(B5):
+    KIT = (2.35, 0.9)
     MECHS = [M("wall", "Shield Wall", every=(6, 6), power=(-0.6, -0.7), turns=2),
-             M("fixate", "Hounds on the Gate", every=(5, 5), creatures=("Hearthglen Mastiff",)),
              M("blow", "Crushing Shield", heroic=True, every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
                answer="defensive cooldown")]
 
 
 @boss("Huntsman Radley")
 class HuntsmanRadley(B5):
-    MECHS = [M("remove", "Freezing Trap", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), school="frost"),
-             M("blow", "Aimed Shot", every=(4, 4), at="other", turns=1, power=(0.35, 0.7)),
+    KIT = (2.35, 0.9)
+    MECHS = [M("absorb", "Freezing Trap", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="frost", punish=(8, 15)),
+             M("blow", "Aimed Shot", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), spill=(0.3, 0.5),
+               punish=(6, 12)),
              M("adds", "Release the Kennel", heroic=True, creatures=("Hearthglen Mastiff",), per=(10, 15))]
 
 
 @boss("Chirurgeon Maeve Ostrowski")
 class ChirurgeonMaeveOstrowski(B5):
-    MECHS = [M("stack", "Open Wound", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
-             M("cast", "Stitch Them Up", every=(5, 4), effect="heal", power=(0.07, 0.11)),
+    KIT = (2.25, 0.9)
+    MECHS = [M("vuln", "Open Wound", every=(2, 2), first=2, per=(0.1, 0.15), cap=(4, 4), power=(0.9, 1.5),
+               spill=(0.4, 0.6), punish=(8, 15)),
+             M("cast", "Stitch Them Up", every=(5, 4), effect="heal", power=(0.07, 0.11), punish=(6, 12)),
              M("hold", "Ether Cloud", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1))]
 
 
 @boss("High Clerist Hendrick")
 class HighCleristHendrick(B5):
-    MECHS = [M("cast", "Greater Heal", every=(5, 4), effect="heal", power=(0.07, 0.11)),
+    KIT = (1.12, 0.9)
+    MECHS = [M("reflect", "Holy Ward", every=(6, 5), first=3, turns=(2, 2), power=(0.3, 0.45)),
              M("row", "Consecration", every=(4, 4), turns=2, power=(0.25, 0.45), school="holy"),
              M("spread", "Purifying Flame", heroic=True, every=(4, 4), power=(0.035, 0.04), school="holy",
                dispel="magic")]
@@ -424,30 +431,34 @@ class HighCleristHendrick(B5):
 
 @boss("High Protector Lorik")
 class HighProtectorLorik(B5):
+    KIT = (1.82, 0.9)
     MECHS = [M("soak", "Barbican Bladestorm", every=(6, 6), turns=(2, 2), power=(1.2, 1.54)),
-             M("hold", "Intimidating Shout", every=(5, 5), count=(1, 2), turns=(1, 1)),
+             M("slow", "Intimidating Shout", every=(5, 5), first=2, at="healer", power=(45, 60), turns=(4, 4),
+               dispel="curse"),
              M("timer", "The Barbican Holds", heroic=True, after=(12, 12), per=(10, 8), cap=(8, 5))]
 
 
 @boss("Scarlet Commander Marjhan")
 class ScarletCommanderMarjhan(B5):
-    MECHS = [M("adds", "To Arms!", creatures=("Mardenholde Knight",), per=(10, 15)),
-             M("row", "Flamestrike", every=(4, 4), turns=2, power=(0.3, 0.55), school="fire"),
+    KIT = (1.82, 0.9)
+    MECHS = [M("row", "Flamestrike", every=(4, 4), turns=2, power=(0.3, 0.55), school="fire"),
              M("cast", "Pyroblast", heroic=True, every=(5, 5), at="healer", effect="hit", power=(0.4, 0.8),
                school="fire")]
 
 
 @boss("Armsmaster Grell")
 class ArmsmasterGrell(B5):
+    KIT = (2.35, 0.9)
     MECHS = [M("blow", "The Armsmaster's Blow", every=(4, 4), at="tank", turns=2, power=(0.45, 0.95),
                answer="defensive cooldown"),
-             M("stack", "Axe Chop", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), cure="bleed",
-               answer="a tourniquet or heal through it"),
+             M("spread", "Envenomed Daggers", every=(4, 3), first=2, power=(0.05, 0.08), dispel="poison",
+               school="nature"),
              M("row", "Hail of Daggers", heroic=True, every=(5, 5), power=(0.3, 0.4))]
 
 
 @boss("Drillmaster Osric Pell")
 class DrillmasterOsricPell(B5):
+    KIT = (2.18, 0.9)
     MECHS = [M("adds", "Fall In!", creatures=("Mardenholde Halberdier",), per=(10, 15)),
              M("blow", "Charge the Line", every=(4, 4), at="other", turns=1, power=(0.35, 0.7), splash=(0.15, 0.25)),
              M("timer", "Double Time", heroic=True, after=(10, 10), per=(10, 8), cap=(8, 5))]
@@ -455,14 +466,15 @@ class DrillmasterOsricPell(B5):
 
 @boss("High General Abbendis")
 class HighGeneralAbbendis(B5):
-    MECHS = [M("cast", "Lay on Hands", every=(7, 6), effect="heal", power=(0.1, 0.15)),
-             M("blow", "Hammer of Justice", every=(4, 4), at="other", turns=1, power=(0.2, 0.4), stun=True),
-             M("row", "Divine Storm", heroic=True, every=(5, 5), power=(0.35, 0.45), school="holy")]
+    KIT = (1.31, 0.9)
+    MECHS = [M("cast", "Lay on Hands", every=(7, 6), effect="heal", power=(0.1, 0.15), punish=(6, 12)),
+             M("soak", "Divine Storm", every=(5, 5), first=3, turns=(2, 2), power=(1.2, 2.2), school="holy"),
+             M("blow", "Hammer of Justice", heroic=True, every=(0, 4), at="other", turns=1, power=(0, 0.4), stun=True)]
 
 
 @boss("Grand Crusader Victor Hale")
 class GrandCrusaderVictorHale(B5):
-    KIT = (0.65, 0.8)
+    KIT = (1.05, 0.8)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Hale will not fall.\" The Grand Crusader's blade catches fire.",
                    "\"Nobody leaves Hearthglen.\"")
