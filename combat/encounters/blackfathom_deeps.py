@@ -1,7 +1,8 @@
 """
 Blackfathom Deeps (24-27): the Twilight's Hammer in the drowned temple. docs/encounter_rollout.md, batch 2.
 
-The rule: things in the water. Every few boss turns a hydra surfaces behind the party and goes straight for the healer.
+The rule: things in the water, in Ghamoo-ra's and Gelihast's fights only since the 17 Dec 2026 audit. Every few boss
+turns a hydra surfaces behind the party and goes straight for the healer.
 The tank taunts it off, or the party kills it before the healer goes down. Blackfathom teaches peeling.
 Every heroic (level 60) adds a twist.
 
@@ -15,11 +16,10 @@ Every heroic (level 60) adds a twist.
                             Heroic: Lightning Shield, weapon hits on him are struck back.
   Old Serra'kis (26)        Thundercrack: a crack through the whole party two turns out (shields, defensives, heal ahead).
                             Heroic: Skull Crack on the tank as well.
-  Twilight Lord Kelris (26) Mind Sleep: gathered on the healer (interrupt it; a magic dispel wakes them if it lands).
-                            Heroic: Twilight's Curse on two of the party (remove the curse).
-  Aku'mai (27, last)        Three phases: Poison Cloud on everyone every few turns (cure it); from 60%, Frenzied Rage,
-                            much harder hits on the tank (brace); from 25%, Ground Slam on everyone. Heroic: the hydras
-                            surface twice as often.
+  Twilight Lord Kelris (26) Mind Sleep on the healer (a magic dispel wakes them). Heroic: it's gathered first (interrupt
+                            it), and Twilight's Curse on two of the party (remove the curse).
+  Aku'mai (27, last)        Two light phases: from 60%, Frenzied Rage, much harder hits on the tank (brace); from 25%,
+                            Ground Slam on everyone (a race). Heroic: Poison Cloud on everyone every few turns (cure it).
 """
 import random
 
@@ -30,11 +30,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_o
 
 @rule("Blackfathom Deeps")
 class ThingsInTheWater(BossRule):
+    # Ghamoo-ra's and Gelihast's fights only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the
+    # fights max? I do want variety"): the two in the water with nothing else asking for a taunt
+    ONLY = ("Ghamoo-ra", "Gelihast")
     NORMAL = {"every": 5, "hp": 0.05, "damage": 0.9}
     HEROIC = {"every": 5, "hp": 0.05, "damage": 0.8}
     ATLAS_NAME = 'Things in the Water'
     ATLAS = (
-        ('Things in the Water', "Every {v:every} boss turns, after a 1-turn warning, a Murloc Hydra heaves out of the water behind the party and goes for the healer. On heroic, Aku'mai calls them twice as often.", {'seen': ('hydra heaves',)}),
+        ('Things in the Water', "In Ghamoo-ra's and Gelihast's fights, every {v:every} boss turns, after a 1-turn warning, a Murloc Hydra heaves out of the water behind the party and goes for the healer.", {'seen': ('hydra heaves',)}),
     )
 
     def _every(self):
@@ -68,7 +71,7 @@ class ThingsInTheWater(BossRule):
 class Ghamoora(Encounter):
     OWNS = ("Aqua Shell", "Trample")
     NORMAL = {"every": 5, "shell": 0.1, "trample": 20, "stomp": 0}
-    HEROIC = {"every": 5, "shell": 0.12, "trample": 35, "stomp": 1.1, "stomp_every": 4}
+    HEROIC = {"every": 5, "shell": 0.12, "trample": 60, "stomp": 2.2, "stomp_every": 4}
     ATLAS = (
         ('Aqua Shell', 'Every {v:every} turns, pulls up a shell of {hp:shell}. While it holds, {boss} deals {pctp:trample} more damage.'),
         ('Trample', 'Every {v:stomp_every} turns, lowers its head at the tank and tramples them 2 turns later for {dmg:stomp} Physical damage.', {'when': 'stomp'}),
@@ -117,7 +120,7 @@ class Ghamoora(Encounter):
 @boss("Lady Sarevess")
 class LadySarevess(Encounter):
     OWNS = ("Forked Lightning", "Tidal Ward")
-    NORMAL = {"every": 4, "fork": 0.364, "ward": 0}
+    NORMAL = {"every": 4, "fork": 0.22, "ward": 0}
     HEROIC = {"every": 4, "fork": 0.45, "ward": -0.25}
     ATLAS = (
         ('Forked Lightning', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:fork} Nature damage to three party members.'),
@@ -185,7 +188,7 @@ class Gelihast(Encounter):
 class LorgusJett(Encounter):
     OWNS = ("Lorgus' Venom", "Lightning Shield")
     NORMAL = {"every": 4, "venom": 0.027, "cap": 4, "shield": 0}
-    HEROIC = {"every": 4, "venom": 0.025, "cap": 4, "shield": 0.06}
+    HEROIC = {"every": 4, "venom": 0.06, "cap": 4, "shield": 0.12}
     ATLAS = (
         ("Lorgus' Venom", 'Every {v:every} turns, sprays the whole party: {dmg:venom} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 6 turns.'),
         ('Lightning Shield', 'Anyone who hits him with a weapon takes {dmg:shield} Nature damage.', {'when': 'shield'}),
@@ -227,7 +230,7 @@ class LorgusJett(Encounter):
 class OldSerrakis(Encounter):
     OWNS = ("Thundercrack", "Skull Crack")
     NORMAL = {"every": 4, "crack": 0.364, "skull": 0}
-    HEROIC = {"every": 4, "crack": 0.4, "skull": 0.9}
+    HEROIC = {"every": 4, "crack": 0.8, "skull": 2.0}
     ATLAS = (
         ('Thundercrack', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:crack} Physical damage to every party member.'),
         ('Skull Crack', 'Each Thundercrack also cracks one party member across the skull for {dmg:skull} Physical damage.', {'when': 'skull', 'seen': ('across the skull',)}),
@@ -256,10 +259,12 @@ class OldSerrakis(Encounter):
 @boss("Twilight Lord Kelris")
 class TwilightLordKelris(Encounter):
     OWNS = ("Mind Sleep", "Twilight's Curse")
-    NORMAL = {"every": 4, "sleep": 2, "curse": 0}
-    HEROIC = {"every": 4, "sleep": 2, "curse": 0.04, "curse_every": 5}
+    # on normal the sleep lands without a cast (the 17 Dec 2026 audit): Sarevess already asks for the interrupt, so
+    # Kelris's normal answer is the magic dispel; heroic gathers it first
+    NORMAL = {"every": 4, "sleep": 2, "curse": 0, "cast": False}
+    HEROIC = {"every": 4, "sleep": 3, "curse": 0.08, "curse_every": 5, "cast": True}
     ATLAS = (
-        ('Mind Sleep', 'Every {v:every} turns, a 2-turn cast at the healer. Magic: asleep for {turns:sleep}.'),
+        ('Mind Sleep', 'Every {v:every} turns, puts the healer to sleep. Magic: asleep for {turns:sleep}.', {'seen': ('Mind Sleep',)}),
         ("Twilight's Curse", 'Curse. Every {v:curse_every} turns, curses two party members for {dmg:curse} Shadow damage every turn for 5 turns.', {'when': 'curse'}),
     )
 
@@ -279,7 +284,14 @@ class TwilightLordKelris(Encounter):
                                potency=self.set_damage(self.v("curse")), school="shadow", dispel="curse")
             self.say(f"{self.boss.name} lays Twilight's Curse on two of you.")
             return True
-        if not self.casting() and self.every(self.v("every"), 2):
+        if not self.v("cast") and self.every(self.v("every"), 2):
+            t = healer_of(self.engine, self.allies()) or self.pick()
+            if t:
+                self.effect_on(t, "enc_mind_sleep", "Mind Sleep", self.v("sleep"), is_stun=True, dispel="magic")
+                warn(self.engine, "msleep", f"{t.name} in Mind Sleep: a magic dispel wakes them", self.v("sleep"), t)
+                self.say(f"{self.boss.name} reaches into {t.name}'s mind. Mind Sleep takes them.")
+                return True
+        if self.v("cast") and not self.casting() and self.every(self.v("every"), 2):
             t = healer_of(self.engine, self.allies()) or self.pick()
             if t:
                 self.gather("Mind Sleep", window=2, who=t)
@@ -304,10 +316,12 @@ class TwilightLordKelris(Encounter):
 @boss("Aku'mai")
 class Akumai(Encounter):
     OWNS = ("Poison Cloud", "Frenzied Rage", "Ground Slam")
-    NORMAL = {"cloud_every": 4, "cloud": 0.055, "rage": 30, "slam": 0.218, "slam_every": 3}
-    HEROIC = {"cloud_every": 4, "cloud": 0.05, "rage": 45, "slam": 0.3, "slam_every": 3}
+    # the Poison Cloud only on heroic (the 17 Dec 2026 audit): Lorgus already asks for the poison cure, so the normal
+    # fight is the two light phases, the rage (brace) and the slams (a race)
+    NORMAL = {"cloud_every": 4, "cloud": 0, "rage": 30, "slam": 0.218, "slam_every": 3}
+    HEROIC = {"cloud_every": 4, "cloud": 0.1, "rage": 70, "slam": 0.3, "slam_every": 3}
     ATLAS = (
-        ('Poison Cloud', 'Poison. Every {v:cloud_every} turns, breathes over the party: {dmg:cloud} Nature damage every turn for 4 turns.'),
+        ('Poison Cloud', 'Poison. Every {v:cloud_every} turns, breathes over the party: {dmg:cloud} Nature damage every turn for 4 turns.', {'when': 'cloud'}),
         ('Frenzied Rage', 'At 60% health: deals {pctp:rage} more damage for the rest of the fight.'),
         ('Ground Slam', 'Below 25% health, every {v:slam_every} turns: deals {dmg:slam} Physical damage to every party member.'),
     )
@@ -326,7 +340,7 @@ class Akumai(Encounter):
             self.hit_all(self.v("slam"))
             self.say("Ground Slam: the whole party is thrown off its feet.")
             return True
-        if self.every(self.v("cloud_every"), 2):
+        if self.v("cloud") and self.every(self.v("cloud_every"), 2):
             for a in self.allies():
                 self.effect_on(a, "enc_akumai_cloud", "Poison Cloud", 4, kind="dot",
                                potency=self.set_damage(self.v("cloud")), school="nature", dispel="poison")
