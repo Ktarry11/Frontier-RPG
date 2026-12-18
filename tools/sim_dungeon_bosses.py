@@ -44,6 +44,16 @@ def bosses_of(dungeons):
     return out
 
 
+def tank_specs(arg):
+    """The tank specs to rotate through: every spec in the game that can tank, or the old warrior, or a list."""
+    if arg == "warrior":
+        return [SE.PARTY[0][1]]
+    if arg == "all":
+        import sim_role_balance as R
+        return [s for s in sorted(R.SPEC_ROLES) if "tank" in R.roles_of(s)]
+    return [x.strip() for x in arg.split(",") if x.strip()]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dungeons", nargs="+")
@@ -53,12 +63,18 @@ def main():
     ap.add_argument("--skip-heroic", action="store_true")
     ap.add_argument("--skip-normal", action="store_true")
     ap.add_argument("--json")
+    ap.add_argument("--tanks", default="all",
+                    help="all: each fight is tanked by the next of the game's tank specs in turn (17 Dec 2026, Kyle: "
+                         "\"since we dont have just ONE tank in the game...\"); warrior: the old protection warrior "
+                         "every fight; or a comma list of specs")
     a = ap.parse_args()
     with SE.quiet():
         from world.creature_manager import CreatureManager
         from entities.loot_generator import LootGenerator
         cm, gen = CreatureManager(), LootGenerator()
     only = set(a.only.split(";")) if a.only else None
+    base_party = list(SE.PARTY)
+    tanks = tank_specs(a.tanks)
     rows = []
     for (dungeon, boss, level) in bosses_of(a.dungeons):
         if only and boss not in only:
@@ -69,11 +85,14 @@ def main():
             for mode in ("normal", "heroic"):
                 if (mode == "normal" and a.skip_normal) or (mode == "heroic" and a.skip_heroic):
                     continue
-                if mode == "normal":
-                    res = [L.normal_fight(cm, gen, boss, level, r) for r in range(a.fights)]
-                else:
-                    res = [SE.one(cm, gen, boss, 60, True, a.heroic_config, rep=r, zone=dungeon)
-                           for r in range(a.fights)]
+                res = []
+                for r in range(a.fights):
+                    SE.PARTY = [("tank", tanks[r % len(tanks)])] + base_party[1:]
+                    if mode == "normal":
+                        res.append(L.normal_fight(cm, gen, boss, level, r))
+                    else:
+                        res.append(SE.one(cm, gen, boss, 60, True, a.heroic_config, rep=r, zone=dungeon))
+                SE.PARTY = base_party
                 w = sum(1 for x in res if x[0])
                 d = sum(x[1] for x in res) / len(res)
                 t = sum(x[2] for x in res) / len(res)

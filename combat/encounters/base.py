@@ -642,13 +642,32 @@ def shielded(ally):
     return any(getattr(e, "absorb", 0) > 0 for e in getattr(ally, "active_effects", []) or [])
 
 
+#: A short defensive buff braces even when it doesn't cut damage taken directly: every tank class braces with its own
+#: tools (17 Dec 2026, Kyle: "since we dont have just ONE tank in the game..."). Only the warrior's Shield Wall and a
+#: few others cut damage taken; Holy Shield, Brace, Stoneguard and Blanket of Stars raise block, Divine Shield and
+#: Bolstered Form raise armour, Last Stand raises health, and the scripts used to ignore all of them, so most tank
+#: classes couldn't answer a warned blow at all. Thresholds sit at those cooldowns' size; long stances and auras
+#: (over BRACE_TURNS) don't count, or a tank would be braced forever by standing in a stance; that limit applies to
+#: every rule here, not only the new ones.
+BRACE_MODS = {"block": 20, "parry": 20, "armor_pct": 20, "armor": 150, "magic_resistance": 50,
+              "max_health_pct": 0.2, "block_value_pct": 0.3}
+BRACE_TURNS = 6
+
+
 def braced(ally):
     """Under a defensive cooldown or a shield right now."""
     if shielded(ally):
         return True
     for e in getattr(ally, "active_effects", []) or []:
+        # a brace is a moment, not a stance: an effect that started longer than BRACE_TURNS never counts (Vigilance,
+        # Shrouded Stars and Boon of the Turtle used to brace whoever carried them for the whole fight)
+        started = getattr(e, "initial_duration", None) or getattr(e, "duration", 0) or 0
+        if not 0 < started <= BRACE_TURNS:
+            continue
         mods = getattr(e, "stat_mods", None) or {}
         if (mods.get("damage_taken_pct", 0) < 0 or mods.get("physical_damage_taken_pct", 0) < 0
                 or mods.get("magic_damage_taken_pct", 0) < 0 or mods.get("dodge", 0) >= 20):
+            return True
+        if getattr(e, "effect_type", None) == EffectType.BUFF and any(mods.get(k, 0) >= v for k, v in BRACE_MODS.items()):
             return True
     return False
