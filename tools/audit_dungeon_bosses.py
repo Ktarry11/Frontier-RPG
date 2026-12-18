@@ -108,8 +108,33 @@ RAGEFIRE_LORE = {
                   "line of whoever's in front of it.",
 }
 
-AUDITED = {**RAGEFIRE}
-LORE = {**RAGEFIRE_LORE}
+# ============================================================================== SUNKEN GROTTO OF THE DEEP (7-12)
+# The tide used to come in during all three fights; it runs only in Captain Blackwake's now, in the flooded wreck.
+# The three fights already asked for three different answers (hold burst through the shell, a defensive on the
+# marked player, kill the Coralspeaker), so only the kits change: all three shared Crushing Blow and Enrage, and
+# Ironshell's and Blackwake's carried a move their own script silences.
+GROTTO = {
+    "crab_giant": [
+        dmg("Claw Snap", 86), dmg("Barnacle Grind", 113, cooldown=4),
+        dmg("Sideways Scuttle", 70, cooldown=3, is_aoe=True),
+        stun("Shell Slam", 80, cooldown=6),
+        phase("Molting Rage", 30)],
+    "undead_pirate_captain": [
+        dmg("Cutlass Slash", 83), dmg("Boarding Axe", 106, cooldown=4),
+        dot("Rotting Wound", 16, 3, 3, school="nature", dispel_type="disease"),
+        dmg("Broadside Sweep", 60, cooldown=5, is_aoe=True),
+        stun("Keelhaul Kick", 60, cooldown=6),
+        phase("Dead Man's Fury", 30)],
+    "naga_shrine_guardian": [
+        dmg("Trident Thrust", 80), dmg("Coral Spear", 103, cooldown=4),
+        dmg("Tail Sweep", 90, cooldown=3, is_aoe=True),
+        dmg("Riptide Hex", 53, cooldown=4, school="shadow"),
+        phase("Wrath of the Shrine", 30, school="shadow")],
+}
+GROTTO_LORE = {}
+
+AUDITED = {**RAGEFIRE, **GROTTO}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE}
 
 
 def tagged(kit):
