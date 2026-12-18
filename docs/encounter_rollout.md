@@ -1170,6 +1170,17 @@ a careless one. Kill-the-adds fights may be the next pattern like the tank-buste
 | Apothecary Helbrim | 12/12 / 12/12 | 9/12 / 12/12 |
 | Archmage Atiesh | 12/12 / 12/12 | 6/12 / 12/12 |
 
+### The careless party changed, and a correction, 17 Dec 2026
+
+Several audit sections above call fights "sim-blind" because "the careless party already dispels, cures or
+interrupts". That was wrong: tools/sim_viability's careless party never cleansed, cured or interrupted. What it did do
+was press a defensive at 60% health, which left careless tanks braced by accident for warned tank-busters, and keep its
+DoTs up and keep hitting the boss as part of an ordinary rotation. Kyle: "change the careless". Careless parties now
+reach for a defensive only under 35%. The fights whose answer is a cleanse, a cure or an interrupt (Aldric, Fenris,
+Verdan's vines, the Keeper, Kresh) were under-tuned, not sim-blind, and are retuned in the smoketest below. Truly
+sim-blind are only the fights answered by keeping a DoT up (Verdan's bark) or by hitting the boss (the "hurt it to
+free them" removals), because careless players do those anyway.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)

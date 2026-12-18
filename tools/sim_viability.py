@@ -57,7 +57,8 @@ BOSSES = [("Ragefire Chasm", "Taragaman the Hungerer", 15), ("Ragefire Chasm", "
 BUFFS = True
 CONSUMABLES = False
 #: How the party plays (29 Nov 2026, tools/sim_endgame.py; Kyle: "not being an idiot and using CC should matter"):
-#:   careless  no crowd control, no potions: the rotation, heals and defensives
+#:   careless  no crowd control, no potions, no cleansing, no interrupts: the rotation and heals, and a defensive only
+#:             when it's nearly too late (under 35% health); it never reads a boss's warning
 #:   plain     the old behaviour: a stun goes out whenever one is ready, no potions
 #:   smart     reads the fight: interrupts a boss's wind-up (combat/windup.py) with a stun, silence or kick, stuns
 #:             trash freely but saves its stuns on a boss for the wind-up, drinks a health potion under 35% and a
@@ -561,6 +562,11 @@ def fight(chars, roles, enemies):
             # warned tank-buster landed: careful play got nothing for it on Grulgash, Ironshell and Brunn. In a boss
             # fight the smart tank waits for the warning (smart_move) and only panics under 30%.
             floor = 0.6
+            # A CARELESS PLAYER ONLY PANICS (17 Dec 2026, Kyle: "change the careless"). Pressing a defensive at 60% left
+            # careless tanks braced by accident for warned tank-busters, so on Rethilgore, Aldric, Fenris and the Lens
+            # careless play scored the same as careful play. Careless parties reach for one only under 35%.
+            if POLICY == "careless":
+                floor = 0.35
             if POLICY == "smart" and getattr(actor, "_sim_role", None) == "tank" and any(
                     getattr(e, "is_boss", False) and e.is_alive() for e in enemies):
                 floor = 0.3
