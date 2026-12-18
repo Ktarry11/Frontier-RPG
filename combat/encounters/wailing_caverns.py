@@ -1,7 +1,7 @@
 """
 Wailing Caverns (16-22, bosses 19-24): the Druids of the Fang's nightmare. docs/encounter_rollout.md, batch 1.
 
-The rule: the dreaming. In three fights of twelve (Anacondra's, Cobrahn's and Verdan's), every few boss turns the
+The rule: the dreaming. In three fights of twelve (Anacondra's, Cobrahn's and Kresh's), every few boss turns the
 Fanglords' nightmare drags someone (never the tank) into sleep for two turns. A magic dispel wakes them early. It used
 to run in every fight; audited 17 Dec 2026 (Kyle: "for teaching maybe about 25-30% of the fights max? I do want
 variety"), and tools/audit_dungeon_bosses.py holds the kits.
@@ -16,8 +16,8 @@ adds a twist.
                              them up, or shield them). Heroic: withdraws and heals while the party's still hitting his shell.
   Lord Pythas (21)           Thunderclap: a clap at the whole front row, a turn's warning (brace or step back). Heroic:
                              Healing Touch, gathered on himself (interrupt it).
-  Skum (21)                  Thunder Roar: a roar on the whole party two turns out (shield, defensives, heal ahead).
-                             Heroic: Lightning Nova, gathered between roars (interrupt it).
+  Skum (21)                  Static Hide: spells cast at him come straight back for two turns (casters hold).
+                             Heroic: Lightning Nova, gathered on the whole party (interrupt it).
   Lord Serpentis (21)        Serpent's Gaze: fixes on someone; if they attack him while it's on them, they're
                              petrified. Heroic: two gazes at once.
   Verdan the Everliving (22) Everliving: heals every turn while no damage-over-time effect of yours is on him (keep a dot,
@@ -43,12 +43,12 @@ def _sleep(enc, a, turns, eid="enc_sleep", label="Asleep"):
 
 @rule("Wailing Caverns")
 class TheDreaming(BossRule):
-    ONLY = ("Lady Anacondra", "Lord Cobrahn", "Verdan the Everliving")
+    ONLY = ("Lady Anacondra", "Lord Cobrahn", "Kresh")
     NORMAL = {"every": 6, "turns": 2}
     HEROIC = {"every": 4, "turns": 2}
     ATLAS_NAME = 'The Dreaming'
     ATLAS = (
-        ('The Dreaming', 'Magic. In Anacondra\'s, Cobrahn\'s and Verdan\'s fights, every {v:every} boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for {turns:turns}.', {'seen': ('drops into a dream',)}),
+        ('The Dreaming', 'Magic. In Anacondra\'s, Cobrahn\'s and Kresh\'s fights, every {v:every} boss turns, after a 1-turn warning, the nightmare drops a party member into a dream: asleep for {turns:turns}.', {'seen': ('drops into a dream',)}),
     )
 
     def boss_turn(self):
@@ -114,7 +114,7 @@ class LadyAnacondra(Encounter):
 class LordCobrahn(Encounter):
     OWNS = ('Serpent Form', 'Poison Cloud')
     NORMAL = {"every": 6, "turns": 3, "fang": 35, "soft": 0.3, "cloud": 0}
-    HEROIC = {"every": 6, "turns": 3, "fang": 25, "soft": 0.3, "cloud": 0.025, "kit_damage": 0.9}
+    HEROIC = {"every": 6, "turns": 3, "fang": 25, "soft": 0.3, "cloud": 0.02, "kit_damage": 0.7}
     ATLAS = (
         ('Serpent Form', 'Every {v:every} turns, twists into Serpent Form for {turns:turns}: deals {pctp:fang} more damage and takes {pct:soft} more damage from spells.'),
         ('Poison Cloud', 'Poison. Each shift also fills the air: {dmg:cloud} Nature damage to every party member every turn for 4 turns.', {'when': 'cloud'}),
@@ -161,7 +161,7 @@ class LordCobrahn(Encounter):
 class Kresh(Encounter):
     OWNS = ('Withdraw',)
     NORMAL = {"every": 4, "snap": 0.25, "withdraw": 0}
-    HEROIC = {"every": 4, "snap": 0.55, "withdraw": 0.04, "withdraw_every": 6}
+    HEROIC = {"every": 3, "snap": 1.5, "withdraw": 0.05, "withdraw_every": 6}
     ATLAS = (
         ('Snapping Jaws', 'Every {v:every} turns, smells blood on a party member and snaps 1 turn later for {dmg:snap} Physical damage.', {'seen': ('smells blood',)}),
         ('Withdraw', 'Every {v:withdraw_every} turns, withdraws into his shell for 2 turns: takes 80% less damage and heals {hp:withdraw} each turn.', {'when': 'withdraw', 'seen': ('withdraws into his shell',)}),
@@ -210,7 +210,7 @@ class Kresh(Encounter):
 class LordPythas(Encounter):
     OWNS = ('Thunderclap', 'Healing Touch')
     NORMAL = {"every": 5, "clap": 0.2, "touch": 0}
-    HEROIC = {"every": 5, "clap": 0.3, "touch": 0.1, "touch_every": 6}
+    HEROIC = {"every": 4, "clap": 0.55, "touch": 0.12, "touch_every": 6}
     ATLAS = (
         ('Thunderclap', 'Every {v:every} turns, after a 1-turn warning, deals {dmg:clap} Nature damage to the front row.'),
         ('Healing Touch', 'Every {v:touch_every} turns, a 2-turn cast. Heals {boss} for {hp:touch}.', {'when': 'touch'}),
@@ -253,48 +253,14 @@ class LordPythas(Encounter):
 
 
 @boss("Skum")
-class Skum(Encounter):
-    OWNS = ('Thunder Roar', 'Lightning Nova')
-    NORMAL = {"every": 5, "roar": 0.18, "nova": 0}
-    HEROIC = {"every": 5, "roar": 0.3, "nova": 0.25}
-    ATLAS = (
-        ('Thunder Roar', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:roar} Nature damage to every party member.'),
-        ('Lightning Nova', 'Every {v:every} turns, a 2-turn cast. Deals {dmg:nova} Nature damage to every party member.', {'when': 'nova'}),
-    )
-
-    def boss_turn(self):
-        held = self.gathered()
-        if held:
-            for a in self.allies():
-                self.hit(a, self.set_damage(self.v("nova")), "nature")
-            self.say(f"{self.boss.name}'s Lightning Nova crackles through the whole party!")
-            unwarn(self.engine, "nova")
-            return True
-        due = self.tele_due("roar")
-        if due:
-            for a in self.allies():
-                self.hit(a, self.set_damage(self.v("roar")) // (2 if braced(a) else 1), "nature")
-            self.say(f"{self.boss.name}'s Thunder Roar shakes the whole cave!")
-            return True
-        if not self.telegraphed("roar") and self.every(self.v("every"), 2):
-            self.telegraph("roar", None, 2, "Thunder Roar on everyone: shield, defensives, heal ahead")
-            self.say(f"{self.boss.name} swells up for a roar.")
-            return False
-        if self.v("nova") and not self.casting() and self.every(self.v("every"), 4):
-            self.gather("Lightning Nova", window=2)
-            warn(self.engine, "nova", "Lightning Nova: interrupt it", 2)
-            return True
-        return False
-
-    def tick(self, actor):
-        if not self.casting():
-            unwarn(self.engine, "nova")
-
-    def hint(self, out):
-        if self.casting():
-            out["interrupt"].append(self.boss)
-        if self.telegraphed("roar"):
-            out["defend"] += self.allies()
+class Skum(Patterned):
+    """Static Hide: for two turns his charged hide throws spells straight back (casters hold). It used to be a
+    whole-party brace, which Kresh's and Pythas' fights already ask for (the 17 Dec 2026 audit). Heroic: Lightning
+    Nova, gathered on the whole party (interrupt it)."""
+    KIT = (1.0, 0.85)
+    MECHS = [M("reflect", "Static Hide", every=(5, 5), first=3, turns=(2, 2), power=(0.12, 0.45)),
+             M("cast", "Lightning Nova", heroic=True, every=(0, 6), first=5, window=2, power=(0.0, 1.0),
+               school="nature")]
 
 
 @boss("Lord Serpentis")
@@ -348,7 +314,7 @@ class LordSerpentis(Encounter):
 class VerdanEverliving(Encounter):
     OWNS = ('Grasping Vines', 'Everliving Bark')
     NORMAL = {"regen": 0.025, "vines": 0}
-    HEROIC = {"regen": 0.03, "vines": 2, "vines_every": 5}
+    HEROIC = {"regen": 0.07, "vines": 3, "vines_every": 4}
     ATLAS = (
         ('Everliving Bark', 'Heals {hp:regen} every turn unless a damage-over-time effect is ticking on him.', {'seen': ('Everliving',)}),
         ('Grasping Vines', 'Magic. Every {v:vines_every} turns, roots the healer where they stand: stunned for {turns:vines}.', {'when': 'vines'}),
@@ -395,8 +361,8 @@ class MutanusDevourer(Encounter):
     # no Nightmare Sleep on normal (the 17 Dec 2026 audit): Anacondra already asks for the interrupt, so his normal fight
     # is the Thundercrack race from 40%; the sleep comes back on heroic
     NORMAL = {"every": 0, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False, "kit_health": 0.7}
-    HEROIC = {"every": 4, "sleep": 2, "crack": 0.25, "crack_every": 3, "devour": True, "devour_every": 6,
-              "free": 0.08, "acid": 0.08}
+    HEROIC = {"every": 4, "sleep": 2, "crack": 0.6, "crack_every": 3, "devour": True, "devour_every": 5,
+              "free": 0.08, "acid": 0.2}
     ATLAS = (
         ('Nightmare Sleep', 'Every {v:every} turns, a 2-turn cast at a party member other than the tank. Magic: asleep for {turns:sleep}.', {'when': 'every'}),
         ('Thundercrack', 'Below 40% health, every {v:crack_every} turns: deals {dmg:crack} Nature damage to every party member.'),
@@ -460,7 +426,7 @@ class MutanusDevourer(Encounter):
 class OldHissfang(Encounter):
     OWNS = ('Crushing Coil',)
     NORMAL = {"every": 5, "turns": 2, "squeeze": 0.05, "free": 0.06}
-    HEROIC = {"every": 4, "turns": 3, "squeeze": 0.12, "free": 0.1}
+    HEROIC = {"every": 4, "turns": 3, "squeeze": 0.4, "free": 0.1}
     ATLAS = (
         ('Crushing Coil', 'Every {v:every} turns, coils around a party member other than the tank: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage, taking {dmg:squeeze} Physical damage every turn.'),
     )
@@ -495,6 +461,6 @@ class Sporeback(Patterned):
     """Spore Cloud: his spores build in the tank until they're cured (cure the poison). Heroic: Swell, harder every
     turn once it starts (a race)."""
     KIT = (1.0, 0.8)
-    MECHS = [M("stack", "Spore Cloud", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.05, 0.2),
+    MECHS = [M("stack", "Spore Cloud", at="tank", every=(3, 2), first=2, cap=(4, 5), lasts=(8, 8), power=(0.05, 0.3),
                dispel="poison", school="nature", answer="cure the poison"),
-             M("timer", "Swell", heroic=True, after=(0, 9), per=(0, 12), cap=(0, 8))]
+             M("timer", "Swell", heroic=True, after=(0, 7), per=(0, 15), cap=(0, 8))]
