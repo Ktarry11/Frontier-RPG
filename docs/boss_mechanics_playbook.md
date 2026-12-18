@@ -24,6 +24,9 @@ The fix in every case is the same principle, and it's the one WoW and FFXIV desi
 
 ## 2. The families
 
+**No breaks or staggers** (Kyle, 18 Dec 2026). Nothing here gives a boss a shield gauge that knocks it out of its
+turn when broken.
+
 Each family: where it comes from, what it actually tests, how it works in Frontier's turns and two rows, which class
 tools answer it, and whether the engine has it (`M(kind)` in combat/encounters/patterns.py) or needs it.
 
@@ -87,7 +90,7 @@ Unbroken, each boss turn hurts both harder. *Needs `tether`.*
 
 ### Who you hit, and when
 
-**Add priority / kill order** (WoW add fights, Octopath). Several adds with different jobs; the order you kill them in
+**Add priority / kill order** (WoW add fights). Several adds with different jobs; the order you kill them in
 decides the fight.
 Frontier: mixed adds in one wave (a healer that mends the boss, a shielder, a bruiser), with the hint naming the right
 order. Careless rotations hit the boss; careful parties clear the healer first. *Have `adds`; needs mixed waves.*
@@ -95,17 +98,6 @@ order. Careless rotations hit the boss; careful parties clear the healer first. 
 **Council** (WoW). Two or three bosses that empower each other; killing one buffs the others.
 Frontier: kill them evenly, or in a set order, or the survivors enrage. A natural fit for twins and trios.
 *Needs a council base.*
-
-**Break gauge** (Octopath Traveler). A boss shield that only specific damage types wear down; break it and the boss
-loses a turn and takes more damage.
-Frontier: the shield shows the schools it's weak to (fire and frost, say); each hit of those schools takes a point
-off, other damage does nothing to it. Rewards party composition and switching to the right spells. A careless party
-only breaks it if its rotation happens to carry the school. *Needs a `break` kind; schools already exist on every
-ability.* This is the strongest fix for the "hurt it to free them" removals.
-
-**Charge-up, break to cancel** (Octopath). The boss charges a big attack over two turns; break its shield before it
-lands and the attack is cancelled.
-Frontier: pairs `cast` with `break`. Gives the burst windows the audit kept asking for a purpose.
 
 ### Pressure on the clock
 
@@ -145,7 +137,7 @@ already do this. *Have it.*
 |---|---|
 | Heartrot Queen, Topper Kezzik, Vek'tar, Zul'gar, Jen'shala, the Second Copy (tank-only) | Spilling tankbuster or vulnerability stacks with an external save |
 | Sable, Satyr Warlord, Grevan, Quaile (a taunt) | Tether (the hounds tether the healer; a row swap or dispel breaks it) or interrupt priority on the pack |
-| Old Hissfang, Gnash, Breach-Queen, Gelihast, Halbrecht, Krrik, Rakjan, the Scriptor, Ghamoo-ra's shell (hurt to free) | Break gauge: the hold breaks to specific schools only |
+| Old Hissfang, Gnash, Breach-Queen, Gelihast, Halbrecht, Krrik, Rakjan, the Scriptor, Ghamoo-ra's shell (hurt to free) | The hold becomes a channel to interrupt, or a healing absorb on the captive that the healer fills to pull them out |
 | Verdan (keep a DoT up) | Dispel timing or bomb: his bark is something the party must time, not maintain |
 | Thornjaw, Halmgar, Perenolde, Fenris (answer costs more than it saves) | Shorter windows and a party-wide skip cost; Fenris's curse becomes a bomb |
 | Kresh, Rethilgore, Aldric, the Keeper, Kelris (costs a member) | Spilling tankbuster (Kresh, Rethilgore, Aldric), interrupt with a cost (the Keeper), dispel timing (Kelris) |
@@ -155,7 +147,7 @@ already do this. *Have it.*
 
 **Engine** (combat/encounters/patterns.py and base.py):
 
-- New `M` kinds: `tower`, `tether`, `bomb`, `stack_row`, `spread_row`, `vuln`, `break`, `shove`.
+- New `M` kinds: `tower`, `tether`, `bomb`, `stack_row`, `spread_row`, `vuln`, `shove`, `absorb_heal`.
 - New options on existing kinds: `spill` on `blow`, `aftermath` on `soak`, `dispel_timed` on `stack` and `spread`.
 - A small `council` base for multi-boss fights.
 
@@ -166,18 +158,64 @@ already do this. *Have it.*
   Herd Down, through the forced_front / forced_back effects in combat/rows.py). Every row family above (stack, spread, bomb, tether,
   spilling tankbuster, shove) needs a general one-action row change. It can reuse those same two effects.
 - An "Answer the Tower" action, and towers as targetable objects in the combat UI.
-- A break-gauge readout on the boss frame.
 - Tether lines drawn between allies.
 
 **Sim** (tools/sim_viability.py): a smart-party hint for each new family (`hold_tower`, `swap_row`, `save_tank`,
-`break_with`); the careless party ignores all of them. That keeps the sim honest, the way the careless-party change on
+`heal_out`); the careless party ignores all of them. That keeps the sim honest, the way the careless-party change on
 17 Dec did.
 
 **Order:**
 
-1. Engine and sim support for `spill`, `vuln`, `break` and `tower`. Those four cover most of the open list and need
-   no row action. Then the row action and the row families.
+1. Engine and sim support for `spill`, `vuln`, `tower` and `absorb_heal`. Those four cover most of the open list and
+   need no row action. Then the row action and the row families.
 2. Refit the open-list fights.
 3. Use the full set on the level 40+ dungeons the audit still has ahead.
 4. Then the sea's five.
 5. Then raids, which deserve the stacked versions (several families at once).
+
+## 6. Ideas from Kyle's audit doc, sorted for Frontier
+
+Kyle sent "Turn-Based Encounter Mechanics Audit" (FF, Dragon Quest and WoW translated for five characters, 18 Dec
+2026) and asked for the ideas that fit, with breaks and staggers left out. He also said, the same morning: "We can add
+new systems too bro". Checked against the engine the same day: purges exist (shaman, priest), so do Intercept and
+Vigilance (redirects), Pain Suppression and Guardian Spirit (external saves), in-combat revives, and a turn timeline on
+the combat screen (combat/turn_meter.py timeline()).
+
+**Ready now (the engine has the pieces):**
+- *Status bait combos* (Seymour Flux's Zombie then Full-Life): a harmless mark, then a follow-up that punishes it,
+  such as a "Grave-Touched" mark followed by a holy nova that kills anyone still marked. The puzzle is the sequence.
+- *Marked execution*: the boss marks the lowest-health or highest-damage member and strikes a turn later. Answers:
+  heal them above someone else, shield, Intercept or Vigilance, stun.
+- *Buff purge timing* (Disruptive Wave): a visible purge on a fixed cadence. Buff right after it, not before.
+- *Boss self-buffs you purge*: an enrage or a ward that a shaman's Purge or a priest's dispel strips, or the party
+  survives through mitigation instead.
+- *Healing absorb*: a debuff that eats healing before health returns. Fixes the "hurt to free" captives.
+- *Healer adds, commander auras, death effects, enrage-on-ally-death*: proper kill-order puzzles in one wave.
+- *Interrupt priority across several casters, and uninterruptible casts weakened another way.*
+- *Last-attacker counters and "Soul Ledger" marks* (the top damage dealer gets marked): spread damage or protect them.
+- *Damage reflection cycles*: physical, then magic, then whatever was used last.
+- *Clone ambiguity*: one real body among copies, told apart by behaviour.
+- *Sapper countdown and bomb soak*: a mark that explodes unless cleansed, shielded or intercepted.
+- *Mistake-driven enrage*: every missed interrupt or unkilled add is a permanent boss stack. Clean play keeps it
+  flat. Fixes failure shape 4 neatly.
+
+**New systems worth building:**
+- *Turn manipulation*: delay a boss's next turn, pull an ally's earlier, and bosses that steal or reverse turns
+  ("The Borrowed Turn", "The Hourglass Beast"). The timeline already shows the order, so the player can read it.
+- *Energy bar*: the boss fills a meter per action and fires a major attack at 100. Adds feed it; killing them or a
+  drain slows it.
+- *Council base*: shared health, simultaneous defeat, dead members leaving an aura, the last one inheriting the rest
+  (the Bone Parliament).
+- *Encounter devices*: a valve, a cannon, a ward rune the party spends an action on. Towers are one of these.
+- *Boss memory*: resists the damage category used most, or counters the repeated action ("Memory Tax"). Rewards
+  mixed play.
+- *Links* ("The Shared Name", "Oathbound Pair"): buffs, heals or damage on one copied to another.
+- *Debuff transfer*: move a dangerous mark onto an add or a sturdier member with an action.
+- *Combination abilities* (Dragon Quest's Pep Powers): two party members spend turns together on one effect. A big
+  system; it would suit raids and recruit bonds.
+
+**Leave out:**
+- Breaks, staggers, shield gauges, "heavy hit cracks the armour" and stun-only-after-a-break (Kyle).
+- Ideas that hinge on movement or arena positions. Rows cover what's worth keeping, once the row action exists.
+- Random multi-status clouds and long action locks: the doc's own cautions, and they read as luck.
+- Long invulnerable intermissions with nothing to do.
