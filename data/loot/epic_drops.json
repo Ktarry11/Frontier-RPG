@@ -85,6 +85,10 @@
       "dungeon": "The Eighth Ring",
       "chance": 0.05
     },
+    "Lord-Keeper Aubrec Thrane": {
+      "dungeon": "The Oubliette",
+      "chance": 0.05
+    },
     "The Thirst": {
       "dungeon": "The Cistern",
       "chance": 0.05
@@ -16623,6 +16627,120 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "The Eighth Anchor"
+    },
+    {
+      "item_id": "epic_the_lord-keepers_chain_of_office",
+      "name": "The Lord-Keeper's Chain of Office",
+      "slot": "neck",
+      "item_level": 59,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "spell_hit_rating": 7
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_neck_4",
+      "required_level": 57,
+      "sell_price": 18778,
+      "flavor_text": "The chain the council hangs on each Lord-Keeper. Nobody outside the Oubliette has ever seen one worn.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Lord-Keeper Aubrec Thrane"
+    },
+    {
+      "item_id": "epic_harness_of_the_last_silence",
+      "name": "Harness of the Last Silence",
+      "slot": "chest",
+      "item_level": 59,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {},
+      "armor_value": 250,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_leather_16_1",
+      "required_level": 57,
+      "sell_price": 31296,
+      "flavor_text": "Thrane's own keepers wore these in the Chamber of Silences, so that nothing they did down there made a sound.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Lord-Keeper Aubrec Thrane"
     }
   ]
 }

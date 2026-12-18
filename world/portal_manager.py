@@ -1207,6 +1207,16 @@ class PortalManager:
                 (236, 70): ("Undercity Zeppelin Tower", 55, 34),    # to the Undercity's tower, its east berth
                 (1, 176): ("The Tilting Fields", 213, 106),         # out of the West Gate: arrive (213,104) on the Gatefield
                 (35, 38): ("The Eighth Ring", 6, 108),              # down the Rest's old hoist line off the stub's tip
+                (115, 62): ("The Oubliette", 85, 6),                # the houses' stair down beside the Council Hall
+            },
+            # the Oubliette (tools/handbuilt_oubliette.py): Aurelion's second dungeon, two floors and a fast exit
+            "The Oubliette": {
+                (85, 0): ("Aurelion", 115, 65),            # back up the stair to the Council Ring
+                (0, 114): ("The Oubliette: The Forgetting", 4, 24),     # down in the Chain Lift
+            },
+            "The Oubliette: The Forgetting": {
+                (0, 22): ("The Oubliette", 4, 116),        # back up in the lift
+                (169, 26): ("Aurelion", 115, 65),          # the fast exit past the Lord-Keeper
             },
             # the Eighth Ring (tools/handbuilt_eighth_ring.py): Aurelion's first dungeon, a fast exit past the Anchor
             "The Eighth Ring": {

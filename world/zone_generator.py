@@ -6544,6 +6544,9 @@ def _build_all_zones():
     zones[dfdep.NAME] = dfdep.generate()
     from tools import handbuilt_eighth_ring as deighth            # Aurelion's first dungeon, 49-52 (17 Dec 2026)
     zones[deighth.NAME] = deighth.generate()
+    from tools import handbuilt_oubliette as doub                # Aurelion's second dungeon, 52-56, two floors (17 Dec 2026)
+    for _floor in doub.FLOORS:
+        zones[_floor] = doub.generate_floor(_floor)
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)
     from tools import handbuilt_dawnhaven_caves as dhcaves   # Dawnhaven's four caves, two in each zone

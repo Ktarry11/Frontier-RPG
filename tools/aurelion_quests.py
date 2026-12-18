@@ -38,6 +38,8 @@ from tools.shattered_reaches_quests import boss  # noqa: E402
 AU = "aurelion"
 AF = "anchorfields"
 ER = "eighth_ring"             # Aurelion's first dungeon, under the cloud (17 Dec 2026)
+OB = "oubliette"               # Aurelion's second, the houses' gaol (17 Dec 2026)
+OBF = "oubliette:_the_forgetting"   # its second floor
 KL = "keel"
 
 # ---- the Bridgefoot and the Grand Plaza
@@ -364,6 +366,76 @@ def build():
         "built these rings knew how to keep them up, and none of us do. The council could stand to learn that before "
         "the next one goes.",
         requires_quests=["auq_the_census_of_the_dead"], zone=AU, elite=True))
+
+    # =================================================================================== 6c. THE OUBLIETTE (dungeon)
+    # the houses' gaol under the Council Ring (tools/handbuilt_oubliette.py, two floors, 52-56, 17 Dec 2026)
+    A(Q("auq_a_note_in_the_laundry", "A Note in the Laundry", HAMID, 52, 53, "Interpreter's",
+        "Hamid Sadeghi found a note in Persian sewn into the embassy's laundry. It came from somewhere under the "
+        "Council Ring, and the man who wrote it says he's been there for two years.",
+        [boss("Head Turnkey Jory Crask", OB)],
+        "The embassy's laundry goes out to the same washhouse as the council's, and this came back sewn into a "
+        "collar. It's Persian, in a hand that shakes. A man called Dariush writes that he woke on a sky island two "
+        "years ago and has been in a cell under the Council Ring ever since. He says a turnkey called Head Turnkey "
+        "Jory Crask keeps the keys, and that the Ascendancy blew a hole in the wall last week and the cells are "
+        "open, but Crask still won't let anyone out. There's a stair beside the Council Hall nobody uses. Go down "
+        "it, deal with Crask, and find out whether Dariush is still alive.",
+        "You found him. He's alive, and he's asking for tea, which I'll take as a good sign.\n\nHe told me there "
+        "were others down there with him, from all over, and that the houses wrote down everything about them. I "
+        "think the council's going to have a very bad week, and I intend to translate every minute of it.",
+        zone=AU, elite=True))
+    A(Q("auq_the_breakers_own", "The Breaker's Own", TAVIA, 53, 53, "Ambassador's",
+        "Ambassador Tavia Morrane has learned that the Ascendancy broke into the council's own gaol, and she wants the "
+        "officer who led it stopped before the houses blame the ground for it.",
+        [boss("Breaker-Captain Isolf Marrak", OB)],
+        "So the council keeps a prison it never mentions, and the Ascendancy found it before the council's guests "
+        "did. That's a sentence I never wanted to write in a report. An officer called Breaker-Captain Isolf Marrak "
+        "led the breach to get his own people out, and he opened every cell on the way to cover his escape. If he "
+        "gets clear, the houses will say the ground helped him, because that's easier than asking why the cells "
+        "were there. Stop him in the east block before he signals his ships.",
+        "Marrak's people won't be signalling anyone now, and I've a sworn account from Dariush that the ground had "
+        "nothing to do with the breach.\n\nThe First Speaker asked me this morning whether the embassy plans to make "
+        "this public. I told him it depends on what else we find down there. He didn't like that answer, and I'm "
+        "glad.",
+        requires_quests=["auq_a_note_in_the_laundry"], zone=AU, elite=True))
+    A(Q("auq_the_proctors_notes", "The Proctor's Notes", LEANDRO, 54, 54, "Arrieta's",
+        "Leandro Arrieta has heard what Dariush said about the study at the bottom of the gaol, and he knows the name "
+        "of the scholar who kept it.",
+        [boss("Proctor Aldine Sere", OB)],
+        "Dariush says there's a study at the bottom of that place, with a scholar called Proctor Aldine Sere who "
+        "kept notes on every one of us they found. I met her once, at Lenswatch, when they were still deciding what "
+        "to do with me. She asked me how long I could go without sleep, and she wrote the answer down. My mother "
+        "always said you can tell everything about people by what they think is worth writing down. Go to the "
+        "study and stop her, and bring me whatever she wrote about us.",
+        "Her notes go back nine years. Nine years, and the houses told us they'd only found us since the seal "
+        "cracked.\n\nThere are names in here I don't know, and people from places that I do. I'm going to read every "
+        "page, and then I'm going to give it all to Hamid, because he'll know who needs to see it.",
+        requires_quests=["auq_a_note_in_the_laundry"], zone=AU, elite=True))
+    A(Q("auq_what_chewed_in", "What Chewed In", ILAREN, 55, 55, "Vey's",
+        "Ilaren Vey has read the Proctor's notes about the bottom of the shaft, and one line in them frightens her "
+        "more than the rest.",
+        [boss("The Bone-Sow", OBF)],
+        "There's a line near the end of Sere's notes that I can't stop reading. She writes that the Forgetting has "
+        "Gnawers in it now, chewed in from below, and that the council decided it was cheaper than feeding the "
+        "prisoners. The Gnawers have been eating their way up through the islands for years, and nobody up here "
+        "believed the Hangfolk when they said so. Now they're under the Council Ring. There's a brood-mother down "
+        "there they call The Bone-Sow. Go down in the Chain Lift and kill her before the brood climbs any higher.",
+        "She's dead, and her brood's scattered back into the rock.\n\nI'm sending word to the Hangfolk at Lanternhang "
+        "today. They've been telling us about the Gnawers for longer than I've been alive, and somebody up here "
+        "should finally say they were right.",
+        requires_quests=["auq_the_proctors_notes"], zone=AU, elite=True))
+    A(Q("auq_the_lord_keeper", "The Lord-Keeper", IDREL, 56, 56, "Long Memory's",
+        "Councillor Idrel Marrowell says the House of Long Memory has always known the Oubliette was there. Now she "
+        "wants the man who keeps it answered for.",
+        [boss("Lord-Keeper Aubrec Thrane", OBF)],
+        "My house has always known there was an Oubliette. We wrote it down every time someone went into it, because "
+        "remembering is what my house is for, and we never once stood up in the council and said so. I'm not proud "
+        "of that. The man who decides who's forgotten is Lord-Keeper Aubrec Thrane, and he sits in the Chamber of "
+        "Silences at the bottom of the shaft. He's never been asked to explain himself, and he won't come up to be "
+        "asked now. Go down and end his keeping, so the council has to talk about it in the open.",
+        "It's done, and the First Speaker has called the whole council for tomorrow.\n\nI'll stand up first, and I'll "
+        "read out every name my house wrote down. Some of them were Aetherians, and some of them weren't. The houses "
+        "will have to listen to all of them.",
+        requires_quests=["auq_the_proctors_notes"], zone=AU, elite=True))
 
     # =================================================================================== 7. THE SKYDOCKS
     A(Q("auq_fewer_every_year", "Fewer Every Year", GARRET, 54, 55, "Dockwarden's",
