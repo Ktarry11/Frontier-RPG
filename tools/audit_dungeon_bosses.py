@@ -344,6 +344,13 @@ SHADOWPINE = {
         dmg("Bone-Breaker", 324, cooldown=4)],
 }
 SHADOWPINE_LORE = {}
+BFD_LORE = {
+    "Aku'mai": "At the bottom of Blackfathom, under all of it, Aku'mai sleeps. The naga call it the Devourer. They call the "
+        "turtle a god, and they don't call this one anything so small. Everything in the Deeps, the garrison, the "
+        "tide-callers and Kelris whispering in the heart, has been an apparatus around this one sleeping thing. If it "
+        "wakes, the Strand will be the least of the world's worries. As it comes to its senses it thrashes harder at "
+        "whoever stands in front of it, and at the end it slams the temple floor until nothing in the room can stand.",
+}
 
 # ============================================================================== SHADOWFANG KEEP (21-25)
 # The keep's ghosts haunted all five fights; they haunt Baron Silverlaine's now (his keep, his officers). The kits were
@@ -359,10 +366,19 @@ RENAMES = {
     "magister_hawren": {"Arcane Overload": "Ward Spark"},
     "apothecary_helbrim": {"Thorned Lash": "Caustic Lash", "Wild Surge": "Second Bottle"},
     "archmage_atiesh": {"Arcane Overload": "Orrery Overload"},
+    # Blackfathom Deeps (24-27): the kits shared Crushing Blow, Sweeping Cleave, Enrage, Thorned Lash and Wild Surge
+    "ghamoo_ra": {"Crushing Blow": "Shell-Ram", "Sweeping Cleave": "Flipper Sweep", "Enrage": "Old Shell's Anger"},
+    "lady_sarevess": {"Thorned Lash": "Coral Spear", "Wild Surge": "Tide-Fury"},
+    "gelihast": {"Thorned Lash": "Barbed Hook", "Thrashing Storm": "Spray of Bilge", "Wild Surge": "Murloc Frenzy",
+                 "Thorn Burst": "Net-Weight Swing"},
+    "lorgus_jett": {"Thorned Lash": "Venom-Tipped Strike", "Wild Surge": "Storm in the Blood"},
+    "old_serrakis": {"Crushing Blow": "Jaws of the Deep", "Sweeping Cleave": "Tail Lash", "Enrage": "Deepwater Fury"},
+    "twilight_lord_kelris": {"Shadow Rend": "Whispered Ruin", "Dark Frenzy": "The Hammer Falls"},
+    "akumai": {"Crushing Blow": "Devourer's Maw", "Sweeping Cleave": "Thrashing Coils", "Enrage": "Fully Awake"},
 }
 
 AUDITED = {**RAGEFIRE, **GROTTO, **WAILING, **WIDOW, **BROOD, **SHADOWPINE}
-LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE}
+LORE = {**RAGEFIRE_LORE, **GROTTO_LORE, **WAILING_LORE, **WIDOW_LORE, **BROOD_LORE, **BFD_LORE}
 
 
 def tagged(kit):

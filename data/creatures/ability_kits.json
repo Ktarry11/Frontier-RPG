@@ -4871,7 +4871,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Aqua Shell",
@@ -4888,27 +4888,30 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Shell-Ram",
         "kind": "damage",
         "amount": 219,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Flipper Sweep",
         "kind": "damage",
         "amount": 119,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Old Shell's Anger",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -4919,7 +4922,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 26
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Whirlwind",
@@ -4929,7 +4933,7 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "lady_sarevess": [
@@ -4940,7 +4944,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Forked Lightning",
@@ -4949,7 +4953,8 @@
         "cooldown": 3,
         "mana_cost": 30,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Tidal Ward",
@@ -4966,18 +4971,20 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Coral Spear",
         "kind": "damage",
         "amount": 200,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Tide-Fury",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -4988,7 +4995,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 24
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Warriors",
@@ -5007,7 +5015,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "murloc_hydra": [
@@ -5037,7 +5046,7 @@
         "cooldown": 0,
         "mana_cost": 18,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Fishing Net",
@@ -5054,27 +5063,30 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Barbed Hook",
         "kind": "damage",
         "amount": 150,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thrashing Storm",
+        "name": "Spray of Bilge",
         "kind": "damage",
         "amount": 81,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Murloc Frenzy",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -5085,17 +5097,18 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 18
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorn Burst",
+        "name": "Net-Weight Swing",
         "kind": "damage",
         "amount": 109,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "lorgus_jett": [
@@ -5106,7 +5119,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Lightning Shield",
@@ -5121,7 +5134,8 @@
           "stat_mods": {
             "magic_resistance": 18
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Lightning Bolt",
@@ -5129,18 +5143,20 @@
         "amount": 161,
         "cooldown": 3,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Venom-Tipped Strike",
         "kind": "damage",
         "amount": 188,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Storm in the Blood",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -5151,7 +5167,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 23
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Lorgus' Venom",
@@ -5162,7 +5179,8 @@
         "school": "nature",
         "duration": 4,
         "dispel_type": "poison",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Corrosive Spit",
@@ -5171,7 +5189,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "old_serrakis": [
@@ -5182,7 +5200,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Thundercrack",
@@ -5191,27 +5209,30 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Jaws of the Deep",
         "kind": "damage",
         "amount": 219,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Tail Lash",
         "kind": "damage",
         "amount": 119,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Deepwater Fury",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -5222,7 +5243,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 26
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Old's Ward",
@@ -5237,7 +5259,7 @@
           "stat_mods": {},
           "absorb": 328
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Skull Crack",
@@ -5246,7 +5268,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "twilight_lord_kelris": [
@@ -5257,7 +5279,7 @@
         "cooldown": 0,
         "mana_cost": 18,
         "school": "shadow",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Mind Blast",
@@ -5265,7 +5287,8 @@
         "amount": 177,
         "cooldown": 2,
         "mana_cost": 22,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
         "name": "Mind Sleep",
@@ -5281,18 +5304,20 @@
             "agility": -22,
             "attack_power": -10
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Shadow Rend",
+        "name": "Whispered Ruin",
         "kind": "damage",
         "amount": 169,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "shadow"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Dark Frenzy",
+        "name": "The Hammer Falls",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -5303,7 +5328,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 20
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Twilight's Curse",
@@ -5314,7 +5340,8 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Hydras",
@@ -5333,7 +5360,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "akumai": [
@@ -5344,7 +5372,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Poison Cloud",
@@ -5354,7 +5382,8 @@
         "mana_cost": 0,
         "school": "nature",
         "duration": 4,
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Frenzied Rage",
@@ -5369,27 +5398,30 @@
           "stat_mods": {
             "attack_power": 28
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Devourer's Maw",
         "kind": "damage",
         "amount": 230,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Thrashing Coils",
         "kind": "damage",
         "amount": 123,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Fully Awake",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -5400,7 +5432,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 28
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Aku'mai's Ward",
@@ -5415,7 +5448,7 @@
           "stat_mods": {},
           "absorb": 345
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Ground Slam",
@@ -5425,7 +5458,7 @@
         "mana_cost": 0,
         "school": "physical",
         "is_aoe": true,
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "fanglord_druid": [
