@@ -510,8 +510,10 @@ def author_summons(creatures, kits, kitdoc, args):
             if not tc.get("template"):
                 continue
             verb = "Raise" if c.get("template", "").startswith("undead") else "Call"
-            label = f"{verb} the {pick.split()[-1]}s" if verb == "Raise" \
-                else f"Call the {pick.split()[-1]}s"
+            word = pick.split()[-1]
+            plural = word[:-3] + "men" if word.endswith("man") else (word[:-1] + "ies" if word.endswith("y") and
+                                                                     word[-2:-1] not in "aeiou" else word + "s")
+            label = f"{verb} the {plural}"      # "Watchmans" shipped once (Sister Mollis); 18 Dec 2026
             kit.append({
                 "name": label, "kind": "summon", "amount": 0,
                 "cooldown": SUMMON_COOLDOWN, "mana_cost": 0,
