@@ -100,7 +100,8 @@ class TurnMeter:
             haste_pct += char.get_status_stat_mod("haste")
 
         # enemy tempo (CombatEngine._enemy_tempo): an outnumbered enemy acts more often, each hit smaller
-        char.turn_speed = base_speed * (1.0 + haste_pct / 100.0) * getattr(char, "_tempo", 1.0)
+        # a floor: a heavy slow (boss_mechanics_playbook, 18 Dec 2026) makes someone slow, never frozen or backwards
+        char.turn_speed = base_speed * max(0.25, 1.0 + haste_pct / 100.0) * getattr(char, "_tempo", 1.0)
     
     def update(self, dt):
         """Advance turn meters. Returns character who should act next (or None)."""
