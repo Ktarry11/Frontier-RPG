@@ -334,8 +334,8 @@ def pattern_text(enc, m):
         t.append(f"{tag(m.kw.get('dispel', 'magic'))}Deals {n(sd(p('power', 0.04)))} {sc} damage every turn. Each "
                  f"turn it moves to another party member.")
     if p("punish", 0) and k in ("blow", "cast", "doom", "vuln", "absorb"):
-        t.append(f"Each time it lands unanswered, {enc.boss.name} deals {n(p('punish'))}% more damage for the rest of "
-                 f"the fight.")
+        who = enc.boss.name[0].lower() + enc.boss.name[1:] if enc.boss.name.startswith("The ") else enc.boss.name
+        t.append(f"Each time it lands unanswered, {who} deals {n(p('punish'))}% more damage for the rest of the fight.")
     text = " ".join(t)
     if m.phase == 2 and enc.PHASES:
         text = f"From {n(enc.PHASES[0] * 100)}% health: " + text
