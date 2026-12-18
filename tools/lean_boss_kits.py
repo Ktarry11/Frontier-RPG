@@ -88,6 +88,91 @@ RENAME = {
 SUMMON_CASTS = {"Master Loftsman Severin Ash": 2, "Chief Artificer Maren Coyle": 2}
 
 
+#: boss -> its own extra moves (Kyle, 17 Dec 2026, on the audit: "Yes, richer kits"). (name, shape, school): shape "area"
+#: an area hit, "dot" a lingering hurt nobody has to cure (no new answer in a dungeon whose answers are all taken),
+#: "late" a desperation move under 35%. Amounts scale off the boss's basic attack, and stay small (the first cut, at
+#: 0.6/0.2/0.15 of it, took Keeper Saldrun's careless normal from 11/12 to 2/12): they colour a fight, the script runs it.
+EXTRA = {
+    # the Marrow Shaft
+    "Tunnelmaster Krrik": [("Tailings Slide", "area", "physical"), ("Bore-Grit", "dot", "physical"),
+                           ("Dig Deeper", "late", "physical")],
+    "The Grindstone": [("Chaff Burst", "area", "physical"), ("Ground Fine", "dot", "physical"),
+                       ("The Wheel Spins Faster", "late", "physical")],
+    "Brood Matron Ssiv": [("Ichor Spray", "area", "nature"), ("Mother's Venom", "dot", "nature"),
+                          ("Matron's Fury", "late", "nature")],
+    "Warden-Captain Orrin Vale, Broodbound": [("Sweep of the Halberd", "area", "physical"),
+                                               ("Brood-Rot", "dot", "nature"), ("Last of the Watch", "late", "physical")],
+    "The Marrowmaw": [("Marrow Spray", "area", "nature"), ("Crushing Gullet", "dot", "physical"),
+                      ("Bottomless Hunger", "late", "physical")],
+    # the Thunderwell
+    "Press-Captain Orrel Dask": [("Press-Gang Rush", "area", "physical"), ("Rope Burn", "dot", "physical"),
+                                 ("No Deserters", "late", "physical")],
+    "The Bottled Tempest": [("Bottle-Burst", "area", "nature"), ("Ozone Sting", "dot", "nature"),
+                            ("The Cork Gives", "late", "nature")],
+    "Chief Artificer Maren Coyle": [("Arc Fault", "area", "nature"), ("Galvanic Burn", "dot", "fire"),
+                                    ("Full Voltage", "late", "nature")],
+    "Stormwright Ilsabeth Quist": [("Chain of Storms", "area", "nature"), ("Storm-Deafened", "dot", "nature"),
+                                   ("Eye of the Storm", "late", "nature")],
+    "The Thunderwell's Heart": [("Wellspring Arc", "area", "nature"), ("Burning Static", "dot", "nature"),
+                                ("The Well Brims", "late", "nature")],
+    # Vorgrun Hall: the Upper Hall
+    "Hallwarden Bjarnok": [("Shieldwall Shove", "area", "physical"), ("Hallwarden's Rime", "dot", "frost"),
+                           ("None Pass", "late", "physical")],
+    "The Tomb-Choir": [("Choir of the Barrow", "area", "shadow"), ("Echo in the Bones", "dot", "shadow"),
+                       ("Final Chorus", "late", "shadow")],
+    "Keeper Saldrun": [("Sparks Off the Anvil", "area", "fire"), ("Cold Iron Burn", "dot", "frost"),
+                       ("Strike While It's Hot", "late", "physical")],
+    "Queen Asvra the Frostcrowned": [("Court of Rime", "area", "frost"), ("Cold Majesty", "dot", "frost"),
+                                     ("The Queen Commands", "late", "frost")],
+    # Vorgrun Hall: the Frozen Deep
+    "Skaldi the Unthawed": [("Verse of Ice", "area", "frost"), ("Song in the Marrow", "dot", "frost"),
+                            ("Last Stanza", "late", "frost")],
+    "Fenrok": [("Double Snarl", "area", "physical"), ("Twin Bites", "dot", "physical"), ("Both Heads Rage", "late", "physical")],
+    "The Shiver-Wyrm": [("Tail Through the Ice", "area", "physical"), ("Under-Ice Cold", "dot", "frost"),
+                        ("Wyrm Wakes Fully", "late", "frost")],
+    "Ulvgrim the First Thrall": [("Thrall's Sweep", "area", "physical"), ("Winter in the Blood", "dot", "frost"),
+                                 ("First and Last", "late", "physical")],
+    "Hrimthal, the Bound Winter": [("Glacier Calves", "area", "frost"), ("Glacial Grip", "dot", "frost"),
+                                   ("Winter Unbound", "late", "frost")],
+    # the Admiralty Yards: the Slipways
+    "Yard Bosun Harrow Quaile": [("Clear the Deck", "area", "physical"), ("Bosun's Knot", "dot", "physical"),
+                                 ("No Shore Leave", "late", "physical")],
+    "The Riveting Engine": [("Rivet Hail", "area", "physical"), ("Hot Rivets", "dot", "fire"),
+                            ("Redline", "late", "fire")],
+    "Master Loftsman Severin Ash": [("Chalk Line", "area", "arcane"), ("Measured Cut", "dot", "physical"),
+                                    ("Final Draft", "late", "arcane")],
+    "Commodore Ilona Sarth": [("Ladle Tide", "area", "fire"), ("Commodore's Brand", "dot", "fire"),
+                              ("Every Furnace Lit", "late", "fire")],
+    # the Admiralty Yards: the Flagship
+    "Gantry-Captain Sefton Morrow": [("Boom Swing", "area", "physical"), ("Cable Burn", "dot", "physical"),
+                                     ("Hold the Gantry", "late", "physical")],
+    "Battery-Master Ysolde Vantry": [("Canister Shot", "area", "fire"), ("Touch-Hole Flash", "dot", "fire"),
+                                     ("Every Gun Primed", "late", "fire")],
+    "Ensign Commander Vellan Shrike": [("Lancer Sweep", "area", "physical"), ("Academy Cut", "dot", "physical"),
+                                       ("Graduated With Honours", "late", "physical")],
+    "The Anchor Heart": [("Pull of the Deep Yard", "area", "nature"), ("Barnacled Grip", "dot", "physical"),
+                         ("All Anchors Drop", "late", "nature")],
+    "Rear Admiral Corvina Sallow": [("Rake the Deck", "area", "fire"), ("Oak Shrapnel", "dot", "physical"),
+                                    ("Never Strike the Colours", "late", "physical")],
+}
+
+
+def _extra(boss, base):
+    """The extra moves for a boss, sized off its basic attack's amount."""
+    out = []
+    for name, shape, school in EXTRA.get(boss, ()):
+        if shape == "area":
+            out.append(dict(name=name, kind="damage", amount=int(base * 0.35), cooldown=6, mana_cost=0, school=school,
+                            is_aoe=True))
+        elif shape == "dot":
+            out.append(dict(name=name, kind="dot", amount=int(base * 0.12), cooldown=6, mana_cost=0, school=school,
+                            duration=3))
+        else:
+            out.append(dict(name=name, kind="buff", amount=0, cooldown=99, mana_cost=0, school=school, duration=30,
+                            self_only=True, hp_below=0.35, stat_mods={"attack_power": int(base * 0.1)}))
+    return out
+
+
 def _named(boss, kit):
     """The kit with this boss's heavy renamed (a copy; the entries themselves are copied where renamed)."""
     old, new = RENAME.get(boss, (None, None))
@@ -127,11 +212,13 @@ def main():
         kit = data["kits"][kid]
         old, new = RENAME.get(boss, (None, None))
         keep2 = [new if k == old else k for k in keep]
+        mine = {n for n, _, _ in EXTRA.get(boss, ())}
         try:
-            want = lean(_named(boss, kit), keep2)
+            want = lean(_named(boss, [a for a in kit if a.get("name") not in mine]), keep2)
         except KeyError as e:
             bad.append(f"{boss}: no ability named {e}")
             continue
+        want = want + _extra(boss, int(want[0].get("amount", 0)))
         if want != kit:
             changed += 1
             data["kits"][kid] = want
