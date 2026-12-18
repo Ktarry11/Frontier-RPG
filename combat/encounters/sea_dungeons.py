@@ -266,55 +266,61 @@ class QueenSythara(SD):
 @boss("Chimney-Mother")
 class ChimneyMother(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("adds", "The Eggs Hatch", creatures=("Vent Scuttler",), per=(10, 15)),
-             M("blow", "Crushing Claw", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
+    MECHS = [M("fixate", "The Eggs Hatch", every=(5, 5), first=3, creatures=("Vent Scuttler",)),
+             M("blow", "Crushing Claw", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), punish=(8, 12)),
              M("spread", "Bacterial Bloom", heroic=True, every=(4, 4), power=(0.035, 0.04), school="nature",
                dispel="disease"),
-             M("wall", "Shell Up", every=(5, 5), power=(-0.6, -0.7), turns=2)]
+             M("wall", "Shell Up", every=(7, 7), first=3, power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3))]
 
 
 @boss("Smoulderheart")
 class Smoulderheart(SD):
-    MECHS = [M("row", "Black Smoke", every=(4, 4), turns=2, power=(0.25, 0.5), school="fire"),
+    MECHS = [M("row", "Black Smoke", every=(4, 4), turns=2, power=(0.25, 0.5), school="fire", punish=(8, 12)),
              M("stack", "Sulphur Crust", every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045), school="fire",
                dispel="magic", answer="dispel the magic"),
              M("soak", "The Stack Blows", heroic=True, every=(6, 6), turns=(2, 2), power=(1.2, 1.54), school="fire"),
-             M("hold", "Choking Smoke", every=(6, 6), count=(1, 2), turns=(1, 1))]
+             M("absorb", "Choking Smoke", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               school="fire", punish=(8, 15))]
 
 
 @boss("Expedition Leader Sefa Tuilagi")
 class SefaTuilagi(SD):
-    MECHS = [M("blow", "Pressure Harpoon", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9)),
-             M("adds", "The Expedition Answers", creatures=("Drowned Expeditioner",), per=(10, 15)),
-             M("hold", "Something Else Is Talking", heroic=True, every=(6, 6), count=(1, 2), turns=(1, 1)),
-             M("row", "Harpoon Volley", every=(5, 5), turns=2, power=(0.25, 0.5))]
+    MECHS = [M("vuln", "Pressure Harpoon", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15)),
+             M("adds", "The Expedition Answers", creatures=("Drowned Expeditioner",), per=(10, 15), focus=False),
+             M("slow", "Something Else Is Talking", heroic=True, every=(5, 5), first=2, at="healer", power=(60, 60),
+               turns=(4, 4), dispel="curse"),
+             M("cast", "Harpoon Volley", every=(5, 4), power=(0.2, 0.4), punish=(8, 12))]
 
 
 @boss("The Gulper King")
 class TheGulperKing(SD):
     KIT = (0.5, 0.75)
-    MECHS = [M("remove", "Swallowed Whole", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06),
-               dot=(0.03, 0.05), school="physical"),
-             M("row", "Tail-Light Lash", every=(5, 5), turns=2, power=(0.25, 0.5)),
+    MECHS = [M("absorb", "Swallowed Whole", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               punish=(8, 15)),
+             M("row", "Tail-Light Lash", every=(5, 5), turns=2, power=(0.25, 0.5), punish=(8, 12)),
              M("drain", "Digesting", heroic=True, every=(4, 4), at="lowest", power=(0.2, 0.45)),
-             M("blow", "Hinged Jaw", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9))]
+             M("blow", "Hinged Jaw", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9), punish=(8, 12))]
 
 
 @boss("The Long Chain")
 class TheLongChain(SD):
     MECHS = [M("spread", "Stinging Line", every=(4, 4), power=(0.035, 0.04), school="nature", dispel="poison"),
-             M("cast", "Every Bell Lights", every=(5, 4), power=(0.2, 0.4), school="nature"),
-             M("wall", "It Coils Up", heroic=True, every=(5, 5), power=(-0.6, -0.7), turns=2),
-             M("hold", "Paralysing Sting", every=(6, 6), count=(1, 2), turns=(1, 1))]
+             M("cast", "Every Bell Lights", every=(5, 4), power=(0.2, 0.4), school="nature", punish=(8, 12)),
+             M("wall", "It Coils Up", heroic=True, every=(7, 7), first=3, power=(-0.6, -0.7), turns=2,
+               thorns=(0.25, 0.3)),
+             M("doom", "Paralysing Sting", every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6), dispel="disease",
+               school="nature", punish=(8, 12))]
 
 
 @boss("The Deepglass Warden")
 class TheDeepglassWarden(SD):
-    MECHS = [M("blow", "Glass Blade", every=(4, 4), at="tank", turns=2, power=(0.5, 0.95)),
+    MECHS = [M("vuln", "Glass Blade", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3),
+               spill=(0.3, 0.5), punish=(8, 15)),
              M("reflect", "Faceted", every=(6, 6), turns=(2, 2), power=(0.1, 0.2)),
              M("stack", "Shards in the Wound", heroic=True, every=(3, 3), at="tank", cap=(4, 4), power=(0.03, 0.045),
                school="physical", cure="magic"),
-             M("row", "Shard Storm", every=(5, 5), turns=2, power=(0.25, 0.5))]
+             M("soak", "Shard Storm", every=(6, 6), turns=(2, 2), power=(1.2, 1.54))]
 
 
 @boss("Kettleheart, the Vent's Core")
