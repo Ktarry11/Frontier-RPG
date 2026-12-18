@@ -180,7 +180,7 @@ class AstronomerVenn(Encounter):
 @boss("The Keeper of the Index")
 class KeeperOfTheIndex(Encounter):
     NORMAL = {"every": 6, "turns": 2, "books": 1, "overdue": 0.5}
-    HEROIC = {"every": 4, "turns": 2, "books": 4, "overdue": 2.6}
+    HEROIC = {"every": 4, "turns": 2, "books": 4, "overdue": 4.2}
     ATLAS = (
         ('Filed Away', 'Every {v:every} turns, files a party member other than the tank into the Index for {turns:turns}, and {v:books} Loose Bookswarm come off the shelves.', {'seen': ('files',)}),
         ('Overdue', "A 2-turn cast while they're filed. If it lands, they take {dmg:overdue} Arcane damage when they're shelved."),
@@ -227,7 +227,7 @@ class KeeperOfTheIndex(Encounter):
 class Masterwork(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
     NORMAL = {"every": 6, "heal": 0.015, "armour": 0.25, "fury": 25, "hp": 0.07, "kit_health": 0.86}
-    HEROIC = {"every": 5, "heal": 0.04, "armour": 0.45, "fury": 60, "hp": 0.08, "late": 12, "late_per": 15, "late_cap": 200}
+    HEROIC = {"every": 5, "heal": 0.04, "armour": 0.45, "fury": 60, "hp": 0.08, "late": 12, "late_per": 25, "late_cap": 250}
     ATLAS = (
         ('Assistants', 'Every {v:every} turns, builds an assistant, in turn: a Welder that repairs it for {hp:heal} every turn, a Calibrator that makes it deal {pctp:fury} more damage, and a Riveter that makes it take {pct:armour} less damage. Up to three at once.', {'seen': ('builds an assistant',)}),
         ('Past Tolerance', 'After {v:late} boss turns, deals {pctp:late_per} more damage for every boss turn after that.', {'when': 'late', 'seen': ('Past Tolerance',)}),
