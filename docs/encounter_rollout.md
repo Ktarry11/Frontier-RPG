@@ -936,18 +936,26 @@ scale). Grulgash's heroic still doesn't separate, for a reason not yet found; on
 | Captain Silas Blackwake | 8/8 / 8/8 | 5/12 / 10/12 |
 | Ves'thalla the Shrinekeeper | 8/8 / 8/8 | 0/8 / 8/8 |
 
-**Open: warned tank-busters in the sim.** Ironshell, Grulgash and Brunn all hinge on a warned blow the tank should
-brace for, and careful play barely pays on any of them. What's known so far:
-- There's no Defend button (Kyle: "we dont have a defend button"); Pass calls `execute_defend`, which only waits. So
-  bracing is a defensive cooldown, a shield or a potion. A warrior's one brace is Shield Wall, a 10-turn cooldown, and
-  the sim's smart party carries no consumables (`CONSUMABLES` is off outside the prepared configs), so a blow every
-  four or five turns can't all be braced.
-- Both policies used to spend that Shield Wall reactively at 60% health. In a boss fight the smart tank now keeps it
-  for the warning and only reaches for it under 30% (tools/sim_viability.py).
-- In a smart heroic Ironshell fight the warrior tank was traced through `smart_move` only a handful of times in 78
-  turns and was never once braced at a crush. Its ordinary attacks go through a path the trace didn't see, so the
-  picture is incomplete. Before trusting any tank-buster's numbers, find out how many turns the sim's tank really gets
-  and why the defend hint isn't acted on. Ironshell, Grulgash and Brunn are tuned as best they can be until then.
+**Warned tank-busters, found and fixed (17 Dec 2026).** Ironshell, Grulgash and Brunn all hinge on a warned blow the
+tank should brace for, and careful play barely paid on any of them. Kyle: "since we dont have just ONE tank in the
+game...". Three causes:
+- **A game bug: most tank classes couldn't brace.** `braced()` (combat/encounters/base.py) only knew cuts to damage
+  taken, dodge and absorb shields. Holy Shield, Brace, Stoneguard and Blanket of Stars raise block, Divine Shield and
+  Bolstered Form raise armour, Last Stand raises health, and the scripts ignored them all, so a paladin, guardian,
+  mountain king, starcaller, reaper or sun cleric tank could press its defensive and the warned blow still landed in
+  full. A short buff (six turns or less) with real block, parry, armour, magic resistance or extra health braces now.
+- **A game bug the other way: some buffs braced forever.** Long buffs that cut damage taken (the warrior's Vigilance,
+  Shrouded Stars, Boon of the Turtle) braced whoever carried them for the whole fight. Nothing that starts longer
+  than six turns braces now. Every bracing consumable and item proc in the game lasts four turns or less.
+- **The sim only ever sent a warrior to tank.** `tools/sim_dungeon_bosses.py` now rotates every fight through all
+  twelve tank specs (`--tanks all`, the default; `--tanks warrior` gives the old runs). There's no Defend button
+  (Kyle: "we dont have a defend button"), so bracing is a cooldown, a shield or a potion; the sim's smart tank keeps
+  its cooldown for the warning in a boss fight and only panics under 30%.
+
+After: Old Ironshell heroic careless 9/12, smart 12/12; Brunn heroic careless 7/12, smart 12/12. Grulgash still
+doesn't separate (careless 10/12 at any hammer size up to 12): a careless party loses the tank once and still wins,
+so his health and kit need retuning together. On the audit list. Results measured before this change used the
+warrior every fight, so they read a little differently now.
 
 ## Feedback
 
