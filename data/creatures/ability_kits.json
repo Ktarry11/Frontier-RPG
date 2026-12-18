@@ -12954,7 +12954,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Hunter's Mark",
@@ -12971,7 +12971,8 @@
           },
           "is_stun": true
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Serrated Arrow",
@@ -12980,27 +12981,30 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Hunter's Haft",
         "kind": "damage",
         "amount": 277,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Blind Sweep",
         "kind": "damage",
         "amount": 150,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Smells Blood",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13011,16 +13015,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 32
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Bone-Breaker",
+        "name": "Pinning Shot",
         "kind": "damage",
         "amount": 385,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "earthcaller_halmgar": [
@@ -13031,7 +13036,7 @@
         "cooldown": 0,
         "mana_cost": 30,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Stoneclaw Ward",
@@ -13039,7 +13044,8 @@
         "amount": 105,
         "cooldown": 6,
         "mana_cost": 36,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Earthbind",
@@ -13054,24 +13060,27 @@
           "stat_mods": {
             "agility": -34
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Root Whip",
         "kind": "damage",
         "amount": 292,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thrashing Storm",
+        "name": "Dust Storm",
         "kind": "damage",
         "amount": 159,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Earthcaller's Ward",
@@ -13086,7 +13095,7 @@
           "stat_mods": {},
           "absorb": 438
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
         "name": "Venom Burst",
@@ -13095,7 +13104,7 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "nature",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "thornjaw_the_gorger": [
@@ -13106,7 +13115,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Thorn-Hide",
@@ -13121,7 +13130,8 @@
           "stat_mods": {
             "armor": 72
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Ravenous Rend",
@@ -13130,27 +13140,30 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Gorger's Bite",
         "kind": "damage",
         "amount": 303,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Sweeping Cleave",
+        "name": "Thorn-Back Swipe",
         "kind": "damage",
         "amount": 163,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Still Hungry",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13161,7 +13174,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 36
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Thornjaw's Ward",
@@ -13176,27 +13190,27 @@
           "stat_mods": {},
           "absorb": 454
         },
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Gnashing Cleave",
         "kind": "damage",
         "amount": 419,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "roogug": [
       {
-        "name": "Brutal Cleave",
+        "name": "Tusk Cleave",
         "kind": "damage",
         "amount": 243,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Rend Flesh",
@@ -13205,7 +13219,8 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 4
+        "duration": 4,
+        "boss_rework": "audit"
       },
       {
         "name": "Roogug's Fury",
@@ -13220,18 +13235,20 @@
           "stat_mods": {
             "attack_power": 40
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Warren Smash",
         "kind": "damage",
         "amount": 329,
         "cooldown": 5,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow II",
+        "name": "Second Smash",
         "kind": "damage",
         "amount": 318,
         "cooldown": 4,
@@ -13243,10 +13260,11 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Roogug Angry",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13257,7 +13275,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 37
-        }
+        },
+        "boss_rework": "audit"
       }
     ],
     "aggem_thorncurse": [
@@ -13268,7 +13287,7 @@
         "cooldown": 0,
         "mana_cost": 30,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Thorn Curse",
@@ -13277,10 +13296,11 @@
         "cooldown": 4,
         "mana_cost": 32,
         "school": "nature",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Spirit Ward",
+        "name": "Boar-Spirit Ward",
         "kind": "damage",
         "amount": 212,
         "cooldown": 5,
@@ -13292,7 +13312,8 @@
           "stat_mods": {
             "magic_resistance": 52
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call of the Boar Spirits",
@@ -13307,18 +13328,20 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Curse-Thorn Lash",
         "kind": "damage",
         "amount": 344,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Wild Surge",
+        "name": "Thorncurse Surge",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13329,7 +13352,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 40
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Bristleboars",
@@ -13348,7 +13372,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "death_speaker_jargba": [
@@ -13430,7 +13455,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Trampling Charge",
@@ -13438,7 +13463,8 @@
         "amount": 370,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "War Cry",
@@ -13453,7 +13479,8 @@
           "stat_mods": {
             "attack_power": 46
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Bleeding Gouge",
@@ -13462,18 +13489,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Overlord's Tusks",
         "kind": "damage",
         "amount": 363,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Ramtusk's Pride",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13484,7 +13513,8 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 44
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Overlord's Curse",
@@ -13495,16 +13525,17 @@
         "school": "shadow",
         "duration": 4,
         "dispel_type": "curse",
-        "authored_mechanic": "curse"
+        "authored_mechanic": "curse",
+        "boss_rework": "audit"
       },
       {
-        "name": "Bone-Breaker",
+        "name": "Hoof Stamp",
         "kind": "damage",
         "amount": 504,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "agathelos_the_raging": [
@@ -13515,7 +13546,7 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Raging Charge",
@@ -13530,7 +13561,8 @@
           "is_stun": true,
           "stat_mods": {}
         },
-        "authored_mechanic": "stun"
+        "authored_mechanic": "stun",
+        "boss_rework": "audit"
       },
       {
         "name": "Savage Roar",
@@ -13545,7 +13577,8 @@
           "stat_mods": {
             "attack_power": 50
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Frenzied Bite",
@@ -13554,18 +13587,20 @@
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Crushing Blow",
+        "name": "Raging Gore",
         "kind": "damage",
         "amount": 374,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Beyond Raging",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -13576,16 +13611,17 @@
         "hp_below": 0.35,
         "stat_mods": {
           "attack_power": 46
-        }
+        },
+        "boss_rework": "audit"
       },
       {
-        "name": "Brutal Cleave",
+        "name": "Tusk Rake",
         "kind": "damage",
         "amount": 517,
         "cooldown": 4,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "charlga_razorflank": [
@@ -13596,7 +13632,7 @@
         "cooldown": 0,
         "mana_cost": 34,
         "school": "nature",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
         "name": "Chieftain's Mending",
@@ -13604,7 +13640,8 @@
         "amount": 150,
         "cooldown": 6,
         "mana_cost": 40,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
         "name": "Mighty Cursing",
@@ -13619,7 +13656,8 @@
           "stat_mods": {
             "armor": -52
           }
-        }
+        },
+        "boss_rework": "audit"
       },
       {
         "name": "Thornwrack",
@@ -13628,24 +13666,27 @@
         "cooldown": 4,
         "mana_cost": 34,
         "school": "nature",
-        "duration": 5
+        "duration": 5,
+        "boss_rework": "audit"
       },
       {
-        "name": "Thorned Lash",
+        "name": "Chieftain's Lash",
         "kind": "damage",
         "amount": 370,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "nature"
+        "school": "nature",
+        "boss_rework": "audit"
       },
       {
-        "name": "Thrashing Storm",
+        "name": "Storm of Thorns",
         "kind": "damage",
         "amount": 199,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "nature",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Charlga's Ward",
@@ -13658,7 +13699,8 @@
         "self_only": true,
         "stat_mods": {},
         "absorb": 555,
-        "authored_mechanic": "shield"
+        "authored_mechanic": "shield",
+        "boss_rework": "audit"
       },
       {
         "name": "Call the Spearhides",
@@ -13677,7 +13719,8 @@
           "max_alive": 3,
           "max_casts": 2
         },
-        "authored_mechanic": "summon"
+        "authored_mechanic": "summon",
+        "boss_rework": "audit"
       }
     ],
     "lady_anacondra": [

@@ -1,7 +1,7 @@
 """
 Razorfen Kraul (25-34): the quilboar warren under the thorns. docs/encounter_rollout.md, batch 2.
 
-The rule: the totems. Every boss fight opens with a Razorfen Totemic planting a spirit totem beside the boss; while the
+The rule: the totems, in Roogug's and Charlga's fights only since the 17 Dec 2026 audit. Those fights open with a Razorfen Totemic planting a spirit totem beside the boss; while the
 totemic lives, the boss's Spirit Ward soaks damage and refills every few turns. Kill the totemic, and the ward stays
 down. Razorfen Kraul teaches killing the support first, and it comes back every fight.
 Every heroic (level 60) adds a twist.
@@ -22,9 +22,9 @@ Every heroic (level 60) adds a twist.
                               his hits grow every charge.
   Agathelos the Raging (32)   Raging Charge: picks someone out and gores them a turn later (shield them). Heroic: Savage
                               Roar on everyone as he charges.
-  Charlga Razorflank (34, last) Three phases: Chieftain's Mending, gathered (interrupt it); from 60%, Mighty Cursing on
-                              everyone (remove the curse) with her own spearhides; from 25%, Thornwrack on everyone every
-                              turn, a race. Heroic: the totemic comes back each phase.
+  Charlga Razorflank (34, last) The totemic, then from 60% her own spearhides, then from 25% Thornwrack on everyone every
+                              turn (a race). Heroic: Chieftain's Mending, gathered (interrupt it), Mighty Cursing on
+                              everyone from 60% (remove the curse), and the totemic comes back each phase.
 """
 import random
 
@@ -35,11 +35,14 @@ from combat.encounters.base import (BossRule, Encounter, braced, healer_of, is_i
 
 @rule("Razorfen Kraul")
 class TheTotems(BossRule):
+    # Roogug's and Charlga's fights only since the 17 Dec 2026 audit (Kyle: "for teaching maybe about 25-30% of the
+    # fights max? I do want variety"): the first fight teaches it, the chieftain's tests it
+    ONLY = ("Roogug", "Charlga Razorflank")
     NORMAL = {"hp": 0.06, "ward": 0.12, "every": 3}
     HEROIC = {"hp": 0.06, "ward": 0.1, "every": 3}
     ATLAS_NAME = 'The Totems'
     ATLAS = (
-        ('The Totems', 'A Razorfen Totemic plants a spirit totem beside the boss. While it lives, the boss carries a Spirit Ward of {hp:ward}, refilled every {v:every} turns.', {'seen': ('Spirit Ward',)}),
+        ('The Totems', "In Roogug's and Charlga's fights, a Razorfen Totemic plants a spirit totem beside the boss. While it lives, the boss carries a Spirit Ward of {hp:ward}, refilled every {v:every} turns.", {'seen': ('Spirit Ward',)}),
     )
 
     def start(self):
@@ -76,7 +79,7 @@ class TheTotems(BossRule):
 class Roogug(Encounter):
     OWNS = ("Roogug's Fury", "Rend Flesh")
     NORMAL = {"per": 8, "cap": 8, "rend": 0}
-    HEROIC = {"per": 12, "cap": 8, "rend": 0.06}
+    HEROIC = {"per": 35, "cap": 14, "rend": 0.1, "kit_damage": 1.4}
     ATLAS = (
         ("Roogug's Fury", 'Deals {pctp:per} more damage for every boss turn, up to {v:cap} stacks. A stun or interrupt knocks it out of him.'),
         ('Rend Flesh', 'Every 4 turns, tears into the tank: {dmg:rend} Physical damage every turn for 5 turns.', {'when': 'rend'}),
@@ -115,7 +118,7 @@ class Roogug(Encounter):
 class BlindHunter(Encounter):
     OWNS = ("Hunter's Mark", "Serrated Arrow")
     NORMAL = {"every": 4, "marks": 1, "arrow": 0.109}
-    HEROIC = {"every": 4, "marks": 2, "arrow": 0.14}
+    HEROIC = {"every": 4, "marks": 2, "arrow": 0.45, "kit_damage": 1.4}
     ATLAS = (
         ("Hunter's Mark", 'Magic. Every {v:every} turns, marks {v:marks} party member(s). Every turn a mark stays, a Serrated Arrow follows it for {dmg:arrow} Physical damage.', {'seen': ("Hunter's Mark", 'Serrated Arrow')}),
     )
@@ -148,7 +151,7 @@ class BlindHunter(Encounter):
 class AggemThorncurse(Encounter):
     OWNS = ("Thorn Curse",)
     NORMAL = {"every": 4, "curse": 0.046, "cap": 3, "per_boar": 0}
-    HEROIC = {"every": 4, "curse": 0.035, "cap": 3, "per_boar": 10}
+    HEROIC = {"every": 4, "curse": 0.045, "cap": 3, "per_boar": 20, "kit_damage": 1.0}
     ATLAS = (
         ('Thorn Curse', 'Curse. Every {v:every} turns, curses two party members: {dmg:curse} Nature damage every turn per stack, up to {v:cap} stacks. Lasts 6 turns.'),
         ('Boar Spirits', 'Each Kraul Bristleboar alive increases the damage {boss} deals by {pctp:per_boar}.', {'when': 'per_boar'}),
@@ -187,7 +190,7 @@ class AggemThorncurse(Encounter):
 class DeathSpeakerJargba(Encounter):
     OWNS = ("Dominate Mind",)
     NORMAL = {"every": 4, "turns": 2, "betray": 0}
-    HEROIC = {"every": 4, "turns": 2, "betray": 0.2}
+    HEROIC = {"every": 4, "turns": 3, "betray": 0.4, "kit_damage": 1.4}
     ATLAS = (
         ('Dominate Mind', 'Every {v:every} turns, a 2-turn cast. Takes a party member out of the fight for {turns:turns}.'),
         ('Turned Ally', 'While dominated, they turn on another party member every turn for {dmg:betray} Physical damage.', {'when': 'betray', 'seen': ('turns on',)}),
@@ -231,7 +234,7 @@ class DeathSpeakerJargba(Encounter):
 class EarthcallerHalmgar(Encounter):
     OWNS = ("Earthbind",)
     NORMAL = {"every": 5, "slow": 20, "hp": 0.05, "shock": 0}
-    HEROIC = {"every": 5, "slow": 20, "hp": 0.05, "shock": 0.35}
+    HEROIC = {"every": 5, "slow": 30, "hp": 0.05, "shock": 0.6, "kit_damage": 1.2}
     ATLAS = (
         ('Earthbind', "Every {v:every} turns, a Razorfen Geomancer holds an Earthbind: every party member's haste is reduced by {v:slow} while it stands.", {'seen': ('Earthbind',)}),
         ('Earthshock', 'When the Earthbind breaks, sends an Earthshock into the healer for {dmg:shock} Nature damage.', {'when': 'shock'}),
@@ -267,7 +270,7 @@ class EarthcallerHalmgar(Encounter):
 class ThornjawGorger(Encounter):
     OWNS = ("Thorn-Hide", "Gorging Bite")
     NORMAL = {"every": 4, "turns": 2, "thorns": 0.146, "gorge": 0}
-    HEROIC = {"every": 4, "turns": 2, "thorns": 0.2, "gorge": 0.04}
+    HEROIC = {"every": 4, "turns": 2, "thorns": 0.7, "gorge": 0.1, "kit_damage": 1.4}
     ATLAS = (
         ('Thorn-Hide', 'Every {v:every} turns, thorns bristle from his hide for {turns:turns}: anyone who hits him with a weapon takes {dmg:thorns} Physical damage.'),
         ('Gorging Bite', 'Every 3 turns, gorges on the tank for {dmg:0.2} Physical damage and heals for {hp:gorge}.', {'when': 'gorge', 'seen': ('gorges on',)}),
@@ -314,7 +317,7 @@ class ThornjawGorger(Encounter):
 class OverlordRamtusk(Encounter):
     OWNS = ("Trampling Charge", "War Cry")
     NORMAL = {"every": 4, "charge": 0.455, "cry": 0}
-    HEROIC = {"every": 4, "charge": 0.35, "cry": 8}
+    HEROIC = {"every": 4, "charge": 0.7, "cry": 15, "kit_damage": 1.4}
     ATLAS = (
         ('Trampling Charge', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:charge} Physical damage to the back row.'),
         ('War Cry', 'Each charge increases the damage {boss} deals by {pctp:cry} for the rest of the fight.', {'when': 'cry'}),
@@ -350,7 +353,7 @@ class OverlordRamtusk(Encounter):
 class AgathelosRaging(Encounter):
     OWNS = ("Raging Charge", "Savage Roar")
     NORMAL = {"every": 3, "gore": 0.546, "roar": 0}
-    HEROIC = {"every": 4, "gore": 0.65, "roar": 0.2}
+    HEROIC = {"every": 4, "gore": 1.2, "roar": 0.35, "kit_damage": 1.4}
     ATLAS = (
         ('Raging Charge', 'Every {v:every} turns, turns on a party member other than the tank and gores them 1 turn later for {dmg:gore} Physical damage.', {'seen': ('Raging Charge',)}),
         ('Savage Roar', 'Each charge starts with a roar: {dmg:roar} Physical damage to every party member.', {'when': 'roar', 'seen': ('roars and',)}),
@@ -383,11 +386,13 @@ class AgathelosRaging(Encounter):
 @boss("Charlga Razorflank")
 class CharlgaRazorflank(Encounter):
     OWNS = ("Chieftain's Mending", "Mighty Cursing", "Thornwrack")
-    NORMAL = {"every": 4, "mend": 0.1, "curse": 0.046, "curse_every": 3, "wrack": 0.073}
-    HEROIC = {"every": 4, "mend": 0.12, "curse": 0.03, "curse_every": 4, "wrack": 0.05}
+    # the Mending and the Cursing only on heroic (the 17 Dec 2026 audit): Roogug and Jargba already ask for interrupts
+    # and Aggem for decursing, so her normal fight is the totemic, her spearhides and the race at the end
+    NORMAL = {"every": 4, "mend": 0, "curse": 0, "curse_every": 3, "wrack": 0.073}
+    HEROIC = {"every": 4, "mend": 0.15, "curse": 0.05, "curse_every": 4, "wrack": 0.08, "kit_damage": 1.15}
     ATLAS = (
-        ("Chieftain's Mending", 'Above 60% health, every {v:every} turns: a 2-turn cast. Heals {boss} for {hp:mend}.'),
-        ('Mighty Cursing', 'Curse. Below 60% health, every {v:curse_every} turns: {dmg:curse} Shadow damage to every party member every turn for 5 turns.', {'seen': ('Mighty Cursing',)}),
+        ("Chieftain's Mending", 'Above 60% health, every {v:every} turns: a 2-turn cast. Heals {boss} for {hp:mend}.', {'when': 'mend'}),
+        ('Mighty Cursing', 'Curse. Below 60% health, every {v:curse_every} turns: {dmg:curse} Shadow damage to every party member every turn for 5 turns.', {'when': 'curse', 'seen': ('Mighty Cursing',)}),
         ('Thornwrack', 'Below 25% health: deals {dmg:wrack} Nature damage to every party member every turn.', {'seen': ('Thornwrack',)}),
     )
 
@@ -400,7 +405,8 @@ class CharlgaRazorflank(Encounter):
             return True
         if self.crossed(0.6, "p2"):
             self.phase = 2
-            self.say(f"\"Razorfen, to me!\" {self.boss.name} starts calling down her Mighty Cursing.")
+            self.say(f"\"Razorfen, to me!\" {self.boss.name} " + ("starts calling down her Mighty Cursing."
+                                                                  if self.v("curse") else "calls her spearhides in."))
             self._totemic()
         if self.crossed(0.25, "p3"):
             self.phase = 3
@@ -408,13 +414,13 @@ class CharlgaRazorflank(Encounter):
             self._totemic()
         if self.phase == 3:
             self.hit_all(self.v("wrack"), "nature")
-        if self.phase >= 2 and self.every(self.v("curse_every"), 1):
+        if self.v("curse") and self.phase >= 2 and self.every(self.v("curse_every"), 1):
             for a in self.allies():
                 self.effect_on(a, "enc_mighty_curse", "Mighty Cursing", 5, kind="dot",
                                potency=self.set_damage(self.v("curse")), school="shadow", dispel="curse")
             warn(self.engine, "mcurse", "Mighty Cursing: remove the curses")
             return True
-        if self.phase == 1 and not self.casting() and self.every(self.v("every"), 2):
+        if self.v("mend") and self.phase == 1 and not self.casting() and self.every(self.v("every"), 2):
             self.gather("Chieftain's Mending", window=2)
             warn(self.engine, "mend", "Chieftain's Mending: interrupt it", 2)
             return True
@@ -422,7 +428,7 @@ class CharlgaRazorflank(Encounter):
 
     def _totemic(self):
         if not self.heroic:
-            return
+            return   # on normal the totemic plants once, at the start
         rule_ = next((s for s in self.engine._encounters if isinstance(s, TheTotems)), None)
         if rule_ is not None and not rule_.adds("totemic"):
             rule_._plant()
