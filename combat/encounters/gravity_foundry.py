@@ -79,8 +79,8 @@ class GravityEngines(Encounter):
 
 @boss("Intake-Warden Brannoc Teal")
 class BrannocTeal(Encounter):
-    NORMAL = {"every": 5, "turns": 3, "hound_hp": 0.05}
-    HEROIC = {"every": 3, "turns": 3, "hound_hp": 0.06}
+    NORMAL = {"every": 5, "turns": 3, "hound_hp": 0.05, "kit_damage": 1.3}
+    HEROIC = {"every": 3, "turns": 3, "hound_hp": 0.06, "kit_damage": 1.0}
     ATLAS = (
         ('Hound, Take Them', 'Every {v:every} turns, his Intake Hound fixes on a party member for {turns:turns} and hits harder while it hunts.', {'seen': ('Hound, take them',)}),
         ('Lock It Down', 'At 30% health, two Foundry Guards come running.', {'seen': ('Lock it down',)}),
@@ -133,8 +133,8 @@ class BrannocTeal(Encounter):
 @boss("The Slag Colossus")
 class SlagColossus(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
-    NORMAL = {"every": 5, "pour": 0.045, "pour_turns": 3, "kit_health": 0.7}
-    HEROIC = {"every": 4, "pour": 0.07, "pour_turns": 3}
+    NORMAL = {"every": 5, "pour": 0.045, "pour_turns": 3, "kit_health": 0.7, "kit_damage": 1.3}
+    HEROIC = {"every": 4, "pour": 0.07, "pour_turns": 3, "kit_damage": 1.0}
     ATLAS = (
         ('Pour Over', 'Every {v:every} turns, pours molten slag across the floor: {dmg:pour} Fire damage to every party member every turn for {turns:pour_turns}.', {'seen': ('Pours Over',)}),
         ('Breaks Open', 'At 30% health, two Slag Elementals lurch free, and {boss} deals 30% less damage.', {'seen': ('Breaks Open',)}),
@@ -237,8 +237,8 @@ class PourmasterDov(_Pourmaster):
 
 @boss("Prototype Nine")
 class PrototypeNine(Encounter):
-    NORMAL = {"every": 6, "reflect": 0.25, "open": 0.35}
-    HEROIC = {"every": 5, "reflect": 0.45, "open": 0.5}
+    NORMAL = {"every": 6, "reflect": 0.25, "open": 0.35, "kit_damage": 1.2}
+    HEROIC = {"every": 5, "reflect": 0.45, "open": 0.5, "kit_damage": 1.0}
     ATLAS = (
         ('Reflecting Shield', 'Every {v:every} turns, raises its shield for 2 turns: any spell cast at it comes back on the caster for {dmg:reflect} Arcane damage.'),
         ('Arm Open', 'When the shield drops, it takes {pct:open} more damage for 1 turn.', {'seen': ('shield arm drops',)}),
@@ -415,8 +415,8 @@ class DessaMarn(Encounter):
 
 @boss("Gravity-Wright Iselle Varr")
 class IselleVarr(Encounter):
-    NORMAL = {"every": 5, "late": 4, "turns": 2, "drop": 0.35, "free": 0.05}
-    HEROIC = {"every": 4, "late": 3, "turns": 2, "drop": 0.5, "free": 0.06}
+    NORMAL = {"every": 5, "late": 4, "turns": 2, "drop": 0.35, "free": 0.05, "kit_damage": 1.15}
+    HEROIC = {"every": 4, "late": 3, "turns": 2, "drop": 0.5, "free": 0.06, "kit_damage": 1.0}
     ATLAS = (
         ('Pinned to the Ceiling', 'Every {v:every} turns, pins a party member to the ceiling: out of the fight for {turns:turns} or until {boss} takes {hp:free} damage. If they ride it out, they fall for {dmg:drop} Physical damage.', {'seen': ('pins',)}),
         ('Weightless', 'Below 35% health, pins someone every {v:late} turns.', {'seen': ('goes Weightless',)}),
@@ -462,8 +462,8 @@ class IselleVarr(Encounter):
 
 @boss("The Coreless")
 class Coreless(Encounter):
-    NORMAL = {"rise": 6, "per_ring": 5, "meltdown": 0.6, "ring_hp": 0.05}
-    HEROIC = {"rise": 5, "per_ring": 5, "meltdown": 0.7, "ring_hp": 0.05}
+    NORMAL = {"rise": 6, "per_ring": 5, "meltdown": 0.6, "ring_hp": 0.05, "kit_damage": 1.25}
+    HEROIC = {"rise": 5, "per_ring": 5, "meltdown": 0.7, "ring_hp": 0.05, "kit_damage": 1.0}
     ATLAS = (
         ('Containment Rings', 'Three Keel Sentinels hold it. Its Overload climbs {v:rise} each turn, plus {v:per_ring} for every ring broken.', {'seen': ('Containment Rings',)}),
         ('Core Meltdown', 'At 100 Overload: deals {dmg:meltdown} Arcane damage to every party member, then drops back to 30.', {'seen': ('CORE MELTDOWN',)}),
@@ -499,8 +499,8 @@ class Coreless(Encounter):
 @boss("The Warheart")
 class Warheart(Encounter):
     # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
-    NORMAL = {"broadside": 0.06, "burn": 0.08, "ram_every": 4, "ram": 0.3, "crew_hp": 0.05, "kit_health": 0.83}
-    HEROIC = {"broadside": 0.09, "burn": 0.2, "ram_every": 3, "ram": 0.55, "crew_hp": 0.06}
+    NORMAL = {"broadside": 0.06, "burn": 0.08, "ram_every": 4, "ram": 0.3, "crew_hp": 0.05, "kit_health": 0.83, "kit_damage": 1.1}
+    HEROIC = {"broadside": 0.09, "burn": 0.2, "ram_every": 3, "ram": 0.55, "crew_hp": 0.06, "kit_damage": 1.0}
     ATLAS = (
         ('Broadside', 'Each Keelworks Marine alive fires a deck gun every boss turn: {dmg:broadside} Fire damage to a party member.', {'seen': ('Broadside',)}),
         ('Full Burn', 'Below 60% health: a 1-turn cast, over and over. Each one that lands deals {dmg:burn} Fire damage to every party member.', {'seen': ('Full Burn',)}),
