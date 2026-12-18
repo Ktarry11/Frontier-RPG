@@ -2073,6 +2073,25 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Ascendant Guard Lysse | 10/12 / 12/12 | 6/12 / 9/12 |
 | Exarch Lucan Thessaly | 8/12 / 12/12 | 5/12 / 12/12 |
 
+### Audited: The Exclusion Zone, the Reactor Hall and the Foot (58-60), 18 Dec 2026
+
+- **The rule** (Exposure, cleanse the burn) ran in all six fights; it runs in the Reactor Hall's two only now.
+- **Changes**: three removals of a captive (Webbed to the Wall, Filed Under Never, Swallow Whole) were the same
+  answer three times; they're healing absorbs now, broken by healing, and only Nine and the Glow-Eater keep one on
+  normal (Vexis's is heroic). Vexis's hatchling fixate is a blow on the healer that spills (Every Egg Opens); the
+  Stopped Man's hold is a slow on the healer (curse), and the Glow-Eater's pool drink emboldens him if it lands.
+- **Open**: Gristlemaw (adds and a soak) barely moves in either mode however hard he hits, and the Glow-Eater
+  separates weakly; Vexis heroic is hard even for a careful party (7/12).
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Gristlemaw | 9/12 / 11/12 | 12/12 / 11/12 |
+| Broodmother Vexis | 7/12 / 12/12 | 2/12 / 7/12 |
+| Archivist Nine | 6/12 / 12/12 | 9/12 / 11/12 |
+| The Glow-Eater | 11/12 / 11/12 | 11/12 / 10/12 |
+| The Stopped Man | 9/12 / 12/12 | 1/12 / 9/12 |
+| The Wound's Heart | 9/12 / 11/12 | 7/12 / 12/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
