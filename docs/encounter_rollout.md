@@ -1955,6 +1955,28 @@ decursing costs careful parties turns that his curse never repays, so careful pl
 | Lady Illucia Barov | 11/12 / 9/12 | 10/12 / 12/12 |
 | Darkmaster Gandling | 6/12 / 12/12 | 3/12 / 12/12 |
 
+### Audited: The Gravity Foundry and the Keelworks (56-58), 18 Dec 2026
+
+- The hand-built pilot (docs/memorable_dungeons_pilot.md): its rule is the gravity cycle (no answer to repeat) and
+  every fight is written by hand, so no mechanics changed. Iselle Varr's pin is broken by damage but a shield also
+  takes the fall, so it keeps two answers.
+- **Numbers**: most fights were walkovers. Normal kit_damage raised where they were. **The HEROIC-falls-back-to-NORMAL
+  trap bit here**: a normal kit_damage leaked into heroic and doubled it; every heroic table is pinned to 1.0 now.
+  Heroic raised on Colossus and the Warheart.
+- **Open**: Teal, Prototype Nine, Cassor Vane and Iselle don't separate on heroic. Raising their damage killed careful
+  and careless parties alike (Teal's careful party worse: it chases the hound), so they sit at their earlier numbers.
+  The Pourmasters are a pair; the sim runs them alone, so their numbers mean little.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Intake-Warden Brannoc Teal | 9/12 / 8/12 | 8/12 / 9/12 |
+| The Slag Colossus | 9/12 / 12/12 | 2/12 / 8/12 |
+| Prototype Nine | 7/12 / 12/12 | 12/12 / 12/12 |
+| Foundry-Master Cassor Vane | 5/12 / 10/12 | 11/12 / 10/12 |
+| Gravity-Wright Iselle Varr | 12/12 / 12/12 | 9/12 / 10/12 |
+| The Coreless | 10/12 / 11/12 | 6/12 / 11/12 |
+| The Warheart | 9/12 / 12/12 | 5/12 / 10/12 |
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
