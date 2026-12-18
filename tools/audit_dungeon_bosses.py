@@ -485,6 +485,14 @@ RENAMES = {
     "the_rock_borer_queen": {"Cleaving Sweep": "Mandible Sweep"},
     "flamespeaker_maud": {"Flame Lance": "Tongue of Fire"},
     "the_shadow_of_the_forge": {"Shadow Burst": "Soot Burst"},
+    # Jaedenar (53-55)
+    "inquisitor_xelthas": {"Shadow Burst": "Penitent Burst"},
+    "the_duskwhisper_sisters": {"Shadow Burst": "Twin Burst", "Curse of Agony": "Whispered Agony",
+                                "Drain Life": "Drink of the Sister"},
+    "zethrak_the_pactbound": {"Searing Blast": "Pactfire"},
+    "the_entropic_horror": {"Wave of Dread": "Wave of Unmaking"},
+    "doomlord_kazrak": {"Flame Wave": "Legion Fire"},
+    "grimbark_the_chained": {"Corrosive Spit": "Fel Sap"},
     # the galleon (49-52)
     "mastmaster_corbin_ake": {"Crushing Blow": "Topgallant Drop"},
     "keelwarden_orso_brann": {"Skull Crack": "Keel Hammer"},
