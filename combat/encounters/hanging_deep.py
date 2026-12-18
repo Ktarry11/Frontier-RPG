@@ -70,7 +70,7 @@ class ForemanCorvinAsh(Encounter):
     and hits harder: kill the lads first."""
     OWNS = ('Clear the Site',)
     NORMAL = {"bossing": 20, "clear": 0}
-    HEROIC = {"bossing": 60, "clear": 1.6, "clear_every": 3, "clear_from": 1.0, "call_every": 5}
+    HEROIC = {"bossing": 80, "clear": 2.4, "clear_every": 3, "clear_from": 1.0, "call_every": 5}
     ATLAS = (
         ('Bossing the Lads', 'While his lads stand, {boss} deals {pctp:bossing} more damage.', {'seen': ('Bossing the Lads',)}),
         ('Clear the Site', 'Every {v:clear_every} turns, after a 2-turn warning, sweeps the front row for {dmg:clear} Physical damage.', {'when': 'clear'}),

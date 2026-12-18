@@ -112,7 +112,7 @@ class MagisterHawren(Encounter):
 class ApothecaryHelbrim(Encounter):
     OWNS = ('Elixir of Fury', 'Rot Flask')
     NORMAL = {"every": 6, "turns": 3, "fury": 40, "rot": 0}
-    HEROIC = {"every": 5, "turns": 3, "fury": 80, "rot": 0.05}
+    HEROIC = {"every": 5, "turns": 3, "fury": 130, "rot": 0.05}
     ATLAS = (
         ('Elixir of Fury', 'Every {v:every} turns, drinks an Elixir of Fury: deals {pctp:fury} more damage for {turns:turns}.'),
         ('Rot Flask', 'Poison. Each elixir also splashes the party: {dmg:rot} Nature damage every turn for 4 turns.', {'when': 'rot'}),

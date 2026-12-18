@@ -74,7 +74,7 @@ class CurseOfFenris(BossRule):
 class BonewardenAldric(Encounter):
     OWNS = ('Grave Rot', 'Marrow Shatter')
     NORMAL = {"every": 4, "rot": -15, "cap": 4, "shatter": 0}
-    HEROIC = {"every": 3, "rot": -30, "cap": 4, "shatter": 2.2, "shatter_every": 4}
+    HEROIC = {"every": 3, "rot": -30, "cap": 4, "shatter": 3.6, "shatter_every": 4}
     ATLAS = (
         ('Grave Rot', 'Disease. Every {v:every} turns, stacks on the tank: each stack reduces healing taken by {pctp:rot}, up to {v:cap} stacks. Lasts 8 turns.'),
         ('Marrow Shatter', 'Every {v:shatter_every} turns, lifts the bone hammer over the tank and brings it down 2 turns later for {dmg:shatter} Physical damage.', {'when': 'shatter'}),

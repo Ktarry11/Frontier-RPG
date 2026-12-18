@@ -68,7 +68,7 @@ class KeepRemembers(BossRule):
 class Rethilgore(Encounter):
     OWNS = ('Skull Crack', 'Howl of Rage')
     NORMAL = {"every": 5, "crack": 0.25, "wind": 0}
-    HEROIC = {"every": 4, "crack": 1.2, "wind": 35}
+    HEROIC = {"every": 4, "crack": 2.0, "wind": 50}
     ATLAS = (
         ('Skull Crack', 'Every {v:every} turns, draws back at a party member and swings 1 turn later: {dmg:crack} Physical damage and a 1-turn stun. Half damage and no stun if they brace.'),
         ('Howl of Rage', 'Each Skull Crack that lands clean increases the damage {boss} deals by {pctp:wind}.', {'when': 'wind'}),

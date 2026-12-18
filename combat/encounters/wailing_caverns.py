@@ -161,7 +161,7 @@ class LordCobrahn(Encounter):
 class Kresh(Encounter):
     OWNS = ('Withdraw',)
     NORMAL = {"every": 4, "snap": 0.25, "withdraw": 0}
-    HEROIC = {"every": 3, "snap": 1.5, "withdraw": 0.05, "withdraw_every": 6}
+    HEROIC = {"every": 3, "snap": 2.6, "withdraw": 0.05, "withdraw_every": 6}
     ATLAS = (
         ('Snapping Jaws', 'Every {v:every} turns, smells blood on a party member and snaps 1 turn later for {dmg:snap} Physical damage.', {'seen': ('smells blood',)}),
         ('Withdraw', 'Every {v:withdraw_every} turns, withdraws into his shell for 2 turns: takes 80% less damage and heals {hp:withdraw} each turn.', {'when': 'withdraw', 'seen': ('withdraws into his shell',)}),

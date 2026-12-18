@@ -1195,6 +1195,28 @@ around 80% from level 20 and around 70% at 40+ (data/balance/encounter_normal.js
 - **Heroic, still too soft for careless parties** (twelve fights): Kresh 10, Aldric 11, Fenris 9, the Keeper 11, the
   Masterwork 9, Helbrim 10, Ash 10, Grulgash 10, Rethilgore 9. Retuned in the next section.
 
+### Heroic retune after the smoketest, 17 Dec 2026
+
+Twelve fights each, both parties:
+
+| Boss | Change | Heroic: careless / smart |
+|---|---|---|
+| The Masterwork | Past Tolerance +25% a turn | 8/12 / 12/12 |
+| Apothecary Helbrim | Elixir of Fury +130% | 7/12 / 12/12 |
+| Grulgash the Pitbreaker | Quake Slam 0.9 | 7/12 / 10/12 |
+| Foreman Corvin Ash | Clear the Site 2.4, bossing +80% | 9/12 / 10/12 |
+| Kresh | Snapping Jaws 2.6 | 10/12 / 12/12 |
+| Bonewarden Aldric | Marrow Shatter 3.6 | 11/12 / 11/12 |
+| The Keeper of the Index | Overdue 4.2 | 11/12 / 12/12 |
+| Rethilgore | Skull Crack 2.0, +50% wind | 11/12 / 10/12 |
+| Alpha Fenris | reverted (2/12 and 1/12 at a heavier curse) | 9/12 / 7/12 |
+
+Kresh, Aldric, the Keeper and Rethilgore: checked in a fight log, the careless party really does take the warned hit
+unbraced (twelve of seventeen times on Rethilgore) and loses a member to it most fights, but the other four finish the
+boss. The cost of careless play there is a death, not a wipe; raising the hit further only starts costing careful
+parties too, which is what happened to Fenris. Left as they are. Fenris is a design problem rather than a number:
+decursing costs careful parties turns that his curse never repays, so careful play scores worse. On the audit list.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
