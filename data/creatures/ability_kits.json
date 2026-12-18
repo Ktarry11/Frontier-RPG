@@ -16824,54 +16824,51 @@
     ],
     "crab_giant": [
       {
-        "name": "Pincer Crush",
+        "name": "Claw Snap",
         "kind": "damage",
         "amount": 86,
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
       },
       {
-        "name": "Shell Harden",
-        "kind": "damage",
-        "amount": 70,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {
-            "armor": 24
-          }
-        }
-      },
-      {
-        "name": "Scuttle",
-        "kind": "damage",
-        "amount": 70,
-        "cooldown": 3,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "agility": 14
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
+        "name": "Barnacle Grind",
         "kind": "damage",
         "amount": 113,
         "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Sideways Scuttle",
+        "kind": "damage",
+        "amount": 70,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true,
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Shell Slam",
+        "kind": "damage",
+        "amount": 80,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Molting Rage",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -16881,32 +16878,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 16
-        }
-      },
-      {
-        "name": "Giant's Ward",
-        "kind": "damage",
-        "amount": 73,
-        "cooldown": 6,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "buff",
-          "duration": 4,
-          "stat_mods": {},
-          "absorb": 170
+          "attack_power": 30
         },
-        "boss_rework": "turns_pass"
-      },
-      {
-        "name": "Savage Rend",
-        "kind": "damage",
-        "amount": 146,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
+        "boss_rework": "audit"
       }
     ],
     "naga_shrine_guardian": [
@@ -16917,64 +16891,50 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Coral Spear",
+        "kind": "damage",
+        "amount": 103,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Tail Sweep",
         "kind": "damage",
-        "amount": 120,
+        "amount": 90,
         "cooldown": 3,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
-      },
-      {
-        "name": "Shrine Curse",
-        "kind": "dot",
-        "amount": 29,
-        "cooldown": 4,
-        "mana_cost": 20,
-        "school": "shadow",
-        "duration": 3
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
         "name": "Riptide Hex",
         "kind": "damage",
         "amount": 53,
         "cooldown": 4,
-        "mana_cost": 24,
-        "school": "shadow",
-        "rider": {
-          "effect": "debuff",
-          "duration": 1,
-          "stat_mods": {
-            "agility": -14
-          },
-          "is_stun": true
-        },
-        "authored_mechanic": "stun"
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 103,
-        "cooldown": 4,
         "mana_cost": 0,
-        "school": "physical"
+        "school": "shadow",
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Wrath of the Shrine",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
         "mana_cost": 0,
-        "school": "physical",
+        "school": "shadow",
         "duration": 30,
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 14
-        }
+          "attack_power": 30
+        },
+        "boss_rework": "audit"
       }
     ],
     "naga_ruin_warden": [
@@ -17145,7 +17105,16 @@
         "cooldown": 0,
         "mana_cost": 0,
         "school": "physical",
-        "boss_rework": 1
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Boarding Axe",
+        "kind": "damage",
+        "amount": 106,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": "audit"
       },
       {
         "name": "Rotting Wound",
@@ -17154,44 +17123,38 @@
         "cooldown": 3,
         "mana_cost": 0,
         "school": "nature",
-        "duration": 4,
+        "duration": 3,
         "dispel_type": "disease",
-        "authored_mechanic": "curse"
+        "boss_rework": "audit"
       },
       {
-        "name": "Cursed Blade",
-        "kind": "damage",
-        "amount": 53,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical",
-        "rider": {
-          "effect": "debuff",
-          "duration": 3,
-          "stat_mods": {
-            "attack_power": -12
-          }
-        }
-      },
-      {
-        "name": "Crushing Blow",
-        "kind": "damage",
-        "amount": 106,
-        "cooldown": 4,
-        "mana_cost": 0,
-        "school": "physical"
-      },
-      {
-        "name": "Sweeping Cleave",
+        "name": "Broadside Sweep",
         "kind": "damage",
         "amount": 60,
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical",
-        "is_aoe": true
+        "is_aoe": true,
+        "boss_rework": "audit"
       },
       {
-        "name": "Enrage",
+        "name": "Keelhaul Kick",
+        "kind": "damage",
+        "amount": 60,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        },
+        "boss_rework": "audit"
+      },
+      {
+        "name": "Dead Man's Fury",
         "kind": "buff",
         "amount": 0,
         "cooldown": 99,
@@ -17201,17 +17164,9 @@
         "self_only": true,
         "hp_below": 0.35,
         "stat_mods": {
-          "attack_power": 15
-        }
-      },
-      {
-        "name": "Bone-Breaker",
-        "kind": "damage",
-        "amount": 141,
-        "cooldown": 5,
-        "mana_cost": 0,
-        "school": "physical",
-        "boss_rework": "turns_pass"
+          "attack_power": 30
+        },
+        "boss_rework": "audit"
       }
     ],
     "undead_bonecaster": [

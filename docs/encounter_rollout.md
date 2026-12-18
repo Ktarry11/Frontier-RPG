@@ -919,6 +919,36 @@ hammer's own hit) suggested old dungeons' heroic hits were sized at the boss's n
 boss is level 60 inside `set_damage` (Grulgash's 4.5 hammer is about 20,000 against a level-60 tank's 4,500 health
 scale). Grulgash's heroic still doesn't separate, for a reason not yet found; on the audit list.
 
+### Audited: Sunken Grotto of the Deep (7-12), 17 Dec 2026
+
+- **The rule** (the tide) ran in all three fights; it runs only in Captain Blackwake's now, in the flooded wreck.
+- **The fights** already asked for three different answers (hold burst through Old Ironshell's shell, a defensive on
+  whoever carries Blackwake's Black Spot, kill Ves'thalla's Coralspeaker), so they stay. Ironshell's defend hint now
+  goes up the moment he shells, not on the shell's last turn.
+- **Kits** (tools/audit_dungeon_bosses.py): all three shared Crushing Blow and Enrage, and Ironshell's and Blackwake's
+  carried moves their own scripts silence. Each boss has its own kit now. Lore already matched the fights.
+- **Heroic** twists were small for level 60 (Ironshell's crush 1.4, Blackwake's cut 1.0, Ves'thalla's curse 0.5);
+  raised, and the rows refitted one boss at a time.
+
+| Boss | Normal: careless / smart | Heroic: careless / smart |
+|---|---|---|
+| Old Ironshell | 8/8 / 8/8 | 8/12 / 11/12 |
+| Captain Silas Blackwake | 8/8 / 8/8 | 5/12 / 10/12 |
+| Ves'thalla the Shrinekeeper | 8/8 / 8/8 | 0/8 / 8/8 |
+
+**Open: warned tank-busters in the sim.** Ironshell, Grulgash and Brunn all hinge on a warned blow the tank should
+brace for, and careful play barely pays on any of them. What's known so far:
+- There's no Defend button (Kyle: "we dont have a defend button"); Pass calls `execute_defend`, which only waits. So
+  bracing is a defensive cooldown, a shield or a potion. A warrior's one brace is Shield Wall, a 10-turn cooldown, and
+  the sim's smart party carries no consumables (`CONSUMABLES` is off outside the prepared configs), so a blow every
+  four or five turns can't all be braced.
+- Both policies used to spend that Shield Wall reactively at 60% health. In a boss fight the smart tank now keeps it
+  for the warning and only reaches for it under 30% (tools/sim_viability.py).
+- In a smart heroic Ironshell fight the warrior tank was traced through `smart_move` only a handful of times in 78
+  turns and was never once braced at a crush. Its ordinary attacks go through a path the trace didn't see, so the
+  picture is incomplete. Before trusting any tank-buster's numbers, find out how many turns the sim's tank really gets
+  and why the defend hint isn't acted on. Ironshell, Grulgash and Brunn are tuned as best they can be until then.
+
 ## Feedback
 
 (Kyle's playtest notes, and what was changed for each.)
