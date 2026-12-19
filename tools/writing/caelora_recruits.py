@@ -26,6 +26,11 @@ TRAITS = {
     "stoyan_warlock": "Level, dry and unhurried, a lineman who treats every wire as live and every handsome man as worth "
                       "a smile. He's been hit by lightning once and doesn't intend to let it happen twice, and his "
                       "warmth runs deeper than his jokes.",
+    "reto_priest": "Calm, warm and methodical, a mountain rescuer who checks everyone's buckles without asking and never "
+                   "raises his voice. He's afraid every time and says so, and his jokes arrive once everyone's safe.",
+    "edgars_cultist": "Big, gentle and deadpan, a hockey defenceman who stands in front of whoever looks most frightened "
+                      "and apologises after every hit. He talks slowly and grins late, and he keeps the promises he "
+                      "makes.",
 }
 
 BATCH = {
@@ -250,5 +255,78 @@ BATCH = {
                 "short dark beard going grey, steady grey eyes. A red branching fern-shaped lightning scar up the side "
                 "of his neck. Warlock robes in deep purple and sickly green, a hood thrown back, a frayed red and white "
                 "thread on his left wrist.",
+    },
+    "reto_priest": {
+        "greeting": "Allegra, come in out of the cold. Before you go out past the braziers again, tell me where you're "
+                    "going, please, so I know where to look.",
+        "backstory": "Reto Brunner spent twenty winters as the winchman and paramedic on the air rescue helicopter at "
+                     "Samedan, in the Swiss Alps, going down the cable to people who'd fallen where nothing could land. "
+                     "That morning he was forty metres under the helicopter over a crevasse on the Silvretta, with a "
+                     "climber clipped to his harness, and the light came and the cable above him simply ended. They "
+                     "dropped together into the snow at the top of the Stonefallen's Hollow Stair, and he carried her to "
+                     "Kindlewatch on his back. His husband Dominik was in his classroom in Ftan, teaching eleven small "
+                     "children to write their names in Romansh. Now Reto works out of Mender Isolde Varrow's infirmary, "
+                     "bringing people in out of the cold.",
+        "before": "He grew up in Scuol, at the bottom of the Lower Engadine, skiing before he could walk properly. At "
+                  "ten he skied off the marked piste to prove he could, the rescue team had to fetch him, and the man who "
+                  "came for him taught him the job twelve years later.\n\n"
+                  "He met Dominik while winching a tourist off the ridge above Dominik's school, with the whole class "
+                  "cheering from the playground. Dominik came up to the hut that night to say the children had voted him "
+                  "their hero, and Reto asked him to dinner on the spot. They married eight years later and have an old "
+                  "Bernese called Ursina.",
+        "adjustment": "The first week he spent in a snow hole and then on the Hollow Stair with a stranger clipped to "
+                      "him, a German student called Anja, the two of them telling each other their whole lives to stay "
+                      "awake. She went on to Aurelion on a skiff, and she still writes.\n\n"
+                      "The Light found him the way rescue always had, in the middle of somebody else's emergency. He "
+                      "put his hands on a frostbitten fuel runner in Isolde's infirmary, and the warmth came out of him "
+                      "and stayed, and since then he can hold a shield over a person the way he used to hold them on a "
+                      "cable.",
+        "now": "He runs every search out of Kindlewatch, and Steward Ingrid says nobody goes past the outer braziers now "
+               "without telling Reto where. He's brought in a fuel runner, a Kharad mason and half of the outer ring with "
+               "frostbite, and he checks everybody's buckles, every night, with a lantern.\n\n"
+               "He carries an orange rescue whistle on a cord round his neck, scratched and chewed at one end, the one "
+               "he wore on every callout for twenty years.",
+        "forward": "He wants Dominik. If a whole helicopter can disappear from over his head, he says, then a whole "
+                   "classroom can come through somewhere, and he holds on to that very tightly.\n\n"
+                   "Failing that, he wants everybody in Kindlewatch to come back in from the cold every night, which is "
+                   "an impossible thing to want, and he wants it anyway.",
+        "look": "Swiss man from the Engadine, 42, broad and fit, sandy-brown hair cut short, a short beard, blue eyes "
+                "with deep sun lines, a weathered outdoor face. Priest robes in white with red trim, rescue harness "
+                "straps across the chest with brass buckles, an orange whistle on a cord.",
+    },
+    "edgars_cultist": {
+        "greeting": "Cau, and stand behind me, please, because the coal thieves throw things at the sledges. I'm Edgars, "
+                    "and I'm sorry in advance if I knock you over.",
+        "backstory": "Edgars Kalnins played defence for twelve seasons in the Latvian league, semi-pro, and drove a "
+                     "forklift at the port of Riga in the daytime because the hockey paid in bruises. That night the "
+                     "team bus stopped at a petrol station outside Jelgava on the way home from an away game, and he got "
+                     "off to buy coffee for everybody. He was holding twelve coffees in a cardboard tray when the light "
+                     "came, and he came through on the Stonefallen's Hollow Stair still holding it, with no bus. Now he "
+                     "guards Fuel Runner Matt Delgado's sledges on the span from the coal thieves, and he looks at every "
+                     "road on these islands for headlights, and there are no roads.",
+        "before": "He grew up in Valmiera, where at eight he flooded his mother's whole yard with the garden hose in "
+                  "January to make a rink. It worked, and she didn't speak to him until spring. He moved to Riga at "
+                  "eighteen for the hockey and stayed for the port and the team.\n\n"
+                  "The team was his life: Martins the captain, who sang on the bus, Karlis in goal, who talked to his "
+                  "posts, little Janis, nineteen, who once put his skates on the wrong feet, and Coach Ivars and his "
+                  "whiteboard. When Latvia won the bronze in 2023, Edgars drove his forklift round the port with a flag on "
+                  "it, and nobody stopped him.",
+        "adjustment": "He drank three of the coffees on the Hollow Stair that first night to stay warm, and he still "
+                      "feels bad about it. Lookout Daria Quell found him at dawn standing in the tunnel mouth with the "
+                      "other nine frozen in the tray, and he asked her very politely if she'd seen a bus.\n\n"
+                      "The dark power came to him the way checking always had, by standing in front of something "
+                      "bigger than him. A coal thief swung an iron bar at Matt Delgado's head on the span, Edgars "
+                      "stepped in front of it, and the bar bent and something cold and heavy settled in his chest and "
+                      "never left.",
+        "now": "He walks the span beside the fuel sledges, six runs a day, and the coal thieves have stopped trying when "
+               "he's there. He sleeps in the outer ring by choice, because that's where the cold comes first.\n\n"
+               "He carries an old black hockey puck, scuffed white at the edges, the puck from his first game in the "
+               "league, signed on the back by the whole team on the bus home.",
+        "forward": "He wants the bus. Something that size doesn't vanish, he says, and it came through somewhere with the "
+                   "engine running and everyone on it.\n\n"
+                   "Failing that, he wants to buy his team the coffee he owes them, which he knows means the same thing.",
+        "look": "Latvian man, 33, very tall and broad, a big jaw, light brown hair cut short at the sides, clean-shaven, "
+                "a nose that's been broken more than once, a slow warm grin. Heavy cultist plate in dark iron and deep "
+                "purple, a great blade across his back.",
     },
 }

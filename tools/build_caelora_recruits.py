@@ -42,6 +42,8 @@ ROSTER = {
     "tibor_reaper": ("Tibor Hudak", "reaper_soul", "Reaper", 30, RD, "male", "#4A4E58", "front"),
     "karmenu_runemaster": ("Karmenu Borg", "runemaster_glyphic", "Runemaster", 31, SB, "male", "#2E5FA8", "back"),
     "stoyan_warlock": ("Stoyan Kolev", "warlock_affliction", "Warlock", 32, "Rodhaven", "male", "#5B2A6E", "back"),
+    "reto_priest": ("Reto Brunner", "priest_discipline", "Priest", 35, "Kindlewatch", "male", "#C8C2B0", "back"),
+    "edgars_cultist": ("Edgars Kalnins", "cultist_dreadnought", "Cultist", 36, SF, "male", "#4B2E7A", "front"),
 }
 PINNED = {
     "sjoerd_hunter": (180, 163),       # the low side of Widow Sorrel's orchard on the Leaning Acre
@@ -50,6 +52,8 @@ PINNED = {
     "tibor_reaper": (175, 74),         # the mouth of the Warrens, by Scout Ferra Quill
     "karmenu_runemaster": (180, 98),   # his sea wall on the Breakwater, by Stormwarden Hale Brennick
     "stoyan_warlock": (59, 37),        # Rodhaven's East Bank, between Elin's great rod and Kasimir Doyle
+    "reto_priest": (82, 80),           # Kindlewatch's inner ring, by Mender Isolde Varrow's infirmary
+    "edgars_cultist": (186, 126),      # on the span, guarding Fuel Runner Matt Delgado's sledges
 }
 KITS = {
     "sjoerd_hunter": (P("Five O'Clock for Thirty Years", "'milking at five in the morning and five at night, every day "
@@ -138,6 +142,36 @@ KITS = {
           "live: on_low_health", "buff", "ally", 12, 4, 100,
           "A red and white thread for luck. For 4 turns, the first time the ally drops below 35% health they're healed "
           "for 30% of their maximum.", on_low_health={"pct": 35, "heal_pct": 30}),
+    ]),
+    "reto_priest": (P("Twenty Winters on the Cable", "'Twenty winters I hung off the end of a helicopter's cable'",
+                      healing_done=8, max_health_pct=4), [
+        A("reto_priest", "Winch Line", "'When somebody falls somewhere a helicopter can't land, I'm the one on the end "
+          "of the cable'", "live: damage_share", "buff", "party", 12, 2, 100,
+          "Reto clips on. For 2 turns, he takes the next hit meant for any ally, at 50% less damage.",
+          damage_share={"pct": 100, "reduction_pct": 50, "uses": 1}),
+        A("reto_priest", "Golden Hour", "'Fifteen minutes and most of them live'",
+          "live: heals_pct_max and requires_target_below_pct", "heal", "ally", 12, 0, 50,
+          "Heals an ally below 30% health for 50% of their maximum health.",
+          heals_pct_max=50, requires_target_below_pct=30),
+        A("reto_priest", "Probe Line", "'a line of strangers searching for someone none of them have met'",
+          "live: dispel and heals_dispelled_damage", "dispel", "party", 12, 0, 0,
+          "Takes one harmful effect off every ally and heals them for the damage it would have done.",
+          dispel_count=1, dispel_type=["magic", "curse", "poison", "disease"], heals_dispelled_damage=True),
+    ]),
+    "edgars_cultist": (P("Twelve Seasons on the Blue Line", "'Twelve seasons I played defence in the Latvian "
+                         "league'", max_health_pct=8, armor_pct=8), [
+        A("edgars_cultist", "Block the Lane", "'Nobody gets to the net'",
+          "live: threat_generation_pct + damage taken reductions", "buff", "self", 12, 4, 100,
+          "Edgars plants himself in front of the net. For 4 turns he draws far more attention and takes 20% less "
+          "damage.", stat_mods={"threat_generation_pct": 200, "physical_damage_taken_pct": -20,
+                                "magic_damage_taken_pct": -20}),
+        A("edgars_cultist", "Drop the Gloves", "'I always apologise after a check'",
+          "live: party damage reduction + taunts_all", "buff", "party", 12, 3, 100,
+          "The gloves come off. For 3 turns every enemy turns on Edgars, and the party takes 15% less damage.",
+          stat_mods={"physical_damage_taken_pct": -15, "magic_damage_taken_pct": -15}, taunts_all=True),
+        A("edgars_cultist", "On the Boards", "'Into the boards and down'",
+          "live: armor_ignore_pct", "damage", "enemy", 10, 0, 95,
+          "Pins one enemy against the boards. Ignores 60% of its armour.", armor_ignore_pct=60),
     ]),
 }
 

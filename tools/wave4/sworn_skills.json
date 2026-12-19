@@ -3894,5 +3894,58 @@
     }
    ]
   }
+ },
+ "reto_priest": {
+  "from": "Wave 4: 'what he resolves is the cable that ended above him. ... he goes down for the one nobody else could reach, and brings them back up.'",
+  "ability": {
+   "ability_id": "personal_sworn_reto_nobody_left_on_the_mountain",
+   "name": "We Don't Leave Anyone on the Mountain",
+   "engine": "live: revive with a shield (new 19 Nov 2026): back at 40% health with a 3-turn absorb",
+   "effect_type": "revive",
+   "target_type": "ally",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": false,
+   "stat_mods": {},
+   "description": "Reto goes down the cable for them. Brings a fallen ally back at 40% health, with a shield that holds for 3 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 40
+    }
+   ],
+   "absorb": 120
+  }
+ },
+ "edgars_cultist": {
+  "from": "Wave 4: 'what he resolves is the bus he got off. ... he's the last man back now, and nothing gets past him to anybody.'",
+  "ability": {
+   "ability_id": "personal_sworn_edgars_last_man_back",
+   "name": "Last Man Back",
+   "engine": "live: damage_share 100% to Edgars from every ally, halved, for 2 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 2,
+   "is_instant": true,
+   "stat_mods": {},
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 50
+   },
+   "description": "The last man back. For 2 turns every hit aimed at an ally lands on Edgars instead, and he takes 50% less from it.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
  }
 }

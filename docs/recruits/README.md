@@ -330,3 +330,5 @@ fourth).
 | 141 | Tibor Hudak | Reaper 30 | The Rootdark (the mouth of the Warrens) | `tibor_hudak.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 142 | Karmenu Borg | Runemaster 31 | The Stormbelt (the Breakwater, by Hale Brennick) | `karmenu_borg.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 143 | Stoyan Kolev | Warlock 32 | Rodhaven (the East Bank, keeping the rods earthed) | `stoyan_kolev.md` | Sad | Caelora route: every wave, group lines, his quest, and he joins the five's scenes behind the barrel lock (18 Dec 2026) |
+| 144 | Reto Brunner | Priest 35 | Kindlewatch (by Isolde Varrow's infirmary) | `reto_brunner.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 145 | Edgars Kalnins | Cultist 36 | The Stonefallen (on the span, guarding the fuel sledges) | `edgars_kalnins.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
