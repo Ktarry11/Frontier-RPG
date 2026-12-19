@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice the 2 x 3 background sheets (claude/ui_background_prompts.md) into ui/backdrops.py's paintings.
+"""Slice the 2 x 3 (and 2 x 4) background sheets (claude/ui_background_prompts.md) into ui/backdrops.py's paintings.
 
     python3 tools/slice_ui_backgrounds.py            # every sheet below that's in tools/icon_sheets/
     python3 tools/slice_ui_backgrounds.py <sheet.png> <name1> ... <name6>
@@ -31,6 +31,11 @@ SHEETS = {
     # Kyle, 12 Dec 2026: "I don't like incomplete screens" (claude/town_ui_background_prompt.md)
     "ui_town_backgrounds.png": ("menu_town", "menu_house", "menu_unmapped", "menu_founding", "menu_festival",
                                 "menu_build"),
+    # the shop types (world/shops.py, claude/shop_type_background_prompts.md): eight to a sheet, 2 x 4
+    "ui_shop_types.png": ("shop_weapons", "shop_armour", "shop_smithy", "shop_bowyer", "shop_outfitter",
+                          "shop_leather", "shop_jeweller", "shop_enchanter"),
+    "ui_shop_types_2.png": ("shop_apothecary", "shop_food", "shop_trade", "shop_general", "shop_inn",
+                            "shop_exotic", "shop_pedlar", "shop_pedlar_night"),
 }
 TRIM = 6
 
@@ -39,9 +44,10 @@ def slice_sheet(sheet, names):
     OUT.mkdir(parents=True, exist_ok=True)
     im = Image.open(sheet).convert("RGB")
     w, h = im.size
+    rows = (len(names) + 1) // 2                   # six names are 2 x 3, eight are 2 x 4
     for i, name in enumerate(names):
         r, c = divmod(i, 2)
-        box = (c * w // 2 + TRIM, r * h // 3 + TRIM, (c + 1) * w // 2 - TRIM, (r + 1) * h // 3 - TRIM)
+        box = (c * w // 2 + TRIM, r * h // rows + TRIM, (c + 1) * w // 2 - TRIM, (r + 1) * h // rows - TRIM)
         panel = im.crop(box)
         # the generator doesn't always paint 16:9 (Kyle's first two sheets came back 2.25:1): cover the screen
         # rather than stretch, trimming the long side evenly
@@ -57,7 +63,7 @@ def slice_sheet(sheet, names):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 8:
+    if len(sys.argv) in (8, 10):
         slice_sheet(sys.argv[1], sys.argv[2:])
     else:
         for fname, names in SHEETS.items():
