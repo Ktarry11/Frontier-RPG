@@ -6811,6 +6811,74 @@
       "objective": "rq_doina_yard_office",
       "where": "the yard office by the east cradle",
       "recruit": "doina_starcaller"
+    },
+    "rq_urska_red_car": {
+      "zone": "The Rootdark",
+      "at": [
+        191,
+        119
+      ],
+      "radius": 3,
+      "level": 28,
+      "scales": true,
+      "waves": [
+        [
+          "Cut-Rope Chainbreaker",
+          "Cut-Rope Hexer"
+        ],
+        [
+          "Tether-Chewer",
+          "Cut-Rope Chainbreaker"
+        ],
+        [
+          "Cut-Rope Chainbreaker",
+          "Cut-Rope Chainbreaker",
+          "Cut-Rope Hexer"
+        ]
+      ],
+      "intro": "In a hollow between the hanging chains, the Cut-Rope gang have made a camp out of everything the Catch ever lost, and in the middle of it, on its roof, is a small red car. Urska stops dead on the path. She says it's a Renault, and that the dent in the back door is where she reversed into a bollard in 2019, and then the gang notice you.",
+      "between": [
+        "The first of them go down among the stolen crates, and Urska walks past them to the car and puts her hand flat on the roof, the way you'd touch a horse. Then she turns round, and the golden rings come up round her.",
+        "The Tether-Chewer comes up out of the chains with rope in its teeth, and Urska tells it, very calmly, that it's on a guided tour now and must keep to the path. Time slows round it, and it doesn't."
+      ],
+      "won": "The camp is quiet. The car's been stripped to the frame, seats and wheels gone, but the glovebox is still shut. Inside is a parking ticket from the cave's car park, and on the back of it, in pencil, in Slovene, a note. Urska reads it twice before she says it out loud. It says, Urska, I've gone to look for you, don't wait in the car park.",
+      "objective": "rq_urska_red_car",
+      "where": "the Cut-Rope gang's camp in the Chainwood",
+      "recruit": "urska_chronomancer"
+    },
+    "rq_tibor_glanzenberg": {
+      "zone": "The Rootdark",
+      "at": [
+        176,
+        51
+      ],
+      "radius": 3,
+      "level": 30,
+      "scales": true,
+      "waves": [
+        [
+          "Warren Drone",
+          "Warren Burrower"
+        ],
+        [
+          "Warren Spitter",
+          "Gnawer Broodguard"
+        ],
+        [
+          "Warren Burrower",
+          "Warren Burrower",
+          "Gnawer Broodguard"
+        ]
+      ],
+      "intro": "Deep in the Warrens, where the Gnawers' tunnels are round and wet, one passage is square, and its walls are lined with old dark timber, sets of it, every one a man's height apart. Tibor stops and taps the first set with his knuckle and listens, and his face does something you don't want to watch. Then the Gnawers that have chewed in through the side of it come to see who's knocking.",
+      "between": [
+        "The first of them go down on the gallery floor, and Tibor steps over them and lays his palm on the next timber set, and then the next, counting them under his breath in Slovak.",
+        "The broodguard comes up out of a hole bored straight through two timber sets, and Tibor says one word you don't need translated. The shadow round his mace goes very cold."
+      ],
+      "won": "At the end of the square gallery the Gnawers had broken through, and the last timber set before the break is covered in chalk. Tally marks, eleven of them, and under the marks two names in big careful capitals, RUDO and PETER, and a line beneath them that Tibor reads out in a voice you've never heard from him. It says, Tibor, the props held. A miner's helmet lies against the timber, and a little brass lamp, and a heel of bread gone hard as stone.",
+      "objective": "rq_tibor_glanzenberg",
+      "where": "the square gallery deep in the Warrens",
+      "recruit": "tibor_reaper"
     }
   }
 }

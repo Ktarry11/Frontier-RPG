@@ -4923,6 +4923,55 @@
    }
   }
  },
+ "tibor_reaper": {
+  "from": "Wave 4: 'what he resolves is the shaft he climbed out of alone. ... he rings the bell, and this time everybody comes up.'",
+  "ability": {
+   "ability_id": "personal_sworn_tibor_every_lamp_back_up",
+   "name": "Every Lamp Back Up",
+   "engine": "live: heals_party_pct_max",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 30,
+   "description": "The shift bell rings and every lamp comes back up the shaft. Heals the party for 30% of their maximum health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 49,
+     "effect_value": 256
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 63,
+     "effect_value": 412
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 77,
+     "effect_value": 568
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 91,
+     "effect_value": 724
+    }
+   ]
+  }
+ },
  "tobias_paladin": {
   "from": "Wave 4: 'what he resolves is his crew. ... he raises a wall of light that blocks every attack on the party for a turn.'",
   "ability": {
@@ -5029,6 +5078,34 @@
      "level_req": 60,
      "cost": 130,
      "effect_value": 552
+    }
+   ]
+  }
+ },
+ "urska_chronomancer": {
+  "from": "Wave 4: 'what she resolves is having to guide everyone. ... she lets the moment stand still, the way the cave does, and the party walks through it.'",
+  "ability": {
+   "ability_id": "personal_sworn_urska_stalactite_time",
+   "name": "Stalactite Time",
+   "engine": "live: party crit and reveals_intent",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "crit_chance_physical": 12,
+    "crit_chance_spell": 12
+   },
+   "reveals_intent": "all",
+   "description": "Urska slows the moment to cave time, a millimetre every ten years. For 3 turns the party gains 12% critical strike chance and sees each enemy's next ability before it's used.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
     }
    ]
   }

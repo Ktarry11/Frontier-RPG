@@ -16,6 +16,10 @@ TRAITS = {
     "doina_starcaller": "Warm, wry and practical, the first to pour a glass and the last to admit she's tired. She "
                         "prunes by the moon the way her grandfather did, and she talks to her mother out loud when "
                         "she thinks nobody's listening.",
+    "urska_chronomancer": "Sharp, dry and exact, a guide who's told the same joke forty thousand times and still times it "
+                          "perfectly. She counts heads in every room, and the care under the sarcasm runs very deep.",
+    "tibor_reaper": "Grave, courteous and patient, a miner of the old school who leaves bread for the mine spirit and won't "
+                    "let anybody whistle underground. His humour is so dry you could miss it.",
 }
 
 BATCH = {
@@ -93,5 +97,77 @@ BATCH = {
         "look": "Moldovan woman, 38, a thick dark braid over one shoulder, olive skin, dark eyes, strong cheekbones. "
                 "Starcaller plate in wine-red and moon-silver with crescent moons, a mace and a silver-bound tome, "
                 "grape-stained fingers and a small curved vineyard knife at her belt.",
+    },
+    # =================================================================================================================
+    # URSKA KRANJC (Chronomancer, Infinite, 28). Lanternhang, lighting lanterns with Tamsin Wick.
+    # =================================================================================================================
+    "urska_chronomancer": {
+        "greeting": "Welcome to Lanternhang, please keep your hands inside the basket at all times. I'm Urska, and if "
+                    "you're the sort who touches things, I'll know.",
+        "backstory": "Urska Kranjc guided tourists through the cave at Postojna, in Slovenia, nine tours a day for eleven "
+                     "years, and spent her weekends on the cave rescue team. Her twin brother Jaka drove her to work "
+                     "that morning and waited in the car park. She was in the Concert Hall with sixty tourists when the "
+                     "light went white, and they walked out of the cave into a basket hanging under a cloud. The "
+                     "Hangfolk took to her at once, because she was the only topsider who wasn't frightened of their "
+                     "dark. She helps Tamsin Wick light Lanternhang's three hundred and twelve lanterns, and she asks "
+                     "every Earthborn she meets about a man with a climbing rope.",
+        "before": "She grew up in her mother's guesthouse on the Karst, the twin who read every book about caves and "
+                  "the twin who took the engine out of the lawnmower at nine. She guided her first tour at twenty-three "
+                  "and forgot to switch the lights back on after the dark bit.\n\n"
+                  "On weekends she went down with the rescue team, and once spent thirty-one hours getting a caver with a "
+                  "broken leg out from four hundred metres down. She counts heads in every room she walks into, and "
+                  "she has ever since.",
+        "adjustment": "She counted her sixty tourists out of the cave into the basket, and then she sat on a rope coil "
+                      "and shook until morning. Grandmother Aster brought her soup and sat with her and never said a "
+                      "word, which Urska says was the best guiding she's ever seen.\n\n"
+                      "The time came to her in the dark of the Spore Gallery, the first time she went down with the "
+                      "Hangfolk's scouts. A Gnawer came at a boy, and she told it, very calmly, to stay on the path, "
+                      "and the moment held still round it like a drop on a stalactite.",
+        "now": "She lives on the Collar in Lanternhang and lights lanterns with Tamsin every evening, and she's the one "
+               "the Hangfolk send for when somebody's lost below the mats. She still counts heads.\n\n"
+               "She wears a small head torch with a cracked lens, a thirtieth birthday present from Jaka so she'd stop "
+               "borrowing his.",
+        "forward": "She wants to find her brother. He was in daylight when everybody underground came through, and she "
+                   "doesn't know what that means, so she asks.\n\n"
+                   "Failing that, she wants never to lose anybody in the dark again, which she knows is impossible, and "
+                   "means anyway.",
+        "look": "Slovenian woman, 34, short practical dark-blonde hair, fair freckled skin, grey-green eyes, a wry face. "
+                "Chronomancer robes in slate grey and teal with golden clockwork rings, an hourglass staff, a small "
+                "head torch strapped over the hood.",
+    },
+    # =================================================================================================================
+    # TIBOR HUDAK (Reaper, Soul, 30). The mouth of the Warrens, propping tunnels by Scout Ferra Quill.
+    # =================================================================================================================
+    "tibor_reaper": {
+        "greeting": "Zdar Boh, traveller, and please don't whistle here, it's bad luck near a tunnel. I'm Tibor, and I "
+                    "keep these galleries standing.",
+        "backstory": "Tibor Hudak spent thirty years restoring the medieval silver shafts under Banska Stiavnica, in "
+                     "Slovakia, a mining town built inside an old volcano. That morning he was eighty metres down in "
+                     "the Glanzenberg adit with Rudo, his partner of thirty years, and young Peter, the apprentice. He "
+                     "climbed the ladder for a tape measure, and at the top the light went white, and the ladder went "
+                     "down into nothing. He came through onto the Rootmat alone. Now he props the Hangfolk's tunnels at "
+                     "the mouth of the Warrens, and he leaves a heel of bread on the first timber every morning for the "
+                     "Permonik, the little spirit who keeps the roof up.",
+        "before": "His father was a miner and his grandfather was a miner, and when the last mines closed he went to "
+                  "work for the museum, timbering the old shafts again so tourists could walk where the old men dug. He "
+                  "speaks of those old men as colleagues.\n\n"
+                  "He met his wife Eva at the Salamander festival in 1994, in his father's uniform three sizes too big. "
+                  "She laughed at him for an hour and then danced with him until three.",
+        "adjustment": "The first month he sat at the edge of the Rootmat and listened to the island, because he didn't "
+                      "know what else to do with his ears. Scout Ferra Quill found him there and asked him what he was "
+                      "listening for, and he told her the rock was tired, and she took him to see the Warrens.\n\n"
+                      "The cold came into his hands the first time he dug a scout out of a Gnawer collapse, and the "
+                      "mace he picked up after has never once felt heavy.",
+        "now": "He props the Warrens with whatever timber the Hangfolk can lower to him, set by set, the old way, and "
+               "Ferra says the tunnels haven't stood so well since the wardens fell. He's polite to everyone and lets "
+               "no one whistle.\n\n"
+               "He carries a brass carbide lamp with a dented reflector. It was Rudo's, and Rudo lent it to him that "
+               "morning because his own was out of carbide.",
+        "forward": "He wants to find the Glanzenberg. The shaft came through somewhere inside this island, he's sure of "
+                   "it, and Rudo and Peter with it.\n\n"
+                   "Failing that, he wants to give Rudo his lamp back, which he knows means the same thing.",
+        "look": "Slovak man, 51, lean and wiry-strong, iron-grey short hair, a short grey beard, deep lines round blue "
+                "eyes. Reaper mail in dark iron with a ragged grey mantle, a great two-handed mace with a cold blue "
+                "glow, a brass carbide miner's lamp at his belt.",
     },
 }

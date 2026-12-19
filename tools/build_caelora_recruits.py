@@ -37,10 +37,15 @@ TF, RD, SB, SF, VM, DR = ("The Tilting Fields", "The Rootdark", "The Stormbelt",
 ROSTER = {
     "sjoerd_hunter": ("Sjoerd Hoekstra", "hunter_survival", "Hunter", 25, TF, "male", "#5E7A3A", "back"),
     "doina_starcaller": ("Doina Rusu", "starcaller_moon_priest", "Starcaller", 27, TF, "female", "#8E2438", "back"),
+    "urska_chronomancer": ("Urska Kranjc", "chronomancer_infinite", "Chronomancer", 28, "Lanternhang", "female",
+                           "#2E6A78", "back"),
+    "tibor_reaper": ("Tibor Hudak", "reaper_soul", "Reaper", 30, RD, "male", "#4A4E58", "front"),
 }
 PINNED = {
     "sjoerd_hunter": (180, 163),       # the low side of Widow Sorrel's orchard on the Leaning Acre
     "doina_starcaller": (126, 166),    # her eleven rows on the Millwater Isles' mill slope
+    "urska_chronomancer": (48, 48),    # Lanternhang's Collar, by Lamplighter Tamsin Wick
+    "tibor_reaper": (175, 74),         # the mouth of the Warrens, by Scout Ferra Quill
 }
 KITS = {
     "sjoerd_hunter": (P("Five O'Clock for Thirty Years", "'milking at five in the morning and five at night, every day "
@@ -70,6 +75,36 @@ KITS = {
         A("doina_starcaller", "Cellar Cool", "'a hundred kilometres of tunnels under the hill, the same cool all year'",
           "live: party magic damage reduction", "buff", "party", 12, 3, 100,
           "For 3 turns the party takes 20% less magic damage.", stat_mods={"magic_damage_taken_pct": -20}),
+    ]),
+    "urska_chronomancer": (P("Eleven Years Underground", "'Nine tours a day, five kilometres each, for eleven years'",
+                             crit_chance_spell=4, haste=4), [
+        A("urska_chronomancer", "Ten Thousand Years a Drop", "'stalactites that grow a millimetre in ten years'",
+          "live: consecutive_target_bonus - 20% per cast in a row on the same target, to 100%", "spell_damage",
+          "enemy", 10, 0, 75, "Time pressed into one drop. Deals 20% more damage for each consecutive turn Urska has "
+          "struck this target, up to 100%.", damage_school="arcane", consecutive_target_bonus={"pct": 20, "cap": 100}),
+        A("urska_chronomancer", "Torch Count", "'Nobody moves until I've counted'",
+          "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
+          "Her torch finds it. For 3 turns, shows what the target will do next, and the party's attacks on it cannot "
+          "miss.", reveals_intent="all", sure_target=True),
+        A("urska_chronomancer", "The Olm Can Wait", "'it can go ten years without eating'",
+          "live: death_prevent (self)", "buff", "self", 15, 10, 100,
+          "Urska waits it out. The next hit that would drop her below 20% health instead leaves her at 20%.",
+          death_prevent={"pct": 20, "lethal_only": False}),
+    ]),
+    "tibor_reaper": (P("Thirty Years at the Face", "'thirty years restoring the shafts the old miners left'",
+                       armor_pct=6, max_health_pct=6), [
+        A("tibor_reaper", "Shift Bell", "'the klopacka rang and every man came up'",
+          "live: party crit", "buff", "party", 12, 3, 100,
+          "The bell calls the shift. For 3 turns the party gains 8% critical strike chance.",
+          stat_mods={"crit_chance_physical": 8, "crit_chance_spell": 8}),
+        A("tibor_reaper", "Zdar Boh", "'Zdar Boh, God give luck, the miners' greeting'",
+          "live: heals_lowest_ally_pct 70 - the most wounded ally is healed for 70% of the damage dealt", "damage",
+          "enemy", 10, 0, 80, "A heavy blow that heals the most wounded ally for 70% of the damage dealt.",
+          heals_lowest_ally_pct=70),
+        A("tibor_reaper", "Props Before Picks", "'You don't go to the face before the timbers are in'",
+          "live: absorb_refreshes", "buff", "party", 15, 3, 100,
+          "For 3 turns the party carries a shield that is rebuilt at the end of each of their turns. It does not "
+          "stack.", absorb=50, absorb_refreshes=True),
     ]),
 }
 

@@ -29,7 +29,7 @@ TRAITS = [
     "sjoerd_dike_watch", "sjoerd_four_in_the_morning", "sjoerd_never_lost_a_calf",
     "doina_first_pressing", "doina_moon_over_the_rows", "doina_cellar_cool",
     "urska_ten_thousand_years_a_drop", "urska_torch_count", "urska_the_olm_can_wait",
-    "tibor_shift_bell", "tibor_gluck_auf", "tibor_props_before_picks",
+    "tibor_shift_bell", "tibor_zdar_boh", "tibor_props_before_picks",
     "karmenu_eye_on_the_bow", "karmenu_dry_stone", "karmenu_salt_pans",
     "stoyan_live_wire", "stoyan_earth_the_line", "stoyan_martenitsa",
     "reto_winch_line", "reto_golden_hour", "reto_probe_line",

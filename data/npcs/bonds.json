@@ -10733,6 +10733,95 @@
         "mail_see_me": "Irmão, not like this. Come to Grom'gol, sit with me, and let's talk about it properly."
       }
     },
+    "tibor_reaper": {
+      "home": "The Rootdark",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 1.4,
+        "pride": 1.2,
+        "restless": 0.5
+      },
+      "likes": [
+        "dungeon",
+        "quest"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "new_ground"
+      ],
+      "stages": {
+        "stranger": "Zdar Boh, traveller. I'm Tibor, and I prop the tunnels here so the Hangfolk can walk them. Please don't whistle near the Warrens, it's bad luck.",
+        "acquaintance": "Banska Stiavnica, in Slovakia, a mining town in an old volcano. Silver and gold for eight hundred years, and I spent thirty of them restoring the shafts the old miners left.",
+        "companion": "That morning I was eighty metres down in the Glanzenberg adit with Rudo and young Peter, checking the timbering for the tourists. I went up the ladder for a measuring tape. When I came back down the ladder, the shaft wasn't there, and neither were they.",
+        "friend": "Thirty years Rudo and I went down together, every working day. Peter was twenty-four and whistled underground no matter how many times I told him. I came through on my own at the top of a ladder, and the shaft came through somewhere inside this island with them in it. I'm propping the Warrens for the Hangfolk, and I'm looking for it, and I've told nobody that second part.",
+        "sworn": "In the old days, when the shift ended, the klopacka rang and every man came up and the foreman counted them. I've counted you every night since we met. Zdar Boh, my friend, whatever's below us."
+      },
+      "moments": [
+        {
+          "id": "the_lamp",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting with a small brass carbide lamp on his knee, cleaning the reflector with his thumb, very slowly.",
+          "options": [
+            {
+              "text": "Is that your lamp from home?",
+              "trust": 12,
+              "reply": "It was Rudo's father's, and then Rudo's, and Rudo lent it to me that morning because mine was out of carbide. I've been meaning to give it back for a year."
+            },
+            {
+              "text": "Why not use a proper lantern?",
+              "trust": 0,
+              "reply": "Because this is a proper lantern. Everything else is only light."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's on one knee, tapping the ground with his mace and listening, before he looks at anyone.",
+          "line": "Nobody stands yet. Let me listen to the ground first, then we count, then we move.",
+          "options": [
+            {
+              "text": "What are you listening for?",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Whether the ground's finished with us. Timber talks before it breaks, and so does rock. Today it's quiet, so stand up slowly."
+            },
+            {
+              "text": "We need to get moving.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "We'll move when the ground says so, and not before. I've buried men who moved first."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked this same gallery so often I've counted every timber twice. There's other work below.",
+        "leaving_good": "Good shift, all of you, and everybody came up. I'm going back to the Warrens to check the props for a while.",
+        "leaving_bored": "Going round in circles isn't mining, it's wearing out boots. Find me at the Warrens when there's real work.",
+        "after_wipe": "Nobody stand until I've listened to the ground, and then we count heads.",
+        "wipe_warning": "Twice we've gone down. In the mine, when a prop fails twice, you stop and you ask why.",
+        "wipe_leave": "No, I'm going back up to the Warrens. I won't send a shift down the same bad gallery three times.",
+        "zone_warning": "This ground is too deep for us yet. You can hear it in the rock, if you listen.",
+        "zone_leave": "I'm going back up to where the ground knows me, and you'd be wise to follow.",
+        "gear_refuse": "Thank you, no. This mail sits right, and in a narrow place that matters more than anything.",
+        "gear_taken": "Take it, then. I've worked in a wet coat and a broken helmet, I'll manage.",
+        "gear_short": "This mail's as thin as a bad timber. Find me something heavier and I'll go first into anything.",
+        "gear_upgrade": "Dobre, that's honest work. Whoever made this would have made a good miner.",
+        "back": "Zdar Boh, you're back. I counted you missing every evening, and now the count's right.",
+        "send_word": "Tibor has sent word from the Warrens. The new props are in, and he's ready to go.",
+        "walkout_talk": "I walked off and left the shift, and a foreman never does that. Sit down, and let me tell you why.",
+        "neglect": "I've waited so long I've timbered half the Warrens. Ferra Quill says I'm putting her out of work.",
+        "asked_to_stay": "One more shift, then. After that the props need me.",
+        "on_break": "Tibor is propping the tunnels at the mouth of the Warrens with Scout Ferra Quill. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came down the ladder in the basket. I'll be in {town} in a few days, and I'll bring bread for whoever lives under the floor.",
+        "mail_later": "Not this week, the Warrens are moving and Ferra needs every prop. Ask me again soon.",
+        "mail_see_me": "That's a thing to say face to face, not on paper. Come to the Warrens and say it there.",
+        "quest_abandoned": "We leave it half done? In the mine, a half-done job falls on somebody else's head."
+      }
+    },
     "tobias_paladin": {
       "home": "Light's Hope Chapel",
       "dials": {
@@ -10991,6 +11080,95 @@
         "mail_yes": "I got your letter, and I'm so happy! I'll be in {town} in a few days, with seeds.",
         "mail_later": "Not this week, I'm sorry, the new line of mangroves is still too young to leave.",
         "mail_see_me": "There's too much to say on paper, so please, come to the drowned row and I'll make coffee."
+      }
+    },
+    "urska_chronomancer": {
+      "home": "Lanternhang",
+      "dials": {
+        "warmth": 0.9,
+        "nerve": 1.4,
+        "pride": 1.3,
+        "restless": 1.0
+      },
+      "likes": [
+        "dungeon",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Welcome to Lanternhang, dear tourist, please keep your hands inside the basket. My name's Urska, and if you touch anything that's growing out of the rock, I'll know.",
+        "acquaintance": "Postojna, in Slovenia. Twenty-four kilometres of cave, and I guided tourists through five of them, nine times a day, in four languages, for eleven years.",
+        "companion": "My twin brother Jaka drove me to work that morning, because my car was in his garage again. He was going to wait in the car park and climb at the crag on the way home. Then I was down in the Concert Hall with sixty tourists, and the lights went white.",
+        "friend": "Everybody who came through with me that day was underground. The cave came through, a piece of it, and we walked out of it into this. Jaka was up top, in daylight. I've asked every Earthborn I've met if they saw a man with a climbing rope and a bad haircut, and nobody has, and I keep asking.",
+        "sworn": "In the cave, when the lights go out, you stand still and you wait for the guide's voice. You've been that voice for me more times than I can count. Now I'll be yours, for as long as there's dark."
+      },
+      "moments": [
+        {
+          "id": "the_torch",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's taken a small head torch off her forehead and is turning it over, thumbing the cracked lens.",
+          "options": [
+            {
+              "text": "That's from home, isn't it?",
+              "trust": 12,
+              "reply": "Jaka gave it to me for my thirtieth birthday. He said it was so I'd stop borrowing his. I've still got his old one in the guesthouse somewhere, and he's still got none."
+            },
+            {
+              "text": "Why not get a better light?",
+              "trust": 0,
+              "reply": "Because a better light wouldn't be this one, dear tourist. Some things you don't upgrade."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she's already counting heads out loud, the way she would after a cave train stopped in the dark.",
+          "line": "Nobody moves until I've counted. One, two, three, four, good, everybody's here, now you can be frightened.",
+          "options": [
+            {
+              "text": "Are you all right?",
+              "trust": 8,
+              "mood": 4,
+              "reply": "I'm the guide, and the guide is always all right. Ask me again in an hour and you might get a different answer."
+            },
+            {
+              "text": "Do you count heads everywhere?",
+              "trust": 4,
+              "mood": 3,
+              "reply": "Every room I walk into, every time. Eleven years, and I never lost a tourist, and I'm not starting with you."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've seen this passage so many times I could give the tour backwards. Let's find one I haven't memorised.",
+        "leaving_good": "That was a good tour, everyone, nobody touched anything they shouldn't. I'm going back to Lanternhang to help Tamsin with the lanterns for a while.",
+        "leaving_bored": "Walking in circles is how people get lost in caves. Find me in Lanternhang when there's somewhere new to go.",
+        "after_wipe": "Stay where you are, all of you, until I've counted. Then we find the way out together.",
+        "wipe_warning": "Twice down now. In a cave you'd turn round after the first time, and the guide would be very cross with you.",
+        "wipe_leave": "No, I'm going back up the ladder. I don't lead groups into the same hole three times.",
+        "zone_warning": "This passage is above our level, and the dark knows it before we do. We should turn back.",
+        "zone_leave": "I'm going back to Lanternhang, and you'd be sensible to follow the guide for once.",
+        "gear_refuse": "No thank you, I know where every seam of this robe is, and that matters in the dark.",
+        "gear_taken": "Take it, then. I've guided in worse, and in a wet anorak.",
+        "gear_short": "This robe's as thin as the cave guidebook. Find me something heavier and I'll stand where it's needed.",
+        "gear_upgrade": "Oh, that's very good work. Somebody took their time on this.",
+        "back": "There you are. I counted you missing every morning, which is a habit, not a compliment.",
+        "send_word": "Urska has sent word from Lanternhang. Every lantern's lit, and she's ready to go.",
+        "walkout_talk": "I walked off and left you, and a guide never does that. Sit down and I'll explain, and then you can be cross.",
+        "neglect": "I've been waiting so long I learned the names of all three hundred and twelve lanterns. Tamsin is very impressed and slightly worried.",
+        "asked_to_stay": "One more trip, then. After that the lanterns need me.",
+        "on_break": "Urska is helping Tamsin Wick light the lanterns in Lanternhang. She'll be ready to go again in a few days.",
+        "mail_yes": "Your letter came down the ladder in the basket. I'll be in {town} in a few days, keep a light on.",
+        "mail_later": "Not this week, the Ladderwarden's got me rewiring rope lamps and I've promised. Ask me again soon.",
+        "mail_see_me": "That's not a letter conversation. Come down the ladder to Lanternhang and say it to my face.",
+        "quest_abandoned": "We just walk away from it? Somebody's still down there waiting for a guide."
       }
     },
     "valentina_starcaller": {
