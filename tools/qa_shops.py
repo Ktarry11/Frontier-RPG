@@ -7,6 +7,8 @@
   4. a vendor's unique is in about one day in four, the same piece every time, blue, a name of its own, dearer
   5. limited stock: a piece of gear is one, gone when bought, back the next day; the party's save keeps today's
   6. prices drift within their band, never under what the vendor pays back, and the last one is dearer
+  7. the screen: a gear shop's Weapons/Armour/Jewellery/Other tabs, "party can use" drops what nobody can wear,
+     sorting by price orders the gear, and a right-click buys the row
 """
 import os
 import sys
@@ -112,13 +114,49 @@ def main():
     check(last > full, f"the last one isn't dearer ({full} -> {last})")
     check(S.price(v, sc, 4000, p2) > sc.sell_price, "sold under what the vendor pays back")
 
+    # 7
+    import pygame
+    pygame.init()
+    screen = pygame.display.set_mode((1280, 720))
+    import contextlib
+    import io
+    from core.game_state import GameStateManager
+    with contextlib.redirect_stdout(io.StringIO()):
+        sm = GameStateManager(screen)
+        sm.player = Character(name="Q", char_class="Priest", level=35)
+    from ui.screens.vendor_screen import VendorScreen
+    S.day = lambda: 4
+    v = vm.vendors["gromgol_weaponsmith"]
+    v._typed_gear = None
+    scr = VendorScreen(sm, v)
+    check([k for k, _l in scr.BUY_FILTERS] == ["all", "weapons", "armour", "jewellery", "other", "buyback"],
+          f"weaponsmith tabs are {scr.BUY_FILTERS}")
+    scr.buy_filter = "weapons"
+    every = scr._vendor_list()
+    check(every and all(scr._vendor_category(i) == "weapons" for i in every), "the Weapons tab holds something else")
+    scr.usable_only = True
+    mine = scr._vendor_list()
+    check(0 < len(mine) < len(every), f"party can use: {len(mine)} of {len(every)} for a priest")
+    scr.sort_by = "price"
+    plain = [i for i in mine if not getattr(i, "_shop_unique", False)]
+    prices = [scr._unit_price(i) for i in plain]
+    check(prices == sorted(prices), "sort by price isn't in price order")
+    scr.render(screen)
+    sm.get_party().copper = 10 ** 7
+    bag = len(sm.player.inventory)
+    target = mine[0]
+    scr.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=3,
+                                        pos=scr._row_rect(scr.VENDOR_PANEL_X, 0).center))
+    check(len(sm.player.inventory) == bag + 1, "a right-click didn't buy the row")
+    check(scr._stock_left(target) == 0, "bought by right-click and still on the shelf")
+
     if FAILS:
         print(f"shops QA: {len(FAILS)} problem(s)")
         for f in FAILS[:40]:
             print("  - " + f)
         return 1
     print(f"shops QA OK: {len(vm.vendors)} vendors typed, {len(gear_shops)} gear shops sell their trade and turn over "
-          f"daily, {len(names)} uniques about one day in four, limited stock keeps and restocks, prices drift")
+          f"daily, {len(names)} uniques about one day in four, limited stock keeps and restocks, prices drift, the screen's tabs, filter, sort and right-click work")
     return 0
 
 
