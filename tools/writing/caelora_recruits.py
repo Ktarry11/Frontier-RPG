@@ -31,6 +31,12 @@ TRAITS = {
     "edgars_cultist": "Big, gentle and deadpan, a hockey defenceman who stands in front of whoever looks most frightened "
                       "and apologises after every hit. He talks slowly and grins late, and he keeps the promises he "
                       "makes.",
+    "arben_rogue": "Easy, low-voiced and hospitable, a cafe owner who has all afternoon and pours before he asks. He "
+                   "moves where nobody's looking, keeps his word as if his life depends on it, and shakes his head when "
+                   "he means yes.",
+    "markus_warlock": "Loud, warm and cheerful, a quarry blaster who's a little deaf and laughs about it. He shouts "
+                      "every warning three times, counts everybody before the all clear, and is never once careless "
+                      "with a charge.",
 }
 
 BATCH = {
@@ -328,5 +334,74 @@ BATCH = {
         "look": "Latvian man, 33, very tall and broad, a big jaw, light brown hair cut short at the sides, clean-shaven, "
                 "a nose that's been broken more than once, a slow warm grin. Heavy cultist plate in dark iron and deep "
                 "purple, a great blade across his back.",
+    },
+    "arben_rogue": {
+        "greeting": "Miredita, and don't worry, everybody jumps the first time. Sit down, the coffee's hot, and I'm Arben.",
+        "backstory": "Arben Kola ran a cafe inside one of his grandfather's concrete bunkers on the shore of Lake Shkodra "
+                     "in the north of Albania, espresso and raki and the best sunset in the country through a gun slit. "
+                     "That morning he was opening the shutters with the lake still grey, and his older brother Dritan "
+                     "was taking the first ferry through the fog in the gorge at Lake Koman. Arben came through on the "
+                     "road into the Veyrward March's Supply Yards with a coffee cup in his hand. Now he goes over the Veyr "
+                     "lines at night for Sergeant Bram Okonkwo in the Trenches, quietly, and asks every Earthborn face on "
+                     "the March about a ferry captain.",
+        "before": "He and Dritan grew up playing in their grandfather's bunkers on the hill, a hundred and seventy "
+                  "thousand of them across the country, built for an invasion that never came. As boys they hid a tin of "
+                  "sweets in a gun slit, and thirty years later Arben opened his cafe in that same bunker and found the tin "
+                  "still there, empty, with a note from Dritan saying he'd won.\n\n"
+                  "As a teenager he ran errands across the lake for an uncle with a boat and few questions, and learned to "
+                  "go where people couldn't see him. He's never married, and says the cafe is jealous.",
+        "adjustment": "He sat by the Supply Yards road for two days with the cup, waiting for somebody to come and tell "
+                      "him where he was. Sergeant Okonkwo came instead, looking for anybody who could walk quietly, and "
+                      "Arben said he'd been walking quietly all his life.\n\n"
+                      "The shadows came to him the first night he went over the lines. He stepped into the dark under the "
+                      "Fallen Bastion's wall, and it closed round him like the inside of a bunker, and the sentry looked "
+                      "straight at him and saw nothing.",
+        "now": "He goes over the Veyr lines most nights and comes back with what Okonkwo needs to know, and he makes the "
+               "Trenches' coffee out of whatever beans the carts bring. The soldiers say it's the only thing on the March "
+               "worth staying alive for.\n\n"
+               "He carries a small chipped espresso cup, white with a faded blue rim, the first cup he ever served at the "
+               "Bunker, to Dritan.",
+        "forward": "He wants Dritan. If he came through holding a coffee cup, he says, his brother came through holding a "
+                   "ship's wheel, somewhere on this March, and every Earthborn soldier he asks looks at the ground.\n\n"
+                   "Failing that, he wants to keep whatever word his brother gave, because a Kola keeps his besa, and he "
+                   "suspects his brother gave one.",
+        "look": "Albanian man, 37, lean and quiet-moving, long dark hair under a deep hood, a short dark beard, sharp dark "
+                "eyes with a sly look. A dark leather rogue's coat with a blood-red lined hood, buckled straps across "
+                "the chest.",
+    },
+    "markus_warlock": {
+        "greeting": "Servus, and stand behind the line, please, there's a charge set. I'm Markus, the blaster, and if I "
+                    "shout, you run.",
+        "backstory": "Markus Leitner was the blaster at a limestone quarry in the hills outside Graz, in Styria, for "
+                     "twenty years, and in all that time he never once hurt anyone. That morning he'd shouted fire in the "
+                     "hole three times, with the siren going and his thumb on the button, and when he pressed it the world "
+                     "went white instead of loud. He came through on the road into the Veyrward March's Supply Yards with "
+                     "the detonator still in his hand. His daughter Lena, twenty, was in a lecture hall in Graz, studying "
+                     "how machines think. Now he blasts stone for Wardenrise's wall at the yards beside Quartermaster "
+                     "Halvard Grieg, and he has never once gone inside the wall.",
+        "before": "He set off his first explosion at ten, with his father's fireworks and his mother's compost heap, and "
+                  "she found eggshell in the gutters for a year. He went into the quarry at eighteen and never left, and "
+                  "his hearing went at about the same rate as his hair.\n\n"
+                  "He and Sabine divorced kindly when Lena was eight, and they raised her between them. Lena drew a little "
+                  "stick man in ear defenders on his lunchbox every morning, and at twelve she rewired his detonator to "
+                  "play the Radetzky March.",
+        "adjustment": "He pressed the dead detonator every few minutes for the first two days, as if the next time it "
+                      "might take him back. Quartermaster Grieg found him on the road and asked him what he did, and when "
+                      "Markus said he blew up hills, Grieg said the wallwarden had been praying for a man like him.\n\n"
+                      "The fire came to him with his first charge here. He packed a drill hole with Earthborn powder and "
+                      "Veyr resin, and when it went, the flame came back up the hole and into his hands and stayed, and "
+                      "now he can put it exactly where he means to.",
+        "now": "He's blasted half a hill into wall stone for Wallwarden Soames, and the carts go up to Wardenrise full "
+               "every day. He counts the whole yard before every blast, out loud, and the carters have started counting "
+               "along.\n\n"
+               "He carries an old firing key on a chain, the brass key for his quarry's detonator box, worn smooth by "
+               "twenty years of his thumb.",
+        "forward": "He wants Lena. A whole lecture hall of clever young people doesn't just vanish, he says, and she's "
+                   "somewhere on these islands fixing something.\n\n"
+                   "Failing that, he wants the wall to hold, so whoever's behind it stays safe, and he's careful not to "
+                   "think about who that might be.",
+        "look": "Austrian man, 45, broad and big-armed, grey-blond hair cut short, a short grey beard, a huge warm grin, "
+                "laughter lines. Warlock robes in dark brown with glowing orange fire patterns, orange ear defenders "
+                "round his neck.",
     },
 }

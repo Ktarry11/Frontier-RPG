@@ -44,6 +44,8 @@ ROSTER = {
     "stoyan_warlock": ("Stoyan Kolev", "warlock_affliction", "Warlock", 32, "Rodhaven", "male", "#5B2A6E", "back"),
     "reto_priest": ("Reto Brunner", "priest_discipline", "Priest", 35, "Kindlewatch", "male", "#C8C2B0", "back"),
     "edgars_cultist": ("Edgars Kalnins", "cultist_dreadnought", "Cultist", 36, SF, "male", "#4B2E7A", "front"),
+    "arben_rogue": ("Arben Kola", "rogue_subtlety", "Rogue", 39, VM, "male", "#6E1E24", "front"),
+    "markus_warlock": ("Markus Leitner", "warlock_destruction", "Warlock", 40, VM, "male", "#D2641E", "back"),
 }
 PINNED = {
     "sjoerd_hunter": (180, 163),       # the low side of Widow Sorrel's orchard on the Leaning Acre
@@ -54,6 +56,8 @@ PINNED = {
     "stoyan_warlock": (59, 37),        # Rodhaven's East Bank, between Elin's great rod and Kasimir Doyle
     "reto_priest": (82, 80),           # Kindlewatch's inner ring, by Mender Isolde Varrow's infirmary
     "edgars_cultist": (186, 126),      # on the span, guarding Fuel Runner Matt Delgado's sledges
+    "arben_rogue": (99, 99),           # the Trenches, by Sergeant Bram Okonkwo
+    "markus_warlock": (196, 74),       # the Supply Yards, by Quartermaster Halvard Grieg
 }
 KITS = {
     "sjoerd_hunter": (P("Five O'Clock for Thirty Years", "'milking at five in the morning and five at night, every day "
@@ -172,6 +176,36 @@ KITS = {
         A("edgars_cultist", "On the Boards", "'Into the boards and down'",
           "live: armor_ignore_pct", "damage", "enemy", 10, 0, 95,
           "Pins one enemy against the boards. Ignores 60% of its armour.", armor_ignore_pct=60),
+    ]),
+    "arben_rogue": (P("A Hundred and Seventy Thousand Bunkers", "'a hundred and seventy thousand concrete bunkers, "
+                      "built for an invasion that never came'", crit_chance_physical=5, dodge=5), [
+        A("arben_rogue", "Concrete Mushroom", "'the best place to hide is where you already are'",
+          "live: self damage reduction (stat_mods on a self buff)", "buff", "self", 12, 3, 100,
+          "Arben goes to ground like a boy in his grandfather's bunker. For 3 turns he takes 30% less damage.",
+          stat_mods={"physical_damage_taken_pct": -30, "magic_damage_taken_pct": -30}),
+        A("arben_rogue", "Besa", "'a promise you keep with your life'",
+          "live: mark", "debuff", "enemy", 12, 5, 25,
+          "Arben gives his word on one enemy. Marks it for 5 turns, and the party deals 25% more damage to it.",
+          mark={"pct": 25}),
+        A("arben_rogue", "Koman Fog", "'the fog sits on the water till ten every morning'",
+          "live: always_crits and cannot_miss", "damage", "enemy", 15, 0, 80,
+          "A strike out of the lake fog. It can't miss, and it always lands a critical hit.",
+          always_crits=True, cannot_miss=True),
+    ]),
+    "markus_warlock": (P("Twenty Years at the Quarry Face", "'Twenty years I blew up a limestone hill for a living'",
+                         fire_damage_pct=8, crit_chance_spell=4), [
+        A("markus_warlock", "Fire in the Hole", "'you shout fire in the hole three times'",
+          "live: delayed", "spell_damage", "enemy_aoe", 12, 2, 110,
+          "Markus sets the charge and shouts the warning. Fire lands on one enemy row two turns from now.",
+          damage_school="fire", delayed={"turns": 2, "mult": 1.0}),
+        A("markus_warlock", "Shot Pattern", "'You drill the pattern, you set the charges'",
+          "live: stacking debuff (physical and magic damage taken)", "debuff", "enemy", 10, 4, 0,
+          "Another hole in the pattern. For 4 turns the target takes 15% more damage, stacking up to 3 times.",
+          stat_mods={"physical_damage_taken_pct": 15, "magic_damage_taken_pct": 15}, max_stacks=3, stack_on="repeat"),
+        A("markus_warlock", "Clear the Bench", "'nobody goes near the face until the blaster says all clear'",
+          "live: party damage reduction", "buff", "party", 12, 3, 100,
+          "Everybody behind the safety line. For 3 turns the party takes 20% less damage.",
+          stat_mods={"physical_damage_taken_pct": -20, "magic_damage_taken_pct": -20}),
     ]),
 }
 
