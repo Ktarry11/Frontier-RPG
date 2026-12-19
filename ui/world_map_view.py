@@ -322,6 +322,20 @@ class WorldMapView:
                         lines.append((f"Below {under}", (200, 180, 230)))
                     if name not in visited:
                         lines.append(("Not yet explored", DIM))
+                    # THE SURVEYOR'S ATLAS (world/pathfinder.owns_atlas): how many secrets, never where
+                    try:
+                        from world.pathfinder import owns_atlas
+                        if owns_atlas():
+                            from world.secrets import get_secrets
+                            from world.hidden_zones import is_hidden
+                            from world.zone_classification import is_dungeon
+                            if not (is_hidden(name) or is_dungeon(name)):
+                                got, total = get_secrets().zone_progress(name)
+                                if total:
+                                    lines.append((f"Secrets {got}/{total}",
+                                                  (230, 200, 120) if got < total else (150, 230, 120)))
+                    except Exception:                    # noqa: BLE001 - a hover card never takes the map down
+                        pass
                     break
         if lines:
             from ui.market_widgets import draw_tooltip

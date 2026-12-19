@@ -23,7 +23,9 @@ sys.path.insert(0, str(ROOT))
 OUT = ROOT / "data" / "items" / "shop_uniques.json"
 
 TITLES = {"smith", "weaponsmith", "armourer", "armorer", "armoursmith", "bowyer", "seamstress", "dealer", "gemcutter",
-          "gem-trader", "trader", "forgemaster", "forgewright", "ironmonger", "crystalsmith", "forgeboss", "sentinel"}
+          "gem-trader", "trader", "forgemaster", "forgewright", "ironmonger", "crystalsmith", "forgeboss", "sentinel",
+          # the market rows' shopkeepers (tools/build_market_rows.py)
+          "jeweller", "tanner", "hidemaster", "bladeseller", "furrier", "gunsmith", "tailor"}
 
 #: the word in front of the piece's own noun, by shop
 ADJ = {
@@ -57,9 +59,9 @@ def main():
     T = json.loads((ROOT / "data/npcs/shop_types.json").read_text(encoding="utf-8"))["types"]
     out, names = {}, set()
     for v in V:
-        t = T.get(v["vendor_id"])
-        if t not in S.GEAR:
-            continue
+        t = v.get("shop_type") or T.get(v["vendor_id"])
+        if t not in S.GEAR or t in ("black_market", "pedlar"):
+            continue                    # the black market's and a pedlar's shelves are uniques enough
         rng = random.Random(zlib.crc32(("unique|" + v["vendor_id"]).encode("utf-8")))
         n = 1 + (rng.random() < 0.5)
         who = owner(v["name"])

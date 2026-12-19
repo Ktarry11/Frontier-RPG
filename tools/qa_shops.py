@@ -9,6 +9,9 @@
   6. prices drift within their band, never under what the vendor pays back, and the last one is dearer
   7. the screen: a gear shop's Weapons/Armour/Jewellery/Other tabs, "party can use" drops what nobody can wear,
      sorting by price orders the gear, and a right-click buys the row
+  8. the market rows (tools/build_market_rows.py): every new trade has a label and a painting to show, the rare
+     dealers' and food shops' turning shelves hold all day and turn over, a moving seller stands in exactly one
+     town a day, and every new shopkeeper sells something
 """
 import os
 import sys
@@ -58,7 +61,9 @@ def main():
         check([x.name for x in a] != [x.name for x in b], f"{v.vendor_id}: the shelf didn't turn over")
         v._typed_gear = None
         plain = [x for x in a if not getattr(x, "_shop_unique", False)]
-        check(len(plain) >= 5, f"{v.vendor_id}: {len(plain)} pieces on the shelf")
+        check(len(plain) >= (2 if t in ("black_market", "pedlar") else 5), f"{v.vendor_id}: {len(plain)} pieces")
+        if t == "black_market":
+            check(all(x.rarity == "rare" for x in plain), f"{v.vendor_id}: the black market sells something not blue")
         if t in want:
             wrong = [f"{x.name} ({x.slot}, {getattr(x, 'armor_type', '')})" for x in plain if not want[t](x)]
             check(not wrong, f"{v.vendor_id} ({t}) sells {wrong[:3]}")
@@ -67,6 +72,9 @@ def main():
     names = set()
     for v in gear_shops:
         specs = S.uniques_of(v)
+        if S.shop_type(v) in ("black_market", "pedlar"):
+            check(not specs, f"{v.vendor_id}: a {S.shop_type(v)} with uniques")
+            continue
         check(1 <= len(specs) <= 2, f"{v.vendor_id}: {len(specs)} uniques")
         for spec in specs:
             check(spec["name"] not in names, f"{spec['name']} is on two shops")
@@ -114,10 +122,45 @@ def main():
     check(last > full, f"the last one isn't dearer ({full} -> {last})")
     check(S.price(v, sc, 4000, p2) > sc.sell_price, "sold under what the vendor pays back")
 
-    # 7
+    # 8
     import pygame
     pygame.init()
-    screen = pygame.display.set_mode((1280, 720))
+    pygame.display.set_mode((1280, 720))
+    from ui import backdrops as _bd
+    new = [v for v in vm.vendors.values() if v.vendor_id.startswith("mk_")]
+    check(len(new) >= 60, f"only {len(new)} market-row sellers")
+    for t in ("butcher", "baker", "brewer", "draper", "tinker", "curio", "menagerie", "cartographer", "black_market"):
+        check(S.TYPES.get(t, (None, None))[0], f"{t} has no label")
+        check(_bd._painting(S.TYPES[t][1]) is not None, f"{t} has no painting to show")
+        check(any(S.shop_type(v) == t for v in vm.vendors.values()), f"no {t} anywhere")
+    for v in new:
+        t = S.shop_type(v)
+        stock = S.todays_sells(v, list(v.sells), on_day=9)
+        check(stock or S.is_gear_shop(v), f"{v.vendor_id} ({t}) sells nothing")
+    for v in vm.vendors.values():
+        if S.shop_type(v) not in S.ROTATION:
+            continue
+        v._rotating = None
+        a1 = S.rotating(v, on_day=9)
+        v._rotating = None
+        a2 = S.rotating(v, on_day=9)
+        v._rotating = None
+        b1 = S.rotating(v, on_day=10)
+        v._rotating = None
+        check(a1 and a1 == a2, f"{v.vendor_id}: today's turn changed within the day or is empty")
+        check(a1 != b1 or len(set(a1)) <= 2, f"{v.vendor_id}: the shelf didn't turn over")
+    movers = [v for v in vm.vendors.values() if getattr(v, "route", None)]
+    check(len(movers) >= 6, f"only {len(movers)} moving sellers")
+    for v in movers:
+        for d in (3, 4, 5):
+            S_day = S.day
+            S.day = lambda d=d: d
+            where = [z for z in {r[0] for r in v.route} if v in vm.get_vendors_in_zone(z)]
+            S.day = S_day
+            check(len(where) == 1, f"{v.vendor_id} on day {d} stands in {where}")
+
+    # 7
+    screen = pygame.display.get_surface()
     import contextlib
     import io
     from core.game_state import GameStateManager
@@ -156,7 +199,8 @@ def main():
             print("  - " + f)
         return 1
     print(f"shops QA OK: {len(vm.vendors)} vendors typed, {len(gear_shops)} gear shops sell their trade and turn over "
-          f"daily, {len(names)} uniques about one day in four, limited stock keeps and restocks, prices drift, the screen's tabs, filter, sort and right-click work")
+          f"daily, {len(names)} uniques about one day in four, limited stock keeps and restocks, prices drift, the screen's tabs, filter, sort and right-click work; "
+          f"{len(new)} market-row sellers, {len(movers)} on the move, every trade painted")
     return 0
 
 

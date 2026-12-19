@@ -49,9 +49,26 @@ def owns_lantern(player=None, party=None, now=None):
     return owned
 
 
+_atlas = {"at": -1e9, "owned": False}
+ATLAS_ID = "surveyors_atlas"
+
+
+def owns_atlas(now=None):
+    """The Surveyor's Atlas (a cartographer's, tools/build_market_rows.py): carried anywhere in the party, the world map
+    counts each zone's secrets. Counts only, never places."""
+    now = time.monotonic() if now is None else now
+    if now - _atlas["at"] < RECHECK_SECONDS:
+        return _atlas["owned"]
+    owned = any(getattr(it, "consumable_id", None) == ATLAS_ID or getattr(it, "item_id", None) == ATLAS_ID
+                for it in _carried(_party(), None))
+    _atlas.update(at=now, owned=owned)
+    return owned
+
+
 def forget():
     """Look again next frame (after buying or selling one)."""
     _cache["at"] = -1e9
+    _atlas["at"] = -1e9
 
 
 def lit_tiles(tilemap, px, py, radius=RADIUS):
