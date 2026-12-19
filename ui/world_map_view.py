@@ -252,6 +252,11 @@ class WorldMapView:
                 self._label(screen, name, r, under)
 
         self._draw_player(screen, zm, cid, rects)
+        try:
+            from ui import coop_maps                  # friends and pings (co-op)
+            coop_maps.draw_world(screen, self.renderer, self, cid, rects)
+        except Exception as exc:                      # noqa: BLE001 - co-op never takes the map down
+            print(f"co-op world map: {exc}")
         screen.set_clip(None)
         pygame.draw.rect(screen, (90, 80, 60), area, 1)
         if area.collidepoint(pygame.mouse.get_pos()):
@@ -342,6 +347,18 @@ class WorldMapView:
             draw_tooltip(self.renderer, screen, lines, pos, width=230)
 
     # ------------------------------------------------------------------ input
+    def ping_at(self, pos):
+        """Right-click: ping that spot for friends (coop/pings.py). A line to show, or None."""
+        cid = self.continent or ORDER[0]
+        if cid not in self.places or not self._area().collidepoint(pos):
+            return None
+        from coop.pings import get_pings
+        from ui.coop_maps import world_tile_at
+        hit = world_tile_at(self, cid, self._zone_rects(cid), pos)
+        if hit is None:
+            return None
+        return get_pings().ping(*hit)
+
     def handle_click(self, pos):
         for c, r in self.tabs.items():
             if r.collidepoint(pos):

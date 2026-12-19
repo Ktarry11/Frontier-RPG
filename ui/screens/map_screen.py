@@ -271,12 +271,40 @@ class MapScreen(BaseScreen):
             elif world:
                 self._world().handle_click(event.pos)
                 self._dragging = True
+        elif event.type == pygame.MOUSEBUTTONDOWN and event.button == 3:
+            # CO-OP: right-click pings the spot for friends (coop/pings.py)
+            note = self._world().ping_at(event.pos) if world else self._zone_ping(event.pos)
+            self._ping_note = (note, pygame.time.get_ticks()) if note else None
         elif event.type == pygame.MOUSEBUTTONUP and event.button == 1:
             self._dragging = False
         elif event.type == pygame.MOUSEMOTION and world and getattr(self, "_dragging", False):
             self._world().drag(event.rel)
         elif event.type == pygame.MOUSEWHEEL and world:
             self._world().zoom_at(1 if event.y > 0 else -1, pygame.mouse.get_pos())
+
+    def _zone_ping(self, pos):
+        spot = getattr(self, "_ping_area", None)
+        if not spot:
+            return None
+        tilemap, rect = spot
+        if not rect.collidepoint(pos):
+            return None
+        from coop.pings import get_pings
+        tx = int((pos[0] - rect.x) / rect.w * tilemap.width)
+        ty = int((pos[1] - rect.y) / rect.h * tilemap.height)
+        return get_pings().ping(tilemap.name, tx, ty)
+
+    def _coop_footer(self, screen):
+        """The co-op line along the bottom: how to ping, or why a ping didn't go."""
+        from coop.session import get_session
+        note = getattr(self, "_ping_note", None)
+        note = note[0] if note and pygame.time.get_ticks() - note[1] < 4000 else None
+        if not (get_session().connected or note):
+            return
+        text = note or "Right-click: ping for friends"
+        w = self.renderer.font_small.size(text)[0]
+        self.renderer.draw_text(screen, text, (SCREEN_WIDTH // 2 - w // 2, SCREEN_HEIGHT - 56), size="small",
+                                color=(230, 200, 120) if note else (130, 170, 210))
 
     def _draw_world_button(self, screen):
         world = getattr(self, "world_mode", False)
@@ -286,6 +314,7 @@ class MapScreen(BaseScreen):
         screen.blit(t, t.get_rect(center=self.world_button.center))
 
     def render(self, screen):
+        self._ping_area = None                  # set again by the zone map when it's the one on screen
         if getattr(self, "world_mode", False):
             screen.fill((14, 16, 24))
             self.renderer.draw_text(screen, "World Map", (30, 14), size="large", color=(220, 200, 120))
@@ -297,6 +326,7 @@ class MapScreen(BaseScreen):
             self._draw_world_button(screen)
             self.renderer.draw_text(screen, "Tab: zone map   Left/Right: continent   Wheel: zoom   Drag: move   M or Esc: close",
                                     (30, SCREEN_HEIGHT - 18), size="small", color=(130, 130, 150))
+            self._coop_footer(screen)
             return
         zm = self._zone_manager()
         here = zm.current_zone.name if zm and zm.current_zone else None
@@ -985,6 +1015,15 @@ class MapScreen(BaseScreen):
                 self.renderer.draw_text(screen, label, (SCREEN_WIDTH - sw - 24, SCREEN_HEIGHT - 34),
                                         color=(230, 200, 120) if got < total else (150, 230, 120))
 
+        # CO-OP: friends in this zone and pings (ui/coop_maps.py); right-click pings (handle_event)
+        self._ping_area = (tilemap, rect)
+        try:
+            from ui import coop_maps
+            coop_maps.draw_zone(screen, self.renderer, tilemap.name,
+                                lambda tx, ty: self._tile_to_screen(tilemap, rect, tx, ty))
+        except Exception as exc:                      # noqa: BLE001 - co-op never takes the map down
+            print(f"co-op zone map: {exc}")
+        self._coop_footer(screen)
         footer = "Click an arrow: next zone   M or ESC: close map"
         if getattr(tilemap, "is_unmapped", False):
             footer = "M or ESC: close map"
