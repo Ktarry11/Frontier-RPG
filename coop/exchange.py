@@ -1,5 +1,5 @@
-"""Co-op step two: things that change hands between players: mail, the trade window, and (next) the shared auction
-house, all on the same ledger (claude/coop_design.md).
+"""Co-op step two: things that change hands between players: mail, the trade window and the shared auction house,
+all on the same ledger (claude/coop_design.md).
 
 NOTHING IS LOST, NOTHING IS DOUBLED. Kyle trusts his friends ("I fully trust my friends. A 100%"), so there are no
 cheat checks here, but an item must never vanish because a line dropped at the wrong moment, and never arrive twice
@@ -23,8 +23,16 @@ THE TRADE WINDOW, face to face like WoW's: up to six things each and some gold, 
     reaches it. If the line drops in that moment, the first one's half is kept in the ledger as "waiting", and when
     the two games next meet they compare notes (trade_sync): finished on the other side, so finish here; never
     finished there, so everything goes back.
+
+THE SHARED AUCTION HOUSE: your buyout listings go out to your friends now and then (ah_book), and theirs show in
+your auction house among everyone else's, marked "(friend)". Buying one holds your gold and asks the seller's game
+(ah_buy). Their game checks it's still up, takes it down and pays them as any sale does (by post, less the house's
+cut), and answers with the item, which comes to you by post as an auction won. Gone already: your gold comes back.
+The buy has its own id, kept in both ledgers, so a resend after a lost answer is answered the same way and never
+sells the thing twice. Friends' listings are buyout only (a bid would have to wait days for a game that may be off).
 """
 MAX_TRADE = 6
+BOOK_EVERY = 15.0         # seconds between sending your listings to friends
 TRADE_RANGE = 12          # tiles: you trade with someone standing near you
 import json
 import time
@@ -48,6 +56,13 @@ class Exchange:
         self.ledger = {"out": [], "seen": []}
         self._tried = {}
         self._tick_at = 0.0
+        session.handlers.update({"ah_book": self._on_ah_book, "ah_buy": self._on_ah_buy, "ah_sold": self._on_ah_sold,
+                                 "ah_fail": self._on_ah_fail})
+        #: friends' listings: name -> {market: [listing dict]}, and Auction objects built from them
+        self.friend_books = {}
+        self._friend_auctions = {}
+        self._book_at = 0.0
+        self._book_sig = None
         session.handlers.update({"mail": self._on_mail, "mail_ack": self._on_mail_ack,
                                  "trade_req": self._on_trade_req, "trade_reply": self._on_trade_reply,
                                  "trade_offer": self._on_trade_offer, "trade_accept": self._on_trade_accept,
@@ -84,6 +99,8 @@ class Exchange:
         self.ledger.setdefault("seen", [])
         self.ledger.setdefault("done", [])        # trades this game completed: [tid, peer name, when]
         self.ledger.setdefault("waiting", [])     # trades accepted here, not yet known to be done there
+        self.ledger.setdefault("ah_buys", {})     # buy id -> what you're buying from a friend, gold held
+        self.ledger.setdefault("ah_done", {})     # buy id -> the answer this game gave (so a resend gets the same)
         self.trade = None
         # a trade still open when the game last closed: everything put up goes back
         held = self.ledger.pop("open_trade", None)
@@ -135,12 +152,21 @@ class Exchange:
             if o["kind"] == "mail":
                 self.co.send_to(p.id, {"t": "mail", "id": o["id"], "sender": self.me, "subject": o["subject"],
                                        "body": o["body"], "goods": o["goods"], "copper": o["copper"]})
+        for bid_id, b in list(self.ledger["ah_buys"].items()):
+            p = self.co.peer_named(b["seller"])
+            if p is None or now - self._tried.get(bid_id, -1e9) < RETRY_EVERY:
+                continue
+            self._tried[bid_id] = now
+            self.co.send_to(p.id, {"t": "ah_buy", "bid": bid_id, "aid": b["aid"], "market": b["market"],
+                                   "price": b["price"], "buyer": self.me})
+        self._send_book(now)
 
     def _on_peer(self, p):
         # somebody's name just arrived: anything waiting for them goes now
         for o in self.pending_for(p.name):
             self._tried.pop(o["id"], None)
         self._tick_at = 0.0
+        self._book_sig = None                                # and our listings go to them soon
         # and any trade left waiting with them gets settled
         for w in self.ledger.get("waiting", []):
             if w["peer"].lower() == p.name.lower():
@@ -413,9 +439,156 @@ class Exchange:
         if self.asked and self.asked[2] == msg.get("tid"):
             self.asked = None
 
+    # ------------------------------------------------------------------ the shared auction house
+    def _market(self):
+        from world.market.market import market_of
+        return market_of(self._party())
+
+    def _send_book(self, now):
+        """Your buyout listings, to everyone, when they've changed or every BOOK_EVERY seconds."""
+        try:
+            m = self._market()
+        except Exception:                                    # noqa: BLE001
+            return
+        book = {}
+        for mk in getattr(m, "books", {}):
+            rows = []
+            for a in m.my_auctions(mk):
+                if not a.buyout:
+                    continue
+                good = m.good_of(a)
+                if good is None:
+                    continue
+                rows.append({"aid": a.id, "name": a.name, "qty": a.qty, "buyout": a.buyout, "level": a.level,
+                             "rarity": a.rarity, "cat": a.cat, "sub": a.sub, "mkey": a.mkey, "ikey": a.ikey,
+                             "kind": a.kind, "icon": a.icon, "left": max(0.0, a.ends_at - m.clock), "good": good})
+            if rows:
+                book[mk] = rows
+        sig = json.dumps(book, sort_keys=True, default=str)
+        if sig == self._book_sig and now - self._book_at < BOOK_EVERY:
+            return
+        self._book_sig, self._book_at = sig, now
+        self.co.send_all({"t": "ah_book", "name": self.me, "book": book})
+
+    def _on_ah_book(self, peer, msg):
+        self.friend_books[peer.name] = dict(msg.get("book") or {})
+        self._friend_auctions.pop(peer.name, None)
+
+    def friend_auctions(self, market):
+        """Friends' listings in this market, as Auction objects the auction screen can show."""
+        from world.market.market import Auction
+        try:
+            clock = self._market().clock
+        except Exception:                                    # noqa: BLE001
+            clock = 0.0
+        online = {p.name for p in self.co.peers.values()}
+        out = []
+        for name, book in list(self.friend_books.items()):
+            if name not in online:
+                continue
+            cache = self._friend_auctions.setdefault(name, {})
+            for row in book.get(market, []):
+                key = f"coop:{name}:{row['aid']}"
+                a = cache.get(key)
+                if a is None:
+                    a = cache[key] = Auction(
+                        id=key, market=market, seller=f"{name} (friend)", seller_id="coop:" + name,
+                        src={"good": row["good"], "aid": row["aid"]}, qty=row.get("qty", 1), min_bid=row["buyout"],
+                        buyout=row["buyout"],
+                        bid=0, posted_at=clock, ends_at=clock + float(row.get("left", 24)), name=row["name"],
+                        level=row.get("level"), rarity=row.get("rarity"), cat=row.get("cat"), sub=row.get("sub"),
+                        mkey=row.get("mkey"), ikey=row.get("ikey"), kind=row.get("kind"), icon=row.get("icon"))
+                if self._bought(key):
+                    continue
+                out.append(a)
+        return out
+
+    def _bought(self, key):
+        return any(f"coop:{b['seller']}:{b['aid']}" == str(key) for b in self.ledger["ah_buys"].values())
+
+    def friend_auction(self, key):
+        for name, cache in self._friend_auctions.items():
+            if key in cache:
+                return cache[key]
+        return None
+
+    def buy_friend(self, a):
+        """Buy a friend's listing: hold the gold, ask their game. (ok, message)."""
+        name = a.seller_id[5:]
+        p = self.co.peer_named(name)
+        if p is None:
+            return False, f"{name} isn't on any more."
+        party = self._party()
+        if party.copper < a.buyout:
+            return False, "You don't have that much."
+        if self._bought(a.id):
+            return False, "You've already asked for that one."
+        party.remove_currency(a.buyout)
+        bid_id = uuid.uuid4().hex
+        self.ledger["ah_buys"][bid_id] = {"seller": name, "aid": a.src["aid"], "market": a.market,
+                                          "price": a.buyout, "name": a.name, "qty": a.qty}
+        self._save()
+        self._tried.pop(bid_id, None)
+        self._tick_at = 0.0
+        return True, f"Buying {a.name} from {name}. It'll be in your mail in a moment."
+
+    def _on_ah_buy(self, peer, msg):
+        bid_id = str(msg.get("bid") or "")
+        if not bid_id:
+            return
+        done = self.ledger["ah_done"].get(bid_id)
+        if done is None:
+            m = self._market()
+            mk = msg.get("market")
+            a = m.books.get(mk, {}).get(msg.get("aid")) if mk in getattr(m, "books", {}) else None
+            if a is None or not a.mine or a.buyout != int(msg.get("price") or -1):
+                done = {"ok": False, "why": "It had already sold or been taken down."}
+            else:
+                good = m.good_of(a)
+                m._remove(a)
+                m._pay_seller(a, a.buyout, f"{peer.name} (friend)")
+                done = {"ok": True, "good": good, "name": a.name, "qty": a.qty, "price": a.buyout,
+                        "house": mk}
+                self.co._system(f"{peer.name} bought your {a.name}. The gold's in your mail.")
+            self.ledger["ah_done"][bid_id] = done
+            while len(self.ledger["ah_done"]) > 300:
+                self.ledger["ah_done"].pop(next(iter(self.ledger["ah_done"])))
+            self._save()
+            self._book_sig = None                            # the listing's gone: tell everyone soon
+        if done["ok"]:
+            self.co.send_to(peer.id, {"t": "ah_sold", "bid": bid_id, "good": done["good"]})
+        else:
+            self.co.send_to(peer.id, {"t": "ah_fail", "bid": bid_id, "why": done["why"]})
+
+    def _on_ah_sold(self, peer, msg):
+        b = self.ledger["ah_buys"].pop(str(msg.get("bid") or ""), None)
+        if b is None:
+            return                                           # already settled: a resend's answer
+        from world.market.market import MARKETS
+        from world.mail import Letter
+        box, now = self._mailbox()
+        nm = b["name"] + (f" ({b['qty']})" if b.get("qty", 1) > 1 else "")
+        box.deliver(Letter(MARKETS.get(b["market"], {}).get("name", "Auction House"), f"Auction won: {nm}",
+                           body=f"You bought {nm} from {b['seller']}.", goods=[msg.get("good")] if msg.get("good") else [],
+                           kind="auction_won", sent_at=now, sender_kind="auction"))
+        self._save()
+        self.co._system(f"You bought {b['name']} from {b['seller']}. It's in your mail.")
+
+    def _on_ah_fail(self, peer, msg):
+        b = self.ledger["ah_buys"].pop(str(msg.get("bid") or ""), None)
+        if b is None:
+            return
+        self._party().add_currency(b["price"])
+        self._save()
+        self.co._system(f"{b['name']} from {b['seller']}: {msg.get('why') or 'it was gone'} Your gold's back.")
+
     def lost(self, peer_id):
         """The friend's game dropped. A trade we'd accepted waits in the ledger to be settled when they're back; one
         we hadn't is simply cancelled."""
+        p = self.co.peers.get(peer_id)
+        if p is not None:
+            self.friend_books.pop(p.name, None)
+            self._friend_auctions.pop(p.name, None)
         t = self.trade
         if self.asked and self.asked[0] == peer_id:
             self.asked = None

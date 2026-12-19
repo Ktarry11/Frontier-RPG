@@ -10,6 +10,10 @@
   8. cancelling puts everything back
   9. the line drops the moment the second side finishes: the first side waits, and settles when they meet again
  10. a game that closes with a trade open gets its things back when it starts again
+ 11. a friend's buyout listing shows in your auction house; buying it pays them by post (less the cut) and posts
+     you the item, once
+ 12. buying a listing that's gone gives your gold back
+ 13. a lost answer to a buy is retried, and the seller sells and pays once
 """
 import os
 import sys
@@ -230,6 +234,74 @@ def main():
     check(any(i.name == gem.name for i in gA.player.inventory), "a trade open at close didn't give its things back")
     xB.cancel(tell=False)
 
+    # 11 (the auction search asks the game's own session and exchange: in this test, Kyle's)
+    import coop.session as CS
+    CS._SESSION, X._EX = sA, xA
+    mB, mA = market_of(gB.party), market_of(gA.party)
+    mB.ensure_started()
+    mA.ensure_started()
+    gB.party.copper += 100000
+    gA.party.copper = 200000
+    lance = lg.generate_item_for_class("Warrior", 30, slot="main_hand")
+    gB.player.inventory.append(lance)
+    ok, why = mB.post(gB.party, gB.player, lance, 1, 5000, 12000, 24, "horde")
+    check(ok, f"Marco couldn't list: {why}")
+    xB._book_sig = None
+    run(1.0)
+    found = [a for a in mA.search("horde", text=lance.name) if str(a.seller_id).startswith("coop:")]
+    check(len(found) == 1 and found[0].seller == "Marco (friend)" and found[0].buyout == 12000,
+          f"Kyle's auction house shows {[(a.seller, a.buyout) for a in found]}")
+    marco_mail_before = len([x for x in market_of(gB.party).mail.letters if x.kind == "auction_sold"])
+    if found:
+        ok, why = xA.buy_friend(found[0])
+        check(ok and gA.party.copper == 188000, f"buying held the wrong gold: {why} {gA.party.copper}")
+        run(1.0)
+        won = [x for x in market_of(gA.party).mail.letters if x.kind == "auction_won" and lance.name in x.subject]
+        sold = [x for x in market_of(gB.party).mail.letters if x.kind == "auction_sold"]
+        check(len(won) == 1 and won[0].goods, "Kyle didn't get the lance by post")
+        check(len(sold) == marco_mail_before + 1 and sold[-1].copper > 0, "Marco wasn't paid by post")
+        check(not [a for a in mB.my_auctions("horde") if a.name == lance.name], "Marco's listing stayed up")
+        check(not xA.ledger["ah_buys"], "the buy stayed in Kyle's ledger")
+    # 12
+    cap = lg.generate_item_for_class("Warrior", 30, slot="head")
+    gB.player.inventory.append(cap)
+    mB.post(gB.party, gB.player, cap, 1, 3000, 9000, 24, "horde")
+    xB._book_sig = None
+    run(1.0)
+    seen = [a for a in mA.search("horde", text=cap.name) if str(a.seller_id).startswith("coop:")]
+    gone = next((a for a in mB.my_auctions("horde") if a.name == cap.name), None)
+    if gone is not None:
+        mB.cancel(gB.party, gone.id, "horde")
+    before = gA.party.copper
+    if seen:
+        xA.buy_friend(seen[0])
+        run(1.0)
+        check(gA.party.copper == before, f"gold not given back for a gone listing: {before} -> {gA.party.copper}")
+    else:
+        check(False, "the second listing never showed")
+    # 13
+    boots = lg.generate_item_for_class("Warrior", 30, slot="feet")
+    gB.player.inventory.append(boots)
+    mB.post(gB.party, gB.player, boots, 1, 2000, 7000, 24, "horde")
+    xB._book_sig = None
+    run(1.0)
+    seen = [a for a in mA.search("horde", text=boots.name) if str(a.seller_id).startswith("coop:")]
+    sold_before = len([x for x in market_of(gB.party).mail.letters if x.kind == "auction_sold"])
+    lost = []
+    sA.handlers["ah_sold"] = lambda peer, msg: lost.append(msg)          # the first answer is lost
+    if seen:
+        xA.buy_friend(seen[0])
+        run(0.5)
+        sA.handlers["ah_sold"] = xA._on_ah_sold
+        run(1.5)
+        won = [x for x in market_of(gA.party).mail.letters if x.kind == "auction_won" and boots.name in x.subject]
+        sold = len([x for x in market_of(gB.party).mail.letters if x.kind == "auction_sold"])
+        check(lost and len(won) == 1, f"after a lost answer Kyle has {len(won)} boots")
+        check(sold == sold_before + 1, f"Marco was paid {sold - sold_before} times")
+    else:
+        check(False, "the third listing never showed")
+
+    CS._SESSION, X._EX = None, None
     for s in (sB, sA):
         s.stop(quiet=True)
     if FAILS:
@@ -239,7 +311,8 @@ def main():
         return 1
     print("co-op exchange QA OK: mail with items and gold arrives once, resends are taken once, letters wait for "
           "friends who are off, a lost confirmation is retried without doubling, the ledger survives a restart; trades "
-          "swap once, stale accepts never finish, cancels give back, a cut-off trade settles, a crash gives back")
+          "swap once, stale accepts never finish, cancels give back, a cut-off trade settles, a crash gives back; friends' "
+          "listings show and sell once, gone ones refund, a lost answer never sells twice")
     return 0
 
 
