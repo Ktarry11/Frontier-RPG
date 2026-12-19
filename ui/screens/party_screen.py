@@ -53,6 +53,47 @@ COLOR_MUTED = (150, 150, 160)
 COLOR_HEADER = (200, 200, 110)
 
 
+def _card(screen, rect, fill, edge):
+    """A soft rounded card: the restyled character screen's building block (Kyle, 18 Dec 2026)."""
+    pygame.draw.rect(screen, fill, rect, border_radius=8)
+    pygame.draw.rect(screen, edge, rect, 1, border_radius=8)
+
+
+def _chip(renderer, screen, text, x, y, col):
+    """A small rounded label; returns its right edge."""
+    w = renderer._get_font(font_size=13).size(text)[0] + 20
+    r = pygame.Rect(x, y, w, 24)
+    pygame.draw.rect(screen, col, r, border_radius=12)
+    pygame.draw.rect(screen, tuple(min(255, c + 50) for c in col), r, 1, border_radius=12)
+    renderer.draw_text(screen, text, (x + 10, y + 4), font_size=13, color=(240, 236, 225))
+    return r.right
+
+
+def _bar(renderer, screen, rect, label, cur, mx, top_c, bot_c):
+    """A full-width bar with a soft vertical gradient, its name on the left and the numbers on the right."""
+    pygame.draw.rect(screen, (14, 16, 24), rect, border_radius=6)
+    frac = max(0.0, min(1.0, float(cur) / float(mx))) if mx else 0.0
+    fw = int((rect.width - 4) * frac)
+    if fw > 0:
+        fill = pygame.Surface((fw, rect.height - 4), pygame.SRCALPHA)
+        h = fill.get_height()
+        for i in range(h):
+            t = i / max(1, h - 1)
+            c = tuple(int(top_c[k] + (bot_c[k] - top_c[k]) * t) for k in range(3))
+            pygame.draw.line(fill, c, (0, i), (fw, i))
+        mask = pygame.Surface(fill.get_size(), pygame.SRCALPHA)
+        pygame.draw.rect(mask, (255, 255, 255, 255), mask.get_rect(), border_radius=5)
+        fill.blit(mask, (0, 0), special_flags=pygame.BLEND_RGBA_MIN)
+        screen.blit(fill, (rect.x + 2, rect.y + 2))
+    pygame.draw.rect(screen, (70, 74, 96), rect, 1, border_radius=6)
+    renderer.draw_text_shadow(screen, label, (rect.x + 10, rect.y + 3), renderer._get_font(font_size=14),
+                              color=(245, 245, 240))
+    nums = f"{round(cur)} / {round(mx)}"
+    f = renderer._get_font(font_size=14)
+    renderer.draw_text_shadow(screen, nums, (rect.right - 10 - f.size(nums)[0], rect.y + 3), f,
+                              color=(245, 245, 240))
+
+
 class PartyScreen(BaseScreen):
     """Roster management: rows, bench, gearing, talents."""
 
@@ -619,27 +660,36 @@ class PartyScreen(BaseScreen):
             self._render_relations(screen, member, party, panel, top)
             return
 
+        # THE DETAILS TAB, RESTYLED IN PLACE (Kyle, 18 Dec 2026: "can we make character UIs more...sexy? these feel very
+        # old school 90s"). A header card with the portrait framed beside the name, full-width vitals, the attributes
+        # as tiles, talent points and gear as chips, and the background in its own card above the buttons.
         x = panel.x + 16
         y = top
+        width = panel.width - 32
+        btn_top = min((r.top for _a, r in getattr(self, "action_rects", [])), default=panel.bottom - 120)
+        is_hero = member is party.player
 
-        # Recruit portrait (top-right of the panel), or the class icon for anyone
-        # without one - which is the hero, and any companion whose art has not landed.
-        portrait = get_recruit_portrait(getattr(member, "recruit_id", None), 130)
+        # --- header card
+        head = pygame.Rect(x, y, width, 146)
+        _card(screen, head, (24, 28, 44), (120, 100, 60) if is_hero else (70, 74, 96))
+        portrait = get_recruit_portrait(getattr(member, "recruit_id", None), 124)
         if portrait is None:
             from ui.class_portrait import get_class_icon
-            portrait = get_class_icon(getattr(member, "char_class", None), 130)
-        pw = portrait.get_width() if portrait is not None else 118
-        pframe = pygame.Rect(panel.right - pw - 14, panel.y + 10, pw, 130)
-        self.renderer.draw_rect(screen, pframe, (22, 22, 28))
+            portrait = get_class_icon(getattr(member, "char_class", None), 124)
+        pf = pygame.Rect(head.x + 11, head.y + 11, 124, 124)
+        pygame.draw.rect(screen, (14, 14, 20), pf, border_radius=6)
         if portrait is not None:
-            screen.blit(portrait, pframe)
-        self.renderer.draw_rect(screen, pframe, COLOR_GOLD if member is party.player else (95, 95, 108), fill=False)
-
-        self.renderer.draw_text(screen, member.name, (x, y),
-                                size="large", color=COLOR_GOLD)
-        y += 38
-
-        # FRIENDSHIP: the stage and a line on their mood, in words (bonds design, decision 3)
+            screen.blit(pygame.transform.smoothscale(portrait, pf.size), pf)
+        pygame.draw.rect(screen, COLOR_GOLD if is_hero else (150, 130, 90), pf.inflate(4, 4), 2, border_radius=7)
+        tx = pf.right + 18
+        ty = head.y + 10
+        self.renderer.draw_text(screen, member.name, (tx, ty), size="large", color=COLOR_GOLD)
+        ty += 40
+        locked = getattr(member, "locked_spec", None)
+        spec_text = f"  ·  {self._spec_label(member, locked)}" if locked else ""
+        self.renderer.draw_text(screen, f"Level {member.level} {member.char_class}{spec_text}", (tx, ty),
+                                font_size=16, color=(225, 220, 205))
+        ty += 26
         from world.bond_manager import get_bond_manager, STAGE_NAMES
         bm = get_bond_manager()
         rid = getattr(member, "recruit_id", None)
@@ -648,80 +698,75 @@ class PartyScreen(BaseScreen):
             note = bm.mood_line(rid)
             if bm.talk_moment(rid) is not None:
                 note += "  They want a word with you."
-            self.renderer.draw_text(screen, f"{STAGE_NAMES[b.stage_key]}. {note}", (x, y),
-                                    font_size=15, color=(150, 200, 160))
-            y += 24
-
-        locked = getattr(member, "locked_spec", None)
-        spec_text = f" - {self._spec_label(member, locked)} (locked)" if locked else ""
-        self.renderer.draw_text(
-            screen, f"Level {member.level} {member.char_class}{spec_text}", (x, y))
-        y += 26
-
+            line = self.renderer.truncate(f"{STAGE_NAMES[b.stage_key]}. {note}", head.right - tx - 14,
+                                          font_size=14)
+            self.renderer.draw_text(screen, line, (tx, ty), font_size=14, color=(150, 205, 160))
+        ty = head.bottom - 36
         row = getattr(member, "row", FRONT_ROW)
-        status = "Active" if member in party.members else "Benched"
-        self.renderer.draw_text(
-            screen, f"{status}  |  {row.capitalize()} row", (x, y),
-            color=COLOR_MUTED)
-        y += 32
+        chips = [("Active" if member in party.members else "Benched",
+                  (60, 110, 70) if member in party.members else (90, 80, 60)),
+                 (f"{row.capitalize()} row", (60, 70, 110))]
+        cx = tx
+        for text, col in chips:
+            cx = _chip(self.renderer, screen, text, cx, ty, col) + 8
 
-        # Resources
-        self.renderer.draw_text(screen, f"HP  {member.display_health}/{round(member.health)}",
-                                (x, y))
-        self.renderer.draw_health_bar(screen, (x + 200, y), member.current_health,
-                                      member.health, width=180, height=16,
-                                      bar_color=COLOR_GREEN)
-        y += 28
-        y = self._render_resource(screen, member, x, y)
-        y += 12
-
-        # Core stats, two per line to keep the panel compact. WITH gear - see
-        # _eff(); these used to read the base fields and under-report anyone
-        # who was wearing anything.
-        stats = [
-            ("STR", self._eff(member, "strength")), ("AGI", self._eff(member, "agility")),
-            ("STA", self._eff(member, "stamina")), ("INT", self._eff(member, "intellect")),
-            ("SPI", self._eff(member, "spirit")), ("ARMOR", int(getattr(member, "armor", 0) or 0)),
-        ]
-        for i in range(0, len(stats), 2):
-            line = "   ".join(f"{n}: {v}" for n, v in stats[i:i + 2])
-            self.renderer.draw_text(screen, line, (x, y), font_size=14)
-            y += 22
-        y += 10
-
-        points = getattr(member, "talent_points_available", 0)
-        point_color = COLOR_GOLD if points else COLOR_MUTED
-        self.renderer.draw_text(screen, f"Unspent talent points: {points}",
-                                (x, y), font_size=14, color=point_color)
-        y += 26
-
-        equipped = sum(1 for slot in member.equipment.to_dict().values() if slot)
-        self.renderer.draw_text(screen, f"Equipped items: {equipped}",
-                                (x, y), font_size=14, color=COLOR_MUTED)
+        # --- vitals
+        y = head.bottom + 14
+        _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), "Health", member.current_health, member.health,
+             (60, 170, 80), (30, 110, 45))
         y += 30
+        from combat.abilities import get_class_resource, ResourceType
+        res = get_class_resource(member.char_class)
+        for rtype, label, cur, mx, top_c, bot_c in (
+                (ResourceType.MANA, "Mana", member.current_mana, member.mana, (70, 130, 230), (35, 70, 160)),
+                (ResourceType.RAGE, "Rage", member.current_rage, member.max_rage, (210, 70, 60), (130, 35, 30)),
+                (ResourceType.ENERGY, "Energy", member.current_energy, member.max_energy, (230, 200, 70),
+                 (160, 130, 30))):
+            if res == rtype and mx:
+                _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), label, cur, mx, top_c, bot_c)
+                y += 30
+                break
+        y += 8
 
-        # ACTIVE EFFECTS used to be drawn here. It moved to the Party Buffs
-        # tab, which shows the same information for EVERYONE at once - Kyle,
-        # 2 Nov: "we need to remove from here 'active effects' as we have
-        # party buffs now." Two places showing one member's buffs is two
-        # places to keep in step for no extra answer, and this one was the
-        # weaker of the two: it could only ever tell you about the person you
-        # had already selected.
+        # --- attributes, as tiles (with gear: _eff)
+        stats = [("Strength", self._eff(member, "strength")), ("Agility", self._eff(member, "agility")),
+                 ("Stamina", self._eff(member, "stamina")), ("Intellect", self._eff(member, "intellect")),
+                 ("Spirit", self._eff(member, "spirit")), ("Armor", int(getattr(member, "armor", 0) or 0))]
+        cols = 6 if width >= 6 * 118 else 3
+        tw = (width - (cols - 1) * 8) // cols
+        for i, (name, val) in enumerate(stats):
+            r = pygame.Rect(x + (i % cols) * (tw + 8), y + (i // cols) * 58, tw, 50)
+            _card(screen, r, (28, 32, 48), (62, 66, 88))
+            self.renderer.draw_text(screen, name.upper(), (r.x + 10, r.y + 6), font_size=11, color=(150, 150, 170))
+            self.renderer.draw_text(screen, str(val), (r.x + 10, r.y + 20), font_size=20, color=(240, 235, 220))
+        y += ((len(stats) + cols - 1) // cols) * 58 + 4
 
+        # --- talent points and gear, as chips
+        points = getattr(member, "talent_points_available", 0)
+        equipped = sum(1 for slot in member.equipment.to_dict().values() if slot)
+        cx = x
+        if points:
+            cx = _chip(self.renderer, screen, f"{points} talent point{'s' if points != 1 else ''} to spend", cx, y,
+                       (130, 100, 30)) + 8
+        cx = _chip(self.renderer, screen, f"{equipped} item{'s' if equipped != 1 else ''} equipped", cx, y,
+                   (55, 60, 80)) + 8
+        y += 34
+
+        # --- background, in its own card, as much as fits above the buttons
         backstory = getattr(member, "backstory", "")
-        if backstory:
-            # Wrap backstory but cap the height so it doesn't overflow the panel.
-            # Draw at most 4 lines (80px worth) before the action buttons.
-            backstory_start = y
-            y = self._draw_wrapped(screen, backstory, x, y,
-                                   panel.width - 32, color=(170, 170, 185))
-            # If backstory exceeded ~80px, truncate it and add ellipsis hint
-            if y > backstory_start + 85:
-                y = backstory_start + 85
-                self.renderer.draw_text(screen, "...",
-                                        (x, y - 20), font_size=14,
-                                        color=(170, 170, 185))
-            y += 10
+        if backstory and btn_top - y > 60:
+            card = pygame.Rect(x, y, width, btn_top - y - 12)
+            _card(screen, card, (22, 24, 36), (60, 62, 80))
+            font = self.renderer._get_font(font_size=14)
+            lines = self.renderer.wrap_text(backstory, width - 28, font_size=14)
+            fit = max(1, (card.height - 16) // 19)
+            if len(lines) > fit:
+                lines = lines[:fit]
+                lines[-1] = self.renderer.truncate(lines[-1] + " ...", width - 28, font_size=14)
+            for i, line in enumerate(lines):
+                self.renderer.draw_text(screen, line, (card.x + 14, card.y + 9 + i * 19), font_size=14,
+                                        color=(185, 185, 200))
+            del font
 
         # NOTE: _render_actions is deliberately NOT called here any more. It
         # now runs once in _render_detail before the tab branches, so every
