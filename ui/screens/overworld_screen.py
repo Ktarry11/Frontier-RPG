@@ -1236,8 +1236,9 @@ class OverworldScreen(BaseScreen):
             t = get_town()
             if not t.founded:
                 return
+            from world.town.seasons import cal as _cal
             clock = now()
-            day = int(clock // 24)
+            day = _cal(clock // 24, t)                     # counted from the day the land was claimed
             season = NAMES[(day // LENGTH) % 4]
             year = day // (LENGTH * 4) + 1
             got = today(clock, t)

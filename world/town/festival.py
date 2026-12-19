@@ -104,7 +104,8 @@ def gifts(clock, party, mail, rng=None):
             f["gifted"] = True
             return None
         from world.town.events import text as _text
-        body = _text(f["event"], f["day"]).get("gift") or "Everyone in town put something in this parcel for you."
+        from world.town.seasons import cal as _cal
+        body = _text(f["event"], _cal(f["day"], t)).get("gift") or "Everyone in town put something in this parcel for you."
     else:
         spec = {"goods": True, "gathered": {"herb": list(GIFT["gathered"]), "ore": list(GIFT["gathered"])},
                 "one_gathered": True}
