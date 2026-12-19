@@ -163,8 +163,9 @@ def main():
     bag = len(sm.player.inventory)
     gold = sm.get_party().copper
     scr.render(surface)
+    want = scr._unit_price(item)                      # before the sale: a shop's last one costs more after it
     click(scr, scr._get_buy_button_rect())
-    if len(sm.player.inventory) - bag != 1 or gold - sm.get_party().copper != scr._unit_price(item):
+    if len(sm.player.inventory) - bag != 1 or gold - sm.get_party().copper != want:
         fail(f"gear ({name}): bought {len(sm.player.inventory) - bag} for "
              f"{gold - sm.get_party().copper}c - gear must be exactly one")
     else:

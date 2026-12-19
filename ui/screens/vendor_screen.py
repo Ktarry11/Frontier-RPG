@@ -463,6 +463,9 @@ class VendorScreen(BaseScreen):
             price = max(1, int((getattr(item, "sell_price", 0) or 0) * 4))
         # reputation with the town's faction (world/faction_manager.rep_price); barter above is not gold and stays
         price = int(price * (getattr(self.vendor, "price_mult", 1.0) or 1.0))   # Rizzik's markup
+        # the day's drift, and the last one dearer (world/shops.py)
+        from world import shops as _shops
+        price = _shops.price(self.vendor, item, price, self.state_manager.get_party())
         from world.faction_manager import rep_price
         return int(rep_price(int(price)))
 
@@ -542,6 +545,17 @@ class VendorScreen(BaseScreen):
                 self.selected_vendor_item = None
                 return
             self._show_message(f"Bought {item.name} for {format_coins(price)}.", COLOR_GOLD)
+            self._stock_take(item, 1)
+            if self._stock_left(item) == 0 and getattr(item, "_sells_id", "").startswith(("gear:", "shopunique:")):
+                # the one on the shelf went into your bag: the shelf shows a fresh copy as sold out, not your piece
+                import copy as _copy
+                idx = next((i for i, x in enumerate(self.vendor_inventory) if x is item), None)
+                if idx is not None:
+                    ghost = _copy.copy(item)
+                    self.vendor_inventory[idx] = ghost
+                    stock = getattr(self.vendor, "_typed_gear", None)
+                    if stock is not None:
+                        stock[1][:] = [ghost if x is item else x for x in stock[1]]
             self.selected_vendor_item = None
             return
 
@@ -573,7 +587,9 @@ class VendorScreen(BaseScreen):
         limits = getattr(self.vendor, "stock_limits", None)
         sid = getattr(item, "_sells_id", None)
         if not limits or sid not in limits:
-            return None
+            # a shop's own limited stock (world/shops.py): gear one each, patterns and bags two, back each market day
+            from world import shops as _shops
+            return _shops.left(self.state_manager.get_party(), self.vendor, item)
         sold = getattr(self.vendor, "stock_sold", None) or {}
         return max(0, int(limits[sid]) - int(sold.get(sid, 0)))
 
@@ -582,6 +598,9 @@ class VendorScreen(BaseScreen):
         sid = getattr(item, "_sells_id", None)
         if sold is not None and sid in (getattr(self.vendor, "stock_limits", None) or {}):
             sold[sid] = int(sold.get(sid, 0)) + int(qty)
+            return
+        from world import shops as _shops
+        _shops.take(self.state_manager.get_party(), self.vendor, item, qty)
 
     def _barter_buy(self, item, qty, price):
         """Pay in the vendor's own currency (a rat wants cheese), all or nothing."""
