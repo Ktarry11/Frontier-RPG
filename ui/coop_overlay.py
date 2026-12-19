@@ -11,6 +11,8 @@ import time
 
 import pygame
 
+from ui import theme
+
 NAME_COLOUR = (120, 200, 255)
 #: where each friend was drawn this frame, for clicking on them: [(rect, peer id)]
 CLICKABLE = []
@@ -133,8 +135,10 @@ class ChatBox:
         if lines:
             w = max(font.size((f"{n}: " if n else "") + t)[0] for _w, n, t, _k in lines) + 16
             back = pygame.Surface((min(w, viewport_rect.width - 20), lh * len(lines) + 6), pygame.SRCALPHA)
-            back.fill((8, 12, 24, 150))
+            back.fill((8, 10, 20, 165))
             screen.blit(back, (x - 6, y - 3))
+            from ui import frontier_kit as K
+            pygame.draw.line(screen, K.GOLD_DIM, (x - 6, y - 3), (x - 7 + back.get_width(), y - 3), 1)
         for when, name, text, kind in lines:
             fade = 1.0 if self.open else max(0.0, min(1.0, (SHOW_FOR - (now - when)) / 3.0))
             if kind == "system":
@@ -148,15 +152,22 @@ class ChatBox:
             y += lh
         if self.open:
             box = pygame.Rect(x - 6, viewport_rect.bottom - 10 - lh - 6, viewport_rect.width - 20, lh + 8)
-            pygame.draw.rect(screen, (12, 18, 34), box, border_radius=6)
-            pygame.draw.rect(screen, NAME_COLOUR, box, 1, border_radius=6)
+            from ui import frontier_kit as K
+            K.field(renderer, screen, box, focused=True)
             caret = "|" if int(now * 2) % 2 == 0 else ""
-            renderer.draw_text(screen, f"Say: {self.text}{caret}", (box.x + 8, box.y + 4), size="small",
-                               color=SAY_COLOUR)
+            renderer.draw_text(screen, "Say:", (box.x + 8, box.y + 4), size="small", color=K.GOLD_TEXT)
+            renderer.draw_text(screen, f"{self.text}{caret}", (box.x + 8 + font.size("Say: ")[0], box.y + 4),
+                               size="small", color=SAY_COLOUR)
         elif co.connected:
             hint = f"Co-op: {co.count} playing   Enter to chat"
             back = pygame.Surface((font.size(hint)[0] + 16, lh + 4), pygame.SRCALPHA)
-            back.fill((8, 12, 24, 150))
+            back.fill((8, 10, 20, 165))
             screen.blit(back, (x - 6, viewport_rect.bottom - 12 - lh))
-            renderer.draw_text(screen, hint, (x, viewport_rect.bottom - 10 - lh), size="small",
-                               color=(150, 185, 220))
+            from ui import frontier_kit as K
+            pygame.draw.line(screen, K.GOLD_DIM, (x - 6, viewport_rect.bottom - 12 - lh),
+                             (x - 7 + back.get_width(), viewport_rect.bottom - 12 - lh), 1)
+            renderer.draw_text(screen, f"Co-op: {co.count} playing", (x, viewport_rect.bottom - 10 - lh), size="small",
+                               color=K.GOLD_TEXT)
+            renderer.draw_text(screen, "Enter to chat", (x + font.size(f"Co-op: {co.count} playing   ")[0],
+                                                         viewport_rect.bottom - 10 - lh), size="small",
+                               color=theme.TEXT_DIM)

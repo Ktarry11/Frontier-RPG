@@ -2367,7 +2367,12 @@ class OverworldScreen(BaseScreen):
     def _render_coop_top(self, screen):
         """The friend menu, a trade request and the trade window, over everything else."""
         from coop.exchange import get_exchange
+        from coop.session import get_session
         ex = get_exchange()
+        toasts = get_session().toasts
+        while toasts:
+            text, colour = toasts.pop(0)
+            self._notify(text, color=colour, duration=4.0)
         if ex.asked:
             if self.__dict__.get("_coop_ask") is None:
                 from ui.coop_trade import AskBanner

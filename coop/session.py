@@ -195,6 +195,10 @@ class Session:
         self.on_peer = []
         #: called with a player id when they leave or drop (a trade with them settles, coop/exchange.py)
         self.on_lost = []
+        #: little notices for the map ("Marco is online"): [(text, colour)], taken by the overworld
+        self.toasts = []
+        #: the host's name, once joined (coop/friends.py keeps their address for one-click join)
+        self.host_name = None
 
     # ------------------------------------------------------------------ starting and stopping
     @property
@@ -508,8 +512,10 @@ class Session:
         if t == "welcome":
             self.id = msg.get("id") or self.id
             self.mode = "client"
-            self.status = f"Joined {self.address}."
-            for card in msg.get("players") or []:
+            players = msg.get("players") or []
+            self.host_name = (players[0].get("look") or {}).get("name") if players else None
+            self.status = f"Joined {self.host_name}'s game." if self.host_name else f"Joined {self.address}."
+            for card in players:
                 p = self.peers.setdefault(card["id"], Peer(card["id"]))
                 self._apply(card["id"], dict(card.get("look") or {}, t="look"))
                 if card.get("pos"):
