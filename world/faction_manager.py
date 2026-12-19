@@ -438,18 +438,28 @@ class FactionManager:
 
     def quest_requirement_met(self, quest_id):
         """False only when a quest is explicitly standing-gated and the player is short."""
-        for f in self.factions.values():
-            need = f.rewards.get("quests", {}).get(quest_id)
-            if need and not f.at_least(need):
-                return False
-        return True
+        # asked for every quest a giver might offer: the gates are indexed once, standing is read live
+        gates = getattr(self, "_quest_gates", None)
+        if gates is None:
+            gates = {}
+            for f in self.factions.values():
+                for qid, need in (f.rewards.get("quests") or {}).items():
+                    if need:
+                        gates.setdefault(qid, []).append((f, need))
+            self._quest_gates = gates
+        return all(f.at_least(need) for f, need in gates.get(quest_id, ()))
 
     def recruit_requirement_met(self, recruit_id):
-        for f in self.factions.values():
-            r = f.rewards.get("recruit", {})
-            if r.get("recruit_id") == recruit_id and not f.at_least(r.get("standing", "")):
-                return False
-        return True
+        # asked for every recruit on screen every frame: the gates are worked out once, standing is read live
+        gates = getattr(self, "_recruit_gates", None)
+        if gates is None:
+            gates = {}
+            for f in self.factions.values():
+                r = f.rewards.get("recruit", {})
+                if r.get("recruit_id"):
+                    gates.setdefault(r["recruit_id"], []).append((f, r.get("standing", "")))
+            self._recruit_gates = gates
+        return all(f.at_least(need) for f, need in gates.get(recruit_id, ()))
 
     # ---------------------------------------------------------------- persistence
     def to_dict(self):

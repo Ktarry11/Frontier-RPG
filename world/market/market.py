@@ -1729,9 +1729,19 @@ def _c(copper):
     return coins(copper)
 
 
+_IN_PARTY_KEY = [None]
+
+
 def market_of(party):
     """The party's market, made on first use (and wired to its mailbox)."""
     m = getattr(party, "market", None)
+    # the fast road: the callboard's clock asks ~180 times a frame, and the set of names below only changes when
+    # someone joins, leaves or moves to the bench (19 Dec 2026, the lag sweep)
+    if m is not None and m.party is party and m.mail is not None and m.mail is getattr(party, "mail", None):
+        key = (id(party), tuple(id(x) for x in getattr(party, "members", [])),
+               tuple(id(x) for x in getattr(party, "bench", [])))
+        if _IN_PARTY_KEY[0] == key:
+            return m
     if m is None:
         m = Market()
         party.market = m
@@ -1742,6 +1752,8 @@ def market_of(party):
     m.party = party
     _IN_PARTY.clear()
     _IN_PARTY.update(getattr(x, "name", "") for x in list(getattr(party, "members", [])) + list(getattr(party, "bench", [])))
+    _IN_PARTY_KEY[0] = (id(party), tuple(id(x) for x in getattr(party, "members", [])),
+                        tuple(id(x) for x in getattr(party, "bench", [])))
     return m
 
 

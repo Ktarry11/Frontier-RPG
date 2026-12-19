@@ -214,15 +214,23 @@ class QuestManager:
         board = npc_id
         npc_id = _cb.giver_key(npc_id)
         result = []
+        todays = None
         for quest_id in self.quests_by_giver.get(npc_id, []):
             quest = self.quests[quest_id]
-            if quest.status == QuestStatus.NOT_STARTED and self._is_unlocked(quest_id):
-                if getattr(quest, "recruit", None):
-                    continue        # a recruit's quest is theirs to ask for (world/recruit_quests.py), nobody else's
-                if player_level is not None and quest.level_min > player_level + self.VISIBLE_AHEAD:
-                    continue
-                if getattr(quest, "callboard", None) and _cb.why_not(self, quest):
-                    continue        # not on today's board, done today, or one like it already held
+            if getattr(quest, "callboard", None):
+                if todays is None:
+                    todays = _cb._today_frozen()        # once per giver, not once per notice
+                if quest_id not in todays:
+                    continue        # not on the board today (the first thing why_not asks)
+            if quest.status != QuestStatus.NOT_STARTED or getattr(quest, "recruit", None):
+                continue            # a recruit's quest is theirs to ask for (world/recruit_quests.py), nobody else's
+            if player_level is not None and quest.level_min > player_level + self.VISIBLE_AHEAD:
+                continue
+            # the board's own test first: most of a board's notices aren't up today, and that answer is cheap
+            # (19 Dec 2026, the lag sweep: Orgrimmar's board asked _is_unlocked of 1,800 notices once a second)
+            if getattr(quest, "callboard", None) and _cb.why_not(self, quest):
+                continue            # not on today's board, done today, or one like it already held
+            if self._is_unlocked(quest_id):
                 if getattr(quest, "callboard", None) and not _cb.posts_here(board, quest):
                     continue        # a guild contract only at a guild desk, and a guild desk shows nothing else
                 if getattr(quest, "faction_daily", None):
@@ -789,7 +797,16 @@ class QuestManager:
         from entities.loot_item import count_loot_items
         from world import testing as _testing
         auto_quests = _testing.on("auto_quests")
-        for quest in self.quests.values():
+        # called every overworld frame: walk only the quests you hold, listed again whenever any quest changes
+        # status (Quest.STATUS_VERSION), not all 5,000+ each frame (19 Dec 2026, the lag sweep)
+        from world.quest import Quest as _Q
+        held = getattr(self, "_held_cache", None)
+        if held is None or held[0] != (_Q.STATUS_VERSION, len(self.quests)):
+            held = ((_Q.STATUS_VERSION, len(self.quests)),
+                    [q for q in self.quests.values()
+                     if q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)])
+            self._held_cache = held
+        for quest in list(held[1]):
             if quest.status not in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN):
                 continue
             has_gather_or_fetch = any(
