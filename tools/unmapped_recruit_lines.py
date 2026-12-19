@@ -888,4 +888,16 @@ LINES = {
         "wipe": "That was a misfire, and everybody's still in the count. Dust yourselves off, and back down.",
         "remember": "We blasted our way to depth {depth}, and I shouted fire in the hole three times at the bottom just so the place knew.",
     },
+    "mantas_witchhunter": {
+        "first": "Nobody welded these walls, and they still hold, which bothers me. Behind me, my brigade, until I've read the seams.",
+        "deep": "Deeper than any hull I've ever crawled inside. Stay close, everybody, and nobody touches anything hot.",
+        "wipe": "That was a bad weld, that's all, and we grind it out. Up, and back down, properly this time.",
+        "remember": "We got down to depth {depth}, and I left a little hook scratched on the wall at the bottom, so it's signed.",
+    },
+    "andreas_venomancer": {
+        "first": "The air down here smells of something I'd want to test first. Breathe slowly, my patients, and stay together.",
+        "deep": "Deeper than any cellar I ever kept stock in. Everybody take a sip of this, it's for the pressure, trust me.",
+        "wipe": "We had a bad reaction, that's all, and everybody's alive. Pulses first, then we go back down.",
+        "remember": "We made it to depth {depth}, and I left a labelled bottle on a ledge at the bottom, so the next one knows what's safe.",
+    },
 }

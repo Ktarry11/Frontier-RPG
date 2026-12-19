@@ -17271,3 +17271,208 @@ RECRUITS["markus_warlock"] = dict(
              topics={}),
     ],
 )
+
+
+RECRUITS["mantas_witchhunter"] = dict(
+    level=43,
+    ask=("Silas Drum at the Breakers' Yard says I stood in front of one of his scrap plates yesterday for an hour and "
+         "then walked away without a word. I don't remember the hour. Will you ask him which plate it was, broli? I "
+         "can't go back and look at it again by myself."),
+    after=("He was pressed into the Admiralty's yards the week he came through, and they put him on the flagship's "
+           "plates because nobody else could weld. When a plate came off the gantry he pushed Sabine clear, and it took "
+           "her hand and it took him. His last weld is in Ribhold's stern now, the hull that never goes down the drop. It "
+           "will hold longer than either of us."),
+    people=[],
+    fights={
+        "rq_mantas_the_breakers_yard": dict(
+            zone="The Drydock Reach", sub="The Breakers' Yard", level=43, scales=True,
+            waves=[["Breakyard Salvager", "Scrap Brute"],
+                   ["Breakyard Lookout", "Gnawer Scrap-Diver"],
+                   ["Rustjaw"]],
+            intro=("Silas Drum's crews have stacked the scrap plates of a barely finished hull at the back of the Breakers' "
+                   "Yard, waiting for the furnace. Mantas walks straight to one plate among dozens, bent at one corner, and "
+                   "puts his hand flat on the seam along its edge. He doesn't move. The salvagers who've been picking the "
+                   "stack for fittings come out from behind it with their crowbars."),
+            between=["The salvagers go down among the scrap, and Mantas hasn't taken his hand off the plate. He's running "
+                     "his thumb along the seam, very slowly, from one end to the other.",
+                     "Something huge and rust-red heaves itself up out of the scrap heap, all jaws and old iron, and Mantas "
+                     "steps in front of the plate without a word."],
+            won=("The plate is a good one, cut for the flagship's hull, and along its edge runs a weld seam so clean it looks "
+                 "poured. At the very end the bead finishes with a little hook, like a comma, smaller than Mantas's own. "
+                 "Scratched into the steel beside it, the way apprentices sign practice plates, are two letters, J.Z., and "
+                 "a tiny crooked smiley face. Mantas kneels by the plate a long time, and then he takes his cap off."),
+            where="the scrap stacks at the back of the Breakers' Yard"),
+    },
+    quests=[
+        dict(id="rq_mantas_the_hook", title="The Hook", giver="yd_breaker_foreman", turn_in="rb_riveter",
+             zone="Ribhold",
+             desc=("Your welder came into my yard yesterday and stood in front of one plate for an hour without moving, and "
+                   "then he walked off without a word, which isn't like a man who usually has three sour ones ready. The "
+                   "plates in that stack came off the flagship's first hull, the one that lost a plate off the gantry and "
+                   "was broken up quiet on the Admiralty's orders. Sabine Lark was under that gantry when it happened. She "
+                   "lost her hand that day, and somebody else lost more. Go up to Ribhold and ask her about the plate, "
+                   "because I think your welder already knows."),
+             objectives=[{"type": "dialogue", "topics": ["the_gantry", "the_welder", "the_hook"]}],
+             accept=("Sabine's in Ribhold's Forward Frames, riveting one-handed faster than most do with two. She'll talk to "
+                     "you if you don't stare at her wrist."),
+             done=("I've wanted to tell somebody who knew him for a year, and nobody did. Tell your welder the boy saved my "
+                   "life, and that he talked about his foreman every day, the grumpy one who taught him the hook. Tell him "
+                   "the plate's still in Silas's stack, if he wants it."),
+             line=("A welder came to the slips last month and stood looking at the flagship's seams like he was reading a "
+                   "letter. Now I know whose."),
+             topics={
+                 "the_gantry": T("What happened under the gantry?",
+                                 "We were fitting the flagship's first plates, two crews, mine riveting and a few Earthborn "
+                                 "the Admiralty had pressed into the yards doing the seams. A chain on the gantry let go "
+                                 "and a plate came down sideways. I didn't even look up. Somebody hit me from the side and "
+                                 "I went flat, and the plate came down where I'd been standing, nearly."),
+                 "the_welder": T("Who pushed you clear?",
+                                 "A boy, an Earthborn, nineteen, skinny, with a strange torch that burned blue. The "
+                                 "Admiralty pressed him the week he arrived because nobody here could weld like that. He "
+                                 "played music in his head and tapped it on the steel all day. He knocked me clear, and "
+                                 "the plate took my hand at the wrist, and it took all of him."),
+                 "the_hook": T("Did he ever talk about his foreman?",
+                               "Every day, the grumpy one, his words, who taught him to finish every bead with a little "
+                               "hook. He said if his foreman ever came through, he'd know his work anywhere by the hook. "
+                               "He made his smaller, to annoy the man, he said. The plate that killed him had his last seam "
+                               "on it, and the hook's still there."),
+             }),
+        dict(id="rq_mantas_the_breakers_yard", title="J.Z.", giver="rb_riveter", turn_in="rb_riveter",
+             zone="The Drydock Reach",
+             desc=("Your welder came to my bench and sat with me while I riveted, and didn't speak for an hour, and then he "
+                   "asked me to show him with my good hand where the boy had stood. I showed him. He wants the plate before "
+                   "Silas's furnace takes it, and the salvagers and worse have been picking through those stacks for "
+                   "fittings. Take him down to the Breakers' Yard and keep them off him while he finds it. It's the least "
+                   "the boy's owed, and the least I am."),
+             objectives=[{"type": "fight", "target": "rq_mantas_the_breakers_yard", "count": 1,
+                          "label": "Find the flagship's plate in the Breakers' Yard with Mantas"}],
+             accept=("The scrap stacks are at the back of the yard, past the cranes. He'll find the plate before you do."),
+             done=("He came back up to my bench with the plate on a cart and sat down and showed me the hook, and the "
+                   "letters, and the stupid little smiley face, and then he laughed, the first time I've heard it. He says "
+                   "the boy did that on every practice plate. He wants to set it into something that'll never be launched, "
+                   "and there's only one hull in the Reach like that. Old Elias laid it."),
+             line=("Hood down, my brigade, and behind me. That plate's mine, and nobody touches it with a crowbar."),
+             topics={}),
+        dict(id="rq_mantas_weld_it_shut", title="Weld It Shut", giver="rb_riveter", turn_in="rb_old_wright",
+             zone="Ribhold",
+             desc=("Elias Mortlake laid Ribhold's keel forty years ago, and he says this hull will never go down the drop, "
+                   "because it's the only one the Admiralty never wanted. Your welder asked him if he could set the boy's "
+                   "plate into the stern, where it'll hold up the whole Guild for as long as Ribhold stands, and Elias "
+                   "said yes before he'd finished asking. He's going to weld it in tonight, with the boy's hook facing out. "
+                   "Go and stand with them in the stern while he does it. Somebody should see the last seam go in."),
+             objectives=[{"type": "explore", "target": "Ribhold", "near_npc": "rb_old_wright", "radius": 6,
+                          "count": 1, "label": "Stand with Mantas and Elias while the plate goes into Ribhold's stern"}],
+             accept=("Elias is in the Stern, where he always is. Bring a lamp, the welder says, because the arc makes the "
+                     "rest of the dark worse."),
+             done=("He set the plate into my stern with the hook facing out, and ran his own seam round it, root to cap, "
+                   "and finished it with a hook the same size as the boy's, which he told me he's never done before. Then "
+                   "he put his hood up and stood there a long time with his hand on it. Forty years I've built ships the "
+                   "Admiralty sends off the edge. This is the first piece of one I'll keep. It'll still be here when I'm "
+                   "not, and so will that boy's name."),
+             line=("Root to cap, and the hook facing out, so anybody who knows how to read a weld will know who was here."),
+             topics={}),
+    ],
+)
+
+
+RECRUITS["andreas_venomancer"] = dict(
+    level=45,
+    ask=("Rosalind says the Keel Guild's arguing about me in the Stern, and won't say whether it's good or bad, which in "
+         "my experience means both. Will you go and ask Wynn Farrow what they want, kopelli? I'd go myself, but there's a "
+         "riveter's boy in my cupboard with a fever and he's frightened of the dark."),
+    after=("The Keel Guild gave me a dispensary, kopelli, in the stern, with a counter and shelves and a green cross "
+           "Ione stitched for the door, and a little brass bell like my father's. Nobody in Ribhold leaves without their "
+           "medicine now. I still count the days since I saw Stavros, but I sleep, and that's a dose of something."),
+    people=[],
+    fights={
+        "rq_andreas_the_foundry_stores": dict(
+            zone="The Drydock Reach", sub="The Foundry", level=45, scales=True,
+            waves=[["Foundry Slag-Crawler", "Foundry Spatter"],
+                   ["Forge Golem", "Foundry Taskmaster"],
+                   ["The Cinder Pour"]],
+            intro=("The Foundry's old storehouse is at the back of the furnace floor, behind a wall of heat that takes the "
+                   "breath out of you, and the Admiralty's taskmasters have the key. Andreas ties a wet cloth over his "
+                   "mouth and nose and hands you one, and checks yours, and then checks it again. Then the slag on the "
+                   "floor starts to move."),
+            between=["The crawlers go back into the slag, and Andreas is already at the storehouse door reading the labels "
+                     "through the bars, muttering doses under his breath in Greek.",
+                     "Something huge and molten pours itself up out of the main furnace, and Andreas says Christe mou, very "
+                     "politely, and uncorks a bottle that smells of the end of the world."],
+            won=("The storehouse holds forty crates of the Guild's own burn salve, fever bark and clean linen, bought with the "
+                 "crews' wages and stamped for officers' use only. Andreas walks the shelves with a pencil, counting, "
+                 "labelling, and when he reaches the last crate he sits down on it and puts his face in his hands for a "
+                 "moment. Then he stands up and starts loading the cart, and he's humming."),
+            where="the Foundry's storehouse behind the furnace floor"),
+    },
+    quests=[
+        dict(id="rq_andreas_the_cupboard", title="The Cupboard", giver="rb_bunkmother", turn_in="rb_guild_steward",
+             zone="Ribhold",
+             desc=("Your pharmacist treats my crews out of a cupboard the size of a wardrobe, for nothing, every night, "
+                   "because the Admiralty's surgeon only sees officers. He's dressed every burn in Ribhold twice and he's "
+                   "started dropping his pestle from tiredness, and he won't hear a word about resting. The Keel Guild has "
+                   "been arguing about him in the Stern for three nights, and Wynn won't tell me how it's going. Go and ask "
+                   "her what they mean to do. If it's nothing, I'd like to know, so I can start shouting."),
+             objectives=[{"type": "dialogue", "topics": ["the_admiralty_surgeon", "the_guild_vote", "the_stern_room"]}],
+             accept=("Wynn's in the Stern, at the Guild's table. She'll be tired, and she'll tell you anyway."),
+             done=("Tell your pharmacist the Guild voted, every crew, and it wasn't close. He has a room. Now he needs "
+                   "something to put in it, and the Admiralty's sitting on the Guild's own medicine in the Foundry "
+                   "storehouse. Agnes Coldridge says she'll look the other way if somebody comes for it."),
+             line=("He told me the right dose for my cough, and then he told me the wrong one, so I'd know the difference. "
+                   "I've never felt so looked after."),
+             topics={
+                 "the_admiralty_surgeon": T("Why doesn't the Admiralty's surgeon treat the crews?",
+                                            "The Admiralty pays one surgeon for the whole Reach, and his orders are "
+                                            "officers and marines first, then the hulls, then everybody else if there's "
+                                            "time. There's never time. A riveter with a burned arm waits three days, and "
+                                            "by then it's gone bad. Your pharmacist has been seeing them in an hour, from "
+                                            "a cupboard."),
+                 "the_guild_vote": T("What has the Guild decided?",
+                                     "Every crew in the Reach sent somebody to the Stern for three nights running, and we "
+                                     "voted last night. It wasn't close. Ribhold's Keel Guild is giving your pharmacist a "
+                                     "dispensary of his own, paid for out of the crews' fund, and the Admiralty can write "
+                                     "us a letter about it. It's the first thing we've voted on together in ten years."),
+                 "the_stern_room": T("Where will it be?",
+                                     "In the Stern, the old chart room, with a window over the drop and shelves the "
+                                     "shipwrights built for charts that nobody draws any more. It's dry, it's warm, and "
+                                     "it's got a counter if you stand a plank across the chart table. Ione's offered to "
+                                     "stitch something for the door. All it needs is medicine, and that's the hard part."),
+             }),
+        dict(id="rq_andreas_the_foundry_stores", title="Officers' Use Only", giver="rb_guild_steward",
+             turn_in="rb_guild_steward", zone="The Drydock Reach",
+             desc=("The Guild has bought burn salve and fever bark out of the crews' wages for two years, and the Admiralty "
+                   "has stamped every crate for officers' use only and locked it in the Foundry's storehouse. Agnes "
+                   "Coldridge says the taskmasters hold the key and she can't be seen to give it to anybody. Your pharmacist "
+                   "says medicine on a shelf is a crime against the people who paid for it, and he's right. Take him to the "
+                   "Foundry, get past whatever's on that floor, and bring the Guild's crates home. The Admiralty can send us "
+                   "a bill."),
+             objectives=[{"type": "fight", "target": "rq_andreas_the_foundry_stores", "count": 1,
+                          "label": "Recover the Guild's medicine from the Foundry with Andreas"}],
+             accept=("The storehouse is behind the furnace floor. Wet cloths over your faces, he says, and don't argue with "
+                     "him about it."),
+             done=("Forty crates, on two carts, and your pharmacist walking beside them with a pencil, labelling as he "
+                   "went, and singing something Greek that Maudie says is about a goat. He's already stacked half of it on "
+                   "the chart room shelves in an order nobody else understands. He wants the door finished before he opens, "
+                   "and Ione's been up all night with a needle."),
+             line=("Wet cloths on, my patients, and breathe through your nose. Siga siga, and nobody touches the slag."),
+             topics={}),
+        dict(id="rq_andreas_the_green_cross", title="The Green Cross", giver="rb_guild_steward",
+             turn_in="rb_sailmaker", zone="Ribhold",
+             desc=("Ione Hardwick has stitched a green cross for the dispensary door out of sailcloth, the way the "
+                   "pharmacies in your pharmacist's country mark their doors, he says, and it's the finest thing she's ever "
+                   "made. She's hanging it at the end of the evening shift, and half the Reach is coming to see. The Guild's "
+                   "never turned out for anything that wasn't a launch or a funeral. Go and "
+                   "stand with him at the door while she does it. He'll pretend he isn't nervous, and he'll be lying, and "
+                   "somebody should be beside him."),
+             objectives=[{"type": "explore", "target": "Ribhold", "near_npc": "rb_sailmaker", "radius": 6,
+                          "count": 1, "label": "Stand with Andreas while Ione hangs the green cross"}],
+             accept=("Ione's in the Midships with the cross over her arm. Follow the crowd, it'll be the whole Guild."),
+             done=("I hung it, and it caught the light from the drop and glowed, and the whole Guild cheered, and your "
+                   "pharmacist stood under it with his reading glasses on his head and cried and pretended it was the "
+                   "wind. Then he rang the little brass bell on his counter, once, and said the dispensary was open, and the "
+                   "first in the queue was a riveter's boy with a cough. He made the boy a dose by weight, and wrote a label "
+                   "in careful capitals, and charged him nothing."),
+             line=("In Cyprus every pharmacy has a green cross over the door, kopelli, so you can find it at three in the "
+                   "morning. Now Ribhold has one."),
+             topics={}),
+    ],
+)

@@ -4002,5 +4002,64 @@
     }
    ]
   }
+ },
+ "mantas_witchhunter": {
+  "from": "Wave 4: 'what he resolves is the weld that held and the boy who didn't. ... every seam shut, and nothing gets through to anyone.'",
+  "ability": {
+   "ability_id": "personal_sworn_mantas_weld_it_shut",
+   "name": "Weld It Shut",
+   "engine": "live: party cc_immune and armour +30% for 2 turns, and death_prevent (hp 1, lethal only, one use each)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "focus",
+   "cooldown": 15,
+   "duration": 2,
+   "is_instant": true,
+   "stat_mods": {
+    "cc_immune": 1,
+    "armor_pct": 30
+   },
+   "description": "Mantas welds every seam shut. For 2 turns nobody can be stunned, feared or charmed, everyone has 30% more armour, and a blow that would drop one of them leaves them standing on 1 health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "death_prevent": {
+    "hp": 1,
+    "lethal_only": true,
+    "uses": 1
+   }
+  }
+ },
+ "andreas_venomancer": {
+  "from": "Wave 4: 'what he resolves is the dose he couldn't finish. ... nobody leaves without their medicine, and the counter stays open all night.'",
+  "ability": {
+   "ability_id": "personal_sworn_andreas_nobody_leaves_without",
+   "name": "Nobody Leaves Without Their Medicine",
+   "engine": "live: party heal over time that cleanses one harmful effect each turn, with haste while it runs",
+   "effect_type": "hot",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "haste": 25
+   },
+   "cleanses_each_tick": true,
+   "description": "Andreas opens the counter to everyone. For 3 turns every ally heals each turn, loses one harmful effect each turn, and acts 25% faster.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 40
+    }
+   ]
+  }
  }
 }

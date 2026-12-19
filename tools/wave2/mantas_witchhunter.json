@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Drydock Reach",
+  "dials": {
+   "warmth": 0.9,
+   "nerve": 1.5,
+   "pride": 1.3,
+   "restless": 0.8
+  },
+  "likes": [
+   "dungeon",
+   "boss"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Labas, and don't look at the arc. Mantas, a welder, and if you're on the Long Slips you wear a hood or you go blind.",
+   "acquaintance": "Klaipeda, in Lithuania, on the Baltic. Twenty years at the shipyard, welding hull blocks for ferries and tankers, and teaching boys not to burn their eyes out.",
+   "companion": "That morning I was under a hull block with the hood down and young Jonas beside me running the cap pass. I flipped the hood up to check his bead, and everything was white, and when it cleared I was in the Timberyards with the torch in my hand and nobody beside me.",
+   "friend": "Jonas was nineteen, my apprentice, the best hands I've had in twenty years. He finished every bead with a little hook, because I do, and I never told him to. I look at every seam on the Long Slips for that hook, and I've never told anybody why.",
+   "sworn": "In the yard a weld you put your name to, you stand behind forever. I've put my name to you, broli, and the seam holds."
+  },
+  "moments": [
+   {
+    "id": "the_hook",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's crouched by a hull plate on the slips, running his thumb along the end of a weld seam, slowly, as if he's reading it.",
+    "options": [
+     {
+      "text": "What are you looking for?",
+      "trust": 12,
+      "reply": "A little hook at the end of a bead, like a comma. Mine, and Jonas's, because he copied me. I check every seam on these slips for it, every day."
+     },
+     {
+      "text": "It's just a seam.",
+      "trust": 0,
+      "reply": "Every seam has a hand behind it. You can read a welder like a signature, if you know how."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's on one knee with his welding cap pushed back, checking each of you over with short, rough, careful hands.",
+    "line": "Nobody gets up till I've looked at your eyes. Arc eye, concussion, same check.",
+    "options": [
+     {
+      "text": "We're all right, Mantas.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Gerai, your pupils match. That was a bad weld, my brigade, and we grind it out and do it again."
+     },
+     {
+      "text": "Stop fussing.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "Fussing is what keeps apprentices alive. Hold still for two seconds."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same seam, over and over. Even a welder wants a new joint.",
+   "leaving_good": "Good work, my brigade, clean passes all round. I'm going back to the slips for a few days.",
+   "leaving_bored": "Grinding the same bead twice is just making dust. Find me on the Long Slips when there's real work.",
+   "after_wipe": "Nobody gets up till I've checked your eyes. Then we talk about the weld.",
+   "wipe_warning": "Two failed seams. In the yard, after the second, you stop and find out what's wrong with the joint.",
+   "wipe_leave": "No, I'm going back to the slips. Three bad passes on the same joint means the joint's wrong, not the welder.",
+   "zone_warning": "This metal's too thick for our torch yet. We back off and come back with more amps.",
+   "zone_leave": "I'm going back to the Long Slips, where at least the steel is honest. Come with me.",
+   "gear_refuse": "Aciu, but no. This plate fits like my old leathers, and a welder doesn't change leathers mid-shift.",
+   "gear_taken": "Take it, it's fine. I've welded in a T-shirt in a Baltic January, and I'm still here.",
+   "gear_short": "This is a tourist's jacket. Find me something a spark won't go through.",
+   "gear_upgrade": "Now that's a clean seam. Whoever made this, I'd hire them.",
+   "back": "Labas, you're back. I kept the torch lit, which is a waste of gas, and I don't care.",
+   "send_word": "Mantas has sent word from the Long Slips. The seams on the new hull are done, and he's ready to go.",
+   "walkout_talk": "I walked off before the seam was done, and a welder doesn't do that. Sit, and I'll explain.",
+   "neglect": "I waited so long I've welded half a hull for the Admiralty. Odette says they've started asking for me by name, which I hate.",
+   "asked_to_stay": "One more day, then. After that Odette needs her seams.",
+   "on_break": "Mantas is on the Long Slips in the Drydock Reach with Slipmaster Odette Fairley, welding the seams the riveters can't reach. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came up the spine on a timber cart, smelling of pitch. I'll be in {town} in a few days.",
+   "mail_later": "Not this week, the Admiralty wants another hull and Odette's short of hands. Ask again soon.",
+   "mail_see_me": "That's a thing to say to a man's face, not on paper. Come to the Long Slips and say it.",
+   "quest_abandoned": "We leave the seam half welded? A half weld is worse than none, because somebody will trust it."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Somewhere to eat, somewhere to sleep, and nobody asks me to weld anything till morning.",
+    "kind": "open"
+   },
+   {
+    "text": "They'll ask anyway, they always do, but I can pretend.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Seam's done, clean, no porosity. Good work, my brigade.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Ground out and done, like a bad bead.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hoods down, everybody behind me, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at that steel, my brigade. Somebody welded it, and somebody did it badly.",
+    "kind": "open"
+   }
+  ]
+ }
+}

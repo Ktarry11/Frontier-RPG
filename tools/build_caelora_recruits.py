@@ -46,6 +46,10 @@ ROSTER = {
     "edgars_cultist": ("Edgars Kalnins", "cultist_dreadnought", "Cultist", 36, SF, "male", "#4B2E7A", "front"),
     "arben_rogue": ("Arben Kola", "rogue_subtlety", "Rogue", 39, VM, "male", "#6E1E24", "front"),
     "markus_warlock": ("Markus Leitner", "warlock_destruction", "Warlock", 40, VM, "male", "#D2641E", "back"),
+    "mantas_witchhunter": ("Mantas Zukauskas", "witch_hunter_black_knight", "Witch Hunter", 43, DR, "male", "#3A3F46",
+                           "front"),
+    "andreas_venomancer": ("Andreas Christodoulou", "venomancer_vizier", "Venomancer", 45, "Ribhold", "male", "#2E7A3C",
+                           "back"),
 }
 PINNED = {
     "sjoerd_hunter": (180, 163),       # the low side of Widow Sorrel's orchard on the Leaning Acre
@@ -58,6 +62,8 @@ PINNED = {
     "edgars_cultist": (186, 126),      # on the span, guarding Fuel Runner Matt Delgado's sledges
     "arben_rogue": (99, 99),           # the Trenches, by Sergeant Bram Okonkwo
     "markus_warlock": (196, 74),       # the Supply Yards, by Quartermaster Halvard Grieg
+    "mantas_witchhunter": (126, 103),  # the Long Slips, by Slipmaster Odette Fairley
+    "andreas_venomancer": (51, 62),    # Ribhold's Midships, by Herbalist Linnet Grey
 }
 KITS = {
     "sjoerd_hunter": (P("Five O'Clock for Thirty Years", "'milking at five in the morning and five at night, every day "
@@ -206,6 +212,37 @@ KITS = {
           "live: party damage reduction", "buff", "party", 12, 3, 100,
           "Everybody behind the safety line. For 3 turns the party takes 20% less damage.",
           stat_mods={"physical_damage_taken_pct": -20, "magic_damage_taken_pct": -20}),
+    ]),
+    "mantas_witchhunter": (P("Twenty Years Under the Hood", "'Twenty years at the shipyard, welding hull blocks'",
+                             armor_pct=10, max_health_pct=6), [
+        A("mantas_witchhunter", "Root Pass", "'Every weld starts with a root pass'",
+          "live: threat_generation_pct + damage taken reductions", "buff", "self", 12, 4, 100,
+          "The first bead everything else sits on. For 4 turns Mantas draws far more attention and takes 20% less "
+          "damage.", stat_mods={"threat_generation_pct": 200, "physical_damage_taken_pct": -20,
+                                "magic_damage_taken_pct": -20}),
+        A("mantas_witchhunter", "Under the Hood", "'if you're on the Long Slips you wear a hood or you go blind'",
+          "live: damage_to_shield", "buff", "self", 12, 3, 100,
+          "The hood comes down. For 3 turns, 40% of the magic damage Mantas takes becomes a shield on him.",
+          damage_to_shield={"pct": 40, "school": "magic"}),
+        A("mantas_witchhunter", "Stitch the Hull", "'one seam at a time'",
+          "live: max_stacks and stack_on attack", "buff", "self", 10, 5, 100,
+          "Stitch by stitch. For 5 turns, each attack Mantas lands raises his damage by 8%, up to five times.",
+          stat_mods={"damage_dealt_pct": 8}, max_stacks=5, stack_on="attack"),
+    ]),
+    "andreas_venomancer": (P("Eighteen Years Behind the Counter", "'Eighteen years behind my family's counter'",
+                             healing_done=8, mp5=5), [
+        A("andreas_venomancer", "Dose by Weight", "'Every dose I've ever made up, I made by weight'",
+          "live: tick_growth_pct - each tick heals 40% more than the last", "hot", "ally", 12, 5, 30,
+          "A course of treatment, measured to the milligram. Heals an ally each turn for 5 turns, 40% more with each "
+          "turn it continues.", tick_growth_pct=40),
+        A("andreas_venomancer", "Counter Prescription", "'Nobody ever left without what they needed'",
+          "live: low_health_bonus 30% under half health", "heal", "ally", 12, 0, 60,
+          "Over the counter, quickly. Heals one ally, 30% more if they're below half health.",
+          low_health_bonus={"below": 50, "bonus": 30}),
+        A("andreas_venomancer", "The Antidote Shelf", "'a pharmacist knows where every antidote is kept'",
+          "live: dispel and heals_dispelled_damage", "dispel", "party", 10, 0, 0,
+          "Takes one poison or disease off every ally and heals them for the damage it would have done.",
+          dispel_count=1, dispel_type=["poison", "disease"], heals_dispelled_damage=True),
     ]),
 }
 
