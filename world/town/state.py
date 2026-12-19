@@ -63,6 +63,8 @@ class TownState:
         self.visitor_week = -1
         #: what the travelling merchant has sold this week: {"merchant id:week": {material id: n}}
         self.merchant_sold = {}
+        #: the market day the land was claimed; the town's calendar (seasons, years, events) counts from it
+        self.start_day = None
         #: the last market day the town was told who'd come to look round (world/town/guests.py)
         self.guest_day = -1
         #: townsfolk who've moved in (world/town/townsfolk.py): [{id, trade, surname, adult, home, since}]
@@ -118,6 +120,10 @@ class TownState:
         """Found the town: the first clearing opens and the first tent goes up."""
         self.biome = biome_id
         self.chunks = set(START_CHUNKS)
+        # the town's calendar starts the day you claim the land: spring, day 1, year 1 (Kyle, 18 Dec 2026)
+        if getattr(self, "start_day", None) is None:
+            from world.town.works import now
+            self.start_day = int(now() // 24)
         self.rank_reached = max(self.rank_reached, 1)
         if not any(p["item"] == "first_tent" for p in self.placed):
             self.place("first_tent", *TENT_AT)
@@ -167,7 +173,7 @@ class TownState:
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
                 "errands": {k: dict(v) for k, v in self.errands.items()},
                 "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
-                "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week,
+                "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week, "start_day": self.start_day,
                 "merchant_sold": {k: dict(v) for k, v in (self.merchant_sold or {}).items()},
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
                 "season_day": self.season_day, "event_day": self.event_day, "raid": dict(self.raid) if self.raid else None,
@@ -206,6 +212,14 @@ class TownState:
         self.made_day = int(d.get("made_day", -1))
         self.festival = dict(d["festival"]) if d.get("festival") else None
         self.visitor_week = int(d.get("visitor_week", -1))
+        self.start_day = d.get("start_day")
+        if self.start_day is None and d.get("biome"):
+            # a town from before the calendar counted from its claiming starts its calendar now
+            try:
+                from world.town.works import now
+                self.start_day = int(now() // 24)
+            except Exception:                 # noqa: BLE001
+                self.start_day = 0
         self.merchant_sold = {k: dict(v) for k, v in (d.get("merchant_sold") or {}).items()}
         self.envoy_week = int(d.get("envoy_week", -1))
         self.envoy_day = int(d.get("envoy_day", -1))

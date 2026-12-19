@@ -13,14 +13,21 @@ TINT = {"spring": ((236, 252, 232), (0, 0, 0)), "summer": ((255, 248, 228), (0, 
         "autumn": ((255, 226, 196), (0, 0, 0)), "winter": ((222, 232, 252), (16, 20, 28))}
 
 
-def season(clock):
-    day = int(float(clock) // 24)
-    return NAMES[(day // LENGTH) % 4]
+def cal(day, state=None):
+    """The town's calendar day for a market day: 0 is the day the land was claimed, spring, day 1, year 1 (Kyle,
+    18 Dec 2026: "the count STARTS when you get your unclaimed land for the first time")."""
+    from world.town.state import get_town
+    t = state or get_town()
+    return max(0, int(day) - int(getattr(t, "start_day", 0) or 0))
 
 
-def first_day(clock):
+def season(clock, state=None):
+    return NAMES[(cal(float(clock) // 24, state) // LENGTH) % 4]
+
+
+def first_day(clock, state=None):
     """True on the first market day of a season."""
-    return int(float(clock) // 24) % LENGTH == 0
+    return cal(float(clock) // 24, state) % LENGTH == 0
 
 
 def plan(clock, state=None):
@@ -32,10 +39,10 @@ def plan(clock, state=None):
     day = int(float(clock) // 24)
     if not t.founded:
         return None
-    if first_day(clock) and getattr(t, "season_day", -1) != day:
+    if first_day(clock, t) and getattr(t, "season_day", -1) != day:
         t.season_day = day
         t.seasons_seen = int(getattr(t, "seasons_seen", 0) or 0) + 1
-    eid = events.on_day(day)
+    eid = events.on_day(cal(day, t))
     if eid is None or getattr(t, "event_day", -1) == day:
         return None
     t.event_day = day
@@ -44,5 +51,5 @@ def plan(clock, state=None):
     f = t.festival
     if f and f.get("rank") and f.get("day") in (None, day):
         return None
-    t.festival = {"event": eid, "season": season(clock), "day": day}
-    return events.text(eid, day)["welcome"]
+    t.festival = {"event": eid, "season": season(clock, t), "day": day}
+    return events.text(eid, cal(day, t))["welcome"]
