@@ -45742,6 +45742,40 @@
       "source": "sworn:stoyan_warlock"
     },
     {
+      "id": "keepsake_reto_priest",
+      "name": "Reto's Rescue Whistle",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "An orange rescue whistle on a cord, scratched and chewed at one end, worn on every callout for twenty years. Three blasts means somebody's coming, and he says it still works for you.",
+      "effect": {
+        "recruit_id": "reto_priest",
+        "from": "Reto Brunner"
+      },
+      "icon_id": "col_keepsake_reto",
+      "art": "col_keepsake_reto",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:reto_priest"
+    },
+    {
+      "id": "keepsake_edgars_cultist",
+      "name": "Edgars's Puck",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "An old black hockey puck, scuffed white at the edges, from Edgars's first game in the league. The back is signed by the whole team, on the bus home, in marker.",
+      "effect": {
+        "recruit_id": "edgars_cultist",
+        "from": "Edgars Kalnins"
+      },
+      "icon_id": "col_keepsake_edgars",
+      "art": "col_keepsake_edgars",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:edgars_cultist"
+    },
+    {
       "id": "keepsake_mural_shard",
       "name": "Mural Shard",
       "kind": "keepsake",

@@ -16859,3 +16859,208 @@ RECRUITS["stoyan_warlock"] = dict(
              topics={}),
     ],
 )
+
+
+RECRUITS["reto_priest"] = dict(
+    level=35,
+    ask=("Four of Steward Ingrid's fuel scouts are nine days overdue on the Frozen Cloud, and she's stopped saying their "
+         "names at the morning count. I'd like to go out for them. Will you ask Senna Rook where they were heading? She "
+         "walks the cloud, and she'll know which way a lost party drifts."),
+    after=("All four came home on their own feet, and they brought me the sound of a bell. Ftan came through whole, "
+           "people, the school and the painted houses and every child in Dominik's class, on an island north of the "
+           "cloud, and he's been ringing that school bell every evening so somebody would hear it, and somebody finally did."),
+    people=[],
+    fights={
+        "rq_reto_the_frozen_cloud": dict(
+            zone="The Stonefallen", sub="The Frozen Cloud", level=35, scales=True,
+            waves=[["Frozen-Cloud Skimmer", "Cloudbreath Wraith"],
+                   ["Winter Herald", "Frozen-Cloud Skimmer"],
+                   ["The Pale Skimmer"]],
+            intro=("Past the white path, where the frozen cloud goes grey and thin underfoot, Reto stops and holds up a "
+                   "hand, and everyone stops. He blows his whistle, three long blasts, and listens. From somewhere ahead, "
+                   "very faint, three blasts come back on something that isn't a whistle, a scout's horn. Between you "
+                   "and the sound, the skimmers rise off the cloud."),
+            between=["The skimmers go down into the grey, and Reto is already moving toward the horn, testing every step "
+                     "with the butt of his staff the way he'd probe a snowbridge.",
+                     "The cloud shudders, and something long and white comes up out of it, and Reto says one word in "
+                     "Swiss German that he later refuses to translate."],
+            won=("The four scouts are in a snow hole dug into the lee of a frozen drift, properly dug, with a cold trap and "
+                 "a vent, and Reto laughs out loud when he sees it. They're thin and frostbitten and alive, all four. "
+                 "The youngest grabs Reto's sleeve before he's finished checking her pulse and tells him the strangest "
+                 "thing. Every evening at dusk, from the far edge of the cloud, they've heard a little bell ringing to "
+                 "the north, like a school bell, and seen smoke from chimneys on painted houses."),
+            where="the far grey edge of the Frozen Cloud"),
+    },
+    quests=[
+        dict(id="rq_reto_overdue", title="Overdue", giver="kw_steward", turn_in="sf_cloud_walker",
+             zone="The Stonefallen",
+             desc=("Four of my fuel scouts went out across the Frozen Cloud nine days ago looking for a coal seam, and "
+                   "they haven't come back. I've stopped saying their names at the morning count, because it was starting "
+                   "to frighten the outer ring. Your rescuer heard me stop, and he came straight to my hall with his kit "
+                   "already packed. He won't go out blind, though, he says nobody should, and he's right. Go and find "
+                   "Senna Rook on the cloud and ask her which way they went."),
+             objectives=[{"type": "dialogue", "topics": ["the_scouts", "the_far_edge", "the_bell"]}],
+             accept=("Senna walks the Frozen Cloud for a living. Step where it's white, she'll tell you, and never where it's "
+                     "grey."),
+             done=("Tell your rescuer they went north, past the grey, and that the bell is real. I've heard it too, and "
+                   "I've never told anyone, because who'd believe a bell out here? If anyone can bring four people back "
+                   "across that cloud, it's a man who checks your bootlaces before he says hello."),
+             line=("He checked the straps on my pack while I was talking to him. Nobody's done that since my mother."),
+             topics={
+                 "the_scouts": T("Have you seen Ingrid's four fuel scouts?",
+                                 "Nine days ago, at dawn, going out along the white path with sledges and a horn. I told "
+                                 "them where the cloud thins and goes grey, and their leader thanked me and wrote it "
+                                 "down. They were careful, I'll give them that. Careful people still go missing out "
+                                 "here, because the cloud moves in the night."),
+                 "the_far_edge": T("Where would they have gone?",
+                                   "North, toward the far edge, where the old maps say there was a coal seam before the "
+                                   "Breath came down. The cloud goes grey and thin there, and the skimmers nest under it. "
+                                   "If they lost the white path in a storm, they'd dig in and wait, if they had any sense. "
+                                   "The ones with sense are usually the ones we find."),
+                 "the_bell": T("Is there anything else out there?",
+                               "There's a bell, and I've never told anyone because they'd say the cold got to me. Most "
+                               "evenings at dusk, from somewhere north of the far edge, a little bell rings, quick and "
+                               "bright, like a school bell. Some nights I've seen smoke in that direction too, from "
+                               "chimneys. Nobody lives north of the cloud, or nobody did."),
+             }),
+        dict(id="rq_reto_the_frozen_cloud", title="Three Long Blasts", giver="sf_cloud_walker", turn_in="kw_steward",
+             zone="The Stonefallen",
+             desc=("Your rescuer listened to everything I said without interrupting once, and then he asked me which "
+                   "parts of the grey hold a man's weight, which nobody has ever asked me. The scouts went north to the "
+                   "far edge, and the skimmers have been thick there all week. Take him out along the white path and "
+                   "past it, and keep the skimmers off him while he searches. He says he'll find them with a whistle, and "
+                   "I've decided to believe him. Bring all of them back, and him with them."),
+             objectives=[{"type": "fight", "target": "rq_reto_the_frozen_cloud", "count": 1,
+                          "label": "Search the far edge of the Frozen Cloud with Reto"}],
+             accept=("Follow the white path north until it runs out, and then follow him."),
+             done=("Four of them, all alive, all walking, on my hall's floor with their feet in buckets of warm water and "
+                   "your rescuer going from one to the next like a man counting his own children. Then the youngest told "
+                   "him about the bell, and he sat down on the floor very suddenly and didn't get up for a while. I've "
+                   "told Orrin to ready a skiff."),
+             line=("Three long blasts means somebody's coming. Stay on my rope, everybody, and listen for the answer."),
+             topics={}),
+        dict(id="rq_reto_chalandamarz", title="Chalandamarz", giver="kw_steward", turn_in="kw_skiffmaster",
+             zone="Kindlewatch",
+             desc=("Orrin's taking a sled-skiff north past the far edge of the cloud at first light, toward the bell and "
+                   "the chimney smoke, with my scouts to show him the way. Your rescuer wanted to go, and I said no, "
+                   "because if it isn't what he hopes, I'd rather he heard it standing on solid ground in Kindlewatch. "
+                   "He hasn't argued with me, which frightens me more than if he had. Go and stand with him at the skiff "
+                   "rails when Orrin comes back in. Whatever's on that skiff, he shouldn't meet it alone."),
+             objectives=[{"type": "explore", "target": "Kindlewatch", "near_npc": "kw_skiffmaster", "radius": 6,
+                          "count": 1, "label": "Wait with Reto at the sled-skiffs for Orrin's return"}],
+             accept=("Orrin's rails are by the gate. Your rescuer has been standing there since before dawn."),
+             done=("I brought back a letter in a language I can't read, a bag of nut tart, and eleven small children's "
+                   "drawings of a man hanging off a rope. A whole village, painted houses, a church, a school with its "
+                   "bell, sitting on an island north of the cloud as if it had always been there. The teacher met my skiff "
+                   "at the edge in a red scarf, and when I said the name Reto he had to sit down in the snow. Your "
+                   "rescuer read the letter twice, and then he laughed, and then he asked me when the next skiff goes."),
+             line=("At home on the first of March the children ring the winter out. I think somebody up north has been "
+                   "ringing it for me."),
+             topics={}),
+    ],
+)
+
+
+RECRUITS["edgars_cultist"] = dict(
+    level=36,
+    ask=("Matt Delgado says Owen Pryce saw lights in the barley the night the Breath came down, like headlights, low "
+         "down, two of them. Owen won't talk about it to me, because he can see what it would do to my face. Will you ask "
+         "him for me? I've been looking for headlights for two years, and now I'm frightened of finding them."),
+    after=("They're in the Rimefields, in the barley, in their seats, with their kit bags on their knees and the heater "
+           "still switched on, asleep in the cold. Young Torgun cut all their names on the kneeling statue on the Steps, "
+           "Coach Ivars at the top. I'm captain of the fuel runners now. Somebody has to bring the coffee."),
+    people=[],
+    fights={
+        "rq_edgars_the_team_bus": dict(
+            zone="The Stonefallen", sub="The Rimefields", level=36, scales=True,
+            waves=[["Furrow Shardling", "Icevein Crawler"],
+                   ["Terrace Ram", "Furrow Shardling"],
+                   ["The Barleywight"]],
+            intro=("Down in the lowest of the frozen terraces the barley stands in its rows, white with rime, every stalk "
+                   "still upright, and in the middle of it the rows have been pushed flat in a long straight line, as if "
+                   "something heavy rolled through and stopped. Edgars sees the line, and he stops walking. Then the "
+                   "shardlings come up out of the furrows between you and the end of it."),
+            between=["The shardlings shatter in the rows, and Edgars walks on along the flattened line without a word, "
+                     "one hand out in front of him as if he's feeling for the boards in the dark.",
+                     "Something rises out of the frozen barley in the shape of a man made of stalks and ice, and Edgars "
+                     "puts himself between it and the end of the line, and says, very quietly, not tonight."],
+            won=("At the end of the flattened line, half sunk in frozen barley, is an old coach with a team crest on its "
+                 "side, every window white with frost. The door is open a little. Inside, the team are in their seats "
+                 "with their kit bags on their knees, as if asleep, and the heater switch by the driver is still turned "
+                 "on. On the whiteboard propped behind the driver's seat, in Coach Ivars's handwriting, are the lines for "
+                 "the next game, and at the top, on the first defensive pair, it says KALNINS."),
+            where="the lowest of the frozen terraces on the Rimefields"),
+    },
+    quests=[
+        dict(id="rq_edgars_headlights", title="Headlights in the Barley", giver="sf_fuel_runner",
+             turn_in="sf_rime_farmer", zone="The Stonefallen",
+             desc=("Your big defenceman has walked the span beside my sledges every day for months, and the thieves won't "
+                   "come near him. Last week I told him a thing I shouldn't have, about the night the Breath came down. "
+                   "Owen Pryce saw lights in his barley that night, two of them, low and yellow, and they went out one at "
+                   "a time. Edgars went very quiet, and now he asks me about Owen every morning and never goes to see him. "
+                   "Go to the Rimefields and ask Owen what he saw, so one of us can tell Edgars the truth."),
+             objectives=[{"type": "dialogue", "topics": ["the_lights", "the_night_of_the_breath", "the_line_in_the_rows"]}],
+             accept=("Owen's out on the Rimefields with his frozen barley. He'll be polite, he's always polite, and then "
+                     "he'll tell you more than you asked."),
+             done=("I've known what it was for a long time, and I've never gone down to look. I'm a sheep farmer, not a "
+                   "brave man. Tell your defenceman I'll show him the way, if he wants it, and I'll walk the first part "
+                   "with him, and he can tell me to go home when he likes."),
+             line=("He guards my sledges like they're his own children. I'd like to give him something back, even if it's "
+                   "the worst thing."),
+             topics={
+                 "the_lights": T("What did you see in the barley that night?",
+                                 "Two lights, low down, yellow, side by side, the way a cart's lanterns would be if a "
+                                 "cart had lanterns that bright. They came out of nowhere in the lowest terrace, moving, "
+                                 "and then they stopped. I watched them from my door for an hour. Then the Breath came "
+                                 "down off Vorgrun, and they went out, one and then the other."),
+                 "the_night_of_the_breath": T("What happened that night?",
+                                              "The cold came down off the mountain in one breath, all at once, and "
+                                              "everything it touched froze where it stood. My barley froze in its rows "
+                                              "with the ears still on it. My dog froze at the gate, and I've never "
+                                              "forgiven myself for leaving him out. Anything out in the open that night "
+                                              "stayed exactly as it was."),
+                 "the_line_in_the_rows": T("Is there anything there now?",
+                                           "In the lowest terrace there's a long flat line through the barley where "
+                                           "something heavy rolled in and stopped. At the end of it there's a shape under the "
+                                           "rime, big as a cottage, with windows. I've never gone near it, and the "
+                                           "shardlings have made the furrows round it their own. I think you already know "
+                                           "what it is, and so does he."),
+             }),
+        dict(id="rq_edgars_the_team_bus", title="The Bus", giver="sf_rime_farmer", turn_in="sf_rime_farmer",
+             zone="The Stonefallen",
+             desc=("Your defenceman came out to my door at first light and stood there a long while without knocking. "
+                   "When I opened it, he asked me, very politely, if I'd show him the lowest terrace. The shardlings and "
+                   "worse have been thick in the furrows down there since the Breath, and there's a thing in the barley "
+                   "that walks. Take him down to the end of the line in the rows, and keep them off him, and let him go in "
+                   "alone if he wants to. Bring him back up to my door after, and I'll have the stove hot."),
+             objectives=[{"type": "fight", "target": "rq_edgars_the_team_bus", "count": 1,
+                          "label": "Go down to the lowest terrace on the Rimefields with Edgars"}],
+             accept=("Follow the flattened line in the rows. You won't miss it, and you won't forget it."),
+             done=("He came up out of the barley with a whiteboard under his arm and a frozen cardboard tray in his hand, "
+                   "and he sat at my stove a long while and told me every one of their names, and what position, and one "
+                   "story each. The coach had put him on the first pair for the next game, he said, and he'd never once "
+                   "made the first pair. He wants the names cut somewhere that'll last. Young Torgun on the Steps cuts "
+                   "stone."),
+             line=("Behind me, please, all the way to the end of the line. Whatever's down there, I see it first."),
+             topics={}),
+        dict(id="rq_edgars_the_kneeling_one", title="The Kneeling One", giver="sf_rime_farmer",
+             turn_in="sf_step_mason", zone="The Stonefallen",
+             desc=("Young Torgun on the Giants' Steps once told me his grandfather's grandfather carved the kneeling "
+                   "statue with the broken hand, and that the elders say the statues are praying. He wanted to know who "
+                   "to, because it isn't working. Your defenceman has asked him to cut fourteen names into the stone at "
+                   "the kneeling one's feet, a coach, a driver and a team, and Torgun said yes before he'd finished "
+                   "asking. Go up to the Steps and stand with them while it's done. Somebody should see the names go "
+                   "into the stone."),
+             objectives=[{"type": "explore", "target": "The Stonefallen", "near_npc": "sf_step_mason", "radius": 6,
+                          "count": 1, "label": "Stand with Edgars and Young Torgun at the kneeling statue"}],
+             accept=("The Steps are north of the span, among the giants. Torgun will be there with his chisel already."),
+             done=("Fourteen names, in his letters, which I don't know, so he wrote each one on the snow and I copied it, "
+                   "slow and deep, so the cold can't take them. Ivars at the top, because he said the coach goes first. "
+                   "When I finished, the big one put a cardboard tray at the statue's knee with a coffee cup in every hole, "
+                   "empty, and said something in his tongue to each name. I think the kneeling one is praying for them "
+                   "now. I think that's who it was waiting for."),
+             line=("Coach first, then the line-up, in order. Martins would make a joke about my spelling, so I'm checking "
+                   "it twice."),
+             topics={}),
+    ],
+)

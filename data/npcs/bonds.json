@@ -2442,6 +2442,95 @@
         "mail_see_me": "I don't want to say this on paper. Come to Freewind Post, sit with me, drink some tea, and we'll talk."
       }
     },
+    "edgars_cultist": {
+      "home": "The Stonefallen",
+      "dials": {
+        "warmth": 1.2,
+        "nerve": 1.6,
+        "pride": 1.0,
+        "restless": 0.8
+      },
+      "likes": [
+        "dungeon",
+        "boss"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "wipe"
+      ],
+      "stages": {
+        "stranger": "Cau, and stand behind me on the span, please, because the coal thieves throw things. My name's Edgars.",
+        "acquaintance": "Riga, in Latvia. Twelve seasons I played defence in the Latvian league, and in the daytime I drove a forklift at the port, because the hockey didn't pay.",
+        "companion": "That night the team bus stopped at a petrol station outside Jelgava, on the way home from an away game, and I got off to buy coffee for everybody. I was holding twelve coffees in a cardboard tray when the light came. I came through on the Hollow Stair with the tray, and no bus.",
+        "friend": "The bus came through somewhere, with the whole team on it, I know it in my stomach. Martins, Karlis, little Janis who was nineteen. I look at every road on these islands for headlights, and there are no roads.",
+        "sworn": "A defenceman's job is simple. Nobody gets to the net, and you're the last man back when everybody else goes forward. I'm your last man back now, always."
+      },
+      "moments": [
+        {
+          "id": "the_tray",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning a battered cardboard coffee tray over in his big hands, the kind with twelve holes, soft and grey with damp.",
+          "options": [
+            {
+              "text": "Is that from the petrol station?",
+              "trust": 12,
+              "reply": "Twelve coffees, for the line and Coach Ivars. I drank three of them on the Hollow Stair that first night, because I was cold, and I've felt bad about it ever since. The other nine froze."
+            },
+            {
+              "text": "Why keep a cardboard tray?",
+              "trust": 0,
+              "reply": "Because I promised them coffee, and I still owe it. You keep what you owe."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already on his feet, standing in front of the rest of you, arms out, as if something might still come.",
+          "line": "Stay down behind me for a moment. I'm the wall, it's what I'm for.",
+          "options": [
+            {
+              "text": "It's over, Edgars.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Labi, then I'll sit down, slowly, and somebody can tell me which part of me is bleeding."
+            },
+            {
+              "text": "You can't block everything.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "No, but I can block most things, and the rest I apologise for after."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same rink, same drills, every day. My legs want a real game.",
+        "leaving_good": "Good game, everybody, and nobody went to hospital. I'm going back to the span to watch the sledges.",
+        "leaving_bored": "Skating circles isn't hockey, it's practice. Come and get me on the span when there's a match.",
+        "after_wipe": "Behind me, everybody, and nobody moves until we know it's finished.",
+        "wipe_warning": "Two goals against already. When Coach Ivars saw that, he changed the lines, and he was right.",
+        "wipe_leave": "No, that's enough, I'm going back to the span. Three goals against in the same period is a beating, not bad luck.",
+        "zone_warning": "This team is out of our league. We go home and train first.",
+        "zone_leave": "I'm going back to the span, where the cold is only cold. Come with me.",
+        "gear_refuse": "Paldies, but no. This armour fits like my old pads, and you don't change pads in the middle of a season.",
+        "gear_taken": "Go on, take it. I played a whole final with a broken finger and no glove on that hand.",
+        "gear_short": "This is a fan's jersey, not armour. Find me something a puck would bounce off.",
+        "gear_upgrade": "Now that's good kit. A slapshot would bounce right off this.",
+        "back": "Cau, you're back. I stood in the gate until the cold got into my boots, looking for you.",
+        "send_word": "Edgars has sent word from the Stonefallen. The fuel sledges got through all week, and he's ready to go.",
+        "walkout_talk": "I left the ice before the last whistle, and a defenceman doesn't do that. Sit, and I'll explain.",
+        "neglect": "I waited so long I've guarded every sledge across the span twice. Matt Delgado says he'll marry me if I stay.",
+        "asked_to_stay": "One more day, then. After that the sledges need me on the span.",
+        "on_break": "Edgars is out on the span in the Stonefallen, guarding Fuel Runner Matt Delgado's sledges from the coal thieves. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came on the sled-skiff, frozen stiff, and I thawed it on the furnace to read it. I'll be in {town} in a few days.",
+        "mail_later": "Not this week, the coal thieves are bold and Matt's sledges need me. Ask again soon, please.",
+        "mail_see_me": "That's a thing to say across a table, not on paper. Come to the span, and I'll listen.",
+        "quest_abandoned": "We leave the ice in the second period? Nobody wins a game from the dressing room."
+      }
+    },
     "einar_tinker": {
       "home": "The Cauldron",
       "dials": {
@@ -9156,6 +9245,95 @@
         "mail_yes": "Your letter made me grin. I'll run over to {town} and meet you at the inn, faster than the skiffs.",
         "mail_later": "I'm running messages between the islands all week. Give me a few days.",
         "mail_see_me": "I don't do long letters. Come to Halcyon Rest and we'll talk on the edge."
+      }
+    },
+    "reto_priest": {
+      "home": "Kindlewatch",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 1.5,
+        "pride": 0.9,
+        "restless": 0.8
+      },
+      "likes": [
+        "dungeon",
+        "quest"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "wipe"
+      ],
+      "stages": {
+        "stranger": "Allegra, and welcome in from the cold. Reto Brunner, rescue, and before you go out past the braziers you tell me where you're going.",
+        "acquaintance": "Scuol, in the Lower Engadine, in the Swiss Alps. Twenty winters I hung off the end of a helicopter's cable and brought people down off mountains.",
+        "companion": "That morning I was forty metres under the helicopter on the cable, over a crevasse on the Silvretta, with a climber clipped to my harness. The light came, and the cable above me simply ended, and we dropped into the snow at the top of the Hollow Stair.",
+        "friend": "My husband Dominik was in his classroom in Ftan, teaching eleven small children to write in Romansh. I've pulled four hundred people off mountains, and I can't find one schoolteacher.",
+        "sworn": "On the mountain there's one rule that matters, and it's simple. Nobody gets left up there, nobody, ever. You're on my rope now, and that's not something I let go of."
+      },
+      "moments": [
+        {
+          "id": "the_buckles",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's going round the camp in the dark with a lantern, checking the buckles on everyone's packs and pulling each strap a little tighter.",
+          "options": [
+            {
+              "text": "Why do you check everyone's straps?",
+              "trust": 12,
+              "reply": "Because a loose strap is how a pack goes over an edge, and then the person goes after the pack. Twenty winters, and I've never once stopped doing it. Dominik says I check his scarf like a harness."
+            },
+            {
+              "text": "I can do my own buckles.",
+              "trust": 0,
+              "reply": "I'm sure you can. Humour me anyway, it's how I sleep."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already on his knees beside the nearest of you, two fingers at your throat, counting under his breath in Romansh.",
+          "line": "The scene's safe now. Nobody stands until I've checked them, and I'll be quick about it.",
+          "options": [
+            {
+              "text": "I'm fine, Reto.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Everybody's fine until I've looked, that's the rule. There, your pulse is good and your pupils match. Up you get, slowly."
+            },
+            {
+              "text": "Check yourself first.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "The rescuer checks himself last, that's the job. I'll get to me eventually, probably."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked this same ground so often I could draw it from memory. There are people out there who need finding.",
+        "leaving_good": "Good work, people, and everyone's off the mountain in one piece. I'm going back to Isolde's door for a few days.",
+        "leaving_bored": "Walking in circles in the cold is how tourists get frostbite. Come and get me at the infirmary when there's real work.",
+        "after_wipe": "Nobody stands until I've checked them. Pulse, breathing, then we talk about what happened.",
+        "wipe_warning": "Twice we've gone down. On the mountain, after the second slip you rope up properly or you turn back.",
+        "wipe_leave": "No, I'm turning back to Kindlewatch. A third avalanche on the same slope isn't bad luck, it's a decision.",
+        "zone_warning": "This slope is beyond us today. Turn round now, while it's still a choice.",
+        "zone_leave": "I'm heading back to the furnace while I can still feel my fingers, and you should come too.",
+        "gear_refuse": "Merci vielmal, but no. This coat has been through two winters with me, and I know every pocket of it.",
+        "gear_taken": "Take it, it's fine. I've stood on a summit ridge in January in less, and I lived to complain about it.",
+        "gear_short": "This is a ski tourist's jacket, not a rescuer's. Find me something that'll stand up to a night outside.",
+        "gear_upgrade": "Now that's proper kit. Whoever made this has slept outside in winter.",
+        "back": "Allegra, you're back, and you've got all your fingers. I kept a lamp in the window for you.",
+        "send_word": "Reto has sent word from Kindlewatch. Everyone who went out this week came back in, and he's ready to go.",
+        "walkout_talk": "I walked away from the team, and a rescuer never does that. Sit down by the stove, and I'll explain.",
+        "neglect": "I've waited so long I've brought in half the outer ring with frostbite. Isolde's started giving me my own bed.",
+        "asked_to_stay": "One more day, then. After that Isolde needs me before the next storm comes down.",
+        "on_break": "Reto is working out of Mender Isolde Varrow's infirmary in Kindlewatch, bringing people in out of the cold. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came on the sled-skiff and I read it by the furnace. I'll be in {town} in a few days, with my kit.",
+        "mail_later": "Not this week, the cold's taking people faster than we can bring them in. Ask me again soon.",
+        "mail_see_me": "That's a conversation for a warm room and a face, not for paper. Come to Kindlewatch, I'll make hot chocolate.",
+        "quest_abandoned": "We turn back halfway? Sometimes that's right, but if there's somebody at the top, we don't."
       }
     },
     "rhodri_knight": {

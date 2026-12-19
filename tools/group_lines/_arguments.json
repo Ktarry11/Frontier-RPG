@@ -8130,5 +8130,133 @@
     "Then we eat dinner here, all of us alive. {player}, say which, and keep him away from it till you do."
    ]
   ]
+ },
+ {
+  "id": "turnaround_time",
+  "between": [
+   "reto_priest",
+   "wyatt_ranger"
+  ],
+  "asker": "wyatt_ranger",
+  "stakes": "medium",
+  "sides": {
+   "reto_priest": "the turnaround time has passed, so we go down now, summit or not",
+   "wyatt_ranger": "it's twenty minutes to the top, so we send it and run down after"
+  },
+  "third": "They push for ten minutes to the shoulder, look at the far side, and turn round there, and Wyatt calls it the summit.",
+  "lines": [
+   [
+    "wyatt_ranger",
+    "Dude, it's right there, twenty minutes, maybe thirty. We top out, take the picture, and run down before the weather even thinks about it."
+   ],
+   [
+    "reto_priest",
+    "Wyatt, it's half past two, and we said two. I've carried down a lot of people who were twenty minutes from the top."
+   ],
+   [
+    "wyatt_ranger",
+    "Sure, and I've topped out a hundred towers late and here I am, mostly in one piece."
+   ],
+   [
+    "reto_priest",
+    "Mostly is the word on the rescue report. {player}, you decide, up or down, and decide it now."
+   ]
+  ]
+ },
+ {
+  "id": "scoop_or_stay",
+  "between": [
+   "reto_priest",
+   "skye_pyromancer"
+  ],
+  "asker": "skye_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "reto_priest": "stabilise them here, properly, before anybody moves them",
+   "skye_pyromancer": "grab them and run, because the fire front's coming and here won't exist in ten minutes"
+  },
+  "third": "Reto packs the wound in ninety seconds flat while Skye clears the way out, and they carry them together.",
+  "lines": [
+   [
+    "skye_pyromancer",
+    "Right, mate, the front's turning and this whole gully's going up. We grab them now and fix them on the hill."
+   ],
+   [
+    "reto_priest",
+    "If we move them with that leg like this, Skye, we lose them on the way. Two minutes to splint it, and then we go."
+   ],
+   [
+    "skye_pyromancer",
+    "Two minutes is a long time when the wind changes. I've watched a fire eat a paddock in less."
+   ],
+   [
+    "reto_priest",
+    "And I've watched people bleed out on a stretcher in less. {player}, it's your call, and it's a hard one."
+   ]
+  ]
+ },
+ {
+  "id": "screened",
+  "between": [
+   "edgars_cultist",
+   "hugo_guardian"
+  ],
+  "asker": "hugo_guardian",
+  "stakes": "low",
+  "sides": {
+   "edgars_cultist": "the goalie should have had that, it came straight at him",
+   "hugo_guardian": "the big defenceman was standing right in front of him, so he never saw it"
+  },
+  "third": "They agree the shooter got lucky and nobody's buying the other one a drink.",
+  "lines": [
+   [
+    "hugo_guardian",
+    "Edgars, my friend, I love you, but you were standing right in front of me like a wardrobe. I didn't see that one until it was behind me."
+   ],
+   [
+    "edgars_cultist",
+    "Hugo, it came straight at you, chest high, slow. My mother could have caught it in her handbag."
+   ],
+   [
+    "hugo_guardian",
+    "Your mother isn't in goal, and you're not made of glass. Tell him, {player}, it was a screen."
+   ],
+   [
+    "edgars_cultist",
+    "It was a save you didn't make. {player}, be honest, whose goal was that?"
+   ]
+  ]
+ },
+ {
+  "id": "whose_sauna",
+  "between": [
+   "edgars_cultist",
+   "eino_barbarian"
+  ],
+  "asker": "edgars_cultist",
+  "stakes": "low",
+  "sides": {
+   "edgars_cultist": "a proper pirts has birch and oak whisks, herbs on the stones, and somebody beating you with leaves",
+   "eino_barbarian": "a proper sauna has heat, silence, a lake, and nobody touching you"
+  },
+  "third": "Eino builds it, Edgars brings the whisks, and nobody says a word inside, which they both call winning.",
+  "lines": [
+   [
+    "edgars_cultist",
+    "Eino, when we build the sauna here, I'm making birch whisks, and I'll do your back properly, the Latvian way, with herbs."
+   ],
+   [
+    "eino_barbarian",
+    "No whisks, and no talking. Heat, sit, sweat, lake, that's all."
+   ],
+   [
+    "edgars_cultist",
+    "Without the whisks it's only a hot shed, Eino. My grandmother would be ashamed of you."
+   ],
+   [
+    "eino_barbarian",
+    "Your grandmother can beat herself with leaves. {player}, decide, before he picks the branches."
+   ]
+  ]
  }
 ]
