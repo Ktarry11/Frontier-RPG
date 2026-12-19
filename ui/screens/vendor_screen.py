@@ -94,6 +94,18 @@ class VendorScreen(BaseScreen):
         if self.tabbed:
             self.BUY_FILTERS = [("all", "All")] + [tuple(t) for t in vendor.tabs]
             self.buy_filter = self.BUY_FILTERS[1][0]
+        # A GEAR SHOP'S SHELF (world/shops.py, Kyle 19 Dec 2026: "weapons, armor, bower, rare vendors"): weapons,
+        # armour and jewellery each get a tab, and everything else they keep sits under Other
+        from world import shops as _shops
+        self.shop_type = _shops.shop_type(vendor)
+        self.gear_shop = not self.tabbed and _shops.is_gear_shop(vendor)
+        if self.gear_shop:
+            self.BUY_FILTERS = [("all", "All"), ("weapons", "Weapons"), ("armour", "Armour"),
+                                ("jewellery", "Jewellery"), ("other", "Other"), ("buyback", "Buyback")]
+        #: under the vendor panel of any shop that sells gear: only what someone in the party can use, and the order
+        self.gear_controls = not self.tabbed and bool(getattr(vendor, "sells_gear", False))
+        self.usable_only = False
+        self.sort_by = "level"
         lines = getattr(vendor, "lines", None)
         self.line = lines[0][0] if lines else None
         self.icon_ui_helper = getattr(state_manager, "icon_ui_helper", None)
@@ -248,6 +260,16 @@ class VendorScreen(BaseScreen):
     def _vendor_category(self, item):
         if self.tabbed:
             return self._tab_of(item)
+        if getattr(self, "gear_shop", False):
+            if not self._is_gear(item) or getattr(item, "recipe_id", None) or getattr(item, "slot", None) == "bag":
+                return "other"
+            slot = getattr(item, "slot", None)
+            if slot in ("neck", "ring", "trinket"):
+                return "jewellery"
+            if slot in ("main_hand", "ranged") or (slot == "off_hand" and getattr(item, "weapon_type", None)
+                                                   not in ("shield", None)):
+                return "weapons"
+            return "armour"
         if getattr(item, "recipe_id", None) or getattr(item, "slot", None) == "recipe":
             return "recipes"
         if self._is_material(item):
@@ -273,9 +295,99 @@ class VendorScreen(BaseScreen):
             # A SHELF WITH LINES (the Frontier Quartermasters': Heroic, then Frontier): the open line first
             by_line = getattr(self.vendor, "line_by_id", {}) or {}
             stock = [i for i in stock if by_line.get(getattr(i, "_sells_id", None)) == line]
-        if self.buy_filter == "all":
-            return stock
-        return [i for i in stock if self._vendor_category(i) == self.buy_filter]
+        if self.buy_filter != "all":
+            stock = [i for i in stock if self._vendor_category(i) == self.buy_filter]
+        if getattr(self, "gear_controls", False):
+            stock = self._order_gear(stock)
+        return stock
+
+    # ------------------------------------------------------------------ gear on the shelf
+    def _is_shelf_gear(self, item):
+        return self._is_gear(item) and not getattr(item, "recipe_id", None) and getattr(item, "slot", None) != "bag"
+
+    def _order_gear(self, stock):
+        """Supplies first as they were, then the gear: the shop's own piece on top, then by level or by price.
+        With "party can use" on, gear nobody in the party can wear drops out."""
+        rest = [i for i in stock if not self._is_shelf_gear(i)]
+        gear = [i for i in stock if self._is_shelf_gear(i)]
+        if self.usable_only:
+            gear = [i for i in gear if self._who_wants(i)[0]]
+        if self.sort_by == "price":
+            key = lambda g: (not getattr(g, "_shop_unique", False), self._unit_price(g), g.name)
+        else:
+            key = lambda g: (not getattr(g, "_shop_unique", False), getattr(g, "required_level", 0) or 0,
+                             getattr(g, "item_level", 0) or 0, g.name)
+        return rest + sorted(gear, key=key)
+
+    def _party_members(self):
+        party = self.state_manager.get_party()
+        members = list(getattr(party, "members", None) or [self.state_manager.player])
+        return [m for m in members if getattr(m, "equipment", None) is not None]
+
+    def _who_wants(self, item):
+        """([members who can wear it], [(member, item levels better than what they wear there)]), cached per frame.
+
+        Better means a higher item level than the weakest piece they have in that slot (or an empty slot), on gear
+        whose stats are cut for their class. A sword of intellect isn't an upgrade for a warrior however high it is."""
+        cache = self.__dict__.setdefault("_want_cache", {})
+        key = id(item)
+        if key in cache:
+            return cache[key]
+        users, ups = [], []
+        if self._is_shelf_gear(item):
+            from entities.proficiency import can_equip
+            from entities.equipment import PAIRED_SLOTS
+            tmpl = getattr(item, "stat_template", None)
+            class_map = self.loot_generator.stat_templates.get("class_stat_template_map", {})
+            for m in self._party_members():
+                try:
+                    if getattr(m, "recruit_id", None) == "asher_coleman":
+                        continue
+                    eq = m.equipment
+                    if not eq.has_slot_for(item):
+                        continue
+                    ok, _why = can_equip(m, item)
+                    if not ok:
+                        continue
+                    users.append(m)
+                    if tmpl and class_map.get(m.char_class) and tmpl != class_map.get(m.char_class):
+                        continue
+                    slot = m.auto_equip_slot(item) or getattr(item, "slot", None)
+                    slots = PAIRED_SLOTS.get(getattr(item, "slot", None)) or [slot]
+                    worn = [eq.get_equipped(sl) for sl in slots]
+                    have = min((getattr(w, "item_level", 0) or 0) if w is not None else 0 for w in worn)
+                    gain = (getattr(item, "item_level", 0) or 0) - have
+                    if gain > 0 and (getattr(item, "required_level", 0) or 0) <= m.level:
+                        ups.append((m, gain))
+                except Exception:                                    # noqa: BLE001
+                    continue
+        ups.sort(key=lambda t: -t[1])
+        cache[key] = (users, ups)
+        return cache[key]
+
+    def _controls_rects(self):
+        """The usable box and the sort switch, under the vendor panel."""
+        y = self.PANEL_Y + self.PANEL_HEIGHT + 12
+        box = pygame.Rect(self.VENDOR_PANEL_X, y, 20, 20)
+        sort = pygame.Rect(self.VENDOR_PANEL_X + 230, y - 4, 160, 28)
+        return box, sort
+
+    def _draw_controls(self, screen):
+        if not getattr(self, "gear_controls", False) or self.buy_filter == "buyback":
+            return
+        box, sort = self._controls_rects()
+        on = self.usable_only
+        pygame.draw.rect(screen, (28, 28, 36), box)
+        pygame.draw.rect(screen, COLOR_GOLD if on else (150, 150, 160), box, 2)
+        if on:
+            pygame.draw.line(screen, COLOR_GOLD, (box.x + 4, box.centery), (box.x + 9, box.bottom - 5), 3)
+            pygame.draw.line(screen, COLOR_GOLD, (box.x + 9, box.bottom - 5), (box.right - 4, box.y + 4), 3)
+        self.renderer.draw_text(screen, "Party can use", (box.right + 10, box.y - 1), size="small",
+                                color=COLOR_GOLD if on else (170, 170, 180))
+        pygame.draw.rect(screen, (26, 26, 33), sort, border_radius=14)
+        pygame.draw.rect(screen, (110, 100, 70), sort, 1, border_radius=14)
+        self.renderer.draw_text(screen, f"Sort: {'price' if self.sort_by == 'price' else 'level'}",
+                                (sort.x + 14, sort.y + 5), size="small", color=(210, 200, 170))
 
     def _line_rects(self):
         """key -> rect for a lined shelf's switch, under the vendor panel."""
@@ -849,6 +961,33 @@ class VendorScreen(BaseScreen):
 
         elif event.type == pygame.MOUSEBUTTONDOWN:
             pos = event.pos
+            if getattr(event, "button", 1) in (4, 5):
+                return
+            if getattr(self, "gear_controls", False) and self.buy_filter != "buyback":
+                box, sort = self._controls_rects()
+                if box.inflate(150, 6).move(75, 0).collidepoint(pos) and not sort.collidepoint(pos):
+                    self.usable_only = not self.usable_only
+                    self.scroll_vendor = 0
+                    return
+                if sort.collidepoint(pos):
+                    self.sort_by = "price" if self.sort_by == "level" else "level"
+                    self.scroll_vendor = 0
+                    return
+            if getattr(event, "button", 1) == 3 and self.buy_filter != "buyback":
+                # RIGHT-CLICK BUYS, the way WoW's shops do: one, or with Shift a stack of twenty (as many as are left)
+                for i, item in enumerate(self._vendor_list()[self.scroll_vendor:self.scroll_vendor + self.VISIBLE_ROWS]):
+                    if self._row_rect(self.VENDOR_PANEL_X, i).collidepoint(pos):
+                        self.selected_vendor_item = item
+                        self.selected_player_item = None
+                        want = 1
+                        if pygame.key.get_mods() & pygame.KMOD_SHIFT and self._stackable(item):
+                            left = self._stock_left(item)
+                            want = 20 if left is None else max(1, min(20, left))
+                        self.buy_qty = 1
+                        self._set_buy_qty(want)
+                        self._buy_item()
+                        return
+                return
 
             for key, rect in self._filter_tab_rects().items():
                 if rect.collidepoint(pos):
@@ -943,7 +1082,9 @@ class VendorScreen(BaseScreen):
         return _bd.shop_for(zone_key(str(getattr(self.vendor, "zone", "") or "")))
 
     def render(self, screen):
+        self._want_cache = {}
         _bd.fill(screen, self._backdrop_key(), (18, 18, 26))
+        self._draw_type_badge(screen)
 
         self.renderer.draw_text(screen, self.vendor.name, (SCREEN_WIDTH // 2 - 100, 20),
                                 size="large", color=COLOR_GOLD)
@@ -994,6 +1135,7 @@ class VendorScreen(BaseScreen):
             self._draw_panel_header(screen, self.VENDOR_PANEL_X, "Vendor Stock")
         self._draw_buy_tabs(screen)
         self._draw_line_switch(screen)
+        self._draw_controls(screen)
         shown = self._vendor_list()
         row_mode = "buyback" if self.buy_filter == "buyback" else "buy"
         for i, item in enumerate(shown[self.scroll_vendor:self.scroll_vendor + self.VISIBLE_ROWS]):
@@ -1101,6 +1243,34 @@ class VendorScreen(BaseScreen):
             self._render_tooltip(screen, self.selected_player_item, "sell")
 
     # ------------------------------------------------------------------ helpers
+
+    #: a shop type's colour: the badge under the name and the rule down the panel
+    TYPE_COLOUR = {"weaponsmith": (205, 120, 85), "armourer": (150, 165, 190), "smithy": (190, 140, 95),
+                   "bowyer": (150, 185, 110), "outfitter": (190, 150, 205), "leatherworker": (185, 140, 95),
+                   "jeweller": (120, 200, 210), "enchanter": (160, 130, 230), "exotic": (230, 185, 90),
+                   "pedlar": (215, 175, 120), "apothecary": (130, 200, 140), "provisioner": (215, 180, 120),
+                   "innkeeper": (215, 170, 110), "trade": (180, 175, 150), "general": (175, 175, 185)}
+
+    def _draw_type_badge(self, screen):
+        """What kind of shop this is, a chip at the top left, and today's own piece when it's in."""
+        from world import shops as _shops
+        label = _shops.label(self.vendor) if hasattr(_shops, "label") else None
+        if not label or self.tabbed:
+            return
+        col = self.TYPE_COLOUR.get(self.shop_type, (175, 175, 185))
+        font = self.renderer._get_font("small")
+        w = font.size(label)[0] + 24
+        chip = pygame.Rect(self.VENDOR_PANEL_X, 18, w, 24)
+        pygame.draw.rect(screen, (22, 20, 18), chip, border_radius=12)
+        pygame.draw.rect(screen, col, chip, 1, border_radius=12)
+        self.renderer.draw_text(screen, label, (chip.x + 12, chip.y + 3), size="small", color=col)
+        special = next((i for i in self.vendor_inventory if getattr(i, "_shop_unique", False)
+                        and self._stock_left(i) != 0), None)
+        if special is not None:
+            text = f"In today: {special.name}"
+            if chip.right + 12 + font.size(text)[0] < SCREEN_WIDTH // 2 - 110:
+                self.renderer.draw_text(screen, text, (chip.right + 12, chip.y + 3), size="small",
+                                        color=(110, 160, 235))
 
     def _draw_panel_header(self, screen, x, label):
         panel_rect = pygame.Rect(x, self.PANEL_Y, self.PANEL_WIDTH, self.PANEL_HEIGHT)
@@ -1221,7 +1391,7 @@ class VendorScreen(BaseScreen):
             name_color = COLOR_WHITE
 
         text_x = rect.x + 10
-        if self.tabbed and mode == "buy" and (is_gear or getattr(item, "icon_id", None)):
+        if mode == "buy" and (is_gear or is_mat or getattr(item, "icon_id", None)):
             # the piece's own picture at the left of the row, in its rarity's colour (and every other thing's on a
             # shelf that tabs more than gear: the Waymark shelf's goods, kits and the Codex, 3 Dec 2026)
             box = pygame.Rect(rect.x + 4, rect.y + 3, rect.height - 6, rect.height - 6)
@@ -1266,8 +1436,10 @@ class VendorScreen(BaseScreen):
         shown = item.name
         left = self._stock_left(item) if mode == "buy" else None
         if left is not None:
-            # a travelling merchant's wagon: so many left, and none means sold out
-            shown = f"{item.name} ({left})" if left else f"{item.name} (sold out)"
+            # a travelling merchant's wagon: so many left, and none means sold out. A shop's one-of-a-kind gear
+            # only says so once it's gone: "(1)" on every row of a weaponsmith's shelf was noise.
+            one_off = self._is_shelf_gear(item) and left == 1 and self._is_gear(item)
+            shown = item.name if one_off else f"{item.name} ({left})" if left else f"{item.name} (sold out)"
             if not left:
                 name_color = tuple(int(c * 0.5) for c in name_color[:3])
         self.renderer.draw_text(screen, shown, (text_x, rect.y + 6),
@@ -1308,8 +1480,20 @@ class VendorScreen(BaseScreen):
             if art is not None:
                 screen.blit(art, (rect.right - 28, rect.y + 4))
         else:
+            pcol = COLOR_GOLD
+            if mode == "buy":
+                # the day's price: a touch green when it's cheap today, a touch red when it's dear
+                from world import shops as _shops
+                word = _shops.drift_word(self.vendor, item)
+                pcol = (150, 215, 120) if word == "cheap today" else (230, 140, 90) if word == "dear today" else COLOR_GOLD
             self.renderer.draw_text(screen, price_text, (rect.right - 140, rect.y + 6),
-                                    size="small", color=COLOR_GOLD)
+                                    size="small", color=pcol)
+        if mode == "buy" and getattr(self, "gear_controls", False) and self._is_shelf_gear(item):
+            users, ups = self._who_wants(item)
+            if ups:
+                # an upgrade for someone: a green arrow left of the price
+                cx, cy = rect.right - 156, rect.y + 14
+                pygame.draw.polygon(screen, (110, 220, 110), [(cx, cy - 7), (cx - 7, cy + 5), (cx + 7, cy + 5)])
 
         if is_gear:
             from world.upgrade_manager import upgrade_tag
@@ -1328,9 +1512,15 @@ class VendorScreen(BaseScreen):
                 # slot and item level, nothing more (Kyle, 4 Dec 2026: "We don't need all the extra nonsense text
                 # after items about who drops it")
                 slot_label = f"{slot_label}  ·  item level {item.item_level}"
-            self.renderer.draw_text(screen, slot_label, (text_x, rect.y + 24),
-                                    size="small", color=(205, 180, 110) if self.tabbed and getattr(
-                                        item, "item_level", 0) >= 68 else (160, 160, 170))
+            sub_col = (205, 180, 110) if self.tabbed and getattr(item, "item_level", 0) >= 68 else (160, 160, 170)
+            if mode == "buy" and getattr(self, "gear_controls", False) and self._is_shelf_gear(item):
+                if getattr(item, "_shop_unique", False):
+                    slot_label = f"{slot_label}  ·  only sold here"
+                    sub_col = (110, 160, 235)
+                if not self._who_wants(item)[0]:
+                    slot_label = f"{slot_label}  ·  no one can use"
+                    sub_col = (215, 95, 85)
+            self.renderer.draw_text(screen, slot_label, (text_x, rect.y + 24), size="small", color=sub_col)
         elif is_mat:
             # Show the profession tag as a sub-label (e.g. "Alchemy · Reagent")
             prof = item.profession.replace("_", " ").title()
@@ -1423,9 +1613,24 @@ class VendorScreen(BaseScreen):
             if getattr(item, "description", ""):
                 lines.append(item.description)
 
+        if mode == "buy" and is_gear and getattr(self, "gear_controls", False) and self._is_shelf_gear(item):
+            users, ups = self._who_wants(item)
+            if getattr(item, "flavor_text", "") and getattr(item, "_shop_unique", False):
+                lines.append((item.flavor_text, (110, 160, 235)))
+            for m, gain in ups[:3]:
+                lines.append((f"Upgrade for {m.name} (+{gain} item level)", (120, 220, 120)))
+            if not users:
+                lines.append(("Nobody in your party can use this.", (230, 95, 85)))
+            elif not ups:
+                lines.append((f"{', '.join(m.name for m in users[:3])} can wear it.", (170, 170, 180)))
         if mode == "buy":
             price = self._unit_price(item)
             lines.append(f"Price: {self._fmt(price)}")
+            if not self._barter():
+                from world import shops as _shops
+                word = _shops.drift_word(self.vendor, item)
+                if word:
+                    lines.append((f"It's {word}.", (150, 215, 120) if word == "cheap today" else (230, 140, 90)))
         elif mode == "buyback":
             qty = getattr(item, "quantity", None) or 1
             entry = next((e for e in self._buyback() if e["item"] is item), None)
