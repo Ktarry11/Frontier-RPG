@@ -458,7 +458,12 @@ def main():
         for r in row.get("route") or []:
             taken.setdefault(zone_key(r[0]), set()).add((r[1], r[2]))
 
-    CLUMP_CAP = 6        # tools/qa_townsfolk.py: no more than six people in any 8x8 patch
+    # SPREAD THEM OUT (Kyle, 19 Dec 2026: "Don't clump up npcs that much, like Crossroads etc. You keep clumping."):
+    # a new shopkeeper stands at least SPACING tiles from anyone, and no 8x8 patch round them holds more than
+    # CLUMP_CAP people (qa_townsfolk's hard cap is six; this keeps well under it). The search reaches across the
+    # town for open ground before it settles for the nearest tile.
+    CLUMP_CAP = 4
+    SPACING = 6
 
     def crowded(zk, nx, ny):
         P = list(taken.get(zk, set())) + [(nx, ny)]
@@ -469,13 +474,17 @@ def main():
         return False
 
     def spot(zk, x, y):
+        """Six tiles from anyone if the town has room for it anywhere near, five if it doesn't, never closer."""
+        return _spot(zk, x, y, SPACING) or _spot(zk, x, y, SPACING - 1)
+
+    def _spot(zk, x, y, gap):
         if zk not in zones:
             return None
         _n, t = zones[zk]
         lms = list(getattr(t, "landmarks", []) or [])
         npcs = {(i, j) for j in range(t.height) for i in range(t.width) if t.interaction_layer[j][i] == "npc"} | \
             set(taken.get(zk, set()))
-        for d in range(2, 22):
+        for d in range(3, 26):
             ring = [(x + dx, y + dy) for dx in range(-d, d + 1) for dy in range(-d, d + 1) if max(abs(dx), abs(dy)) == d]
             ring.sort(key=lambda p: (-(p[1] - y), abs(p[0] - x)))
             for (nx, ny) in ring:
@@ -488,7 +497,7 @@ def main():
                     continue                     # shallows can be walked, but nobody keeps a shop in them
                 if max([cover(l, nx, ny) for l in lms] or [0.0]) > 0.15:
                     continue
-                if any(abs(nx - ox) <= 1 and abs(ny - oy) <= 1 for (ox, oy) in npcs):
+                if any(abs(nx - ox) < gap and abs(ny - oy) < gap for (ox, oy) in npcs):
                     continue
                 if not any(t.is_walkable(nx + a, ny + b) for a, b in ((0, 1), (1, 0), (-1, 0), (0, -1))):
                     continue
