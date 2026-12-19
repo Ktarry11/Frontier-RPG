@@ -6944,6 +6944,70 @@
       "objective": "rq_stoyan_the_sluice",
       "where": "the sluice at the bottom of the flooded gallery",
       "recruit": "stoyan_warlock"
+    },
+    "rq_reto_the_frozen_cloud": {
+      "zone": "The Stonefallen",
+      "at": [
+        69,
+        175
+      ],
+      "radius": 3,
+      "level": 35,
+      "scales": true,
+      "waves": [
+        [
+          "Frozen-Cloud Skimmer",
+          "Cloudbreath Wraith"
+        ],
+        [
+          "Winter Herald",
+          "Frozen-Cloud Skimmer"
+        ],
+        [
+          "The Pale Skimmer"
+        ]
+      ],
+      "intro": "Past the white path, where the frozen cloud goes grey and thin underfoot, Reto stops and holds up a hand, and everyone stops. He blows his whistle, three long blasts, and listens. From somewhere ahead, very faint, three blasts come back on something that isn't a whistle, a scout's horn. Between you and the sound, the skimmers rise off the cloud.",
+      "between": [
+        "The skimmers go down into the grey, and Reto is already moving toward the horn, testing every step with the butt of his staff the way he'd probe a snowbridge.",
+        "The cloud shudders, and something long and white comes up out of it, and Reto says one word in Swiss German that he later refuses to translate."
+      ],
+      "won": "The four scouts are in a snow hole dug into the lee of a frozen drift, properly dug, with a cold trap and a vent, and Reto laughs out loud when he sees it. They're thin and frostbitten and alive, all four. The youngest grabs Reto's sleeve before he's finished checking her pulse and tells him the strangest thing. Every evening at dusk, from the far edge of the cloud, they've heard a little bell ringing to the north, like a school bell, and seen smoke from chimneys on painted houses.",
+      "objective": "rq_reto_the_frozen_cloud",
+      "where": "the far grey edge of the Frozen Cloud",
+      "recruit": "reto_priest"
+    },
+    "rq_edgars_the_team_bus": {
+      "zone": "The Stonefallen",
+      "at": [
+        157,
+        183
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": true,
+      "waves": [
+        [
+          "Furrow Shardling",
+          "Icevein Crawler"
+        ],
+        [
+          "Terrace Ram",
+          "Furrow Shardling"
+        ],
+        [
+          "The Barleywight"
+        ]
+      ],
+      "intro": "Down in the lowest of the frozen terraces the barley stands in its rows, white with rime, every stalk still upright, and in the middle of it the rows have been pushed flat in a long straight line, as if something heavy rolled through and stopped. Edgars sees the line, and he stops walking. Then the shardlings come up out of the furrows between you and the end of it.",
+      "between": [
+        "The shardlings shatter in the rows, and Edgars walks on along the flattened line without a word, one hand out in front of him as if he's feeling for the boards in the dark.",
+        "Something rises out of the frozen barley in the shape of a man made of stalks and ice, and Edgars puts himself between it and the end of the line, and says, very quietly, not tonight."
+      ],
+      "won": "At the end of the flattened line, half sunk in frozen barley, is an old coach with a team crest on its side, every window white with frost. The door is open a little. Inside, the team are in their seats with their kit bags on their knees, as if asleep, and the heater switch by the driver is still turned on. On the whiteboard propped behind the driver's seat, in Coach Ivars's handwriting, are the lines for the next game, and at the top, on the first defensive pair, it says KALNINS.",
+      "objective": "rq_edgars_the_team_bus",
+      "where": "the lowest of the frozen terraces on the Rimefields",
+      "recruit": "edgars_cultist"
     }
   }
 }

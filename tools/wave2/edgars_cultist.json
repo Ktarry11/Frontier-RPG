@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Stonefallen",
+  "dials": {
+   "warmth": 1.2,
+   "nerve": 1.6,
+   "pride": 1.0,
+   "restless": 0.8
+  },
+  "likes": [
+   "dungeon",
+   "boss"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Cau, and stand behind me on the span, please, because the coal thieves throw things. My name's Edgars.",
+   "acquaintance": "Riga, in Latvia. Twelve seasons I played defence in the Latvian league, and in the daytime I drove a forklift at the port, because the hockey didn't pay.",
+   "companion": "That night the team bus stopped at a petrol station outside Jelgava, on the way home from an away game, and I got off to buy coffee for everybody. I was holding twelve coffees in a cardboard tray when the light came. I came through on the Hollow Stair with the tray, and no bus.",
+   "friend": "The bus came through somewhere, with the whole team on it, I know it in my stomach. Martins, Karlis, little Janis who was nineteen. I look at every road on these islands for headlights, and there are no roads.",
+   "sworn": "A defenceman's job is simple. Nobody gets to the net, and you're the last man back when everybody else goes forward. I'm your last man back now, always."
+  },
+  "moments": [
+   {
+    "id": "the_tray",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning a battered cardboard coffee tray over in his big hands, the kind with twelve holes, soft and grey with damp.",
+    "options": [
+     {
+      "text": "Is that from the petrol station?",
+      "trust": 12,
+      "reply": "Twelve coffees, for the line and Coach Ivars. I drank three of them on the Hollow Stair that first night, because I was cold, and I've felt bad about it ever since. The other nine froze."
+     },
+     {
+      "text": "Why keep a cardboard tray?",
+      "trust": 0,
+      "reply": "Because I promised them coffee, and I still owe it. You keep what you owe."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's already on his feet, standing in front of the rest of you, arms out, as if something might still come.",
+    "line": "Stay down behind me for a moment. I'm the wall, it's what I'm for.",
+    "options": [
+     {
+      "text": "It's over, Edgars.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Labi, then I'll sit down, slowly, and somebody can tell me which part of me is bleeding."
+     },
+     {
+      "text": "You can't block everything.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "No, but I can block most things, and the rest I apologise for after."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same rink, same drills, every day. My legs want a real game.",
+   "leaving_good": "Good game, everybody, and nobody went to hospital. I'm going back to the span to watch the sledges.",
+   "leaving_bored": "Skating circles isn't hockey, it's practice. Come and get me on the span when there's a match.",
+   "after_wipe": "Behind me, everybody, and nobody moves until we know it's finished.",
+   "wipe_warning": "Two goals against already. When Coach Ivars saw that, he changed the lines, and he was right.",
+   "wipe_leave": "No, that's enough, I'm going back to the span. Three goals against in the same period is a beating, not bad luck.",
+   "zone_warning": "This team is out of our league. We go home and train first.",
+   "zone_leave": "I'm going back to the span, where the cold is only cold. Come with me.",
+   "gear_refuse": "Paldies, but no. This armour fits like my old pads, and you don't change pads in the middle of a season.",
+   "gear_taken": "Go on, take it. I played a whole final with a broken finger and no glove on that hand.",
+   "gear_short": "This is a fan's jersey, not armour. Find me something a puck would bounce off.",
+   "gear_upgrade": "Now that's good kit. A slapshot would bounce right off this.",
+   "back": "Cau, you're back. I stood in the gate until the cold got into my boots, looking for you.",
+   "send_word": "Edgars has sent word from the Stonefallen. The fuel sledges got through all week, and he's ready to go.",
+   "walkout_talk": "I left the ice before the last whistle, and a defenceman doesn't do that. Sit, and I'll explain.",
+   "neglect": "I waited so long I've guarded every sledge across the span twice. Matt Delgado says he'll marry me if I stay.",
+   "asked_to_stay": "One more day, then. After that the sledges need me on the span.",
+   "on_break": "Edgars is out on the span in the Stonefallen, guarding Fuel Runner Matt Delgado's sledges from the coal thieves. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came on the sled-skiff, frozen stiff, and I thawed it on the furnace to read it. I'll be in {town} in a few days.",
+   "mail_later": "Not this week, the coal thieves are bold and Matt's sledges need me. Ask again soon, please.",
+   "mail_see_me": "That's a thing to say across a table, not on paper. Come to the span, and I'll listen.",
+   "quest_abandoned": "We leave the ice in the second period? Nobody wins a game from the dressing room."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "A warm room, a big plate, and a long bench. That's all a defenceman needs.",
+    "kind": "open"
+   },
+   {
+    "text": "And a sauna, if they have one, but they never do.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Final whistle, everybody, and nobody's in the hospital, so prieka to all of you.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Into the boards and down, and I'm only a little bit sorry.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind me, now, everybody behind me!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Feel the cold here, it bites through boots. This is real winter, like the old days at home.",
+    "kind": "open"
+   }
+  ]
+ }
+}
