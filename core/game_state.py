@@ -684,8 +684,43 @@ class GameStateManager:
             except Exception as exc:
                 print(f"market clock: {exc}")
 
+        self._coop_tick(dt)
+
         if self.current_state in self.states:
             self.states[self.current_state].update(dt)
+
+    #: what a co-op friend sees you doing when you're not walking about (coop/session.py)
+    _COOP_BUSY = {GameState.COMBAT: "in battle", GameState.VENDOR: "shopping", GameState.BANK: "at the bank",
+                  GameState.AUCTION: "at the auction house", GameState.MAIL: "reading mail",
+                  GameState.CUTSCENE: "watching a scene", GameState.QUEST_DIALOG: "talking",
+                  GameState.RECRUIT_DIALOG: "talking", GameState.TRAVEL: "travelling",
+                  GameState.SPIRIT_REST: "resting"}
+
+    def _coop_tick(self, dt):
+        """CO-OP (coop/session.py): once a frame, what came in from friends, and our own news out. Costs nothing
+        while co-op is off."""
+        try:
+            from coop.session import get_session
+            co = get_session()
+            if co.mode == "off" and co.inbox.empty():
+                return
+            me = None
+            player = getattr(self, "player", None)
+            zm = getattr(self.states.get(GameState.OVERWORLD), "zone_manager", None)
+            zone = getattr(getattr(zm, "current_zone", None), "name", None)
+            at_title = self.current_state == GameState.MENU and not getattr(self.states.get(GameState.MENU),
+                                                                             "in_game", False)
+            if player is not None and zone and not at_title and self.current_state != GameState.CHARACTER_CREATION:
+                x, y = zm.get_player_pos()
+                busy = None if self.current_state == GameState.OVERWORLD else \
+                    self._COOP_BUSY.get(self.current_state, "in a menu")
+                me = {"name": player.name, "level": player.level, "cls": getattr(player, "char_class", ""),
+                      "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
+                      "variant": getattr(player, "appearance_variant", 0), "zone": zone, "x": x, "y": y,
+                      "f": getattr(zm, "player_facing", "down"), "busy": busy}
+            co.tick(dt, me)
+        except Exception as exc:                                # noqa: BLE001 - co-op never takes the game down
+            print(f"co-op: {exc}")
     
     def render(self, screen):
         """Delegate rendering to current state."""
