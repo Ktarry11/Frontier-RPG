@@ -1078,6 +1078,14 @@ class VendorScreen(BaseScreen):
         vid = getattr(self.vendor, "vendor_id", "") or ""
         if vid.startswith("cbq_"):
             return "cb_quartermaster"
+        # THE SHOP'S OWN TRADE (world/shops.py, claude/shop_type_background_prompts.md), once its painting is in. A
+        # pedlar's camp changes with the market day: on the road one day, by a fire the next.
+        from world import shops as _shops
+        key = _shops.backdrop(self.vendor)
+        if key == "shop_pedlar" and _shops.day() % 2:
+            key = "shop_pedlar_night" if _bd._painting("shop_pedlar_night") is not None else key
+        if key and _bd._painting(key) is not None:
+            return key
         from world.zone_keys import zone_key
         return _bd.shop_for(zone_key(str(getattr(self.vendor, "zone", "") or "")))
 
