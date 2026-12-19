@@ -114,6 +114,14 @@ class CoopPanel:
                     if p is not None:
                         from ui.coop_inspect import InspectWindow
                         self.inspect = InspectWindow(p, self.sm)
+                elif action == "invite":
+                    p = co.peer_named(arg)
+                    if p is not None:
+                        from coop.group import get_groups
+                        self.note = get_groups().invite(p)
+                elif action == "gleave":
+                    from coop.group import get_groups
+                    self.note = get_groups().leave()
                 elif action == "rank":
                     self.rank_by = arg
                 elif action == "befriend":
@@ -232,6 +240,8 @@ class CoopPanel:
         fr = get_friends()
         box = pygame.Rect(area.x, area.y, area.width, area.height - 56)
         y = K.card(r, screen, box, title=f"Playing now: {co.count} of {MAX_PLAYERS}")
+        from coop.group import get_groups
+        g = get_groups().mine()
         rows = [("You", None)] + [(p.name, p) for p in sorted(co.peers.values(), key=lambda q: q.name.lower())]
         for name, p in rows:
             row = pygame.Rect(box.x + 10, y, box.width - 20, 40)
@@ -242,6 +252,9 @@ class CoopPanel:
             r.draw_text(screen, name + ("  (host)" if host else ""), (row.x + 12, row.y + 4),
                         color=theme.OK if p is None else K.FRIEND)
             if p is None:
+                if g:
+                    K.pill(r, screen, pygame.Rect(row.right - 130, row.y + 7, 120, 26),
+                           "Leader" if g["leader"] == co.id else "Group")
                 look = co._look or {}
                 zone = (co._sent_pos or (None,))[0]
                 me = f"Level {look.get('level', '')} {look.get('cls', '')}".strip()
@@ -258,8 +271,15 @@ class CoopPanel:
                                  "befriend", p.name)
                 self._button(screen, pygame.Rect(row.right - 254, row.y + 4, 106, 32), "Inspect", "inspect",
                              p.name)
+                if g and p.id in g["members"]:
+                    K.pill(r, screen, pygame.Rect(row.right - 362, row.y + 7, 100, 26),
+                           "Leader" if p.id == g["leader"] else "Group")
+                else:
+                    self._button(screen, pygame.Rect(row.right - 368, row.y + 4, 106, 32), "Invite", "invite", p.name)
             y += 46
         self._button(screen, pygame.Rect(area.x, area.bottom - 46, 180, 42), "Leave co-op", "leave")
+        if g:
+            self._button(screen, pygame.Rect(area.right - 180, area.bottom - 46, 180, 42), "Leave group", "gleave")
         if co.mode == "host":
             ips = local_addresses()
             if ips:

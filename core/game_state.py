@@ -708,6 +708,8 @@ class GameStateManager:
             from coop.pings import get_pings
             get_friends()                       # online alerts and remembered hosts
             get_pings()                         # friends' map pings
+            from coop.group import get_groups
+            get_groups().tick()                 # co-op groups (the host keeps the list)
             from coop.profile import get_profiles
             prof = get_profiles()               # inspect cards and leaderboard stats
             prof.bind(self)
@@ -727,7 +729,9 @@ class GameStateManager:
                 me = {"name": player.name, "level": player.level, "cls": getattr(player, "char_class", ""),
                       "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
                       "variant": getattr(player, "appearance_variant", 0), "zone": zone, "x": x, "y": y,
-                      "f": getattr(zm, "player_facing", "down"), "busy": busy}
+                      "f": getattr(zm, "player_facing", "down"), "busy": busy,
+                      "hp": int(getattr(player, "current_health", 0) or 0),
+                      "mhp": int(getattr(player, "health", 0) or 0)}
             if player is not None and getattr(player, "name", None):
                 co._name = player.name          # known before the first position goes out (the welcome uses it)
             co.tick(dt, me)

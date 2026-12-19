@@ -17,7 +17,7 @@ class Pings:
         self.co = session
         self.live = []                  # [(when, name, zone, x, y, mine)]
         self._last = 0.0
-        session.handlers["ping"] = self._on_ping
+        session.handlers["mping"] = self._on_ping
 
     def ping(self, zone, x, y):
         """Ping (zone, tile). A line to show when it can't go, else None."""
@@ -33,7 +33,7 @@ class Pings:
         except (TypeError, ValueError):
             return None
         self._add(now, co._name or "You", str(zone), x, y, True)
-        co.send_all({"t": "ping", "zone": str(zone)[:80], "x": x, "y": y})
+        co.send_all({"t": "mping", "zone": str(zone)[:80], "x": x, "y": y})
         return None
 
     def _on_ping(self, peer, msg):

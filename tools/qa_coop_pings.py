@@ -75,7 +75,7 @@ def main():
 
     # a flood: someone's game sending pings as fast as it can is cut off at the host
     for i in range(12):
-        a.send_all({"t": "ping", "zone": "Durotar", "x": i, "y": i})
+        a.send_all({"t": "mping", "zone": "Durotar", "x": i, "y": i})
     pump([host, a, b], 0.8)
     flood = [x for _g, n, z, x, y, _m in bp.current() if n == "Marco" and x < 12]
     check(0 < len(flood) <= CS.PING_BURST, f"the host passes at most {CS.PING_BURST} pings in a burst")

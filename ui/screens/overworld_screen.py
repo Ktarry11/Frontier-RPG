@@ -2351,12 +2351,20 @@ class OverworldScreen(BaseScreen):
             said = menu.handle_event(event, ex)
             if said is not None:
                 self._coop_menu = None
-                if isinstance(said, tuple) and said[0] == "inspect":
-                    from ui.coop_inspect import InspectWindow
-                    self._coop_inspect = InspectWindow(said[1], self.state_manager)
-                elif said != "close":
-                    self._notify(said, color=(230, 200, 140), duration=4.0)
+                self._coop_said(said)
                 return True
+        gf = self._coop_group_frames()
+        said = gf.handle_event(event, self.state_manager)
+        if said is not None:
+            self._coop_said(said)
+            return True
+        if self.__dict__.get("_coop_gask") is None:
+            from ui.coop_group import GroupAsk
+            self._coop_gask = GroupAsk()
+        said = self._coop_gask.handle_event(event, self.viewport_rect, 110 if ex.asked else 0)
+        if said is not None:
+            self._coop_said(said)
+            return True
         if ex.asked:
             if self.__dict__.get("_coop_ask") is None:
                 from ui.coop_trade import AskBanner
@@ -2386,6 +2394,11 @@ class OverworldScreen(BaseScreen):
                 from ui.coop_trade import AskBanner
                 self._coop_ask = AskBanner()
             self._coop_ask.render(screen, self.renderer, ex, self.viewport_rect)
+        if self.__dict__.get("_coop_gask") is None:
+            from ui.coop_group import GroupAsk
+            self._coop_gask = GroupAsk()
+        self._coop_gask.render(screen, self.renderer, self.viewport_rect, 110 if ex.asked else 0)
+        self._coop_group_frames().render_menu(screen, self.renderer)
         menu = self.__dict__.get("_coop_menu")
         if menu is not None:
             menu.render(screen, self.renderer)
@@ -2405,6 +2418,21 @@ class OverworldScreen(BaseScreen):
             else:
                 insp.render(screen, self.renderer, getattr(self.state_manager, "icon_ui_helper", None))
         self._coop_chat().draw_overlays(screen, self.renderer)
+
+    def _coop_group_frames(self):
+        gf = self.__dict__.get("_coop_gframes")
+        if gf is None:
+            from ui.coop_group import GroupFrames
+            gf = self._coop_gframes = GroupFrames()
+        return gf
+
+    def _coop_said(self, said):
+        """What a co-op menu said: a line for the notices, or ("inspect", peer) to open their card."""
+        if isinstance(said, tuple) and said[0] == "inspect":
+            from ui.coop_inspect import InspectWindow
+            self._coop_inspect = InspectWindow(said[1], self.state_manager)
+        elif isinstance(said, str) and said != "close":
+            self._notify(said, color=(230, 200, 140), duration=4.0)
 
     def _coop_chat(self):
         box = self.__dict__.get("_coop_chat_box")
@@ -2595,6 +2623,12 @@ class OverworldScreen(BaseScreen):
                 r = draw_unit_frame(self.renderer, screen, m, info_x, info_y, panel_w)
                 info_y = r.bottom + 6
         info_y += 4
+        # CO-OP GROUP: one compact frame for each other player in your group (ui/coop_group.py)
+        try:
+            _zn = getattr(getattr(self.zone_manager, "current_zone", None), "name", None)
+            info_y = self._coop_group_frames().draw(screen, self.renderer, info_x, info_y, panel_w, _zn)
+        except Exception as exc:                                # noqa: BLE001 - co-op never takes the map down
+            print(f"co-op group frames: {exc}")
 
         self._render_talk_faces(screen, info_x, info_y)
 
