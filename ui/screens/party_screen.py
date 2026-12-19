@@ -474,6 +474,10 @@ class PartyScreen(BaseScreen):
     def _render_roster(self, screen, party):
         self.member_rects = []
         y = ROSTER_Y
+        # rows shrink to fit when the bench is full (it holds 4 now: Kyle, 18 Dec 2026), stopping above the hint line
+        n = len(party.members) + max(1, len(party.bench))
+        room = SCREEN_HEIGHT - 40 - ROSTER_Y - 28 - 14 - 28
+        self._row_h = max(44, min(ROW_H, room // max(1, n)))
 
         self.renderer.draw_text(
             screen, f"Active Party ({len(party.members)}/{MAX_PARTY_SIZE})",
@@ -495,7 +499,10 @@ class PartyScreen(BaseScreen):
             y = self._render_member_row(screen, member, y, party, benched=True)
 
     def _render_member_row(self, screen, member, y, party, benched):
-        rect = pygame.Rect(ROSTER_X, y, ROSTER_W, ROW_H - 6)
+        row_h = getattr(self, "_row_h", ROW_H)
+        compact = row_h < ROW_H
+        face_px = min(FACE, row_h - 12)
+        rect = pygame.Rect(ROSTER_X, y, ROSTER_W, row_h - 6)
         selected = member is self.selected
         self.renderer.draw_rect(screen, rect,
                                 COLOR_PANEL_SEL if selected else COLOR_PANEL)
@@ -504,9 +511,9 @@ class PartyScreen(BaseScreen):
                                 fill=False)
 
         # Portrait slot: the recruit's face, or an empty frame for the hero (no portrait yet).
-        frame = pygame.Rect(rect.x + 4, rect.y + (rect.height - FACE) // 2, FACE, FACE)
+        frame = pygame.Rect(rect.x + 4, rect.y + (rect.height - face_px) // 2, face_px, face_px)
         self.renderer.draw_rect(screen, frame, (22, 22, 28))
-        face = get_recruit_face(getattr(member, "recruit_id", None), FACE)
+        face = get_recruit_face(getattr(member, "recruit_id", None), face_px)
         if face is None:
             # THE HERO HAS NO PORTRAIT. Kyle, twice: "For player - since we dont have
             # character portaits you can use the class icon", and again on the roster
@@ -515,7 +522,7 @@ class PartyScreen(BaseScreen):
             # party roster still drew an empty black box next to your own name.
             # Companions without art fall back the same way rather than showing a hole.
             from ui.class_portrait import get_class_icon
-            face = get_class_icon(getattr(member, "char_class", None), FACE)
+            face = get_class_icon(getattr(member, "char_class", None), face_px)
         if face is not None:
             if benched:
                 face = face.copy()
@@ -533,25 +540,26 @@ class PartyScreen(BaseScreen):
 
         # the name in bold, and the row in words on the line under it (it was a "[F]" / "[B]" code before the name)
         label = member.name + ("  (you)" if member is party.player else "")
-        self.renderer.draw_text_shadow(screen, label, (tx, rect.y + 5), self.renderer.bold(15), color=name_color)
+        self.renderer.draw_text_shadow(screen, label, (tx, rect.y + (2 if compact else 5)),
+                                       self.renderer.bold(14 if compact else 15), color=name_color)
 
         sub = f"Lv {member.level} {member.char_class}  -  {'Front' if row_tag == 'F' else 'Back'} row"
         locked = getattr(member, "locked_spec", None)
         if locked:
             sub += f" - {self._spec_label(member, locked)}"
         sub = self.renderer.truncate(sub, rect.right - 140 - tx, font_size=14)   # stop short of the health bar
-        self.renderer.draw_text(screen, sub, (tx, rect.y + 30),
-                                font_size=14, color=COLOR_MUTED)
+        self.renderer.draw_text(screen, sub, (tx, rect.y + (20 if compact else 30)),
+                                font_size=13 if compact else 14, color=COLOR_MUTED)
 
         # HP bar on the right of the row so you can see who came out of the
         # last fight hurt without opening each member individually.
         self.renderer.draw_health_bar(
-            screen, (rect.right - 130, rect.y + 20),
+            screen, (rect.right - 130, rect.y + (rect.height - 14) // 2),
             member.current_health, member.health,
             width=120, height=14, bar_color=COLOR_GREEN)
 
         self.member_rects.append((member, rect))
-        return y + ROW_H
+        return y + row_h
 
     @staticmethod
     def _spec_label(member, tree_id):
