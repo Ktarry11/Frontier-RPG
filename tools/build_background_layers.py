@@ -47,6 +47,12 @@ STAGES = ("stranger", "acquaintance", "companion", "friend", "sworn")
 STAGE_MIN, STAGE_MAX = 30, 80
 TAB_MIN, TAB_MAX = 200, 320
 BANNED = ("theodoric", "primordial")
+#: words too common to make a shared phrase noticeable on their own
+STOP = set("""a an the and or but if so to of in on at by for from with as up out off into onto over about than then
+    that this these those there here it its it's he he's he'd he'll his him himself she her they them their we you your
+    i me my is was are were be been being has have had do does did not no can can't could would should will won't
+    don't didn't doesn't isn't wasn't who whom what which when where why how all any every each one two some more most
+    very just only still even also too again once now back down away long much many way ever never always""".split())
 
 #: Kyle, 19 Dec 2026: "Don't do poor AI x of y or x because y style tics."
 KYLE_TICS = {
@@ -127,23 +133,38 @@ def problems(layers, roster):
                     bad.append(f"{where}: a dash")
             if not TAB_MIN <= total <= TAB_MAX:
                 bad.append(f"{rid} {tab}: {total} words in all, wanted {TAB_MIN} to {TAB_MAX}")
-    # one writer in different hats: a four-word run three or more recruits share
+    # one writer in different hats. A plain four-word run ("for as long as") is just English, so what's checked is
+    # what a reader would notice: a five-word run three recruits share, a four-word run with two real words in it
+    # three recruits share, and a sentence that opens the same way for too many of them (an eighth of those written,
+    # and never fewer than three)
     names = set()
     for r in roster.values():
         names |= {w.lower() for w in words(r.get("name", ""))}
-    seen = collections.defaultdict(set)
+    grams = collections.defaultdict(set)
+    openers = collections.defaultdict(set)
     for rid, tabs in layers.items():
         for tab in TABS:
             for s in STAGES:
-                w = [x.lower() for x in words((tabs.get(tab) or {}).get(s, ""))]
-                for i in range(len(w) - 3):
-                    g = tuple(w[i:i + 4])
-                    if names & set(g):
-                        continue
-                    seen[g].add(rid)
-    for g, who in seen.items():
+                text = (tabs.get(tab) or {}).get(s, "")
+                for sent in re.split(r"(?<=[.!?])\s+", text):
+                    w = [x.lower() for x in words(sent)]
+                    if len(w) >= 4 and not names & set(w[:4]):
+                        openers[tuple(w[:4])].add(rid)
+                    for n in (4, 5):
+                        for i in range(len(w) - n + 1):
+                            g = tuple(w[i:i + n])
+                            if names & set(g):
+                                continue
+                            if n == 4 and sum(1 for x in g if x not in STOP) < 2:
+                                continue
+                            grams[g].add(rid)
+    for g, who in grams.items():
         if len(who) >= 3:
             bad.append(f"shared by {len(who)} recruits: '{' '.join(g)}' ({', '.join(sorted(who))})")
+    need = max(3, -(-len(layers) // 8))
+    for g, who in openers.items():
+        if len(who) >= need:
+            bad.append(f"{len(who)} recruits open a sentence with '{' '.join(g)}' ({', '.join(sorted(who))})")
     return bad
 
 
