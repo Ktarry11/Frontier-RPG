@@ -16425,3 +16425,221 @@ RECRUITS["doina_starcaller"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# URSKA KRANJC (Chronomancer, Infinite, 28, Lanternhang). Goal: find her twin Jaka, who was in the car park above the
+# cave that morning. Ending: still unknown. His little red car fell through the Drop into the Catch last spring, empty,
+# and the Cut-Rope gang stripped it in the Chainwood; in the glovebox is his note on the back of a parking ticket. Where
+# he went after, nobody knows. She pins her own note on the Catch net, where everything that falls lands, and stops
+# counting him.
+# =====================================================================================================================
+RECRUITS["urska_chronomancer"] = dict(
+    level=28,
+    ask=("Dolores says the Catchkeeper's net caught something from home last spring. I've asked every Earthborn I've met "
+         "about my brother, and I've never once asked the net. Will you go and find out what it caught?"),
+    after=("He was alive when he wrote that note, and he was looking for me. That's more than I had. My note's on the net "
+           "now, where everything that falls ends up, and some days I believe he'll read it. I've stopped counting him "
+           "with the group in the mornings, and I think that's all right."),
+    people=[],
+    fights={
+        "rq_urska_red_car": dict(
+            zone="The Rootdark", sub="The Chainwood", level=28, scales=True,
+            waves=[["Cut-Rope Chainbreaker", "Cut-Rope Hexer"],
+                   ["Tether-Chewer", "Cut-Rope Chainbreaker"],
+                   ["Cut-Rope Chainbreaker", "Cut-Rope Chainbreaker", "Cut-Rope Hexer"]],
+            intro=("In a hollow between the hanging chains, the Cut-Rope gang have made a camp out of everything the "
+                   "Catch ever lost, and in the middle of it, on its roof, is a small red car. Urska stops dead on the path. She says "
+                   "it's a Renault, and that the dent in the back door is where she reversed into a bollard in 2019, "
+                   "and then the gang notice you."),
+            between=["The first of them go down among the stolen crates, and Urska walks past them to the car and puts "
+                     "her hand flat on the roof, the way you'd touch a horse. Then she turns round, and the golden rings "
+                     "come up round her.",
+                     "The Tether-Chewer comes up out of the chains with rope in its teeth, and Urska tells it, very "
+                     "calmly, that it's on a guided tour now and must keep to the path. Time slows round it, and it "
+                     "doesn't."],
+            won=("The camp is quiet. The car's been stripped to the frame, seats and wheels gone, but the glovebox is "
+                 "still shut. Inside is a parking ticket from the cave's car park, and on the back of it, in pencil, in "
+                 "Slovene, a note. Urska reads it twice before she says it out loud. It says, Urska, I've gone to look "
+                 "for you, don't wait in the car park."),
+            where="the Cut-Rope gang's camp in the Chainwood"),
+    },
+    quests=[
+        dict(id="rq_urska_everything_that_falls", title="Everything That Falls", giver="lh_topsider",
+             turn_in="rd_catch_keeper", zone="The Rootdark",
+             desc=("Urska and me are the only Earthborn in Lanternhang, so she tells me things she doesn't tell the "
+                   "Hangfolk. She's asked every Earthborn she's met about her twin brother, a mechanic who climbs, who "
+                   "was waiting for her in a car park when the light came. Last spring old Nim at the Catch told me his "
+                   "net caught a little red cart with no horse, and I never thought to say so until I heard her talking "
+                   "about a red car. Go down to the Catch and ask Nim what came through. If it's nothing, she never "
+                   "needs to know I wondered."),
+             objectives=[{"type": "dialogue", "topics": ["the_cart", "the_roof", "the_gang"]}],
+             accept=("Nim keeps everything that falls in piles by kind, and he'll want to tell you about every pile. Let "
+                     "him, and then ask about the red one."),
+             done=("Empty, that's the long and short of it, not a soul inside, and I looked, because I always look. The "
+                   "Cut-Rope lot dragged it off my net before I could sort it, and they've got it in their camp in the "
+                   "Chainwood with everything else they've stolen off me. If your guide wants it back, she'll want "
+                   "company, because they don't give things back."),
+             line=("Nim's been sorting that net longer than I've been alive. If it fell, he'll remember the pile."),
+             topics={
+                 "the_cart": T("Did a red cart fall into the Catch?",
+                               "A little red cart, aye, last spring, no horse and no shafts, with round black wheels and "
+                               "windows like a carriage. It came through the Drop at noon and landed on its back in my "
+                               "net, and the whole Catch shook. Thirty years of sorting, and I've never seen a cart that "
+                               "small that heavy. Nobody's claimed it, so it went on the big-things pile."),
+                 "the_roof": T("Was there anything on it?",
+                               "A rope, a good one, coiled on top of it under straps, and a bag of iron pegs and rings "
+                               "like a ropewright's. The Hangfolk would trade a basket for a rope that good. That's what "
+                               "made me think somebody'd be back for it, a rope like that. Nobody ever was."),
+                 "the_gang": T("Where is it now?",
+                               "The Cut-Rope gang hauled it off my net a week after, cart and rope and all, while I was "
+                               "at the far end mending. They're bandits who cut the Hangfolk's ropes for the salvage and "
+                               "sell it up top. They've a camp in the Chainwood stacked with my piles, and I've stopped "
+                               "asking for any of it back. The Hangfolk have lost three baskets to them this year alone."),
+             }),
+        dict(id="rq_urska_red_car", title="The Red Car", giver="rd_catch_keeper", turn_in="lh_topsider",
+             zone="The Rootdark",
+             desc=("Your guide came down to my net this morning and stood looking at the empty big-things pile for a "
+                   "long while, and then she asked me which way the Cut-Rope camp lies. That cart's hers, or near "
+                   "enough, by the look on her face. The gang are camped in the Chainwood, in a hollow between the "
+                   "hanging chains, with everything they ever stole off me. They cut ropes for a living, and they'll cut "
+                   "you if you let them. Go with her, and bring back whatever's in that cart that's hers."),
+             objectives=[{"type": "fight", "target": "rq_urska_red_car", "count": 1,
+                          "label": "Go to the Cut-Rope camp in the Chainwood with Urska"}],
+             accept=("Mind the chains as you go in, some hang loose. And if you see my good grappling hook in that camp, "
+                     "it's mine."),
+             done=("She came back up the ladder with a scrap of paper in her fist and sat in my kitchen for an hour without "
+                   "saying a word, which for Urska is a year. Then she told me what it said. Her brother was alive when he "
+                   "wrote it, and he was looking for her, and he told her not to wait. She's laughing and crying at the same "
+                   "time, and I've made her tea, and I think she needs to do something with her hands."),
+             line=("That's his car, I'd know that dent anywhere. Stay behind me, please, and don't touch anything."),
+             topics={}),
+        dict(id="rq_urska_note_on_the_net", title="A Note on the Net", giver="lh_topsider",
+             turn_in="rd_catch_keeper", zone="The Rootdark",
+             desc=("Urska's written a note in her own language on a page out of my sketchbook, and folded it into a little "
+                   "oilcloth packet so the cloud can't spoil it. She says everything that falls ends up in Nim's net "
+                   "sooner or later, carts and boots and goats and, one day, maybe, a mechanic who climbs. She's going down "
+                   "to the Catch to tie it to the net where anybody landing would see it first. She asked me to come, and I "
+                   "said I'd rather she had you. Go with her, and stand there while she does it."),
+             objectives=[{"type": "explore", "target": "The Rootdark", "near_npc": "rd_catch_keeper", "radius": 6,
+                          "count": 1, "label": "Stand with Urska while she ties her note to the Catch net"}],
+             accept=("She read it to me before she folded it. It says where she is, and that she's well, and that he still "
+                     "owes her a car."),
+             done=("Tied it to the centre rope myself, where the net sags lowest and everything rolls to. If anything comes "
+                   "through that reads her letters, it'll land on that note before it lands on anything else. She stood "
+                   "there a long while, and then she switched her little lamp off for ten seconds, the way she does, and "
+                   "switched it on again and walked off laughing. I'll keep that note dry for as long as I keep this net."),
+             line=("He told me not to wait in the car park, so I won't. I'll wait in Lanternhang instead, where there's "
+                   "soup, and he can find me."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# TIBOR HUDAK (Reaper, Soul, 30, the mouth of the Warrens). Goal: find the Glanzenberg adit that came through inside the
+# island with his crew in it, Rudo and young Peter. Ending: sad. It came through four winters before him, deep in the
+# rock where the Warrens now run; they held it against the Gnawers for eleven days and chalked their names on a timber.
+# He rings a plank with a mallet in Lanternhang to end their shift.
+# =====================================================================================================================
+RECRUITS["tibor_reaper"] = dict(
+    level=30,
+    ask=("Ferra came out of the Warrens yesterday and wouldn't look me in the eye, and Ferra always looks you in the eye. "
+         "She's found something down there. Will you ask her what it is? I'm afraid I already know."),
+    after=("They held the gallery eleven days, Rudo and Peter, and they chalked their names on the timber so somebody would "
+           "know. The props held, every one. I rang the shift's end for them in Lanternhang, a plank and a mallet, and "
+           "said their names, and for the first time since I came up that ladder, I slept."),
+    people=[],
+    fights={
+        "rq_tibor_glanzenberg": dict(
+            zone="The Rootdark", sub="The Warrens", level=30, scales=True,
+            waves=[["Warren Drone", "Warren Burrower"],
+                   ["Warren Spitter", "Gnawer Broodguard"],
+                   ["Warren Burrower", "Warren Burrower", "Gnawer Broodguard"]],
+            intro=("Deep in the Warrens, where the Gnawers' tunnels are round and wet, one passage is square, and its "
+                   "walls are lined with old dark timber, sets of it, every one a man's height apart. Tibor stops and taps "
+                   "the first set with his knuckle and listens, and his face does something you don't want to watch. "
+                   "Then the Gnawers that have chewed in through the side of it come to see who's knocking."),
+            between=["The first of them go down on the gallery floor, and Tibor steps over them and lays his palm on the "
+                     "next timber set, and then the next, counting them under his breath in Slovak.",
+                     "The broodguard comes up out of a hole bored straight through two timber sets, and Tibor says one word "
+                     "you don't need translated. The shadow round his mace goes very cold."],
+            won=("At the end of the square gallery the Gnawers had broken through, and the last timber set before the "
+                 "break is covered in chalk. Tally marks, eleven of them, and under the marks two names in big careful "
+                 "capitals, RUDO and PETER, and a line beneath them that Tibor reads out in a voice you've never heard "
+                 "from him. It says, Tibor, the props held. A miner's helmet lies against the timber, and a little brass "
+                 "lamp, and a heel of bread gone hard as stone."),
+            where="the square gallery deep in the Warrens"),
+    },
+    quests=[
+        dict(id="rq_tibor_lamps_in_the_warrens", title="Lamps in the Warrens", giver="rd_warren_scout",
+             turn_in="rd_last_warden", zone="The Rootdark",
+             desc=("Three days ago, deeper in the Warrens than I've ever been, I found a passage that isn't Gnawer work. "
+                   "It's square, with old dark timber lining it, a set every few paces, the way your miner props our "
+                   "tunnels. The Gnawers have bored into it from the side, and there's an old smell in it that I know from "
+                   "the Hollow. Tibor hasn't asked me about it, and I haven't told him, because I've seen how he looks at "
+                   "every tunnel. Warden Halric held the deep ways alone for years before the Hollow fell, so go and ask him "
+                   "what he knows about it."),
+             objectives=[{"type": "dialogue", "topics": ["the_square_gallery", "the_lamps", "the_eleven_days"]}],
+             accept=("Halric's in the ward-hall past the Warrens, the last of the wardens. He'll tell you to leave him "
+                     "alone, and then he'll tell you everything."),
+             done=("Two men, little brass lamps, chalk on the timbers, and I couldn't reach them, and I've carried that four "
+                   "winters. Tell your miner. Tell him they never once stopped fighting, and that the light in there went out "
+                   "slow, a day at a time, the way a careful man's would."),
+             line=("He props our tunnels better than any warden ever did, and he looks down every one of them like he's "
+                   "lost something. Now I know what."),
+             topics={
+                 "the_square_gallery": T("What's the square gallery in the Warrens?",
+                                         "It came through four winters ago, deep in the rock under the Glowcap Shelves, a "
+                                         "length of square tunnel lined with timber like nothing we ever built. The "
+                                         "island shook the night it came, and the whole Hollow heard it. I went to look, "
+                                         "because a warden goes to look. It was older wood than any tree on these "
+                                         "islands, and somebody had cut it with care."),
+                 "the_lamps": T("Was anyone in it?",
+                                "Two men, in hard hats with little brass lamps that burned with a white flame and a hiss. "
+                                "One big and quiet, one young and whistling, and the big one made him stop. I called to "
+                                "them, and they called back in a tongue I didn't have, and then the Gnawers came between us. "
+                                "I've never been ashamed of anything the way I'm ashamed that I couldn't get through."),
+                 "the_eleven_days": T("What happened to them?",
+                                      "They held their tunnel against the Gnawers eleven days, by my count, with picks and "
+                                      "hammers and those little lamps. I could hear them fighting from the far side of the "
+                                      "breach, every day, and on the eleventh day I couldn't. The Gnawers bored on past "
+                                      "toward the heart and left the gallery standing. Not one of those timbers ever fell."),
+             }),
+        dict(id="rq_tibor_glanzenberg", title="The Glanzenberg", giver="rd_last_warden", turn_in="rd_last_warden",
+             zone="The Rootdark",
+             desc=("The square gallery is deep in the Warrens, past the broodguards' chambers, where the Gnawers bored in "
+                   "through its side. Your miner should stand in it, whatever's at the end, because it's his. Take him down "
+                   "there, and keep the Gnawers off him while he looks, because he won't look while anything is watching "
+                   "him. Bring him back up after, whatever he finds. It's what I should have done for them, four winters ago, "
+                   "and couldn't."),
+             objectives=[{"type": "fight", "target": "rq_tibor_glanzenberg", "count": 1,
+                          "label": "Go down to the square gallery in the Warrens with Tibor"}],
+             accept=("Follow the old smell, and the round tunnels will turn square. He'll know it before you do."),
+             done=("He came back up with a helmet under one arm and a little lamp hanging from his belt, and he stood in my "
+                   "ward-hall a long while reading the chalk he'd copied onto his sleeve. Then he took my hand and thanked "
+                   "me for counting the days, which nobody has ever thanked me for. Go with him to Lanternhang tonight. He "
+                   "says there's a thing miners do at the end of a shift, and it wants witnesses."),
+             line=("This is the Glanzenberg, my friend, I'd know these timbers in the dark. Stay close, and please, nobody "
+                   "whistle."),
+             topics={}),
+        dict(id="rq_tibor_shift_bell", title="The Shift Bell", giver="rd_last_warden", turn_in="lh_grandmother",
+             zone="Lanternhang",
+             desc=("Your miner asked the Ropewright for a plank of hard wood and a mallet, and he's hung the plank from a "
+                   "rope on the Cradle in Lanternhang, where everyone will hear it. In his town, he says, when a shift ended "
+                   "they struck a plank like that, and every miner came up and was counted. His two have been below four "
+                   "winters, and nobody ever rang them up. Tonight he's going to. Go and stand with Grandmother Aster on the "
+                   "Cradle while he does it, because she's the only one of us old enough to know what an oath kept costs."),
+             objectives=[{"type": "explore", "target": "Lanternhang", "near_npc": "lh_grandmother", "radius": 6,
+                          "count": 1, "label": "Stand with Tibor on the Cradle while he rings the end of the shift"}],
+             accept=("Halric will come up for it, he says, the first time in years. Don't make a fuss of him."),
+             done=("He struck that plank so the whole of Lanternhang heard it, three slow and then fast, and he said two "
+                   "names into the dark under the basket, and then a word in his tongue that he told me means God give "
+                   "luck. Halric stood beside him with his hat off. Every lantern in the town was lit for it, Tamsin saw to "
+                   "that. When it was done he sat down beside me and ate a whole bowl of soup, and I've never seen a man "
+                   "look so tired and so light at once."),
+             line=("At home the klopacka rang three hundred years. Up here it rings once, for two good men, and then it "
+                   "rings for us."),
+             topics={}),
+    ],
+)

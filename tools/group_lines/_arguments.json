@@ -7874,5 +7874,133 @@
     "Then ask {player}, because the boy is still awake and staring at the ceiling, and I'm not."
    ]
   ]
+ },
+ {
+  "id": "go_now_or_rig_first",
+  "between": [
+   "urska_chronomancer",
+   "hana_shaman"
+  ],
+  "asker": "hana_shaman",
+  "stakes": "high",
+  "sides": {
+   "urska_chronomancer": "rig a line and a light first, then go in",
+   "hana_shaman": "go in now, before the straggler drowns"
+  },
+  "third": "Hana goes in on a line Urska's already holding, and Urska talks to her the whole way down.",
+  "lines": [
+   [
+    "hana_shaman",
+    "There's somebody down that shaft yelling, mate, and the water's coming up. I'm going in now, sweet as, back in two."
+   ],
+   [
+    "urska_chronomancer",
+    "No, you're going in on a rope with a light, or you're the second person I carry out of there today."
+   ],
+   [
+    "hana_shaman",
+    "On patrol you don't stand on the sand tying knots while somebody goes under, you get in the water and swim."
+   ],
+   [
+    "urska_chronomancer",
+    "And in a cave, the rescuer who goes in without a line is the next rescue. {player}, decide, quickly, the water's not waiting for either of us."
+   ]
+  ]
+ },
+ {
+  "id": "the_patter",
+  "between": [
+   "urska_chronomancer",
+   "zofia_cultist"
+  ],
+  "asker": "zofia_cultist",
+  "stakes": "low",
+  "sides": {
+   "urska_chronomancer": "a guide's patter is an art",
+   "zofia_cultist": "it's a script, same as a call centre's"
+  },
+  "third": "They agree that both jobs are a script, and that only one of them involves a cave train.",
+  "lines": [
+   [
+    "zofia_cultist",
+    "You said the joke about the olm again. Word for word. That's a script, and I'd know, I read one for six years."
+   ],
+   [
+    "urska_chronomancer",
+    "It's a performance, Zofia, it's timed to the drip. A script doesn't wait for sixty people to stop coughing."
+   ],
+   [
+    "zofia_cultist",
+    "Is there anything else I can help you with today. Same thing, only with a cave for an echo."
+   ],
+   [
+    "urska_chronomancer",
+    "Joj, fine, {player} can listen to both and tell us which one's the art. Loser carries the lamp."
+   ]
+  ]
+ },
+ {
+  "id": "prop_it_or_knock_it",
+  "between": [
+   "tibor_reaper",
+   "marcelo_barbarian"
+  ],
+  "asker": "marcelo_barbarian",
+  "stakes": "medium",
+  "sides": {
+   "tibor_reaper": "prop the old gallery before anybody walks it",
+   "marcelo_barbarian": "knock the rotten wall through and walk straight in"
+  },
+  "third": "Tibor props both sides, and then Marcelo takes the wall down exactly where Tibor chalks the line.",
+  "lines": [
+   [
+    "marcelo_barbarian",
+    "Okay, that wall's coming down, it's rotten, I can hear it from here, one swing and we're through and nobody has to crawl."
+   ],
+   [
+    "tibor_reaper",
+    "One swing, and the roof above it comes with it, my friend. That wall is the only thing holding the gallery up."
+   ],
+   [
+    "marcelo_barbarian",
+    "In Valparaiso I took down a hundred walls like that after the fires, and the houses stood, mostly, and I know a wall."
+   ],
+   [
+    "tibor_reaper",
+    "Mostly is a word miners carve on stones. {player}, choose, before he swings at it anyway."
+   ]
+  ]
+ },
+ {
+  "id": "stone_or_timber",
+  "between": [
+   "tibor_reaper",
+   "bashir_witchhunter"
+  ],
+  "asker": "bashir_witchhunter",
+  "stakes": "low",
+  "sides": {
+   "tibor_reaper": "timber, because it talks before it breaks",
+   "bashir_witchhunter": "dressed stone, because it doesn't break at all"
+  },
+  "third": "They build the arch in stone and the props in timber, and each inspects the other's work for an hour.",
+  "lines": [
+   [
+    "bashir_witchhunter",
+    "The Hangfolk prop their tunnels with timber, and timber rots. A stone arch, correctly cut, stands for six hundred years."
+   ],
+   [
+    "tibor_reaper",
+    "And when it falls, it falls without a word. Timber creaks first, my friend, and the creak is how men get out."
+   ],
+   [
+    "bashir_witchhunter",
+    "A correctly cut arch does not fall. I have rebuilt walls in Nablus older than your country."
+   ],
+   [
+    "tibor_reaper",
+    "And I've propped shafts older than your walls. Let {player} judge, and the loser carries the other's tools."
+   ]
+  ]
  }
 ]

@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Rootdark",
+  "dials": {
+   "warmth": 1.1,
+   "nerve": 1.4,
+   "pride": 1.2,
+   "restless": 0.5
+  },
+  "likes": [
+   "dungeon",
+   "quest"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "new_ground"
+  ],
+  "stages": {
+   "stranger": "Zdar Boh, traveller. I'm Tibor, and I prop the tunnels here so the Hangfolk can walk them. Please don't whistle near the Warrens, it's bad luck.",
+   "acquaintance": "Banska Stiavnica, in Slovakia, a mining town in an old volcano. Silver and gold for eight hundred years, and I spent thirty of them restoring the shafts the old miners left.",
+   "companion": "That morning I was eighty metres down in the Glanzenberg adit with Rudo and young Peter, checking the timbering for the tourists. I went up the ladder for a measuring tape. When I came back down the ladder, the shaft wasn't there, and neither were they.",
+   "friend": "Thirty years Rudo and I went down together, every working day. Peter was twenty-four and whistled underground no matter how many times I told him. I came through on my own at the top of a ladder, and the shaft came through somewhere inside this island with them in it. I'm propping the Warrens for the Hangfolk, and I'm looking for it, and I've told nobody that second part.",
+   "sworn": "In the old days, when the shift ended, the klopacka rang and every man came up and the foreman counted them. I've counted you every night since we met. Zdar Boh, my friend, whatever's below us."
+  },
+  "moments": [
+   {
+    "id": "the_lamp",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting with a small brass carbide lamp on his knee, cleaning the reflector with his thumb, very slowly.",
+    "options": [
+     {
+      "text": "Is that your lamp from home?",
+      "trust": 12,
+      "reply": "It was Rudo's father's, and then Rudo's, and Rudo lent it to me that morning because mine was out of carbide. I've been meaning to give it back for a year."
+     },
+     {
+      "text": "Why not use a proper lantern?",
+      "trust": 0,
+      "reply": "Because this is a proper lantern. Everything else is only light."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's on one knee, tapping the ground with his mace and listening, before he looks at anyone.",
+    "line": "Nobody stands yet. Let me listen to the ground first, then we count, then we move.",
+    "options": [
+     {
+      "text": "What are you listening for?",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Whether the ground's finished with us. Timber talks before it breaks, and so does rock. Today it's quiet, so stand up slowly."
+     },
+     {
+      "text": "We need to get moving.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "We'll move when the ground says so, and not before. I've buried men who moved first."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've walked this same gallery so often I've counted every timber twice. There's other work below.",
+   "leaving_good": "Good shift, all of you, and everybody came up. I'm going back to the Warrens to check the props for a while.",
+   "leaving_bored": "Going round in circles isn't mining, it's wearing out boots. Find me at the Warrens when there's real work.",
+   "after_wipe": "Nobody stand until I've listened to the ground, and then we count heads.",
+   "wipe_warning": "Twice we've gone down. In the mine, when a prop fails twice, you stop and you ask why.",
+   "wipe_leave": "No, I'm going back up to the Warrens. I won't send a shift down the same bad gallery three times.",
+   "zone_warning": "This ground is too deep for us yet. You can hear it in the rock, if you listen.",
+   "zone_leave": "I'm going back up to where the ground knows me, and you'd be wise to follow.",
+   "gear_refuse": "Thank you, no. This mail sits right, and in a narrow place that matters more than anything.",
+   "gear_taken": "Take it, then. I've worked in a wet coat and a broken helmet, I'll manage.",
+   "gear_short": "This mail's as thin as a bad timber. Find me something heavier and I'll go first into anything.",
+   "gear_upgrade": "Dobre, that's honest work. Whoever made this would have made a good miner.",
+   "back": "Zdar Boh, you're back. I counted you missing every evening, and now the count's right.",
+   "send_word": "Tibor has sent word from the Warrens. The new props are in, and he's ready to go.",
+   "walkout_talk": "I walked off and left the shift, and a foreman never does that. Sit down, and let me tell you why.",
+   "neglect": "I've waited so long I've timbered half the Warrens. Ferra Quill says I'm putting her out of work.",
+   "asked_to_stay": "One more shift, then. After that the props need me.",
+   "on_break": "Tibor is propping the tunnels at the mouth of the Warrens with Scout Ferra Quill. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came down the ladder in the basket. I'll be in {town} in a few days, and I'll bring bread for whoever lives under the floor.",
+   "mail_later": "Not this week, the Warrens are moving and Ferra needs every prop. Ask me again soon.",
+   "mail_see_me": "That's a thing to say face to face, not on paper. Come to the Warrens and say it there.",
+   "quest_abandoned": "We leave it half done? In the mine, a half-done job falls on somebody else's head."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First we find where the water comes from, then where the bread comes from. Everything else can wait.",
+    "kind": "open"
+   },
+   {
+    "text": "And nobody whistles in the inn, please. Old habit, but humour an old man.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "End of shift, my friends, and every one of you came up. Zdar Boh.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down, like a rotten prop. It had it coming.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Back from the face, now! Everybody back!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Listen to the rock here. It's old, and it's tired, and it's thinking about something.",
+    "kind": "open"
+   }
+  ]
+ }
+}

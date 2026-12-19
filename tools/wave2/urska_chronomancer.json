@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Lanternhang",
+  "dials": {
+   "warmth": 0.9,
+   "nerve": 1.4,
+   "pride": 1.3,
+   "restless": 1.0
+  },
+  "likes": [
+   "dungeon",
+   "new_ground"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Welcome to Lanternhang, dear tourist, please keep your hands inside the basket. My name's Urska, and if you touch anything that's growing out of the rock, I'll know.",
+   "acquaintance": "Postojna, in Slovenia. Twenty-four kilometres of cave, and I guided tourists through five of them, nine times a day, in four languages, for eleven years.",
+   "companion": "My twin brother Jaka drove me to work that morning, because my car was in his garage again. He was going to wait in the car park and climb at the crag on the way home. Then I was down in the Concert Hall with sixty tourists, and the lights went white.",
+   "friend": "Everybody who came through with me that day was underground. The cave came through, a piece of it, and we walked out of it into this. Jaka was up top, in daylight. I've asked every Earthborn I've met if they saw a man with a climbing rope and a bad haircut, and nobody has, and I keep asking.",
+   "sworn": "In the cave, when the lights go out, you stand still and you wait for the guide's voice. You've been that voice for me more times than I can count. Now I'll be yours, for as long as there's dark."
+  },
+  "moments": [
+   {
+    "id": "the_torch",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "She's taken a small head torch off her forehead and is turning it over, thumbing the cracked lens.",
+    "options": [
+     {
+      "text": "That's from home, isn't it?",
+      "trust": 12,
+      "reply": "Jaka gave it to me for my thirtieth birthday. He said it was so I'd stop borrowing his. I've still got his old one in the guesthouse somewhere, and he's still got none."
+     },
+     {
+      "text": "Why not get a better light?",
+      "trust": 0,
+      "reply": "Because a better light wouldn't be this one, dear tourist. Some things you don't upgrade."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe she's already counting heads out loud, the way she would after a cave train stopped in the dark.",
+    "line": "Nobody moves until I've counted. One, two, three, four, good, everybody's here, now you can be frightened.",
+    "options": [
+     {
+      "text": "Are you all right?",
+      "trust": 8,
+      "mood": 4,
+      "reply": "I'm the guide, and the guide is always all right. Ask me again in an hour and you might get a different answer."
+     },
+     {
+      "text": "Do you count heads everywhere?",
+      "trust": 4,
+      "mood": 3,
+      "reply": "Every room I walk into, every time. Eleven years, and I never lost a tourist, and I'm not starting with you."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've seen this passage so many times I could give the tour backwards. Let's find one I haven't memorised.",
+   "leaving_good": "That was a good tour, everyone, nobody touched anything they shouldn't. I'm going back to Lanternhang to help Tamsin with the lanterns for a while.",
+   "leaving_bored": "Walking in circles is how people get lost in caves. Find me in Lanternhang when there's somewhere new to go.",
+   "after_wipe": "Stay where you are, all of you, until I've counted. Then we find the way out together.",
+   "wipe_warning": "Twice down now. In a cave you'd turn round after the first time, and the guide would be very cross with you.",
+   "wipe_leave": "No, I'm going back up the ladder. I don't lead groups into the same hole three times.",
+   "zone_warning": "This passage is above our level, and the dark knows it before we do. We should turn back.",
+   "zone_leave": "I'm going back to Lanternhang, and you'd be sensible to follow the guide for once.",
+   "gear_refuse": "No thank you, I know where every seam of this robe is, and that matters in the dark.",
+   "gear_taken": "Take it, then. I've guided in worse, and in a wet anorak.",
+   "gear_short": "This robe's as thin as the cave guidebook. Find me something heavier and I'll stand where it's needed.",
+   "gear_upgrade": "Oh, that's very good work. Somebody took their time on this.",
+   "back": "There you are. I counted you missing every morning, which is a habit, not a compliment.",
+   "send_word": "Urska has sent word from Lanternhang. Every lantern's lit, and she's ready to go.",
+   "walkout_talk": "I walked off and left you, and a guide never does that. Sit down and I'll explain, and then you can be cross.",
+   "neglect": "I've been waiting so long I learned the names of all three hundred and twelve lanterns. Tamsin is very impressed and slightly worried.",
+   "asked_to_stay": "One more trip, then. After that the lanterns need me.",
+   "on_break": "Urska is helping Tamsin Wick light the lanterns in Lanternhang. She'll be ready to go again in a few days.",
+   "mail_yes": "Your letter came down the ladder in the basket. I'll be in {town} in a few days, keep a light on.",
+   "mail_later": "Not this week, the Ladderwarden's got me rewiring rope lamps and I've promised. Ask me again soon.",
+   "mail_see_me": "That's not a letter conversation. Come down the ladder to Lanternhang and say it to my face.",
+   "quest_abandoned": "We just walk away from it? Somebody's still down there waiting for a guide."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Right, dear tourists, regroup by the inn in an hour, and anybody who's late gets left with the gift shop.",
+    "kind": "open"
+   },
+   {
+    "text": "And somebody find out where the exits are, please. Old habit, and a good one.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "End of the tour, everyone, and the whole group's accounted for. Bravo.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "And on your left, a very large thing that's no longer a problem!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Everybody stand still and listen to my voice!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at the ceiling in here. Nobody's knocked a single formation off it, which tells you nobody's been here.",
+    "kind": "open"
+   }
+  ]
+ }
+}

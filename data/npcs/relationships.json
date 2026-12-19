@@ -3668,6 +3668,48 @@
    "wary_of": [],
    "spar": []
   },
+  "tibor_reaper": {
+   "talk": "quiet",
+   "humour": "dry",
+   "manner": "formal",
+   "pace": "careful",
+   "is": [
+    "worker",
+    "elder",
+    "patient",
+    "maker"
+   ],
+   "likes": [
+    "careful",
+    "worker",
+    "honest",
+    "patient"
+   ],
+   "dislikes": [
+    "reckless",
+    "loud",
+    "showoff"
+   ],
+   "tags": [
+    "the_dark",
+    "stone",
+    "craft"
+   ],
+   "warm_to": [
+    "mathieu_primalist",
+    "ramiro_primalist",
+    "haruto_runemaster",
+    "owen_cultist"
+   ],
+   "wary_of": [
+    "emiliano_pyromancer",
+    "raul_barbarian"
+   ],
+   "spar": [
+    "marcelo_barbarian",
+    "bashir_witchhunter"
+   ]
+  },
   "tobias_paladin": {
    "talk": "quiet",
    "humour": "dry",
@@ -3750,6 +3792,48 @@
    "warm_to": [],
    "wary_of": [],
    "spar": []
+  },
+  "urska_chronomancer": {
+   "talk": "middle",
+   "humour": "dry",
+   "manner": "blunt",
+   "pace": "careful",
+   "is": [
+    "teacher",
+    "sarcastic",
+    "outdoors",
+    "honest"
+   ],
+   "likes": [
+    "careful",
+    "honest",
+    "funny",
+    "scholar"
+   ],
+   "dislikes": [
+    "reckless",
+    "showoff",
+    "posh"
+   ],
+   "tags": [
+    "the_dark",
+    "teacher",
+    "rescue"
+   ],
+   "warm_to": [
+    "owen_cultist",
+    "hana_shaman",
+    "mathieu_primalist",
+    "anjali_druid"
+   ],
+   "wary_of": [
+    "florian_runemaster",
+    "renata_rogue"
+   ],
+   "spar": [
+    "zofia_cultist",
+    "rafael_tinker"
+   ]
   },
   "valentina_starcaller": {
    "talk": "talker",
@@ -10753,6 +10837,60 @@
    "common_portuguese": "Portuguese, {irmão|irmã}, finally! Now I can talk at full speed.",
    "common_brazil": "Another Brazilian, nossa, what a joy! Tell me you're from Minas, please."
   },
+  "tibor_reaper": {
+   "meet": "Tibor Hudak, from Banska Stiavnica, a miner. Thirty years I kept old shafts from falling in, and now I do it for people who live upside down.",
+   "meet_neighbour": "You came past the Warrens last week and whistled. I forgave you, but the Permonik might not.",
+   "ask_home": "Where were you born, my friend? Tell me what was under the ground there.",
+   "ask_work": "Tell me your trade, my friend. A man's trade sits in his shoulders.",
+   "answer_home": "Banska Stiavnica, a town built inside an old volcano, in Slovakia. Silver under every street, and lakes in the hills the miners dug three hundred years ago.",
+   "answer_work": "I restored mines, old shafts five hundred years old, timbered again so the tourists can walk where the old men dug.",
+   "chat_food": "Bryndzove halusky, potato dumplings with sheep's cheese and bacon, the way Eva makes them on a Sunday, with a glass of buttermilk.",
+   "chat_sleep": "Early, like a miner, and I wake before the bell. Up here there's no bell, so I wake before nothing.",
+   "chat_missing": "September, the Salamander festival, the whole town walking up the hill in miners' uniform by torchlight, and Eva on my arm in her good coat.",
+   "chat_here": "Eighty metres down in the Glanzenberg with Rudo and Peter. I climbed the ladder for a tape measure, and at the top the light went white, and when I looked down the ladder went into nothing.",
+   "tease_quiet": "So few words from you, {name}, a good miner's habit. Underground, words cost air.",
+   "tease_talker": "Joj, {name}, all those words would talk the props out of a gallery.",
+   "tease_careful": "You test every step, {name}. In the mine they'd have made you foreman.",
+   "tease_bold": "Into the dark like it's already paid for, {name}. The dark sends the bill later.",
+   "tease_any": "You'd be a poor miner, {name}, you'd whistle on the first day and we'd never see you again.",
+   "tease_back": "Dobre, {name}, that was well struck. I'll be smiling at it all week.",
+   "take_it_kindly": "Rudo said the same kind of thing, {name}, and he was usually right, though I never told him.",
+   "bristle": "Leave my crew out of your mouth, {name}. You never stood a shift with them.",
+   "needle_quiet": "You may speak, you know. The rock won't mind, and neither will I.",
+   "needle_talker": "Let the rest of us breathe a little, please. There's only so much air down here.",
+   "needle_careful": "Every prop has been checked twice, my friend. Now we walk, or the light goes.",
+   "needle_bold": "Don't go to the face alone, please. Men who went alone are why we have rules.",
+   "needle_any": "Please stop that, my friend. It's working into me like water into a seam.",
+   "bite_back": "Every fight I'm the one listening to the ground while you all shout. That's work too, my friend, and I do it.",
+   "hurt": "That struck deep. I'm going to check the timbers for a while.",
+   "laugh_off": "Rudo mocked my timbering for thirty years, and the shafts are still standing.",
+   "apologise": "I spoke like a rockfall, and I'm sorry. An old man gets tired.",
+   "double_down": "No, I stand by every word. Someone will be under the rock for it one day.",
+   "confide": "{name}, the shaft came through somewhere inside this island, with Rudo and Peter in it. I prop the Warrens and I look for it, and I've never said that to anyone.",
+   "listen": "Sit on the timber here, {name}. Speak, and I'll listen the way I listen to rock.",
+   "look_out": "Back, {name}, back from it!",
+   "accept": "Dakujem, {name}, I accept it gladly.",
+   "deflect": "This is nothing, {name}, a falling stone did worse to me in eighty-nine. See to the young ones.",
+   "check_in": "Quiet since that fight, {name}. Is it the rock talking to you, or something else?",
+   "blame": "Somebody went to the face before the timbers were in, and the whole shift paid for it.",
+   "thank": "From under it you dragged me, when I didn't hear it coming. I owe you a shift's wages for the rest of my life.",
+   "brush_off": "Any miner does the same. You don't leave a man under the rock.",
+   "worry": "Lie flat, {name}, don't try to stand. I've got you, and the rock is quiet.",
+   "handed_down": "This was in your pack before it came to mine. Here, it goes back to you.",
+   "hand_fine": "Keep it, my friend. Something better always comes up the shaft.",
+   "hand_sulk": "So the one who listens to the ground goes without. Well, that's mining.",
+   "turn_friendly": "You're a good one on a shift, {name}. Come and help me with the props sometime.",
+   "turn_friends": "In my town, {name}, you're a brother once you've gone down a shaft together. We've gone down a hundred.",
+   "turn_grating": "Like two bad timbers, we are, and the ground still gets listened to for you.",
+   "turn_rivals": "If the roof comes in I'll still drag you out, because that's the oath. Don't expect me to like it.",
+   "make_up": "This is foolish, {name}, and I'm too old to carry it. Shake hands with me, and it's finished.",
+   "defend": "Enough at {name}. Half this shift's load sat on their back today.",
+   "friend_left": "The count's wrong without {name}. Every evening I get to the end and I'm one short.",
+   "friend_back": "Zdar Boh, {name}, up the shaft at last. The count's right again.",
+   "common_the_dark": "You don't flinch in the dark, I've watched you. Where did you learn that?",
+   "common_stone": "You know stone, it shows in how you touch it. What did you work, granite or something softer?",
+   "common_craft": "You've got a maker's hands, my friend. What did you make, back then?"
+  },
   "tobias_paladin": {
    "meet": "I'm Tobias, a paladin and a stonemason. Mind the scaffold, please, and don't lean on that wall yet.",
    "meet_neighbour": "You're at Light's Hope as well, I think. I'm the one on the scaffold by the chapel wall, Tobias.",
@@ -10912,6 +11050,60 @@
    "common_mexico": "You're from Mexico too, aren't you? I can hear it. Where from, the coast or the mountains?",
    "common_spanish": "Oye, you've got Spanish too! Por fin, somebody I can complain to properly.",
    "common_teacher": "You've taught people before, it's in how you explain things. What did you teach?"
+  },
+  "urska_chronomancer": {
+   "meet": "Urska Kranjc, from Slovenia, cave guide, eleven years. Please keep your hands to yourself, especially near anything with drips on it.",
+   "meet_neighbour": "You came down the ladder last week and stood under the drop basket. Everybody does that once.",
+   "ask_home": "Home, before all this, was it mountains, sea, or somewhere boring with motorways?",
+   "ask_work": "What paid your rent before all this? You've got a job face, I just can't place it.",
+   "answer_home": "Postojna, in the Karst, the bit of Slovenia that's mostly holes. The bora wind, the prosciutto, and the second biggest cave in Europe, depending on who's counting.",
+   "answer_work": "Cave guide at Postojna. Nine tours a day, five kilometres each, the cave train in and walking out, and the same joke about the olm every forty minutes.",
+   "chat_food": "My mother's potica at Christmas, walnut and honey rolled so thin you can see the swirl, and a glass of terrano that stains your teeth black.",
+   "chat_sleep": "Badly, in daylight. Give me a cave or a room with no windows and I'll sleep like a stalagmite.",
+   "chat_missing": "The bora coming down off the Karst in January so hard the cars on the motorway have to stop, and Jaka and me in the guesthouse kitchen with the shutters banging.",
+   "chat_here": "Sixty tourists in the Concert Hall, me halfway through the bit about the stalactites. Then the light went white, and we walked out of the cave into a basket hanging under a cloud.",
+   "tease_quiet": "The perfect tourist, {name}, quiet and attentive, and never touches anything.",
+   "tease_talker": "Joj, {name}, the audio guide has eleven languages and still says less than you.",
+   "tease_careful": "You test every step twice, {name}. In a cave I'd hire you on the spot.",
+   "tease_bold": "You'd be the tourist who climbs over the rope to touch the stalactite, {name}. There's one every week.",
+   "tease_any": "If you were a formation, {name}, you'd be the one shaped like a sausage that every child points at.",
+   "tease_back": "Fine, {name}, that one landed, I'll give it to you. Write it down before you forget it.",
+   "take_it_kindly": "Jaka would say exactly the same thing, {name}, and then steal my last biscuit.",
+   "bristle": "No jokes about my brother, {name}. You don't get to make those.",
+   "needle_quiet": "Say something, please. Silence in a group means somebody's lost.",
+   "needle_talker": "Breathe, please, before you use up all the air down here.",
+   "needle_careful": "The light won't last while you check the same rock a third time.",
+   "needle_bold": "Stay on the path, please. I've carried people out of caves who didn't.",
+   "needle_any": "Please stop that, it's driving me up the wall, and the wall is overhanging.",
+   "bite_back": "I'm the one who knows where we are and how to get out, every time. Don't tell me I don't pull my weight.",
+   "hurt": "Under the ribs, that one. The lanterns need lighting, and so do I.",
+   "laugh_off": "Forty thousand tourists have been ruder, and some of them were French.",
+   "apologise": "Joj, that came out sharp, and I'm sorry. I get like this when I'm tired.",
+   "double_down": "No, every word stands. One day you'll walk off a ledge because nobody said it.",
+   "confide": "{name}, my brother was in the car park when it happened. I've asked everyone I've met, and nobody's seen him, and I keep asking because stopping would mean something.",
+   "listen": "Here, sit on the rope coil, {name}. Talk, and I'll do the thing guides never do, which is shut up.",
+   "look_out": "Down, {name}, now, behind you!",
+   "accept": "Bravo, {name}, and thanks. I'll take that.",
+   "deflect": "A squeeze in Kacna jama scraped me worse than this, {name}. Check somebody else first.",
+   "check_in": "You went quiet in there, {name}. Good quiet, or bad quiet?",
+   "blame": "Somebody wandered off the path in there, and the whole group paid for it.",
+   "thank": "Out of that hole you led me, when I couldn't see the way. A guide doesn't forget being guided.",
+   "brush_off": "Anyone would have. You don't leave someone behind in the dark.",
+   "worry": "Lie still, {name}, and listen to my voice, I'm right here.",
+   "handed_down": "Wait, this came out of your pack, not mine. Here, have it back.",
+   "hand_fine": "No, you have it. Guides travel light, always.",
+   "hand_sulk": "Of course the guide gets nothing again. That's very traditional.",
+   "turn_friendly": "You're a good group member, {name}. That's the highest thing a guide can say.",
+   "turn_friends": "In eleven years I never let a tourist carry my torch, {name}. You can carry it whenever you like.",
+   "turn_grating": "Sandpaper, the two of us, and I'd still find you in the dark if it came to it.",
+   "turn_rivals": "If the lights go out I'll still come back for you, because a guide always does. Don't expect a smile with it.",
+   "make_up": "Joj, this is stupid, {name}, and I'm bad at it. Can we stop now?",
+   "defend": "Back off from {name}, please. This group leans on them more than on you.",
+   "friend_left": "The count's wrong with {name} gone. Every morning I reach the end and start again.",
+   "friend_back": "{name}, good, the count works again. Don't wander off like that.",
+   "common_the_dark": "You're easy in the dark, I noticed. Most people get jumpy. Where did you learn not to?",
+   "common_teacher": "You explain things like somebody who's done it for a living. Were you a teacher, or a guide?",
+   "common_rescue": "You checked the exits when we came in. Only rescue people do that, so what team were you on?"
   },
   "valentina_starcaller": {
    "meet": "Hola, I'm Valentina, a starcaller! Look up, really look, because the sky over this world is worth it.",
