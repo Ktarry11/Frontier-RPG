@@ -20,6 +20,8 @@ SYSTEM_COLOUR = (215, 200, 150)
 SAY_COLOUR = (235, 235, 240)
 SHOW_FOR = 14.0          # seconds a line stays on the map after it's said
 LINES = 7
+#: linked gear, recipes and professions in the lines drawn this frame, for clicking: [(rect, link, who)]
+LINK_HITS = []
 
 
 def draw_peers(screen, renderer, tile_renderer, camera, viewport_rect, zone_name):
@@ -88,11 +90,66 @@ class ChatBox:
     def __init__(self):
         self.open = False
         self.text = ""
+        self.links = []              # links put in the line being typed (coop/links.py)
+        self.picker = None           # ui/coop_links.LinkPicker, from the Link button
+        self.card = None             # ui/coop_links.LinkCard, from clicking a link in a line
+        self.link_btn = None
+        self.note = None
+        self.sm = None               # the state manager (the overworld sets it), for the player and the icons
+
+    def _player(self):
+        return getattr(self.sm, "player", None)
+
+    def _put(self, link):
+        from coop.links import MAX_LINKS
+        if len(self.links) >= MAX_LINKS:
+            self.note = f"A line holds {MAX_LINKS} links at most."
+            return
+        tag = f"[{link['label']}]"
+        if self.text and not self.text.endswith(" "):
+            self.text += " "
+        self.text = (self.text + tag + " ")[:200]
+        if tag in self.text:
+            self.links.append(link)
+
+    def _link_event(self, event):
+        """Clicks and keys for the picker, a card, the Link button and links in lines. True when taken."""
+        if self.card is not None:
+            res = self.card.handle_event(event)
+            if res == "close":
+                self.card = None
+                return True
+            return bool(res)
+        if self.picker is not None:
+            res = self.picker.handle_event(event)
+            if isinstance(res, tuple):
+                self._put(res[1])
+                self.picker = None
+                return True
+            if res == "close":
+                self.picker = None
+                return True
+            return bool(res)
+        if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            if self.open and self.link_btn is not None and self.link_btn.collidepoint(event.pos):
+                player = self._player()
+                if player is not None:
+                    from ui.coop_links import LinkPicker
+                    self.picker = LinkPicker(player, (640, 330))
+                return True
+            for rect, link, who in LINK_HITS:
+                if rect.collidepoint(event.pos):
+                    from ui.coop_links import LinkCard
+                    self.card = LinkCard(link, who, self._player(), event.pos)
+                    return True
+        return False
 
     def handle_event(self, event):
         """True when the chat took the event (the map shouldn't see it)."""
         from coop.session import get_session
         co = get_session()
+        if self._link_event(event):
+            return True
         if not self.open:
             if event.type == pygame.KEYDOWN and event.key in (pygame.K_RETURN, pygame.K_KP_ENTER) and co.connected:
                 self.open = True
@@ -102,12 +159,12 @@ class ChatBox:
             return False
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_RETURN, pygame.K_KP_ENTER):
-                co.say(self.text)
+                co.say(self.text, self.links)
                 self.close()
             elif event.key == pygame.K_ESCAPE:
                 self.close()
             elif event.key == pygame.K_BACKSPACE:
-                self.text = self.text[:-1]
+                self._backspace()
             return True
         if event.type == pygame.TEXTINPUT:
             self.text = (self.text + event.text)[:200]
@@ -116,14 +173,56 @@ class ChatBox:
             return False            # let the map hear a key let go, so a key held when the box opened is released
         return event.type in (pygame.TEXTEDITING,)
 
+    def _backspace(self):
+        """A link goes in one press: backspace at the end of "[name]" (or "[name] ") takes the whole tag."""
+        stripped = self.text.rstrip(" ")
+        for link in reversed(self.links):
+            tag = f"[{link['label']}]"
+            if stripped.endswith(tag):
+                self.text = stripped[:-len(tag)]
+                self.links.remove(link)
+                return
+        self.text = self.text[:-1]
+        self.links = [ln for ln in self.links if f"[{ln['label']}]" in self.text]
+
+    @staticmethod
+    def _draw_spans(screen, renderer, font, text, links, x, y, fade, who):
+        """Text with its links in their colours; who: the sender, so the links can be clicked (None: not).
+        Returns where the text ends."""
+        from coop.links import colour, spans
+        dim = 0.4 + 0.6 * fade
+        for piece, link in spans(text, links):
+            col = tuple(int(c * dim) for c in (colour(link) if link else SAY_COLOUR))
+            if link is not None:
+                renderer.draw_text_shadow(screen, piece, (x, y), font, color=col)
+            else:
+                renderer.draw_text(screen, piece, (x, y), size="small", color=col)
+            w = font.size(piece)[0]
+            if link is not None and who is not None:
+                LINK_HITS.append((pygame.Rect(x, y - 1, w, font.get_height() + 2), link, who))
+            x += w
+        return x
+
+    def draw_overlays(self, screen, renderer):
+        """The picker and a link's card, over everything else on the map."""
+        icons = getattr(self.sm, "icon_ui_helper", None)
+        if self.picker is not None:
+            self.picker.render(screen, renderer, icons)
+        if self.card is not None:
+            self.card.render(screen, renderer)
+
     def close(self):
         self.open = False
         self.text = ""
+        self.links = []
+        self.note = None
 
     def draw(self, screen, renderer, viewport_rect):
         from coop.session import get_session
         co = get_session()
         now = time.monotonic()
+        LINK_HITS.clear()
+        self.link_btn = None
         lines = co.chat[-LINES:] if self.open else [c for c in co.chat[-LINES:] if now - c[0] < SHOW_FOR]
         if not lines and not self.open and not co.connected:
             return
@@ -139,25 +238,32 @@ class ChatBox:
             screen.blit(back, (x - 6, y - 3))
             from ui import frontier_kit as K
             pygame.draw.line(screen, K.GOLD_DIM, (x - 6, y - 3), (x - 7 + back.get_width(), y - 3), 1)
-        for when, name, text, kind in lines:
+        for line in lines:
+            when, name, text, kind = line
             fade = 1.0 if self.open else max(0.0, min(1.0, (SHOW_FOR - (now - when)) / 3.0))
             if kind == "system":
                 renderer.draw_text(screen, text, (x, y), size="small",
                                    color=tuple(int(c * (0.4 + 0.6 * fade)) for c in SYSTEM_COLOUR))
             else:
                 renderer.draw_text(screen, f"{name}:", (x, y), size="small", color=NAME_COLOUR)
-                nw = font.size(f"{name}: ")[0]
-                renderer.draw_text(screen, text, (x + nw, y), size="small",
-                                   color=tuple(int(c * (0.4 + 0.6 * fade)) for c in SAY_COLOUR))
+                who = "You" if name == co._name else name
+                self._draw_spans(screen, renderer, font, text, getattr(line, "links", ()), x + font.size(f"{name}: ")[0],
+                                 y, fade, who)
             y += lh
         if self.open:
             box = pygame.Rect(x - 6, viewport_rect.bottom - 10 - lh - 6, viewport_rect.width - 20, lh + 8)
             from ui import frontier_kit as K
+            self.link_btn = pygame.Rect(box.right - 74, box.y - 1, 74, box.height + 2)
+            box.width -= 80
             K.field(renderer, screen, box, focused=True)
-            caret = "|" if int(now * 2) % 2 == 0 else ""
             renderer.draw_text(screen, "Say:", (box.x + 8, box.y + 4), size="small", color=K.GOLD_TEXT)
-            renderer.draw_text(screen, f"{self.text}{caret}", (box.x + 8 + font.size("Say: ")[0], box.y + 4),
-                               size="small", color=SAY_COLOUR)
+            end = self._draw_spans(screen, renderer, font, self.text, self.links,
+                                   box.x + 8 + font.size("Say: ")[0], box.y + 4, 1.0, None)
+            if int(now * 2) % 2 == 0:
+                renderer.draw_text(screen, "|", (end, box.y + 4), size="small", color=SAY_COLOUR)
+            K.KitButton(self.link_btn, "Link").draw(renderer, screen)
+            if self.note:
+                renderer.draw_text(screen, self.note, (box.x, box.y - lh - 2), size="small", color=theme.WARN)
         elif co.connected:
             hint = f"Co-op: {co.count} playing   Enter to chat"
             back = pygame.Surface((font.size(hint)[0] + 16, lh + 4), pygame.SRCALPHA)

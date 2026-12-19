@@ -2389,12 +2389,14 @@ class OverworldScreen(BaseScreen):
                                         ex, self.state_manager.player, self.state_manager.get_party())
         else:
             self._coop_trade_win = None
+        self._coop_chat().draw_overlays(screen, self.renderer)
 
     def _coop_chat(self):
         box = self.__dict__.get("_coop_chat_box")
         if box is None:
             from ui.coop_overlay import ChatBox
             box = self._coop_chat_box = ChatBox()
+        box.sm = self.state_manager
         return box
 
     def render(self, screen):
