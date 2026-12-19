@@ -281,6 +281,7 @@ class RecruitNPC:
         char.recruit_id = self.recruit_id
         char.backstory = self.backstory
         char.background_sections = dict(self.background_sections)
+        char.background_layers = background_layers_for(self.recruit_id)
 
         # Asher Coleman (Kyle, 2026-09-07): a fixed, unchangeable companion,
         # not a normal recruit. He gets his OWN two-ability kit (not the
@@ -861,6 +862,22 @@ class RecruitManager:
         self.dismissed_characters = dict(data.get("dismissed_characters", {}))
         from world.bond_manager import get_bond_manager
         get_bond_manager().load_state(data.get("bonds"))
+
+
+_BACKGROUND_LAYERS = None
+
+
+def background_layers_for(rid):
+    """A recruit's layered background (Kyle, 19 Dec 2026), {tab: {stage: paragraph}}, or {} if not written yet."""
+    global _BACKGROUND_LAYERS
+    if _BACKGROUND_LAYERS is None:
+        try:
+            raw = json.loads((Path(__file__).resolve().parent.parent / "data" / "npcs" / "background_layers.json")
+                             .read_text(encoding="utf-8"))
+            _BACKGROUND_LAYERS = raw.get("layers") or {}
+        except (OSError, ValueError):
+            _BACKGROUND_LAYERS = {}
+    return dict(_BACKGROUND_LAYERS.get(rid) or {})
 
 
 _recruit_manager = None
