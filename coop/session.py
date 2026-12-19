@@ -54,6 +54,19 @@ CHAT_WINDOW = 5.0
 _FLUSH_THEN_CLOSE = object()
 
 
+class Line(tuple):
+    """A chat line: (when, name, text, kind), plus .links (coop/links.py) for the gear, recipes and professions in
+    it. Still a 4-tuple, so everything that reads chat unpacks it as before."""
+    links = ()
+
+
+def _line(when, name, text, kind, links=None):
+    line = Line((when, name, text, kind))
+    if links:
+        line.links = links
+    return line
+
+
 class _Conn:
     """One TCP connection: a reader thread that turns lines into dicts on `inbox`, and a writer thread that sends
     whatever is put on `outbox`."""
@@ -310,13 +323,19 @@ class Session:
                 self._sent_at, self._sent_pos = now, pos
                 self._broadcast({"t": "pos", "zone": pos[0], "x": pos[1], "y": pos[2], "f": pos[3], "busy": pos[4]})
 
-    def say(self, text):
+    def say(self, text, links=None):
+        """Send a line. links: coop/links.py links whose "[label]" is in the text (any that aren't are left off)."""
         text = " ".join(str(text or "").split())[:CHAT_MAX_LEN]
         if not text or not self.connected:
             return False
-        self.chat.append((time.monotonic(), self._name, text, "say"))
+        from coop.links import MAX_LINKS
+        links = [ln for ln in (links or []) if f"[{ln['label']}]" in text][:MAX_LINKS]
+        self.chat.append(_line(time.monotonic(), self._name, text, "say", links))
         del self.chat[:-CHAT_KEEP]
-        self._broadcast({"t": "chat", "text": text})
+        msg = {"t": "chat", "text": text}
+        if links:
+            msg["links"] = links
+        self._broadcast(msg)
         return True
 
     def peers_in(self, zone):
@@ -587,7 +606,11 @@ class Session:
         elif t == "chat":
             text = " ".join(str(msg.get("text") or "").split())[:CHAT_MAX_LEN]
             if text:
-                self.chat.append((time.monotonic(), p.name, text, "say"))
+                links = None
+                if msg.get("links"):
+                    from coop.links import clean
+                    links = clean(msg.get("links"))
+                self.chat.append(_line(time.monotonic(), p.name, text, "say", links))
                 del self.chat[:-CHAT_KEEP]
 
 
