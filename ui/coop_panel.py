@@ -2,9 +2,12 @@
 (ui/frontier_kit.py).
 
 PLAY: host your game, or join a friend's by address (the last one is remembered, and every host you've joined is a
-chip you can click); once connected, everyone playing, where they are and what they're doing, with Add Friend.
+chip you can click); once connected, everyone playing, where they are and what they're doing, with Inspect and Add
+Friend.
 FRIENDS: your friends, online or when you last saw them, with Join for any friend who hosts, and a row to add one
 by name (and their address, if you have it).
+LEADERBOARD: you, everyone here and every friend whose numbers you've seen, ranked by level, achievement points,
+collection, gold or deepest Unmapped depth (click a heading to rank by it), the top three with medals.
 """
 import json
 from pathlib import Path
@@ -37,8 +40,15 @@ def _save_last(address):
 class CoopPanel:
     W, H = 780, 560
 
-    def __init__(self, renderer):
+    BOARD = (("level", "Level"), ("ach", "Achievements"), ("col", "Collection"), ("copper", "Gold"),
+             ("depth", "Unmapped"))
+    MEDALS = ((255, 214, 120), (205, 214, 226), (214, 150, 96))
+
+    def __init__(self, renderer, sm=None):
         self.renderer = renderer
+        self.sm = sm
+        self.inspect = None
+        self.rank_by = "level"
         self.rect = pygame.Rect(SCREEN_WIDTH // 2 - self.W // 2, SCREEN_HEIGHT // 2 - self.H // 2 + 14, self.W, self.H)
         self.tab = "play"
         self.note = None
@@ -67,6 +77,10 @@ class CoopPanel:
         from coop.friends import get_friends
         from coop.session import get_session
         co = get_session()
+        if self.inspect is not None:
+            if self.inspect.handle_event(event) == "close":
+                self.inspect = None
+            return None
         boxes = (self.address,) if self.tab == "play" and co.mode in ("off", "joining") else \
             (self.add_name, self.add_addr) if self.tab == "friends" else ()
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
@@ -95,6 +109,13 @@ class CoopPanel:
                 elif action == "leave":
                     co.stop()
                     self.note = None
+                elif action == "inspect":
+                    p = co.peer_named(arg)
+                    if p is not None:
+                        from ui.coop_inspect import InspectWindow
+                        self.inspect = InspectWindow(p, self.sm)
+                elif action == "rank":
+                    self.rank_by = arg
                 elif action == "befriend":
                     get_friends().add(arg)
                     self.note = f"{arg} is on your friends list."
@@ -125,7 +146,8 @@ class CoopPanel:
         self.hits = []
         K.scrim(screen, 120)
         body = K.window(r, screen, self.rect, "Co-op")
-        for key, rect in K.tabs(r, screen, [("play", "Play"), ("friends", "Friends")], self.tab, body.x + 8, body.y):
+        for key, rect in K.tabs(r, screen, [("play", "Play"), ("friends", "Friends"), ("board", "Leaderboard")],
+                                self.tab, body.x + 8, body.y):
             self.hits.append((rect, "tab", key))
         pygame.draw.line(screen, K.GOLD_DIM, (body.x, body.y + 34), (body.right, body.y + 34), 1)
         status_col = theme.OK if co.connected else (theme.WARN if co.mode == "joining" else theme.TEXT_DIM)
@@ -137,11 +159,15 @@ class CoopPanel:
                 self._render_playing(screen, co, area)
             else:
                 self._render_start(screen, co, area)
+        elif self.tab == "board":
+            self._render_board(screen, co, area)
         else:
             self._render_friends(screen, co, area)
         if self.note:
             r.draw_text(screen, self.note, (body.x + 4, self.close_btn.rect.y + 12), size="small", color=theme.WARN)
         self.close_btn.draw(r, screen)
+        if self.inspect is not None:
+            self.inspect.render(screen, r, getattr(self.sm, "icon_ui_helper", None))
 
     def _render_start(self, screen, co, area):
         from coop.friends import get_friends
@@ -230,6 +256,8 @@ class CoopPanel:
                 else:
                     self._button(screen, pygame.Rect(row.right - 140, row.y + 4, 130, 32), "Add friend",
                                  "befriend", p.name)
+                self._button(screen, pygame.Rect(row.right - 254, row.y + 4, 106, 32), "Inspect", "inspect",
+                             p.name)
             y += 46
         self._button(screen, pygame.Rect(area.x, area.bottom - 46, 180, 42), "Leave co-op", "leave")
         if co.mode == "host":
@@ -275,3 +303,74 @@ class CoopPanel:
         self.add_name.draw(r, screen)
         self.add_addr.draw(r, screen)
         self._button(screen, pygame.Rect(add.right - 110, add.y + 7, 100, 36), "Add", "add")
+
+    def _render_board(self, screen, co, area):
+        from coop.profile import get_profiles
+        r = self.renderer
+        rows = get_profiles().board()
+        box = pygame.Rect(area.x, area.y, area.width, area.height - 8)
+        K.card(r, screen, box)
+        name_w = 210
+        colw = (box.width - name_w - 30) // len(self.BOARD)
+        y = box.y + 10
+        f = r._get_font("small")
+        for i, (key, label) in enumerate(self.BOARD):
+            hx = box.x + name_w + i * colw
+            head = pygame.Rect(hx, y - 4, colw - 6, 28)
+            on = key == self.rank_by
+            if on:
+                K.pill(r, screen, head, label)
+            else:
+                r.draw_text(screen, label, (head.centerx - f.size(label)[0] // 2, y + 2), size="small",
+                            color=theme.TEXT_HEADING)
+            self.hits.append((head, "rank", key))
+        pygame.draw.line(screen, K.GOLD_DIM, (box.x + 10, y + 30), (box.right - 10, y + 30), 1)
+        y += 40
+        rows = sorted(rows, key=lambda row: (-int(row[1].get(self.rank_by, 0) or 0), row[0].lower()))
+        place, last = 0, None
+        for n, (name, st, here, me) in enumerate(rows):
+            row = pygame.Rect(box.x + 10, y, box.width - 20, 44)
+            if row.bottom > box.bottom - 6:
+                break
+            K.card(r, screen, row, selected=me)
+            val = int(st.get(self.rank_by, 0) or 0)
+            if val != last:
+                place, last = n, val
+            mc = (row.x + 26, row.centery)
+            if place < 3 and val > 0:
+                # a medal: gold, silver, bronze
+                pygame.draw.circle(screen, (20, 14, 6), mc, 14)
+                pygame.draw.circle(screen, self.MEDALS[place], mc, 12)
+                pygame.draw.circle(screen, tuple(min(255, c + 40) for c in self.MEDALS[place]), (mc[0] - 3, mc[1] - 4),
+                                   4)
+                pygame.draw.circle(screen, (60, 40, 14), mc, 12, 1)
+                num = K.title_font(r, 16).render(str(place + 1), True, (40, 24, 6))
+                screen.blit(num, num.get_rect(center=(mc[0], mc[1] + 1)))
+            else:
+                r.draw_text(screen, str(place + 1), (mc[0] - f.size(str(place + 1))[0] // 2, mc[1] - 9),
+                            size="small", color=theme.TEXT_DIM)
+            col = theme.OK if me else (K.FRIEND if here else theme.TEXT_DIM)
+            r.draw_text(screen, name + ("  (you)" if me else ""), (row.x + 52, row.y + 4), color=col)
+            sub = st.get("cls") or ""
+            if not me:
+                sub = (sub + "  ·  " if sub else "") + ("here now" if here else "last seen numbers")
+            r.draw_text(screen, sub, (row.x + 52, row.y + 24), size="small", color=theme.TEXT_DIM)
+            for i, (key, _label) in enumerate(self.BOARD):
+                hx = box.x + name_w + i * colw
+                v = int(st.get(key, 0) or 0)
+                cell_col = K.GOLD_TEXT if key == self.rank_by else theme.TEXT
+                if key == "copper":
+                    from ui.market_widgets import draw_coins
+                    draw_coins(r, screen, v, (hx + 4, row.y + 14), size="small", icon=13, show_zero=True,
+                               colour=cell_col)
+                else:
+                    text = f"{v:,}" if key != "depth" else (str(v) if v else "-")
+                    r.draw_text(screen, text, (hx + (colw - 6) // 2 - f.size(text)[0] // 2, row.y + 13),
+                                size="small", color=cell_col)
+            y += 50
+        if len(rows) <= 1:
+            for line in r.wrap_text("Your friends show here once you've played together: everyone in the game you're "
+                                    "in, and every friend whose numbers you've seen, ranked side by side.",
+                                    box.width - 40, size="small"):
+                r.draw_text(screen, line, (box.x + 16, y + 8), size="small", color=theme.TEXT_DIM)
+                y += 18

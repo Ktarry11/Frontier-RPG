@@ -708,6 +708,9 @@ class GameStateManager:
             from coop.pings import get_pings
             get_friends()                       # online alerts and remembered hosts
             get_pings()                         # friends' map pings
+            from coop.profile import get_profiles
+            prof = get_profiles()               # inspect cards and leaderboard stats
+            prof.bind(self)
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
@@ -729,6 +732,7 @@ class GameStateManager:
                 co._name = player.name          # known before the first position goes out (the welcome uses it)
             co.tick(dt, me)
             ex.tick()
+            prof.tick()
         except Exception as exc:                                # noqa: BLE001 - co-op never takes the game down
             print(f"co-op: {exc}")
     

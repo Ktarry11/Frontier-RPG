@@ -168,7 +168,7 @@ class MenuScreen(BaseScreen):
             self.slot_rects = self._build_slot_rects()
         elif b["coop"].collidepoint(pos):
             from ui.coop_panel import CoopPanel
-            self.coop_panel = CoopPanel(self.renderer)
+            self.coop_panel = CoopPanel(self.renderer, self.state_manager)
         elif b["title"].collidepoint(pos):
             self.in_game = False
             self.slot_mode = None

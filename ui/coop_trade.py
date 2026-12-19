@@ -200,24 +200,27 @@ class AskBanner:
 
 
 class FriendMenu:
-    """What you can do with a friend you clicked: trade, and add or drop them as a friend (groups, inspect and
+    """What you can do with a friend you clicked: trade, inspect, and add or drop them as a friend (groups and
     whispers come with their steps)."""
 
     def __init__(self, peer, pos):
         from coop.friends import get_friends
         self.peer = peer
         x = min(pos[0], SCREEN_WIDTH - 210)
-        y = min(pos[1], SCREEN_HEIGHT - 150)
-        self.rect = pygame.Rect(x, y, 200, 142)
+        y = min(pos[1], SCREEN_HEIGHT - 192)
+        self.rect = pygame.Rect(x, y, 200, 184)
         self.trade = K.KitButton((x + 14, y + 50, 172, 36), "Trade", gold=True)
+        self.inspect = K.KitButton((x + 14, y + 92, 172, 36), "Inspect")
         friend = get_friends().is_friend(peer.name)
-        self.friend = K.KitButton((x + 14, y + 92, 172, 36), "Remove friend" if friend else "Add friend")
+        self.friend = K.KitButton((x + 14, y + 134, 172, 36), "Remove friend" if friend else "Add friend")
 
     def handle_event(self, event, ex):
         """"close" when it should go; a line to show, or None."""
         from coop.friends import get_friends
         if self.trade.clicked(event):
             return ex.ask_trade(self.peer) or "close"
+        if self.inspect.clicked(event):
+            return ("inspect", self.peer)
         if self.friend.clicked(event):
             fr = get_friends()
             if fr.is_friend(self.peer.name):
@@ -237,4 +240,5 @@ class FriendMenu:
         renderer.draw_text(screen, f"Level {self.peer.level} {self.peer.cls}".strip(),
                            (self.rect.centerx, self.rect.y + 30), size="small", color=theme.TEXT_DIM, center=True)
         self.trade.draw(renderer, screen)
+        self.inspect.draw(renderer, screen)
         self.friend.draw(renderer, screen)
