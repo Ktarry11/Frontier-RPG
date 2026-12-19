@@ -58,6 +58,9 @@ class CollectionScreen(BaseScreen):
         self._pics = {}
         self.cat = "All"            # the Achievements tab's category (world/achievements.CATS)
         self.cat_rects = []
+        # what render needs from 2,544 collectables and 1,248 achievements, worked out again only on a click, a key
+        # or a reopen: every frame it cost up to ~35 ms (Kyle, 19 Dec 2026: "Ensure no massive lag spikes")
+        self._memo, self._memo_at, self._memo_key = {}, 0.0, None
 
     # ------------------------------------------------------------ helpers
     def _travel(self):
@@ -119,12 +122,11 @@ class CollectionScreen(BaseScreen):
             return self._ach_status(e)
         if kind == "keepsake" and e["effect"].get("cutscene"):
             if not C.learned(cid):
-                return "You'll find it at the top of the World Tree.", DIM, []
+                return C.how_to_get(e), DIM, []
             return "Watch it again, wherever you are. It won't move you.", GREEN, [("Watch", "cutscene")]
         if kind == "keepsake":
-            who = e["effect"]["from"].split()[0]
             if not C.learned(cid):
-                return f"Something personal. {who} gives it to you when they swear to you.", DIM, []
+                return C.how_to_get(e), DIM, []
             return f"Given to you by {e['effect']['from']}.", GREEN, []
         if e["effect"].get("raid"):
             # a raid's key (world/raid.py): its final boss drops it, and learning it opens the raid for everyone
@@ -132,7 +134,7 @@ class CollectionScreen(BaseScreen):
                 return (f"Not learned. {e['effect']['from']} drops it in {e['effect']['raid_name']}.", DIM, [])
             return f"Learned. {e['effect']['raid_name']} is open to all your characters.", GREEN, []
         if not C.learned(cid):
-            return "Not learned. Look for it on the auction house.", DIM, []
+            return C.how_to_get(e), DIM, []
         tm = self._travel()
         if kind in ("mount", "form") and not C.art_ready(cid):
             return "Learned. Its art isn't in yet, so it can't be used until it lands.", GOLD, []
@@ -293,6 +295,8 @@ class CollectionScreen(BaseScreen):
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
+        if event.type in (pygame.KEYDOWN, pygame.MOUSEBUTTONDOWN, pygame.MOUSEWHEEL):
+            self._memo_key = None
         new = self.bar.handle_event(event, self.scroll)
         if new is not None:
             self.scroll = new
@@ -384,20 +388,45 @@ class CollectionScreen(BaseScreen):
         except Exception:
             return None
 
+    def _summary(self):
+        """(rows, {tab: (learned, total)}, have, everything, score): cached for a second, or until a click or key."""
+        import time as _t
+        from world import collection as C
+        key = (self.tab, self.filter, self.search, self.cat)
+        now = _t.monotonic()
+        # nothing in here moves while the screen is open except through a click or a key, which clear the key; a
+        # gap in rendering means the screen was shut and opened again, so that rebuilds it too
+        reopened = now - getattr(self, "_last_render", 0.0) > 0.5
+        self._last_render = now
+        if key != self._memo_key or reopened:
+            counts = {}
+            for tab, _label in C.TABS:
+                rows = C.by_tab(tab)
+                counts[tab] = (sum(1 for e in rows if C.learned(e["id"])), len(rows))
+            everything = C.entries()
+            score = None
+            if self.tab == "achievement":
+                from world import achievements as A
+                score = A.score()
+            self._memo = {"rows": self._rows(), "counts": counts, "everything": len(everything),
+                          "have": sum(1 for e in everything if C.learned(e["id"])), "score": score}
+            self._memo_key, self._memo_at = key, now
+        return self._memo
+
     def render(self, screen):
         from world import collection as C
         _bd.fill(screen, "menu_archive", (10, 10, 16))
-        everything = C.entries()
-        have = sum(1 for e in everything if C.learned(e["id"]))
+        memo = self._summary()
+        have, n_all = memo["have"], memo["everything"]
         self.renderer.draw_text(screen, "COLLECTION", (LEFT, 20), size="large", color=COLOR_GOLD)
         if self.tab == "achievement":
             from world import achievements as A
-            got, of = A.score()
+            got, of = memo["score"] or A.score()
             self.renderer.draw_text(screen, f"Shared by every character on this install.  Achievement score: {got:,} "
                                             f"of {of:,}.", (LEFT, 66), color=GOLD)
         else:
-            self.renderer.draw_text(screen, f"Shared by every character on this install.  {have} of {len(everything)} "
-                                            f"learned.  Collectables turn up on the auction house.", (LEFT, 66),
+            self.renderer.draw_text(screen, f"Shared by every character on this install.  {have} of {n_all} "
+                                            f"learned.", (LEFT, 66),
                                     color=GREY)
         self.filter_rects = []
         fx = LEFT
@@ -417,10 +446,12 @@ class CollectionScreen(BaseScreen):
         x = LEFT
         tab_w = min(186, (SCREEN_WIDTH - 2 * LEFT) // len(C.TABS) - 6)
         for tab, label in C.TABS:
-            rows = C.by_tab(tab)
-            n = sum(1 for e in rows if C.learned(e["id"]))
+            n, total = memo["counts"][tab]
             rect = pygame.Rect(x, 98, tab_w, 38)
-            self.renderer.draw_button(screen, rect, f"{label} {n}/{len(rows)}",
+            text = f"{label} {n}/{total}"
+            if self.renderer.font_normal.size(text)[0] > tab_w - 6:
+                text = f"{label} {n}"       # "Achievements 274/1248" ran past its tab; the header has the score
+            self.renderer.draw_button(screen, rect, text,
                                       color=(70, 90, 130) if tab == self.tab else (36, 40, 56))
             self.tab_rects.append((rect, tab))
             x += tab_w + 6
@@ -441,7 +472,7 @@ class CollectionScreen(BaseScreen):
                 self.cat_rects.append((r, cat))
                 cx += w + 6
             top = cy + 34
-        rows = self._rows()
+        rows = memo["rows"]
         per_page = ((SCREEN_HEIGHT - 60 - top) // (CARD_H + CARD_GAP)) * COLS
         lines = (len(rows) + COLS - 1) // COLS
         visible_lines = per_page // COLS

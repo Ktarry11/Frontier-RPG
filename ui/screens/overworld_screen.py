@@ -2862,14 +2862,16 @@ class OverworldScreen(BaseScreen):
             pass
 
     def _tick_achievements(self, dt):
-        """Every few seconds, earn any achievement that's now done (world/achievements.py), and say so."""
+        """Earn any achievement that's now done (world/achievements.py), and say so. Four times a second, a slice of
+        the list, two milliseconds at most (A.check_step), so a lap takes about a second; a whole pass used to land in
+        one frame every four seconds."""
         self._ach_t = getattr(self, "_ach_t", 0.0) + dt
-        if self._ach_t < 4.0:
+        if self._ach_t < 0.25:
             return
         self._ach_t = 0.0
         try:
             from world import achievements as A
-            new = A.check(self.state_manager.player, self.state_manager.get_party())
+            new = A.check_step(self.state_manager.player, self.state_manager.get_party())
             if new:
                 self._notify(" ".join(A.earned_line(a) for a in new[:2]) +
                              (f" And {len(new) - 2} more." if len(new) > 2 else ""), color=(240, 215, 160),

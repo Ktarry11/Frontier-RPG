@@ -637,8 +637,35 @@ class GameStateManager:
         if self.current_state in self.states:
             self.states[self.current_state].handle_event(event)
     
+    def _settle_memory(self):
+        """Python's full garbage collection walks every object the game holds, and with a whole save loaded (an auction
+        house book of thousands of listings, the quests, the collection) one pass took a quarter to three quarters of
+        a second, at a random moment: the worst of the lag spikes (Kyle, 19 Dec 2026). The first overworld frame after a
+        load, and each new zone, collect once and then freeze what's left out of the collector's sight (the way
+        world/ready_world.load freezes the world), so later passes only look at what's new. A zone change already has
+        its own pause, so the collect hides in it."""
+        try:
+            zm = self._live_zone_manager()
+            zone = getattr(getattr(zm, "current_zone", None), "name", None)
+        except Exception:                                       # noqa: BLE001
+            return
+        if zone is None or zone == getattr(self, "_gc_zone", None):
+            return
+        self._gc_zone = zone
+        import gc
+        # every eighth zone, thaw first, so anything frozen that has since died (an old zone's creatures, a closed
+        # book's listings) is freed rather than kept for the session; that one costs the full walk, inside a zone
+        # change's own pause
+        self._gc_zones = getattr(self, "_gc_zones", 0) + 1
+        if self._gc_zones % 8 == 0:
+            gc.unfreeze()
+        gc.collect()
+        gc.freeze()
+
     def update(self, dt):
         """Delegate update to current state."""
+        if self.current_state == GameState.OVERWORLD and getattr(self, "player", None) is not None:
+            self._settle_memory()
         self._ensure_vendor_screen()
         self._ensure_quest_dialog_screen()
         self._ensure_recruit_dialog_screen()

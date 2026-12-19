@@ -115,7 +115,8 @@ class Mailbox:
         return out
 
     def unread(self, now):
-        return sum(1 for x in self.visible(now) if not x.read)
+        # the badge asks every frame: count, don't sort
+        return sum(1 for x in self.letters if not x.read and x.arrives_at <= now + 1e-9)
 
     def tidy(self, now):
         """Drop plain letters past their keep, and cash-on-delivery offers nobody paid for (the goods were the

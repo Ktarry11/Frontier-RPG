@@ -51,7 +51,10 @@ TOWN_CULTURE = {"sepulcher": "forsaken", "freewind_post": "tauren", "sun_rock_re
 #: Per inn, where a zone holds more than one culture. The Plaguelands' human hubs (the Pale Flame, the Argent Dawn,
 #: Crown Guard) use the Forsaken box's grey iron until Kyle draws a human mailbox.
 INN_CULTURE = {"wpl_bulwark_innkeeper": "forsaken", "wpl_pf_innkeeper": "forsaken", "epl_cg_innkeeper": "forsaken",
-               "epl_lh_innkeeper": "forsaken"}
+               "epl_lh_innkeeper": "forsaken",
+               # the Caelora route's six inns (19 Dec 2026): the same grey iron, until there's an Aetherian box
+               "bw_innkeeper": "forsaken", "lh_innkeeper": "forsaken", "kw_innkeeper": "forsaken",
+               "rh_innkeeper": "forsaken", "wr_innkeeper": "forsaken", "rb_innkeeper": "forsaken"}
 
 
 def main():
