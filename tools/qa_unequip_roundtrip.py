@@ -102,6 +102,48 @@ def main():
         if item3 not in solo.inventory:
             fails.append("unequipping yourself no longer lands in your own bag")
 
+    # ---- a SWAP on a companion, through the screen's own path (Kyle, 19 Dec 2026: "Changing gear on fresh recruit
+    # ... When the gear is changed or removed it vanishes"). The piece that comes off has to land in the player's bag.
+    import pygame
+    pygame.init()
+    pygame.display.set_mode((1280, 720))
+    from ui.screens.inventory_screen import InventoryScreen
+
+    class _SM:
+        def __init__(self, p):
+            self.player = p
+            self._party = type("P", (), {"members": [p], "bench": []})()
+
+        def get_party(self):
+            return self._party
+
+    hero = Character(name="Hero", char_class="Warrior", level=30)
+    buddy = Character(name="Buddy", char_class="Warrior", level=30)
+    sm = _SM(hero)
+    sm._party.members.append(buddy)
+    try:
+        scr = InventoryScreen.__new__(InventoryScreen)
+        scr.state_manager = sm
+        scr.equip_error = None
+        scr.equip_error_timer = 0
+        old, new = fresh_item(), fresh_item()
+        buddy.inventory.append(old)
+        buddy.equip_item(old)
+        hero.inventory.append(new)
+        if not scr._equip_on_subject(buddy, new):
+            fails.append("swap onto a companion refused")
+        if old not in hero.inventory:
+            fails.append("the swapped-off piece isn't in the player's bag - the swap void")
+        if old in buddy.inventory:
+            fails.append("the swapped-off piece went into the companion's own pack")
+        # and one already stuck in a companion's pack comes back
+        stuck = fresh_item()
+        buddy.inventory.append(stuck)
+        if scr._rescue_companion_pack(buddy) != 1 or stuck not in hero.inventory:
+            fails.append("a piece stuck in a companion's pack wasn't rescued")
+    except Exception as exc:                          # noqa: BLE001
+        fails.append(f"swap check crashed: {exc!r}")
+
     if fails:
         for f in fails:
             print(f"  FAIL  {f}")
@@ -109,6 +151,7 @@ def main():
     print("round trip: player bag -> companion -> player bag")
     print("full bag: refused, item stays equipped, no overflow")
     print("solo unequip: lands in own bag")
+    print("companion swap: the old piece lands in the player's bag; stuck pieces are rescued")
     print("\nPASS")
     return 0
 
