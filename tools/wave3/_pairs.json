@@ -7120,5 +7120,1085 @@
     ]
    }
   ]
+ },
+ {
+  "a": "sjoerd_hunter",
+  "b": "dale_reaper",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "dale_reaper",
+      "You're up before the birds, friend, same as me. Dairy or grain, I can't tell from here."
+     ],
+     [
+      "sjoerd_hunter",
+      "Dairy, a hundred and twenty black and white cows, at half past four every morning for thirty years."
+     ],
+     [
+      "dale_reaper",
+      "Wheat, myself, in North Dakota, and the cows on the next farm woke me up anyway. You bet I know that hour."
+     ],
+     [
+      "sjoerd_hunter",
+      "Then we can stand in it together, Dale, and not say anything, which is how I like that hour."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "sjoerd_hunter",
+      "On your farm the land was flat and it stayed where it was. Mine was flat and under the sea."
+     ],
+     [
+      "dale_reaper",
+      "Under the sea, Sjoerd? And you farmed it?"
+     ],
+     [
+      "sjoerd_hunter",
+      "Four metres under, with a dike between us and the water. Every Frisian checks the dike before breakfast."
+     ],
+     [
+      "dale_reaper",
+      "Out home we checked the sky for hail instead. I guess every farmer's looking at something that could take it all."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "dale_reaper",
+      "I saw you walk the low side of the camp this morning, like you were looking for a leak."
+     ],
+     [
+      "sjoerd_hunter",
+      "It's habit, Dale. You check your fences, I check where the ground's soft."
+     ],
+     [
+      "dale_reaper",
+      "My wife used to say I checked the fences so I didn't have to talk. I reckon she was right, too."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "sjoerd_hunter",
+      "Anke did the five o'clock milking that morning, Dale, because I was at the market. It should have been me in the barn."
+     ],
+     [
+      "dale_reaper",
+      "Sunday afternoons, my wife and I sat on the porch with the phone between us, waiting for the kids to call. I'd give the farm for one more."
+     ],
+     [
+      "sjoerd_hunter",
+      "Then we keep each other's hour, you and me, half past four, and we don't say anything."
+     ],
+     [
+      "dale_reaper",
+      "You bet, Sjoerd. That's the best kind of company there is."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "doina_starcaller",
+  "b": "ileana_necromancer",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "ileana_necromancer",
+      "You said draga to the cook. Nobody says draga like that unless they grew up on the other side of the Prut."
+     ],
+     [
+      "doina_starcaller",
+      "The Codru, in Moldova, three generations of vines. And you said Doamne under your breath when the cook burned the bread."
+     ],
+     [
+      "ileana_necromancer",
+      "I'm from Sibiu, and my father played the church organ, badly, and I've said Doamne at every wrong note since I was four."
+     ],
+     [
+      "doina_starcaller",
+      "Then it's the same language on both sides of a river, and we'll argue about the wine in it."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 2,
+    "lines": [
+     [
+      "doina_starcaller",
+      "Ileana, you're the only one here who's had my placinte and not asked for more. I'm offended, and I'd like to know why."
+     ],
+     [
+      "ileana_necromancer",
+      "Because my grandmother's were better, and I'm not going to lie to you about pastry."
+     ],
+     [
+      "doina_starcaller",
+      "That's fair, and rude, and exactly what my mother would have said about yours."
+     ],
+     [
+      "ileana_necromancer",
+      "Then our mothers would have hated each other on sight and been friends by Easter."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "ileana_necromancer",
+      "You hum when you prune, Doina. It's a folk song, and you're a quarter tone flat."
+     ],
+     [
+      "doina_starcaller",
+      "My grandfather sang it to the vines in 1961, and they never complained about the tuning."
+     ],
+     [
+      "ileana_necromancer",
+      "Vines have no ear. I'll teach you the right note, and you'll teach me what a vine wants."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "doina_starcaller",
+      "My mother was a guide in the old wine cellars, Ileana, a hundred kilometres of tunnels. She went down that morning, the same as every morning."
+     ],
+     [
+      "ileana_necromancer",
+      "My mother taught school for thirty years and corrected my grammar on the phone every Sunday. I'd let her correct it all night now."
+     ],
+     [
+      "doina_starcaller",
+      "Then on Sundays we'll ring each other's mothers, here, at the fire, out loud, and nobody will think we're mad."
+     ],
+     [
+      "ileana_necromancer",
+      "They'll think we're Romanian, draga, which is close enough."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "urska_chronomancer",
+  "b": "tibor_reaper",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "urska_chronomancer",
+      "You knocked on the wall of the tunnel before you walked in. Everybody else just walks in."
+     ],
+     [
+      "tibor_reaper",
+      "You counted heads at the entrance before you let anybody through. Most people don't count."
+     ],
+     [
+      "urska_chronomancer",
+      "Eleven years at Postojna, nine tours a day, and I never once lost a tourist. Mostly because I count."
+     ],
+     [
+      "tibor_reaper",
+      "Thirty years under Stiavnica, and I never once trusted a tunnel I hadn't knocked on. We'll get on, I think."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "tibor_reaper",
+      "In my town, Urska, you leave bread for the little spirit that keeps the roof up. Do they do that in your caves?"
+     ],
+     [
+      "urska_chronomancer",
+      "No, we have an olm, a pale blind salamander that lives a hundred years and eats once a decade. Tourists think it's a baby dragon."
+     ],
+     [
+      "tibor_reaper",
+      "A dragon that eats once in ten years would get along with the Permonik. He's not a big eater either."
+     ],
+     [
+      "urska_chronomancer",
+      "Then we'll leave a crumb for both of them, Tibor, and see who turns up."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "urska_chronomancer",
+      "Lamps off for ten seconds, Tibor, you too. It's the best bit of my tour."
+     ],
+     [
+      "tibor_reaper",
+      "I've stood in the dark eighty metres down for thirty years, my friend. Ten seconds is a holiday."
+     ],
+     [
+      "urska_chronomancer",
+      "Then you can tell everybody else when it's over, because you're the only one not counting."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "tibor_reaper",
+      "Rudo lent me his lamp that morning, Urska, because mine was out of carbide. I've been meaning to give it back for a long time."
+     ],
+     [
+      "urska_chronomancer",
+      "My brother bought me a head torch for my thirtieth birthday so I'd stop borrowing his. He's still got none, the idiot."
+     ],
+     [
+      "tibor_reaper",
+      "Then between us we owe two lamps, and that's a debt worth carrying."
+     ],
+     [
+      "urska_chronomancer",
+      "I'll carry mine if you carry yours. Lamps on, Tibor, and I'll count you out."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "tibor_reaper",
+  "b": "ramiro_primalist",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "ramiro_primalist",
+      "You touched the timber before you passed it, the way my father did in the Cerro Rico. You're a miner."
+     ],
+     [
+      "tibor_reaper",
+      "Silver, in Stiavnica, thirty years of old shafts. And you, my friend, silver too, I think, by the hands."
+     ],
+     [
+      "ramiro_primalist",
+      "Potosi, twenty years, under the mountain that ate a city. We leave coca and cigarettes for El Tio, the master of the mine."
+     ],
+     [
+      "tibor_reaper",
+      "And we leave bread for the Permonik, who keeps the roof up. Two old gentlemen underground, and both of them hungry."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "tibor_reaper",
+      "Do you think they talk to each other, Ramiro, the spirits of all the mines?"
+     ],
+     [
+      "ramiro_primalist",
+      "My grandmother said every mountain is one mountain underneath. So yes, they talk, and they complain about us."
+     ],
+     [
+      "tibor_reaper",
+      "The Permonik would complain about the whistling, I'm sure of it."
+     ],
+     [
+      "ramiro_primalist",
+      "And El Tio about the cheap cigarettes. We should do better by them both."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "ramiro_primalist",
+      "I left a little coca on your timber this morning, Tibor, beside your bread. For both of them."
+     ],
+     [
+      "tibor_reaper",
+      "Dobre, and I left bread on your rock. Now they've both been fed by a foreigner, and they'll have to be polite."
+     ],
+     [
+      "ramiro_primalist",
+      "Polite spirits keep the roof up longer. That's what my father said."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "tibor_reaper",
+      "Two of my crew were below when I went up the ladder, Ramiro. I went up for a tape measure, and I've been going up that ladder in my head every night since."
+     ],
+     [
+      "ramiro_primalist",
+      "My father went down and didn't come up, when I was twelve. I went down the next year in his helmet."
+     ],
+     [
+      "tibor_reaper",
+      "Then you know the shape of it, the waiting at the shaft head."
+     ],
+     [
+      "ramiro_primalist",
+      "I know it, Tibor. Let's wait at it together a while, and leave bread for whoever comes up."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "karmenu_runemaster",
+  "b": "connor_shaman",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "connor_shaman",
+      "Sure, that's an island wall you're building, no mortar, all faces out. Where'd you learn that?"
+     ],
+     [
+      "karmenu_runemaster",
+      "Gozo, qalbi, beside Malta, from an old farmer above Xlendi when I was fourteen. And you know a dry wall when you see one."
+     ],
+     [
+      "connor_shaman",
+      "Inis Mor, off Galway, nothing but stone walls and wind. My father built a mile of them, and I helped badly."
+     ],
+     [
+      "karmenu_runemaster",
+      "Two islands at the opposite ends of the sea, and the same walls. Mela, this is going to be a friendship."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "karmenu_runemaster",
+      "Connor, what did you fish? I can smell lobster on a man from across a fire."
+     ],
+     [
+      "connor_shaman",
+      "Lobster, out of a half-decker my father built, in weather you'd call a gale and I'd call a fine breeze."
+     ],
+     [
+      "karmenu_runemaster",
+      "Lampuki, for me, under palm-frond rafts in the autumn, in a sea so blue it hurts your eyes."
+     ],
+     [
+      "connor_shaman",
+      "A blue sea, is it? God love you, Karmenu, I've only heard about those."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "connor_shaman",
+      "I put a stone on your wall last night when you weren't looking. Face out, I checked."
+     ],
+     [
+      "karmenu_runemaster",
+      "I saw it, qalbi, and I moved it, because it was upside down. Then I moved it back, because it was yours."
+     ],
+     [
+      "connor_shaman",
+      "That's the nicest thing anybody's done for me in a month, and it was about a rock."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "karmenu_runemaster",
+      "Marija was on the rocks at the salt pans that morning, Connor, right at the edge of the water. Some nights I can't stop seeing the edge."
+     ],
+     [
+      "connor_shaman",
+      "My father was at the tiller when the light came, and Bran in the bow barking at the gulls. I see the boat every night, sure, every single night."
+     ],
+     [
+      "karmenu_runemaster",
+      "Then we're two fishermen who know what the sea can do, and we're still here talking about it."
+     ],
+     [
+      "connor_shaman",
+      "We are, and we will be. Put a stone on the wall for them, Karmenu, face out, and I'll put one beside it."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "stoyan_warlock",
+  "b": "einar_tinker",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "einar_tinker",
+      "You put your hand flat on that rod and waited before you touched it properly. That's a man who's been bitten by current."
+     ],
+     [
+      "stoyan_warlock",
+      "Once, by the sky, in 2009, on a tower in the Rhodopes. And you look at a pipe like you're listening to it."
+     ],
+     [
+      "einar_tinker",
+      "Geothermal, Svartsengi, fifteen years. If a valve's unhappy, I can hear it from the car park."
+     ],
+     [
+      "stoyan_warlock",
+      "A man who listens to his plant, sladak. We'll understand each other perfectly."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "stoyan_warlock",
+      "Einar, the island under your power station was a volcano. Didn't that make you nervous?"
+     ],
+     [
+      "einar_tinker",
+      "Constantly, Stoyan, every day. Then it erupted and we evacuated the town, and I decided to be fine about it on purpose."
+     ],
+     [
+      "stoyan_warlock",
+      "I decided the same about lightning. It didn't work at first, and then one day it did."
+     ],
+     [
+      "einar_tinker",
+      "That's how deciding works, I think. You keep deciding until it believes you."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "einar_tinker",
+      "I've drawn a schematic of the rods on these islands, and they're all wired to something underneath. It's beautiful, and terrifying."
+     ],
+     [
+      "stoyan_warlock",
+      "Beautiful and terrifying is my whole working life. Show me where the earth runs, and I'll tell you if it's safe."
+     ],
+     [
+      "einar_tinker",
+      "Grandpa Gauge says nothing's safe, it's just well earthed."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "stoyan_warlock",
+      "My son was on the ground crew under my tower that morning, Einar, singing to the radio. I was forty metres up, and I couldn't get down to him."
+     ],
+     [
+      "einar_tinker",
+      "Katrin and Oli are in Copenhagen with their mother, which means they're on another world. Katrin's nine and wants to be a volcanologist, because of me."
+     ],
+     [
+      "stoyan_warlock",
+      "Then she'll be a good one, and she'll know her father listened to the ground for a living."
+     ],
+     [
+      "einar_tinker",
+      "And your boy will know his father went up the towers so the lights stayed on. That's a good thing to be the child of."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "reto_priest",
+  "b": "pasang_primalist",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "pasang_primalist",
+      "You checked my buckle before you said hello. Only rescue men do that."
+     ],
+     [
+      "reto_priest",
+      "Twenty winters on a helicopter cable in the Alps, guilty. And you walk uphill like breathing costs you nothing."
+     ],
+     [
+      "pasang_primalist",
+      "Khumjung, nineteen seasons above eight thousand metres. Breathing costs everybody, but I pay slowly."
+     ],
+     [
+      "reto_priest",
+      "Then you've carried people down that I'd have winched. We're in the same business from opposite ends of the rope."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "reto_priest",
+      "Pasang, what's the worst mistake a client ever made on your mountain?"
+     ],
+     [
+      "pasang_primalist",
+      "Going on after the turnaround time because the top was close. The top is always close."
+     ],
+     [
+      "reto_priest",
+      "I've zipped those people into bags, from the air, too late. The top is always close."
+     ],
+     [
+      "pasang_primalist",
+      "So we say it twice, and maybe one of them listens."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "pasang_primalist",
+      "I made butter tea, Reto. Nobody else will drink it, so you're drinking it."
+     ],
+     [
+      "reto_priest",
+      "It's salty, and thick, and terrible, and I've had worse in a mountain hut at three in the morning. Pour me more, please."
+     ],
+     [
+      "pasang_primalist",
+      "A rescue man who drinks butter tea. My mother would adopt you."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "reto_priest",
+      "My husband teaches the little ones in a village school, Pasang, in the mountains above my town. That morning he was teaching them to write their names."
+     ],
+     [
+      "pasang_primalist",
+      "My wife runs the lodge in Khumjung, and my daughters go to the school on the hill that the old climbers built. I hear its bell in my sleep."
+     ],
+     [
+      "reto_priest",
+      "A school bell in the mountains. I'd know that sound anywhere, too."
+     ],
+     [
+      "pasang_primalist",
+      "Then we both listen for it, Reto, and whichever of us hears it first wakes the other."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "edgars_cultist",
+  "b": "hugo_guardian",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "hugo_guardian",
+      "You stood right in front of me in that fight, my friend, exactly like a defenceman in front of a goalkeeper. I couldn't see a thing."
+     ],
+     [
+      "edgars_cultist",
+      "Twelve seasons on the blue line in the Latvian league. Standing in front of the goalie is the whole job."
+     ],
+     [
+      "hugo_guardian",
+      "Eleven seasons in goal in the Swedish third division, football, not hockey. Different ball, same problem, big men in the way."
+     ],
+     [
+      "edgars_cultist",
+      "Then I'll move a little to the left next time, Hugo, and you'll call it if you can't see."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "edgars_cultist",
+      "Hugo, what was the worst goal you ever let in?"
+     ],
+     [
+      "hugo_guardian",
+      "A penalty in the cup, in the last minute, that I never saw because of the sun. I'm still angry at the sun."
+     ],
+     [
+      "edgars_cultist",
+      "I scored on my own goalie once, from the blue line, by accident. He didn't talk to me for a week."
+     ],
+     [
+      "hugo_guardian",
+      "Only a week? He was a better man than me, Edgars."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "hugo_guardian",
+      "Clean sheet today, Edgars, nothing got past the two of us! In Gothenburg that's cinnamon buns for the whole team."
+     ],
+     [
+      "edgars_cultist",
+      "In Riga it's coffee, and I always buy it, so I'll buy it."
+     ],
+     [
+      "hugo_guardian",
+      "Then I'll bake the buns, badly, and we'll call it a Baltic trade."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "edgars_cultist",
+      "The team bus went on without me, Hugo, while I was buying coffee. I've been carrying a cardboard tray ever since."
+     ],
+     [
+      "hugo_guardian",
+      "My little sister came to every game I ever played, every single one, in a scarf she knitted. She'd hate the weather here."
+     ],
+     [
+      "edgars_cultist",
+      "Then she'd have hated Riga too, and she'd have come anyway."
+     ],
+     [
+      "hugo_guardian",
+      "She would, every time. Keep the tray, Edgars, and I'll keep the scarf in my head, and we'll both turn up to every game."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "arben_rogue",
+  "b": "mohammed_chronomancer",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "mohammed_chronomancer",
+      "You poured before you asked, my friend. That's a host's habit, and I recognise it from the mirror."
+     ],
+     [
+      "arben_rogue",
+      "A cafe inside a bunker on Lake Shkodra, eleven years. And you've been offering everybody tea since you sat down."
+     ],
+     [
+      "mohammed_chronomancer",
+      "Twelve rooms over a dive shop in Aqaba, with my sister. Nobody leaves my house thirsty, it's the first law."
+     ],
+     [
+      "arben_rogue",
+      "Then we'll have to take turns, or the whole party will drown in tea and coffee."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "arben_rogue",
+      "Mohammed, how long does a guest stay at your table, before it's rude to leave?"
+     ],
+     [
+      "mohammed_chronomancer",
+      "Three glasses of tea, minimum, and the third is the one where the real stories come out."
+     ],
+     [
+      "arben_rogue",
+      "In Shkodra it's one coffee for three hours, and the stories come out in the second hour."
+     ],
+     [
+      "mohammed_chronomancer",
+      "Then we should combine the two and see what comes out in the sixth hour."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "mohammed_chronomancer",
+      "I left a glass of tea on your table, Arben, while you were out over the lines. It went cold, I'm sorry."
+     ],
+     [
+      "arben_rogue",
+      "I drank it cold, and it was still the nicest thing anybody's done for me this week."
+     ],
+     [
+      "mohammed_chronomancer",
+      "Next time I'll wait up, and you can tell me the second-hour stories."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "arben_rogue",
+      "My brother captained the ferry through the gorge at Koman, Mohammed. He said my coffee was terrible every day and drank three."
+     ],
+     [
+      "mohammed_chronomancer",
+      "My sister ran the guesthouse with me, and she told every guest I was the lazy one. She was right, and they loved her for saying it."
+     ],
+     [
+      "arben_rogue",
+      "Then tonight we pour one extra, for the two who told the truth about us."
+     ],
+     [
+      "mohammed_chronomancer",
+      "Two extra, my friend, a glass and a cup. Sit, and the stories can come out early."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "markus_warlock",
+  "b": "tobias_paladin",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "markus_warlock",
+      "Servus, Oida, you looked at that rock face like you were reading it, so you must be a stone man."
+     ],
+     [
+      "tobias_paladin",
+      "A mason, on the cathedral works in Cologne, sixteen years. You looked at it like you wanted to blow it up."
+     ],
+     [
+      "markus_warlock",
+      "Twenty years blasting a limestone hill in Styria! You put stone together, I take it apart. We're a whole quarry between us."
+     ],
+     [
+      "tobias_paladin",
+      "Genau, that's right. You quarry it, I carve it, and somebody else complains about the bill."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 2,
+    "lines": [
+     [
+      "tobias_paladin",
+      "Markus, you shout very loudly at the campfire. The rest of us are sitting quite close to you."
+     ],
+     [
+      "markus_warlock",
+      "What was that? Ach, sorry, Tobias, twenty years of blasting took the top off my hearing."
+     ],
+     [
+      "tobias_paladin",
+      "Then I'll sit on your good side, and you'll try to speak at a cathedral volume."
+     ],
+     [
+      "markus_warlock",
+      "A cathedral volume! That's the politest way anybody's ever told me to shut up."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "markus_warlock",
+      "I found a block of good limestone at the quarry today, Tobias, clean, no faults. I thought of you before I thought of the wall."
+     ],
+     [
+      "tobias_paladin",
+      "That's the kindest thing a blaster has ever said to a mason, Markus. I'll carve something in it."
+     ],
+     [
+      "markus_warlock",
+      "Carve a little man in ear defenders. I know somebody who'd like it."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "markus_warlock",
+      "My daughter drew a little man in ear defenders on my lunchbox every morning, Tobias, for thirteen years. I still check the lid."
+     ],
+     [
+      "tobias_paladin",
+      "My father was a carpenter in Bonn, and every Sunday he made me a small wooden animal. I kept them all on the windowsill of my flat."
+     ],
+     [
+      "markus_warlock",
+      "Then we're two men who carried their family's work around in their pockets."
+     ],
+     [
+      "tobias_paladin",
+      "Na ja, Markus, I think that's what pockets are for."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "mantas_witchhunter",
+  "b": "junseo_reaper",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "junseo_reaper",
+      "You looked at the end of my weld. Nobody looks at the end."
+     ],
+     [
+      "mantas_witchhunter",
+      "Everybody who's run a bead looks at the end, broli. Shipyard, by your hands, and nights."
+     ],
+     [
+      "junseo_reaper",
+      "Busan, nine years, the same two motions ten thousand times a night. You too, I think."
+     ],
+     [
+      "mantas_witchhunter",
+      "Klaipeda, twenty years, hull blocks. The same arc on opposite ends of the world."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 2,
+    "lines": [
+     [
+      "mantas_witchhunter",
+      "Your beads are fast and clean, Junseo, and too flat. In my brigade I'd make you grind them out."
+     ],
+     [
+      "junseo_reaper",
+      "On my line, the quota was the quota. Flat was fine. It's easier than the factory, here."
+     ],
+     [
+      "mantas_witchhunter",
+      "Here there's no quota. Make one properly, root to cap, and see how it feels."
+     ],
+     [
+      "junseo_reaper",
+      "I'll try, slowly, and please don't watch me."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "junseo_reaper",
+      "I made one properly. Root to cap. It took forever."
+     ],
+     [
+      "mantas_witchhunter",
+      "It's beautiful, broli, and you put a little hook at the end, I saw it."
+     ],
+     [
+      "junseo_reaper",
+      "I saw you do it. I thought it looked good. Aigo, don't make a face."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "mantas_witchhunter",
+      "My apprentice finished every bead with a hook because I did, Junseo. He made his smaller, to annoy me."
+     ],
+     [
+      "junseo_reaper",
+      "My foreman on the line was hard on everybody, and on the last night he bought us all noodles. I never said thank you."
+     ],
+     [
+      "mantas_witchhunter",
+      "Then we say it to each other, two foremen nobody thanked, and we eat noodles."
+     ],
+     [
+      "junseo_reaper",
+      "Thank you, Mantas, for the hook. I'll make it smaller, to annoy you."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "andreas_venomancer",
+  "b": "nadim_pyromancer",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "nadim_pyromancer",
+      "You read the label twice before you gave him that, habibi. That's a pharmacist, I'd know it anywhere."
+     ],
+     [
+      "andreas_venomancer",
+      "Eighteen years behind a counter in Limassol, kopelli, and you dressed that burn like you'd done a thousand."
+     ],
+     [
+      "nadim_pyromancer",
+      "Six years on the burns unit in Beirut, and I told every doctor when they were wrong, which was often."
+     ],
+     [
+      "andreas_venomancer",
+      "Then we'll get on, because I've been telling doctors they're wrong over the phone for eighteen years."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "andreas_venomancer",
+      "Nadim, the ointment you use on burns, what's in it? I can smell honey."
+     ],
+     [
+      "nadim_pyromancer",
+      "Honey, aloe and a little of something the herbalist won't name. It works, so I don't ask."
+     ],
+     [
+      "andreas_venomancer",
+      "You don't ask what's in it! Christe mou, that's how I'd lose my licence."
+     ],
+     [
+      "nadim_pyromancer",
+      "You lost your licence with the rest of the world, habibi. Smell it again and tell me what it is."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "nadim_pyromancer",
+      "I sent you three crew with blisters today, Andreas, and you sent them back with sweets in their pockets."
+     ],
+     [
+      "andreas_venomancer",
+      "Aniseed, for the nausea, and because a frightened patient heals slower. You taught me that, kopelli."
+     ],
+     [
+      "nadim_pyromancer",
+      "I did not, but I'll take the credit, and some of the sweets."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "andreas_venomancer",
+      "My son is ten, Nadim, and he's on another world with his mother. I made up a child's dose that morning and never finished it."
+     ],
+     [
+      "nadim_pyromancer",
+      "On the burns unit we had a little girl for three months once, and I sang her the same song every night. I still sing it when I can't sleep."
+     ],
+     [
+      "andreas_venomancer",
+      "Then sing it here, at the fire, and I'll measure out something for both of us to sleep on."
+     ],
+     [
+      "nadim_pyromancer",
+      "A song and a dose, habibi. That's the whole of medicine, really."
+     ]
+    ]
+   }
+  ]
  }
 ]
