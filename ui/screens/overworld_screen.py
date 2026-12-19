@@ -1222,9 +1222,9 @@ class OverworldScreen(BaseScreen):
             r.draw_text(screen, text, (x + 12, y + 6 + 18 * i), color=col, size="small")
 
     def _render_town_calendar(self, screen, zone):
-        """In your town, the season, the day, the year and what's on, top right of the map (Kyle, 18 Dec 2026: "We
-        could likely have season/year/event in to top right of the map in the claim"). On an event's day it also says
-        the decorations round the waystone are the event's, since they look like things nobody placed."""
+        """In your town, top right of the map: the season's globe, a ribbon under it with the day and year, and on an
+        event's day a red ribbon with the event's name (Kyle, 18 Dec 2026: "lets have a nice icon for each season ...
+        and maybe a small banner under them which will say the day + festival"). Art: assets/ui/seasons/."""
         try:
             from world.town import TOWN_ZONE
             if getattr(zone, "name", None) != TOWN_ZONE:
@@ -1238,26 +1238,52 @@ class OverworldScreen(BaseScreen):
                 return
             clock = now()
             day = int(clock // 24)
-            season = NAMES[(day // LENGTH) % 4].title()
+            season = NAMES[(day // LENGTH) % 4]
             year = day // (LENGTH * 4) + 1
-            lines = [(f"{season}, day {day % LENGTH + 1} of {LENGTH}", (236, 214, 150)), (f"Year {year}", (190, 190, 200))]
             got = today(clock, t)
+            event = None
             if got:
                 ev = got[1].get("name", "a town event")
-                lines.append((ev[:1].upper() + ev[1:], (150, 210, 240)))
-                lines.append(("Its decorations are up round the waystone today", (160, 160, 170)))
+                event = ev[:1].upper() + ev[1:]
         except Exception:                                   # noqa: BLE001
             return
         r = self.renderer
-        w = max(r.font_small.size(text)[0] for text, _c in lines) + 24
-        h = 10 + 18 * len(lines)
-        x, y = VIEWPORT_X + VIEWPORT_WIDTH - w - 10, VIEWPORT_Y + 52      # under the town's name banner
-        card = pygame.Surface((w, h), pygame.SRCALPHA)
-        card.fill((10, 14, 28, 190))
-        screen.blit(card, (x, y))
-        pygame.draw.rect(screen, (150, 125, 70), (x, y, w, h), 1)
-        for i, (text, col) in enumerate(lines):
-            r.draw_text(screen, text, (x + 12, y + 6 + 18 * i), color=col, size="small")
+        art = self.__dict__.setdefault("_season_art", {})
+
+        def img(name, w):
+            key = (name, w)
+            if key not in art:
+                try:
+                    src = pygame.image.load(f"assets/ui/seasons/{name}.png").convert_alpha()
+                    h = int(src.get_height() * w / src.get_width())
+                    art[key] = pygame.transform.smoothscale(src, (w, h))
+                except Exception:                           # noqa: BLE001
+                    art[key] = None
+            return art[key]
+
+        rib_w = 210
+        right = VIEWPORT_X + VIEWPORT_WIDTH - 12
+        cx = right - rib_w // 2
+        y = VIEWPORT_Y + 48
+        globe = img(season, 76)
+        if globe is not None:
+            screen.blit(globe, (cx - globe.get_width() // 2, y))
+            y += globe.get_height() - 10
+        f = r._get_font(font_size=14)
+        for name, text in (("ribbon_plain", f"Day {day % LENGTH + 1} of {LENGTH}, year {year}"),
+                           ("ribbon_festival", event)):
+            if not text:
+                continue
+            rib = img(name, rib_w)
+            if rib is not None:
+                screen.blit(rib, (cx - rib.get_width() // 2, y))
+                ty = y + rib.get_height() // 2 - f.get_height() // 2 - 2
+                y += rib.get_height() - 2
+            else:
+                ty = y
+                y += 22
+            text = r.truncate(text, rib_w - 64, font_size=14)
+            r.draw_text_shadow(screen, text, (cx - f.size(text)[0] // 2, ty), f, color=(250, 240, 215))
 
     def _render_status_badges(self, screen):
         """New mail (a gold badge that breathes, with the raised flag and how many letters are waiting) and the
