@@ -876,4 +876,16 @@ LINES = {
         "wipe": "We got beaten, that's all, and nobody's in the hospital. Shake it off and back on the ice.",
         "remember": "We made it to depth {depth}, and I chalked the team's names on the wall at the bottom, the whole line-up.",
     },
+    "arben_rogue": {
+        "first": "No sentries, no walls, and the shadows move by themselves. Stay close to the edges, my table, and step where I step.",
+        "deep": "Deeper than any bunker my grandfather dug. Quietly now, everyone, and nobody lights anything.",
+        "wipe": "We were caught, that's all, and we got out. Lie still a moment, then we try another road down.",
+        "remember": "We got down to depth {depth}, and I left a coffee cup upside down on a stone, so the next one knows somebody sat there.",
+    },
+    "markus_warlock": {
+        "first": "Nobody knows what this rock is made of, and the walls move by themselves. Behind me, the crew, until I've had a good look.",
+        "deep": "Deeper than any quarry I ever blasted, and I can't hear a thing. Count off, everybody, loudly.",
+        "wipe": "That was a misfire, and everybody's still in the count. Dust yourselves off, and back down.",
+        "remember": "We blasted our way to depth {depth}, and I shouted fire in the hole three times at the bottom just so the place knew.",
+    },
 }

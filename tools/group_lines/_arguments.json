@@ -8258,5 +8258,133 @@
     "Your grandmother can beat herself with leaves. {player}, decide, before he picks the branches."
    ]
   ]
+ },
+ {
+  "id": "one_coffee_three_hours",
+  "between": [
+   "arben_rogue",
+   "gianluca_guardian"
+  ],
+  "asker": "gianluca_guardian",
+  "stakes": "low",
+  "sides": {
+   "arben_rogue": "a coffee is for sitting over all afternoon, slowly, with company",
+   "gianluca_guardian": "an espresso is drunk standing at the bar in three sips, and then you go to work"
+  },
+  "third": "Gianluca makes the espresso, Arben makes them all sit down to drink it, and it takes two hours.",
+  "lines": [
+   [
+    "gianluca_guardian",
+    "Arben, three hours, I timed it, three hours for one espresso! In Bologna that's a crime, nine out of ten bars would throw you out."
+   ],
+   [
+    "arben_rogue",
+    "In Shkodra, Gianluca, a coffee drunk in three sips is an insult to the man who made it. You sit, you talk, you let it go cold."
+   ],
+   [
+    "gianluca_guardian",
+    "He lets it go cold, on purpose, did you hear! The crema, Arben, think of the crema."
+   ],
+   [
+    "arben_rogue",
+    "The crema can wait, the company can't. {player}, tell him, does a coffee get drunk or does it get sat with?"
+   ]
+  ]
+ },
+ {
+  "id": "wait_it_out",
+  "between": [
+   "arben_rogue",
+   "raul_barbarian"
+  ],
+  "asker": "raul_barbarian",
+  "stakes": "medium",
+  "sides": {
+   "arben_rogue": "lie still in the dark until the patrol passes, however long it takes",
+   "raul_barbarian": "charge the patrol now while they're bunched up, eight seconds and done"
+  },
+  "third": "They wait until the patrol turns, and then Raul charges the back of it, and Arben counts him in.",
+  "lines": [
+   [
+    "raul_barbarian",
+    "Six of them, bunched up like steers at a gate, and I can be on them in eight seconds. One, two, I'm counting already, compadre."
+   ],
+   [
+    "arben_rogue",
+    "Raul, lie down. In ten minutes they walk past us and never know we were here, and nobody bleeds."
+   ],
+   [
+    "raul_barbarian",
+    "Ten minutes is six hundred seconds of lying in the dirt, and I don't lie in dirt unless a bull put me there."
+   ],
+   [
+    "arben_rogue",
+    "Then think of me as the bull. {player}, quickly, do we wait or does the cowboy ride?"
+   ]
+  ]
+ },
+ {
+  "id": "hammer_or_charge",
+  "between": [
+   "markus_warlock",
+   "marcelo_barbarian"
+  ],
+  "asker": "marcelo_barbarian",
+  "stakes": "low",
+  "sides": {
+   "markus_warlock": "drill it, charge it, shout three times, and the whole wall comes down clean",
+   "marcelo_barbarian": "a sledgehammer and an afternoon, and you can hear every stone as it gives"
+  },
+  "third": "Marcelo knocks out the top courses by hand, and Markus brings the footing down with one small charge, and they argue about who did it.",
+  "lines": [
+   [
+    "marcelo_barbarian",
+    "Okay, that wall's coming down, give me the hammer, two hours, and I'll hear every stone go, that's how you know it's done right."
+   ],
+   [
+    "markus_warlock",
+    "Two whole hours, Marcelo, Oida, four holes, a little powder, fire in the hole three times, and it's down before you've rolled your sleeves up."
+   ],
+   [
+    "marcelo_barbarian",
+    "And where does it land, the powder man? On the cart, on the mule, on the road, on us?"
+   ],
+   [
+    "markus_warlock",
+    "Exactly where I tell it to, every time, for twenty years. {player}, settle it, hammer or charge?"
+   ]
+  ]
+ },
+ {
+  "id": "not_near_my_timbers",
+  "between": [
+   "markus_warlock",
+   "tibor_reaper"
+  ],
+  "asker": "markus_warlock",
+  "stakes": "medium",
+  "sides": {
+   "markus_warlock": "one small charge opens the blocked gallery in a minute",
+   "tibor_reaper": "no blasting near old timbers, ever, we dig it out by hand"
+  },
+  "third": "Markus sets the smallest charge of his life, Tibor props the gallery first, and they both stand at the far end and hold their breath.",
+  "lines": [
+   [
+    "markus_warlock",
+    "Tibor, it's a little rockfall, I put one tiny charge in the middle, fire in the hole, and we're through before lunch."
+   ],
+   [
+    "tibor_reaper",
+    "Markus, my friend, there are old timbers either side of that fall. A tiny charge to you is the end of the world to them."
+   ],
+   [
+    "markus_warlock",
+    "Twenty years and I've never brought down anything I didn't mean to."
+   ],
+   [
+    "tibor_reaper",
+    "And thirty years I've dug out men who said exactly that. {player}, please choose, before he finds his matches."
+   ]
+  ]
  }
 ]

@@ -7008,6 +7008,70 @@
       "objective": "rq_edgars_the_team_bus",
       "where": "the lowest of the frozen terraces on the Rimefields",
       "recruit": "edgars_cultist"
+    },
+    "rq_arben_the_broken_stair": {
+      "zone": "The Veyrward March",
+      "at": [
+        139,
+        166
+      ],
+      "radius": 3,
+      "level": 39,
+      "scales": true,
+      "waves": [
+        [
+          "Veyr Bastion-Holder",
+          "Veyr Wind-Archer"
+        ],
+        [
+          "Raptor War-Bird",
+          "Veyr Bastion-Holder"
+        ],
+        [
+          "Ironbeak"
+        ]
+      ],
+      "intro": "The south bastion's inner stair climbs the broken tower in a spiral, half its steps gone where the wall came away, and the Veyr hold the top of it. Arben goes up the dark side of the stair without a sound, close to the stone, and you follow where he puts his feet. Halfway up he stops and touches something scratched into the wall. Then the bastion-holders see the shadows move.",
+      "between": [
+        "The holders go down off the stair into the drop, and Arben doesn't watch them fall. He's reading the wall with his fingers, step by step, the way you'd read a name in the dark.",
+        "A great iron-beaked war-bird comes down out of the sky onto the landing above, screaming, and Arben says his brother's name once, very quietly, and goes up to meet it."
+      ],
+      "won": "At the top of the stair, where the tower broke away, there's a landing barely wide enough for two. Scratched deep into the stone beside it, in letters you can't read and Arben can, is one word, BESA, and under it two initials, D.K. A white ferry captain's cap with a faded gold anchor is wedged into a crack in the wall, as if somebody put it there carefully before the end. Arben takes it down, brushes the stone dust off the peak, and puts it on.",
+      "objective": "rq_arben_the_broken_stair",
+      "where": "the top of the broken stair in the Fallen Bastion",
+      "recruit": "arben_rogue"
+    },
+    "rq_markus_fire_in_the_hole": {
+      "zone": "The Veyrward March",
+      "at": [
+        139,
+        41
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": true,
+      "waves": [
+        [
+          "Gnawer Wall-Climber",
+          "Veyr Wall-Scaler"
+        ],
+        [
+          "Bastion Stoop-Hawk",
+          "Veyr Wall-Scaler"
+        ],
+        [
+          "Grapnel"
+        ]
+      ],
+      "intro": "The North Bastion's outer wall is crawling with climbers, Gnawers on the stone and Veyr on grapnel lines, and up on the ballista platform somebody is still loading and firing, steadily, as if nothing's wrong. Markus stops dead and looks up at the platform for a long moment. Then he takes his ear defenders off his neck, puts them on properly for the first time all day, and shouts fire in the hole three times.",
+      "between": [
+        "The first climbers come off the wall in a shower of stone, and Markus is already packing the next charge, talking to himself, counting, his hands perfectly steady.",
+        "Something huge comes up the wall on a hook the size of a man, and Markus says a word in Styrian that Grieg later refuses to translate for anyone."
+      ],
+      "won": "The last grapnel line goes off the wall with a crack you feel in your teeth, and the bastion goes quiet. Up on the ballista platform a young woman in a soldier's coat with a wrench in her hand leans over the parapet and looks down at the man in orange ear defenders. She says, quite calmly, Papa, you're shouting again. Markus takes the ear defenders off and says, What? Then neither of them can say anything, and she climbs down the ladder much faster than a soldier should.",
+      "objective": "rq_markus_fire_in_the_hole",
+      "where": "the outer wall of the North Bastion",
+      "recruit": "markus_warlock"
     }
   }
 }

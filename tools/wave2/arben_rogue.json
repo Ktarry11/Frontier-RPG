@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Veyrward March",
+  "dials": {
+   "warmth": 1.3,
+   "nerve": 1.3,
+   "pride": 1.1,
+   "restless": 0.7
+  },
+  "likes": [
+   "town",
+   "dungeon"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "new_ground"
+  ],
+  "stages": {
+   "stranger": "Miredita, and you didn't hear me come up behind you, did you? Sit down, there's coffee, and I'm Arben.",
+   "acquaintance": "Shkodra, in Albania, on a lake as big as a sea. My grandfather's hill was covered in concrete bunkers, and I made a cafe out of one of them.",
+   "companion": "That morning I was opening the shutters on the Bunker, with the lake still grey and the machine warming up. My brother Dritan was taking the first ferry through the gorge at Koman, in the fog. Then white, and I came through on the road into the Supply Yards with a coffee cup in my hand.",
+   "friend": "Dritan was in the fog on Lake Koman that morning, with his ferry full of tourists and a pot of coffee on the stove in the wheelhouse. I've asked every Earthborn face on this March about a ferry captain. Nobody looks me in the eye when I ask, and I don't know why.",
+   "sworn": "In my country there's a word that's older than the law, besa, a promise you keep with your life. You have mine now, vella, and I've never once broken it."
+  },
+  "moments": [
+   {
+    "id": "the_cup",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning a small chipped espresso cup over in his fingers, white with a faded blue rim, the kind cafes buy by the hundred.",
+    "options": [
+     {
+      "text": "Is that from your cafe?",
+      "trust": 12,
+      "reply": "The first cup I served at the Bunker, to Dritan, eleven years ago. He told me the coffee was terrible and drank three. I came through holding it, so I've decided it's his."
+     },
+     {
+      "text": "It's only a cup.",
+      "trust": 0,
+      "reply": "Everything's only something, until it's the last one you have."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's crouched in the shadow of a rock, perfectly still, watching the way you came before he moves at all.",
+    "line": "Nobody stand up yet. Lie still, and let whatever's out there forget we're here.",
+    "options": [
+     {
+      "text": "Is it safe?",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Safer, now it's stopped looking. My grandfather taught me this in the bunkers, the best place to hide is where you already are."
+     },
+     {
+      "text": "We should move.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "We move when nobody's watching, not before. Patience is the cheapest armour there is."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same road, same walls, same faces. Even I get restless, and I once sat over one coffee for four hours.",
+   "leaving_good": "Good work, my table, and nobody saw us coming. I'm going back to the Trenches for a few days.",
+   "leaving_bored": "Walking circles isn't patience, it's only walking. Find me in the Trenches when there's somewhere to go.",
+   "after_wipe": "Nobody stand up. Lie still, wait, and then we talk.",
+   "wipe_warning": "We've been seen twice now. When the border guards saw you twice, you went home and tried another night.",
+   "wipe_leave": "No, I'm going back to the Trenches. Three times caught on the same road isn't bad luck, it's a bad road.",
+   "zone_warning": "Too many eyes on this ground for us yet. Back off quietly, while nobody's looking.",
+   "zone_leave": "I'm slipping back to the Trenches, and you should come, before they notice us.",
+   "gear_refuse": "Faleminderit, but no. This cloak and I understand each other, and it doesn't rustle.",
+   "gear_taken": "Take it, it's fine. I've crossed a border in a shirt and a borrowed jacket.",
+   "gear_short": "This cloak rattles like a bag of cups. Find me something quieter, please.",
+   "gear_upgrade": "Now that's good work. I could walk past a sentry in this and he'd apologise to me.",
+   "back": "Miredita, you're back. I kept your coffee warm, and then I drank it, but I made another.",
+   "send_word": "Arben has sent word from the Trenches. He's been over the Veyr lines and back, and he's ready to go.",
+   "walkout_talk": "I left the table, and a host never does that. Sit down, I'll pour, and I'll explain.",
+   "neglect": "I waited so long I've been over the Veyr lines eleven times. Sergeant Okonkwo says I live there now.",
+   "asked_to_stay": "One more day, then. After that Okonkwo needs me over the lines.",
+   "on_break": "Arben is in the Trenches on the Veyrward March with Sergeant Bram Okonkwo, slipping through the Veyr lines at night. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came up the supply road, and I read it over a coffee, slowly. I'll be in {town} in a few days.",
+   "mail_later": "Not this week, the warbands are restless and Okonkwo needs my eyes. Ask again soon, vella.",
+   "mail_see_me": "That's a thing for a table and two cups, not for paper. Come to the Trenches and say it there.",
+   "quest_abandoned": "We walk away from a promise half kept? In Shkodra, a man who does that becomes a stranger."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First we find the best cafe in town, then we find the second best, then we decide.",
+    "kind": "open"
+   },
+   {
+    "text": "And then we sit for three hours, because that's what cafes are for.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "In and out, and nobody saw a thing. Gezuar, my table.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "It never saw me coming, and it never will again.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Down, get down, into the shadow, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at all those walls and towers. My grandfather would have loved this place, and hated the view.",
+    "kind": "open"
+   }
+  ]
+ }
+}

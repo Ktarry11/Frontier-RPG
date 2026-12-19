@@ -332,3 +332,5 @@ fourth).
 | 143 | Stoyan Kolev | Warlock 32 | Rodhaven (the East Bank, keeping the rods earthed) | `stoyan_kolev.md` | Sad | Caelora route: every wave, group lines, his quest, and he joins the five's scenes behind the barrel lock (18 Dec 2026) |
 | 144 | Reto Brunner | Priest 35 | Kindlewatch (by Isolde Varrow's infirmary) | `reto_brunner.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 145 | Edgars Kalnins | Cultist 36 | The Stonefallen (on the span, guarding the fuel sledges) | `edgars_kalnins.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 146 | Arben Kola | Rogue 39 | The Veyrward March (the Trenches, by Bram Okonkwo) | `arben_kola.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 147 | Markus Leitner | Warlock 40 | The Veyrward March (the Supply Yards, by Halvard Grieg) | `markus_leitner.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |

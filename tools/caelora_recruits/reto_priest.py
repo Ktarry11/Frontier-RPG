@@ -219,7 +219,7 @@ GROUP = {
   "g_hate_brave": ["{name} goes out onto every slope without a look at the snowpack. I've zipped people like that into bags."],
   "g_hate_steady": ["{name} dawdles with the weather closing in, as if the cloud were going to wait politely."],
   "g_hate_clever": ["Ask {name} anything and a lecture comes out, and the mountain has never once attended a lecture."],
-  "g_hate_honest": ["The first thought in {name}'s head is out of their mouth, unbandaged. Some things should wait for the debrief."],
+  "g_hate_honest": ["Whatever {name} thinks comes out raw and unbandaged. Some things should wait for the debrief."],
   "g_hate_quiet": ["{name} sees a crack in the snow and says nothing. On the mountain, that kind of quiet gets people buried."],
   "g_hate_fierce": ["In a fight {name} is a loose boulder, and loose boulders take the whole rope with them."],
   "g_hate_warm": ["Gopferdammi, {name} hovers over everyone like a mother at a ski school. Let people put their own gloves on."],

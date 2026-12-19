@@ -786,6 +786,95 @@
         "mail_see_me": "I owe you an explanation, and it oughtn't to be written. Do come to Ashenvale, and we'll talk properly."
       }
     },
+    "arben_rogue": {
+      "home": "The Veyrward March",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.3,
+        "pride": 1.1,
+        "restless": 0.7
+      },
+      "likes": [
+        "town",
+        "dungeon"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "new_ground"
+      ],
+      "stages": {
+        "stranger": "Miredita, and you didn't hear me come up behind you, did you? Sit down, there's coffee, and I'm Arben.",
+        "acquaintance": "Shkodra, in Albania, on a lake as big as a sea. My grandfather's hill was covered in concrete bunkers, and I made a cafe out of one of them.",
+        "companion": "That morning I was opening the shutters on the Bunker, with the lake still grey and the machine warming up. My brother Dritan was taking the first ferry through the gorge at Koman, in the fog. Then white, and I came through on the road into the Supply Yards with a coffee cup in my hand.",
+        "friend": "Dritan was in the fog on Lake Koman that morning, with his ferry full of tourists and a pot of coffee on the stove in the wheelhouse. I've asked every Earthborn face on this March about a ferry captain. Nobody looks me in the eye when I ask, and I don't know why.",
+        "sworn": "In my country there's a word that's older than the law, besa, a promise you keep with your life. You have mine now, vella, and I've never once broken it."
+      },
+      "moments": [
+        {
+          "id": "the_cup",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning a small chipped espresso cup over in his fingers, white with a faded blue rim, the kind cafes buy by the hundred.",
+          "options": [
+            {
+              "text": "Is that from your cafe?",
+              "trust": 12,
+              "reply": "The first cup I served at the Bunker, to Dritan, eleven years ago. He told me the coffee was terrible and drank three. I came through holding it, so I've decided it's his."
+            },
+            {
+              "text": "It's only a cup.",
+              "trust": 0,
+              "reply": "Everything's only something, until it's the last one you have."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's crouched in the shadow of a rock, perfectly still, watching the way you came before he moves at all.",
+          "line": "Nobody stand up yet. Lie still, and let whatever's out there forget we're here.",
+          "options": [
+            {
+              "text": "Is it safe?",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Safer, now it's stopped looking. My grandfather taught me this in the bunkers, the best place to hide is where you already are."
+            },
+            {
+              "text": "We should move.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "We move when nobody's watching, not before. Patience is the cheapest armour there is."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same road, same walls, same faces. Even I get restless, and I once sat over one coffee for four hours.",
+        "leaving_good": "Good work, my table, and nobody saw us coming. I'm going back to the Trenches for a few days.",
+        "leaving_bored": "Walking circles isn't patience, it's only walking. Find me in the Trenches when there's somewhere to go.",
+        "after_wipe": "Nobody stand up. Lie still, wait, and then we talk.",
+        "wipe_warning": "We've been seen twice now. When the border guards saw you twice, you went home and tried another night.",
+        "wipe_leave": "No, I'm going back to the Trenches. Three times caught on the same road isn't bad luck, it's a bad road.",
+        "zone_warning": "Too many eyes on this ground for us yet. Back off quietly, while nobody's looking.",
+        "zone_leave": "I'm slipping back to the Trenches, and you should come, before they notice us.",
+        "gear_refuse": "Faleminderit, but no. This cloak and I understand each other, and it doesn't rustle.",
+        "gear_taken": "Take it, it's fine. I've crossed a border in a shirt and a borrowed jacket.",
+        "gear_short": "This cloak rattles like a bag of cups. Find me something quieter, please.",
+        "gear_upgrade": "Now that's good work. I could walk past a sentry in this and he'd apologise to me.",
+        "back": "Miredita, you're back. I kept your coffee warm, and then I drank it, but I made another.",
+        "send_word": "Arben has sent word from the Trenches. He's been over the Veyr lines and back, and he's ready to go.",
+        "walkout_talk": "I left the table, and a host never does that. Sit down, I'll pour, and I'll explain.",
+        "neglect": "I waited so long I've been over the Veyr lines eleven times. Sergeant Okonkwo says I live there now.",
+        "asked_to_stay": "One more day, then. After that Okonkwo needs me over the lines.",
+        "on_break": "Arben is in the Trenches on the Veyrward March with Sergeant Bram Okonkwo, slipping through the Veyr lines at night. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came up the supply road, and I read it over a coffee, slowly. I'll be in {town} in a few days.",
+        "mail_later": "Not this week, the warbands are restless and Okonkwo needs my eyes. Ask again soon, vella.",
+        "mail_see_me": "That's a thing for a table and two cups, not for paper. Come to the Trenches and say it there.",
+        "quest_abandoned": "We walk away from a promise half kept? In Shkodra, a man who does that becomes a stranger."
+      }
+    },
     "astrid_starcaller": {
       "home": "North Felwood",
       "dials": {
@@ -6852,6 +6941,95 @@
         "mail_yes": "I'll come, of course. The road's quiet enough to spare me, so look for me at the {town} inn, with my bag ready.",
         "mail_later": "I want to come, but there are people on the road this week who need me more. Ask me again in a little while.",
         "mail_see_me": "I want to answer you properly, and that means face to face. Please come to the Sepulcher, and we'll talk calmly."
+      }
+    },
+    "markus_warlock": {
+      "home": "The Veyrward March",
+      "dials": {
+        "warmth": 1.5,
+        "nerve": 1.2,
+        "pride": 1.1,
+        "restless": 1.0
+      },
+      "likes": [
+        "boss",
+        "town"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "wipe"
+      ],
+      "stages": {
+        "stranger": "Servus, I'm Markus Leitner, the blaster. If you hear me shout fire in the hole, you run, and if you don't hear me, I'll shout louder.",
+        "acquaintance": "Styria, in Austria, in the hills outside Graz, where the pumpkins grow and the wine's cloudy. Twenty years I blew up a limestone hill for a living, very carefully.",
+        "companion": "That morning I'd just shouted fire in the hole the third time, with my thumb on the button and the siren going. I pressed it, and the world went white instead of loud, and I came through on the road into the Supply Yards with the detonator still in my hand.",
+        "friend": "My daughter Lena was in a lecture hall in Graz that morning, studying how machines think. Twenty years old, cleverer than me, and she drew a little man in ear defenders on my lunchbox every single day. I blast stone for the wall all day so I don't have to think about where she is.",
+        "sworn": "At the quarry nobody goes near the face until the blaster says all clear, and the blaster doesn't say it until he's counted everybody. I count you every time now, Oida, and you're always in the count."
+      },
+      "moments": [
+        {
+          "id": "the_lunchbox",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on a block of stone with a battered green metal lunchbox on his knees, running his thumb over a faded drawing scratched into the lid.",
+          "options": [
+            {
+              "text": "Who drew that?",
+              "trust": 12,
+              "reply": "Lena, when she was seven, with a nail, because I told her pen washes off. A little stick man in ear defenders, that's me. Every morning after, she drew a new one in marker, and every evening I washed it off so she could do it again."
+            },
+            {
+              "text": "It's just a tin box.",
+              "trust": 0,
+              "reply": "What was that? Oh, a tin box, yes, and the Schlossberg's just a hill."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting up in the dust with his ear defenders knocked sideways, counting heads out loud on his fingers.",
+          "line": "Everybody stay where you are, nobody goes to the face till I've counted. One, two, three.",
+          "options": [
+            {
+              "text": "We're all here, Markus.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "What was that? Ah, all here, good, that's the only number that matters. All clear, the crew, up slowly."
+            },
+            {
+              "text": "Can we skip the counting?",
+              "trust": 2,
+              "mood": 2,
+              "reply": "Never, not once in twenty years. The day you skip the count is the day it's one short."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same hill, same rock, every day. Even a blaster wants a new face to drill.",
+        "leaving_good": "Good work, the crew, and everybody's still got all their fingers. I'm going back to the yards to blast some stone.",
+        "leaving_bored": "Walking round in circles isn't work, it's a stroll. Come and get me at the yards when there's something to blow up.",
+        "after_wipe": "Nobody moves till I've counted. Then all clear, then we talk.",
+        "wipe_warning": "Two misfires now. At the quarry, after the second one, you stop everything and find out why.",
+        "wipe_leave": "No, enough, I'm going back to the yards. Three misfires on the same face and you close the face.",
+        "zone_warning": "This rock's too hard for our charges yet. We back off and come back with more powder.",
+        "zone_leave": "I'm going back to the yards where the rock knows me, and you should come along.",
+        "gear_refuse": "Danke, but no. These robes have been through three blasts and they've only singed once.",
+        "gear_taken": "Take it, take it, I've worked the face in a T-shirt and lived.",
+        "gear_short": "This is a tourist's raincoat, not a blaster's gear. Find me something with a bit of fire in it.",
+        "gear_upgrade": "Now that's proper work, Oida! Whoever made this knew what heat does.",
+        "back": "Servus, you're back! I was going to shout for you, but you know how loud that gets.",
+        "send_word": "Markus has sent word from the Supply Yards. The stone for the wall is cut and carted, and he's ready to go.",
+        "walkout_talk": "I walked off the face before the all clear, and a blaster never does that. Sit down and I'll tell you why.",
+        "neglect": "I waited so long I've blasted half a hill into wall stone. Grieg says I'm making the yards bigger, not the wall.",
+        "asked_to_stay": "One more day, then. After that the wallwarden needs his stone.",
+        "on_break": "Markus is at the Supply Yards on the Veyrward March with Quartermaster Halvard Grieg, blasting stone for the wall. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came up with the carts, and I read it twice because the first time I wasn't wearing my glasses. I'll be in {town} in a few days.",
+        "mail_later": "Not this week, the wall's eating stone faster than I can blast it. Ask me again soon.",
+        "mail_see_me": "That's a thing to say to a man's face, loud and clear. Come to the yards and say it there, I'll hear it eventually.",
+        "quest_abandoned": "We walk off with the charge half set? Nobody leaves a half-set charge, ever, that's how quarries lose people."
       }
     },
     "marta_tinker": {

@@ -219,6 +219,46 @@
    "wary_of": [],
    "spar": []
   },
+  "arben_rogue": {
+   "talk": "middle",
+   "humour": "dry",
+   "manner": "gentle",
+   "pace": "careful",
+   "is": [
+    "host",
+    "patient",
+    "easygoing",
+    "outdoors"
+   ],
+   "likes": [
+    "patient",
+    "funny",
+    "honest",
+    "host"
+   ],
+   "dislikes": [
+    "loud",
+    "showoff"
+   ],
+   "tags": [
+    "hosts",
+    "boats",
+    "parent"
+   ],
+   "warm_to": [
+    "gianluca_guardian",
+    "vuk_knight",
+    "mohammed_chronomancer",
+    "stoyan_warlock"
+   ],
+   "wary_of": [
+    "emiliano_pyromancer"
+   ],
+   "spar": [
+    "raul_barbarian",
+    "gianluca_guardian"
+   ]
+  },
   "astrid_starcaller": {
    "talk": "quiet",
    "humour": "dry",
@@ -2340,6 +2380,46 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "markus_warlock": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "blunt",
+   "pace": "careful",
+   "is": [
+    "worker",
+    "outdoors",
+    "easygoing",
+    "maker"
+   ],
+   "likes": [
+    "funny",
+    "worker",
+    "careful",
+    "honest"
+   ],
+   "dislikes": [
+    "reckless",
+    "posh"
+   ],
+   "tags": [
+    "stone",
+    "parent",
+    "machines"
+   ],
+   "warm_to": [
+    "einar_tinker",
+    "tobias_paladin",
+    "gunnar_barbarian",
+    "doina_starcaller"
+   ],
+   "wary_of": [
+    "emiliano_pyromancer"
+   ],
+   "spar": [
+    "marcelo_barbarian",
+    "tibor_reaper"
+   ]
   },
   "marta_tinker": {
    "talk": "middle",
@@ -4699,6 +4779,60 @@
    "common_growing": "I've spent my whole life with plants, from my mother's garden to a university herbarium. You've had your hands in soil too, I think.",
    "common_teacher": "Thirty-one years teaching, and I still remember the first student who answered a question I couldn't. You've taught as well, haven't you?",
    "common_parent": "My son Arjun is in Bangalore, with his wife and their little girl. I think about the three of them every single morning."
+  },
+  "arben_rogue": {
+   "meet": "Arben Kola, from Shkodra in Albania. I ran a cafe inside a concrete bunker on the lake, and I still make the best coffee on this March.",
+   "meet_neighbour": "You walked past the Trenches last week and never saw me. That's the idea, but I waved.",
+   "ask_home": "Where did your family drink their coffee, and how long did they take over it?",
+   "ask_work": "And what kept you fed, back home? Sit, tell me over a cup.",
+   "answer_home": "Shkodra, at the top of Albania, on a lake that goes into Montenegro, with a castle on a rock and bicycles everywhere.",
+   "answer_work": "I ran a cafe in one of my grandfather's old bunkers on the lake shore. Espresso, raki, and the best sunset in the country through a gun slit.",
+   "chat_food": "Fergese, peppers and tomatoes and cheese baked in a clay dish, the way my mother makes it, with bread to wipe the dish, and a coffee after, slowly.",
+   "chat_sleep": "Late and long, like a cafe owner. Up here the warbands attack at dawn, which I consider very rude.",
+   "chat_missing": "The xhiro, the evening walk, the whole town out on the main street at sunset, slowly, up and down, looking at each other, and my mother greeting every single person by name.",
+   "chat_here": "Opening the shutters on the Bunker with the lake still grey, the machine hissing. Then white, and the Supply Yards road, and a cup in my hand with nobody to give it to.",
+   "tease_quiet": "So few words from you, {name}. There's a very good smuggler in you, and I mean that kindly.",
+   "tease_talker": "{name}, with that mouth, the whole lake would be awake at five in the morning. My customers would have loved you.",
+   "tease_careful": "Every step tested, {name}. My grandfather would have hired you to guard a bunker.",
+   "tease_bold": "Straight across open ground in daylight, {name}, like a tourist with a camera. The sentries thank you.",
+   "tease_any": "{name}, I'd put you behind the counter washing cups, and nowhere near the door.",
+   "tease_back": "Ha, that went in quiet and sharp, {name}. I'll be smiling at it over my coffee.",
+   "take_it_kindly": "Dritan used to say that to me, {name}, every morning on the phone, so it's a friendly thing to hear.",
+   "bristle": "Careful with my brother's name, {name}. You never stood in that fog with him.",
+   "needle_quiet": "Speak, vella, please. A silent table means somebody's angry and pouring it into their cup.",
+   "needle_talker": "Let the rest of us listen a little, please. Out here, the quiet ones live longer.",
+   "needle_careful": "It's watched, it's counted, and the sentry's looking the other way now, so we move.",
+   "needle_bold": "Not across the open, please. The man who runs where he can be seen gets seen.",
+   "needle_any": "Enough of that, vella, please. It's getting into me like grit in the coffee.",
+   "bite_back": "While you all charge the front door, I'm the one round the back opening it. That's work too, and nobody pours me a coffee for it.",
+   "hurt": "That one found the gap in my cloak. I'm going to the Trenches for a while.",
+   "laugh_off": "My uncles at the dominoes table have roasted me every afternoon of my life, and I still served them for free.",
+   "apologise": "I spoke sharp, like cold coffee, and I apologise. Worry makes me prickly.",
+   "double_down": "Every word stands, vella. Somebody was walking straight into a sentry's eyes.",
+   "confide": "{name}, Dritan came through somewhere on this March, I'm sure of it. Every Earthborn face I ask looks at the ground, and I'm too frightened to ask why.",
+   "listen": "Sit, {name}, there's coffee. Talk as long as you like, I've got all afternoon, I always have.",
+   "look_out": "Shadow on your left, {name}, move!",
+   "accept": "Faleminderit, {name}, from my heart.",
+   "deflect": "This is a scratch, {name}, I've cut myself worse on a coffee grinder. See who else is hurt.",
+   "check_in": "Your eyes have been far away, {name}, like a man staring into an empty cup. Tell me what's in it.",
+   "blame": "Somebody walked out into the open where the sentries could see, and every one of us paid for it.",
+   "thank": "That would have had me, and you were there before I saw it move. I owe you coffee for life, and in Albania that's a serious promise.",
+   "brush_off": "Any of us would do it for any other. At my table, nobody counts favours.",
+   "worry": "Eyes on me, {name}, on me, not on that. I'm here, and you're staying right where I can watch you.",
+   "handed_down": "You found it first, so it's yours, and in my house we don't argue with that.",
+   "hand_fine": "Keep it, vella. Something better always walks past the cafe eventually.",
+   "hand_sulk": "Fine, the man at the back door goes without again, and that's the trade.",
+   "turn_friendly": "You're easy company at a table, {name}. Come over the lines with me one night, I'll show you where to put your feet.",
+   "turn_friends": "In Shkodra, {name}, a man you've shared a hundred coffees with is your brother, and we've shared more than that.",
+   "turn_grating": "We scrape at each other like two cups on a saucer, you and me, and still I'd open any back door for you.",
+   "turn_rivals": "If they come for you, I'll still be behind them before they reach you. That's besa, and it doesn't need liking.",
+   "make_up": "Life's too short to drink coffee angry, {name}. Here's a cup, and it's finished.",
+   "defend": "Let {name} be, please. They walked into the worst of it today and didn't say a word.",
+   "friend_left": "There's an empty chair at the table where {name} should be, and I keep pouring for it.",
+   "friend_back": "Miredita, {name}, back at last! Sit down, the coffee's already made.",
+   "common_hosts": "You fill everyone's cup before your own, I've watched you. Where did you learn to host?",
+   "common_boats": "On a deck you plant your feet like a ferryman. Which water was yours?",
+   "common_parent": "Something in your face says there's a child of yours somewhere else. How old are they, and where?"
   },
   "astrid_starcaller": {
    "meet": "I'm Astrid, and I'll be at the back with the bow. I wait for the right moment, so please don't rush me.",
@@ -8521,6 +8655,60 @@
    "common_medic": "Nine years in an emergency department, three of them on nights. Anybody who's done the job keeps frightened people talking, and you know how.",
    "common_night_work": "Nine years of nights, and I still feel most useful at four in the morning. It never goes away, does it?",
    "common_spanish": "Spanish is good for me. I talk even more in Spanish, which is saying something."
+  },
+  "markus_warlock": {
+   "meet": "Markus Leitner, from Styria, a blaster! Twenty years I blew up one limestone hill, very carefully, and I've still got all ten fingers.",
+   "meet_neighbour": "You walked past my safety line at the yards last week. Next time, wait for the all clear, please, I like you in one piece.",
+   "ask_home": "And where's home for you, the crew? Hills, sea, a big loud city?",
+   "ask_work": "What paid the bills, back then? Something loud, I hope.",
+   "answer_home": "Styria, in the south of Austria, green hills, vineyards, pumpkin fields, and Graz with a clock tower on a rock in the middle.",
+   "answer_work": "Blaster at a limestone quarry, twenty years. You drill the pattern, you set the charges, you shout three times, and you bring the hill down exactly where you meant to.",
+   "chat_food": "A Brettljause, a wooden board with cold meats, cheese, horseradish and dark bread, and a green salad drowned in pumpkin seed oil, and a glass of Sturm in the autumn.",
+   "chat_sleep": "Like a stone after a day at the face. Here the war drums start before dawn, which is the first time in twenty years I've been glad I'm half deaf.",
+   "chat_missing": "The autumn in south Styria, the Sturm in every tavern, chestnuts roasting by the road, and Lena laughing at me trying to dance at the wine festival.",
+   "chat_here": "Third shout, thumb on the button, siren going, and I pressed it, and the world went white instead of loud. Then the Supply Yards road, and a detonator in my hand with nothing on the end of it.",
+   "tease_quiet": "Not a word from you, {name}! That's good, because I'd only have said WHAT anyway.",
+   "tease_talker": "{name}, my siren could be heard in Graz, and you're louder.",
+   "tease_careful": "Everything checked twice, {name}. A lovely blaster, you'd be, and you'd live to retire.",
+   "tease_bold": "Straight at the face before the all clear, {name}. I've got a word for people like that, and it's on a gravestone.",
+   "tease_any": "{name}, I'd put you on the safety line holding the flag, a long way from anything that goes bang.",
+   "tease_back": "HA, beautiful shot, {name}! I'll be laughing about that one in my sleep.",
+   "take_it_kindly": "Lena says exactly that to me, {name}, usually twice, because I don't hear it the first time.",
+   "bristle": "Don't talk about my daughter, {name}. You don't know where she is, and neither do I.",
+   "needle_quiet": "Speak up, loudly, please. A quiet crew means somebody's frightened of the charge.",
+   "needle_talker": "Give the air a rest, please. Even I can hear you, and I can't hear anything.",
+   "needle_careful": "It's drilled, it's packed, it's checked, and the siren's going. Now we go.",
+   "needle_bold": "Wait for the all clear, please. The people who didn't are the reason we have one.",
+   "needle_any": "Ach, enough, please. You're getting under my skin like dust under a collar.",
+   "bite_back": "While you all run at things, I'm the one setting the charge and counting heads. That's work too, and nobody says danke to the blaster.",
+   "hurt": "Ach, that one went off too close. I'm going to sit at the yards for a while.",
+   "laugh_off": "The drillers at the quarry called me worse every lunchtime for twenty years, and I still shared my pumpkin seed oil.",
+   "apologise": "I went off like a bad charge, and I'm sorry. My temper's got a short fuse when I'm worried.",
+   "double_down": "Every word stands. Somebody was walking onto a live face, and the blaster has to shout.",
+   "confide": "{name}, Lena was in a lecture hall in Graz when the light came. I blast stone all day so I don't have to think about where she is, and I'm very good at not thinking.",
+   "listen": "Sit on the block here, {name}, and talk. Slowly and loudly, please, I want every word.",
+   "look_out": "Fire in the hole, {name}, get down!",
+   "accept": "Danke, {name}, really, danke schoen.",
+   "deflect": "This is a scratch, {name}, a bit of flyrock gave me worse in 2011. Go and see to whoever's really bleeding.",
+   "check_in": "Since that fight you're like a charge that didn't go off, {name}, and that makes me nervous. Talk to me.",
+   "blame": "Somebody went to the face before the all clear, and the whole crew ate the dust for it.",
+   "thank": "That would have flattened me, and you got me clear before I'd even heard it. I owe you a Sturm every autumn till I'm a hundred.",
+   "brush_off": "At the quarry you pull a man clear, that's all. No danke needed.",
+   "worry": "Don't move, stay down, {name}, I'm counting you, and you're in the count. I've got you.",
+   "handed_down": "You found it first, so back in your bag it goes. Fair's fair at the quarry.",
+   "hand_fine": "Keep it, Oida. Better gear always turns up in the next cart.",
+   "hand_sulk": "So the blaster goes without again. Ach, that's quarrying.",
+   "turn_friendly": "The face is more fun with you there, {name}. Come and set a charge with me at the yards, I'll show you the pattern.",
+   "turn_friends": "At the quarry, {name}, the man who's stood behind the safety line with you a hundred times is family, and we've stood there more than that.",
+   "turn_grating": "We go off at each other like two charges on one fuse, and still I'd pull you clear of any face.",
+   "turn_rivals": "Whatever's between us, if the rock comes down I'm dragging you out first. Don't ask me to sing while I do it.",
+   "make_up": "This is daft, {name}, and life's too short to stay angry at a blaster. Shake, and it's all clear.",
+   "defend": "Leave off {name}, the crew. They took the worst of it today without a word.",
+   "friend_left": "The crew's one short without {name}, and every time I count, I get it wrong.",
+   "friend_back": "Servus, {name}, back behind the line! Come here, let me count you properly.",
+   "common_stone": "You pick up rock like you want to know what's inside it. Did you work stone back home?",
+   "common_parent": "You've got that face of somebody whose kid is somewhere else. Tell me about them, loudly.",
+   "common_machines": "You look at a machine like it owes you an explanation. What did you build, before?"
   },
   "marta_tinker": {
    "meet": "I'm Marta, and I fix things and blow things up, and I'm good at both. Give me your gear when we stop, and I'll tell you what you've done wrong to it.",
