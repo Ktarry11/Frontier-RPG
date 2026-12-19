@@ -49,7 +49,7 @@ AMBIENT = {
     "wr_innkeeper": (WR, "Innkeeper Bettany Rook", "aetherian", F, 4, "down",
                      "Welcome to the Last Rampart. The beds are hard, the ale's weak and the roof's sound, which is "
                      "more than you'll get anywhere west of here. I'll mark you down as one of ours.", {}),
-    "pt_wardenrise_cook": (WR, "Cook Hamish Dunleavy", "aetherian", M, 14, "down",
+    "pt_wardenrise_cook": (WR, "Cook Hamish Gilchrist", "aetherian", M, 14, "down",
                            "I feed four hundred soldiers twice a day out of one kitchen, and nobody's starved yet. I'll "
                            "teach you to cook, and to fish off the wall-walks, because the sky fish rise at dusk.",
                            {"trains_profession": ["cooking", "fishing"]}),

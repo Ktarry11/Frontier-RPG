@@ -7682,5 +7682,197 @@
     "At six thousand metres you had no doctor. Now you have one, and she's asking nicely, once."
    ]
   ]
+ },
+ {
+  "id": "props_or_plant_again",
+  "between": [
+   "sjoerd_hunter",
+   "ines_druid"
+  ],
+  "asker": "ines_druid",
+  "stakes": "medium",
+  "sides": {
+   "sjoerd_hunter": "prop the old orchard and hold it",
+   "ines_druid": "let it go and plant again on level ground"
+  },
+  "third": "They prop the oldest trees, the ones Sorrel's husband planted, and take cuttings from all of them for the level ground.",
+  "lines": [
+   [
+    "ines_druid",
+    "Sjoerd, carino, forty props under one orchard is a lot of wood for trees that want to lie down. Take cuttings, plant them on the high side, and let the old ones go gently."
+   ],
+   [
+    "sjoerd_hunter",
+    "Her husband planted those trees with his hands. You don't let a thing go over the edge because holding it is a lot of work."
+   ],
+   [
+    "ines_druid",
+    "And you don't keep a tree standing on sticks until it breaks your back. A cutting is the same tree, just younger and more sensible."
+   ],
+   [
+    "sjoerd_hunter",
+    "Ja, and a sensible tree didn't hold the ground for thirty years. Ask {player}, then, because neither of us is moving."
+   ]
+  ]
+ },
+ {
+  "id": "the_low_side",
+  "between": [
+   "sjoerd_hunter",
+   "wyatt_ranger"
+  ],
+  "asker": "sjoerd_hunter",
+  "stakes": "high",
+  "sides": {
+   "sjoerd_hunter": "stay off the slide and go round the high side",
+   "wyatt_ranger": "rope down the slide, it's faster"
+  },
+  "third": "Wyatt sets the anchors and Sjoerd checks every one, and they go down the slide one at a time, roped.",
+  "lines": [
+   [
+    "wyatt_ranger",
+    "It's sixty feet of slope, man, I've climbed worse in flip-flops. Two anchors on that boulder and we're down in five minutes."
+   ],
+   [
+    "sjoerd_hunter",
+    "That boulder moved a hand's width since breakfast. I watched it. You'd be tying yourself to the thing that's leaving."
+   ],
+   [
+    "wyatt_ranger",
+    "Everything up here's leaving, Sjoerd, that's the whole vibe. We go now or we walk an hour round."
+   ],
+   [
+    "sjoerd_hunter",
+    "Then we walk an hour. {player}, tell him, because he's already uncoiling the rope."
+   ]
+  ]
+ },
+ {
+  "id": "dutch_with_the_vowels_knocked_out",
+  "between": [
+   "sjoerd_hunter",
+   "pieter_guardian"
+  ],
+  "asker": "pieter_guardian",
+  "stakes": "low",
+  "sides": {
+   "sjoerd_hunter": "Afrikaans is Dutch with half of it missing",
+   "pieter_guardian": "Afrikaans is its own language, and a better one"
+  },
+  "third": "They agree that Flemish is worse than either, and shake on it.",
+  "lines": [
+   [
+    "pieter_guardian",
+    "Sjoerd, a word with you. You said my language is Dutch with the vowels knocked out. In front of people. I want that withdrawn."
+   ],
+   [
+    "sjoerd_hunter",
+    "I said it nicely, though. It's very good Dutch, for something that left home in a wagon three hundred years ago."
+   ],
+   [
+    "pieter_guardian",
+    "It left home and got better, which is more than the Dutch did. Your grammar has more rules than my safety manual."
+   ],
+   [
+    "sjoerd_hunter",
+    "And your safety manual has more rules than God. {player}, you decide, and Frisian isn't on the ballot because it would win."
+   ]
+  ]
+ },
+ {
+  "id": "whose_wine",
+  "between": [
+   "doina_starcaller",
+   "gianluca_guardian"
+  ],
+  "asker": "gianluca_guardian",
+  "stakes": "low",
+  "sides": {
+   "doina_starcaller": "Moldovan wine, from her own rows",
+   "gianluca_guardian": "Italian wine, or at least the Italian way of drinking it"
+  },
+  "third": "They open both, and argue so long over the second glass that nobody remembers whose was whose.",
+  "lines": [
+   [
+    "gianluca_guardian",
+    "Doina, cara, your wine is a seven out of ten, a strong seven, a seven with ambitions, but in Bologna we'd drink it with the pasta and not talk about it, which is the highest honour."
+   ],
+   [
+    "doina_starcaller",
+    "Moldova has more vines per person than anywhere on earth, my dear. Italy has more opinions per person, and I can hear every one of yours."
+   ],
+   [
+    "gianluca_guardian",
+    "Opinions are free, and wine is sacred, and I am only being honest because I love you, the way I'd tell a customer his tie is wrong."
+   ],
+   [
+    "doina_starcaller",
+    "Then let {player} taste both and decide, and whoever loses pours for a week."
+   ]
+  ]
+ },
+ {
+  "id": "the_same_language",
+  "between": [
+   "doina_starcaller",
+   "ileana_necromancer"
+  ],
+  "asker": "ileana_necromancer",
+  "stakes": "low",
+  "sides": {
+   "doina_starcaller": "Moldovan is its own thing, with its own words",
+   "ileana_necromancer": "it's Romanian, with a different passport"
+  },
+  "third": "They settle it by agreeing that both their grandmothers would have hated the other's sarmale.",
+  "lines": [
+   [
+    "ileana_necromancer",
+    "You said Moldovan as if it were a language. It is Romanian. Your intonation is a little flat, but it is Romanian."
+   ],
+   [
+    "doina_starcaller",
+    "My grandfather called it Moldovan for sixty years, Ileana, and he'd have poured you a glass and then argued with you until the bottle was empty."
+   ],
+   [
+    "ileana_necromancer",
+    "Then he would have been wrong for sixty years, very charmingly. And your sarmale use too much rice."
+   ],
+   [
+    "doina_starcaller",
+    "Now that's a war, my dear, and I won't lose it. {player}, you've eaten both, so choose a side and live with it."
+   ]
+  ]
+ },
+ {
+  "id": "a_glass_for_the_wounded",
+  "between": [
+   "doina_starcaller",
+   "nadim_pyromancer"
+  ],
+  "asker": "nadim_pyromancer",
+  "stakes": "medium",
+  "sides": {
+   "doina_starcaller": "a small glass helps a frightened patient sleep",
+   "nadim_pyromancer": "no wine on a wound, water and rest only"
+  },
+  "third": "The wounded get water first and a thimble of wine after, and Nadim measures the thimble.",
+  "lines": [
+   [
+    "nadim_pyromancer",
+    "Doina, habibti, I love you, but put the bottle down. Blood loss and wine is a terrible cocktail, and I've cleaned up after it."
+   ],
+   [
+    "doina_starcaller",
+    "It's one small glass for a frightened boy who can't sleep, Nadim. My grandmother gave it to every child in the village with a fever."
+   ],
+   [
+    "nadim_pyromancer",
+    "And your grandmother is why I had a job for twenty years. Water, then rest, then we talk about grapes."
+   ],
+   [
+    "doina_starcaller",
+    "Then ask {player}, because the boy is still awake and staring at the ceiling, and I'm not."
+   ]
+  ]
  }
 ]
