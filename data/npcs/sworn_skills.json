@@ -2477,6 +2477,56 @@
    "absorb": 120
   }
  },
+ "karmenu_runemaster": {
+  "from": "Wave 4: 'what he resolves is the boat that came home without her. ... he paints the eye on the bow, and this time it brings everybody in.'",
+  "ability": {
+   "ability_id": "personal_sworn_karmenu_the_luzzu_comes_home",
+   "name": "The Luzzu Comes Home",
+   "engine": "live: heals_party_pct_max and party_resource_pct",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 30,
+   "party_resource_pct": 20,
+   "description": "The painted eye finds the harbour, and the whole crew comes in on the evening tide. Heals the party for 30% of their maximum health and gives back 20% of their resource.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 40
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 56,
+     "effect_value": 126
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 72,
+     "effect_value": 213
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 88,
+     "effect_value": 300
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 104,
+     "effect_value": 386
+    }
+   ]
+  }
+ },
  "kesten_the_catalogued": {
   "from": "Wave 4: 'when an ally would die, he writes their name down properly and they hold on at 1 health instead. It fits \"a person isn't a number\".'",
   "ability": {
@@ -4749,6 +4799,33 @@
    "additional_pet": true,
    "requires_fallen_enemy": true,
    "pet_lifespan": 5
+  }
+ },
+ "stoyan_warlock": {
+  "from": "Wave 4: 'what he resolves is the rope nobody held. ... nobody goes up alone, and this time he's the one on the ground with everybody's rope.'",
+  "ability": {
+   "ability_id": "personal_sworn_stoyan_nobody_goes_up_alone",
+   "name": "Nobody Goes Up Alone",
+   "engine": "live: party death_prevent",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "death_prevent": {
+    "hp": 1
+   },
+   "description": "Stoyan takes everybody's rope. For 3 turns, the first blow that would kill any ally leaves them at 1 health instead. Once each.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
   }
  },
  "taras_witchhunter": {

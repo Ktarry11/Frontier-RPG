@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Stormbelt",
+  "dials": {
+   "warmth": 1.5,
+   "nerve": 1.1,
+   "pride": 1.1,
+   "restless": 0.9
+  },
+  "likes": [
+   "town",
+   "quest"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Mela, a new face on the Breakwater! Karmenu Borg, from Gozo, and if you can lift a stone, I've got a wall that needs you.",
+   "acquaintance": "Gozo, the little island next to Malta, in the middle of the sea. Fishing in the morning and walls in the afternoon, thirty years, and my wife's salt on the table every night.",
+   "companion": "That morning I was out in the channel on the Marija at first light, pulling the lampuki nets, and the sea went white as milk. When it cleared, my boat was on top of this wall in pieces, and I was in the water beside it, swearing at the Madonna.",
+   "friend": "Marija was at the salt pans that morning, on the rocks at Xwejni right on the edge of the sea. I tell everybody she's safe at home, qalbi, because if I say anything else out loud, I'll have to think it.",
+   "sworn": "On Gozo, when you build a wall with a man, you're bound to him as long as the wall stands, and my walls stand three hundred years. Sahha, my friend. You're stuck with me now."
+  },
+  "moments": [
+   {
+    "id": "the_eye",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's crouched on the wall with a pot of blue paint and a brush from Doran Pike's yard, painting a big careful eye on a plank.",
+    "options": [
+     {
+      "text": "What's the eye for?",
+      "trust": 12,
+      "reply": "Every luzzu has one, on both sides of the bow, so the boat can see where it's going and find the way home. The Phoenicians did it, and my grandfather did it, and now Rodhaven's skiffs have them too."
+     },
+     {
+      "text": "Doran won't like paint on his planks.",
+      "trust": 0,
+      "reply": "Doran already said yes, he only pretended to say no. Every boatman knows a boat with no eyes is a blind boat."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's sitting in the mud with his hand flat on his chest, and he crosses himself before he looks round.",
+    "line": "Ajma, everybody count your fingers. My nanna said if you still have ten, God isn't finished with you.",
+    "options": [
+     {
+      "text": "Ten here, Karmenu.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Mela, ten for you, ten for me, and the Madonna gets a candle when we find a church. Up, slowly, the whole crew."
+     },
+     {
+      "text": "Let's not do that again.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "That's what I said to the sea every winter for thirty years, and every winter she did it again anyway."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We keep sailing the same bit of water, and even the gulls are bored of us. There's a whole sea out there.",
+   "leaving_good": "Good work, the whole crew, and nobody drowned. I'm going back to my wall for a bit, the stones miss me.",
+   "leaving_bored": "Round and round like a boat with no eyes. Come and find me on the Breakwater when there's somewhere to go.",
+   "after_wipe": "Count your fingers, everybody, then we stand, then we talk about it.",
+   "wipe_warning": "Twice in the water now. On Gozo, the second time the sea knocks you down, you go home and mend nets.",
+   "wipe_leave": "Le, that's enough for me, I'm going back to the Breakwater. Even a fool doesn't put out three times into the same squall.",
+   "zone_warning": "This water is too deep for our little boat yet. Turn the bow round before it gets ideas.",
+   "zone_leave": "I'm turning back to the Breakwater, qalbi. Come with me, there's rabbit if Doran caught one.",
+   "gear_refuse": "Grazzi, but no. This coat has seen me through two storms already, and I don't change coats in a storm.",
+   "gear_taken": "Take it, take it, my nanna fished in a cardigan, and I'll manage fine.",
+   "gear_short": "This robe is thinner than a priest's patience. Find me something with a bit of weather in it.",
+   "gear_upgrade": "Mela, look at that, proper work! Whoever stitched this knew the sea.",
+   "back": "There you are! I was painting an eye on everything so you'd find the way back, and look, it worked.",
+   "send_word": "Karmenu has sent word from the Breakwater. Another length of wall is up, and he's ready to go.",
+   "walkout_talk": "I walked off the crew, and that's not like me. Sit on the wall, and I'll tell you why.",
+   "neglect": "I waited so long I built forty metres of sea wall. Hale Brennick says he's going to name it after me.",
+   "asked_to_stay": "One more day, then. After that the wall needs me before the next big sea.",
+   "on_break": "Karmenu is rebuilding the sea wall on the Breakwater beside Stormwarden Hale Brennick. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came on Doran's skiff, wet, like everything here. I'll be in {town} in a few days, and I'll bring salt.",
+   "mail_later": "Not yet, the big seas are coming and the wall's half done. Ask me again when it's built.",
+   "mail_see_me": "Le, that one wants saying with a face. Come down to the Breakwater and say it there.",
+   "quest_abandoned": "We leave it half built? A half wall is worse than no wall, because people trust it."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Mela, first a church, then a baker, then I'll tell you if this place is any good.",
+    "kind": "open"
+   },
+   {
+    "text": "And if there's no church, the baker will do for both.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Back in harbour, the whole crew, and every boat with its eyes open. Sahha!",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Bigger than a tuna and twice as stupid. Down it goes!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Ajma, hold on to something, here comes the wave!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Smell that air, qalbi, it tells you what the weather's going to do before the sky does.",
+    "kind": "open"
+   }
+  ]
+ }
+}
