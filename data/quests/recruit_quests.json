@@ -12404,6 +12404,176 @@
       "reward_gold": 13050,
       "unique_item_defs": [],
       "completes_bond": "tibor_reaper"
+    },
+    {
+      "quest_id": "rq_karmenu_eye_on_the_skiff",
+      "title": "The Eye on the Skiff",
+      "giver_npc_id": "sb_stormwarden",
+      "turn_in_npc_id": "rh_skiffwright",
+      "zone": "rodhaven",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Your fisherman has painted an eye on every skiff Doran Pike will let him near, so they'll find their way home, he says. Yesterday the Aurelion skiff came in, and Doran took one look at a parcel on it and went straight to the Breakwater, and then he turned round at the last stone and went back without saying a word. That's not like Doran, who can't keep a thing in his mouth for an hour. Karmenu hasn't noticed yet, because he's been up to his elbows in stone. Go to the spillway in Rodhaven and ask Doran what came in, before your fisherman hears it from a gull.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_parcel",
+            "the_market",
+            "the_salt"
+          ]
+        }
+      ],
+      "accept_text": "Doran's at the spillway in Rodhaven, where the skiffs go off the edge. Tell him the Stormwarden sent you, and he'll stop pretending he's busy.",
+      "turn_in_text": "Salt in a paper twist, with an eye drawn on it in blue ink. I nearly gave it to him myself, and then I thought of his face if I was wrong, and I couldn't. Take it to him. You've got steadier hands than mine, and you're not the one he'll hug first.",
+      "next_quest_id": "rq_karmenu_breakwater",
+      "recruit": "karmenu_runemaster",
+      "with_recruit": "karmenu_runemaster",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_karmenu_breakwater",
+      "title": "The Last Stone",
+      "giver_npc_id": "rh_skiffwright",
+      "turn_in_npc_id": "sb_stormwarden",
+      "zone": "stormbelt",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Your fisherman held that twist of salt for a long time, and then he said the one thing I didn't expect. He won't take the skiff to Aurelion until the Breakwater's finished. He says a half wall is worse than none, because people trust it, and Hale's people sleep behind it. Old Brine-Coil comes up out of the surf every big sea and pulls the new stones down, and he means to be there when it does. Go with him to the end of the wall and see it done, and then put him on my skiff before he finds another reason.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_karmenu_breakwater",
+          "count": 1,
+          "label": "Finish the Breakwater with Karmenu"
+        }
+      ],
+      "accept_text": "He's already down there with the capstone. Hurry, the tide's turning, and so is he.",
+      "turn_in_text": "He came up the wall with his sleeves soaked and his hands bleeding and his face like a boy at the festa, and he told me the wall's finished and it'll stand three hundred years. I believe him. Now put him on Doran's skiff, and stand next to him in Aurelion, because he's terrified, and he'll pretend he isn't.",
+      "next_quest_id": "rq_karmenu_salt",
+      "recruit": "karmenu_runemaster",
+      "with_recruit": "karmenu_runemaster",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_karmenu_salt",
+      "title": "Salt",
+      "giver_npc_id": "sb_stormwarden",
+      "turn_in_npc_id": "au_embassy_aide",
+      "zone": "aurelion",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "Your fisherman is on Doran's skiff with his good shirt on and a boat eye in his fist, and he's been sick over the side twice, which he says has never once happened to him at sea. The salt seller in Aurelion's Earthborn market is registered at the Ground Embassy, and Hamid Sadeghi there keeps the names of everyone from below. Karmenu wants to see her name written down before he sees her face, in case it isn't her. Go with him to the Embassy, and stand beside him at the desk. I'll keep his wall.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Aurelion",
+          "radius": 6,
+          "count": 1,
+          "label": "Stand with Karmenu at the Ground Embassy",
+          "target_x": 202,
+          "target_y": 182
+        }
+      ],
+      "accept_text": "Hamid has the register. If her name's in it, he'll know where her stall is.",
+      "turn_in_text": "Borg, Marija, from Gozo, salt maker, registered the first week. I turned the book round so he could read it, and he put his finger on the line and didn't move for a long time. Then he ran, a big man running through the market in his good shirt. I followed, I admit it. She was behind her stall with her arms folded, and she said something to him in their language that made the whole market laugh, and then she came round the table and held on to him, and nobody laughed then.",
+      "next_quest_id": null,
+      "recruit": "karmenu_runemaster",
+      "with_recruit": "karmenu_runemaster",
+      "reward_exp": 5460,
+      "reward_gold": 21600,
+      "unique_item_defs": [],
+      "completes_bond": "karmenu_runemaster"
+    },
+    {
+      "quest_id": "rq_stoyan_ask_kasimir",
+      "title": "The Question He Won't Ask",
+      "giver_npc_id": "rh_rodmaster",
+      "turn_in_npc_id": "rh_runaway",
+      "zone": "rodhaven",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Your lineman has checked every rod in this town twice and rewired half of them, and I'd marry him if he were the marrying kind, which he tells me he isn't, not for me. He's asked for his son at every skiff landing in the Stormbelt. He has never once asked Kasimir Doyle, who got out of the Press Yards and lives forty paces from him. Last night I saw Kasimir look at the thread on Stoyan's wrist and go grey and walk away. Go and ask Kasimir what he knows, gently, because he's barely twenty and he's had enough of people asking.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_two_who_came_with_you",
+            "the_singer",
+            "the_thread"
+          ]
+        }
+      ],
+      "accept_text": "Kasimir's on the East Bank, not far from my great rod. He'll tell you to go away twice. Ask a third time.",
+      "turn_in_text": "I'm sorry, I'm sorry, I didn't know whose he was. He never said his surname, nobody does down there, you're a tally mark. Tell your lineman his boy carried me the last forty metres of that shaft on his back when my legs went. Tell him I'll take him to the shaft mouth if he wants. Tell him I'm sorry I walked away.",
+      "next_quest_id": "rq_stoyan_the_sluice",
+      "recruit": "stoyan_warlock",
+      "with_recruit": "stoyan_warlock",
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_stoyan_the_sluice",
+      "title": "The Sluice",
+      "giver_npc_id": "rh_runaway",
+      "turn_in_npc_id": "rh_runaway",
+      "zone": "flooded_adit",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Your lineman heard all of it from me, at the foot of the great rod, and he didn't shout or cry. He just asked which way the gallery runs and how deep the water is at the bottom, like a workman asking about a job. He wants to go down to the sluice, and he wants to go now, before the next shift goes on. My legs won't take me back in there, and they've tried, as far as the shaft mouth twice. Take him down the flooded gallery to the wheel at the bottom, and bring him back up, whatever he finds on it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_stoyan_the_sluice",
+          "count": 1,
+          "label": "Go down the flooded gallery to the sluice with Stoyan"
+        }
+      ],
+      "accept_text": "The gallery runs down off the Incline, west side, and follows the pipe. He'll find it by the hum before you do.",
+      "turn_in_text": "He came up with two threads on his wrist, and he sat with me on the spoil heap until dark and asked me everything, every song Niki sang, every stupid joke. I told him all of it. Then he said thank you for carrying the last of his son out of there in your head, and I didn't know people could say a thing like that. He's going up to Ansel's terraces at first light. Go with him.",
+      "next_quest_id": "rq_stoyan_the_stork",
+      "recruit": "stoyan_warlock",
+      "with_recruit": "stoyan_warlock",
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_stoyan_the_stork",
+      "title": "No Storks Here",
+      "giver_npc_id": "rh_runaway",
+      "turn_in_npc_id": "sb_terrace_keeper",
+      "zone": "stormbelt",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "In his country, your lineman told me, you wear the red and white thread until the first stork comes back in the spring, and then you tie it on a tree that's blossoming and make a wish. There are no storks in the Stormbelt, and hardly any trees, and he asked me if I knew of one still flowering. Ansel Drummond has an old pear on the top terrace that his family's kept alive through nine generations of rain, and it's in flower, the only thing up there that is. Go up the terraces with Stoyan and stand with Ansel while he ties the threads. Somebody who loves something stubborn should be there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "The Stormbelt",
+          "radius": 6,
+          "count": 1,
+          "label": "Stand with Stoyan and Ansel under the pear tree",
+          "target_x": 126,
+          "target_y": 65
+        }
+      ],
+      "accept_text": "The terraces are past the Glass Fields, high up, where the water comes down in steps. Ansel won't leave them, so you'll find him there.",
+      "turn_in_text": "He tied the two threads on the lowest branch, his and the boy's, side by side, with a knot he said linemen use so nothing ever slips. Then he stood under the blossom in the rain with his hand on the trunk for a long time, and said something in his language, and then he said it again for me in mine. He said, have a good life, Niki, wherever you've gone up to. I've kept that tree alive out of stubbornness for three years. I'll keep it alive now for him.",
+      "next_quest_id": null,
+      "recruit": "stoyan_warlock",
+      "with_recruit": "stoyan_warlock",
+      "reward_exp": 3420,
+      "reward_gold": 13950,
+      "unique_item_defs": [],
+      "completes_bond": "stoyan_warlock"
     }
   ],
   "topics": {
@@ -15710,6 +15880,34 @@
         "label": "What happened to them?",
         "response": "They held their tunnel against the Gnawers eleven days, by my count, with picks and hammers and those little lamps. I could hear them fighting from the far side of the breach, every day, and on the eleventh day I couldn't. The Gnawers bored on past toward the heart and left the gallery standing. Not one of those timbers ever fell."
       }
+    },
+    "rq_karmenu_eye_on_the_skiff": {
+      "the_parcel": {
+        "label": "What came in on the Aurelion skiff?",
+        "response": "A sack of the usual, flour and lamp oil and letters, and one little paper twist of salt that the captain had been given as change in Aurelion's market. He was going to throw it in the stew. Then he saw what was drawn on the paper, and he brought it straight to me, because he'd seen your fisherman's work on my skiffs. Somebody in Aurelion draws the same eye."
+      },
+      "the_market": {
+        "label": "Where in Aurelion did it come from?",
+        "response": "The Earthborn market, the captain says, down by the Ground Embassy, where the people from below keep stalls. A woman sells salt there, white and coarse, the best on the island, raked out of pans she's cut in the rocks by the lower spill. Every twist of paper has the same eye on it. The captain asked her why, and she said so that somebody would know."
+      },
+      "the_salt": {
+        "label": "Who is she?",
+        "response": "Short, he said, and loud, and stronger than any of the porters, and she shouted at him for squeezing the twists. She asked him where he'd seen an eye like that, when he looked twice at it. He told her nowhere, because he hadn't been to the Breakwater yet. He's been sick about it all the way back on the skiff."
+      }
+    },
+    "rq_stoyan_ask_kasimir": {
+      "the_two_who_came_with_you": {
+        "label": "Who were the two who went into the flooded shaft with you?",
+        "response": "A woman called Brigid from Dublin, older than us, who'd worked out the way through, and a tall clumsy lad who never stopped singing. We were all on the flooded galleries for failing the tally twice. Brigid said the shaft ran out under the west spoil, and she was right, it did. I'm the only one who came up out of it."
+      },
+      "the_singer": {
+        "label": "Tell me about the singer.",
+        "response": "Niki, he said to call him, and he was from somewhere with mountains and a lot of consonants. He sang the whole time, terrible songs from his radio at home, and the overseers hated it, and we loved him for it. He said his dad climbed electric towers and had been hit by lightning and laughed about it. He said his dad would be somewhere up high, looking for him, because that's where his dad always was."
+      },
+      "the_thread": {
+        "label": "Why did you look at Stoyan's wrist like that?",
+        "response": "Niki had a thread on his wrist, red and white, twisted together, all frayed. He said he'd tied one on his dad that spring, and one on himself, and you weren't allowed to take it off till you saw a stork. When Kalla Venn opened the sluice, he tied it round the wheel so it wouldn't get washed away. I saw your lineman's wrist last night, and it's the same thread."
+      }
     }
   },
   "recruits": {
@@ -16987,6 +17185,24 @@
         "rq_tibor_lamps_in_the_warrens": "He props our tunnels better than any warden ever did, and he looks down every one of them like he's lost something. Now I know what.",
         "rq_tibor_glanzenberg": "This is the Glanzenberg, my friend, I'd know these timbers in the dark. Stay close, and please, nobody whistle.",
         "rq_tibor_shift_bell": "At home the klopacka rang three hundred years. Up here it rings once, for two good men, and then it rings for us."
+      }
+    },
+    "karmenu_runemaster": {
+      "ask": "Doran Pike came down to the Breakwater with a face like a wet Sunday and wouldn't say why, and Doran always says why. Something came in on the Aurelion skiff that he thinks I should hear. Will you go and ask him, qalbi? My hands are shaking too much to hold the question.",
+      "after": "She's in Aurelion, in the Earthborn market, selling salt in paper twists with an eye drawn on every one, so that if I ever passed I'd know. Thirty years married, and she found me with a drawing. I'm keeping my place with the crew, she says I'm allowed, as long as I'm home for the fifteenth of August.",
+      "lines": {
+        "rq_karmenu_eye_on_the_skiff": "He paints eyes on my boats so they'll come home. I'd like one of them to bring something home for him, for once.",
+        "rq_karmenu_breakwater": "Mela, the last stone. Stand back, qalbi, and if anything comes up out of that water, it's mine.",
+        "rq_karmenu_salt": "If it's her, qalbi, I'm going to cry in front of a whole city. If it isn't, I'm going to cry anyway, so stay close."
+      }
+    },
+    "stoyan_warlock": {
+      "ask": "Kasimir Doyle has started crossing the street when he sees me coming, and Kasimir never crosses streets, he says the press-gang taught him to walk in the middle. Elin says he knows something about the Yards he won't tell me. Will you ask him, sladak? I've never been brave enough to ask anybody about the Yards.",
+      "after": "He got out of the mine, my Niki, he nearly got out. He went into the flooded shaft with a boy from Dublin and came up nowhere, and the sluice took him, and he wore my thread on his wrist to the end. I tied his beside mine on the last tree that blossoms on Ansel's terraces. No storks here. It'll have to do, and I made the wish, and it was for him.",
+      "lines": {
+        "rq_stoyan_ask_kasimir": "He's been looking at every face off every skiff for two years. I think he's been looking at the wrong faces, and I think he knows it.",
+        "rq_stoyan_the_sluice": "Nobody goes up alone, and nobody goes down alone either. Hold my rope, sladak, and don't let go of it.",
+        "rq_stoyan_the_stork": "No stork, but there's a tree, and the tree's in flower. That's more than I expected from this storm."
       }
     }
   }
