@@ -188,6 +188,11 @@ class Session:
         self._look = None
         self._name = "Adventurer"
         self._said = {}                   # host: player id -> when they last spoke (the chat limit)
+        #: message kinds other co-op parts handle (coop/exchange.py: mail, trades, the auction house): t -> fn(peer,
+        #: msg). Called on the main thread. A message with "to" goes to that one player; one without goes to all.
+        self.handlers = {}
+        #: called with a Peer whenever someone's name becomes known (joined, or their look arrived)
+        self.on_peer = []
 
     # ------------------------------------------------------------------ starting and stopping
     @property
@@ -309,6 +314,49 @@ class Session:
     def peers_in(self, zone):
         return [p for p in self.peers.values() if p.zone == zone]
 
+    def peer_named(self, name):
+        name = (name or "").strip().lower()
+        return next((p for p in self.peers.values() if p.name.lower() == name), None)
+
+    def send_to(self, pid, msg):
+        """One message to one player (the host passes it on). False when they aren't connected."""
+        if not self.connected or pid not in self.peers:
+            return False
+        msg = dict(msg, to=pid)
+        if self.mode == "host":
+            c = next((c for c in self.conns.values() if c.player_id == pid), None)
+            if c is None:
+                return False
+            c.send(dict(msg, **{"from": self.id}))
+        else:
+            c = self.conns.get("host")
+            if c is None:
+                return False
+            c.send(msg)
+        return True
+
+    def send_all(self, msg):
+        """One message to everyone (for a registered kind, say the auction listings)."""
+        if self.connected:
+            self._broadcast(dict(msg))
+
+    def _dispatch(self, pid, msg):
+        fn = self.handlers.get(msg.get("t"))
+        p = self.peers.get(pid)
+        if fn is None or p is None:
+            return
+        try:
+            fn(p, msg)
+        except Exception as exc:                              # noqa: BLE001 - a bad message never takes the game down
+            print(f"co-op {msg.get('t')}: {exc}")
+
+    def _named(self, p):
+        for fn in list(self.on_peer):
+            try:
+                fn(p)
+            except Exception as exc:                          # noqa: BLE001
+                print(f"co-op on_peer: {exc}")
+
     # ------------------------------------------------------------------ plumbing
     def _accept(self, lst):
         while self.listener is lst:
@@ -428,6 +476,18 @@ class Session:
         if t in ("look", "pos", "chat"):
             self._apply(pid, msg)
             self._broadcast(dict(msg, **{"from": pid}), skip=tag)
+            return
+        if t in self.handlers:
+            to = msg.get("to")
+            if to is None:                                    # for everyone: the host's game too
+                self._dispatch(pid, msg)
+                self._broadcast(dict(msg, **{"from": pid}), skip=tag)
+            elif to == self.id:
+                self._dispatch(pid, msg)
+            else:
+                target = next((c2 for c2 in self.conns.values() if c2.player_id == to), None)
+                if target is not None:
+                    target.send(dict(msg, **{"from": pid}))
 
     def _client_handle(self, msg):
         t = msg.get("t")
@@ -467,6 +527,9 @@ class Session:
                 self._system(f"{p.name} left.")
         elif t in ("look", "pos", "chat"):
             self._apply(pid, msg)
+        elif t in self.handlers:
+            self.peers.setdefault(pid, Peer(pid))
+            self._dispatch(pid, msg)
 
     @staticmethod
     def _card(pid, look, pos):
@@ -481,6 +544,9 @@ class Session:
         t = msg.get("t")
         if t == "look":
             p.name = str(msg.get("name") or p.name)[:40]
+            if getattr(p, "_announced", None) != p.name:
+                p._announced = p.name
+                self._named(p)
             try:
                 p.level = int(msg.get("level") or p.level)
                 p.variant = int(msg.get("variant") or 0)
