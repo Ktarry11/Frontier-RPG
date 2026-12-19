@@ -53,6 +53,58 @@ COLOR_MUTED = (150, 150, 160)
 COLOR_HEADER = (200, 200, 110)
 
 
+_ORN = {}
+
+
+def _orn(name, w=None, h=None, flip=(False, False)):
+    """A piece of the ornate interface kit (assets/ui/ornate, Kyle's sheet of 18 Dec 2026), scaled and cached. None if
+    the art is missing, so every caller falls back to the plain look."""
+    key = (name, w, h, flip)
+    if key not in _ORN:
+        try:
+            img = pygame.image.load(f"assets/ui/ornate/{name}.png").convert_alpha()
+            if w or h:
+                sw, sh = img.get_size()
+                w2 = w or int(sw * h / sh)
+                h2 = h or int(sh * w / sw)
+                img = pygame.transform.smoothscale(img, (max(1, w2), max(1, h2)))
+            if any(flip):
+                img = pygame.transform.flip(img, *flip)
+            _ORN[key] = img
+        except Exception:                                   # noqa: BLE001
+            _ORN[key] = None
+    return _ORN[key]
+
+
+def _plate(screen, name, rect, edge=22):
+    """Stretch a plate (tab, button, pill) to any size without squashing its ends: the left and right `edge` pixels of
+    the art keep their shape, and only the middle stretches."""
+    src = _orn(name, h=rect.height)
+    if src is None:
+        return False
+    sw = src.get_width()
+    e = min(edge, sw // 3, rect.width // 2)
+    screen.blit(src, rect.topleft, pygame.Rect(0, 0, e, rect.height))
+    mid = src.subsurface(pygame.Rect(e, 0, max(1, sw - 2 * e), rect.height))
+    screen.blit(pygame.transform.smoothscale(mid, (max(1, rect.width - 2 * e), rect.height)), (rect.x + e, rect.y))
+    screen.blit(src, (rect.right - e, rect.y), pygame.Rect(sw - e, 0, e, rect.height))
+    return True
+
+
+def _ornate_frame(screen, rect, corner=58):
+    """Gold rails round a panel with a filigree corner piece at each corner."""
+    gold, dark = (196, 156, 72), (96, 72, 32)
+    inner = rect.inflate(-6, -6)
+    pygame.draw.rect(screen, dark, inner, 3, border_radius=4)
+    pygame.draw.rect(screen, gold, inner, 1, border_radius=4)
+    for fx, fy, pos in ((False, False, rect.topleft), (True, False, (rect.right - corner, rect.y)),
+                        (False, True, (rect.x, rect.bottom - corner)), (True, True, (rect.right - corner,
+                                                                                    rect.bottom - corner))):
+        img = _orn("corner", corner, corner, (fx, fy))
+        if img is not None:
+            screen.blit(img, pos)
+
+
 def _card(screen, rect, fill, edge):
     """A soft rounded card: the restyled character screen's building block (Kyle, 18 Dec 2026)."""
     pygame.draw.rect(screen, fill, rect, border_radius=8)
@@ -69,8 +121,18 @@ def _chip(renderer, screen, text, x, y, col):
     return r.right
 
 
-def _bar(renderer, screen, rect, label, cur, mx, top_c, bot_c):
-    """A full-width bar with a soft vertical gradient, its name on the left and the numbers on the right."""
+def _bar(renderer, screen, rect, label, cur, mx, top_c, bot_c, icon=None):
+    """A full-width bar with a soft vertical gradient, its name on the left and the numbers on the right. With an icon
+    (the ornate kit's heart or mana orb), the icon and name sit in front of the bar instead of on it."""
+    if icon and _orn(icon) is not None:
+        ic = _orn(icon, h=rect.height + 8)
+        screen.blit(ic, (rect.x, rect.centery - ic.get_height() // 2))
+        f = renderer._get_font(font_size=15)
+        renderer.draw_text_shadow(screen, label, (rect.x + ic.get_width() + 8, rect.centery - f.get_height() // 2),
+                                  f, color=(240, 232, 210))
+        lead = ic.get_width() + 8 + 72
+        rect = pygame.Rect(rect.x + lead, rect.y, rect.width - lead, rect.height)
+        label = ""
     pygame.draw.rect(screen, (14, 16, 24), rect, border_radius=6)
     frac = max(0.0, min(1.0, float(cur) / float(mx))) if mx else 0.0
     fw = int((rect.width - 4) * frac)
@@ -429,10 +491,22 @@ class PartyScreen(BaseScreen):
         self._ensure_selection()
         party = self._party()
 
-        self.renderer.draw_text(screen, "PARTY", (20, 20),
+        emblem = _orn("crest", h=44)
+        tx = 20
+        if emblem is not None:
+            small = _orn("crest", w=44, h=44)
+            screen.blit(small, (16, 16))
+            tx = 68
+        self.renderer.draw_text(screen, "PARTY", (tx, 20),
                                 size="large", color=COLOR_GOLD)
-        self.renderer.draw_button(screen, self.close_button, "Close")
-        self.renderer.draw_button(screen, self.bond_test_button, "Friendship Test")
+        for rect, label in ((self.close_button, "Close"), (self.bond_test_button, "Friendship Test")):
+            if _plate(screen, "button", rect, edge=16):
+                bf = self.renderer._get_font(font_size=16)
+                self.renderer.draw_text_shadow(screen, label, (rect.centerx - bf.size(label)[0] // 2,
+                                                               rect.centery - bf.get_height() // 2), bf,
+                                               color=(240, 230, 205))
+            else:
+                self.renderer.draw_button(screen, rect, label)
 
         if party is None:
             self.renderer.draw_text(screen, "No party.", (ROSTER_X, ROSTER_Y))
@@ -624,9 +698,25 @@ class PartyScreen(BaseScreen):
     def _render_tabs(self, screen, panel):
         """The tab strip (Renderer.draw_tabs): serif names, the active one gold-underlined (Kyle, 27 Nov 2026: "make
         the tabs look more elegant"). They were grey boxed buttons."""
-        self.tab_rects = self.renderer.draw_tabs(screen, self.TABS, self.tab, panel.x + 12, panel.y + 8,
-                                                 width=panel.width - 24)
-        return panel.y + 8 + 30 + 12
+        if _orn("tab_active") is None:
+            self.tab_rects = self.renderer.draw_tabs(screen, self.TABS, self.tab, panel.x + 12, panel.y + 8,
+                                                     width=panel.width - 24)
+            return panel.y + 8 + 30 + 12
+        # plates from the ornate kit (Kyle, 18 Dec 2026: "something more..."more"")
+        f = self.renderer._get_font(font_size=16)
+        x, y = panel.x + 40, panel.y + 10
+        self.tab_rects = []
+        for name, label in self.TABS:
+            w = f.size(label)[0] + 46
+            rect = pygame.Rect(x, y, w, 34)
+            on = name == self.tab
+            _plate(screen, "tab_active" if on else "tab_inactive", rect)
+            self.renderer.draw_text_shadow(screen, label, (rect.centerx - f.size(label)[0] // 2, rect.y + 7), f,
+                                           color=(255, 222, 140) if on else (190, 192, 205))
+            self.tab_rects.append((name, rect))
+            x += w + 4
+        pygame.draw.line(screen, (150, 118, 56), (panel.x + 14, y + 34), (panel.right - 14, y + 34), 1)
+        return y + 34 + 12
 
     def _render_detail(self, screen, party):
         self.action_rects = []
@@ -638,6 +728,7 @@ class PartyScreen(BaseScreen):
                             SCREEN_WIDTH - DETAIL_X - 20, SCREEN_HEIGHT - DETAIL_Y - 60)
         self.renderer.draw_rect(screen, panel, COLOR_PANEL)
         self.renderer.draw_rect(screen, panel, (80, 80, 90), fill=False)
+        _ornate_frame(screen, panel)
 
         top = self._render_tabs(screen, panel)
 
@@ -688,7 +779,14 @@ class PartyScreen(BaseScreen):
         pygame.draw.rect(screen, (14, 14, 20), pf, border_radius=6)
         if portrait is not None:
             screen.blit(pygame.transform.smoothscale(portrait, pf.size), pf)
-        pygame.draw.rect(screen, COLOR_GOLD if is_hero else (150, 130, 90), pf.inflate(4, 4), 2, border_radius=7)
+        frame_img = _orn("portrait_frame", pf.width + 26, pf.height + 26)
+        if frame_img is not None:
+            screen.blit(frame_img, (pf.x - 13, pf.y - 13))
+        else:
+            pygame.draw.rect(screen, COLOR_GOLD if is_hero else (150, 130, 90), pf.inflate(4, 4), 2, border_radius=7)
+        crest = _orn("crest", h=head.height - 30)
+        if crest is not None:
+            screen.blit(crest, (head.right - crest.get_width() - 18, head.centery - crest.get_height() // 2))
         tx = pf.right + 18
         ty = head.y + 10
         self.renderer.draw_text(screen, member.name, (tx, ty), size="large", color=COLOR_GOLD)
@@ -721,7 +819,7 @@ class PartyScreen(BaseScreen):
         # --- vitals
         y = head.bottom + 14
         _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), "Health", member.current_health, member.health,
-             (60, 170, 80), (30, 110, 45))
+             (60, 170, 80), (30, 110, 45), icon="icon_health")
         y += 30
         from combat.abilities import get_class_resource, ResourceType
         res = get_class_resource(member.char_class)
@@ -731,7 +829,8 @@ class PartyScreen(BaseScreen):
                 (ResourceType.ENERGY, "Energy", member.current_energy, member.max_energy, (230, 200, 70),
                  (160, 130, 30))):
             if res == rtype and mx:
-                _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), label, cur, mx, top_c, bot_c)
+                _bar(self.renderer, screen, pygame.Rect(x, y, width, 22), label, cur, mx, top_c, bot_c,
+                     icon="icon_mana" if label == "Mana" else None)
                 y += 30
                 break
         y += 8
@@ -744,9 +843,14 @@ class PartyScreen(BaseScreen):
         tw = (width - (cols - 1) * 8) // cols
         for i, (name, val) in enumerate(stats):
             r = pygame.Rect(x + (i % cols) * (tw + 8), y + (i // cols) * 58, tw, 50)
-            _card(screen, r, (28, 32, 48), (62, 66, 88))
-            self.renderer.draw_text(screen, name.upper(), (r.x + 10, r.y + 6), font_size=11, color=(150, 150, 170))
-            self.renderer.draw_text(screen, str(val), (r.x + 10, r.y + 20), font_size=20, color=(240, 235, 220))
+            _card(screen, r, (28, 32, 48), (120, 96, 52))
+            ic = _orn(f"icon_{name.lower()}", h=34)
+            tx0 = r.x + 10
+            if ic is not None:
+                screen.blit(ic, (r.x + 8, r.centery - ic.get_height() // 2))
+                tx0 = r.x + 12 + ic.get_width()
+            self.renderer.draw_text(screen, name, (tx0, r.y + 5), font_size=13, color=(205, 200, 185))
+            self.renderer.draw_text(screen, str(val), (tx0, r.y + 21), font_size=20, color=(250, 240, 215))
         y += ((len(stats) + cols - 1) // cols) * 58 + 4
 
         # --- talent points and gear, as chips
@@ -754,8 +858,14 @@ class PartyScreen(BaseScreen):
         equipped = sum(1 for slot in member.equipment.to_dict().values() if slot)
         cx = x
         if points:
-            cx = _chip(self.renderer, screen, f"{points} talent point{'s' if points != 1 else ''} to spend", cx, y,
-                       (130, 100, 30)) + 8
+            text = f"{points} talent point{'s' if points != 1 else ''} to spend"
+            pf_ = self.renderer._get_font(font_size=14)
+            pr = pygame.Rect(cx, y - 3, pf_.size(text)[0] + 40, 30)
+            if _plate(screen, "pill", pr, edge=14):
+                self.renderer.draw_text_shadow(screen, text, (pr.x + 20, pr.y + 6), pf_, color=(255, 240, 200))
+                cx = pr.right + 8
+            else:
+                cx = _chip(self.renderer, screen, text, cx, y, (130, 100, 30)) + 8
         cx = _chip(self.renderer, screen, f"{equipped} item{'s' if equipped != 1 else ''} equipped", cx, y,
                    (55, 60, 80)) + 8
         y += 34
@@ -1322,7 +1432,21 @@ class PartyScreen(BaseScreen):
             rect = pygame.Rect(cur_x, cur_y, btn_w, btn_h)
             color = COLOR_RED if action == "dismiss" and self.confirm_dismiss \
                 else COLOR_DARK_GRAY
-            self.renderer.draw_button(screen, rect, label, color=color)
+            if _plate(screen, "button", rect, edge=16):
+                if action == "dismiss" and self.confirm_dismiss:
+                    tint = pygame.Surface(rect.size, pygame.SRCALPHA)
+                    tint.fill((160, 30, 30, 90))
+                    screen.blit(tint, rect)
+                if rect.collidepoint(getattr(self, "_mouse_override", None) or pygame.mouse.get_pos()):
+                    glow = pygame.Surface(rect.size, pygame.SRCALPHA)
+                    glow.fill((255, 220, 140, 28))
+                    screen.blit(glow, rect)
+                bf = self.renderer._get_font(font_size=15)
+                self.renderer.draw_text_shadow(screen, label, (rect.centerx - bf.size(label)[0] // 2,
+                                                               rect.centery - bf.get_height() // 2), bf,
+                                               color=(236, 228, 205))
+            else:
+                self.renderer.draw_button(screen, rect, label, color=color)
             self.action_rects.append((action, rect))
             cur_x += btn_w + gap
 
