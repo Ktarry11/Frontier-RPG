@@ -371,13 +371,6 @@ class PartyScreen(BaseScreen):
             self.buffs_scroll = max(0, min(int(getattr(self, "_buffs_max_scroll", 0) or 0),
                                            int(getattr(self, "buffs_scroll", 0) or 0) - 40 * event.y))
             return
-        if event.type == pygame.KEYDOWN and event.key == pygame.K_F9:
-            self.state_manager.transition_to(GameState.BOND_TEST)
-            return
-        if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1 \
-                and self.bond_test_button.collidepoint(event.pos):
-            self.state_manager.transition_to(GameState.BOND_TEST)
-            return
         if event.type == pygame.KEYDOWN:
             if event.key in (pygame.K_ESCAPE, pygame.K_p):
                 self.state_manager.transition_to(GameState.OVERWORLD)
@@ -499,7 +492,8 @@ class PartyScreen(BaseScreen):
             tx = 68
         self.renderer.draw_text(screen, "PARTY", (tx, 20),
                                 size="large", color=COLOR_GOLD)
-        for rect, label in ((self.close_button, "Close"), (self.bond_test_button, "Friendship Test")):
+        # the friendship test lives in the test menu's Friendship tab now (Kyle, 18 Dec 2026)
+        for rect, label in ((self.close_button, "Close"),):
             if _plate(screen, "button", rect, edge=16):
                 bf = self.renderer._get_font(font_size=16)
                 self.renderer.draw_text_shadow(screen, label, (rect.centerx - bf.size(label)[0] // 2,
