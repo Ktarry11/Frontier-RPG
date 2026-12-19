@@ -1,0 +1,689 @@
+{
+ "_about": "tools/build_shop_uniques.py; claude/shop_revamp_design.md",
+ "uniques": {
+  "crossroads_weaponsmith": [
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "sword_1h",
+    "level": 22,
+    "seed": 656537035,
+    "id": "crossroads_weaponsmith_0",
+    "name": "Kagra's Saw-Backed Blade",
+    "flavor": "Only Kagra Ironbind sells these, and not every day."
+   },
+   {
+    "cls": "Priest",
+    "slot": "main_hand",
+    "weapon_type": "staff",
+    "level": 22,
+    "seed": 545039840,
+    "id": "crossroads_weaponsmith_1",
+    "name": "Kagra's Rivet-Hilted Rod",
+    "flavor": "Only Kagra Ironbind sells these, and not every day."
+   }
+  ],
+  "crossroads_fletcher": [
+   {
+    "cls": "Hunter",
+    "slot": "ranged",
+    "weapon_type": "gun",
+    "level": 18,
+    "seed": 1041796620,
+    "id": "crossroads_fletcher_0",
+    "name": "Fizzwick's Steady-Limbed Musket",
+    "flavor": "Only Fizzwick Trueshot sells these, and not every day."
+   },
+   {
+    "cls": "Hunter",
+    "slot": "ranged",
+    "weapon_type": "crossbow",
+    "level": 18,
+    "seed": 47683663,
+    "id": "crossroads_fletcher_1",
+    "name": "Fizzwick's Quiet-Loosed Repeater",
+    "flavor": "Only Fizzwick Trueshot sells these, and not every day."
+   }
+  ],
+  "brill_tailor": [
+   {
+    "cls": "Mage",
+    "slot": "waist",
+    "weapon_type": null,
+    "level": 12,
+    "seed": 604961076,
+    "id": "brill_tailor_0",
+    "name": "Vance's Moon-Hemmed Sash",
+    "flavor": "Only Seamstress Vance sells these, and not every day."
+   }
+  ],
+  "tarren_mill_smith": [
+   {
+    "cls": "Shaman",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 30,
+    "seed": 97876328,
+    "id": "tarren_mill_smith_0",
+    "name": "Odrin's Coal-Kissed Cuffs",
+    "flavor": "Only Smith Odrin Vance sells these, and not every day."
+   }
+  ],
+  "tarren_mill_bowyer": [
+   {
+    "cls": "Rogue",
+    "slot": "ranged",
+    "weapon_type": "crossbow",
+    "level": 30,
+    "seed": 330822767,
+    "id": "tarren_mill_bowyer_0",
+    "name": "Tess's Silk-Strung Crossbow",
+    "flavor": "Only Bowyer Tess Aldren sells these, and not every day."
+   },
+   {
+    "cls": "Hunter",
+    "slot": "ranged",
+    "weapon_type": "bow",
+    "level": 30,
+    "seed": 748766097,
+    "id": "tarren_mill_bowyer_1",
+    "name": "Tess's Wax-Strung Longbow",
+    "flavor": "Only Bowyer Tess Aldren sells these, and not every day."
+   }
+  ],
+  "kb_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "chest",
+    "weapon_type": null,
+    "level": 40,
+    "seed": 984516994,
+    "id": "kb_smith_0",
+    "name": "Harvald's Ash-Quenched Chestguard",
+    "flavor": "Only Smith Harvald Emberlock sells these, and not every day."
+   }
+  ],
+  "asp_camp_smith": [
+   {
+    "cls": "Warrior",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 31,
+    "seed": 261373086,
+    "id": "asp_camp_smith_0",
+    "name": "Durga's Riveted Bracers",
+    "flavor": "Only Smith Durga Ironhoof sells these, and not every day."
+   }
+  ],
+  "fw_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "main_hand",
+    "weapon_type": "sword_2h",
+    "level": 35,
+    "seed": 1038862838,
+    "id": "fw_smith_0",
+    "name": "Durga's Scale-Proofed Greatsword",
+    "flavor": "Only Smith Durga Ironhoof sells these, and not every day."
+   },
+   {
+    "cls": "Paladin",
+    "slot": "chest",
+    "weapon_type": null,
+    "level": 35,
+    "seed": 807893427,
+    "id": "fw_smith_1",
+    "name": "Durga's Coal-Kissed Tunic",
+    "flavor": "Only Smith Durga Ironhoof sells these, and not every day."
+   }
+  ],
+  "fw_weaponsmith": [
+   {
+    "cls": "Rogue",
+    "slot": "main_hand",
+    "weapon_type": "sword_1h",
+    "level": 35,
+    "seed": 761843654,
+    "id": "fw_weaponsmith_0",
+    "name": "Karr's Grip-Wrapped Blade",
+    "flavor": "Only Weaponsmith Karr sells these, and not every day."
+   }
+  ],
+  "gromgol_weaponsmith": [
+   {
+    "cls": "Shaman",
+    "slot": "main_hand",
+    "weapon_type": "mace_2h",
+    "level": 35,
+    "seed": 777718509,
+    "id": "gromgol_weaponsmith_0",
+    "name": "Trag's Wedge-Tipped Maul",
+    "flavor": "Only Weaponsmith Trag sells these, and not every day."
+   },
+   {
+    "cls": "Druid",
+    "slot": "main_hand",
+    "weapon_type": "polearm",
+    "level": 35,
+    "seed": 78770028,
+    "id": "gromgol_weaponsmith_1",
+    "name": "Trag's Twice-Quenched Spear",
+    "flavor": "Only Weaponsmith Trag sells these, and not every day."
+   }
+  ],
+  "bootybay_weapon_dealer": [
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "sword_1h",
+    "level": 40,
+    "seed": 77149754,
+    "id": "bootybay_weapon_dealer_0",
+    "name": "Sark's Brine-Blued Shortsword",
+    "flavor": "Only Dealer Sark sells these, and not every day."
+   },
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "polearm",
+    "level": 40,
+    "seed": 805091915,
+    "id": "bootybay_weapon_dealer_1",
+    "name": "Sark's Rivet-Hilted Halberd",
+    "flavor": "Only Dealer Sark sells these, and not every day."
+   }
+  ],
+  "sw_repair": [
+   {
+    "cls": "Hunter",
+    "slot": "feet",
+    "weapon_type": null,
+    "level": 40,
+    "seed": 842375710,
+    "id": "sw_repair_0",
+    "name": "Hett's Lapped Boots",
+    "flavor": "Only Armourer Hett Grindle sells these, and not every day."
+   }
+  ],
+  "stw_smith": [
+   {
+    "cls": "Warrior",
+    "slot": "waist",
+    "weapon_type": null,
+    "level": 44,
+    "seed": 272109316,
+    "id": "stw_smith_0",
+    "name": "Dorga's Spark-Struck Girdle",
+    "flavor": "Only Smith Dorga Ironside sells these, and not every day."
+   }
+  ],
+  "gv_smith": [
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "sword_2h",
+    "level": 50,
+    "seed": 651437692,
+    "id": "gv_smith_0",
+    "name": "Harla's Scale-Proofed Greatsword",
+    "flavor": "Only Smith Harla Benttooth sells these, and not every day."
+   }
+  ],
+  "ab_smith": [
+   {
+    "cls": "Warrior",
+    "slot": "legs",
+    "weapon_type": null,
+    "level": 48,
+    "seed": 498828791,
+    "id": "ab_smith_0",
+    "name": "Gorra's Iron-Cored Legplates",
+    "flavor": "Only Smith Gorra Blacktooth sells these, and not every day."
+   },
+   {
+    "cls": "Warlock",
+    "slot": "main_hand",
+    "weapon_type": "dagger",
+    "level": 48,
+    "seed": 399621978,
+    "id": "ab_smith_1",
+    "name": "Gorra's Hearth-Forged Knife",
+    "flavor": "Only Smith Gorra Blacktooth sells these, and not every day."
+   }
+  ],
+  "astranaar_weaponsmith": [
+   {
+    "cls": "Priest",
+    "slot": "main_hand",
+    "weapon_type": "mace_1h",
+    "level": 28,
+    "seed": 876044627,
+    "id": "astranaar_weaponsmith_0",
+    "name": "Sentinel's Rivet-Hilted Hammer",
+    "flavor": "Only Sentinel Weaponsmith sells these, and not every day."
+   }
+  ],
+  "astranaar_outfitter": [
+   {
+    "cls": "Mage",
+    "slot": "legs",
+    "weapon_type": null,
+    "level": 28,
+    "seed": 896720711,
+    "id": "astranaar_outfitter_0",
+    "name": "Astranaar's Fine-Stitched Leggings",
+    "flavor": "Only Astranaar Outfitter sells these, and not every day."
+   }
+  ],
+  "hammerfall_weaponsmith": [
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "sword_1h",
+    "level": 37,
+    "seed": 384446444,
+    "id": "hammerfall_weaponsmith_0",
+    "name": "Krol's Hook-Bladed Shortsword",
+    "flavor": "Only Weaponsmith Krol Anvilbrand sells these, and not every day."
+   }
+  ],
+  "oh_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "shoulder",
+    "weapon_type": null,
+    "level": 54,
+    "seed": 904801265,
+    "id": "oh_smith_0",
+    "name": "Hulda's Hearth-Forged Shoulderguards",
+    "flavor": "Only Smith Hulda Emberfall sells these, and not every day."
+   }
+  ],
+  "oh_armorer": [
+   {
+    "cls": "Shaman",
+    "slot": "hands",
+    "weapon_type": null,
+    "level": 54,
+    "seed": 146888346,
+    "id": "oh_armorer_0",
+    "name": "Thrain's Ridge-Backed Handwraps",
+    "flavor": "Only Armorer Thrain Runehammer sells these, and not every day."
+   },
+   {
+    "cls": "Warrior",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 54,
+    "seed": 1072986315,
+    "id": "oh_armorer_1",
+    "name": "Thrain's Double-Riveted Bracers",
+    "flavor": "Only Armorer Thrain Runehammer sells these, and not every day."
+   }
+  ],
+  "cw_blacksmith": [
+   {
+    "cls": "Hunter",
+    "slot": "chest",
+    "weapon_type": null,
+    "level": 60,
+    "seed": 243013803,
+    "id": "cw_blacksmith_0",
+    "name": "Hogar's Hearth-Forged Chestguard",
+    "flavor": "Only Smith Hogar Deepvein sells these, and not every day."
+   },
+   {
+    "cls": "Hunter",
+    "slot": "feet",
+    "weapon_type": null,
+    "level": 60,
+    "seed": 741796370,
+    "id": "cw_blacksmith_1",
+    "name": "Hogar's Bellows-Hot Boots",
+    "flavor": "Only Smith Hogar Deepvein sells these, and not every day."
+   }
+  ],
+  "cw_armoursmith": [
+   {
+    "cls": "Warrior",
+    "slot": "head",
+    "weapon_type": null,
+    "level": 60,
+    "seed": 596262291,
+    "id": "cw_armoursmith_0",
+    "name": "Brenna's Ringwoven Helm",
+    "flavor": "Only Armoursmith Brenna Stonecast sells these, and not every day."
+   },
+   {
+    "cls": "Paladin",
+    "slot": "hands",
+    "weapon_type": null,
+    "level": 60,
+    "seed": 373001297,
+    "id": "cw_armoursmith_1",
+    "name": "Brenna's Edge-Rolled Gloves",
+    "flavor": "Only Armoursmith Brenna Stonecast sells these, and not every day."
+   }
+  ],
+  "uc_market_gems": [
+   {
+    "cls": "Mage",
+    "slot": "trinket",
+    "weapon_type": null,
+    "level": 34,
+    "seed": 444300033,
+    "id": "uc_market_gems_0",
+    "name": "Voss's Star-Set Charm",
+    "flavor": "Only Gemcutter Voss sells these, and not every day."
+   },
+   {
+    "cls": "Warlock",
+    "slot": "neck",
+    "weapon_type": null,
+    "level": 34,
+    "seed": 954779403,
+    "id": "uc_market_gems_1",
+    "name": "Voss's Filigree Amulet",
+    "flavor": "Only Gemcutter Voss sells these, and not every day."
+   }
+  ],
+  "stw_gem_trader": [
+   {
+    "cls": "Paladin",
+    "slot": "ring",
+    "weapon_type": null,
+    "level": 46,
+    "seed": 232831442,
+    "id": "stw_gem_trader_0",
+    "name": "Pixi's Clasp-Bright Ring",
+    "flavor": "Only Gem-Trader Pixi Quartzwhistle sells these, and not every day."
+   }
+  ],
+  "oh_gem_trader": [
+   {
+    "cls": "Warlock",
+    "slot": "ring",
+    "weapon_type": null,
+    "level": 54,
+    "seed": 699949175,
+    "id": "oh_gem_trader_0",
+    "name": "Brynja's Facet-Cut Ring",
+    "flavor": "Only Gem-Trader Brynja Facetstone sells these, and not every day."
+   },
+   {
+    "cls": "Priest",
+    "slot": "neck",
+    "weapon_type": null,
+    "level": 54,
+    "seed": 778481043,
+    "id": "oh_gem_trader_1",
+    "name": "Brynja's Clasp-Bright Amulet",
+    "flavor": "Only Gem-Trader Brynja Facetstone sells these, and not every day."
+   }
+  ],
+  "tl_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "main_hand",
+    "weapon_type": "sword_2h",
+    "level": 56,
+    "seed": 33977983,
+    "id": "tl_smith_0",
+    "name": "Gharza's Iron-Cored Greatsword",
+    "flavor": "Only Forgemaster Gharza Ironbrow sells these, and not every day."
+   }
+  ],
+  "th_smith": [
+   {
+    "cls": "Mage",
+    "slot": "main_hand",
+    "weapon_type": "dagger",
+    "level": 58,
+    "seed": 597349521,
+    "id": "th_smith_0",
+    "name": "Grumm's Scale-Proofed Knife",
+    "flavor": "Only Smith Grumm Ironpaw sells these, and not every day."
+   },
+   {
+    "cls": "Hunter",
+    "slot": "feet",
+    "weapon_type": null,
+    "level": 58,
+    "seed": 316802640,
+    "id": "th_smith_1",
+    "name": "Grumm's Plain-Honest Boots",
+    "flavor": "Only Smith Grumm Ironpaw sells these, and not every day."
+   }
+  ],
+  "dw_smith": [
+   {
+    "cls": "Shaman",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 58,
+    "seed": 495426827,
+    "id": "dw_smith_0",
+    "name": "Edric's Long-Worked Cuffs",
+    "flavor": "Only Ironmonger Edric Vail sells these, and not every day."
+   }
+  ],
+  "moj_smith": [
+   {
+    "cls": "Warlock",
+    "slot": "main_hand",
+    "weapon_type": "staff",
+    "level": 48,
+    "seed": 382303562,
+    "id": "moj_smith_0",
+    "name": "Taima's Heavy-Hammered Rod",
+    "flavor": "Only Forgewright Taima Stonehoof sells these, and not every day."
+   }
+  ],
+  "fm_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "waist",
+    "weapon_type": null,
+    "level": 49,
+    "seed": 292413492,
+    "id": "fm_smith_0",
+    "name": "Elanis's Clinch-Nailed Belt",
+    "flavor": "Only Armourer Elanis Starblade sells these, and not every day."
+   },
+   {
+    "cls": "Shaman",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 49,
+    "seed": 221836003,
+    "id": "fm_smith_1",
+    "name": "Elanis's Edge-Rolled Cuffs",
+    "flavor": "Only Armourer Elanis Starblade sells these, and not every day."
+   }
+  ],
+  "rw_outfitter": [
+   {
+    "cls": "Mage",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 45,
+    "seed": 549814812,
+    "id": "rw_outfitter_0",
+    "name": "Sen'kaa's Double-Lined Cuffs",
+    "flavor": "Only Trader Sen'kaa sells these, and not every day."
+   },
+   {
+    "cls": "Priest",
+    "slot": "feet",
+    "weapon_type": null,
+    "level": 45,
+    "seed": 685416795,
+    "id": "rw_outfitter_1",
+    "name": "Sen'kaa's Pinked Sandals",
+    "flavor": "Only Trader Sen'kaa sells these, and not every day."
+   }
+  ],
+  "gs_smith": [
+   {
+    "cls": "Warlock",
+    "slot": "main_hand",
+    "weapon_type": "dagger",
+    "level": 50,
+    "seed": 211413132,
+    "id": "gs_smith_0",
+    "name": "Togar's Ash-Quenched Shiv",
+    "flavor": "Only Forgemaster Togar sells these, and not every day."
+   }
+  ],
+  "lw_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "main_hand",
+    "weapon_type": "sword_2h",
+    "level": 51,
+    "seed": 15295102,
+    "id": "lw_smith_0",
+    "name": "Ondrel's Heavy-Hammered Greatsword",
+    "flavor": "Only Crystalsmith Ondrel Vask sells these, and not every day."
+   }
+  ],
+  "au_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "shoulder",
+    "weapon_type": null,
+    "level": 60,
+    "seed": 317012002,
+    "id": "au_smith_0",
+    "name": "Aurek's Long-Worked Shoulderguards",
+    "flavor": "Only Forgemaster Aurek Dannor sells these, and not every day."
+   }
+  ],
+  "ev_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 58,
+    "seed": 473749776,
+    "id": "ev_smith_0",
+    "name": "Ratchet's Riveted Wristguards",
+    "flavor": "Only Forgeboss Ratchet Cogsmelt sells these, and not every day."
+   }
+  ],
+  "mh_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 36,
+    "seed": 48228812,
+    "id": "mh_smith_0",
+    "name": "Torva's Iron-Cored Wristguards",
+    "flavor": "Only Torva Brassbeard sells these, and not every day."
+   },
+   {
+    "cls": "Paladin",
+    "slot": "waist",
+    "weapon_type": null,
+    "level": 36,
+    "seed": 1073251279,
+    "id": "mh_smith_1",
+    "name": "Torva's Bellows-Hot Belt",
+    "flavor": "Only Torva Brassbeard sells these, and not every day."
+   }
+  ],
+  "kg_smith": [
+   {
+    "cls": "Warrior",
+    "slot": "main_hand",
+    "weapon_type": "axe_2h",
+    "level": 40,
+    "seed": 307836014,
+    "id": "kg_smith_0",
+    "name": "Throk's Hearth-Forged Great Axe",
+    "flavor": "Only Smith Throk Ironjaw sells these, and not every day."
+   },
+   {
+    "cls": "Hunter",
+    "slot": "main_hand",
+    "weapon_type": "polearm",
+    "level": 40,
+    "seed": 803169863,
+    "id": "kg_smith_1",
+    "name": "Throk's Spark-Struck Spear",
+    "flavor": "Only Smith Throk Ironjaw sells these, and not every day."
+   }
+  ],
+  "tp_armourer": [
+   {
+    "cls": "Hunter",
+    "slot": "shoulder",
+    "weapon_type": null,
+    "level": 52,
+    "seed": 1002259946,
+    "id": "tp_armourer_0",
+    "name": "Thrain's Ridge-Backed Shoulderguards",
+    "flavor": "Only Armourer Thrain Cinderhand sells these, and not every day."
+   }
+  ],
+  "fc_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "feet",
+    "weapon_type": null,
+    "level": 56,
+    "seed": 937121371,
+    "id": "fc_smith_0",
+    "name": "Durgo's Hearth-Forged Boots",
+    "flavor": "Only Smith Durgo Ironhide sells these, and not every day."
+   }
+  ],
+  "rh_smith": [
+   {
+    "cls": "Hunter",
+    "slot": "wrist",
+    "weapon_type": null,
+    "level": 33,
+    "seed": 805814174,
+    "id": "rh_smith_0",
+    "name": "Oona's Anvil-True Wristguards",
+    "flavor": "Only Smith Oona Ferris sells these, and not every day."
+   }
+  ],
+  "wr_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "main_hand",
+    "weapon_type": "mace_2h",
+    "level": 40,
+    "seed": 660096712,
+    "id": "wr_smith_0",
+    "name": "Tobias's Plain-Honest Warhammer",
+    "flavor": "Only Smith Tobias Wrenfield sells these, and not every day."
+   },
+   {
+    "cls": "Shaman",
+    "slot": "main_hand",
+    "weapon_type": "fist_weapon",
+    "level": 40,
+    "seed": 1025584732,
+    "id": "wr_smith_1",
+    "name": "Tobias's Anvil-True Claws",
+    "flavor": "Only Smith Tobias Wrenfield sells these, and not every day."
+   }
+  ],
+  "rb_smith": [
+   {
+    "cls": "Paladin",
+    "slot": "main_hand",
+    "weapon_type": "mace_1h",
+    "level": 45,
+    "seed": 144860442,
+    "id": "rb_smith_0",
+    "name": "Hedda's Riveted Mace",
+    "flavor": "Only Smith Hedda Strand sells these, and not every day."
+   }
+  ]
+ }
+}

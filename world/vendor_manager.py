@@ -133,6 +133,12 @@ class VendorNPC:
         chance of blue - see VENDOR_GEAR_RARITY_WEIGHTS. Cached per vendor
         instance so the stock doesn't reshuffle every time the screen opens.
         """
+        # A TYPED GEAR SHOP (world/shops.py: weaponsmith, armourer, bowyer, outfitter...) sells what its trade makes,
+        # a fresh shelf each market day; the shop types are Kyle's, 19 Dec 2026
+        from world import shops as _shops
+        typed = _shops.gear_stock(self, loot_generator)
+        if typed is not None:
+            return typed
         if not self.sells_gear:
             return []
         if self._gear_stock is None:

@@ -182,6 +182,8 @@ class Party:
         # world.market.market.market_of, so a party that never visits a mailbox carries nothing.
         self.mail = None
         self.market = None
+        #: today's sold-out marks at each shop (world/shops.py)
+        self.shops = {}
 
     # ------------------------------------------------------------------
     # Roster management
@@ -433,7 +435,13 @@ class Party:
             "bank": self.bank.to_dict(),
             "mail": self.mail.to_dict() if self.mail is not None else None,
             "market": self.market.to_dict() if self.market is not None else None,
+            "shops": self._shops_for_save(),
         }
+
+    def _shops_for_save(self):
+        """What today's shops have sold you (world/shops.py), yesterday's dropped."""
+        from world.shops import tidy
+        return tidy(self)
 
     @classmethod
     def from_dict(cls, data, player):
@@ -467,6 +475,8 @@ class Party:
         if data.get("market"):
             from world.market.market import Market
             party.market = Market.from_dict(data["market"])
+        party.shops = {k: {"day": int(v.get("day", 0)), "sold": dict(v.get("sold") or {})}
+                       for k, v in (data.get("shops") or {}).items()}
 
         if "copper" in data:
             party.copper = data["copper"]
