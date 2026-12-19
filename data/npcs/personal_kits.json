@@ -15933,5 +15933,253 @@
         "is_instant": true
       }
     ]
+  },
+  "urska_chronomancer": {
+    "name": "Urska Kranjc",
+    "passives": {
+      "_name": "Eleven Years Underground",
+      "_from": "'Nine tours a day, five kilometres each, for eleven years'",
+      "crit_chance_spell": 4,
+      "haste": 4
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_urska_ten_thousand_years_a_drop",
+        "name": "Ten Thousand Years a Drop",
+        "from": "'stalactites that grow a millimetre in ten years'",
+        "engine": "live: consecutive_target_bonus - 20% per cast in a row on the same target, to 100%",
+        "effect_type": "spell_damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Time pressed into one drop. Deals 20% more damage for each consecutive turn Urska has struck this target, up to 100%.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 75
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 212
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 348
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 485
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 622
+          }
+        ],
+        "is_instant": true,
+        "damage_school": "arcane",
+        "consecutive_target_bonus": {
+          "pct": 20,
+          "cap": 100
+        }
+      },
+      {
+        "ability_id": "personal_urska_torch_count",
+        "name": "Torch Count",
+        "from": "'Nobody moves until I've counted'",
+        "engine": "live: reveals_intent and sure_target",
+        "effect_type": "debuff",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 3,
+        "stat_mods": {},
+        "description": "Her torch finds it. For 3 turns, shows what the target will do next, and the party's attacks on it cannot miss.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 0
+          }
+        ],
+        "is_instant": true,
+        "reveals_intent": "all",
+        "sure_target": true
+      },
+      {
+        "ability_id": "personal_urska_the_olm_can_wait",
+        "name": "The Olm Can Wait",
+        "from": "'it can go ten years without eating'",
+        "engine": "live: death_prevent (self)",
+        "effect_type": "buff",
+        "target_type": "self",
+        "resource_type": "mana",
+        "cooldown": 15,
+        "duration": 10,
+        "stat_mods": {},
+        "description": "Urska waits it out. The next hit that would drop her below 20% health instead leaves her at 20%.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "death_prevent": {
+          "pct": 20,
+          "lethal_only": false
+        }
+      }
+    ]
+  },
+  "tibor_reaper": {
+    "name": "Tibor Hudak",
+    "passives": {
+      "_name": "Thirty Years at the Face",
+      "_from": "'thirty years restoring the shafts the old miners left'",
+      "armor_pct": 6,
+      "max_health_pct": 6
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_tibor_shift_bell",
+        "name": "Shift Bell",
+        "from": "'the klopacka rang and every man came up'",
+        "engine": "live: party crit",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 3,
+        "stat_mods": {
+          "crit_chance_physical": 8,
+          "crit_chance_spell": 8
+        },
+        "description": "The bell calls the shift. For 3 turns the party gains 8% critical strike chance.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true
+      },
+      {
+        "ability_id": "personal_tibor_zdar_boh",
+        "name": "Zdar Boh",
+        "from": "'Zdar Boh, God give luck, the miners' greeting'",
+        "engine": "live: heals_lowest_ally_pct 70 - the most wounded ally is healed for 70% of the damage dealt",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "A heavy blow that heals the most wounded ally for 70% of the damage dealt.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 80
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 186
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 291
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 396
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 502
+          }
+        ],
+        "is_instant": true,
+        "heals_lowest_ally_pct": 70
+      },
+      {
+        "ability_id": "personal_tibor_props_before_picks",
+        "name": "Props Before Picks",
+        "from": "'You don't go to the face before the timbers are in'",
+        "engine": "live: absorb_refreshes",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 15,
+        "duration": 3,
+        "stat_mods": {},
+        "description": "For 3 turns the party carries a shield that is rebuilt at the end of each of their turns. It does not stack.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100,
+            "absorb": 50
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 100,
+            "absorb": 105
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 100,
+            "absorb": 160
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 100,
+            "absorb": 214
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 100,
+            "absorb": 269
+          }
+        ],
+        "is_instant": true,
+        "absorb": 50,
+        "absorb_refreshes": true
+      }
+    ]
   }
 }

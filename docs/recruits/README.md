@@ -326,3 +326,5 @@ fourth).
 | 137 | Saif Al Ketbi | Hunter 56 | The West Steppes (the Banners' camp) | `saif_al_ketbi.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 138 | Sjoerd Hoekstra | Hunter 25 | The Tilting Fields (Widow Sorrel's orchard on the Leaning Acre) | `sjoerd_hoekstra.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 139 | Doina Rusu | Starcaller 27 | The Tilting Fields (her vines on the Millwater Isles) | `doina_rusu.md` | Sad | Caelora route: every wave, group lines and her quest (18 Dec 2026) |
+| 140 | Urska Kranjc | Chronomancer 28 | Lanternhang (by Tamsin Wick, lighting lanterns) | `urska_kranjc.md` | Still unknown | Caelora route: every wave, group lines and her quest (18 Dec 2026) |
+| 141 | Tibor Hudak | Reaper 30 | The Rootdark (the mouth of the Warrens) | `tibor_hudak.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
