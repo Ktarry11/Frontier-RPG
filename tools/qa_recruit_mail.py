@@ -211,7 +211,9 @@ def main():
     rm, bm, party = fresh()
     ch = hire(rm, bm, party, R)
     send_home(rm, bm, party, ch)
-    for rid in [x for x in bm.bonds if x != R][:6]:
+    from entities.party import MAX_BENCH, MAX_PARTY_SIZE
+    # every party seat but the player's, plus the whole bench (4 since Kyle's "lets improve bench to 4 players")
+    for rid in [x for x in bm.bonds if x != R][:MAX_PARTY_SIZE - 1 + MAX_BENCH]:
         hire(rm, bm, party, rid)
     check(party.is_full() and party.bench_full(), "rig: the party and bench aren't full")
     RM.note_town(bm, Z("Orgrimmar"))

@@ -397,6 +397,9 @@ class Market:
         self._by_key = {m: {} for m in MARKETS}
         self.stats = {"sold_to_npc": 0, "sniped": 0, "undercut": 0, "fat": 0, "news": 0, "outbid": 0}
         self.started = False
+        #: market hours owed but not worked yet, and the job working them a few milliseconds a frame (pump)
+        self.pending = 0.0
+        self._job = None
 
     # ------------------------------------------------------------ keys and values
     def good_of(self, a):
@@ -525,10 +528,25 @@ class Market:
 
     def index(self, ikey):
         # today's callboard orders (world/callboard.py) push what they ask for up, until the board turns over
-        from world.callboard import market_boost
         # the boost rides on the index but never past the clamp: the market "never goes to infinity" (section 1),
         # and a board order on a good already at 3.0 had it at 4.05
-        return min(math.exp(LOG_HI), math.exp(self.log_index(ikey)) * market_boost(ikey))
+        return min(math.exp(LOG_HI), math.exp(self.log_index(ikey)) * self._boost(ikey))
+
+    def _boost(self, ikey):
+        """callboard.market_boost, with the day's keys looked up once a board day: asking the board each time went
+        through the live party's market for the clock, 20,000 times an hour of book (19 Dec 2026, the lag spikes)."""
+        from world import callboard as CB
+        if CB.CLOCK_OVERRIDE is not None:
+            return CB.market_boost(ikey)
+        d = int(self.clock // CB.DAY_HOURS)
+        bk = getattr(self, "_bk", None)
+        if bk is None or bk[0] != d:
+            try:
+                bk = (d, CB.market_keys(d))
+            except Exception:                           # noqa: BLE001 - prices must never fail over a board
+                bk = (d, set())
+            self._bk = bk
+        return CB.MARKET_BOOST if ikey in bk[1] else 1.0
 
     def going(self, good, ikey=None):
         """Going price per unit right now: fair value x I."""
@@ -827,14 +845,34 @@ class Market:
                                        duration=dur)
             for _ in range(COLLECTION_TARGET[market]):
                 self._list_collectable(market, force=True)
+        # thousands of new listings: freeze them out of the garbage collector's full passes (core/game_state
+        # _settle_memory), or the next one stalls on them
+        import gc
+        gc.collect()
+        gc.freeze()
 
     # ------------------------------------------------------------ the clock
-    def advance(self, hours):
-        """Move the market forward and work out everything that happened. Returns the hours worked.
+    def advance(self, hours, now=True):
+        """Move the market forward and work out everything that happened. Returns the hours worked (or owed).
 
         Before anybody has opened an auction house there's nothing to work out: the clock just moves (the book is
-        filled the first time an auctioneer or a mailbox is used, so starting a game costs nothing)."""
+        filled the first time an auctioneer or a mailbox is used, so starting a game costs nothing).
+
+        now=False (every hook the game calls while you play: a quest handed in, a hearth, a flight, an hour of play)
+        owes the hours instead, and pump() works them off a few milliseconds a frame. Kyle, 19 Dec 2026: "Ensure no
+        massive lag spikes (... mail ...)". A big book takes about 200 ms an hour, so every hand-in froze the game for
+        a fifth of a second, an hour of play did the same, a hearth for 1.6 s and a long flight for seconds."""
         hours = max(0.0, float(hours))
+        if not now and self.started:
+            try:
+                from world.bond_manager import get_bond_manager
+                get_bond_manager().on_market_hours(hours)
+            except Exception as exc:
+                print(f"market: break tick failed: {exc}")
+            self.pending += hours
+            return hours
+        if self.started and self.pending > 0:
+            self.catch_up()
         # a recruit's break counts down on the same clock (world/bond_manager.on_market_hours, 23 Nov 2026)
         try:
             from world.bond_manager import get_bond_manager
@@ -899,11 +937,69 @@ class Market:
         n = int(self.play_seconds // SECONDS_PER_HOUR)
         if n:
             self.play_seconds -= n * SECONDS_PER_HOUR
-            self.advance(n)
+            self.advance(n, now=False)
+        if self.started:
+            self.pump()
         return n
 
     def on_event(self, kind):
-        return self.advance(EVENT_HOURS.get(kind, 0.0))
+        return self.advance(EVENT_HOURS.get(kind, 0.0), now=False)
+
+    # ------------------------------------------------------------ owed hours, worked a slice at a time
+    def _work(self):
+        """A generator that works off self.pending exactly as advance() would, yielding between pieces so pump() can
+        stop when its time is up. Each piece is one phase of one book, or 25 listings of a refill."""
+        worked = 0.0
+        while self.pending > 1e-9:
+            step = min(1.0 if worked < FINE_HOURS else COARSE, self.pending)
+            self.clock += step
+            for market in MARKETS:
+                self._settle_ended(market)
+                yield
+                yield from self._npc_turnover_iter(market, step)
+                yield
+                self._player_keys(market, step)
+                yield
+                yield from self._snipes_iter(market, step)
+                yield
+                for phase in (self._news, self._collection_supply):
+                    phase(market, step)
+                    yield
+                cap = max(150, MARKETS[market]["target"] // 40)
+                while cap > 0:
+                    n = min(25, cap)
+                    self._refill(market, cap=n)
+                    cap -= n
+                    yield
+            self.pending = max(0.0, self.pending - step)
+            worked += step
+        if self.mail is not None:
+            self.mail.tidy(self.clock)
+            if self.party is not None:
+                self.mail.deliver_due(self.clock, self.party, self.rng)
+                self._recruit_letters()
+
+    def pump(self, budget=0.004):
+        """Work owed hours for at most `budget` seconds. True when nothing is owed any more."""
+        if self.pending <= 1e-9 and self._job is None:
+            return True
+        import time as _t
+        start = _t.perf_counter()
+        if self._job is None:
+            self._job = self._work()
+        try:
+            while _t.perf_counter() - start < budget:
+                next(self._job)
+        except StopIteration:
+            self._job = None
+            return True
+        return False
+
+    def catch_up(self):
+        """Work everything owed now: the auction house and the mailbox call this as they open, and a save before it
+        writes, so what you see and what's kept is always the whole story."""
+        while not self.pump(budget=3600.0):
+            pass
 
     def _step(self, dt):
         self.clock += dt
@@ -969,14 +1065,29 @@ class Market:
                          f"{name} sold to someone who bought it outright. Your bid of {_c(a.bid)} is returned.",
                          copper=a.bid, kind="outbid")
 
+    #: listings looked at between pauses when an owed hour is worked a slice at a time (pump)
+    CHUNK = 1500
+
     def _npc_turnover(self, market, dt):
         """NPC listings nobody you care about is in: buyers come at the key's rate and take the cheap ones."""
+        for _ in self._npc_turnover_iter(market, dt):
+            pass
+
+    def _npc_turnover_iter(self, market, dt):
+        """_npc_turnover, pausing every CHUNK listings (a big book took ~40 ms in one go). A listing that went in the
+        pause is skipped."""
         book = self.books[market]
         busy = {a.mkey for a in book.values() if a.mine or a.bidder == PLAYER}
         counts = {}
         for a in book.values():
             counts[a.mkey] = counts.get(a.mkey, 0) + 1
-        for a in list(book.values()):
+        for i, a in enumerate(list(book.values())):
+            if i and i % self.CHUNK == 0:
+                yield
+                if book.get(a.id) is not a:
+                    continue
+            elif book.get(a.id) is not a:
+                continue
             if a.mkey in busy or a.mine:
                 continue
             g = self.going_a(a)
@@ -1110,8 +1221,17 @@ class Market:
 
     def _snipes(self, market, dt):
         """Flippers buy anything far under the going price, fat fingers fastest (design, section 9)."""
+        for _ in self._snipes_iter(market, dt):
+            pass
+
+    def _snipes_iter(self, market, dt):
         rng = self.rng
-        for a in list(self.books[market].values()):
+        book = self.books[market]
+        for i, a in enumerate(list(book.values())):
+            if i and i % self.CHUNK == 0:
+                yield
+            if book.get(a.id) is not a:
+                continue
             if not a.buyout or a.bidder == PLAYER and a.mine:
                 continue
             g = self.going_a(a)
@@ -1529,6 +1649,8 @@ class Market:
 
     # ------------------------------------------------------------ save
     def to_dict(self):
+        if self.started and (self.pending > 0 or self._job is not None):
+            self.catch_up()
         books = {}
         for m, b in self.books.items():
             rows = []
@@ -1653,7 +1775,7 @@ def on_flight(party, hours):
     recruits get answered on the way and anyone waiting where you land joins as you arrive."""
     try:
         if hours > 0:
-            market_of(party).advance(hours)
+            market_of(party).advance(hours, now=False)
     except Exception as exc:
         print(f"market: flight tick failed: {exc}")
 

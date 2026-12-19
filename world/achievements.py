@@ -631,8 +631,27 @@ def _zone_counts():
         return {}
 
 
+_BY_ID = None
+_PREFIXED = {}
+
+
+def _ids_with(prefix, but_not=None):
+    """The ids starting with prefix (and not with but_not), worked out once: progress() counted them by walking every
+    achievement each time."""
+    key = (prefix, but_not, len(all_achievements()))
+    if key not in _PREFIXED:
+        _PREFIXED[key] = [x["id"] for x in all_achievements() if x["id"].startswith(prefix)
+                          and not (but_not and x["id"].startswith(but_not))]
+    return _PREFIXED[key]
+
+
 def get(aid):
-    return next((a for a in all_achievements() if a["id"] == aid), None)
+    # a dict, built once: the Collection's Achievements tab looks up every card every frame, and a scan of 1,248 per
+    # lookup made the tab cost ~35 ms a frame (Kyle, 19 Dec 2026: "Ensure no massive lag spikes")
+    global _BY_ID
+    if _BY_ID is None or len(_BY_ID) != len(all_achievements()):
+        _BY_ID = {a["id"]: a for a in all_achievements()}
+    return _BY_ID.get(aid)
 
 
 def title_id(aid):
@@ -724,8 +743,7 @@ def progress(a, player=None, party=None):
         if k == "zone":
             return _zone_done_counts().get(m[1], 0)
         if k == "stories":
-            return sum(1 for x in all_achievements() if x["id"].startswith("zone_") and
-                       not x["id"].startswith("zone_all_") and done(x["id"]))
+            return sum(1 for aid in _ids_with("zone_", "zone_all_") if done(aid))
         if k == "level":
             return int(getattr(player, "level", 0) or 0)
         if k == "prof":
@@ -738,7 +756,7 @@ def progress(a, player=None, party=None):
             rec = record()
             return sum(1 for b in bosses_for(run, m[2]) if rec.has_killed(b, m[2]))
         if k == "dungeons":
-            return sum(1 for x in all_achievements() if x["id"].startswith("dungeon_") and done(x["id"]))
+            return sum(1 for aid in _ids_with("dungeon_") if done(aid))
         if k == "bond":
             from world.bond_manager import get_bond_manager
             bm = get_bond_manager()
@@ -784,7 +802,7 @@ def progress(a, player=None, party=None):
             q = get_quest_manager().quests.get(m[1])
             return 1 if q is not None and q.status == QuestStatus.COMPLETED else 0
         if k == "chains_done":
-            return sum(1 for x in all_achievements() if x["id"].startswith("chain_") and done(x["id"]))
+            return sum(1 for aid in _ids_with("chain_") if done(aid))
         if k == "tally":
             from world.atlas import record
             return record().count(m[1])
@@ -924,17 +942,51 @@ def check(player=None, party=None):
             if done(a["id"]):
                 continue
             if progress(a, player, party) >= a["need"]:
-                col.learned[PREFIX + a["id"]] = int(time.time())
-                if a["title"]:
-                    col.learned[title_id(a["id"])] = int(time.time())
-                m = mount_of(a["id"])
-                if m is not None:
-                    col.learned[m["id"]] = int(time.time())
+                _award(col, a)
                 new.append(a)
                 changed = earned_now = True
         if not earned_now:
             break
     if changed:
+        col.save()
+    return new
+
+
+_CURSOR = 0
+
+
+def _award(col, a):
+    col.learned[PREFIX + a["id"]] = int(time.time())
+    if a["title"]:
+        col.learned[title_id(a["id"])] = int(time.time())
+    m = mount_of(a["id"])
+    if m is not None:
+        col.learned[m["id"]] = int(time.time())
+
+
+def check_step(player=None, party=None, budget=0.002):
+    """check() a slice at a time. Kyle, 19 Dec 2026: "Ensure no massive lag spikes (checking for achievements...)".
+    A whole pass reads the progress of every achievement not yet earned, up to ~100 ms on a mid-game save, and the
+    overworld ran one in a single frame every four seconds. This walks the list from where it stopped last time and
+    stops when `budget` seconds are used, so a full pass is spread over a few frames and no frame waits on it. One
+    earned in this slice can complete another further on; the walk reaches it, and one behind is caught next lap."""
+    global _CURSOR
+    L = all_achievements()
+    if not L:
+        return []
+    new, col = [], _col()
+    start = time.perf_counter()
+    looked = 0
+    while looked < len(L):
+        a = L[_CURSOR % len(L)]
+        _CURSOR = (_CURSOR + 1) % len(L)
+        looked += 1
+        if not done(a["id"]) and progress(a, player, party) >= a["need"]:
+            _award(col, a)
+            new.append(a)
+        if looked % 8 == 0 and time.perf_counter() - start > budget:
+            break
+    if new:
         col.save()
     return new
 

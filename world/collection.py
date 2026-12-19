@@ -702,3 +702,98 @@ def heirloom_xp_pct(character):
     if int(getattr(character, "level", 1)) >= XP_CAP_LEVEL:
         return 0
     return leader_heirloom_pct()
+
+
+# ---------------------------------------------------------------------- where an unlearned one comes from
+# Kyle, 19 Dec 2026: "ensure collectable tabs are fully updated". Every card that wasn't learned said "Look for it on
+# the auction house", including the dozens nobody sells (achievement, Exalted, raid, Unmapped, fishing, boss and quest
+# rewards) and the keepsakes from Mulgore's quests and cutscenes. Each source now says what it is. Secret entries stay
+# vague: nothing here ever says where something hidden is.
+_QUEST_TITLES = None
+
+
+def _quest_title(qid):
+    global _QUEST_TITLES
+    if _QUEST_TITLES is None:
+        _QUEST_TITLES = {}
+        for p in sorted((ROOT / "data" / "quests").glob("*.json")):
+            try:
+                d = json.loads(p.read_text(encoding="utf-8"))
+            except Exception:          # noqa: BLE001
+                continue
+            qs = d.get("quests", d) if isinstance(d, dict) else d
+            for q in (qs.values() if isinstance(qs, dict) else qs if isinstance(qs, list) else []):
+                if isinstance(q, dict) and q.get("quest_id"):
+                    _QUEST_TITLES[q["quest_id"]] = q.get("title") or q.get("name") or ""
+    return _QUEST_TITLES.get(qid, "")
+
+
+def _faction(fid):
+    """(name, faction) for a faction that isn't secret, else (None, None)."""
+    try:
+        from world.faction_manager import get_faction_manager
+        f = get_faction_manager().factions.get(fid)
+        if f is None or getattr(f, "secret", False):
+            return None, None
+        return getattr(f, "name", None), f
+    except Exception:                  # noqa: BLE001
+        return None, None
+
+
+_CUTSCENE_WHERE = {"crown": "You'll find it at the top of the World Tree.",
+                   "mulgore_lookout": "You'll find it at the lookout over the chasm, in Mulgore.",
+                   "mulgore_across": "You'll find it when you cross the gorge at the end of Narache."}
+
+
+def how_to_get(e):
+    """One line for a card that isn't learned yet: where it comes from."""
+    kind, eff = e.get("kind"), e.get("effect") or {}
+    src = str(e.get("source") or "")
+    if kind == "keepsake":
+        if eff.get("cutscene"):
+            return _CUTSCENE_WHERE.get(eff["cutscene"], "You'll find it on the way.")
+        if src.startswith("quest:"):
+            t = _quest_title(src[6:])
+            return f"Given to you at the end of {t}." if t else "Given to you at the end of a quest."
+        who = (eff.get("from") or "Someone").split()[0]
+        return f"Something personal. {who} gives it to you when they swear to you."
+    if e.get("secret"):
+        return "Nobody sells this one. Something out there carries it."
+    if src.startswith("achievement:"):
+        try:
+            from world.achievements import get as _ach
+            a = _ach(src.split(":", 1)[1])
+        except Exception:              # noqa: BLE001
+            a = None
+        if a is not None and not a.get("hidden"):
+            return f"Earned with the achievement {a['name']}."
+        return "Earned with an achievement."
+    if src.startswith("exalted:"):
+        name, _f = _faction(src.split(":", 1)[1])
+        return f"Reach Exalted with {name}." if name else "Reach Exalted with a faction."
+    if src.startswith("rep:"):
+        parts = src.split(":")
+        name, f = _faction(parts[1])
+        tier = parts[2] if len(parts) > 2 else ""
+        try:
+            from world.faction_manager import get_faction_manager
+            tier = get_faction_manager().tier_name(parts[1], tier)
+        except Exception:              # noqa: BLE001
+            tier = tier.replace("_", " ").title()
+        return f"Reach {tier} with {name}." if name else "Earned with a faction's trust."
+    if src.startswith("quest:"):
+        t = _quest_title(src[6:])
+        return f"The reward for {t}." if t else "The reward for a quest."
+    if src.startswith("boss:"):
+        return f"{src[5:]} drops it, now and then."
+    if src.startswith("rare:"):
+        return f"{src[5:]} drops it, if you can find it."
+    if src == "fishing":
+        return "Earned at the water, by a patient angler." if kind == "title" else "Caught while fishing, by the lucky."
+    if src == "unmapped_outpost":
+        return "Sold at the Unmapped Outpost, for Charted Fragments."
+    if src == "auction_house":
+        return "Only ever on the auction house, from its own traders."
+    if e.get("found_only"):
+        return "Nobody sells this one. You'll have to find it."
+    return "Not learned. Look for it on the auction house."

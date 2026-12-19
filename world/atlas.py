@@ -288,18 +288,31 @@ def catalogue():
     return _CAT
 
 
+_RUN_OF = None
+
+
+def _run_index():
+    """{"zone": {part: run}, "boss": {boss: run}}, first match wins as the old walks did. Built once per catalogue:
+    the achievements asked run_of_boss thousands of times a pass, each a walk of every dungeon."""
+    global _RUN_OF
+    cat = catalogue()
+    if _RUN_OF is None or _RUN_OF[0] is not cat:
+        zones, bosses = {}, {}
+        for d in cat:
+            for p in d["parts"]:
+                zones.setdefault(p, d["run"])
+            for b in d["bosses"]:
+                bosses.setdefault(b, d["run"])
+        _RUN_OF = (cat, zones, bosses)
+    return _RUN_OF
+
+
 def run_of_zone(zone):
-    for d in catalogue():
-        if zone in d["parts"]:
-            return d["run"]
-    return None
+    return _run_index()[1].get(zone)
 
 
 def run_of_boss(boss):
-    for d in catalogue():
-        if boss in d["bosses"]:
-            return d["run"]
-    return None
+    return _run_index()[2].get(boss)
 
 
 def visible(rec=None):
