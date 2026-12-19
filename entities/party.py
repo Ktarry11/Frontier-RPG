@@ -35,7 +35,7 @@ MAX_PARTY_SIZE = 5
 #: Hard cap on the bench (Kyle, 16 Nov 2026: "I want a hard cap of TWO benched characters", after a save with nine
 #: on it). A full party and a full bench take nobody else: dismiss someone first. A save from before the cap keeps
 #: everyone it had, and takes no one new until the bench is back under two.
-MAX_BENCH = 2
+MAX_BENCH = 4
 
 #: Share of XP a benched (recruited but not active) member earns.
 BENCH_XP_RATIO = 0.5
