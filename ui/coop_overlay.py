@@ -12,6 +12,8 @@ import time
 import pygame
 
 NAME_COLOUR = (120, 200, 255)
+#: where each friend was drawn this frame, for clicking on them: [(rect, peer id)]
+CLICKABLE = []
 SYSTEM_COLOUR = (215, 200, 150)
 SAY_COLOUR = (235, 235, 240)
 SHOW_FOR = 14.0          # seconds a line stays on the map after it's said
@@ -21,6 +23,7 @@ LINES = 7
 def draw_peers(screen, renderer, tile_renderer, camera, viewport_rect, zone_name):
     from coop.session import get_session
     co = get_session()
+    CLICKABLE.clear()
     if not co.peers:
         return
     from ui.sprite_loader import get_npc_sprite, get_walk_sprite, walk_frame_count
@@ -59,8 +62,10 @@ def draw_peers(screen, renderer, tile_renderer, camera, viewport_rect, zone_name
                 by = sy + ts - sprite.get_height()
                 screen.blit(sprite, (bx, by))
                 top = by
+                CLICKABLE.append((pygame.Rect(bx, by - 30, sprite.get_width(), sprite.get_height() + 30), p.id))
             else:
                 pygame.draw.rect(screen, NAME_COLOUR, (sx + 4, sy + 4, ts - 8, ts - 8), border_radius=4)
+                CLICKABLE.append((pygame.Rect(sx, sy - 30, ts, ts + 30), p.id))
             label = f"{p.name}  {p.level}"
             lw, lh = font.size(label)
             tag = pygame.Surface((lw + 12, lh + 4), pygame.SRCALPHA)

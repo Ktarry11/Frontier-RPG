@@ -5,6 +5,11 @@
   3. a letter to a friend who isn't on waits in the ledger, and goes when they connect
   4. a lost confirmation: the friend has it, the sender tries again, the friend takes it once
   5. the ledger survives a restart (it's on disk)
+  6. a trade: both put things up and gold, both accept, everything changes hands exactly once
+  7. changing an offer after an accept clears both accepts; nothing finishes on a stale accept
+  8. cancelling puts everything back
+  9. the line drops the moment the second side finishes: the first side waits, and settles when they meet again
+ 10. a game that closes with a trade open gets its things back when it starts again
 """
 import os
 import sys
@@ -117,7 +122,115 @@ def main():
     xA2.bind(gA)
     check(len(xA2.pending_for("Nobody")) == 1, "the ledger didn't survive a restart")
 
-    for s in (sC, sB, sA):
+    # 6
+    lg = LootGenerator()
+    sC.stop(quiet=True)
+    run(0.4)
+    gA.party.copper, gB.party.copper = 100000, 50000
+    axe = lg.generate_item_for_class("Warrior", 30, slot="main_hand")
+    helm = lg.generate_item_for_class("Warrior", 30, slot="head")
+    gA.player.inventory.append(axe)
+    gB.player.inventory.append(helm)
+    pB = sA.peer_named("Marco")
+    check(xA.ask_trade(pB) is None, "couldn't ask Marco to trade")
+    run(0.4)
+    check(xB.asked is not None, "Marco never heard the request")
+    xB.answer(True)
+    run(0.4)
+    check(xA.trade and xA.trade["open"], "the trade didn't open for Kyle")
+    xA.put_up(axe)
+    xA.set_copper(30000)
+    xB.put_up(helm)
+    run(0.4)
+    check(axe not in gA.player.inventory and helm not in gB.player.inventory, "put-up things stayed in the bags")
+    check(xA._path().exists() and "open_trade" in xA.ledger, "an open trade isn't held in the ledger")
+    xA.accept()
+    run(0.3)
+    # 7
+    gB.player.inventory.append(lg.generate_item_for_class("Warrior", 30, slot="hands"))
+    xB.put_up(gB.player.inventory[-1])
+    run(0.3)
+    check(xA.trade and xA.trade["i_ok"] is None, "Kyle's accept survived Marco changing his offer")
+    xB.accept()
+    run(0.3)
+    check(xA.trade is not None and xB.trade is not None, "a trade finished on a stale accept")
+    xA.accept()
+    run(0.5)
+    names_a = [getattr(i, "name", "") for i in gA.player.inventory]
+    names_b = [getattr(i, "name", "") for i in gB.player.inventory]
+    check(xA.trade is None and xB.trade is None, "the trade didn't finish on both sides")
+    check(helm.name in names_a and axe.name in names_b and axe.name not in names_a and helm.name not in names_b,
+          f"things went the wrong way: Kyle {names_a[-3:]}, Marco {names_b[-3:]}")
+    check(gA.party.copper == 70000 and gB.party.copper == 80000,
+          f"gold: Kyle {gA.party.copper} (want 70000), Marco {gB.party.copper} (want 80000)")
+    check("open_trade" not in xA.ledger and "open_trade" not in xB.ledger, "a finished trade stayed held")
+    # 8
+    ring = lg.generate_item_for_class("Warrior", 30, slot="ring")
+    gA.player.inventory.append(ring)
+    xA.ask_trade(sA.peer_named("Marco"))
+    run(0.3)
+    xB.answer(True)
+    run(0.3)
+    xA.put_up(ring)
+    run(0.2)
+    xB.cancel()
+    run(0.4)
+    check(ring in gA.player.inventory or any(i.name == ring.name for i in gA.player.inventory),
+          "cancelling didn't give the ring back")
+    check(xA.trade is None, "the trade stayed open after Marco cancelled")
+    # 9
+    cloak = lg.generate_item_for_class("Warrior", 30, slot="back")
+    belt = lg.generate_item_for_class("Warrior", 30, slot="waist")
+    gA.player.inventory.append(cloak)
+    gB.player.inventory.append(belt)
+    xA.ask_trade(sA.peer_named("Marco"))
+    run(0.3)
+    xB.answer(True)
+    run(0.3)
+    xA.put_up(cloak)
+    xB.put_up(belt)
+    run(0.3)
+    xA.accept()
+    run(0.3)
+    # Marco accepts and finishes on his side, but his accept never reaches Kyle: the line drops that moment
+    sB.handlers_backup = dict(sA.handlers)
+    sA.handlers["trade_accept"] = lambda peer, msg: None
+    xB.accept()
+    run(0.3)
+    check(xB.trade is None and any(i.name == cloak.name for i in gB.player.inventory),
+          "Marco didn't finish on his own accept")
+    sB.stop(quiet=True)
+    run(0.5, ((sA, xA, gA),))
+    sA.handlers["trade_accept"] = xA._on_trade_accept
+    check(any(w["tid"] for w in xA.ledger["waiting"]), "Kyle's half wasn't kept waiting when the line dropped")
+    check(not any(i.name == belt.name for i in gA.player.inventory), "Kyle got the belt before it was settled")
+    sB2 = Session()
+    xB.co = sB2
+    sB2.handlers.update(sB.handlers)
+    sB2.on_peer, sB2.on_lost = sB.on_peer, sB.on_lost
+    sB2.join(f"127.0.0.1:{port}")
+    run(1.5, ((sA, xA, gA), (sB2, xB, gB)))
+    check(any(i.name == belt.name for i in gA.player.inventory) and not xA.ledger["waiting"],
+          "the cut-off trade wasn't settled when Marco came back")
+    check(sum(1 for i in gB.player.inventory if i.name == belt.name) == 0, "the belt is on both sides")
+    sB = sB2                                     # Marco's game from here on is the one that rejoined
+    # 10
+    gem = lg.generate_item_for_class("Warrior", 30, slot="neck")
+    gA.player.inventory.append(gem)
+    xA.ask_trade(sA.peer_named("Marco"))
+    run(0.3)
+    xB.answer(True)
+    run(0.3)
+    xA.put_up(gem)
+    run(0.2)
+    check(not any(i.name == gem.name for i in gA.player.inventory), "the necklace didn't leave the bags")
+    gA.player.inventory = [i for i in gA.player.inventory]           # the game closes here; a new one starts
+    xA3 = X.Exchange(Session())
+    xA3.bind(gA)
+    check(any(i.name == gem.name for i in gA.player.inventory), "a trade open at close didn't give its things back")
+    xB.cancel(tell=False)
+
+    for s in (sB, sA):
         s.stop(quiet=True)
     if FAILS:
         print(f"co-op exchange QA: {len(FAILS)} problem(s)")
@@ -125,7 +238,8 @@ def main():
             print("  - " + f)
         return 1
     print("co-op exchange QA OK: mail with items and gold arrives once, resends are taken once, letters wait for "
-          "friends who are off, a lost confirmation is retried without doubling, the ledger survives a restart")
+          "friends who are off, a lost confirmation is retried without doubling, the ledger survives a restart; trades "
+          "swap once, stale accepts never finish, cancels give back, a cut-off trade settles, a crash gives back")
     return 0
 
 

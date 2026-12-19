@@ -1,5 +1,5 @@
-"""Co-op step two: things that change hands between players. Mail first; the trade window and the shared auction
-house build on the same ledger (claude/coop_design.md).
+"""Co-op step two: things that change hands between players: mail, the trade window, and (next) the shared auction
+house, all on the same ledger (claude/coop_design.md).
 
 NOTHING IS LOST, NOTHING IS DOUBLED. Kyle trusts his friends ("I fully trust my friends. A 100%"), so there are no
 cheat checks here, but an item must never vanish because a line dropped at the wrong moment, and never arrive twice
@@ -13,7 +13,19 @@ because a message was sent again. So:
 
 MAIL arrives in the friend's own mailbox as a letter from you, with the items and any gold, at once (a recruit's
 parcel takes an hour; a friend's letter goes by the co-op line).
+
+THE TRADE WINDOW, face to face like WoW's: up to six things each and some gold, both accept, done.
+  - What you put up leaves your bags into the trade (and the ledger), so it can't be sold or drunk half way; Cancel
+    puts it back. A game that closes with a trade open puts it all back when it next starts.
+  - Any change to either side clears both accepts. An accept names the two offers it agreed to (their revisions),
+    so an accept for an older offer never completes a newer one.
+  - Whoever accepts SECOND completes the trade at once (it has both accepts); the first completes when that accept
+    reaches it. If the line drops in that moment, the first one's half is kept in the ledger as "waiting", and when
+    the two games next meet they compare notes (trade_sync): finished on the other side, so finish here; never
+    finished there, so everything goes back.
 """
+MAX_TRADE = 6
+TRADE_RANGE = 12          # tiles: you trade with someone standing near you
 import json
 import time
 import uuid
@@ -36,8 +48,19 @@ class Exchange:
         self.ledger = {"out": [], "seen": []}
         self._tried = {}
         self._tick_at = 0.0
-        session.handlers.update({"mail": self._on_mail, "mail_ack": self._on_mail_ack})
+        session.handlers.update({"mail": self._on_mail, "mail_ack": self._on_mail_ack,
+                                 "trade_req": self._on_trade_req, "trade_reply": self._on_trade_reply,
+                                 "trade_offer": self._on_trade_offer, "trade_accept": self._on_trade_accept,
+                                 "trade_cancel": self._on_trade_cancel, "trade_sync": self._on_trade_sync,
+                                 "trade_sync_reply": self._on_trade_sync_reply})
+        #: the trade in progress, or None: see the TRADE section
+        self.trade = None
+        #: a friend's request waiting for an answer: (peer id, name, tid)
+        self.asked = None
+        #: lines for the trade window ("Marco accepted.")
+        self.trade_note = ""
         session.on_peer.append(self._on_peer)
+        session.on_lost.append(self.lost)
 
     # ------------------------------------------------------------------ the ledger
     def bind(self, state_manager):
@@ -59,6 +82,14 @@ class Exchange:
             self.ledger = {}
         self.ledger.setdefault("out", [])
         self.ledger.setdefault("seen", [])
+        self.ledger.setdefault("done", [])        # trades this game completed: [tid, peer name, when]
+        self.ledger.setdefault("waiting", [])     # trades accepted here, not yet known to be done there
+        self.trade = None
+        # a trade still open when the game last closed: everything put up goes back
+        held = self.ledger.pop("open_trade", None)
+        if held:
+            self._return_goods(held.get("goods") or [], held.get("copper", 0), "a trade that never finished")
+            self._save()
 
     def _save(self):
         if not self.me:
@@ -110,6 +141,10 @@ class Exchange:
         for o in self.pending_for(p.name):
             self._tried.pop(o["id"], None)
         self._tick_at = 0.0
+        # and any trade left waiting with them gets settled
+        for w in self.ledger.get("waiting", []):
+            if w["peer"].lower() == p.name.lower():
+                self.co.send_to(p.id, {"t": "trade_sync", "tid": w["tid"]})
 
     # ------------------------------------------------------------------ mail
     def friends(self):
@@ -152,6 +187,270 @@ class Exchange:
         if len(self.ledger["out"]) != before:
             self._save()
             self.co._system(f"{peer.name} has your letter.")
+
+
+    # ------------------------------------------------------------------ the trade window
+    def _player(self):
+        return getattr(self.sm, "player", None)
+
+    def _hold(self):
+        """Mirror what's put up into the ledger, so a crash gives it back."""
+        if self.trade is None:
+            self.ledger.pop("open_trade", None)
+        else:
+            self.ledger["open_trade"] = {"tid": self.trade["tid"], "peer": self.trade["name"],
+                                         "goods": self.trade["mine"], "copper": 0}
+        self._save()
+
+    def _return_goods(self, goods, copper, why):
+        """Back into the bags, or by letter to yourself where the bags are full."""
+        from world.market import goods as G
+        player = self._player()
+        left = [g for g in goods if player is None or not G.give(player, g)]
+        if copper and self.sm is not None:
+            self._party().add_currency(copper)
+        if left and self.sm is not None:
+            from world.mail import Letter
+            box, now = self._mailbox()
+            box.deliver(Letter("Trade", "Returned to you", body=f"These came back from {why}; your bags were full.",
+                               goods=left, kind="returned", sent_at=now, sender_kind="system"))
+
+    def near(self, peer):
+        """Can you trade with them: same zone, a few steps away, not busy."""
+        try:
+            from core.game_states import GameState
+            zm = getattr(self.sm.states.get(GameState.OVERWORLD), "zone_manager", None)
+            zone = zm.current_zone.name
+            x, y = zm.get_player_pos()
+        except Exception:                                    # noqa: BLE001
+            return True                                      # no world to measure in (a test): allow
+        return peer.zone == zone and max(abs(peer.x - x), abs(peer.y - y)) <= TRADE_RANGE
+
+    def ask_trade(self, peer):
+        """Ask a friend to trade. A line explaining why not, or None."""
+        if self.trade is not None:
+            return "You're already trading."
+        if peer.busy:
+            return f"{peer.name} is {peer.busy}."
+        if not self.near(peer):
+            return f"{peer.name} is too far away to trade with."
+        tid = uuid.uuid4().hex
+        self.trade = {"tid": tid, "pid": peer.id, "name": peer.name, "open": False, "mine": [], "copper": 0,
+                      "theirs": [], "their_copper": 0, "rev": 0, "their_rev": 0, "i_ok": None, "they_ok": None}
+        self.trade_note = f"Waiting for {peer.name} to answer..."
+        self.co.send_to(peer.id, {"t": "trade_req", "tid": tid, "name": self.me})
+        return None
+
+    def answer(self, yes):
+        """Answer a friend's request."""
+        if not self.asked:
+            return
+        pid, name, tid = self.asked
+        self.asked = None
+        if yes and self.trade is None:
+            self.trade = {"tid": tid, "pid": pid, "name": name, "open": True, "mine": [], "copper": 0,
+                          "theirs": [], "their_copper": 0, "rev": 0, "their_rev": 0, "i_ok": None, "they_ok": None}
+            self.trade_note = ""
+            self._hold()
+            self.co.send_to(pid, {"t": "trade_reply", "tid": tid, "ok": True})
+        else:
+            self.co.send_to(pid, {"t": "trade_reply", "tid": tid, "ok": False})
+
+    def put_up(self, obj):
+        """Put a thing from your bags into the trade."""
+        from world.market import goods as G
+        t = self.trade
+        if t is None or not t["open"]:
+            return "There's no trade open."
+        ok, why = G.can_trade(obj)
+        if not ok:
+            return why
+        if len(t["mine"]) >= MAX_TRADE:
+            return f"A trade holds {MAX_TRADE} things a side."
+        g = G.take(self._player(), obj)
+        if g is None:
+            return "That can't be traded."
+        t["mine"].append(g)
+        self._offer_changed()
+        return None
+
+    def take_back(self, index):
+        from world.market import goods as G
+        t = self.trade
+        if t is None or not (0 <= index < len(t["mine"])):
+            return
+        g = t["mine"].pop(index)
+        if not G.give(self._player(), g):
+            t["mine"].insert(index, g)
+            return
+        self._offer_changed()
+
+    def set_copper(self, copper):
+        t = self.trade
+        if t is None:
+            return
+        party = self._party()
+        copper = max(0, min(int(copper or 0), int(getattr(party, "copper", 0) or 0)))
+        if copper != t["copper"]:
+            t["copper"] = copper
+            self._offer_changed()
+
+    def _offer_changed(self):
+        t = self.trade
+        t["rev"] += 1
+        t["i_ok"] = t["they_ok"] = None
+        self._hold()
+        self.co.send_to(t["pid"], {"t": "trade_offer", "tid": t["tid"], "rev": t["rev"], "goods": t["mine"],
+                                   "copper": t["copper"]})
+
+    def accept(self):
+        t = self.trade
+        if t is None or not t["open"]:
+            return
+        if int(getattr(self._party(), "copper", 0) or 0) < t["copper"]:
+            self.trade_note = "You don't have the gold you offered any more."
+            return
+        t["i_ok"] = (t["rev"], t["their_rev"])
+        self.co.send_to(t["pid"], {"t": "trade_accept", "tid": t["tid"], "mine": t["rev"], "theirs": t["their_rev"]})
+        self._maybe_finish()
+
+    def cancel(self, why=None, tell=True):
+        t = self.trade
+        if t is None:
+            return
+        self.trade = None
+        self._return_goods(t["mine"], 0, "the trade")
+        self._hold()
+        if tell:
+            self.co.send_to(t["pid"], {"t": "trade_cancel", "tid": t["tid"]})
+        self.trade_note = why or "Trade cancelled."
+        self.co._system(self.trade_note)
+
+    def _agreed(self):
+        t = self.trade
+        return t and t["i_ok"] and t["they_ok"] and t["i_ok"] == (t["rev"], t["their_rev"]) and \
+            t["they_ok"] == (t["their_rev"], t["rev"])
+
+    def _maybe_finish(self):
+        """Both accepted the same two offers: finish. The second to accept gets here first, on its own accept."""
+        t = self.trade
+        if not self._agreed():
+            return
+        self._finish(t)
+
+    def _finish(self, t):
+        from world.market import goods as G
+        party = self._party()
+        if t["copper"]:
+            party.remove_currency(t["copper"])
+        if t["their_copper"]:
+            party.add_currency(t["their_copper"])
+        player = self._player()
+        left = [g for g in t["theirs"] if not G.give(player, g)]
+        if left:
+            from world.mail import Letter
+            box, now = self._mailbox()
+            box.deliver(Letter(t["name"], "From your trade", body="Your bags were full, so the rest came by post.",
+                               goods=left, kind="letter", sent_at=now, sender_kind="player"))
+        self.ledger["done"].append([t["tid"], t["name"], time.time()])
+        del self.ledger["done"][:-200]
+        self.ledger["waiting"] = [w for w in self.ledger["waiting"] if w["tid"] != t["tid"]]
+        self.trade = None
+        self.ledger.pop("open_trade", None)
+        self._save()
+        self.trade_note = f"Trade with {t['name']} done."
+        self.co._system(self.trade_note)
+        # a finished trade is saved at once, so a crash a minute later can't undo one side of it
+        if hasattr(self.sm, "save_game") and getattr(self.sm, "current_save_file", None):
+            try:
+                self.sm.save_game()
+            except Exception as exc:                         # noqa: BLE001
+                print(f"co-op: saving after a trade: {exc}")
+
+    # the other side
+    def _on_trade_req(self, peer, msg):
+        if self.trade is not None or self.asked is not None:
+            self.co.send_to(peer.id, {"t": "trade_reply", "tid": msg.get("tid"), "ok": False, "busy": True})
+            return
+        self.asked = (peer.id, peer.name, str(msg.get("tid")))
+
+    def _on_trade_reply(self, peer, msg):
+        t = self.trade
+        if t is None or t["tid"] != msg.get("tid"):
+            return
+        if msg.get("ok"):
+            t["open"] = True
+            self.trade_note = ""
+            self._hold()
+        else:
+            self.trade = None
+            self.trade_note = f"{peer.name} is busy." if msg.get("busy") else f"{peer.name} said no."
+            self.co._system(self.trade_note)
+
+    def _on_trade_offer(self, peer, msg):
+        t = self.trade
+        if t is None or t["tid"] != msg.get("tid"):
+            return
+        t["theirs"] = list(msg.get("goods") or [])[:MAX_TRADE]
+        t["their_copper"] = max(0, int(msg.get("copper") or 0))
+        t["their_rev"] = int(msg.get("rev") or 0)
+        t["i_ok"] = t["they_ok"] = None
+
+    def _on_trade_accept(self, peer, msg):
+        t = self.trade
+        if t is None or t["tid"] != msg.get("tid"):
+            return
+        t["they_ok"] = (int(msg.get("mine") or 0), int(msg.get("theirs") or 0))
+        self.trade_note = f"{peer.name} accepted."
+        if t["i_ok"] and self._agreed():
+            self._finish(t)
+        # otherwise they're waiting on our accept; if the line drops after we accepted, lost() keeps us "waiting"
+
+    def _on_trade_cancel(self, peer, msg):
+        t = self.trade
+        if t is not None and t["tid"] == msg.get("tid"):
+            self.cancel(f"{peer.name} cancelled the trade.", tell=False)
+        if self.asked and self.asked[2] == msg.get("tid"):
+            self.asked = None
+
+    def lost(self, peer_id):
+        """The friend's game dropped. A trade we'd accepted waits in the ledger to be settled when they're back; one
+        we hadn't is simply cancelled."""
+        t = self.trade
+        if self.asked and self.asked[0] == peer_id:
+            self.asked = None
+        if t is None or t["pid"] != peer_id:
+            return
+        if t["i_ok"] and t["i_ok"] == (t["rev"], t["their_rev"]):
+            self.ledger["waiting"].append({"tid": t["tid"], "peer": t["name"], "mine": t["mine"],
+                                           "copper": t["copper"], "theirs": t["theirs"],
+                                           "their_copper": t["their_copper"]})
+            self.trade = None
+            self.ledger.pop("open_trade", None)
+            self._save()
+            self.co._system(f"Lost {t['name']} mid-trade. It'll be settled the moment you're both on again.")
+        else:
+            self.cancel(f"Lost {t['name']}, so the trade was cancelled.", tell=False)
+
+    def _on_trade_sync(self, peer, msg):
+        tid = msg.get("tid")
+        done = any(d[0] == tid for d in self.ledger["done"])
+        self.co.send_to(peer.id, {"t": "trade_sync_reply", "tid": tid, "done": done})
+
+    def _on_trade_sync_reply(self, peer, msg):
+        tid = msg.get("tid")
+        w = next((w for w in self.ledger["waiting"] if w["tid"] == tid), None)
+        if w is None:
+            return
+        if msg.get("done"):
+            self._finish({"tid": tid, "name": w["peer"], "copper": w["copper"], "theirs": w["theirs"],
+                          "their_copper": w["their_copper"], "mine": w["mine"]})
+            self.co._system(f"The trade with {w['peer']} that the line cut off went through after all.")
+        else:
+            self.ledger["waiting"] = [x for x in self.ledger["waiting"] if x["tid"] != tid]
+            self._return_goods(w["mine"], 0, f"the trade with {w['peer']} that the line cut off")
+            self._save()
+            self.co._system(f"The trade with {w['peer']} that the line cut off never finished, so your things are back.")
 
 
 _EX = None

@@ -193,6 +193,8 @@ class Session:
         self.handlers = {}
         #: called with a Peer whenever someone's name becomes known (joined, or their look arrived)
         self.on_peer = []
+        #: called with a player id when they leave or drop (a trade with them settles, coop/exchange.py)
+        self.on_lost = []
 
     # ------------------------------------------------------------------ starting and stopping
     @property
@@ -264,6 +266,8 @@ class Session:
             self.listener = None
         was = self.mode
         self.mode = "off"
+        for pid in list(self.peers):
+            self._gone(pid)
         self.peers.clear()
         self.status = "Not connected."
         if was != "off" and not quiet:
@@ -350,6 +354,13 @@ class Session:
         except Exception as exc:                              # noqa: BLE001 - a bad message never takes the game down
             print(f"co-op {msg.get('t')}: {exc}")
 
+    def _gone(self, pid):
+        for fn in list(self.on_lost):
+            try:
+                fn(pid)
+            except Exception as exc:                          # noqa: BLE001
+                print(f"co-op on_lost: {exc}")
+
     def _named(self, p):
         for fn in list(self.on_peer):
             try:
@@ -391,7 +402,10 @@ class Session:
             if p is not None:
                 self._system(f"{p.name} left ({why}).")
                 self._broadcast({"t": "leave", "from": pid})
+                self._gone(pid)
         else:
+            for pid in list(self.peers):
+                self._gone(pid)
             self.peers.clear()
             self.mode = "off"
             self.status = f"Lost the host ({why})."
@@ -525,6 +539,7 @@ class Session:
             p = self.peers.pop(pid, None)
             if p is not None:
                 self._system(f"{p.name} left.")
+                self._gone(pid)
         elif t in ("look", "pos", "chat"):
             self._apply(pid, msg)
         elif t in self.handlers:
