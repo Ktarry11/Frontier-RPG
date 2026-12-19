@@ -341,9 +341,12 @@ class TestingScreen(BaseScreen):
     def _tab_friends(self, screen):
         from world import testing as T
         party = self._party()
+
         rows = T.bonded()
         if not rows:
             self.renderer.draw_text(screen, "Nobody has friendship yet.", (20, TOP), color=(220, 160, 120))
+            self._button(screen, pygame.Rect(20, TOP + 34, 200, 38), "Friendship test panel",
+                         lambda: self.state_manager.transition_to(GameState.BOND_TEST), (90, 60, 130))
             return
         ids = [r[0] for r in rows]
         if self.friend not in ids:
@@ -370,6 +373,9 @@ class TestingScreen(BaseScreen):
                                          ("Make Sworn", lambda: T.make_sworn(self.friend, party)),
                                          ("Mood to full", lambda: T.fill_mood(self.friend)))):
             self._button(screen, pygame.Rect(x + i * 190, y, 180, 38), label, lambda fn=fn: self._do(fn), (60, 90, 70))
+        # the friendship test panel, moved here off the party screen (Kyle, 18 Dec 2026)
+        self._button(screen, pygame.Rect(x + 3 * 190, y, 200, 38), "Friendship test panel",
+                     lambda: self.state_manager.transition_to(GameState.BOND_TEST), (90, 60, 130))
         y += 56
         self.renderer.draw_text(screen, f"{names[self.friend]} and the others (+ warmer, - cooler):", (x, y),
                                 color=(170, 170, 185))
