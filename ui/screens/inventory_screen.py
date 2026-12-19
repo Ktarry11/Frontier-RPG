@@ -261,12 +261,23 @@ class InventoryScreen(BaseScreen):
         """Point the screen at a character (party screen uses this)."""
         self.subject = character
         self.equip_error = None
+        back = 0
+        try:
+            party = self.state_manager.get_party()
+            members = list(getattr(party, "members", []) or []) + list(getattr(party, "bench", []) or [])
+            for m in members or [character]:
+                back += self._rescue_companion_pack(m)
+        except Exception:                                    # noqa: BLE001
+            pass
         self.selected_item = None
         self.pending_destroy_item = None
         self.discard_mode = False
         self.active_tab = "gear"
         if return_state is not None:
             self.return_state = return_state
+        if back:
+            self.equip_error = f"Found {back} lost piece{'s' if back > 1 else ''} of party gear. They're back in your bags."
+            self.equip_error_timer = 4.0
 
     def _get_subject(self):
         """The character being geared - the player unless told otherwise."""
@@ -351,11 +362,37 @@ class InventoryScreen(BaseScreen):
             return False
         source.inventory.remove(item)
         subject.inventory.append(item)
+        before = list(subject.inventory)
         equipped = subject.equip_item(item, slot=slot)
         if not equipped:
             subject.inventory.remove(item)
             source.inventory.append(item)
+            return False
+        # WHAT CAME OFF GOES TO THE BAG IT CAME FROM. equip_item puts the displaced piece (and an off-hand a
+        # two-hander pushes off) in the wearer's OWN pack, which this screen never draws when gearing a companion:
+        # every swap on a recruit lost the old piece (Kyle, 19 Dec 2026: "When the gear is changed or removed it
+        # vanishes"). The pack only gained what came off, so whatever wasn't there before goes across.
+        for off in [it for it in subject.inventory if not any(it is b for b in before)]:
+            subject.inventory.remove(off)
+            source.inventory.append(off)
         return equipped
+
+    def _rescue_companion_pack(self, subject):
+        """Gear left in a companion's own pack by the old swap bug goes back to the player's bag, as far as it has
+        room. Nothing else puts gear there, so anything found is a piece that was lost."""
+        player = self.state_manager.player
+        if subject is None or subject is player or getattr(subject, "recruit_id", None) == "asher_coleman":
+            return 0
+        moved = 0
+        for it in list(getattr(subject, "inventory", []) or []):
+            if not hasattr(it, "slot") or not getattr(it, "is_gear", True):
+                continue
+            if len(player.inventory) >= player.inventory_capacity:
+                break
+            subject.inventory.remove(it)
+            player.inventory.append(it)
+            moved += 1
+        return moved
 
     def _build_slot_rects(self):
         for slot_key, label, col, row in SLOT_LAYOUT:
