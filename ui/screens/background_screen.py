@@ -39,10 +39,13 @@ class BackgroundScreen(BaseScreen):
         self.return_state = GameState.PARTY
         self.active_tab = "before"
         self._tab_rects = []
+        self.scroll = 0            # pixels scrolled down the tab's text (layered backgrounds run long at Sworn)
+        self._max_scroll = 0
 
     def set_subject(self, character, return_state=None):
         self.character = character
         self.active_tab = "before"
+        self.scroll = 0
         if return_state is not None:
             self.return_state = return_state
 
@@ -62,7 +65,13 @@ class BackgroundScreen(BaseScreen):
             for key, rect in self._tab_rects:
                 if rect.collidepoint(event.pos):
                     self.active_tab = key
+                    self.scroll = 0
                     return
+        if event.type == pygame.MOUSEWHEEL:
+            self.scroll = max(0, min(self._max_scroll, self.scroll - event.y * 40))
+        if event.type == pygame.KEYDOWN and event.key in (pygame.K_DOWN, pygame.K_UP):
+            step = 40 if event.key == pygame.K_DOWN else -40
+            self.scroll = max(0, min(self._max_scroll, self.scroll + step))
 
     def update(self, dt):
         pass
@@ -138,7 +147,29 @@ class BackgroundScreen(BaseScreen):
                                     font_size=16, color=COLOR_DARK_GRAY)
             return
 
-        self._draw_wrapped(screen, text, text_x, panel.y + 24, panel.right - 24 - text_x)
+        # what's still to learn about them (Kyle, 19 Dec 2026: more opens up the better you know them)
+        nxt = self.character.background_next_stage(self.active_tab)
+        hint = None
+        if nxt:
+            from world.bond_manager import STAGE_NAMES
+            hint = f"There's more to hear once you reach {STAGE_NAMES.get(nxt, nxt.title())}."
+        width = panel.right - 24 - text_x
+        clip = pygame.Rect(text_x, panel.y + 12, panel.right - 12 - text_x, panel.height - 24)
+        old_clip = screen.get_clip()
+        screen.set_clip(clip)
+        top = panel.y + 24 - self.scroll
+        end = self._draw_wrapped(screen, text, text_x, top, width)
+        if hint:
+            end = self._draw_wrapped(screen, hint, text_x, end + 4, width, font_size=15, color=(150, 140, 110))
+        screen.set_clip(old_clip)
+        self._max_scroll = max(0, (end + self.scroll) - (panel.bottom - 12))
+        if self._max_scroll:
+            # a thin bar on the right so it's plain the text goes on
+            frac = clip.height / (clip.height + self._max_scroll)
+            bar_h = max(30, int(clip.height * frac))
+            bar_y = clip.y + int((clip.height - bar_h) * (self.scroll / self._max_scroll))
+            pygame.draw.rect(screen, (90, 84, 64), (panel.right - 10, clip.y, 4, clip.height))
+            pygame.draw.rect(screen, (200, 180, 120), (panel.right - 10, bar_y, 4, bar_h))
 
     def _draw_wrapped(self, screen, text, x, y, max_width, font_size=17, line_height=26, color=COLOR_WHITE):
         """Real word wrap, measured and drawn with the SAME font (the

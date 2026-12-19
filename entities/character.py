@@ -499,6 +499,9 @@ class Character(StatusEffectMixin):
         # real "Not yet written" placeholder rather than blank space, so
         # it doesn't look broken/missing.
         self.background_sections = {}
+        # Backgrounds that open up as you get to know them (Kyle, 19 Dec 2026): {tab: {stage: paragraph}} from
+        # data/npcs/background_layers.json. Empty for anyone not written yet, who keeps background_sections.
+        self.background_layers = {}
 
         # Initialize
         self._initialize_class_stats()
@@ -889,7 +892,57 @@ class Character(StatusEffectMixin):
         "forward": "Looking Forward",
     }
 
-    def get_background_section(self, key):
+    #: bond stages in order, for the layered backgrounds (world/bond_manager.STAGES)
+    BACKGROUND_STAGES = ("stranger", "acquaintance", "companion", "friend", "sworn")
+
+    def background_stage(self):
+        """How well you know them, as a bond stage key: their bond's stage, or stranger."""
+        rid = getattr(self, "recruit_id", None)
+        if not rid:
+            return "stranger"
+        try:
+            from world.bond_manager import get_bond_manager
+            b = get_bond_manager().get(rid)
+            return b.stage_key if b is not None else "stranger"
+        except Exception:
+            return "stranger"
+
+    def _layers(self):
+        """This recruit's layered background, fetched by id if the character was rebuilt without it (a save)."""
+        got = getattr(self, "background_layers", None)
+        if not got and getattr(self, "recruit_id", None):
+            try:
+                from world.recruit_manager import background_layers_for
+                got = self.background_layers = background_layers_for(self.recruit_id)
+            except Exception:
+                got = {}
+        return got or {}
+
+    def background_next_stage(self, key, stage=None):
+        """The stage that opens the next paragraph of this tab, or None when it's all open (or not layered)."""
+        layers = self._layers().get(key)
+        if not layers:
+            return None
+        stage = stage or self.background_stage()
+        i = self.BACKGROUND_STAGES.index(stage) if stage in self.BACKGROUND_STAGES else 0
+        for s in self.BACKGROUND_STAGES[i + 1:]:
+            if layers.get(s):
+                return s
+        return None
+
+    def get_background_section(self, key, stage=None):
+        """A tab's text. Layered recruits (Kyle, 19 Dec 2026: "Least amount of info at stranger, most at sworn")
+        show every paragraph up to the stage you've reached with them, a paragraph a stage; everyone else falls
+        through to the old single text below."""
+        layers = self._layers().get(key)
+        if layers:
+            stage = stage or self.background_stage()
+            top = self.BACKGROUND_STAGES.index(stage) if stage in self.BACKGROUND_STAGES else 0
+            paras = [layers[s] for s in self.BACKGROUND_STAGES[:top + 1] if layers.get(s)]
+            return "\n\n".join(paras)
+        return self._flat_background_section(key)
+
+    def _flat_background_section(self, key):
         """Real text for one background section, or "" if genuinely
         unwritten. "now" specifically falls back to self.backstory when
         background_sections doesn't have an explicit "now" entry yet -
