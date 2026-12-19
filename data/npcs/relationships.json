@@ -159,6 +159,47 @@
    "wary_of": [],
    "spar": []
   },
+  "andreas_venomancer": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "gentle",
+   "pace": "careful",
+   "is": [
+    "healer",
+    "host",
+    "scholar",
+    "sentimental"
+   ],
+   "likes": [
+    "honest",
+    "funny",
+    "careful",
+    "patient"
+   ],
+   "dislikes": [
+    "reckless",
+    "cynic"
+   ],
+   "tags": [
+    "medic",
+    "venom",
+    "parent",
+    "greek"
+   ],
+   "warm_to": [
+    "nadim_pyromancer",
+    "elie_bloodmage",
+    "yiannis_paladin",
+    "stelios_necromancer"
+   ],
+   "wary_of": [
+    "raul_barbarian"
+   ],
+   "spar": [
+    "pedro_witchdoctor",
+    "omar_venomancer"
+   ]
+  },
   "andres_felsworn": {
    "talk": "quiet",
    "humour": "dry",
@@ -2238,6 +2279,46 @@
    "warm_to": [],
    "wary_of": [],
    "spar": []
+  },
+  "mantas_witchhunter": {
+   "talk": "quiet",
+   "humour": "dry",
+   "manner": "blunt",
+   "pace": "steady",
+   "is": [
+    "worker",
+    "maker",
+    "teacher",
+    "cynic"
+   ],
+   "likes": [
+    "worker",
+    "honest",
+    "careful",
+    "young"
+   ],
+   "dislikes": [
+    "showoff",
+    "reckless"
+   ],
+   "tags": [
+    "factory",
+    "boats",
+    "craft"
+   ],
+   "warm_to": [
+    "junseo_reaper",
+    "silas_rogue",
+    "edgars_cultist",
+    "kesten_the_catalogued"
+   ],
+   "wary_of": [
+    "federico_templar"
+   ],
+   "spar": [
+    "junseo_reaper",
+    "edgars_cultist"
+   ]
   },
   "marcelo_barbarian": {
    "talk": "talker",
@@ -4671,6 +4752,61 @@
    "common_growing": "I spent my working life getting things to grow back where they'd been killed off. It's slow, and it's the best work I know.",
    "common_wild": "I've spent more nights outside than in, most of my life. You get to know which noises matter.",
    "common_american": "I'm from Oregon, on the coast. It's strange to hear an American voice out here, I'd stopped expecting it."
+  },
+  "andreas_venomancer": {
+   "meet": "Andreas Christodoulou, a pharmacist from Limassol. Eighteen years behind a counter, and I can tell what's wrong with you by how you're standing.",
+   "meet_neighbour": "Last week you went by my cupboard in the Midships coughing. Come back, I've got something for it.",
+   "ask_home": "And where's home for you, kopelli? Somewhere sunny, I hope, you look like you need it.",
+   "ask_work": "Let me guess your old job from your hands, and then you tell me if I'm right.",
+   "answer_home": "Limassol, on the south coast of Cyprus, with the sea on one side, the old castle in the middle, and the Troodos behind it all.",
+   "answer_work": "Pharmacist, eighteen years, the family pharmacy. Prescriptions, compounding, the night rota, and a great deal of listening to people's grandmothers.",
+   "chat_food": "Halloumi straight off the grill, still squeaking, with watermelon on a hot afternoon, and a Sunday souvla that takes four hours and my whole family to cook.",
+   "chat_sleep": "Badly, kopelli, I worry, it's a professional condition. On the night rota you sleep with one ear open for the bell.",
+   "chat_missing": "The Limassol carnival, the whole town in costume, the parade along the seafront, and Stavros on my shoulders dressed as a pirate, eating my hair.",
+   "chat_here": "Behind the counter weighing a child's antibiotic to the milligram, and then white, and then Ribhold's Midships, with the scales in one hand and a little brown bottle in the other.",
+   "tease_quiet": "So few words from you, {name}! At the pharmacy you'd be my favourite customer.",
+   "tease_talker": "{name}, not even a grandmother explaining her knees goes on like that, and I've met hundreds.",
+   "tease_careful": "Every label read twice, {name}. I'd let you work my counter.",
+   "tease_bold": "Straight in with no gloves on, {name}. I'll have the antidote ready, as usual.",
+   "tease_any": "{name}, the till for you, kopelli, never the dispensary.",
+   "tease_back": "Ha, a precise dose, {name}, well measured. I'll be smiling about that all night.",
+   "take_it_kindly": "Eleni says that to me every time we talk, {name}, so I'm used to hearing it from people who love me.",
+   "bristle": "Not my son, {name}. Not thinking about him costs me more than you'd guess.",
+   "needle_quiet": "Tell me how you feel, please, out loud. A quiet patient is hiding a symptom.",
+   "needle_talker": "Siga siga with the talking, please. Some of us are trying to hear what's wrong.",
+   "needle_careful": "It's measured, it's labelled, it's checked. Take it now, or it won't help.",
+   "needle_bold": "Gloves on first, please. The ones who skipped them are why we have antidotes.",
+   "needle_any": "Christe mou, stop, please. It's getting into me like a rash.",
+   "bite_back": "From the back, I'm the one keeping you all alive, and nobody ever tips the pharmacist.",
+   "hurt": "That one stung like iodine. I'm going to restock my cupboard for a while.",
+   "laugh_off": "The grandmothers in my queue have been insulting me every morning for eighteen years, and I still give them free plasters.",
+   "apologise": "I was sharp with you, like a bad tablet, forgive me. Fear for people makes me prickly.",
+   "double_down": "Every word, kopelli. That was a toxic dose, and a pharmacist has to say so.",
+   "confide": "{name}, my son is ten, and he's on another world now with his mother. I compound medicine all night so I don't count the days, and it doesn't work.",
+   "listen": "Sit, {name}, here by the cupboard. Tell me everything, slowly, the way you'd tell a pharmacist.",
+   "look_out": "Christe mou, {name}, get back!",
+   "accept": "Efharisto, {name}, from my heart.",
+   "deflect": "A graze, {name}, a scratch, nothing. Go and help whoever's really bleeding.",
+   "check_in": "Since that fight you've had the look of somebody who's not sleeping, {name}. Let me prescribe something, even if it's just talking.",
+   "blame": "One of us walked into that with no gloves on, and the whole party paid for it.",
+   "thank": "I never even saw it, and you had me clear before it landed. You'll never pay for anything at my counter, kopelli.",
+   "brush_off": "Any of us would pull another clear. There's no bill for that.",
+   "worry": "Breathe, {name}, slowly, with me. I've got you, I've got everything we need, and you're not going anywhere.",
+   "handed_down": "You found this first, so back in your bag it goes, with a label on.",
+   "hand_fine": "Keep it, kopelli. There's always something better on the next shelf.",
+   "hand_sulk": "Fine, the pharmacist goes without again, and that's the trade.",
+   "turn_friendly": "The cupboard's nicer with you in it, {name}. Come and help sometime, I'll teach you to read a label.",
+   "turn_friends": "In Cyprus, {name}, anyone who's sat at your Sunday table a hundred times is family, and we've eaten more than that together.",
+   "turn_grating": "Between us it's two tablets in one glass, all fizz, and still I'd mix your antidote first.",
+   "turn_rivals": "Whatever's between us, if you're poisoned I'll still be the one with the bottle. Don't expect sympathy with it.",
+   "make_up": "It's bad for both our blood pressure, kopelli. Here's my hand, and the prescription's done.",
+   "defend": "Leave {name} in peace, please. They took the worst of it today and never once asked for anything.",
+   "friend_left": "There's a gap on my list where {name} belongs, and my pen keeps writing their name and crossing it out.",
+   "friend_back": "Yia sou, {name}, you're back! Sit down so I can check your colour.",
+   "common_medic": "You check a pulse like it's second nature. Where did you train, and was it awful?",
+   "common_venom": "You handle poisons like somebody who respects them. What did you work with, before?",
+   "common_parent": "You've got that face of somebody whose child is somewhere else. Tell me about them, if you can.",
+   "common_greek": "You said that like somebody who grew up near the Aegean, kopelli. Am I right?"
   },
   "andres_felsworn": {
    "meet": "My name's Andres Villalobos. I keep the walkways above Loftwood, and I'd appreciate it if you didn't lean on the railings.",
@@ -8386,6 +8522,60 @@
    "common_snow": "You've lived with snow, haven't you? You walk on ice like someone who learned young.",
    "common_mountains": "You're a mountain person, I can tell. Tell me which range, because I miss mine every single day.",
    "common_rescue": "You've done rescue work, haven't you? You count heads without thinking about it."
+  },
+  "mantas_witchhunter": {
+   "meet": "Mantas Zukauskas, from Klaipeda, a welder. Twenty years putting ships together one seam at a time, and I can still see, which is more than most welders can say.",
+   "meet_neighbour": "Last week on the slips you stared straight at my arc. Don't do that, you'll see purple for a day.",
+   "ask_home": "And you, which port, or are you an inland sort? Tell me, I won't judge, much.",
+   "ask_work": "What did your hands do, before all this? Show me your palms and I'll guess.",
+   "answer_home": "Klaipeda, the port of Lithuania, on the Baltic, with the Curonian Spit across the water, all dunes and pine and amber on the beach after a storm.",
+   "answer_work": "Welder at the shipyard, twenty years, the last ten as foreman of a brigade. Hull blocks for ferries and tankers, and boys to teach.",
+   "chat_food": "Cepelinai, big potato dumplings stuffed with meat, with sour cream and bacon on top, the way Rasa's mother makes them, and a cold beer after.",
+   "chat_sleep": "Badly, like every welder, with the arc still burning behind my eyelids. Up here at least it's quiet when the hammers stop.",
+   "chat_missing": "Jonines at midsummer on the spit, a fire on the beach, the boys jumping over it, Rasa with an oak wreath on, and nobody sleeping till the sun comes back up at four.",
+   "chat_here": "Under a hull block with the hood down, Jonas beside me on the cap pass. I flipped the hood up to check his bead, and it was white, and then the Timberyards, a torch in my hand, and no Jonas.",
+   "tease_quiet": "Not much talk from you, {name}. Good, the best welders I ever had never said a word.",
+   "tease_talker": "{name}, with all that talking you'd fog up a welding hood from the inside.",
+   "tease_careful": "Every joint checked twice, {name}. I'd let you near my arc.",
+   "tease_bold": "Straight at it with no hood on, {name}. Enjoy the purple spots tomorrow.",
+   "tease_any": "{name}, the grinder for you, never the torch, and I'd stand well back.",
+   "tease_back": "Ha, a clean bead, {name}, no spatter. I'll be smiling at that one all night.",
+   "take_it_kindly": "Rasa says that to me every week, {name}, so it's a familiar sort of insult.",
+   "bristle": "Don't say his name, {name}. You never stood at an arc with him.",
+   "needle_quiet": "Speak up, please. A quiet brigade means somebody's hiding a mistake.",
+   "needle_talker": "Give your mouth a rest, please. Some of us are listening for a crack in the seam.",
+   "needle_careful": "It's prepped, it's clamped, and it's clean. Strike the arc, or go home.",
+   "needle_bold": "Hood down first, please. The apprentice who looks at the arc only does it once.",
+   "needle_any": "Velnias, enough, broli. That's like slag under a glove.",
+   "bite_back": "Somebody has to stand in front while you all hack at things, and it's me. Nobody stamps my card for it.",
+   "hurt": "That one went right through the leathers. I'm going to the slips for a while.",
+   "laugh_off": "My brigade at Klaipeda called me the Grinch for ten years, and I still bought them beer every Friday.",
+   "apologise": "I came at you like a bad arc, and I'm sorry. I spit sparks when I'm worried.",
+   "double_down": "Every word, broli. Somebody was about to look straight at the arc, and the foreman has to shout.",
+   "confide": "{name}, my apprentice Jonas came through somewhere when I did. I look at every seam on the Long Slips for his little hook, and I've never told anybody, because I'm afraid of finding it.",
+   "listen": "Sit here on the plate, {name}, it's warm. Talk, and I'll be quiet, I'm good at that.",
+   "look_out": "Sparks, {name}, back from it!",
+   "accept": "Aciu, {name}, really.",
+   "deflect": "A spatter burn, {name}, I've had a hundred. Find somebody with a real wound.",
+   "check_in": "There's a look in your eyes, {name}, like arc eye coming on after a bad shift. Let me see.",
+   "blame": "One of us went at the joint with no hood down, and the whole brigade paid for it.",
+   "thank": "You were there before I saw it coming, broli, and it would have had me. That stays with me as long as I can still see.",
+   "brush_off": "In the yard you pull a man back from the arc, that's all, and nobody says thanks for it.",
+   "worry": "Look at me, {name}, not the light. Keep your eyes on mine, I've got you, and you stay right here.",
+   "handed_down": "This was in your bag before mine, so it goes back. That's how a brigade works.",
+   "hand_fine": "Keep it, broli. There's always better steel on the next cart.",
+   "hand_sulk": "So the man in front gets nothing again. Gerai, that's the yard.",
+   "turn_friendly": "You've got steady hands, {name}. Come down to the slips sometime, I'll teach you a root pass.",
+   "turn_friends": "In my brigade, {name}, a man I've stood at the arc with a hundred times is family, and we've stood there more than that.",
+   "turn_grating": "Between us it's a dirty weld, all spatter, and still I'd hold the line in front of you.",
+   "turn_rivals": "Anything comes at you, it gets me first, whatever's between us. Don't expect me to be cheerful about it.",
+   "make_up": "This is a bad seam, {name}, and we both know it. Grind it out with me, and we start again.",
+   "defend": "Off {name}, please. They took the worst of it today and never once complained.",
+   "friend_left": "My brigade's missing a hand without {name}, and my own hand keeps reaching for them on the clamp.",
+   "friend_back": "Labas, {name}, back on the slips at last! Come here, so I can check you're still in one piece.",
+   "common_factory": "You stand like the shift bell's about to go, so you've worked a line somewhere. What did you make?",
+   "common_boats": "You walk a deck like it's home. Which ships were yours?",
+   "common_craft": "You've got a maker's hands, I saw them. What did you build, before?"
   },
   "marcelo_barbarian": {
    "meet": "Marcelo, I clear the rubble at the Fallen Arches. Mind that column, it's been leaning since I got here.",
