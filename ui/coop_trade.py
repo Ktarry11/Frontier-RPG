@@ -200,19 +200,24 @@ class AskBanner:
 
 
 class FriendMenu:
-    """What you can do with a friend you clicked: trade, inspect, and add or drop them as a friend (groups and
-    whispers come with their steps)."""
+    """What you can do with a friend you clicked: trade, inspect, invite to your group, and add or drop them as a
+    friend."""
 
     def __init__(self, peer, pos):
         from coop.friends import get_friends
         self.peer = peer
         x = min(pos[0], SCREEN_WIDTH - 210)
-        y = min(pos[1], SCREEN_HEIGHT - 192)
-        self.rect = pygame.Rect(x, y, 200, 184)
+        from coop.group import get_groups
+        y = min(pos[1], SCREEN_HEIGHT - 234)
+        self.rect = pygame.Rect(x, y, 200, 226)
         self.trade = K.KitButton((x + 14, y + 50, 172, 36), "Trade", gold=True)
         self.inspect = K.KitButton((x + 14, y + 92, 172, 36), "Inspect")
+        g = get_groups().mine()
+        self.in_group = bool(g) and peer.id in g["members"]
+        self.group = K.KitButton((x + 14, y + 134, 172, 36), "In your group" if self.in_group else "Invite to group",
+                                 enabled=not self.in_group)
         friend = get_friends().is_friend(peer.name)
-        self.friend = K.KitButton((x + 14, y + 134, 172, 36), "Remove friend" if friend else "Add friend")
+        self.friend = K.KitButton((x + 14, y + 176, 172, 36), "Remove friend" if friend else "Add friend")
 
     def handle_event(self, event, ex):
         """"close" when it should go; a line to show, or None."""
@@ -221,6 +226,9 @@ class FriendMenu:
             return ex.ask_trade(self.peer) or "close"
         if self.inspect.clicked(event):
             return ("inspect", self.peer)
+        if self.group.clicked(event):
+            from coop.group import get_groups
+            return get_groups().invite(self.peer) or "close"
         if self.friend.clicked(event):
             fr = get_friends()
             if fr.is_friend(self.peer.name):
@@ -241,4 +249,5 @@ class FriendMenu:
                            (self.rect.centerx, self.rect.y + 30), size="small", color=theme.TEXT_DIM, center=True)
         self.trade.draw(renderer, screen)
         self.inspect.draw(renderer, screen)
+        self.group.draw(renderer, screen)
         self.friend.draw(renderer, screen)

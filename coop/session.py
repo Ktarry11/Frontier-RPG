@@ -169,6 +169,7 @@ class Peer:
         self.draw_x = self.draw_y = None     # eased towards x, y so a step glides rather than jumps
         self.facing = "down"
         self.busy = None
+        self.hp = self.mhp = 0           # their own character's health (the group frames)
         self.seen = time.monotonic()
 
     def ease(self, dt):
@@ -212,8 +213,10 @@ class Session:
         self.on_lost = []
         #: little notices for the map ("Marco is online"): [(text, colour)], taken by the overworld
         self.toasts = []
-        #: the host's name, once joined (coop/friends.py keeps their address for one-click join)
+        #: the host's name and id, once joined (coop/friends.py keeps their address for one-click join; coop/group.py
+        #: sends its requests to the host, which keeps the groups)
         self.host_name = None
+        self.host_id = None
 
     # ------------------------------------------------------------------ starting and stopping
     @property
@@ -315,7 +318,7 @@ class Session:
             self._broadcast({"t": "ping"})
         if me:
             self._name = me.get("name") or self._name
-            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant")}
+            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant", "hp", "mhp")}
             if look != self._look:
                 self._look = look
                 self._broadcast(dict(look, t="look"))
@@ -494,7 +497,8 @@ class Session:
             for q in self.peers.values():
                 if q.id != pid:
                     players.append(self._card(q.id, {"name": q.name, "level": q.level, "cls": q.cls, "race": q.race,
-                                                     "gender": q.gender, "variant": q.variant},
+                                                     "gender": q.gender, "variant": q.variant, "hp": q.hp,
+                                                     "mhp": q.mhp},
                                               (q.zone, q.x, q.y, q.facing, q.busy)))
             c.send({"t": "welcome", "id": pid, "players": players})
             self._system(f"{p.name} joined.")
@@ -506,7 +510,7 @@ class Session:
         if t == "leave":
             self._drop(tag, "left")
             return
-        if t in ("chat", "ping"):
+        if t in ("chat", "mping"):
             said = self._said.setdefault((pid, t), [])
             said[:] = [w for w in said if time.monotonic() - w < CHAT_WINDOW]
             if len(said) >= (CHAT_BURST if t == "chat" else PING_BURST):
@@ -535,6 +539,7 @@ class Session:
             self.mode = "client"
             players = msg.get("players") or []
             self.host_name = (players[0].get("look") or {}).get("name") if players else None
+            self.host_id = players[0].get("id") if players else None
             self.status = f"Joined {self.host_name}'s game." if self.host_name else f"Joined {self.address}."
             for card in players:
                 p = self.peers.setdefault(card["id"], Peer(card["id"]))
@@ -592,6 +597,8 @@ class Session:
             try:
                 p.level = int(msg.get("level") or p.level)
                 p.variant = int(msg.get("variant") or 0)
+                p.hp = max(0, int(msg.get("hp") or 0))
+                p.mhp = max(0, int(msg.get("mhp") or 0))
             except (TypeError, ValueError):
                 pass
             p.cls = str(msg.get("cls") or p.cls)[:30]
