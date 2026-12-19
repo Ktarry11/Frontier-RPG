@@ -16963,8 +16963,8 @@ RECRUITS["reto_priest"] = dict(
 
 RECRUITS["edgars_cultist"] = dict(
     level=36,
-    ask=("Matt Delgado says Owen Pryce saw lights in the barley the night the Breath came down, like headlights, low "
-         "down, two of them. Owen won't talk about it to me, because he can see what it would do to my face. Will you ask "
+    ask=("Matt Delgado says Gethin Lloyd saw lights in the barley the night the Breath came down, like headlights, low "
+         "down, two of them. Gethin won't talk about it to me, because he can see what it would do to my face. Will you ask "
          "him for me? I've been looking for headlights for two years, and now I'm frightened of finding them."),
     after=("They're in the Rimefields, in the barley, in their seats, with their kit bags on their knees and the heater "
            "still switched on, asleep in the cold. Young Torgun cut all their names on the kneeling statue on the Steps, "
@@ -16996,11 +16996,11 @@ RECRUITS["edgars_cultist"] = dict(
              turn_in="sf_rime_farmer", zone="The Stonefallen",
              desc=("Your big defenceman has walked the span beside my sledges every day for months, and the thieves won't "
                    "come near him. Last week I told him a thing I shouldn't have, about the night the Breath came down. "
-                   "Owen Pryce saw lights in his barley that night, two of them, low and yellow, and they went out one at "
-                   "a time. Edgars went very quiet, and now he asks me about Owen every morning and never goes to see him. "
-                   "Go to the Rimefields and ask Owen what he saw, so one of us can tell Edgars the truth."),
+                   "Gethin Lloyd saw lights in his barley that night, two of them, low and yellow, and they went out one at "
+                   "a time. Edgars went very quiet, and now he asks me about Gethin every morning and never goes to see him. "
+                   "Go to the Rimefields and ask Gethin what he saw, so one of us can tell Edgars the truth."),
              objectives=[{"type": "dialogue", "topics": ["the_lights", "the_night_of_the_breath", "the_line_in_the_rows"]}],
-             accept=("Owen's out on the Rimefields with his frozen barley. He'll be polite, he's always polite, and then "
+             accept=("Gethin's out on the Rimefields with his frozen barley. He'll be polite, he's always polite, and then "
                      "he'll tell you more than you asked."),
              done=("I've known what it was for a long time, and I've never gone down to look. I'm a sheep farmer, not a "
                    "brave man. Tell your defenceman I'll show him the way, if he wants it, and I'll walk the first part "

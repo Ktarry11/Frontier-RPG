@@ -61,8 +61,9 @@ LAYERS = {
             "acquaintance": "Getting word to his mother comes next, just to let her know he's alive and fighting fires "
                             "again. He's sure she'd tell him to be careful. He's looking forward to ignoring her in "
                             "person.",
-            "companion": "A fiesta, his mother's empanadas and a cueca danced badly till dawn is what he'd ask for. "
-                         "He's taught three tauren the cueca, and he says they're even worse than him, which is a gift.",
+            "companion": "Give him a fiesta, his mother's empanadas and a cueca danced badly till dawn. He's taught "
+                         "three tauren the cueca, and he says they're even worse than him, which is a gift. His mother "
+                         "would have hated their footwork and fed them anyway.",
             "friend": "His fear is going back in and not coming out, and leaving his mother to read about it in a "
                       "letter. He doesn't say it often. When he does, he follows it straight away with a story about a "
                       "motorbike.",

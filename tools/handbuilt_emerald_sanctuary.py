@@ -78,7 +78,7 @@ NPC_POSITIONS = {
     "es_volunteer_medic":   (34, 36),    # Dr. Nkechi Adeyemi
     "es_volunteer_carpenter": (60, 22),  # Tomasz Wolny - the barricade
     "es_volunteer_botanist": (66, 64),   # Yuki Hashimoto - cataloguing the regrowth
-    "es_volunteer_runner":  (12, 48),    # Ana Lucia Ferreira - just inside the gate
+    "es_volunteer_runner":  (12, 48),    # Ana Paula Siqueira - just inside the gate
     # treants who stand where the Sentinels stand
     "es_treant_warden":     (74, 26),
     # Kyle, 14 Nov: "Only a herbalist and alchemy trainer in sanctuary." By the druids' herb table.

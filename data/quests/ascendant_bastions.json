@@ -2792,13 +2792,13 @@
       "zone": "ascendant_bastions",
       "level_min": 55,
       "level_max": 56,
-      "description": "Rosa Delgado welds the warships' hulls, and she's been welding some seams weak on purpose. She's marked which ones on a chart for Captain Isolde Marrane.",
+      "description": "Graciela Montoya welds the warships' hulls, and she's been welding some seams weak on purpose. She's marked which ones on a chart for Captain Isolde Marrane.",
       "objectives": [
         {
           "type": "deliver",
           "target": "ab_q_seam_chart",
           "count": 1,
-          "label": "Take Rosa's seam chart to Captain Isolde Marrane at Dawnspear Wreck"
+          "label": "Take Graciela's seam chart to Captain Isolde Marrane at Dawnspear Wreck"
         }
       ],
       "accept_text": "Every seam I weld, I weld well, because they check. But not every seam gets checked. I've marked the ones that won't hold in a storm, every one, ship by ship. Take this to the captain at the wreck. She'll know what it's worth.",
@@ -2809,7 +2809,7 @@
         "on_accept": [
           {
             "item_id": "ab_q_seam_chart",
-            "name": "Rosa's Seam Chart",
+            "name": "Graciela's Seam Chart",
             "description": "A greasy chart of every warship hull on the slipways, with some seams marked in a small careful hand.",
             "count": 1
           }
@@ -2895,7 +2895,7 @@
       "zone": "ascendant_bastions",
       "level_min": 55,
       "level_max": 56,
-      "description": "The Yard Overseer drives the Earthborn on the slipways from first light to dark. Rosa Delgado wants them taken off the quay.",
+      "description": "The Yard Overseer drives the Earthborn on the slipways from first light to dark. Graciela Montoya wants them taken off the quay.",
       "objectives": [
         {
           "type": "kill",
@@ -2987,7 +2987,7 @@
       "zone": "ascendant_bastions",
       "level_min": 55,
       "level_max": 56,
-      "description": "The Slipway Repair-Drone inspects every seam on the hulls and fixes the weak ones. Rosa Delgado's work doesn't last a week with them about.",
+      "description": "The Slipway Repair-Drone inspects every seam on the hulls and fixes the weak ones. Graciela Montoya's work doesn't last a week with them about.",
       "objectives": [
         {
           "type": "kill",
@@ -3080,7 +3080,7 @@
       "zone": "ascendant_bastions",
       "level_min": 56,
       "level_max": 56,
-      "description": "Each Keel Construct carries a governor that tells it which keel to lay next. Rosa Delgado wants the governors, so the yard can't start a new hull.",
+      "description": "Each Keel Construct carries a governor that tells it which keel to lay next. Graciela Montoya wants the governors, so the yard can't start a new hull.",
       "objectives": [
         {
           "type": "fetch",
@@ -3375,7 +3375,7 @@
         }
       ],
       "accept_text": "Every Causeway Construct Hound on the causeway is set to hunt anyone who hasn't got an Ascendancy mark. Two of my patients tried to reach the wreck last month. The hounds brought back what was left. Clear the causeway.",
-      "turn_in_text": "The causeway's quiet. Rosa says two of the welders want to try for the wreck tonight.\n\nI've told them to wait a week. But I'm glad they've got the choice.",
+      "turn_in_text": "The causeway's quiet. Graciela says two of the welders want to try for the wreck tonight.\n\nI've told them to wait a week. But I'm glad they've got the choice.",
       "next_quest_id": null,
       "reward_exp": 4120,
       "reward_gold": 16200,

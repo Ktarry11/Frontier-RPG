@@ -11,7 +11,7 @@ house's. The player is the newcomer.
 
 THE THREADS (about 84% from the two hubs, Dawnspear Wreck and the Yard Pens):
   The warships: Captain Isolde Marrane, who brought the Dawnspear down rather than fire on Tethertown, counts the keels,
-    burns the yard's work and points you at the Foundry's gate. Rosa Delgado in the pens has been welding the seams
+    burns the yard's work and points you at the Foundry's gate. Graciela Montoya in the pens has been welding the seams
     weak, and wants the drones that fix them gone.
   The general's teacher: Magister Orla Thessan of the Patient Lens taught Ascendant-General Maelis Ardane, and watches
     what her student is building. The clerk at the Censor-Archive copies before he burns. That's the sky's one mystery
@@ -444,19 +444,19 @@ def build():
 
     # =================================================================================== 8. THE PENS (Rosa)
     A(Q("abq_weak_seams", "Weak Seams", ROSA, 55, 56, "Seamwelder's",
-        "Rosa Delgado welds the warships' hulls, and she's been welding some seams weak on purpose. She's marked which "
+        "Graciela Montoya welds the warships' hulls, and she's been welding some seams weak on purpose. She's marked which "
         "ones on a chart for Captain Isolde Marrane.",
-        [deliver("ab_q_seam_chart", "Take Rosa's seam chart to Captain Isolde Marrane at Dawnspear Wreck")],
+        [deliver("ab_q_seam_chart", "Take Graciela's seam chart to Captain Isolde Marrane at Dawnspear Wreck")],
         "Every seam I weld, I weld well, because they check. But not every seam gets checked. I've marked the ones that "
         "won't hold in a storm, every one, ship by ship. Take this to the captain at the wreck. She'll know what it's "
         "worth.",
         "She marked them all. Every weak seam on every hull, ship by ship.\n\nIf those ships ever sail, I'll know which "
         "ones to hit and where. Tell her she's the bravest person on the Bastions. Then tell her to be careful.",
         turn_in_npc_id=ISOLDE,
-        grant_items=carry("ab_q_seam_chart", "Rosa's Seam Chart", "A greasy chart of every warship hull on the "
+        grant_items=carry("ab_q_seam_chart", "Graciela's Seam Chart", "A greasy chart of every warship hull on the "
                           "slipways, with some seams marked in a small careful hand.")))
     A(Q("abq_the_overseers", "The Overseers", ROSA, 55, 56, "Pensfriend's",
-        "The Yard Overseer drives the Earthborn on the slipways from first light to dark. Rosa Delgado wants them "
+        "The Yard Overseer drives the Earthborn on the slipways from first light to dark. Graciela Montoya wants them "
         "taken off the quay.",
         [k("Yard Overseer", 8)],
         "Every Yard Overseer on the quay carries a rod, and they don't hesitate to use it. The conscripts work sixteen hours, and when "
@@ -464,7 +464,7 @@ def build():
         "Nobody worked past dark tonight. Siobhan says it's the first full night's sleep the pens have had in a "
         "year.\n\nThey'll send more overseers, and that's fine. We'll be rested when they get here."))
     A(Q("abq_the_drones_fix_it", "The Drones Fix It", ROSA, 55, 56, "Saboteur's",
-        "The Slipway Repair-Drone inspects every seam on the hulls and fixes the weak ones. Rosa Delgado's work doesn't "
+        "The Slipway Repair-Drone inspects every seam on the hulls and fixes the weak ones. Graciela Montoya's work doesn't "
         "last a week with them about.",
         [k("Slipway Repair-Drone", 8)],
         "I weld a seam weak, and two days later a Slipway Repair-Drone finds it and fixes it properly. They're "
@@ -472,7 +472,7 @@ def build():
         "The drones have stopped crawling over the hulls. I welded three seams weak today and nobody touched them.\n\n"
         "Back home I'd have been sacked for welding like that. Here, it's the best work I've ever done."))
     A(Q("abq_lay_no_more_keels", "Lay No More Keels", ROSA, 56, 56, "Keelbreaker's",
-        "Each Keel Construct carries a governor that tells it which keel to lay next. Rosa Delgado wants the governors, "
+        "Each Keel Construct carries a governor that tells it which keel to lay next. Graciela Montoya wants the governors, "
         "so the yard can't start a new hull.",
         [fetch("ab_q_keel_governor", 4)],
         "The yard lays a new keel every month, and every Keel Construct carries the governor that knows the pattern. "
@@ -511,7 +511,7 @@ def build():
         [k("Causeway Construct Hound", 8)],
         "Every Causeway Construct Hound on the causeway is set to hunt anyone who hasn't got an Ascendancy mark. Two of my "
         "patients tried to reach the wreck last month. The hounds brought back what was left. Clear the causeway.",
-        "The causeway's quiet. Rosa says two of the welders want to try for the wreck tonight.\n\nI've told them to "
+        "The causeway's quiet. Graciela says two of the welders want to try for the wreck tonight.\n\nI've told them to "
         "wait a week. But I'm glad they've got the choice."))
 
     # =================================================================================== 10. THE PENS (Tomasz)

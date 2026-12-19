@@ -58,7 +58,7 @@ AMBIENT = {
     "es_volunteer_botanist": ("Yuki Hashimoto", "human", F, 4, "left",
                               "I'm cataloguing everything that grows back. Three years ago I didn't know any of "
                               "these plants existed, and now I know more of them than I know people here."),
-    "es_volunteer_runner": ("Ana Lúcia Ferreira", "human", F, 7, "right",
+    "es_volunteer_runner": ("Ana Paula Siqueira", "human", F, 7, "right",
                             "First time in the Sanctuary? The inn's on your left, the roost's past it, and the "
                             "Arch Druid's at the well if you want to be useful."),
     "pt_emerald_sanctuary_herbs": ("Druid Talenwe Rootsong", "night_elf", M, 5, "down",

@@ -103,7 +103,7 @@ AMBIENT = {
                       "My grandfather's grandfather carved that kneeling one with the broken hand. The elders say the "
                       "statues are praying, and I'd like to know who to, because it isn't working.",
                       {"sprite_scale": GIANT}),
-    "sf_rime_farmer": (SF, "Farmer Owen Pryce", "human", M, 8, "right",
+    "sf_rime_farmer": (SF, "Farmer Gethin Lloyd", "human", M, 8, "right",
                        "I kept sheep in Wales before all this, and I've farmed these terraces since. The barley froze "
                        "in the ground the night the Breath came, and it's still standing in its rows like it's "
                        "waiting for something.", {}),

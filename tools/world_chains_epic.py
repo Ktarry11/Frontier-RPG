@@ -16,7 +16,7 @@ def add_epic(CHAINS, T):
     # Ironworkers Local 7, and his raising gang came through the Integration with him and scattered. Declan stayed in the
     # red, and chalks the gang's raising mark on Scarlet orders; he runs for the Thondroril on the new moon and nobody
     # knows if he made it. Big Tony is building the goblins a quay at Steamwheedle Port and loving it. Marcus woke in the
-    # sky and welds the Ascendancy's hulls in the Yard Pens, weak on purpose, and won't leave Rosa's crew. Sully went to
+    # sky and welds the Ascendancy's hulls in the Yard Pens, weak on purpose, and won't leave Graciela's crew. Sully went to
     # the Badlands for the money and the keepers catalogued him into stone. The chain ends with a topping-out: every
     # name in chalk on a beam over the Order's door, and a little tree tied to the top.
     # =================================================================================================================
@@ -403,7 +403,7 @@ def add_epic(CHAINS, T):
                          "That's my job now, and I'm the only one up here who can do it."),
                      "rosa": T(
                          "Who else is in on it?",
-                         "Rosa Delgado, from Monterrey, the best pipeline welder I've ever seen, and she started doing it "
+                         "Graciela Montoya, from Monterrey, the best pipeline welder I've ever seen, and she started doing it "
                          "before I did. Between us we've put more weak seams in the Ascendancy's fleet than they've got "
                          "rivets. Hamza feeds us, Siobhan patches us up, and Tomasz rigs the sails so they rip in the "
                          "right places. We're a crew, and you don't walk off a crew halfway through the job."),
@@ -425,7 +425,7 @@ def add_epic(CHAINS, T):
                  accept=("Kill the drones first and throw the slates in the water. The overseers can't remember a seam "
                          "without the slate, they're Ascendancy, they don't remember anything they haven't written down."),
                  done=("Every seam still there and every seam still wrong. That ship's going to fly beautifully, right "
-                       "up until it doesn't. Here, take something, Rosa found it in the officers' stores and nobody's "
+                       "up until it doesn't. Here, take something, Graciela found it in the officers' stores and nobody's "
                        "going to miss it, because nobody's going to admit it was there."),
                  rewards=[("chest", "armor", "mail", "healer"), ("legs", "armor", "plate", "tank"),
                           ("hands", "armor", "leather", "hunter")],

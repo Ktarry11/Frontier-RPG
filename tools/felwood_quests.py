@@ -142,7 +142,7 @@ def build():
 
     # =========================================================== THE SANCTUARY
     q.append(Q("fw_seeds_for_thornbark", "Seeds for Old Thornbark", ANA, 51, 51, "reclamation",
-               "Carry Ana Lucia Ferreira's pouch of seed to Old Thornbark in the Sanctuary's grove.",
+               "Carry Ana Paula Siqueira's pouch of seed to Old Thornbark in the Sanctuary's grove.",
                [deliver("fw_seed_pouch", "the seed pouch, to Old Thornbark in the grove")],
                "You're new, so you get the easy one, and you'll learn where everything is on the way.\n\n"
                "I was a courier in Lisbon before I came through, three years ago now. I rode a scooter up hills that would make a goat cry. Here I "

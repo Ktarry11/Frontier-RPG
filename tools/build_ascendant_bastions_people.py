@@ -80,7 +80,7 @@ AMBIENT = {
                    "From the bow I can see the whole quay. They've laid three new keels this month, and the yard works "
                    "through the night now. Whatever they're building it for, they're in a hurry."),
     # ---- the Yard Pens
-    "ab_pens_foreman": ("Rosa Delgado", "human", F, 4, "down",
+    "ab_pens_foreman": ("Graciela Montoya", "human", F, 4, "down",
                         "I welded pipelines in Monterrey for fifteen years. The Ascendancy found that out, and now I weld "
                         "warships. I'm very good at it, and I'm very careful about which seams I make strong."),
     "ab_pens_medic": ("Siobhan Keane", "human", F, 7, "left",
