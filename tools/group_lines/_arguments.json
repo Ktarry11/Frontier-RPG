@@ -8002,5 +8002,133 @@
     "And I've propped shafts older than your walls. Let {player} judge, and the loser carries the other's tools."
    ]
   ]
+ },
+ {
+  "id": "mortar_or_none",
+  "between": [
+   "karmenu_runemaster",
+   "tobias_paladin"
+  ],
+  "asker": "karmenu_runemaster",
+  "stakes": "low",
+  "sides": {
+   "karmenu_runemaster": "set the stones dry, face out, so the wall breathes and stands three hundred years",
+   "tobias_paladin": "bed every stone in good lime mortar, so the wall is one piece and stands seven hundred"
+  },
+  "third": "Karmenu lays the stones dry, face out, and Tobias points the top course with lime so the rain can't get in.",
+  "lines": [
+   [
+    "karmenu_runemaster",
+    "Mela, Tobias, put the bucket down, qalbi. A wall with no mortar breathes, and the sea goes through it and gets bored and leaves."
+   ],
+   [
+    "tobias_paladin",
+    "Na ja, Karmenu, and a wall with mortar is one stone, not four hundred. The cathedral has stood seven hundred years on lime."
+   ],
+   [
+    "karmenu_runemaster",
+    "Seven hundred years and it's still covered in scaffolding! My walls on Gozo never needed a man on a rope."
+   ],
+   [
+    "tobias_paladin",
+    "That is because nobody has ever looked at them closely. {player}, choose, please, before he finishes the corner without me."
+   ]
+  ]
+ },
+ {
+  "id": "whose_eye",
+  "between": [
+   "karmenu_runemaster",
+   "yiannis_paladin"
+  ],
+  "asker": "yiannis_paladin",
+  "stakes": "low",
+  "sides": {
+   "karmenu_runemaster": "the eye on the bow is the Phoenicians' eye, and Maltese boats kept it truest",
+   "yiannis_paladin": "the eye on the bow came from the Greeks, and every Cretan caique still wears it"
+  },
+  "third": "They paint one eye each on the skiff, Maltese on the left and Cretan on the right, and argue about which side is the front.",
+  "lines": [
+   [
+    "yiannis_paladin",
+    "Ela, Karmenu, re, you paint the eye on the bow like it's yours, but my grandfather's boat had it before your island had a name."
+   ],
+   [
+    "karmenu_runemaster",
+    "Yiannis, my heart, the Phoenicians put it on our boats three thousand years ago, and you lot copied it off them on the way past."
+   ],
+   [
+    "yiannis_paladin",
+    "He says copied, Panagia mou, the man calls Homer a copier. The eye is Greek, the sea is Greek, and the octopus agrees with me."
+   ],
+   [
+    "karmenu_runemaster",
+    "The octopus agrees with whoever has the lemon. {player}, settle it, whose eye is it?"
+   ]
+  ]
+ },
+ {
+  "id": "call_it_down",
+  "between": [
+   "stoyan_warlock",
+   "luka_stormbringer"
+  ],
+  "asker": "luka_stormbringer",
+  "stakes": "medium",
+  "sides": {
+   "stoyan_warlock": "no lightning anywhere near the rods or near our own people, ever",
+   "luka_stormbringer": "the storm's right overhead, so call one bolt and finish the fight"
+  },
+  "third": "Luka calls the bolt on the far side of the gully, away from the rods, and Stoyan earths every piece of metal in the party first.",
+  "lines": [
+   [
+    "luka_stormbringer",
+    "Everyone aboard, the storm's sitting right on top of us, and I can bring one bolt down on that pack and we're done."
+   ],
+   [
+    "stoyan_warlock",
+    "Ne, Luka, look where you're standing. There's a Kharad rod ten metres away, and lightning doesn't read your plan."
+   ],
+   [
+    "luka_stormbringer",
+    "Polako, Stoyan, I've called it a hundred times. It goes where I point it, mostly."
+   ],
+   [
+    "stoyan_warlock",
+    "Mostly is what they wrote on my medical report, sladak. {player}, decide, and decide before he raises that hand."
+   ]
+  ]
+ },
+ {
+  "id": "strip_the_cable",
+  "between": [
+   "stoyan_warlock",
+   "diego_tinker"
+  ],
+  "asker": "diego_tinker",
+  "stakes": "medium",
+  "sides": {
+   "stoyan_warlock": "earth the old Kharad cable and test it first, even if it takes an hour",
+   "diego_tinker": "strip the cable now and run it into the machine, because it's dead, look at it"
+  },
+  "third": "Stoyan earths it while Diego strips the far end, and the machine runs ten minutes later than Diego wanted and nobody's hair stands up.",
+  "lines": [
+   [
+    "diego_tinker",
+    "My friend, this cable's dead, look at it, green and old, so I'll strip it, twist it on, and the gate opens, two minutes!"
+   ],
+   [
+    "stoyan_warlock",
+    "Every wire is live until you've earthed it yourself, Diego. I've carried a man down a tower who called a cable dead."
+   ],
+   [
+    "diego_tinker",
+    "Sure, sure, but an hour of earthing for a little green cable? Chamo, we'll be here till dinner."
+   ],
+   [
+    "stoyan_warlock",
+    "Then we eat dinner here, all of us alive. {player}, say which, and keep him away from it till you do."
+   ]
+  ]
  }
 ]

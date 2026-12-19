@@ -190,7 +190,10 @@ def role_scores(t):
 #: black. Their scenes are the "the_five" series in tools/group_lines/_ensembles.json (whose cast IS the four: no id is
 #: named in code, tools/qa_group_dynamics "data only"), played in order, only with all
 #: four in the party, each waiting on the player's bond with all four (min_bond, bond_manager.STAGES) and some on a
-#: rest. Romance never happens anywhere else: these four admire only each other, and nobody else is written into it.
+#: rest. Romance never happens anywhere else: these four admire only each other, and nobody else is written into it,
+#: with one exception Kyle made on 18 Dec 2026 ("Feel free to include Stoyan into 'the 5' ... He'll join unlike rafa who
+#: jokes and watches"): Stoyan Kolev joins in through his own "bench_five" lines and "five_guest" scenes, which are
+#: data like Rafa's, so nothing here names him. The four's own "the_five" story is still theirs alone.
 FIVE_CHANCE = {"outing": 0.35, "rest": 0.6}
 FIVE_GAP = 4                         # outings between two of their scenes, so it unfolds rather than rushes
 #: THEIR SMALL CHATS (Kyle, 3 Dec 2026: "chats of 2, 3, 4 or all 5 when we are all together"): the "the_five_chat"

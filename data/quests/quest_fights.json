@@ -6879,6 +6879,71 @@
       "objective": "rq_tibor_glanzenberg",
       "where": "the square gallery deep in the Warrens",
       "recruit": "tibor_reaper"
+    },
+    "rq_karmenu_breakwater": {
+      "zone": "The Stormbelt",
+      "at": [
+        140,
+        138
+      ],
+      "radius": 3,
+      "level": 31,
+      "scales": true,
+      "waves": [
+        [
+          "Breakwater Eel",
+          "Breakwater Gull"
+        ],
+        [
+          "Breakwater Squall",
+          "Breakwater Eel"
+        ],
+        [
+          "Old Brine-Coil"
+        ]
+      ],
+      "intro": "The last length of the Breakwater is half built, the stones stacked dry and face out in long careful courses, and every big sea brings something up out of the surf to pull them down again. Karmenu sets his last stone, crosses himself, and turns round with his glyphs already lit. The water at the foot of the wall starts to boil.",
+      "between": [
+        "The eels go back into the foam in pieces, and Karmenu checks his wall with both hands before he checks himself, and he's grinning.",
+        "Something enormous moves under the surf, and the gulls go quiet all at once. Karmenu says a word to the Madonna that she's heard from fishermen before."
+      ],
+      "won": "Old Brine-Coil goes back under the water and doesn't come up again, and the sea at the foot of the wall goes flat and grey. Karmenu lays the capstone, a long flat slab he's been saving, and paints a blue and red eye on the end of it looking out to sea. Then he sits down on top of his wall, a hundred and forty metres of it without a spoon of mortar, and laughs until he has to wipe his face.",
+      "objective": "rq_karmenu_breakwater",
+      "where": "the unfinished end of the Breakwater",
+      "recruit": "karmenu_runemaster"
+    },
+    "rq_stoyan_the_sluice": {
+      "zone": "The Flooded Adit",
+      "at": [
+        51,
+        58
+      ],
+      "radius": 3,
+      "level": 32,
+      "scales": true,
+      "waves": [
+        [
+          "Adit Enforcer",
+          "Flooded-Shaft Eel"
+        ],
+        [
+          "Pump Construct",
+          "Adit Enforcer"
+        ],
+        [
+          "Adit Shift-Boss",
+          "Flooded-Shaft Eel"
+        ]
+      ],
+      "intro": "The flooded gallery runs downhill into black water, with a rusted pipe along the wall that hums when you go near it, and Stoyan lays his palm on it before anyone else can. He says the current's dead and the water isn't. Somewhere ahead a pump is thumping like a heart. The Ascendancy's people at the water's edge look round at the sound of boots.",
+      "between": [
+        "The enforcers go down into the shallows, and Stoyan walks past them without looking, following the pipe with his hand, counting the joints the way he'd count insulators.",
+        "The shift-boss comes down the incline with a lash crackling off the rods, and Stoyan says something in Bulgarian, very quietly, and the shadow round his hands goes slow and hungry."
+      ],
+      "won": "At the bottom of the gallery the pipe ends at a great iron sluice wheel, rusted half shut, and the water beyond it lies still. Somebody has scratched two names into the rust at the height of a man's chest, NIKI and a smaller one under it, and the date in the miners' tally beside them. A frayed red and white thread is knotted round one spoke of the wheel. Stoyan unties it very slowly, the way you'd take a ring off somebody's finger, and holds it next to the one on his wrist, and they're the same.",
+      "objective": "rq_stoyan_the_sluice",
+      "where": "the sluice at the bottom of the flooded gallery",
+      "recruit": "stoyan_warlock"
     }
   }
 }

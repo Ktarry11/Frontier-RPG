@@ -40,12 +40,16 @@ ROSTER = {
     "urska_chronomancer": ("Urska Kranjc", "chronomancer_infinite", "Chronomancer", 28, "Lanternhang", "female",
                            "#2E6A78", "back"),
     "tibor_reaper": ("Tibor Hudak", "reaper_soul", "Reaper", 30, RD, "male", "#4A4E58", "front"),
+    "karmenu_runemaster": ("Karmenu Borg", "runemaster_glyphic", "Runemaster", 31, SB, "male", "#2E5FA8", "back"),
+    "stoyan_warlock": ("Stoyan Kolev", "warlock_affliction", "Warlock", 32, "Rodhaven", "male", "#5B2A6E", "back"),
 }
 PINNED = {
     "sjoerd_hunter": (180, 163),       # the low side of Widow Sorrel's orchard on the Leaning Acre
     "doina_starcaller": (126, 166),    # her eleven rows on the Millwater Isles' mill slope
     "urska_chronomancer": (48, 48),    # Lanternhang's Collar, by Lamplighter Tamsin Wick
     "tibor_reaper": (175, 74),         # the mouth of the Warrens, by Scout Ferra Quill
+    "karmenu_runemaster": (180, 98),   # his sea wall on the Breakwater, by Stormwarden Hale Brennick
+    "stoyan_warlock": (59, 37),        # Rodhaven's East Bank, between Elin's great rod and Kasimir Doyle
 }
 KITS = {
     "sjoerd_hunter": (P("Five O'Clock for Thirty Years", "'milking at five in the morning and five at night, every day "
@@ -105,6 +109,35 @@ KITS = {
           "live: absorb_refreshes", "buff", "party", 15, 3, 100,
           "For 3 turns the party carries a shield that is rebuilt at the end of each of their turns. It does not "
           "stack.", absorb=50, absorb_refreshes=True),
+    ]),
+    "karmenu_runemaster": (P("Sea in the Morning, Stone in the Afternoon", "'Fishing in the morning and walls in the "
+                             "afternoon, thirty years'", crit_chance_spell=5, max_health_pct=5), [
+        A("karmenu_runemaster", "Eye on the Bow", "'so the boat can see where it's going and find the way home'",
+          "live: mark", "debuff", "enemy_aoe", 12, 5, 30,
+          "The painted eye finds them. Marks one enemy row for 5 turns, and the party deals 30% more damage to marked "
+          "enemies.", mark={"pct": 30}),
+        A("karmenu_runemaster", "Dry Stone", "'Each stone leans on the ones round it'",
+          "live: absorb and absorb_refreshes", "buff", "party", 15, 4, 100,
+          "A wall with no mortar. For 4 turns, shields every ally for 60 damage, and the shield refills each turn.",
+          absorb=60, absorb_refreshes=True),
+        A("karmenu_runemaster", "Salt Pans", "'the sea comes in, the sun takes the water, and the salt stays'",
+          "live: missing_health_bonus_pct", "spell_damage", "enemy", 10, 0, 80,
+          "A glyph that dries them out. Deals up to 80% more damage the more health the target is missing.",
+          damage_school="arcane", missing_health_bonus_pct=80),
+    ]),
+    "stoyan_warlock": (P("Twenty-Six Years on the Towers", "'Twenty-six years I climbed towers for the grid company'",
+                         haste=6, max_health_pct=4), [
+        A("stoyan_warlock", "Live Wire", "'every wire is live until you've earthed it yourself'",
+          "existing (spell_dot on an enemy row)", "spell_dot", "enemy_aoe", 12, 4, 45,
+          "A crawling charge runs through one enemy row and burns it for 4 turns.", damage_school="shadow"),
+        A("stoyan_warlock", "Earth the Line", "'You earth it before you touch it, every time'",
+          "live: dispel and returns_dispelled_damage", "dispel", "ally", 12, 0, 0,
+          "Grounds one harmful effect out of an ally and sends the damage it would have done back to its caster.",
+          dispel_count=1, dispel_type=["magic", "curse", "poison", "disease"], returns_dispelled_damage=True),
+        A("stoyan_warlock", "Martenitsa", "'you tie one on the people you love, for health'",
+          "live: on_low_health", "buff", "ally", 12, 4, 100,
+          "A red and white thread for luck. For 4 turns, the first time the ally drops below 35% health they're healed "
+          "for 30% of their maximum.", on_low_health={"pct": 35, "heal_pct": 30}),
     ]),
 }
 

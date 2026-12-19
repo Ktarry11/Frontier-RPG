@@ -16643,3 +16643,219 @@ RECRUITS["tibor_reaper"] = dict(
              topics={}),
     ],
 )
+
+
+RECRUITS["karmenu_runemaster"] = dict(
+    level=31,
+    ask=("Doran Pike came down to the Breakwater with a face like a wet Sunday and wouldn't say why, and Doran always says "
+         "why. Something came in on the Aurelion skiff that he thinks I should hear. Will you go and ask him, qalbi? My "
+         "hands are shaking too much to hold the question."),
+    after=("She's in Aurelion, in the Earthborn market, selling salt in paper twists with an eye drawn on every one, so "
+           "that if I ever passed I'd know. Thirty years married, and she found me with a drawing. I'm keeping my place "
+           "with the crew, she says I'm allowed, as long as I'm home for the fifteenth of August."),
+    people=[],
+    fights={
+        "rq_karmenu_breakwater": dict(
+            zone="The Stormbelt", sub="The Breakwater", level=31, scales=True,
+            waves=[["Breakwater Eel", "Breakwater Gull"],
+                   ["Breakwater Squall", "Breakwater Eel"],
+                   ["Old Brine-Coil"]],
+            intro=("The last length of the Breakwater is half built, the stones stacked dry and face out in long careful "
+                   "courses, and every big sea brings something up out of the surf to pull them down again. Karmenu sets "
+                   "his last stone, crosses himself, and turns round with his glyphs already lit. The water at the foot "
+                   "of the wall starts to boil."),
+            between=["The eels go back into the foam in pieces, and Karmenu checks his wall with both hands before he "
+                     "checks himself, and he's grinning.",
+                     "Something enormous moves under the surf, and the gulls go quiet all at once. Karmenu says a word to "
+                     "the Madonna that she's heard from fishermen before."],
+            won=("Old Brine-Coil goes back under the water and doesn't come up again, and the sea at the foot of the "
+                 "wall goes flat and grey. Karmenu lays the capstone, a long flat slab he's been saving, and paints a "
+                 "blue and red eye on the end of it looking out to sea. Then he sits down on top of his wall, a hundred "
+                 "and forty metres of it without a spoon of mortar, and laughs until he has to wipe his face."),
+            where="the unfinished end of the Breakwater"),
+    },
+    quests=[
+        dict(id="rq_karmenu_eye_on_the_skiff", title="The Eye on the Skiff", giver="sb_stormwarden",
+             turn_in="rh_skiffwright", zone="Rodhaven",
+             desc=("Your fisherman has painted an eye on every skiff Doran Pike will let him near, so they'll find their "
+                   "way home, he says. Yesterday the Aurelion skiff came in, and Doran took one look at a parcel on it and "
+                   "went straight to the Breakwater, and then he turned round at the last stone and went back without "
+                   "saying a word. That's not like Doran, who can't keep a thing in his mouth for an hour. Karmenu hasn't "
+                   "noticed yet, because he's been up to his elbows in stone. Go to the spillway in Rodhaven and ask Doran "
+                   "what came in, before your fisherman hears it from a gull."),
+             objectives=[{"type": "dialogue", "topics": ["the_parcel", "the_market", "the_salt"]}],
+             accept=("Doran's at the spillway in Rodhaven, where the skiffs go off the edge. Tell him the Stormwarden sent "
+                     "you, and he'll stop pretending he's busy."),
+             done=("Salt in a paper twist, with an eye drawn on it in blue ink. I nearly gave it to him myself, and then "
+                   "I thought of his face if I was wrong, and I couldn't. Take it to him. You've got steadier hands than "
+                   "mine, and you're not the one he'll hug first."),
+             line=("He paints eyes on my boats so they'll come home. I'd like one of them to bring something home for him, "
+                   "for once."),
+             topics={
+                 "the_parcel": T("What came in on the Aurelion skiff?",
+                                 "A sack of the usual, flour and lamp oil and letters, and one little paper twist of salt "
+                                 "that the captain had been given as change in Aurelion's market. He was going to throw it "
+                                 "in the stew. Then he saw what was drawn on the paper, and he brought it straight to me, "
+                                 "because he'd seen your fisherman's work on my skiffs. Somebody in Aurelion draws the same "
+                                 "eye."),
+                 "the_market": T("Where in Aurelion did it come from?",
+                                 "The Earthborn market, the captain says, down by the Ground Embassy, where the people from "
+                                 "below keep stalls. A woman sells salt there, white and coarse, the best on the island, "
+                                 "raked out of pans she's cut in the rocks by the lower spill. Every twist of paper has the "
+                                 "same eye on it. The captain asked her why, and she said so that somebody would know."),
+                 "the_salt": T("Who is she?",
+                               "Short, he said, and loud, and stronger than any of the porters, and she shouted at him for "
+                               "squeezing the twists. She asked him where he'd seen an eye like that, when he looked twice "
+                               "at it. He told her nowhere, because he hadn't been to the Breakwater yet. He's been sick "
+                               "about it all the way back on the skiff."),
+             }),
+        dict(id="rq_karmenu_breakwater", title="The Last Stone", giver="rh_skiffwright", turn_in="sb_stormwarden",
+             zone="The Stormbelt",
+             desc=("Your fisherman held that twist of salt for a long time, and then he said the one thing I didn't "
+                   "expect. He won't take the skiff to Aurelion until the Breakwater's finished. He says a half wall is "
+                   "worse than none, because people trust it, and Hale's people sleep behind it. Old Brine-Coil comes up "
+                   "out of the surf every big sea and pulls the new stones down, and he means to be there when it does. "
+                   "Go with him to the end of the wall and see it done, and then put him on my skiff before he finds "
+                   "another reason."),
+             objectives=[{"type": "fight", "target": "rq_karmenu_breakwater", "count": 1,
+                          "label": "Finish the Breakwater with Karmenu"}],
+             accept=("He's already down there with the capstone. Hurry, the tide's turning, and so is he."),
+             done=("He came up the wall with his sleeves soaked and his hands bleeding and his face like a boy at the "
+                   "festa, and he told me the wall's finished and it'll stand three hundred years. I believe him. Now put "
+                   "him on Doran's skiff, and stand next to him in Aurelion, because he's terrified, and he'll pretend he "
+                   "isn't."),
+             line=("Mela, the last stone. Stand back, qalbi, and if anything comes up out of that water, it's mine."),
+             topics={}),
+        dict(id="rq_karmenu_salt", title="Salt", giver="sb_stormwarden", turn_in="au_embassy_aide",
+             zone="Aurelion",
+             desc=("Your fisherman is on Doran's skiff with his good shirt on and a boat eye in his fist, and he's been "
+                   "sick over the side twice, which he says has never once happened to him at sea. The salt seller in "
+                   "Aurelion's Earthborn market is registered at the Ground Embassy, and Hamid Sadeghi there keeps the "
+                   "names of everyone from below. Karmenu wants to see her name written down before he sees her face, "
+                   "in case it isn't her. Go with him to the Embassy, and stand beside him at the desk. I'll keep his "
+                   "wall."),
+             objectives=[{"type": "explore", "target": "Aurelion", "near_npc": "au_embassy_aide", "radius": 6,
+                          "count": 1, "label": "Stand with Karmenu at the Ground Embassy"}],
+             accept=("Hamid has the register. If her name's in it, he'll know where her stall is."),
+             done=("Borg, Marija, from Gozo, salt maker, registered the first week. I turned the book round so he could "
+                   "read it, and he put his finger on the line and didn't move for a long time. Then he ran, a big man "
+                   "running through the market in his good shirt. I followed, I admit it. She was behind her stall with "
+                   "her arms folded, and she said something to him in their language that made the whole market laugh, "
+                   "and then she came round the table and held on to him, and nobody laughed then."),
+             line=("If it's her, qalbi, I'm going to cry in front of a whole city. If it isn't, I'm going to cry anyway, "
+                   "so stay close."),
+             topics={}),
+    ],
+)
+
+
+RECRUITS["stoyan_warlock"] = dict(
+    level=32,
+    ask=("Kasimir Doyle has started crossing the street when he sees me coming, and Kasimir never crosses streets, he says "
+         "the press-gang taught him to walk in the middle. Elin says he knows something about the Yards he won't tell me. "
+         "Will you ask him, sladak? I've never been brave enough to ask anybody about the Yards."),
+    after=("He got out of the mine, my Niki, he nearly got out. He went into the flooded shaft with a boy from Dublin and "
+           "came up nowhere, and the sluice took him, and he wore my thread on his wrist to the end. I tied his beside mine "
+           "on the last tree that blossoms on Ansel's terraces. No storks here. It'll have to do, and I made the wish, and "
+           "it was for him."),
+    people=[],
+    fights={
+        "rq_stoyan_the_sluice": dict(
+            zone="The Flooded Adit", sub="The Flooded Gallery", level=32, scales=True,
+            waves=[["Adit Enforcer", "Flooded-Shaft Eel"],
+                   ["Pump Construct", "Adit Enforcer"],
+                   ["Adit Shift-Boss", "Flooded-Shaft Eel"]],
+            intro=("The flooded gallery runs downhill into black water, with a rusted pipe along the wall that hums when "
+                   "you go near it, and Stoyan lays his palm on it before anyone else can. He says the current's dead and "
+                   "the water isn't. Somewhere ahead a pump is thumping like a heart. The Ascendancy's people at the "
+                   "water's edge look round at the sound of boots."),
+            between=["The enforcers go down into the shallows, and Stoyan walks past them without looking, following the "
+                     "pipe with his hand, counting the joints the way he'd count insulators.",
+                     "The shift-boss comes down the incline with a lash crackling off the rods, and Stoyan says something "
+                     "in Bulgarian, very quietly, and the shadow round his hands goes slow and hungry."],
+            won=("At the bottom of the gallery the pipe ends at a great iron sluice wheel, rusted half shut, and the water "
+                 "beyond it lies still. Somebody has scratched two names into the rust at the height of a man's chest, NIKI "
+                 "and a smaller one under it, and the date in the miners' tally beside them. A frayed red and white thread "
+                 "is knotted round one spoke of the wheel. Stoyan unties it very slowly, the way you'd take a ring off "
+                 "somebody's finger, and holds it next to the one on his wrist, and they're the same."),
+            where="the sluice at the bottom of the flooded gallery"),
+    },
+    quests=[
+        dict(id="rq_stoyan_ask_kasimir", title="The Question He Won't Ask", giver="rh_rodmaster",
+             turn_in="rh_runaway", zone="Rodhaven",
+             desc=("Your lineman has checked every rod in this town twice and rewired half of them, and I'd marry him if he "
+                   "were the marrying kind, which he tells me he isn't, not for me. He's asked for his son at every skiff "
+                   "landing in the Stormbelt. He has never once asked Kasimir Doyle, who got out of the Press Yards and "
+                   "lives forty paces from him. Last night I saw Kasimir look at the thread on Stoyan's wrist and go grey "
+                   "and walk away. Go and ask Kasimir what he knows, gently, because he's barely twenty and he's had "
+                   "enough of people asking."),
+             objectives=[{"type": "dialogue", "topics": ["the_two_who_came_with_you", "the_singer", "the_thread"]}],
+             accept=("Kasimir's on the East Bank, not far from my great rod. He'll tell you to go away twice. Ask a third "
+                     "time."),
+             done=("I'm sorry, I'm sorry, I didn't know whose he was. He never said his surname, nobody does down there, "
+                   "you're a tally mark. Tell your lineman his boy carried me the last forty metres of that shaft on his "
+                   "back when my legs went. Tell him I'll take him to the shaft mouth if he wants. Tell him I'm sorry I "
+                   "walked away."),
+             line=("He's been looking at every face off every skiff for two years. I think he's been looking at the wrong "
+                   "faces, and I think he knows it."),
+             topics={
+                 "the_two_who_came_with_you": T("Who were the two who went into the flooded shaft with you?",
+                                                "A woman called Brigid from Dublin, older than us, who'd worked out the "
+                                                "way through, and a tall clumsy lad who never stopped singing. We were all "
+                                                "on the flooded galleries for failing the tally twice. Brigid said the "
+                                                "shaft ran out under the west spoil, and she was right, it did. I'm the "
+                                                "only one who came up out of it."),
+                 "the_singer": T("Tell me about the singer.",
+                                 "Niki, he said to call him, and he was from somewhere with mountains and a lot of "
+                                 "consonants. He sang the whole time, terrible songs from his radio at home, and the "
+                                 "overseers hated it, and we loved him for it. He said his dad climbed electric towers and "
+                                 "had been hit by lightning and laughed about it. He said his dad would be somewhere up "
+                                 "high, looking for him, because that's where his dad always was."),
+                 "the_thread": T("Why did you look at Stoyan's wrist like that?",
+                                 "Niki had a thread on his wrist, red and white, twisted together, all frayed. He said he'd "
+                                 "tied one on his dad that spring, and one on himself, and you weren't allowed to take it "
+                                 "off till you saw a stork. When Kalla Venn opened the sluice, he tied it round the wheel "
+                                 "so it wouldn't get washed away. I saw your lineman's wrist last night, and it's the same "
+                                 "thread."),
+             }),
+        dict(id="rq_stoyan_the_sluice", title="The Sluice", giver="rh_runaway", turn_in="rh_runaway",
+             zone="The Flooded Adit",
+             desc=("Your lineman heard all of it from me, at the foot of the great rod, and he didn't shout or cry. He "
+                   "just asked which way the gallery runs and how deep the water is at the bottom, like a workman asking "
+                   "about a job. He wants to go down to the sluice, and he wants to go now, before the next shift goes "
+                   "on. My legs won't take me back in there, and they've tried, as far as the shaft mouth twice. Take him "
+                   "down the flooded gallery to the wheel at the bottom, and bring him back up, whatever he finds on it."),
+             objectives=[{"type": "fight", "target": "rq_stoyan_the_sluice", "count": 1,
+                          "label": "Go down the flooded gallery to the sluice with Stoyan"}],
+             accept=("The gallery runs down off the Incline, west side, and follows the pipe. He'll find it by the hum "
+                     "before you do."),
+             done=("He came up with two threads on his wrist, and he sat with me on the spoil heap until dark and asked "
+                   "me everything, every song Niki sang, every stupid joke. I told him all of it. Then he said thank you "
+                   "for carrying the last of his son out of there in your head, and I didn't know people could say a "
+                   "thing like that. He's going up to Ansel's terraces at first light. Go with him."),
+             line=("Nobody goes up alone, and nobody goes down alone either. Hold my rope, sladak, and don't let go of "
+                   "it."),
+             topics={}),
+        dict(id="rq_stoyan_the_stork", title="No Storks Here", giver="rh_runaway", turn_in="sb_terrace_keeper",
+             zone="The Stormbelt",
+             desc=("In his country, your lineman told me, you wear the red and white thread until the first stork comes "
+                   "back in the spring, and then you tie it on a tree that's blossoming and make a wish. There are no "
+                   "storks in the Stormbelt, and hardly any trees, and he asked me if I knew of one still flowering. "
+                   "Ansel Drummond has an old pear on the top terrace that his family's kept alive through nine "
+                   "generations of rain, and it's in flower, the only thing up there that is. Go up the terraces with "
+                   "Stoyan and stand with Ansel while he ties the threads. Somebody who loves something stubborn should "
+                   "be there."),
+             objectives=[{"type": "explore", "target": "The Stormbelt", "near_npc": "sb_terrace_keeper", "radius": 6,
+                          "count": 1, "label": "Stand with Stoyan and Ansel under the pear tree"}],
+             accept=("The terraces are past the Glass Fields, high up, where the water comes down in steps. Ansel won't "
+                     "leave them, so you'll find him there."),
+             done=("He tied the two threads on the lowest branch, his and the boy's, side by side, with a knot he said "
+                   "linemen use so nothing ever slips. Then he stood under the blossom in the rain with his hand on the "
+                   "trunk for a long time, and said something in his language, and then he said it again for me in mine. "
+                   "He said, have a good life, Niki, wherever you've gone up to. I've kept that tree alive out of "
+                   "stubbornness for three years. I'll keep it alive now for him."),
+             line=("No stork, but there's a tree, and the tree's in flower. That's more than I expected from this "
+                   "storm."),
+             topics={}),
+    ],
+)

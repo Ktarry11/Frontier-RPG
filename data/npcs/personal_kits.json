@@ -16181,5 +16181,256 @@
         "absorb_refreshes": true
       }
     ]
+  },
+  "karmenu_runemaster": {
+    "name": "Karmenu Borg",
+    "passives": {
+      "_name": "Sea in the Morning, Stone in the Afternoon",
+      "_from": "'Fishing in the morning and walls in the afternoon, thirty years'",
+      "crit_chance_spell": 5,
+      "max_health_pct": 5
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_karmenu_eye_on_the_bow",
+        "name": "Eye on the Bow",
+        "from": "'so the boat can see where it's going and find the way home'",
+        "engine": "live: mark",
+        "effect_type": "debuff",
+        "target_type": "enemy_aoe",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 5,
+        "stat_mods": {},
+        "description": "The painted eye finds them. Marks one enemy row for 5 turns, and the party deals 30% more damage to marked enemies.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 30
+          }
+        ],
+        "is_instant": true,
+        "mark": {
+          "pct": 30
+        }
+      },
+      {
+        "ability_id": "personal_karmenu_dry_stone",
+        "name": "Dry Stone",
+        "from": "'Each stone leans on the ones round it'",
+        "engine": "live: absorb and absorb_refreshes",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 15,
+        "duration": 4,
+        "stat_mods": {},
+        "description": "A wall with no mortar. For 4 turns, shields every ally for 60 damage, and the shield refills each turn.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100,
+            "absorb": 60
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 100,
+            "absorb": 117
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 100,
+            "absorb": 174
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 100,
+            "absorb": 231
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 100,
+            "absorb": 288
+          }
+        ],
+        "is_instant": true,
+        "absorb": 60,
+        "absorb_refreshes": true
+      },
+      {
+        "ability_id": "personal_karmenu_salt_pans",
+        "name": "Salt Pans",
+        "from": "'the sea comes in, the sun takes the water, and the salt stays'",
+        "engine": "live: missing_health_bonus_pct",
+        "effect_type": "spell_damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "A glyph that dries them out. Deals up to 80% more damage the more health the target is missing.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 80
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 226
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 372
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 518
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 664
+          }
+        ],
+        "is_instant": true,
+        "damage_school": "arcane",
+        "missing_health_bonus_pct": 80
+      }
+    ]
+  },
+  "stoyan_warlock": {
+    "name": "Stoyan Kolev",
+    "passives": {
+      "_name": "Twenty-Six Years on the Towers",
+      "_from": "'Twenty-six years I climbed towers for the grid company'",
+      "haste": 6,
+      "max_health_pct": 4
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_stoyan_live_wire",
+        "name": "Live Wire",
+        "from": "'every wire is live until you've earthed it yourself'",
+        "engine": "existing (spell_dot on an enemy row)",
+        "effect_type": "spell_dot",
+        "target_type": "enemy_aoe",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 4,
+        "stat_mods": {},
+        "description": "A crawling charge runs through one enemy row and burns it for 4 turns.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 45
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 149
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 254
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 358
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 462
+          }
+        ],
+        "is_instant": true,
+        "damage_school": "shadow"
+      },
+      {
+        "ability_id": "personal_stoyan_earth_the_line",
+        "name": "Earth the Line",
+        "from": "'You earth it before you touch it, every time'",
+        "engine": "live: dispel and returns_dispelled_damage",
+        "effect_type": "dispel",
+        "target_type": "ally",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Grounds one harmful effect out of an ally and sends the damage it would have done back to its caster.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 0
+          }
+        ],
+        "is_instant": true,
+        "dispel_count": 1,
+        "dispel_type": [
+          "magic",
+          "curse",
+          "poison",
+          "disease"
+        ],
+        "returns_dispelled_damage": true
+      },
+      {
+        "ability_id": "personal_stoyan_martenitsa",
+        "name": "Martenitsa",
+        "from": "'you tie one on the people you love, for health'",
+        "engine": "live: on_low_health",
+        "effect_type": "buff",
+        "target_type": "ally",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 4,
+        "stat_mods": {},
+        "description": "A red and white thread for luck. For 4 turns, the first time the ally drops below 35% health they're healed for 30% of their maximum.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "on_low_health": {
+          "pct": 35,
+          "heal_pct": 30
+        }
+      }
+    ]
   }
 }

@@ -1858,6 +1858,47 @@
     "ziad_felsworn"
    ]
   },
+  "karmenu_runemaster": {
+   "talk": "talker",
+   "humour": "joker",
+   "manner": "gentle",
+   "pace": "steady",
+   "is": [
+    "host",
+    "worker",
+    "pious",
+    "maker",
+    "outdoors"
+   ],
+   "likes": [
+    "funny",
+    "honest",
+    "worker",
+    "host"
+   ],
+   "dislikes": [
+    "posh",
+    "cynic"
+   ],
+   "tags": [
+    "boats",
+    "stone",
+    "faith",
+    "parent"
+   ],
+   "warm_to": [
+    "connor_shaman",
+    "yiannis_paladin",
+    "luka_stormbringer",
+    "bashir_witchhunter"
+   ],
+   "wary_of": [
+    "silas_rogue"
+   ],
+   "spar": [
+    "tobias_paladin"
+   ]
+  },
   "kesten_the_catalogued": {
    "talk": "middle",
    "humour": "earnest",
@@ -3546,6 +3587,46 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "stoyan_warlock": {
+   "talk": "middle",
+   "humour": "dry",
+   "manner": "blunt",
+   "pace": "careful",
+   "is": [
+    "worker",
+    "outdoors",
+    "honest",
+    "patient"
+   ],
+   "likes": [
+    "careful",
+    "honest",
+    "funny",
+    "worker"
+   ],
+   "dislikes": [
+    "reckless",
+    "showoff"
+   ],
+   "tags": [
+    "machines",
+    "parent",
+    "sky"
+   ],
+   "warm_to": [
+    "einar_tinker",
+    "ileana_necromancer",
+    "doina_starcaller",
+    "tarek_templar"
+   ],
+   "wary_of": [
+    "emiliano_pyromancer"
+   ],
+   "spar": [
+    "luka_stormbringer",
+    "diego_tinker"
+   ]
   },
   "taras_witchhunter": {
    "talk": "middle",
@@ -7501,6 +7582,61 @@
    "common_desert": "Fifteen years in the empty desert east of Amman, weeks at a time alone. People who know the desert know it's never empty.",
    "common_arabic": "You speak Arabic. Good, it's easier to be precise in your own language."
   },
+  "karmenu_runemaster": {
+   "meet": "Karmenu Borg, from Gozo, fisherman and waller, and the best pastizzi maker on this whole island, because I'm the only one.",
+   "meet_neighbour": "You walked past my wall yesterday and didn't put a single stone on it. I forgive you, but the wall remembers.",
+   "ask_home": "Is there sea where you come from, qalbi, or only land? Describe it for me, the colour of it.",
+   "ask_work": "Show me your hands, qalbi, and I'll guess your trade before you tell me. Go on, what was it?",
+   "answer_home": "Gozo, the small island beside Malta, with terraced fields, a citadel on the hill and the sea all round it, so blue it hurts.",
+   "answer_work": "Fisherman in the mornings on my luzzu, and in the afternoons I built rubble walls for the farmers, the old way, with no mortar.",
+   "chat_food": "Gozitan ftira from the wood oven, potatoes and capers and a little anchovy, and a gbejna cheese on the side. Marija's mother made the best on the island.",
+   "chat_sleep": "In bed by nine and up at four for the boat, like a good fisherman. Up here the storm decides, and the storm is a bad fisherman.",
+   "chat_missing": "The festa of Santa Marija in August, the whole village out in the square, the band playing, and the petards going off until the dogs hide under the beds.",
+   "chat_here": "On the Marija at dawn, nets half in, and the sea went white as milk. Then the boat came apart on top of this wall, and I was in the water calling for my wife.",
+   "tease_quiet": "So quiet, {name}! Back home we'd think you were a priest or a policeman.",
+   "tease_talker": "Mela, {name}, you've out-talked me, and my wife says nobody's done that since the bishop.",
+   "tease_careful": "You test every stone before you stand on it, {name}. Good, there's a waller hiding in you.",
+   "tease_bold": "Straight out into the weather, {name}, like a tourist in a rented boat. The sea loves those, for lunch.",
+   "tease_any": "{name}, with those soft hands, the farmers on Gozo would give you a broom and point at the church steps.",
+   "tease_back": "Ha, {name}, good one! I'll tell that to Marija, and she'll laugh at me for a week.",
+   "take_it_kindly": "My nanna said the same thing to me, {name}, and she hit me with a spoon after, so you're being kind.",
+   "bristle": "Watch your mouth about my wife, {name}. You've never met her, and that's your loss, not mine.",
+   "needle_quiet": "Say something, qalbi, please. A quiet crew on a boat means somebody's about to be sick.",
+   "needle_talker": "Mela, let somebody else steer the conversation for one minute. Even I need to breathe.",
+   "needle_careful": "Every rope's been checked, qalbi, and the sea won't wait for you to check them twice more.",
+   "needle_bold": "Slow down, please. The sea rewards a patient man and drowns the other kind.",
+   "needle_any": "Enough with that, please. It's getting into me like salt into a cut.",
+   "bite_back": "All day I hold the wall together while the rest of you run about. That's work too, and nobody says grazzi.",
+   "hurt": "Ajma, that hit the hull below the waterline. I'm going to sit with my stones for a while.",
+   "laugh_off": "Every Christmas for twenty years my brothers-in-law have roasted me harder than the turkey, and I still eat their food.",
+   "apologise": "I spoke like a squall, and I'm sorry for it. The salt gets into my temper sometimes.",
+   "double_down": "Le, I meant it, every word. Somebody has to say it before the boat goes over.",
+   "confide": "{name}, Marija was standing on the rocks at the salt pans right on the edge of the sea that morning. I say she's safe at home because I'm afraid of what else is true.",
+   "listen": "Sit on the wall, {name}, the stones are warm. Tell me, and I'll keep my big mouth shut for once.",
+   "look_out": "Watch out, {name}, it's coming at you!",
+   "accept": "Grazzi, {name}, from my whole heart.",
+   "deflect": "Ajma, this is nothing, {name}, a moray bit me worse in ninety-six. Go and help somebody who's actually bleeding.",
+   "check_in": "You've gone quiet since that fight, {name}, like a boat that's taking on water. What's sitting on you?",
+   "blame": "Somebody went out past the wall before the weather turned, and we all got wet for it.",
+   "thank": "Madonna, I never saw that coming, and you dragged me clear of it. I'll light a candle for you in every church I find, for life.",
+   "brush_off": "Any fisherman does the same for another, and so would you. There's no grazzi in the water.",
+   "worry": "Easy, {name}, like a boat on a mooring, easy. I've got you, the sea's calm, and you're not going anywhere.",
+   "handed_down": "You found this before I did, qalbi, so back it goes into your bag, and that's only fair.",
+   "hand_fine": "Keep it, qalbi. The sea always brings something better in on the next tide.",
+   "hand_sulk": "Mela, the waller gets the empty net again, and that's fishing for you.",
+   "turn_friendly": "A long day goes quicker with you in the boat, {name}. Come and lift stones with me on the Breakwater sometime.",
+   "turn_friends": "On Gozo, {name}, once you've built a wall with a man, he's family, and we've built a hundred.",
+   "turn_grating": "Like two cats in one fishing basket, us, and still I keep the wall up for you.",
+   "turn_rivals": "If the boat goes over, it's my hand on your collar, because that's the sea's law. Don't ask me to smile while I do it.",
+   "make_up": "This is stupid, {name}, and my back's too old to carry it round. Give me your hand, and we'll eat together tonight.",
+   "defend": "Basta, off {name}'s back. They carried half the crew today, and I watched them do it.",
+   "friend_left": "The crew's lopsided without {name}. Every time I look round for them I find the empty side of the boat.",
+   "friend_back": "Sahha, {name}, back in harbour at last! Come here, so I can see you're all in one piece.",
+   "common_boats": "When the ground rolls, your knees go soft like a sailor's. What did you sail, back home?",
+   "common_stone": "You pick up a stone like you're looking for its face. Did you build walls back home?",
+   "common_faith": "I saw you bow your head before we went in. Which saint looks after you?",
+   "common_parent": "You've got the look of somebody whose children are somewhere else. How many, and how old?"
+  },
   "kesten_the_catalogued": {
    "meet": "My name's Kesten. For a while I only had a number, and I picked this name myself afterwards, so I'd like you to use it.",
    "meet_neighbour": "We're both at Kael's Bastion, I think. I'm Kesten, in the storeroom off Gallery Three. I've seen you read the notice board.",
@@ -10619,6 +10755,60 @@
    "common_names": "You keep names too, I've noticed, on lists and in your head. People who do that know a name is the last thing anybody owns.",
    "common_greek": "Ela, someone who speaks Greek! Sit down, and tell me where your family's from.",
    "common_parent": "I've a son, Nikos, an architect in Athens. I still argue with him about buildings in my head."
+  },
+  "stoyan_warlock": {
+   "meet": "Stoyan Kolev, from Plovdiv, a lineman. Twenty-six years up the towers, one lightning strike, and I'm still better looking than the tower.",
+   "meet_neighbour": "You walked under Elin's great rod during a storm last week. Don't do that, please, I'd have had to scrape you off the cobbles.",
+   "ask_home": "So, what's your town like? Was there anything there worth climbing?",
+   "ask_work": "Hands or a desk, back then, which was it? Tell me about the job.",
+   "answer_home": "Plovdiv, in the south of Bulgaria, a city on seven hills with a Roman theatre in the middle of it where they still put on operas.",
+   "answer_work": "Lineman for the grid, twenty-six years. You climb the towers, you fix what the weather broke, and you don't die, in that order.",
+   "chat_food": "Banitsa, warm, the way Plamen makes it at his bakery in Kapana, with white cheese and too much butter, and a cup of ayran on the side.",
+   "chat_sleep": "Like a stone, after a day up a tower. Here the storm keeps going all night and I wake up counting the seconds between the flash and the bang.",
+   "chat_missing": "The first of March, everybody in the city with red and white threads on their wrists, and the old women at the market tying them on strangers for luck.",
+   "chat_here": "Forty metres up, clipped on, changing an insulator. The sky went white, and when it came back I was hanging off a Kharad rod in this storm, and Ghorvald had to climb up and get me.",
+   "tease_quiet": "Not much talk out of you, {name}. That's fine, the quiet ones are usually the dangerous ones.",
+   "tease_talker": "{name}, all that talk would drain a battery flat. Take a breath, sladak.",
+   "tease_careful": "Twice over, every buckle, {name}. Good, I'd let you hold my rope.",
+   "tease_bold": "Straight at it with no gloves on, {name}. Lightning loves people like you, it told me so.",
+   "tease_any": "{name}, I'd keep you on the ground crew, carrying tea. Pretty, but not near the wires.",
+   "tease_back": "Ha, bravo, {name}, straight through my insulation. I'll be smiling about it all night.",
+   "take_it_kindly": "Plamen said that to me too once, {name}, and he was right, though I made him wait a week to hear it.",
+   "bristle": "Not my son, {name}. You don't get to say his name.",
+   "needle_quiet": "Say something, please. Silence on a crew means somebody's scared and won't admit it.",
+   "needle_talker": "Give the air a rest for a minute. Some of us are listening for the hum.",
+   "needle_careful": "It's earthed, it's checked, and it's checked again. Now we climb, or we go home.",
+   "needle_bold": "Slow down, please. Every lineman who hurried has a picture on the wall at the depot.",
+   "needle_any": "Please stop that. It's crawling under my skin like a bad current.",
+   "bite_back": "Somebody has to watch the whole field while you all charge in, and it's me. That's work too, and nobody notices it.",
+   "hurt": "That one went through me. I'm going to go and check a rod for a while.",
+   "laugh_off": "The boys at the depot called me worse every morning for twenty-six years, and I still bought them coffee.",
+   "apologise": "I spoke like a short circuit, and I'm sorry. I get sharp when I'm tired.",
+   "double_down": "Ne, I meant it. That was a live wire, and somebody had to shout before it bit.",
+   "confide": "{name}, my son came through somewhere on the ground the morning I came through up a rod. I've asked about him on every skiff landing, and I've never once asked at the Press Yards, because I'm afraid of the answer.",
+   "listen": "Sit down here out of the rain, {name}. Talk, and I'll listen the way I listen to a line before I touch it.",
+   "look_out": "Get clear, {name}, it's on your back!",
+   "accept": "Mersi, {name}, really, mersi.",
+   "deflect": "This is nothing, {name}, lightning did worse to me in 2009. Go and help whoever's really hurt.",
+   "check_in": "You've been quiet since that fight, {name}, the way a line goes quiet before it trips. Tell me what's sitting on you.",
+   "blame": "The line wasn't dead and somebody grabbed it anyway, and the whole crew paid for it.",
+   "thank": "Bozhe, I never saw that coming, and you got me off it. I owe you a rope on the ground for the rest of my life.",
+   "brush_off": "On the lines, you don't leave a man hanging. That's all it was.",
+   "worry": "Breathe first, {name}, then we'll see about moving. I've got you, it's quiet, and you're staying right here with me.",
+   "handed_down": "You found this before I did, sladak, so take it back, please.",
+   "hand_fine": "Keep it, sladak. Something better always comes down the line.",
+   "hand_sulk": "Fine, the man holding the ropes goes without again. That's the job.",
+   "turn_friendly": "You're good on a crew, {name}. Come and help me earth the rods sometime, I'll teach you.",
+   "turn_friends": "Where I'm from, {name}, a man who's held your rope is a brother, and you've held mine a hundred times.",
+   "turn_grating": "We spark off each other like two bare wires, and still I hold your rope.",
+   "turn_rivals": "If you fall I'll still catch the rope, because that's the rule up a tower. Don't expect a smile with it.",
+   "make_up": "This is foolish, {name}, and I'm too old to carry it. Give me your hand, and it's earthed.",
+   "defend": "Ease off {name}, please. They carried the whole crew today and didn't say a word about it.",
+   "friend_left": "The crew's a man short without {name}. Every time I check the ropes, theirs is hanging slack.",
+   "friend_back": "Bravo, {name}, back down off the tower at last. Come here and give me a hug, I've earned it.",
+   "common_machines": "You look at a machine like it's going to tell you its secrets. What did you fix, back then?",
+   "common_parent": "You've got that look of somebody who left a child somewhere. Tell me about them, if you want to.",
+   "common_sky": "You watch the sky like it owes you money. Weather work, was it, or just a habit?"
   },
   "taras_witchhunter": {
    "meet": "I'm Taras, and this is Kashtan. Stay on the path, please, and don't touch anything that glows.",

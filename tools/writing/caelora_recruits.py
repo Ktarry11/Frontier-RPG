@@ -20,6 +20,12 @@ TRAITS = {
                           "perfectly. She counts heads in every room, and the care under the sarcasm runs very deep.",
     "tibor_reaper": "Grave, courteous and patient, a miner of the old school who leaves bread for the mine spirit and won't "
                     "let anybody whistle underground. His humour is so dry you could miss it.",
+    "karmenu_runemaster": "Big, warm and loud, a Gozo fisherman who tells every fish story twice, once bigger and once "
+                          "true. He crosses himself before he does anything brave, and he can't walk past a fallen "
+                          "stone without setting it somewhere better.",
+    "stoyan_warlock": "Level, dry and unhurried, a lineman who treats every wire as live and every handsome man as worth "
+                      "a smile. He's been hit by lightning once and doesn't intend to let it happen twice, and his "
+                      "warmth runs deeper than his jokes.",
 }
 
 BATCH = {
@@ -169,5 +175,80 @@ BATCH = {
         "look": "Slovak man, 51, lean and wiry-strong, iron-grey short hair, a short grey beard, deep lines round blue "
                 "eyes. Reaper mail in dark iron with a ragged grey mantle, a great two-handed mace with a cold blue "
                 "glow, a brass carbide miner's lamp at his belt.",
+    },
+    "karmenu_runemaster": {
+        "greeting": "Mela, welcome to the Breakwater! Mind the wet stones, and if you're going to stand there, you can "
+                    "hand me that big flat one.",
+        "backstory": "Karmenu Borg fished out of Marsalforn on Gozo, the small island beside Malta, on a painted wooden "
+                     "luzzu called the Marija, and in the afternoons he built rubble walls for the farmers with no "
+                     "mortar, the old way. He was in the channel pulling the lampuki nets at first light the morning "
+                     "the sea went white, and his wife Marija was on the rocks at her family's salt pans at Xwejni, "
+                     "right at the edge of the water. His boat came through in pieces on top of the Stormbelt's old sea "
+                     "wall, and he came through in the water beside it. Now he's rebuilding the Breakwater stone by "
+                     "stone for Stormwarden Hale Brennick, and painting eyes on Rodhaven's skiffs so they'll find their "
+                     "way home.",
+        "before": "His father fished and his grandfather fished, and at fourteen an old farmer above Xlendi taught him "
+                  "to find the face of a stone, so he had two trades before he had a beard. He met Marija on the salt "
+                  "pans when he was nineteen, and she proposed to him there, with salt in her hair, and said she'd push "
+                  "him into the sea if he refused.\n\n"
+                  "They have two grown boys who live in Malta proper and can't fish to save their lives. He goes to the "
+                  "early mass most mornings and swears at his outboard after it, and he sees no contradiction.",
+        "adjustment": "The first week he slept under the deck boards of what was left of the Marija, on top of the wall, "
+                      "with the storm going over, and prayed the rosary until he ran out of beads to count. Hale "
+                      "Brennick found him on the eighth morning setting the first fallen stone back where it belonged, "
+                      "and handed him the second.\n\n"
+                      "The glyphs came the way stone does, by handling it. He cut the first one into a rock by accident, "
+                      "the eye from his boat's bow, and it opened and looked at him, and he crossed himself and cut "
+                      "another.",
+        "now": "He's put a hundred metres of the Breakwater back up without a spoonful of mortar, and Hale says it's "
+               "taken more seas than the old wall ever did. He feeds anyone who helps him lift, and he's painted an eye "
+               "on every skiff in Doran Pike's yard.\n\n"
+               "He carries a wooden boat eye the size of his palm, painted blue and red and yellow, cut from the bow of "
+               "the Marija the day he found her in pieces.",
+        "forward": "He wants Marija. He tells everybody she's safe at home on Gozo, because if he says out loud that "
+                   "she was standing on the rocks with the sea right there, he'll have to think about it.\n\n"
+                   "Failing that, he wants the Breakwater finished before the winter seas, so whatever comes in on the "
+                   "storm has somewhere safe to land.",
+        "look": "Maltese man from Gozo, 44, broad and sun-dark, a big warm grin, thick black curly hair going grey at "
+                "the temples, a short black beard with grey in it. Runemaster robes in deep sea blue trimmed with "
+                "gold, glyphs worked into the cloth like waves, a wooden boat eye hanging at his belt.",
+    },
+    "stoyan_warlock": {
+        "greeting": "Stop, please, that rod's not earthed. There, now it is, and now you can lean on it, and I'm Stoyan.",
+        "backstory": "Stoyan Kolev climbed high-voltage towers for the grid company on the Thracian plain outside "
+                     "Plovdiv for twenty-six years, and in 2009 he was struck by lightning on a tower in the Rhodopes "
+                     "and went back up a month later. That morning he was forty metres up a 110 kilovolt tower changing "
+                     "insulators, and his son Nikolai was on the ground crew under him, feeding the rope and singing "
+                     "along to the radio. The sky went white, and Stoyan came through clipped to the top of a Kharad "
+                     "lightning rod in the middle of the Stormbelt. The ground crew didn't come through with him. Now he "
+                     "keeps Rodhaven's rods earthed for Rodmaster Elin Harrowgate, and asks for Nikolai at every skiff "
+                     "landing he can reach.",
+        "before": "He married Vesela at twenty-two because everybody in his street did, and they had Nikolai, and at "
+                  "thirty he told her the truth, and she said she'd known for years and was relieved somebody had "
+                  "finally said it. They stayed friends, and they raised Nikolai between two flats in the same "
+                  "street.\n\n"
+                  "He met Plamen, a pastry chef, when Plamen dropped a tray of banitsa on his boots outside a bakery "
+                  "in Kapana. They'd been together twelve years. Plamen didn't come through, and Stoyan talks about "
+                  "him the way you'd talk about a man you'll see again on Sunday.",
+        "adjustment": "He hung off the top of that rod for six hours in the storm before Rodkeeper Ghorvald climbed up "
+                      "and unclipped him, and the first thing he did on the ground was ask the giant how the rod was "
+                      "earthed. Elin Harrowgate took him in because nobody else in Rodhaven had ever asked her that "
+                      "question.\n\n"
+                      "The craft came to him through the rods. He put his hand on the great rod during a strike, "
+                      "earthed, the way he'd been taught, and something old and patient came down the metal into his "
+                      "palm and stayed, and it has a slow hungry feel to it that he doesn't much like.",
+        "now": "He's checked every rod in Rodhaven, roof by roof, and rewired the ones the Kharad's old cables had "
+               "rotted out of. He asks after Nikolai on every skiff and every landing, and he has never once walked "
+               "toward the Press Yards.\n\n"
+               "On his wrist he wears a martenitsa, a frayed red and white thread that Nikolai tied on him on the "
+               "first of March, for health, to be worn until he saw a stork.",
+        "forward": "He wants his son. Something came through from the ground under his tower that morning, he's sure "
+                   "of it, and Nikolai was standing on that ground.\n\n"
+                   "Failing that, he wants to see a stork, so he can take the thread off and tie it on a blossoming "
+                   "tree the way you're supposed to, and he knows there are no storks here.",
+        "look": "Bulgarian man, 49, lean and hard from climbing, a strong lined face, grey-shot dark hair cut short, a "
+                "short dark beard going grey, steady grey eyes. A red branching fern-shaped lightning scar up the side "
+                "of his neck. Warlock robes in deep purple and sickly green, a hood thrown back, a frayed red and white "
+                "thread on his left wrist.",
     },
 }

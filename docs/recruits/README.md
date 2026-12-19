@@ -328,3 +328,5 @@ fourth).
 | 139 | Doina Rusu | Starcaller 27 | The Tilting Fields (her vines on the Millwater Isles) | `doina_rusu.md` | Sad | Caelora route: every wave, group lines and her quest (18 Dec 2026) |
 | 140 | Urska Kranjc | Chronomancer 28 | Lanternhang (by Tamsin Wick, lighting lanterns) | `urska_kranjc.md` | Still unknown | Caelora route: every wave, group lines and her quest (18 Dec 2026) |
 | 141 | Tibor Hudak | Reaper 30 | The Rootdark (the mouth of the Warrens) | `tibor_hudak.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 142 | Karmenu Borg | Runemaster 31 | The Stormbelt (the Breakwater, by Hale Brennick) | `karmenu_borg.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 143 | Stoyan Kolev | Warlock 32 | Rodhaven (the East Bank, keeping the rods earthed) | `stoyan_kolev.md` | Sad | Caelora route: every wave, group lines, his quest, and he joins the five's scenes behind the barrel lock (18 Dec 2026) |

@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Rodhaven",
+  "dials": {
+   "warmth": 1.2,
+   "nerve": 1.5,
+   "pride": 1.0,
+   "restless": 0.7
+  },
+  "likes": [
+   "dungeon",
+   "town"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Don't touch that rod, please, it isn't earthed yet. Stoyan Kolev, lineman, and that's your first and last safety talk.",
+   "acquaintance": "Plovdiv, in Bulgaria, a city on seven hills that's older than Rome. Twenty-six years I climbed towers for the grid company on the plain outside it.",
+   "companion": "That morning I was forty metres up a 110 kilovolt tower changing insulators, clipped on, and the sky went white. When it cleared I was clipped to the top of a Kharad rod in the middle of this storm, and the ground crew wasn't under me any more.",
+   "friend": "My son Nikolai was on the ground crew. Twenty-four, my apprentice, singing in the truck all the way out of Plovdiv. I came through up a rod, and he came through somewhere on the ground, and I've looked at every face off every skiff since.",
+   "sworn": "Linemen have one rule older than all the others. Nobody goes up alone, ever, and somebody on the ground always has your rope. Mine's in your hands now, sladak."
+  },
+  "moments": [
+   {
+    "id": "the_thread",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting under the great rod with his sleeve pushed up, rubbing a frayed red and white thread on his wrist between his finger and thumb.",
+    "options": [
+     {
+      "text": "What's the thread?",
+      "trust": 12,
+      "reply": "It's a martenitsa. On the first of March you tie one on the people you love, for health, and you wear it until you see a stork. Nikolai tied this one on me, and I never saw a stork."
+     },
+     {
+      "text": "It's falling apart.",
+      "trust": 0,
+      "reply": "Then it falls apart on my wrist, where he put it. I'm not taking it off for anybody."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's flat on his back in the mud, laughing very quietly at the sky.",
+    "line": "Second time in my life I've been knocked flat and got up again. The sky owes me a drink.",
+    "options": [
+     {
+      "text": "What was the first time?",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Lightning, in 2009, on a tower in the Rhodopes. It wrote its name on my neck, look, and I was back up a tower in a month. Hayde, up, all of you."
+     },
+     {
+      "text": "Stop laughing and get up.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "If you don't laugh after that, you cry, and I'm too old and too handsome to cry in a puddle."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same ground, same fights, same puddles. A lineman gets restless if nothing's humming.",
+   "leaving_good": "Good work, team, and everyone's still in one piece. I'm going back to check Elin's rods.",
+   "leaving_bored": "Walking circles isn't work, it's exercise. Come and find me in Rodhaven when there's a job.",
+   "after_wipe": "Nobody touch anything yet. Breathe, check yourselves, then check each other.",
+   "wipe_warning": "That's twice we've gone down. On the lines, after the second fault, you shut it off and find out why.",
+   "wipe_leave": "Ne, that's enough, I'm going back to Rodhaven. You don't put your hand on the same live wire three times.",
+   "zone_warning": "This place hums too loud for us yet. Back off before it notices.",
+   "zone_leave": "I'm going back to Rodhaven, where the rods are earthed and the beer's warm. Are you coming with me?",
+   "gear_refuse": "Mersi, but no. This robe's been rained on so much it's practically part of me now.",
+   "gear_taken": "Take it, take it. I've worked up a tower in January in less.",
+   "gear_short": "This is as thin as a bad insulator. Find me something heavier, I'm not twenty any more.",
+   "gear_upgrade": "Bravo, look at that! Good work, and somebody's hands knew what they were doing.",
+   "back": "There you are. I kept a rope on the ground for you the whole time, and now I can coil it.",
+   "send_word": "Stoyan has sent word from Rodhaven. Every rod on the East Bank is earthed, and he's ready to go.",
+   "walkout_talk": "I walked off the job, and a lineman never leaves the crew on the ground. Sit down, and I'll tell you why.",
+   "neglect": "I've waited so long I re-earthed every rod in Rodhaven twice. Elin's started calling me her husband.",
+   "asked_to_stay": "One more day, then. After that Elin needs her rods checked before the big storm.",
+   "on_break": "Stoyan is checking the rods on Rodhaven's East Bank with Rodmaster Elin Harrowgate. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came on Doran's skiff, soaked through, and I dried it on the stove to read it. I'll be in {town} in a few days.",
+   "mail_later": "Not this week, the storm's building and Elin needs every pair of hands on the rods. Ask me again soon.",
+   "mail_see_me": "That's something you say to a man's face, not on wet paper. Come to Rodhaven and say it there.",
+   "quest_abandoned": "We walk away from it half finished? On the lines, half finished is how somebody gets killed."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Hayde, somewhere dry first, then something hot, and then I'll look at their wiring.",
+    "kind": "open"
+   },
+   {
+    "text": "They won't have any wiring, but I'll look anyway, it's a habit.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Line's dead, job's done, and every one of you came down off the tower. Bravo.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Earthed it. That's the last time it hums.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Back, back, everybody off the line, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Feel that on your teeth? Something here is carrying a charge.",
+    "kind": "open"
+   }
+  ]
+ }
+}
