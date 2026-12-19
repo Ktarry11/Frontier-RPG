@@ -483,6 +483,9 @@ def main():
                     continue
                 if not t.is_walkable(nx, ny) or t.interaction_layer[ny][nx]:
                     continue
+                ground = str(t.base_layer[ny][nx]).lower()
+                if any(w in ground for w in ("water", "sea", "river", "lake", "lava", "ice_hole")):
+                    continue                     # shallows can be walked, but nobody keeps a shop in them
                 if max([cover(l, nx, ny) for l in lms] or [0.0]) > 0.15:
                     continue
                 if any(abs(nx - ox) <= 1 and abs(ny - oy) <= 1 for (ox, oy) in npcs):
