@@ -49,6 +49,8 @@ DRAIN_PER_FRAME = 250
 #: chat lines a player may send in CHAT_WINDOW seconds; the hub drops the rest, so nobody can flood everyone's game
 CHAT_BURST = 6
 CHAT_WINDOW = 5.0
+#: map pings a player may send in CHAT_WINDOW seconds (coop/pings.py)
+PING_BURST = 4
 
 
 _FLUSH_THEN_CLOSE = object()
@@ -504,10 +506,10 @@ class Session:
         if t == "leave":
             self._drop(tag, "left")
             return
-        if t == "chat":
-            said = self._said.setdefault(pid, [])
+        if t in ("chat", "ping"):
+            said = self._said.setdefault((pid, t), [])
             said[:] = [w for w in said if time.monotonic() - w < CHAT_WINDOW]
-            if len(said) >= CHAT_BURST:
+            if len(said) >= (CHAT_BURST if t == "chat" else PING_BURST):
                 return                       # flooding: dropped here, so nobody else's game ever sees it
             said.append(time.monotonic())
         if t in ("look", "pos", "chat"):

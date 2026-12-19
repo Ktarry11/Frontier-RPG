@@ -2490,6 +2490,9 @@ class OverworldScreen(BaseScreen):
             from ui import coop_overlay
             coop_overlay.draw_peers(screen, self.renderer, self.tilemap_renderer, self.camera, self.viewport_rect,
                                     zone.name)
+            from ui import coop_maps
+            coop_maps.draw_ground(screen, self.renderer, self.camera, self.viewport_rect,
+                                  self.tilemap_renderer.tile_size, zone.name)
             self._coop_chat().draw(screen, self.renderer, self.viewport_rect)
         except Exception as exc:                                # noqa: BLE001 - co-op never takes the map down
             print(f"co-op overlay: {exc}")
