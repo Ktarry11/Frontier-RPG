@@ -2341,12 +2341,20 @@ class OverworldScreen(BaseScreen):
                 from ui.coop_trade import TradeWindow
                 self._coop_trade_win = TradeWindow()
             return self._coop_trade_win.handle_event(event, ex, self.state_manager.player)
+        insp = self.__dict__.get("_coop_inspect")
+        if insp is not None:
+            if insp.handle_event(event) == "close":
+                self._coop_inspect = None
+            return True
         menu = self.__dict__.get("_coop_menu")
         if menu is not None:
             said = menu.handle_event(event, ex)
             if said is not None:
                 self._coop_menu = None
-                if said != "close":
+                if isinstance(said, tuple) and said[0] == "inspect":
+                    from ui.coop_inspect import InspectWindow
+                    self._coop_inspect = InspectWindow(said[1], self.state_manager)
+                elif said != "close":
                     self._notify(said, color=(230, 200, 140), duration=4.0)
                 return True
         if ex.asked:
@@ -2389,6 +2397,13 @@ class OverworldScreen(BaseScreen):
                                         ex, self.state_manager.player, self.state_manager.get_party())
         else:
             self._coop_trade_win = None
+        insp = self.__dict__.get("_coop_inspect")
+        if insp is not None:
+            if insp.peer_name.lower() not in {p.name.lower() for p in get_session().peers.values()} \
+                    and insp._card() is None:
+                self._coop_inspect = None                 # they left before answering
+            else:
+                insp.render(screen, self.renderer, getattr(self.state_manager, "icon_ui_helper", None))
         self._coop_chat().draw_overlays(screen, self.renderer)
 
     def _coop_chat(self):
