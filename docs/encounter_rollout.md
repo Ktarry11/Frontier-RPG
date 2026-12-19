@@ -32,7 +32,7 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   land on the party.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
-- No separation found yet: First Mate Oskar Vane and Chirurgeon Maeve Ostrowski on heroic since the scheduler queue, Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
+- No separation found yet: the Mason Who Stayed (heroic only), First Mate Oskar Vane and Chirurgeon Maeve Ostrowski on heroic since the scheduler queue, Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
   Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike), Warden-Captain
   Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile, Plagueweaver Vex, Zul'keth, the First Trial; Sarth and
   Morrow a little soft.
@@ -2198,6 +2198,43 @@ never run on normal. Heroic is where the queue bit: more twists fire now, so car
 Left as they are, holding at 10/16 careful: Silas Blackwake, Skul, Hoardkeeper Rimescale, Cutter-General Vantren.
 Added to the open list: First Mate Oskar Vane (8 / 10, no real separation now) and Chirurgeon Maeve Ostrowski (6 / 7).
 The Whisperer is still inverted (normal 13 / 9, heroic 12 / 6), the damage-only curse finding already on the list.
+
+### Audited: the eighteen old heroic-only bosses, 18 Dec 2026
+
+- **Answers**: each checked against its own dungeon's answers, heroic twists included. Nine repeated one and took an
+  answer the dungeon doesn't use: Grokk's Vents Roar a doom (Oggleflint's heroic roar is the soak), the Dreamed
+  Serpent a healing absorb and a tank stack (Wailing Caverns already had two interrupts and two races), the Deep
+  Mandible's guardians a healing absorb (the Broodspiral's rule and the Broodguard are the adds), Hettie Crane a thorned
+  wall and a removal (Ardessa Rake has the disease and the race), Mor'vash a thorned shield and a doom (Jaedenar had
+  three add fights), Smokewing's breath a removal (two rows in the Ordu), Vosk a taunt and a doom (Jandice's adds,
+  Marduk's interrupt), the First Trial a healing absorb (the plague is the rule), Ambrose Vell's writ a doom (Mollis and
+  the Vault-Thing interrupt). The two summons nobody answers any more (Silithid Guardians, Shadow Council Acolytes) left
+  their kits and tools/build_old_heroic_bosses.py; lore rewritten in the tool and the Atlas.
+- **Heroic tuning**: most were soft (careless won 12 to 16 of 16); Hettie and Smokewing were too hard. Damage factors
+  moved, and Grokk's and Ambrose's dooms got heavier with a mistake stack.
+- **On the open list**: Grokk, the Dreamed Serpent, the First Trial and Smokewing separate by about four wins only;
+  the Mason Who Stayed doesn't separate (a burst and a race, both things careless parties do).
+
+| Boss (heroic, 16 fights) | Careless / smart before | After |
+|---|---|---|
+| Grokk the Pit-Drummer | 16 / 16 | 9 / 13 |
+| The Dreamed Serpent | 13 / 16 | 8 / 12 |
+| Ashenmaw, Mother of the Pack | 14 / 16 | 8 / 13 |
+| The Deep Mandible | 13 / 14 | 6 / 10 |
+| Tidecaller Nessara | 4 / 13 | 4 / 13 |
+| The Ridge Thorn | 9 / 16 | 3 / 14 |
+| The First Trial | 12 / 15 | 6 / 9 |
+| Ambrose Vell, the Writ-Forger | 14 / 15 | 5 / 14 |
+| Pyre-Abbess Margarethe Strand | 0 / 15 | 0 / 15 |
+| The Appendix | 1 / 12 | 1 / 12 |
+| Custodian Tabulus | 7 / 15 | 4 / 13 |
+| Bilge-Mother Hettie Crane | 0 / 2 | 1 / 10 |
+| The Mason Who Stayed | 9 / 8 | 9 / 8 |
+| Mor'vash the Gatekeeper | 8 / 16 | 2 / 16 |
+| The Firstborn Ember | 0 / 15 | 0 / 15 |
+| Smokewing, Keeper of the Bargain | 1 / 2 | 6 / 10 |
+| Lecturer Morlaine Vosk | 16 / 16 | 6 / 10 |
+| Bellringer Aldous | 9 / 15 | 3 / 10 |
 
 ### Audited: The Tide-Spire (sea, heroic only), 18 Dec 2026
 

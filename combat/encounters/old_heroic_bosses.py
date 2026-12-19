@@ -6,26 +6,28 @@ stronger + new mechanics".
 
 On heroic every older boss already carries one trick from combat/boss_tricks.py (a wind-up to interrupt, a crush to
 brace for, an affliction to dispel), so these lean on the other answers: taunting adds off the healer, killing adds,
-bursting someone free, holding burst or spells, sharing a soak, racing. Two each, mixed across the set. They only
+bursting someone free, holding burst or spells, sharing a soak, racing. Two each, mixed across the set.
+18 Dec 2026 audit: nine of them repeated an answer their own dungeon already asks for (counting its heroic twists), so
+those took one the dungeon doesn't use: dooms, healing absorbs, tank stacks and thorned walls. They only
 fight on heroic, so the normal halves of their numbers are placeholders no fight reads.
 
-  Grokk the Pit-Drummer (Ragefire Chasm)         Drum Up the Deep (kill the troggs), The Vents Roar (shared soak)
-  The Dreamed Serpent (Wailing Caverns)          Drowning Dream (interrupt), The Dream Deepens (a race)
+  Grokk the Pit-Drummer (Ragefire Chasm)         Drum Up the Deep (kill the troggs), The Vents Roar (a doom)
+  The Dreamed Serpent (Wailing Caverns)          Drowning Dream (heal the absorb), Coils of the Dream (shield the tank)
   Ashenmaw, Mother of the Pack (Shadowfang)      Feed the Pups (taunt), Dragged to the Den (burst)
-  The Deep Mandible (the Broodspiral)            Mandible Sweep (brace a row), Carapace Wall (kill the guards)
+  The Deep Mandible (the Broodspiral)            Mandible Sweep (brace a row), Buried in the Spoil (absorb)
   Tidecaller Nessara (Blackfathom Deeps)         Drowning Curse (curse removal), Tidal Mirror (hold spells)
   The Ridge Thorn (Razorfen Kraul)               Thorn Thicket (hold burst), Barbed (a tank stack, poison)
-  The First Trial (the Plague Depths)            Weeping Plague (disease), Feed the Vats (kill the zombies)
-  Ambrose Vell, the Writ-Forger (Stromgarde)     Seal the Writ (interrupt), Written Out (burst)
+  The First Trial (the Plague Depths)            Held for Observation (absorb), Feed the Vats (kill zombies)
+  Ambrose Vell, the Writ-Forger (Stromgarde)     Seal the Writ (a doom), Written Out (burst)
   Pyre-Abbess Margarethe Strand (the Cathedral)  Light the Pyre (interrupt), Zealots, Seize Them (taunt)
   The Appendix (the Deep Bloom)                  Further Reading (kill the scribes), Marginal Note (hold spells)
   Custodian Tabulus (Uldaman)                    Catalogued in Stone (a stack, magic), The Weight of the Ledger (shared soak)
-  Bilge-Mother Hettie Crane (the Lashings)       Bilge Rot (disease), Taking On Water (a race)
+  Bilge-Mother Hettie Crane (the Lashings)       Bilge Muck (thorns: stop hitting), Pulled Into the Bilge (burst)
   The Mason Who Stayed (Khaz Varun)              Walled In (burst), The Hollow Closes (a race)
-  Mor'vash the Gatekeeper (Jaedenar)             Pact Shield (hold burst), Feed the Summoning (kill the acolytes)
+  Mor'vash the Gatekeeper (Jaedenar)             Pact Shield (thorns: stop hitting), The Summoning's Mark (doom)
   The Firstborn Ember (the Emberdeep)            The Lake Rises (shared soak), Glass Skin (hold spells)
-  Smokewing, Keeper of the Bargain (the Ordu)    Breath Over the Grass (brace a row), Branded (a tank stack, magic)
-  Lecturer Morlaine Vosk (Scholomance)           Practical Demonstration (kill the corpses), Final Examination (interrupt)
+  Smokewing, Keeper of the Bargain (the Ordu)    Carried Into the Smoke (burst), Branded (tank stack, magic)
+  Lecturer Morlaine Vosk (Scholomance)           Practical Demonstration (taunt), Final Examination (doom)
   Bellringer Aldous (Stratholme)                 The Tolling (magic), Answer the Bell (kill the ghosts)
 """
 from combat.encounters import boss
@@ -38,19 +40,20 @@ class HeroicOnly(Patterned):
 
 @boss("Grokk the Pit-Drummer")
 class GrokkThePitDrummer(HeroicOnly):
-    """Drum Up the Deep: every trogg that answers the drum drives him harder (kill them). The Vents Roar: the whole
-    chasm shakes, one hit shared, and everyone braced shrinks it."""
+    """Drum Up the Deep: every trogg that answers the drum drives him harder (kill them). The Vents Roar: a mark
+    on one of the party that bursts round them (dispel it, or be braced when it goes)."""
     MECHS = [M("adds", "Drum Up the Deep", creatures=("Ragefire Trogg",), per=(12, 25)),
-             M("soak", "The Vents Roar", every=(5, 4), first=2, turns=2, power=(1.5, 3.2), school="fire")]
+             M("doom", "The Vents Roar", every=(5, 5), first=3, turns=(3, 3), power=(1.1, 1.1), school="fire", punish=(6, 10))]
 
 
 @boss("The Dreamed Serpent")
 class TheDreamedSerpent(HeroicOnly):
-    """Drowning Dream: a lullaby that drags the whole party into a dream of drowning unless someone cuts it short
-    (interrupt). The Dream Deepens: harder every turn once the dream takes hold (a race)."""
+    """Drowning Dream: someone sung under, held until healing fills the dream (heal them out). Coils of the
+    Dream: the coils tighten on the tank each time, and a shield from someone else takes them all off."""
     KIT = (1.0, 2.0)
-    MECHS = [M("cast", "Drowning Dream", every=(6, 5), first=3, window=2, power=(0.1, 0.9), school="nature"),
-             M("timer", "The Dream Deepens", after=(14, 11), per=(10, 13), cap=(8, 8))]
+    MECHS = [M("absorb", "Drowning Dream", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8),
+               punish=(6, 10)),
+             M("vuln", "Coils of the Dream", every=(2, 2), cap=(4, 4), per=(0.15, 0.2), power=(0.9, 1.3), punish=(6, 10))]
 
 
 @boss("Ashenmaw, Mother of the Pack")
@@ -64,11 +67,11 @@ class AshenmawMotherOfThePack(HeroicOnly):
 
 @boss("The Deep Mandible")
 class TheDeepMandible(HeroicOnly):
-    """Mandible Sweep: a whole row at once, warned (brace that row). Carapace Wall: its guardians shield it while they
-    stand (kill them). The Hive Stirs: a soft enrage for a fight left to drag behind the wall."""
+    """Mandible Sweep: a whole row at once, warned (brace that row). Buried in the Spoil: someone held until
+    healing digs them out. The Hive Stirs: a soft enrage for a fight left to drag."""
     KIT = (1.0, 1.8)
     MECHS = [M("row", "Mandible Sweep", every=(5, 4), first=2, turns=2, power=(0.2, 0.9)),
-             M("adds", "Carapace Wall", creatures=("Silithid Guardian",), guard=(-0.3, -0.3)),
+             M("absorb", "Buried in the Spoil", every=(6, 6), first=4, fill=(0.25, 0.3), turns=(4, 4), burst=(0.6, 0.8)),
              # careless parties won by stalling behind the wall (the 17 Dec 2026 audit): the hive's patience runs out
              M("timer", "The Hive Stirs", after=(13, 13), per=(25, 25), cap=(8, 8))]
 
@@ -93,21 +96,21 @@ class TheRidgeThorn(HeroicOnly):
 
 @boss("The First Trial")
 class TheFirstTrial(HeroicOnly):
-    """Weeping Plague: passes from one of the party to the next until cured (disease). Feed the Vats: every zombie that
-    climbs out drives it harder (kill them)."""
+    """Held for Observation: someone held until healing frees them, or it bursts on the rest. Feed the Vats: every
+    zombie that climbs out drives it harder (kill them)."""
     KIT = (1.0, 1.2)
-    MECHS = [M("spread", "Weeping Plague", every=(4, 3), first=2, power=(0.1, 0.35), dispel="disease",
-               school="nature"),
+    MECHS = [M("absorb", "Held for Observation", every=(6, 6), first=3, fill=(0.25, 0.3), turns=(4, 4),
+               burst=(0.6, 0.8)),
              M("adds", "Feed the Vats", creatures=("Plague Zombie",), per=(12, 35))]
 
 
 @boss("Ambrose Vell, the Writ-Forger")
 class AmbroseVell(HeroicOnly):
-    """Seal the Writ: a writ against the whole party unless someone stops his hand (interrupt). Written Out: someone out
-    of the keep until the party makes him regret it (burst)."""
+    """Seal the Writ: a doom on one of the party (dispel it, or be braced). Written Out: someone out of the
+    fight until the party hurts him enough."""
     DANGERS = ("party blast", "killing DoT")
     KIT = (1.0, 0.5)
-    MECHS = [M("cast", "Seal the Writ", every=(6, 5), first=3, window=2, power=(0.16, 0.75), school="arcane"),
+    MECHS = [M("doom", "Seal the Writ", every=(5, 5), first=3, turns=(3, 3), power=(1.1, 1.1), school="arcane", punish=(6, 10)),
              M("remove", "Written Out", every=(6, 5), first=5, turns=(3, 3), free=(0.1, 0.25), dot=(0.17, 1.2),
                school="arcane")]
 
@@ -141,11 +144,12 @@ class CustodianTabulus(HeroicOnly):
 
 @boss("Bilge-Mother Hettie Crane")
 class BilgeMotherHettie(HeroicOnly):
-    """Bilge Rot: passes round the party until cured (disease). Taking On Water: worse every turn once the hull starts
-    to go (a race)."""
+    """Bilge Muck: while it's on her, blows that land on her splash back (stop hitting her). Pulled Into
+    the Bilge: someone held until the party hurts her enough."""
     KIT = (1.0, 0.32)
-    MECHS = [M("spread", "Bilge Rot", every=(4, 3), first=2, power=(0.1, 0.45), dispel="disease", school="nature"),
-             M("timer", "Taking On Water", after=(14, 14), per=(10, 12), cap=(8, 8))]
+    MECHS = [M("wall", "Bilge Muck", every=(6, 5), power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
+             M("remove", "Pulled Into the Bilge", every=(6, 5), first=4, turns=(3, 3), free=(0.1, 0.25),
+               dot=(0.17, 1.2), school="nature")]
 
 
 @boss("The Mason Who Stayed")
@@ -161,10 +165,10 @@ class TheMasonWhoStayed(HeroicOnly):
 
 @boss("Mor'vash the Gatekeeper")
 class MorvashTheGatekeeper(HeroicOnly):
-    """Pact Shield: blows glance off until the shield fails (hold your burst). Feed the Summoning: every acolyte feeding
-    the summoning makes it stronger (kill them)."""
-    MECHS = [M("wall", "Pact Shield", every=(6, 5), power=(-0.6, -0.7), turns=2),
-             M("adds", "Feed the Summoning", creatures=("Shadow Council Acolyte",), per=(12, 25))]
+    """Pact Shield: blows glance off and the shield bites back (stop hitting). The Summoning's Mark: a doom on
+    one of the party (dispel it, or be braced)."""
+    MECHS = [M("wall", "Pact Shield", every=(6, 5), power=(-0.6, -0.7), turns=2, thorns=(0.25, 0.3)),
+             M("doom", "The Summoning's Mark", every=(6, 6), first=3, turns=(3, 3), power=(0.6, 0.6), school="shadow")]
 
 
 @boss("The Firstborn Ember")
@@ -178,21 +182,22 @@ class TheFirstbornEmber(HeroicOnly):
 
 @boss("Smokewing, Keeper of the Bargain")
 class Smokewing(HeroicOnly):
-    """Breath Over the Grass: ash across a row, warned (brace that row). Branded: the bargain's mark burns hotter on
-    whoever's holding it until someone dispels it (magic)."""
+    """Carried Into the Smoke: someone held until the party hurts it enough. Branded: a magic stack on the tank
+    (dispel it)."""
     KIT = (1.0, 1.8)
-    MECHS = [M("row", "Breath Over the Grass", every=(5, 4), first=2, turns=2, power=(0.2, 0.9), school="fire"),
+    MECHS = [M("remove", "Carried Into the Smoke", every=(6, 6), first=3, turns=(3, 3), free=(0.1, 0.2), dot=(0.17, 1.2),
+               school="fire"),
              M("stack", "Branded", at="tank", every=(3, 2), first=3, cap=(4, 5), lasts=(8, 8), power=(0.03, 0.2),
                dispel="magic", school="fire", answer="dispel it (magic)")]
 
 
 @boss("Lecturer Morlaine Vosk")
 class LecturerVosk(HeroicOnly):
-    """Practical Demonstration: every corpse she raises makes her bolder (kill them). Final Examination: the whole
-    party sits it unless someone interrupts her."""
+    """Practical Demonstration: her corpses go for the healer until taunted off. Final Examination: a doom on
+    one of the party (dispel it, or be braced)."""
     DANGERS = ("adds", "party blast")
-    MECHS = [M("adds", "Practical Demonstration", creatures=("Reanimated Corpse",), per=(12, 25)),
-             M("cast", "Final Examination", every=(6, 5), first=3, window=2, power=(0.16, 0.75), school="shadow")]
+    MECHS = [M("fixate", "Practical Demonstration", every=(5, 4), first=3, creatures=["Reanimated Corpse"]),
+             M("doom", "Final Examination", every=(6, 6), first=4, turns=(3, 3), power=(0.6, 0.6), school="shadow")]
 
 
 @boss("Bellringer Aldous")

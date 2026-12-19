@@ -44,7 +44,7 @@ ROSTER = {
     "Ashenmaw, Mother of the Pack": ("humanoid_warrior", 25, "hb_ashenmaw", "worgen_1", "physical", "Rending Claws",
                                      "Pounce", "Shadowfang Keep", (167, 54), ("Feed the Pups", "Keep Worg", 3)),
     "The Deep Mandible": ("beast_large", 24, "hb_deep_mandible", "silithid_worker_1", "physical", "Mandible Snap",
-                          "Burrow Strike", "The Broodspiral", (194, 146), ("Carapace Wall", "Silithid Guardian", 2)),
+                          "Burrow Strike", "The Broodspiral", (194, 146), None),
     "Tidecaller Nessara": ("humanoid_caster", 26, "hb_nessara", "naga_myrmidon_1", "frost", "Tidal Lash",
                            "Undertow Bolt", "Blackfathom Deeps", (152, 160), None),
     "The Ridge Thorn": ("elemental_bruiser", 34, "hb_ridge_thorn", "cs_thorn_bramble", "nature", "Thorn Lash",
@@ -65,8 +65,7 @@ ROSTER = {
     "The Mason Who Stayed": ("undead_warrior", 54, "hb_mason", "dark_iron_digger", "physical", "Mason's Maul",
                              "Mortar and Stone", "Khaz Varun, the Black Hollow", (54, 84), None),
     "Mor'vash the Gatekeeper": ("demon_caster", 55, "hb_morvash", "fw_felguard", "physical", "Gatekeeper's Glaive",
-                                "Black Gate Slam", "Jaedenar", (37, 58),
-                                ("Feed the Summoning", "Shadow Council Acolyte", 3)),
+                                "Black Gate Slam", "Jaedenar", (37, 58), None),
     "The Firstborn Ember": ("elemental_caster", 58, "hb_firstborn_ember", "elemental_fire_1", "fire", "Ember Lash",
                             "Magma Gout", "The Emberdeep", (113, 140), None),
     "Smokewing, Keeper of the Bargain": ("beast_large", 57, "hb_smokewing", "black_drake", "physical", "Raking Talons",
@@ -175,20 +174,21 @@ POOLS = {
 LORE_TEXT = {
     "Grokk the Pit-Drummer": "Grokk beats the war drum in the lower spurs, and every trogg in the chasm comes when it "
                              "sounds. On a heroic run he's down there drumming, and the troggs keep climbing up out of "
-                             "the dark to stand with him, each of them making him bolder. When the vents roar the whole "
-                             "chasm shakes, and it's far easier to stand through together than alone.",
+                             "the dark to stand with him, each of them making him bolder. When the vents roar he marks "
+                             "someone to stand over the worst of them, and the heat builds under them until it bursts "
+                             "out round them, unless the mark's lifted or they're braced when it goes.",
     "The Dreamed Serpent": "Naralex dreamed a serpent, and on a heroic run it has crawled out of the dream and into the "
-                           "great cavern. It sings a lullaby that drags the whole party into a dream of drowning "
-                           "unless someone cuts it short. The longer it's left, the deeper the dream gets, and the harder everything in it "
-                           "bites.",
+                           "great cavern. It sings someone down into a dream of drowning, and they can't wake until "
+                           "enough healing pulls them back out. It winds its coils tighter round whoever holds it, and "
+                           "if nobody else shields them in time it crushes them.",
     "Ashenmaw, Mother of the Pack": "Ashenmaw was the first of Pyrewood's people to come out of Arugal's door on four "
                                     "legs, and every worgen in the valley is her get. On a heroic run she's in a "
                                     "room off the keep's north-east with her pups, and they go straight for whoever's keeping the "
                                     "party alive. She drags someone off to her den when she can, and they don't come "
                                     "back unless the party hurts her enough to make her drop them.",
-    "The Deep Mandible": "The spiral goes somewhere, and on a heroic run the beast that dug it waits on the outer "
-                         "turn. Its mandibles sweep a whole row of the party at once. Its guardians lock their "
-                         "carapaces round it, and and while they stand, hardly a blow gets through.",
+    "The Deep Mandible": "The spiral goes somewhere, and on a heroic run the beast that dug it waits on the outer turn. "
+                         "Its mandibles sweep a whole row of the party at once. It buries someone under the spoil it "
+                         "digs, and only healing brings them back out. If the fight drags on, the hive stirs behind it.",
     "Tidecaller Nessara": "Nessara called the dark water into the temple, and on a heroic run she's still in the "
                           "great hall calling it. She lays a drowning curse on someone that jumps to the next person "
                           "every time it's left alone. When she raises the tide around her, every spell thrown at her "
@@ -198,14 +198,15 @@ LORE_TEXT = {
                        "round itself that turns most blows aside for a while. Its barbs work deeper into whoever "
                        "holds it until they're drawn out.",
     "The First Trial": "Before the Royal Apothecary Society sealed these rooms, they tried their first plague on "
-                       "something, and on a heroic run it's still in the upper hall. It weeps a plague that passes "
-                       "from one of the party to the next until it's cured. It keeps the vats fed with the dead, and "
-                       "every zombie that climbs out of them drives it harder.",
+                       "something, and on a heroic run it's still in the upper hall. It holds someone down for "
+                       "observation, and only enough healing gets them loose before it bursts over everyone else. It "
+                       "keeps the vats fed with the dead, and every zombie that climbs out of them drives it harder.",
     "Ambrose Vell, the Writ-Forger": "Every beautiful forged writ that says Stromgarde belongs to the Syndicate was "
-                                     "written by Ambrose Vell. On a heroic run he's at his desk in a chamber off the east side, and "
-                                     "he seals a writ against the whole party unless someone stops his hand. He can "
-                                     "write a person out of the keep altogether, and they stay written out until the "
-                                     "party makes him regret it.",
+                                     "written by Ambrose Vell. On a heroic run he's at his desk in a chamber off the "
+                                     "east side, and he seals a writ against one of the party that comes due a few "
+                                     "moments later, unless it's lifted or they're braced when it does. He can write a "
+                                     "person out of the keep altogether, and they stay written out until the party "
+                                     "makes him regret it.",
     "Pyre-Abbess Margarethe Strand": "Margarethe Strand lit the pyres on the Darrowmere road, and on a heroic run "
                                      "she's in the fountain courtyard lighting another. Her zealots seize whoever's "
                                      "keeping the party alive and won't let go until they're pulled off. When she "
@@ -221,29 +222,33 @@ LORE_TEXT = {
                          "tablet in the dig down at once, and the party that's braced for it shares the weight far "
                          "better.",
     "Bilge-Mother Hettie Crane": "Hettie Crane has kept the Lashings' bilges for thirty years, and on a heroic run "
-                                 "she's in the fourth hull with her buckets. She passes a bilge rot round the party "
-                                 "that has to be cured before it spreads. The hull is taking on water the whole time, "
-                                 "and the longer the fight goes the worse it gets.",
+                                 "she's in the fourth hull with her buckets. She slops bilge muck over herself, and "
+                                 "while it's on her every blow that lands splashes back on whoever struck it. She drags "
+                                 "someone down into the bilge, and they stay under until the party hurts her enough to "
+                                 "let them go.",
     "The Mason Who Stayed": "The first party the Thane sent into Khaz Varun had a mason with it, and he got six days "
                             "in. On a heroic run he's still there in the long hall, building. He walls someone in where "
                             "they stand, and they stay walled in until the party breaks him off it. The hollow closes "
                             "round the fight while he works, so don't let it run long.",
     "Mor'vash the Gatekeeper": "The Shadow Council keep a demon at the Black Gate's inner door, and on a heroic run "
-                               "Mor'vash is standing in a side cave to the west. Its acolytes keep feeding the summoning that "
-                               "holds it here, and every one of them that stands makes it stronger. When it raises "
-                               "its pact shield, blows glance off until the shield fails.",
+                               "Mor'vash is standing in a side cave to the west. When it raises its pact shield, blows "
+                               "glance off, and the shield bites back at whoever keeps swinging. It puts the "
+                               "summoning's mark on someone, and the mark burns its way to a blast unless it's lifted "
+                               "or they're braced when it goes.",
     "The Firstborn Ember": "Everything in the Emberdeep came out of the lake, and on a heroic run the first thing that "
                            "ever did is waiting on the south shore. When it calls the lake up the whole party takes "
                            "the heat together, and it's far kinder to a party that's ready for it. Its skin cools to "
                            "glass now and then, and spells cast at it then come straight back.",
     "Smokewing, Keeper of the Bargain": "Smokewing is the black drake the dragons sent to hold Khan Temir to his "
                                         "bargain, and on a heroic run it has come down into the ordu's long hall. It "
-                                        "breathes ash across a whole row of the party. It brands whoever's holding it "
-                                        "with the bargain's mark, and the brand burns hotter until someone dispels it.",
+                                        "snatches someone up into the smoke, and they don't come down until the party "
+                                        "hurts it enough to make it let go. It brands whoever's holding it with the "
+                                        "bargain's mark, and the brand burns hotter until someone dispels it.",
     "Lecturer Morlaine Vosk": "Morlaine Vosk teaches the first-year practical in Scholomance, and on a heroic run she "
-                              "has brought her class to the south lecture room. She raises corpses for a practical "
-                              "demonstration, and every one that stands makes her bolder. When she sets the final "
-                              "examination, the whole party sits it unless someone interrupts her.",
+                              "has brought her class to the south lecture room. Her corpses go straight for whoever's "
+                              "keeping the party alive, and they won't stop until someone pulls them off. She sets one "
+                              "of the party a final examination, and when the time runs out it goes badly for them and "
+                              "everyone near them, unless the paper's taken away or they're braced for it.",
     "Bellringer Aldous": "Aldous rang the bell on the morning of the purge, and on a heroic run he's still ringing it "
                          "in the east hall. The tolling passes from one of the party to the next until it's "
                          "dispelled. The city's ghosts answer the bell and stand round him, and while they stand they "
