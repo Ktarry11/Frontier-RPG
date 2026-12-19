@@ -7072,6 +7072,70 @@
       "objective": "rq_markus_fire_in_the_hole",
       "where": "the outer wall of the North Bastion",
       "recruit": "markus_warlock"
+    },
+    "rq_mantas_the_breakers_yard": {
+      "zone": "The Drydock Reach",
+      "at": [
+        115,
+        26
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": true,
+      "waves": [
+        [
+          "Breakyard Salvager",
+          "Scrap Brute"
+        ],
+        [
+          "Breakyard Lookout",
+          "Gnawer Scrap-Diver"
+        ],
+        [
+          "Rustjaw"
+        ]
+      ],
+      "intro": "Silas Drum's crews have stacked the scrap plates of a barely finished hull at the back of the Breakers' Yard, waiting for the furnace. Mantas walks straight to one plate among dozens, bent at one corner, and puts his hand flat on the seam along its edge. He doesn't move. The salvagers who've been picking the stack for fittings come out from behind it with their crowbars.",
+      "between": [
+        "The salvagers go down among the scrap, and Mantas hasn't taken his hand off the plate. He's running his thumb along the seam, very slowly, from one end to the other.",
+        "Something huge and rust-red heaves itself up out of the scrap heap, all jaws and old iron, and Mantas steps in front of the plate without a word."
+      ],
+      "won": "The plate is a good one, cut for the flagship's hull, and along its edge runs a weld seam so clean it looks poured. At the very end the bead finishes with a little hook, like a comma, smaller than Mantas's own. Scratched into the steel beside it, the way apprentices sign practice plates, are two letters, J.Z., and a tiny crooked smiley face. Mantas kneels by the plate a long time, and then he takes his cap off.",
+      "objective": "rq_mantas_the_breakers_yard",
+      "where": "the scrap stacks at the back of the Breakers' Yard",
+      "recruit": "mantas_witchhunter"
+    },
+    "rq_andreas_the_foundry_stores": {
+      "zone": "The Drydock Reach",
+      "at": [
+        198,
+        100
+      ],
+      "radius": 3,
+      "level": 45,
+      "scales": true,
+      "waves": [
+        [
+          "Foundry Slag-Crawler",
+          "Foundry Spatter"
+        ],
+        [
+          "Forge Golem",
+          "Foundry Taskmaster"
+        ],
+        [
+          "The Cinder Pour"
+        ]
+      ],
+      "intro": "The Foundry's old storehouse is at the back of the furnace floor, behind a wall of heat that takes the breath out of you, and the Admiralty's taskmasters have the key. Andreas ties a wet cloth over his mouth and nose and hands you one, and checks yours, and then checks it again. Then the slag on the floor starts to move.",
+      "between": [
+        "The crawlers go back into the slag, and Andreas is already at the storehouse door reading the labels through the bars, muttering doses under his breath in Greek.",
+        "Something huge and molten pours itself up out of the main furnace, and Andreas says Christe mou, very politely, and uncorks a bottle that smells of the end of the world."
+      ],
+      "won": "The storehouse holds forty crates of the Guild's own burn salve, fever bark and clean linen, bought with the crews' wages and stamped for officers' use only. Andreas walks the shelves with a pencil, counting, labelling, and when he reaches the last crate he sits down on it and puts his face in his hands for a moment. Then he stands up and starts loading the cart, and he's humming.",
+      "objective": "rq_andreas_the_foundry_stores",
+      "where": "the Foundry's storehouse behind the furnace floor",
+      "recruit": "andreas_venomancer"
     }
   }
 }

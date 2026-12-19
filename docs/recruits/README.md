@@ -334,3 +334,5 @@ fourth).
 | 145 | Edgars Kalnins | Cultist 36 | The Stonefallen (on the span, guarding the fuel sledges) | `edgars_kalnins.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 146 | Arben Kola | Rogue 39 | The Veyrward March (the Trenches, by Bram Okonkwo) | `arben_kola.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 147 | Markus Leitner | Warlock 40 | The Veyrward March (the Supply Yards, by Halvard Grieg) | `markus_leitner.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 148 | Mantas Zukauskas | Witch Hunter 43 | The Drydock Reach (the Long Slips, by Odette Fairley) | `mantas_zukauskas.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 149 | Andreas Christodoulou | Venomancer 45 | Ribhold (the Midships, by Linnet Grey) | `andreas_christodoulou.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |

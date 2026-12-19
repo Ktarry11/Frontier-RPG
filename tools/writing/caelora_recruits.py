@@ -37,6 +37,12 @@ TRAITS = {
     "markus_warlock": "Loud, warm and cheerful, a quarry blaster who's a little deaf and laughs about it. He shouts "
                       "every warning three times, counts everybody before the all clear, and is never once careless "
                       "with a charge.",
+    "mantas_witchhunter": "Gruff, dry and economical, a shipyard welder who's hard on apprentices because he loves them. "
+                          "He reads a weld like a signature, says ten words where others say fifty, and is gentler "
+                          "underneath than he'd ever admit.",
+    "andreas_venomancer": "Warm, quick and fussy, a pharmacist with a dose in every sentence and a joke after it. He "
+                          "flirts with anybody out of habit, labels everything, and won't let anyone leave without what "
+                          "they need.",
 }
 
 BATCH = {
@@ -403,5 +409,76 @@ BATCH = {
         "look": "Austrian man, 45, broad and big-armed, grey-blond hair cut short, a short grey beard, a huge warm grin, "
                 "laughter lines. Warlock robes in dark brown with glowing orange fire patterns, orange ear defenders "
                 "round his neck.",
+    },
+    "mantas_witchhunter": {
+        "greeting": "Labas, and look away from the arc, please, unless you like seeing purple. I'm Mantas, and I weld the "
+                    "seams the riveters can't reach.",
+        "backstory": "Mantas Zukauskas welded hull blocks for ferries and tankers at the shipyard in Klaipeda, on "
+                     "Lithuania's Baltic coast, for twenty years, the last ten as foreman of his own brigade. That morning "
+                     "he was under a hull block with his hood down and his apprentice Jonas beside him running the cap "
+                     "pass, and he flipped the hood up to check the boy's bead and the world went white. He came through in "
+                     "the Drydock Reach's Timberyards with the torch still in his hand and nobody beside him. Now he welds "
+                     "the seams the riveters can't reach on the Long Slips for Slipmaster Odette Fairley, for an Admiralty "
+                     "he doesn't trust, and checks the end of every weld on every hull for a little hook.",
+        "before": "He grew up in Klaipeda's old town with a father on the ferries and an uncle with a stick welder, and at "
+                  "twelve he welded his own bicycle wheel to its frame and rode it in circles all summer. He went into the "
+                  "shipyard at eighteen and stayed.\n\n"
+                  "He married Rasa, who teaches music and finds amber on the beach after every storm, and they have twin "
+                  "boys who care about basketball and nothing else. He's trained thirty apprentices, and every one of them "
+                  "finishes a bead with a little hook, because he does.",
+        "adjustment": "He spent the first night in a pile of windwood logs listening for a grinder that wasn't there. "
+                      "Feller-Boss Garth Ingram found him in the morning and asked if he could use the strange torch, and "
+                      "Mantas said he could weld anything, and Garth sent him to the slips.\n\n"
+                      "The black power came through the arc. He was welding a seam on a hull the Admiralty had built too "
+                      "fast, and the arc went dark instead of white, and something heavy and cold came up the torch into "
+                      "his arms and settled there like a second set of leathers.",
+        "now": "He welds on the Long Slips most days, and Odette says the hulls with his seams are the only ones she'd "
+               "sail on herself. He's taught three of Ribhold's young riveters to strike an arc, and he's harder on them "
+               "than anyone, and they follow him everywhere.\n\n"
+               "He carries a piece of Baltic amber the size of a thumbnail, honey-coloured, the first piece Rasa ever "
+               "gave him, found on the beach at Smiltyne after a storm.",
+        "forward": "He wants Jonas. The boy was a metre from him, he says, and something that close doesn't stay behind. He "
+                   "promised the boy's mother he'd bring him home every night.\n\n"
+                   "Failing that, he wants to find the boy's work, a weld with a little hook at the end of it, and he's "
+                   "afraid of the day he does.",
+        "look": "Lithuanian man, 40, broad and solid, a square weathered face, short light-brown hair under a dark "
+                "welder's cap, a reddish short beard, pale blue eyes narrowed from the arc. Dark plate armour scuffed and "
+                "spark-scarred, trimmed in dull gold.",
+    },
+    "andreas_venomancer": {
+        "greeting": "Yia sou, and sit down, please, you look terrible. I'm Andreas, a pharmacist, and I'll have something "
+                    "for that before you've finished coughing.",
+        "backstory": "Andreas Christodoulou ran his family's pharmacy on Anexartisias Street in Limassol, Cyprus, for "
+                     "eighteen years, with the grandmothers queueing to tell him about their knees. That morning he was "
+                     "behind the counter weighing out a child's antibiotic to the milligram, and the light came, and he "
+                     "came through in Ribhold's Midships with the scales in one hand and a little brown bottle in the "
+                     "other. His son Stavros, ten, was in Limassol with his mother. Now he compounds medicine for the yard "
+                     "crews out of a borrowed cupboard beside Herbalist Linnet Grey, for burns and fevers the Admiralty "
+                     "won't pay to treat.",
+        "before": "He grew up behind the same counter, labelling shelves for his father, and at eight he mixed every "
+                  "bottle in the back room into one jar to make a magic potion and cleared the shop for a day. He studied "
+                  "in Athens and came home to take over.\n\n"
+                  "He married Eleni at twenty-eight, and they had Stavros, and they parted kindly when the boy was five "
+                  "and still eat Sunday lunch together. After her there was Nikos, a chef, for three years, which ended "
+                  "badly over a burnt souvla and was mended later over a good one.",
+        "adjustment": "The first night he labelled everything in the cupboard by candlelight, because it was the only "
+                      "thing he knew how to do. In the morning Bunkmother Rosalind Thatch found him asleep on the sacks "
+                      "and brought him a riveter's boy with a fever, and Andreas gave the child his son's antibiotic, and "
+                      "the child lived.\n\n"
+                      "The poisons came to him through Linnet's herbs. He was distilling a burn salve over her lamp and "
+                      "realised he could tell, without testing, exactly what every drop would do to a body, how much would "
+                      "heal and how much would kill, and he hasn't been able to stop knowing since.",
+        "now": "He treats the yard crews' burns and coughs and crushed fingers out of a cupboard the size of a wardrobe, "
+               "for nothing, because the Admiralty's surgeon only sees officers. The crews queue outside it in the "
+               "evenings, and Rosalind brings him supper.\n\n"
+               "He carries a small brass pestle, worn smooth, from his grandfather's pharmacy, the one he learned to grind "
+               "with at six years old.",
+        "forward": "He wants Stavros, and he knows the arithmetic. They were in Limassol, and so was he, and only he came, "
+                   "and he's done that sum every day.\n\n"
+                   "So he wants a proper counter instead, somewhere nobody leaves without their medicine, and he wants to "
+                   "sleep through one night without counting.",
+        "look": "Greek Cypriot man, 39, warm-faced and handsome, dark curly hair going grey at the temples, a short dark "
+                "beard, a ready smile. Venomancer robes in deep green and gold with poison-drop patterns, a white shirt "
+                "collar, reading glasses hanging at his chest.",
     },
 }

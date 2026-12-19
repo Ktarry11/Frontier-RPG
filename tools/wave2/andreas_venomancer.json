@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Ribhold",
+  "dials": {
+   "warmth": 1.5,
+   "nerve": 1.0,
+   "pride": 1.2,
+   "restless": 0.8
+  },
+  "likes": [
+   "town",
+   "quest"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Yia sou, and sit down, you look terrible. Andreas, a pharmacist, and I'll have something for that cough before you've finished it.",
+   "acquaintance": "Limassol, in Cyprus, by the sea. Eighteen years behind my family's counter on Anexartisias Street, with the grandmothers queueing to tell me about their knees.",
+   "companion": "That morning I was behind the counter weighing out a child's antibiotic, very carefully, to the milligram. The light came, and I came through in Ribhold's Midships with the scales in one hand and a little brown bottle in the other.",
+   "friend": "My son Stavros is ten, and he lives with his mother in Limassol, which is on another world now. I compound medicine out of a cupboard for crews the Admiralty won't pay to treat, because if I stop working, I start counting the days since I saw him.",
+   "sworn": "In my pharmacy nobody ever left without what they needed, even when they couldn't pay. You're on my list now, kopelli, at the top, and the list doesn't run out."
+  },
+  "moments": [
+   {
+    "id": "the_bottle",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning a little brown glass medicine bottle in his fingers, the label in Greek, handwritten in careful capitals.",
+    "options": [
+     {
+      "text": "What's in it?",
+      "trust": 12,
+      "reply": "It's empty now, kopelli. It was Stavros's antibiotic, a children's dose I was making up the morning the light came. I came through holding it, and I gave it to a riveter's boy here with a fever, and he lived. The bottle I kept."
+     },
+     {
+      "text": "It's an empty bottle.",
+      "trust": 0,
+      "reply": "Empty bottles are how you know the medicine worked, kopelli."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's already got his satchel open and is going from one of you to the next, uncorking little bottles and sniffing them first.",
+    "line": "Nobody moves till I've had a look. Siga siga, my patients, one at a time.",
+    "options": [
+     {
+      "text": "I'm fine, Andreas.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Everybody says that at the counter, and half of them are lying. Drink this anyway, it tastes of aniseed and it'll stop the shaking."
+     },
+     {
+      "text": "Save it for later.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "Later is how a small thing becomes a big thing. Open your mouth, please."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same road, same scrapes, same bandages. Even a pharmacist wants a new symptom.",
+   "leaving_good": "Good work, my patients, and nobody needs stitches. I'm going back to Ribhold to restock my cupboard.",
+   "leaving_bored": "Walking round in circles is a prescription for blisters. Come and find me at the Midships when there's somewhere to go.",
+   "after_wipe": "Nobody stands up till I've checked them. Then we talk about what went wrong.",
+   "wipe_warning": "Twice down now. At the pharmacy, after the second reaction, you stop the medicine and ask why.",
+   "wipe_leave": "No, I'm going back to Ribhold. Three bad reactions to the same treatment means it's the wrong treatment.",
+   "zone_warning": "This place is beyond my cupboard's supplies. We turn back and stock up first.",
+   "zone_leave": "I'm going back to the Midships, where I know where everything's kept. Come with me.",
+   "gear_refuse": "Efharisto, but no. These robes have pockets in exactly the right places, and I'm attached to my pockets.",
+   "gear_taken": "Take it, kopelli. I've done the night rota in a cardigan with holes in it.",
+   "gear_short": "This is a dressing gown, not robes. Find me something a poison won't soak through.",
+   "gear_upgrade": "Now that's beautiful work, and it has pockets. Whoever made this understands people.",
+   "back": "Yia sou, you're back, and you look tired. Sit down, I'll make you something for it.",
+   "send_word": "Andreas has sent word from Ribhold. The crews' burns are dressed and his cupboard's restocked, and he's ready to go.",
+   "walkout_talk": "I walked away before the course was finished, and a pharmacist never does that. Sit, and I'll explain.",
+   "neglect": "I waited so long I've treated every burn in Ribhold twice. Linnet says the herbs are running out because of me.",
+   "asked_to_stay": "One more day, then. After that the crews need their dressings changed.",
+   "on_break": "Andreas is in Ribhold's Midships with Herbalist Linnet Grey, compounding medicine for the yard crews. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came on the timber cart, and I read it over a frappe. I'll be in {town} in a few days, with my satchel.",
+   "mail_later": "Not this week, the Foundry's sending me burns faster than I can dress them. Ask me again soon.",
+   "mail_see_me": "That's a conversation for across a counter, kopelli, not for paper. Come to Ribhold and say it there.",
+   "quest_abandoned": "We stop halfway through the course? Half a course of medicine is worse than none at all."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First, somewhere that sells soap, then somewhere that sells coffee, then I'll diagnose the town.",
+    "kind": "open"
+   },
+   {
+    "text": "The diagnosis is always the same, kopelli: not enough sleep and too much bread.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Course complete, my patients, and nobody needs a second prescription. Yia mas!",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "And that's the correct dose, administered once.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Christe mou, everybody back, back from it!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Smell that air, my patients, there's something in it I'd want to test before I breathed much more.",
+    "kind": "open"
+   }
+  ]
+ }
+}
