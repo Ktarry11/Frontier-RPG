@@ -701,7 +701,10 @@ class GameStateManager:
         while co-op is off."""
         try:
             from coop.session import get_session
+            from coop.exchange import get_exchange
             co = get_session()
+            ex = get_exchange()
+            ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
             me = None
@@ -718,7 +721,10 @@ class GameStateManager:
                       "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
                       "variant": getattr(player, "appearance_variant", 0), "zone": zone, "x": x, "y": y,
                       "f": getattr(zm, "player_facing", "down"), "busy": busy}
+            if player is not None and getattr(player, "name", None):
+                co._name = player.name          # known before the first position goes out (the welcome uses it)
             co.tick(dt, me)
+            ex.tick()
         except Exception as exc:                                # noqa: BLE001 - co-op never takes the game down
             print(f"co-op: {exc}")
     

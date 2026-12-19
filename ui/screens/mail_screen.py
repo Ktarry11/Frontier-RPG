@@ -46,6 +46,8 @@ class MailScreen(BaseScreen):
         self.to = Dropdown((sx + 80, sy, 260, 26), [("Nobody to send to", None, None)])
         self.subject = TextBox((sx + 80, sy + 40, 420, 26), max_len=40, placeholder="Subject")
         self.body = TextBox((sx + 80, sy + 80, 520, 26), max_len=160, placeholder="A short note")
+        #: money, only for a co-op friend (your recruits share your purse): "2g 50s", "75s", or a number of gold
+        self.money = TextBox((sx + 430, sy, 170, 26), max_len=16, placeholder="e.g. 2g 50s")
         self.attach = []
         self.send_btn = Button((sx, WIN.bottom - 52, 160, 34), "Send")
         self.bag_scroll = 0
@@ -102,6 +104,12 @@ class MailScreen(BaseScreen):
     def _refresh_to(self):
         people = [m for m in list(getattr(self.party, "members", []))[1:] + list(getattr(self.party, "bench", []))]
         opts = [(p.name + ("" if p in self.party.members else " (bench)"), p.name, None) for p in people]
+        # CO-OP FRIENDS (coop/exchange.py): everyone connected, and anyone a letter is still waiting for
+        try:
+            from coop.exchange import get_exchange
+            opts += [(f"{n} (co-op friend)", "coop:" + n, None) for n in get_exchange().friends()]
+        except Exception:                                       # noqa: BLE001
+            pass
         self.to.options = opts or [("Nobody to send to", None, None)]
         self.to.index = min(self.to.index, len(self.to.options) - 1)
 
@@ -232,6 +240,8 @@ class MailScreen(BaseScreen):
             return
         if self.subject.handle(event) or self.body.handle(event):
             return
+        if str(self.to.value or "").startswith("coop:") and self.money.handle(event):
+            return
         if self.send_btn.clicked(event):
             self._send()
             return
@@ -263,6 +273,9 @@ class MailScreen(BaseScreen):
         if not to:
             self._say("You need a recruit to send it to.", theme.WARN)
             return
+        if str(to).startswith("coop:"):
+            self._send_coop(to[5:])
+            return
         if not self.attach and not self.body.text:
             self._say("Attach something or write a note.", theme.WARN)
             return
@@ -276,6 +289,33 @@ class MailScreen(BaseScreen):
         self.body.set("")
         from entities.coins import coins
         self._say(f"Sent to {to}. It'll be with them in about an hour. Postage {coins(cost)}.", theme.OK)
+
+    def _send_coop(self, name):
+        """A letter to a co-op friend (coop/exchange.py): items and money leave now, and the ledger holds them until
+        the friend's game has them."""
+        from coop.exchange import get_exchange, parse_money
+        from entities.coins import coins
+        copper = parse_money(self.money.text)
+        if copper is None:
+            self._say("Write money like 2g 50s, 75s or 3.", theme.WARN)
+            return
+        if not self.attach and not self.body.text and not copper:
+            self._say("Attach something, add money or write a note.", theme.WARN)
+            return
+        cost = Mailbox.postage(len(self.attach))
+        if self.party.copper < cost + copper:
+            self._say("You can't afford that and the postage.", theme.BAD)
+            return
+        self.party.remove_currency(cost + copper)
+        get_exchange().send_mail(name, self.subject.text or "A letter", self.body.text, self.attach, copper)
+        self.attach = []
+        self.subject.set("")
+        self.body.set("")
+        self.money.set("")
+        from coop.session import get_session
+        online = get_session().peer_named(name) is not None
+        self._say(f"Sent to {name}. Postage {coins(cost)}." + ("" if online else
+                  " They're not on right now, so it'll go the next time you're both playing."), theme.OK)
 
     def update(self, dt):
         if self.message_t > 0:
@@ -441,8 +481,14 @@ class MailScreen(BaseScreen):
                     self._hover = g
         r.draw_text(screen, "Postage", (sx, WIN.y + 380), color=theme.TEXT_DIM)
         draw_coins(r, screen, Mailbox.postage(len(self.attach)), (sx + 90, WIN.y + 382))
-        r.draw_text(screen, "Your party shares one purse, so there's no money to send. Items arrive in about an hour.",
-                    (sx, WIN.y + 410), size="small", color=theme.TEXT_DIM)
+        if str(self.to.value or "").startswith("coop:"):
+            r.draw_text(screen, "Money", (sx + 360, sy + 4), color=theme.TEXT_DIM)
+            self.money.draw(r, screen)
+            r.draw_text(screen, "A co-op friend gets it at once if they're on, or the next time you're both playing.",
+                        (sx, WIN.y + 410), size="small", color=theme.TEXT_DIM)
+        else:
+            r.draw_text(screen, "Your party shares one purse, so there's no money to send. Items arrive in about an "
+                        "hour.", (sx, WIN.y + 410), size="small", color=theme.TEXT_DIM)
         self.send_btn.enabled = bool(self.to.value)
         self.send_btn.draw(r, screen)
         draw_coins(r, screen, self.party.copper, (sx + 190, WIN.bottom - 42), size="normal", icon=16)
