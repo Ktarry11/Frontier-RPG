@@ -151,6 +151,10 @@ class OverworldScreen(BaseScreen):
             if self.build_mode.handle_event(event) == "exit":
                 self.build_mode = None
             return
+        # CO-OP CHAT (ui/coop_overlay.py): Enter opens it while you're playing with friends, and while it's open it
+        # takes the keys, so typing never walks you anywhere
+        if self._coop_chat().handle_event(event):
+            return
         if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
                 and getattr(self.zone_manager.current_zone, "is_town_interior", False)):
             self._open_interior_build()
@@ -2325,6 +2329,13 @@ class OverworldScreen(BaseScreen):
             self._banter_panel = BanterPanel(self.renderer)
         self.ask_chip = self._banter_panel.render(screen, get_banter_manager().current)
 
+    def _coop_chat(self):
+        box = self.__dict__.get("_coop_chat_box")
+        if box is None:
+            from ui.coop_overlay import ChatBox
+            box = self._coop_chat_box = ChatBox()
+        return box
+
     def render(self, screen):
         """Draw overworld."""
         if getattr(self, "build_mode", None):
@@ -2407,6 +2418,14 @@ class OverworldScreen(BaseScreen):
                     self._render_cast(screen)
         finally:
             screen.set_clip(_old_clip)
+        # CO-OP: friends in this zone, and the chat (coop/session.py, ui/coop_overlay.py)
+        try:
+            from ui import coop_overlay
+            coop_overlay.draw_peers(screen, self.renderer, self.tilemap_renderer, self.camera, self.viewport_rect,
+                                    zone.name)
+            self._coop_chat().draw(screen, self.renderer, self.viewport_rect)
+        except Exception as exc:                                # noqa: BLE001 - co-op never takes the map down
+            print(f"co-op overlay: {exc}")
         self._render_cast_button(screen)
         
         # Draw large zone indicator at top center, with the zone's level band.

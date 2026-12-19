@@ -48,7 +48,9 @@ class MenuScreen(BaseScreen):
         px = SCREEN_WIDTH // 2 - pw // 2
         py = SCREEN_HEIGHT // 2 - 2 * (ph + 12)
         self.pause_buttons = {k: pygame.Rect(px, py + i * (ph + 12) + 40, pw, ph)
-                              for i, k in enumerate(("resume", "save", "load", "title"))}
+                              for i, k in enumerate(("resume", "save", "load", "coop", "title"))}
+        #: the Co-op panel (ui/coop_panel.py) while it's open over the in-game menu
+        self.coop_panel = None
 
         # Transient feedback for save/load results.
         self.message = None
@@ -164,9 +166,18 @@ class MenuScreen(BaseScreen):
         elif b["load"].collidepoint(pos):
             self.slot_mode = "load"
             self.slot_rects = self._build_slot_rects()
+        elif b["coop"].collidepoint(pos):
+            from ui.coop_panel import CoopPanel
+            self.coop_panel = CoopPanel(self.renderer)
         elif b["title"].collidepoint(pos):
             self.in_game = False
             self.slot_mode = None
+            # back at the title, you're not in anyone's world any more
+            try:
+                from coop.session import get_session
+                get_session().stop()
+            except Exception:                                   # noqa: BLE001
+                pass
 
     def _render_pause(self, screen):
         if self.world_shot is not None:
@@ -176,6 +187,9 @@ class MenuScreen(BaseScreen):
         scrim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         scrim.fill((6, 4, 10, 170))
         screen.blit(scrim, (0, 0))
+        if self.coop_panel is not None:
+            self.coop_panel.render(screen)          # on its own, so the menu's frame doesn't show round it
+            return
         b = self.pause_buttons
         panel = b["resume"].union(b["title"]).inflate(60, 110)
         panel.y -= 25
@@ -183,8 +197,14 @@ class MenuScreen(BaseScreen):
         pygame.draw.rect(screen, (150, 125, 70), panel, 2, border_radius=8)
         self.renderer.draw_text(screen, "Menu", (SCREEN_WIDTH // 2, panel.y + 30), color=(240, 220, 160),
                                 size="large", center=True)
+        try:
+            from coop.session import get_session
+            co = get_session()
+            coop_label = f"Co-op ({co.count} playing)" if co.connected else "Co-op"
+        except Exception:                                       # noqa: BLE001
+            coop_label = "Co-op"
         for key, label in (("resume", "Resume"), ("save", "Save Game"), ("load", "Load Game"),
-                           ("title", "Quit to Title")):
+                           ("coop", coop_label), ("title", "Quit to Title")):
             self.renderer.draw_button(screen, b[key], label)
         if self.message:
             self.renderer.draw_text(screen, self.message, (SCREEN_WIDTH // 2, panel.bottom + 24),
@@ -192,6 +212,10 @@ class MenuScreen(BaseScreen):
 
     def handle_event(self, event):
         """Handle menu button clicks."""
+        if self.coop_panel is not None and self.in_game:
+            if self.coop_panel.handle_event(event) == "close":
+                self.coop_panel = None
+            return
         # Esc backs out one level, like the No, Close and Back buttons (Kyle, 21 Nov 2026: "when there is an option
         # to 'Back out' or 'Exit' something... we should be able to hit Esc")
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
