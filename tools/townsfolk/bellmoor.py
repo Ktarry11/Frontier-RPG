@@ -25,7 +25,7 @@ PEOPLE = [
     ("bm_tf_goblin_riveter", "Riveter Pocket", "goblin", F, "Fizzik's Workshop",
      "A bell's only as good as its rivets, and every rivet in Bellmoor went in by my hand. The Oaren come and watch me "
      "work, and they glow when the sparks fly."),
-    ("bm_tf_earth_welder", "Diego Ferraz", "human", M, "Fizzik's Workshop",
+    ("bm_tf_earth_welder", "Diego Pinheiro", "human", M, "Fizzik's Workshop",
      "I welded oil platforms off Brazil for twenty years, and now I weld diving bells in a town full of glowing "
      "people. My mother wouldn't believe a word of it."),
     ("bm_tf_oaren_curious_one", "Curious One", "oaren", M, "Fizzik's Workshop",

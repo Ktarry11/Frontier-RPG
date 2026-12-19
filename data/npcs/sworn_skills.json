@@ -842,6 +842,56 @@
    "absorb": 120
   }
  },
+ "doina_starcaller": {
+  "from": "Wave 4: 'what she resolves is the empty glass she keeps at the table. ... she pours it for her mother, and drinks it, and the light comes down.'",
+  "ability": {
+   "ability_id": "personal_sworn_doina_pour_one",
+   "name": "Pour One for the Ones Who Aren't Here",
+   "engine": "live: heals_party_pct_max and party_resource_pct",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 25,
+   "party_resource_pct": 15,
+   "description": "Doina pours one for the ones who aren't here, and the moon comes down on the ones who are. Heals the party for 25% of their maximum health and gives back 15% of their resource.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 49,
+     "effect_value": 256
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 63,
+     "effect_value": 412
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 77,
+     "effect_value": 568
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 91,
+     "effect_value": 724
+    }
+   ]
+  }
+ },
  "driss_shaman": {
   "from": "Wave 4: 'what he resolves is the years away from Nour. ... he calls a sandstorm that blinds the enemies and hides the party.'",
   "ability": {
@@ -4512,6 +4562,36 @@
    ]
   }
  },
+ "sjoerd_hunter": {
+  "from": "Wave 4: 'what he resolves is waiting for a polder that isn't coming. ... you only hold land a while against the water, and he'll hold whatever the party needs held.'",
+  "ability": {
+   "ability_id": "personal_sworn_sjoerd_the_land_holds",
+   "name": "The Land Holds Because We Do",
+   "engine": "live: party death_prevent and party damage reduction",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "physical_damage_taken_pct": -10,
+    "magic_damage_taken_pct": -10
+   },
+   "death_prevent": {
+    "hp": 1
+   },
+   "description": "Sjoerd holds the line the way a dike does, every stone leaning on the next. For 3 turns the party takes 10% less damage, and the first blow that would kill any ally leaves them at 1 health instead.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
  "skye_pyromancer": {
   "from": "Wave 4: 'what she resolves is the fear of her own fire. ... a controlled burn that hits every enemy and doesn't touch a single ally.'",
   "ability": {
@@ -4930,25 +5010,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 70,
-     "effect_value": 190
+     "effect_value": 183
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 90,
-     "effect_value": 320
+     "effect_value": 306
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 110,
-     "effect_value": 450
+     "effect_value": 429
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 130,
-     "effect_value": 580
+     "effect_value": 552
     }
    ]
   }

@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Tilting Fields",
+  "dials": {
+   "warmth": 1.0,
+   "nerve": 1.3,
+   "pride": 1.1,
+   "restless": 0.6
+  },
+  "likes": [
+   "quest",
+   "beast"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "My name is Sjoerd Hoekstra. If you're going down the Acre, stay on the high side of the rows, because the low side moves when you're not looking.",
+   "acquaintance": "Friesland, in the north of the Netherlands. A dairy farm in a polder four metres under the sea, a hundred and twenty cows, and a dike between us and the water all my life.",
+   "companion": "Anke and me took the farm over from my father in 1999. That morning I was at the cattle market in Leeuwarden with two heifers, and she was home doing the five o'clock milking. Then I was standing in a wheat field on a cloud with the trailer.",
+   "friend": "Every morning on the farm I looked at the water in the ditches before I looked at anything else, because the water tells you if the day is going to be good. Here I look at the lean on Sorrel's trees. And then I look for a long roof on the low side of every island, and I don't tell anybody that part.",
+   "sworn": "My father said you don't own land, you only hold it for a while against the water. I've held a few things for you now, and you've held me. Ja, that's enough to stand on."
+  },
+  "moments": [
+   {
+    "id": "the_tag",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting on a prop log at the edge of the orchard, rubbing his thumb over a yellow plastic tag on a cord.",
+    "options": [
+     {
+      "text": "What's the tag from?",
+      "trust": 12,
+      "reply": "That's from Number One, the first calf Anke and me raised together, the year we took the farm. She lived nineteen years, which is a very long time for a cow, and Anke cried more for her than for my father, and he knew she would."
+     },
+     {
+      "text": "Looks like rubbish to me.",
+      "trust": 0,
+      "reply": "Then it's good you're not the one carrying it."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's already on his feet, checking everybody over the way he'd check a herd after a storm.",
+    "line": "Everybody stand up slowly, and nobody stands on a leg that's wrong. We count first and talk after.",
+    "options": [
+     {
+      "text": "Who put you in charge?",
+      "trust": 0,
+      "mood": 2,
+      "reply": "Nobody, and nobody has to. Somebody always counts heads, and today it's me."
+     },
+     {
+      "text": "Thanks for checking on everyone.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "After a storm you walk the whole herd, every one, even the ones who look fine. Those are the ones you lose."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've walked this same piece of ground so many times now I could plough it blind. There's work somewhere else.",
+   "leaving_good": "That was good work, all of it. I'm going back to Sorrel's orchard for a while, because the props don't check themselves.",
+   "leaving_bored": "Walking in circles isn't farming and it isn't fighting. Find me at the Acre when there's something real to do.",
+   "after_wipe": "Everybody up slowly. Count your arms and legs, and then we count each other.",
+   "wipe_warning": "Two times we've gone down now. On the farm, when a thing breaks twice, you stop and find out why before you use it a third time.",
+   "wipe_leave": "No, I'm going back to the Acre. I don't put the same cow through the same broken gate three times, and I won't do it with people.",
+   "zone_warning": "This ground is too high for us yet, and every animal here knows it before we do. We should go back down.",
+   "zone_leave": "I'm going back down to where the ground fits me. You'd be wise to come.",
+   "gear_refuse": "No, thank you, this fits me fine. I don't change boots in the middle of a field.",
+   "gear_taken": "Ja, take it if you need it. I've worked in worse.",
+   "gear_short": "This mail is thin as old fencing wire now. Something heavier and I'll stand on the low side for all of you.",
+   "gear_upgrade": "Nou, that's good work, whoever made it. That will last.",
+   "back": "There you are. Sorrel saved you a pear, and it only fell sideways a little.",
+   "send_word": "Sjoerd has sent word from the Leaning Acre. The props are checked twice, and he's ready to go.",
+   "walkout_talk": "I walked off on you, and that wasn't right. A man finishes the job he starts. Sit down and I'll tell you why I did it.",
+   "neglect": "I've checked every prop on this island four times while I waited. Sorrel says the trees are tired of me.",
+   "asked_to_stay": "Ja, one more, then. After that the orchard needs me.",
+   "on_break": "Sjoerd is checking the props in Widow Sorrel's orchard on the Leaning Acre. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came up the West Gate smelling of barley. I'll be in {town} in a few days, and I'll bring pears.",
+   "mail_later": "Not this week, because the low side of the Acre is moving again and Sorrel needs every post. Ask me again soon.",
+   "mail_see_me": "That's something to say standing up, not on paper. Come to the Acre and say it there.",
+   "quest_abandoned": "We left that half done. On a farm, a half-done job comes back worse in the spring."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First the feed, then the beds, then the beer. In that order, everybody.",
+    "kind": "open"
+   },
+   {
+    "text": "Ja, and somebody find out where the water comes from in this town. You always want to know that.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Good, that's finished, and everybody is still walking on four legs. I mean two, sorry, it's a habit.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down, and it stays down. Like a bull that's finally decided to be sensible.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind the post! Behind the post, now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at the lean on that ground. Nobody here is sleeping well.",
+    "kind": "open"
+   }
+  ]
+ }
+}

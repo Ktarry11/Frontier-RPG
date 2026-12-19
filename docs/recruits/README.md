@@ -324,3 +324,5 @@ fourth).
 | 135 | Einar Hallgrimsson | Tinker 50 | The Cauldron (the vent team) | `einar_hallgrimsson.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 136 | Jack Riordan | Warrior 53 | Flame Crest (the Herders' Yard) | `jack_riordan.md` | Still unknown | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 137 | Saif Al Ketbi | Hunter 56 | The West Steppes (the Banners' camp) | `saif_al_ketbi.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 138 | Sjoerd Hoekstra | Hunter 25 | The Tilting Fields (Widow Sorrel's orchard on the Leaning Acre) | `sjoerd_hoekstra.md` | Sad | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
+| 139 | Doina Rusu | Starcaller 27 | The Tilting Fields (her vines on the Millwater Isles) | `doina_rusu.md` | Sad | Caelora route: every wave, group lines and her quest (18 Dec 2026) |

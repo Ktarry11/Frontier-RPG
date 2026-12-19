@@ -69,7 +69,7 @@ AMBIENT = {
     "rb_bunkmother": (RH, "Bunkmother Rosalind Thatch", "aetherian", F, 19, "down",
                       "Six hundred bunks between these frames, and I know who sleeps in every one. If a crew's "
                       "unhappy, I hear it first, and right now every crew in Ribhold is unhappy.", {}),
-    "rb_earthborn": (RH, "Rigger Mateo Salinas", "human", M, 12, "down",
+    "rb_earthborn": (RH, "Rigger Mateo Quiroga", "human", M, 12, "down",
                      "I ran cranes in the port at Valparaiso before I woke up on a sky island. A scholar house found "
                      "me, and the yards found I could rig a hull faster than their own crews, so here I am.", {}),
     "rb_sailmaker": (RH, "Sailmaker Ione Hardwick", "aetherian", F, 23, "down",

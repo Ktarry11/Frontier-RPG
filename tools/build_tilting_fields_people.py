@@ -76,7 +76,7 @@ AMBIENT = {
     "tf_gate_sergeant": (TF, "Sergeant Lirra Vosk", "aetherian", F, 13, "left",
                          "Toll's paid at the West Gate, one copper a cart and nothing for walkers. Since the islands "
                          "started leaning, there are a lot more carts going out than coming in.", {}),
-    "tf_wheat_farmer": (TF, "Edda Marlowe", "aetherian", F, 5, "down",
+    "tf_wheat_farmer": (TF, "Edda Fernhill", "aetherian", F, 5, "down",
                         "The tulips go up to the capital's markets every morning, and they pay for the grain we can't "
                         "sell. The Gatefield's still level, and I mean to keep it that way.", {}),
     "tf_furrow_miller": (TF, "Miller Barnabas Hale", "aetherian", M, 18, "down",

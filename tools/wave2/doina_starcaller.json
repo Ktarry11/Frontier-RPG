@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "The Tilting Fields",
+  "dials": {
+   "warmth": 1.5,
+   "nerve": 1.1,
+   "pride": 1.2,
+   "restless": 0.8
+  },
+  "likes": [
+   "full_party",
+   "quest"
+  ],
+  "dislikes": [
+   "grinding",
+   "undead"
+  ],
+  "stages": {
+   "stranger": "I'm Doina, from the vines on the mill slope. If you're hurt, come up and I'll fix it, and you can pay me by carrying water.",
+   "acquaintance": "Moldova, in the Codru hills, between the Prut and the Dniester. My family made wine on the same slope for sixty years, and I'll tell you every vintage if you sit still long enough.",
+   "companion": "My mother worked mornings as a guide in the galleries at Cricova, a hundred kilometres of wine tunnels under the hill. I dropped her at the gate that morning, early, and she told me to wear a hat in the rows. I said yes, and I didn't wear one.",
+   "friend": "I keep a glass on the table for my mother every night, and every morning I pour it back into the bottle so it doesn't go to waste. She'd hate the waste more than the sentiment. I've never told anybody that, because it sounds mad when you say it out loud.",
+   "sworn": "My grandfather said a vine only gives good fruit once it's been through a hard winter. I've had mine, and you were there for most of it. Noroc, my dear, to whatever we grow next."
+  },
+  "moments": [
+   {
+    "id": "the_cork",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "She's rolling a cork between her fingers by the fire, the end of it stained nearly black.",
+    "options": [
+     {
+      "text": "What was in that bottle?",
+      "trust": 12,
+      "reply": "The last of the 1987, my father's best year. My mother opened it the night I came home for his funeral and told her I was staying. We drank the whole thing and argued about whether it was any good. It was very good."
+     },
+     {
+      "text": "You carry a cork around?",
+      "trust": 0,
+      "reply": "I carry a cork around, yes. Some people carry worse things, and they're heavier."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe she's on her knees beside whoever's worst off, moonlight already at her hands, talking to them the whole time.",
+    "line": "Stay with me, my dear, stay with me. Everybody else, sit up slowly and tell me where it hurts.",
+    "options": [
+     {
+      "text": "Look after yourself too.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "I will, when everyone else is done. My mother said the same thing, and she never did either."
+     },
+     {
+      "text": "What went wrong?",
+      "trust": 4,
+      "mood": 2,
+      "reply": "We'll talk about that when everybody can stand. First the bodies, then the arguments."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've been round this same patch so many times I could prune it with my eyes shut. Let's find something new.",
+   "leaving_good": "That was a good run, all of you, and I'm proud of every one. The vines need me for a while, so come up to the mills and I'll pour you something.",
+   "leaving_bored": "I can't keep doing the same row over and over, my dear. Come and find me at the mills when there's real work.",
+   "after_wipe": "Everybody sit up slowly and let me look at you before anybody tries to be brave.",
+   "wipe_warning": "Twice now we've gone down. My mother would say only a fool tastes the same bad wine three times.",
+   "wipe_leave": "No, I'm going back to my vines. I won't watch the people I'm with go down three times in a row.",
+   "zone_warning": "This country's too big for us yet, I can feel it in my hands. We should go back down while we can.",
+   "zone_leave": "I'm going back to the mills, and you'd be wise to come with me. We'll try it again when we're grown.",
+   "gear_refuse": "Thank you, but this plate fits me now, and I've stopped noticing the weight.",
+   "gear_taken": "Take it, then. I'll manage, I've managed with less.",
+   "gear_short": "This plate's thin as a cheap barrel. Get me something heavier and I'll stand where it's needed.",
+   "gear_upgrade": "Oh, that's lovely work. Whoever made this was proud of it, and they should be.",
+   "back": "There you are! I kept a glass back, and you're drinking it before you say anything.",
+   "send_word": "Doina has sent word from the Millwater Isles. The vines are tied up for the season, and she's ready to go.",
+   "walkout_talk": "I walked out on you, and that was wrong of me. Sit down, have a glass, and let me explain myself properly.",
+   "neglect": "I've waited so long the millers started bringing me their arguments to settle. I'm very good at it, which is a problem.",
+   "asked_to_stay": "One more, then, and after that the vines want me back.",
+   "on_break": "Doina is tending her vines on the Millwater Isles. She'll be ready to go again in a few days.",
+   "mail_yes": "Your letter came with the grain carts! I'll be in {town} in a few days, and I'm bringing a bottle.",
+   "mail_later": "Not this week, my dear, the frost is coming and I'm sitting up with the vines. Ask me again soon.",
+   "mail_see_me": "That's a thing to say across a table, not on paper. Come to the mills and we'll talk over a glass.",
+   "quest_abandoned": "We just leave it? Somebody asked us for help, and they're still standing there waiting."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First thing, somebody find me what passes for wine in this town, so I know what I'm up against.",
+    "kind": "open"
+   },
+   {
+    "text": "And bread, please, real bread. I can't heal anybody on an empty stomach.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "That's done, and everybody's walking out on their own feet. That deserves a glass.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down it goes, like a bad barrel down the cellar steps! Noroc, everybody!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hold on, my dear, hold on! The light's coming!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at that slope. Whoever farms here has very strong knees.",
+    "kind": "open"
+   }
+  ]
+ }
+}

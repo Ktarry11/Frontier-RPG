@@ -16212,3 +16212,216 @@ RECRUITS["saif_hunter"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# SJOERD HOEKSTRA (Hunter, Survival, 25, the Leaning Acre). Goal: find out whether his farm came through, and Anke with
+# it. Ending: sad. The stelp came through onto the Sinking Pasture's east end the winter before he did, Anke singing to
+# the cows, and the east end went down into the cold one night. He finds her apron on its hook in the frozen parlour.
+# =====================================================================================================================
+RECRUITS["sjoerd_hunter"] = dict(
+    level=25,
+    ask=("Sorrel says Old Garrow on the Sinking Pasture saw black and white cattle down in the cold, the first winter. "
+         "I've never asked him myself, because I'm a coward about some things. Will you ask him for me?"),
+    after=("Her apron was on its hook in the parlour, where it always was. She came through with the cows, and she sang "
+           "to them on that pasture all winter, and then the ground went. I planted a pear for her on the high side at "
+           "five o'clock, and I'll prop it until it can stand by itself."),
+    people=[],
+    fights={
+        "rq_sjoerd_east_end": dict(
+            zone="The Tilting Fields", sub="The Sinking Pasture", level=27, scales=True,
+            waves=[["Slide Gnawer", "Rime Wisp"],
+                   ["Rime-Matted Ram", "Slide Gnawer"],
+                   ["Slide Gnawer", "Slide Gnawer", "Rime Wisp"]],
+            intro=("Below the last fence of the Sinking Pasture the ground drops into a ledge of frozen cloud, and on it, "
+                   "half buried in rime, is the end of a very long roof. Sjoerd stops and looks at it for a long time. "
+                   "Then the Gnawers that have nested under the eaves come out to see who's walking on their ice."),
+            between=["The first Gnawers go down, and Sjoerd steps over them without looking, his eyes on the roof. He "
+                     "says one word in Frisian, quietly, and you don't ask what it means.",
+                     "The rams come out of the cold with frost in their wool, and Sjoerd puts an arrow in the first one "
+                     "the way you'd shut a gate, without hurry. Under the snow you can see black and white hides."],
+            won=("The ledge is quiet. Sjoerd breaks the ice off the parlour door with the butt of his bow and goes in "
+                 "alone, and you wait. When he comes out he has a blue milking apron folded over his arm, and the "
+                 "kitchen calendar from the wall with a line in a woman's hand on the last page anybody turned. He "
+                 "says it's Anke's writing, and that it says he'd be back from Leeuwarden by nine."),
+            where="the frozen ledge below the Sinking Pasture"),
+    },
+    quests=[
+        dict(id="rq_sjoerd_black_and_white", title="Black and White Cows", giver="tf_orchard_widow",
+             turn_in="tf_shepherd", zone="The Tilting Fields",
+             desc=("Sjoerd has propped my trees since the spring, and he won't take a copper for it, so I'm going to pay "
+                   "him another way. Every island he passes, he looks at the low side for a long roof with the house "
+                   "and the barn under it, his farm from home with his wife Anke in it. Old Garrow Penn on the Sinking "
+                   "Pasture told me once that he saw black and white cattle down in the cold the first winter, cattle "
+                   "nobody here keeps. Sjoerd's never asked him, and I think it's because he's frightened of the answer. "
+                   "Go and ask Garrow what he saw, and be gentle with both of them."),
+             objectives=[{"type": "dialogue", "topics": ["the_cows", "the_roof", "the_woman"]}],
+             accept=("Garrow's out at the last fence with what's left of his flock. Take him something warm, he never "
+                     "remembers to eat."),
+             done=("They went down in one night, the roof and the cows and her, and I couldn't get to them, and I've "
+                   "never said so out loud. Tell your farmer I'm sorry. Tell him she sang to them every evening, and "
+                   "they came in for her like they'd known her all their lives."),
+             line=("Sorrel's a good woman, and she's sending you to do the thing I couldn't. Thank you for going."),
+             topics={
+                 "the_cows": T("Did you see black and white cattle?",
+                               "Aye, a whole herd of them, the size of our cattle and twice as patient, black and white "
+                               "like somebody had painted them. They came the winter before the leaning started in "
+                               "earnest. My ewes wouldn't go near them, and I've never known my ewes be wrong about "
+                               "anything. They stood in the snow like it was nothing to them."),
+                 "the_roof": T("What came through with them?",
+                               "A building like nothing anybody here would build, a long low roof that came nearly to "
+                               "the ground, with a house at one end and the beasts at the other, all under the same "
+                               "thatch. It sat on the east end of the pasture where the grass was best. I walked past "
+                               "it every morning and thought it was the strangest farm in the sky. There was smoke from "
+                               "the chimney at the house end by the second week."),
+                 "the_woman": T("Was anybody with them?",
+                                "A woman, fair-haired, not young and not old, in a blue apron. She milked them at dawn "
+                                "and at dusk, by hand, and she sang while she did it, very badly and very loud. She "
+                                "didn't have a word of our tongue, so she waved to me every morning instead. Then one "
+                                "night the east end went, and I heard the singing stop."),
+             }),
+        dict(id="rq_sjoerd_east_end", title="The East End", giver="tf_shepherd", turn_in="tf_shepherd",
+             zone="The Tilting Fields",
+             desc=("The east end of my pasture didn't fall all the way, I've known that a year and told nobody. It came to "
+                   "rest on a ledge of frozen cloud below the last fence, and you can see the end of that long roof "
+                   "from the edge on a clear morning. The Gnawers nest under the eaves now, and the cold's got into "
+                   "everything. Your farmer has a right to stand in his own house, whatever's in it. Go down with him and "
+                   "keep the Gnawers off while he looks, because he won't look while they're watching."),
+             objectives=[{"type": "fight", "target": "rq_sjoerd_east_end", "count": 1,
+                          "label": "Go down to the frozen ledge with Sjoerd"}],
+             accept=("Rope down by the old hoist post, it's the only thing on this pasture that hasn't moved. And bring "
+                     "him back up, whatever he finds."),
+             done=("He came back up with an apron over his arm and a calendar under his coat, and he hasn't said a word. "
+                   "He shook my hand before he went, though, and held on a long while. Go and find him at the widow's "
+                   "orchard, because I think tonight he'll want somebody there."),
+             line=("That's our roof. I'd know it in the dark. Stay close, and don't let them near the parlour door."),
+             topics={}),
+        dict(id="rq_sjoerd_five_oclock", title="Five O'Clock", giver="tf_shepherd", turn_in="tf_orchard_widow",
+             zone="The Tilting Fields",
+             desc=("Your farmer went back to the widow's orchard last night and sat on a prop log until morning with that "
+                   "apron folded on his knee. Tea went over to him at four, and he said he wanted to plant something on the "
+                   "high side, at five o'clock, the way he'd milk. I don't know what it means to him, but I know it means "
+                   "everything. Go and stand with him and Sorrel when he does it. A man shouldn't plant a tree like that "
+                   "on his own."),
+             objectives=[{"type": "explore", "target": "The Tilting Fields", "near_npc": "tf_orchard_widow", "radius": 6,
+                          "count": 1, "label": "Stand with Sjoerd at five o'clock on the high side of the orchard"}],
+             accept=("Sorrel's got a young pear in a pot by her door, the best of her cuttings. I think she's been "
+                     "saving it for him without knowing why."),
+             done=("He planted it at five exactly, my best young pear, on the high side where the ground's still level, "
+                   "and he propped it with one small stake, very carefully. Then he sang to it, an old song in his own "
+                   "tongue, very badly and very loud, and he said it was hers. I stood with him, and I'll stand with him "
+                   "every year it comes round."),
+             line=("Five o'clock, ja. Anke would be at the first twenty cows by now. Stand here with me, please, I don't "
+                   "want to do this on my own."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# DOINA RUSU (Starcaller, Moon Priest, 27, the Millwater Isles). Goal: find her mother, a guide in the Cricova galleries
+# that morning. Ending: sad. A stretch of the wine gallery came through on a farm island that broke loose and came down
+# against the Anchor Yards' cradles; the crown's salvage took the bottles and buried three Earthborn women by the east
+# cradle. Elena's guide card is in the salvage box. Doina pours a glass on the stone.
+# =====================================================================================================================
+RECRUITS["doina_starcaller"] = dict(
+    level=27,
+    ask=("Kwame in Bracewell keeps looking at me like a man holding a letter he doesn't want to deliver. Will you find out "
+         "what he knows? I'd ask him myself, but I'd pour him a glass first, and then we'd never get to it."),
+    after=("She was under the hill when it came, and the hill came with her, a little of it. They buried her by the east "
+           "cradle with two other women nobody knew. I poured the last glass of my first vintage up here on the stone, "
+           "and I told her it was better than the 2018, and for once she couldn't argue."),
+    people=[],
+    fights={
+        "rq_doina_yard_office": dict(
+            zone="The Tilting Fields", sub="The Anchor Yards", level=29, scales=True,
+            waves=[["Yard Sapper", "Anchor Cutter"],
+                   ["Sawblade Cutter", "Yard Sapper"],
+                   ["Anchor Cutter", "Anchor Cutter", "Yard Sapper"]],
+            intro=("The yard office is a shed of salvaged planks by the east cradle, with the crown's seal painted on the "
+                   "door and a sapper crew on the step. Doina looks at the seal, and then at the long mound of stones "
+                   "beside the cradle that nobody's marked. The light comes to her hands before anybody else has moved."),
+            between=["The first of the crew go down in the dust, and Doina walks past them to the mound of stones and "
+                     "stands there a moment with her hand flat on the top one. Then she turns round.",
+                     "The cutters come out of the cradle with their saws still running, and the moonlight comes down on "
+                     "the yard in the middle of the afternoon, cold and silver, and settles on all of you."],
+            won=("Inside the shed is a strongbox with the salvage ledger, and in the ledger is a page for a stone-vaulted "
+                 "gallery, two thousand two hundred bottles sent up to Aurelion, and three Earthborn women, deceased, "
+                 "buried by the east cradle. In the box under it, with a broken pair of spectacles, is a lanyard with a "
+                 "card in a script nobody in the yard could read. Doina reads it out loud. It says Elena Rusu, Guide."),
+            where="the yard office by the east cradle"),
+    },
+    quests=[
+        dict(id="rq_doina_wine_streets", title="The Wine Streets", giver="bw_earthborn", turn_in="tf_yard_foreman",
+             zone="The Tilting Fields",
+             desc=("Doina has patched up every Earthborn on these islands at one time or another, me included, and I owe "
+                   "her more than a bottle. There's a story going round the carters that last spring the salvage crews "
+                   "in the Anchor Yards dug a tunnel out of a fallen farm, a stone tunnel full of bottles, racks and racks "
+                   "of them. The bottles went up to the capital and sold for a fortune. Doina's mother worked in tunnels "
+                   "like that under a hill back home, and I haven't told her, because I don't know what's at the end of "
+                   "the story. Go and ask Foreman Pike in the Yards what they found, and bring back only what a person "
+                   "can carry."),
+             objectives=[{"type": "dialogue", "topics": ["the_tunnel", "the_bottles", "the_other_things"]}],
+             accept=("Pike says nobody's to blame for anything before you've even said hello. Let him say it, then ask "
+                     "again."),
+             done=("Whatever else was in there went in the crown's ledger, and the ledger's in the yard office, and I "
+                   "can't open it for you, by order. I've a daughter myself, so here's what I'll say. The east cradle, "
+                   "by the long pile of stones, and I'm going to be at the far end of the yard this afternoon for an "
+                   "hour."),
+             line=("The carters like a story, so take half of it with salt. The other half's why I'm asking."),
+             topics={
+                 "the_tunnel": T("Did you dig a tunnel out of a fallen farm?",
+                                 "A farm island broke loose last spring and came down against our cradles, and there was "
+                                 "a tunnel on it, stone vaulted, long as the yard, older than anything in it. Not one of "
+                                 "ours, that much was plain, because no Aetherian ever dug that deep on purpose. We "
+                                 "salvaged it, by order of the crown, same as everything that comes down here. The "
+                                 "crown doesn't ask what a thing was before it's salvage."),
+                 "the_bottles": T("What was in it?",
+                                  "Bottles, racked to the roof on both sides, thousands, with labels in a script nobody "
+                                  "could read. The crown's clerk counted them and sent them up to the capital, and I "
+                                  "hear the houses paid very well. I didn't drink any, if that's what you're asking, and "
+                                  "neither did my crew, because the clerk counted twice. Some of the lads still talk about "
+                                  "the smell in there, like plums and cold stone."),
+                 "the_other_things": T("Was there anything else?",
+                                       "There were other things, aye, and the crown's clerk wrote them all down, which "
+                                       "is his job and not mine. This much is fair to say, they were treated decent, as "
+                                       "decent as a salvage yard can manage. Nobody's to blame for any of it, so don't "
+                                       "go looking. The men took their hats off, every one, and that's more than the clerk did."),
+             }),
+        dict(id="rq_doina_yard_office", title="The Salvage Ledger", giver="tf_yard_foreman", turn_in="bw_earthborn",
+             zone="The Tilting Fields",
+             desc=("You never heard this from me, and any clerk who asks will hear the same. The ledger's in the yard office "
+                   "by the east cradle, in the crown's strongbox, and the sapper crew on the step answer to the "
+                   "Admiralty, not to me. There's a page in it for that tunnel, and a box under it with what was found on "
+                   "the ones we buried. For a year that box has been waiting for somebody to come for it. Take the woman from the "
+                   "mills with you, and take it, and the far end of the yard will have me counting saws all afternoon."),
+             objectives=[{"type": "fight", "target": "rq_doina_yard_office", "count": 1,
+                          "label": "Take the salvage ledger from the yard office with Doina"}],
+             accept=("The crew on the step won't hand it over politely. I'd say I'm sorry about that, but I'm not, much."),
+             done=("It's Kwame you want for this part. She came back down from the Yards with a lanyard round her wrist and a ledger page folded "
+                   "in her pocket, and she's sitting at the end of the Lip with her feet over the drop. I took her a "
+                   "glass, and she poured it out over the edge, very slowly. I think there's one more thing she needs to "
+                   "do."),
+             line=("The light's been strange all day, cold, like a full moon at noon. My grandfather would have said "
+                   "that's a sign. Stay close to me."),
+             topics={}),
+        dict(id="rq_doina_a_glass_for_elena", title="A Glass for Elena", giver="bw_earthborn", turn_in="bw_earthborn",
+             zone="The Tilting Fields",
+             desc=("Doina asked me for the last bottle of her first vintage from up here, the one she was saving, and a "
+                   "chisel, and a stone from the mill slope. She's going back down to the east cradle at dusk to put a "
+                   "name on those stones. Three women are buried there, she says, and she can only name one of them. She'll "
+                   "carve the one name and leave room under it, in case anyone ever comes asking. Go with her, because nobody should do that alone, and because she'll "
+                   "pour you a glass whether you want one or not."),
+             objectives=[{"type": "explore", "target": "The Tilting Fields", "near_npc": "tf_yard_foreman", "radius": 8,
+                          "count": 1, "label": "Stand with Doina at the stones by the east cradle at dusk"}],
+             accept=("Pike's said the yard will be quiet at dusk. I think he means he'll make it quiet."),
+             done=("She carved Elena Rusu on the stone, and under it, in our letters, Guide. She poured a glass on the "
+                   "stones for each of the three women, and one for Pike, who took his hat off, and one for you. Then she "
+                   "drank the last of the bottle herself, and told her mother it was better than the 2018, and laughed "
+                   "until she cried, and walked home. I've never seen anyone grieve like that, all at once and out loud. "
+                   "I think it was the right way."),
+             line=("My mother never once let me pour for her, she said a guide pours for the guests. Tonight I'm pouring, "
+                   "and she can complain about it."),
+             topics={}),
+    ],
+)

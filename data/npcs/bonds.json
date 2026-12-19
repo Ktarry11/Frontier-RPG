@@ -2267,6 +2267,95 @@
         "mail_see_me": "I got your letter, my friend, and I'm glad. But we should sit down and talk before I come back. Come to Deathknell, and I'll make the coffee."
       }
     },
+    "doina_starcaller": {
+      "home": "The Tilting Fields",
+      "dials": {
+        "warmth": 1.5,
+        "nerve": 1.1,
+        "pride": 1.2,
+        "restless": 0.8
+      },
+      "likes": [
+        "full_party",
+        "quest"
+      ],
+      "dislikes": [
+        "grinding",
+        "undead"
+      ],
+      "stages": {
+        "stranger": "I'm Doina, from the vines on the mill slope. If you're hurt, come up and I'll fix it, and you can pay me by carrying water.",
+        "acquaintance": "Moldova, in the Codru hills, between the Prut and the Dniester. My family made wine on the same slope for sixty years, and I'll tell you every vintage if you sit still long enough.",
+        "companion": "My mother worked mornings as a guide in the galleries at Cricova, a hundred kilometres of wine tunnels under the hill. I dropped her at the gate that morning, early, and she told me to wear a hat in the rows. I said yes, and I didn't wear one.",
+        "friend": "I keep a glass on the table for my mother every night, and every morning I pour it back into the bottle so it doesn't go to waste. She'd hate the waste more than the sentiment. I've never told anybody that, because it sounds mad when you say it out loud.",
+        "sworn": "My grandfather said a vine only gives good fruit once it's been through a hard winter. I've had mine, and you were there for most of it. Noroc, my dear, to whatever we grow next."
+      },
+      "moments": [
+        {
+          "id": "the_cork",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's rolling a cork between her fingers by the fire, the end of it stained nearly black.",
+          "options": [
+            {
+              "text": "What was in that bottle?",
+              "trust": 12,
+              "reply": "The last of the 1987, my father's best year. My mother opened it the night I came home for his funeral and told her I was staying. We drank the whole thing and argued about whether it was any good. It was very good."
+            },
+            {
+              "text": "You carry a cork around?",
+              "trust": 0,
+              "reply": "I carry a cork around, yes. Some people carry worse things, and they're heavier."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she's on her knees beside whoever's worst off, moonlight already at her hands, talking to them the whole time.",
+          "line": "Stay with me, my dear, stay with me. Everybody else, sit up slowly and tell me where it hurts.",
+          "options": [
+            {
+              "text": "Look after yourself too.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "I will, when everyone else is done. My mother said the same thing, and she never did either."
+            },
+            {
+              "text": "What went wrong?",
+              "trust": 4,
+              "mood": 2,
+              "reply": "We'll talk about that when everybody can stand. First the bodies, then the arguments."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been round this same patch so many times I could prune it with my eyes shut. Let's find something new.",
+        "leaving_good": "That was a good run, all of you, and I'm proud of every one. The vines need me for a while, so come up to the mills and I'll pour you something.",
+        "leaving_bored": "I can't keep doing the same row over and over, my dear. Come and find me at the mills when there's real work.",
+        "after_wipe": "Everybody sit up slowly and let me look at you before anybody tries to be brave.",
+        "wipe_warning": "Twice now we've gone down. My mother would say only a fool tastes the same bad wine three times.",
+        "wipe_leave": "No, I'm going back to my vines. I won't watch the people I'm with go down three times in a row.",
+        "zone_warning": "This country's too big for us yet, I can feel it in my hands. We should go back down while we can.",
+        "zone_leave": "I'm going back to the mills, and you'd be wise to come with me. We'll try it again when we're grown.",
+        "gear_refuse": "Thank you, but this plate fits me now, and I've stopped noticing the weight.",
+        "gear_taken": "Take it, then. I'll manage, I've managed with less.",
+        "gear_short": "This plate's thin as a cheap barrel. Get me something heavier and I'll stand where it's needed.",
+        "gear_upgrade": "Oh, that's lovely work. Whoever made this was proud of it, and they should be.",
+        "back": "There you are! I kept a glass back, and you're drinking it before you say anything.",
+        "send_word": "Doina has sent word from the Millwater Isles. The vines are tied up for the season, and she's ready to go.",
+        "walkout_talk": "I walked out on you, and that was wrong of me. Sit down, have a glass, and let me explain myself properly.",
+        "neglect": "I've waited so long the millers started bringing me their arguments to settle. I'm very good at it, which is a problem.",
+        "asked_to_stay": "One more, then, and after that the vines want me back.",
+        "on_break": "Doina is tending her vines on the Millwater Isles. She'll be ready to go again in a few days.",
+        "mail_yes": "Your letter came with the grain carts! I'll be in {town} in a few days, and I'm bringing a bottle.",
+        "mail_later": "Not this week, my dear, the frost is coming and I'm sitting up with the vines. Ask me again soon.",
+        "mail_see_me": "That's a thing to say across a table, not on paper. Come to the mills and we'll talk over a glass.",
+        "quest_abandoned": "We just leave it? Somebody asked us for help, and they're still standing there waiting."
+      }
+    },
     "driss_shaman": {
       "home": "Freewind Post",
       "dials": {
@@ -9940,6 +10029,95 @@
         "mail_yes": "You'll find me in {town}. I'll be the one in the corner who already knows what you're going to ask.",
         "mail_later": "I'm in the middle of something that doesn't care for interruptions. Do your rounds and I'll turn up when it's done.",
         "mail_see_me": "Some things I only say out loud, and only once. Come to Ratchet. You know which pier."
+      }
+    },
+    "sjoerd_hunter": {
+      "home": "The Tilting Fields",
+      "dials": {
+        "warmth": 1.0,
+        "nerve": 1.3,
+        "pride": 1.1,
+        "restless": 0.6
+      },
+      "likes": [
+        "quest",
+        "beast"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "My name is Sjoerd Hoekstra. If you're going down the Acre, stay on the high side of the rows, because the low side moves when you're not looking.",
+        "acquaintance": "Friesland, in the north of the Netherlands. A dairy farm in a polder four metres under the sea, a hundred and twenty cows, and a dike between us and the water all my life.",
+        "companion": "Anke and me took the farm over from my father in 1999. That morning I was at the cattle market in Leeuwarden with two heifers, and she was home doing the five o'clock milking. Then I was standing in a wheat field on a cloud with the trailer.",
+        "friend": "Every morning on the farm I looked at the water in the ditches before I looked at anything else, because the water tells you if the day is going to be good. Here I look at the lean on Sorrel's trees. And then I look for a long roof on the low side of every island, and I don't tell anybody that part.",
+        "sworn": "My father said you don't own land, you only hold it for a while against the water. I've held a few things for you now, and you've held me. Ja, that's enough to stand on."
+      },
+      "moments": [
+        {
+          "id": "the_tag",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on a prop log at the edge of the orchard, rubbing his thumb over a yellow plastic tag on a cord.",
+          "options": [
+            {
+              "text": "What's the tag from?",
+              "trust": 12,
+              "reply": "That's from Number One, the first calf Anke and me raised together, the year we took the farm. She lived nineteen years, which is a very long time for a cow, and Anke cried more for her than for my father, and he knew she would."
+            },
+            {
+              "text": "Looks like rubbish to me.",
+              "trust": 0,
+              "reply": "Then it's good you're not the one carrying it."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already on his feet, checking everybody over the way he'd check a herd after a storm.",
+          "line": "Everybody stand up slowly, and nobody stands on a leg that's wrong. We count first and talk after.",
+          "options": [
+            {
+              "text": "Who put you in charge?",
+              "trust": 0,
+              "mood": 2,
+              "reply": "Nobody, and nobody has to. Somebody always counts heads, and today it's me."
+            },
+            {
+              "text": "Thanks for checking on everyone.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "After a storm you walk the whole herd, every one, even the ones who look fine. Those are the ones you lose."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked this same piece of ground so many times now I could plough it blind. There's work somewhere else.",
+        "leaving_good": "That was good work, all of it. I'm going back to Sorrel's orchard for a while, because the props don't check themselves.",
+        "leaving_bored": "Walking in circles isn't farming and it isn't fighting. Find me at the Acre when there's something real to do.",
+        "after_wipe": "Everybody up slowly. Count your arms and legs, and then we count each other.",
+        "wipe_warning": "Two times we've gone down now. On the farm, when a thing breaks twice, you stop and find out why before you use it a third time.",
+        "wipe_leave": "No, I'm going back to the Acre. I don't put the same cow through the same broken gate three times, and I won't do it with people.",
+        "zone_warning": "This ground is too high for us yet, and every animal here knows it before we do. We should go back down.",
+        "zone_leave": "I'm going back down to where the ground fits me. You'd be wise to come.",
+        "gear_refuse": "No, thank you, this fits me fine. I don't change boots in the middle of a field.",
+        "gear_taken": "Ja, take it if you need it. I've worked in worse.",
+        "gear_short": "This mail is thin as old fencing wire now. Something heavier and I'll stand on the low side for all of you.",
+        "gear_upgrade": "Nou, that's good work, whoever made it. That will last.",
+        "back": "There you are. Sorrel saved you a pear, and it only fell sideways a little.",
+        "send_word": "Sjoerd has sent word from the Leaning Acre. The props are checked twice, and he's ready to go.",
+        "walkout_talk": "I walked off on you, and that wasn't right. A man finishes the job he starts. Sit down and I'll tell you why I did it.",
+        "neglect": "I've checked every prop on this island four times while I waited. Sorrel says the trees are tired of me.",
+        "asked_to_stay": "Ja, one more, then. After that the orchard needs me.",
+        "on_break": "Sjoerd is checking the props in Widow Sorrel's orchard on the Leaning Acre. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came up the West Gate smelling of barley. I'll be in {town} in a few days, and I'll bring pears.",
+        "mail_later": "Not this week, because the low side of the Acre is moving again and Sorrel needs every post. Ask me again soon.",
+        "mail_see_me": "That's something to say standing up, not on paper. Come to the Acre and say it there.",
+        "quest_abandoned": "We left that half done. On a farm, a half-done job comes back worse in the spring."
       }
     },
     "skye_pyromancer": {

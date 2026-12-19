@@ -737,6 +737,48 @@
    "wary_of": [],
    "spar": []
   },
+  "doina_starcaller": {
+   "talk": "talker",
+   "humour": "dry",
+   "manner": "gentle",
+   "pace": "steady",
+   "is": [
+    "host",
+    "healer",
+    "worker",
+    "sentimental"
+   ],
+   "likes": [
+    "host",
+    "funny",
+    "honest",
+    "worker"
+   ],
+   "dislikes": [
+    "posh",
+    "cynic",
+    "macabre"
+   ],
+   "tags": [
+    "growing",
+    "kitchen",
+    "hosts"
+   ],
+   "warm_to": [
+    "sebastian_bloodmage",
+    "ines_druid",
+    "lucia_suncleric",
+    "alvaro_venomancer"
+   ],
+   "wary_of": [
+    "zofia_cultist",
+    "sophia_mage"
+   ],
+   "spar": [
+    "ileana_necromancer",
+    "gianluca_guardian"
+   ]
+  },
   "driss_shaman": {
    "talk": "middle",
    "humour": "earnest",
@@ -3345,6 +3387,48 @@
    "wary_of": [],
    "spar": []
   },
+  "sjoerd_hunter": {
+   "talk": "quiet",
+   "humour": "dry",
+   "manner": "blunt",
+   "pace": "steady",
+   "is": [
+    "worker",
+    "patient",
+    "outdoors",
+    "honest"
+   ],
+   "likes": [
+    "honest",
+    "worker",
+    "patient",
+    "quiet"
+   ],
+   "dislikes": [
+    "showoff",
+    "loud",
+    "reckless"
+   ],
+   "tags": [
+    "growing",
+    "animals",
+    "sport"
+   ],
+   "warm_to": [
+    "dale_reaper",
+    "wade_barbarian",
+    "leif_primalist",
+    "pieter_guardian"
+   ],
+   "wary_of": [
+    "rafael_tinker",
+    "emiliano_pyromancer"
+   ],
+   "spar": [
+    "wyatt_ranger",
+    "valeria_cultist"
+   ]
+  },
   "skye_pyromancer": {
    "talk": "talker",
    "humour": "joker",
@@ -5287,6 +5371,60 @@
    "friend_back": "My friend {name}, you're back! I fixed something for you while you were gone.",
    "common_machines": "I hear what's wrong with a machine the way some people hear a wrong note. You've got machine hands too, my friend, I can tell.",
    "common_spanish": "You speak Spanish! Ay, finally, my friend, I can talk at my real speed."
+  },
+  "doina_starcaller": {
+   "meet": "Doina Rusu, from Moldova. For eleven years I made wine on my grandfather's slope, and now I make it on a cloud, which is harder.",
+   "meet_neighbour": "Last week you came past the mills and didn't stop for a glass. I noticed, and I was hurt.",
+   "ask_home": "Where was home, and what grew there? That's how I learn a place.",
+   "ask_work": "And for work, back then? Those are hands that have carried something.",
+   "answer_home": "The Codru hills in Moldova, an hour from Chisinau. Forests, vines on every slope, and every grandmother makes her own wine and thinks it's the best.",
+   "answer_work": "Wine, my family's, on vines my grandfather planted. Before that four years in an office in Chisinau, which I'd rather not talk about.",
+   "chat_food": "My mother's placinte with cheese and dill, hot from the pan, eaten standing up in the kitchen because you can't wait.",
+   "chat_sleep": "In the harvest I don't sleep at all, and the rest of the year I go out like a candle. Up here the moon wakes me, and I go out and talk to it.",
+   "chat_missing": "Easter night in the village, everybody at the church with candles and baskets of bread and eggs, and my mother holding my arm on the walk home.",
+   "chat_here": "Pruning in the rows, very early, frost on the wires. Then a white light, and I was standing in my own vines on a cloud, and the hill was gone, and my mother was under it.",
+   "tease_quiet": "Six words all day, {name}. In my village we'd have sent for the priest.",
+   "tease_talker": "Doamne, {name}, you could talk the cork out of a bottle without touching it.",
+   "tease_careful": "Five checks on one barrel, {name}. Good, but meanwhile the wine's getting old.",
+   "tease_bold": "Into every fight like it owes you money, {name}. My mother marched into the tax office the same way.",
+   "tease_any": "As a winemaker, {name}, you'd drink the harvest before it saw a bottle.",
+   "tease_back": "Ha, that one got me, {name}, and I'll be laughing about it while I prune.",
+   "take_it_kindly": "My mother said that sort of thing, {name}, and half the time she was right.",
+   "bristle": "Keep my mother off your tongue, {name}. You don't know the first thing about her.",
+   "needle_quiet": "Say something, my dear, anything. We don't bite, most of us.",
+   "needle_talker": "Somebody else's turn for a minute, my dear, please. My ears are tired.",
+   "needle_careful": "The light's going while you weigh it. Decide, or let me decide.",
+   "needle_bold": "Running in alone is how I end up kneeling in the mud over you. Wait for us.",
+   "needle_any": "Stop that, please, my dear. It's getting under my skin.",
+   "bite_back": "Every fight I'm the one keeping all of you on your feet. Don't tell me I don't carry my share.",
+   "hurt": "That one hurt, I won't pretend. The rows will have me for a while.",
+   "laugh_off": "My first vintage got a worse review from my mother, and I still made a second.",
+   "apologise": "Doamne, that was a cruel thing to say, and I'm sorry. Tired isn't an excuse.",
+   "double_down": "Every word, my dear, and twice over if you like. I'm the one who kneels in the mud when it goes wrong.",
+   "confide": "{name}, my mother might be dead, and I can't make myself find out. I keep a glass on the table for her, and every morning I pour it back.",
+   "listen": "Come, {name}, there's a glass here and an ear. I'll pour and be quiet, which is hard for me.",
+   "look_out": "Behind you, {name}, get down!",
+   "accept": "Bless you, {name}, I'll take it gladly.",
+   "deflect": "My pruning knife bites deeper than this, {name}. Go and fuss over the wounded.",
+   "check_in": "Since that fight you've been quiet, {name}. Is it the quiet kind, or the other kind?",
+   "blame": "I spent that whole fight catching people who'd gone in with nobody behind them.",
+   "thank": "When I couldn't get myself out of that, you did it for me. There's a case of the good wine coming your way.",
+   "brush_off": "Anybody would have done it. You don't leave someone on the ground.",
+   "worry": "Breathe, {name}, slowly, with me. The light's coming.",
+   "handed_down": "Your pack had this before mine did. Here, my dear, take it back.",
+   "hand_fine": "Keep it, my dear. Something better always comes along.",
+   "hand_sulk": "So I go without again. That's fine, I'm used to it.",
+   "turn_friendly": "Come up to the mills some evening, {name}, and I'll open something good.",
+   "turn_friends": "In my village, {name}, once you've drunk from a family's own barrel you're family, and you've drunk from mine more than anyone.",
+   "turn_grating": "We don't see eye to eye. My light still finds you when you fall.",
+   "turn_rivals": "If you go down, the moonlight still comes for you, because that's who I am. I won't be pleased about it.",
+   "make_up": "Life's too short for a cold table, {name}. Come and have a glass, and we'll call it done.",
+   "defend": "Enough at {name}, please. They've done more for this party than you have, and I'd know.",
+   "friend_left": "The table's wrong without {name}, and my hand keeps pouring one glass too many.",
+   "friend_back": "{name}, at last! I kept your glass, and I knew you'd come back for it.",
+   "common_growing": "Soil, roots, a season to wait for, you've known all that. What did you grow, back home?",
+   "common_kitchen": "You hold a knife like a cook, my dear, I noticed. Which dish would you fight somebody over?",
+   "common_hosts": "Guests were your trade once, weren't they? You checked everyone's plate before your own. Where was it?"
   },
   "driss_shaman": {
    "meet": "I'm Driss, a shaman, and before that a desert guide. Drink some water first, please, and then we'll talk.",
@@ -10128,6 +10266,60 @@
    "friend_left": "With {name} off home, I've nobody to talk straight to. I'm out of practice already.",
    "friend_back": "There you are, {name}, and I'd noticed you were gone, which surprised me.",
    "common_docks": "You watch a crate the way only dock people do. The port teaches you who's lying faster than anywhere."
+  },
+  "sjoerd_hunter": {
+   "meet": "Sjoerd Hoekstra, from Friesland. Thirty years I milked cows, and now I hold up a widow's orchard with sticks.",
+   "meet_neighbour": "You came across the Acre last week on the low side. I watched you do it, and you were lucky.",
+   "ask_home": "Before all this, where did you live? Flat or hills, wet or dry, that's the first thing a farmer asks.",
+   "ask_work": "And for a living, back then? Your hands say outdoors, but hands have fooled me before.",
+   "answer_home": "Friesland, a polder near Grou. Four metres under the sea, flat as a table, and the dike was the only hill.",
+   "answer_work": "Dairy cattle, a hundred and twenty head, milked at five in the morning and five at night for thirty years, Christmas included.",
+   "chat_food": "Anke's stamppot on a cold night, potatoes and kale and a smoked sausage, with a hole in the middle for the gravy.",
+   "chat_sleep": "Nine at night, up at half four, the same for thirty years. Up here my body still wakes for a milking that isn't there.",
+   "chat_missing": "Standing on the dike in fog before the sun's properly up, with the cows coming in behind me and the whole polder white and quiet.",
+   "chat_here": "That morning I was at the market in Leeuwarden with two heifers, and Anke was home milking. Then a white light, and I was standing in a wheat field with the trailer and the heifers, and no market.",
+   "tease_quiet": "Fewer words than me today, {name}, and in Friesland that makes you a philosopher.",
+   "tease_talker": "So many words, {name}. In my village you could have bought a farm with that many.",
+   "tease_careful": "Twice round the gate and once more for luck, {name}, very sensible. Most people only learn that from a bull.",
+   "tease_bold": "On the low side you stroll like the ground owes you rent, {name}, and the ground pays nobody.",
+   "tease_any": "As a farmer you'd last one week, {name}, because you'd sleep past five.",
+   "tease_back": "Ja, {name}, that landed, and I'll still be laughing at it on Thursday.",
+   "take_it_kindly": "Anke gave that sort of answer, {name}, and usually she was right.",
+   "bristle": "My wife stays out of your jokes, {name}. You know nothing about her.",
+   "needle_quiet": "Talking is allowed, you know. Nobody here bites, apart from the things outside.",
+   "needle_talker": "Give the rest of us a moment to think, please, my head's full.",
+   "needle_careful": "The light's going while you decide. Farmers never got to think that long.",
+   "needle_bold": "Run ahead like that on a tipping island and you go over the edge alone. Wait for us.",
+   "needle_any": "Doe normaal, please. Act normal, that's all I'm asking.",
+   "bite_back": "Every fight I'm the one watching the edges for all of you. Don't tell me I don't do my part.",
+   "hurt": "Ja, that went in deep. The props need checking for an hour or so.",
+   "laugh_off": "My ploughing got worse from my father, and I still got the farm.",
+   "apologise": "That was a bad thing to say, and I'm sorry for it. Tired, which is no excuse.",
+   "double_down": "Every word I meant, and I still mean it. One day the ground takes somebody for that.",
+   "confide": "{name}, I can't say if Anke is alive. I look for our roof on every island I see, and nobody's heard me say that.",
+   "listen": "Here's a log, {name}, sit. Say what you need to, and I'll be good at being quiet.",
+   "look_out": "Behind you, {name}, move!",
+   "accept": "Ja, {name}, I'll take that, and gladly.",
+   "deflect": "A heifer has kicked me harder than this, {name}, so go and look at the rest of the herd.",
+   "check_in": "Quiet since that fight, {name}. Is something wrong, or is it only quiet?",
+   "blame": "The whole herd paid because someone jumped before the rest of us had our feet.",
+   "thank": "Off the low side, you dragged me, and a Frisian doesn't forget that.",
+   "brush_off": "That's what anyone does. You don't leave a man on the edge.",
+   "worry": "Lie still, {name}, there's no hurry now, I've got you.",
+   "handed_down": "Before it was mine this sat in your pack. Here, it should go back to you.",
+   "hand_fine": "Ja, hang on to it, something better always comes up the road.",
+   "hand_sulk": "So the one watching the edges gets nothing again. That's fine, I'm used to it.",
+   "turn_friendly": "Come to the orchard sometime, {name}, and I'll show you how the props work.",
+   "turn_friends": "In Friesland you don't say a man is your friend until you've stood on a dike with him in a storm, {name}. With you I'd stand on one.",
+   "turn_grating": "We see the same field differently, the two of us. Your side still gets watched.",
+   "turn_rivals": "If the ground goes I'll still haul you off it, because that's what a person does. Don't expect me to smile.",
+   "make_up": "Too old for this, I am, {name}. Give me your hand, and that's an end of it.",
+   "defend": "Back off from {name}. They've carried more of this party than you have.",
+   "friend_left": "Quiet with {name} gone. In the mornings I count one head too many.",
+   "friend_back": "Ja, {name}, I knew you'd come back up the road.",
+   "common_growing": "Something grew under your hands once, it's plain. You look at ground before sky, so what was it?",
+   "common_animals": "Animals take to you, I watched it happen. That can't be faked, so where did you learn it?",
+   "common_sport": "Years of training at something, that's how you move. What was it, and were you any good?"
   },
   "skye_pyromancer": {
    "meet": "G'day, I'm Skye, pyromancer. Stand upwind, don't touch anything glowing, and if I say move, move.",
