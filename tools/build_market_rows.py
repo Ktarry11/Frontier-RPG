@@ -458,6 +458,16 @@ def main():
         for r in row.get("route") or []:
             taken.setdefault(zone_key(r[0]), set()).add((r[1], r[2]))
 
+    CLUMP_CAP = 6        # tools/qa_townsfolk.py: no more than six people in any 8x8 patch
+
+    def crowded(zk, nx, ny):
+        P = list(taken.get(zk, set())) + [(nx, ny)]
+        for (ax, ay) in P:
+            if 0 <= nx - ax < 8 and 0 <= ny - ay < 8:
+                if sum(1 for (a, b) in P if 0 <= a - ax < 8 and 0 <= b - ay < 8) > CLUMP_CAP:
+                    return True
+        return False
+
     def spot(zk, x, y):
         if zk not in zones:
             return None
@@ -465,7 +475,7 @@ def main():
         lms = list(getattr(t, "landmarks", []) or [])
         npcs = {(i, j) for j in range(t.height) for i in range(t.width) if t.interaction_layer[j][i] == "npc"} | \
             set(taken.get(zk, set()))
-        for d in range(2, 12):
+        for d in range(2, 22):
             ring = [(x + dx, y + dy) for dx in range(-d, d + 1) for dy in range(-d, d + 1) if max(abs(dx), abs(dy)) == d]
             ring.sort(key=lambda p: (-(p[1] - y), abs(p[0] - x)))
             for (nx, ny) in ring:
@@ -478,6 +488,8 @@ def main():
                 if any(abs(nx - ox) <= 1 and abs(ny - oy) <= 1 for (ox, oy) in npcs):
                     continue
                 if not any(t.is_walkable(nx + a, ny + b) for a, b in ((0, 1), (1, 0), (-1, 0), (0, -1))):
+                    continue
+                if crowded(zk, nx, ny):
                     continue
                 taken.setdefault(zk, set()).add((nx, ny))
                 return nx, ny
