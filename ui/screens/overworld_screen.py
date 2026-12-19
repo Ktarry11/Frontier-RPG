@@ -151,8 +151,10 @@ class OverworldScreen(BaseScreen):
             if self.build_mode.handle_event(event) == "exit":
                 self.build_mode = None
             return
-        # CO-OP CHAT (ui/coop_overlay.py): Enter opens it while you're playing with friends, and while it's open it
-        # takes the keys, so typing never walks you anywhere
+        # CO-OP (coop/, ui/coop_overlay.py, ui/coop_trade.py): an open trade takes everything; a friend's menu and a
+        # trade request come next; the chat, while it's open, takes the keys so typing never walks you anywhere
+        if self._coop_event(event):
+            return
         if self._coop_chat().handle_event(event):
             return
         if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
@@ -2329,6 +2331,60 @@ class OverworldScreen(BaseScreen):
             self._banter_panel = BanterPanel(self.renderer)
         self.ask_chip = self._banter_panel.render(screen, get_banter_manager().current)
 
+    def _coop_event(self, event):
+        """True when co-op took the event."""
+        from coop.exchange import get_exchange
+        from coop.session import get_session
+        co, ex = get_session(), get_exchange()
+        if ex.trade is not None:
+            if self.__dict__.get("_coop_trade_win") is None:
+                from ui.coop_trade import TradeWindow
+                self._coop_trade_win = TradeWindow()
+            return self._coop_trade_win.handle_event(event, ex, self.state_manager.player)
+        menu = self.__dict__.get("_coop_menu")
+        if menu is not None:
+            said = menu.handle_event(event, ex)
+            if said is not None:
+                self._coop_menu = None
+                if said != "close":
+                    self._notify(said, color=(230, 200, 140), duration=4.0)
+                return True
+        if ex.asked:
+            if self.__dict__.get("_coop_ask") is None:
+                from ui.coop_trade import AskBanner
+                self._coop_ask = AskBanner()
+            if self._coop_ask.handle_event(event, ex, self.viewport_rect):
+                return True
+        if co.peers and event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            from ui.coop_overlay import CLICKABLE
+            for rect, pid in reversed(CLICKABLE):
+                if rect.collidepoint(event.pos) and pid in co.peers:
+                    from ui.coop_trade import FriendMenu
+                    self._coop_menu = FriendMenu(co.peers[pid], event.pos)
+                    return True
+        return False
+
+    def _render_coop_top(self, screen):
+        """The friend menu, a trade request and the trade window, over everything else."""
+        from coop.exchange import get_exchange
+        ex = get_exchange()
+        if ex.asked:
+            if self.__dict__.get("_coop_ask") is None:
+                from ui.coop_trade import AskBanner
+                self._coop_ask = AskBanner()
+            self._coop_ask.render(screen, self.renderer, ex, self.viewport_rect)
+        menu = self.__dict__.get("_coop_menu")
+        if menu is not None:
+            menu.render(screen, self.renderer)
+        if ex.trade is not None:
+            if self.__dict__.get("_coop_trade_win") is None:
+                from ui.coop_trade import TradeWindow
+                self._coop_trade_win = TradeWindow()
+            self._coop_trade_win.render(screen, self.renderer, getattr(self.state_manager, "icon_ui_helper", None),
+                                        ex, self.state_manager.player, self.state_manager.get_party())
+        else:
+            self._coop_trade_win = None
+
     def _coop_chat(self):
         box = self.__dict__.get("_coop_chat_box")
         if box is None:
@@ -2350,6 +2406,10 @@ class OverworldScreen(BaseScreen):
         self._render_race_clock(screen)
         if getattr(self, "town_game", None):
             self.town_game.render(screen)
+        try:
+            self._render_coop_top(screen)
+        except Exception as exc:                                # noqa: BLE001 - co-op never takes the map down
+            print(f"co-op trade window: {exc}")
 
     def _render_world(self, screen):
         player = self.state_manager.player
