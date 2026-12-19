@@ -784,9 +784,7 @@ class PartyScreen(BaseScreen):
             screen.blit(frame_img, (pf.x - 13, pf.y - 13))
         else:
             pygame.draw.rect(screen, COLOR_GOLD if is_hero else (150, 130, 90), pf.inflate(4, 4), 2, border_radius=7)
-        crest = _orn("crest", h=head.height - 30)
-        if crest is not None:
-            screen.blit(crest, (head.right - crest.get_width() - 18, head.centery - crest.get_height() // 2))
+
         tx = pf.right + 18
         ty = head.y + 10
         self.renderer.draw_text(screen, member.name, (tx, ty), size="large", color=COLOR_GOLD)
