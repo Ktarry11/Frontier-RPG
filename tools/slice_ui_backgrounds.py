@@ -36,6 +36,9 @@ SHEETS = {
                           "shop_leather", "shop_jeweller", "shop_enchanter"),
     "ui_shop_types_2.png": ("shop_apothecary", "shop_food", "shop_trade", "shop_general", "shop_inn",
                             "shop_exotic", "shop_pedlar", "shop_pedlar_night"),
+    # the market rows' trades (tools/build_market_rows.py; claude/shop_type_background_prompts_3.md)
+    "ui_shop_types_3.png": ("shop_butcher", "shop_baker", "shop_brewer", "shop_draper", "shop_tinker",
+                            "shop_menagerie", "shop_cartographer", "shop_black_market"),
 }
 TRIM = 6
 
