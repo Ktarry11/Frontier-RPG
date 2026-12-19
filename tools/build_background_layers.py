@@ -66,6 +66,7 @@ KYLE_TICS = {
                               r"from|to)\b", re.I),
     "isn't x it's y": re.compile(r"\b(?:wasn't|isn't|was never|is never)\b[^.!?]{1,50}\.\s+(?:It|That|He|She) "
                                  r"(?:was|is)\b", re.I),
+    "list then what-he'd": re.compile(r"\b(?:are|is) what (?:he|she)'d (?:go|ask|pick)\b", re.I),
     "the X was the Y": re.compile(r"\bThe (?:worst|hardest|strangest|best) (?:part|thing) (?:was|is) (?:that|the)\b",
                                   re.I),
 }
