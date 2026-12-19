@@ -63,7 +63,7 @@ class TheStoneHand(SpiresRootBoss):
     KIT = (2.0, 1.0)
     MECHS = [M("fixate", "The Braces Wake", every=(5, 4), first=3, creatures=["Brace-Stone Fist"]),
              M("remove", "Held in the Hand", every=(6, 5), first=4, turns=(3, 3), free=(0.08, 0.2), dot=(0.5, 1.4)),
-             M("soak", "The Brace Bears Down", heroic=True, every=(0, 5), turns=2, power=(0.0, 9.0))]
+             M("soak", "The Brace Bears Down", heroic=True, every=(0, 6), turns=2, power=(0.0, 7.0))]
 
 
 @boss("Grand Artificer Isembard Tolle")

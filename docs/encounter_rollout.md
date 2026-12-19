@@ -32,7 +32,7 @@ dungeon's own section below has the numbers. Strike an item off here when it's f
   land on the party.
 - Cost a careless party a member, not the fight (left as they are, rather than inflated until careful parties suffer):
   Kresh, Bonewarden Aldric, the Keeper of the Index, Rethilgore, Twilight Lord Kelris.
-- No separation found yet: Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
+- No separation found yet: First Mate Oskar Vane and Chirurgeon Maeve Ostrowski on heroic since the scheduler queue, Grulgash (partly better now), the Fallen Champion, High Inquisitor Aldric (Cathedral),
   Ironspine, the Blind Hunter, Ermina Vael (a race, which careless and careful parties run alike), Warden-Captain
   Vale, Elder Skrrath, Ulvgrim (adds), Yard Bosun Quaile, Plagueweaver Vex, Zul'keth, the First Trial; Sarth and
   Morrow a little soft.
@@ -2179,8 +2179,25 @@ the sim walls (the `thorns=` wall, see the playbook).
 | The Tallyman | 3 / 14 |
 | Admiral Halloway Grey | 9 / 14 |
 
-**NEEDS FIXING**: the scheduler queue changes every Patterned fight's timing. Audited dungeons should get a re-check
-sweep (Mazthoril and Darkwhisper moved a fight or so; the Whisperer's careful party now loses on normal too).
+**Re-checked, 18 Dec 2026**: the scheduler queue changed every Patterned fight's timing, so all 77 audited runs (380
+bosses) were swept again at 8 fights, and every boss that looked moved was re-run at 16. Normal held everywhere; the
+low normals in the sweep (Grokk, the First Trial, the Firstborn Ember, Bellringer Aldous) are heroic-only bosses, which
+never run on normal. Heroic is where the queue bit: more twists fire now, so careful parties lost ground. Retuned:
+
+| Boss (heroic) | Before the sweep fix: careless / smart (16) | After |
+|---|---|---|
+| The Archivist | 3 / 8 | 3 / 10 |
+| Magistrate Odile Ashlane | 1 / 7 | 3 / 14 |
+| The Siphon | 2 / 7 | 6 / 11 |
+| Breaker-Captain Isolf Marrak | 0 / 8 | 0 / 10 |
+| The Tomb-Choir | 0 / 2 | 0 / 10 |
+| The Bottled Tempest | 1 / 5 | 4 / 12 |
+| The Stone Hand (soak 9 every 5 to 7 every 6) | 2 / 6 | 5 / 13 |
+| Sporeback the Bloated (damage up, careless won every fight) | 16 / 16 | 8 / 15 |
+
+Left as they are, holding at 10/16 careful: Silas Blackwake, Skul, Hoardkeeper Rimescale, Cutter-General Vantren.
+Added to the open list: First Mate Oskar Vane (8 / 10, no real separation now) and Chirurgeon Maeve Ostrowski (6 / 7).
+The Whisperer is still inverted (normal 13 / 9, heroic 12 / 6), the damage-only curse finding already on the list.
 
 ### Audited: The Tide-Spire (sea, heroic only), 18 Dec 2026
 
