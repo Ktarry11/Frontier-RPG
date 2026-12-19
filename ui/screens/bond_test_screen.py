@@ -1,8 +1,8 @@
 """Friendship test panel: drive Kesten, Adrián and Tarek's friendship by hand and watch it move.
 
 Kyle, 13 Nov 2026, on the recruit pilot: there was "no way to improve their relationship", and he
-wanted a test panel for friendship. Open it from the party screen (the "Friendship Test" button,
-or F9 there).
+wanted a test panel for friendship. Open it from the test menu's Friendship tab (until 18 Dec 2026 it was a
+"Friendship Test" button on the party screen, or F9 there).
 
 Everything here goes through world/bond_manager.py exactly the way the game does: the event
 buttons call the same functions a quest turn-in, a dungeon, a wipe or a town arrival calls, on
@@ -218,8 +218,9 @@ class BondTestScreen(BaseScreen):
 
     # ------------------------------------------------------------ input
     def handle_event(self, event):
+        # back to the test menu, where it's opened from now (Kyle, 18 Dec 2026)
         if event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_F9):
-            self.state_manager.transition_to(GameState.PARTY)
+            self.state_manager.transition_to(GameState.TESTING)
             return
         if event.type == pygame.MOUSEWHEEL:
             if self.log_rect and self.log_rect.collidepoint(pygame.mouse.get_pos()):
@@ -228,7 +229,7 @@ class BondTestScreen(BaseScreen):
         if event.type != pygame.MOUSEBUTTONDOWN:
             return
         if self.close_button.collidepoint(event.pos):
-            self.state_manager.transition_to(GameState.PARTY)
+            self.state_manager.transition_to(GameState.TESTING)
             return
         if self.trips_button.collidepoint(event.pos):
             self.note = self._reset_trips()
