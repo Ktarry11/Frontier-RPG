@@ -47,7 +47,7 @@ PEOPLE = [
      "My husband rides with the outriders, and I keep the well and the horses' water. The well's the only clean water for a day's walk, so it's a proper job."),
     ("lhc_tf_az_cg_boy", "Little Kit Tolliver", "human", M, "Crown Guard's Corner",
      "My father's horse is the fastest in Crown Guard, and one day it'll be mine. The captain says I've got to grow a foot first, so I'm eating everything."),
-    ("lhc_tf_earth_engineer", "Rafael Mendes", "human", M, "Crown Guard's Corner",
+    ("lhc_tf_earth_engineer", "Rogério Prates", "human", M, "Crown Guard's Corner",
      "Civil engineer from Porto, and I rebuilt Crown Guard's palisade when we came in from the tower. The Dawn prays over the posts, and I make sure they're straight."),
     # ---- the Cemetery
     ("lhc_tf_az_gravedigger", "Digger Tam Holloway", "human", M, "The Cemetery",

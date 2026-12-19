@@ -323,7 +323,7 @@ def build():
         zone=TOWN, turn_in_npc_id=DURMOK, requires_quests=["sfx_the_sleeping_tomb"]))
 
     # ============================================================================== THE RIMEFIELDS (33-34)
-    A(Q("sfx_crawlers_in_the_rows", "Crawlers in the Rows", OWEN, 33, 34, "Owen's",
+    A(Q("sfx_crawlers_in_the_rows", "Crawlers in the Rows", OWEN, 33, 34, "Gethin's",
         "I kept sheep in Wales before all this, and I've farmed these terraces since. The barley froze in the ground "
         "the night the Breath came, standing in its rows like it's waiting, and under the snow it's still good to eat. "
         "The Icevein Crawler has found that out too. They come up out of the ground at night and bore along the rows, "
@@ -333,7 +333,7 @@ def build():
         "The rows are clear, and I dug out a whole sack of barley this morning without anything coming up under me."
         "\n\nThey're coming from somewhere under the terraces, though. I've an idea where, and I don't like it.",
         nxt="sfx_the_cellar_stair"))
-    A(Q("sfx_the_cellar_stair", "The Cellar Stair", OWEN, 33, 34, "Owen's",
+    A(Q("sfx_the_cellar_stair", "The Cellar Stair", OWEN, 33, 34, "Gethin's",
         "The Kharad dug their grain cellars under these terraces, long cellars side by side with halls between them, "
         "and the stair down is at the south end of the fields. I've been down once, with a lamp, to see if there was "
         "seed grain left. There was, and there was something else, scratching in the dark at the far end. The crawlers "
@@ -357,11 +357,11 @@ def build():
     A(Q("sfx_the_rime_cellars", "The Rime Cellars", PETRA, 34, 34, "Petra's",
         "The Kharad kept more than grain in those cellars. They kept their herb stores down there, dried and sealed, "
         "the best of a hundred harvests, and Haskarn says some of it might still be good. The crawlers have made a nest "
-        "at the far end of the cellars, and Owen saw the thing they come from. The Cellar Queen, he calls her, is a "
+        "at the far end of the cellars, and Gethin saw the thing they come from. The Cellar Queen, he calls her, is a "
         "crawler the size of a cart, full of eggs. Go down into the Rime Cellars and kill her.",
         [boss("The Cellar Queen", CELLARS)],
         "She'll encase you in ice and feed on her clutch, so kill her before the whole nest hatches round you.",
-        "She's dead, and the nest's gone quiet. Owen went down behind you with a lamp and came back with a sack of "
+        "She's dead, and the nest's gone quiet. Gethin went down behind you with a lamp and came back with a sack of "
         "Kharad herbs, sealed in wax, and older than his grandmother.\n\nThey're still good. I nearly cried, "
         "which isn't like me.",
         zone=TOWN, elite=True, requires_quests=["sfx_the_cellar_stair"]))
@@ -372,7 +372,7 @@ def build():
         "you'll need the habit of looking down, because they come through the stalks low.",
         [k("Hoarfrost Stalker", 6)],
         "Listen for the barley. They're quiet, but the stalks aren't.",
-        "Owen sent word the rows are safe to work, and he never sends word about anything.\n\nYou're getting good at "
+        "Gethin sent word the rows are safe to work, and he never sends word about anything.\n\nYou're getting good at "
         "this. I'd hate to see what you'd have been in a lancer's coat.",
         zone=TOWN, requires_quests=["sfx_step_stalkers"]))
     A(Q("sfx_the_cookpot", "The Cookpot", ROSA, 33, 34, "Rosa's",

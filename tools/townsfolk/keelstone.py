@@ -40,7 +40,7 @@ PEOPLE = [
     ("kl_tf_annex_student", "Selva Ardent", "aetherian", F, "The Measures' Annex",
      "The House measures the shelf from the stars, and the wardens measure it from the chains. A season down "
      "here from the Observatory, and they still don't agree."),
-    ("kl_tf_tilt_carpenter", "Rafael Mendes", "human", M, "The Tilt Quarter",
+    ("kl_tf_tilt_carpenter", "Fábio Nogueira", "human", M, "The Tilt Quarter",
      "On the Listing Isle the houses were built crooked on purpose so they'd stand level. Recife taught me "
      "straight walls, and up here my hands keep wanting to lean everything."),
     ("kl_tf_tilt_teacher", "Ingrid Solberg", "human", F, "The Tilt Quarter",

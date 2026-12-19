@@ -37,7 +37,7 @@ PEOPLE = [
     ("hr_tf_steps_porter", "Porter Gavin Thale", "aetherian", M, "The Market Steps",
      "My feet know every step from the skiff dock to the kiosks. The crates are lighter this year because "
      "there's less in them, and that says something about the river."),
-    ("hr_tf_steps_haggler", "Ama Boateng", "human", F, "The Market Steps",
+    ("hr_tf_steps_haggler", "Efua Mensah", "human", F, "The Market Steps",
      "I sold fabric in Makola Market in Accra, and the haggling here is exactly the same, only slower and more"
      " polite. The Aetherians think I'm rude, and I think they're overpaying, so we get on very well."),
     ("hr_tf_dock_hand", "Dockhand Rennic Faye", "aetherian", M, "The Skiff Dock",

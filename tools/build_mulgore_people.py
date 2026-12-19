@@ -505,7 +505,7 @@ AMBIENT.update({
                 "morning."),
     "vm_miner_1": ("mine", "Theo Brandt", "human", M, 2, "down",
                    "I was an engineer in Munich. Don't ask me about the iron door, ask Ines, because she keeps count."),
-    "vm_miner_2": ("mine", "Ama Boateng", "human", F, 4, "down",
+    "vm_miner_2": ("mine", "Abena Owusu", "human", F, 4, "down",
                    "We're fourteen now. We were twenty-seven when we came in here."),
     "vm_miner_3": ("mine", "Pavel Novak", "human", M, 5, "down",
                    "Joost would've liked you. He liked anyone who asked questions about rocks."),
@@ -516,7 +516,7 @@ AMBIENT.update({
     # every bank is MerchantTusk's (Kyle, 14 Dec 2026: "Make it MerchantTusk")
     "bt_banker": ("bloodhoof", "MerchantTusk", "troll", M, 3, "down",
                   "Bloodhoof got its vault back, mon, and it still be only one bank and only one me. Hand me ya things."),
-    "pt_bt_smith": ("bloodhoof", "Smith Ama Boateng", "human", F, 4, "down",
+    "pt_bt_smith": ("bloodhoof", "Smith Akosua Darko", "human", F, 4, "down",
                     "Mining, smithing and jewelcrafting. I learned the last two in a goblin mine, so I'm cheap and I "
                     "don't complain about the heat."),
     "pt_bt_engineer": ("bloodhoof", "Engineer Theo Brandt", "human", M, 2, "down",

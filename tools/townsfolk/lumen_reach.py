@@ -46,7 +46,7 @@ PEOPLE = [
     ("lr_tf_quiet_lens_clerk", "Clerk Dorian Pell", "aetherian", M, "The House of the Quiet Lens",
      "Every Earthborn is entered in the Lens's register within a day of arrival: height, hands, language and temper. I "
      "do the hands, mostly. They're all quite similar, really."),
-    ("lr_tf_quiet_lens_subject_earth", "Henrik Dahl", "human", M, "The House of the Quiet Lens",
+    ("lr_tf_quiet_lens_subject_earth", "Henning Aasen", "human", M, "The House of the Quiet Lens",
      "They pay me in bread to sit very still while a man measures my ears. I was an accountant in Bergen, so honestly, "
      "it's the most interesting job I've ever had."),
     ("lr_tf_quiet_lens_apprentice", "Apprentice Sera Lindqvane", "aetherian", F, "The House of the Quiet Lens",
