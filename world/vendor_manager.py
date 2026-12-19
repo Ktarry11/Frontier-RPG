@@ -232,13 +232,18 @@ class VendorManager:
                 vendor.appears_after = list(vendor_def.get("appears_after") or [])
                 vendor.gone_after = list(vendor_def.get("gone_after") or [])
                 vendor.price_mult = float(vendor_def.get("price_mult", 1.0) or 1.0)
+                # the shop's trade, where it's set on the vendor (world/shops.py; tools/build_market_rows.py)
+                vendor.shop_type = vendor_def.get("shop_type")
+                # A SELLER WHO MOVES (a wandering pedlar, the black market): [[zone, x, y], ...], one stop a market day
+                # (world/shops.stop_of). Indexed under every town on the route; only today's town shows them.
+                vendor.route = [list(r) for r in (vendor_def.get("route") or [])]
                 self.vendors[vendor.vendor_id] = vendor
-                
+
                 # Index by zone
-                key = self._zone_key(vendor.zone)
-                if key not in self.vendors_by_zone:
-                    self.vendors_by_zone[key] = []
-                self.vendors_by_zone[key].append(vendor)
+                for z in ([r[0] for r in vendor.route] or [vendor.zone]):
+                    key = self._zone_key(z)
+                    if vendor not in self.vendors_by_zone.setdefault(key, []):
+                        self.vendors_by_zone[key].append(vendor)
 
             # Greetings rewritten in the quest overhaul live in data/npcs/vendor_greetings/*.json
             # ({vendor_id: text}) and are laid over vendors.json, which the town tools rewrite.
@@ -280,6 +285,8 @@ class VendorManager:
         """Get all vendors in a specific zone (accepts display name or slug), less any the story hasn't brought yet or
         has taken away (appears_after / gone_after, read the same way as world/ambient_npc_manager's)."""
         out = self.vendors_by_zone.get(self._zone_key(zone), [])
+        if any(getattr(v, "route", None) for v in out):
+            out = [v for v in out if not getattr(v, "route", None) or self._here_today(v, zone)]
         from world.town.town_map import TOWN_ZONE
         from world.town.interiors import uid_of_zone
         if self._zone_key(zone) == self._zone_key(TOWN_ZONE):
@@ -293,6 +300,15 @@ class VendorManager:
         from world.ambient_npc_manager import AmbientNPCManager
         return [v for v in out if AmbientNPCManager._arrived(v)]
     
+    def _here_today(self, vendor, zone):
+        """Is a vendor with a route in this zone today? If so they stand at today's stop."""
+        from world.shops import stop_of
+        stop = stop_of(vendor)
+        if stop is None or self._zone_key(stop[0]) != self._zone_key(zone):
+            return False
+        vendor.zone, vendor.x, vendor.y = stop
+        return True
+
     def get_vendor_at_location(self, zone, x, y):
         """Get vendor at a specific location (if any)."""
         for vendor in self.get_vendors_in_zone(zone):

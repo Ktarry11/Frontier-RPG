@@ -25,6 +25,10 @@ DIR = os.path.join("assets", "ui", "backgrounds")
 VEIL = (10, 11, 18, 186)
 #: a key with no painting of its own falls back to the next in line
 FALLBACK = {
+    # the market rows' trades (world/shops.py) use the nearest painting until their own is in
+    "shop_butcher": "shop_food", "shop_baker": "shop_food", "shop_brewer": "shop_inn", "shop_draper": "shop_outfitter",
+    "shop_tinker": "shop_trade", "shop_curio": "shop_exotic", "shop_menagerie": "shop_pedlar",
+    "shop_cartographer": "shop_general", "shop_black_market": "shop_exotic",
     "shop_orc": "menu_shop", "shop_forsaken": "menu_shop", "shop_tribal": "menu_shop", "shop_goblin": "menu_shop",
     "shop_dwarf": "menu_shop", "shop_aetherian": "menu_shop",
     "craft_forge": "menu_workshop", "craft_loom": "menu_workshop", "craft_still": "menu_workshop",

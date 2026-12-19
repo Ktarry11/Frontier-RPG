@@ -159,6 +159,9 @@ class VendorScreen(BaseScreen):
         # A hidden seller turns its one-of-a-kind gear over every twelve market hours (world/vendor_rotation.py).
         from world.vendor_rotation import shelf, clock_for
         stock = shelf(self.vendor, stock, clock_for(self.state_manager))
+        # a rare dealer's turn of the shelf, and a pedlar's whole shelf, for today (world/shops.py)
+        from world import shops as _shops
+        stock = _shops.todays_sells(self.vendor, stock)
         # Everything a quartermaster sells at a standing you haven't reached shows too, locked (Kyle, 21 Nov 2026:
         # "how would i know i even want to grind this rep if i cant see what they sell"). See it, read it, buy it
         # once the standing's there. world/faction_manager.vendor_locked lists them.
