@@ -43,6 +43,12 @@ POS_EVERY = 0.125                # eight times a second while you're moving
 POS_IDLE = 1.0                   # once a second standing still
 CHAT_KEEP = 60
 CHAT_MAX_LEN = 200
+#: SMOOTH FIRST (Kyle: "stable and not a lag fest"). A frame handles at most this many messages; a burst waits for
+#: the next frame instead of stalling this one. Normal play is a few dozen a second for ten players.
+DRAIN_PER_FRAME = 250
+#: chat lines a player may send in CHAT_WINDOW seconds; the hub drops the rest, so nobody can flood everyone's game
+CHAT_BURST = 6
+CHAT_WINDOW = 5.0
 
 
 _FLUSH_THEN_CLOSE = object()
@@ -181,6 +187,7 @@ class Session:
         self._ping_at = 0.0
         self._look = None
         self._name = "Adventurer"
+        self._said = {}                   # host: player id -> when they last spoke (the chat limit)
 
     # ------------------------------------------------------------------ starting and stopping
     @property
@@ -262,7 +269,7 @@ class Session:
         """Once a frame: handle what came in, ease everyone's walk, send our own news. `me` is a dict
         (name, level, cls, race, gender, variant, zone, x, y, f, busy) or None outside the world."""
         now = time.monotonic()
-        while True:
+        for _ in range(DRAIN_PER_FRAME):
             try:
                 tag, msg = self.inbox.get_nowait()
             except queue.Empty:
@@ -412,6 +419,12 @@ class Session:
         if t == "leave":
             self._drop(tag, "left")
             return
+        if t == "chat":
+            said = self._said.setdefault(pid, [])
+            said[:] = [w for w in said if time.monotonic() - w < CHAT_WINDOW]
+            if len(said) >= CHAT_BURST:
+                return                       # flooding: dropped here, so nobody else's game ever sees it
+            said.append(time.monotonic())
         if t in ("look", "pos", "chat"):
             self._apply(pid, msg)
             self._broadcast(dict(msg, **{"from": pid}), skip=tag)

@@ -6,6 +6,7 @@
   4. ten is the most: the eleventh is turned away with "full"
   5. a game of another protocol version is turned away
   6. the chat box takes the keys while it's open (typing never walks you) and lets key releases through
+  and a chat flood is cut off at the host, so it never reaches anyone else
 """
 import os
 import socket
@@ -67,6 +68,13 @@ def main():
     said = [(n, t) for _w, n, t, k in B.chat if k == "say"]
     check(said[:2] == [("Ann", "hey there"), ("Host", "welcome in")], f"Bo's chat reads {said[:2]}")
     check(len(said) == 3 and len(said[2][1]) == 200, "a long line wasn't cut to 200, or a blank one was sent")
+    # flood control: a burst past the limit never reaches anyone else
+    for j in range(40):
+        A.say(f"spam {j}")
+    run(0.8)
+    spam = [t for _w, n, t, k in B.chat if k == "say" and t.startswith("spam")]
+    from coop.session import CHAT_BURST
+    check(len(spam) <= CHAT_BURST, f"Bo got {len(spam)} lines of a flood, the limit is {CHAT_BURST}")
     # 3
     A.stop()
     run(0.6)
