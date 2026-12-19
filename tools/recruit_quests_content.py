@@ -17064,3 +17064,210 @@ RECRUITS["edgars_cultist"] = dict(
              topics={}),
     ],
 )
+
+
+RECRUITS["arben_rogue"] = dict(
+    level=39,
+    ask=("Corporal Adeyemi at the hospital stopped me yesterday and looked at my face for a long time, and then he said "
+         "the Veyr woman in the stockade has been asking about a man with my surname. I can't make myself go and ask her. "
+         "Will you go, vella? I'll make you the best coffee on this March when you come back, whatever you bring."),
+    after=("He held the stair in the south bastion with his besa given to a wounded enemy, and he kept it with his life, "
+           "the way a Kola does. The commander says Skirra won't hang, under my brother's word. So Dritan's besa is still "
+           "walking about on this March, and I take it a coffee every morning."),
+    people=[],
+    fights={
+        "rq_arben_the_broken_stair": dict(
+            zone="The Veyrward March", sub="The Fallen Bastion", level=39, scales=True,
+            waves=[["Veyr Bastion-Holder", "Veyr Wind-Archer"],
+                   ["Raptor War-Bird", "Veyr Bastion-Holder"],
+                   ["Ironbeak"]],
+            intro=("The south bastion's inner stair climbs the broken tower in a spiral, half its steps gone where the "
+                   "wall came away, and the Veyr hold the top of it. Arben goes up the dark side of the stair without a "
+                   "sound, close to the stone, and you follow where he puts his feet. Halfway up he stops and touches "
+                   "something scratched into the wall. Then the bastion-holders see the shadows move."),
+            between=["The holders go down off the stair into the drop, and Arben doesn't watch them fall. He's reading the "
+                     "wall with his fingers, step by step, the way you'd read a name in the dark.",
+                     "A great iron-beaked war-bird comes down out of the sky onto the landing above, screaming, and Arben "
+                     "says his brother's name once, very quietly, and goes up to meet it."],
+            won=("At the top of the stair, where the tower broke away, there's a landing barely wide enough for two. "
+                 "Scratched deep into the stone beside it, in letters you can't read and Arben can, is one word, BESA, and "
+                 "under it two initials, D.K. A white ferry captain's cap with a faded gold anchor is wedged into a crack "
+                 "in the wall, as if somebody put it there carefully before the end. Arben takes it down, brushes the "
+                 "stone dust off the peak, and puts it on."),
+            where="the top of the broken stair in the Fallen Bastion"),
+    },
+    quests=[
+        dict(id="rq_arben_the_ferryman", title="The Ferryman", giver="wr_earthborn", turn_in="wr_veyr_prisoner",
+             zone="Wardenrise",
+             desc=("Your quiet man from the Trenches has the same surname as a soldier I patched up twice on the south "
+                   "bastion, an Earthborn who used to steer boats and sang to the wounded so they'd stay awake. He was on "
+                   "the stair the night the bastion fell, and I wasn't, so I can't tell you what happened. The Veyr woman "
+                   "in the stockade can. She asks every guard every morning about the man who gave her his word. Go and "
+                   "ask her, and then tell your friend whatever's true, because he deserves the truth more than he deserves "
+                   "my face looking at the floor."),
+             objectives=[{"type": "dialogue", "topics": ["the_stair", "the_word", "the_name"]}],
+             accept=("Skirra's in the stockade by the muster ground. She talks to anyone who doesn't stare at her wings."),
+             done=("So now you know, and so do I. His name was Dritan, and he called me a feathered goat and carried me down "
+                   "a broken stair on his back. Tell his brother I'm sorry, which is a word my people don't use often. Tell "
+                   "him I'll answer anything he asks, for as long as they keep me here."),
+             line=("He sang to the wounded on the bastion, I remember. Old songs about a lake, so they'd stay awake."),
+             topics={
+                 "the_stair": T("What happened on the bastion's stair?",
+                                "When the tower broke away, my warband flew and left me on the stair with a spear through my "
+                                "leg. Your soldiers came up from below to take the landing back, and the first two would "
+                                "have finished me, and I'd have finished them if I could. A tall Earthborn with a white cap "
+                                "stepped in front of me and pushed their spears down with his bare hands. He held that "
+                                "stair against his own people and mine, both."),
+                 "the_word": T("What did he say to you?",
+                               "He said one word, slowly, so I'd remember it, besa. Then he said it means he's given his "
+                               "word and nobody gets past it, not your people, not mine. He carried me down to your "
+                               "surgeon on his back, swearing at me the whole way. Then he went back up the stair, because "
+                               "the Veyr were coming over the landing again, and he never came down."),
+                 "the_name": T("Did he tell you his name?",
+                               "Dritan, and his family name was Kola, and he made me say it back until I had it right. He "
+                               "said he had a little brother who made terrible coffee in a hole in a hill. I thought it was "
+                               "a joke, the way your people joke when they're frightened. I've asked about that name every "
+                               "morning since, because a word like that should be returned to somebody."),
+             }),
+        dict(id="rq_arben_the_broken_stair", title="The Broken Stair", giver="wr_veyr_prisoner",
+             turn_in="wr_veyr_prisoner", zone="The Veyrward March",
+             desc=("Your quiet one came to the stockade fence this morning, and he didn't ask me anything. He shook his head "
+                   "at me, which I'm told is how his people say yes, and he left a cup of coffee on the post. The stair is "
+                   "in the south bastion's broken tower, and my old warband holds the top of it now. If your brother kept "
+                   "his word to the end, the end was on that landing. Take him up there, and bring him back down, because "
+                   "one Kola on that stair was enough."),
+             objectives=[{"type": "fight", "target": "rq_arben_the_broken_stair", "count": 1,
+                          "label": "Climb the broken stair in the Fallen Bastion with Arben"}],
+             accept=("The tower's on the far side of the breach. Go in where the shadows are deepest, and let him lead."),
+             done=("He came back to the fence wearing a white cap with an anchor on it that's too big for him, and he sat on "
+                   "the ground on his side of the fence and told me about his brother until the guards changed. Then he "
+                   "asked me to tell him the stair again, slowly, and I did. Then he said he'd go to your commander, and "
+                   "that I should drink my coffee before it got cold, which I gather is unusual advice from him."),
+             line=("Stay where I put my feet, and don't touch the wall. My brother wrote something on it, and I want to read "
+                   "it first."),
+             topics={}),
+        dict(id="rq_arben_besa_kept", title="Besa Kept", giver="wr_veyr_prisoner", turn_in="wr_commander",
+             zone="Wardenrise",
+             desc=("Your quiet one says his brother gave me a word, and that in his country a word given has to be kept by "
+                   "the family after the man is gone. He's going to the commander to ask that I don't hang, under his "
+                   "brother's besa, and I've told him not to, because your commander lost a bastion and I'm the only Veyr "
+                   "she can reach. He didn't listen. Go with him, and stand where she can see you. I'd like there to be a "
+                   "witness, whatever she decides."),
+             objectives=[{"type": "explore", "target": "Wardenrise", "near_npc": "wr_commander", "radius": 6,
+                          "count": 1, "label": "Stand with Arben before the Warden-Commander"}],
+             accept=("The commander's in the inner ward. She'll see him, she sees everyone, and she'll be angry, and she'll "
+                     "listen anyway."),
+             done=("He stood in front of my desk in his dead brother's cap and told me the stair, and what the word means, "
+                   "and then he asked me to keep a promise a corporal made to an enemy on a burning landing. I lost a "
+                   "bastion that night, and a great many people in it. I've told him the Veyr woman won't hang, and she'll "
+                   "go back to her people when this war gives us the chance. Not for her, and not for him. For a soldier of "
+                   "mine who held a stair against both sides because he'd said he would."),
+             line=("In Shkodra the family keeps the besa when the man can't. My brother can't, so I'm the family."),
+             topics={}),
+    ],
+)
+
+
+RECRUITS["markus_warlock"] = dict(
+    level=40,
+    ask=("Grieg came out to my face at the yards with a requisition in his hand and a funny look, and asked me if I'd ever "
+         "drawn a little man in ear defenders. Then he wouldn't say any more, he said it wasn't his to say. Will you ask him, "
+         "Oida, before my heart goes off like a bad charge?"),
+    after=("She's at Wardenrise, loading ballistae on the Rampart, and she's been drawing my face on her requisitions for a "
+           "month, hoping somebody would know it, and Grieg did. Lena and I fire the four o'clock bolt together now, her "
+           "loading and me shouting, and the whole wall sets its clocks by it."),
+    people=[],
+    fights={
+        "rq_markus_fire_in_the_hole": dict(
+            zone="The Veyrward March", sub="The North Bastion", level=40, scales=True,
+            waves=[["Gnawer Wall-Climber", "Veyr Wall-Scaler"],
+                   ["Bastion Stoop-Hawk", "Veyr Wall-Scaler"],
+                   ["Grapnel"]],
+            intro=("The North Bastion's outer wall is crawling with climbers, Gnawers on the stone and Veyr on grapnel "
+                   "lines, and up on the ballista platform somebody is still loading and firing, steadily, as if nothing's "
+                   "wrong. Markus stops dead and looks up at the platform for a long moment. Then he takes his ear "
+                   "defenders off his neck, puts them on properly for the first time all day, and shouts fire in the hole "
+                   "three times."),
+            between=["The first climbers come off the wall in a shower of stone, and Markus is already packing the next "
+                     "charge, talking to himself, counting, his hands perfectly steady.",
+                     "Something huge comes up the wall on a hook the size of a man, and Markus says a word in Styrian that "
+                     "Grieg later refuses to translate for anyone."],
+            won=("The last grapnel line goes off the wall with a crack you feel in your teeth, and the bastion goes quiet. Up "
+                 "on the ballista platform a young woman in a soldier's coat with a wrench in her hand leans over the "
+                 "parapet and looks down at the man in orange ear defenders. She says, quite calmly, Papa, you're shouting "
+                 "again. Markus takes the ear defenders off and says, What? Then neither of them can say anything, and "
+                 "she climbs down the ladder much faster than a soldier should."),
+            where="the outer wall of the North Bastion"),
+    },
+    quests=[
+        dict(id="rq_markus_fuse_cord", title="A Requisition for Fuse Cord", giver="vm_quartermaster",
+             turn_in="wr_ballista_master", zone="Wardenrise",
+             desc=("Every week the ballista crews send me a list of what they need, and every week I fill what I can. This "
+                   "month one of the lists has been in a new hand, neat as print, asking for things nobody on this wall "
+                   "knows the names of, fuse cord and blasting caps and a detonator. At the bottom of every one there's a "
+                   "little drawing of a man in big round ear muffs, grinning. I've seen your blaster's lunchbox, and the "
+                   "same little man is scratched into the lid. Go up to Wardenrise and ask Ballista Master Ashby who's "
+                   "writing his lists, because I'm too old to be the one who's wrong about this."),
+             objectives=[{"type": "dialogue", "topics": ["the_requisition", "the_loader", "the_drawing"]}],
+             accept=("Ashby's on the Rampart with his ballistae. Ask him about the lists, and watch his face."),
+             done=("Lena, her name is, and she said her father blows up mountains for a living and she'd know his shouting "
+                   "anywhere. I sent her crew up to the North Bastion two days ago to refit the old ballistae, and the "
+                   "climbers came over that wall last night. Bring your blaster to me, and quickly. I'd like him to meet "
+                   "my best loader while she's still loading."),
+             line=("Every list he sends me has the same little drawing at the bottom. I've kept every one of them."),
+             topics={
+                 "the_requisition": T("Who writes your crew's requisitions?",
+                                      "One of my loaders, for about a month now, since the bastion fell and I lost the "
+                                      "man who used to do the lists. She writes them neater than anyone in the garrison and "
+                                      "asks for things I've never heard of. Fuse cord, she says, and a firing key. I keep "
+                                      "telling her we don't have those here, and she keeps asking, very politely."),
+                 "the_loader": T("Who is she?",
+                                 "Lena, an Earthborn, twenty years old and the best ballista hand I've ever had, quicker than "
+                                 "any veteran on the wall. She stripped and rebuilt a seized winch in an afternoon and told "
+                                 "me what was wrong with my whole design. She says she's from a place called Graz. She says "
+                                 "her father blows up mountains, and that he's very loud about it."),
+                 "the_drawing": T("What's the drawing at the bottom of her lists?",
+                                  "A little stick man in big round ear muffs, grinning, with a box in his hand. I asked "
+                                  "her once who he was, and she said he was her father, and that she drew him on his "
+                                  "lunchbox every morning of her life. She said if anyone on these islands knew that "
+                                  "drawing, they'd know where to find her. She's drawn it on every list since."),
+             }),
+        dict(id="rq_markus_fire_in_the_hole", title="Fire in the Hole", giver="wr_ballista_master",
+             turn_in="wr_ballista_master", zone="The Veyrward March",
+             desc=("Your blaster came up the Rampart steps three at a time and stood in front of me shouting, which I'm told "
+                   "is his indoor voice. He got the truth from me, that his daughter's crew went up to the North Bastion two "
+                   "days ago and the climbers came over the outer wall last night. Captain Lisle is holding, and the ballista "
+                   "platform is still firing, so somebody's still up there loading. Take him to the North Bastion and help "
+                   "him clear that wall. There'll be a bottle of something open here when you get back, for whichever of us "
+                   "needs it."),
+             objectives=[{"type": "fight", "target": "rq_markus_fire_in_the_hole", "count": 1,
+                          "label": "Clear the North Bastion's outer wall with Markus"}],
+             accept=("The North Bastion's up the line, past the yards. You'll hear the ballista from a mile off."),
+             done=("They came in through the east gate together, the two of them, her in a soldier's coat with a wrench in "
+                   "her belt and him in his ear defenders, and both of them talking at once. She was telling him what he'd "
+                   "done wrong with the last charge, and he was saying What every few words, and neither of them could stop "
+                   "smiling. I've lost my best loader to her father, I think. I don't mind as much as I should."),
+             line=("Fire in the hole, fire in the hole, fire in the hole! Everybody down, and if anybody up there can hear "
+                   "me, it's your papa."),
+             topics={}),
+        dict(id="rq_markus_the_four_oclock", title="The Four O'Clock", giver="wr_ballista_master",
+             turn_in="wr_wallwarden", zone="Wardenrise",
+             desc=("At your blaster's old quarry, he says, the last blast of the day went off at four o'clock, and the whole "
+                   "village set their clocks by it. He's asked me if he and his daughter can fire one ballista bolt off the "
+                   "Rampart every afternoon at four, at whatever the Veyr have left nearest the wall, so the garrison knows "
+                   "the day's work is done. Wallwarden Soames says the wall's never had a clock, and he'd like one. Go up "
+                   "and stand with them on the Rampart for the first one. It seems like the kind of thing that wants "
+                   "witnesses."),
+             objectives=[{"type": "explore", "target": "Wardenrise", "near_npc": "wr_wallwarden", "radius": 6,
+                          "count": 1, "label": "Stand with Markus and Lena for the first four o'clock bolt"}],
+             accept=("Soames is on the Rampart, counting his stones. Be there before four, they won't wait."),
+             done=("She loaded, he shouted fire in the hole three times loud enough to wake the Veyr, and the bolt went out "
+                   "over the Trenches and took the top off a Veyr siege tower at four hundred paces. Then the whole Rampart "
+                   "cheered, which it hasn't done since before the south bastion fell. I've written it in my ledger, the "
+                   "four o'clock bolt, first fired by Markus and Lena Leitner. Every stone on this wall has a name, and now "
+                   "so does the time of day."),
+             line=("At home the four o'clock meant everybody counted and the wine could open. Here it means the same, more "
+                   "or less, Oida."),
+             topics={}),
+    ],
+)

@@ -45776,6 +45776,40 @@
       "source": "sworn:edgars_cultist"
     },
     {
+      "id": "keepsake_arben_rogue",
+      "name": "Arben's Espresso Cup",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A small chipped espresso cup, white with a faded blue rim, the first cup Arben ever served at the Bunker, to his brother Dritan. He says it's yours now, and that the coffee in it will always be terrible.",
+      "effect": {
+        "recruit_id": "arben_rogue",
+        "from": "Arben Kola"
+      },
+      "icon_id": "col_keepsake_arben",
+      "art": "col_keepsake_arben",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:arben_rogue"
+    },
+    {
+      "id": "keepsake_markus_warlock",
+      "name": "Markus's Firing Key",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "The brass key to Markus's quarry detonator box, worn smooth by twenty years of his thumb. It doesn't open anything up here, and he says that's exactly why it's safe to give you.",
+      "effect": {
+        "recruit_id": "markus_warlock",
+        "from": "Markus Leitner"
+      },
+      "icon_id": "col_keepsake_markus",
+      "art": "col_keepsake_markus",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:markus_warlock"
+    },
+    {
       "id": "keepsake_mural_shard",
       "name": "Mural Shard",
       "kind": "keepsake",

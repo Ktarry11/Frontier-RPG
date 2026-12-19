@@ -3947,5 +3947,60 @@
     }
    ]
   }
+ },
+ "arben_rogue": {
+  "from": "Wave 4: 'what he resolves is the word his brother gave. ... he stands in front of whoever's closest to falling, the way Dritan did, and keeps it.'",
+  "ability": {
+   "ability_id": "personal_sworn_arben_besa_kept",
+   "name": "Besa Kept",
+   "engine": "live: damage_share 100% to Arben on the lowest-health ally (auto_lowest_ally), 30% reduced, 3 turns",
+   "effect_type": "buff",
+   "target_type": "ally",
+   "resource_type": "energy",
+   "cooldown": 13,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Arben gives his besa to whoever is closest to falling. For 3 turns every hit aimed at them lands on him instead, 30% lighter.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "auto_lowest_ally": true,
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 30
+   }
+  }
+ },
+ "markus_warlock": {
+  "from": "Wave 4: 'what he resolves is the wall he never went inside. ... the four o'clock blast, and everybody counted.'",
+  "ability": {
+   "ability_id": "personal_sworn_markus_last_blast_of_the_day",
+   "name": "Last Blast of the Day",
+   "engine": "live: spell damage to every enemy that cannot miss",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "stat_mods": {},
+   "damage_school": "fire",
+   "cannot_miss": true,
+   "description": "Fire in the hole, three times, and then the four o'clock blast. Heavy fire damage to every enemy. It can't miss, and none of it touches the party.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 150
+    }
+   ]
+  }
  }
 }
