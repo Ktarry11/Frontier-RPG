@@ -1522,7 +1522,16 @@ class Market:
         text = (text or "").strip().lower()
         r_min = C.RARITY_ORDER.index(rarity) if rarity in C.RARITY_ORDER else None
         out = []
-        for a in self.books[market].values():
+        pool = list(self.books[market].values())
+        # CO-OP FRIENDS' LISTINGS (coop/exchange.py): theirs show among everyone else's while they're connected
+        try:
+            from coop.session import get_session
+            if get_session().connected:
+                from coop.exchange import get_exchange
+                pool += get_exchange().friend_auctions(market)
+        except Exception as exc:                                    # noqa: BLE001 - never take the search down
+            print(f"co-op auctions: {exc}")
+        for a in pool:
             if favourites and a.name not in self.favourites:
                 continue
             if text:

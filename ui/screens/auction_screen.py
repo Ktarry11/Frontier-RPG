@@ -422,12 +422,19 @@ class AuctionScreen(BaseScreen):
     def _sel(self):
         if self.selected is None:
             return None
-        return self.market.books[self.market_id].get(self.selected)
+        a = self.market.books[self.market_id].get(self.selected)
+        if a is None and str(self.selected).startswith("coop:"):
+            from coop.exchange import get_exchange
+            a = get_exchange().friend_auction(self.selected)     # a co-op friend's listing
+        return a
 
     def _bid(self):
         a = self._sel()
         if a is None:
             self._say("Pick an auction first.", theme.WARN)
+            return
+        if str(a.seller_id or "").startswith("coop:"):
+            self._say("A friend's auction is buyout only.", theme.WARN)
             return
         ok, msg = self.market.place_bid(self.party, a.id, self.bid_box.value, self.market_id)
         self._say(msg, theme.OK if ok else theme.BAD)
@@ -437,7 +444,11 @@ class AuctionScreen(BaseScreen):
         if a is None:
             self._say("Pick an auction first.", theme.WARN)
             return
-        ok, msg = self.market.buyout(self.party, a.id, self.market_id)
+        if str(a.seller_id or "").startswith("coop:"):
+            from coop.exchange import get_exchange
+            ok, msg = get_exchange().buy_friend(a)              # their game sells it and posts it to you
+        else:
+            ok, msg = self.market.buyout(self.party, a.id, self.market_id)
         self._say(msg, theme.OK if ok else theme.BAD)
         if ok:
             self.selected = None
