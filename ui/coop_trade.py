@@ -8,6 +8,7 @@ Cancel. Any change to either side clears both accepts, so you always see what yo
 import pygame
 
 from config import SCREEN_HEIGHT, SCREEN_WIDTH
+from ui import frontier_kit as K
 from ui import theme
 from ui.market_widgets import Button, TextBox, draw_coins, draw_icon, draw_tooltip, good_lines
 
@@ -33,8 +34,8 @@ def _good_icon(good):
 class TradeWindow:
     def __init__(self):
         self.gold = TextBox((WIN.x + 110, WIN.y + 254, 170, 28), max_len=16, placeholder="e.g. 2g 50s")
-        self.accept_btn = Button((WIN.right - 300, WIN.bottom - 52, 130, 36), "Accept")
-        self.cancel_btn = Button((WIN.right - 156, WIN.bottom - 52, 130, 36), "Cancel")
+        self.accept_btn = K.KitButton((WIN.right - 310, WIN.bottom - 60, 140, 42), "Accept", gold=True)
+        self.cancel_btn = K.KitButton((WIN.right - 160, WIN.bottom - 60, 130, 42), "Cancel")
         self.scroll = 0
         self._hover = None
         self._said = ""
@@ -98,14 +99,9 @@ class TradeWindow:
         if t is None:
             return
         self._hover = None
-        shade = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
-        shade.fill((4, 6, 12, 150))
-        screen.blit(shade, (0, 0))
-        pygame.draw.rect(screen, (14, 16, 26), WIN, border_radius=10)
-        pygame.draw.rect(screen, BLUE, WIN, 2, border_radius=10)
         r = renderer
-        r.draw_text(screen, f"Trade with {t['name']}", (WIN.centerx, WIN.y + 26), size="large", color=(220, 232, 250),
-                    center=True)
+        K.scrim(screen, 140)
+        K.window(r, screen, WIN, f"Trade with {t['name']}")
         if not t["open"]:
             r.draw_text(screen, ex.trade_note or f"Waiting for {t['name']}...", (WIN.centerx, WIN.centery),
                         color=theme.TEXT_DIM, center=True)
@@ -116,15 +112,13 @@ class TradeWindow:
         for side, title, goods, copper, ok, rect_of in (
                 ("mine", "You offer", t["mine"], t["copper"], mine_ok, self.mine_rect),
                 ("theirs", f"{t['name']} offers", t["theirs"], t["their_copper"], theirs_ok, self.theirs_rect)):
-            box = pygame.Rect(rect_of(0).x - 12, WIN.y + 70, 410, 222)
-            pygame.draw.rect(screen, (10, 12, 20), box, border_radius=8)
-            pygame.draw.rect(screen, (90, 220, 120) if ok else (60, 70, 90), box, 2, border_radius=8)
-            r.draw_text(screen, title + ("  (accepted)" if ok else ""), (box.x + 12, box.y + 6), size="small",
-                        color=(120, 230, 140) if ok else (200, 205, 220))
+            box = pygame.Rect(rect_of(0).x - 12, WIN.y + 62, 410, 230)
+            K.card(r, screen, box, selected=ok, title=title)
+            if ok:
+                K.pill(r, screen, pygame.Rect(box.right - 124, box.y + 4, 114, 22), "Accepted")
             for i in range(6):
                 rr = rect_of(i)
-                pygame.draw.rect(screen, (18, 18, 26), rr)
-                pygame.draw.rect(screen, theme.FRAME_INNER, rr, 1)
+                K.slot(screen, rr, lit=i < len(goods))
                 if i < len(goods):
                     g = goods[i]
                     draw_icon(screen, icons, _good_icon(g), rr, _rarity(g))
@@ -147,8 +141,7 @@ class TradeWindow:
         for i in range(self.BAG_SLOTS):
             j = i + self.scroll * 14
             rr = self.bag_rect(i)
-            pygame.draw.rect(screen, (18, 18, 26), rr)
-            pygame.draw.rect(screen, theme.FRAME_INNER, rr, 1)
+            K.slot(screen, rr)
             if j < len(goods):
                 obj = goods[j]
                 good = G.pack(obj)
@@ -161,8 +154,9 @@ class TradeWindow:
                     self._hover = good
         note = self._said or ex.trade_note
         if note:
-            r.draw_text(screen, note, (WIN.x + 24, WIN.bottom - 44), size="small", color=(230, 200, 140))
-        draw_coins(r, screen, getattr(party, "copper", 0), (WIN.x + 24, WIN.bottom - 22), size="small", icon=14)
+            r.draw_text(screen, note, (WIN.x + 24, WIN.bottom - 62), size="small", color=(230, 200, 140))
+        r.draw_text(screen, "Your gold:", (WIN.x + 24, WIN.bottom - 40), size="small", color=theme.TEXT_DIM)
+        draw_coins(r, screen, getattr(party, "copper", 0), (WIN.x + 104, WIN.bottom - 38), size="small", icon=14)
         self.accept_btn.label = "Accepted" if mine_ok else "Accept"
         self.accept_btn.draw(r, screen)
         self.cancel_btn.draw(r, screen)
@@ -174,13 +168,13 @@ class AskBanner:
     """"Kyle wants to trade." with Accept and Decline, over the top of the map."""
 
     def __init__(self):
-        self.yes = Button((0, 0, 110, 32), "Accept")
-        self.no = Button((0, 0, 110, 32), "Decline")
+        self.yes = K.KitButton((0, 0, 120, 38), "Accept", gold=True)
+        self.no = K.KitButton((0, 0, 120, 38), "Decline")
 
     def place(self, viewport_rect):
-        box = pygame.Rect(viewport_rect.centerx - 230, viewport_rect.y + 70, 460, 92)
-        self.yes.rect.topleft = (box.centerx - 120, box.bottom - 42)
-        self.no.rect.topleft = (box.centerx + 10, box.bottom - 42)
+        box = pygame.Rect(viewport_rect.centerx - 230, viewport_rect.y + 70, 460, 100)
+        self.yes.rect.topleft = (box.centerx - 128, box.bottom - 50)
+        self.no.rect.topleft = (box.centerx + 8, box.bottom - 50)
         return box
 
     def handle_event(self, event, ex, viewport_rect):
@@ -197,33 +191,50 @@ class AskBanner:
         if not ex.asked:
             return
         box = self.place(viewport_rect)
-        pygame.draw.rect(screen, (14, 18, 32), box, border_radius=8)
-        pygame.draw.rect(screen, BLUE, box, 2, border_radius=8)
-        renderer.draw_text(screen, f"{ex.asked[1]} wants to trade.", (box.centerx, box.y + 22), color=(225, 235, 250),
-                           center=True)
+        K.toast_box(renderer, screen, box)
+        K.frame(screen, box)
+        renderer.draw_text_shadow(screen, f"{ex.asked[1]} wants to trade.", (box.centerx, box.y + 26),
+                                  K.title_font(renderer, 19), color=K.GOLD_TEXT, center=True)
         self.yes.draw(renderer, screen)
         self.no.draw(renderer, screen)
 
 
 class FriendMenu:
-    """What you can do with a friend you clicked: for now, trade (groups, inspect and whispers come later)."""
+    """What you can do with a friend you clicked: trade, and add or drop them as a friend (groups, inspect and
+    whispers come with their steps)."""
 
     def __init__(self, peer, pos):
+        from coop.friends import get_friends
         self.peer = peer
-        self.rect = pygame.Rect(pos[0], pos[1], 190, 74)
-        self.trade = Button((pos[0] + 10, pos[1] + 32, 170, 32), "Trade")
+        x = min(pos[0], SCREEN_WIDTH - 210)
+        y = min(pos[1], SCREEN_HEIGHT - 150)
+        self.rect = pygame.Rect(x, y, 200, 142)
+        self.trade = K.KitButton((x + 14, y + 50, 172, 36), "Trade", gold=True)
+        friend = get_friends().is_friend(peer.name)
+        self.friend = K.KitButton((x + 14, y + 92, 172, 36), "Remove friend" if friend else "Add friend")
 
     def handle_event(self, event, ex):
         """"close" when it should go; a line to show, or None."""
+        from coop.friends import get_friends
         if self.trade.clicked(event):
             return ex.ask_trade(self.peer) or "close"
+        if self.friend.clicked(event):
+            fr = get_friends()
+            if fr.is_friend(self.peer.name):
+                fr.remove(self.peer.name)
+                return f"{self.peer.name} is off your friends list."
+            fr.add(self.peer.name)
+            return f"{self.peer.name} is on your friends list."
         if event.type == pygame.MOUSEBUTTONDOWN or (event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE):
             return "close"
         return None
 
     def render(self, screen, renderer):
-        pygame.draw.rect(screen, (14, 18, 32), self.rect, border_radius=8)
-        pygame.draw.rect(screen, BLUE, self.rect, 2, border_radius=8)
-        renderer.draw_text(screen, f"{self.peer.name}, level {self.peer.level}", (self.rect.x + 10, self.rect.y + 8),
-                           size="small", color=BLUE)
+        K.toast_box(renderer, screen, self.rect)
+        K.frame(screen, self.rect)
+        renderer.draw_text_shadow(screen, self.peer.name, (self.rect.centerx, self.rect.y + 17),
+                                  K.title_font(renderer, 17), color=K.FRIEND, center=True)
+        renderer.draw_text(screen, f"Level {self.peer.level} {self.peer.cls}".strip(),
+                           (self.rect.centerx, self.rect.y + 30), size="small", color=theme.TEXT_DIM, center=True)
         self.trade.draw(renderer, screen)
+        self.friend.draw(renderer, screen)

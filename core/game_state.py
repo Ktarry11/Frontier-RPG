@@ -704,6 +704,8 @@ class GameStateManager:
             from coop.exchange import get_exchange
             co = get_session()
             ex = get_exchange()
+            from coop.friends import get_friends
+            get_friends()                       # online alerts and remembered hosts
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
