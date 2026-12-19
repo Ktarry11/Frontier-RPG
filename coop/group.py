@@ -50,7 +50,7 @@ class Groups:
     def _request(self, op, **args):
         co = self.co
         if not co.connected:
-            return "Groups are for co-op. Host or join a game first."
+            return "Groups only work in co-op. Host or join a game first."
         if co.mode == "host":
             return self._host_op(co.id, op, args)
         if not co.host_id or not co.send_to(co.host_id, dict(args, t="g_req", op=op)):
@@ -62,7 +62,7 @@ class Groups:
         if g and peer.id in g["members"]:
             return f"{peer.name} is already in your group."
         if g and len(g["members"]) >= MAX_GROUP:
-            return f"A group holds {MAX_GROUP}."
+            return f"A group can hold up to {MAX_GROUP} players."
         if g and g["leader"] != self.co.id:
             return "Only the group leader can invite."
         return self._request("invite", who=peer.id) or f"You invited {peer.name}."
@@ -146,13 +146,13 @@ class Groups:
         g = self.groups.get(gid) if gid else None
         if op == "invite":
             if who not in known or who == pid:
-                return "They aren't here."
+                return "They aren't in this game."
             if g and who in g["members"]:
                 return f"{self.name_of(who)} is already in your group."
             if g and g["leader"] != pid:
                 return "Only the group leader can invite."
             if g and len(g["members"]) >= MAX_GROUP:
-                return f"A group holds {MAX_GROUP}."
+                return f"A group can hold up to {MAX_GROUP} players."
             if who in self.invites:
                 return f"{self.name_of(who)} is already answering an invite."
             self.invites[who] = {"from": pid, "gid": gid, "at": now}

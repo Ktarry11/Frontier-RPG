@@ -114,7 +114,7 @@ def main():
     H.stop()
     time.sleep(0.4)
     B.tick(0.02)
-    check(B.mode == "off" and "Lost" in B.status, f"Bo didn't notice the host leave: {B.mode} / {B.status}")
+    check(B.mode == "off" and "lost touch with the host" in B.status, f"Bo didn't notice the host leave: {B.mode} / {B.status}")
 
     # 6
     import pygame

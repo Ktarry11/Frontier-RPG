@@ -89,7 +89,7 @@ def main():
         by[n][1].answer(True)
         pump(0.4)
     check(len(members(hg)) == 5, "a group of five")
-    check(hg.invite(peer("Kyle", "Bo")) == f"A group holds {G.MAX_GROUP}.", "a sixth is refused")
+    check(hg.invite(peer("Kyle", "Bo")) == f"A group can hold up to {G.MAX_GROUP} players.", "a sixth is refused")
 
     # Bo starts his own group with Ana: Ana moves over
     by["Bo"][1].invite(peer("Bo", "Ana"))

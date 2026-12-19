@@ -191,7 +191,7 @@ class Session:
     def __init__(self):
         self.id = uuid.uuid4().hex[:12]
         self.mode = "off"                 # off | host | joining | client
-        self.status = "Not connected."
+        self.status = "You're not in a co-op game."
         self.peers = {}                   # id -> Peer
         self.chat = []                    # [(when, name, text, kind)]  kind: say | system
         self.inbox = queue.Queue()
@@ -241,7 +241,7 @@ class Session:
         self.listener = lst
         self.mode = "host"
         self.address = f"port {port}"
-        self.status = f"Hosting on port {port}. Friends can join your address."
+        self.status = f"You're hosting on port {port}. Friends can join at your address."
         self._system(f"You're hosting. Up to {MAX_PLAYERS - 1} friends can join.")
         threading.Thread(target=self._accept, args=(lst,), daemon=True).start()
         return None
@@ -291,7 +291,7 @@ class Session:
         for pid in list(self.peers):
             self._gone(pid)
         self.peers.clear()
-        self.status = "Not connected."
+        self.status = "You're not in a co-op game."
         if was != "off" and not quiet:
             self._system("You've left co-op.")
 
@@ -428,7 +428,7 @@ class Session:
             pid = c.player_id
             p = self.peers.pop(pid, None) if pid else None
             if p is not None:
-                self._system(f"{p.name} left ({why}).")
+                self._system(f"{p.name} left." if why == "left" else f"{p.name} lost touch ({why}).")
                 self._broadcast({"t": "leave", "from": pid})
                 self._gone(pid)
         else:
@@ -436,7 +436,7 @@ class Session:
                 self._gone(pid)
             self.peers.clear()
             self.mode = "off"
-            self.status = f"Lost the host ({why})."
+            self.status = f"You lost touch with the host ({why})."
             self._system(f"You've lost touch with the host ({why}).")
 
     def _hello(self):
@@ -540,14 +540,14 @@ class Session:
             players = msg.get("players") or []
             self.host_name = (players[0].get("look") or {}).get("name") if players else None
             self.host_id = players[0].get("id") if players else None
-            self.status = f"Joined {self.host_name}'s game." if self.host_name else f"Joined {self.address}."
+            self.status = f"You joined {self.host_name}'s game." if self.host_name else f"You joined {self.address}."
             for card in players:
                 p = self.peers.setdefault(card["id"], Peer(card["id"]))
                 self._apply(card["id"], dict(card.get("look") or {}, t="look"))
                 if card.get("pos"):
                     self._apply(card["id"], dict(card["pos"], t="pos"))
             names = ", ".join(p.name for p in self.peers.values())
-            self._system(f"You've joined. Here now: {names}." if names else "You've joined.")
+            self._system(f"You've joined the game. Here now: {names}." if names else "You've joined the game.")
             return
         if t == "full":
             self.stop(quiet=True)

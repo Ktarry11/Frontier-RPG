@@ -23,7 +23,7 @@ class Pings:
         """Ping (zone, tile). A line to show when it can't go, else None."""
         co = self.co
         if not co.connected:
-            return "Pings are for co-op. Host or join a game first."
+            return "Pings only work in co-op. Host or join a game first."
         now = time.monotonic()
         if now - self._last < MINE_EVERY:
             return None

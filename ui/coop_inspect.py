@@ -108,7 +108,7 @@ class InspectWindow:
             sub = f"Level {card['level']} {card.get('race', '').replace('_', ' ').title()} {card['cls']}".replace("  ", " ")
         body = K.window(r, screen, self.rect, f"Inspect {self.peer_name}", subtitle=sub)
         if card is None:
-            r.draw_text(screen, self.note or f"Asking {self.peer_name}...", self.rect.center, color=theme.TEXT_DIM,
+            r.draw_text(screen, self.note or f"Waiting for {self.peer_name}'s game to answer...", self.rect.center, color=theme.TEXT_DIM,
                         center=True)
             self.close_btn.draw(r, screen)
             return
@@ -264,7 +264,7 @@ class InspectWindow:
                 continue
             secret = bool(e.get("secret")) and cid not in mine_set
             kind = dict(KINDS).get(e["kind"], e["kind"].title()).rstrip("s")
-            rows.append(("Something secret" if secret else e["name"], kind,
+            rows.append(("A secret collectable" if secret else e["name"], kind,
                          theme.TEXT_DIM if secret else RARITY_COLOUR.get(e.get("rarity"), theme.TEXT), secret))
         rows.sort(key=lambda x: (x[3], x[1], x[0]))
         self._list(screen, r, pygame.Rect(area.x, top.bottom + 56, area.width, area.bottom - top.bottom - 56),
@@ -284,7 +284,7 @@ class InspectWindow:
         per = max(1, area.height // ROW)
         self.scroll = min(self.scroll, max(0, len(rows) - per))
         if not rows:
-            r.draw_text(screen, "Nothing here.", (area.x + 6, area.y + 6), size="small", color=theme.TEXT_DIM)
+            r.draw_text(screen, "There's nothing in this list.", (area.x + 6, area.y + 6), size="small", color=theme.TEXT_DIM)
             return
         for i, (name, right, col) in enumerate(rows[self.scroll:self.scroll + per]):
             row = pygame.Rect(area.x, area.y + i * ROW, area.width - 10, ROW - 3)

@@ -173,8 +173,8 @@ class LinkPicker:
                                 self.tab, body.x + 8, body.y):
             self.hits.append((rect, "tab", key))
         pygame.draw.line(screen, K.GOLD_DIM, (body.x, body.y + 34), (body.right, body.y + 34), 1)
-        r.draw_text(screen, "Click one to put it in your line.", (body.right - 4 - r._get_font("small").size(
-            "Click one to put it in your line.")[0], body.y + 8), size="small", color=theme.TEXT_DIM)
+        r.draw_text(screen, "Click one to add it to your chat line.", (body.right - 4 - r._get_font("small").size(
+            "Click one to add it to your chat line.")[0], body.y + 8), size="small", color=theme.TEXT_DIM)
         area = pygame.Rect(body.x, body.y + 46, body.width, self.close_btn.rect.y - body.y - 54)
         if self.tab == "gear":
             self._render_gear(screen, r, icons, area)
@@ -197,7 +197,7 @@ class LinkPicker:
             r.draw_text(screen, title, (area.x, y), size="small", color=theme.TEXT_HEADING)
             y += 22
             if not objs:
-                r.draw_text(screen, "Nothing here.", (area.x + 4, y), size="small", color=theme.TEXT_DIM)
+                r.draw_text(screen, "There's nothing here yet.", (area.x + 4, y), size="small", color=theme.TEXT_DIM)
                 y += 30
                 continue
             for i, obj in enumerate(objs[:per * 3]):
@@ -281,7 +281,7 @@ class LinkCard:
                              mark=lambda x: ("You know it", (140, 220, 160)) if knows and knows(x) else None)
         if rid:
             self._hover = L.recipe_card(rid, self.viewer, self.who)
-        r.draw_text(screen, "Hover a recipe for what it makes and the materials.",
+        r.draw_text(screen, "Hover over a recipe to see what it makes and what it needs.",
                     (self.rect.x + 26, self.close_btn.rect.y + 12), size="small", color=theme.TEXT_DIM)
         self.close_btn.draw(r, screen)
         if self._hover:

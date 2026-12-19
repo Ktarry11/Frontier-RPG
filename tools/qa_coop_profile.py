@@ -167,7 +167,7 @@ def main():
         rend.draw_text = orig
         from entities.account_collection import get_collection
         unseen = [e["name"] for e in secret[:3] if not get_collection().has(e["id"])]
-        check(not any(n in names_drawn for n in unseen) and (not unseen or "Something secret" in names_drawn),
+        check(not any(n in names_drawn for n in unseen) and (not unseen or "A secret collectable" in names_drawn),
               "a secret collectable you don't have isn't named")
     w.who = 1
     w.tab = "gear"
