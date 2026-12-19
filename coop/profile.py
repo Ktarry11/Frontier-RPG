@@ -224,7 +224,7 @@ class Profiles:
     def ask(self, peer):
         """Ask a friend for their card. A line to show, or None."""
         if not self.co.connected:
-            return "Inspect is for co-op."
+            return "You can only inspect friends in a co-op game."
         now = time.monotonic()
         if now - self.waiting.get(peer.name, 0) < ASK_EVERY:
             return None

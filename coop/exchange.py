@@ -72,7 +72,7 @@ class Exchange:
         self.trade = None
         #: a friend's request waiting for an answer: (peer id, name, tid)
         self.asked = None
-        #: lines for the trade window ("Marco accepted.")
+        #: lines for the trade window ("Marco accepted the trade.")
         self.trade_note = ""
         session.on_peer.append(self._on_peer)
         session.on_lost.append(self.lost)
@@ -292,7 +292,7 @@ class Exchange:
         if not ok:
             return why
         if len(t["mine"]) >= MAX_TRADE:
-            return f"A trade holds {MAX_TRADE} things a side."
+            return f"A trade holds up to {MAX_TRADE} items on each side."
         g = G.take(self._player(), obj)
         if g is None:
             return "That can't be traded."
@@ -349,7 +349,7 @@ class Exchange:
         self._hold()
         if tell:
             self.co.send_to(t["pid"], {"t": "trade_cancel", "tid": t["tid"]})
-        self.trade_note = why or "Trade cancelled."
+        self.trade_note = why or "The trade was cancelled."
         self.co._system(self.trade_note)
 
     def _agreed(self):
@@ -384,7 +384,7 @@ class Exchange:
         self.trade = None
         self.ledger.pop("open_trade", None)
         self._save()
-        self.trade_note = f"Trade with {t['name']} done."
+        self.trade_note = f"Your trade with {t['name']} is done."
         self.co._system(self.trade_note)
         # a finished trade is saved at once, so a crash a minute later can't undo one side of it
         if hasattr(self.sm, "save_game") and getattr(self.sm, "current_save_file", None):
@@ -427,7 +427,7 @@ class Exchange:
         if t is None or t["tid"] != msg.get("tid"):
             return
         t["they_ok"] = (int(msg.get("mine") or 0), int(msg.get("theirs") or 0))
-        self.trade_note = f"{peer.name} accepted."
+        self.trade_note = f"{peer.name} accepted the trade."
         if t["i_ok"] and self._agreed():
             self._finish(t)
         # otherwise they're waiting on our accept; if the line drops after we accepted, lost() keeps us "waiting"
@@ -580,7 +580,8 @@ class Exchange:
             return
         self._party().add_currency(b["price"])
         self._save()
-        self.co._system(f"{b['name']} from {b['seller']}: {msg.get('why') or 'it was gone'} Your gold's back.")
+        self.co._system(f"You couldn't buy {b['name']} from {b['seller']}. {msg.get('why') or 'It was already gone.'} "
+                         f"Your gold is back.")
 
     def lost(self, peer_id):
         """The friend's game dropped. A trade we'd accepted waits in the ledger to be settled when they're back; one
@@ -601,9 +602,10 @@ class Exchange:
             self.trade = None
             self.ledger.pop("open_trade", None)
             self._save()
-            self.co._system(f"Lost {t['name']} mid-trade. It'll be settled the moment you're both on again.")
+            self.co._system(f"You lost touch with {t['name']} in the middle of the trade. It'll be settled as soon as you're "
+                            f"both on again.")
         else:
-            self.cancel(f"Lost {t['name']}, so the trade was cancelled.", tell=False)
+            self.cancel(f"You lost touch with {t['name']}, so the trade was cancelled.", tell=False)
 
     def _on_trade_sync(self, peer, msg):
         tid = msg.get("tid")

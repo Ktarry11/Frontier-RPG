@@ -306,7 +306,7 @@ class CoopPanel:
             K.card(r, screen, row)
             on = f["name"].lower() in online
             r.draw_text(screen, f["name"], (row.x + 12, row.y + 4), color=K.FRIEND)
-            state = "Online now" if on else f"Last seen {ago(f.get('seen'))}"
+            state = "Online now" if on else (f"Last seen {ago(f['seen'])}" if f.get("seen") else "Not seen online yet")
             if f.get("address"):
                 state += f"  ·  hosts at {f['address']}"
             r.draw_text(screen, state, (row.x + 12, row.y + 23), size="small", color=theme.OK if on else theme.TEXT_DIM)
@@ -373,7 +373,7 @@ class CoopPanel:
             r.draw_text(screen, name + ("  (you)" if me else ""), (row.x + 52, row.y + 4), color=col)
             sub = st.get("cls") or ""
             if not me:
-                sub = (sub + "  ·  " if sub else "") + ("here now" if here else "last seen numbers")
+                sub = (sub + "  ·  " if sub else "") + ("here now" if here else "offline, last known numbers")
             r.draw_text(screen, sub, (row.x + 52, row.y + 24), size="small", color=theme.TEXT_DIM)
             for i, (key, _label) in enumerate(self.BOARD):
                 hx = box.x + name_w + i * colw
