@@ -158,8 +158,11 @@ def problems(layers, roster):
                             if n == 4 and sum(1 for x in g if x not in STOP) < 2:
                                 continue
                             grams[g].add(rid)
+    # the bar rises slowly with the roster: three of the first thirty-six, then one in twelve, since a plain phrase
+    # like "his family isn't on" will turn up naturally across a hundred and forty people
+    share = max(3, -(-len(layers) // 12))
     for g, who in grams.items():
-        if len(who) >= 3:
+        if len(who) >= share:
             bad.append(f"shared by {len(who)} recruits: '{' '.join(g)}' ({', '.join(sorted(who))})")
     need = max(3, -(-len(layers) // 8))
     for g, who in openers.items():
