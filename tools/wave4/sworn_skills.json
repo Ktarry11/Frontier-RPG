@@ -3732,5 +3732,61 @@
    "cannot_miss": true,
    "armor_ignore_pct": 50
   }
+ },
+ "sjoerd_hunter": {
+  "from": "Wave 4: 'what he resolves is waiting for a polder that isn't coming. ... you only hold land a while against the water, and he'll hold whatever the party needs held.'",
+  "ability": {
+   "ability_id": "personal_sworn_sjoerd_the_land_holds",
+   "name": "The Land Holds Because We Do",
+   "engine": "live: party death_prevent and party damage reduction",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "physical_damage_taken_pct": -10,
+    "magic_damage_taken_pct": -10
+   },
+   "death_prevent": {
+    "hp": 1
+   },
+   "description": "Sjoerd holds the line the way a dike does, every stone leaning on the next. For 3 turns the party takes 10% less damage, and the first blow that would kill any ally leaves them at 1 health instead.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "doina_starcaller": {
+  "from": "Wave 4: 'what she resolves is the empty glass she keeps at the table. ... she pours it for her mother, and drinks it, and the light comes down.'",
+  "ability": {
+   "ability_id": "personal_sworn_doina_pour_one",
+   "name": "Pour One for the Ones Who Aren't Here",
+   "engine": "live: heals_party_pct_max and party_resource_pct",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 25,
+   "party_resource_pct": 15,
+   "description": "Doina pours one for the ones who aren't here, and the moon comes down on the ones who are. Heals the party for 25% of their maximum health and gives back 15% of their resource.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
  }
 }
