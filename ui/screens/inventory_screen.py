@@ -963,7 +963,8 @@ class InventoryScreen(BaseScreen):
         # chance of dressing the wrong character without noticing.
         player = self.state_manager.player
         if subject is player and not self.view_only:      # a friend's (look only) is named, like a recruit's
-            title = "INVENTORY & EQUIPMENT" if self.active_tab == "gear" else "MATERIALS"
+            # each tab names itself (the Consumables tab said MATERIALS, seen 19 Dec 2026)
+            title = {"gear": "INVENTORY & EQUIPMENT", "consumables": "CONSUMABLES"}.get(self.active_tab, "MATERIALS")
         else:
             # A COMPANION'S NAME IS THE TITLE. Kyle, 2026-10-31: "there is a lot of weird overlap
             # in the top of the party screen." The old wording was "EINO VIRTANEN'S INVENTORY &
@@ -972,7 +973,8 @@ class InventoryScreen(BaseScreen):
             # The tabs already say which screen this is, so the words that were overflowing were
             # the ones carrying no information.
             title = (f"{subject.name.upper()}  -  Lv {subject.level} {subject.char_class}"
-                     if self.active_tab == "gear" else f"{subject.name.upper()} - MATERIALS")
+                     if self.active_tab == "gear" else
+                     f"{subject.name.upper()} - " + ("CONSUMABLES" if self.active_tab == "consumables" else "MATERIALS"))
         # Hard-truncated to stop short of the backpack column whatever the name, because a long
         # name is a thing players make and a fixed layout is a thing we chose.
         # The tab row starts left of the backpack column (Kyle, 21 Nov 2026: "party member names clipping into
