@@ -58,8 +58,10 @@ def mabry(state=None):
 
 
 def town_done(target):
-    """True when the town's state satisfies a 'town' objective target."""
-    t = get_town()
+    """True when the town's state satisfies a 'town' objective target. Always your own town, even while you're
+    looking round a friend's."""
+    from world.town.state import own_town
+    t = own_town()
     if target == "founded":
         return t.founded
     if target == "cleared":

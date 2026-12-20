@@ -67,7 +67,8 @@ class Exchange:
                                  "trade_req": self._on_trade_req, "trade_reply": self._on_trade_reply,
                                  "trade_offer": self._on_trade_offer, "trade_accept": self._on_trade_accept,
                                  "trade_cancel": self._on_trade_cancel, "trade_sync": self._on_trade_sync,
-                                 "trade_sync_reply": self._on_trade_sync_reply})
+                                 "trade_sync_reply": self._on_trade_sync_reply,
+                                 "town_cut": self._on_cut, "town_cut_ack": self._on_cut_ack})
         #: the trade in progress, or None: see the TRADE section
         self.trade = None
         #: a friend's request waiting for an answer: (peer id, name, tid)
@@ -152,6 +153,9 @@ class Exchange:
             if o["kind"] == "mail":
                 self.co.send_to(p.id, {"t": "mail", "id": o["id"], "sender": self.me, "subject": o["subject"],
                                        "body": o["body"], "goods": o["goods"], "copper": o["copper"]})
+            elif o["kind"] == "cut":
+                self.co.send_to(p.id, {"t": "town_cut", "id": o["id"], "sender": self.me, "copper": o["copper"],
+                                       "shop": o.get("shop", ""), "what": o.get("what", "")})
         for bid_id, b in list(self.ledger["ah_buys"].items()):
             p = self.co.peer_named(b["seller"])
             if p is None or now - self._tried.get(bid_id, -1e9) < RETRY_EVERY:
@@ -214,6 +218,48 @@ class Exchange:
             self._save()
             self.co._system(f"{peer.name} has your letter.")
 
+
+    # ------------------------------------------------------------------ a friend's town's share (world/town/visit.py)
+    def send_cut(self, to_name, copper, shop="", what=""):
+        """The owner's share of what you just spent at their town's shops. On the ledger like a letter: kept until
+        their game says it has it, and taken once however often it's sent."""
+        o = {"id": uuid.uuid4().hex, "kind": "cut", "to": to_name, "copper": int(copper), "shop": shop[:40],
+             "what": what[:60], "at": time.time()}
+        self.ledger["out"].append(o)
+        self._save()
+        self._tick_at = 0.0
+        return o["id"]
+
+    def _on_cut(self, peer, msg):
+        mid = str(msg.get("id") or "")
+        if not mid:
+            return
+        if not self._seen(mid):
+            copper = max(0, int(msg.get("copper") or 0))
+            party = self._party()
+            if party is None:
+                return                       # no game loaded to pay: not acked, so it's sent again
+            party.add_currency(copper)
+            who = str(msg.get("sender") or peer.name)[:40]
+            shop, what = str(msg.get("shop") or "")[:40], str(msg.get("what") or "")[:60]
+            from world.town.rent import money
+            from world.town.state import own_town
+            line = (f"{who} bought {what} from {shop} while visiting, and the town's share of {money(copper)} is "
+                    f"in your purse." if what and shop else
+                    f"{who} shopped here while visiting, and the town's share of {money(copper)} is in your purse.")
+            own_town().news.append(line)
+            del own_town().news[:-30]
+            self._mark_seen(mid)
+            self._save()
+            self.co._system(f"{who} spent money in your town. Your share is {money(copper)}.")
+        self.co.send_to(peer.id, {"t": "town_cut_ack", "id": mid})
+
+    def _on_cut_ack(self, peer, msg):
+        mid = msg.get("id")
+        before = len(self.ledger["out"])
+        self.ledger["out"] = [o for o in self.ledger["out"] if o["id"] != mid]
+        if len(self.ledger["out"]) != before:
+            self._save()
 
     # ------------------------------------------------------------------ the trade window
     def _player(self):

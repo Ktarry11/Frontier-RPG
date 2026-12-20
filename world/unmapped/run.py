@@ -133,7 +133,7 @@ def depth_exp(level, kill):
 
 
 def records(state=None):
-    from world.town.state import get_town
+    from world.town.state import own_town as get_town      # always your own town (a friend's is only ever looked at)
     t = state or get_town()
     if not isinstance(getattr(t, "unmapped", None), dict):
         t.unmapped = {}
@@ -1058,7 +1058,7 @@ class Run:
 
     def bank(self, state=None):
         """Everything carried goes home: bags first, then your cellar, then the gate holds it."""
-        from world.town.state import get_town
+        from world.town.state import own_town as get_town      # always your own town (a friend's is only ever looked at)
         t = state or get_town()
         hero = self.hero
         n_items = len(self.carried["items"])
@@ -1165,7 +1165,7 @@ class Run:
         if not pts:
             return
         try:
-            from world.town.state import get_town
+            from world.town.state import own_town as get_town      # always your own town (a friend's is only ever looked at)
             from world.town.settlers import home_of
             from world.town.works import now as _now
             t = state or get_town()

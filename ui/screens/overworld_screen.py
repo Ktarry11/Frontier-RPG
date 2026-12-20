@@ -99,6 +99,10 @@ class OverworldScreen(BaseScreen):
         # (zone, x, y) of the dungeon being walked into while the choice is up; its buttons are built each frame.
         self.heroic_door = None
         self.heroic_door_rects = []       # [(rect, "normal" | "heroic" | None for stay)]
+        # A CAPITAL'S WAYSTONE WITH FRIENDS IN THE GAME (co-op, world/town/visit.py): your town or one of theirs.
+        # The stone being used while the choice is up; its buttons are built each frame.
+        self.waystone_menu = None
+        self.waystone_rects = []          # [(rect, "home" | peer id | None for stay)]
         # YOUR TOWN'S FOUNDING (ui/town_founding.py): the biome choice, up the first time a waystone is used with the deed
         self.biome_picker = None
         # THE FOOD PICKER (Kyle, 16 Nov 2026: "we need to have a way to see our food buff. Also a way to select food.
@@ -159,11 +163,19 @@ class OverworldScreen(BaseScreen):
             return
         if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
                 and getattr(self.zone_manager.current_zone, "is_town_interior", False)):
+            from world.town.visit import can_build as _visit_build
+            if _visit_build():
+                self._notify(_visit_build(), (225, 205, 150))
+                return
             self._open_interior_build()
             return
         if (event.type == pygame.KEYDOWN and event.key == pygame.K_z and not (pygame.key.get_mods() & pygame.KMOD_CTRL)
                 and self.zone_manager.current_zone is not None
                 and getattr(self.zone_manager.current_zone, "is_player_town", False)):
+            from world.town.visit import can_build as _visit_build
+            if _visit_build():
+                self._notify(_visit_build(), (225, 205, 150))
+                return
             from ui.town_build_mode import BuildMode
             self.build_mode = BuildMode(self)
             return
@@ -223,6 +235,23 @@ class OverworldScreen(BaseScreen):
                 named = self.biome_picker.town_name() if hasattr(self.biome_picker, "town_name") else None
                 self.biome_picker = None
                 self._found_town(pick, named)
+            return
+
+        # The waystone's choice (your town or a friend's) takes over input while it's up, like the heroic door.
+        if self.waystone_menu:
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                for rect, pick in self.waystone_rects:
+                    if rect.collidepoint(event.pos):
+                        self._waystone_pick(pick)
+                        break
+            elif event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_ESCAPE:
+                    self.waystone_menu = None
+                elif pygame.K_1 <= event.key <= pygame.K_9:
+                    picks = [p for _r, p in self.waystone_rects if p is not None]
+                    i = event.key - pygame.K_1
+                    if i < len(picks):
+                        self._waystone_pick(picks[i])
             return
 
         # The heroic door takes over all input while it's up, like the teleport menu below.
@@ -470,7 +499,11 @@ class OverworldScreen(BaseScreen):
                 sawmill = None if (vendor or recruit or ambient_npc or gathering_node or forge) else self.zone_manager.get_sawmill_at_location()
                 chest = None if (vendor or recruit or ambient_npc or gathering_node or forge or sawmill) else self.zone_manager.get_chest_at_location()
 
-                if sawmill:
+                from world.town.visit import refusal as _visit_refusal
+                _refused = _visit_refusal(ambient_npc)      # in a friend's town: their house, mail, gate, board
+                if _refused:
+                    self._notify(_refused, (225, 205, 150), duration=4.0)
+                elif sawmill:
                     professions_screen = self.state_manager.states.get(GameState.PROFESSIONS)
                     if professions_screen is not None:
                         professions_screen.set_subject(None, return_state=GameState.OVERWORLD)
@@ -751,7 +784,14 @@ class OverworldScreen(BaseScreen):
             self._notify(reason, (240, 140, 140))
             return
         travel.use_town_recall()
-        if here:
+        from world.town.state import visiting as _visiting, own_town as _own_town
+        if _visiting() is not None:
+            # from a friend's town: home, and your own waystone then takes you back to where you set out from
+            from world.town.visit import leave as _leave_visit
+            back = _leave_visit(zm)
+            if back:
+                _own_town().return_to = (back[0], int(back[1]), int(back[2]))
+        elif here:
             # the town's waystone puts you one tile below where it was used
             town.get_town().return_to = (here, int(zm.player_x), int(zm.player_y) - 1)
         from world.market.market import on_hearth
@@ -1961,6 +2001,7 @@ class OverworldScreen(BaseScreen):
                 self.keys_pressed[k] = False
             return
         self._tick_town_games(dt)
+        self._tick_town_visit()
         self._tick_achievements(dt)
         # Banter ticks out here because it is ambience that lives in the overworld - it has no input,
         # pauses nothing, and fades on its own.
@@ -1977,7 +2018,9 @@ class OverworldScreen(BaseScreen):
             from world.town import scenes as _scenes
             from world.town.town_map import TOWN_ZONE as _TZ
             _z = self.zone_manager.current_zone
-            _scenes.tick(dt, _z is not None and (_z.name == _TZ or getattr(_z, "is_town_interior", False)))
+            from world.town.state import visiting as _visiting
+            _scenes.tick(dt, _visiting() is None and _z is not None
+                         and (_z.name == _TZ or getattr(_z, "is_town_interior", False)))
         except Exception:      # noqa: BLE001
             pass
         # ZoneManager does not own the party, so hand it the live one - arrivals fire from inside the
@@ -2775,6 +2818,8 @@ class OverworldScreen(BaseScreen):
             self._render_teleport_menu(screen)
         if self.heroic_door:
             self._render_heroic_door(screen)
+        if self.waystone_menu:
+            self._render_waystone_menu(screen)
         if self.biome_picker:
             self.biome_picker.render(screen)
         if self.rest_picker:
@@ -3113,7 +3158,8 @@ class OverworldScreen(BaseScreen):
         """The footrace's clock and ribbons, and picking up lanterns on Lantern Night."""
         try:
             from world.town import games as G
-            here = self._in_my_town()
+            from world.town.state import visiting as _visiting
+            here = self._in_my_town() and _visiting() is None      # a friend's festival isn't yours to play
             pos = tuple(self.zone_manager.get_player_pos())
             from world.travel_manager import get_travel_manager
             said = G.race_tick(dt, pos, here, mounted=bool(get_travel_manager().mounted))
@@ -3164,11 +3210,27 @@ class OverworldScreen(BaseScreen):
         t = town.get_town()
         zm = self.zone_manager
         if stone.town_waystone == "home":
-            back = t.return_to or ("Orgrimmar",) + town.CAPITAL_WAYSTONES["Orgrimmar"]
+            from world.town.visit import leave as _leave_visit
+            from world.town.state import visiting as _visiting
+            back = None
+            if _visiting() is not None:
+                back = _leave_visit(zm)            # a friend's waystone sends you back where you came from
+            back = back or t.return_to or ("Orgrimmar",) + town.CAPITAL_WAYSTONES["Orgrimmar"]
             zone, x, y = back
             zm.transition_to_zone(zone, x, y + 1, via_portal=False)
             self._notify(f"The waystone takes you back to {zone}.", (225, 205, 150))
             return
+        # friends in the co-op game: the stone asks which town (yours, or one of theirs)
+        if not getattr(self, "_waystone_chosen", False):
+            try:
+                from coop.towns import get_towns
+                friends = get_towns().friends()
+            except Exception:                      # noqa: BLE001
+                friends = []
+            if friends:
+                self.waystone_menu = stone
+                return
+        self._waystone_chosen = False
         if not t.deed:
             self._notify("A cold waystone. It doesn't answer you.", (180, 180, 180))
             return
@@ -3177,6 +3239,103 @@ class OverworldScreen(BaseScreen):
             self.biome_picker = BiomePickerFor(self)
             return
         self._go_to_town()
+
+    # ------------------------------------------------------------------ a friend's town (co-op, world/town/visit.py)
+    def _waystone_pick(self, pick):
+        stone, self.waystone_menu = self.waystone_menu, None
+        if pick is None or stone is None:
+            return
+        if pick == "home":
+            self._waystone_chosen = True           # straight through to your own town (or founding it)
+            self._use_waystone(stone)
+            return
+        from coop.towns import get_towns
+        towns = get_towns()
+        if towns.ask(pick):
+            self._waystone_from = (self.zone_manager.current_zone.name, stone.x, stone.y)
+            p = towns.co.peers.get(pick)
+            self._notify(f"You put your hand on the waystone and think of {p.name if p else 'your friend'}'s town.",
+                         (225, 205, 150), duration=4.0)
+        elif towns.note:
+            self._notify(towns.note, (240, 170, 120))
+            towns.note = None
+
+    def _render_waystone_menu(self, screen):
+        """Your town or a friend's, at a capital's waystone: the heroic door's box and buttons."""
+        from world import town
+        from coop.towns import get_towns
+        friends = get_towns().friends()
+        overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        overlay.fill((0, 0, 0, 170))
+        screen.blit(overlay, (0, 0))
+        t = town.get_town()
+        rows = (["home"] if t.deed else []) + [p.id for p in friends[:8]]
+        box = pygame.Rect(0, 0, 560, 150 + 52 * len(rows))
+        box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
+        self.renderer.draw_rect(screen, box, (25, 25, 30))
+        self.renderer.draw_rect(screen, box, (200, 150, 70), fill=False)
+        self.renderer.draw_text(screen, "The Waystone", (box.x + 24, box.y + 16), color=(240, 210, 150), size="large")
+        self.renderer.draw_text(screen, "It's warm under your hand. Where do you want to go?",
+                                (box.x + 24, box.y + 60), color=(210, 210, 210))
+        self.waystone_rects = []
+        y = box.y + 96
+        for i, pick in enumerate(rows):
+            r = pygame.Rect(box.x + 24, y, box.width - 48, 44)
+            if pick == "home":
+                label = (f"{t.name} (your town)" if t.founded else "Your own land") + f"  ({i + 1})"
+                color = (110, 85, 40)
+            else:
+                p = get_towns().co.peers.get(pick)
+                label = f"{p.name}'s town  ({i + 1})" if p else "A friend's town"
+                color = (45, 60, 80)
+            self.renderer.draw_button(screen, r, label, color=color)
+            self.waystone_rects.append((r, pick))
+            y += 52
+        stay = pygame.Rect(0, 0, 140, 36)
+        stay.midbottom = (box.centerx, box.bottom - 14)
+        self.renderer.draw_button(screen, stay, "Stay (Esc)")
+        self.waystone_rects.append((stay, None))
+
+    def _tick_town_visit(self):
+        """A friend's town arriving (you asked at a waystone), a line about it, or the owner leaving the game."""
+        try:
+            from coop.towns import get_towns
+            towns = get_towns()
+        except Exception:                          # noqa: BLE001
+            return
+        if towns.note:
+            self._notify(towns.note, (240, 170, 120), duration=4.0)
+            towns.note = None
+        from world.town.state import visiting
+        if towns.ready and self.state_manager.current_state == GameState.OVERWORLD:
+            r, towns.ready = towns.ready, None
+            self._arrive_in_friends_town(r)
+        if visiting() is not None and towns.check_owner():
+            who, towns.sent_home = towns.sent_home, None
+            from world.town.visit import leave as _leave_visit
+            zm = self.zone_manager
+            back = _leave_visit(zm)
+            if back:
+                self._release_movement_keys()
+                zm.transition_to_zone(back[0], int(back[1]), int(back[2]) + 1, via_portal=False)
+            self._notify(f"{who} has left the game, so the waystone brings you back to "
+                         f"{back[0] if back else 'where you were'}.", (225, 205, 150), duration=5.0)
+        elif visiting() is None and towns.sent_home:
+            towns.sent_home = None
+
+    def _arrive_in_friends_town(self, r):
+        from world.town.visit import arrive
+        zm = self.zone_manager
+        back = getattr(self, "_waystone_from", None) or (zm.current_zone.name, int(zm.player_x), int(zm.player_y))
+        at = arrive(zm, r["data"], r["owner"], r["pid"], r["clock"], back)
+        if at is None:
+            self._notify(f"{r['owner']}'s town didn't come through. Try again in a moment.", (240, 170, 120))
+            return
+        self._release_movement_keys()
+        from world.town import TOWN_ZONE, get_town
+        zm.transition_to_zone(TOWN_ZONE, at[0], at[1], via_portal=False)
+        self._notify(f"Welcome to {get_town().name}, {r['owner']}'s town. Their waystone will take you back.",
+                     (225, 205, 150), duration=5.0)
 
     def _found_town(self, biome_id, name=None):
         from world import town

@@ -77,11 +77,13 @@ def out(state=None):
 
 
 def away(rid):
-    return rid in get_town().errands
+    from world.town.state import own_town          # your recruits run your town's errands, wherever you're standing
+    return rid in own_town().errands
 
 
 def back_at(rid):
-    e = get_town().errands.get(rid)
+    from world.town.state import own_town
+    e = own_town().errands.get(rid)
     return None if e is None else float(e["back_at"])
 
 

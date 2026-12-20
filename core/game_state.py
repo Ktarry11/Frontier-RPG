@@ -487,7 +487,9 @@ class GameStateManager:
             get_cutscenes().load_dict((world or {}).get("cutscenes"))
             # your town (world/town): its map has to exist before the save can put you back in it
             from world import town as _town
-            _town.get_town().load_dict((world or {}).get("town"))
+            from world.town.state import end_visit as _end_visit, own_town as _own_town
+            _end_visit()                                # a save is loaded into your own world, never a friend's town
+            _own_town().load_dict((world or {}).get("town"))
             _town.install(zone_manager)
             # saved inside one of the town's buildings (world/town/interiors.py): build that room again too
             from world.town import interiors as _rooms
@@ -733,6 +735,10 @@ class GameStateManager:
             group_runs = get_group_runs()       # the group leader's run of the Unmapped
             group_runs.bind(self)
             group_runs.tick()
+            from coop.towns import get_towns
+            towns = get_towns()                 # visiting a friend's town (world/town/visit.py)
+            towns.bind(self)
+            towns.tick()
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
@@ -743,6 +749,7 @@ class GameStateManager:
             at_title = self.current_state == GameState.MENU and not getattr(self.states.get(GameState.MENU),
                                                                              "in_game", False)
             if player is not None and zone and not at_title and self.current_state != GameState.CHARACTER_CREATION:
+                from world.town.visit import presence_zone
                 x, y = zm.get_player_pos()
                 busy = None if self.current_state == GameState.OVERWORLD else \
                     self._COOP_BUSY.get(self.current_state, "in a menu")
@@ -750,12 +757,18 @@ class GameStateManager:
                     busy = "in a group fight"
                 me = {"name": player.name, "level": player.level, "cls": getattr(player, "char_class", ""),
                       "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
-                      "variant": getattr(player, "appearance_variant", 0), "zone": zone, "x": x, "y": y,
+                      "variant": getattr(player, "appearance_variant", 0), "x": x, "y": y,
+                      # a town's zones carry whose town it is (world/town/visit.presence_zone)
+                      "zone": presence_zone(zone, player.name),
                       "f": getattr(zm, "player_facing", "down"), "busy": busy,
                       "hp": int(getattr(player, "current_health", 0) or 0),
                       "mhp": int(getattr(player, "health", 0) or 0)}
             if player is not None and getattr(player, "name", None):
                 co._name = player.name          # known before the first position goes out (the welcome uses it)
+                from coop.session import set_town_owner
+                from world.town.state import visiting as _visiting
+                _v = _visiting()
+                set_town_owner(_v["owner"] if _v is not None else player.name)   # whose town "Frontier Claim" is here
             co.tick(dt, me)
             ex.tick()
             prof.tick()

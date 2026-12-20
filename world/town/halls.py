@@ -20,6 +20,9 @@ def hall_kinds(profession):
 
 
 def _in_town():
+    from world.town.state import visiting
+    if visiting() is not None:
+        return False             # a friend's halls are theirs: the bonus is for crafting in your own
     try:
         from world.market.market import _LIVE
         from world.town.town_map import TOWN_ZONE

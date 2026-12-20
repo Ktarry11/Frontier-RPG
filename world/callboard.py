@@ -202,7 +202,8 @@ _TODAY = {}
 def _envoy_on(d):
     try:
         from world.town.visitors import envoy_here
-        return envoy_here(d * DAY_HOURS + 12.0)
+        from world.town.state import own_town
+        return envoy_here(d * DAY_HOURS + 12.0, own_town())
     except Exception:                                   # noqa: BLE001 - a board must open whatever the town does
         return None
 
@@ -265,7 +266,8 @@ def _work_out_today(d):
     # YOUR TOWN'S BOARD: the envoy's requests, only while an envoy's in town
     try:
         from world.town.visitors import envoy_here
-        if envoy_here(d * DAY_HOURS + 12.0) is not None:
+        from world.town.state import own_town
+        if envoy_here(d * DAY_HOURS + 12.0, own_town()) is not None:
             asks = sorted(q["quest_id"] for q in _by("envoy"))
             out.update(random.Random(zlib.crc32(f"envoy:{d}".encode("utf-8"))).sample(asks,
                                                                                     min(ENVOY_SHOWN, len(asks))))
@@ -359,7 +361,8 @@ def on_turned_in(qm, quest, player):
     c = pay_commendations(qm, int(cb.get("commendations", 0)), player, d)
     if cb.get("tab") == "envoy":
         from world.town.visitors import reward_envoy
-        reward_envoy(clock())
+        from world.town.state import own_town
+        reward_envoy(clock(), own_town())
     return n or c
 
 

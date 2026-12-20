@@ -655,6 +655,11 @@ class ZoneManager:
         usable inside caves (Kyle, 2026-10-31) - before that, leaving a cave was always a walk.
         """
         leaving = self.current_zone          # the zone being left, for the banter hook below
+        try:                                 # anywhere but a friend's town and its buildings ends the visit there
+            from world.town.visit import leave_if_away
+            leave_if_away(self, zone_name)
+        except Exception as exc:             # noqa: BLE001
+            print(f"WARNING: town visit hook failed: {exc}")
         new_zone = self.get_zone_by_name(zone_name)
         if new_zone:
             try:                             # leaving the Unmapped any way but its gate ends the run

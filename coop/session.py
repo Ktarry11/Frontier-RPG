@@ -153,8 +153,33 @@ class _Conn:
                 return
 
 
+#: whose town this game's "Frontier Claim" is right now: yours, or the friend's you're visiting (core/game_state.py
+#: sets it once a frame). Every game calls its town by that one name, so a friend's town zone arrives tagged with its
+#: owner (world/town/visit.presence_zone) and is only the same place as yours when it's the same town.
+_TOWN_OWNER = {"name": None}
+
+
+def set_town_owner(name):
+    _TOWN_OWNER["name"] = name
+
+
 class Peer:
     """Another player as this game sees them."""
+
+    @property
+    def zone(self):
+        from world.town.visit import place_of
+        return place_of(self._zone, _TOWN_OWNER["name"])
+
+    @zone.setter
+    def zone(self, value):
+        self._zone = value
+
+    @property
+    def where(self):
+        """Where they are, in words (a friend's town reads "Marco's town")."""
+        from world.town.visit import where_label
+        return where_label(self._zone, _TOWN_OWNER["name"])
 
     def __init__(self, pid):
         self.id = pid

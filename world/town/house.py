@@ -342,8 +342,10 @@ def spend_rested(member, amount):
 
 # ---------------------------------------------------------------------- the cellar
 def cellar(state=None):
-    """Your cellar: a Bank of CELLAR_TABS tabs for the house's tier, kept with the town. Nothing can be bought for it."""
-    t = state or get_town()
+    """Your cellar: a Bank of CELLAR_TABS tabs for the house's tier, kept with the town. Nothing can be bought for it.
+    Always your own town's cellar, never the one in a friend's house you're looking round."""
+    from world.town.state import own_town
+    t = state or own_town()
     rec = house(t)
     want = CELLAR_TABS.get(rec["item"], 1) if rec else 1
     bank = _CellarBank.from_dict(t.cellar) if t.cellar else _CellarBank(tabs_owned=want)
@@ -354,7 +356,8 @@ def cellar(state=None):
 
 
 def save_cellar(bank, state=None):
-    (state or get_town()).cellar = bank.to_dict()
+    from world.town.state import own_town
+    (state or own_town()).cellar = bank.to_dict()
 
 
 from entities.bank import Bank as _Bank          # noqa: E402

@@ -839,8 +839,8 @@ def progress(a, player=None, party=None):
             return sum(1 for x in all_achievements() if x["id"].startswith("zone_all_") and done(x["id"]))
         if k.startswith("um_"):
             return _um_progress(m)
-        from world.town.state import get_town
-        t = get_town()
+        from world.town.state import own_town
+        t = own_town()                      # your own town's progress, never a friend's you're visiting
         if not t.founded:
             return 0
         if k == "town_rank":

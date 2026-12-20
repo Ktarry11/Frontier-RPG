@@ -1455,7 +1455,8 @@ class TilemapRenderer:
                         sy = screen_y + self.tile_size - sprite.get_height() + 2
                         screen.blit(sprite, (sx, sy))
                     continue
-                leader_path = f"assets/npcs/leaders/{getattr(npc, 'art_of', None) or getattr(npc, 'npc_id', '')}"
+                leader_path = getattr(npc, "art_dir", None) or \
+                    f"assets/npcs/leaders/{getattr(npc, 'art_of', None) or getattr(npc, 'npc_id', '')}"
                 if os.path.exists(f"{leader_path}/down.png"):
                     sprite = get_npc_sprite(leader_path, getattr(npc, "facing", "down"),
                                             tile_height=tile_h)
@@ -2028,7 +2029,8 @@ class TilemapRenderer:
         now = time.time()
         st = self._particle_state.get(tilemap.name)
         w, h = viewport_rect.width, viewport_rect.height
-        if st is None or st.get("size") != (w, h):
+        # (cfg too: a friend's town is the same zone name with a different biome's weather, world/town/visit.py)
+        if st is None or st.get("size") != (w, h) or st.get("cfg") is not cfg:
             rnd = random.Random(hash(tilemap.name) & 0xFFFF)
             sprites = []
             for name in cfg.get("sprites", []):
@@ -2039,7 +2041,7 @@ class TilemapRenderer:
                     sprites.append([pygame.transform.rotate(img, a) for a in range(0, 360, 45)])
             parts = [[rnd.uniform(0, w), rnd.uniform(0, h), rnd.uniform(0, 6.28), rnd.uniform(0.7, 1.3),
                       rnd.randrange(max(1, len(sprites)))] for _ in range(int(cfg.get("count", 16)))]
-            st = {"size": (w, h), "t": now, "sprites": sprites, "parts": parts}
+            st = {"size": (w, h), "t": now, "sprites": sprites, "parts": parts, "cfg": cfg}
             self._particle_state[tilemap.name] = st
         if not st["sprites"]:
             return

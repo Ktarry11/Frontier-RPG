@@ -153,7 +153,8 @@ def leave(rid):
 
 
 def out_on_errand(rid):
-    return rid in get_town().errands
+    from world.town.state import own_town
+    return rid in own_town().errands
 
 
 #: A SETTLER'S DAY (design 3.7: "morning work, midday market, evening inn, night at home"), by market hour. Where
