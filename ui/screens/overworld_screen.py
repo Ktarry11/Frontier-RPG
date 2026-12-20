@@ -1124,7 +1124,7 @@ class OverworldScreen(BaseScreen):
 
         # heading, and a gold rule with a jewel in its middle
         self._diff_blit(screen, "Difficulty", 30, theme.TEXT_HEADING, "bold", topleft=(panel.x + 32, panel.y + 20))
-        self._diff_blit(screen, "Shape the world to your liking. At 1x everywhere it plays exactly as it was tuned.",
+        self._diff_blit(screen, "These set how hard the world is. At 1x everywhere it plays as it was tuned.",
                         15, theme.TEXT_DIM, "italic", topleft=(panel.x + 34, panel.y + 62))
         ry = panel.y + 94
         pygame.draw.line(screen, theme.FRAME_INNER, (panel.x + 32, ry), (panel.right - 32, ry), 1)
@@ -1857,7 +1857,7 @@ class OverworldScreen(BaseScreen):
             player = self.state_manager.player
             if prof and not player.knows_profession(prof):
                 label = prof.title()
-                self._notify(f"You need to learn {label} first - find a trainer.", (220, 160, 80))
+                self._notify(f"You need to learn {label} first. A trainer can teach you.", (220, 160, 80))
                 return
             # GATHERING TIERS (Kyle, 11 Dec 2026): a node asks for its material's skill, like WoW's red nodes
             need = gathering_manager.skill_needed(node.material_id)
@@ -1877,7 +1877,7 @@ class OverworldScreen(BaseScreen):
         player = self.state_manager.player
         added = player.add_material(material)
         if not added:
-            self._notify(f"Bag full - couldn't gather {material.name}.", (240, 140, 140))
+            self._notify(f"Your bags are full, so you couldn't gather {material.name}.", (240, 140, 140))
             return
 
         from world.gathering_manager import TIER_SKILL_CAPS
@@ -1885,7 +1885,7 @@ class OverworldScreen(BaseScreen):
         skilled_up = gathering_manager.roll_skill_up(material_id, current_skill)
         label = material.profession.title()
         if skilled_up and current_skill >= player.profession_cap(material.profession):
-            self._notify(f"Gathered {material.name}. ({label} is at its cap - visit your trainer to advance.)", (220, 190, 120))
+            self._notify(f"Gathered {material.name}. {label} is at its cap, so see your trainer to go further.", (220, 190, 120))
         elif skilled_up:
             cap = TIER_SKILL_CAPS.get(material.tier)
             if ((getattr(material, "skill_range", None) or [0])[0] or 0) > 300:
@@ -1971,7 +1971,7 @@ class OverworldScreen(BaseScreen):
 
         added = player.add_to_inventory(item)
         if not added:
-            self._notify(f"Bag full - couldn't loot {item.name}{also}.", (240, 140, 140))
+            self._notify(f"Your bags are full, so you couldn't loot {item.name}{also}.", (240, 140, 140))
             return
 
         self._notify(f"Looted: {item.name}{also}!", (140, 220, 160))
@@ -3395,7 +3395,7 @@ class OverworldScreen(BaseScreen):
         x, y = town.arrival_tile()
         self.zone_manager.transition_to_zone(town.TOWN_ZONE, x, y, via_portal=False)
         news = town.take_news()
-        self._notify(" ".join(news[-2:]) if news else "Your land. Press Z to build.", (225, 205, 150), duration=5.0)
+        self._notify(" ".join(news[-2:]) if news else "This is your land. Press Z to build.", (225, 205, 150), duration=5.0)
 
     def _teleport_to(self, dest):
         """Put the party in front of that town's innkeeper. A teleport, not a walk through a door

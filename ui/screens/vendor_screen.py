@@ -431,7 +431,7 @@ class VendorScreen(BaseScreen):
         elif self._is_gear(item) or isinstance(item, LootItem):
             if not player.add_to_inventory(item):
                 party.add_currency(price)
-                self._show_message("Your bags are full - nothing bought back.", COLOR_RED)
+                self._show_message("Your bags are full, so nothing was bought back.", COLOR_RED)
                 return
         else:
             player.add_consumable(item)
@@ -620,10 +620,10 @@ class VendorScreen(BaseScreen):
             can = party.copper // unit if unit else 0
             if qty > 1 and can >= 1:
                 self._show_message(
-                    f"Not enough copper for {qty} - need {format_coins(price)}. "
+                    f"You need {format_coins(price)} for {qty}. "
                     f"You can afford {can}.", COLOR_RED)
             else:
-                self._show_message(f"Not enough copper! Need {format_coins(price)}.", COLOR_RED)
+                self._show_message(f"You need {format_coins(price)} for that.", COLOR_RED)
             return
 
         label = f"{qty} x {item.name}" if qty > 1 else item.name
@@ -631,7 +631,7 @@ class VendorScreen(BaseScreen):
         if self._is_gear(item):
             if not player.add_to_inventory(item):
                 party.add_currency(price)
-                self._show_message("Your bags are full - purchase refunded.", COLOR_RED)
+                self._show_message("Your bags are full, so your money's been refunded.", COLOR_RED)
                 self.selected_vendor_item = None
                 return
             self._show_message(f"Bought {item.name} for {format_coins(price)}.", COLOR_GOLD)
@@ -658,7 +658,7 @@ class VendorScreen(BaseScreen):
             maker = GatheringNodeManager()
             if maker.make_material_instance(item.material_id) is None:
                 party.add_currency(price)
-                self._show_message("Couldn't resolve that item — refunded.", COLOR_RED)
+                self._show_message("That item couldn't be found, so your money's been refunded.", COLOR_RED)
                 self.selected_vendor_item = None
                 return
             for _ in range(qty):
@@ -1584,7 +1584,7 @@ class VendorScreen(BaseScreen):
         elif not getattr(item, "is_sellable", True):
             if getattr(item, "description", ""):
                 lines.append(item.description)
-            lines.append("Quest Item — cannot be sold")
+            lines.append("Quest item, can't be sold")
 
         elif getattr(item, "category", None) == "trash":
             # Vendor trash is a LootItem, not a Consumable. This branch used

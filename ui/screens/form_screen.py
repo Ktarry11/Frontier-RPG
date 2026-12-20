@@ -50,7 +50,7 @@ class FormScreen(BaseScreen):
 
         self.renderer.draw_text(screen, "Shapeshift Forms", (40, 30), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(
-            screen, "ESC to go back - forms are persistent and stay active across fights",
+            screen, "Esc to go back. A form stays on across fights until you change it.",
             (40, 65), font_size=14, color=COLOR_DARK_GRAY)
 
         if char is None:

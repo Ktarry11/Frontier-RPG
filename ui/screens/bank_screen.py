@@ -297,7 +297,7 @@ class BankScreen(BaseScreen):
                 player.inventory.remove(item)
                 moved += 1
             self.message = (f"Stored {moved} item{'s' if moved != 1 else ''}."
-                            if moved else "Nothing fit - the vault is full.")
+                            if moved else "Nothing fit, because the vault is full.")
             return
 
         # --- bank slot -> backpack

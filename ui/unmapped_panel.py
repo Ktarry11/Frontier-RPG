@@ -898,7 +898,7 @@ class OutpostPanel:
             bid = self.sel
             rank = owned.get(bid, 0)
             r.draw_text(screen, LO.name(bid), (x, y), color=GOLD, size="large")
-            r.draw_text(screen, f"{LO.group(bid)}.  " + (f"Rank {rank} of {LO.MAX_RANK}." if rank else "Not bought."),
+            r.draw_text(screen, f"{LO.group(bid)}.  " + (f"Rank {rank} of {LO.MAX_RANK}." if rank else "You haven't bought it yet."),
                         (x, y + 40), color=DIM, size="small")
             y += 70
             label = f"At rank {rank}:" if rank else "At rank 1:"

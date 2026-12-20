@@ -2671,7 +2671,7 @@ class CombatScreen(BaseScreen):
             thumb = pygame.Rect(track.x, track.y + int((track.height - th) * pos), track.width, th)
             pygame.draw.rect(screen, (196, 158, 74), thumb, border_radius=3)
             if self.log_scroll:
-                hint = f"{self.log_scroll} lines up - scroll down for the latest"
+                hint = f"{self.log_scroll} lines up. Scroll down for the latest."
                 self.renderer.draw_text(screen, hint, (log_right_edge - self.renderer.font_small.size(hint)[0] - 12,
                                                        self._log_rect.y + 14), size="small", color=(170, 160, 130))
         

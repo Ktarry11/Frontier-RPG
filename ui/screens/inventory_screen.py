@@ -551,7 +551,7 @@ class InventoryScreen(BaseScreen):
         members = list(getattr(party, "members", []) or [subject]) + list(getattr(party, "bench", []) or [])
         target = subject if not subject.is_alive() else next((m for m in members if not m.is_alive()), None)
         if target is None:
-            self.equip_error = "Nobody's down. Keep the feather for when someone is."
+            self.equip_error = "Nobody's down, so keep the feather for when someone is."
             self.equip_error_timer = 3.0
             return
         share = max(1, int(consumable.effect_value or 50)) / 100.0
@@ -772,7 +772,7 @@ class InventoryScreen(BaseScreen):
                             # player cannot see is the void bug in a new hat.
                             # Reuses the screen's existing error toast rather
                             # than adding a second one beside it.
-                            self.equip_error = "Backpack is full - make room first."
+                            self.equip_error = "Your backpack is full, so make room first."
                             self.equip_error_timer = 3.0
                         self.selected_item = None
                     return
@@ -1154,7 +1154,7 @@ class InventoryScreen(BaseScreen):
             gx += w + 5
         shown = self._shown_inventory(bag)
         if not bag.inventory:
-            self.renderer.draw_text(screen, "No items yet - defeat creatures to find loot.", (INV_START_X, INV_START_Y), color=(150, 150, 150))
+            self.renderer.draw_text(screen, "No items yet. Creatures drop loot when you beat them.", (INV_START_X, INV_START_Y), color=(150, 150, 150))
         elif not shown:
             self.renderer.draw_text(screen, "Nothing of this kind in your bags.", (INV_START_X, INV_START_Y),
                                     color=(150, 150, 150))
@@ -1318,7 +1318,7 @@ class InventoryScreen(BaseScreen):
         pool = self._shown_consumables(subject)
         if not everything:
             self.renderer.draw_text(
-                screen, "No consumables - buy food, drink and potions from a vendor.",
+                screen, "No consumables yet. Vendors sell food, drink and potions.",
                 (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
         elif not pool:
             self.renderer.draw_text(screen, "Nothing of this kind in your bags.",
@@ -1499,7 +1499,7 @@ class InventoryScreen(BaseScreen):
             x += w + 6
 
         if not subject.materials:
-            self.renderer.draw_text(screen, "No materials yet - gather herbs and ore out in the world.",
+            self.renderer.draw_text(screen, "No materials yet. Gather herbs and ore out in the world.",
                                     (MATERIALS_START_X, MATERIALS_GRID_Y), color=(150, 150, 150))
             return
         if not shown:
@@ -1625,7 +1625,7 @@ class InventoryScreen(BaseScreen):
             self.renderer.draw_text(screen, "This item would start a quest.",
                                     (box.x + 20, box.y + 112), color=COLOR_GOLD, size="small")
         elif getattr(item, "quest_id", None) or getattr(item, "category", None) == "quest":
-            self.renderer.draw_text(screen, "Quest item - you may need to find another.",
+            self.renderer.draw_text(screen, "It's a quest item, so you may need to find another.",
                                     (box.x + 20, box.y + 112), color=COLOR_GOLD, size="small")
 
         self.renderer.draw_button(screen, self.destroy_yes_button, "Destroy")

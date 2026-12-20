@@ -47,7 +47,7 @@ class GuardianScreen(BaseScreen):
 
         self.renderer.draw_text(screen, "Earthen Guardian", (40, 30), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(
-            screen, "ESC to go back - this stance is persistent and stays active across fights",
+            screen, "Esc to go back. The stance stays on across fights until you change it.",
             (40, 65), font_size=14, color=COLOR_DARK_GRAY)
 
         if char is None:

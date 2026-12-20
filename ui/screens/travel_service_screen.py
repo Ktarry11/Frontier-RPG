@@ -90,8 +90,8 @@ class TravelServiceScreen(BaseScreen):
                 known = node_id in travel.known_nodes
                 cost = travel.flight_cost(here, node_id) if here else 0
                 if not known:
-                    rows.append(dict(name="???", sub=("Not discovered - speak to the current-keeper there." if sea
-                                          else "Not discovered - speak to the flight master there."),
+                    rows.append(dict(name="???", sub=("Not found yet. Speak to the current-keeper there." if sea
+                                          else "Not found yet. Speak to the flight master there."),
                                      price=None, label="Locked", enabled=False, action="fly", arg=node_id))
                     continue
                 ok = copper >= cost

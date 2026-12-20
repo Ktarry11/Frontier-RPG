@@ -184,7 +184,7 @@ class SoulScreen(BaseScreen):
         self.bar.draw(screen, ScrollBar.track_for(pygame.Rect(LIST_X, SLOT_Y, LIST_W, visible * ROW_H - 4)),
                       self.scroll, max(0, len(rows) - visible), visible)
         if not rows:
-            self.renderer.draw_text(screen, "No runes. A runecrafter writes them from enchanting dust and essence.",
+            self.renderer.draw_text(screen, "You have no runes. A runecrafter writes them from enchanting dust and essence.",
                                     (LIST_X, SLOT_Y), color=(150, 150, 160))
         y = SLOT_Y
         for rid, n, rn in rows[self.scroll:self.scroll + visible]:

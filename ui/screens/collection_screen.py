@@ -127,59 +127,62 @@ class CollectionScreen(BaseScreen):
         if kind == "keepsake":
             if not C.learned(cid):
                 return C.how_to_get(e), DIM, []
-            return f"Given to you by {e['effect']['from']}.", GREEN, []
+            # the giver's name, without the line about them (that's on the keepsake itself)
+            return f"Given to you by {e['effect']['from'].split(', who')[0]}.", GREEN, []
         if e["effect"].get("raid"):
             # a raid's key (world/raid.py): its final boss drops it, and learning it opens the raid for everyone
             if not C.learned(cid):
-                return (f"Not learned. {e['effect']['from']} drops it in {e['effect']['raid_name']}.", DIM, [])
-            return f"Learned. {e['effect']['raid_name']} is open to all your characters.", GREEN, []
+                return (f"{e['effect']['from']} drops it in {e['effect']['raid_name']}."
+                        if len(e['effect']['from']) + len(e['effect']['raid_name']) < 52
+                        else f"{e['effect']['from']} drops it.", DIM, [])
+            return f"{e['effect']['raid_name']} is open to all your characters.", GREEN, []
         if not C.learned(cid):
             return C.how_to_get(e), DIM, []
         tm = self._travel()
         if kind in ("mount", "form") and not C.art_ready(cid):
-            return "Learned. Its art isn't in yet, so it can't be used until it lands.", GOLD, []
+            return "Its art isn't in yet, so you can use it once it lands.", GOLD, []
         if kind == "mount":
             if tm.riding_rank < 1:
-                return "Learned. Every character can ride it once they've learned to ride.", GREEN, []
+                return "Any character can ride it once they've learned to ride.", GREEN, []
             if cid in (tm.active_mount, getattr(tm, "active_sea_mount", None)):
                 where = " in the sea" if cid == getattr(tm, "active_sea_mount", None) else ""
-                return f"Learned. It's the mount R summons{where}.", GREEN, []
-            return "Learned.", GREEN, [("Ride", "ride")]
+                return f"It's the mount R summons{where}.", GREEN, []
+            return "It's yours to ride.", GREEN, [("Ride", "ride")]
         if kind == "form" and C.look_of(cid):
             base = C.look_of(cid)
             what = _FORM_NAME.get(base, base.replace("_", " ").title())
             if tm.form_looks.get(base) == cid:
-                return f"Learned. It's how your {what} looks.", GREEN, [("Plain look", "look_off")]
-            return f"Learned. A look for {what}, for every character who can take it.", GREEN, [("Use", "look_on")]
+                return f"It's how your {what} looks.", GREEN, [("Plain look", "look_off")]
+            return f"A look for {what}.", GREEN, [("Use", "look_on")]
         if kind == "form":
             if tm.active_form == cid:
-                return "Learned. You're wearing it on the map.", GREEN, [("Take off", "form_off")]
-            return "Learned.", GREEN, [("Wear", "form_on")]
+                return "You're wearing it on the map.", GREEN, [("Take off", "form_off")]
+            return "It's yours to wear.", GREEN, [("Wear", "form_on")]
         if kind == "title":
             shown = C.titled_name(self.state_manager.player.name, cid)
             if getattr(tm, "active_title", None) == cid:
-                return f"Learned. You're {shown}.", GREEN, [("Remove", "title_off")]
-            return f"Learned. You'd be {shown}.", GREEN, [("Use", "title_on")]
+                return f"You're {shown}.", GREEN, [("Remove", "title_off")]
+            return f"You'd be {shown}.", GREEN, [("Use", "title_on")]
         eff = e["effect"]
         if eff.get("feather"):
             from world.travel_manager import travel_data
             n = sum(1 for v in travel_data()["flight_nodes"].values()
                     if v.get("continent", "kalimdor") == eff["feather"])
-            return f"Learned. All {n} flight paths there are open.", GREEN, []
+            return f"All {n} flight paths there are open.", GREEN, []
         if eff.get("second_hearth"):
             reason = tm.second_hearth_block_reason()
             where = tm.bind2["name"] if tm.bind2 else "nowhere yet (ask any innkeeper)"
-            return f"Learned. Bound to {where}." + (f" {reason}" if reason and tm.bind2 else ""), GREEN, \
+            return f"It's bound to {where}." + (f" {reason}" if reason and tm.bind2 else ""), GREEN, \
                 ([("Hearth", "hearth2")] if not reason else [])
         if kind == "service":
             ready, left = C.service_ready(tm, cid, self._clock())
             if ready:
-                return "Learned. Ready.", GREEN, [(C.SERVICE_LABEL.get(eff["service"], "Use"), "service")]
-            return f"Learned. Ready again in {_hours(left)}.", GOLD, []
+                return "It's ready to use.", GREEN, [(C.SERVICE_LABEL.get(eff["service"], "Use"), "service")]
+            return f"It's ready again in {_hours(left)}.", GOLD, []
         if kind == "heirloom":
             ok, why = C.can_take_heirloom(cid, self.state_manager.player, self.state_manager.get_party())
-            return ("Learned." if ok else f"Learned. {why}"), GREEN, ([("Take a copy", "heirloom")] if ok else [])
-        return "Learned. It works on every character.", GREEN, []
+            return ("You can take a copy." if ok else why), GREEN, ([("Take a copy", "heirloom")] if ok else [])
+        return "It works on every character.", GREEN, []
 
     def _ach_status(self, e):
         """An achievement's line: what it gives, and how far along you are or when it was earned."""
