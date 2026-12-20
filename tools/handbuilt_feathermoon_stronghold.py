@@ -21,6 +21,7 @@ sheet 4 is Feathermoon's own set.
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (116,52) <-> The Forgotten Coast (62,118): you arrive at (111,52) coming in and (65,118) going out
+  portal   (116,50) <-> Shadowprey Village (8,50): the Darkspear boat up the coast to Desolace (20 Dec 2026)
   NPC ids  fm_*, ct_feathermoon, pt_fm_*: written by tools/build_feralas_towns.py from NPC_POSITIONS
 """
 import sys
@@ -37,8 +38,8 @@ REGION = "Kalimdor - Feralas"
 W, H = 124, 104
 BAKED_DIR = "assets/tiles/feralas/baked_feathermoon"
 SHEET = "feralas_feathermoon"
-PORTALS = {(116, 52): "The Forgotten Coast"}
-ARRIVALS = [(111, 52)]
+PORTALS = {(116, 52): "The Forgotten Coast", (116, 50): "Shadowprey Village"}
+ARRIVALS = [(111, 52), (111, 51)]
 START = (104, 52)
 
 ROADS = {

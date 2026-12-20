@@ -51,7 +51,7 @@ ASP = "assets/tiles/aspen/props/"
 
 DOORS = {(94, 2): ("Desolace North", (94, 5)), (20, 96): ("Shadowprey Village", (23, 96)),
          (106, 177): ("Desolace South", (106, 174)), (162, 150): ("The Salt Sink", (162, 147))}
-BUILT = {"Desolace North"}
+BUILT = {"Desolace North", "Shadowprey Village"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

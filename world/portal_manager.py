@@ -967,6 +967,11 @@ class PortalManager:
             },
             "Desolace Middle": {
                 (94, 2): ("Desolace North", 94, 165),       # north up the road: arrive (94,165)
+                (20, 96): ("Shadowprey Village", 115, 50),  # west down to the coast: arrive (115,50)
+            },
+            "Shadowprey Village": {
+                (118, 50): ("Desolace Middle", 23, 96),     # out the east gate: arrive (23,96)
+                (8, 50): ("Feathermoon Stronghold", 111, 52),   # the boat down the coast: arrive on the pier
             },
             # Stonetalon West: the closed road west opened onto Desolace North (20 Dec 2026)
             "Stonetalon West": {
@@ -1418,7 +1423,8 @@ class PortalManager:
                 (112, 4): ("The Twin Colossals", 112, 215),         # arrive (112,213)
                 (62, 118): ("Feathermoon Stronghold", 111, 54),     # the boat: arrive (111,52) on the pier
             },
-            "Feathermoon Stronghold": {(116, 52): ("The Forgotten Coast", 65, 120)},   # the boat back: arrive (65,118)
+            "Feathermoon Stronghold": {(116, 52): ("The Forgotten Coast", 65, 120),
+                                       (116, 50): ("Shadowprey Village", 12, 50)},  # the Shadowprey boat (20 Dec 2026)   # the boat back: arrive (65,118)
             "The Twin Colossals": {(112, 216): ("The Forgotten Coast", 112, 9)},       # arrive (112,7)
             "The Zukk'ash Hive": {
                 (52, 2): ("The High Wilderness", 176, 142),         # up and out (leaving a cave lands a step south)

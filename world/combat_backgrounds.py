@@ -350,6 +350,7 @@ ZONE_BACKGROUND = {
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
     "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (the dungeon, when it's built)
+    "Shadowprey Village": "ds_shadowprey",        # the village on the grey coast
     "Desolace Middle": "ds_burning_road",         # the long grey between the camps
     "The Old Kodo Trail": "ds_kodo_graveyard",    # the herd's trail, bones along it
     "The Bone Fields": "ds_kodo_graveyard",       # the great graveyard

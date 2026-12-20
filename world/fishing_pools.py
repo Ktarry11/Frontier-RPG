@@ -128,6 +128,7 @@ ZONE_POOLS = {
     "wetlands_north": ("pool_swamp", "pool_reeds"),        # the fens and the marsh channels
     "wetlands_south": ("pool_swamp", "pool_river"),
     "desolace_middle": ("pool_coast", "pool_bubbling"),    # the grey sea off Shadowprey, and the springs
+    "shadowprey_village": ("pool_coast",),                 # off the pier
     "desolace_north": ("pool_coast", "pool_bubbling"),     # the grey sea off Ethel Rethor, and the last springs
     "badlands_north": ("pool_river", "pool_oasis"),        # the canyon river and the seeps under the mesas
     "badlands_south": ("pool_oasis", "pool_river"),

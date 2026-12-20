@@ -317,6 +317,8 @@ for _p, _maps, _towns in (
     for _n in _towns:
         ZONES[_n] = _town(_p)
 ZONES["Moonglade"] = MOONGLADE
+ZONES["Shadowprey Village"] = _town(DESOLACE_MIDDLE)    # the coast: the same dust, gentler, and no ghost herd
+ZONES["Shadowprey Village"].pop("life", None)
 
 # MULGORE UNDER THE ECLIPSE (docs/mulgore_brief.md, 30 Nov 2026). A stand-in until an eclipse layer is drawn: Kyle wants
 # it dark, epic and Final Fantasy-like, so this is the one place a town is allowed to go properly dark. A night shade

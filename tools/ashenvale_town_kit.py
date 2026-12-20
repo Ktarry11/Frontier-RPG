@@ -58,7 +58,9 @@ _DIRS = [AP, XP, GP, "assets/tiles/barrens/props/", "assets/tiles/dungeon_props/
          # Pearlwatch (9 Dec 2026, before its sheet): the Echo Isles' palms
          "assets/tiles/echo_isles/props/",
          # Pearlwatch's own (Kyle's PP1, 9 Dec 2026)
-         "assets/tiles/sea/props/"]
+         "assets/tiles/sea/props/",
+         # Shadowprey Village (20 Dec 2026): Kyle's DS2 for the walk-in camp
+         "assets/tiles/desolace/props/"]
 INDEX = {}
 for _d in _DIRS:
     if os.path.isdir(_d):

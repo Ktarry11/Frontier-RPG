@@ -282,6 +282,36 @@ def grid(sheet, cols, rows, names=None):
     return out
 
 
+def _pw_despill(k):
+    """Pearlwatch's sheets (PB1 buildings, PP1 props) came out of the key magenta-saturated (Kyle, 20 Dec 2026: "A lot of
+    props are magenta saturated for pearlwatch"): thatch, rope, palm fronds and the roost all carried a pink cast, and
+    grid() gave them no despill because they're sliced without names. The rim despill the Kelp gets, then anything
+    still magenta anywhere in the sprite (red and blue both well over green) goes to its own grey. Nothing in
+    Pearlwatch's set is really magenta; the coral on the same sheet is, which is why this is for pw_ names only."""
+    k = _rim_despill(k)
+    a = np.asarray(k).astype(np.float32)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    mag = (al > 8) & ((np.minimum(r, b) - g) > 18)
+    lum = 0.299 * r + 0.587 * g + 0.114 * b
+    for ch in range(3):
+        a[..., ch] = np.where(mag, lum, a[..., ch])
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+
+
+def pearlwatch():
+    """Reslice only Pearlwatch's buildings and props (python3 tools/slice_sea_sheets.py --pearlwatch)."""
+    for name, im in zip(BUILDINGS, grid(Image.open(SRC / "sea_pb1.png"), 3, 3)):
+        _pw_despill(im).save(ROOT / f"assets/buildings/{name}.png")
+    pd = ROOT / "assets/tiles/sea/props"
+    for name, im in zip(PROPS, grid(Image.open(SRC / "sea_pp1.png"), 5, 4)):
+        if not name.startswith("pw_"):
+            continue
+        im = _pw_despill(im)
+        if name in MESH:
+            im = _unpink(im)
+        im.save(pd / f"{name}.png")
+
+
 def main(preview=None):
     made = {}
     td = ROOT / "assets/tiles/sea/ground"
@@ -290,11 +320,14 @@ def main(preview=None):
         im.save(td / f"{name}.png")
         made[name] = im
     for name, im in zip(BUILDINGS, grid(Image.open(SRC / "sea_pb1.png"), 3, 3)):
+        im = _pw_despill(im)
         im.save(ROOT / f"assets/buildings/{name}.png")
         made[name] = im
     pd = ROOT / "assets/tiles/sea/props"
     pd.mkdir(parents=True, exist_ok=True)
     for name, im in zip(PROPS, grid(Image.open(SRC / "sea_pp1.png"), 5, 4)):
+        if name.startswith("pw_"):
+            im = _pw_despill(im)
         if name in MESH:
             im = _unpink(im)
         im.save(pd / f"{name}.png")
@@ -372,4 +405,7 @@ def main(preview=None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None)
+    if "--pearlwatch" in sys.argv:
+        pearlwatch()
+    else:
+        main(sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None)
