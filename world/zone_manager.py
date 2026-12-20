@@ -859,6 +859,13 @@ class ZoneManager:
             # behavior Kyle asked for originally.
             self.gathering_manager.populate(new_zone, new_zone.name)
 
+            # CO-OP: a shared dungeon run keeps one layout for everyone in it (coop/dungeon.py)
+            try:
+                from coop.dungeon import get_runs
+                get_runs().on_zone(self)
+            except Exception as exc:    # noqa: BLE001
+                print(f"co-op run: {exc}")
+
             self.pending_spawn = None
             return True
         return False
@@ -887,6 +894,17 @@ class ZoneManager:
         zone = self.current_zone
         name = zone.name
         px, py = self.player_x, self.player_y
+
+        # A CO-OP GROUP FIGHT LOST IN THE WORLD: where the fight's host wakes, so the group wakes together
+        # (coop/fight.py; Kyle's answer #14). Used once, and only for a map this world has.
+        wake = self.__dict__.pop("coop_wake", None)
+        if wake and not self.is_in_cave():
+            try:
+                wz, wx, wy, label = wake[0], int(wake[1]), int(wake[2]), str(wake[3])
+                if wz in self.zones:
+                    return (wz, wx, wy, label)
+            except (TypeError, ValueError, IndexError):
+                pass
 
         from world.unmapped import UNMAPPED_ZONE
         if name == UNMAPPED_ZONE:

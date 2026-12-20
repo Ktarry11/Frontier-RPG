@@ -451,6 +451,16 @@ class HostFight:
         snap = self.snapshot(screen.message_log)
         if eng.victory:
             self._roll_gear(screen, eng)
+        wake = None
+        if result == "lost":
+            # A WIPE OUT IN THE WORLD wakes everyone in the fight at this game's spirit healer (Kyle's answer #14);
+            # in a dungeon each game already wakes at the entrance, which is the same door for everyone
+            try:
+                zm = screen.state_manager._live_zone_manager()
+                if zm is not None and not zm.is_in_cave():
+                    wake = list(zm.respawn_point())
+            except Exception:                                # noqa: BLE001
+                wake = None
         for pid, got in self.chars.items():
             if pid not in self.co.peers:
                 continue
@@ -460,8 +470,10 @@ class HostFight:
                       "f": round(max(0.0, min(1.0, c.current_health / c.health)), 4) if getattr(c, "health", 0) else 1.0,
                       "used": [[w, i, n] for (cs, w, i), n in used.items() if cs == s]} for s, c in got]
             self.co.send_to(pid, snap)
-            self.co.send_to(pid, {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes,
-                                  "zone": eng.zone})
+            end = {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes, "zone": eng.zone}
+            if wake:
+                end["wake"] = wake
+            self.co.send_to(pid, end)
 
 
 RARITY_ORDER = ("poor", "common", "uncommon", "rare", "epic", "legendary")
@@ -512,6 +524,7 @@ class Fights:
     def __init__(self, session, groups=None):
         self.co = session
         self._groups = groups       # the game's groups (default: this game's, coop/group.get_groups)
+        self.runs = None            # the game's dungeon runs (default: this game's, coop/dungeon.get_runs)
         self.hosting = None
         self.guest = None
         self.sm = None
@@ -521,6 +534,12 @@ class Fights:
 
     def bind(self, sm):
         self.sm = sm
+
+    def _runs(self):
+        if self.runs is not None:
+            return self.runs
+        from coop.dungeon import get_runs
+        return get_runs()
 
     @property
     def groups(self):
@@ -533,6 +552,12 @@ class Fights:
     def mates_nearby(self, zone, x, y):
         if not self.co.connected:
             return []
+        try:
+            in_run = self._runs().mates_in_run(zone)
+        except Exception:                                    # noqa: BLE001
+            in_run = None
+        if in_run is not None:
+            return in_run[:SLOTS - 1]                        # the leader's run: everyone in it, wherever they stand
         out = []
         for p in self.groups.mates():
             if p.zone == zone and p.busy is None and p.x is not None and \
@@ -581,7 +606,14 @@ class Fights:
             return False
         zm = getattr(sm.states.get(GameState.OVERWORLD), "zone_manager", None)
         zone = getattr(getattr(zm, "current_zone", None), "name", None)
-        return zone == msg.get("zone")
+        if zone != msg.get("zone"):
+            try:
+                from coop.dungeon import run_of
+                runs = self._runs()
+                return runs.following(zone) and run_of(msg.get("zone")) == runs.theirs["run"]
+            except Exception:                                # noqa: BLE001
+                return False
+        return True
 
     def _on_call(self, peer, msg):
         fid = str(msg.get("fid") or "")

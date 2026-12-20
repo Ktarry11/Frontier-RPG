@@ -725,6 +725,10 @@ class GameStateManager:
             shares = get_shares()               # quests shared with the group
             shares.bind(self)
             shares.tick()
+            from coop.dungeon import get_runs
+            runs = get_runs()                   # the group leader's dungeon run
+            runs.bind(self)
+            runs.tick()
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
