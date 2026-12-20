@@ -91,8 +91,7 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 90,
-        "describe": "When you are hit, you have a chance to heal for 90.",
-        "power": "health"
+        "describe": "When you are hit, you have a chance to heal for 90."
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -546,8 +545,7 @@
           "druid_mangle"
         ],
         "heal_flat": 105,
-        "describe": "Maul and Mangle have a chance to heal you for 105.",
-        "power": "health"
+        "describe": "Maul and Mangle have a chance to heal you for 105."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -965,8 +963,7 @@
         "chance": 12,
         "icd": 4,
         "heal_flat": 120,
-        "describe": "When you are hit, you have a chance to heal for 120.",
-        "power": "health"
+        "describe": "When you are hit, you have a chance to heal for 120."
       },
       "slot": "trinket",
       "kind": "heal_hit"
@@ -1128,8 +1125,7 @@
           "templar_sacred_swing"
         ],
         "heal_flat": 145,
-        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to heal you for 145.",
-        "power": "health"
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to heal you for 145."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1401,8 +1397,7 @@
         "chance": 100,
         "icd": 2,
         "heal_flat": 200,
-        "describe": "Killing an enemy heals you for 200.",
-        "power": "health"
+        "describe": "Killing an enemy heals you for 200."
       },
       "slot": "trinket",
       "kind": "kill_heal"
@@ -1587,8 +1582,7 @@
           "druid_mangle"
         ],
         "heal_flat": 165,
-        "describe": "Maul and Mangle have a chance to heal you for 165.",
-        "power": "health"
+        "describe": "Maul and Mangle have a chance to heal you for 165."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1626,8 +1620,7 @@
           "templar_holy_cleave"
         ],
         "heal_flat": 165,
-        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to heal you for 165.",
-        "power": "health"
+        "describe": "Avenger's Shield, Consecration, Gavel of Light, Sunslam, Righteous Upheaval and Holy Cleave have a chance to heal you for 165."
       },
       "slot": "ranged",
       "kind": "relic_heal_self"
@@ -1743,8 +1736,7 @@
           "templar_sacred_swing"
         ],
         "damage_flat": 128,
-        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 128 extra damage.",
-        "power": "health"
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 128 extra damage."
       },
       "slot": "ranged",
       "kind": "relic_dmg"
@@ -1799,6 +1791,84 @@
           "on_target": false
         },
         "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to grant 41 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Khan's Spirit Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to give back 3% of your mana."
+      },
+      "slot": "off_hand",
+      "kind": "relic_mana"
+    },
+    "Ashkesh's Fungal Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_earth_shock",
+          "shaman_flame_shock",
+          "shaman_frost_shock",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_spore_shock",
+          "name": "Spore Shock",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 36
+          },
+          "on_target": false
+        },
+        "describe": "Earth Shock, Flame Shock, Frost Shock and Primal Rush have a chance to grant 36 spell power for 3 turns."
+      },
+      "slot": "off_hand",
+      "kind": "relic_buff"
+    },
+    "Totem of the Rotting Bloom": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_lightning_bolt",
+          "shaman_chain_lightning",
+          "shaman_lava_burst",
+          "primalist_quake",
+          "primalist_magma_fissure",
+          "primalist_rock_shower",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_bloom_of_the_heart",
+          "name": "Bloom of the Heart",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 42
+          },
+          "on_target": false
+        },
+        "describe": "Lightning Bolt, Chain Lightning, Lava Burst, Quake, Magma Fissure, Rock Shower and Primal Rush have a chance to grant 42 spell power for 3 turns."
       },
       "slot": "ranged",
       "kind": "relic_buff"

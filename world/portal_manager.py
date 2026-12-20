@@ -959,8 +959,7 @@ class PortalManager:
             "Sun Rock Retreat": {
                 (3, 46): ("Stonetalon East", 144, 93),
             },
-            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). Maraudon goes in as its map does
-            # (LATER_PORTALS)
+            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py)
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
                 (94, 168): ("Desolace Middle", 94, 5),      # south down the road: arrive (94,5)
@@ -977,11 +976,22 @@ class PortalManager:
                 (106, 2): ("Desolace Middle", 106, 174),    # north up the road: arrive (106,174)
                 (155, 168): ("The Twin Colossals", 60, 5),  # south into Feralas: arrive (60,5)
                 (150, 84): ("The Hollow of Masks", 56, 5),  # down under the Coven's rim: arrive (56,5)
+                (36, 34): ("Maraudon", 48, 68),             # through the crystal door: arrive (48,68)
             },
             # Desolace's caves (tools/handbuilt_desolace_caves.py)
             "Hoofrock Hollow": {(31, 107): ("Desolace North", 36, 33)},
             "The Salt Sink": {(24, 2): ("Desolace Middle", 162, 147)},
             "The Hollow of Masks": {(56, 2): ("Desolace South", 150, 87)},
+            # Maraudon (tools/handbuilt_maraudon.py): the mouth and its three wings, each wing its own run
+            "Maraudon": {
+                (48, 71): ("Desolace South", 36, 37),       # back out through the crystal door
+                (1, 36): ("Maraudon: The Wicked Grotto", 105, 169),
+                (95, 36): ("Maraudon: Foulspore Cavern", 105, 169),
+                (48, 1): ("Maraudon: Earth Song Falls", 119, 205),
+            },
+            "Maraudon: The Wicked Grotto": {(105, 173): ("Maraudon", 4, 36)},
+            "Maraudon: Foulspore Cavern": {(105, 173): ("Maraudon", 92, 36)},
+            "Maraudon: Earth Song Falls": {(119, 209): ("Maraudon", 48, 4)},
             # Thunder Axe Fortress (tools/handbuilt_thunder_axe_fortress.py): the gate, and the fast exit past Kazhrok,
             # one way, out onto the ridge beside the gate
             "Thunder Axe Fortress": {(85, 159): ("Desolace North", 100, 25), (169, 16): ("Desolace North", 108, 26)},

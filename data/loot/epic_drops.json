@@ -152,6 +152,18 @@
     "Exarch Lucan Thessaly": {
       "dungeon": "The Ascendant Spire: The Command Spire",
       "chance": 0.05
+    },
+    "Celebras the Cursed": {
+      "dungeon": "Maraudon: The Wicked Grotto",
+      "chance": 0.05
+    },
+    "The Foulspore Heart": {
+      "dungeon": "Maraudon: Foulspore Cavern",
+      "chance": 0.05
+    },
+    "Princess Theradras": {
+      "dungeon": "Maraudon: Earth Song Falls",
+      "chance": 0.05
     }
   },
   "world": [
@@ -16880,6 +16892,346 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_mantle_of_the_penitent_son",
+      "name": "Mantle of the Penitent Son",
+      "slot": "back",
+      "item_level": 50,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 10,
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_value": 65,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_back_plate_1",
+      "required_level": 48,
+      "sell_price": 12159,
+      "flavor_text": "A keeper's cloak from Zaetar's grove. Celebras was still wearing it when the curse chained him there.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Celebras the Cursed"
+    },
+    {
+      "item_id": "epic_grove-walkers_boots",
+      "name": "Grove-Walker's Boots",
+      "slot": "feet",
+      "item_level": 50,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 9
+      },
+      "secondary_stats": {
+        "attack_power": 18,
+        "crit_chance_physical": 8
+      },
+      "armor_value": 147,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_feet_leather_1",
+      "required_level": 48,
+      "sell_price": 14370,
+      "flavor_text": "Soft enough that nothing in the grove ever heard the son of Zaetar coming.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "blue",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Celebras the Cursed"
+    },
+    {
+      "item_id": "epic_totem_of_the_rotting_bloom",
+      "name": "Totem of the Rotting Bloom",
+      "slot": "ranged",
+      "item_level": 52,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "totem",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_hit_rating": 7
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_totem_totemoflife",
+      "required_level": 50,
+      "sell_price": 19204,
+      "flavor_text": "A shaman's totem that fell into the Heart and came back out a season later, flowering.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Foulspore Heart"
+    },
+    {
+      "item_id": "epic_sporeguard_hauberk",
+      "name": "Sporeguard Hauberk",
+      "slot": "chest",
+      "item_level": 52,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 35
+      },
+      "armor_value": 353,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_chest_chain_04_1",
+      "required_level": 50,
+      "sell_price": 24005,
+      "flavor_text": "Mail worn over a waxed shirt, which is the only reason the man inside it lived long enough to sell it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "stamina": 4
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Foulspore Heart"
+    },
+    {
+      "item_id": "epic_crown_of_the_earths_daughter",
+      "name": "Crown of the Earth's Daughter",
+      "slot": "head",
+      "item_level": 55,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 14,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "block_value": 13
+      },
+      "armor_value": 474,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_wow_head_160",
+      "required_level": 53,
+      "sell_price": 21605,
+      "flavor_text": "Theradras never wore a crown. The Maraudine made this one for her anyway, out of the stone she rose from.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "strength": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Princess Theradras"
+    },
+    {
+      "item_id": "epic_leggings_of_the_falls",
+      "name": "Leggings of the Falls",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "stamina": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_value": 116,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_legs_cloth_1",
+      "required_level": 53,
+      "sell_price": 27006,
+      "flavor_text": "Woven by the falls' keepers from thread that's never once been dry.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Princess Theradras"
     },
     {
       "item_id": "epic_castellans_bastion_plate",

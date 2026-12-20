@@ -297,6 +297,10 @@ TABLE = {
     "Stormoak Libram of Zeal": ("relic_dmg", "Stormoak Zeal", ("LIB_STRIKE",)),
     "Idol of the Glade": ("relic_buff", "Glade's Gift", ("DRUID_HOTS", "healing_power")),
     "Stormoak Storm Totem": ("relic_buff", "Stormoak Charge", ("TOTEM_NUKE", "spell_power")),
+    # Maraudon (20 Dec 2026)
+    "Khan's Spirit Totem": ("relic_mana", "Spirit of the Khans", ("TOTEM_NUKE",)),
+    "Ashkesh's Fungal Totem": ("relic_buff", "Spore Shock", ("TOTEM_SHOCK", "spell_power")),
+    "Totem of the Rotting Bloom": ("relic_buff", "Bloom of the Heart", ("TOTEM_NUKE", "spell_power")),
     # ---- 60s
     "Every Gun Loaded": ("sp_use", "Every Gun", None),
     "Black Lattice Shard": ("sp_proc", "Lattice Light", None),
