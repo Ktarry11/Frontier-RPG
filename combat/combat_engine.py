@@ -1508,6 +1508,12 @@ class CombatEngine:
         """Award XP, loot and currency once every enemy is down."""
         self.is_active = False
         self.victory = True
+        # CO-OP LEVEL SYNC comes off first, so everyone's paid at their real level (coop/levelsync.py)
+        try:
+            from coop.levelsync import unsync as _unsync
+            _unsync(list(getattr(self.party, "members", []) or []))
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"WARNING: co-op level sync not undone: {exc}")
         try:
             from combat import encounters as _enc
             _enc.end(self, True)

@@ -86,6 +86,12 @@ def settle(sm, guest, msg):
         ch = guest.mine[slot]
         _spend(sm, ch, c.get("used") or [])
         hp = max(0, int(c.get("hp") or 0))
+        if c.get("alive") and c.get("f") is not None and getattr(ch, "health", 0):
+            # level sync (coop/levelsync.py): the same share of our real health as they ended the fight with
+            try:
+                hp = max(1, int(round(ch.health * max(0.0, min(1.0, float(c["f"]))))))
+            except (TypeError, ValueError):
+                pass
         ch.current_health = min(int(getattr(ch, "health", hp) or hp), hp) if c.get("alive") else 0
         fought.append(ch)
     downed = [ch.name for ch in fought if not ch.is_alive()]
