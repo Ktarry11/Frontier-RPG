@@ -92,6 +92,9 @@ class TownState:
         self.event_day = -1           # the last market day an event was planned for (world/town/seasons.plan)
         #: the festival games (world/town/games.py): {"<market day>": {game: {"score", "place", ...}}}, and the wins
         self.games = {}
+        #: your best ever at each festival game, wherever you played it (your town or a friend's, co-op):
+        #: {game: {"score", "shown", "where", "seconds"?}} (world/town/games.note_best)
+        self.game_bests = {}
         self.events_seen = []          # every event held in town, by id (world/town/prizes.py festival decor)
         #: furniture you've placed inside buildings (world/town/interiors.py): {"<uid>": [{"id", "prop", "x", "y"}]}
         self.interiors = {}
@@ -183,6 +186,7 @@ class TownState:
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
                 "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen), "raids_won": self.raids_won, "seasons_seen": self.seasons_seen, "covers_earned": list(self.covers_earned),
                 "games": {k: dict(v) for k, v in self.games.items()},
+                "game_bests": {k: dict(v) for k, v in self.game_bests.items()},
                 "events_seen": list(self.events_seen),
                 "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()},
                 "interior_walls": {k: [list(w) for w in v] for k, v in self.interior_walls.items()},
@@ -244,6 +248,7 @@ class TownState:
         self.seasons_seen = int(d.get("seasons_seen") or 0)
         self.covers_earned = list(d.get("covers_earned") or [])
         self.games = {str(k): dict(v) for k, v in (d.get("games") or {}).items()}
+        self.game_bests = {str(k): dict(v) for k, v in (d.get("game_bests") or {}).items()}
         self.events_seen = list(d.get("events_seen") or [])
         self.interiors = {str(k): [dict(p) for p in v] for k, v in (d.get("interiors") or {}).items()}
         self.interior_walls = {str(k): [list(w) for w in v] for k, v in (d.get("interior_walls") or {}).items()}
@@ -288,6 +293,8 @@ def start_visit(data, owner, pid=None, offset=0.0, back=None):
     t = TownState()
     t.load_dict(data)
     t.raid = None
+    t.games = {}           # the owner's goes at the festival games are theirs: a visitor gets their own (world/town/games)
+    t.game_bests = {}
     _VISIT = {"state": t, "owner": str(owner), "pid": pid, "offset": float(offset or 0.0), "back": back}
     return t
 

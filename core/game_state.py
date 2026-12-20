@@ -744,6 +744,8 @@ class GameStateManager:
             group_runs = get_group_runs()       # the group leader's run of the Unmapped
             group_runs.bind(self)
             group_runs.tick()
+            from coop.festival import get_festival
+            get_festival()                      # the festival games against your group (coop/festival.py)
             from coop.crafting import get_crafts
             get_crafts()                        # crafting for a friend (coop/crafting.py)
             from coop.banter import get_banter

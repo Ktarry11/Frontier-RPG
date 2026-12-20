@@ -6,8 +6,9 @@ owner's settlers say a friendly hello. "Same screens, same style": the visit is 
 own code (world/town/state.start_visit swaps in a copy of their town), so it looks exactly as it does for them.
 
 What a visitor can't do there is anything that would change the town, which is only a copy: build (Z), furnish, use
-the house's rooms, play its festival games, open the town's mail or its board, or go through its Unmapped gate. Each
-says so in a line instead.
+the house's rooms, open the town's mail or its board, or go through its Unmapped gate. Each says so in a line
+instead. Its festival games are open to you (Kyle, 20 Dec 2026: "no restrictions"): you're up against its townsfolk,
+there's no prize, and your go counts towards your own bests (world/town/games.note_best, coop/festival.py).
 
 The share: SHARE % of what a visitor pays at the town's own shops (its townsfolk and the travelling merchant) goes to
 the owner, on the co-op ledger (coop/exchange.py send_cut), so it's never lost and never paid twice. The visitor pays
@@ -90,8 +91,6 @@ def refusal(npc):
         return None
     if getattr(npc, "house_room", None):
         return f"This is {who}'s house. You can look round, but you'd better leave their things where they are."
-    if getattr(npc, "town_game", None):
-        return f"The games here are for {who}'s own festivals. You'll have to be invited to one."
     if getattr(npc, "unmapped_gate", False) or getattr(npc, "unmapped_outpost", False):
         return f"{who}'s gate only opens for {who}. Your own gate is the way into the Unmapped."
     if getattr(npc, "unmapped_wall", False):

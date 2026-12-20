@@ -3197,8 +3197,7 @@ class OverworldScreen(BaseScreen):
         """The footrace's clock and ribbons, and picking up lanterns on Lantern Night."""
         try:
             from world.town import games as G
-            from world.town.state import visiting as _visiting
-            here = self._in_my_town() and _visiting() is None      # a friend's festival isn't yours to play
+            here = self._in_my_town()      # your town, or a friend's (co-op: no prize there, bragging only)
             pos = tuple(self.zone_manager.get_player_pos())
             from world.travel_manager import get_travel_manager
             said = G.race_tick(dt, pos, here, mounted=bool(get_travel_manager().mounted))
