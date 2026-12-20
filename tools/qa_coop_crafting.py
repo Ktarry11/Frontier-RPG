@@ -160,6 +160,90 @@ def main():
     check(len(mc.waiting()) == 1 and counts(marco) == mid_before, f"a craft he can't do waits, his bags untouched ({said})")
     mc.send_back(rid)
     pump(0.8)
+    check(not kc.sent(), "an answered request leaves Kyle's list of sent requests")
+
+    # PULLING BACK (Kyle, 20 Dec 2026: "make a pullback button")
+    import coop.crafting as CR
+    CR._CRAFTS = kc                                      # the Co-op window's own Crafts is Kyle's here
+
+    def letters_with(word):
+        return [l for l in getattr(box, "letters", getattr(box, "inbox", [])) if word in str(getattr(l, "subject", ""))]
+    # 1. delivered, still waiting with Marco
+    give_mats(kyle, 3, gm)
+    k_full = counts(kyle)
+    kc.ask(kyle, "Marco", "alchemy", RECIPE)
+    pump(1.0)
+    sent = kc.sent()
+    check(len(sent) == 1 and sent[0]["delivered"] and sent[0]["to"] == "Marco", "a delivered request is on Kyle's list")
+    chat_before = len(ms.chat)
+    said = kc.pull_back(sent[0]["id"])
+    check(counts(kyle) == k_full and not kc.sent(), f"Pull back puts the materials straight back in his bags ({said})")
+    pump(1.2)
+    lines = [str(c[2]) if isinstance(c, (list, tuple)) and len(c) > 2 else str(c) for c in list(ms.chat)[chat_before:]]
+    check(not mc.waiting() and any("took back the request" in ln for ln in lines),
+          f"Marco's game drops it and says so ({lines[-1:]})")
+    check(not any(o["kind"] == "pull" for o in kex.ledger["out"]), "and the pull-back leaves Kyle's ledger once heard")
+    # 2. Marco made it before the pull-back reached him: the answer is turned away, nothing doubled
+    kc.ask(kyle, "Marco", "alchemy", RECIPE)
+    pump(1.0)
+    marco.learn_recipe(RECIPE, "alchemy", 0)
+    rid = mc.waiting()[0]["id"]
+    made_before = len(letters_with("Made for you"))
+    p_before = potions(kyle)
+    real_tick = mex.tick
+    mex.tick = lambda: None                              # Marco's answer hasn't gone yet
+    mc.make(rid, marco)
+    kc.pull_back(rid)
+    mex.tick = real_tick
+    pump(1.5)
+    check(counts(kyle) == k_full and len(letters_with("Made for you")) == made_before and potions(kyle) == p_before,
+          "made before the pull-back arrived: Kyle has his materials and the potion is turned away")
+    check(not [o for o in mex.ledger["out"] if o.get("craft") == rid] and not kex.ledger["out"],
+          "and both ledgers are settled")
+    # 3. never delivered: pulled before it left
+    kc.ask(kyle, "Marco", "alchemy", RECIPE)
+    sent = kc.sent()
+    check(len(sent) == 1 and not sent[0]["delivered"], "an undelivered request is on the list too")
+    kc.pull_back(sent[0]["id"])
+    pump(1.2)
+    check(counts(kyle) == k_full and not mc.waiting() and mex._seen(sent[0]["id"]),
+          "pulled before it left: materials back, Marco never gets it, and a late copy would be ignored")
+    check(kc.pull_back("nonsense") is None, "pulling back something unknown does nothing")
+
+    # the list on the Co-op window's Friends tab
+    for _ in range(4):
+        give_mats(kyle, 1, gm)
+        kc.ask(kyle, "Marco", "alchemy", RECIPE)
+    from ui.coop_panel import CoopPanel
+    from ui.renderer import Renderer
+    rend = Renderer()
+    panel = CoopPanel(rend, types.SimpleNamespace(player=kyle, get_party=lambda: kp))
+    panel.tab = "friends"
+    from coop.friends import get_friends
+    get_friends().add("Marco")
+    screen.fill((10, 12, 26))
+    panel.render(screen)
+    pygame.image.save(screen, "/tmp/shots/coop_craft_pullback.png")
+    pulls = [(rr, g) for rr, a, g in panel.hits if a == "pullback"]
+    check(len(pulls) == 3, f"three requests show with Pull back, the rest counted ({len(pulls)})")
+    sbox = panel.sent_layout
+    f = rend._get_font("small")
+    widest = max(f.size(f"Asked Marco 59 minutes ago. It goes to Marco once you're both in the game.")[0],
+                 f.size("Asked Marco 59 minutes ago. Waiting for Marco to make it.")[0])
+    check(12 + 10 + widest < sbox.width - 20 - 120 - 8, f"each line stays clear of its button ({widest} px)")
+    check(sbox.bottom <= panel.add_name.rect.y - 10 and all(rr.bottom <= sbox.bottom for rr, _g in pulls),
+          "the list sits above Add a friend")
+    first = pulls[0][1]
+    panel.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=pulls[0][0].center))
+    check(first not in {c["id"] for c in kc.sent()} and "took back" in (panel.note or ""),
+          f"clicking Pull back takes it back ({panel.note})")
+    screen.fill((10, 12, 26))
+    panel.render(screen)
+    pygame.image.save(screen, "/tmp/shots/coop_craft_pullback_after.png")
+    for c in kc.sent():
+        kc.pull_back(c["id"])
+    pump(1.0)
+    CR._CRAFTS = None
 
     co.stop(quiet=True)
     ms.stop(quiet=True)

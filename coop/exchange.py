@@ -102,6 +102,8 @@ class Exchange:
         self.ledger.setdefault("waiting", [])     # trades accepted here, not yet known to be done there
         self.ledger.setdefault("ah_buys", {})     # buy id -> what you're buying from a friend, gold held
         self.ledger.setdefault("ah_done", {})     # buy id -> the answer this game gave (so a resend gets the same)
+        self.ledger.setdefault("craft_sent", [])  # craft requests a friend's game has, not made yet (coop/crafting)
+        self.ledger.setdefault("craft_pulled", [])   # craft requests you pulled back: anything for them is turned away
         self.trade = None
         # a trade still open when the game last closed: everything put up goes back
         held = self.ledger.pop("open_trade", None)
@@ -152,10 +154,13 @@ class Exchange:
             self._tried[o["id"]] = now
             if o["kind"] == "mail":
                 self.co.send_to(p.id, {"t": "mail", "id": o["id"], "sender": self.me, "subject": o["subject"],
-                                       "body": o["body"], "goods": o["goods"], "copper": o["copper"]})
+                                       "body": o["body"], "goods": o["goods"], "copper": o["copper"],
+                                       "craft": o.get("craft")})
             elif o["kind"] == "craft":           # crafting for a friend (coop/crafting.py)
                 self.co.send_to(p.id, {"t": "cr_req", "id": o["id"], "sender": self.me, "prof": o["prof"],
                                        "recipe": o["recipe"], "name": o["name"], "goods": o["goods"]})
+            elif o["kind"] == "pull":            # a craft request pulled back (coop/crafting.py)
+                self.co.send_to(p.id, {"t": "cr_pull", "id": o["id"], "craft": o["craft"], "sender": self.me})
             elif o["kind"] == "cut":
                 self.co.send_to(p.id, {"t": "town_cut", "id": o["id"], "sender": self.me, "copper": o["copper"],
                                        "shop": o.get("shop", ""), "what": o.get("what", "")})
@@ -187,11 +192,13 @@ class Exchange:
         names.discard(self.me)
         return sorted(names, key=str.lower)
 
-    def send_mail(self, to_name, subject, body, goods, copper=0):
+    def send_mail(self, to_name, subject, body, goods, copper=0, craft=None):
         """Post a letter to a friend. The goods have already left the bags and the money the purse; from here the
-        ledger holds them until the friend's game has them."""
+        ledger holds them until the friend's game has them. `craft` is the craft request it answers, if any."""
         o = {"id": uuid.uuid4().hex, "kind": "mail", "to": to_name, "subject": subject or "A letter",
              "body": body or "", "goods": list(goods or []), "copper": int(copper or 0), "at": time.time()}
+        if craft:
+            o["craft"] = str(craft)
         self.ledger["out"].append(o)
         self._save()
         self._tick_at = 0.0
@@ -201,7 +208,19 @@ class Exchange:
         mid = str(msg.get("id") or "")
         if not mid:
             return
-        if not self._seen(mid):
+        craft = str(msg.get("craft") or "")
+        if not self._seen(mid) and craft and craft in self.ledger.get("craft_pulled", []):
+            # the answer to a craft request you pulled back (the friend's game made it, or sent it back, before the
+            # pull-back reached it): your materials are already back with you, so what came from them is turned
+            # away rather than doubled
+            self._mark_seen(mid)
+            self._save()
+            what = str(msg.get("subject") or "").split(": ", 1)[-1][:60] or "it"
+            self.co._system(f"{peer.name} had already answered your request for {what} before your pull-back "
+                            f"reached them. You got your materials back, so nothing more comes with it.")
+        elif not self._seen(mid):
+            if craft:
+                self.ledger["craft_sent"] = [c for c in self.ledger.get("craft_sent", []) if c["id"] != craft]
             from world.mail import Letter
             box, now = self._mailbox()
             box.deliver(Letter(str(msg.get("sender") or peer.name)[:40], str(msg.get("subject") or "A letter")[:60],
