@@ -485,6 +485,8 @@ class GameStateManager:
             from world.secrets import get_secrets
             from world.cutscenes import get_cutscenes
             get_cutscenes().load_dict((world or {}).get("cutscenes"))
+            from world import speedruns as _speed
+            _speed.load_dict((world or {}).get("speedruns"))
             # your town (world/town): its map has to exist before the save can put you back in it
             from world import town as _town
             from world.town.state import end_visit as _end_visit, own_town as _own_town
@@ -685,6 +687,12 @@ class GameStateManager:
                     market_of(party).on_play_seconds(dt)
             except Exception as exc:
                 print(f"market clock: {exc}")
+            # THE SPEED RUN CLOCK runs on the same play time (world/speedruns.py)
+            try:
+                from world import speedruns
+                speedruns.tick(dt)
+            except Exception as exc:
+                print(f"speed runs: {exc}")
 
         self._coop_tick(dt)
 
@@ -746,6 +754,8 @@ class GameStateManager:
             group_runs.tick()
             from coop.festival import get_festival
             get_festival()                      # the festival games against your group (coop/festival.py)
+            from coop.speedruns import get_speed_chat
+            get_speed_chat()                    # speed run bests told to your group (coop/speedruns.py)
             from coop.crafting import get_crafts
             get_crafts()                        # crafting for a friend (coop/crafting.py)
             from coop.banter import get_banter

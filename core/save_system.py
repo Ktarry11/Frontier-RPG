@@ -110,6 +110,8 @@ class SaveSystem:
         state["cutscenes"] = get_cutscenes().to_dict()
         from world.town.state import own_town
         state["town"] = own_town().to_dict()            # your town (world/town), never a friend's you're visiting
+        from world import speedruns
+        state["speedruns"] = speedruns.to_dict()       # your speed run times (world/speedruns.py)
         return state
 
     # ------------------------------------------------------------------

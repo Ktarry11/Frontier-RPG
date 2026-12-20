@@ -1961,6 +1961,13 @@ class CombatEngine:
                             flawless = flawless and bool(whole.get("up"))
                             solo = solo and int(whole.get("n") or 2) <= 1
                         _atlas.record().note_killed(enemy.name, diff == "heroic", flawless, solo)
+                        try:                       # the end of a speed run (world/speedruns.py)
+                            from world import speedruns as _speed
+                            line = _speed.on_boss_killed(enemy.name, diff == "heroic")
+                            if line:
+                                self.combat_log.append(line)
+                        except Exception as exc:   # noqa: BLE001
+                            print(f"speed runs: {exc}")
                     owner = _atlas.hoard_of(enemy.name) or enemy.name     # a shared hoard counts on its owner's page
                     for n in _atlas.possible_drops(owner, diff):
                         if n in dropped:

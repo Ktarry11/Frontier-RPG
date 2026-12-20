@@ -667,6 +667,11 @@ class ZoneManager:
                 _um_zone(getattr(leaving, "name", None), zone_name)
             except Exception as exc:         # noqa: BLE001
                 print(f"WARNING: unmapped zone hook failed: {exc}")
+            try:                             # a speed run starts at a dungeon's or raid's way in (world/speedruns.py)
+                from world import speedruns as _speed
+                _speed.on_zone(zone_name, getattr(leaving, "name", None))
+            except Exception as exc:         # noqa: BLE001
+                print(f"WARNING: speed run hook failed: {exc}")
             # Cave exits register their arrival point as the exact overworld
             # entrance tile (portal_manager.py's coordinate for "walk out of
             # the cave" and "walk into the cave" is the same tile, since it's

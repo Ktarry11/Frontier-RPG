@@ -987,6 +987,11 @@ class Run:
                 said += self.bank(state)
         said += self._depth_exp()
         self._depth_bond()
+        try:                                       # five depths against the clock (world/speedruns.py)
+            from world import speedruns as _speed
+            said += _speed.on_unmapped_depth(self)
+        except Exception as exc:                   # noqa: BLE001
+            print(f"speed runs: {exc}")
         from world.unmapped import curses as K
         self.curse_offer = K.offer(self.curses) if K.offer_due(self.depth, CHECKPOINT) else None
         return said

@@ -519,6 +519,8 @@ class CharacterCreationScreen(BaseScreen):
         from world import town as _town
         _town.reset_town()
         _town.install(zone_manager)
+        from world import speedruns as _speed      # nor any speed run times
+        _speed.reset()
         
         # Set the player FIRST, then save through the state manager so the
         # (empty) party, recruit state and starting position are all written
