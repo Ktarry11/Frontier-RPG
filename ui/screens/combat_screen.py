@@ -444,6 +444,11 @@ class CombatScreen(BaseScreen):
         # right before the fight triggered. Best-effort: None here just
         # means render() falls back to its existing flat background.
         combat_zone_key = self._resolve_background()
+        # CO-OP: a pack a group mate pulled in another part of our dungeon run counts where it stood, so a quest tied
+        # to that part gets its kills (coop/dungeon.py; "NEVER punish group questing")
+        _pulled = self.state_manager.__dict__.pop("coop_fight_zone", None)
+        if _pulled:
+            combat_zone_key = str(_pulled).lower().replace(" ", "_").replace("'", "")
         # CO-OP: grouped friends who answered the call fight in this party (coop/fight.py)
         _h = self._coop_host()
         _coop_names = []
