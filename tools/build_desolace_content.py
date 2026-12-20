@@ -288,7 +288,7 @@ RARE_POOLS.update({
         ("Shaka's Earthbound Staff", "two_hand", "of the Owl", ("w", "staff"), "spi_healer"),
         ("Gelkis Drumskin Vest", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
         ("Standing Stone Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
-        ("Earthcaller's Charm", "trinket", "of the Sorcerer", None, "int_caster")],
+        ("Earthcaller's Charm", "neck", "of the Sorcerer", None, "int_caster")],
     "Khan Jehn": [
         ("Jehn's Trophy Cleaver", "main_hand", "of the Tiger", ("w", "axe_1h"), "agi_physical"),
         ("Magram Bone-Studded Hauberk", "chest", "of the Gladiator", ("a", "plate"), "str_physical"),
