@@ -827,6 +827,16 @@
         126
       ],
       "continent": "caelora"
+    },
+    "shadowprey_village": {
+      "name": "Shadowprey Village",
+      "zone": "Shadowprey Village",
+      "master": "sp_flightmaster",
+      "pos": [
+        80,
+        20
+      ],
+      "continent": "kalimdor"
     }
   },
   "flight_cost": {
@@ -1350,6 +1360,12 @@
       "inn"
     ],
     "rb_skymaster": [
+      "flight"
+    ],
+    "sp_innkeeper": [
+      "inn"
+    ],
+    "sp_flightmaster": [
       "flight"
     ]
   }

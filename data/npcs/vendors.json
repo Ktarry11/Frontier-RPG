@@ -48731,6 +48731,133 @@
         ]
       ],
       "price_mult": 2.0
+    },
+    {
+      "vendor_id": "sp_innkeeper",
+      "name": "Innkeeper Zanjira",
+      "zone": "shadowprey_village",
+      "x": 52,
+      "y": 66,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 35,
+      "sells_gear": false,
+      "race": "troll",
+      "gender": "female",
+      "appearance_variant": 4,
+      "facing": "down",
+      "greeting": "This inn was a ship once, till the sea threw it up on our beach. It sleeps forty and there's ninety of us in it most nights. Find a corner, eat what's in the pot, and I'll bind your hearth here if you want somewhere to come back to.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_mushroom",
+        "cook_cheese",
+        "cook_ale",
+        "cook_fruit",
+        "cook_roots",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "sp_flightmaster",
+      "name": "Wind Rider Master Jekzo",
+      "zone": "shadowprey_village",
+      "x": 80,
+      "y": 18,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 35,
+      "sells_gear": false,
+      "race": "troll",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "The wyverns don't like flying over the salt. It throws the sun back at them and they come down blinking. Tell me where you're going, and I'll pick one with good eyes.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "healing_potion_major",
+        "mana_potion_major"
+      ]
+    },
+    {
+      "vendor_id": "sp_general",
+      "name": "Rakzi the Trader",
+      "zone": "shadowprey_village",
+      "x": 58,
+      "y": 44,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 35,
+      "sells_gear": false,
+      "race": "troll",
+      "gender": "female",
+      "appearance_variant": 5,
+      "facing": "right",
+      "greeting": "Water, arrows, bandages, salt fish. Everything I sell comes in on the boat or off the sea. If you're walking out into the grey, buy twice the water you think you'll need.",
+      "sells": [
+        "parchment",
+        "healing_potion_major",
+        "mana_potion_major",
+        "beast_lure_lesser",
+        "beast_lure",
+        "heavy_arrows",
+        "heavy_bolts",
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "verdant_reagent_case"
+      ]
+    },
+    {
+      "vendor_id": "sp_smith",
+      "name": "Smith Bazzu",
+      "zone": "shadowprey_village",
+      "x": 94,
+      "y": 64,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 35,
+      "sells_gear": true,
+      "race": "troll",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "Sea air rusts a blade overnight, and the dust out there gets in the rust. I sharpen, I oil, and I've got better steel on the rack if yours is past saving.",
+      "sells": [
+        "whetstone",
+        "flux_medium",
+        "coal"
+      ]
+    },
+    {
+      "vendor_id": "sp_dockmaster",
+      "name": "Dockmaster Ula'mo",
+      "zone": "shadowprey_village",
+      "x": 14,
+      "y": 48,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 35,
+      "sells_gear": false,
+      "race": "troll",
+      "gender": "female",
+      "appearance_variant": 4,
+      "facing": "left",
+      "greeting": "The boat runs down the coast to Feathermoon and back. The elves let us tie up, so we let them buy our fish. Step aboard whenever you like, the tide doesn't care who's on it.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "cook_water"
+      ]
     }
   ]
 }

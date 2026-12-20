@@ -37,7 +37,7 @@ RARE_LOOT = ROOT / "data/loot/desolace_rare_loot.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
 NORTH = "Desolace North"
 MIDDLE = "Desolace Middle"
-ZONE_LEVELS = {NORTH: [30, 33], MIDDLE: [33, 37]}
+ZONE_LEVELS = {NORTH: [30, 33], MIDDLE: [33, 37], "Shadowprey Village": [30, 40]}   # the town covers the zone
 
 
 def T(level):

@@ -2006,6 +2006,18 @@ DESOLACE_SHEET = {
     "av_corrupt_ground": _ds("ds_bone_dust", _CLG / "cl_bone_soil.png"),
     "av_satyr_earth":    _ds("ds_hoof_trampled", _DWG / "dw_cracked_earth.png"),
 }
+#: SHADOWPREY VILLAGE (tools/handbuilt_shadowprey_village.py; Kyle, 20 Dec 2026: "Make shadow prey nice. I love that
+#: town"). Desolace's ground, warmed up where people live: sandy streets that read against the grey, a stony plaza round
+#: the fire, yellow grass between the huts, and the walk-in camp's trodden earth.
+SHADOWPREY_SHEET = dict(DESOLACE_SHEET)
+SHADOWPREY_SHEET.update({
+    "av_road_centre":    _ds("ds_seam_sand", _DWG / "dw_cart_ruts.png"),
+    "av_road_edge":      _ds("ds_hoof_trail", _DWG / "dw_aged_dust.png"),
+    "av_plaza_stone":    _ds("ds_desert_pavement", _DWG / "dw_broken_cobble.png"),
+    "av_elven_paving":   _ds("ds_desert_pavement", _DWG / "dw_broken_cobble.png"),
+    "av_mossy_cobble":   _ds("ds_desert_pavement", _DWG / "dw_broken_cobble.png"),
+    "av_forest_grass":   _ds("ds_yellow_grass", _CLG / "cl_silver_grass.png"),
+})
 #: THE SEARING GORGE (tools/handbuilt_gorge_rim.py, handbuilt_the_cauldron.py, claude/badlands_gorge_steppes_brief.md):
 #: Iceland's rift painted from Stonetalon's blast zone (basalt, scoria, steaming ground, sulphur, wet moss, obsidian,
 #: columnar basalt cliffs), Hillsbrad's moss over rock for the old lava, the Underdark's ice for the glacier tongue,
@@ -2144,7 +2156,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "shadowprey_village": SHADOWPREY_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
