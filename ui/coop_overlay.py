@@ -140,7 +140,7 @@ class ChatBox:
             for rect, link, who in LINK_HITS:
                 if rect.collidepoint(event.pos):
                     from ui.coop_links import LinkCard
-                    self.card = LinkCard(link, who, self._player(), event.pos)
+                    self.card = LinkCard(link, who, self._player(), event.pos, sm=self.sm)
                     return True
         return False
 

@@ -163,6 +163,10 @@ def main():
     class _MSM:
         player = Character(name="Marco", char_class="Shaman", level=31)
         icon_ui_helper = None
+        states = {}
+
+        def get_party(self):
+            return None
 
     _MSM.player.known_recipes = {bs[0]}
     mbox.sm = _MSM()
@@ -174,10 +178,34 @@ def main():
         check(("gear", "Kyle") in hits and ("prof", "Kyle") in hits, "links in lines can be clicked")
         prof_rect = next(h[0] for h in O.LINK_HITS if h[1]["k"] == "prof")
         mbox.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=prof_rect.center))
-        check(mbox.card is not None and mbox.card.list is not None, "a profession link opens its recipe list")
+        card = mbox.card
+        check(card is not None and card.view is not None and type(card.view.screen).__name__ == "ProfessionsScreen"
+              and card.view.screen.view_only, "a profession link opens the game's own Professions screen, look only")
+        drawn = []
+        orig = card.view.screen.renderer.draw_text
+
+        def spy(scr, text, *a, **k):
+            drawn.append(str(text))
+            return orig(scr, text, *a, **k)
+        card.view.screen.renderer.draw_text = spy
         mbox.draw_overlays(screen, rend)
+        card.view.screen.renderer.draw_text = orig
+        pygame.image.save(screen, "/tmp/shots/view_trade.png")
+        ps = card.view.screen
+        check(ps.active_tab == "blacksmithing" and "KYLE'S BLACKSMITHING" in drawn,
+              "on Kyle's Blacksmithing")
+        shown = [rid for rid, _r in ps.craft_recipe_rects]
+        check(shown and set(shown) <= set(bs[:30]), f"showing his recipes ({len(shown)} on screen)")
+        check("You know it" in drawn, "a recipe Marco knows too says so")
+        check(not any("Click to craft" in t or "trainer" in t for t in drawn), "no crafting or trainer notes")
+        mats = [(m.material_id, m.quantity) for m in _MSM.player.materials]
+        known = set(_MSM.player.known_recipes)
+        for _rid, rect in list(ps.craft_recipe_rects):
+            mbox.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=rect.center))
+        check(mbox.card is card and [(m.material_id, m.quantity) for m in _MSM.player.materials] == mats and
+              set(_MSM.player.known_recipes) == known, "clicking a recipe crafts nothing and learns nothing")
         mbox.handle_event(pygame.event.Event(pygame.KEYDOWN, key=pygame.K_ESCAPE, mod=0, unicode="", scancode=0))
-        check(mbox.card is None, "Esc closes the card")
+        check(mbox.card is None, "Esc closes it")
     finally:
         CS._SESSION = O_session
     card = L.recipe_card(bs[0], _MSM.player, "Kyle")

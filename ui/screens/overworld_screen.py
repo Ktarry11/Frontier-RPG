@@ -1951,6 +1951,13 @@ class OverworldScreen(BaseScreen):
         if getattr(self, "town_game", None):
             self.town_game.update(dt)
             return
+        if self.__dict__.get("_coop_inspect") is not None or \
+                getattr(getattr(self.__dict__.get("_coop_chat_box"), "card", None), "view", None) is not None:
+            # A friend's sheet or linked profession is open (ui/coop_view.py): the world waits, as it does while
+            # your own screens are open, and a key held when it opened doesn't keep walking you.
+            for k in self.keys_pressed:
+                self.keys_pressed[k] = False
+            return
         self._tick_town_games(dt)
         self._tick_achievements(dt)
         # Banter ticks out here because it is ambience that lives in the overworld - it has no input,

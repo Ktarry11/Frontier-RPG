@@ -9,7 +9,8 @@ sends theirs when they connect and then whenever they change (looked at every ST
 stats are kept on the friends list, so the board still shows them when they're offline.
 
 INSPECT: ask a friend and their game answers with a card: what they and each of their recruits wear, their
-achievement ids and points, their collection ids, and their stats. Nothing on a card can change anyone's game; it's
+achievement ids and points, their collection ids, and their stats. The card also carries their party as save data
+("sheet"), so this game can show them on its own Character Sheet and Gear screen, look only (ui/coop_view.py). Nothing on a card can change anyone's game; it's
 read and drawn, and checked on the way in (gear must build, ids are cut to what this game knows).
 """
 import time
@@ -18,6 +19,8 @@ STATS_EVERY = 30.0
 ASK_EVERY = 2.0            # one inspect request a friend every few seconds
 MAX_IDS = 5000
 PREFIX_ACH = "ach:"
+MAX_SHEET = 600_000        # characters of save data; a party bigger than this is shown from the gear list alone
+MAX_MEMBERS = 10
 
 
 def _stats_of(sm):
@@ -63,11 +66,30 @@ def _gear_of(member):
     return out
 
 
+def _sheet_of(player, members):
+    """The party as save data, for the friend's own Character Sheet and Gear screen. None when it won't go."""
+    import json
+    out = []
+    for m in [player] + members:
+        try:
+            out.append(m.to_dict())
+        except Exception:                                    # noqa: BLE001
+            if m is player:
+                return None
+    try:
+        if len(json.dumps(out)) > MAX_SHEET:
+            return None
+    except (TypeError, ValueError):
+        return None
+    return out[:MAX_MEMBERS]
+
+
 def card_of(sm):
     """This game's inspect card."""
     player = sm.player
     party = sm.get_party() if hasattr(sm, "get_party") else None
-    members = [m for m in (getattr(party, "members", None) or []) if m is not player]
+    members = [m for m in (getattr(party, "members", None) or []) if m is not player and
+               not getattr(m, "_coop_owner", None)]
     try:
         from entities.account_collection import get_collection
         learned = list(get_collection().learned)
@@ -79,7 +101,7 @@ def card_of(sm):
                           "level": int(getattr(m, "level", 1) or 1), "gear": _gear_of(m)} for m in members[:9]],
             "ach": [k[len(PREFIX_ACH):] for k in learned if str(k).startswith(PREFIX_ACH)][:MAX_IDS],
             "col": [k for k in learned if not str(k).startswith(PREFIX_ACH)][:MAX_IDS],
-            "stats": _stats_of(sm) or {}}
+            "stats": _stats_of(sm) or {}, "sheet": _sheet_of(player, members)}
 
 
 def _clean_gear(gear):
@@ -145,7 +167,16 @@ def clean_card(card):
                              "level": lv, "gear": _clean_gear(r.get("gear"))})
     return {"name": str(card.get("name") or "?")[:40], "level": level, "cls": str(card.get("cls") or "")[:30],
             "race": str(card.get("race") or "")[:30], "gear": _clean_gear(card.get("gear")), "recruits": recruits,
-            "ach": ach, "col": col, "stats": _clean_stats(card.get("stats"))}
+            "ach": ach, "col": col, "stats": _clean_stats(card.get("stats")), "sheet": _clean_sheet(card.get("sheet"))}
+
+
+def _clean_sheet(sheet):
+    """Save data for the look-only screens: a list of character dicts, or None. It's only ever rebuilt into copies
+    that are drawn (ui/coop_view.py), and a member that won't rebuild is left out there."""
+    if not isinstance(sheet, list) or not sheet:
+        return None
+    out = [m for m in sheet[:MAX_MEMBERS] if isinstance(m, dict) and isinstance(m.get("name"), str)]
+    return out or None
 
 
 class Profiles:

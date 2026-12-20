@@ -41,7 +41,21 @@ def prof_link(character, profession):
     known = sorted(r for r in (getattr(character, "known_recipes", None) or ())
                    if (get_recipe_info(r)[0] or "") == profession)
     return {"k": "prof", "prof": profession, "skill": int((character.profession_skills or {}).get(profession, 0)),
+            "tier": int((getattr(character, "profession_tiers", None) or {}).get(profession, 0)),
             "recipes": known[:MAX_PROF_RECIPES], "label": prof_label(profession)}
+
+
+def tier_for(link):
+    """A profession link's tier (Apprentice, Journeyman...): as sent, and never one whose cap is under its skill."""
+    from entities.character import Character
+    caps = Character.PROFESSION_TIER_CAPS
+    skill = int(link.get("skill") or 0)
+    fits = next((i for i, c in enumerate(caps) if c >= skill), len(caps) - 1)
+    try:
+        sent = int(link.get("tier"))
+    except (TypeError, ValueError):
+        sent = 0
+    return max(fits, min(len(caps) - 1, max(0, sent)))
 
 
 def prof_label(profession):
@@ -81,8 +95,10 @@ def clean(links):
                 prof = str(link.get("prof") or "")[:40]
                 ids = [str(r) for r in (link.get("recipes") or [])[:MAX_PROF_RECIPES]]
                 ids = [r for r in ids if (get_recipe_info(r)[0] or "") == prof]
-                out.append({"k": "prof", "prof": prof, "skill": max(0, int(link.get("skill") or 0)),
-                            "recipes": ids, "label": prof_label(prof)})
+                made = {"k": "prof", "prof": prof, "skill": max(0, int(link.get("skill") or 0)),
+                        "recipes": ids, "label": prof_label(prof)}
+                made["tier"] = tier_for({"tier": link.get("tier"), "skill": made["skill"]})
+                out.append(made)
         except Exception:                                    # noqa: BLE001 - a bad link is dropped, never the line
             continue
     return out

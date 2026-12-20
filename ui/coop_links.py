@@ -236,10 +236,19 @@ class LinkPicker:
 class LinkCard:
     """The card a clicked link opens. Any click outside, or Esc, closes it."""
 
-    def __init__(self, link, who, viewer, pos):
+    def __init__(self, link, who, viewer, pos, sm=None):
         self.link, self.who, self.viewer = link, who, viewer
         self.pos = pos
-        self.list = _RecipeList(link.get("recipes") or (), 10) if link["k"] == "prof" else None
+        # A profession opens on the game's own Professions screen, look only (ui/coop_view.py); the list below is
+        # only for when there's no game to borrow the screen from.
+        self.view = None
+        if link["k"] == "prof" and sm is not None:
+            try:
+                from ui.coop_view import TradeView
+                self.view = TradeView(sm, link, who)
+            except Exception:                                # noqa: BLE001
+                self.view = None
+        self.list = _RecipeList(link.get("recipes") or (), 10) if link["k"] == "prof" and self.view is None else None
         self._hover = None
         self.rect = None
         if self.list is not None:
@@ -249,6 +258,9 @@ class LinkCard:
 
     def handle_event(self, event):
         """"close", True (taken) or False."""
+        if self.view is not None:
+            self.view.handle_event(event)
+            return "close" if self.view.closed else True
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             if self.list is not None and self.list.search.focus:
                 self.list.search.focus = False
@@ -267,6 +279,9 @@ class LinkCard:
 
     def render(self, screen, renderer):
         r = renderer
+        if self.view is not None:
+            self.view.render(screen)
+            return
         if self.list is None:
             self._render_small(screen, r)
             return

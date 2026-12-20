@@ -144,7 +144,7 @@ def main():
     secret = [e for e in entries() if e.get("secret")]
     hp.cards["Marco"] = dict(card, col=[e["id"] for e in secret[:3]] + col_ids[:3], ach=ach_ids[:20])
     ok = True
-    for tab in ("gear", "ach", "col"):
+    for tab in ("sheet", "ach", "col"):
         w.tab = tab
         for side in ("theirs", "both", "mine"):
             w.side = side
@@ -170,8 +170,73 @@ def main():
         check(not any(n in names_drawn for n in unseen) and (not unseen or "A secret collectable" in names_drawn),
               "a secret collectable you don't have isn't named")
     w.who = 1
-    w.tab = "gear"
+    w.tab = "sheet"
     w.render(screen, rend, None)
+
+    # --- their party on the game's own Character Sheet and Gear screen, look only
+    from core.game_states import GameState
+    hp.cards["Marco"] = card
+    check(card.get("sheet") and [m["name"] for m in card["sheet"]] == ["Marco", "Brakka"],
+          "the card carries their party as save data")
+    shots = Path("/tmp/shots")
+    shots.mkdir(exist_ok=True)
+
+    def click(target, pos):
+        return target.handle_event(pygame.event.Event(pygame.MOUSEBUTTONDOWN, pos=pos, button=1))
+
+    w = InspectWindow(p, kyle)
+    w.render(screen, rend, None)
+    v = w.view
+    check(v is not None and v.current == GameState.CHARACTER_SHEET, "inspect opens on the game's own Character Sheet")
+    pygame.image.save(screen, str(shots / "view_sheet.png"))
+    sheet, inv = v.states[GameState.CHARACTER_SHEET], v.states[GameState.INVENTORY]
+    check(type(sheet).__name__ == "CharacterSheetScreen" and type(inv).__name__ == "InventoryScreen",
+          "the very same screen classes as your own")
+    mine_copy = v.members[0]
+    check(mine_copy is not marco.player and
+          {k: getattr(i, "name", None) for k, i in mine_copy.equipment.slots.items() if i} ==
+          {k: getattr(i, "name", None) for k, i in marco.player.equipment.slots.items() if i},
+          "it shows a copy wearing exactly what they wear")
+    worn = dict(mine_copy.equipment.slots)
+    click(w, sheet.talents_button.center)
+    click(w, sheet.prestige_button.center)
+    check(v.current == GameState.CHARACTER_SHEET and not v.closed, "Talents and Prestige aren't offered")
+    brakka = next(r for r, m in sheet.member_rects if m.name == "Brakka")
+    click(w, brakka.center)
+    w.render(screen, rend, None)
+    check(v.player.name == "Brakka", "a party button shows that recruit's sheet")
+    pygame.image.save(screen, str(shots / "view_recruit.png"))
+    click(w, sheet.gear_button.center)
+    w.render(screen, rend, None)
+    check(v.current == GameState.INVENTORY and inv._get_subject().name == "Brakka",
+          "Gear opens the game's own Gear screen on them")
+    pygame.image.save(screen, str(shots / "view_gear.png"))
+    rec_copy = v.members[1]
+    rec_worn = dict(rec_copy.equipment.slots)
+    for rect in list(inv.slot_rects.values()) + [inv.discard_button, inv.sockets_button, inv.enchant_button]:
+        click(w, rect.center)
+        w.handle_event(pygame.event.Event(pygame.MOUSEBUTTONUP, pos=rect.center, button=1))
+    check(dict(rec_copy.equipment.slots) == rec_worn and not inv.discard_mode and v.current == GameState.INVENTORY,
+          "clicking their gear, Discard, Sockets or Enchant changes nothing")
+    click(w, inv.materials_tab_button.center)
+    w.render(screen, rend, None)
+    check(inv.active_tab == "materials", "the tabs still switch")
+    click(w, inv.close_button.center)
+    check(v.current == GameState.CHARACTER_SHEET, "Close goes back to their sheet")
+    w.render(screen, rend, None)
+    click(w, sheet.skills_button.center)
+    w.render(screen, rend, None)
+    check(w.tab == "ach" and w.view is not None, "Compare opens achievements side by side")
+    pygame.image.save(screen, str(shots / "view_compare.png"))
+    tab = next(r for r, a, g in w.hits if a == "tab" and g == "sheet")
+    click(w, tab.center)
+    w.render(screen, rend, None)
+    check(w.tab == "sheet" and v.current == GameState.CHARACTER_SHEET and v.player.name == "Marco",
+          "the Character tab goes back to their sheet")
+    res = w.handle_event(pygame.event.Event(pygame.KEYDOWN, key=pygame.K_ESCAPE, mod=0, unicode="", scancode=0))
+    check(res == "close", "Escape on their sheet closes the inspect")
+    check(dict(mine_copy.equipment.slots) == worn and [m.name for m in kyle.party.members] == ["Kyle"] and
+          len(marco.player.inventory) == before_bags, "looking changed nothing in either game")
 
     from ui.coop_panel import CoopPanel
     panel = CoopPanel(rend, kyle)
