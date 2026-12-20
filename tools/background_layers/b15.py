@@ -85,12 +85,13 @@ LAYERS = {
         },
         "adjustment": {
             "stranger": "He was in the van between calls, half asleep with an earplug in, when the world turned over. He woke "
-                        "in Stranglethorn with the earplug still in one ear and the jungle loud enough to need both.",
-            "acquaintance": "He spent twelve months saying yes to things he should have slept on. The jungle was full of wounded, "
-                            "and he worked through it with whatever came to hand, and nothing he had was enough.",
-            "companion": "The fel came to him in a jungle full of wounded, with an offer: enough power to save all of them, at a "
-                         "price. He took it, for the same reason he chose the fourth patient over the fifth, and he'll argue the "
-                         "arithmetic with anyone.",
+                        "in Desolace with the earplug still in one ear and nothing to hear for miles but the wind.",
+            "acquaintance": "He spent twelve months saying yes to things he should have slept on. The grey was full of wounded "
+                            "from the clans' war, and he worked through it with whatever came to hand, and nothing he had was "
+                            "enough.",
+            "companion": "The fel came to him on the rim of the Coven, in a camp full of wounded, with an offer: enough power to "
+                         "save all of them, at a price. He took it, for the same reason he chose the fourth patient over the "
+                         "fifth, and he'll argue the arithmetic with anyone.",
             "friend": "He refuses to call it weakness. He was offered the ability to save more people and he took it. His eyes "
                       "have a faint green cast now, and he checks them in every mirror he passes, and he hates that he "
                       "checks.",
@@ -99,9 +100,10 @@ LAYERS = {
                      "will be.",
         },
         "now": {
-            "stranger": "He works the country around Booty Bay in Southern Stranglethorn, where the Bloodsail, the trolls and "
-                        "the jungle trade blows with the town. He's first on scene, always, and the casualties are constant.",
-            "acquaintance": "The jungle trolls have a word for him, and he's asked three times what it means and been told three "
+            "stranger": "He works the country around Badwater Camp in Desolace South, where the satyrs come up out of the "
+                        "Coven and the centaur clans fight over every spring. He's first on scene, always, and the casualties "
+                        "are constant.",
+            "acquaintance": "The trolls at Badwater have a word for him, and he's asked three times what it means and been told three "
                             "different things. He loves speed, strong coffee, Fairuz in the morning and the moment someone he's "
                             "pulled out opens their eyes.",
             "companion": "Elie, a phlebotomist from Achrafieh, knew his accent at once. Karim, another man with green eyes, asked "
@@ -110,13 +112,13 @@ LAYERS = {
             "friend": "He wants out of the fel. He's looked into what getting out costs, and the figure is the reason he's still "
                       "in. The people he pulls out are alive either way. That's his whole defence, and he's aware how thin it "
                       "is.",
-            "sworn": "A troll witch doctor told him there was a way to cut the fel out at a jungle shrine, and it would hurt. You "
-                     "fought through to the shrine with him, and he went through with it, and for a week he was only a man "
-                     "again, and lighter than he'd ever felt.",
+            "sworn": "A troll witch doctor told him there was a way to cut the fel out at the old stones in the Valley of "
+                     "Spears, and it would hurt. You fought through to the stones with him, and he went through with it, and "
+                     "for a week he was only a man again, and lighter than he'd ever felt.",
         },
         "forward": {
             "stranger": "He'd like to keep moving, as fast as he can, toward whoever's hurt next. He says standing still is "
-                        "the only thing that's ever really frightened him, and the jungle never once lets him stop.",
+                        "the only thing that's ever really frightened him, and the grey never once lets him stop.",
             "acquaintance": "Strong coffee, Fairuz in the morning and Lina's teasing over breakfast are the things he'd take back. "
                             "He says Lina could take him apart in one sentence, and he misses it more than the coffee.",
             "companion": "He'd like to argue the arithmetic with someone who's done it, and lose. He's never once lost the "

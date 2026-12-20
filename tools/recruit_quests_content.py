@@ -7426,71 +7426,77 @@ RECRUITS["hector_witchdoctor"] = dict(
 # the arithmetic any more, he just works. Sad. (The raid hits the Brazilian camp at Jaguero Spit, Thiago's cousin's camp.)
 # =====================================================================================================================
 RECRUITS["ziad_felsworn"] = dict(
+    # Moved to Desolace South, 20 Dec 2026 (Kyle: "Move Ziad Haddad back"; his story was written for Desolace before the
+    # zone existed). The shrine is the old stones in the Valley of Spears, the raid is the Coven's satyrs on Badwater Camp,
+    # and Witch Doctor Ula'zen came with him from the Cape Road.
     level=38,
-    ask=("Yalla, listen, there's a witch doctor on the Cape Road who says she can cut the fel out of me, at a shrine in the "
-         "ruins. It'll take the power and it'll hurt, she says, a lot. I want out, habibi. Come with me, and don't let me "
-         "change my mind on the way."),
+    ask=("Yalla, listen, there's a witch doctor down at Badwater who says she can cut the fel out of me, at the old stones "
+         "in the Valley of Spears. It'll take the power and it'll hurt, she says, a lot. I want out, habibi. Come with me, "
+         "and don't let me change my mind on the way."),
     after=("It's back, and it's harder to hold than it was, the way she said. Four I could save without it, and there were "
            "five, and I knew which one before I'd even knelt down. Khalas, no more arguing about it. I just work now."),
     people=[
-        ("rq_ulazen_witchdoctor", "Witch Doctor Ula'zen", "Southern Stranglethorn", "The Cape Road", None,
+        ("rq_ulazen_witchdoctor", "Witch Doctor Ula'zen", "Desolace South", "Badwater Camp", None,
          "troll", "female", 2,
-         "Da jungle gives an' da jungle takes, an' it always tells you which first. Sit, mon, an' tell me where it hurts."),
+         "Da grey gives nothin' an' takes what it likes, so we give back what we can. Sit, mon, an' tell me where it "
+         "hurts."),
     ],
     fights={
         "rq_ziad_shrine": dict(
-            zone="Southern Stranglethorn", sub="Zul'Kundaraz", level=40, scales=True,
-            waves=[["Kundaraz Vinecutter", "Kundaraz Terrace-Watch"],
-                   ["Kundaraz Stoneshaper", "Stonecourt Gorilla"],
-                   ["Kundaraz Vinecutter", "Kundaraz Stoneshaper", "Kundaraz Terrace-Watch"]],
-            intro=("The shrine sits at the top of the old terraces of Zul'Kundaraz, and the trolls who still hold the ruins "
-                   "don't want anyone climbing them. Ziad goes up fast, the way he does everything, and the fel burns green in "
+            zone="Desolace South", sub="The Valley of Spears", level=40, scales=True,
+            waves=[["Maraudine Spearwarden", "Maraudine Earthshaper"],
+                   ["Maraudine Kodo-Taker", "Maraudine Earthshaper"],
+                   ["Maraudine Spearwarden", "Maraudine Kodo-Taker", "Maraudine Earthshaper"]],
+            intro=("The old stones stand in the middle of the Valley of Spears, and the Maraudine who camp round them don't "
+                   "want anyone near. Ziad goes down the slope fast, the way he does everything, and the fel burns green in "
                    "his hands for what he says will be the last time."),
-            between=["Ziad counts the trolls out loud before he moves, the way he used to count the wounded at a crash, and "
+            between=["Ziad counts the centaur out loud before he moves, the way he used to count the wounded at a crash, and "
                      "then he moves.",
-                     "A stoneshaper brings a gorilla down the terraces at you. Ziad laughs and says the fel's going to miss "
-                     "this part, and so is he."],
-            won=("The terraces are clear, and the shrine's in front of you, a ring of carved stones with a fire in the middle. "
-                 "Ziad sits down in it without being told. The witch doctor comes up the steps behind you, and starts to sing."),
-            where="the shrine at the top of Zul'Kundaraz"),
+                     "An earthshaper brings the ground up under you. Ziad laughs and says the fel's going to miss this part, "
+                     "and so is he."],
+            won=("The valley's clear, and the stones are in front of you, a ring of carved standing stones with a fire in the "
+                 "middle. Ziad sits down in it without being told. The witch doctor comes down the slope behind you, and "
+                 "starts to sing."),
+            where="the old stones in the Valley of Spears"),
         "rq_ziad_raid": dict(
-            zone="Southern Stranglethorn", sub="Jaguero Spit", level=40, scales=True,
-            waves=[["Bloodsail Swab", "Bloodsail Cutthroat"],
-                   ["Bloodsail Cannoneer", "Bloodsail Bosun"],
-                   ["Bloodsail Cutthroat", "Bloodsail Reaver", "Bloodsail Swab"]],
-            intro=("On the road back from the shrine there's smoke over Jaguero Spit, and screaming. The Bloodsail have come "
-                   "ashore at the Brazilian camp, and there are people down on the sand. Ziad's running before you've seen "
-                   "it, and there's no green in his hands now, nothing at all."),
-            between=["Ziad drags a fisherman out from under a burning net and keeps going. He's counting under his breath, in "
+            zone="Desolace South", sub="Badwater Camp", level=40, scales=True,
+            waves=[["Mannoroc Satyr", "Coven Felhound"],
+                   ["Mannoroc Hellcaller", "Rim Shadowstalker"],
+                   ["Mannoroc Satyr", "Coven Houndmaster", "Coven Felhound"]],
+            intro=("On the road back from the valley there's green fire over Badwater Camp, and screaming. The satyrs have "
+                   "come up out of the Coven, and there are people down between the tents. Ziad's running before you've "
+                   "seen it, and there's no green in his hands now, nothing at all."),
+            between=["Ziad drags a geologist out from under a burning tent and keeps going. He's counting under his breath, in "
                      "Arabic, very fast.",
-                     "More pirates come up off the boats. Ziad doesn't fight them. He's on his knees in the sand with his hands "
-                     "on somebody, and he trusts you to keep them off him."],
-            won=("The Bloodsail are back on their boats, and the camp's on fire in three places, and there are a dozen people "
-                 "down. Ziad stands in the middle of them with nothing in his hands and does the arithmetic, fast and correctly, "
-                 "the way he used to."),
-            where="the Brazilian camp at Jaguero Spit"),
+                     "More satyrs come up over the rim with their hounds. Ziad doesn't fight them. He's on his knees in the "
+                     "dust with his hands on somebody, and he trusts you to keep them off him."],
+            won=("The satyrs are back down in their pit, and the camp's on fire in three places, and there are a dozen people "
+                 "down. Ziad stands in the middle of them with nothing in his hands and does the arithmetic, fast and "
+                 "correctly, the way he used to."),
+            where="the aid camp at Badwater"),
     },
     quests=[
         dict(id="rq_ziad_way_out", title="A Way Out", giver="rq_ulazen_witchdoctor", turn_in="rq_ulazen_witchdoctor",
-             zone="Southern Stranglethorn",
+             zone="Desolace South",
              desc=("Ziad drove a Red Cross ambulance in Beirut for six years, with four spaces in the van and five people dying, "
-                   "and every choice he made was correct and every one cost him something. Here the fel came to him in a jungle "
-                   "full of wounded with an offer, enough power to save all of them, and he took it, for the same reason. His "
-                   "eyes have a green cast now, and he wants out. Witch Doctor Ula'zen on the Cape Road says there's a shrine in "
-                   "the ruins where the fel can be cut out of a man. Ask her what it costs, because Ziad's already decided."),
+                   "and every choice he made was correct and every one cost him something. Here the fel came to him on the "
+                   "rim of the Coven, in a camp full of wounded, with an offer, enough power to save all of them, and he took "
+                   "it, for the same reason. His eyes have a green cast now, and he wants out. Witch Doctor Ula'zen at "
+                   "Badwater Camp says there are old stones in the Valley of Spears where the fel can be cut out of a man. "
+                   "Ask her what it costs, because Ziad's already decided."),
              objectives=[{"type": "dialogue", "topics": ["the_cutting", "the_cost", "the_word"]}],
              accept=("Da fast one wants da green taken out? Sit down, sit. I tell you what it cost, an' you tell him, because he "
                      "don't listen to me."),
-             done=("Den you know it all, an' so does he, an' he still want it. Da shrine's at da top of Zul'Kundaraz, an' da "
-                   "Kundaraz don't let nobody climb up there friendly. I come behind you when it's clear, an' I sing it out of "
+             done=("Den you know it all, an' so does he, an' he still want it. Da stones are in da Valley of Spears, an' da "
+                   "Maraudine don't let nobody near 'em friendly. I come behind you when it's clear, an' I sing it out of "
                    "him. Don't let him run off an' save somebody on da way, he always do."),
              line=("Ask her about the price, habibi, I already know it. I just want to hear somebody else say it out loud."),
              topics={
                  "the_cutting": T(
                      "How do you cut out the fel?",
-                     "At da old shrine, wit' da fire an' da right song, I pull it out of him da way you pull a thorn, all at once. "
-                     "It been in him two years an' it grown roots, so it come out hard. He gonna scream, an' den he gonna sleep. "
-                     "When he wake, he just a man again, no more green."),
+                     "At da old stones, wit' da fire an' da right song, I pull it out of him da way you pull a thorn, all at "
+                     "once. It been in him two years an' it grown roots, so it come out hard. He gonna scream, an' den he gonna "
+                     "sleep. When he wake, he just a man again, no more green."),
                  "the_cost": T(
                      "What does it cost him?",
                      "All da power, every bit, all at once. He don't get to keep a little for da bad days. He gonna be what he was "
@@ -7503,52 +7509,55 @@ RECRUITS["ziad_felsworn"] = dict(
                      "still alive. I never told him dat, mon, so you don't tell him neither."),
              }),
         dict(id="rq_ziad_shrine", title="Roots", giver="rq_ulazen_witchdoctor", turn_in="rq_ulazen_witchdoctor",
-             zone="Southern Stranglethorn",
-             desc=("The shrine where the fel can be cut out of Ziad sits at the top of the old terraces of Zul'Kundaraz, and the "
-                   "Kundaraz trolls who hold the ruins won't let anyone up them friendly. Witch Doctor Ula'zen will follow once "
+             zone="Desolace South",
+             desc=("The stones where the fel can be cut out of Ziad stand in the middle of the Valley of Spears, and the "
+                   "Maraudine who camp round them won't let anyone near them friendly. Witch Doctor Ula'zen will follow once "
                    "the way's clear, and sing it out of him. The fel has had two years to grow roots, and she says it'll come "
-                   "out hard. Ziad's going up anyway, fast, before he can talk himself out of it. Get him up the terraces to the shrine, and stay with him while it's done."),
+                   "out hard. Ziad's going down anyway, fast, before he can talk himself out of it. Get him to the stones, "
+                   "and stay with him while it's done."),
              objectives=[{"type": "fight", "target": "rq_ziad_shrine", "count": 1,
-                          "label": "Get Ziad up the terraces to the shrine"}],
-             accept=("Clear da steps, an' I come up behind wit' da drum. Hold his hand when I start, mon, he gonna need it."),
+                          "label": "Get Ziad through the Valley of Spears to the stones"}],
+             accept=("Clear da valley, an' I come down behind wit' da drum. Hold his hand when I start, mon, he gonna need it."),
              done=("It's out of him, every root. He screamed like a man being born, an' den he slept, an' when he woke up his "
                    "eyes was brown again. He laughed, mon, he laughed till he cried, an' he said he never felt so light in his "
-                   "life. Take him back down slow. He don't know yet what he can't do no more."),
-             line=("Keep moving, keep moving, that's the rule. If I stop on the way up I'll turn round, so don't let me."),
+                   "life. Take him home slow. He don't know yet what he can't do no more."),
+             line=("Keep moving, keep moving, that's the rule. If I stop on the way down I'll turn round, so don't let me."),
              topics={}),
-        dict(id="rq_ziad_raid", title="Four Spaces", giver="rq_ulazen_witchdoctor", turn_in="rq_rosangela_teixeira",
-             zone="Southern Stranglethorn",
-             desc=("Ziad came down from the shrine a man again, light and laughing, with brown eyes and no power in his hands at "
-                   "all. On the road back there's smoke over Jaguero Spit, where the Brazilian fishing camp is. The Bloodsail have "
-                   "come ashore, and there are people down on the sand. Ziad's already running. Drive off the pirates, and then "
-                   "find Dona Rosangela, who runs the camp."),
+        dict(id="rq_ziad_raid", title="Four Spaces", giver="rq_ulazen_witchdoctor", turn_in="dsth_aid_keeper",
+             zone="Desolace South",
+             desc=("Ziad came back from the stones a man again, light and laughing, with brown eyes and no power in his hands "
+                   "at all. On the road back there's green fire over Badwater Camp, where the Earthborn and the refugees "
+                   "sleep. The satyrs have come up out of the Coven, and there are people down between the tents. Ziad's "
+                   "already running. Drive off the satyrs, and then find Mender Asha'ki, who keeps the camp."),
              objectives=[{"type": "fight", "target": "rq_ziad_raid", "count": 1,
-                          "label": "Drive the Bloodsail out of the camp at Jaguero Spit"}],
+                          "label": "Drive the satyrs out of Badwater Camp"}],
              accept=("Go, go, go after him, mon. He ain't got nothin' in his hands now but his hands."),
              done=("Twelve down, and he went through them all in a minute, fast, like a doctor at a war. He sent four to the "
-                   "fire to be warmed and stitched and he worked on them himself, and they'll live. The fifth was my nephew's "
-                   "friend Caio, a boy, nineteen. He knelt by Caio till it was over, and then a good while after. Now he's walked "
-                   "off up the Cape Road toward the witch doctor, and he didn't say a word to anyone."),
+                   "fire to be warmed and stitched and worked on them himself, and they'll live. The fifth was a boy called "
+                   "Tomas, nineteen, who walked in with the Earthborn and carried water for me every morning. He knelt by "
+                   "Tomas till it was over, and then a good while after. Now he's walked off to the witch doctor's fire, and "
+                   "he didn't say a word to anyone."),
              line=("Four, I can do four, habibi. Don't talk to me, just bring me water and keep them away."),
              topics={}),
-        dict(id="rq_ziad_back", title="Harder the Second Time", giver="rq_rosangela_teixeira",
-             turn_in="rq_ulazen_witchdoctor", zone="Southern Stranglethorn",
-             desc=("Without the fel, Ziad could save four of the wounded at Jaguero Spit, and he chose them fast and correctly, the "
-                   "way he used to. The fifth was a boy called Caio, someone he could have saved a week ago, and he knelt by him "
-                   "till it was over. Then he walked back up the Cape Road to Witch Doctor Ula'zen without a word. He's sitting by "
-                   "her fire now. Go and find out what he's asked her for."),
+        dict(id="rq_ziad_back", title="Harder the Second Time", giver="dsth_aid_keeper",
+             turn_in="rq_ulazen_witchdoctor", zone="Desolace South",
+             desc=("Without the fel, Ziad could save four of the wounded at Badwater, and he chose them fast and correctly, the "
+                   "way he used to. The fifth was a boy called Tomas, someone he could have saved a week ago, and he knelt by "
+                   "him till it was over. Then he walked across the camp to Witch Doctor Ula'zen without a word. He's sitting "
+                   "by her fire now. Go and find out what he's asked her for."),
              objectives=[{"type": "dialogue", "topics": ["the_asking", "the_warning", "the_arithmetic"]}],
-             accept=("Go after him, querido. He saved four of mine, and the fifth wasn't his fault, and he'll never believe that."),
+             accept=("Go after him, please. He saved four of mine, and the fifth wasn't his fault, and he'll never believe "
+                     "that."),
              done=("It's done, an' da green's back in his eyes, darker dan before. He thanked me, very polite, an' he went "
-                   "straight back down da road to see to da four. He didn't argue nothin' wit' me. I miss dat, mon, da arguing. "
-                   "He just work now."),
+                   "straight back across da camp to see to da four. He didn't argue nothin' wit' me. I miss dat, mon, da "
+                   "arguing. He just work now."),
              line=("Don't, habibi, please. I know what you're going to say, and you're right, and I'm doing it anyway."),
              topics={
                  "the_asking": T(
                      "What did Ziad ask you for?",
-                     "He come up da road an' sat down at my fire, an' he say, put it back. Just like dat, no hello. I asked him "
-                     "was he sure, an' he say he already counted. He was sure before he got here. I seen men sure like dat "
-                     "before, an' you can't talk dem out of nothin'."),
+                     "He come across da camp an' sat down at my fire, an' he say, put it back. Just like dat, no hello. I "
+                     "asked him was he sure, an' he say he already counted. He was sure before he got here. I seen men sure "
+                     "like dat before, an' you can't talk dem out of nothin'."),
                  "the_warning": T(
                      "Did you give it back?",
                      "I give it back. It's his, an' it was waiting for him, close by, da way dat kind always wait. I told him it gonna "
