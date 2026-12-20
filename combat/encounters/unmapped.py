@@ -210,9 +210,23 @@ class UnmappedRule(Encounter):
         self._alive_a = {a for a in self.engine.allies if a.is_alive()}
 
     # ------------------------------------------------------------------ the fight starts
+    #: whose turn it is, for whose loadout counts (a co-op group mate's characters carry their own; see _lo_of)
+    _who = None
+
+    def _lo_of(self, c):
+        """The loadout that covers this character: a co-op group mate's characters fight under their own player's
+        loadout (Kyle, 19 Dec 2026: each player's own blessings, coop/unmapped.py); everyone else under this run's."""
+        owner = getattr(c, "_coop_owner", None) if c is not None else None
+        if owner:
+            return (getattr(self.engine.party, "_coop_loadouts", None) or {}).get(owner, {})
+        return self.lo
+
+    def _any_lo(self):
+        return bool(self.lo) or any((getattr(self.engine.party, "_coop_loadouts", None) or {}).values())
+
     def L(self, bid):
-        """A loadout blessing's value (its number at its rank), or 0."""
-        r = self.lo.get(bid)
+        """A loadout blessing's value (its number at its rank), or 0: the loadout of whoever's turn it is."""
+        r = self._lo_of(self._who).get(bid)
         if not r:
             return 0.0
         from world.unmapped import loadout as LO
@@ -398,19 +412,20 @@ class UnmappedRule(Encounter):
     def _start_loadout(self, allies):
         """The loadout blessings that are stats go on every party member; the start-of-fight ones happen now."""
         from world.unmapped import loadout as LO
-        if not self.lo:
+        if not self._any_lo():
             return
-        mods = {}
-        for bid, rank in self.lo.items():
-            for key, scale in LO.STATS.get(bid, []):
-                mods[key] = mods.get(key, 0) + LO.value(bid, rank) * scale
         recruits = [a for a in allies if getattr(a, "recruit_id", None)]
-        sts = self.L("shoulder_to_shoulder") * len(recruits)
-        if sts:
-            mods["damage_dealt_pct"] = mods.get("damage_dealt_pct", 0) + sts
-            mods["healing_power_pct"] = mods.get("healing_power_pct", 0) + sts
         for a in allies:
-            own = dict(mods)
+            self._who = a                   # each character under their own player's loadout
+            lo = self._lo_of(a)
+            own = {}
+            for bid, rank in lo.items():
+                for key, scale in LO.STATS.get(bid, []):
+                    own[key] = own.get(key, 0) + LO.value(bid, rank) * scale
+            sts = self.L("shoulder_to_shoulder") * len(recruits)
+            if sts:
+                own["damage_dealt_pct"] = own.get("damage_dealt_pct", 0) + sts
+                own["healing_power_pct"] = own.get("healing_power_pct", 0) + sts
             if getattr(a, "recruit_id", None) and self.L("steady_company"):
                 own["damage_taken_pct"] = own.get("damage_taken_pct", 0) - self.L("steady_company") / 100
             if own:
@@ -428,6 +443,7 @@ class UnmappedRule(Encounter):
                                  key=lambda ab: -ab.turns_remaining)
                 for ab in running[:n]:
                     ab.turns_remaining -= 1
+        self._who = None
 
     @staticmethod
     def _priciest(ally):
@@ -513,8 +529,12 @@ class UnmappedRule(Encounter):
         # UNSTABLE MAGIC: every 3rd spell from either side
         if self.has("unstable_magic") and is_spell(ability):
             self._spell_cast(actor)
-        if self.lo:
-            self._loadout_on_ability(actor, ability, targets, dealt_to)
+        if self._any_lo():
+            self._who = actor
+            try:
+                self._loadout_on_ability(actor, ability, targets, dealt_to)
+            finally:
+                self._who = None
         # CURSE OF SLOW HANDS: every cooldown lasts 2 turns longer
         if self.cursed("slow_hands") and (getattr(ability, "turns_remaining", 0) or 0) > 0:
             ability.turns_remaining += SLOW_HANDS
@@ -602,8 +622,12 @@ class UnmappedRule(Encounter):
                     self.say(f"Desperate Measures: {e.name} deals more damage and acts faster.")
         if self.has("predators_instinct"):
             self._hunt()
-        if self.lo:
-            self._loadout_after_turn(actor)
+        if self._any_lo():
+            self._who = actor if self.engine.is_ally(actor) else None
+            try:
+                self._loadout_after_turn(actor)
+            finally:
+                self._who = None
         if actor is self.lead() or (self.lead() is None):
             self._new_round()
         self._snap()

@@ -192,6 +192,45 @@ class LootMenu:
             b.draw(renderer, screen)
 
 
+class UnmappedAsk:
+    """"Kyle is going into the Unmapped at depth 15." with Go with them and Not now (coop/unmapped.py)."""
+
+    def __init__(self):
+        self.yes = K.KitButton((0, 0, 150, 38), "Go with them", gold=True)
+        self.no = K.KitButton((0, 0, 120, 38), "Not now")
+
+    def place(self, viewport_rect, below=0):
+        box = pygame.Rect(viewport_rect.centerx - 240, viewport_rect.y + 70 + below, 480, 100)
+        self.yes.rect.topleft = (box.centerx - 158, box.bottom - 50)
+        self.no.rect.topleft = (box.centerx + 8, box.bottom - 50)
+        return box
+
+    def handle_event(self, event, viewport_rect, below=0):
+        from coop.unmapped import get_group_runs
+        gr = get_group_runs()
+        if gr.asked is None:
+            return None
+        self.place(viewport_rect, below)
+        if self.yes.clicked(event):
+            return gr.answer(True) or True
+        if self.no.clicked(event):
+            return gr.answer(False) or True
+        return None
+
+    def render(self, screen, renderer, viewport_rect, below=0):
+        from coop.unmapped import get_group_runs
+        gr = get_group_runs()
+        if gr.asked is None:
+            return
+        box = self.place(viewport_rect, below)
+        K.toast_box(renderer, screen, box)
+        K.frame(screen, box)
+        renderer.draw_text_shadow(screen, f"{gr.asked[1]} is going into the Unmapped at depth {gr.asked[2]}.",
+                                  (box.centerx, box.y + 26), K.title_font(renderer, 19), color=K.GOLD_TEXT, center=True)
+        self.yes.draw(renderer, screen)
+        self.no.draw(renderer, screen)
+
+
 class GroupAsk:
     """"Kyle invites you to a group." with Join and Decline."""
 
