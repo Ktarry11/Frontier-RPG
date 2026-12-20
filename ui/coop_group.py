@@ -268,3 +268,64 @@ class GroupAsk:
                                   K.title_font(renderer, 19), color=K.GOLD_TEXT, center=True)
         self.yes.draw(renderer, screen)
         self.no.draw(renderer, screen)
+
+
+class CraftAsk:
+    """"Kyle asks you to make Spiced Stew." with Make it, Send back and Later (coop/crafting.py). Later puts that
+    request away until the next one comes in; it's still waiting, and the next request shows it again."""
+
+    W = 560
+
+    def __init__(self):
+        self.make = K.KitButton((0, 0, 140, 38), "Make it", gold=True)
+        self.back = K.KitButton((0, 0, 140, 38), "Send back")
+        self.later = K.KitButton((0, 0, 110, 38), "Later")
+        self.hidden = set()
+
+    def showing(self):
+        from coop.crafting import get_crafts
+        waiting = [r for r in get_crafts().waiting() if r["id"] not in self.hidden]
+        return waiting[0] if waiting else None
+
+    def place(self, viewport_rect, below=0):
+        box = pygame.Rect(viewport_rect.centerx - self.W // 2, viewport_rect.y + 70 + below, self.W, 124)
+        self.make.rect.topleft = (box.centerx - 206, box.bottom - 50)
+        self.back.rect.topleft = (box.centerx - 56, box.bottom - 50)
+        self.later.rect.topleft = (box.centerx + 94, box.bottom - 50)
+        return box
+
+    def handle_event(self, event, viewport_rect, below=0, crafter=None, at_station=True):
+        req = self.showing()
+        if req is None:
+            return None
+        self.place(viewport_rect, below)
+        from coop.crafting import get_crafts
+        if self.make.clicked(event):
+            return get_crafts().make(req["id"], crafter, at_station=at_station) or True
+        if self.back.clicked(event):
+            return get_crafts().send_back(req["id"]) or True
+        if self.later.clicked(event):
+            self.hidden.add(req["id"])
+            return f"{req['from']}'s request waits. You'll see it with the next one."
+        return None
+
+    def render(self, screen, renderer, viewport_rect, below=0):
+        req = self.showing()
+        if req is None:
+            return
+        box = self.place(viewport_rect, below)
+        K.toast_box(renderer, screen, box)
+        K.frame(screen, box)
+        from ui import theme
+        font = K.title_font(renderer, 19)
+        name = req["name"]
+        title = f"{req['from']} asks you to make {name}."
+        while font.size(title)[0] > box.width - 40 and len(name) > 8:     # a very long recipe name is shortened
+            name = name[:-2].rstrip()
+            title = f"{req['from']} asks you to make {name}..."
+        renderer.draw_text_shadow(screen, title, (box.centerx, box.y + 22), font, color=K.GOLD_TEXT, center=True)
+        renderer.draw_text(screen, "They sent the materials. What you make goes back to them by mail.",
+                           (box.centerx, box.y + 44), size="small", color=theme.TEXT_DIM, center=True)
+        self.make.draw(renderer, screen)
+        self.back.draw(renderer, screen)
+        self.later.draw(renderer, screen)
