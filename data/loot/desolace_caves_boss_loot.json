@@ -1,0 +1,578 @@
+{
+  "_notes": "Boss loot for Desolace's three caves (32-40). ONE item per kill from the boss's four; item_level = boss level + 2. Hand-authored in tools/build_desolace_caves_content.py.",
+  "Gnashmaw": [
+    {
+      "name": "Gnashmaw's Gnawed Collar",
+      "slot": "neck",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "desc_gnashmaws_gnawed_collar"
+    },
+    {
+      "name": "Pen-Keeper's Hide Vest",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "stamina": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 114,
+      "stat_template": "spi_healer",
+      "item_id": "desc_pen_keepers_hide_vest"
+    },
+    {
+      "name": "Hyena-Tooth Bracers",
+      "slot": "wrist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190,
+      "stat_template": "str_physical",
+      "item_id": "desc_hyena_tooth_bracers"
+    },
+    {
+      "name": "Den-Reek Mantle",
+      "slot": "shoulder",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "int_caster",
+      "item_id": "desc_den_reek_mantle"
+    }
+  ],
+  "Windcaller Teshra": [
+    {
+      "name": "Teshra's Storm-Carved Staff",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 23,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "weapon_damage_min": 35,
+      "weapon_damage_max": 48,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "desc_teshras_storm_carved_staff"
+    },
+    {
+      "name": "Spring-Silt Leggings",
+      "slot": "legs",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "spi_healer",
+      "item_id": "desc_spring_silt_leggings"
+    },
+    {
+      "name": "Windcaller's Feathered Hauberk",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 183,
+      "stat_template": "agi_physical",
+      "item_id": "desc_windcallers_feathered_hauberk"
+    },
+    {
+      "name": "Rain-Dance Girdle",
+      "slot": "waist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 190,
+      "stat_template": "str_int_hybrid",
+      "item_id": "desc_rain_dance_girdle"
+    }
+  ],
+  "Khan Ozhar": [
+    {
+      "name": "Ozhar's War Lance",
+      "slot": "main_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "defense_rating": 16
+      },
+      "weapon_damage_min": 89,
+      "weapon_damage_max": 121,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "desc_ozhars_war_lance"
+    },
+    {
+      "name": "Hoofrock Khan's Helm",
+      "slot": "head",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 99,
+      "stat_template": "agi_physical",
+      "item_id": "desc_hoofrock_khans_helm"
+    },
+    {
+      "name": "War-Fire Ember Wand",
+      "slot": "ranged",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 56,
+      "weapon_damage_max": 76,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "desc_war_fire_ember_wand"
+    },
+    {
+      "name": "Chieftain's Bead-Strung Boots",
+      "slot": "feet",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 130,
+      "stat_template": "spi_healer",
+      "item_id": "desc_chieftains_bead_strung_boots"
+    }
+  ],
+  "Old Greyshell": [
+    {
+      "name": "Greyshell's Shell Buckler",
+      "slot": "off_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 17
+      },
+      "armor_value": 387,
+      "block_value": 45,
+      "stat_template": "str_physical",
+      "item_id": "desc_greyshells_shell_buckler"
+    },
+    {
+      "name": "Salt-Scoured Greaves",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 199,
+      "stat_template": "agi_physical",
+      "item_id": "desc_salt_scoured_greaves"
+    },
+    {
+      "name": "Brine-Dried Gloves",
+      "slot": "hands",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "spi_healer",
+      "item_id": "desc_brine_dried_gloves"
+    },
+    {
+      "name": "Sink Pearl Ring",
+      "slot": "ring",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "desc_sink_pearl_ring"
+    }
+  ],
+  "The Brine Mourner": [
+    {
+      "name": "Mourner's Veil of Salt",
+      "slot": "head",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "stamina": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "spi_healer",
+      "item_id": "desc_mourners_veil_of_salt"
+    },
+    {
+      "name": "Salt-Tear Pendant",
+      "slot": "neck",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "desc_salt_tear_pendant"
+    },
+    {
+      "name": "Mourner's Grief-Hammer",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "desc_mourners_grief_hammer"
+    },
+    {
+      "name": "Brine-Lake Bracers",
+      "slot": "wrist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 88,
+      "stat_template": "agi_physical",
+      "item_id": "desc_brine_lake_bracers"
+    }
+  ],
+  "Sister Zyrelle": [
+    {
+      "name": "Zyrelle's Mask of Smiles",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "int_caster",
+      "item_id": "desc_zyrelles_mask_of_smiles"
+    },
+    {
+      "name": "Fel-Pool Wading Boots",
+      "slot": "feet",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 11,
+        "agility": 11
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 93,
+      "stat_template": "agi_physical",
+      "item_id": "desc_fel_pool_wading_boots"
+    },
+    {
+      "name": "Left Eye Pauldrons",
+      "slot": "shoulder",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 273,
+      "stat_template": "str_physical",
+      "item_id": "desc_left_eye_pauldrons"
+    },
+    {
+      "name": "Sister's Pale Ring",
+      "slot": "ring",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "stat_template": "spi_healer",
+      "item_id": "desc_sisters_pale_ring"
+    }
+  ],
+  "Sister Qethra": [
+    {
+      "name": "Qethra's Mask of Tears",
+      "slot": "head",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 182,
+      "stat_template": "spi_healer",
+      "item_id": "desc_qethras_mask_of_tears"
+    },
+    {
+      "name": "Weeping Fel Dagger",
+      "slot": "main_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 74,
+      "weapon_damage_max": 100,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "desc_weeping_fel_dagger"
+    },
+    {
+      "name": "Right Eye Shroud",
+      "slot": "back",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 15,
+        "crit_chance_spell": 4
+      },
+      "stat_template": "int_caster",
+      "item_id": "desc_right_eye_shroud"
+    },
+    {
+      "name": "Racked Mask Gauntlets",
+      "slot": "hands",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "strength": 8
+      },
+      "secondary_stats": {
+        "hit_rating": 6,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 223,
+      "stat_template": "str_physical",
+      "item_id": "desc_racked_mask_gauntlets"
+    }
+  ],
+  "Masklord Xal'thoren": [
+    {
+      "name": "Xal'thoren's Hundred-Face Glaive",
+      "slot": "main_hand",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "defense_rating": 19
+      },
+      "weapon_damage_min": 102,
+      "weapon_damage_max": 138,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "desc_xalthorens_hundred_face_glaive"
+    },
+    {
+      "name": "Masklord's Mantle",
+      "slot": "shoulder",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 58,
+      "stat_template": "int_caster",
+      "item_id": "desc_masklords_mantle"
+    },
+    {
+      "name": "Mask-Hall Leggings",
+      "slot": "legs",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 137,
+      "stat_template": "spi_healer",
+      "item_id": "desc_mask_hall_leggings"
+    },
+    {
+      "name": "Coven-Forged Hauberk",
+      "slot": "chest",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "primary_stats": {
+        "agility": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 220,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "desc_coven_forged_hauberk"
+    }
+  ]
+}

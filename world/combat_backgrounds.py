@@ -364,6 +364,9 @@ ZONE_BACKGROUND = {
     "The Shadowprey Road": "ds_shadowprey",       # the road down to the coast
     "The Desert Gold": "ds_superbloom",           # the superbloom
     "The Saltglass": "salt_flat",                 # the salt pan (the Shimmering Flats' pack)
+    "Hoofrock Hollow": "mossy_dungeon",           # the Kolkar's den under their camp: a plain dug cave
+    "The Salt Sink": "crystal",                   # the salt cavern under the Saltglass, crusted white
+    "The Hollow of Masks": "ds_sunken_coven",     # the satyrs' hollow under the Coven's rim
     "Badlands North": "bd_slot_canyons",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Badlands South": "bd_slot_canyons",                 # hoodoos, the Scar and the keepers' field
     "Dustbelch Grotto": "mossy_dungeon",          # the ogres' warren under the mounds: a plain dug cave
