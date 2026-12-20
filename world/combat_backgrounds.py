@@ -48,7 +48,12 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "ul_hall_of_records", "wl_bayou", "wl_menethil",
                 # the Burning Steppes (SB1, Kyle's art 9 Dec 2026)
                 "bs_east_steppes", "bs_burn_line", "bs_scorch", "bs_flame_crest", "bs_nine_banners",
-                "bs_altar_of_storms", "bs_blackrock_stronghold", "bs_egg_cave")
+                "bs_altar_of_storms", "bs_blackrock_stronghold", "bs_egg_cave",
+                # Desolace and the places that borrowed a pack (claude/backgrounds_round_dec20.md, BG1 and BG2, 20 Dec 2026)
+                "ds_burning_road", "ds_thunder_axe", "ds_kodo_graveyard", "ds_superbloom", "ds_shadowprey",
+                "ds_sunken_coven", "ds_maraudon", "ds_earth_song_falls",
+                "fe_giant_forest", "fe_fog_groves", "bd_slot_canyons", "wl_marsh", "az_autumn_forest",
+                "aw_aspen_wilderness", "fw_demon_wastes", "tn_gadgetzan_ruins")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -218,7 +223,7 @@ ZONE_BACKGROUND = {
     "Eastern Hillsbrad": "mossy_forest",          # "the first HEALTHY country"
     "Western Hillsbrad": "mossy_forest",          # worked green fields, farm country
     "Southshore": "coast",                        # the Alliance harbour town, its own map
-    "West Azshara": "fantasy_forest",             # Azshara's autumn forest (until its own background)
+    "West Azshara": "az_autumn_forest",             # Azshara's autumn forest (until its own background)
     "Talrendis Landing": "coast",                 # the salvage camp on the bay
     "Amberleaf Glade": "fantasy_forest",          # Dawnhaven (docs/dawnhaven_brief.md): autumn woods to the shore
     "Duskfall Woods": "fantasy_forest",
@@ -309,10 +314,10 @@ ZONE_BACKGROUND = {
     "The Ascendant Spire: The Command Spire": "sky",   # the top of the keep, open to the sky
     "Aurelion": "sky",                            # the golden sky over the capital
     "The Great Settlement": "jungle",             # the troll city in the tree's heart
-    "The High Wilderness": "mossy_forest",        # Feralas's giant forest (until its own background)
-    "The Forgotten Coast": "mossy_forest",
-    "The Twin Colossals": "mossy_forest",
-    "Camp Mojache": "mossy_forest",               # the tauren camp in the forest clearing
+    "The High Wilderness": "fe_giant_forest",        # Feralas's giant forest (BG2, 20 Dec 2026)
+    "The Forgotten Coast": "fe_fog_groves",
+    "The Twin Colossals": "fe_giant_forest",
+    "Camp Mojache": "fe_giant_forest",               # the tauren camp in the forest clearing
     "Eclipsed Taurajo": "st_mulgore_rim",         # the town wall's defence; stand-in until Mulgore has its own
     "The Quillboar Ground": "st_mulgore_rim",     # stand-in until Mulgore has its own
     "Narache": "st_mulgore_rim",
@@ -324,7 +329,7 @@ ZONE_BACKGROUND = {
     "Feathermoon Stronghold": "coast",            # the Sentinels' island
     "The Zukk'ash Hive": "hive",                  # the silithid dig
     "Timbermaw Hold": "mountain",                 # the Timbermaw's caldera
-    "Central Azshara": "fantasy_forest",          # Azshara's autumn forest and the Bay of Storms
+    "Central Azshara": "az_autumn_forest",          # Azshara's autumn forest and the Bay of Storms
     "East Azshara": "coast",                      # the drowned coast and the Drowned Court
     "Haldarr Den": "dark_dungeon",                # the satyrs' root warren
     "Hetaera's Grotto": "dark_dungeon",           # the naga's sea cave
@@ -335,13 +340,18 @@ ZONE_BACKGROUND = {
     # --- Winterspring (docs/winterspring_background_prompts.md, sheets WS1 and WS2, Kyle's art 4 Dec 2026) --------
     "Everlook": "ev_streets",                     # the boomtown street, the zeppelin tower and the aurora
     "Menethil Harbor": "wl_menethil",             # the half-drowned harbour (EK1)
-    "Wetlands North": "mossy_forest",             # the old marsh: wet grass, willows, grey light
+    "Wetlands North": "wl_marsh",             # the old marsh: wet grass, willows, grey light
     "Wetlands South": "wl_bayou",                 # the bayou: cypress, moss and black water (EK1)
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol
-    "Kargath": "mountain",                        # the Horde's canyon town
-    "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
-    "Badlands South": "mountain",                 # hoodoos, the Scar and the keepers' field
+    "Kargath": "bd_slot_canyons",                        # the Horde's canyon town
+    # --- Desolace (claude/desolace_brief.md; Kyle's BG1, 20 Dec 2026)
+    "Desolace North": "ds_burning_road",          # the grey waste and the road under the fortress
+    "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
+    "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
+    "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (the dungeon, when it's built)
+    "Badlands North": "bd_slot_canyons",                 # red mesas, slot canyons and sheer rims, the Needles' set
+    "Badlands South": "bd_slot_canyons",                 # hoodoos, the Scar and the keepers' field
     "Dustbelch Grotto": "mossy_dungeon",          # the ogres' warren under the mounds: a plain dug cave
     "The Bone Hollow": "fire_dungeon",            # the black dragonflight cult's hollow, fire in the heart
     "Uldaman": "ul_excavation",                   # the dwarven dig under the Badlands (EK1)
@@ -454,7 +464,7 @@ ZONE_BACKGROUND = {
     "Eastern Kingdoms - Stranglethorn": "jungle",  # region label over the tropical zones
 
     # --- desert and salt ---------------------------------------------------
-    "Northern Tanaris": "desert",
+    "Northern Tanaris": "tn_gadgetzan_ruins",
     # THESE THREE NO LONGER BORROW. Kyle, 7 Nov: "We now have like 60+
     # backgrounds. No reason to reuse the same background over and over."
     # Each of these is a named, written place that was drawing generic art
@@ -472,7 +482,7 @@ ZONE_BACKGROUND = {
     # --- rock, canyon, highland. The mountain pack has 30 images and until
     #     now served nothing at all.
     "Southern Thousand Needles": "mountain",      # mesas and sheer rims
-    "The Aspen Wilderness": "mountain",           # real elevation, headwalls, glacial benches
+    "The Aspen Wilderness": "aw_aspen_wilderness",           # real elevation, headwalls, glacial benches
     "Rocky Pass": "frozen_ruins",                 # "an alpine dungeon above the treeline... outside"
     "Serena's Hollow": "mountain",                # "THE CLIFF GORGE"
     "Thunder Ridge": "mountain",                  # canyon rooms in red-rock Durotar
@@ -545,9 +555,9 @@ ZONE_BACKGROUND.update({
     # FELWOOD (claude/felwood_brief.md). The South is reclaimed Ashenvale and keeps the woodland pack,
     # but the North is the demon wastes and fought in that same glowing-motes forest until 15 Nov 2026.
     # The Fel Line is where the North bleeds into the South: the dead country starts there.
-    "North Felwood": "blighted",
+    "North Felwood": "fw_demon_wastes",
     "Timbermaw Tunnel": "mossy_forest",        # the furbolgs' tunnel through the mountain
-    "The Fel Line": "blighted",
+    "The Fel Line": "fw_demon_wastes",
     "Deep Elem Mine": "dark_dungeon",     # Silverpine South
     "Agamand Family Crypt": "dark_dungeon",   # Western Tirisfal
     "The Crypt of Dun Garok": "dark_dungeon", # Dun Garok
@@ -679,7 +689,7 @@ ZONE_BACKGROUND.update({
     # --- salt, and a desert port ----------------------------------------------------------------
     "Saltwheel": "salt_flat",                    # a town ON the salt pan; it had a green forest
     "Steamwheedle Port": "desert",
-    "Fourth Peg": "desert",                      # the survey town on the Abyssal Sands               # the Tanaris town that won; it had a green forest
+    "Fourth Peg": "tn_gadgetzan_ruins",                      # the survey town on the Abyssal Sands               # the Tanaris town that won; it had a green forest
 })
 
 

@@ -493,6 +493,16 @@ _set("caelora_cs12", 6, 6, "tools/building_sheets/caelora_cs12_tiles.png", "asse
 _set("caelora_cs17", 6, 6, "tools/building_sheets/caelora_cs17_tiles.png", "assets/tiles/caelora/ground",
      " ".join(caelora_slice_names("CS17")), rows_y=[0, 208, 417, 626, 835, 1043, 1254])
 
+#: Desolace (claude/desolace_art_prompts.md DS1, Kyle 20 Dec 2026): the grey waste, the graft, the superbloom, the mirror flats
+_set("desolace_ds1", 6, 6, "tools/building_sheets/desolace_ds1_tiles.png", "assets/tiles/desolace/ground",
+     "ds_ash_dirt ds_ash_cracked ds_dead_grass ds_grey_pebbles ds_ash_warm ds_ash_pale "
+     "ds_bone_dust ds_hoof_trampled ds_hoof_trail ds_yellow_grass ds_sagebrush ds_spring_mud "
+     "ds_desert_pavement ds_badland_gold ds_badland_red ds_fan_gravel ds_joshua_flats ds_borax_crust "
+     "ds_bloom_gold ds_bloom_mixed ds_bloom_edge ds_bloom_grey ds_bloom_primrose ds_bloom_seed "
+     "ds_mirror_flat ds_mirror_pools ds_salt_mud ds_spring_water ds_spring_reeds ds_seam_sand "
+     "ds_fel_salt ds_fel_basin ds_badland_cliff ds_grey_cliff ds_salt_cliff ds_ridge_stone",
+     rows_y=[0, 209, 418, 627, 836, 1045, 1254])
+
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     keys = [a for a in sys.argv[1:] if a in SETS] or list(SETS)

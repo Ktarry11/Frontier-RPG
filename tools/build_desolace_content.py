@@ -1,0 +1,355 @@
+#!/usr/bin/env python3
+"""Desolace's creatures: the open world, its rares and rare loot, encounter tables, zone levels and gathering. The caves
+and dungeons come with their own builders. Idempotent.
+
+    PYTHONPATH=. python3 tools/build_desolace_content.py
+
+claude/desolace_brief.md. Kyle, 20 Dec 2026: Desolace is 30-40 over three maps (North 30-33, Middle 33-37, South
+37-40), Death Valley is the graft, and the story is the centaur clans' war, the demons at Mannoroc Coven, something
+waking in the Kodo Graveyard and the Burning Blade in Thunder Axe Fortress. Each map has one identity (the brief's
+"Making it not boring"). This file has the North now; the Middle and the South go in as their maps do.
+
+DESOLACE NORTH, THE BURNING ROAD (30-33): the Kolkar raiding the road and holding the last spring in the north-west, the
+Burning Blade's camps under Thunder Axe Ridge and the demons they've bound, ley hunters nosing through the Highborne
+ruins at Ethel Rethor, the graft's first badland in the Golden Breaks, and kodo strays that never reached the Graveyard.
+
+SPRITES: the game's own (Kyle, 20 Dec 2026: "use existing for what we can"): the Kolkar, the Burning Blade grunts and
+warlocks, the Felwood imps and voidwalkers, the Azshara ley beast and ghosts, scorpions, vultures, hyenas, basilisks.
+Kyle's DS3 centaur are the Middle's clans.
+
+THE NUMBERS follow the Badlands (tools/build_badlands_content.py): trash basic 4L - 10, a rare's basic 9L - 30, rares at
+multiplier 1.8. LOOT: one item a kill from four, item level = the rare's level + 3, spread over the armour types and
+the stat templates.
+"""
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from tools.build_return_voyage_content import (  # noqa: E402
+    CREATURES, KITS, ENCOUNTERS, kit_slug, merge_json, _detect_format, dmg, dot, debuff, buff, loot_audit)
+from tools.build_tempest_openworld import enrage, stun, shield  # noqa: E402
+
+RARE_LOOT = ROOT / "data/loot/desolace_rare_loot.json"
+LEVELS = ROOT / "data/zones/zone_levels.json"
+NORTH = "Desolace North"
+ZONE_LEVELS = {NORTH: [30, 33]}
+
+
+def T(level):
+    return 4 * level - 10
+
+
+def B(level):
+    return 9 * level - 30
+
+
+#: name -> (template, lo, hi, multiplier or None, sprite, kit shape, school, [ability names], where)
+ROSTER = {
+    # ================================================================ Desolace North (30-33)
+    "Waste Scorpid":          ("beast_large", 30, 31, None, "scorpion", "beast", "nature",
+                               ["Pincer", "Tail Sting", "Grey Venom"], NORTH),
+    "Desolace Vulture":       ("beast_fast", 30, 31, None, "vulture_1", "beast", "physical",
+                               ["Peck", "Diving Rake", "Carrion Rot"], NORTH),
+    "Ashen Hyena":            ("beast_fast", 30, 31, None, "hyena_1", "beast", "physical",
+                               ["Bite", "Cackling Lunge", "Torn Flank"], NORTH),
+    "Kolkar Waylayer":        ("humanoid_warrior", 30, 31, None, "centaur_1", "warrior", "physical",
+                               ["Spear Thrust", "Trampling Charge", "Hide Shield"], NORTH),
+    "Kolkar Road Raider":     ("humanoid_ranged", 31, 32, None, "centaur_3", "warrior", "physical",
+                               ["Arrow", "Ride-By Shot", "Light Hooves"], NORTH),
+    "Bonepicker Vulture":     ("beast_fast", 31, 32, None, "vulture_2", "beast", "physical",
+                               ["Peck", "Gouge", "Carrion Rot"], NORTH),
+    "Stray Kodo":             ("beast_large", 31, 32, None, "kodo_2", "bruiser", "physical",
+                               ["Horn Gore", "Stamping Charge", "Knocked Flat"], NORTH),
+    "Grey Hyena":             ("beast_fast", 31, 32, None, "hyena_2", "beast", "physical",
+                               ["Bite", "Flanking Lunge", "Hamstring"], NORTH),
+    "Kolkar Hoofbreaker":     ("humanoid_warrior", 32, 33, None, "centaur_2", "warrior", "physical",
+                               ["Club", "Rearing Kick", "War Paint"], NORTH),
+    "Kolkar Windcaller":      ("humanoid_caster", 32, 33, None, "centaur_3", "caster", "nature",
+                               ["Lightning Bolt", "Dust Storm", "Stinging Grit"], NORTH),
+    "Kolkar Spring-Warden":   ("humanoid_warrior", 32, 33, None, "centaur_1", "warrior", "physical",
+                               ["Spear", "Drive Them Off", "Last Water"], NORTH),
+    "Burning Blade Reaver":   ("humanoid_warrior", 31, 32, None, "br_grunt", "warrior", "physical",
+                               ["Axe Chop", "Fel-Edged Swing", "Blade's Oath"], NORTH),
+    "Burning Blade Summoner": ("humanoid_caster", 31, 33, None, "br_warlock", "caster", "shadow",
+                               ["Shadow Bolt", "Fel Burst", "Corruption"], NORTH),
+    "Blade-Bound Imp":              ("demon_caster", 31, 32, None, "imp_1", "caster", "fire",
+                               ["Firebolt", "Spark Shower", "Searing"], NORTH),
+    "Blade-Bound Voidwalker":       ("demon_caster", 32, 33, None, "voidwalker_1", "bruiser", "shadow",
+                               ["Void Fist", "Sacrificed Shadow", "Suffering"], NORTH),
+    "Burning Blade Felsworn": ("humanoid_warrior", 32, 33, None, "br_grunt", "warrior", "fire",
+                               ["Flaming Axe", "Fel Cleave", "Burning Oath"], NORTH),
+    "Burning Blade Augur":    ("humanoid_caster", 32, 33, None, "cultist_robed_2", "caster", "shadow",
+                               ["Hex Bolt", "Read the Bones", "Withering Curse"], NORTH),
+    "Blade-Bound Felhound":   ("demon_hound", 32, 33, None, "felhound_1", "beast", "shadow",
+                               ["Bite", "Mana Bite", "Fel Gnaw"], NORTH),
+    "Ley Hunter":             ("demon_hound", 31, 33, None, "az_ley_beast", "beast", "arcane",
+                               ["Claw", "Mana Snap", "Arcane Gnaw"], NORTH),
+    "Highborne Echo":         ("undead_caster", 32, 33, None, "az_ghost_arcanist", "caster", "arcane",
+                               ["Arcane Bolt", "Old Words", "Ten Thousand Years"], NORTH),
+    "Grey Shore Strider":     ("beast_large", 31, 32, None, "crab_giant_1", "bruiser", "physical",
+                               ["Pincer", "Shell Slam", "Pinned"], NORTH),
+    "Breaks Rattler":         ("beast_fast", 32, 33, None, "serpent_1", "beast", "nature",
+                               ["Fang", "Coiled Strike", "Rattler Venom"], NORTH),
+    "Breaks Basilisk":        ("beast_large", 32, 33, None, "basilisk", "bruiser", "nature",
+                               ["Bite", "Badland Gaze", "Stiffening Stare"], NORTH),
+    "Breaks Dust Devil":      ("elemental_bruiser", 32, 33, None, "sc_heap_dust_devil", "bruiser", "nature",
+                               ["Sand Lash", "Whirling Grit", "Sand in the Eyes"], NORTH),
+    # ---- Desolace North's rares
+    "Khan Dez'hepah":         ("humanoid_warrior", 33, 33, 1.8, "centaur_2", "rare", "physical",
+                               ["Dez'hepah's Blade", "Kolkar War Cry", "Ridden Down", "The Last Spring"], NORTH),
+    "Ma'kesh the Unbound":    ("demon_caster", 33, 33, 1.8, "fw_felguard", "rare", "fire",
+                               ["Ma'kesh's Glaive", "Broken Chains", "Thrown Across the Camp", "Free and Furious"],
+                               NORTH),
+    "The Thrice-Drowned":     ("undead_caster", 32, 32, 1.8, "az_ghost_noble", "rare", "arcane",
+                               ["Drowned Grasp", "Tide of Old Magic", "Held Under", "Three Times Over"], NORTH),
+    "Sandbiter":              ("beast_large", 33, 33, 1.8, "scorpion", "rare", "nature",
+                               ["Sandbiter's Pincers", "Buried Strike", "Dragged Under the Sand", "Cracked Shell"],
+                               NORTH),
+}
+RARES = {n for n, r in ROSTER.items() if r[3]}
+
+NORTH_OPEN = {"Waste Scorpid": 3, "Desolace Vulture": 3, "Ashen Hyena": 3}
+
+#: map subzone -> its table (None = safe)
+TABLES = {
+    NORTH: {
+        "open_zone": NORTH_OPEN,
+        "subzones": {
+            "The Grey Waste": NORTH_OPEN,
+            "The Stonetalon Road": {"Waste Scorpid": 4, "Desolace Vulture": 3, "Kolkar Waylayer": 3},
+            "Ghost Walker Post": None,
+            "The Burning Road": {"Kolkar Waylayer": 4, "Kolkar Road Raider": 4, "Bonepicker Vulture": 3,
+                                 "Grey Hyena": 3},
+            "The Stray Bones": {"Stray Kodo": 4, "Bonepicker Vulture": 4, "Grey Hyena": 3},
+            "Kolkar Village": {"Kolkar Hoofbreaker": 4, "Kolkar Windcaller": 4, "Kolkar Spring-Warden": 3,
+                               "Khan Dez'hepah": 0},
+            "The Ashen Approach": {"Burning Blade Reaver": 4, "Burning Blade Summoner": 4, "Blade-Bound Imp": 3,
+                                   "Blade-Bound Voidwalker": 3, "Ma'kesh the Unbound": 0},
+            "Thunder Axe Ridge": {"Burning Blade Felsworn": 4, "Burning Blade Augur": 4, "Blade-Bound Felhound": 3},
+            "Ethel Rethor": {"Ley Hunter": 4, "Highborne Echo": 3, "Grey Shore Strider": 3, "The Thrice-Drowned": 0},
+            "The Golden Breaks": {"Breaks Rattler": 4, "Breaks Basilisk": 4, "Breaks Dust Devil": 3, "Sandbiter": 0},
+        },
+    },
+}
+#: the band each subzone keeps to
+BANDS = {
+    NORTH: {"The Grey Waste": (30, 31), "The Stonetalon Road": (30, 31), "Ghost Walker Post": (30, 31),
+            "The Burning Road": (30, 32), "The Stray Bones": (31, 32), "Kolkar Village": (32, 33),
+            "The Ashen Approach": (31, 33), "Thunder Axe Ridge": (32, 33), "Ethel Rethor": (31, 33),
+            "The Golden Breaks": (32, 33)},
+}
+
+#: rare -> four (name, slot, suffix, (a|w, type) or None, template)
+RARE_POOLS = {
+    "Khan Dez'hepah": [
+        ("Dez'hepah's Curved Blade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
+        ("Last Spring Warhide", "chest", "of the Bear", ("a", "leather"), "str_physical"),
+        ("Kolkar Windcaller's Beads", "neck", "of the Sorcerer", None, "int_caster"),
+        ("Road Raider's Greaves", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
+    "Ma'kesh the Unbound": [
+        ("Broken Binding Chain", "waist", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Unbound Fel Glaive", "main_hand", "of the Monkey", ("w", "polearm"), "agi_physical"),
+        ("Summoner's Ash-Burned Robe", "chest", "of the Invoker", ("a", "cloth"), "int_caster"),
+        ("Ma'kesh's Iron Collar Ring", "ring", "of the Gorilla", None, "str_int_hybrid")],
+    "The Thrice-Drowned": [
+        ("Thrice-Drowned Circlet", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Ethel Rethor Signet", "ring", "of the Sorcerer", None, "int_caster"),
+        ("Tide-Worn Highborne Mantle", "shoulder", "of the Owl", ("a", "leather"), "spi_healer"),
+        ("Undertow Gauntlets", "hands", "of the Gladiator", ("a", "plate"), "str_physical")],
+    "Sandbiter": [
+        ("Sandbiter's Cracked Carapace", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
+        ("Golden Breaks Hauberk", "chest", "of the Hunt", ("a", "mail"), "agi_physical"),
+        ("Buried-Strike Sabatons", "feet", "of the Physician", ("a", "mail"), "spi_healer"),
+        ("Sand-Packed Bracers", "wrist", "of the Monkey", ("a", "leather"), "agi_physical")],
+}
+
+#: gathering (tools/qa_gathering_legality.py holds the tiers to the band)
+NODES = {
+    "desolace_north": {"slots": 24, "active_percent": 0.42, "table": {
+        "herb_kingsblood": 3, "herb_liferoot": 2, "herb_wild_steelbloom": 3, "herb_goldthorn": 2,
+        "herb_bruiseweed": 2, "ore_iron": 4, "ore_coal": 2, "ore_gold": 2, "ore_verdant_iron": 2,
+        "wood_thornveil_stump": 3, "wood_duskwood_stump": 2}},
+}
+#: the grey coast
+FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 3,
+                                                      "fish_oily_blackmouth": 3}}
+
+
+def kit(name):
+    """Open-world kits by shape (the Badlands pattern)."""
+    template, lo, hi, mult, _s, shape, school, names, _w = ROSTER[name]
+    t = T(hi)
+    s = school
+    dispel = {"nature": "poison", "shadow": "curse"}.get(s, "magic")
+    if shape == "beast":
+        return [dmg(names[0], t, school=s), dmg(names[1], int(t * 0.86), cooldown=3, school=s),
+                dot(names[2], int(t * 0.27), 3, 3, school=s, **({"dispel_type": dispel} if s != "physical" else {}))]
+    if shape == "warrior":
+        return [dmg(names[0], t, school=s), dmg(names[1], int(t * 0.86), cooldown=3, school=s),
+                buff(names[2], 6, 3, {"armor": 120})]
+    if shape == "caster":
+        return [dmg(names[0], t, school=s), dmg(names[1], int(t * 0.84), cooldown=5, school=s, is_aoe=True),
+                dot(names[2], int(t * 0.27), 3, 3, school=s, dispel_type=dispel)]
+    if shape == "bruiser":
+        return [dmg(names[0], t + 6, school=s), dmg(names[1], int(t * 0.84), cooldown=4, school=s, is_aoe=True),
+                debuff(names[2], 5, 2, {"dodge_rating": -16}, school=s)]
+    b = B(hi)
+    last = (shield(names[3], int(b * 1.2), school=s) if s in ("arcane", "frost") else enrage(names[3], int(b * 0.15), s))
+    return [dmg(names[0], b, school=s), dmg(names[1], int(b * 0.8), cooldown=4, school=s, is_aoe=True),
+            stun(names[2], int(b * 0.85), cooldown=5, school=s), dmg(f"{names[0]}, Again", int(b * 1.7), cooldown=5,
+                                                                   school=s), last]
+
+
+def _make_pool(pools, ilvl_of, prefix):
+    from tools.build_durotar_content import make
+    from entities.item_budget import budget_ratio, fit_to_curve
+    out, rows = {}, []
+    for who, items in pools.items():
+        ilvl = ilvl_of(who)
+        built = []
+        for (name, slot, suffix, typ, template) in items:
+            kw = {}
+            if typ and typ[0] == "a":
+                kw["armor_type"] = typ[1]
+            elif typ:
+                kw["weapon_type"] = typ[1]
+            d = make(name, slot, suffix, ilvl, "", **kw)
+            d.pop("flavor_text", None)
+            d["stat_template"] = template
+            d["item_id"] = prefix + kit_slug(name)
+            r = budget_ratio(d)
+            if r is not None and not 0.65 <= r <= 1.45:
+                fit_to_curve(d)
+            built.append(d)
+            rows.append((name, slot, "weapon" if typ and typ[0] == "w" else "armor", typ[1] if typ else None,
+                         template))
+        out[who] = built
+    return out, rows
+
+
+def _other_item_names():
+    import glob
+    import re
+    names = set()
+    for p in glob.glob(str(ROOT / "data/**/*.json"), recursive=True):
+        if p.endswith("desolace_rare_loot.json"):
+            continue
+        try:
+            s = Path(p).read_text(encoding="utf-8")
+        except Exception:
+            continue
+        names.update(re.findall(r'"name": "([^"]+)"', s))
+    return names
+
+
+def check(rare_loot):
+    import os
+    os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+    from tools import handbuilt_desolace_north as DN
+    bad = []
+    for zone, mod in ((NORTH, DN),):
+        declared = {s[0] for s in mod.SUBZONES}
+        if set(TABLES[zone]["subzones"]) != declared:
+            bad.append(f"{zone} subzones disagree with the map: {sorted(set(TABLES[zone]['subzones']) ^ declared)}")
+        if RARES & set(TABLES[zone]["open_zone"]):
+            bad.append(f"{zone}: a rare is in the open-zone table")
+        for sz, table in TABLES[zone]["subzones"].items():
+            if table is None:
+                continue
+            lo, hi = BANDS[zone][sz]
+            for n in table:
+                r = ROSTER[n]
+                if r[1] < lo or r[2] > hi:
+                    bad.append(f"{zone} / {sz}: {n} is {r[1]}-{r[2]}, outside the subzone's {lo}-{hi}")
+                if r[8] != zone:
+                    bad.append(f"{n} is rostered to {r[8]} but tabled in {zone}")
+    named = set()
+    for t in TABLES.values():
+        named |= set(t["open_zone"])
+        for s in t["subzones"].values():
+            named |= set(s or {})
+    if named != set(ROSTER):
+        bad.append(f"tables and roster differ: {sorted(named ^ set(ROSTER))}")
+    if set(RARE_POOLS) != RARES:
+        bad.append(f"rare pools and rares differ: {sorted(set(RARE_POOLS) ^ RARES)}")
+    existing = json.loads(CREATURES.read_text(encoding="utf-8"))["creatures"]
+    for name, r in ROSTER.items():
+        if not (ROOT / "assets/creatures" / f"{r[4]}.png").exists():
+            bad.append(f"{name}'s sprite {r[4]} is not on disk")
+        prev = existing.get(name)
+        if prev and prev.get("ability_kit") != kit_slug(name):
+            bad.append(f"{name} is already a different creature in creatures.json")
+    names = [i["name"] for v in rare_loot.values() for i in v]
+    dup = [n for n, c in Counter(names).items() if c > 1]
+    if dup:
+        bad.append(f"duplicate item names: {dup}")
+    clash = sorted(set(names) & _other_item_names())
+    if clash:
+        bad.append(f"item names already used elsewhere: {clash}")
+    import creature_sprites as CS
+    for name, r in ROSTER.items():
+        if CS.sprite_for(name, r[0]) != r[4]:
+            bad.append(f"creature_sprites.py draws {name} as {CS.sprite_for(name, r[0])}, not {r[4]}")
+    return bad
+
+
+def main():
+    rare_loot, rows = _make_pool(RARE_POOLS, lambda n: ROSTER[n][2] + 3, "des_")
+    bad = check(rare_loot) + loot_audit(rows)
+    if bad:
+        print("FAILED - fix the data, not the check:")
+        for b in bad:
+            print("  -", b)
+        return 1
+    creatures = {}
+    for name, (template, lo, hi, mult, *_rest) in ROSTER.items():
+        e = {"template": template, "level_range": [lo, hi], "is_boss": bool(mult), "ability_kit": kit_slug(name)}
+        if mult:
+            e["boss_multiplier"] = mult
+        creatures[name] = e
+    merge_json(CREATURES, "creatures", creatures, "creatures.json")
+    merge_json(KITS, "kits", {kit_slug(n): kit(n) for n in ROSTER}, "ability_kits.json")
+
+    raw = ENCOUNTERS.read_text(encoding="utf-8")
+    enc = json.loads(raw)
+    indent, newline = _detect_format(enc, raw)
+    for zone, table in TABLES.items():
+        entry = enc["zones"].setdefault(zone, {})
+        entry["name"] = zone
+        entry["open_zone"] = {"name": zone, "creatures": dict(table["open_zone"])}
+        entry["subzones"] = {s: ({"name": s, "safe": True, "creatures": {}} if c is None else
+                                 {"name": s, "creatures": dict(c)}) for s, c in table["subzones"].items()}
+    ENCOUNTERS.write_text(json.dumps(enc, indent=indent, ensure_ascii=False) + ("\n" if newline else ""),
+                          encoding="utf-8")
+    # the banner's levels for the open maps (written here, not by tools/build_zone_levels.py, which isn't run)
+    raw = LEVELS.read_text(encoding="utf-8")
+    lv = json.loads(raw)
+    indent, newline = _detect_format(lv, raw)
+    lv["zones"].update(ZONE_LEVELS)
+    LEVELS.write_text(json.dumps(lv, indent=indent, ensure_ascii=False) + ("\n" if newline else ""), encoding="utf-8")
+
+    np_path = ROOT / "data/gathering/node_pools.json"
+    nd = json.loads(np_path.read_text(encoding="utf-8"))
+    for key, pool in NODES.items():
+        nd["zones"][key] = dict(pool, fishing=dict(FISH))
+    np_path.write_text(json.dumps(nd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    out = {"_notes": ("Desolace's open-world rares (30-40). ONE item per kill from the rare's four; item_level = "
+                      "the rare's level + 3. Hand-authored in tools/build_desolace_content.py.")}
+    out.update(rare_loot)
+    RARE_LOOT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    import subprocess
+    import os
+    subprocess.run([sys.executable, str(ROOT / "tools/whole_number_gear.py")], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
+    print(f"{len(ROSTER)} creatures ({len(RARES)} rares); {len(rows)} rare items; gathering on {', '.join(NODES)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

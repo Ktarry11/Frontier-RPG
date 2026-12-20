@@ -275,6 +275,7 @@ SHEETS = {
     'rootdark_rd1': ['rd_cutrope_picker', 'rd_cutrope_lookout', 'rd_cutrope_chainbreaker', 'rd_cutrope_hexer', 'rd_tangled_harpy', 'rd_link_bat', 'rd_broodguard', 'rd_hollow_echo', 'rd_ward_construct', 'rd_wardenbane_gnawer', 'rd_black_bloom', 'rd_keepers_echo', 'rd_rare_netsnare', 'rd_rare_weavebiter', 'rd_rare_mossgill', 'rd_rare_severa', 'rd_rare_skrell', 'rd_rare_last_watch', 'rd_boss_sporebound', 'rd_boss_linkjaw', 'rd_boss_hesk', 'ms_broodbound_warden', 'ms_brood_nurse', 'ms_broodling', 'ms_crystal_hulk', 'ms_boss_krrik', 'ms_boss_grindstone', 'ms_boss_ssiv', 'ms_boss_orrin_vale', 'ms_boss_marrowmaw'],
     'stormbelt_sb1': ['sb_squall', 'sb_glassborn', 'sb_glass_crawler', 'sb_charged_boar', 'sb_drowned_harpy', 'sb_gale_fury', 'sb_rod_struck', 'sb_rod_sprite', 'sb_yard_enforcer', 'sb_yard_overseer', 'sb_hauler_construct', 'sb_pump_construct', 'sb_rare_brine_coil', 'sb_rare_glassblower', 'sb_rare_poolmother', 'sb_rare_merrit_hale', 'sb_rare_crackle_crest', 'sb_rare_eyewall_matriarch', 'sb_boss_fulgurite', 'sb_boss_kalla_venn', 'tw_press_ganger', 'tw_artificer', 'tw_storm_construct', 'tw_loose_spark', 'tw_charged_elemental', 'tw_boss_dask', 'tw_boss_bottled_tempest', 'tw_boss_coyle', 'tw_boss_quist', 'tw_boss_heart'],  # SB1, the Stormbelt and the Thunderwell (claude/stormbelt_art_prompts.md)
     'stonefallen_sf1': ['sf_rimeborn_shardling', 'sf_hoarfrost_stalker', 'sf_breath_wraith', 'sf_glacier_hulk', 'sf_icevein_crawler', 'sf_winter_herald', 'sf_frostbound_kharad', 'sf_rimebound_shieldbearer', 'sf_coal_thief', 'sf_coal_firestarter', 'sf_snowdrift_lynx', 'sf_cloud_skimmer', 'sf_rare_whitejaw', 'sf_rare_kneeling_king', 'sf_rare_barleywight', 'sf_rare_grisk', 'sf_rare_hum', 'sf_rare_pale_skimmer', 'sf_boss_askar', 'sf_boss_cellar_queen', 'sf_boss_linkbreaker', 'vh_honour_guard', 'vh_tomb_chanter', 'vh_hall_sentinel', 'vh_boss_bjarnok', 'vh_boss_tomb_choir', 'vh_boss_saldrun', 'vh_boss_asvra', 'vh_shard_knight', 'vh_rime_oracle', 'vh_boss_skaldi', 'vh_boss_fenrok', 'vh_boss_shiver_wyrm', 'vh_boss_ulvgrim', 'vh_rime_colossus', 'vh_boss_hrimthal'],
+    'desolace_ds3': ['dc_gelkis_outrunner', 'dc_gelkis_earthcaller', 'dc_gelkis_windchaser', 'dc_gelkis_stamper', 'dc_gelkis_mystic', 'dc_rare_khan_shaka', 'dc_magram_wrangler', 'dc_magram_mauler', 'dc_magram_scout', 'dc_magram_boneshaper', 'dc_magram_marauder', 'dc_rare_khan_jehn', 'dc_maraudine_stoneshaper', 'dc_maraudine_wrangler', 'dc_maraudine_marauder', 'dc_rare_khan_hratha', 'dc_boss_shrouded_khan', 'dc_boss_celebras', 'dc_unclaimed_elder', 'dc_unclaimed_scout', 'dc_unclaimed_herbalist', 'dc_unclaimed_smith', 'dc_unclaimed_water_keeper', 'dc_unclaimed_guard'],  # DS3, Desolace's centaur (claude/desolace_art_prompts.md)
     'tilting_fields_tf1': ['tf_bulb_hare', 'tf_kestrel', 'tf_bolted_scarecrow', 'tf_tulip_wasp', 'tf_furrow_boar', 'tf_grain_weevil', 'tf_fair_goat', 'tf_orchard_mantis', 'tf_pearbore_beetle', 'tf_slipped_root', 'tf_survey_engineer', 'tf_millrace_wisp', 'tf_lavender_drone', 'tf_rime_ram', 'tf_cloudwool_ram', 'tf_yard_sapper', 'tf_anchor_cutter', 'tf_seedgrub', 'tf_sprouted_seedling', 'tf_cold_store_wisp', 'tf_upturned_root', 'tf_rare_bulbnose', 'tf_rare_hogsworth', 'tf_rare_orchard_mother', 'tf_rare_hask', 'tf_rare_rimefleece', 'tf_rare_whirling_tithe', 'tf_boss_pale_shoot', 'tf_boss_rook_hallam', 'tf_boss_venna_crale'],  # TF1, the Tilting Fields (docs/tilting_fields_art_prompts.md)
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
     # ---- registered 14 Dec 2026: sheets that were sliced and on disk but missing here, so the QA called them undrawn
@@ -581,6 +582,35 @@ _RULES = [
     (r"^kaelthrasa\ the\ unchained$", "red_dragon_matriarch"),
     (r"^pen\-master\ grukhar$", "dm_warlord"),
     (r"^chainscale$", "red_drake_loose"),
+    # DESOLACE (tools/build_desolace_content.py, 20 Dec 2026): exact names, the game's own art and Kyle's DS3
+    (r"^waste\ scorpid$", "scorpion"),
+    (r"^desolace\ vulture$", "vulture_1"),
+    (r"^ashen\ hyena$", "hyena_1"),
+    (r"^kolkar\ waylayer$", "centaur_1"),
+    (r"^kolkar\ road\ raider$", "centaur_3"),
+    (r"^bonepicker\ vulture$", "vulture_2"),
+    (r"^stray\ kodo$", "kodo_2"),
+    (r"^grey\ hyena$", "hyena_2"),
+    (r"^kolkar\ hoofbreaker$", "centaur_2"),
+    (r"^kolkar\ windcaller$", "centaur_3"),
+    (r"^kolkar\ spring\-warden$", "centaur_1"),
+    (r"^burning\ blade\ reaver$", "br_grunt"),
+    (r"^burning\ blade\ summoner$", "br_warlock"),
+    (r"^blade\-bound\ imp$", "imp_1"),
+    (r"^blade\-bound\ voidwalker$", "voidwalker_1"),
+    (r"^burning\ blade\ felsworn$", "br_grunt"),
+    (r"^burning\ blade\ augur$", "cultist_robed_2"),
+    (r"^blade\-bound\ felhound$", "felhound_1"),
+    (r"^ley\ hunter$", "az_ley_beast"),
+    (r"^highborne\ echo$", "az_ghost_arcanist"),
+    (r"^grey\ shore\ strider$", "crab_giant_1"),
+    (r"^breaks\ rattler$", "serpent_1"),
+    (r"^breaks\ basilisk$", "basilisk"),
+    (r"^breaks\ dust\ devil$", "sc_heap_dust_devil"),
+    (r"^khan\ dez'hepah$", "centaur_2"),
+    (r"^ma'kesh\ the\ unbound$", "fw_felguard"),
+    (r"^the\ thrice\-drowned$", "az_ghost_noble"),
+    (r"^sandbiter$", "scorpion"),
     # THE BADLANDS (tools/build_badlands_content.py, 8 Dec 2026): exact names, the game's own art and Kyle's
     # ek_middle_creatures sheet.
     (r"^badlands\ buzzard$", "vulture_1"),
@@ -3305,6 +3335,32 @@ SPARE = {
                         "roster resolves elsewhere; hold for a fire zone.",
     "spectre_2": "second spectre; its user was the deleted Cursed Spirit draft.",
     "vine_strangler_2": "second strangler; its user was the deleted Twisted Sapling draft.",
+    # Desolace sheet DS3 (claude/desolace_art_prompts.md, 20 Dec 2026): sliced with Desolace North. The centaur
+    # clans live in Middle and South and the two bosses in Maraudon; each comes off this list when its creature exists.
+    "dc_gelkis_outrunner": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_gelkis_earthcaller": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_gelkis_windchaser": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_gelkis_stamper": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_gelkis_mystic": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_rare_khan_shaka": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_magram_wrangler": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_magram_mauler": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_magram_scout": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_magram_boneshaper": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_magram_marauder": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_rare_khan_jehn": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_maraudine_stoneshaper": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_maraudine_wrangler": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_maraudine_marauder": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_rare_khan_hratha": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_boss_shrouded_khan": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_boss_celebras": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_elder": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_scout": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_herbalist": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_smith": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_water_keeper": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
+    "dc_unclaimed_guard": "Desolace DS3 centaur, waiting for Desolace Middle, South or Maraudon.",
 }
 
 
