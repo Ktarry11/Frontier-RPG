@@ -193,8 +193,8 @@ class CoopPanel:
         join = pygame.Rect(host.right + 16, area.y, half, area.height - 50)
         # host
         y = K.card(r, screen, host, title="Host your world")
-        for line in r.wrap_text(f"Open your game and up to {MAX_PLAYERS - 1} friends can join. Everyone keeps their "
-                                f"own world and save; you'll see each other, talk, trade and group up.",
+        for line in r.wrap_text(f"Host your game and up to {MAX_PLAYERS - 1} friends can join. Everyone keeps their "
+                                f"own world and save.",
                                 host.width - 28, size="small"):
             r.draw_text(screen, line, (host.x + 14, y), size="small", color=theme.TEXT)
             y += 18
@@ -486,8 +486,7 @@ class CoopPanel:
                                 size="small", color=cell_col)
             y += 50
         if len(rows) <= 1:
-            for line in r.wrap_text("Your friends show here once you've played together: everyone in the game you're "
-                                    "in, and every friend whose numbers you've seen, ranked side by side.",
+            for line in r.wrap_text("Friends you've played with show up here.",
                                     box.width - 40, size="small"):
                 r.draw_text(screen, line, (box.x + 16, y + 8), size="small", color=theme.TEXT_DIM)
                 y += 18
