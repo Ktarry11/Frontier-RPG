@@ -200,6 +200,18 @@ class ProfessionsScreen(BaseScreen):
             self._close()
             return
         if self.view_only and event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            # "Ask Marco": send them the materials to make it for you (coop/crafting.py)
+            for recipe_id, prof, rect in getattr(self, "ask_rects", []):
+                if rect.collidepoint(event.pos) and self.viewer is not None:
+                    from coop.crafting import get_crafts
+                    who = getattr(self.state_manager.player, "name", "")
+                    ok, line = get_crafts().ask(self.viewer, who, prof, recipe_id)
+                    self.craft_message = line
+                    self.craft_message_color = (140, 220, 160) if ok else (220, 140, 120)
+                    self.craft_message_timer = 5.0
+                    # your materials just left your bags: the counts on this screen are yours
+                    self.state_manager.player.materials = list(getattr(self.viewer, "materials", []) or [])
+                    return
             # only what looks: Close, the trade's tab, its sub-tabs and the scrollbar
             looks = [self.close_button] + list(self.tab_rects.values()) + \
                 [r for c, r in getattr(self, "subtab_rects", []) if c != "__craftable__"]
@@ -750,6 +762,7 @@ class ProfessionsScreen(BaseScreen):
         player = self.state_manager.player
         profession, label, station = CRAFT_TABS[self.active_tab]
         self.craft_recipe_rects = []
+        self.ask_rects = []           # "Ask Marco" on a friend's recipe (coop/crafting.py)
 
         if not player.knows_profession(profession):
             self.renderer.draw_text(screen, f"You haven't learned {label}. Find a {label} trainer in any town.",
@@ -957,9 +970,19 @@ class ProfessionsScreen(BaseScreen):
             input_rows.append((pygame.Rect(text_x, rect.y + 22, max(40, px - text_x), 20), recipe))
             from world.crafting_manager import transmute_wait as _tw
             seer = self.viewer
+            ask_for = None
             if view:
                 tag, tag_col = (("You know it", (140, 220, 160)) if seer is not None and seer.knows_recipe(recipe_id)
                                 else (f"Skill {req}", self._difficulty_color(skill, recipe)))
+                # CRAFT FOR A FRIEND (coop/crafting.py): you have the materials and they're in the game
+                who = getattr(player, "name", "")
+                if seer is not None and seer.has_materials(recipe.get("inputs") or {}):
+                    try:
+                        from coop.crafting import get_crafts
+                        if get_crafts().can_ask(who):
+                            ask_for = who
+                    except Exception:                      # noqa: BLE001
+                        ask_for = None
             elif unlocked and _tw(player, profession, recipe_id, recipe):
                 from world import callboard as _cb
                 tag, tag_col = f"Ready in {max(1, round(_cb.hours_left()))}h", (200, 170, 110)
@@ -969,7 +992,14 @@ class ProfessionsScreen(BaseScreen):
             else:
                 tag, tag_col = f"Needs {req}", (210, 120, 115)
             tw = small.size(tag)[0] + 22
-            self._pill(screen, pygame.Rect(rect.right - tw - 14, rect.centery - 12, tw, 24), tag, False, colour=tag_col)
+            pill = pygame.Rect(rect.right - tw - 14, rect.centery - 12, tw, 24)
+            self._pill(screen, pill, tag, False, colour=tag_col)
+            if ask_for:
+                label = f"Ask {ask_for}"
+                aw = small.size(label)[0] + 22
+                ask = pygame.Rect(pill.x - aw - 8, pill.y, aw, 24)
+                self._pill(screen, ask, label, ask.collidepoint(pygame.mouse.get_pos()), colour=COLOR_GOLD)
+                self.__dict__.setdefault("ask_rects", []).append((recipe_id, profession, ask))
             self.craft_recipe_rects.append((recipe_id, rect))
             y += row_h
 

@@ -2426,7 +2426,13 @@ class OverworldScreen(BaseScreen):
         if self.__dict__.get("_coop_uask") is None:
             from ui.coop_group import UnmappedAsk
             self._coop_uask = UnmappedAsk()
-        said = self._coop_uask.handle_event(event, self.viewport_rect, 110 if ex.asked else 0)
+        said = self._coop_uask.handle_event(event, self.viewport_rect, self._coop_uask_below())
+        if said is not None:
+            self._coop_said(said)
+            return True
+        said = self._coop_craft_ask().handle_event(event, self.viewport_rect, self._coop_craft_below(),
+                                                   crafter=self.state_manager.player,
+                                                   at_station=self.zone_manager.get_sawmill_at_location() is not None)
         if said is not None:
             self._coop_said(said)
             return True
@@ -2444,6 +2450,26 @@ class OverworldScreen(BaseScreen):
                     self._coop_menu = FriendMenu(co.peers[pid], event.pos)
                     return True
         return False
+
+    def _coop_craft_ask(self):
+        if self.__dict__.get("_coop_cask") is None:
+            from ui.coop_group import CraftAsk
+            self._coop_cask = CraftAsk()
+        return self._coop_cask
+
+    def _coop_uask_below(self):
+        """The Unmapped invite goes under a trade request and a group invite when they're up too."""
+        from coop.exchange import get_exchange
+        from coop.group import get_groups
+        return 110 * (bool(get_exchange().asked) + (get_groups().asked is not None))
+
+    def _coop_craft_below(self):
+        """A crafting request waits its turn under any banner that's up already, never on top of one."""
+        from coop.exchange import get_exchange
+        from coop.group import get_groups
+        from coop.unmapped import get_group_runs
+        n = sum((bool(get_exchange().asked), get_groups().asked is not None, get_group_runs().asked is not None))
+        return 110 * n
 
     def _render_coop_top(self, screen):
         """The friend menu, a trade request and the trade window, over everything else."""
@@ -2466,7 +2492,8 @@ class OverworldScreen(BaseScreen):
         if self.__dict__.get("_coop_uask") is None:
             from ui.coop_group import UnmappedAsk
             self._coop_uask = UnmappedAsk()
-        self._coop_uask.render(screen, self.renderer, self.viewport_rect, 110 if ex.asked else 0)
+        self._coop_uask.render(screen, self.renderer, self.viewport_rect, self._coop_uask_below())
+        self._coop_craft_ask().render(screen, self.renderer, self.viewport_rect, self._coop_craft_below())
         self._coop_group_frames().render_menu(screen, self.renderer)
         menu = self.__dict__.get("_coop_menu")
         if menu is not None:

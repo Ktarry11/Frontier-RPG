@@ -153,6 +153,9 @@ class Exchange:
             if o["kind"] == "mail":
                 self.co.send_to(p.id, {"t": "mail", "id": o["id"], "sender": self.me, "subject": o["subject"],
                                        "body": o["body"], "goods": o["goods"], "copper": o["copper"]})
+            elif o["kind"] == "craft":           # crafting for a friend (coop/crafting.py)
+                self.co.send_to(p.id, {"t": "cr_req", "id": o["id"], "sender": self.me, "prof": o["prof"],
+                                       "recipe": o["recipe"], "name": o["name"], "goods": o["goods"]})
             elif o["kind"] == "cut":
                 self.co.send_to(p.id, {"t": "town_cut", "id": o["id"], "sender": self.me, "copper": o["copper"],
                                        "shop": o.get("shop", ""), "what": o.get("what", "")})
