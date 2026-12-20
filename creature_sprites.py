@@ -277,6 +277,7 @@ SHEETS = {
     'stonefallen_sf1': ['sf_rimeborn_shardling', 'sf_hoarfrost_stalker', 'sf_breath_wraith', 'sf_glacier_hulk', 'sf_icevein_crawler', 'sf_winter_herald', 'sf_frostbound_kharad', 'sf_rimebound_shieldbearer', 'sf_coal_thief', 'sf_coal_firestarter', 'sf_snowdrift_lynx', 'sf_cloud_skimmer', 'sf_rare_whitejaw', 'sf_rare_kneeling_king', 'sf_rare_barleywight', 'sf_rare_grisk', 'sf_rare_hum', 'sf_rare_pale_skimmer', 'sf_boss_askar', 'sf_boss_cellar_queen', 'sf_boss_linkbreaker', 'vh_honour_guard', 'vh_tomb_chanter', 'vh_hall_sentinel', 'vh_boss_bjarnok', 'vh_boss_tomb_choir', 'vh_boss_saldrun', 'vh_boss_asvra', 'vh_shard_knight', 'vh_rime_oracle', 'vh_boss_skaldi', 'vh_boss_fenrok', 'vh_boss_shiver_wyrm', 'vh_boss_ulvgrim', 'vh_rime_colossus', 'vh_boss_hrimthal'],
     'desolace_ghosts': ['dm_ghost_kodo', 'dm_ghost_matriarch'],  # not a sheet: kodo_2 and kodo_3 tinted pale, for Desolace Middle's ghost herd (tools/build_desolace_content.py)
     'desolace_ds3': ['dc_gelkis_outrunner', 'dc_gelkis_earthcaller', 'dc_gelkis_windchaser', 'dc_gelkis_stamper', 'dc_gelkis_mystic', 'dc_rare_khan_shaka', 'dc_magram_wrangler', 'dc_magram_mauler', 'dc_magram_scout', 'dc_magram_boneshaper', 'dc_magram_marauder', 'dc_rare_khan_jehn', 'dc_maraudine_stoneshaper', 'dc_maraudine_wrangler', 'dc_maraudine_marauder', 'dc_rare_khan_hratha', 'dc_boss_shrouded_khan', 'dc_boss_celebras', 'dc_unclaimed_elder', 'dc_unclaimed_scout', 'dc_unclaimed_herbalist', 'dc_unclaimed_smith', 'dc_unclaimed_water_keeper', 'dc_unclaimed_guard'],  # DS3, Desolace's centaur (claude/desolace_art_prompts.md)
+    'desolace_ds4': ['taf_gatewatch', 'taf_cutthroat', 'taf_felcaller', 'taf_bladesworn', 'taf_gate_reaver', 'taf_boss_urzog', 'taf_boss_skarra', 'taf_boss_ishkara', 'taf_boss_torvash', 'taf_boss_kazhrok', 'taf_felhound', 'taf_kennel_felhound', 'taf_pit_imp', 'taf_pit_voidwalker', 'taf_pit_infernal', 'taf_moon_sentinel', 'taf_unquiet_highborne', 'taf_boss_saelthera', 'dch_boss_ozhar', 'dch_boss_teshra', 'dch_boss_gnashmaw', 'dch_boss_zyrelle', 'dch_boss_qethra', 'dch_boss_xalthoren'],  # DS4, Thunder Axe Fortress and the Desolace caves' bosses (claude/desolace_ds4_prompt.md)
     'tilting_fields_tf1': ['tf_bulb_hare', 'tf_kestrel', 'tf_bolted_scarecrow', 'tf_tulip_wasp', 'tf_furrow_boar', 'tf_grain_weevil', 'tf_fair_goat', 'tf_orchard_mantis', 'tf_pearbore_beetle', 'tf_slipped_root', 'tf_survey_engineer', 'tf_millrace_wisp', 'tf_lavender_drone', 'tf_rime_ram', 'tf_cloudwool_ram', 'tf_yard_sapper', 'tf_anchor_cutter', 'tf_seedgrub', 'tf_sprouted_seedling', 'tf_cold_store_wisp', 'tf_upturned_root', 'tf_rare_bulbnose', 'tf_rare_hogsworth', 'tf_rare_orchard_mother', 'tf_rare_hask', 'tf_rare_rimefleece', 'tf_rare_whirling_tithe', 'tf_boss_pale_shoot', 'tf_boss_rook_hallam', 'tf_boss_venna_crale'],  # TF1, the Tilting Fields (docs/tilting_fields_art_prompts.md)
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
     # ---- registered 14 Dec 2026: sheets that were sliced and on disk but missing here, so the QA called them undrawn
@@ -682,9 +683,9 @@ _RULES = [
     (r"^kolkar\ pen\-keeper$", "centaur_2"),
     (r"^kolkar\ stormspeaker$", "centaur_3"),
     (r"^den\ hyena$", "fe_hyena"),
-    (r"^gnashmaw$", "hyena_2"),
-    (r"^windcaller\ teshra$", "centaur_3"),
-    (r"^khan\ ozhar$", "centaur_2"),
+    (r"^gnashmaw$", "dch_boss_gnashmaw"),
+    (r"^windcaller\ teshra$", "dch_boss_teshra"),
+    (r"^khan\ ozhar$", "dch_boss_ozhar"),
     (r"^salt\ sink\ wanderer$", "sa_salt_walker"),
     (r"^brine\ spur\ crab$", "sea_spur_crab"),
     (r"^saltwing\ bat$", "bat"),
@@ -695,9 +696,9 @@ _RULES = [
     (r"^mask\-weaver$", "az_satyr_sorcerer"),
     (r"^hollow\ felhound$", "felhound_3"),
     (r"^mask\ hellcaller$", "fw_satyr_hellcaller"),
-    (r"^sister\ zyrelle$", "fw_satyr_trickster"),
-    (r"^sister\ qethra$", "fw_satyr_shadowstalker"),
-    (r"^masklord\ xal\'thoren$", "fw_satyr_lord"),
+    (r"^sister\ zyrelle$", "dch_boss_zyrelle"),
+    (r"^sister\ qethra$", "dch_boss_qethra"),
+    (r"^masklord\ xal\'thoren$", "dch_boss_xalthoren"),
     # THE BADLANDS (tools/build_badlands_content.py, 8 Dec 2026): exact names, the game's own art and Kyle's
     # ek_middle_creatures sheet.
     (r"^badlands\ buzzard$", "vulture_1"),
@@ -1614,24 +1615,24 @@ _RULES = [
     (r"^hierarch\ cassius\ morvaine$", "sr_boss_morvaine"),
     # END THE SPIRE'S ROOT
     # THUNDER AXE FORTRESS (generated by tools/build_thunder_axe_fortress_content.py; do not edit by hand)
-    (r"^burning\ blade\ gatewatch$", "br_grunt"),
-    (r"^burning\ blade\ cutthroat$", "br_outrunner"),
-    (r"^burning\ blade\ felcaller$", "br_warlock"),
-    (r"^fortress\ felhound$", "fw_felhound"),
-    (r"^moon\-drowned\ sentinel$", "az_ghost_guard"),
-    (r"^burning\ blade\ bladesworn$", "br_warcaller"),
-    (r"^pit\ imp$", "imp_2"),
-    (r"^pit\ voidwalker$", "voidwalker_2"),
-    (r"^pit\ infernal$", "fw_infernal"),
-    (r"^unquiet\ highborne$", "az_ghost_noble"),
-    (r"^gate\ reaver$", "br_grunt"),
-    (r"^kennel\ felhound$", "felhound_2"),
-    (r"^gate\-burner\ urzog$", "br_overlord"),
-    (r"^houndmaster\ skarra$", "dm_chain_handler"),
-    (r"^felweaver\ ishkara$", "fel_cultist"),
-    (r"^blademaster\ torvash$", "br_warcaller"),
-    (r"^warlord\ kazhrok$", "dm_warlord"),
-    (r"^archivist\ sael'thera$", "az_ghost_arcanist"),
+    (r"^burning\ blade\ gatewatch$", "taf_gatewatch"),
+    (r"^burning\ blade\ cutthroat$", "taf_cutthroat"),
+    (r"^burning\ blade\ felcaller$", "taf_felcaller"),
+    (r"^fortress\ felhound$", "taf_felhound"),
+    (r"^moon\-drowned\ sentinel$", "taf_moon_sentinel"),
+    (r"^burning\ blade\ bladesworn$", "taf_bladesworn"),
+    (r"^pit\ imp$", "taf_pit_imp"),
+    (r"^pit\ voidwalker$", "taf_pit_voidwalker"),
+    (r"^pit\ infernal$", "taf_pit_infernal"),
+    (r"^unquiet\ highborne$", "taf_unquiet_highborne"),
+    (r"^gate\ reaver$", "taf_gate_reaver"),
+    (r"^kennel\ felhound$", "taf_kennel_felhound"),
+    (r"^gate\-burner\ urzog$", "taf_boss_urzog"),
+    (r"^houndmaster\ skarra$", "taf_boss_skarra"),
+    (r"^felweaver\ ishkara$", "taf_boss_ishkara"),
+    (r"^blademaster\ torvash$", "taf_boss_torvash"),
+    (r"^warlord\ kazhrok$", "taf_boss_kazhrok"),
+    (r"^archivist\ sael'thera$", "taf_boss_saelthera"),
     # END THUNDER AXE FORTRESS
     # THE SUNDERED BASTION (generated by tools/build_sundered_bastion_content.py; do not edit by hand)
     (r"^bastion\ holdout$", "sdb_bastion_holdout"),

@@ -53,9 +53,9 @@ ROSTER = {
                                ["Lightning Bolt", "Rolling Thunder", "Static Grit"], HOOF),
     "Den Hyena":              ("beast_fast", 32, 33, None, "fe_hyena", "beast", "physical",
                                ["Bite", "Pack Lunge", "Torn Hamstring"], HOOF),
-    "Gnashmaw":               ("beast_fast", 33, 33, 2.2, "hyena_2", "boss", "physical", [], HOOF),
-    "Windcaller Teshra":      ("humanoid_caster", 33, 33, 2.2, "centaur_3", "boss", "nature", [], HOOF),
-    "Khan Ozhar":             ("humanoid_warrior", 34, 34, 2.4, "centaur_2", "boss", "physical", [], HOOF),
+    "Gnashmaw":               ("beast_fast", 33, 33, 2.2, "dch_boss_gnashmaw", "boss", "physical", [], HOOF),
+    "Windcaller Teshra":      ("humanoid_caster", 33, 33, 2.2, "dch_boss_teshra", "boss", "nature", [], HOOF),
+    "Khan Ozhar":             ("humanoid_warrior", 34, 34, 2.4, "dch_boss_ozhar", "boss", "physical", [], HOOF),
     # ================================================================ the Salt Sink (35-37)
     "Salt Sink Wanderer":     ("elemental_bruiser", 35, 36, None, "sa_salt_walker", "bruiser", "physical",
                                ["Salt-Crusted Fist", "Crumbling Weight", "Stiffening Salt"], SINK),
@@ -76,9 +76,9 @@ ROSTER = {
                                ["Bite", "Mana Gnaw", "Fel Slaver"], MASKS),
     "Mask Hellcaller":        ("humanoid_caster", 39, 40, None, "fw_satyr_hellcaller", "caster", "fire",
                                ["Fel Fire", "Rain of Fel", "Burning Mask"], MASKS),
-    "Sister Zyrelle":          ("humanoid_caster", 39, 39, 2.2, "fw_satyr_trickster", "boss", "shadow", [], MASKS),
-    "Sister Qethra":           ("humanoid_caster", 39, 39, 2.2, "fw_satyr_shadowstalker", "boss", "shadow", [], MASKS),
-    "Masklord Xal'thoren":    ("humanoid_caster", 40, 40, 2.4, "fw_satyr_lord", "boss", "shadow", [], MASKS),
+    "Sister Zyrelle":          ("humanoid_caster", 39, 39, 2.2, "dch_boss_zyrelle", "boss", "shadow", [], MASKS),
+    "Sister Qethra":           ("humanoid_caster", 39, 39, 2.2, "dch_boss_qethra", "boss", "shadow", [], MASKS),
+    "Masklord Xal'thoren":    ("humanoid_caster", 40, 40, 2.4, "dch_boss_xalthoren", "boss", "shadow", [], MASKS),
 }
 BOSSES = {n for n, r in ROSTER.items() if r[3]}
 
