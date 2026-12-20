@@ -126,6 +126,7 @@ class HostFight:
         self.foes = [e.name for e in foes]
         self.log_sent = 0
         self.used = {}              # pid -> {(their slot, "hotbar"/"extra", index): how many}, potions and the like
+        self.sync_cap = None        # the group leader's level: everyone above it fights at it (coop/levelsync.py)
 
     # ------------------------------------------------------------------ gathering
     def call(self, mates):
@@ -173,9 +174,14 @@ class HostFight:
             self.chars[pid] = got
         party._coop_home = self.home
         party.members = fighters[:SLOTS]
+        from coop.levelsync import leader_level, sync
+        self.sync_cap = leader_level(self.co, leader_pid, player, self.joined)
+        sync(party.members, self.sync_cap)
         return [self.called[pid] for pid in players[1:] if self.chars.get(pid)]
 
     def restore(self, party):
+        from coop.levelsync import unsync
+        unsync(list(party.members) + list(self.home or []))
         if self.home is not None:
             party.members = self.home
             self.home = None
@@ -207,7 +213,8 @@ class HostFight:
                 out.append({"n": self.num(e), "side": "enemy", "name": e.name, "lvl": int(e.level),
                             "zone": getattr(e, "spawn_zone", None), "tpl": getattr(e, "monster_type", None),
                             "boss": bool(getattr(e, "is_boss", False)), "mhp": int(e.max_health)})
-            self.co.send_to(pid, {"t": "f_roster", "fid": self.fid, "who": out, "zone": eng.zone})
+            self.co.send_to(pid, {"t": "f_roster", "fid": self.fid, "who": out, "zone": eng.zone,
+                                  "sync": self.sync_cap})
 
     # ------------------------------------------------------------------ during the fight
     def num(self, c):
@@ -448,7 +455,9 @@ class HostFight:
             if pid not in self.co.peers:
                 continue
             used = self.used.get(pid, {})
+            # "f": the share of their whole health, so a synced character comes back at the same share of their real
             chars = [{"slot": s, "hp": max(0, int(c.current_health)), "alive": bool(c.is_alive()),
+                      "f": round(max(0.0, min(1.0, c.current_health / c.health)), 4) if getattr(c, "health", 0) else 1.0,
                       "used": [[w, i, n] for (cs, w, i), n in used.items() if cs == s]} for s, c in got]
             self.co.send_to(pid, snap)
             self.co.send_to(pid, {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes,
@@ -667,6 +676,8 @@ class Fights:
             return
         g.end = msg
         g.turn = g.pick = None
+        from coop.levelsync import unsync
+        unsync(g.mine)                       # paid at our real level (coop/levelsync.py)
         from coop.payout import settle
         try:
             g.payout = settle(self.sm, g, msg)
@@ -676,6 +687,9 @@ class Fights:
 
     def guest_done(self):
         """The friend closed the result: our party is our own again."""
+        if self.guest is not None:
+            from coop.levelsync import unsync
+            unsync(self.guest.mine)
         self.guest = None
         party = self.sm.get_party() if self.sm is not None and hasattr(self.sm, "get_party") else None
         home = getattr(party, "_coop_home", None)
@@ -693,6 +707,8 @@ class Fights:
             g.payout = [(f"{g.host_name}'s fight didn't start in time, so your characters stayed out of it.",
                          (235, 200, 140))]
         if g is not None and g.end is None and g.host not in self.co.peers:
+            from coop.levelsync import unsync
+            unsync(g.mine)
             g.end = {"result": "lost touch", "chars": [], "foes": []}
             g.turn = g.pick = None
             g.payout = [(f"You lost touch with {g.host_name} mid-fight. Your characters are back as they were "

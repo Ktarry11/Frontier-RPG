@@ -75,6 +75,12 @@ def build(sm, guest, msg):
                 foes.append(m)
     if not allies or not foes:
         return None
+    # level sync: everyone above the group leader's level at it, the same as on the fight host (coop/levelsync.py)
+    from coop.levelsync import sync
+    try:
+        sync(allies, int(msg.get("sync") or 0))
+    except (TypeError, ValueError):
+        pass
     party = Party(allies[0])
     party.members = allies
     eng = CombatEngine(allies[0], foes[0], party=party, enemies=foes, zone=msg.get("zone"))

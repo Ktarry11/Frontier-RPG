@@ -472,6 +472,12 @@ class CombatScreen(BaseScreen):
         if _coop_names:
             self.message_log.append(f"{' and '.join(_coop_names)} join{'s' if len(_coop_names) == 1 else ''} "
                                     f"the fight.")
+        _synced = [m.name for m in party.members if getattr(m, "_coop_synced", False)]
+        if _synced and _h is not None and _h.sync_cap:
+            # level sync (coop/levelsync.py); the friends see this line too, in the log their snapshots carry
+            _who = _synced[0] if len(_synced) == 1 else f"{', '.join(_synced[:-1])} and {_synced[-1]}"
+            self.message_log.append(f"Level sync: {_who} {'fights' if len(_synced) == 1 else 'fight'} at level "
+                                    f"{_h.sync_cap}, the group leader's level. Rewards are at your real level.")
         if len(party.members) > 1:
             self.message_log.append(
                 f"Combat started: {len(party.members)} party members vs {foes}!")
@@ -939,7 +945,8 @@ class CombatScreen(BaseScreen):
             g.snap_new = False
             from coop.mirror import apply
             try:
-                apply(eng, g.snap)
+                if g.end is None:                   # once it's over, our own game has set our characters
+                    apply(eng, g.snap)
             except Exception as exc:                            # noqa: BLE001
                 print(f"co-op mirror: {exc}")
             self.message_log = list(g.snap.get("log") or [])
