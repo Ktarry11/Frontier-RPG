@@ -5271,10 +5271,10 @@
       "title": "A Way Out",
       "giver_npc_id": "rq_ulazen_witchdoctor",
       "turn_in_npc_id": "rq_ulazen_witchdoctor",
-      "zone": "southern_stranglethorn",
+      "zone": "desolace_south",
       "level_min": 38,
       "level_max": 38,
-      "description": "Ziad drove a Red Cross ambulance in Beirut for six years, with four spaces in the van and five people dying, and every choice he made was correct and every one cost him something. Here the fel came to him in a jungle full of wounded with an offer, enough power to save all of them, and he took it, for the same reason. His eyes have a green cast now, and he wants out. Witch Doctor Ula'zen on the Cape Road says there's a shrine in the ruins where the fel can be cut out of a man. Ask her what it costs, because Ziad's already decided.",
+      "description": "Ziad drove a Red Cross ambulance in Beirut for six years, with four spaces in the van and five people dying, and every choice he made was correct and every one cost him something. Here the fel came to him on the rim of the Coven, in a camp full of wounded, with an offer, enough power to save all of them, and he took it, for the same reason. His eyes have a green cast now, and he wants out. Witch Doctor Ula'zen at Badwater Camp says there are old stones in the Valley of Spears where the fel can be cut out of a man. Ask her what it costs, because Ziad's already decided.",
       "objectives": [
         {
           "type": "dialogue",
@@ -5286,7 +5286,7 @@
         }
       ],
       "accept_text": "Da fast one wants da green taken out? Sit down, sit. I tell you what it cost, an' you tell him, because he don't listen to me.",
-      "turn_in_text": "Den you know it all, an' so does he, an' he still want it. Da shrine's at da top of Zul'Kundaraz, an' da Kundaraz don't let nobody climb up there friendly. I come behind you when it's clear, an' I sing it out of him. Don't let him run off an' save somebody on da way, he always do.",
+      "turn_in_text": "Den you know it all, an' so does he, an' he still want it. Da stones are in da Valley of Spears, an' da Maraudine don't let nobody near 'em friendly. I come behind you when it's clear, an' I sing it out of him. Don't let him run off an' save somebody on da way, he always do.",
       "next_quest_id": "rq_ziad_shrine",
       "recruit": "ziad_felsworn",
       "with_recruit": "ziad_felsworn",
@@ -5300,20 +5300,20 @@
       "title": "Roots",
       "giver_npc_id": "rq_ulazen_witchdoctor",
       "turn_in_npc_id": "rq_ulazen_witchdoctor",
-      "zone": "southern_stranglethorn",
+      "zone": "desolace_south",
       "level_min": 38,
       "level_max": 38,
-      "description": "The shrine where the fel can be cut out of Ziad sits at the top of the old terraces of Zul'Kundaraz, and the Kundaraz trolls who hold the ruins won't let anyone up them friendly. Witch Doctor Ula'zen will follow once the way's clear, and sing it out of him. The fel has had two years to grow roots, and she says it'll come out hard. Ziad's going up anyway, fast, before he can talk himself out of it. Get him up the terraces to the shrine, and stay with him while it's done.",
+      "description": "The stones where the fel can be cut out of Ziad stand in the middle of the Valley of Spears, and the Maraudine who camp round them won't let anyone near them friendly. Witch Doctor Ula'zen will follow once the way's clear, and sing it out of him. The fel has had two years to grow roots, and she says it'll come out hard. Ziad's going down anyway, fast, before he can talk himself out of it. Get him to the stones, and stay with him while it's done.",
       "objectives": [
         {
           "type": "fight",
           "target": "rq_ziad_shrine",
           "count": 1,
-          "label": "Get Ziad up the terraces to the shrine"
+          "label": "Get Ziad through the Valley of Spears to the stones"
         }
       ],
-      "accept_text": "Clear da steps, an' I come up behind wit' da drum. Hold his hand when I start, mon, he gonna need it.",
-      "turn_in_text": "It's out of him, every root. He screamed like a man being born, an' den he slept, an' when he woke up his eyes was brown again. He laughed, mon, he laughed till he cried, an' he said he never felt so light in his life. Take him back down slow. He don't know yet what he can't do no more.",
+      "accept_text": "Clear da valley, an' I come down behind wit' da drum. Hold his hand when I start, mon, he gonna need it.",
+      "turn_in_text": "It's out of him, every root. He screamed like a man being born, an' den he slept, an' when he woke up his eyes was brown again. He laughed, mon, he laughed till he cried, an' he said he never felt so light in his life. Take him home slow. He don't know yet what he can't do no more.",
       "next_quest_id": "rq_ziad_raid",
       "recruit": "ziad_felsworn",
       "with_recruit": "ziad_felsworn",
@@ -5325,21 +5325,21 @@
       "quest_id": "rq_ziad_raid",
       "title": "Four Spaces",
       "giver_npc_id": "rq_ulazen_witchdoctor",
-      "turn_in_npc_id": "rq_rosangela_teixeira",
-      "zone": "southern_stranglethorn",
+      "turn_in_npc_id": "dsth_aid_keeper",
+      "zone": "desolace_south",
       "level_min": 38,
       "level_max": 38,
-      "description": "Ziad came down from the shrine a man again, light and laughing, with brown eyes and no power in his hands at all. On the road back there's smoke over Jaguero Spit, where the Brazilian fishing camp is. The Bloodsail have come ashore, and there are people down on the sand. Ziad's already running. Drive off the pirates, and then find Dona Rosangela, who runs the camp.",
+      "description": "Ziad came back from the stones a man again, light and laughing, with brown eyes and no power in his hands at all. On the road back there's green fire over Badwater Camp, where the Earthborn and the refugees sleep. The satyrs have come up out of the Coven, and there are people down between the tents. Ziad's already running. Drive off the satyrs, and then find Mender Asha'ki, who keeps the camp.",
       "objectives": [
         {
           "type": "fight",
           "target": "rq_ziad_raid",
           "count": 1,
-          "label": "Drive the Bloodsail out of the camp at Jaguero Spit"
+          "label": "Drive the satyrs out of Badwater Camp"
         }
       ],
       "accept_text": "Go, go, go after him, mon. He ain't got nothin' in his hands now but his hands.",
-      "turn_in_text": "Twelve down, and he went through them all in a minute, fast, like a doctor at a war. He sent four to the fire to be warmed and stitched and he worked on them himself, and they'll live. The fifth was my nephew's friend Caio, a boy, nineteen. He knelt by Caio till it was over, and then a good while after. Now he's walked off up the Cape Road toward the witch doctor, and he didn't say a word to anyone.",
+      "turn_in_text": "Twelve down, and he went through them all in a minute, fast, like a doctor at a war. He sent four to the fire to be warmed and stitched and worked on them himself, and they'll live. The fifth was a boy called Tomas, nineteen, who walked in with the Earthborn and carried water for me every morning. He knelt by Tomas till it was over, and then a good while after. Now he's walked off to the witch doctor's fire, and he didn't say a word to anyone.",
       "next_quest_id": "rq_ziad_back",
       "recruit": "ziad_felsworn",
       "with_recruit": "ziad_felsworn",
@@ -5350,12 +5350,12 @@
     {
       "quest_id": "rq_ziad_back",
       "title": "Harder the Second Time",
-      "giver_npc_id": "rq_rosangela_teixeira",
+      "giver_npc_id": "dsth_aid_keeper",
       "turn_in_npc_id": "rq_ulazen_witchdoctor",
-      "zone": "southern_stranglethorn",
+      "zone": "desolace_south",
       "level_min": 38,
       "level_max": 38,
-      "description": "Without the fel, Ziad could save four of the wounded at Jaguero Spit, and he chose them fast and correctly, the way he used to. The fifth was a boy called Caio, someone he could have saved a week ago, and he knelt by him till it was over. Then he walked back up the Cape Road to Witch Doctor Ula'zen without a word. He's sitting by her fire now. Go and find out what he's asked her for.",
+      "description": "Without the fel, Ziad could save four of the wounded at Badwater, and he chose them fast and correctly, the way he used to. The fifth was a boy called Tomas, someone he could have saved a week ago, and he knelt by him till it was over. Then he walked across the camp to Witch Doctor Ula'zen without a word. He's sitting by her fire now. Go and find out what he's asked her for.",
       "objectives": [
         {
           "type": "dialogue",
@@ -5366,8 +5366,8 @@
           ]
         }
       ],
-      "accept_text": "Go after him, querido. He saved four of mine, and the fifth wasn't his fault, and he'll never believe that.",
-      "turn_in_text": "It's done, an' da green's back in his eyes, darker dan before. He thanked me, very polite, an' he went straight back down da road to see to da four. He didn't argue nothin' wit' me. I miss dat, mon, da arguing. He just work now.",
+      "accept_text": "Go after him, please. He saved four of mine, and the fifth wasn't his fault, and he'll never believe that.",
+      "turn_in_text": "It's done, an' da green's back in his eyes, darker dan before. He thanked me, very polite, an' he went straight back across da camp to see to da four. He didn't argue nothin' wit' me. I miss dat, mon, da arguing. He just work now.",
       "next_quest_id": null,
       "recruit": "ziad_felsworn",
       "with_recruit": "ziad_felsworn",
@@ -14504,7 +14504,7 @@
     "rq_ziad_way_out": {
       "the_cutting": {
         "label": "How do you cut out the fel?",
-        "response": "At da old shrine, wit' da fire an' da right song, I pull it out of him da way you pull a thorn, all at once. It been in him two years an' it grown roots, so it come out hard. He gonna scream, an' den he gonna sleep. When he wake, he just a man again, no more green."
+        "response": "At da old stones, wit' da fire an' da right song, I pull it out of him da way you pull a thorn, all at once. It been in him two years an' it grown roots, so it come out hard. He gonna scream, an' den he gonna sleep. When he wake, he just a man again, no more green."
       },
       "the_cost": {
         "label": "What does it cost him?",
@@ -14518,7 +14518,7 @@
     "rq_ziad_back": {
       "the_asking": {
         "label": "What did Ziad ask you for?",
-        "response": "He come up da road an' sat down at my fire, an' he say, put it back. Just like dat, no hello. I asked him was he sure, an' he say he already counted. He was sure before he got here. I seen men sure like dat before, an' you can't talk dem out of nothin'."
+        "response": "He come across da camp an' sat down at my fire, an' he say, put it back. Just like dat, no hello. I asked him was he sure, an' he say he already counted. He was sure before he got here. I seen men sure like dat before, an' you can't talk dem out of nothin'."
       },
       "the_warning": {
         "label": "Did you give it back?",
@@ -17038,11 +17038,11 @@
       }
     },
     "ziad_felsworn": {
-      "ask": "Yalla, listen, there's a witch doctor on the Cape Road who says she can cut the fel out of me, at a shrine in the ruins. It'll take the power and it'll hurt, she says, a lot. I want out, habibi. Come with me, and don't let me change my mind on the way.",
+      "ask": "Yalla, listen, there's a witch doctor down at Badwater who says she can cut the fel out of me, at the old stones in the Valley of Spears. It'll take the power and it'll hurt, she says, a lot. I want out, habibi. Come with me, and don't let me change my mind on the way.",
       "after": "It's back, and it's harder to hold than it was, the way she said. Four I could save without it, and there were five, and I knew which one before I'd even knelt down. Khalas, no more arguing about it. I just work now.",
       "lines": {
         "rq_ziad_way_out": "Ask her about the price, habibi, I already know it. I just want to hear somebody else say it out loud.",
-        "rq_ziad_shrine": "Keep moving, keep moving, that's the rule. If I stop on the way up I'll turn round, so don't let me.",
+        "rq_ziad_shrine": "Keep moving, keep moving, that's the rule. If I stop on the way down I'll turn round, so don't let me.",
         "rq_ziad_raid": "Four, I can do four, habibi. Don't talk to me, just bring me water and keep them away.",
         "rq_ziad_back": "Don't, habibi, please. I know what you're going to say, and you're right, and I'm doing it anyway."
       }

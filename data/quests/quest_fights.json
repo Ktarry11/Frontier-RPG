@@ -3896,71 +3896,71 @@
       "recruit": "hector_witchdoctor"
     },
     "rq_ziad_shrine": {
-      "zone": "Southern Stranglethorn",
+      "zone": "Desolace South",
       "at": [
-        150,
-        79
+        55,
+        82
       ],
       "radius": 3,
       "level": 40,
       "scales": true,
       "waves": [
         [
-          "Kundaraz Vinecutter",
-          "Kundaraz Terrace-Watch"
+          "Maraudine Spearwarden",
+          "Maraudine Earthshaper"
         ],
         [
-          "Kundaraz Stoneshaper",
-          "Stonecourt Gorilla"
+          "Maraudine Kodo-Taker",
+          "Maraudine Earthshaper"
         ],
         [
-          "Kundaraz Vinecutter",
-          "Kundaraz Stoneshaper",
-          "Kundaraz Terrace-Watch"
+          "Maraudine Spearwarden",
+          "Maraudine Kodo-Taker",
+          "Maraudine Earthshaper"
         ]
       ],
-      "intro": "The shrine sits at the top of the old terraces of Zul'Kundaraz, and the trolls who still hold the ruins don't want anyone climbing them. Ziad goes up fast, the way he does everything, and the fel burns green in his hands for what he says will be the last time.",
+      "intro": "The old stones stand in the middle of the Valley of Spears, and the Maraudine who camp round them don't want anyone near. Ziad goes down the slope fast, the way he does everything, and the fel burns green in his hands for what he says will be the last time.",
       "between": [
-        "Ziad counts the trolls out loud before he moves, the way he used to count the wounded at a crash, and then he moves.",
-        "A stoneshaper brings a gorilla down the terraces at you. Ziad laughs and says the fel's going to miss this part, and so is he."
+        "Ziad counts the centaur out loud before he moves, the way he used to count the wounded at a crash, and then he moves.",
+        "An earthshaper brings the ground up under you. Ziad laughs and says the fel's going to miss this part, and so is he."
       ],
-      "won": "The terraces are clear, and the shrine's in front of you, a ring of carved stones with a fire in the middle. Ziad sits down in it without being told. The witch doctor comes up the steps behind you, and starts to sing.",
+      "won": "The valley's clear, and the stones are in front of you, a ring of carved standing stones with a fire in the middle. Ziad sits down in it without being told. The witch doctor comes down the slope behind you, and starts to sing.",
       "objective": "rq_ziad_shrine",
-      "where": "the shrine at the top of Zul'Kundaraz",
+      "where": "the old stones in the Valley of Spears",
       "recruit": "ziad_felsworn"
     },
     "rq_ziad_raid": {
-      "zone": "Southern Stranglethorn",
+      "zone": "Desolace South",
       "at": [
-        20,
-        162
+        63,
+        126
       ],
       "radius": 3,
       "level": 40,
       "scales": true,
       "waves": [
         [
-          "Bloodsail Swab",
-          "Bloodsail Cutthroat"
+          "Mannoroc Satyr",
+          "Coven Felhound"
         ],
         [
-          "Bloodsail Cannoneer",
-          "Bloodsail Bosun"
+          "Mannoroc Hellcaller",
+          "Rim Shadowstalker"
         ],
         [
-          "Bloodsail Cutthroat",
-          "Bloodsail Reaver",
-          "Bloodsail Swab"
+          "Mannoroc Satyr",
+          "Coven Houndmaster",
+          "Coven Felhound"
         ]
       ],
-      "intro": "On the road back from the shrine there's smoke over Jaguero Spit, and screaming. The Bloodsail have come ashore at the Brazilian camp, and there are people down on the sand. Ziad's running before you've seen it, and there's no green in his hands now, nothing at all.",
+      "intro": "On the road back from the valley there's green fire over Badwater Camp, and screaming. The satyrs have come up out of the Coven, and there are people down between the tents. Ziad's running before you've seen it, and there's no green in his hands now, nothing at all.",
       "between": [
-        "Ziad drags a fisherman out from under a burning net and keeps going. He's counting under his breath, in Arabic, very fast.",
-        "More pirates come up off the boats. Ziad doesn't fight them. He's on his knees in the sand with his hands on somebody, and he trusts you to keep them off him."
+        "Ziad drags a geologist out from under a burning tent and keeps going. He's counting under his breath, in Arabic, very fast.",
+        "More satyrs come up over the rim with their hounds. Ziad doesn't fight them. He's on his knees in the dust with his hands on somebody, and he trusts you to keep them off him."
       ],
-      "won": "The Bloodsail are back on their boats, and the camp's on fire in three places, and there are a dozen people down. Ziad stands in the middle of them with nothing in his hands and does the arithmetic, fast and correctly, the way he used to.",
+      "won": "The satyrs are back down in their pit, and the camp's on fire in three places, and there are a dozen people down. Ziad stands in the middle of them with nothing in his hands and does the arithmetic, fast and correctly, the way he used to.",
       "objective": "rq_ziad_raid",
-      "where": "the Brazilian camp at Jaguero Spit",
+      "where": "the aid camp at Badwater",
       "recruit": "ziad_felsworn"
     },
     "rq_ratih_raceway": {

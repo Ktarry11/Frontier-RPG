@@ -115,9 +115,9 @@ VOICE = {
             "patient over the fifth. He owns all of it. What he refuses is the suggestion that it was weakness, "
             "because he was offered the chance to save more people and he took it.",
         "now":
-            "He works the country around Booty Bay in Southern Stranglethorn, where the Bloodsail, the trolls and the "
-            "jungle trade blows with the town and the casualties never stop. He's always first on the scene. The "
-            "jungle trolls have a word for him, and he's asked three times what it means and got three different "
+            "He works the country around Badwater Camp in Desolace South, where the satyrs come up out of the Coven "
+            "and the centaur clans fight over every spring, and the casualties never stop. He's always first on the "
+            "scene. The trolls at Badwater have a word for him, and he's asked three times what it means and got three different "
             "answers. Three years on, he's still doing the arithmetic out loud, for anyone who wants to argue.",
         "forward":
             "Ziad wants out of the fel, for good. He's looked into what getting out would cost, and the price is the "
