@@ -25,6 +25,29 @@ def _gear(obj):
         return False
 
 
+def _spend(sm, ch, used):
+    """The potions, food and bombs this character used in the fight (on the host's copy): our own stacks go down by
+    the same, and an empty one leaves the bar and the bags."""
+    for entry in used:
+        try:
+            where, index, n = str(entry[0]), int(entry[1]), int(entry[2])
+        except (TypeError, ValueError, IndexError):
+            continue
+        bar = getattr(ch, "extra_slots" if where == "extra" else "hotbar", None)
+        if not isinstance(bar, list) or not 0 <= index < len(bar) or n <= 0:
+            continue
+        item = bar[index]
+        if item is None or not hasattr(item, "quantity"):
+            continue
+        item.quantity = max(0, int(item.quantity) - n)
+        if item.quantity <= 0:
+            bar[index] = None
+            for holder in (ch, getattr(sm, "player", None)):
+                for kept in (getattr(holder, "consumables", None), getattr(holder, "inventory", None)):
+                    if isinstance(kept, list) and item in kept:
+                        kept.remove(item)
+
+
 def _monsters(sm, foes):
     from core.game_states import GameState
     zm = getattr(sm.states.get(GameState.OVERWORLD), "zone_manager", None)
@@ -61,6 +84,7 @@ def settle(sm, guest, msg):
         if not 0 <= slot < len(guest.mine):
             continue
         ch = guest.mine[slot]
+        _spend(sm, ch, c.get("used") or [])
         hp = max(0, int(c.get("hp") or 0))
         ch.current_health = min(int(getattr(ch, "health", hp) or hp), hp) if c.get("alive") else 0
         fought.append(ch)
@@ -87,7 +111,7 @@ def settle(sm, guest, msg):
         return lines
     from combat.combat_engine import CombatEngine
     home = list(party.members)
-    party.members = [ch for ch in home if ch in fought] or [player]
+    party.members = [ch for ch in fought if ch in (getattr(party, "_coop_home", None) or home)] or [player]
     try:
         eng = CombatEngine(player, foes[0], party=party, enemies=foes, zone=msg.get("zone"))
         for m in foes:
@@ -96,6 +120,7 @@ def settle(sm, guest, msg):
         before_log = len(eng.combat_log)
         before_bags = {id(i) for i in player.inventory}
         eng._resolve_victory()
+        guest.paid_engine = eng
         held = [i for i in player.inventory if id(i) not in before_bags and _gear(i)]
         for it in held:
             player.inventory.remove(it)

@@ -457,6 +457,10 @@ class Party:
         party.difficulty = _clean_difficulty(data.get("difficulty"))
         for entry in data.get("members", []):
             party.members.append(Character.from_dict(entry))
+        # a potion on a recruit's bar may be one of the hero's (Character.relink_bars)
+        for m in [player] + list(party.members):
+            if hasattr(m, "relink_bars"):
+                m.relink_bars([getattr(m, "consumables", None), getattr(player, "consumables", None)], final=True)
         for entry in data.get("bench", []):
             party.bench.append(Character.from_dict(entry))
 

@@ -214,6 +214,14 @@ class CombatScreen(BaseScreen):
             self.message_log.append("It's not your party's turn!")
             return
 
+        if getattr(self.combat_engine, "_coop_mirror", False):
+            # a friend's fight: Attack and Pass go to the host; only the host can lead a retreat
+            if action == "flee":
+                self.message_log.append("Only the player whose fight this is can lead a retreat.")
+                return
+            self._coop_mirror_send(action)
+            return
+
         if action == "flee":
             fled, msg = self.combat_engine.execute_flee(actor)
             self.message_log.append(msg)
@@ -389,24 +397,8 @@ class CombatScreen(BaseScreen):
                 self.renderer.draw_text(screen, ab.name if ab is not None else tid, (tx, rect.y + 7), font_size=13,
                                         color=COLOR_GOLD if chosen else COLOR_WHITE)
 
-    def _init_combat(self):
-        """Initialize combat when entering screen."""
-        # A hover from the last fight isn't a hover in this one: its tooltip stayed up over the new bar until the
-        # mouse moved (found 18 Nov 2026 by tools/qa_hotbar_icons.py).
-        self.hovered_ability = None
-        # Always create a fresh combat engine (fixes instant loss on new fight bug)
-        player = self.state_manager.player
-        enemy = self.state_manager.current_enemy
-        party = self.state_manager.get_party()
-        enemies = getattr(self.state_manager, "current_enemies", None) or [enemy]
-
-        # Resolve a combat background for wherever the fight is actually
-        # happening. Zone name comes from the live ZoneManager the overworld
-        # owns - is_in_cave() picks the cave-name lookup the same way
-        # TilemapRenderer._biome_for() already does, so the combat backdrop
-        # always agrees with whatever biome the overworld tiles were showing
-        # right before the fight triggered. Best-effort: None here just
-        # means render() falls back to its existing flat background.
+    def _resolve_background(self):
+        """The combat backdrop for wherever the fight is (sets self.combat_background); returns the zone key."""
         self.combat_background = None
         zone_manager = getattr(self.state_manager, "zone_manager", None)
         combat_zone_key = None
@@ -431,6 +423,27 @@ class CombatScreen(BaseScreen):
             # "which cave am I in" lookup is needed here.
             combat_zone_key = zone_name.lower().replace(" ", "_").replace("'", "")
 
+        return combat_zone_key
+
+    def _init_combat(self):
+        """Initialize combat when entering screen."""
+        # A hover from the last fight isn't a hover in this one: its tooltip stayed up over the new bar until the
+        # mouse moved (found 18 Nov 2026 by tools/qa_hotbar_icons.py).
+        self.hovered_ability = None
+        # Always create a fresh combat engine (fixes instant loss on new fight bug)
+        player = self.state_manager.player
+        enemy = self.state_manager.current_enemy
+        party = self.state_manager.get_party()
+        enemies = getattr(self.state_manager, "current_enemies", None) or [enemy]
+
+        # Resolve a combat background for wherever the fight is actually
+        # happening. Zone name comes from the live ZoneManager the overworld
+        # owns - is_in_cave() picks the cave-name lookup the same way
+        # TilemapRenderer._biome_for() already does, so the combat backdrop
+        # always agrees with whatever biome the overworld tiles were showing
+        # right before the fight triggered. Best-effort: None here just
+        # means render() falls back to its existing flat background.
+        combat_zone_key = self._resolve_background()
         # CO-OP: grouped friends who answered the call fight in this party (coop/fight.py)
         _h = self._coop_host()
         _coop_names = []
@@ -444,8 +457,11 @@ class CombatScreen(BaseScreen):
                                           enemies=enemies, zone=combat_zone_key)  # loot_dropped resets to None here
         if _h is not None and _h.engine is None:
             _h.engine = self.combat_engine
-            from coop.fight import get_fights
-            get_fights().screen = self
+            self._coop_fights().screen = self
+            try:
+                _h.send_roster()
+            except Exception as exc:                            # noqa: BLE001
+                print(f"co-op roster: {exc}")
         self.message_log = []  # Clear old messages
         self.log_scroll = 0
         self.result_log_view = False
@@ -494,6 +510,10 @@ class CombatScreen(BaseScreen):
     
     def handle_event(self, event):
         """Handle input."""
+        # A FRIEND'S FIGHT (coop/mirror.py): the screen is the mirror, and nothing here builds a fight of its own
+        _g = self._coop_guest()
+        if _g is not None and self.combat_engine is not _g.mirror:
+            return
         # ALWAYS reinitialize combat on entry (fresh engine each time)
         if self.combat_engine is None or not hasattr(self.combat_engine, 'is_active'):
             if self._coop_gathering():
@@ -618,6 +638,9 @@ class CombatScreen(BaseScreen):
             if event.type == pygame.MOUSEBUTTONDOWN or (
                 event.type == pygame.KEYDOWN and event.key == pygame.K_SPACE
             ):
+                if _g is not None:
+                    self._coop_mirror_close(_g)
+                    return
                 # WHO GETS UP. Nobody, unless the whole group went down.
                 #
                 # This used to stand every fallen member back up at full health on the way
@@ -632,9 +655,8 @@ class CombatScreen(BaseScreen):
                 if _coop_fight:
                     _h.finish(self)
                     _h.restore(party)
-                    from coop.fight import get_fights
-                    get_fights().hosting = None
-                    get_fights().screen = None
+                    self._coop_fights().hosting = None
+                    self._coop_fights().screen = None
                 self._coop_gather_started = self._coop_gather_done = False
                 if engine.victory:
                     # A RAID remembers the week's kills, and its final boss gives the account's key until it's learned (world/raid.py)
@@ -837,19 +859,170 @@ class CombatScreen(BaseScreen):
         return None
 
     # ------------------------------------------------------------ co-op group fights (coop/fight.py)
+    def _coop_fights(self):
+        """This game's group fights (coop/fight.py): the state manager's own when it has one, else the game's."""
+        f = getattr(self.state_manager, "coop_fights", None)
+        if f is not None:
+            return f
+        from coop.fight import get_fights
+        return get_fights()
+
     def _coop_host(self):
         try:
-            from coop.fight import get_fights
-            return get_fights().hosting
+            return self._coop_fights().hosting
         except Exception:                                       # noqa: BLE001
             return None
 
     def _coop_friend_turn(self, actor):
-        """True while `actor` belongs to a connected friend and their game is the one to choose."""
+        """True while `actor` isn't ours to play here: on the fight's host, a connected friend's character; in a
+        friend's mirror of someone else's fight, anyone but our own character whose turn the host has given us."""
         if getattr(self, "_coop_acting", False):
             return False
+        g = self._coop_mirror()
+        if g is not None:
+            mine = any(actor is c for c in g.mine)
+            given = g.turn is not None and g.sent != g.turn.get("turn") and g.end is None
+            return not (mine and given and g.mirror.current_actor is actor)
         h = self._coop_host()
         return h is not None and h.owner_of(actor) is not None
+
+    # ------------------------------------------------------------ in a friend's fight: the mirror (coop/mirror.py)
+    def _coop_guest(self):
+        try:
+            return self._coop_fights().guest
+        except Exception:                                       # noqa: BLE001
+            return None
+
+    def _coop_mirror(self):
+        g = self._coop_guest()
+        return g if g is not None and g.mirror is not None else None
+
+    def _coop_mirror_start(self, g):
+        """Open the screen on the mirror of a friend's fight, as _init_combat opens it on a fight of our own."""
+        self.hovered_ability = None
+        self._resolve_background()
+        self.combat_engine = g.mirror
+        # the fight stands in for our party while it's on (the party strip, the threat lines and every other
+        # "the party" read see who's really fighting); our own list comes back in Fights.guest_done
+        party = self.state_manager.get_party()
+        if getattr(party, "_coop_home", None) is None:
+            party._coop_home = list(party.members)
+        party.members = list(g.mirror.allies)
+        self.message_log = []
+        self.log_scroll = 0
+        self.result_log_view = False
+        self.targeting_mode = None
+        self.targeting_valid_targets = []
+        self._hand_picker = None
+        if getattr(self, "_log_viewer", None) is not None:
+            self._log_viewer.close()
+        overworld = self.state_manager.states.get(GameState.OVERWORLD)
+        if hasattr(overworld, 'keys_pressed'):
+            overworld.keys_pressed = {'W': False, 'S': False, 'A': False, 'D': False}
+
+    def _coop_mirror_update(self, g):
+        """Once a frame in a friend's fight: set the mirror to the host's latest, put up a target the host asks
+        for, and show the end when it comes. The mirror itself never runs a turn."""
+        if g.mirror is None:
+            if g.end is not None:                       # it never got going: back to the map, saying why
+                self._coop_fights().guest_done()
+                self.combat_engine = None
+                self.state_manager.transition_to(GameState.OVERWORLD)
+                ow = self.state_manager.states.get(GameState.OVERWORLD)
+                if ow is not None and hasattr(ow, "_notify") and g.payout:
+                    ow._notify(g.payout[0][0], (235, 200, 140), duration=6.0)
+            return
+        if self.combat_engine is not g.mirror:
+            self._coop_mirror_start(g)
+        eng = self.combat_engine
+        if g.snap_new and g.snap:
+            g.snap_new = False
+            from coop.mirror import apply
+            try:
+                apply(eng, g.snap)
+            except Exception as exc:                            # noqa: BLE001
+                print(f"co-op mirror: {exc}")
+            self.message_log = list(g.snap.get("log") or [])
+            if g.notes:
+                self.message_log.append(g.notes[-1])
+        if g.pick is not None and g.pick is not g.pick_shown and g.end is None:
+            g.pick_shown = g.pick
+            actor = eng.current_actor
+            book = getattr(actor, "ability_book", None)
+            ab = book.get_ability(g.pick.get("do")) if book is not None else None
+            if ab is not None and g.pick.get("kind") == "hand":
+                from ui.hand_picker import HandPicker
+                self._hand_picker = HandPicker(actor, ab, SCREEN_WIDTH, SCREEN_HEIGHT)
+            elif ab is not None:
+                valid = [eng._coop_objs[n] for n in g.pick.get("valid") or [] if n in eng._coop_objs]
+                if valid:
+                    self.targeting_mode = (ab.ability_id, 0, ab, actor)
+                    self.targeting_valid_targets = valid
+                    self.targeting_hovered = valid[0]
+        if g.end is not None and eng.is_active:
+            self._coop_mirror_end(g)
+
+    def _coop_mirror_end(self, g):
+        """The host's fight is over: the result panel shows what OUR game paid us (coop/payout.py)."""
+        eng = self.combat_engine
+        result = g.end.get("result")
+        eng.is_active = False
+        eng.current_actor = None
+        eng.victory = result == "won"
+        eng.fled = result in ("fled", "lost touch")
+        paid = getattr(g, "paid_engine", None)
+        eng.exp_earned = getattr(paid, "exp_earned", 0) if paid is not None else 0
+        eng.copper_earned = getattr(paid, "copper_earned", 0) if paid is not None else 0
+        eng.loot_gained = list(getattr(paid, "loot_gained", []) or []) if paid is not None else []
+        eng.loot_missed = list(getattr(paid, "loot_missed", []) or []) if paid is not None else []
+        eng.trash_gained = getattr(paid, "trash_gained", 0) if paid is not None else 0
+        eng.trash_value = getattr(paid, "trash_value", 0) if paid is not None else 0
+        for text, _c in (g.payout or [])[1:]:
+            self.message_log.append(text)
+        self.targeting_mode = None
+        self._hand_picker = None
+
+    def _coop_mirror_close(self, g):
+        """Leaving a friend's fight: our party as it came out of it, a wipe to the spirit healer, and a save."""
+        wiped = getattr(g, "wiped", False)
+        try:
+            self._coop_fights().guest_done()
+        except Exception:                                       # noqa: BLE001
+            pass
+        party = self.state_manager.get_party()
+        try:
+            party.restore_after_combat()
+        except Exception:                                       # noqa: BLE001
+            pass
+        self.state_manager.last_combat = self._log_snapshot()
+        self.combat_engine = None
+        if wiped:
+            self.state_manager.resolve_wipe()
+        self.state_manager.save_game()
+        self.state_manager.transition_to(GameState.SPIRIT_REST if wiped else GameState.OVERWORLD)
+
+    def _coop_mirror_item(self, where, index):
+        """A potion, food or bomb from our bar in a friend's fight: the host uses its copy, and our own stack goes
+        down when the fight's over (coop/payout.py)."""
+        g = self._coop_mirror()
+        if g is None:
+            return
+        self._coop_fights().act("item", item=(where, int(index)))
+
+    def _coop_mirror_send(self, do, target=None, hand=None):
+        """Our choice in a friend's fight goes to the host to be done."""
+        g = self._coop_mirror()
+        if g is None:
+            return
+        n = None
+        if target is not None and not isinstance(target, (list, tuple)):
+            from coop.mirror import num_of
+            n = num_of(g.mirror, target)
+        self._coop_fights().act(do, target=n, hand=hand)
+        self.targeting_mode = None
+        self.targeting_valid_targets = []
+        self.targeting_hovered = None
+        self._hand_picker = None
 
     def _coop_own_party(self, _player=None):
         """This game's own party (never a friend's character, even in the middle of a group fight)."""
@@ -867,16 +1040,14 @@ class CombatScreen(BaseScreen):
             self._coop_gather_started = True
             h = None
             try:
-                from coop.fight import get_fights
-                from coop.session import get_session
-                if get_session().connected:
+                if self._coop_fights().co.connected:
                     zm = self.state_manager._live_zone_manager()
                     zone = getattr(getattr(zm, "current_zone", None), "name", None)
                     if zone:
                         x, y = zm.get_player_pos()
                         foes = getattr(self.state_manager, "current_enemies", None) or \
                             [self.state_manager.current_enemy]
-                        h = get_fights().start(zone, x, y, [f for f in foes if f is not None])
+                        h = self._coop_fights().start(zone, x, y, [f for f in foes if f is not None])
             except Exception as exc:                            # noqa: BLE001
                 print(f"co-op fight: couldn't call the group: {exc}")
                 h = None
@@ -889,7 +1060,7 @@ class CombatScreen(BaseScreen):
         """While a friend's character is up, their game chooses: say so over the hotbar, which isn't ours to use."""
         eng = self.combat_engine
         actor = eng.current_actor if eng is not None and eng.is_active else None
-        if actor is None or not self._coop_friend_turn(actor):
+        if actor is None or not eng.is_ally(actor) or actor in eng.pets or not self._coop_friend_turn(actor):
             return
         from ui import frontier_kit as K
         top = self._hotbar_top() - 8
@@ -899,12 +1070,17 @@ class CombatScreen(BaseScreen):
         box.bottom = SCREEN_HEIGHT - 40
         K.toast_box(self.renderer, screen, box)
         K.frame(screen, box)
-        who = getattr(actor, "_coop_player", "Your friend")
+        who = getattr(actor, "_coop_player", None) or "your friend"
+        dots = "." * (1 + (pygame.time.get_ticks() // 400) % 3)
+        g = self._coop_mirror()
+        if g is not None and any(actor is c for c in g.mine):
+            line = f"Waiting for {g.host_name}'s game to play it{dots}"
+        else:
+            line = f"Waiting for {who} to choose{dots}"
         self.renderer.draw_text_shadow(screen, f"{actor.name}'s turn", (box.centerx, box.y + 30),
                                        K.title_font(self.renderer, 22), color=K.FRIEND, center=True)
-        dots = "." * (1 + (pygame.time.get_ticks() // 400) % 3)
-        self.renderer.draw_text(screen, f"Waiting for {who} to choose{dots}", (box.centerx, box.y + 58),
-                                size="small", color=(185, 190, 205), center=True)
+        self.renderer.draw_text(screen, line, (box.centerx, box.y + 58), size="small", color=(185, 190, 205),
+                                center=True)
 
     def _render_coop_rolls(self, screen):
         """A group fight's Need/Greed rolls (coop/rolls.py), from the moment it's won."""
@@ -1009,6 +1185,12 @@ class CombatScreen(BaseScreen):
         
         # Consumables fire immediately without targeting
         from entities.consumable import Consumable
+        if isinstance(hotbar_content, Consumable) and getattr(self.combat_engine, "_coop_mirror", False):
+            if not hotbar_content.can_use(actor):
+                self.message_log.append("Can't use that consumable now!")
+                return
+            self._coop_mirror_item("hotbar", hotbar_slot)        # a friend's fight: the host uses it
+            return
         if isinstance(hotbar_content, Consumable):
             consumable = hotbar_content
             if not consumable.can_use(actor):
@@ -1065,6 +1247,12 @@ class CombatScreen(BaseScreen):
             return
 
         from entities.consumable import Consumable
+        if isinstance(slot_content, Consumable) and getattr(self.combat_engine, "_coop_mirror", False):
+            if not slot_content.can_use(actor):
+                self.message_log.append("Can't use that consumable now!")
+                return
+            self._coop_mirror_item("extra", extra_slot)
+            return
         if isinstance(slot_content, Consumable):
             consumable = slot_content
             if not consumable.can_use(actor):
@@ -1209,6 +1397,11 @@ class CombatScreen(BaseScreen):
 
     def _execute_ability(self, actor, ability_id, target):
         """Cast an ability after targeting is done."""
+        if getattr(self.combat_engine, "_coop_mirror", False):
+            # a friend's fight: the host casts it (the weapon hand, if an imbue asked, rides along)
+            ab = actor.ability_book.get_ability(ability_id) if hasattr(actor, "ability_book") else None
+            self._coop_mirror_send(ability_id, target, getattr(ab, "_imbue_hand", None))
+            return
         success, message = self.combat_engine.execute_ability(actor, ability_id, target)
         if success:
             self.message_log.append(message)
@@ -1267,6 +1460,10 @@ class CombatScreen(BaseScreen):
 
     def update(self, dt):
         """Update combat."""
+        _g = self._coop_guest()
+        if _g is not None:
+            self._coop_mirror_update(_g)            # a friend's fight: the host runs it, we mirror it
+            return
         if not self.combat_engine:
             if self._coop_gathering():
                 return
@@ -2300,8 +2497,9 @@ class CombatScreen(BaseScreen):
         """Draw combat screen with redesigned layout."""
         self._effect_hits = []
         self._card_hits = []
-        if not self.combat_engine:
-            if not getattr(self, "_coop_gather_done", True) or self._coop_host() is not None:
+        if not self.combat_engine or (self._coop_guest() is not None and self._coop_mirror() is None):
+            if not getattr(self, "_coop_gather_done", True) or self._coop_host() is not None or \
+                    self._coop_guest() is not None:
                 self._render_coop_gathering(screen)
             return
 
@@ -3099,7 +3297,7 @@ class CombatScreen(BaseScreen):
         self._targeting_rects = []  # Track rects for hit-testing
         
         ability_id, slot_index, ability, actor = self.targeting_mode
-        msg = f"◆ {ability.name} ◆  Click a target (ESC to cancel)"
+        msg = f"{ability.name}: choose a target"
         self.renderer.draw_text(screen, msg, (40, 30),
                                 size="large", color=COLOR_GOLD)
 
@@ -3146,6 +3344,6 @@ class CombatScreen(BaseScreen):
 
         # Instructions
         self.renderer.draw_text(screen,
-                                "Click highlighted target • ESC to cancel",
+                                "Click a highlighted target, or press Esc to cancel.",
                                 (40, SCREEN_HEIGHT - 50),
                                 size="small", color=COLOR_WHITE)

@@ -4786,11 +4786,14 @@ class Character(StatusEffectMixin):
             "current_mana": self.current_mana,
             "current_rage": self.current_rage,
             "current_energy": self.current_energy,
-            "hotbar": self.hotbar,
+            # A POTION ON A BAR is saved as which potion it is, and found again in the bags on load (relink_bars).
+            # The bar held the Consumable object itself, which JSON can't write: with a potion on any bar, every
+            # save failed (found 19 Dec 2026 by tools/qa_coop_mirror.py).
+            "hotbar": self._bar_out(self.hotbar),
             # The Shaman's totem loadout was never saved: Call of the Ancestors forgot its totems on every reload.
             "totem_loadout": dict(getattr(self, "totem_loadout", {}) or {}),
             "hotbar_autofilled_ids": sorted(self.hotbar_autofilled_ids),
-            "extra_slots": self.extra_slots,
+            "extra_slots": self._bar_out(self.extra_slots),
             "race": self.race,
             "gender": self.gender,
             "appearance_variant": self.appearance_variant,
@@ -4934,6 +4937,7 @@ class Character(StatusEffectMixin):
         char.hotbar_autofilled_ids = set(data.get(
             "hotbar_autofilled_ids", [a for a in char.hotbar if a]))
         char.extra_slots = data.get("extra_slots", [None] * 8)
+        char._take_bar_placeholders()            # the potions go back once the character's own are loaded
         char.race = data.get("race", "human")
         char.gender = data.get("gender", "male")
         char.appearance_variant = data.get("appearance_variant", 0)
@@ -5085,7 +5089,60 @@ class Character(StatusEffectMixin):
             for it in char.equipment.slots.values():
                 if it is not None and getattr(it, "name", "").startswith("Coleman Family "):
                     it.name = it.name.replace("Coleman Family ", "Family ")
+        char.relink_bars([char.consumables])      # potions on the bars (Party.from_dict tries the hero's too)
         return char
+
+    @staticmethod
+    def _bar_out(bar):
+        """A bar as save data: ability ids as they are, a potion (or food, or a bomb) as {"consumable_id": ...}."""
+        out = []
+        for c in bar or []:
+            if c is None or isinstance(c, str):
+                out.append(c)
+            elif getattr(c, "consumable_id", None):
+                out.append({"consumable_id": c.consumable_id})
+            else:
+                out.append(None)
+        return out
+
+    def _take_bar_placeholders(self):
+        """Loading: lift each saved potion ({"consumable_id": ...}) off the bars, so nothing that reads the bars
+        while the rest loads meets one; relink_bars puts the real stacks back."""
+        pending = {}
+        for name in ("hotbar", "extra_slots"):
+            bar = getattr(self, name, None)
+            if not isinstance(bar, list):
+                continue
+            for i, c in enumerate(bar):
+                if isinstance(c, dict):
+                    if c.get("consumable_id"):
+                        pending[(name, i)] = c["consumable_id"]
+                    bar[i] = None
+        self._bar_pending = pending
+
+    def relink_bars(self, sources, final=False):
+        """Put the potions back on the bars: each one lifted off at load becomes the stack of that potion in the
+        first of `sources` (consumable lists, the character's own first) that has one. final: anything still not
+        found is let go (the stack's gone, and the slot stays empty)."""
+        pending = getattr(self, "_bar_pending", None) or {}
+        for (name, i), cid in list(pending.items()):
+            bar = getattr(self, name, None)
+            if not isinstance(bar, list) or not 0 <= i < len(bar):
+                pending.pop((name, i), None)
+                continue
+            # the save had the potion here: anything in the slot now was put there while loading (the hotbar's
+            # autofill fills empty slots), so the potion goes back over it
+            found = None
+            for src in sources:
+                found = next((it for it in (src or []) if getattr(it, "consumable_id", None) == cid and
+                              getattr(it, "quantity", 0) > 0), None)
+                if found is not None:
+                    break
+            if found is not None:
+                bar[i] = found
+                pending.pop((name, i), None)
+            elif final:
+                pending.pop((name, i), None)
 
     def sanitize_hotbar(self):
         """Drop hotbar / extra-slot ability ids that are not in this character's ability_book (stale ids from old
