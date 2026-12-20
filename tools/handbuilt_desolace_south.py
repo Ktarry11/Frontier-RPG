@@ -49,7 +49,7 @@ ASP = "assets/tiles/aspen/props/"
 
 DOORS = {(106, 2): ("Desolace Middle", (106, 5)), (155, 168): ("The Twin Colossals", (155, 165)),
          (36, 34): ("Maraudon", (36, 37)), (150, 84): ("The Hollow of Masks", (150, 87))}
-BUILT = {"Desolace Middle", "The Twin Colossals", "The Hollow of Masks"}
+BUILT = {"Desolace Middle", "The Twin Colossals", "The Hollow of Masks", "Maraudon"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

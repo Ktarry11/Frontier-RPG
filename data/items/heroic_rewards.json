@@ -6,6 +6,9 @@
     "Archaedas": "hb_watchers_stoneplate_bracers",
     "Ghazrath the Patient": "hb_mantle_of_the_long_wait",
     "Warlord Kazhrok": "hb_pit_scorched_pauldrons",
+    "Celebras the Cursed": "hb_hood_of_the_grey_grove",
+    "The Foulspore Heart": "hb_heartroot_leggings",
+    "Princess Theradras": "hb_mossbound_sabatons",
     "Azurmaw, Eldest of Mazthoril": "hb_heart_of_the_frozen_clutch",
     "Lord Ixarath, Breaker of Seals": "hb_chains_of_the_breaker",
     "Exarch Lucan Thessaly": "hb_halo_of_floating_shards",
@@ -6927,6 +6930,79 @@
       "heroic_only": "Warlord Kazhrok",
       "bound": true
     },
+    "hb_hood_of_the_grey_grove": {
+      "name": "Hood of the Grey Grove",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 20,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Celebras wore this hood through all the years his grove lay cursed. The green leaves sewn round its edge turned grey along with everything else.",
+      "identity": "wildheart",
+      "icon_id": "gear_epic_head_leather_1",
+      "heroic_only": "Celebras the Cursed",
+      "bound": true
+    },
+    "hb_heartroot_leggings": {
+      "name": "Heartroot Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 52,
+        "hit_rating": 10
+      },
+      "armor_value": 279,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "Leather from a beast the Heart swallowed whole. It came back out stained purple, and the stain has never washed out.",
+      "identity": "skirmisher",
+      "icon_id": "gear_wow_legs_leather_05",
+      "heroic_only": "The Foulspore Heart",
+      "bound": true
+    },
+    "hb_mossbound_sabatons": {
+      "name": "Mossbound Sabatons",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 40,
+        "crit_chance_spell": 7
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "Moss still grows on them. Leave them by a window and they're greener by morning.",
+      "identity": "mail_caster",
+      "icon_id": "gear_wow_feet_mail_07_2",
+      "heroic_only": "Princess Theradras",
+      "bound": true
+    },
     "hb_heart_of_the_frozen_clutch": {
       "name": "Heart of the Frozen Clutch",
       "slot": "neck",
@@ -7758,7 +7834,7 @@
       "sell_price": 22849,
       "flavor_text": "Scales off the old hydra, still cold from the deep water.",
       "identity": "healer",
-      "icon_id": "gear_inv_pants_11",
+      "icon_id": "gear_inv_pants_12",
       "heroic_only": "Aku'mai",
       "bound": true
     },

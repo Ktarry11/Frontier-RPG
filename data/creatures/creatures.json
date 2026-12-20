@@ -40789,6 +40789,408 @@
       "ability_kit": "archivist_saelthera",
       "boss_multiplier": 2.5,
       "heroic_only": true
+    },
+    "Deep Maraudine Stonecaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        44,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "deep_maraudine_stonecaller"
+    },
+    "Deep Maraudine Raider": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        44,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "deep_maraudine_raider"
+    },
+    "Grotto Satyr": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "grotto_satyr"
+    },
+    "Grotto Trickster": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "grotto_trickster"
+    },
+    "Cursed Thornlasher": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "cursed_thornlasher"
+    },
+    "Orange Crystal Shardling": {
+      "template": "elemental_caster",
+      "level_range": [
+        44,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "orange_crystal_shardling"
+    },
+    "Foulspore Creeper": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "foulspore_creeper"
+    },
+    "Spore Shambler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        46,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "spore_shambler"
+    },
+    "Foulspore Ooze": {
+      "template": "elemental_caster",
+      "level_range": [
+        46,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "foulspore_ooze"
+    },
+    "Noxious Slime": {
+      "template": "elemental_caster",
+      "level_range": [
+        46,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "noxious_slime"
+    },
+    "Rot Beetle": {
+      "template": "beast_large",
+      "level_range": [
+        46,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "rot_beetle"
+    },
+    "Bloated Mire Toad": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "bloated_mire_toad"
+    },
+    "Gizlock's Digger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        49,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "gizlocks_digger"
+    },
+    "Theradrim Guardian": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        49,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "theradrim_guardian"
+    },
+    "Theradrim Shardling": {
+      "template": "elemental_caster",
+      "level_range": [
+        49,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "theradrim_shardling"
+    },
+    "Falls Crocolisk": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "falls_crocolisk"
+    },
+    "Constrictor Vine": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "constrictor_vine"
+    },
+    "Noxxion's Spawn": {
+      "template": "elemental_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "noxxions_spawn"
+    },
+    "Gizlock's Bot": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        49,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "gizlocks_bot"
+    },
+    "Grotto Felhound": {
+      "template": "demon_hound",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "grotto_felhound"
+    },
+    "The Shrouded Khan": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        44,
+        44
+      ],
+      "is_boss": true,
+      "ability_kit": "the_shrouded_khan",
+      "boss_multiplier": 2.5
+    },
+    "Kolk, the First Khan's Ghost": {
+      "template": "undead_warrior",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "kolk,_the_first_khans_ghost",
+      "boss_multiplier": 2.5
+    },
+    "Thessala the Thorn-Wed": {
+      "template": "humanoid_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "thessala_the_thorn_wed",
+      "boss_multiplier": 2.5
+    },
+    "The Sludge Tyrant": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "the_sludge_tyrant",
+      "boss_multiplier": 2.5
+    },
+    "Ashkesh the Rot-Shaman": {
+      "template": "humanoid_caster",
+      "level_range": [
+        48,
+        48
+      ],
+      "is_boss": true,
+      "ability_kit": "ashkesh_the_rot_shaman",
+      "boss_multiplier": 2.5
+    },
+    "Glimmerback": {
+      "template": "beast_large",
+      "level_range": [
+        50,
+        50
+      ],
+      "is_boss": true,
+      "ability_kit": "glimmerback",
+      "boss_multiplier": 2.5
+    },
+    "Meliora, Daughter of the Falls": {
+      "template": "humanoid_caster",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "meliora,_daughter_of_the_falls",
+      "boss_multiplier": 2.5
+    },
+    "Meshlok the Harvester": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "meshlok_the_harvester",
+      "boss_multiplier": 2.5
+    },
+    "Lord Vyletongue": {
+      "template": "humanoid_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "lord_vyletongue",
+      "boss_multiplier": 2.5
+    },
+    "Celebras the Cursed": {
+      "template": "undead_caster",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "celebras_the_cursed",
+      "boss_multiplier": 2.8
+    },
+    "Maraudos, Last of the Four Khans": {
+      "template": "undead_warrior",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "maraudos,_last_of_the_four_khans",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Noxxion": {
+      "template": "elemental_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "noxxion",
+      "boss_multiplier": 2.5
+    },
+    "Razorlash": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "razorlash",
+      "boss_multiplier": 2.5
+    },
+    "Veshka, the Blighted Daughter": {
+      "template": "humanoid_caster",
+      "level_range": [
+        48,
+        48
+      ],
+      "is_boss": true,
+      "ability_kit": "veshka,_the_blighted_daughter",
+      "boss_multiplier": 2.5
+    },
+    "The Foulspore Heart": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        49,
+        49
+      ],
+      "is_boss": true,
+      "ability_kit": "the_foulspore_heart",
+      "boss_multiplier": 2.8
+    },
+    "Old Sporethroat": {
+      "template": "beast_large",
+      "level_range": [
+        48,
+        48
+      ],
+      "is_boss": true,
+      "ability_kit": "old_sporethroat",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Tinkerer Gizlock": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        49,
+        49
+      ],
+      "is_boss": true,
+      "ability_kit": "tinkerer_gizlock",
+      "boss_multiplier": 2.5
+    },
+    "Landslide": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        50,
+        50
+      ],
+      "is_boss": true,
+      "ability_kit": "landslide",
+      "boss_multiplier": 2.5
+    },
+    "Rotgrip": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "rotgrip",
+      "boss_multiplier": 2.5
+    },
+    "Princess Theradras": {
+      "template": "elemental_caster",
+      "level_range": [
+        52,
+        52
+      ],
+      "is_boss": true,
+      "ability_kit": "princess_theradras",
+      "boss_multiplier": 2.8
+    },
+    "The Echo of Zaetar": {
+      "template": "undead_caster",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "the_echo_of_zaetar",
+      "boss_multiplier": 2.5,
+      "heroic_only": true
+    },
+    "Deepstone Behemoth": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        50,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "deepstone_behemoth"
     }
   }
 }

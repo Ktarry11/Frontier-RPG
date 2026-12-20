@@ -56,7 +56,7 @@ def chains():
     for d in DUNGEONS:
         if d in SAME_RUN:
             key = SAME_RUN[d]
-        elif d.startswith("Scarlet Monastery") or d == "Stratholme":
+        elif d.startswith(("Scarlet Monastery", "Maraudon:")) or d == "Stratholme":     # wings: each its own run
             key = d
         elif d.startswith("Stratholme:"):
             key = "Stratholme (the Scourge side)"

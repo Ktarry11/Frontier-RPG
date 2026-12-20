@@ -6512,6 +6512,9 @@ def _build_all_zones():
     from tools import handbuilt_wetlands_caves as wetcaves      # the Wetlands' two caves (8 Dec 2026)
     for _cave in wetcaves.CAVES:
         zones[_cave] = wetcaves.generate(_cave)
+    from tools import handbuilt_maraudon as dmara               # Desolace South's dungeon: the mouth and three wings, 44-52
+    for _floor in dmara.FLOORS:
+        zones[_floor] = dmara.generate_floor(_floor)
     from tools import handbuilt_thunder_axe_fortress as dtaf    # Desolace North's dungeon, 34-38 (20 Dec 2026)
     zones[dtaf.NAME] = dtaf.generate()
     from tools import handbuilt_desolace_caves as descaves      # Desolace's three caves (20 Dec 2026)

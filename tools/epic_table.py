@@ -694,6 +694,9 @@ FINAL_BOSSES = {
     "The Wound's Heart": ("The Exclusion Zone: The Foot", 0.05),
     "The Warheart": ("The Gravity Foundry: The Keelworks", 0.05),
     "Exarch Lucan Thessaly": ("The Ascendant Spire: The Command Spire", 0.05),
+    "Celebras the Cursed": ("Maraudon: The Wicked Grotto", 0.05),     # Maraudon's three wings (20 Dec 2026)
+    "The Foulspore Heart": ("Maraudon: Foulspore Cavern", 0.05),
+    "Princess Theradras": ("Maraudon: Earth Song Falls", 0.05),
 }
 SHARED_30S = "shared_30s"
 
@@ -884,6 +887,27 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- Maraudon: the Wicked Grotto (Celebras the Cursed, 47)
+    ("Mantle of the Penitent Son", "back", "armor", "accessory", 50, "str_physical",
+     "A keeper's cloak from Zaetar's grove. Celebras was still wearing it when the curse chained him there.",
+     "gear_epic_back_plate_1", "Celebras the Cursed"),
+    ("Grove-Walker's Boots", "feet", "armor", "leather", 50, "agi_physical",
+     "Soft enough that nothing in the grove ever heard the son of Zaetar coming.", "gear_epic_feet_leather_1",
+     "Celebras the Cursed"),
+    # ---- Maraudon: Foulspore Cavern (the Foulspore Heart, 49)
+    ("Totem of the Rotting Bloom", "ranged", "weapon", "totem", 52, "int_caster",
+     "A shaman's totem that fell into the Heart and came back out a season later, flowering.",
+     "gear_wow_totem_totemoflife", "The Foulspore Heart"),
+    ("Sporeguard Hauberk", "chest", "armor", "mail", 52, "agi_int_hybrid",
+     "Mail worn over a waxed shirt, which is the only reason the man inside it lived long enough to sell it.",
+     "gear_wow_chest_chain_04_1", "The Foulspore Heart"),
+    # ---- Maraudon: Earth Song Falls (Princess Theradras, 52)
+    ("Crown of the Earth's Daughter", "head", "armor", "plate", 55, "str_physical",
+     "Theradras never wore a crown. The Maraudine made this one for her anyway, out of the stone she rose from.",
+     "gear_wow_head_160", "Princess Theradras"),
+    ("Leggings of the Falls", "legs", "armor", "cloth", 55, "spi_healer",
+     "Woven by the falls' keepers from thread that's never once been dry.", "gear_epic_legs_cloth_1",
+     "Princess Theradras"),
     # ---- the Sundered Bastion: the Keep (Castellan Odo Brevard, 41)
     ("Castellan's Bastion Plate", "chest", "armor", "plate", 44, "str_physical",
      "Brevard wore it on the wall for twenty years, and he slept in it all the season the keep was sealed.",

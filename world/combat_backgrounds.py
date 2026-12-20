@@ -350,7 +350,11 @@ ZONE_BACKGROUND = {
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
     "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (tools/handbuilt_thunder_axe_fortress.py)
-    "The Fel Pit": "ds_sunken_coven",             # under the fortress's hall: the pit they're calling something up from
+    "The Fel Pit": "ds_sunken_coven",
+    "Maraudon": "ds_maraudon",                    # Maraudon's mouth and its wings (tools/handbuilt_maraudon.py)
+    "Maraudon: The Wicked Grotto": "ds_maraudon",
+    "Maraudon: Foulspore Cavern": "fungal",       # the poisoned wing: spore and slime
+    "Maraudon: Earth Song Falls": "ds_earth_song_falls",             # under the fortress's hall: the pit they're calling something up from
     "Shadowprey Village": "ds_shadowprey",        # the village on the grey coast
     "Desolace South": "ds_burning_road",          # the sunken waste
     "Mannoroc Coven": "ds_sunken_coven",          # the demons' pit

@@ -14081,6 +14081,424 @@
    }
   ]
  },
+ "The Shrouded Khan": {
+  "normal": [
+   {
+    "name": "Shadowed Glaive",
+    "text": "Deals 550 Shadow damage to one party member."
+   },
+   {
+    "name": "Crystal Charge",
+    "text": "Deals 2,064 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Black Crystal Splinter",
+    "text": "Curse. Deals 410 Shadow damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Last of the Maraudine Pride",
+    "text": "Increases attack power by 84 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Shadow of the Coven",
+    "text": "Casts for 2 turns, then deals 753 Shadow damage to every party member. Each time it lands unanswered, the Shrouded Khan deals 2% more damage for the rest of the fight."
+   },
+   {
+    "name": "Satyr's Shroud",
+    "text": "Magic. Stacks on a party member in the back row: deals 226 Shadow damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Shadowed Glaive",
+    "text": "Deals 2,002 Shadow damage to one party member."
+   },
+   {
+    "name": "Crystal Charge",
+    "text": "Deals 7,520 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Black Crystal Splinter",
+    "text": "Curse. Deals 1,499 Shadow damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Last of the Maraudine Pride",
+    "text": "Increases attack power by 84 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Shadow of the Coven",
+    "text": "Casts for 2 turns, then deals 4,519 Shadow damage to every party member. Each time it lands unanswered, the Shrouded Khan deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Satyr's Shroud",
+    "text": "Magic. Stacks on a party member in the back row: deals 903 Shadow damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Khan's Trample",
+    "text": "Marks the tank and strikes 2 turns later for 11,750 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row."
+   }
+  ]
+ },
+ "Kolk, the First Khan's Ghost": {
+  "normal": [
+   {
+    "name": "Ghostly Spear",
+    "text": "Deals 635 Frost damage to one party member."
+   },
+   {
+    "name": "Charge of the First Khan",
+    "text": "Deals 2,380 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Spectral Hooves",
+    "text": "Deals 1,110 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Chill of the Barrow",
+    "text": "Reduces haste by 12 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Spectral Stampede",
+    "text": "Marks one row and strikes it 2 turns later, dealing 1,355 Physical damage to each party member in it."
+   },
+   {
+    "name": "Grave Chill",
+    "text": "Disease. Stacks on the tank: deals 309 Frost damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Ghostly Spear",
+    "text": "Deals 2,650 Frost damage to one party member."
+   },
+   {
+    "name": "Charge of the First Khan",
+    "text": "Deals 9,922 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Spectral Hooves",
+    "text": "Deals 4,625 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Chill of the Barrow",
+    "text": "Reduces haste by 12 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Spectral Stampede",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,231 Physical damage to each party member in it."
+   },
+   {
+    "name": "Grave Chill",
+    "text": "Disease. Stacks on the tank: deals 723 Frost damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Called to the Barrow",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 4,971 Frost damage to them, and 40% of that to everyone else in their row. Halved if they're braced."
+   }
+  ]
+ },
+ "Meshlok the Harvester": {
+  "normal": [
+   {
+    "name": "Harvesting Vine",
+    "text": "Deals 466 Nature damage to one party member."
+   },
+   {
+    "name": "Reaping Lash",
+    "text": "Deals 1,745 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thrashing Roots",
+    "text": "Deals 419 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Drink the Soil",
+    "text": "Heals an ally for 313. Cooldown: 8 turns."
+   },
+   {
+    "name": "Meshlok Goes to Seed",
+    "text": "Deals 1,118 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Harvested",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Meshlok the Harvester takes 4,190 damage. Deals 1,355 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Barkskin of Thorns",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Harvesting Vine",
+    "text": "Deals 1,804 Nature damage to one party member."
+   },
+   {
+    "name": "Reaping Lash",
+    "text": "Deals 6,755 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thrashing Roots",
+    "text": "Deals 1,622 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Drink the Soil",
+    "text": "Heals an ally for 405. Cooldown: 8 turns."
+   },
+   {
+    "name": "Meshlok Goes to Seed",
+    "text": "Deals 4,328 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Harvested",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Meshlok the Harvester takes 34,107 damage. Deals 5,875 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Barkskin of Thorns",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Choking Spores",
+    "text": "Poison. Slows the healer: Haste reduced by 55 for 4 turns."
+   }
+  ]
+ },
+ "Thessala the Thorn-Wed": {
+  "normal": [
+   {
+    "name": "Thorn Hex",
+    "text": "Deals 729 Shadow damage to one party member."
+   },
+   {
+    "name": "Wedding Thorns",
+    "text": "Deals 2,736 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Bouquet",
+    "text": "Deals 655 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Open the Pens",
+    "text": "Sends every Grotto Felhound after the healer."
+   },
+   {
+    "name": "Pen Witch's Hex",
+    "text": "Curse. Slows the healer: Haste reduced by 45 for 4 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Thorn Hex",
+    "text": "Deals 1,819 Shadow damage to one party member."
+   },
+   {
+    "name": "Wedding Thorns",
+    "text": "Deals 6,833 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Bouquet",
+    "text": "Deals 1,637 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Open the Pens",
+    "text": "Sends every Grotto Felhound after the healer."
+   },
+   {
+    "name": "Pen Witch's Hex",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "The Satyr Revel",
+    "text": "After 2 turns, deals 13,558 Shadow damage shared evenly across the party."
+   }
+  ]
+ },
+ "Lord Vyletongue": {
+  "normal": [
+   {
+    "name": "Vile Bolt",
+    "text": "Deals 619 Shadow damage to one party member."
+   },
+   {
+    "name": "Vyletongue's Lie",
+    "text": "Deals 2,325 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Smoke",
+    "text": "Deals 557 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Forked Tongue",
+    "text": "Reduces intellect by 92 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Call the Grotto",
+    "text": "Summons 2 Grotto Satyrs."
+   },
+   {
+    "name": "Vile Ward",
+    "text": "For 2 turns, every offensive spell cast at Lord Vyletongue deals 1,195 Arcane damage back to its caster."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Vile Bolt",
+    "text": "Deals 2,072 Shadow damage to one party member."
+   },
+   {
+    "name": "Vyletongue's Lie",
+    "text": "Deals 7,783 Shadow damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Fel Smoke",
+    "text": "Deals 1,865 Shadow damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Forked Tongue",
+    "text": "Reduces intellect by 92 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Call the Grotto",
+    "text": "Summons 3 Grotto Satyrs."
+   },
+   {
+    "name": "Vile Ward",
+    "text": "For 2 turns, every offensive spell cast at Lord Vyletongue deals 4,519 Arcane damage back to its caster."
+   },
+   {
+    "name": "Vyletongue's Hex",
+    "text": "Curse. Deals 2,711 Shadow damage every turn. Each turn it moves to another party member."
+   }
+  ]
+ },
+ "Celebras the Cursed": {
+  "normal": [
+   {
+    "name": "Wrath of the Grove",
+    "text": "Deals 489 Nature damage to one party member."
+   },
+   {
+    "name": "Entangling Roots",
+    "text": "Deals 1,838 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Grove's Lament",
+    "text": "Deals 477 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Tranquility of the Bound",
+    "text": "Heals an ally for 336. Cooldown: 8 turns."
+   },
+   {
+    "name": "Celebras Remembers",
+    "text": "Increases attack power by 89 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Bound in Stone",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 20% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 20% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Celebras the Cursed deals 4% more damage for the rest of the fight."
+   },
+   {
+    "name": "Weight of the Grove",
+    "text": "Each use adds a stack to the tank: 8% more damage taken per stack. At 5 stacks it strikes the tank for 2,458 Nature damage, 35% of which carries to the rest of the front row. At 4 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Celebras the Cursed deals 5% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Curse Tightens",
+    "text": "From 50% health: Damage dealt increases by 6% every turn, up to 36%."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Wrath of the Grove",
+    "text": "Deals 1,403 Nature damage to one party member."
+   },
+   {
+    "name": "Entangling Roots",
+    "text": "Deals 5,265 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Grove's Lament",
+    "text": "Deals 1,368 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Tranquility of the Bound",
+    "text": "Heals an ally for 421. Cooldown: 8 turns."
+   },
+   {
+    "name": "Celebras Remembers",
+    "text": "Increases attack power by 89 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Bound in Stone",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 70% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Celebras the Cursed deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Weight of the Grove",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,327 Nature damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Celebras the Cursed deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "The Curse Tightens",
+    "text": "From 50% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "Grief Without End",
+    "text": "After 12 turns, damage dealt increases by 10% every turn, up to 6 times."
+   }
+  ]
+ },
+ "Maraudos, Last of the Four Khans": {
+  "normal": [
+   {
+    "name": "Spectral Lance",
+    "text": "Deals 820 Physical damage to one party member."
+   },
+   {
+    "name": "Ghost Charge",
+    "text": "Deals 3,078 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hooves of the Dead",
+    "text": "Deals 1,435 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Old Khan's Scorn",
+    "text": "Reduces attack power by 92 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Four Khans Ride",
+    "text": "After 2 turns, deals 3,984 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Ancestor's Toll",
+    "text": "Deals 1,992 Physical damage to the most wounded party member and heals Maraudos, Last of the Four Khans for the damage dealt."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Spectral Lance",
+    "text": "Deals 4,112 Physical damage to one party member."
+   },
+   {
+    "name": "Ghost Charge",
+    "text": "Deals 15,441 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hooves of the Dead",
+    "text": "Deals 7,193 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Old Khan's Scorn",
+    "text": "Reduces attack power by 92 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "The Four Khans Ride",
+    "text": "After 2 turns, deals 13,558 Physical damage shared evenly across the party."
+   },
+   {
+    "name": "Ancestor's Toll",
+    "text": "Deals 4,519 Physical damage to the most wounded party member and heals Maraudos, Last of the Four Khans for the damage dealt."
+   }
+  ]
+ },
  "Bosun Grell Tarpot": {
   "normal": [
    {
@@ -14870,6 +15288,432 @@
    {
     "name": "Close Ranks",
     "text": "Reduces damage taken by 70% for 2 turns."
+   }
+  ]
+ },
+ "Noxxion": {
+  "normal": [
+   {
+    "name": "Toxic Bolt",
+    "text": "Deals 638 Nature damage to one party member."
+   },
+   {
+    "name": "Acid Wave",
+    "text": "Deals 2,394 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Toxic Splash",
+    "text": "Deals 574 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Corroded Armour",
+    "text": "Reduces armour by 552 for one party member for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Noxxion's Spawn",
+    "text": "Summons 2 Noxxion's Spawns."
+   },
+   {
+    "name": "Noxious Coating",
+    "text": "Poison. Stacks on the tank: deals 318 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Toxic Bolt",
+    "text": "Deals 1,645 Nature damage to one party member."
+   },
+   {
+    "name": "Acid Wave",
+    "text": "Deals 6,178 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Toxic Splash",
+    "text": "Deals 1,480 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Corroded Armour",
+    "text": "Reduces armour by 552 for one party member for 3 turns. Cooldown: 5 turns."
+   },
+   {
+    "name": "Noxxion's Spawn",
+    "text": "Summons 3 Noxxion's Spawns."
+   },
+   {
+    "name": "Noxious Coating",
+    "text": "Poison. Stacks on the tank: deals 723 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Burst of Rot",
+    "text": "After 2 turns, deals 13,558 Nature damage shared evenly across the party."
+   }
+  ]
+ },
+ "Razorlash": {
+  "normal": [
+   {
+    "name": "Razor Thorns",
+    "text": "Deals 685 Physical damage to one party member."
+   },
+   {
+    "name": "Gore and Tear",
+    "text": "Deals 2,574 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bleeding Thorns",
+    "text": "Bleed. Deals 512 Physical damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bristle and Rage",
+    "text": "Increases attack power by 89 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Razor Strike",
+    "text": "Marks the tank and strikes 2 turns later for 5,326 Physical damage. If the target isn't braced, 35% of the damage carries to everyone else in their row. Each time it lands unanswered, Razorlash deals 5% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bristling Hide",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Razor Thorns",
+    "text": "Deals 3,093 Physical damage to one party member."
+   },
+   {
+    "name": "Gore and Tear",
+    "text": "Deals 11,607 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bleeding Thorns",
+    "text": "Bleed. Deals 2,305 Physical damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bristle and Rage",
+    "text": "Increases attack power by 89 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Razor Strike",
+    "text": "Marks the tank and strikes 2 turns later for 11,750 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, Razorlash deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bristling Hide",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Shredded",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,327 Physical damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Razorlash deals 12% more damage for the rest of the fight."
+   }
+  ]
+ },
+ "The Sludge Tyrant": {
+  "normal": [
+   {
+    "name": "Sludge Fist",
+    "text": "Deals 881 Nature damage to one party member."
+   },
+   {
+    "name": "Crushing Sludge",
+    "text": "Deals 3,309 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Clinging Muck",
+    "text": "Poison. Deals 658 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thickening",
+    "text": "Increases armour by 940 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Engulfed",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Sludge Tyrant takes 4,745 damage. Deals 2,048 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Sludge Wave",
+    "text": "Marks one row and strikes it 2 turns later, dealing 2,048 Physical damage to each party member in it."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Sludge Fist",
+    "text": "Deals 2,901 Nature damage to one party member."
+   },
+   {
+    "name": "Crushing Sludge",
+    "text": "Deals 10,887 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Clinging Muck",
+    "text": "Poison. Deals 2,162 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Thickening",
+    "text": "Increases armour by 940 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Engulfed",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until The Sludge Tyrant takes 34,107 damage. Deals 5,875 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Sludge Wave",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,231 Physical damage to each party member in it."
+   },
+   {
+    "name": "Corrosive Sludge",
+    "text": "Magic. Stacks on a party member in the back row: deals 903 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
+  ]
+ },
+ "Veshka, the Blighted Daughter": {
+  "normal": [
+   {
+    "name": "Blighted Wrath",
+    "text": "Deals 790 Nature damage to one party member."
+   },
+   {
+    "name": "Thorned Wrath",
+    "text": "Deals 2,965 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Blighted Sap",
+    "text": "Poison. Deals 587 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Daughter's Bloom",
+    "text": "Heals an ally for 348. Cooldown: 8 turns."
+   },
+   {
+    "name": "The Garden Turns",
+    "text": "Deals 1,894 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Choked in Blight",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 20% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 20% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Veshka, the Blighted Daughter deals 4% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bloom of Rot",
+    "text": "Casts for 2 turns, then deals 842 Nature damage to every party member. Each time it lands unanswered, Veshka, the Blighted Daughter deals 3% more damage for the rest of the fight."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Blighted Wrath",
+    "text": "Deals 1,495 Nature damage to one party member."
+   },
+   {
+    "name": "Thorned Wrath",
+    "text": "Deals 5,612 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Blighted Sap",
+    "text": "Poison. Deals 1,112 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Daughter's Bloom",
+    "text": "Heals an ally for 430. Cooldown: 8 turns."
+   },
+   {
+    "name": "The Garden Turns",
+    "text": "Deals 3,586 Nature damage to every party member. Used below 25% health. Once per fight."
+   },
+   {
+    "name": "Choked in Blight",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 70% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Veshka, the Blighted Daughter deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Bloom of Rot",
+    "text": "Casts for 2 turns, then deals 4,519 Nature damage to every party member. Each time it lands unanswered, Veshka, the Blighted Daughter deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Daughter's Ward",
+    "text": "For 2 turns, every offensive spell cast at Veshka, the Blighted Daughter deals 4,067 Arcane damage back to its caster."
+   }
+  ]
+ },
+ "Ashkesh the Rot-Shaman": {
+  "normal": [
+   {
+    "name": "Rot Bolt",
+    "text": "Deals 790 Nature damage to one party member."
+   },
+   {
+    "name": "Fungal Totem Strike",
+    "text": "Deals 2,965 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Rot Wave",
+    "text": "Deals 709 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Feed the Spores",
+    "text": "Heals an ally for 348. Cooldown: 8 turns."
+   },
+   {
+    "name": "Spore Kin",
+    "text": "Sends every Spore Shambler after the healer."
+   },
+   {
+    "name": "Rot Takes You",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 1,896 Nature damage to them, and 30% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Ashkesh the Rot-Shaman deals 6% more damage for the rest of the fight."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Rot Bolt",
+    "text": "Deals 1,621 Nature damage to one party member."
+   },
+   {
+    "name": "Fungal Totem Strike",
+    "text": "Deals 6,087 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Rot Wave",
+    "text": "Deals 1,456 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Feed the Spores",
+    "text": "Heals an ally for 430. Cooldown: 8 turns."
+   },
+   {
+    "name": "Spore Kin",
+    "text": "Sends every Spore Shambler after the healer."
+   },
+   {
+    "name": "Rot Takes You",
+    "text": "Curse. Dooms a party member other than the tank. After 3 turns it deals 5,423 Nature damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Ashkesh the Rot-Shaman deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Rot-Shaman's Mark",
+    "text": "Magic. Stacks on the tank: deals 813 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   }
+  ]
+ },
+ "The Foulspore Heart": {
+  "normal": [
+   {
+    "name": "Spore Slam",
+    "text": "Deals 565 Nature damage to one party member."
+   },
+   {
+    "name": "Fungal Crush",
+    "text": "Deals 2,260 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Spore Cloud",
+    "text": "Deals 550 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Clogged Lungs",
+    "text": "Reduces haste by 15 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Rot Takes Root",
+    "text": "Increases attack power by 93 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Creeping Spores",
+    "text": "Disease. Deals 866 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Spore Burst",
+    "text": "From 60% health: Summons a Spore Shambler."
+   },
+   {
+    "name": "It Grows",
+    "text": "From 25% health: Damage dealt increases by 6% every turn, up to 36%."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Spore Slam",
+    "text": "Deals 1,238 Nature damage to one party member."
+   },
+   {
+    "name": "Fungal Crush",
+    "text": "Deals 4,953 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Spore Cloud",
+    "text": "Deals 1,206 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Clogged Lungs",
+    "text": "Reduces haste by 15 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Rot Takes Root",
+    "text": "Increases attack power by 93 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Creeping Spores",
+    "text": "Disease. Deals 2,711 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "Spore Burst",
+    "text": "From 60% health: Summons 2 Spore Shamblers."
+   },
+   {
+    "name": "It Grows",
+    "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "Overgrowth",
+    "text": "After 12 turns, damage dealt increases by 10% every turn, up to 6 times."
+   }
+  ]
+ },
+ "Old Sporethroat": {
+  "normal": [
+   {
+    "name": "Sporethroat's Tongue",
+    "text": "Deals 948 Nature damage to one party member."
+   },
+   {
+    "name": "Belly Slam",
+    "text": "Deals 3,559 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Croak of Spores",
+    "text": "Deals 850 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Slimed",
+    "text": "Poison. Deals 705 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sticky Tongue",
+    "text": "Magic. Slows the healer: Haste reduced by 50 for 4 turns."
+   },
+   {
+    "name": "Swallow",
+    "text": "Deals 2,106 Nature damage to the most wounded party member and heals Old Sporethroat for the damage dealt."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Sporethroat's Tongue",
+    "text": "Deals 1,788 Nature damage to one party member."
+   },
+   {
+    "name": "Belly Slam",
+    "text": "Deals 6,712 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Croak of Spores",
+    "text": "Deals 1,606 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Slimed",
+    "text": "Poison. Deals 1,330 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Sticky Tongue",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 4 turns."
+   },
+   {
+    "name": "Swallow",
+    "text": "Deals 4,519 Nature damage to the most wounded party member and heals Old Sporethroat for the damage dealt."
    }
   ]
  },
@@ -15710,6 +16554,424 @@
    {
     "name": "Blackwater Edge",
     "text": "Poison. Deals 587 Nature damage every turn. Each turn it moves to another party member."
+   }
+  ]
+ },
+ "Tinkerer Gizlock": {
+  "normal": [
+   {
+    "name": "Blaster Shot",
+    "text": "Deals 700 Fire damage to one party member."
+   },
+   {
+    "name": "Goblin Dragon Gun",
+    "text": "Deals 2,629 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bomb Toss",
+    "text": "Deals 628 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Net Gun",
+    "text": "Deals 1,048 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Bot Swarm",
+    "text": "Summons 2 Gizlock's Bots."
+   },
+   {
+    "name": "The Big Bomb",
+    "text": "Casts for 2 turns, then deals 866 Fire damage to every party member. Each time it lands unanswered, Tinkerer Gizlock deals 4% more damage for the rest of the fight."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Blaster Shot",
+    "text": "Deals 1,838 Fire damage to one party member."
+   },
+   {
+    "name": "Goblin Dragon Gun",
+    "text": "Deals 6,897 Fire damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Bomb Toss",
+    "text": "Deals 1,649 Fire damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Net Gun",
+    "text": "Deals 2,749 Physical damage to one party member. Stuns the target for 1 turn. Cooldown: 6 turns."
+   },
+   {
+    "name": "Bot Swarm",
+    "text": "Summons 3 Gizlock's Bots."
+   },
+   {
+    "name": "The Big Bomb",
+    "text": "Casts for 2 turns, then deals 4,971 Fire damage to every party member. Each time it lands unanswered, Tinkerer Gizlock deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Mine Field",
+    "text": "Marks one row and strikes it 2 turns later, dealing 7,231 Physical damage to each party member in it."
+   }
+  ]
+ },
+ "Glimmerback": {
+  "normal": [
+   {
+    "name": "Crystal Bite",
+    "text": "Deals 789 Arcane damage to one party member."
+   },
+   {
+    "name": "Shell Slam",
+    "text": "Deals 2,959 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Prism Flare",
+    "text": "Deals 709 Arcane damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Glittering Rage",
+    "text": "Increases attack power by 95 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Prismatic Shell",
+    "text": "For 2 turns, every offensive spell cast at Glimmerback deals 1,593 Arcane damage back to its caster."
+   },
+   {
+    "name": "Shard Venom",
+    "text": "Poison. Stacks on a party member in the back row: deals 531 Nature damage every turn per stack, up to 3 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Crystal Bite",
+    "text": "Deals 2,605 Arcane damage to one party member."
+   },
+   {
+    "name": "Shell Slam",
+    "text": "Deals 9,768 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Prism Flare",
+    "text": "Deals 2,344 Arcane damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Glittering Rage",
+    "text": "Increases attack power by 95 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Prismatic Shell",
+    "text": "For 2 turns, every offensive spell cast at Glimmerback deals 4,519 Arcane damage back to its caster."
+   },
+   {
+    "name": "Shard Venom",
+    "text": "Poison. Stacks on a party member in the back row: deals 903 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Glimmer Feed",
+    "text": "Deals 4,519 Arcane damage to the most wounded party member and heals Glimmerback for the damage dealt."
+   }
+  ]
+ },
+ "Landslide": {
+  "normal": [
+   {
+    "name": "Avalanche Fist",
+    "text": "Deals 728 Physical damage to one party member."
+   },
+   {
+    "name": "Boulder Throw",
+    "text": "Deals 2,731 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Trample the Shore",
+    "text": "Deals 709 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Granite Hide",
+    "text": "Increases armour by 1,200 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Landslide's Fist",
+    "text": "Marks the tank and strikes 2 turns later for 7,437 Physical damage. If the target isn't braced, 35% of the damage carries to everyone else in their row. Each time it lands unanswered, Landslide deals 5% more damage for the rest of the fight."
+   },
+   {
+    "name": "Stone Skin",
+    "text": "Reduces damage taken by 60% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Avalanche Fist",
+    "text": "Deals 2,916 Physical damage to one party member."
+   },
+   {
+    "name": "Boulder Throw",
+    "text": "Deals 10,935 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Trample the Shore",
+    "text": "Deals 2,843 Physical damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Granite Hide",
+    "text": "Increases armour by 1,200 for 2 turns. Cooldown: 7 turns."
+   },
+   {
+    "name": "Landslide's Fist",
+    "text": "Marks the tank and strikes 2 turns later for 12,654 Physical damage. If the target isn't braced, 45% of the damage carries to everyone else in their row. Each time it lands unanswered, Landslide deals 10% more damage for the rest of the fight."
+   },
+   {
+    "name": "Stone Skin",
+    "text": "Reduces damage taken by 70% for 2 turns. Every attack that lands on it while it holds hurts the attacker."
+   },
+   {
+    "name": "Rockfall",
+    "text": "After 2 turns, deals 14,462 Physical damage shared evenly across the party."
+   }
+  ]
+ },
+ "Meliora, Daughter of the Falls": {
+  "normal": [
+   {
+    "name": "Falls Wrath",
+    "text": "Deals 1,122 Nature damage to one party member."
+   },
+   {
+    "name": "Riverstone Lash",
+    "text": "Deals 4,205 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Waters of the Falls",
+    "text": "Heals an ally for 386. Cooldown: 8 turns."
+   },
+   {
+    "name": "Call the Vines",
+    "text": "Sends every Constrictor Vine after the healer."
+   },
+   {
+    "name": "Weeping Spell",
+    "text": "Curse. Slows the healer: Haste reduced by 45 for 4 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Falls Wrath",
+    "text": "Deals 1,272 Nature damage to one party member."
+   },
+   {
+    "name": "Riverstone Lash",
+    "text": "Deals 4,771 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Waters of the Falls",
+    "text": "Heals an ally for 454. Cooldown: 8 turns."
+   },
+   {
+    "name": "Call the Vines",
+    "text": "Sends every Constrictor Vine after the healer."
+   },
+   {
+    "name": "Weeping Spell",
+    "text": "Curse. Slows the healer: Haste reduced by 55 for 5 turns."
+   },
+   {
+    "name": "The Falls Rise",
+    "text": "After 12 turns, damage dealt increases by 10% every turn, up to 6 times."
+   }
+  ]
+ },
+ "Rotgrip": {
+  "normal": [
+   {
+    "name": "Rotgrip's Jaws",
+    "text": "Deals 1,247 Physical damage to one party member."
+   },
+   {
+    "name": "Tail Smash",
+    "text": "Deals 4,673 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Gangrenous Wound",
+    "text": "Poison. Deals 935 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hungry Again",
+    "text": "Increases attack power by 96 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Death Roll",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Rotgrip takes 6,778 damage. Deals 2,731 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Rotting Bite",
+    "text": "Disease. Stacks on the tank: deals 437 Nature damage every turn per stack, up to 4 stacks. Lasts 8 turns."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Rotgrip's Jaws",
+    "text": "Deals 2,336 Physical damage to one party member."
+   },
+   {
+    "name": "Tail Smash",
+    "text": "Deals 8,763 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Gangrenous Wound",
+    "text": "Poison. Deals 1,752 Nature damage to one party member every turn for 3 turns. Cooldown: 4 turns."
+   },
+   {
+    "name": "Hungry Again",
+    "text": "Increases attack power by 96 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Death Roll",
+    "text": "Takes a party member other than the tank out of the fight for 3 turns, or until Rotgrip takes 35,578 damage. Deals 5,875 Physical damage to them every turn while held."
+   },
+   {
+    "name": "Rotting Bite",
+    "text": "Disease. Stacks on the tank: deals 723 Nature damage every turn per stack, up to 5 stacks. Lasts 8 turns."
+   },
+   {
+    "name": "Muddied Water",
+    "text": "Magic. Slows the healer: Haste reduced by 55 for 4 turns."
+   }
+  ]
+ },
+ "Princess Theradras": {
+  "normal": [
+   {
+    "name": "Earthen Wrath",
+    "text": "Deals 1,152 Nature damage to one party member."
+   },
+   {
+    "name": "Boulder",
+    "text": "Deals 4,610 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Dust Field",
+    "text": "Deals 1,124 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Repulsive Gaze",
+    "text": "Reduces haste by 15 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Mother of the Centaur",
+    "text": "Increases attack power by 98 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Weight of the Earth",
+    "text": "Each use adds a stack to the tank: 8% more damage taken per stack. At 5 stacks it strikes the tank for 4,493 Nature damage, 35% of which carries to the rest of the front row. At 4 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Princess Theradras deals 5% more damage for the rest of the fight."
+   },
+   {
+    "name": "Held in the Earth",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 20% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 30% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Princess Theradras deals 4% more damage for the rest of the fight."
+   },
+   {
+    "name": "Children of the Stone",
+    "text": "From 60% health: Summons a Theradrim Shardling."
+   },
+   {
+    "name": "Theradras's Grief",
+    "text": "From 25% health: Damage dealt increases by 6% every turn, up to 36%."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Earthen Wrath",
+    "text": "Deals 2,234 Nature damage to one party member."
+   },
+   {
+    "name": "Boulder",
+    "text": "Deals 8,949 Physical damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Dust Field",
+    "text": "Deals 2,179 Nature damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Repulsive Gaze",
+    "text": "Reduces haste by 15 for one party member for 2 turns. Cooldown: 6 turns."
+   },
+   {
+    "name": "Mother of the Centaur",
+    "text": "Increases attack power by 98 for 30 turns. Used below 35% health. Once per fight."
+   },
+   {
+    "name": "Weight of the Earth",
+    "text": "Each use adds a stack to the tank: 15% more damage taken per stack. At 4 stacks it strikes the tank for 6,327 Nature damage, 60% of which carries to the rest of the front row. At 3 stacks, a shield or defensive cast on the tank by someone else removes them all. Each time it lands unanswered, Princess Theradras deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Held in the Earth",
+    "text": "Seals a party member other than the tank or healer inside a healing absorb worth 30% of their health. They can't act until healing fills it. If it isn't filled within 4 turns, 70% of what's left strikes the whole party as Nature damage. Each time it lands unanswered, Princess Theradras deals 12% more damage for the rest of the fight."
+   },
+   {
+    "name": "Children of the Stone",
+    "text": "From 60% health: Summons 2 Theradrim Shardlings."
+   },
+   {
+    "name": "Theradras's Grief",
+    "text": "From 25% health: Damage dealt increases by 9% every turn, up to 54%."
+   },
+   {
+    "name": "Buried Alive",
+    "text": "Magic. Dooms a party member other than the tank. After 3 turns it deals 5,423 Nature damage to them, and 50% of that to everyone else in their row. Halved if they're braced. Each time it lands unanswered, Princess Theradras deals 12% more damage for the rest of the fight."
+   }
+  ]
+ },
+ "The Echo of Zaetar": {
+  "normal": [
+   {
+    "name": "Moonfire of the Lost",
+    "text": "Deals 1,122 Arcane damage to one party member."
+   },
+   {
+    "name": "Grief of the Keeper",
+    "text": "Deals 4,205 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Starfall of the Lost",
+    "text": "Deals 1,009 Arcane damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Cenarius's Son",
+    "text": "Heals an ally for 386. Cooldown: 8 turns."
+   },
+   {
+    "name": "Zaetar's Sorrow",
+    "text": "Curse. Deals 1,638 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "The Keeper's Ward",
+    "text": "For 2 turns, every offensive spell cast at The Echo of Zaetar deals 1,638 Arcane damage back to its caster."
+   }
+  ],
+  "heroic": [
+   {
+    "name": "Moonfire of the Lost",
+    "text": "Deals 1,430 Arcane damage to one party member."
+   },
+   {
+    "name": "Grief of the Keeper",
+    "text": "Deals 5,365 Nature damage to one party member. Cooldown: 4 turns."
+   },
+   {
+    "name": "Starfall of the Lost",
+    "text": "Deals 1,287 Arcane damage to every party member. Cooldown: 5 turns."
+   },
+   {
+    "name": "Cenarius's Son",
+    "text": "Heals an ally for 454. Cooldown: 8 turns."
+   },
+   {
+    "name": "Zaetar's Sorrow",
+    "text": "Curse. Deals 2,711 Nature damage every turn. Each turn it moves to another party member."
+   },
+   {
+    "name": "The Keeper's Ward",
+    "text": "For 2 turns, every offensive spell cast at The Echo of Zaetar deals 4,067 Arcane damage back to its caster."
    }
   ]
  },

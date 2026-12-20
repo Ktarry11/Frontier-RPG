@@ -645,6 +645,16 @@ HEROIC_ONLY = {
     "Warlord Kazhrok": ("hb_pit_scorched_pauldrons", "Pit-Scorched Pauldrons", "shoulder", "armor", "plate",
                         "strength_haste", "Kazhrok's own pauldrons, scorched green on the side he kept turned to the "
                         "pit.", "gear_wow_shoulder_80"),
+    # Maraudon's three wings (20 Dec 2026), one piece each from the wing's last boss
+    "Celebras the Cursed": ("hb_hood_of_the_grey_grove", "Hood of the Grey Grove", "head", "armor", "leather",
+                            "wildheart", "Celebras wore this hood through all the years his grove lay cursed. The "
+                            "green leaves sewn round its edge turned grey along with everything else.", "gear_epic_head_leather_1"),
+    "The Foulspore Heart": ("hb_heartroot_leggings", "Heartroot Leggings", "legs", "armor", "leather", "skirmisher",
+                            "Leather from a beast the Heart swallowed whole. It came back out stained purple, and "
+                            "the stain has never washed out.", "gear_wow_legs_leather_05"),
+    "Princess Theradras": ("hb_mossbound_sabatons", "Mossbound Sabatons", "feet", "armor", "mail", "mail_caster",
+                           "Moss still grows on them. Leave them by a window and they're greener by morning.",
+                           "gear_wow_feet_mail_07_2"),
     "Azurmaw, Eldest of Mazthoril": ("hb_heart_of_the_frozen_clutch", "Heart of the Frozen Clutch", "neck", "armor",
                                      None, "frost", "A chip of the ice round Azurmaw's eggs. Something inside it "
                                      "still moves now and then.", "gear_epic_neck_3"),
