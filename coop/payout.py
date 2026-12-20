@@ -1,0 +1,119 @@
+"""A friend's own game paying itself for a group fight it took part in (coop/fight.py).
+
+The fight ran in someone else's game. Here, in ours, the characters we sent come back as the fight left them (their
+health, who went down). On a win, our game runs the same victory payout a solo fight runs (CombatEngine.
+_resolve_victory), for our characters who fought, against the enemies that died: our quest kills and quest drops,
+our reputation, coin, cloth and meat and leather, and XP worked out at our own party's level. Nothing about it is
+shared or split, so a group never earns less than each of its players would alone (Kyle: "NEVER punish group
+questing. Hard rule.").
+
+Gear is the one thing held back: it comes from the fight host's drops by Need/Greed, so our own roll's gear is
+taken out again. Recruits who stayed home while the others fought earn nothing, the same as on the fight host.
+"""
+
+
+def _gear(obj):
+    """True for something you'd wear (Need/Greed's business), as opposed to a quest item, recipe, material or
+    anything else a payout gives."""
+    if getattr(obj, "recipe_id", None) or getattr(obj, "is_quest_item", False) or getattr(obj, "quest_id", None):
+        return False
+    try:
+        from world.market import goods as G
+        return G.kind_of(obj) == G.GEAR and bool(getattr(obj, "slot", None)) and \
+            not getattr(obj, "bag_capacity", 0)
+    except Exception:                                        # noqa: BLE001
+        return False
+
+
+def _monsters(sm, foes):
+    from core.game_states import GameState
+    zm = getattr(sm.states.get(GameState.OVERWORLD), "zone_manager", None)
+    cm = getattr(zm, "creature_manager", None)
+    out = []
+    if cm is None:
+        return out
+    for f in foes:
+        try:
+            m = cm.spawn_creature(str(f.get("name")), level=int(f.get("lvl") or 1), zone_name=f.get("zone"))
+        except Exception:                                    # noqa: BLE001
+            m = None
+        if m is None:
+            continue
+        m.is_boss = bool(f.get("boss")) or bool(getattr(m, "is_boss", False))
+        m.location_type = f.get("where") or "open_zone"
+        if f.get("summoned"):
+            m.is_summoned = True
+        out.append(m)
+    return out
+
+
+def settle(sm, guest, msg):
+    """Apply the fight host's result to our own characters and pay ourselves. Returns [(text, colour)] to show."""
+    WHITE, DIM, GOOD, BAD = (235, 235, 240), (170, 170, 185), (150, 225, 150), (235, 150, 120)
+    lines = []
+    result = msg.get("result")
+    fought = []
+    for c in msg.get("chars") or []:
+        try:
+            slot = int(c.get("slot"))
+        except (TypeError, ValueError):
+            continue
+        if not 0 <= slot < len(guest.mine):
+            continue
+        ch = guest.mine[slot]
+        hp = max(0, int(c.get("hp") or 0))
+        ch.current_health = min(int(getattr(ch, "health", hp) or hp), hp) if c.get("alive") else 0
+        fought.append(ch)
+    downed = [ch.name for ch in fought if not ch.is_alive()]
+    if result == "won":
+        lines.append(("You won the fight.", GOOD))
+    elif result == "fled":
+        lines.append((f"{guest.host_name}'s party got away.", WHITE))
+    else:
+        lines.append(("The group was defeated.", BAD))
+        lines.append(("Everyone in the fight went down. Your party wakes at the spirit healer, and the defeat costs "
+                      "the usual share of experience.", WHITE))
+    if downed and result == "won":
+        lines.append((f"Down: {', '.join(downed)}. They'll need a resurrection.", BAD))
+    guest.wiped = result == "lost"
+    if result != "won" or not fought:
+        return lines
+
+    party = sm.get_party()
+    player = sm.player
+    foes = _monsters(sm, msg.get("foes") or [])
+    if not foes:
+        lines.append(("No enemies here to be paid for.", DIM))
+        return lines
+    from combat.combat_engine import CombatEngine
+    home = list(party.members)
+    party.members = [ch for ch in home if ch in fought] or [player]
+    try:
+        eng = CombatEngine(player, foes[0], party=party, enemies=foes, zone=msg.get("zone"))
+        for m in foes:
+            m.current_health = 0
+        eng._coop_guest = True
+        before_log = len(eng.combat_log)
+        before_bags = {id(i) for i in player.inventory}
+        eng._resolve_victory()
+        held = [i for i in player.inventory if id(i) not in before_bags and _gear(i)]
+        for it in held:
+            player.inventory.remove(it)
+        held_ids = {id(i) for i in held}
+        for text in eng.combat_log[before_log:]:
+            t = str(text)
+            if any(getattr(i, "name", None) and i.name in t for i in held):
+                continue                                     # our own gear roll: gear comes by Need/Greed
+            lines.append((t, WHITE))
+        eng.loot_gained = [i for i in eng.loot_gained if id(i) not in held_ids]
+    finally:
+        party.members = home
+    try:
+        party.restore_after_combat()
+    except Exception:                                        # noqa: BLE001
+        pass
+    try:
+        sm.save_game()
+    except Exception as exc:                                 # noqa: BLE001
+        print(f"co-op payout save: {exc}")
+    return lines

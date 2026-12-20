@@ -424,8 +424,11 @@ class Party:
         have no "copper" key at all; from_dict below migrates their
         player.copper into the new shared purse rather than losing it.
         """
+        # A CO-OP GROUP FIGHT (coop/fight.py) puts friends' characters in `members` while it runs and keeps the
+        # party's own list in _coop_home: a save in the middle of one saves the party's own people, never a friend's.
+        members = getattr(self, "_coop_home", None) or self.members
         return {
-            "members": [m.to_dict() for m in self.members if m is not self.player],
+            "members": [m.to_dict() for m in members if m is not self.player and not getattr(m, "_coop_owner", None)],
             "bench": [m.to_dict() for m in self.bench],
             "rows": {m.name: getattr(m, "row", FRONT_ROW)
                      for m in [self.player] + self.all_recruits()},

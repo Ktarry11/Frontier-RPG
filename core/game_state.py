@@ -710,6 +710,14 @@ class GameStateManager:
             get_pings()                         # friends' map pings
             from coop.group import get_groups
             get_groups().tick()                 # co-op groups (the host keeps the list)
+            from coop.fight import get_fights
+            fights = get_fights()               # group fights: hosting one, or in a friend's
+            fights.bind(self)
+            fights.tick()
+            from coop.rolls import get_rolls
+            rolls = get_rolls()                 # Need/Greed on a group fight's gear
+            rolls.bind(self)
+            rolls.tick()
             from coop.profile import get_profiles
             prof = get_profiles()               # inspect cards and leaderboard stats
             prof.bind(self)
@@ -726,6 +734,8 @@ class GameStateManager:
                 x, y = zm.get_player_pos()
                 busy = None if self.current_state == GameState.OVERWORLD else \
                     self._COOP_BUSY.get(self.current_state, "in a menu")
+                if fights.guest is not None:
+                    busy = "in a group fight"
                 me = {"name": player.name, "level": player.level, "cls": getattr(player, "char_class", ""),
                       "race": getattr(player, "race", "human"), "gender": getattr(player, "gender", "male"),
                       "variant": getattr(player, "appearance_variant", 0), "zone": zone, "x": x, "y": y,

@@ -1,0 +1,552 @@
+"""Group fights in co-op (the combat screen runs the host's side; ui/coop_fight.py is a friend's view).
+
+Kyle's answers (claude/coop_design.md): up to 5 real players in a fight, the rest of the five filled with recruits
+split evenly (the leader commands the odd one); no turn timer; full XP for everyone; shared kills count and quest
+drops are shared ("NEVER punish group questing. Hard rule."); Need/Greed for gear.
+
+ONE GAME RUNS THE FIGHT: the game whose player walked into it (the "fight host"). Grouped friends in the same zone,
+within PULL_RANGE tiles and not busy, are called in. Each answers with their own character and their active
+recruits, as save data; the fight host picks who fights (`allot`), rebuilds those characters, and runs the
+fight with them in it. Only the fight host rolls anything, so the fight can never disagree with itself.
+
+A FRIEND PLAYS THEIR OWN CHARACTERS. When one of theirs is up, the fight host sends their game the turn (what's
+ready on that character's bar); the friend picks; the fight host asks back for a target where there's a choice,
+using the very targeting rules the combat screen uses (CombatScreen._targeting_for), and does it. Everyone in the
+fight gets a snapshot whenever anything changes. If a friend's game drops, the fight host plays their characters
+for the rest of the fight.
+
+AFTERWARDS EACH GAME PAYS ITSELF. The fight host sends every friend the result, how their characters came out of
+it (health, who went down) and the enemies that died. The friend's own game then runs the ordinary victory payout
+for its own party against those enemies: its own quest kills and quest drops, reputation, coin, materials and
+full XP at its own party's level. Gear is the exception: it comes only from the fight host's drops, by Need/Greed
+(coop/rolls.py).
+"""
+import itertools
+import time
+
+PULL_RANGE = 12          # tiles: how close a group mate has to be to be pulled into your fight
+GATHER_FOR = 3.0         # seconds the fight host waits for called friends to answer
+SLOTS = 5
+SNAP_EVERY = 0.1         # at most ten snapshots a second
+_ids = itertools.count(1)
+
+
+def allot(players, avail, leader=None):
+    """How many recruits each player brings. players: player ids, fight host first; avail: {pid: recruits they
+    could bring}; leader: the group leader, who commands the odd one. Returns {pid: n}. Everyone gets the same
+    share where they can; a player short of recruits leaves the spare to the others."""
+    players = list(players)[:SLOTS]
+    room = SLOTS - len(players)
+    share = {p: 0 for p in players}
+    order = ([leader] if leader in players else []) + [p for p in players if p != leader]
+    while room > 0:
+        moved = False
+        for p in order:
+            if room > 0 and share[p] < avail.get(p, 0):
+                share[p] += 1
+                room -= 1
+                moved = True
+        if not moved:
+            break
+    return share
+
+
+def _res_of(c):
+    try:
+        from ui.unit_frame import _resource
+        r = _resource(c)
+    except Exception:                                        # noqa: BLE001
+        r = None
+    if not r:
+        return None
+    cur, mx, col = r
+    return [int(cur or 0), int(mx or 0), list(col)]
+
+
+def _fx_of(c):
+    try:
+        return [[str(n)[:30], str(label)[:12], str(kind)] for n, label, kind in (c.get_effects_summary() or [])][:8]
+    except Exception:                                        # noqa: BLE001
+        return []
+
+
+class HostFight:
+    """The fight host's side of one group fight."""
+
+    def __init__(self, fights, zone, foes):
+        self.fights = fights
+        self.co = fights.co
+        self.fid = f"{self.co.id}:{next(_ids)}"
+        self.zone = zone
+        self.called = {}            # pid -> name
+        self.joined = {}            # pid -> list of character dicts (main first)
+        self.refused = set()
+        self.started_at = time.monotonic()
+        self.engine = None
+        self.chars = {}             # pid -> [(slot, Character)] in the fight
+        self._num = {}              # id(combatant) -> its number in snapshots
+        self._snap_key = None
+        self._snap_at = 0.0
+        self.turn = 0
+        self.turn_actor = None
+        self.asked_turn = None
+        self.over = False
+        self.home = None            # the host party's own members, put back after
+        self.foes = [e.name for e in foes]
+        self.log_sent = 0
+
+    # ------------------------------------------------------------------ gathering
+    def call(self, mates):
+        for p in mates:
+            self.called[p.id] = p.name
+            self.co.send_to(p.id, {"t": "f_call", "fid": self.fid, "zone": self.zone, "foes": self.foes[:8]})
+
+    def ready(self):
+        if not self.called:
+            return True
+        if set(self.called) <= set(self.joined) | self.refused:
+            return True
+        return time.monotonic() - self.started_at > GATHER_FOR
+
+    def waiting_on(self):
+        return [n for pid, n in self.called.items() if pid not in self.joined and pid not in self.refused]
+
+    # ------------------------------------------------------------------ building the party
+    def assemble(self, party, leader_pid):
+        """Put the fighters in the host party for the fight. Returns the names of the friends who joined."""
+        from entities.character import Character
+        player = party.player
+        mine = [m for m in party.members if m is not player]
+        players = [self.co.id] + [pid for pid in self.joined if pid in self.co.peers][:SLOTS - 1]
+        avail = {self.co.id: len(mine)}
+        for pid in players[1:]:
+            avail[pid] = max(0, len(self.joined[pid]) - 1)
+        share = allot(players, avail, leader_pid)
+        self.home = list(party.members)
+        fighters = [player] + mine[:share[self.co.id]]
+        for pid in players[1:]:
+            datas = self.joined[pid][:1 + share[pid]]
+            got = []
+            for slot, d in enumerate(datas):
+                try:
+                    c = Character.from_dict(d)
+                except Exception as exc:                     # noqa: BLE001
+                    print(f"co-op fight: couldn't rebuild a character: {exc}")
+                    continue
+                c._coop_owner = pid
+                c._coop_slot = slot
+                c._coop_player = self.called.get(pid, "Friend")
+                got.append((slot, c))
+                fighters.append(c)
+            self.chars[pid] = got
+        party._coop_home = self.home
+        party.members = fighters[:SLOTS]
+        return [self.called[pid] for pid in players[1:] if self.chars.get(pid)]
+
+    def restore(self, party):
+        if self.home is not None:
+            party.members = self.home
+            self.home = None
+        if hasattr(party, "_coop_home"):
+            del party._coop_home
+
+    # ------------------------------------------------------------------ during the fight
+    def num(self, c):
+        k = id(c)
+        if k not in self._num:
+            self._num[k] = len(self._num)
+        return self._num[k]
+
+    def by_num(self, n):
+        if self.engine is None:
+            return None
+        for c in list(self.engine.allies) + list(self.engine.pets) + list(self.engine.enemies):
+            if self._num.get(id(c)) == n:
+                return c
+        return None
+
+    def owner_of(self, c):
+        pid = getattr(c, "_coop_owner", None)
+        return pid if pid in self.co.peers else None
+
+    def snapshot(self, message_log):
+        eng = self.engine
+        out = []
+        for side, group in (("ally", eng.allies), ("pet", eng.pets), ("enemy", eng.enemies)):
+            for c in group:
+                try:
+                    from combat import rows as _rows
+                    row = _rows.row_of(c)
+                except Exception:                            # noqa: BLE001
+                    row = None
+                out.append({"n": self.num(c), "side": side, "name": c.name, "lvl": int(getattr(c, "level", 1) or 1),
+                            "cls": getattr(c, "char_class", "") or "",
+                            "rid": getattr(c, "recruit_id", None),
+                            "hp": max(0, int(c.current_health)),
+                            "mhp": int(getattr(c, "max_health", 0) or getattr(c, "health", 0) or 1),
+                            "alive": bool(c.is_alive()), "row": row,
+                            "owner": getattr(c, "_coop_owner", None) or (self.co.id if side != "enemy" else None),
+                            "player": getattr(c, "_coop_player", None),
+                            "tpl": getattr(c, "monster_type", None), "boss": bool(getattr(c, "is_boss", False)),
+                            "res": _res_of(c) if side == "ally" else None, "fx": _fx_of(c)})
+        cur = eng.current_actor
+        return {"t": "f_snap", "fid": self.fid, "who": out, "cur": self.num(cur) if cur is not None else None,
+                "turn": self.turn, "log": [str(x)[:160] for x in message_log[-10:]]}
+
+    def tick(self, screen):
+        """Once a frame on the fight host: snapshots out, a friend's turn asked for."""
+        eng = self.engine
+        if eng is None:
+            return
+        cur = eng.current_actor
+        if cur is not self.turn_actor:
+            self.turn_actor = cur
+            self.turn += 1
+        # a friend who dropped: their characters are ours to play now
+        for pid, got in self.chars.items():
+            if pid not in self.co.peers:
+                for _s, c in got:
+                    if getattr(c, "_coop_owner", None) == pid:
+                        c._coop_owner = None
+                        screen.message_log.append(f"{c._coop_player} lost touch. You're playing {c.name} for "
+                                                  f"the rest of the fight.")
+        now = time.monotonic()
+        key = (len(screen.message_log), self.turn, tuple(int(c.current_health) for c in
+                                                          list(eng.allies) + list(eng.enemies)))
+        if key != self._snap_key and now - self._snap_at >= SNAP_EVERY:
+            self._snap_key, self._snap_at = key, now
+            snap = self.snapshot(screen.message_log)
+            for pid in self.chars:
+                if pid in self.co.peers:
+                    self.co.send_to(pid, snap)
+        owner = self.owner_of(cur) if cur is not None else None
+        if owner and eng.is_active and self.asked_turn != self.turn:
+            self.asked_turn = self.turn
+            self.co.send_to(owner, {"t": "f_turn", "fid": self.fid, "turn": self.turn, "n": self.num(cur),
+                                    "bar": self.bar_of(cur)})
+
+    @staticmethod
+    def bar_of(actor):
+        """[[ability id, ready, cooldown]] for the actor's hotbar abilities, as the fight host sees them."""
+        out = []
+        for slot in getattr(actor, "hotbar", None) or []:
+            if not isinstance(slot, str):
+                continue
+            ab = actor.ability_book.get_ability(slot)
+            if ab is None:
+                continue
+            try:
+                ok = bool(ab.is_usable_by(actor))
+            except Exception:                                # noqa: BLE001
+                ok = False
+            out.append([slot, ok, int(getattr(ab, "current_cooldown", 0) or 0)])
+        return out
+
+    def act(self, screen, peer, msg):
+        """A friend's choice for their character's turn. Does it, or asks back for a target."""
+        eng = self.engine
+        if eng is None or not eng.is_active or msg.get("turn") != self.turn:
+            return
+        actor = eng.current_actor
+        if actor is None or getattr(actor, "_coop_owner", None) != peer.id:
+            return
+        what = str(msg.get("do") or "")
+        before = len(screen.message_log)
+        screen._coop_acting = True               # the screen's own action code takes this turn as ours to do
+        try:
+            self._act(screen, peer, msg, actor, what)
+        finally:
+            screen._coop_acting = False
+        self._said(peer, screen, before)
+
+    def _act(self, screen, peer, msg, actor, what):
+        if what in ("attack", "pass"):
+            screen._do_action(what)
+        else:
+            ab = actor.ability_book.get_ability(what)
+            if ab is None or what not in [s for s in (actor.hotbar or []) if isinstance(s, str)]:
+                return
+            kind, info = screen._targeting_for(actor, ab)
+            if kind == "fail":
+                screen.message_log.append(info)
+                return
+            if kind == "cast":
+                screen._execute_ability(actor, what, info)
+            elif kind == "hand":
+                hand = msg.get("hand")
+                if hand not in ("main", "off"):
+                    self.co.send_to(peer.id, {"t": "f_pick", "fid": self.fid, "turn": self.turn, "do": what,
+                                              "kind": "hand"})
+                    return
+                from ui.hand_picker import cast_on_hand
+                cast_on_hand(ab, hand, lambda: screen._execute_ability(actor, what, actor))
+            else:                                            # "pick": who, from the valid ones
+                valid = info["valid"]
+                n = msg.get("target")
+                target = self.by_num(n) if n is not None else None
+                if target is None or target not in valid:
+                    self.co.send_to(peer.id, {"t": "f_pick", "fid": self.fid, "turn": self.turn, "do": what,
+                                              "kind": "target", "valid": [self.num(c) for c in valid],
+                                              "hint": info.get("hint", "")})
+                    return
+                screen._execute_ability(actor, what, target)
+            screen.targeting_mode = None
+
+    def _said(self, peer, screen, before):
+        """When what they chose didn't happen (the same character is still up), tell them why."""
+        lines = screen.message_log[before:]
+        eng = self.engine
+        if lines and eng is not None and eng.current_actor is not None and \
+                getattr(eng.current_actor, "_coop_owner", None) == peer.id:
+            self.co.send_to(peer.id, {"t": "f_note", "fid": self.fid, "text": str(lines[-1])[:160]})
+
+    # ------------------------------------------------------------------ the end
+    def _roll_gear(self, screen, eng):
+        """Gear goes to Need/Greed among everyone who fought (coop/rolls.py)."""
+        fighters = {self.co.id: self.co._name or "You"}
+        fighters.update({pid: self.called.get(pid, "Friend") for pid, got in self.chars.items()
+                         if got and pid in self.co.peers})
+        if len(fighters) < 2:
+            return
+        player = screen.state_manager.player
+        try:
+            from world.market import goods as G
+            held = _held_gear(player, eng)
+            gone = {id(it) for it in held}
+            eng.loot_gained = [it for it in eng.loot_gained if id(it) not in gone]   # the result panel's loot
+            if held:
+                from coop.rolls import get_rolls
+                get_rolls().start([G.pack(it) for it in held], fighters)
+                screen.message_log.append(f"{len(held)} piece{'s' if len(held) != 1 else ''} of gear "
+                                          f"{'go' if len(held) != 1 else 'goes'} to Need/Greed.")
+        except Exception as exc:                             # noqa: BLE001
+            print(f"co-op rolls: {exc}")
+
+    def finish(self, screen):
+        """The fight's over: each friend gets how it went for their characters and what died."""
+        if self.over:
+            return
+        self.over = True
+        eng = self.engine
+        result = "won" if eng.victory else ("fled" if getattr(eng, "fled", False) else "lost")
+        foes = []
+        for e in eng.enemies:
+            if e.is_alive():
+                continue
+            foes.append({"name": e.name, "lvl": int(e.level), "zone": getattr(e, "spawn_zone", None),
+                         "boss": bool(getattr(e, "is_boss", False)),
+                         "where": getattr(e, "location_type", "open_zone"),
+                         "summoned": bool(getattr(e, "is_summoned", False))})
+        snap = self.snapshot(screen.message_log)
+        if eng.victory:
+            self._roll_gear(screen, eng)
+        for pid, got in self.chars.items():
+            if pid not in self.co.peers:
+                continue
+            chars = [{"slot": s, "hp": max(0, int(c.current_health)), "alive": bool(c.is_alive())} for s, c in got]
+            self.co.send_to(pid, snap)
+            self.co.send_to(pid, {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes,
+                                  "zone": eng.zone})
+
+
+def _held_gear(player, eng):
+    """The gear this victory dropped into the fight host's bags (Need/Greed's to share), taken back out."""
+    from coop.payout import _gear
+    out = []
+    for it in list(eng.loot_gained):
+        if _gear(it) and it in player.inventory:
+            player.inventory.remove(it)
+            out.append(it)
+    return out
+
+
+class GuestFight:
+    """A friend's side: their characters are in someone else's fight."""
+
+    def __init__(self, fid, host_pid, host_name, mine):
+        self.fid = fid
+        self.host = host_pid
+        self.host_name = host_name
+        self.mine = mine            # [Character] in the order they were sent (main first)
+        self.snap = None
+        self.turn = None            # {"turn", "n", "bar"} while it's one of ours
+        self.pick = None            # {"do", "kind", "valid", "hint"} while the fight host wants a target
+        self.notes = []
+        self.end = None             # the f_end, once it's over
+        self.payout = None          # what our own game paid us ([(text, colour)])
+        self.started = time.monotonic()
+
+
+class Fights:
+    def __init__(self, session, groups=None):
+        self.co = session
+        self._groups = groups       # the game's groups (default: this game's, coop/group.get_groups)
+        self.hosting = None
+        self.guest = None
+        self.sm = None
+        self.screen = None          # the fight host's combat screen, while hosting
+        for t in ("f_call", "f_join", "f_turn", "f_act", "f_pick", "f_snap", "f_end", "f_note"):
+            session.handlers[t] = getattr(self, "_on_" + t[2:])
+
+    def bind(self, sm):
+        self.sm = sm
+
+    @property
+    def groups(self):
+        if self._groups is None:
+            from coop.group import get_groups
+            return get_groups()
+        return self._groups
+
+    # ------------------------------------------------------------------ the fight host
+    def mates_nearby(self, zone, x, y):
+        if not self.co.connected:
+            return []
+        out = []
+        for p in self.groups.mates():
+            if p.zone == zone and p.busy is None and p.x is not None and \
+                    max(abs(p.x - x), abs(p.y - y)) <= PULL_RANGE:
+                out.append(p)
+        return out[:SLOTS - 1]
+
+    def start(self, zone, x, y, foes):
+        """A fight is starting in this game. Calls nearby group mates; None when there's nobody to call."""
+        mates = self.mates_nearby(zone, x, y)
+        if not mates:
+            self.hosting = None
+            return None
+        self.hosting = HostFight(self, zone, foes)
+        self.hosting.call(mates)
+        return self.hosting
+
+    def _on_join(self, peer, msg):
+        h = self.hosting
+        if h is None or msg.get("fid") != h.fid or peer.id not in h.called or h.engine is not None:
+            return
+        if msg.get("no"):
+            h.refused.add(peer.id)
+            return
+        datas = [d for d in (msg.get("chars") or []) if isinstance(d, dict) and d.get("name")][:SLOTS]
+        if datas:
+            h.joined[peer.id] = datas
+        else:
+            h.refused.add(peer.id)
+
+    def _on_act(self, peer, msg):
+        h = self.hosting
+        if h is not None and msg.get("fid") == h.fid and self.screen is not None:
+            h.act(self.screen, peer, msg)
+
+    # ------------------------------------------------------------------ a friend in someone's fight
+    def _guest_ok(self, peer, msg):
+        from core.game_states import GameState
+        sm = self.sm
+        if sm is None or self.guest is not None or self.hosting is not None:
+            return False
+        g = self.groups.mine()
+        if not g or peer.id not in g["members"]:
+            return False
+        if getattr(sm, "current_state", None) != GameState.OVERWORLD:
+            return False
+        zm = getattr(sm.states.get(GameState.OVERWORLD), "zone_manager", None)
+        zone = getattr(getattr(zm, "current_zone", None), "name", None)
+        return zone == msg.get("zone")
+
+    def _on_call(self, peer, msg):
+        fid = str(msg.get("fid") or "")
+        if not self._guest_ok(peer, msg):
+            self.co.send_to(peer.id, {"t": "f_join", "fid": fid, "no": True})
+            return
+        party = self.sm.get_party()
+        player = self.sm.player
+        mine = [player] + [m for m in party.members if m is not player]
+        try:
+            datas = [c.to_dict() for c in mine]
+        except Exception as exc:                             # noqa: BLE001
+            print(f"co-op fight: couldn't pack the party: {exc}")
+            self.co.send_to(peer.id, {"t": "f_join", "fid": fid, "no": True})
+            return
+        self.guest = GuestFight(fid, peer.id, peer.name, mine)
+        self.co._system(f"You're fighting alongside {peer.name}.")
+        self.co.send_to(peer.id, {"t": "f_join", "fid": fid, "chars": datas})
+
+    def _mine(self, peer, msg):
+        g = self.guest
+        return g if g is not None and msg.get("fid") == g.fid and peer.id == g.host else None
+
+    def _on_snap(self, peer, msg):
+        g = self._mine(peer, msg)
+        if g is not None:
+            g.snap = msg
+            if g.turn and msg.get("turn") != g.turn.get("turn"):
+                g.turn = None
+                g.pick = None
+
+    def _on_turn(self, peer, msg):
+        g = self._mine(peer, msg)
+        if g is not None:
+            g.turn = {"turn": msg.get("turn"), "n": msg.get("n"), "bar": msg.get("bar") or []}
+            g.pick = None
+
+    def _on_pick(self, peer, msg):
+        g = self._mine(peer, msg)
+        if g is not None and g.turn and msg.get("turn") == g.turn.get("turn"):
+            g.pick = {"do": msg.get("do"), "kind": msg.get("kind"), "valid": msg.get("valid") or [],
+                      "hint": str(msg.get("hint") or "")[:120]}
+
+    def _on_note(self, peer, msg):
+        g = self._mine(peer, msg)
+        if g is not None:
+            g.notes = (g.notes + [str(msg.get("text") or "")[:160]])[-3:]
+
+    def act(self, do, target=None, hand=None):
+        """Our choice for our character's turn."""
+        g = self.guest
+        if g is None or g.turn is None:
+            return
+        msg = {"t": "f_act", "fid": g.fid, "turn": g.turn["turn"], "do": do}
+        if target is not None:
+            msg["target"] = target
+        if hand is not None:
+            msg["hand"] = hand
+        self.co.send_to(g.host, msg)
+
+    def _on_end(self, peer, msg):
+        g = self._mine(peer, msg)
+        if g is None or g.end is not None:
+            return
+        g.end = msg
+        g.turn = g.pick = None
+        from coop.payout import settle
+        try:
+            g.payout = settle(self.sm, g, msg)
+        except Exception as exc:                             # noqa: BLE001
+            print(f"co-op fight payout: {exc}")
+            g.payout = [(f"Something went wrong paying out this fight ({type(exc).__name__}).", (235, 150, 120))]
+
+    def guest_done(self):
+        """The friend closed the result."""
+        self.guest = None
+
+    def tick(self):
+        """Once a frame: a fight whose host has gone ends without them."""
+        g = self.guest
+        if g is not None and g.end is None and g.host not in self.co.peers:
+            g.end = {"result": "lost touch", "chars": [], "foes": []}
+            g.turn = g.pick = None
+            g.payout = [(f"You lost touch with {g.host_name} mid-fight. Your characters are back as they were "
+                         f"before it.", (235, 200, 140))]
+        if self.hosting is not None and not self.co.connected:
+            self.hosting.called.clear()
+
+
+_FIGHTS = None
+
+
+def get_fights():
+    global _FIGHTS
+    from coop.session import get_session
+    co = get_session()
+    if _FIGHTS is None or _FIGHTS.co is not co:
+        _FIGHTS = Fights(co)
+    return _FIGHTS
