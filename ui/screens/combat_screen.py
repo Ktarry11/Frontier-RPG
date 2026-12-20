@@ -851,6 +851,12 @@ class CombatScreen(BaseScreen):
         h = self._coop_host()
         return h is not None and h.owner_of(actor) is not None
 
+    def _coop_own_party(self, _player=None):
+        """This game's own party (never a friend's character, even in the middle of a group fight)."""
+        party = self.state_manager.get_party()
+        members = getattr(party, "_coop_home", None) or party.members
+        return [m for m in members if not getattr(m, "_coop_owner", None)]
+
     def _coop_gathering(self):
         """Before a fight is built: call grouped friends standing nearby and wait (briefly) for them. True while
         still waiting."""
@@ -908,7 +914,7 @@ class CombatScreen(BaseScreen):
                 return
             if self.__dict__.get("_coop_rframes") is None:
                 from ui.coop_rolls import RollFrames
-                self._coop_rframes = RollFrames()
+                self._coop_rframes = RollFrames(party_of=self._coop_own_party)
             self._coop_rframes.draw(screen, self.renderer, getattr(self.state_manager, "icon_ui_helper", None),
                                     self.state_manager.player, top=110)
         except Exception as exc:                                # noqa: BLE001

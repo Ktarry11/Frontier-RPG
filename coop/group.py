@@ -18,6 +18,12 @@ import time
 
 MAX_GROUP = 5
 INVITE_FOR = 60.0
+#: LOOT RULES (Kyle, 19 Dec 2026: "Allow loot rules to be set. Like green,blue, purple etc. So not every white item is
+#: rolled for."). The leader picks the lowest quality that goes to Need/Greed; gear under it goes round the group in
+#: turn instead (coop/rolls.py). Grey gear is never rolled for.
+LOOT_RULES = (("common", "Everything"), ("uncommon", "Green and up"), ("rare", "Blue and up"),
+              ("epic", "Purple and up"))
+LOOT_DEFAULT = "uncommon"
 _ids = itertools.count(1)
 
 
@@ -44,7 +50,8 @@ class Groups:
 
     def _on_peer(self, p):
         if self.co.mode == "host" and self.groups:
-            self.co.send_to(p.id, {"t": "g_state", "groups": self.groups, "invites": {}, "event": None})
+            self.co.send_to(p.id, {"t": "g_state", "groups": {gid: dict(g) for gid, g in self.groups.items()},
+                                   "invites": {}, "event": None})
 
     # ------------------------------------------------------------------ asking (any game)
     def _request(self, op, **args):
@@ -78,6 +85,16 @@ class Groups:
 
     def kick(self, peer):
         return self._request("kick", who=peer.id)
+
+    def set_loot(self, rule):
+        """The leader's loot rule: the lowest quality rolled for (see LOOT_RULES)."""
+        if not self.is_leader():
+            return "Only the group leader sets the loot rule."
+        return self._request("loot", who=rule)
+
+    def loot_rule(self):
+        g = self.mine()
+        return (g or {}).get("loot") or LOOT_DEFAULT
 
     def promote(self, peer):
         return self._request("promote", who=peer.id)
@@ -171,7 +188,7 @@ class Groups:
             if tgid is None:
                 tgid = f"g{next(_ids)}"
                 self._take_out(inviter)
-                self.groups[tgid] = {"leader": inviter, "members": [inviter]}
+                self.groups[tgid] = {"leader": inviter, "members": [inviter], "loot": LOOT_DEFAULT}
             tg = self.groups[tgid]
             if len(tg["members"]) >= MAX_GROUP:
                 self._send_state()
@@ -181,7 +198,7 @@ class Groups:
                 tg = self.groups.get(tgid)
                 if tg is None:                       # taking us out emptied it (we were its only other member)
                     tgid = f"g{next(_ids)}"
-                    tg = self.groups[tgid] = {"leader": inviter, "members": [inviter]}
+                    tg = self.groups[tgid] = {"leader": inviter, "members": [inviter], "loot": LOOT_DEFAULT}
                 tg["members"].append(pid)
             self._send_state(f"joined:{pid}:{tgid}")
             return None
@@ -190,6 +207,15 @@ class Groups:
         if op == "leave":
             self._take_out(pid)
             self._send_state(f"left:{pid}:{gid}")
+            return None
+        if op == "loot":
+            if g["leader"] != pid:
+                return "Only the group leader sets the loot rule."
+            rule = str(args.get("who") or "")
+            if rule not in dict(LOOT_RULES):
+                return "That isn't a loot rule."
+            g["loot"] = rule
+            self._send_state(f"loot:{rule}:{gid}")
             return None
         if op in ("kick", "promote"):
             if g["leader"] != pid:
@@ -213,7 +239,8 @@ class Groups:
             self.co.send_to(pid, {"t": "g_note", "text": text})
 
     def _send_state(self, event=None):
-        state = {"t": "g_state", "groups": {gid: {"leader": g["leader"], "members": list(g["members"])}
+        state = {"t": "g_state", "groups": {gid: {"leader": g["leader"], "members": list(g["members"]),
+                                                  "loot": g.get("loot") or LOOT_DEFAULT}
                                             for gid, g in self.groups.items()},
                  "invites": {k: {"from": v["from"]} for k, v in self.invites.items()}, "event": event}
         self.co.send_all(state)
@@ -245,8 +272,9 @@ class Groups:
             if isinstance(g, dict) and isinstance(g.get("members"), list):
                 members = [str(m) for m in g["members"]][:MAX_GROUP]
                 leader = str(g.get("leader") or (members[0] if members else ""))
+                loot = g.get("loot") if g.get("loot") in dict(LOOT_RULES) else LOOT_DEFAULT
                 if len(members) >= 2 and leader in members:
-                    groups[str(gid)] = {"leader": leader, "members": members}
+                    groups[str(gid)] = {"leader": leader, "members": members, "loot": loot}
         self.groups = groups
         inv = (msg.get("invites") or {}).get(self.co.id)
         if isinstance(inv, dict) and inv.get("from"):
@@ -272,6 +300,16 @@ class Groups:
             if after and after["gid"] == gid:
                 self._say("You lead the group now." if pid == self.co.id else
                           f"{self.name_of(pid)} leads the group now.")
+        elif ev.startswith("loot:"):
+            _e, rule, gid = (ev.split(":") + ["", ""])[:3]
+            if after and after["gid"] == gid:
+                said = {"common": "every piece of gear goes to Need/Greed",
+                        "uncommon": "green gear and better goes to Need/Greed",
+                        "rare": "blue gear and better goes to Need/Greed",
+                        "epic": "purple gear and better goes to Need/Greed"}.get(rule, rule)
+                lead = "You" if after["leader"] == self.co.id else self.name_of(after["leader"])
+                rest = "" if rule == "common" else ", and the rest goes round the group in turn"
+                self._say(f"{lead} set the loot rule: {said}{rest}.")
         elif ev.startswith("kick:"):
             _e, pid, gid = (ev.split(":") + ["", ""])[:3]
             if pid != self.co.id and ((before and before["gid"] == gid) or (after and after["gid"] == gid)):

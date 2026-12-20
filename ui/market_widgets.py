@@ -399,7 +399,8 @@ def good_lines(good, subject=None):
 
 
 def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
-    """Lines of (text, colour); a line '__coins__N' draws 'Sells for' with coins. extra: more lines below."""
+    """Lines of (text, colour); a line '__coins__N' draws 'Sells for' with coins. extra: more lines below.
+    Returns the box drawn (so a second card can sit beside it)."""
     lines = list(lines) + list(extra or [])
     wrapped = []
     for text, col in lines:
@@ -425,3 +426,4 @@ def draw_tooltip(renderer, screen, lines, pos, width=300, extra=None):
             draw_coins(renderer, screen, int(n), (x + width - 8, ty), right=True)
         else:
             renderer.draw_text(screen, text, (x + 8, ty), size="small", color=col)
+    return box

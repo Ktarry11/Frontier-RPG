@@ -2447,11 +2447,17 @@ class OverworldScreen(BaseScreen):
                                       right=self.viewport_rect.right - 10)
         self._coop_chat().draw_overlays(screen, self.renderer)
 
+    def _coop_own_party(self, _player=None):
+        """This game's own party (never a friend's character, even in the middle of a group fight)."""
+        party = self.state_manager.get_party()
+        members = getattr(party, "_coop_home", None) or party.members
+        return [m for m in members if not getattr(m, "_coop_owner", None)]
+
     def _coop_roll_frames(self):
         rf = self.__dict__.get("_coop_rframes")
         if rf is None:
             from ui.coop_rolls import RollFrames
-            rf = self._coop_rframes = RollFrames()
+            rf = self._coop_rframes = RollFrames(party_of=self._coop_own_party)
         return rf
 
     def _coop_group_frames(self):

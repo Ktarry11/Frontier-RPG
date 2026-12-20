@@ -3,6 +3,10 @@
 Kyle's answer (claude/coop_design.md, question 6): Need/Greed rolls. Decision 3: rolled in one game, and the
 winner's item travels the same safe way everything else does.
 
+LOOT RULES: the group leader sets the lowest quality that's rolled for (coop/group.LOOT_RULES, green and up unless
+they change it). Gear under it goes round the fighters in turn instead, one piece each, the turn carrying on from
+fight to fight; grey gear is never rolled for.
+
 THE FIGHT HOST'S GAME ROLLS. The gear its victory dropped (the same drop a solo fight makes) comes out of its bags
 into the roll, and everyone who fought gets a roll window: Need, Greed or Pass. Need beats Greed, and the higher
 d100 wins inside each; a tie rolls again. The roll ends when everyone has answered or after ROLL_FOR seconds, and
@@ -38,9 +42,11 @@ class Rolls:
         self.sm = None
         self.open = {}                # rid -> Roll   (the fight host's own, being rolled)
         self.mine = {}                # rid -> {"good", "name", "rarity", "until", "pick", "host", "result"}
+        self.turns = {}               # the same fighters -> whose turn it is next, for gear under the loot rule
         session.handlers["r_open"] = self._on_open
         session.handlers["r_pick"] = self._on_pick
         session.handlers["r_done"] = self._on_done
+        session.handlers["r_note"] = self._on_note
 
     def bind(self, sm):
         self.sm = sm
@@ -64,6 +70,33 @@ class Rolls:
                     self._on_open(None, msg)
                 else:
                     self.co.send_to(pid, msg)
+
+    def round_robin(self, goods, fighters):
+        """Gear under the group's loot rule: each piece to the next fighter in turn, no roll. The turn carries on
+        from fight to fight while the same people fight together. Returns [(name, item name)]."""
+        from world.market import goods as G
+        order = sorted(fighters, key=lambda pid: fighters[pid].lower())
+        key = tuple(order)
+        out = []
+        for good in goods:
+            i = self.turns.get(key, 0) % len(order)
+            self.turns[key] = i + 1
+            pid = order[i]
+            r = Roll(f"{self.co.id}:{next(_ids)}", good, G.name(good), "common", fighters)
+            r.done = (pid, "turn", 0, [])
+            self._deliver(r, why=f"It was your turn for {G.name(good)} from the group fight.")
+            out.append((fighters[pid], G.name(good)))
+        for who, item in out:
+            line = f"{item} goes to {who} (their turn)."
+            for pid in fighters:
+                if pid == self.co.id:
+                    self.co._system(line)
+                elif pid in self.co.peers:
+                    self.co.send_to(pid, {"t": "r_note", "text": line})
+        return out
+
+    def _on_note(self, peer, msg):
+        self.co._system(str(msg.get("text") or "")[:160])
 
     def _on_pick(self, peer, msg):
         r = self.open.get(str(msg.get("rid") or ""))
@@ -118,7 +151,7 @@ class Rolls:
                 self.co.send_to(pid, msg)
         del self.open[r.rid]
 
-    def _deliver(self, r):
+    def _deliver(self, r, why=None):
         winner = r.done[0]
         if winner is None or winner == self.co.id or winner not in self.co.peers:
             # ours: back in the bags, or by post when they're full
@@ -129,9 +162,12 @@ class Rolls:
                 print(f"co-op roll: {exc}")
             return
         from coop.exchange import get_exchange
-        get_exchange().send_mail(r.who[winner], f"Need/Greed: {r.name}",
-                                 f"You won {r.name} from the group fight ({r.done[1].title()} {r.done[2]}).",
-                                 [r.good])
+        if why:
+            get_exchange().send_mail(r.who[winner], f"Your turn: {r.name}", why, [r.good])
+        else:
+            get_exchange().send_mail(r.who[winner], f"Need/Greed: {r.name}",
+                                     f"You won {r.name} from the group fight ({r.done[1].title()} {r.done[2]}).",
+                                     [r.good])
 
     # ------------------------------------------------------------------ everyone who fought
     def _on_open(self, peer, msg):

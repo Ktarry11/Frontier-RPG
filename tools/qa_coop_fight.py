@@ -288,6 +288,43 @@ def main():
     frame(4)
     check(not rolls.open, "the time running out counts as a pass")
 
+    # --- loot rules: gear under the rule goes round in turn, no roll
+    from coop.group import get_groups as _gg
+    get_groups().set_loot("rare")
+    frame(6)
+    check(M.g.loot_rule() == "rare", "the leader sets the loot rule to blue and up")
+    from entities.loot_generator import LootGenerator as _LG
+    whites = []
+    for slot in ("head", "legs", "feet", "hands"):
+        it = _LG().generate_item_for_class("Warrior", 20, slot=slot)
+        it.rarity = "common"
+        whites.append(G.pack(it))
+    before_open = len(rolls.open)
+    out_before = len(get_exchange_out())
+    bags_before = len(sm.player.inventory)
+    got = rolls.round_robin(whites, {co.id: "Kyle", M.s.id: "Marco"})
+    frame(6)
+    check(len(rolls.open) == before_open, "gear under the rule isn't rolled for")
+    check([w for w, _i in got] in (["Kyle", "Marco", "Kyle", "Marco"], ["Marco", "Kyle", "Marco", "Kyle"]),
+          "it goes round the fighters in turn")
+    check(len(sm.player.inventory) == bags_before + 2 and len(get_exchange_out()) == out_before + 2,
+          "each piece lands with its owner (the host's in the bags, Marco's by mail)")
+    check(any("(their turn)" in t for _w, _n, t, k in M.s.chat if k == "system"), "everyone is told who got what")
+    from coop.fight import RARITY_ORDER, _rarity
+    check(RARITY_ORDER.index(_rarity(whites[0])) < RARITY_ORDER.index("rare"), "a white piece is under blue and up")
+    get_groups().set_loot("uncommon")
+    frame(6)
+    # hovering a roll shows the card, the upgrade line and what's worn now
+    from ui.coop_rolls import RollFrames
+    rf = RollFrames(party_of=lambda p: [p])
+    try:
+        rf._card(screen, cs.renderer, whites[0], sm.player, (400, 200))
+        ok = True
+    except Exception as exc:                                 # noqa: BLE001
+        print(exc)
+        ok = False
+    check(ok, "a roll's hover card draws")
+
     # --- a loss: a wipe in both games
     lost = fight(30, 3, lambda actor, g: M.f.act("attack"))
     check(not lost["engine"].victory and not getattr(lost["engine"], "fled", False), "the group lost")
