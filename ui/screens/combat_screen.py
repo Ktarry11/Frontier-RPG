@@ -1004,6 +1004,11 @@ class CombatScreen(BaseScreen):
         self.state_manager.last_combat = self._log_snapshot()
         self.combat_engine = None
         if wiped:
+            # out in the world, everyone in the fight wakes at its host's spirit healer (coop/fight.finish)
+            wake = (g.end or {}).get("wake")
+            zm = self.state_manager._live_zone_manager()
+            if zm is not None and isinstance(wake, list) and len(wake) == 4:
+                zm.coop_wake = wake
             self.state_manager.resolve_wipe()
         self.state_manager.save_game()
         self.state_manager.transition_to(GameState.SPIRIT_REST if wiped else GameState.OVERWORLD)

@@ -572,6 +572,8 @@ class OverworldScreen(BaseScreen):
                     if turned_away:
                         # a level-gated zone (world/zone_gates.py): the walk west into Mulgore needs 60
                         self._notify(turned_away, (240, 170, 120), duration=4.0)
+                    elif dest and self._coop_run_door(dest):
+                        pass                # the group leader's run: in the way they went in (coop/dungeon.py)
                     elif dest and heroic.walks_in_heroic_only(dest[0], here, self.state_manager.player):
                         # the sea's dungeons are heroic only: the door starts the run itself (world/heroic.HEROIC_ONLY)
                         from world import timewalking as _tw
@@ -2124,6 +2126,8 @@ class OverworldScreen(BaseScreen):
                     party = self.state_manager.get_party()
                     party_size = len(party.members) if party else 1
                     enemies = []
+                    if self.zone_manager.is_in_cave() and self._coop_run_pull(zone.name):
+                        return              # the leader's game runs this pull (coop/dungeon.py)
                     if self.zone_manager.is_in_cave():
                         # Fixed cave spawns: the mobs you see are the mobs you
                         # fight - a lone boss/rare, or a PACK of 3-4 that pulls
@@ -2430,6 +2434,58 @@ class OverworldScreen(BaseScreen):
                                       self.state_manager.player, top=self.viewport_rect.y + 64,
                                       right=self.viewport_rect.right - 10)
         self._coop_chat().draw_overlays(screen, self.renderer)
+
+    def _coop_run_pull(self, zone_name):
+        """In the group leader's dungeon run, a pack we walk into is the leader's game's to fight (coop/dungeon.py).
+        True when it's been handed over."""
+        try:
+            from coop.dungeon import get_runs
+            runs = get_runs()
+            if not runs.following(zone_name):
+                return False
+            px, py = self.zone_manager.get_player_pos()
+            sp = self.zone_manager.cave_spawns.spawn_at(px, py)
+            return bool(sp) and runs.pull(zone_name, sp)
+        except Exception as exc:                                # noqa: BLE001
+            print(f"co-op run pull: {exc}")
+            return False
+
+    def _coop_run_door(self, dest):
+        """The door of the dungeon our group leader is running: in we go, the way they went in. True when used."""
+        try:
+            from coop.dungeon import get_runs
+            found = get_runs().run_at_door(dest[0])
+        except Exception:                                       # noqa: BLE001
+            found = None
+        if not found:
+            return False
+        run, mode, leader = found
+        here = getattr(self.zone_manager.current_zone, "name", None)
+        from coop.dungeon import run_of
+        if run_of(here) == run:
+            return False            # a door between two parts of the run: already in it
+        from world import heroic, timewalking
+        tm = self._travel_manager()
+        party = self.state_manager.get_party()
+        if mode == "heroic":
+            ok, msg = heroic.start(dest[0], heroic.market_clock(party), tm)
+            if not ok:
+                self._notify(msg, (240, 140, 140))
+                return True
+            timewalking.leave(party, tm)
+        elif mode == "timewalk":
+            heroic.leave(tm)
+            ok, msg = timewalking.start(dest[0], timewalking.market_clock(party), party, tm)
+            if not ok:
+                self._notify(msg, (240, 140, 140))
+                return True
+        else:
+            heroic.leave(tm)
+            timewalking.leave(party, tm)
+        how = {"heroic": "heroic ", "timewalk": "timewalking "}.get(mode, "")
+        self._notify(f"You join {leader}'s {how}run of {run}.", (150, 210, 255), duration=4.0)
+        self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
+        return True
 
     def _coop_own_party(self, _player=None):
         """This game's own party (never a friend's character, even in the middle of a group fight)."""
