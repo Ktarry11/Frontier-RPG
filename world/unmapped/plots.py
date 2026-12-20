@@ -64,7 +64,7 @@ def kinds_earned(state=None):
 
 def settle(state=None):
     """Say in the town news when a new claim has been earned. Opens nothing. Returns the lines to say."""
-    from world.town.state import get_town
+    from world.town.state import own_town as get_town      # always your own town (a friend's is only ever looked at)
     t = state or get_town()
     if not t.founded:
         return []

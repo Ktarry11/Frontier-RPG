@@ -93,6 +93,12 @@ class SaveSystem:
             "x": zone_manager.player_x,
             "y": zone_manager.player_y,
         }
+        # saved while visiting a friend's town (co-op): their town isn't yours to load into, so you're saved where
+        # you put your hand on the waystone to go there
+        from world.town.state import visiting as _visiting
+        _v = _visiting()
+        if _v is not None and _v.get("back"):
+            state["zone"], state["x"], state["y"] = _v["back"][0], int(_v["back"][1]), int(_v["back"][2]) + 1
         # Which chests have been opened. Not the tilemap - just the handful of tiles that are no
         # longer what the generator would put there.
         chests = getattr(zone_manager, "chest_manager", None)
@@ -102,8 +108,8 @@ class SaveSystem:
         state["secrets"] = get_secrets().to_dict()
         from world.cutscenes import get_cutscenes
         state["cutscenes"] = get_cutscenes().to_dict()
-        from world.town import get_town
-        state["town"] = get_town().to_dict()            # your town (world/town)
+        from world.town.state import own_town
+        state["town"] = own_town().to_dict()            # your town (world/town), never a friend's you're visiting
         return state
 
     # ------------------------------------------------------------------

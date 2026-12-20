@@ -93,7 +93,7 @@ class GroupFrames:
             elif p.zone == my_zone:
                 where, wcol = "nearby", theme.OK
             else:
-                where, wcol = p.zone or "away", theme.TEXT_DIM
+                where, wcol = p.where or "away", theme.TEXT_DIM
             room = rect.right - 8 - (bar.right + 10)
             while small.size(where)[0] > room and len(where) > 4:
                 where = where[:-2].rstrip() + "."

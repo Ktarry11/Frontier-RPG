@@ -603,14 +603,19 @@ class RecruitManager:
         from world.town.settlers import location as _town_home, out_on_errand as _errand
         if _errand(recruit.recruit_id):
             return None                 # out on an errand for the town (world/town/errands.py): nowhere to be found
-        at_home = _town_home(recruit.recruit_id)
-        if at_home is not None:
-            return at_home
-        # come to look round your town for the day (world/town/guests.py)
-        from world.town.guests import location as _looking
-        visiting = _looking(recruit.recruit_id)
-        if visiting is not None:
-            return visiting
+        from world.town.state import visiting as _visiting_friend, own_town as _own_town
+        if _visiting_friend() is not None and recruit.recruit_id in _own_town().settlers:
+            return None                 # at home in your town, which isn't loaded while you're in a friend's
+        if _visiting_friend() is None:
+            # (in a friend's town their settlers stand there instead, not yours: world/town/visit.py)
+            at_home = _town_home(recruit.recruit_id)
+            if at_home is not None:
+                return at_home
+            # come to look round your town for the day (world/town/guests.py)
+            from world.town.guests import location as _looking
+            visiting = _looking(recruit.recruit_id)
+            if visiting is not None:
+                return visiting
         if state == self.DISMISSED:
             if not recruit.has_home():
                 # No home defined: they wait where you first found them

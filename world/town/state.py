@@ -255,15 +255,52 @@ class TownState:
 
 _TOWN = None
 
+# A FRIEND'S TOWN (co-op, claude/coop_design.md #17). While you visit, get_town() answers with a copy of their town,
+# sent over by their game, so the map, the buildings, their insides, the townsfolk and the shops are all the town's
+# own code showing their town, exactly as they see it. Nothing of yours is touched: the save, your town's quests,
+# achievements and your town's ticking all go through own_town(), and the copy is thrown away when you leave.
+_VISIT = None        # {"state": TownState, "owner": name, "pid": peer id, "offset": their clock - yours, "back": (zone, x, y)}
+
 
 def get_town():
+    if _VISIT is not None:
+        return _VISIT["state"]
+    return own_town()
+
+
+def own_town():
+    """Your own town, even while you're visiting a friend's."""
     global _TOWN
     if _TOWN is None:
         _TOWN = TownState()
     return _TOWN
 
 
+def visiting():
+    """The visit you're on ({"owner", "pid", "offset", "back", "state"}), or None in your own world."""
+    return _VISIT
+
+
+def start_visit(data, owner, pid=None, offset=0.0, back=None):
+    """Stand in a friend's town: `data` is their TownState.to_dict(). Anything there that would change the town for
+    real (a raid on its walls) is left out of the copy."""
+    global _VISIT
+    t = TownState()
+    t.load_dict(data)
+    t.raid = None
+    _VISIT = {"state": t, "owner": str(owner), "pid": pid, "offset": float(offset or 0.0), "back": back}
+    return t
+
+
+def end_visit():
+    """Back to your own town. Returns the visit that ended (or None)."""
+    global _VISIT
+    v, _VISIT = _VISIT, None
+    return v
+
+
 def reset_town():
-    """A new character starts with no town."""
-    get_town().reset()
-    return get_town()
+    """A new character starts with no town (and isn't visiting anybody's)."""
+    end_visit()
+    own_town().reset()
+    return own_town()

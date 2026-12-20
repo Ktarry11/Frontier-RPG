@@ -179,7 +179,11 @@ def deliver_deed(clock, party, mail):
 # ---------------------------------------------------------------------- time passing
 def tick(zone_manager=None, wallet=None):
     """Pay for queued plans, finish buildings and clearing that are due (world/town/works.py). What happened is kept
-    in the town's news until you next arrive; the map is rebuilt if anything changed."""
+    in the town's news until you next arrive; the map is rebuilt if anything changed. Never while you're visiting a
+    friend's town (that's only a copy of theirs; yours catches up as soon as you're back, the clock being day based)."""
+    from world.town.state import visiting
+    if visiting() is not None:
+        return []
     t = get_town()
     if not t.founded:
         return []

@@ -154,11 +154,12 @@ class TravelManager:
 
     # the town recall stone (Kyle, 12 Dec 2026: "a recall stone to our town thats seperate from hearth stone")
     def town_recall_block_reason(self, current_zone=None):
-        from world.town import get_town, TOWN_ZONE
-        t = get_town()
+        from world.town import TOWN_ZONE
+        from world.town.state import own_town, visiting
+        t = own_town()
         if not t.founded:
             return "You don't have a town to go home to yet."
-        if current_zone == TOWN_ZONE:
+        if current_zone == TOWN_ZONE and visiting() is None:
             return f"You're already in {t.name}."
         if self.town_steps_left > 0:
             return f"Your recall stone is recharging ({self.town_steps_left} steps)."

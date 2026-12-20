@@ -256,12 +256,13 @@ class CoopPanel:
                     K.pill(r, screen, pygame.Rect(row.right - 130, row.y + 7, 120, 26),
                            "Leader" if g["leader"] == co.id else "Group")
                 look = co._look or {}
-                zone = (co._sent_pos or (None,))[0]
+                from world.town.visit import where_label
+                zone = where_label((co._sent_pos or (None,))[0], co._name)
                 me = f"Level {look.get('level', '')} {look.get('cls', '')}".strip()
                 r.draw_text(screen, me + (f"  ·  {zone}" if zone else ""), (row.x + 12, row.y + 22), size="small",
                             color=theme.TEXT_DIM)
             else:
-                where = f"Level {p.level} {p.cls}".strip() + "  ·  " + (p.zone or "somewhere") + \
+                where = f"Level {p.level} {p.cls}".strip() + "  ·  " + (p.where or "somewhere") + \
                     (f", {p.busy}" if p.busy else "")
                 r.draw_text(screen, where, (row.x + 12, row.y + 22), size="small", color=theme.TEXT_DIM)
                 if fr.is_friend(p.name):

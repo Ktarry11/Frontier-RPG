@@ -58,6 +58,8 @@ class AmbientNPC:
         # another NPC's own art (assets/npcs/leaders/<art_of>/): MerchantTusk is one troll banking in every town, so
         # every town's banker wears Orgrimmar's banker's picture instead of each needing its own copy
         self.art_of = data.get("art_of")
+        #: a whole art folder of its own (a friend's settler, drawn as the recruit they are: world/town/visit.py)
+        self.art_dir = data.get("art_dir")
         #: A mailbox is an "NPC" you walk up to that opens the mail (world/mail.py), drawn as a prop rather than a
         #: person: `prop` is the image (assets/ui/auction/icons/mailbox_<culture>.png until Kyle's prop sheet).
         self.is_mailbox = bool(data.get("is_mailbox", False))
@@ -193,11 +195,14 @@ class AmbientNPCManager:
                 return []
             from world.town.townsfolk import people
             recs = people()
+            from world.town.visit import settler_npcs
+            settlers = settler_npcs()           # in a friend's town, their settlers (yours aren't placed there)
         except Exception:          # noqa: BLE001
             return []
-        cache = self.__dict__.setdefault("_folk_cache", {"src": None, "npcs": []})
-        if cache["src"] is not recs:
-            cache["src"], cache["npcs"] = recs, [AmbientNPC(r) for r in recs]
+        cache = self.__dict__.setdefault("_folk_cache", {"src": None, "set": None, "npcs": []})
+        if cache["src"] is not recs or cache["set"] is not settlers:
+            cache["src"], cache["set"] = recs, settlers
+            cache["npcs"] = [AmbientNPC(r) for r in list(recs) + list(settlers)]
         # inside a building (world/town/interiors.py) only the people in there; in town only the people outside
         want = self._zone_key(zone)
         return [n for n in cache["npcs"] if self._zone_key(n.zone) == want]

@@ -306,6 +306,10 @@ def _people(t, when):
         if home is None:
             continue
         lines = tr.get("lines") or [""]
+        from world.town.state import own_town
+        if t is not own_town():
+            # a friend looking round (co-op, world/town/visit.py): not the lines that are said to the town's owner
+            lines = [ln for i, ln in enumerate(lines) if i not in (tr.get("owner_only") or ())] or lines
         greet = lines[(day + f["id"]) % len(lines)]
         hours = INN_HOURS if "inn" in tr.get("works", []) else WORK
         place = _rec(t, work.get(f["id"])) if hours[0] <= hour < hours[1] and f["id"] in work else None

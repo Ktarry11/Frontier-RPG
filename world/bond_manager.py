@@ -182,7 +182,10 @@ class BondManager:
     def _members(self, party):
         if party is None:
             return []
-        return [m for m in getattr(party, "members", []) if getattr(m, "recruit_id", None) in self.bonds]
+        # never a co-op friend's character standing in a group fight (coop/mirror.py): a friend's Ama is theirs, and
+        # what she does in the fight is no part of your own Ama's story
+        return [m for m in getattr(party, "members", []) if getattr(m, "recruit_id", None) in self.bonds
+                and not getattr(m, "_coop_owner", None)]
 
     def _in(self, party):
         if party is not None:

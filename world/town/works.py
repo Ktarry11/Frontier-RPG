@@ -22,9 +22,13 @@ def now():
     try:
         from world.market.market import _LIVE, market_of
         party = _LIVE.get("party")
-        return float(market_of(party).clock) if party is not None else 0.0
+        clock = float(market_of(party).clock) if party is not None else 0.0
     except Exception:          # noqa: BLE001
         return 0.0
+    # in a friend's town it's their town's hour (co-op, world/town/visit.py): the same day, the same people at work
+    from world.town.state import visiting
+    v = visiting()
+    return clock + v["offset"] if v is not None else clock
 
 
 def live_wallet():

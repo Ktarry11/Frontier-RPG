@@ -1453,8 +1453,8 @@ class CombatEngine:
         low = self.__dict__.setdefault("_lowest", {})
         for m in getattr(self.party, "members", []) or []:
             hp = getattr(m, "health", 0) or 0
-            if not hp:
-                continue
+            if not hp or getattr(m, "_coop_owner", None):
+                continue        # a co-op friend's character: their game keeps its own story (never ours, never saved)
             frac = max(0.0, m.current_health / hp)
             rid = getattr(m, "recruit_id", None) or getattr(m, "name", "")
             low[rid] = min(low.get(rid, 1.0), frac)
@@ -1595,7 +1595,8 @@ class CombatEngine:
         # Wave 4: who went down first, who was still up at the end, and the near-deaths a healer turned round
         try:
             order = getattr(self, "_down_order", [])
-            members = getattr(self.party, "members", []) or []
+            # only our own characters: a co-op friend's are theirs, so their bonds are their game's to record
+            members = [m for m in (getattr(self.party, "members", []) or []) if not getattr(m, "_coop_owner", None)]
             standing = [getattr(m, "recruit_id", None) for m in members if m.current_health > 0]
             low = getattr(self, "_lowest", {})
             healers = [getattr(m, "recruit_id", None) for m in members if m.current_health > 0

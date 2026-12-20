@@ -635,6 +635,7 @@ class VendorScreen(BaseScreen):
                 self.selected_vendor_item = None
                 return
             self._show_message(f"Bought {item.name} for {format_coins(price)}.", COLOR_GOLD)
+            self._visit_share(price, item.name)
             self._stock_take(item, 1)
             if self._stock_left(item) == 0 and getattr(item, "_sells_id", "").startswith(("gear:", "shopunique:")):
                 # the one on the shelf went into your bag: the shelf shows a fresh copy as sold out, not your piece
@@ -669,7 +670,17 @@ class VendorScreen(BaseScreen):
                     self.consumable_manager.get_consumable(item.consumable_id, quantity=1))
 
         self._show_message(f"Bought {label} for {format_coins(price)}.", COLOR_GOLD)
+        self._visit_share(price, label)
         self._stock_take(item, qty)
+
+    def _visit_share(self, price, what):
+        """In a friend's town (co-op, world/town/visit.py): their town's share of what you just paid its shop. You pay
+        the shelf price either way; the share comes out of the shop's takings, not your purse."""
+        try:
+            from world.town.visit import shop_cut
+            shop_cut(self.vendor, price, what)
+        except Exception as exc:                # noqa: BLE001 - a purchase never fails over its share
+            print(f"town share: {exc}")
 
     def _stock_left(self, item):
         """How many more of this a vendor with limited stock will sell (a travelling merchant's wagon,
@@ -1099,14 +1110,15 @@ class VendorScreen(BaseScreen):
                 self.renderer.draw_text(screen, line, (50, 56 + n * 19), size="small",
                                         color=(180, 180, 160))
         currency_str = self.state_manager.get_party().get_currency_string()
-        # bottom left, beside the buttons: the middle of the header row is where the shop's tabs go
+        # bottom left, ABOVE the button row: the middle of the header row is where the shop's tabs go, and the button
+        # row's left end is the quantity buttons whenever something that stacks is picked (they used to cover it)
         self.renderer.draw_text(screen, f"Party gold: {currency_str}",
-                                (self.VENDOR_PANEL_X, SCREEN_HEIGHT - 62), color=COLOR_WHITE)
+                                (self.VENDOR_PANEL_X, SCREEN_HEIGHT - 108), color=COLOR_WHITE)
         b = self._barter()
         if b and b.get("icon"):
             # what you're carrying of what they trade for, beside its picture
             art = self._ui_icon(b["icon"], 26)
-            y = SCREEN_HEIGHT - 96
+            y = SCREEN_HEIGHT - 138
             if art is not None:
                 screen.blit(art, (self.VENDOR_PANEL_X, y - 4))
             self.renderer.draw_text(screen, f"{self._held_currency()} {b.get('name', b['currency'])}",
