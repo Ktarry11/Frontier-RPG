@@ -169398,6 +169398,981 @@
           "attack_power": 48
         }
       }
+    ],
+    "kolkar_den_guard": [
+      {
+        "name": "Spear Thrust",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rear and Strike",
+        "kind": "damage",
+        "amount": 104,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hide Shield",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "kolkar_pen_keeper": [
+      {
+        "name": "Goad",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drive the Pack",
+        "kind": "damage",
+        "amount": 108,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pen-Keeper's Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "kolkar_stormspeaker": [
+      {
+        "name": "Lightning Bolt",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Rolling Thunder",
+        "kind": "damage",
+        "amount": 105,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Static Grit",
+        "kind": "dot",
+        "amount": 34,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "den_hyena": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 122,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pack Lunge",
+        "kind": "damage",
+        "amount": 104,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn Hamstring",
+        "kind": "dot",
+        "amount": 32,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "salt_sink_wanderer": [
+      {
+        "name": "Salt-Crusted Fist",
+        "kind": "damage",
+        "amount": 140,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crumbling Weight",
+        "kind": "damage",
+        "amount": 112,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Stiffening Salt",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "brine_spur_crab": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 134,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spur Jab",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brine Sting",
+        "kind": "dot",
+        "amount": 36,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "saltwing_bat": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 138,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shrieking Dive",
+        "kind": "damage",
+        "amount": 118,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Salt-Raw Wound",
+        "kind": "dot",
+        "amount": 37,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "sink_crawler": [
+      {
+        "name": "Crushing Claw",
+        "kind": "damage",
+        "amount": 144,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shell Slam",
+        "kind": "damage",
+        "amount": 115,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Brittle Crust",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -16
+        }
+      }
+    ],
+    "masked_satyr": [
+      {
+        "name": "Claw",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Goring Horns",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Borrowed Face",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      }
+    ],
+    "mask_weaver": [
+      {
+        "name": "Shadow Bolt",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "A Face of Fel",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Stolen Likeness",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "hollow_felhound": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 146,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Mana Gnaw",
+        "kind": "damage",
+        "amount": 125,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Fel Slaver",
+        "kind": "dot",
+        "amount": 39,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "mask_hellcaller": [
+      {
+        "name": "Fel Fire",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Rain of Fel",
+        "kind": "damage",
+        "amount": 126,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Burning Mask",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "gnashmaw": [
+      {
+        "name": "Gnash",
+        "kind": "damage",
+        "amount": 267,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": 1
+      },
+      {
+        "name": "Shake the Bone",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lockjaw",
+        "kind": "damage",
+        "amount": 347,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Pack Answers",
+        "kind": "damage",
+        "amount": 186,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Gnaw to the Marrow",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hamstrung",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 4,
+          "stat_mods": {
+            "haste": -18
+          }
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 106
+        }
+      }
+    ],
+    "windcaller_teshra": [
+      {
+        "name": "Lightning Bolt",
+        "kind": "damage",
+        "amount": 267,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature",
+        "boss_rework": 1
+      },
+      {
+        "name": "Spring Squall",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Called Down",
+        "kind": "damage",
+        "amount": 347,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Rolling Storm",
+        "kind": "damage",
+        "amount": 186,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Last of the Water",
+        "kind": "heal",
+        "amount": 320,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "The Spring Answers",
+        "kind": "damage",
+        "amount": 267,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Grit in the Wind",
+        "kind": "dot",
+        "amount": 133,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 106
+        }
+      }
+    ],
+    "khan_ozhar": [
+      {
+        "name": "War Lance",
+        "kind": "damage",
+        "amount": 276,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": 1
+      },
+      {
+        "name": "Trampling Charge",
+        "kind": "damage",
+        "amount": 242,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Overhead Gore",
+        "kind": "damage",
+        "amount": 358,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "War Fire's Call",
+        "kind": "damage",
+        "amount": 193,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Khan's Charge",
+        "kind": "damage",
+        "amount": 496,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ridden Down",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 110
+        }
+      }
+    ],
+    "old_greyshell": [
+      {
+        "name": "Crushing Claw",
+        "kind": "damage",
+        "amount": 294,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "boss_rework": 1
+      },
+      {
+        "name": "Shell Bash",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pinned Under the Shell",
+        "kind": "damage",
+        "amount": 382,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Brine Spray",
+        "kind": "damage",
+        "amount": 205,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Crack the Shell",
+        "kind": "damage",
+        "amount": 529,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Salt in the Wound",
+        "kind": "damage",
+        "amount": 176,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 4,
+          "stat_mods": {
+            "haste": -18
+          }
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 117
+        }
+      }
+    ],
+    "the_brine_mourner": [
+      {
+        "name": "Brine Lash",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost",
+        "boss_rework": 1
+      },
+      {
+        "name": "Tears of Salt",
+        "kind": "damage",
+        "amount": 266,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Drawn Into the Lake",
+        "kind": "damage",
+        "amount": 393,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Lake Rises",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Mourning Wave",
+        "kind": "damage",
+        "amount": 303,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Salted Over",
+        "kind": "dot",
+        "amount": 151,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Held in the Brine",
+        "kind": "damage",
+        "amount": 333,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 121
+        }
+      }
+    ],
+    "sister_zyrelle": [
+      {
+        "name": "Shadow Bolt",
+        "kind": "damage",
+        "amount": 321,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow",
+        "boss_rework": 1
+      },
+      {
+        "name": "The Smiling Mask",
+        "kind": "damage",
+        "amount": 282,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Laughter in the Dark",
+        "kind": "damage",
+        "amount": 417,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Fel Pool Splash",
+        "kind": "damage",
+        "amount": 224,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "A Face Too Many",
+        "kind": "damage",
+        "amount": 321,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Borrowed Smile",
+        "kind": "dot",
+        "amount": 160,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 128
+        }
+      }
+    ],
+    "sister_qethra": [
+      {
+        "name": "Shadow Bolt",
+        "kind": "damage",
+        "amount": 321,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow",
+        "boss_rework": 1
+      },
+      {
+        "name": "The Weeping Mask",
+        "kind": "damage",
+        "amount": 282,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Sorrow Strike",
+        "kind": "damage",
+        "amount": 417,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Fel Pool Splash",
+        "kind": "damage",
+        "amount": 224,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Drink From the Pool",
+        "kind": "heal",
+        "amount": 385,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Borrowed Tears",
+        "kind": "dot",
+        "amount": 160,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Grief-Struck",
+        "kind": "damage",
+        "amount": 353,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 128
+        }
+      }
+    ],
+    "masklord_xalthoren": [
+      {
+        "name": "Shadow Bolt",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow",
+        "boss_rework": 1
+      },
+      {
+        "name": "A Hundred Faces",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The Mask Takes Hold",
+        "kind": "damage",
+        "amount": 429,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Rain of Fel",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Feed on a Face",
+        "kind": "heal",
+        "amount": 396,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Every Face Screams",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Worn Like a Mask",
+        "kind": "dot",
+        "amount": 165,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Faceless",
+        "kind": "damage",
+        "amount": 363,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Last Stand",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.3,
+        "stat_mods": {
+          "attack_power": 132
+        }
+      }
     ]
   }
 }

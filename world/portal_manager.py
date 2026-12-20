@@ -959,21 +959,28 @@ class PortalManager:
             "Sun Rock Retreat": {
                 (3, 46): ("Stonetalon East", 144, 93),
             },
-            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). The North's other doors (the road
-            # south, Thunder Axe Fortress, Hoofrock Hollow) go in as their maps do (LATER_PORTALS)
+            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). Thunder Axe Fortress and Maraudon
+            # go in as their maps do (LATER_PORTALS)
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
                 (94, 168): ("Desolace Middle", 94, 5),      # south down the road: arrive (94,5)
+                (36, 30): ("Hoofrock Hollow", 31, 104),     # down into the Kolkar's den: arrive (31,104)
             },
             "Desolace Middle": {
                 (94, 2): ("Desolace North", 94, 165),       # north up the road: arrive (94,165)
                 (20, 96): ("Shadowprey Village", 115, 50),  # west down to the coast: arrive (115,50)
                 (106, 177): ("Desolace South", 106, 5),     # south down the road: arrive (106,5)
+                (162, 150): ("The Salt Sink", 24, 5),       # down the sinkhole under the Saltglass: arrive (24,5)
             },
             "Desolace South": {
                 (106, 2): ("Desolace Middle", 106, 174),    # north up the road: arrive (106,174)
                 (155, 168): ("The Twin Colossals", 60, 5),  # south into Feralas: arrive (60,5)
+                (150, 84): ("The Hollow of Masks", 56, 5),  # down under the Coven's rim: arrive (56,5)
             },
+            # Desolace's caves (tools/handbuilt_desolace_caves.py)
+            "Hoofrock Hollow": {(31, 107): ("Desolace North", 36, 33)},
+            "The Salt Sink": {(24, 2): ("Desolace Middle", 162, 147)},
+            "The Hollow of Masks": {(56, 2): ("Desolace South", 150, 87)},
             "Shadowprey Village": {
                 (118, 50): ("Desolace Middle", 23, 96),     # out the east gate: arrive (23,96)
                 (8, 50): ("Feathermoon Stronghold", 111, 52),   # the boat down the coast: arrive on the pier

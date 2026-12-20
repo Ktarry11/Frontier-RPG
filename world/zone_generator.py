@@ -6512,6 +6512,9 @@ def _build_all_zones():
     from tools import handbuilt_wetlands_caves as wetcaves      # the Wetlands' two caves (8 Dec 2026)
     for _cave in wetcaves.CAVES:
         zones[_cave] = wetcaves.generate(_cave)
+    from tools import handbuilt_desolace_caves as descaves      # Desolace's three caves (20 Dec 2026)
+    for _cave in descaves.CAVES:
+        zones[_cave] = descaves.generate(_cave)
     from tools import handbuilt_badlands_caves as badcaves      # the Badlands' two caves (8 Dec 2026)
     for _cave in badcaves.CAVES:
         zones[_cave] = badcaves.generate(_cave)
