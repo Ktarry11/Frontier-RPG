@@ -907,6 +907,12 @@
      "ways": [],
      "next": [
       {
+       "to": "Desolace South",
+       "x": 60,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
        "to": "The Forgotten Coast",
        "x": 112,
        "y": 216,
@@ -1495,11 +1501,41 @@
        "continent": "kalimdor"
       },
       {
+       "to": "Desolace South",
+       "x": 106,
+       "y": 177,
+       "continent": "kalimdor"
+      },
+      {
        "to": "The Forgotten Coast",
        "x": 20,
        "y": 96,
        "continent": "kalimdor",
        "via": "Shadowprey Village"
+      }
+     ]
+    },
+    "Desolace South": {
+     "w": 210,
+     "h": 170,
+     "levels": [
+      37,
+      40
+     ],
+     "thumb": "desolace_south.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Desolace Middle",
+       "x": 106,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Twin Colossals",
+       "x": 155,
+       "y": 168,
+       "continent": "kalimdor"
       }
      ]
     },

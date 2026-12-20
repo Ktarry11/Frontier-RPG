@@ -4,6 +4,7 @@ Hand-built The Twin Colossals (180x220), levels 47-49: Feralas's north coast (do
 The top of the L. You come up the coast road from the south and the two great arches stand over the middle of the
 map, with the sea down the west side.
 
+    North road ............ the north edge (60,2): up the coast to Desolace South
     South road ............ the south edge (112,216): from the Forgotten Coast
     The Sentinels' Watch .. the south (110,186): the Sentinels' camp, a few quest givers (safe)
     The Twin Colossals .... the middle: two great granite arches, giants walking between them
@@ -16,6 +17,7 @@ FERALAS_SHEET; the arches are Stonetalon's wind arch and spires standing in for 
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  The Forgotten Coast (112,216) <-> its north road (112,4)
+           Desolace South (60,2) <-> its south road (155,168), opened 20 Dec 2026
 """
 import numpy as np
 
@@ -31,8 +33,8 @@ STP = "assets/tiles/stonetalon/props/"
 ENT = "assets/tiles/cave_entrances/"
 BLD = "assets/buildings/"
 
-PORTALS = {(112, 216): "The Forgotten Coast"}
-ARRIVALS = [(112, 213)]
+PORTALS = {(112, 216): "The Forgotten Coast", (60, 2): "Desolace South"}
+ARRIVALS = [(112, 213), (60, 5)]
 LATER_PORTALS = {}
 START = (110, 190)     # the Sentinels' Watch
 
@@ -54,6 +56,8 @@ ROADS = {
     "colossals": ([(110, 186), (104, 160), (96, 132), (92, 104), (94, 80), (100, 60)], 3.2),
     # north-west to Ravenwind on the coast
     "ravenwind": ([(94, 80), (78, 60), (64, 42), (58, 28)], 2.8),
+    # on north out of Ravenwind, up the coast to Desolace South (20 Dec 2026)
+    "desolace":  ([(58, 28), (59, 14), (60, 1)], 2.8),
     # north-east to the Dream Bough
     "bough":     ([(100, 60), (118, 46), (136, 36), (148, 30)], 2.8),
     # east from the Colossals to Rage Scar Hold
@@ -89,7 +93,7 @@ LUSH = 1.15
 GRADE = None           # Kyle's own ground (19 Nov 2026) is rich already; the lift was for the borrowed Ashenvale ground
 
 GAPS = [("ell", 112, 216, 8, 7), ("ell", 110, 188, 10, 8), ("ell", 98, 120, 10, 9), ("ell", 146, 34, 9, 8),
-        ("ell", 150, 120, 9, 7), ("ell", 60, 34, 9, 7)]
+        ("ell", 150, 120, 9, 7), ("ell", 60, 34, 9, 7), ("ell", 60, 3, 6, 6), ("ell", 59, 16, 4, 8)]
 
 
 class _Spec(E.Spec):

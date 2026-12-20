@@ -7,7 +7,7 @@ and dungeons come with their own builders. Idempotent.
 claude/desolace_brief.md. Kyle, 20 Dec 2026: Desolace is 30-40 over three maps (North 30-33, Middle 33-37, South
 37-40), Death Valley is the graft, and the story is the centaur clans' war, the demons at Mannoroc Coven, something
 waking in the Kodo Graveyard and the Burning Blade in Thunder Axe Fortress. Each map has one identity (the brief's
-"Making it not boring"). This file has the North and the Middle; the South goes in as its map does.
+"Making it not boring"). This file has all three maps.
 
 DESOLACE NORTH, THE BURNING ROAD (30-33): the Kolkar raiding the road and holding the last spring in the north-west, the
 Burning Blade's camps under Thunder Axe Ridge and the demons they've bound, ley hunters nosing through the Highborne
@@ -37,7 +37,8 @@ RARE_LOOT = ROOT / "data/loot/desolace_rare_loot.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
 NORTH = "Desolace North"
 MIDDLE = "Desolace Middle"
-ZONE_LEVELS = {NORTH: [30, 33], MIDDLE: [33, 37], "Shadowprey Village": [30, 40]}   # the town covers the zone
+SOUTH = "Desolace South"
+ZONE_LEVELS = {NORTH: [30, 33], MIDDLE: [33, 37], SOUTH: [37, 40], "Shadowprey Village": [30, 40]}   # the town covers the zone
 
 
 def T(level):
@@ -190,6 +191,76 @@ ROSTER = {
     "The Unburied Matriarch": ("undead_caster", 37, 37, 1.8, "dm_ghost_matriarch", "rare", "frost",
                                ["Matriarch's Horn", "The Herd Remembers", "Trampled by Ghosts",
                                 "Ten Thousand Years of Walking"], MIDDLE),
+    # ================================================================ Desolace South (37-40)
+    "Ashback Scorpid":        ("beast_large", 37, 38, None, "scorpion", "beast", "nature",
+                               ["Pincer", "Tail Sting", "Ash Venom"], SOUTH),
+    "Scorched Vulture":       ("beast_fast", 37, 38, None, "vulture_2", "beast", "physical",
+                               ["Peck", "Diving Rake", "Carrion Rot"], SOUTH),
+    "Saltfang Hyena":         ("beast_fast", 37, 38, None, "hyena_1", "beast", "physical",
+                               ["Bite", "Cackling Lunge", "Salt in the Wound"], SOUTH),
+    # the Valley of Spears: the Maraudine's camp
+    "Maraudine Spearwarden":  ("humanoid_warrior", 37, 38, None, "dc_maraudine_marauder", "warrior", "physical",
+                               ["Spear Thrust", "Pinning Throw", "Stone Hide"], SOUTH),
+    "Maraudine Earthshaper":  ("humanoid_caster", 37, 39, None, "dc_maraudine_stoneshaper", "caster", "nature",
+                               ["Hurled Stone", "The Ground Heaves", "Grinding Grit"], SOUTH),
+    "Maraudine Kodo-Taker":   ("humanoid_warrior", 38, 39, None, "dc_maraudine_wrangler", "warrior", "physical",
+                               ["Lasso Snap", "Dragged Off", "Trophy Rage"], SOUTH),
+    # Maraudon's Ravine: the door's guard, and what's crawled up out of it
+    "Maraudine Gatewarden":   ("humanoid_warrior", 39, 40, None, "dc_maraudine_marauder", "warrior", "physical",
+                               ["Stone Maul", "Gate Slam", "Earthen Brace"], SOUTH),
+    "Ravine Earthshard":      ("elemental_bruiser", 38, 39, None, "elemental_earth_2", "bruiser", "nature",
+                               ["Stone Fist", "Shard Burst", "Grit in the Joints"], SOUTH),
+    "Rift Crystalback":       ("elemental_bruiser", 39, 40, None, "crystal_shardling_1", "bruiser", "arcane",
+                               ["Crystal Ram", "Violet Shards", "Glittering Cut"], SOUTH),
+    # the Coven Rim
+    "Rim Imp":                ("demon_caster", 38, 39, None, "imp_2", "caster", "fire",
+                               ["Firebolt", "Spark Shower", "Searing"], SOUTH),
+    "Rim Shadowstalker":      ("humanoid_rogue", 38, 39, None, "fw_satyr_shadowstalker", "warrior", "shadow",
+                               ["Backstab", "Shadow Step", "Fel Toxin"], SOUTH),
+    # Mannoroc Coven: the satyrs and what they've bound
+    "Mannoroc Satyr":         ("demon_caster", 38, 39, None, "fw_satyr_felsworn", "warrior", "fire",
+                               ["Fel Axe", "Cloven Charge", "Coven's Oath"], SOUTH),
+    "Mannoroc Hellcaller":    ("demon_caster", 39, 40, None, "fw_satyr_hellcaller", "caster", "fire",
+                               ["Hellfire Bolt", "Rain of Fire", "Immolate"], SOUTH),
+    "Coven Houndmaster":      ("demon_caster", 39, 40, None, "az_satyr_houndmaster", "warrior", "physical",
+                               ["Whip Crack", "Set the Hounds", "Fel Leash"], SOUTH),
+    "Coven Felhound":         ("demon_hound", 38, 39, None, "felhound_2", "beast", "shadow",
+                               ["Bite", "Mana Bite", "Fel Gnaw"], SOUTH),
+    "Coven Felguard":         ("demon_caster", 39, 40, None, "fw_felguard", "bruiser", "fire",
+                               ["Felglaive", "Cleaving Sweep", "Intercept"], SOUTH),
+    "Coven Infernal":         ("elemental_bruiser", 39, 40, None, "fw_infernal", "bruiser", "fire",
+                               ["Burning Fist", "Immolation Aura", "Stunning Impact"], SOUTH),
+    "Coven Doomguard":        ("demon_caster", 39, 40, None, "az_doomguard_sentinel", "bruiser", "shadow",
+                               ["Doom Blade", "War Stomp", "Cripple"], SOUTH),
+    # the Mirror Flats
+    "Mirrorback Basilisk":    ("beast_large", 37, 39, None, "basilisk", "bruiser", "nature",
+                               ["Bite", "Mirror Gaze", "Salt-Stiff Stare"], SOUTH),
+    "Brine Crawler":          ("beast_large", 37, 38, None, "sea_spur_crab", "bruiser", "physical",
+                               ["Pincer", "Shell Slam", "Pinned"], SOUTH),
+    "Mirror Wisp":            ("elemental_caster", 38, 39, None, "wisp_1", "caster", "arcane",
+                               ["Glint", "Flash of the Flats", "Dazzle"], SOUTH),
+    "Salt-Lost Pilgrim":      ("undead_caster", 38, 39, None, "um_salt_saint", "caster", "frost",
+                               ["Salt Bolt", "Thirst", "Dried Out"], SOUTH),
+    # the Grey Strand
+    "Strand Crawler":         ("beast_large", 37, 38, None, "crab_giant_1", "bruiser", "physical",
+                               ["Pincer", "Shell Slam", "Pinned"], SOUTH),
+    "Strand Highborne Shade": ("undead_caster", 37, 38, None, "az_ghost_handmaiden", "caster", "arcane",
+                               ["Arcane Bolt", "Old Words", "Drowned Chill"], SOUTH),
+    # the Feralas Road
+    "Coven Raider":           ("humanoid_rogue", 38, 40, None, "fw_satyr_rogue", "warrior", "shadow",
+                               ["Gutting Strike", "Ambush", "Fel Toxin"], SOUTH),
+    "Coven Trickster":        ("demon_caster", 38, 40, None, "fw_satyr_trickster", "caster", "shadow",
+                               ["Shadow Bolt", "Illusion", "Hex of Weakness"], SOUTH),
+    # ---- Desolace South's rares
+    "Hellmaster Vaal'zhor":   ("demon_caster", 40, 40, 1.8, "fw_satyr_lord", "rare", "fire",
+                               ["Vaal'zhor's Flame", "Call the Coven", "Bound in Chains", "The Pit Answers"], SOUTH),
+    "Rift-Warden Korr":       ("elemental_bruiser", 40, 40, 1.8, "crystal_sentinel", "rare", "arcane",
+                               ["Korr's Crystal Fist", "Rift Pulse", "Shattered Ground", "Door Unopened"], SOUTH),
+    "The Pilgrim of Salt":    ("undead_caster", 39, 39, 1.8, "um_salt_saint", "rare", "frost",
+                               ["The Pilgrim's Staff", "A Mouthful of Salt", "Turned to Crust", "Ten Miles More"],
+                               SOUTH),
+    "Old Splitjaw":           ("beast_fast", 39, 39, 1.8, "hyena_2", "rare", "physical",
+                               ["Splitjaw's Bite", "Pack Howl", "Dragged Down", "Old and Hungry"], SOUTH),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
 
@@ -308,6 +379,55 @@ NODES["desolace_middle"] = {"slots": 26, "active_percent": 0.42, "table": {
 FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 3,
                                                       "fish_oily_blackmouth": 3}}
 
+SOUTH_OPEN = {"Ashback Scorpid": 3, "Scorched Vulture": 3, "Saltfang Hyena": 3}
+TABLES[SOUTH] = {
+    "open_zone": SOUTH_OPEN,
+    "subzones": {
+        "The Sunken Waste": SOUTH_OPEN,
+        "The Grey Strand": {"Strand Crawler": 4, "Strand Highborne Shade": 3},
+        "The Valley of Spears": {"Maraudine Spearwarden": 4, "Maraudine Earthshaper": 4, "Maraudine Kodo-Taker": 3},
+        "Maraudon's Ravine": {"Maraudine Gatewarden": 4, "Ravine Earthshard": 3, "Rift Crystalback": 3,
+                              "Rift-Warden Korr": 0},
+        "The Mirror Flats": {"Mirrorback Basilisk": 4, "Brine Crawler": 3, "Mirror Wisp": 3, "Salt-Lost Pilgrim": 3,
+                             "The Pilgrim of Salt": 0},
+        "The Coven Rim": {"Rim Imp": 4, "Rim Shadowstalker": 4},
+        "Mannoroc Coven": {"Mannoroc Satyr": 4, "Mannoroc Hellcaller": 3, "Coven Houndmaster": 3, "Coven Felhound": 3,
+                           "Coven Felguard": 3, "Coven Infernal": 2, "Coven Doomguard": 2,
+                           "Hellmaster Vaal'zhor": 0},
+        "Badwater Camp": None,
+        "The Feralas Road": {"Coven Raider": 4, "Coven Trickster": 3, "Old Splitjaw": 0},
+    },
+}
+BANDS[SOUTH] = {"The Sunken Waste": (37, 38), "The Grey Strand": (37, 38), "The Valley of Spears": (37, 39),
+                "Maraudon's Ravine": (38, 40), "The Mirror Flats": (37, 39), "The Coven Rim": (38, 39),
+                "Mannoroc Coven": (38, 40), "Badwater Camp": (37, 38), "The Feralas Road": (38, 40)}
+RARE_POOLS.update({
+    "Hellmaster Vaal'zhor": [
+        ("Vaal'zhor's Burning Crook", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
+        ("Coven-Chain Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Pitfire Leggings", "legs", "of the Tiger", ("a", "leather"), "agi_physical"),
+        ("Hellmaster's Horn Ring", "ring", "of the Physician", None, "spi_healer")],
+    "Rift-Warden Korr": [
+        ("Korr's Faceted Fist", "main_hand", "of the Bear", ("w", "mace_1h"), "str_physical"),
+        ("Rift-Lit Mantle", "shoulder", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Violet Shard Bracers", "wrist", "of the Sorcerer", ("a", "mail"), "int_caster"),
+        ("Unopened Door Greaves", "feet", "of the Monkey", ("a", "leather"), "agi_physical")],
+    "The Pilgrim of Salt": [
+        ("Pilgrim's Salt-Crusted Wraps", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Ten Miles More Boots", "feet", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Mirror Flats Pendant", "neck", "of the Sorcerer", None, "int_caster"),
+        ("Mirror-Crust Gloves", "hands", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
+    "Old Splitjaw": [
+        ("Splitjaw's Jawbone Knife", "main_hand", "of the Monkey", ("w", "dagger"), "agi_physical"),
+        ("Old Hide Cloak", "back", "of the Champion", None, "str_physical"),
+        ("Pack-Howl Hood", "head", "of the Physician", ("a", "leather"), "spi_healer"),
+        ("Feralas Road Cord", "waist", "of the Sorcerer", ("a", "cloth"), "int_caster")],
+})
+NODES["desolace_south"] = {"slots": 26, "active_percent": 0.42, "table": {
+    "herb_kingsblood": 2, "herb_liferoot": 2, "herb_goldthorn": 3, "herb_khadgar": 2, "herb_fadeleaf": 2,
+    "ore_iron": 3, "ore_gold": 2, "ore_mithril": 2, "ore_verdant_iron": 2,
+    "wood_thornveil_stump": 3, "wood_duskwood_stump": 2}}
+
 
 def kit(name):
     """Open-world kits by shape (the Badlands pattern)."""
@@ -381,8 +501,9 @@ def check(rare_loot):
     os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
     from tools import handbuilt_desolace_north as DN
     from tools import handbuilt_desolace_middle as DM
+    from tools import handbuilt_desolace_south as DSo
     bad = []
-    for zone, mod in ((NORTH, DN), (MIDDLE, DM)):
+    for zone, mod in ((NORTH, DN), (MIDDLE, DM), (SOUTH, DSo)):
         declared = {s[0] for s in mod.SUBZONES}
         if set(TABLES[zone]["subzones"]) != declared:
             bad.append(f"{zone} subzones disagree with the map: {sorted(set(TABLES[zone]['subzones']) ^ declared)}")

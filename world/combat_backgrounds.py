@@ -351,6 +351,13 @@ ZONE_BACKGROUND = {
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
     "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (the dungeon, when it's built)
     "Shadowprey Village": "ds_shadowprey",        # the village on the grey coast
+    "Desolace South": "ds_burning_road",          # the sunken waste
+    "Mannoroc Coven": "ds_sunken_coven",          # the demons' pit
+    "The Coven Rim": "ds_sunken_coven",
+    "The Mirror Flats": "salt_flat",              # the salt flats (the Shimmering Flats' pack)
+    "Maraudon's Ravine": "ds_maraudon",           # the cut up to Maraudon's door
+    "The Valley of Spears": "ds_maraudon",
+    "The Grey Strand": "coast",
     "Desolace Middle": "ds_burning_road",         # the long grey between the camps
     "The Old Kodo Trail": "ds_kodo_graveyard",    # the herd's trail, bones along it
     "The Bone Fields": "ds_kodo_graveyard",       # the great graveyard

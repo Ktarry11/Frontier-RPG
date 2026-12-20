@@ -427,6 +427,7 @@ ZONE_BIOME = {
     "Kargath": "desert",
     "Desolace North": "desert",
     "Desolace Middle": "desert",
+    "Desolace South": "desert",
     "Shadowprey Village": "desert",
     "Badlands North": "desert",
     "Badlands South": "desert",

@@ -13559,6 +13559,94 @@
           }
         }
       }
+    },
+    "Desolace South": {
+      "name": "Desolace South",
+      "open_zone": {
+        "name": "Desolace South",
+        "creatures": {
+          "Ashback Scorpid": 3,
+          "Scorched Vulture": 3,
+          "Saltfang Hyena": 3
+        }
+      },
+      "subzones": {
+        "The Sunken Waste": {
+          "name": "The Sunken Waste",
+          "creatures": {
+            "Ashback Scorpid": 3,
+            "Scorched Vulture": 3,
+            "Saltfang Hyena": 3
+          }
+        },
+        "The Grey Strand": {
+          "name": "The Grey Strand",
+          "creatures": {
+            "Strand Crawler": 4,
+            "Strand Highborne Shade": 3
+          }
+        },
+        "The Valley of Spears": {
+          "name": "The Valley of Spears",
+          "creatures": {
+            "Maraudine Spearwarden": 4,
+            "Maraudine Earthshaper": 4,
+            "Maraudine Kodo-Taker": 3
+          }
+        },
+        "Maraudon's Ravine": {
+          "name": "Maraudon's Ravine",
+          "creatures": {
+            "Maraudine Gatewarden": 4,
+            "Ravine Earthshard": 3,
+            "Rift Crystalback": 3,
+            "Rift-Warden Korr": 0
+          }
+        },
+        "The Mirror Flats": {
+          "name": "The Mirror Flats",
+          "creatures": {
+            "Mirrorback Basilisk": 4,
+            "Brine Crawler": 3,
+            "Mirror Wisp": 3,
+            "Salt-Lost Pilgrim": 3,
+            "The Pilgrim of Salt": 0
+          }
+        },
+        "The Coven Rim": {
+          "name": "The Coven Rim",
+          "creatures": {
+            "Rim Imp": 4,
+            "Rim Shadowstalker": 4
+          }
+        },
+        "Mannoroc Coven": {
+          "name": "Mannoroc Coven",
+          "creatures": {
+            "Mannoroc Satyr": 4,
+            "Mannoroc Hellcaller": 3,
+            "Coven Houndmaster": 3,
+            "Coven Felhound": 3,
+            "Coven Felguard": 3,
+            "Coven Infernal": 2,
+            "Coven Doomguard": 2,
+            "Hellmaster Vaal'zhor": 0
+          }
+        },
+        "Badwater Camp": {
+          "name": "Badwater Camp",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Feralas Road": {
+          "name": "The Feralas Road",
+          "creatures": {
+            "Coven Raider": 4,
+            "Coven Trickster": 3,
+            "Old Splitjaw": 0
+          }
+        }
+      }
     }
   }
 }
