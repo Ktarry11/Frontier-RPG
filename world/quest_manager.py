@@ -210,6 +210,12 @@ class QuestManager:
         # level is the caller's, or the character at the giver (viewer) when the caller doesn't say.
         if player_level is None and self.viewer is not None:
             player_level = getattr(self.viewer, "level", None)
+        if isinstance(npc_id, str) and npc_id.startswith("share:"):
+            # a quest a co-op friend shared (coop/quests.py): just that one, while it can still be taken
+            quest = self.quests.get(npc_id[len("share:"):])
+            if quest is None or quest.status != QuestStatus.NOT_STARTED or not self._is_unlocked(quest.quest_id):
+                return []
+            return [quest]
         from world import callboard as _cb
         board = npc_id
         npc_id = _cb.giver_key(npc_id)

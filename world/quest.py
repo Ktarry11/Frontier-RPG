@@ -184,6 +184,14 @@ class QuestObjective:
         if not self.target:
             return "?"
         names = [self.target] + list(self.alt_targets)
+        if self.objective_type in (ObjectiveType.FETCH, ObjectiveType.DELIVER, ObjectiveType.GATHER):
+            # an item objective holds the item's id ("dh_q_lynx_pelt"); its real name ("Soft Lynx Pelt") is the one
+            # the quest offer already shows. The journal and tracker printed the id, title-cased: 729 objectives.
+            try:
+                from ui.screens.quest_dialog_screen import _quest_item_name
+                names = [_quest_item_name(n) or n for n in names]
+            except Exception:                                   # noqa: BLE001
+                pass
         return "/".join(n.replace("_", " ").title() if "_" in n else n for n in names)
 
     def to_dict(self):

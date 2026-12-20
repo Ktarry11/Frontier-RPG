@@ -721,6 +721,10 @@ class GameStateManager:
             from coop.profile import get_profiles
             prof = get_profiles()               # inspect cards and leaderboard stats
             prof.bind(self)
+            from coop.quests import get_shares
+            shares = get_shares()               # quests shared with the group
+            shares.bind(self)
+            shares.tick()
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return
