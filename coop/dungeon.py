@@ -259,6 +259,7 @@ class Runs:
             return
         sp.defeated = True
         zm.pending_spawn = sp
+        sm.coop_fight_zone = zone                            # its kills count in the part it stood in
         sm.current_enemy, sm.current_enemies = foes[0], foes
         sm.transition_to(GameState.COMBAT)
 

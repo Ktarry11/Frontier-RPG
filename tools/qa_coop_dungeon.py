@@ -214,8 +214,21 @@ def main():
     got = [m.name for m in (ksm.current_enemies or [])]
     check(ksm.current_state == GameState.COMBAT and got == want and kzm.pending_spawn is kzm.cave_spawns.spawns[2],
           f"Marco walking into a pack starts that fight in Kyle's game ({got})")
+    check(getattr(ksm, "coop_fight_zone", None) == PART1, "and the fight counts in the part the pack stood in")
     ksm.current_state = GameState.OVERWORLD                 # won
     pump(0.5)
+    mzm.transition_to_zone(PART2, 3, 3)                     # a pack in the part Kyle isn't in
+    pump(0.3)
+    sp2 = next(p for p in mzm.cave_spawns.spawns if not p.defeated)
+    ksm.__dict__.pop("coop_fight_zone", None)
+    mr.pull(PART2, sp2)
+    pump(0.4)
+    check(ksm.current_state == GameState.COMBAT and ksm.coop_fight_zone == PART2 and kzm.current_zone.name == PART1,
+          "a pull in the other part is fought in Kyle's game and counts in that part")
+    ksm.current_state = GameState.OVERWORLD
+    pump(0.3)
+    mzm.transition_to_zone(PART1, 5, 5)
+    pump(0.3)
     check(mzm.cave_spawns.spawns[2].defeated and kzm.cave_spawns.spawns[2].defeated,
           "the pack is dead in both games")
     mzm.transition_to_zone(PART2, 3, 3)
