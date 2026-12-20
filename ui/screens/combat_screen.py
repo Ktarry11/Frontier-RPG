@@ -431,8 +431,21 @@ class CombatScreen(BaseScreen):
             # "which cave am I in" lookup is needed here.
             combat_zone_key = zone_name.lower().replace(" ", "_").replace("'", "")
 
+        # CO-OP: grouped friends who answered the call fight in this party (coop/fight.py)
+        _h = self._coop_host()
+        _coop_names = []
+        if _h is not None and _h.engine is None and getattr(self, "_coop_gather_done", False):
+            try:
+                from coop.group import get_groups
+                _coop_names = _h.assemble(party, get_groups().leader())
+            except Exception as exc:                            # noqa: BLE001
+                print(f"co-op fight: couldn't add the group: {exc}")
         self.combat_engine = CombatEngine(player, enemy, party=party,
                                           enemies=enemies, zone=combat_zone_key)  # loot_dropped resets to None here
+        if _h is not None and _h.engine is None:
+            _h.engine = self.combat_engine
+            from coop.fight import get_fights
+            get_fights().screen = self
         self.message_log = []  # Clear old messages
         self.log_scroll = 0
         self.result_log_view = False
@@ -440,6 +453,9 @@ class CombatScreen(BaseScreen):
             self._log_viewer.close()
 
         foes = enemy.name if len(enemies) <= 1 else f"{len(enemies)} enemies ({', '.join(e.name for e in enemies)})"
+        if _coop_names:
+            self.message_log.append(f"{' and '.join(_coop_names)} join{'s' if len(_coop_names) == 1 else ''} "
+                                    f"the fight.")
         if len(party.members) > 1:
             self.message_log.append(
                 f"Combat started: {len(party.members)} party members vs {foes}!")
@@ -480,7 +496,12 @@ class CombatScreen(BaseScreen):
         """Handle input."""
         # ALWAYS reinitialize combat on entry (fresh engine each time)
         if self.combat_engine is None or not hasattr(self.combat_engine, 'is_active'):
+            if self._coop_gathering():
+                return
             self._init_combat()
+        # CO-OP: a Need/Greed roll's buttons (ui/coop_rolls.py)
+        if self.__dict__.get("_coop_rframes") is not None and self._coop_rframes.handle_event(event):
+            return
         
         # The weapon question, while it's open, owns the input.
         if self._hand_picker is not None:
@@ -606,6 +627,15 @@ class CombatScreen(BaseScreen):
                 # to the start of the dungeon or the nearest town entrance.
                 engine = self.combat_engine
                 party = self.state_manager.get_party()
+                _h = self._coop_host()
+                _coop_fight = _h is not None and _h.engine is engine
+                if _coop_fight:
+                    _h.finish(self)
+                    _h.restore(party)
+                    from coop.fight import get_fights
+                    get_fights().hosting = None
+                    get_fights().screen = None
+                self._coop_gather_started = self._coop_gather_done = False
                 if engine.victory:
                     # A RAID remembers the week's kills, and its final boss gives the account's key until it's learned (world/raid.py)
                     try:
@@ -652,7 +682,8 @@ class CombatScreen(BaseScreen):
                                 _raid_won(_now(), party, getattr(party, "mail", None))
                     else:
                         _fights().lost(fled=bool(getattr(engine, "fled", False)))
-                wiped = not engine.victory and not getattr(engine, "fled", False) and party.is_wiped()
+                wiped = not engine.victory and not getattr(engine, "fled", False) and \
+                    (_coop_fight or party.is_wiped())
                 if wiped:
                     self.state_manager.resolve_wipe()
                 # the fight's log outlives the fight: the spirit healer and anyone after can read it back
@@ -798,8 +829,104 @@ class CombatScreen(BaseScreen):
         if actor is not None and actor in self.combat_engine.pets:
             return None
         if actor is not None and self.combat_engine.is_ally(actor):
+            # CO-OP: a friend's character is played from the friend's game (coop/fight.py); while their game is
+            # connected, the turn isn't ours to take here, except while coop/fight.py is doing their choice
+            if self._coop_friend_turn(actor):
+                return None
             return actor
         return None
+
+    # ------------------------------------------------------------ co-op group fights (coop/fight.py)
+    def _coop_host(self):
+        try:
+            from coop.fight import get_fights
+            return get_fights().hosting
+        except Exception:                                       # noqa: BLE001
+            return None
+
+    def _coop_friend_turn(self, actor):
+        """True while `actor` belongs to a connected friend and their game is the one to choose."""
+        if getattr(self, "_coop_acting", False):
+            return False
+        h = self._coop_host()
+        return h is not None and h.owner_of(actor) is not None
+
+    def _coop_gathering(self):
+        """Before a fight is built: call grouped friends standing nearby and wait (briefly) for them. True while
+        still waiting."""
+        if getattr(self, "_coop_gather_done", False):
+            return False
+        h = self._coop_host()
+        if not getattr(self, "_coop_gather_started", False):
+            self._coop_gather_started = True
+            h = None
+            try:
+                from coop.fight import get_fights
+                from coop.session import get_session
+                if get_session().connected:
+                    zm = self.state_manager._live_zone_manager()
+                    zone = getattr(getattr(zm, "current_zone", None), "name", None)
+                    if zone:
+                        x, y = zm.get_player_pos()
+                        foes = getattr(self.state_manager, "current_enemies", None) or \
+                            [self.state_manager.current_enemy]
+                        h = get_fights().start(zone, x, y, [f for f in foes if f is not None])
+            except Exception as exc:                            # noqa: BLE001
+                print(f"co-op fight: couldn't call the group: {exc}")
+                h = None
+        if h is None or h.ready():
+            self._coop_gather_done = True
+            return False
+        return True
+
+    def _render_coop_friend_turn(self, screen):
+        """While a friend's character is up, their game chooses: say so over the hotbar, which isn't ours to use."""
+        eng = self.combat_engine
+        actor = eng.current_actor if eng is not None and eng.is_active else None
+        if actor is None or not self._coop_friend_turn(actor):
+            return
+        from ui import frontier_kit as K
+        top = self._hotbar_top() - 8
+        box = pygame.Rect(self.HOTBAR_X_START - 10, top, SCREEN_WIDTH - 2 * (self.HOTBAR_X_START - 10),
+                          SCREEN_HEIGHT - top - 4)
+        box.h = min(box.h, 120)
+        box.bottom = SCREEN_HEIGHT - 40
+        K.toast_box(self.renderer, screen, box)
+        K.frame(screen, box)
+        who = getattr(actor, "_coop_player", "Your friend")
+        self.renderer.draw_text_shadow(screen, f"{actor.name}'s turn", (box.centerx, box.y + 30),
+                                       K.title_font(self.renderer, 22), color=K.FRIEND, center=True)
+        dots = "." * (1 + (pygame.time.get_ticks() // 400) % 3)
+        self.renderer.draw_text(screen, f"Waiting for {who} to choose{dots}", (box.centerx, box.y + 58),
+                                size="small", color=(185, 190, 205), center=True)
+
+    def _render_coop_rolls(self, screen):
+        """A group fight's Need/Greed rolls (coop/rolls.py), from the moment it's won."""
+        try:
+            from coop.rolls import get_rolls
+            if not get_rolls().mine:
+                return
+            if self.__dict__.get("_coop_rframes") is None:
+                from ui.coop_rolls import RollFrames
+                self._coop_rframes = RollFrames()
+            self._coop_rframes.draw(screen, self.renderer, getattr(self.state_manager, "icon_ui_helper", None),
+                                    self.state_manager.player, top=110)
+        except Exception as exc:                                # noqa: BLE001
+            print(f"co-op rolls: {exc}")
+
+    def _render_coop_gathering(self, screen):
+        from ui import frontier_kit as K
+        h = self._coop_host()
+        screen.fill((10, 12, 22))
+        box = pygame.Rect(SCREEN_WIDTH // 2 - 260, SCREEN_HEIGHT // 2 - 60, 520, 120)
+        K.toast_box(self.renderer, screen, box)
+        K.frame(screen, box)
+        self.renderer.draw_text_shadow(screen, "Your group is joining the fight.", (box.centerx, box.y + 36),
+                                       K.title_font(self.renderer, 20), color=K.GOLD_TEXT, center=True)
+        names = ", ".join(h.waiting_on()) if h is not None else ""
+        if names:
+            self.renderer.draw_text(screen, f"Waiting for {names}.", (box.centerx, box.y + 70), size="small",
+                                    color=(170, 175, 190), center=True)
 
     # ------------------------------------------------------------ the fight's log, after it
     def _result_viewer(self):
@@ -958,35 +1085,32 @@ class CombatScreen(BaseScreen):
         # functional requirement today.
         self._enter_targeting_mode(ability_id, f"extra:{extra_slot}", ability, actor)
 
-    def _enter_targeting_mode(self, ability_id, slot_index, ability, actor):
-        """Switch to manual targeting mode for this ability."""
+    def _targeting_for(self, actor, ability):
+        """What casting `ability` needs, by the targeting rules: ("hand", None) for an imbue that has to ask which
+        weapon, ("cast", target) when there's no choice to make, ("pick", {"valid", "hint"}) when someone has to be
+        chosen, or ("fail", line). The screen's own targeting (_enter_targeting_mode) and a co-op friend's turn
+        (coop/fight.py) both come here, so the two can never follow different rules."""
         # A dual-wielder's imbue asks which weapon first (ui/hand_picker.py).
-        from ui.hand_picker import needs_hand_pick, HandPicker
+        from ui.hand_picker import needs_hand_pick
         if needs_hand_pick(actor, ability):
-            self._hand_picker = HandPicker(actor, ability, SCREEN_WIDTH, SCREEN_HEIGHT)
-            return
+            return "hand", None
         # Determine which combatants are valid targets based on target_type
         target_type = getattr(ability, "target_type", "enemy")
         
         if target_type in ("self", "pet"):
             # No choice - cast on self (or the caster's pets) immediately
-            self._execute_ability(actor, ability_id, actor)
-            return
-        
+            return "cast", actor
+
         if target_type == "party":
             # Party-wide - no choice, cast on everyone
-            targets = self.combat_engine.living_allies()
-            self._execute_ability(actor, ability_id, targets)
-            return
+            return "cast", self.combat_engine.living_allies()
 
         if target_type == "all_enemies":
             # Nothing to aim: it lands on every enemy standing.
             targets = self.combat_engine.living_enemies()
             if not targets:
-                self.message_log.append("No valid targets!")
-                return
-            self._execute_ability(actor, ability_id, targets)
-            return
+                return "fail", "No valid targets!"
+            return "cast", targets
 
         if target_type == "enemy_aoe":
             # Real UX bug fix: this used to fall through to the manual
@@ -1016,20 +1140,13 @@ class CombatScreen(BaseScreen):
             from combat import rows as rowrules
             living = self.combat_engine.living_enemies()
             if not living:
-                self.message_log.append("No valid targets!")
-                return
+                return "fail", "No valid targets!"
             allowed = rowrules.targetable_rows(actor, ability, living)
             valid = [c for c in living if rowrules.row_of(c) in allowed] or living
             # Only one row occupied, or one enemy left: nothing to choose.
             if len({rowrules.row_of(c) for c in valid}) <= 1:
-                self._execute_ability(actor, ability_id, valid[0])
-                return
-            self.targeting_mode = (ability_id, slot_index, ability, actor)
-            self.targeting_valid_targets = valid
-            self.targeting_hovered = valid[0]
-            self.message_log.append(
-                f"{ability.name}: click an enemy to hit their row (ESC to cancel)")
-            return
+                return "cast", valid[0]
+            return "pick", {"valid": valid, "hint": f"{ability.name}: click an enemy to hit their row (ESC to cancel)"}
 
         # Manually targetable: pick between allies or enemies
         if target_type == "ally" and getattr(ability, "effect_type", None) == "revive":
@@ -1038,8 +1155,7 @@ class CombatScreen(BaseScreen):
             # living and answered "is not dead!" every time.
             valid = [m for m in self.state_manager.get_party().members if not m.is_alive()]
             if not valid:
-                self.message_log.append("Nobody has fallen.")
-                return
+                return "fail", "Nobody has fallen."
         elif target_type == "ally":
             valid = self.combat_engine.living_allies()
         else:  # "enemy"
@@ -1060,18 +1176,30 @@ class CombatScreen(BaseScreen):
                 valid = reachable
 
         if not valid:
-            self.message_log.append("No valid targets!")
-            return
-        
+            return "fail", "No valid targets!"
+
         # Only one target — cast immediately without targeting UI
         if len(valid) == 1:
-            self._execute_ability(actor, ability_id, valid[0])
+            return "cast", valid[0]
+        return "pick", {"valid": valid, "hint": f"{ability.name}: click a target (ESC to cancel)"}
+
+    def _enter_targeting_mode(self, ability_id, slot_index, ability, actor):
+        """Switch to manual targeting mode for this ability (the rules are _targeting_for's)."""
+        kind, info = self._targeting_for(actor, ability)
+        if kind == "hand":
+            from ui.hand_picker import HandPicker
+            self._hand_picker = HandPicker(actor, ability, SCREEN_WIDTH, SCREEN_HEIGHT)
             return
-        
+        if kind == "fail":
+            self.message_log.append(info)
+            return
+        if kind == "cast":
+            self._execute_ability(actor, ability_id, info)
+            return
         self.targeting_mode = (ability_id, slot_index, ability, actor)
-        self.targeting_valid_targets = valid
-        self.targeting_hovered = valid[0]
-        self.message_log.append(f"{ability.name}: click a target (ESC to cancel)")
+        self.targeting_valid_targets = info["valid"]
+        self.targeting_hovered = info["valid"][0]
+        self.message_log.append(info["hint"])
 
     def _execute_ability(self, actor, ability_id, target):
         """Cast an ability after targeting is done."""
@@ -1134,6 +1262,8 @@ class CombatScreen(BaseScreen):
     def update(self, dt):
         """Update combat."""
         if not self.combat_engine:
+            if self._coop_gathering():
+                return
             self._init_combat()
         
         # Consumable cooldowns and buff timers tick for every party member,
@@ -1172,6 +1302,16 @@ class CombatScreen(BaseScreen):
         new_update_lines = self.combat_engine.combat_log[log_before_update:]
         if new_update_lines:
             self.message_log.extend(new_update_lines)
+
+        # CO-OP: snapshots to the friends in this fight, their turns asked for, and the result sent at the end
+        _h = self._coop_host()
+        if _h is not None and _h.engine is self.combat_engine:
+            try:
+                _h.tick(self)
+                if not self.combat_engine.is_active:
+                    _h.finish(self)
+            except Exception as exc:                            # noqa: BLE001 - co-op never takes a fight down
+                print(f"co-op fight: {exc}")
         
         # If it's an enemy's turn, run their AI. Checks "not an ally" rather
         # than comparing against a single stored enemy, so multi-enemy fights
@@ -2155,6 +2295,8 @@ class CombatScreen(BaseScreen):
         self._effect_hits = []
         self._card_hits = []
         if not self.combat_engine:
+            if not getattr(self, "_coop_gather_done", True) or self._coop_host() is not None:
+                self._render_coop_gathering(screen)
             return
 
         # Targeting mode replaces the whole screen with a dedicated
@@ -2478,6 +2620,7 @@ class CombatScreen(BaseScreen):
         self._draw_stance_selector(screen, player)
         self._draw_totem_bar(screen, player)
         self._draw_action_buttons(screen)
+        self._render_coop_friend_turn(screen)
 
         # Real hover tooltip for hotbar abilities - per Kyle's ask, same
         # shared Ability.get_tooltip_lines() cast_screen.py's tooltip
@@ -2528,6 +2671,8 @@ class CombatScreen(BaseScreen):
             else:
                 result, color = "Defeat!", COLOR_RED
             self._render_result_panel(screen, result, color)
+        # CO-OP: a group fight's Need/Greed rolls sit over everything, the result panel included
+        self._render_coop_rolls(screen)
 
     def _render_result_panel(self, screen, result, color):
         """The result of a fight, laid out from measured blocks so nothing can sit on anything else.
