@@ -909,6 +909,10 @@ class QuestDialogScreen(BaseScreen):
             name_w = side[0][2].x - 40 - 16
         self.renderer.draw_text(screen, self.renderer.truncate(self.npc.name, name_w, size="large"), (40, 30),
                                 size="large", color=COLOR_GOLD)
+        if getattr(self.npc, "shared_by", None):
+            # a co-op friend's shared quest (coop/quests.py): the giver's words, and who passed it on
+            self.renderer.draw_text(screen, f"Shared by {self.npc.shared_by}", (40, 66), font_size=16,
+                                    color=(150, 210, 255))
 
         if self.mode == "menu" and self.is_board:
             self._render_board(screen)
@@ -1246,7 +1250,12 @@ class QuestDialogScreen(BaseScreen):
         """The bottom-pinned reward block: XP/gold/rep, then the real gear
         cards. Never clipped and never scrolled - this is the part the
         player is deciding on."""
-        reward_lines = [f"Reward: {quest.reward_exp} XP"] if quest.reward_exp else []
+        # what the turn-in will really pay (the party's average level), as the journal and the turn-in show it: the
+        # offer showed the base figure, so a level 12 saw 200 XP offered and 10 paid
+        from combat.difficulty import party_average_level
+        _lvl = party_average_level(self.state_manager.get_party(), fallback=self.state_manager.player.level)
+        _xp = quest.get_scaled_exp_reward(_lvl) if quest.reward_exp else 0
+        reward_lines = [f"Reward: {_xp} XP"] if _xp else []
         if quest.reward_gold:
             reward_lines.append(coins(quest.reward_gold) if reward_lines else f"Reward: {coins(quest.reward_gold)}")
         # REPUTATION IS A REWARD AND BELONGS HERE. It was only ever mentioned after the fact, in

@@ -75,6 +75,8 @@ class QuestJournalScreen(BaseScreen):
         self.abandon_no_button = pygame.Rect(230, SCREEN_HEIGHT - 70, 120, 44)
         self.abandon_confirm_pending = False
         self.notice = ""
+        #: CO-OP: share the quest with your group (coop/quests.py), beside Abandon, only while you're in a group
+        self.share_button = pygame.Rect(230, SCREEN_HEIGHT - 70, 180, 44)
 
     @property
     def quest_mgr(self):
@@ -193,6 +195,11 @@ class QuestJournalScreen(BaseScreen):
                 return
             quest = self.quest_mgr.quests.get(self.selected_quest_id)
             can_abandon = quest is not None and quest.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)
+            if not self.abandon_confirm_pending and self._can_share(quest) and \
+                    self.share_button.collidepoint(mouse_pos):
+                from coop.quests import get_shares
+                self.notice = get_shares().share(quest)
+                return
             if can_abandon and not self.abandon_confirm_pending and self.abandon_button.collidepoint(mouse_pos):
                 self.abandon_confirm_pending = True
             elif can_abandon and self.abandon_confirm_pending:
@@ -254,6 +261,7 @@ class QuestJournalScreen(BaseScreen):
                     self._toggle_section(payload)
                 else:
                     self.selected_quest_id = payload
+                    self.notice = ""        # a line about another quest doesn't follow you into this one
                 return
 
     def _drag_scrollbar_to(self, mouse_y):
@@ -973,7 +981,9 @@ class QuestJournalScreen(BaseScreen):
         elif quest.level_max:
             level_text = f"Level {quest.level_min}"
         fy = SCREEN_HEIGHT - 66
-        self.renderer.draw_text(screen, level_text, (240, fy), color=(150, 150, 150), font_size=16)
+        sharing = self._can_share(quest)
+        fx = 430 if sharing else 240                 # past the Share button while there's one
+        self.renderer.draw_text(screen, level_text, (fx, fy), color=(150, 150, 150), font_size=16)
         if quest.status == QuestStatus.READY_TO_TURN_IN:
             collector = ""
             if getattr(quest, "callboard", None):
@@ -981,9 +991,11 @@ class QuestJournalScreen(BaseScreen):
             elif quest.collector_npc_id != quest.giver_npc_id:
                 from world.quest_locator import npc_place
                 collector = npc_place(quest.collector_npc_id)
-            self.renderer.draw_text(screen, f"Ready to turn in. Hand it in at {collector}." if collector
-                                    else "Ready to turn in. Return to the quest giver.",
-                                    (240, fy + 24), color=COLOR_GOLD, font_size=16)
+            line = (f"Ready to turn in. Hand it in at {collector}." if collector
+                    else "Ready to turn in. Return to the quest giver.")
+            if sharing:
+                line = self.renderer.truncate(line, self.LEFT_W + 20 - fx, font_size=16)
+            self.renderer.draw_text(screen, line, (fx, fy + 24), color=COLOR_GOLD, font_size=16)
 
         self._render_rewards(screen, quest)
 
@@ -995,6 +1007,20 @@ class QuestJournalScreen(BaseScreen):
                 self.renderer.draw_button(screen, self.abandon_no_button, "Keep it")
             else:
                 self.renderer.draw_button(screen, self.abandon_button, "Abandon Quest", color=(110, 40, 40))
+                if sharing:
+                    self.renderer.draw_button(screen, self.share_button, "Share Quest")
+                    if self.notice:
+                        self.renderer.draw_text(screen, self.renderer.truncate(self.notice, self.LEFT_W, font_size=16),
+                                                (20, SCREEN_HEIGHT - 100), font_size=16, color=(240, 200, 140))
+
+    @staticmethod
+    def _can_share(quest):
+        """True when the quest can go to your co-op group right now (coop/quests.py)."""
+        try:
+            from coop.quests import get_shares
+            return get_shares().can_share(quest)
+        except Exception:                                       # noqa: BLE001
+            return False
 
     def _render_rewards(self, screen, quest):
         """Right column: XP/gold, then the real gear choices (same fixed set the turn-in screen will offer)."""
@@ -1046,7 +1072,10 @@ class QuestJournalScreen(BaseScreen):
         pygame.draw.rect(screen, item.get_rarity_color(), rect, 2)
         y = self._draw_wrapped_text(screen, item.name, (rect.x + 8, rect.y + 7), max_width=rect.width - 16,
                                     color=item.get_rarity_color(), line_height=20)
-        self.renderer.draw_text(screen, choice.armor_type_label, (rect.x + 8, y), color=(120, 120, 130), font_size=12)
+        # what kind of thing it is, the offer's own words: the label alone is often just the item's name again
+        from ui.screens.quest_dialog_screen import QuestDialogScreen
+        self.renderer.draw_text(screen, QuestDialogScreen._kind_line(choice), (rect.x + 8, y), color=(120, 120, 130),
+                                font_size=12)
         y += 20
         parts = []
         if item.armor_value:
