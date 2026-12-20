@@ -1,0 +1,280 @@
+{
+  "_notes": "Desolace's open-world rares (30-40). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_desolace_content.py.",
+  "Khan Dez'hepah": [
+    {
+      "name": "Dez'hepah's Curved Blade",
+      "slot": "main_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "des_dezhepahs_curved_blade"
+    },
+    {
+      "name": "Last Spring Warhide",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 118,
+      "stat_template": "str_physical",
+      "item_id": "des_last_spring_warhide"
+    },
+    {
+      "name": "Kolkar Windcaller's Beads",
+      "slot": "neck",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "des_kolkar_windcallers_beads"
+    },
+    {
+      "name": "Road Raider's Greaves",
+      "slot": "legs",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 14,
+        "spirit": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 189,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "des_road_raiders_greaves"
+    }
+  ],
+  "Ma'kesh the Unbound": [
+    {
+      "name": "Broken Binding Chain",
+      "slot": "waist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 196,
+      "stat_template": "str_physical",
+      "item_id": "des_broken_binding_chain"
+    },
+    {
+      "name": "Unbound Fel Glaive",
+      "slot": "main_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 28
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 89,
+      "weapon_damage_max": 121,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "des_unbound_fel_glaive"
+    },
+    {
+      "name": "Summoner's Ash-Burned Robe",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 59,
+      "stat_template": "int_caster",
+      "item_id": "des_summoners_ash_burned_robe"
+    },
+    {
+      "name": "Ma'kesh's Iron Collar Ring",
+      "slot": "ring",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "strength": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "des_makeshs_iron_collar_ring"
+    }
+  ],
+  "The Thrice-Drowned": [
+    {
+      "name": "Thrice-Drowned Circlet",
+      "slot": "head",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 48,
+      "stat_template": "spi_healer",
+      "item_id": "des_thrice_drowned_circlet"
+    },
+    {
+      "name": "Ethel Rethor Signet",
+      "slot": "ring",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "des_ethel_rethor_signet"
+    },
+    {
+      "name": "Tide-Worn Highborne Mantle",
+      "slot": "shoulder",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 97,
+      "stat_template": "spi_healer",
+      "item_id": "des_tide_worn_highborne_mantle"
+    },
+    {
+      "name": "Undertow Gauntlets",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 7
+      },
+      "secondary_stats": {
+        "hit_rating": 5,
+        "crit_chance_physical": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190,
+      "stat_template": "str_physical",
+      "item_id": "des_undertow_gauntlets"
+    }
+  ],
+  "Sandbiter": [
+    {
+      "name": "Sandbiter's Cracked Carapace",
+      "slot": "off_hand",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 16
+      },
+      "armor_value": 367,
+      "block_value": 42,
+      "stat_template": "str_physical",
+      "item_id": "des_sandbiters_cracked_carapace"
+    },
+    {
+      "name": "Golden Breaks Hauberk",
+      "slot": "chest",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 189,
+      "stat_template": "agi_physical",
+      "item_id": "des_golden_breaks_hauberk"
+    },
+    {
+      "name": "Buried-Strike Sabatons",
+      "slot": "feet",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "stamina": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 130,
+      "stat_template": "spi_healer",
+      "item_id": "des_buried_strike_sabatons"
+    },
+    {
+      "name": "Sand-Packed Bracers",
+      "slot": "wrist",
+      "item_level": 36,
+      "rarity": "rare",
+      "required_level": 33,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 81,
+      "stat_template": "agi_physical",
+      "item_id": "des_sand_packed_bracers"
+    }
+  ]
+}

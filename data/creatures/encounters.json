@@ -13370,6 +13370,102 @@
           }
         }
       }
+    },
+    "Desolace North": {
+      "name": "Desolace North",
+      "open_zone": {
+        "name": "Desolace North",
+        "creatures": {
+          "Waste Scorpid": 3,
+          "Desolace Vulture": 3,
+          "Ashen Hyena": 3
+        }
+      },
+      "subzones": {
+        "The Grey Waste": {
+          "name": "The Grey Waste",
+          "creatures": {
+            "Waste Scorpid": 3,
+            "Desolace Vulture": 3,
+            "Ashen Hyena": 3
+          }
+        },
+        "The Stonetalon Road": {
+          "name": "The Stonetalon Road",
+          "creatures": {
+            "Waste Scorpid": 4,
+            "Desolace Vulture": 3,
+            "Kolkar Waylayer": 3
+          }
+        },
+        "Ghost Walker Post": {
+          "name": "Ghost Walker Post",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Burning Road": {
+          "name": "The Burning Road",
+          "creatures": {
+            "Kolkar Waylayer": 4,
+            "Kolkar Road Raider": 4,
+            "Bonepicker Vulture": 3,
+            "Grey Hyena": 3
+          }
+        },
+        "The Stray Bones": {
+          "name": "The Stray Bones",
+          "creatures": {
+            "Stray Kodo": 4,
+            "Bonepicker Vulture": 4,
+            "Grey Hyena": 3
+          }
+        },
+        "Kolkar Village": {
+          "name": "Kolkar Village",
+          "creatures": {
+            "Kolkar Hoofbreaker": 4,
+            "Kolkar Windcaller": 4,
+            "Kolkar Spring-Warden": 3,
+            "Khan Dez'hepah": 0
+          }
+        },
+        "The Ashen Approach": {
+          "name": "The Ashen Approach",
+          "creatures": {
+            "Burning Blade Reaver": 4,
+            "Burning Blade Summoner": 4,
+            "Blade-Bound Imp": 3,
+            "Blade-Bound Voidwalker": 3,
+            "Ma'kesh the Unbound": 0
+          }
+        },
+        "Thunder Axe Ridge": {
+          "name": "Thunder Axe Ridge",
+          "creatures": {
+            "Burning Blade Felsworn": 4,
+            "Burning Blade Augur": 4,
+            "Blade-Bound Felhound": 3
+          }
+        },
+        "Ethel Rethor": {
+          "name": "Ethel Rethor",
+          "creatures": {
+            "Ley Hunter": 4,
+            "Highborne Echo": 3,
+            "Grey Shore Strider": 3,
+            "The Thrice-Drowned": 0
+          }
+        },
+        "The Golden Breaks": {
+          "name": "The Golden Breaks",
+          "creatures": {
+            "Breaks Rattler": 4,
+            "Breaks Basilisk": 4,
+            "Breaks Dust Devil": 3,
+            "Sandbiter": 0
+          }
+        }
+      }
     }
   }
 }

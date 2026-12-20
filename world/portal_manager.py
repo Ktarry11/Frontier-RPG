@@ -959,9 +959,14 @@ class PortalManager:
             "Sun Rock Retreat": {
                 (3, 46): ("Stonetalon East", 144, 93),
             },
-            # Stonetalon West: the way to Desolace (4,150) goes in when that map exists
-            # (tools/handbuilt_stonetalon_west.py LATER_PORTALS)
+            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). The North's other doors (the road
+            # south, Thunder Axe Fortress, Hoofrock Hollow) go in as their maps do (LATER_PORTALS)
+            "Desolace North": {
+                (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
+            },
+            # Stonetalon West: the closed road west opened onto Desolace North (20 Dec 2026)
             "Stonetalon West": {
+                (4, 150): ("Desolace North", 194, 120),     # west down the old road: arrive (194,120)
                 (196, 118): ("Stonetalon East", 4, 118),
                 (150, 40): ("The Ashvent", 48, 80),
                 (96, 70): ("The Eldest Sequoia", 50, 120),

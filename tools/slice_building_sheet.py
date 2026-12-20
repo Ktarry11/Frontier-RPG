@@ -42,6 +42,13 @@ def _set(key, cols, rows, out, names):
     SETS[key] = (cols, rows, out, names)
 
 
+#: DESOLACE (claude/desolace_art_prompts.md DS2, Kyle 20 Dec 2026): the graft's plants, the Kodo Graveyard, the clan camps.
+_set("desolace_ds2", 6, 5, "assets/tiles/desolace/props", """
+    ds_joshua_tall ds_joshua_short ds_joshua_stand ds_creosote ds_desert_holly ds_dead_mesquite
+    ds_badland_hoodoo ds_salt_pinnacles ds_desert_gold ds_phacelia ds_joshua_buried ds_badland_boulder
+    ds_kodo_skull_giant ds_kodo_ribcage ds_kodo_spine ds_burial_marker ds_horn_ring ds_spirit_cairn
+    ds_gelkis_totem ds_gelkis_stones ds_gelkis_drum ds_magram_banner ds_magram_trophies ds_magram_stakes
+    ds_unclaimed_tent ds_earthmother_shrine ds_water_trough ds_jars_baskets ds_watch_post ds_desert_spring""")
 #: THE PLAGUELANDS (docs/archive/plaguelands_art_prompts.md sheets 2 and 3, Kyle 16 Nov 2026).
 _set("plaguelands_buildings", 6, 6, "assets/buildings", """
     pl_bulwark_gate pl_bulwark_apothecary pl_bulwark_palisade pl_bulwark_barracks pl_bulwark_bat_roost pl_bulwark_wagon_shed

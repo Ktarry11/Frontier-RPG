@@ -115,6 +115,14 @@ SAVANNA = {         # the Barrens: big sky, cloud shadow sliding over the grass,
     "glows": {"strength": 0.7},
     "light": {"layer": "light_desert_glare", "strength": 0.14, "breathe": 0.1},
 }
+DESOLACE_NORTH = {  # the Burning Road: grey dust hanging in the air, heat off the waste, and the Burning Blade's fel
+    #                    fires glowing on the ridge and in the camps (claude/desolace_brief.md)
+    "shade": {"layer": "shade_dust_haze", "strength": 0.12},
+    "weather": [_shimmer(0.12)],
+    "glows": {"strength": 0.9},
+    "light": {"layer": "light_desert_glare", "strength": 0.1, "breathe": 0.1},
+}
+ZONES["Desolace North"] = DESOLACE_NORTH
 DUNES = {           # Tanaris and the salt flats: a dusty haze, strong glare and heavy shimmer
     "shade": {"layer": "shade_dust_haze", "strength": 0.14},
     "weather": [_shimmer(0.22)],
