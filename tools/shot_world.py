@@ -114,6 +114,7 @@ def main():
     ap.add_argument("out", nargs="?", default=None)
     ap.add_argument("--tour", type=int, default=0, help="shoot N spread viewpoints instead")
     ap.add_argument("--out-dir", default=None)
+    ap.add_argument("--at", default=None, help="shoot these points in one world build: '76,62 156,50 ...'")
     ap.add_argument("--class", dest="char_class", default="Warrior")
     ap.add_argument("--level", type=int, default=40)
     args = ap.parse_args()
@@ -128,6 +129,20 @@ def main():
     sm.zone_manager = screen_obj.zone_manager
 
     zone = _place(screen_obj, args.zone, args.x or 0, args.y or 0)
+
+    if args.at:
+        out_dir = Path(args.out_dir or f"/tmp/{args.zone.lower().replace(' ', '_')}")
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for pt in args.at.split():
+            px, py = (int(v) for v in pt.split(","))
+            screen_obj.zone_manager.player_x, screen_obj.zone_manager.player_y = px, py
+            screen_obj.update(0.016)
+            surface.fill((0, 0, 0))
+            screen_obj.render(surface)
+            path = out_dir / f"{px}_{py}.png"
+            pygame.image.save(surface, str(path))
+            print(f"   {path}")
+        return 0
 
     if args.tour:
         out_dir = Path(args.out_dir or f"/tmp/{args.zone.lower().replace(' ', '_')}")

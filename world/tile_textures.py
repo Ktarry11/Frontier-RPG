@@ -426,6 +426,7 @@ ZONE_BIOME = {
     "Wetlands South": "forest",               # painted ground (baked); the biome only names the fallback
     "Kargath": "desert",
     "Desolace North": "desert",
+    "Desolace Middle": "desert",
     "Badlands North": "desert",
     "Badlands South": "desert",
     "The Gorge Rim": "mountain",

@@ -2220,7 +2220,8 @@ class TilemapRenderer:
     LIFE_UP_FACING = {"shadow_dragon", "shadow_wyvern", "shadow_hawk", "life_vulture", "life_butterfly_blue",
                       "life_monarch", "life_moth", "life_bats", "life_bees"}
     #: a few of them together in one picture, so drawn bigger to keep each one readable
-    LIFE_GROUPS = {"life_bats", "life_bees", "life_geese", "life_parrots", "life_fish_school", "shadow_flock"}
+    LIFE_GROUPS = {"life_bats", "life_bees", "life_geese", "life_parrots", "life_fish_school", "shadow_flock",
+                   "life_ghost_herd"}
     _life_state = {}
 
     def _draw_life(self, screen, viewport_rect, tilemap):

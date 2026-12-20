@@ -278,5 +278,289 @@
       "stat_template": "agi_physical",
       "item_id": "des_sand_packed_bracers"
     }
+  ],
+  "Khan Hratha": [
+    {
+      "name": "Hratha's Stone-Headed Maul",
+      "slot": "two_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 94,
+      "weapon_damage_max": 127,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "des_hrathas_stone_headed_maul"
+    },
+    {
+      "name": "Maraudine Stoneshaper's Wraps",
+      "slot": "wrist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 16,
+        "crit_chance_spell": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "int_caster",
+      "item_id": "des_maraudine_stoneshapers_wraps"
+    },
+    {
+      "name": "Pebble-Strung Spaulders",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "stamina": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 15
+      },
+      "armor_type": "mail",
+      "armor_value": 168,
+      "stat_template": "spi_healer",
+      "item_id": "des_pebble_strung_spaulders"
+    },
+    {
+      "name": "Shadowprey Road Bandana",
+      "slot": "head",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 105,
+      "stat_template": "agi_physical",
+      "item_id": "des_shadowprey_road_bandana"
+    }
+  ],
+  "Khan Shaka": [
+    {
+      "name": "Shaka's Earthbound Staff",
+      "slot": "two_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 30
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 39,
+      "weapon_damage_max": 53,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "des_shakas_earthbound_staff"
+    },
+    {
+      "name": "Gelkis Drumskin Vest",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 204,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "des_gelkis_drumskin_vest"
+    },
+    {
+      "name": "Standing Stone Girdle",
+      "slot": "waist",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 212,
+      "stat_template": "str_physical",
+      "item_id": "des_standing_stone_girdle"
+    },
+    {
+      "name": "Earthcaller's Charm",
+      "slot": "trinket",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "des_earthcallers_charm"
+    }
+  ],
+  "Khan Jehn": [
+    {
+      "name": "Jehn's Trophy Cleaver",
+      "slot": "main_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 98,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "des_jehns_trophy_cleaver"
+    },
+    {
+      "name": "Magram Bone-Studded Hauberk",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "hit_rating": 9,
+        "crit_chance_physical": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 315,
+      "stat_template": "str_physical",
+      "item_id": "des_magram_bone_studded_hauberk"
+    },
+    {
+      "name": "Boneshaper's Hood",
+      "slot": "head",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "des_boneshapers_hood"
+    },
+    {
+      "name": "Taken Trophy Band",
+      "slot": "ring",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 8,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "stat_template": "int_caster",
+      "item_id": "des_taken_trophy_band"
+    }
+  ],
+  "The Unburied Matriarch": [
+    {
+      "name": "Matriarch's Ghostly Horn",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 9,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "stat_template": "int_caster",
+      "item_id": "des_matriarchs_ghostly_horn"
+    },
+    {
+      "name": "Ten Thousand Years Mantle",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 111,
+      "stat_template": "spi_healer",
+      "item_id": "des_ten_thousand_years_mantle"
+    },
+    {
+      "name": "Herd-Walker's Treads",
+      "slot": "feet",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "strength": 8,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "defense_rating": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 218,
+      "stat_template": "str_physical",
+      "item_id": "des_herd_walkers_treads"
+    },
+    {
+      "name": "Last Walk Leggings",
+      "slot": "legs",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "des_last_walk_leggings"
+    }
   ]
 }

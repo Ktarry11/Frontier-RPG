@@ -963,6 +963,10 @@ class PortalManager:
             # south, Thunder Axe Fortress, Hoofrock Hollow) go in as their maps do (LATER_PORTALS)
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
+                (94, 168): ("Desolace Middle", 94, 5),      # south down the road: arrive (94,5)
+            },
+            "Desolace Middle": {
+                (94, 2): ("Desolace North", 94, 165),       # north up the road: arrive (94,165)
             },
             # Stonetalon West: the closed road west opened onto Desolace North (20 Dec 2026)
             "Stonetalon West": {
