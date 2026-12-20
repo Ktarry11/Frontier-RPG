@@ -3,8 +3,8 @@ menu on a frame.
 
 GROUP FRAMES sit in the right-hand column under your own party, one compact frame for each other member: a gold crown
 on the leader, their name and level, their health, and where they are (here, another zone, or what they're busy
-with). The heading has Leave. Clicking a frame opens a small menu: Inspect for anyone, and Make leader and Remove
-for the leader.
+with). The heading has Leave, and under it the group's loot rule, which the leader can change (coop/group.LOOT_RULES).
+Clicking a frame opens a small menu: Inspect for anyone, and Make leader and Remove for the leader.
 """
 import pygame
 
@@ -47,6 +47,24 @@ class GroupFrames:
         renderer.draw_text(screen, "Leave", (leave.centerx, leave.y + 2), font_size=11,
                            color=(240, 190, 170) if on else theme.TEXT, center=True)
         self.hits.append((leave, "leave", None))
+        y += 18
+        # THE LOOT RULE: what's rolled for, in that quality's colour; the leader can change it
+        from coop.group import LOOT_RULES
+        rule = gr.loot_rule()
+        label = dict(LOOT_RULES).get(rule, rule)
+        colour = {"common": (235, 235, 235), "uncommon": (30, 255, 0), "rare": (60, 140, 235),
+                  "epic": (170, 90, 245)}.get(rule, theme.TEXT)
+        renderer.draw_text(screen, "Loot rule:", (x + 2, y), font_size=11, color=theme.TEXT_DIM)
+        lw = renderer._get_font(None, 11).size("Loot rule: ")[0]
+        renderer.draw_text(screen, label, (x + 2 + lw, y), font_size=11, color=colour)
+        if lead:
+            change = pygame.Rect(x + width - 58, y - 3, 58, 18)
+            on = change.collidepoint(pygame.mouse.get_pos())
+            pygame.draw.rect(screen, (34, 28, 16) if on else (24, 18, 22), change, border_radius=8)
+            pygame.draw.rect(screen, K.GOLD if on else K.GOLD_DIM, change, 1, border_radius=8)
+            renderer.draw_text(screen, "Change", (change.centerx, change.y + 2), font_size=11,
+                               color=K.GOLD_TEXT if on else theme.TEXT, center=True)
+            self.hits.append((change, "loot", None))
         y += 18
         small = renderer._get_font("small")
         for p in gr.mates():
@@ -100,6 +118,9 @@ class GroupFrames:
                 if rect.collidepoint(event.pos):
                     if action == "leave":
                         return gr.leave() or True
+                    if action == "loot":
+                        self.menu = LootMenu(gr.loot_rule(), (rect.x - 256, rect.y))
+                        return True
                     self.menu = GroupMenu(peer, gr.is_leader(), (rect.x - 196, rect.y))
                     return True
         return None
@@ -138,6 +159,36 @@ class GroupMenu:
         renderer.draw_text_shadow(screen, self.peer.name, (self.rect.centerx, self.rect.y + 20),
                                   K.title_font(renderer, 17), color=K.FRIEND, center=True)
         for _a, b in self.btns:
+            b.draw(renderer, screen)
+
+
+class LootMenu:
+    """The leader's choice of loot rule: the lowest quality that goes to Need/Greed."""
+
+    def __init__(self, current, pos):
+        from coop.group import LOOT_RULES
+        x, y = max(8, pos[0]), pos[1]
+        self.rect = pygame.Rect(x, y, 250, 70 + len(LOOT_RULES) * 42)
+        self.btns = [(rule, K.KitButton((x + 22, y + 60 + i * 42, 206, 36), label, gold=rule == current))
+                     for i, (rule, label) in enumerate(LOOT_RULES)]
+
+    def handle_event(self, event):
+        from coop.group import get_groups
+        for rule, b in self.btns:
+            if b.clicked(event):
+                return get_groups().set_loot(rule) or "close"
+        if event.type == pygame.MOUSEBUTTONDOWN or (event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE):
+            return "close"
+        return None
+
+    def render(self, screen, renderer):
+        K.toast_box(renderer, screen, self.rect)
+        K.frame(screen, self.rect)
+        renderer.draw_text_shadow(screen, "Loot rule", (self.rect.centerx, self.rect.y + 20),
+                                  K.title_font(renderer, 17), color=K.GOLD_TEXT, center=True)
+        renderer.draw_text(screen, "Pick the lowest quality that's rolled for.", (self.rect.centerx, self.rect.y + 36),
+                           font_size=11, color=theme.TEXT_DIM, center=True)
+        for _r, b in self.btns:
             b.draw(renderer, screen)
 
 

@@ -329,42 +329,17 @@ class VendorScreen(BaseScreen):
 
     def _who_wants(self, item):
         """([members who can wear it], [(member, item levels better than what they wear there)]), cached per frame.
-
-        Better means a higher item level than the weakest piece they have in that slot (or an empty slot), on gear
-        whose stats are cut for their class. A sword of intellect isn't an upgrade for a warrior however high it is."""
+        The rule is ui/gear_fit.who_wants (the Need/Greed card uses it too)."""
         cache = self.__dict__.setdefault("_want_cache", {})
         key = id(item)
         if key in cache:
             return cache[key]
         users, ups = [], []
         if self._is_shelf_gear(item):
-            from entities.proficiency import can_equip
-            from entities.equipment import PAIRED_SLOTS
-            tmpl = getattr(item, "stat_template", None)
+            from ui.gear_fit import who_wants
             class_map = self.loot_generator.stat_templates.get("class_stat_template_map", {})
-            for m in self._party_members():
-                try:
-                    if getattr(m, "recruit_id", None) == "asher_coleman":
-                        continue
-                    eq = m.equipment
-                    if not eq.has_slot_for(item):
-                        continue
-                    ok, _why = can_equip(m, item)
-                    if not ok:
-                        continue
-                    users.append(m)
-                    if tmpl and class_map.get(m.char_class) and tmpl != class_map.get(m.char_class):
-                        continue
-                    slot = m.auto_equip_slot(item) or getattr(item, "slot", None)
-                    slots = PAIRED_SLOTS.get(getattr(item, "slot", None)) or [slot]
-                    worn = [eq.get_equipped(sl) for sl in slots]
-                    have = min((getattr(w, "item_level", 0) or 0) if w is not None else 0 for w in worn)
-                    gain = (getattr(item, "item_level", 0) or 0) - have
-                    if gain > 0 and (getattr(item, "required_level", 0) or 0) <= m.level:
-                        ups.append((m, gain))
-                except Exception:                                    # noqa: BLE001
-                    continue
-        ups.sort(key=lambda t: -t[1])
+            users, ups3 = who_wants(item, self._party_members(), class_map)
+            ups = [(m, gain) for m, gain, _worn in ups3]
         cache[key] = (users, ups)
         return cache[key]
 

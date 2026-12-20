@@ -98,6 +98,18 @@ def main():
     pump()
     check(members(by["Bo"][1]) == ["Ana", "Bo"] and "Ana" not in members(hg), "accepting another invite moves you")
 
+    # the loot rule
+    check(hg.loot_rule() == "uncommon", "a new group rolls for green and up")
+    check(by["Marco"][1].set_loot("rare") == "Only the group leader sets the loot rule.", "only the leader sets it")
+    hg.set_loot("rare")
+    pump()
+    check(by["Jess"][1].loot_rule() == "rare" and hg.loot_rule() == "rare", "everyone in the group sees the new rule")
+    check(any("blue gear and better goes to Need/Greed" in t for _w, _n, t, k in by["Jess"][0].chat if k == "system"),
+          "and is told what it means")
+    check(hg.set_loot("shiny") is not None or hg.loot_rule() == "rare", "a rule that doesn't exist changes nothing")
+    pump()
+    check(hg.loot_rule() == "rare", "the rule stands")
+
     # promote, kick
     check(by["Marco"][1].kick(peer("Marco", "Jess")) is None, "a non-leader's kick goes to the host")
     pump()

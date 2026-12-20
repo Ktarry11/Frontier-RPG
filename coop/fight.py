@@ -315,10 +315,19 @@ class HostFight:
             gone = {id(it) for it in held}
             eng.loot_gained = [it for it in eng.loot_gained if id(it) not in gone]   # the result panel's loot
             if held:
+                from coop.group import LOOT_DEFAULT
                 from coop.rolls import get_rolls
-                get_rolls().start([G.pack(it) for it in held], fighters)
-                screen.message_log.append(f"{len(held)} piece{'s' if len(held) != 1 else ''} of gear "
-                                          f"{'go' if len(held) != 1 else 'goes'} to Need/Greed.")
+                rule = (self.fights.groups.mine() or {}).get("loot") or LOOT_DEFAULT
+                floor = RARITY_ORDER.index(rule) if rule in RARITY_ORDER else 2
+                goods = [G.pack(it) for it in held]
+                rolled = [g for g in goods if RARITY_ORDER.index(_rarity(g)) >= floor]
+                turned = [g for g in goods if g not in rolled]
+                if rolled:
+                    get_rolls().start(rolled, fighters)
+                    screen.message_log.append(f"{len(rolled)} piece{'s' if len(rolled) != 1 else ''} of gear "
+                                              f"{'go' if len(rolled) != 1 else 'goes'} to Need/Greed.")
+                if turned:
+                    get_rolls().round_robin(turned, fighters)
         except Exception as exc:                             # noqa: BLE001
             print(f"co-op rolls: {exc}")
 
@@ -347,6 +356,18 @@ class HostFight:
             self.co.send_to(pid, snap)
             self.co.send_to(pid, {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes,
                                   "zone": eng.zone})
+
+
+RARITY_ORDER = ("poor", "common", "uncommon", "rare", "epic", "legendary")
+
+
+def _rarity(good):
+    try:
+        from world.market import catalog as C
+        r = C.rarity_of(good)
+    except Exception:                                        # noqa: BLE001
+        r = "common"
+    return r if r in RARITY_ORDER else "common"
 
 
 def _held_gear(player, eng):
