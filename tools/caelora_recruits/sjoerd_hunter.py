@@ -97,7 +97,7 @@ WAVE2 = {
  "banter": {
   "town_arrive": [
    {"text": "First the feed, then the beds, then the beer. In that order, everybody.", "kind": "open"},
-   {"text": "Ja, and somebody find out where the water comes from in this town. You always want to know that.", "kind": "reply"}
+   {"text": "Ja, and somebody find out where the water comes from in this town. That's always worth knowing.", "kind": "reply"}
   ],
   "dungeon_clear": [{"text": "Good, that's finished, and everybody is still walking on four legs. I mean two, sorry, it's a habit.", "kind": "open"}],
   "boss_down": [{"text": "Down, and it stays down. Like a bull that's finally decided to be sensible.", "kind": "reply"}],

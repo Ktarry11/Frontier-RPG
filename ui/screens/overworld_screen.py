@@ -2383,7 +2383,9 @@ class OverworldScreen(BaseScreen):
         if not hasattr(self, "_banter_panel"):
             from ui.banter_panel import BanterPanel
             self._banter_panel = BanterPanel(self.renderer)
-        self.ask_chip = self._banter_panel.render(screen, get_banter_manager().current)
+        cast = getattr(self, "cast_button_rect", None)          # never over the fishing Cast button
+        self.ask_chip = self._banter_panel.render(screen, get_banter_manager().current,
+                                                  bottom=cast.top - 6 if cast is not None else None)
 
     def _coop_event(self, event):
         """True when co-op took the event."""
@@ -2692,7 +2694,17 @@ class OverworldScreen(BaseScreen):
             from ui import coop_maps
             coop_maps.draw_ground(screen, self.renderer, self.camera, self.viewport_rect,
                                   self.tilemap_renderer.tile_size, zone.name)
-            self._coop_chat().draw(screen, self.renderer, self.viewport_rect)
+            # above the banter panel while a beat is up, so the two never sit on each other
+            _bp = getattr(getattr(self, "_banter_panel", None), "last_rect", None)
+            _chat_area = self.viewport_rect
+            if _bp is not None:
+                _top = _bp.top
+                _chip = getattr(self, "ask_chip", None)       # "Diego wants your take", just above the panel
+                if _chip is not None:
+                    _top = min(_top, _chip.top)
+                _chat_area = pygame.Rect(self.viewport_rect.x, self.viewport_rect.y, self.viewport_rect.width,
+                                         max(80, _top - 4 - self.viewport_rect.y))
+            self._coop_chat().draw(screen, self.renderer, _chat_area)
         except Exception as exc:                                # noqa: BLE001 - co-op never takes the map down
             print(f"co-op overlay: {exc}")
         self._render_cast_button(screen)
