@@ -1617,7 +1617,22 @@ class CombatEngine:
         # show a clean "+X EXP" line without scraping combat_log text.
         self.exp_earned = exp_reward
 
-        for member, levels in self.party.award_experience(exp_reward, kill=True):
+        levelled = list(self.party.award_experience(exp_reward, kill=True))
+        # A CO-OP GROUP FIGHT has room for only some of each player's companions (coop/fight.allot). The ones who sat
+        # it out are still in the party, and earn the kill's full experience as they would solo (Kyle's answer #8,
+        # "Full XP for everyone": grouping is never worse than playing alone). Our own only: a friend's characters
+        # are paid by their own game.
+        home = getattr(self.party, "_coop_home", None) or []
+        if home:
+            from world.town.house import spend_rested
+            for member in home:
+                if member is None or member in self.party.members or getattr(member, "_coop_owner", None) \
+                        or not member.is_alive():
+                    continue
+                gained = member.gain_experience(exp_reward + spend_rested(member, exp_reward))
+                if gained:
+                    levelled.append((member, gained))
+        for member, levels in levelled:
             if levels == 1:
                 self.combat_log.append(
                     f"{member.name} leveled up! Now level {member.level}!")
@@ -1938,6 +1953,12 @@ class CombatEngine:
                         side = [m for m in side if m is not None]
                         flawless = all(m.is_alive() for m in side if hasattr(m, "is_alive"))
                         solo = len({id(m) for m in side}) == 1
+                        whole = getattr(self, "_coop_side", None)
+                        if whole:
+                            # a co-op group fight paid in a friend's game: the whole fight's side counts, not only
+                            # this game's characters (coop/fight.finish)
+                            flawless = flawless and bool(whole.get("up"))
+                            solo = solo and int(whole.get("n") or 2) <= 1
                         _atlas.record().note_killed(enemy.name, diff == "heroic", flawless, solo)
                     owner = _atlas.hoard_of(enemy.name) or enemy.name     # a shared hoard counts on its owner's page
                     for n in _atlas.possible_drops(owner, diff):

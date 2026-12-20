@@ -122,12 +122,16 @@ def settle(sm, guest, msg):
         return lines
     from combat.combat_engine import CombatEngine
     home = list(party.members)
-    party.members = [ch for ch in fought if ch in (getattr(party, "_coop_home", None) or home)] or [player]
+    own = list(getattr(party, "_coop_home", None) or home)
+    had_home = hasattr(party, "_coop_home")
+    party._coop_home = own              # who sat the fight out still earns its experience (CombatEngine._resolve_victory)
+    party.members = [ch for ch in fought if ch in own] or [player]
     try:
         eng = CombatEngine(player, foes[0], party=party, enemies=foes, zone=msg.get("zone"))
         for m in foes:
             m.current_health = 0
         eng._coop_guest = True
+        eng._coop_side = msg.get("side") if isinstance(msg.get("side"), dict) else None
         before_log = len(eng.combat_log)
         before_bags = {id(i) for i in player.inventory}
         eng._resolve_victory()
@@ -144,6 +148,8 @@ def settle(sm, guest, msg):
         eng.loot_gained = [i for i in eng.loot_gained if id(i) not in held_ids]
     finally:
         party.members = home
+        if not had_home:
+            del party._coop_home
     try:
         party.restore_after_combat()
     except Exception:                                        # noqa: BLE001

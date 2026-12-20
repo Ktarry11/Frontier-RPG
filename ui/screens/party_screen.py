@@ -408,7 +408,13 @@ class PartyScreen(BaseScreen):
             target = self.selected
             if target is None:
                 return
-            if action == "row":
+            if action in ("up", "down"):
+                party = self._party()
+                if party.move_member(target, -1 if action == "up" else 1):
+                    place = party.members.index(target)
+                    self._notify(f"{target.name} is now number {place} of your companions. Group fights take "
+                                 f"companions from the top of this list.")
+            elif action == "row":
                 self._toggle_row(target)
             elif action == "bench":
                 self._toggle_bench(target)
@@ -1402,6 +1408,13 @@ class PartyScreen(BaseScreen):
         from world.bond_manager import get_bond_manager
         if get_bond_manager().has(getattr(member, "recruit_id", None)):
             buttons.append(("talk", "Talk"))
+        if not is_player and member in party.members:
+            # the order is who comes first into a co-op group fight (Party.move_member)
+            at = party.members.index(member)
+            if at > 1:
+                buttons.append(("up", "Move Up"))
+            if at < len(party.members) - 1:
+                buttons.append(("down", "Move Down"))
         if not is_player:
             buttons.append(
                 ("bench", "Bench" if member in party.members else "Activate"))
