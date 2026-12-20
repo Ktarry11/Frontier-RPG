@@ -48,9 +48,14 @@ def _stats_of(sm):
         fest = {g: {"shown": r.get("shown"), "seconds": r.get("seconds")} for g, r in bests().items()}
     except Exception:                                        # noqa: BLE001
         fest = {}
+    try:                                                     # your speed run bests (world/speedruns.py)
+        from world.speedruns import bests as _speed
+        speed = {k: dict(v) for k, v in _speed().items()}
+    except Exception:                                        # noqa: BLE001
+        speed = {}
     return {"level": int(getattr(player, "level", 1) or 1), "cls": str(getattr(player, "char_class", "") or ""),
             "ach": int(pts), "col": int(col), "copper": int(getattr(party, "copper", 0) or 0), "depth": depth,
-            "fest": fest}
+            "fest": fest, "speed": speed}
 
 
 def _gear_of(member):
@@ -146,6 +151,8 @@ def _clean_stats(st):
             except (TypeError, ValueError):
                 continue
     out["fest"] = fest
+    from coop.speedruns import clean as _speed
+    out["speed"] = _speed(st.get("speed"))
     return out
 
 

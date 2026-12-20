@@ -1985,6 +1985,13 @@ class OverworldScreen(BaseScreen):
                 self._notify(said, color=(210, 190, 255), duration=6.0)
         except Exception:                   # noqa: BLE001
             pass
+        try:                                # a speed run's time (world/speedruns.py)
+            from world.speedruns import pop_notice as _speed_notice
+            said = _speed_notice()
+            if said:
+                self._notify(said, color=(255, 214, 120), duration=7.0)
+        except Exception:                   # noqa: BLE001
+            pass
         if getattr(self, "unmapped_panel", None):
             return
         if getattr(self, "build_mode", None):

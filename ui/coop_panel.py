@@ -52,6 +52,10 @@ class CoopPanel:
         self.rank_by = "level"
         self.board_view = "standings"     # or "festival": your group's festival game bests (coop/festival.py)
         self.fest_by = "archery"
+        self.speed_run = None             # the run picked on the Speed runs view (world/speedruns.py)
+        self.speed_by = "solo"
+        self.speed_scroll = 0
+        self.speed_list = None            # the run list's rect, for the wheel
         self.rect = pygame.Rect(SCREEN_WIDTH // 2 - self.W // 2, SCREEN_HEIGHT // 2 - self.H // 2 + 14, self.W, self.H)
         self.tab = "play"
         self.note = None
@@ -97,6 +101,10 @@ class CoopPanel:
                 return None
         if self.close_btn.clicked(event):
             return "close"
+        if event.type == pygame.MOUSEWHEEL and self.tab == "board" and self.board_view == "speed" and \
+                self.speed_list is not None and self.speed_list.collidepoint(pygame.mouse.get_pos()):
+            self.speed_scroll = max(0, self.speed_scroll - event.y)
+            return None
         if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
             for rect, action, arg in self.hits:
                 if not rect.collidepoint(event.pos):
@@ -131,6 +139,10 @@ class CoopPanel:
                     self.board_view = arg
                 elif action == "frank":
                     self.fest_by = arg
+                elif action == "speedrun":
+                    self.speed_run = arg
+                elif action == "srank":
+                    self.speed_by = arg
                 elif action == "befriend":
                     get_friends().add(arg)
                     self.note = f"{arg} is on your friends list."
@@ -404,12 +416,156 @@ class CoopPanel:
                 r.draw_text(screen, line, (box.x + 16, y + 8), size="small", color=theme.TEXT_DIM)
                 y += 18
 
+    SPEED = (("solo", "Solo"), ("group", "Group"))
+
+    def speed_rows(self, co):
+        """[(name, {key: {"solo", "group"}}, here, me)]: you, and every friend with known times (all friends, Kyle)."""
+        from world.speedruns import bests
+        rows = [(co._name or "You", {k: dict(v) for k, v in bests().items()}, True, True)]
+        try:
+            from coop.profile import get_profiles
+            for name, st, here, me in get_profiles().board():
+                if not me:
+                    rows.append((name, st.get("speed") or {}, here, False))
+        except Exception:                       # noqa: BLE001
+            pass
+        return rows
+
+    @staticmethod
+    def speed_order(keys):
+        """Dungeons by level as the Atlas lists them, then the raids, then the Unmapped."""
+        from world.atlas import catalogue
+        from world.raid import raids
+        runs = [d["run"] for d in catalogue()]
+        rids = list(raids())
+        diffs = ("normal", "heroic", "timewalking")
+        um = ("five", "25", "50", "100")
+
+        def rank(k):
+            kind, _, rest = k.partition("|")
+            if kind == "dungeon":
+                run, _, diff = rest.rpartition("|")
+                return (0, runs.index(run) if run in runs else 999, diffs.index(diff) if diff in diffs else 9)
+            if kind == "raid":
+                return (1, rids.index(rest) if rest in rids else 99, 0)
+            what, _, track = rest.partition("|")
+            return (2, 0 if track == "levelling" else 1, um.index(what) if what in um else 9)
+        return sorted(keys, key=rank)
+
+    def _render_speed(self, screen, co, area):
+        """Pick a run on the left; you and your friends' best times on it, solo and with a group, on the right."""
+        from world.speedruns import label, clock
+        r = self.renderer
+        f = r._get_font("small")
+        rows = self.speed_rows(co)
+        keys = self.speed_order({k for _n, sp, _h, _m in rows for k in sp})
+        list_box = pygame.Rect(area.x, area.y, 330, area.height - 8)
+        box = pygame.Rect(list_box.right + 12, area.y, area.right - list_box.right - 12, area.height - 8)
+        K.card(r, screen, list_box)
+        K.card(r, screen, box)
+        self.speed_list = list_box
+        self.speed_layout = (list_box, box)             # (tools/qa_coop_speedruns.py checks the text fits)
+        if not keys:
+            y = box.y + 16
+            for line in r.wrap_text("Clear a dungeon or a raid, or reach a checkpoint in the Unmapped, and your time "
+                                    "shows up here. Your friends' times show up beside yours.", box.width - 40):
+                r.draw_text(screen, line, (box.x + 20, y), color=theme.TEXT_DIM)
+                y += 22
+            for line in r.wrap_text("No times yet.", list_box.width - 30, size="small"):
+                r.draw_text(screen, line, (list_box.x + 14, list_box.y + 14), size="small", color=theme.TEXT_DIM)
+            return
+        if self.speed_run not in keys:
+            self.speed_run = keys[0]
+        # the runs with a time on them
+        row_h = 32
+        fits = max(1, (list_box.height - 16) // row_h)
+        if len(keys) > fits:
+            fits = max(1, (list_box.height - 40) // row_h)      # room for the count line under the rows
+        self.speed_scroll = max(0, min(self.speed_scroll, len(keys) - fits))
+        y = list_box.y + 8
+        for k in keys[self.speed_scroll:self.speed_scroll + fits]:
+            chip = pygame.Rect(list_box.x + 8, y, list_box.width - 16, row_h - 4)
+            text = label(k)                      # the longest fits with room to spare (tools/qa_coop_speedruns.py)
+            if k == self.speed_run:
+                K.pill(r, screen, chip, None)
+                r.draw_text(screen, text, (chip.x + 12, chip.y + 5), size="small", color=(255, 246, 222))
+            else:
+                r.draw_text(screen, text, (chip.x + 12, chip.y + 5), size="small", color=theme.TEXT)
+            self.hits.append((chip, "speedrun", k))
+            y += row_h
+        if len(keys) > fits:
+            more = f"{self.speed_scroll + 1} to {min(len(keys), self.speed_scroll + fits)} of {len(keys)}"
+            r.draw_text(screen, more, (list_box.right - 12 - f.size(more)[0], list_box.bottom - 22), size="small",
+                        color=theme.TEXT_DIM)
+        # the times on the picked run
+        name_w = max(210, box.width - 2 * 150 - 30)
+        colw = (box.width - name_w - 30) // len(self.SPEED)
+        y = box.y + 10
+        title = label(self.speed_run)                       # the run, on a line of its own above the headings
+        r.draw_text(screen, title, (box.x + 16, y), color=theme.TEXT_HEADING)
+        y += 34
+        for i, (key, head_label) in enumerate(self.SPEED):
+            head = pygame.Rect(box.x + name_w + i * colw, y - 4, colw - 6, 28)
+            if key == self.speed_by:
+                K.pill(r, screen, head, head_label)
+            else:
+                r.draw_text(screen, head_label, (head.centerx - f.size(head_label)[0] // 2, y + 2), size="small",
+                            color=theme.TEXT_HEADING)
+            self.hits.append((head, "srank", key))
+        pygame.draw.line(screen, K.GOLD_DIM, (box.x + 10, y + 30), (box.right - 10, y + 30), 1)
+        y += 40
+        g, k = self.speed_by, self.speed_run
+        other = "group" if g == "solo" else "solo"
+
+        def sort_key(row):
+            t = (row[1].get(k) or {})
+            a, b = t.get(g), t.get(other)
+            return (a is None, a or 0, b is None, b or 0, row[0].lower())
+        rows = sorted(rows, key=sort_key)
+        place, last = 0, None
+        for n, (name, sp, here, me) in enumerate(rows):
+            row = pygame.Rect(box.x + 10, y, box.width - 20, 44)
+            if row.bottom > box.bottom - 6:
+                break
+            K.card(r, screen, row, selected=me)
+            t = sp.get(k) or {}
+            val = t.get(g)
+            if val != last:
+                place, last = n, val
+            mc = (row.x + 26, row.centery)
+            if place < 3 and val is not None:
+                pygame.draw.circle(screen, (20, 14, 6), mc, 14)
+                pygame.draw.circle(screen, self.MEDALS[place], mc, 12)
+                pygame.draw.circle(screen, tuple(min(255, c + 40) for c in self.MEDALS[place]), (mc[0] - 3, mc[1] - 4),
+                                   4)
+                pygame.draw.circle(screen, (60, 40, 14), mc, 12, 1)
+                num = K.title_font(r, 16).render(str(place + 1), True, (40, 24, 6))
+                screen.blit(num, num.get_rect(center=(mc[0], mc[1] + 1)))
+            col = theme.OK if me else (K.FRIEND if here else theme.TEXT_DIM)
+            r.draw_text(screen, name + ("  (you)" if me else ""), (row.x + 52, row.y + 4), color=col)
+            sub = "" if me else ("here now" if here else "offline, last known times")
+            if sub:
+                r.draw_text(screen, sub, (row.x + 52, row.y + 24), size="small", color=theme.TEXT_DIM)
+            for i, (slot, _lbl) in enumerate(self.SPEED):
+                hx = box.x + name_w + i * colw
+                v = t.get(slot)
+                text = clock(v) if v is not None else "-"
+                cell = K.GOLD_TEXT if slot == g else theme.TEXT
+                r.draw_text(screen, text, (hx + (colw - 6) // 2 - f.size(text)[0] // 2, row.y + 13), size="small",
+                            color=cell if v is not None else theme.TEXT_DIM)
+            y += 50
+        if len(rows) <= 1:
+            for line in r.wrap_text("Friends you've played with show up here with their times.",
+                                    box.width - 40, size="small"):
+                r.draw_text(screen, line, (box.x + 16, y + 8), size="small", color=theme.TEXT_DIM)
+                y += 18
+
     def _render_board(self, screen, co, area):
         r = self.renderer
         # two views: the standings, and the festival games against your group (Kyle, 20 Dec 2026)
         f = r._get_font("small")
         x = area.x
-        for key, label in (("standings", "Standings"), ("festival", "Festival games")):
+        for key, label in (("standings", "Standings"), ("festival", "Festival games"), ("speed", "Speed runs")):
             chip = pygame.Rect(x, area.y, f.size(label)[0] + 34, 28)
             if key == self.board_view:
                 K.pill(r, screen, chip, label)
@@ -422,6 +578,9 @@ class CoopPanel:
         area = pygame.Rect(area.x, area.y + 36, area.width, area.height - 36)
         if self.board_view == "festival":
             self._render_festival(screen, co, area)
+            return
+        if self.board_view == "speed":
+            self._render_speed(screen, co, area)
             return
         from coop.profile import get_profiles
         rows = get_profiles().board()
