@@ -147,7 +147,7 @@ BANDS = {
 RARE_POOLS = {
     "Khan Dez'hepah": [
         ("Dez'hepah's Curved Blade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
-        ("Last Spring Warhide", "chest", "of the Bear", ("a", "leather"), "str_physical"),
+        ("Last Spring Warhide", "chest", "of the Owl", ("a", "leather"), "spi_healer"),
         ("Kolkar Windcaller's Beads", "neck", "of the Sorcerer", None, "int_caster"),
         ("Road Raider's Greaves", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "Ma'kesh the Unbound": [
