@@ -148,6 +148,9 @@ class CoopPanel:
                     self.note = f"{arg} is on your friends list."
                 elif action == "unfriend":
                     get_friends().remove(arg)
+                elif action == "pullback":
+                    from coop.crafting import get_crafts
+                    self.note = get_crafts().pull_back(arg)
                 elif action == "add":
                     if get_friends().add(self.add_name.text, self.add_addr.text):
                         self.note = f"{self.add_name.text.strip()} is on your friends list."
@@ -311,6 +314,17 @@ class CoopPanel:
         r = self.renderer
         fr = get_friends()
         box = pygame.Rect(area.x, area.y, area.width, area.height - 62)
+        # craft requests you've sent that haven't come back, each with Pull back (coop/crafting.py)
+        try:
+            from coop.crafting import get_crafts
+            sent = get_crafts().sent()
+        except Exception:                       # noqa: BLE001
+            sent = []
+        if sent:
+            shown = min(len(sent), 3)
+            req_h = 44 + shown * 48 + (20 if len(sent) > shown else 0)
+            box.height -= req_h + 8
+            self._render_sent(screen, sent, pygame.Rect(box.x, box.bottom + 8, box.width, req_h), shown)
         listing = fr.listing()
         y = K.card(r, screen, box, title=f"Friends ({len(listing)})")
         if not listing:
@@ -343,6 +357,35 @@ class CoopPanel:
         self.add_name.draw(r, screen)
         self.add_addr.draw(r, screen)
         self._button(screen, pygame.Rect(add.right - 110, add.y + 7, 100, 36), "Add", "add")
+
+    def _render_sent(self, screen, sent, box, shown):
+        from coop.friends import ago
+        r = self.renderer
+        y = K.card(r, screen, box, title=f"Craft requests you've sent ({len(sent)})")
+        from coop.session import get_session
+
+        def online(name):
+            return get_session().peer_named(name) is not None
+        self.sent_layout = box                          # (tools/qa_coop_crafting.py checks the text fits)
+        for c in sent[:shown]:
+            row = pygame.Rect(box.x + 10, y, box.width - 20, 42)
+            K.card(r, screen, row)
+            r.draw_text(screen, c["name"], (row.x + 12, row.y + 4), color=theme.TEXT)
+            when = ago(c.get("at"))
+            if c["delivered"]:
+                sub = f"Asked {c['to']} {when}. Waiting for {c['to']} to make it."
+            elif online(c["to"]):
+                sub = f"Asked {c['to']} {when}. It's on its way to {c['to']}."
+            else:
+                sub = f"Asked {c['to']} {when}. It goes to {c['to']} once you're both in the game."
+            r.draw_text(screen, sub, (row.x + 12, row.y + 23), size="small", color=theme.TEXT_DIM)
+            self._button(screen, pygame.Rect(row.right - 120, row.y + 5, 110, 32), "Pull back", "pullback", c["id"])
+            y += 48
+        if len(sent) > shown:
+            more = len(sent) - shown
+            r.draw_text(screen, f"And {more} more, which show as these are answered or pulled back." if more > 1 else
+                        "And 1 more, which shows as these are answered or pulled back.", (box.x + 16, y),
+                        size="small", color=theme.TEXT_DIM)
 
     FEST = (("race", "Footrace"), ("archery", "Archery"), ("cooking", "Cooking"), ("lanterns", "Lanterns"))
 
