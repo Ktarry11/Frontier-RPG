@@ -7,7 +7,8 @@ can't play a friend's turn; a friend's ability that needs a target asks for one 
 games for a win; the host's party comes back afterwards; a loss is a wipe in both games; Need beats Greed, a tie
 rolls again, all-pass returns the item, the time limit counts as a pass, a friend's win goes by co-op mail and the
 host's loot list loses it; a friend who drops mid-fight hands their characters to the host; a fight whose host
-drops ends cleanly for the friend; the friend's view and the roll frames draw.
+drops ends cleanly for the friend; the friend's game mirrors the whole fight (with their own characters as their own
+objects) for the real combat screen to draw; the roll frames draw.
 
 Run: python tools/qa_coop_fight.py
 """
@@ -232,17 +233,27 @@ def main():
     out = get_exchange_out()
     check(any(o["to"] == "Marco" and gear is not None and gear.name in o["subject"] for o in out),
           "a friend's win goes by co-op mail")
-    # the friend's view and the roll frames draw
-    from ui.coop_fight import FightView
+    # the friend's mirror of the fight (drawn by the real combat screen) and the roll frames
+    gm = M.f.guest.mirror if M.f.guest else None
+    check(gm is not None and [c.name for c in gm.allies] == ["Kyle", "Selene", "Marco", "Brakka"],
+          "the friend's game built a mirror of the whole fight")
+    check(gm is not None and gm.allies[2] is M.p and gm.allies[3] is M.party.members[1],
+          "the friend's own characters are their own objects in it")
+    if gm is not None and M.f.guest.snap:
+        from coop.mirror import apply
+        apply(gm, M.f.guest.snap)                      # what the combat screen does with each snapshot
+    check(gm is not None and all(a.current_health == b.current_health for a, b in zip(gm.allies, w["engine"].allies)),
+          "the mirror's health matches the host's fight")
+    check(gm is not None and getattr(gm, "_coop_mirror", False) and not getattr(gm.allies[2], "_coop_owner", None),
+          "the friend's own characters aren't tagged as someone else's (so they still save)")
     from ui.coop_rolls import RollFrames
     try:
-        FightView(M.sm, M.f).render(screen, cs.renderer)
         RollFrames().draw(screen, cs.renderer, None, M.p, rolls=M.r)
         ok = True
     except Exception as exc:                                 # noqa: BLE001
         print(exc)
         ok = False
-    check(ok, "the friend's view and the roll frames draw")
+    check(ok, "the roll frames draw")
     close(cs)
     check([m.name for m in sm.get_party().members] == ["Kyle", "Selene"] and get_fights().hosting is None,
           "the host's party is back as it was")
@@ -330,9 +341,9 @@ def main():
     check(not lost["engine"].victory and not getattr(lost["engine"], "fled", False), "the group lost")
     g = M.f.guest
     check(g is not None and getattr(g, "wiped", False), "the friend's game knows it's a wipe")
-    view = FightView(M.sm, M.f)
-    view.handle_event(pygame.event.Event(pygame.KEYDOWN, key=pygame.K_RETURN, mod=0, unicode="\r", scancode=0))
-    check(M.sm.wipes == 1 and M.f.guest is None, "Continue sends the friend's party to the spirit healer")
+    M.f.guest_done()
+    check(M.f.guest is None and [m.name for m in M.party.members] == ["Marco", "Brakka"],
+          "closing the fight gives the friend their own party back")
     close(lost["screen"])
     check(sm.current_state == GameState.SPIRIT_REST, "and the host's too")
     sm.current_state = GameState.OVERWORLD

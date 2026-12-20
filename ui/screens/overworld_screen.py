@@ -129,29 +129,8 @@ class OverworldScreen(BaseScreen):
         self.difficulty_panel = None
         self.difficulty_button = None
     
-    def _coop_fight_view(self):
-        """A friend's group fight we're in (coop/fight.py): its view, or None."""
-        try:
-            from coop.fight import get_fights
-            if get_fights().guest is None:
-                return None
-        except Exception:                                       # noqa: BLE001
-            return None
-        v = self.__dict__.get("_coop_fview")
-        if v is None:
-            from ui.coop_fight import FightView
-            v = self._coop_fview = FightView(self.state_manager)
-        return v
-
     def handle_event(self, event):
         """Handle input."""
-        # CO-OP: in a friend's group fight, the fight's view takes everything (ui/coop_fight.py)
-        _fv = self._coop_fight_view()
-        if _fv is not None:
-            if self._coop_chat().handle_event(event) or self._coop_roll_frames().handle_event(event):
-                return
-            _fv.handle_event(event)
-            return
         # THE UNMAPPED's gate and doors (ui/unmapped_panel.py) take the whole screen while they're up
         if getattr(self, "unmapped_panel", None):
             if self.unmapped_panel.handle_event(event) == "close":
@@ -1957,8 +1936,6 @@ class OverworldScreen(BaseScreen):
 
     def update(self, dt):
         """Update state."""
-        if self._coop_fight_view() is not None:
-            return                       # in a friend's group fight: nobody walks anywhere till it's over
         try:
             from world.unmapped.run import pop_notice
             said = pop_notice()
@@ -2485,18 +2462,6 @@ class OverworldScreen(BaseScreen):
 
     def render(self, screen):
         """Draw overworld."""
-        _fv = self._coop_fight_view()
-        if _fv is not None:
-            _fv.render(screen, self.renderer)
-            try:
-                self._coop_chat().draw(screen, self.renderer, pygame.Rect(780, 250, 480, 204))
-                self._coop_roll_frames().draw(screen, self.renderer,
-                                              getattr(self.state_manager, "icon_ui_helper", None),
-                                              self.state_manager.player, top=12)
-                self._coop_chat().draw_overlays(screen, self.renderer)
-            except Exception:                                   # noqa: BLE001
-                pass
-            return
         if getattr(self, "build_mode", None):
             self.build_mode.render(screen)
             return
