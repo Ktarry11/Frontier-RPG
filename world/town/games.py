@@ -179,7 +179,11 @@ def place(game, score, field):
 
 def finish(game, score, shown, wallet=None, mail=None, at=None, state=None, extra=None):
     """Your go is done: record it, send the prize, and say how it went. `shown` is your score as the field sees it
-    (the race's ratio to its walking time); returns the line to show."""
+    (the race's ratio to its walking time); returns the line to show.
+
+    In a friend's town (co-op, world/town/visit.py) you're set against THEIR town's best, there's no prize (Kyle,
+    20 Dec 2026: "No prize other than bragging"), and the go is noted against your own best and told to your group
+    (coop/festival.py)."""
     t = state or get_town()
     day = _day(at)
     field = entrants(game, int(day), t)
@@ -189,8 +193,69 @@ def finish(game, score, shown, wallet=None, mail=None, at=None, state=None, extr
         rec.update(extra)
     t.games.setdefault(day, {})[game] = rec
     best = sorted(field, key=lambda w: w[1], reverse=(game != "race"))[0]
-    prize = _send_prize(game, p, wallet, mail, at)
-    return _result_line(game, p, score, best, prize)
+    prize = False if _away() else _send_prize(game, p, wallet, mail, at)
+    said = _result_line(game, p, score, best, prize)
+    if note_best(game, score, shown, extra):
+        said += " That's your best ever."
+    return said
+
+
+def _away():
+    from world.town.state import visiting
+    return visiting() is not None
+
+
+# ---------------------------------------------------------------------- your best, and your group's (co-op)
+def better(game, a, b):
+    """Is shown score a better than b? The race is a time (lower), everything else points (higher)."""
+    if b is None:
+        return True
+    return a < b if game == "race" else a > b
+
+
+def note_best(game, score, shown, extra=None, tell_group=True):
+    """Note a go against your best ever at this game, wherever it was played, and tell your group (not for every
+    lantern found, only a finished hunt). True if it's a new best."""
+    from world.town.state import own_town, visiting
+    v = visiting()
+    where = v["owner"] if v is not None else None
+    bests = own_town().game_bests
+    old = bests.get(game)
+    new = better(game, shown, old.get("shown") if old else None)
+    if new:
+        rec = {"score": score, "shown": shown, "where": where}
+        if extra and "seconds" in extra:
+            rec["seconds"] = extra["seconds"]
+        bests[game] = rec
+    if not tell_group:
+        return new
+    try:
+        from coop.festival import tell
+        tell(game, score, shown, where, (extra or {}).get("seconds"), new)
+    except Exception as exc:          # noqa: BLE001 - bragging never stops the game
+        print(f"festival scores: {exc}")
+    return new
+
+
+def bests(state=None):
+    """{game: {"score", "shown", "where"}}: your best ever at each game, your own town's earlier years included."""
+    from world.town.state import own_town
+    t = state or own_town()
+    out = {g: dict(r) for g, r in (t.game_bests or {}).items()}
+    for _day_key, games in (t.games or {}).items():
+        for g, r in (games or {}).items():
+            if not isinstance(r, dict):
+                continue
+            shown = r.get("shown", r.get("score"))
+            if g == "lanterns":
+                shown = len(r.get("found") or []) if r.get("found") is not None else r.get("score")
+            if shown is None:
+                continue
+            if better(g, shown, (out.get(g) or {}).get("shown")):
+                out[g] = {"score": r.get("score", shown), "shown": shown, "where": None}
+                if "seconds" in r:
+                    out[g]["seconds"] = r["seconds"]
+    return out
 
 
 def _result_line(game, p, score, best, prize):
@@ -404,10 +469,11 @@ def lantern_tick(tilemap, player_tile, state=None, at=None):
         if abs(player_tile[0] - s[0]) <= 1 and abs(player_tile[1] - s[1]) <= 1:
             found.append(s)
             rec["found"] = [list(x) for x in found]
+            note_best("lanterns", len(found), len(found), tell_group=len(found) >= len(spots))
             if len(found) >= len(spots):
                 rec["place"] = 1
                 rec["score"] = len(found)
-                prize = _send_prize("lanterns", 1, at=at)
+                prize = False if _away() else _send_prize("lanterns", 1, at=at)
                 return ("That's every lantern in town! The whole town owes you a drink." +
                         (" Your prize is on its way by mail." if prize else ""))
             left = len(spots) - len(found)

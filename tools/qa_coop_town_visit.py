@@ -335,8 +335,10 @@ def part_two():
     _draw(g, screen)
     pygame.image.save(screen, str(SHOTS / "visit_no_build.png"))
     from world.town.visit import refusal
+    check(refusal(types.SimpleNamespace(town_game="race")) is None,
+          "the festival games are open to a visitor (Kyle: no restrictions)")
     for attrs, want in (({"house_room": "bedroom"}, "Marco's house"), ({"is_mailbox": True}, "Marco's mailbox"),
-                        ({"unmapped_gate": True}, "Your own gate"), ({"town_game": "race"}, "festivals"),
+                        ({"unmapped_gate": True}, "Your own gate"),
                         ({"npc_id": "town_board"}, "board")):
         fake = types.SimpleNamespace(**attrs)
         if attrs.get("npc_id") == "town_board":
@@ -347,8 +349,8 @@ def part_two():
     # the lines themselves follow the writing rules
     from world.town import visit as V
     words = list(V.HELLOS) + [refusal(types.SimpleNamespace(**a)) for a in
-                              ({"house_room": 1}, {"is_mailbox": 1}, {"unmapped_gate": 1}, {"unmapped_wall": 1},
-                               {"town_game": 1})] + [V.can_build()]
+                              ({"house_room": 1}, {"is_mailbox": 1}, {"unmapped_gate": 1},
+                               {"unmapped_wall": 1})] + [V.can_build()]
     import re
     bad = [w for w in words if "\u2014" in w or "\u2013" in w or " - " in w
            or any(len(x.split()) <= 2 for x in re.split(r"(?<=[.!?])\s+", w.replace('"', "")) if x.strip())]

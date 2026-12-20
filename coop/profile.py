@@ -43,8 +43,14 @@ def _stats_of(sm):
         depth = int(deepest() or 0)
     except Exception:                                        # noqa: BLE001
         depth = 0
+    try:                                                     # your festival game bests (coop/festival.py)
+        from world.town.games import bests
+        fest = {g: {"shown": r.get("shown"), "seconds": r.get("seconds")} for g, r in bests().items()}
+    except Exception:                                        # noqa: BLE001
+        fest = {}
     return {"level": int(getattr(player, "level", 1) or 1), "cls": str(getattr(player, "char_class", "") or ""),
-            "ach": int(pts), "col": int(col), "copper": int(getattr(party, "copper", 0) or 0), "depth": depth}
+            "ach": int(pts), "col": int(col), "copper": int(getattr(party, "copper", 0) or 0), "depth": depth,
+            "fest": fest}
 
 
 def _gear_of(member):
@@ -131,6 +137,15 @@ def _clean_stats(st):
         except (TypeError, ValueError):
             out[k] = 0
     out["cls"] = str(st.get("cls") or "")[:30]
+    fest = {}
+    for g, r in (st.get("fest") or {}).items() if isinstance(st.get("fest"), dict) else ():
+        if g in ("race", "archery", "cooking", "lanterns") and isinstance(r, dict):
+            try:
+                fest[g] = {"shown": float(r.get("shown")),
+                           "seconds": float(r["seconds"]) if r.get("seconds") is not None else None}
+            except (TypeError, ValueError):
+                continue
+    out["fest"] = fest
     return out
 
 

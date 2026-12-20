@@ -7,7 +7,8 @@ Friend.
 FRIENDS: your friends, online or when you last saw them, with Join for any friend who hosts, and a row to add one
 by name (and their address, if you have it).
 LEADERBOARD: you, everyone here and every friend whose numbers you've seen, ranked by level, achievement points,
-collection, gold or deepest Unmapped depth (click a heading to rank by it), the top three with medals.
+collection, gold or deepest Unmapped depth (click a heading to rank by it), the top three with medals. Its
+"Festival games" view sets your best at each festival game beside your group mates' (coop/festival.py).
 """
 import json
 from pathlib import Path
@@ -49,6 +50,8 @@ class CoopPanel:
         self.sm = sm
         self.inspect = None
         self.rank_by = "level"
+        self.board_view = "standings"     # or "festival": your group's festival game bests (coop/festival.py)
+        self.fest_by = "archery"
         self.rect = pygame.Rect(SCREEN_WIDTH // 2 - self.W // 2, SCREEN_HEIGHT // 2 - self.H // 2 + 14, self.W, self.H)
         self.tab = "play"
         self.note = None
@@ -124,6 +127,10 @@ class CoopPanel:
                     self.note = get_groups().leave()
                 elif action == "rank":
                     self.rank_by = arg
+                elif action == "bview":
+                    self.board_view = arg
+                elif action == "frank":
+                    self.fest_by = arg
                 elif action == "befriend":
                     get_friends().add(arg)
                     self.note = f"{arg} is on your friends list."
@@ -325,9 +332,98 @@ class CoopPanel:
         self.add_addr.draw(r, screen)
         self._button(screen, pygame.Rect(add.right - 110, add.y + 7, 100, 36), "Add", "add")
 
-    def _render_board(self, screen, co, area):
-        from coop.profile import get_profiles
+    FEST = (("race", "Footrace"), ("archery", "Archery"), ("cooking", "Cooking"), ("lanterns", "Lanterns"))
+
+    def _render_festival(self, screen, co, area):
+        """You and your group mates: your best ever at each festival game, wherever it was played. Click a heading to
+        rank by it (the footrace by its pace against par, since every town's course is its own length)."""
+        from coop.festival import get_festival, show, better
         r = self.renderer
+        f = r._get_font("small")
+        box = pygame.Rect(area.x, area.y, area.width, area.height - 8)
+        K.card(r, screen, box)
+        name_w = 210
+        colw = (box.width - name_w - 30) // len(self.FEST)
+        self.fest_layout = (box, name_w, colw)          # (tools/qa_coop_festival.py checks the text fits)
+        y = box.y + 10
+        for i, (key, label) in enumerate(self.FEST):
+            head = pygame.Rect(box.x + name_w + i * colw, y - 4, colw - 6, 28)
+            if key == self.fest_by:
+                K.pill(r, screen, head, label)
+            else:
+                r.draw_text(screen, label, (head.centerx - f.size(label)[0] // 2, y + 2), size="small",
+                            color=theme.TEXT_HEADING)
+            self.hits.append((head, "frank", key))
+        pygame.draw.line(screen, K.GOLD_DIM, (box.x + 10, y + 30), (box.right - 10, y + 30), 1)
+        y += 40
+        rows = get_festival().board(co._name or "You")
+        g = self.fest_by
+        import functools
+
+        def order(a, b):
+            sa, sb = (a[1].get(g) or {}).get("shown"), (b[1].get(g) or {}).get("shown")
+            if sa is None and sb is None:
+                return -1 if a[0].lower() < b[0].lower() else 1
+            if sb is None or (sa is not None and better(g, sa, sb)):
+                return -1
+            if sa is None or better(g, sb, sa):
+                return 1
+            return -1 if a[0].lower() < b[0].lower() else 1
+        rows = sorted(rows, key=functools.cmp_to_key(order))
+        place = 0
+        for n, (name, best, me) in enumerate(rows):
+            row = pygame.Rect(box.x + 10, y, box.width - 20, 44)
+            if row.bottom > box.bottom - 6:
+                break
+            K.card(r, screen, row, selected=me)
+            has = (best.get(g) or {}).get("shown") is not None
+            if n == 0 or (rows[n - 1][1].get(g) or {}).get("shown") != (best.get(g) or {}).get("shown"):
+                place = n
+            mc = (row.x + 26, row.centery)
+            if place < 3 and has:
+                pygame.draw.circle(screen, (20, 14, 6), mc, 14)
+                pygame.draw.circle(screen, self.MEDALS[place], mc, 12)
+                pygame.draw.circle(screen, (60, 40, 14), mc, 12, 1)
+                num = K.title_font(r, 16).render(str(place + 1), True, (40, 24, 6))
+                screen.blit(num, num.get_rect(center=(mc[0], mc[1] + 1)))
+            r.draw_text(screen, name + ("  (you)" if me else ""), (row.x + 52, row.y + 13),
+                        color=theme.OK if me else K.FRIEND)
+            for i, (key, _label) in enumerate(self.FEST):
+                hx = box.x + name_w + i * colw
+                b = best.get(key) or {}
+                text = show(key, b.get("shown"), b.get("seconds"))
+                while f.size(text)[0] > colw - 10 and "," in text:
+                    text = text.split(",")[0]          # a narrow column keeps the time and drops the pace
+                cell = K.GOLD_TEXT if key == g else theme.TEXT
+                r.draw_text(screen, text, (hx + (colw - 6) // 2 - f.size(text)[0] // 2, row.y + 13), size="small",
+                            color=cell if b else theme.TEXT_DIM)
+            y += 50
+        if len(rows) <= 1:
+            for line in r.wrap_text("Group up with friends to see their festival scores next to yours.",
+                                    box.width - 40, size="small"):
+                r.draw_text(screen, line, (box.x + 16, y + 8), size="small", color=theme.TEXT_DIM)
+                y += 18
+
+    def _render_board(self, screen, co, area):
+        r = self.renderer
+        # two views: the standings, and the festival games against your group (Kyle, 20 Dec 2026)
+        f = r._get_font("small")
+        x = area.x
+        for key, label in (("standings", "Standings"), ("festival", "Festival games")):
+            chip = pygame.Rect(x, area.y, f.size(label)[0] + 34, 28)
+            if key == self.board_view:
+                K.pill(r, screen, chip, label)
+            else:
+                K.card(r, screen, chip)
+                r.draw_text(screen, label, (chip.centerx - f.size(label)[0] // 2, chip.y + 5), size="small",
+                            color=theme.TEXT)
+            self.hits.append((chip, "bview", key))
+            x = chip.right + 8
+        area = pygame.Rect(area.x, area.y + 36, area.width, area.height - 36)
+        if self.board_view == "festival":
+            self._render_festival(screen, co, area)
+            return
+        from coop.profile import get_profiles
         rows = get_profiles().board()
         box = pygame.Rect(area.x, area.y, area.width, area.height - 8)
         K.card(r, screen, box)
