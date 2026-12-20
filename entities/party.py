@@ -220,6 +220,19 @@ class Party:
         self.members.append(character)
         return "active"
 
+    def move_member(self, character, step):
+        """Move an active companion up (step -1) or down (+1) the party list; the player stays first. Group fights in
+        co-op bring your companions from the top of this list (coop/fight.allot; Kyle, 19 Dec 2026: "We should be
+        able to PICK who we bring, like reorder it"). Returns True if it moved."""
+        if character is self.player or character not in self.members:
+            return False
+        i = self.members.index(character)
+        j = i + int(step)
+        if j < 1 or j >= len(self.members):
+            return False
+        self.members[i], self.members[j] = self.members[j], self.members[i]
+        return True
+
     def remove_member(self, character):
         """Remove a companion entirely. The player can never be removed."""
         if character is self.player:

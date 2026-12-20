@@ -83,6 +83,14 @@ def main():
             for at in (f"max_{res}", f"current_{res}", res):
                 if isinstance(getattr(c, at, None), (int, float)):
                     setattr(c, at, 99999)
+        # the pools kept in secondary_resources (a Witch Hunter's Focus, Static, Insanity...) through the game's own
+        # setter: setting attributes never filled them, so Mantas's Stitch the Hull couldn't be cast here
+        from combat.abilities import ResourceType
+        for rt in ResourceType:
+            try:
+                c.set_resource(rt, c.get_resource_max(rt))
+            except Exception:
+                pass
 
     authored = 0
     for kid, kit in doc.items():

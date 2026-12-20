@@ -458,6 +458,10 @@ class HostFight:
         snap = self.snapshot(screen.message_log)
         if eng.victory:
             self._roll_gear(screen, eng)
+        # THE WHOLE SIDE, for the Atlas's challenges in each friend's own game: Flawless is nobody in the fight down,
+        # and a group fight is never Alone (combat/combat_engine, the boss record)
+        members = [m for m in (getattr(eng.party, "members", None) or []) if m is not None]
+        side = {"n": len(members), "up": all(m.is_alive() for m in members if hasattr(m, "is_alive"))}
         wake = None
         if result == "lost":
             # A WIPE OUT IN THE WORLD wakes everyone in the fight at this game's spirit healer (Kyle's answer #14);
@@ -477,7 +481,8 @@ class HostFight:
                       "f": round(max(0.0, min(1.0, c.current_health / c.health)), 4) if getattr(c, "health", 0) else 1.0,
                       "used": [[w, i, n] for (cs, w, i), n in used.items() if cs == s]} for s, c in got]
             self.co.send_to(pid, snap)
-            end = {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes, "zone": eng.zone}
+            end = {"t": "f_end", "fid": self.fid, "result": result, "chars": chars, "foes": foes, "zone": eng.zone,
+                   "side": side}
             if wake:
                 end["wake"] = wake
             self.co.send_to(pid, end)

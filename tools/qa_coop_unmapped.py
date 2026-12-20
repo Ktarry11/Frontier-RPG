@@ -219,7 +219,7 @@ def main():
         g = mf.guest
         if "allies" not in seen and eng.is_active and len(eng.allies) == 4:
             for e in eng.enemies:
-                e.current_health = max(1, e.max_health // 8)
+                e.current_health = 1         # this checks the co-op path, not the depth's balance: win it quickly
             seen["allies"] = [a.name for a in eng.allies]
             badge = lambda a: any(getattr(x, "effect_id", None) == "um_loadout" for x in a.active_effects)  # noqa
             seen["blessed"] = {a.name: badge(a) for a in eng.allies}

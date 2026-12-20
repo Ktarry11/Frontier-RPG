@@ -218,6 +218,10 @@ def main():
     check(gained_k > 0 and gained_m == gained_k, f"full XP in both games ({gained_k} and {gained_m})")
     check(M.party.members[1].experience - xp0[2] == gained_m, "the friend's recruit who fought gets it too")
     check(M.f.guest is not None and M.f.guest.payout and "won" in M.f.guest.payout[0][0], "the friend sees the result")
+    side = (M.f.guest.end or {}).get("side") if M.f.guest is not None else None
+    check(side is not None and side.get("n") == len(eng.party.members) and side.get("up") ==
+          all(m.is_alive() for m in eng.party.members),
+          f"the result carries the whole fight's side, for the friend's challenges ({side})")
     gear = w.get("gear")
     check(gear is not None and gear not in sm.player.inventory and gear not in eng.loot_gained,
           "the dropped gear left the host's bags and loot list for the roll")
