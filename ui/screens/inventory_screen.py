@@ -255,6 +255,11 @@ class InventoryScreen(BaseScreen):
         # you want to eat standing in a field.
         self.consumables_rects = []  # index-aligned to subject.consumables
 
+        #: LOOK ONLY: a co-op friend's gear on this same screen (ui/coop_view.py). Their equipment, bags, materials
+        #: and consumables with every card on hover, and nothing that changes anything: no equipping, using,
+        #: learning, discarding, Sockets or Enchant.
+        self.view_only = False
+
         self._build_slot_rects()
 
     def set_subject(self, character, return_state=None):
@@ -561,6 +566,28 @@ class InventoryScreen(BaseScreen):
         self.equip_error_timer = 3.0
 
     def handle_event(self, event):
+        if self.view_only:
+            # only what looks: scrolling, the tabs and sub-tabs, Close and Escape
+            if event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+                looks = [self.close_button, self.gear_tab_button, self.materials_tab_button,
+                         self.consumables_tab_button]
+                for rects in ("gear_subtab_rects", "material_subtab_rects", "consumable_subtab_rects"):
+                    looks += list(getattr(self, rects, {}).values())
+                bar = getattr(self, "grid_bar", None)
+                if not any(r.collidepoint(event.pos) for r in looks) and \
+                        (bar is None or bar.handle_event(event, getattr(self, "grid_scroll", 0)) is None):
+                    return
+            elif event.type == pygame.KEYDOWN and event.key not in (pygame.K_ESCAPE, pygame.K_PAGEUP,
+                                                                     pygame.K_PAGEDOWN):
+                return
+            elif event.type in (pygame.MOUSEBUTTONUP, pygame.TEXTINPUT):
+                bar = getattr(self, "grid_bar", None)
+                if bar is not None:
+                    bar.handle_event(event, getattr(self, "grid_scroll", 0))
+                return
+            self._drag = None
+            self.pending_destroy_item = None
+            self.discard_mode = False
         subject = self._get_subject()
 
         # The grid's scrollbar: dragged, or a click on its track.
@@ -935,7 +962,7 @@ class InventoryScreen(BaseScreen):
         # Title names the subject when gearing a companion, so there is no
         # chance of dressing the wrong character without noticing.
         player = self.state_manager.player
-        if subject is player:
+        if subject is player and not self.view_only:      # a friend's (look only) is named, like a recruit's
             title = "INVENTORY & EQUIPMENT" if self.active_tab == "gear" else "MATERIALS"
         else:
             # A COMPANION'S NAME IS THE TITLE. Kyle, 2026-10-31: "there is a lot of weird overlap
@@ -963,8 +990,8 @@ class InventoryScreen(BaseScreen):
         # colours"). Enchant and Sockets were lilac and blue and the three tabs went dark grey when they weren't
         # open, which read as switched off. Now every button is the same readable plate, and the open tab is
         # the one in gold.
-        for rect, label, active in ((self.enchant_button, "Enchant", False),
-                                    (self.sockets_button, "Sockets", False),
+        for rect, label, active in (() if self.view_only else ((self.enchant_button, "Enchant", False),
+                                                                (self.sockets_button, "Sockets", False))) + (
                                     (self.gear_tab_button, "Gear", self.active_tab == "gear"),
                                     (self.materials_tab_button, "Materials", self.active_tab == "materials"),
                                     (self.consumables_tab_button, "Consumables", self.active_tab == "consumables")):
@@ -1058,19 +1085,22 @@ class InventoryScreen(BaseScreen):
         # Discard toggle. Red and obviously armed when active, because the
         # next bag click destroys something and the player must be able to
         # tell at a glance that the bag is in that state.
-        if self.discard_mode:
+        if self.view_only:
+            pass
+        elif self.discard_mode:
             btn_bg, btn_border, btn_fg = (90, 30, 30), (230, 110, 110), (255, 220, 220)
             btn_label = "Click an item"
         else:
             btn_bg, btn_border, btn_fg = (40, 30, 30), (140, 100, 100), (210, 170, 170)
             btn_label = "Discard"
-        pygame.draw.rect(screen, btn_bg, self.discard_button)
-        pygame.draw.rect(screen, btn_border, self.discard_button, 2 if self.discard_mode else 1)
-        lw = self.renderer._get_font(font_size=16).size(btn_label)[0]
-        self.renderer.draw_text(screen, btn_label,
-                                (self.discard_button.centerx - lw // 2,
-                                 self.discard_button.y + 7),
-                                color=btn_fg, font_size=16)
+        if not self.view_only:
+            pygame.draw.rect(screen, btn_bg, self.discard_button)
+            pygame.draw.rect(screen, btn_border, self.discard_button, 2 if self.discard_mode else 1)
+            lw = self.renderer._get_font(font_size=16).size(btn_label)[0]
+            self.renderer.draw_text(screen, btn_label,
+                                    (self.discard_button.centerx - lw // 2,
+                                     self.discard_button.y + 7),
+                                    color=btn_fg, font_size=16)
 
         # MONEY LIVES HERE TOO, NOT ONLY AT A VENDOR. Kyle, 2 Nov: "we need to
         # be able to see our copper, silver, and gold in our inventory

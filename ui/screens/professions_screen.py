@@ -157,6 +157,13 @@ class ProfessionsScreen(BaseScreen):
         self.upgrade_message = None
         self.upgrade_message_color = (140, 220, 160)
         self.upgrade_message_timer = 0.0
+        #: LOOK ONLY: a co-op friend's linked profession on this same screen (ui/coop_view.py). Kyle, 19 Dec 2026:
+        #: "same screens, same style...dont reinvent the wheel." Their recipes in this trade with every card on
+        #: hover; the material counts are yours (what you'd send them), and a recipe you know too says so. Nothing
+        #: crafts, and the station and trainer notes, which are about your own game, aren't shown.
+        self.view_only = False
+        #: who's looking, while view_only: their "You know it" marks come from this character
+        self.viewer = None
 
     def set_subject(self, character, return_state=None):
         """Point the screen at a character (party screen uses this) -
@@ -192,6 +199,16 @@ class ProfessionsScreen(BaseScreen):
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             self._close()
             return
+        if self.view_only and event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            # only what looks: Close, the trade's tab, its sub-tabs and the scrollbar
+            looks = [self.close_button] + list(self.tab_rects.values()) + \
+                [r for c, r in getattr(self, "subtab_rects", []) if c != "__craftable__"]
+            bar = getattr(self, "craft_bar", None)
+            if not any(r.collidepoint(event.pos) for r in looks) and \
+                    (bar is None or bar.handle_event(event, self.craft_scroll) is None):
+                return
+            self.craft_recipe_rects = []
+            self.recipe_rects = []
         if self.active_tab in CRAFT_TABS:
             # the recipe list's scrollbar (ui/scrollbar.py): drag it, or click its track
             from ui.scrollbar import ScrollBar
@@ -445,6 +462,8 @@ class ProfessionsScreen(BaseScreen):
         """[(key, label)] - Overview, then one tab per learned crafting profession (plus Smelting / Sawmill for the
         gathering professions that have a station), then Upgrade."""
         player = self.state_manager.player
+        if self.view_only:
+            return [(k, v[1]) for k, v in CRAFT_TABS.items() if player.knows_profession(v[0])]
         tabs = [("overview", "Overview")]
         if player.knows_profession("mining") or self.active_tab == "smelting":
             tabs.append(("smelting", "Smelting"))
@@ -467,11 +486,11 @@ class ProfessionsScreen(BaseScreen):
         player = self.state_manager.player
         tabs = self._tab_list()
         if self.active_tab not in {k for k, _ in tabs}:
-            self.active_tab = "overview"
+            self.active_tab = tabs[0][0] if self.view_only and tabs else "overview"
         base_title = {"overview": "PROFESSIONS", "smelting": "SMELTING", "upgrade": "UPGRADE GEAR",
                       "rework": "REWORK FOUND GEAR"}.get(
             self.active_tab, (CRAFT_TABS.get(self.active_tab, ("", "PROFESSIONS"))[1]).upper())
-        if subject is player:
+        if subject is player and not self.view_only:
             title = base_title
         else:
             title = f"{subject.name.upper()}'S {base_title}"
@@ -744,13 +763,16 @@ class ProfessionsScreen(BaseScreen):
         self.renderer.draw_text(screen, f"{tier} {label if profession != 'woodcutting' else 'Woodcutting'}:  skill {skill} / {cap}",
                                 (PANEL_X, PANEL_Y), color=COLOR_WHITE)
         y = PANEL_Y + 30
+        view = self.view_only
         from world import specialisations as _spec
         _sid = _spec.of(player, profession)
         if _sid:
             _s = _spec.spec(_sid)
             self.renderer.draw_text(screen, f"{_s['name']}: {_s['perk_text']}", (PANEL_X, y), color=(220, 196, 120))
             y += 30
-        if station == "sawmill":
+        if view:
+            pass
+        elif station == "sawmill":
             if self._at_sawmill():
                 self.renderer.draw_text(screen, "At a Sawmill - ready to saw.", (PANEL_X, y), color=(140, 220, 160))
             else:
@@ -759,11 +781,11 @@ class ProfessionsScreen(BaseScreen):
         elif skill >= cap and cap < _top_cap():
             self.renderer.draw_text(screen, f"Skill cap reached - visit a {label} trainer to advance.", (PANEL_X, y), color=(220, 190, 120))
             y += 30
-        if profession == "jewelcrafting" and player.get_material_quantity("jewelers_kit") < 1:
+        if not view and profession == "jewelcrafting" and player.get_material_quantity("jewelers_kit") < 1:
             self.renderer.draw_text(screen, "You need a Jeweler's Kit in your bags. Smiths in towns with a forge sell them.",
                                     (PANEL_X, y), color=(220, 160, 120))
             y += 30
-        if profession == "enchanting":
+        if profession == "enchanting" and not view:
             from world.enchanting import rods as _rods
             if not any(player.get_material_quantity(r) for r in _rods()):
                 self.renderer.draw_text(screen, "Formulas need a runed rod in your bags. Enchanters sell them and blacksmiths make them.",
@@ -779,7 +801,8 @@ class ProfessionsScreen(BaseScreen):
         recipes = [(rid, r) for rid, r in self._craft_recipes(profession) if player.knows_recipe(rid)]
         if not recipes:
             _who = profession.title()
-            self.renderer.draw_text(screen, f"You don't know any {label} recipes yet. A {_who} trainer will "
+            self.renderer.draw_text(screen, f"No {label} recipes were linked." if view else
+                                    f"You don't know any {label} recipes yet. A {_who} trainer will "
                                     f"teach you your first ones.", (PANEL_X, y + 6), color=(200, 180, 140))
             self._draw_craft_message(screen)
             return
@@ -796,7 +819,7 @@ class ProfessionsScreen(BaseScreen):
         self.subtab_rects = []
         font = self.renderer._get_font("small")
         sx, sy = PANEL_X, y
-        for lab in labels + ["__craftable__"]:
+        for lab in labels + ([] if view else ["__craftable__"]):
             text = "Can craft" if lab == "__craftable__" else lab
             w = font.size(text)[0] + 18
             if sx + w > PANEL_X + PANEL_WIDTH:
@@ -806,8 +829,9 @@ class ProfessionsScreen(BaseScreen):
             self._pill(screen, rect, text, on)
             self.subtab_rects.append((lab, rect))
             sx += w + 6
-        self.renderer.draw_text(screen, "Click to craft one. Shift-click for five. Ctrl-click for as many as you can.",
-                                (PANEL_X, sy + 28), size="small", color=(130, 130, 138))
+        hint = ("The counts are what you have of each. Hover a recipe to see what it makes." if view else
+                "Click to craft one. Shift-click for five. Ctrl-click for as many as you can.")
+        self.renderer.draw_text(screen, hint, (PANEL_X, sy + 28), size="small", color=(130, 130, 138))
         y = sy + 50
         if chosen != "All":
             recipes = [(rid, r) for rid, r in recipes if cats[rid] == chosen]
@@ -932,7 +956,11 @@ class ProfessionsScreen(BaseScreen):
                 px += small.size(text)[0] + 16
             input_rows.append((pygame.Rect(text_x, rect.y + 22, max(40, px - text_x), 20), recipe))
             from world.crafting_manager import transmute_wait as _tw
-            if unlocked and _tw(player, profession, recipe_id, recipe):
+            seer = self.viewer
+            if view:
+                tag, tag_col = (("You know it", (140, 220, 160)) if seer is not None and seer.knows_recipe(recipe_id)
+                                else (f"Skill {req}", self._difficulty_color(skill, recipe)))
+            elif unlocked and _tw(player, profession, recipe_id, recipe):
                 from world import callboard as _cb
                 tag, tag_col = f"Ready in {max(1, round(_cb.hours_left()))}h", (200, 170, 110)
             elif unlocked:

@@ -69,9 +69,38 @@ class CharacterSheetScreen(BaseScreen):
         self.prestige_button = pygame.Rect(COL_RIGHT_X, PRESTIGE_Y, 200, 50)
 
         self.core_stat_rects = []      # (stat_name, rect), for the hover tooltip
+        #: LOOK ONLY: a co-op friend's characters on this same sheet (ui/coop_view.py). Kyle, 19 Dec 2026: "same
+        #: screens, same style...dont reinvent the wheel." Gear opens their Gear screen, Compare their achievements
+        #: and collection against yours, and a button for each of their party shows that one's sheet. Nothing here
+        #: can change anything: Skills, Talents, Prestige and the loadouts aren't offered.
+        self.view_only = False
+        self.member_rects = []         # (rect, character) for the look-only party buttons
+
+    def _view_event(self, event):
+        sm = self.state_manager
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
+            sm.transition_to(GameState.OVERWORLD)
+        elif event.type == pygame.MOUSEBUTTONDOWN and getattr(event, "button", 1) == 1:
+            pos = event.pos
+            if self.close_button.collidepoint(pos):
+                sm.transition_to(GameState.OVERWORLD)
+            elif self.gear_button.collidepoint(pos):
+                inventory = sm.states.get(GameState.INVENTORY)
+                if inventory is not None:
+                    inventory.set_subject(sm.player, return_state=GameState.CHARACTER_SHEET)
+                    sm.transition_to(GameState.INVENTORY)
+            elif self.skills_button.collidepoint(pos):
+                sm.compare()
+            else:
+                for rect, member in self.member_rects:
+                    if rect.collidepoint(pos):
+                        sm.show(member)
 
     def handle_event(self, event):
         """Handle button clicks and ESC."""
+        if self.view_only:
+            self._view_event(event)
+            return
         if event.type == pygame.KEYDOWN:
             if event.key == pygame.K_ESCAPE:
                 self.state_manager.transition_to(GameState.OVERWORLD)
@@ -371,7 +400,7 @@ class CharacterSheetScreen(BaseScreen):
         # player that the game was unfinished. Gone - the name and level now
         # start at the top of the column where the frame used to begin.
         shown = stats['name']
-        if player is self.state_manager.player:
+        if player is self.state_manager.player and not self.view_only:
             # a Collection title (world/collection.py) is the leader's alone
             try:
                 from world.travel_manager import get_travel_manager
@@ -398,6 +427,12 @@ class CharacterSheetScreen(BaseScreen):
             screen, "See Gear for equipment & backpack",
             (right_x, gear_y + 24), font_size=16, color=(140, 140, 160))
 
+        if self.view_only:
+            self._render_view_buttons(screen, player, right_x)
+            mouse_pos = pygame.mouse.get_pos()
+            self._draw_stat_tooltip(screen, player, mouse_pos)
+            return
+
         # Prestige button - shown ONLY once eligible. The old "available at
         # Level 100" line was both wrong (the cap is PRESTIGE_LEVEL, 60) and
         # unwanted clutter on the sheet at every level below the cap.
@@ -422,6 +457,28 @@ class CharacterSheetScreen(BaseScreen):
         mouse_pos = pygame.mouse.get_pos()
         self._draw_stat_tooltip(screen, player, mouse_pos)
 
+
+    def _render_view_buttons(self, screen, player, right_x):
+        """The look-only sheet's buttons: Gear, Compare and Close along the top in the usual places, and their party
+        down the right column, the one on show in gold."""
+        sm = self.state_manager
+        self.renderer.draw_button(screen, self.gear_button, "Gear")
+        self.renderer.draw_button(screen, self.skills_button, "Compare")
+        self.renderer.draw_button(screen, self.close_button, "Close")
+        members = list(getattr(sm.get_party(), "members", []) or [])
+        self.member_rects = []
+        if len(members) < 2:
+            return
+        owner = members[0].name
+        self.renderer.draw_text(screen, f"{owner}'s party", (right_x, PRESTIGE_LABEL_Y), font_size=16,
+                                color=COLOR_LIGHT_GRAY)
+        y = PRESTIGE_Y
+        for m in members:
+            rect = pygame.Rect(right_x, y, 260, 44)
+            label = self.renderer.truncate(f"{m.name}, level {m.level}", rect.width - 24)
+            self.renderer.draw_button(screen, rect, label, text_color=COLOR_GOLD if m is player else None)
+            self.member_rects.append((rect, m))
+            y += 52
 
     @staticmethod
     def _companion_state(player):

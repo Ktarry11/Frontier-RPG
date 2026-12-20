@@ -1,8 +1,9 @@
-"""Inspect a friend (coop/profile.py): their gear and their recruits' gear, and their achievements and collection
-side by side with yours.
+"""Inspect a friend (coop/profile.py): their characters, and their achievements and collection side by side with yours.
 
-GEAR: a pill for them and one for each recruit; the chosen one's gear laid out like a paper doll, the card on hover,
-and their average item level beside yours.
+CHARACTER: the game's own Character Sheet and Gear screen showing their party, look only (ui/coop_view.py). Kyle,
+19 Dec 2026: "same screens, same style...dont reinvent the wheel." The sheet's Compare button comes back to this window
+on Achievements. A friend whose game sends no party data (too big to send) gets the old gear tab: a paper doll per
+character with the card on hover and their average item level beside yours.
 ACHIEVEMENTS: both point totals with a bar each, how many only they have, how many you share and how many only you
 have, and the list of either side.
 COLLECTION: each kind (mounts, forms, titles, heirlooms, keepsakes...) counted for both of you, and the list of
@@ -58,7 +59,8 @@ class InspectWindow:
         self.peer = peer
         self.sm = sm
         self.rect = pygame.Rect(SCREEN_WIDTH // 2 - self.W // 2, SCREEN_HEIGHT // 2 - self.H // 2 + 12, self.W, self.H)
-        self.tab = "gear"
+        self.tab = "sheet"
+        self.view = None             # ui/coop_view.FriendView while their sheet is open
         self.who = 0                 # 0 = the friend, 1.. = their recruits
         self.side = "theirs"         # the list on the achievements / collection tabs
         self.scroll = 0
@@ -72,8 +74,35 @@ class InspectWindow:
         from coop.profile import get_profiles
         return get_profiles().cards.get(self.peer_name)
 
+    def _open_view(self):
+        """Their own sheet: None, or the FriendView, built once per card."""
+        card = self._card()
+        if self.tab != "sheet" or not card or not card.get("sheet"):
+            return None
+        if self.view is None or self.view.card is not card:
+            try:
+                from ui.coop_view import FriendView
+                self.view = FriendView(self.sm, card)
+                self.view.card = card
+            except Exception:                                # noqa: BLE001 - shown from the gear list instead
+                card["sheet"] = None
+                self.view = None
+                return None
+        if self.view.wants_compare:
+            self.tab, self.scroll, self.view.wants_compare = "ach", 0, False
+            return None
+        return self.view
+
     def handle_event(self, event):
         """"close", or True when taken."""
+        view = self._open_view()
+        if view is not None:
+            view.handle_event(event)
+            if view.closed:
+                return "close"
+            if view.wants_compare:
+                self._open_view()
+            return True
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             return "close"
         if self.close_btn.clicked(event):
@@ -86,6 +115,8 @@ class InspectWindow:
                 if rect.collidepoint(event.pos):
                     if action == "tab":
                         self.tab, self.scroll = arg, 0
+                        if arg == "sheet" and self.view is not None:
+                            self.view.reopen()
                     elif action == "who":
                         self.who = arg
                     elif action == "side":
@@ -101,6 +132,10 @@ class InspectWindow:
         r = renderer
         self.hits = []
         self._hover = None
+        view = self._open_view()
+        if view is not None:
+            view.render(screen)
+            return
         K.scrim(screen, 130)
         card = self._card()
         sub = None
@@ -112,12 +147,13 @@ class InspectWindow:
                         center=True)
             self.close_btn.draw(r, screen)
             return
-        for key, rect in K.tabs(r, screen, [("gear", "Gear"), ("ach", "Achievements"), ("col", "Collection")],
+        first = ("sheet", "Character") if card.get("sheet") else ("sheet", "Gear")
+        for key, rect in K.tabs(r, screen, [first, ("ach", "Achievements"), ("col", "Collection")],
                                 self.tab, body.x + 8, body.y):
             self.hits.append((rect, "tab", key))
         pygame.draw.line(screen, K.GOLD_DIM, (body.x, body.y + 34), (body.right, body.y + 34), 1)
         area = pygame.Rect(body.x, body.y + 46, body.width, self.close_btn.rect.y - body.y - 54)
-        if self.tab == "gear":
+        if self.tab == "sheet":
             self._render_gear(screen, r, icons, card, area)
         elif self.tab == "ach":
             self._render_ach(screen, r, card, area)
