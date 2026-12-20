@@ -641,6 +641,10 @@ HEROIC_ONLY = {
     "Ghazrath the Patient": ("hb_mantle_of_the_long_wait", "Mantle of the Long Wait", "shoulder", "armor", "leather",
                              "agility", "Felt and horsehide, stitched by somebody who expected to wear it for a "
                              "very long time.", "gear_epic_shoulder_leather_1"),
+    # Desolace North's dungeon (20 Dec 2026)
+    "Warlord Kazhrok": ("hb_pit_scorched_pauldrons", "Pit-Scorched Pauldrons", "shoulder", "armor", "plate",
+                        "strength_haste", "Kazhrok's own pauldrons, scorched green on the side he kept turned to the "
+                        "pit.", "gear_wow_shoulder_80"),
     "Azurmaw, Eldest of Mazthoril": ("hb_heart_of_the_frozen_clutch", "Heart of the Frozen Clutch", "neck", "armor",
                                      None, "frost", "A chip of the ice round Azurmaw's eggs. Something inside it "
                                      "still moves now and then.", "gear_epic_neck_3"),

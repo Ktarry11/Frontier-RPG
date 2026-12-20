@@ -959,12 +959,13 @@ class PortalManager:
             "Sun Rock Retreat": {
                 (3, 46): ("Stonetalon East", 144, 93),
             },
-            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). Thunder Axe Fortress and Maraudon
-            # go in as their maps do (LATER_PORTALS)
+            # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py). Maraudon goes in as its map does
+            # (LATER_PORTALS)
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
                 (94, 168): ("Desolace Middle", 94, 5),      # south down the road: arrive (94,5)
                 (36, 30): ("Hoofrock Hollow", 31, 104),     # down into the Kolkar's den: arrive (31,104)
+                (100, 22): ("Thunder Axe Fortress", 85, 156),   # through the fortress gate: arrive (85,156)
             },
             "Desolace Middle": {
                 (94, 2): ("Desolace North", 94, 165),       # north up the road: arrive (94,165)
@@ -981,6 +982,9 @@ class PortalManager:
             "Hoofrock Hollow": {(31, 107): ("Desolace North", 36, 33)},
             "The Salt Sink": {(24, 2): ("Desolace Middle", 162, 147)},
             "The Hollow of Masks": {(56, 2): ("Desolace South", 150, 87)},
+            # Thunder Axe Fortress (tools/handbuilt_thunder_axe_fortress.py): the gate, and the fast exit past Kazhrok,
+            # one way, out onto the ridge beside the gate
+            "Thunder Axe Fortress": {(85, 159): ("Desolace North", 100, 25), (169, 16): ("Desolace North", 108, 26)},
             "Shadowprey Village": {
                 (118, 50): ("Desolace Middle", 23, 96),     # out the east gate: arrive (23,96)
                 (8, 50): ("Feathermoon Stronghold", 111, 52),   # the boat down the coast: arrive on the pier

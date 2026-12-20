@@ -3,6 +3,9 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "Archaedas": "hb_watchers_stoneplate_bracers",
+    "Ghazrath the Patient": "hb_mantle_of_the_long_wait",
+    "Warlord Kazhrok": "hb_pit_scorched_pauldrons",
     "Azurmaw, Eldest of Mazthoril": "hb_heart_of_the_frozen_clutch",
     "Lord Ixarath, Breaker of Seals": "hb_chains_of_the_breaker",
     "Exarch Lucan Thessaly": "hb_halo_of_floating_shards",
@@ -99,9 +102,7 @@
     "The Bakunawa": "hh_moon_eaters_grips",
     "The Umibozu": "hh_sea_monks_bindings",
     "The Taniwha": "hh_taniwha_scale_legguards",
-    "The Bloop": "hh_hush_of_the_hadal_deep",
-    "Archaedas": "hb_watchers_stoneplate_bracers",
-    "Ghazrath the Patient": "hb_mantle_of_the_long_wait"
+    "The Bloop": "hh_hush_of_the_hadal_deep"
   },
   "sets": {
     "fq_starcrossed": {
@@ -6854,6 +6855,78 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "hb_watchers_stoneplate_bracers": {
+      "name": "Watcher's Stoneplate Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 12
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 11424,
+      "flavor_text": "Cut from the same grey stone as the watcher himself. They still feel faintly warm, as if something inside is keeping count.",
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_wrist_plate_1",
+      "heroic_only": "Archaedas",
+      "bound": true
+    },
+    "hb_mantle_of_the_long_wait": {
+      "name": "Mantle of the Long Wait",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Felt and horsehide, stitched by somebody who expected to wear it for a very long time.",
+      "identity": "agility",
+      "icon_id": "gear_epic_shoulder_leather_1",
+      "heroic_only": "Ghazrath the Patient",
+      "bound": true
+    },
+    "hb_pit_scorched_pauldrons": {
+      "name": "Pit-Scorched Pauldrons",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 20
+      },
+      "secondary_stats": {
+        "attack_power": 52,
+        "haste": 16
+      },
+      "armor_value": 567,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Kazhrok's own pauldrons, scorched green on the side he kept turned to the pit.",
+      "identity": "strength_haste",
+      "icon_id": "gear_wow_shoulder_80",
+      "heroic_only": "Warlord Kazhrok",
+      "bound": true
+    },
     "hb_heart_of_the_frozen_clutch": {
       "name": "Heart of the Frozen Clutch",
       "slot": "neck",
@@ -7685,7 +7758,7 @@
       "sell_price": 22849,
       "flavor_text": "Scales off the old hydra, still cold from the deep water.",
       "identity": "healer",
-      "icon_id": "gear_inv_pants_10",
+      "icon_id": "gear_inv_pants_11",
       "heroic_only": "Aku'mai",
       "bound": true
     },
@@ -9529,7 +9602,7 @@
       "sell_price": 28262,
       "flavor_text": "Gloves of gold scale, cut for four hands and taken in for two.",
       "identity": "haste_caster",
-      "icon_id": "gear_inv_gauntlets_14",
+      "icon_id": "gear_inv_gauntlets_15",
       "heroic_only": "Lady Iskarra, the Queen's Hand",
       "bound": true
     },
@@ -9603,54 +9676,6 @@
       "identity": "spirit_healer",
       "icon_id": "gear_epic_back_cloth_1",
       "heroic_only": "The First Lantern",
-      "bound": true
-    },
-    "hb_watchers_stoneplate_bracers": {
-      "name": "Watcher's Stoneplate Bracers",
-      "slot": "wrist",
-      "item_level": 66,
-      "rarity": "rare",
-      "armor_type": "plate",
-      "weapon_type": null,
-      "stat_template": "str_physical",
-      "primary_stats": {
-        "strength": 12
-      },
-      "secondary_stats": {
-        "attack_power": 33,
-        "hit_rating": 12
-      },
-      "armor_value": 464,
-      "required_level": 60,
-      "sell_price": 11424,
-      "flavor_text": "Cut from the same grey stone as the watcher himself. They still feel faintly warm, as if something inside is keeping count.",
-      "identity": "strength_hit",
-      "icon_id": "gear_epic_wrist_plate_1",
-      "heroic_only": "Archaedas",
-      "bound": true
-    },
-    "hb_mantle_of_the_long_wait": {
-      "name": "Mantle of the Long Wait",
-      "slot": "shoulder",
-      "item_level": 66,
-      "rarity": "rare",
-      "armor_type": "leather",
-      "weapon_type": null,
-      "stat_template": "agi_physical",
-      "primary_stats": {
-        "agility": 19,
-        "stamina": 10
-      },
-      "secondary_stats": {
-        "attack_power": 48
-      },
-      "armor_value": 236,
-      "required_level": 60,
-      "sell_price": 18279,
-      "flavor_text": "Felt and horsehide, stitched by somebody who expected to wear it for a very long time.",
-      "identity": "agility",
-      "icon_id": "gear_epic_shoulder_leather_1",
-      "heroic_only": "Ghazrath the Patient",
       "bound": true
     }
   }
