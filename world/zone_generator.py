@@ -5854,6 +5854,7 @@ def _build_all_zones():
     from tools import handbuilt_desolace_north as ddn
     from tools import handbuilt_desolace_middle as ddm
     from tools import handbuilt_shadowprey_village as dspv
+    from tools import handbuilt_desolace_south as ddsth
     from tools import handbuilt_kargath as dkar
     from tools import handbuilt_badlands_south as dbls
     from tools import handbuilt_gorge_rim as dsgr
@@ -6138,6 +6139,7 @@ def _build_all_zones():
         "Wetlands South": dwls.generate_wetlands_south(),       # tools/handbuilt_wetlands_south.py, the bayou, 33-37
         "Desolace North": ddn.generate_desolace_north(),         # tools/handbuilt_desolace_north.py, the Burning Road, 30-33
         "Desolace Middle": ddm.generate_desolace_middle(),       # tools/handbuilt_desolace_middle.py, the Long Walk, 33-37
+        "Desolace South": ddsth.generate_desolace_south(),       # tools/handbuilt_desolace_south.py, the Sunken Coven, 37-40
         "Shadowprey Village": dspv.generate_shadowprey_village(),  # Desolace's one town, on the west coast
         "Badlands North": dbln.generate_badlands_north(),       # tools/handbuilt_badlands_north.py, the doubled land, 35-41
         "Kargath": dkar.generate_kargath(),                     # the Horde's canyon town, the Badlands' one town

@@ -133,6 +133,14 @@ DESOLACE_MIDDLE = {  # the Long Walk: the same grey dust and heat, the glare off
     "light": {"layer": "light_desert_glare", "strength": 0.14, "breathe": 0.1},
 }
 ZONES["Desolace Middle"] = DESOLACE_MIDDLE
+DESOLACE_SOUTH = {  # the Sunken Coven: the lowest, hottest ground, so the heaviest shimmer of the three, a fel cast in the
+    #                  shade, the Coven's fires glowing up out of the pit, and the glare off the Mirror Flats
+    "shade": {"layer": "shade_dust_haze", "strength": 0.12},
+    "weather": [_shimmer(0.18)],
+    "glows": {"strength": 1.0},
+    "light": {"layer": "light_desert_glare", "strength": 0.16, "breathe": 0.1},
+}
+ZONES["Desolace South"] = DESOLACE_SOUTH
 DUNES = {           # Tanaris and the salt flats: a dusty haze, strong glare and heavy shimmer
     "shade": {"layer": "shade_dust_haze", "strength": 0.14},
     "weather": [_shimmer(0.22)],

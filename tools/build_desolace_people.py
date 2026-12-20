@@ -20,11 +20,12 @@ sys.path.insert(0, str(ROOT))
 
 from tools import handbuilt_desolace_north as DN  # noqa: E402
 from tools import handbuilt_desolace_middle as DM  # noqa: E402
+from tools import handbuilt_desolace_south as DSo  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
-MAPS = (DN, DM)
+MAPS = (DN, DM, DSo)
 #: npc_id -> (map module, name, race, gender, variant, facing, greeting)
 PEOPLE = {
     # ---- Desolace North: Ghost Walker Post
@@ -64,6 +65,23 @@ PEOPLE = {
     "dm_unclaimed_guard": (DM, "Kadesh", "tauren", F, 0, "down",
                            "Keep your weapon down in camp and we'll get along. I've killed for a khan before. I'd "
                            "rather not start again on your account."),
+    # ---- Desolace South: Badwater Camp, the Earthborn's aid camp on the coast
+    "dsth_aid_keeper": (DSo, "Mender Asha'ki", "troll", F, 3, "down",
+                        "Shadowprey sent me down here with a pack of bandages and told me to come back when they ran "
+                        "out. They ran out the first week. Whoever crawls up out of that pit, we patch them, and we "
+                        "don't ask which side of it they were on."),
+    "dsth_geologist": (DSo, "Dr. Priyanka Bose", "human", F, 5, "down",
+                       "I spent nine summers in Death Valley testing rover instruments, because it was the closest "
+                       "thing to Mars we had. Now it's sitting in Desolace with a demon pit in the middle of it. "
+                       "The salt out on those flats is growing a crystal I've never seen, and I can't stop measuring it."),
+    "dsth_ghost_walker": (DSo, "Ohiyo Saltmane", "tauren", M, 6, "left",
+                          "The herd walks the trail as far as the salt and then it stops, and some of them walk on "
+                          "down here into the green light. I follow them as far as I dare. Something in that pit is "
+                          "calling the dead."),
+    "dsth_coven_scout": (DSo, "Scout Grashk", "orc", M, 3, "right",
+                         "Orgrimmar wants a count of every demon in that pit, and the count keeps going up. I've "
+                         "seen satyrs, hounds, a doomguard and something on fire that walks. Stay up here on the "
+                         "rim unless you've got friends."),
 }
 
 
