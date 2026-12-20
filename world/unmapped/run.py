@@ -357,7 +357,11 @@ class Run:
         from world.unmapped import clips as C
         from world.cave_spawns import SpawnPoint
         clip, boss = door["clip"], door["boss"]
-        tm = C.build(clip, zm, self.depth, weird=door.get("weird"), rng=rng)
+        # THE MAP has its own seed, so a co-op group mate's game rebuilds this very depth from it (co-op/unmapped.py;
+        # tools/qa_coop_unmapped_spec.py checks the two maps are the same)
+        self.build_seed = rng.randrange(1 << 30)
+        self.door_now = door
+        tm = C.build(clip, zm, self.depth, weird=door.get("weird"), rng=random.Random(self.build_seed))
         if tm is None:
             return False
         clip = tm.clip_used            # a mirrored depth's start, pulls and arena are flipped with it
@@ -445,6 +449,103 @@ class Run:
             self.moving = False
         return True
 
+    # ------------------------------------------------------------------ a depth shared with a co-op group
+    #: what a group run's leader shares of their run with the group (coop/unmapped.py): what changes the fights and
+    #: the depth, never what each player keeps for themselves (what they carry, their loadout, their records)
+    SHARED = ("affixes", "curses", "taken_at", "blessings", "converged", "frayed", "warp", "nemesis", "gilded",
+              "extra_frag", "boss", "prev_boss", "beaten", "cleared")
+
+    def shared(self):
+        return {k: (list(v) if isinstance(v, (list, tuple)) else dict(v) if isinstance(v, dict) else v)
+                for k, v in ((k, getattr(self, k, None)) for k in self.SHARED)}
+
+    def spec(self, zm):
+        """The depth as a recipe a group mate's game builds it from: the door, the map's seed, every group of enemies
+        (with how the depth dressed it), the chest and the event, and the run's shared state."""
+        tm = (zm.zones.get(UNMAPPED_ZONE) or {}).get("tilemap") if zm is not None else None
+        packs = []
+        for sp in (getattr(tm, "unmapped_spawns", None) or []):
+            packs.append({"m": [[int(x), int(y), str(n), lv] for (x, y, n, lv) in sp.members], "n": sp.creature_name,
+                          "l": sp.level, "b": bool(sp.is_boss), "d": bool(sp.defeated),
+                          "u": dict(getattr(sp, "unmapped", None) or {})})
+        chest = dict(self.chest) if self.chest else None
+        if chest is not None:
+            chest.pop("look", None)
+        return {"depth": self.depth, "track": self.track, "level": self.level, "seed": getattr(self, "build_seed", 0),
+                "door": getattr(self, "door_now", None), "packs": packs, "chest": chest,
+                "event": dict(self.event) if self.event else None, "shared": self.shared()}
+
+    def take_shared(self, shared):
+        """The leader's run state, as a group mate's run follows it. A curse arriving is taken the ordinary way, so
+        what it does to banking (the Unbanked, Inheritance) is done to this player's own run too."""
+        if not isinstance(shared, dict):
+            return
+        for cid in shared.get("curses") or []:
+            if cid not in self.curses:
+                self.take_curse(cid)
+        for cid in [c for c in self.curses if c not in (shared.get("curses") or [])]:
+            self.curses.remove(cid)
+            self.taken_at.pop(cid, None)
+            if cid == "unbanked":
+                self.skip_bank = False
+            if cid == "inheritance":
+                self.owed_gear = False
+        for k in self.SHARED:
+            if k in ("curses", "cleared") or k not in shared:
+                continue
+            setattr(self, k, shared[k])
+
+    def enter_spec(self, zm, spec):
+        """Build the leader's depth from its recipe (spec above) and walk in: the same map, the same groups of enemies,
+        the same chest and event. Nothing is rolled here."""
+        from world.unmapped import clips as C
+        from world.cave_spawns import SpawnPoint
+        door = spec.get("door") or {}
+        if not door.get("clip"):
+            return False
+        self.depth = int(spec.get("depth") or self.depth)
+        tm = C.build(door["clip"], zm, self.depth, weird=door.get("weird"), rng=random.Random(int(spec.get("seed") or 0)))
+        if tm is None:
+            return False
+        clip = tm.clip_used
+        ax, ay = clip["arena"]
+        self.way_on = C.add_gate(tm, ax, ay)
+        spawns = []
+        for d in spec.get("packs") or []:
+            members = [(int(m[0]), int(m[1]), str(m[2]), m[3]) for m in d.get("m") or []]
+            if not members:
+                continue
+            sp = SpawnPoint(members[0][0], members[0][1], str(d.get("n") or members[0][2]), bool(d.get("b")),
+                            d.get("l"), members)
+            sp.defeated = bool(d.get("d"))
+            sp.unmapped = dict(d.get("u") or {})
+            spawns.append(sp)
+        self.groups = [sp for sp in spawns if not sp.is_boss]
+        tm.unmapped_spawns = spawns
+        self.chest = dict(spec["chest"]) if spec.get("chest") else None
+        if self.chest and not self.chest.get("opened"):
+            tm.add_landmark(CHEST_ART, self.chest["x"], self.chest["y"], 1, 1, solid=True)
+        self.event = dict(spec["event"]) if spec.get("event") else None
+        if self.event:
+            from world.unmapped import events as E
+            ev = self.event
+            tm.add_landmark(E.EVENTS[ev["id"]]["art"], ev["x"], ev["y"], ev["w"], ev["h"], solid=False)
+            for i in range(ev["w"]):
+                tm.collision_layer[ev["sy"] - 1][ev["x"] + i] = "landmark"
+        self.take_shared(spec.get("shared"))
+        self.clip, self.cleared, self.doors = clip, False, []
+        self.door_now, self.build_seed = door, int(spec.get("seed") or 0)
+        self._reset_cooldowns()
+        zm.zones[UNMAPPED_ZONE] = {"tilemap": tm}
+        zm.cave_names.add(UNMAPPED_ZONE)
+        sx, sy = clip["start"]
+        self.moving = True
+        try:
+            zm.transition_to_zone(UNMAPPED_ZONE, sx, sy, via_portal=False)
+        finally:
+            self.moving = False
+        return True
+
     def standing(self):
         """(groups still standing, elite groups among them, the boss's bonus as a fraction)."""
         left = [sp for sp in getattr(self, "groups", []) if not sp.defeated and sp.members]
@@ -512,6 +613,16 @@ class Run:
         ev = self.event
         if not ev or ev["done"] or choice == "leave":
             return [], None
+        self.effects = []       # what it did to the party and the run's finds, for a co-op group run to pass on
+        self.effects_on = True
+        try:
+            return self._resolve_event(choice, rng)
+        finally:
+            self.effects_on = False
+
+    def _resolve_event(self, choice, rng=random):
+        from world.unmapped import blessings as B, curses as K
+        ev = self.event
         eid = ev["id"]
         st = stats()
         st["merchants" if eid == "merchant" else "events"] += 1
@@ -671,7 +782,27 @@ class Run:
         live = [m for m in self._members() if m.current_health > 0]
         return rng.choice(live) if live else None
 
+    def _fx(self, *what):
+        if getattr(self, "effects_on", False):
+            self.effects.append(list(what))
+
+    def apply_effects(self, effects):
+        """A co-op group leader's event, done to this player's own party and finds: the same heals and hurts, and
+        the same Charted Fragments found (each player finds their own)."""
+        for e in effects or []:
+            try:
+                kind = e[0]
+                if kind == "heal":
+                    self._heal_party(float(e[1]), mana=bool(e[2]))
+                elif kind == "hurt":
+                    self._hurt_party(float(e[1]))
+                elif kind == "frag" and int(e[1]) > 0:
+                    self.add_fragments(int(e[1]))
+            except (IndexError, TypeError, ValueError):
+                continue
+
     def _heal_party(self, frac, mana=False):
+        self._fx("heal", frac, mana)
         for m in self._members():
             if m.current_health > 0:
                 m.current_health = min(_full(m), m.current_health + int(_full(m) * frac))
@@ -679,6 +810,7 @@ class Run:
                     m.current_mana = m.mana
 
     def _hurt_party(self, frac):
+        self._fx("hurt", frac)
         for m in self._members():
             if m.current_health > 0:
                 m.current_health = max(1, m.current_health - int(_full(m) * frac))
@@ -905,6 +1037,7 @@ class Run:
         mult += self.lval("surveyors_satchel") / 100
         if self.gilded:
             mult *= GILDED_FRAGMENTS
+        self._fx("frag", int(n))
         got = int(round(int(n) * mult))
         self.carried["fragments"] += got
         return got
@@ -1092,6 +1225,35 @@ def start(zm, hero, depth=1, rng=random, state=None, affixes=None, party=None, l
     from world.unmapped import voices as _V
     _V.on_start(party, records(state), rng)
     return run
+
+
+def start_follow(zm, hero, spec, party=None, state=None, loadout=None):
+    """Go into a co-op group leader's run (coop/unmapped.py): this player's own run, on the leader's track, built from
+    the leader's depth. What's carried, banked, recorded and paid for clearing a depth is this player's own; their own
+    loadout blessings cover their own characters."""
+    from world.unmapped import clips as _C
+    _C.ZM = zm
+    global _RUN
+    level = int(getattr(hero, "level", 1) or 1)
+    run = Run(str(spec.get("track") or track_for(level)), int(spec.get("depth") or 1), level, hero)
+    run.party = party
+    from world.unmapped import loadout as _L
+    run.loadout = dict(loadout) if loadout is not None else _L.ranks_for_run(state)
+    run.following = True
+    _RUN = run
+    if not run.enter_spec(zm, spec):
+        _RUN = None
+        return None
+    return run
+
+
+def go_follow(zm, spec):
+    """The leader went through a door: the next depth, built from their recipe."""
+    run = _RUN
+    if run is None:
+        return False
+    run.level = _hero_level(run.level)
+    return run.enter_spec(zm, spec)
 
 
 def go_on(zm, door_index, rng=random):

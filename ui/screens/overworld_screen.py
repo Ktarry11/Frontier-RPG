@@ -2378,6 +2378,13 @@ class OverworldScreen(BaseScreen):
         if said is not None:
             self._coop_said(said)
             return True
+        if self.__dict__.get("_coop_uask") is None:
+            from ui.coop_group import UnmappedAsk
+            self._coop_uask = UnmappedAsk()
+        said = self._coop_uask.handle_event(event, self.viewport_rect, 110 if ex.asked else 0)
+        if said is not None:
+            self._coop_said(said)
+            return True
         if ex.asked:
             if self.__dict__.get("_coop_ask") is None:
                 from ui.coop_trade import AskBanner
@@ -2411,6 +2418,10 @@ class OverworldScreen(BaseScreen):
             from ui.coop_group import GroupAsk
             self._coop_gask = GroupAsk()
         self._coop_gask.render(screen, self.renderer, self.viewport_rect, 110 if ex.asked else 0)
+        if self.__dict__.get("_coop_uask") is None:
+            from ui.coop_group import UnmappedAsk
+            self._coop_uask = UnmappedAsk()
+        self._coop_uask.render(screen, self.renderer, self.viewport_rect, 110 if ex.asked else 0)
         self._coop_group_frames().render_menu(screen, self.renderer)
         menu = self.__dict__.get("_coop_menu")
         if menu is not None:
@@ -2435,10 +2446,31 @@ class OverworldScreen(BaseScreen):
                                       right=self.viewport_rect.right - 10)
         self._coop_chat().draw_overlays(screen, self.renderer)
 
+    def _coop_um_blocked(self):
+        """In a co-op group leader's run of the Unmapped, the gate, shrines and the chest are theirs to use. True (and
+        says so) when that's us."""
+        try:
+            from coop.unmapped import get_group_runs
+            line = get_group_runs().blocked()
+        except Exception:                                       # noqa: BLE001
+            line = None
+        if line:
+            self._notify(line, color=(150, 210, 255), duration=3.0)
+        return bool(line)
+
     def _coop_run_pull(self, zone_name):
         """In the group leader's dungeon run, a pack we walk into is the leader's game's to fight (coop/dungeon.py).
         True when it's been handed over."""
         try:
+            from world.unmapped import UNMAPPED_ZONE
+            if zone_name == UNMAPPED_ZONE:
+                from coop.unmapped import get_group_runs
+                gr = get_group_runs()
+                if not gr.following():
+                    return False
+                px, py = self.zone_manager.get_player_pos()
+                sp = self.zone_manager.cave_spawns.spawn_at(px, py)
+                return bool(sp) and gr.pull(sp)
             from coop.dungeon import get_runs
             runs = get_runs()
             if not runs.following(zone_name):
@@ -2928,6 +2960,8 @@ class OverworldScreen(BaseScreen):
         run = R.current()
         if run is None:
             return
+        if self._coop_um_blocked():
+            return
         if run.boss_alive(self.zone_manager):
             self._notify(f"The gate won't open while {run.boss} still stands.", color=(220, 180, 160))
             return
@@ -2947,6 +2981,8 @@ class OverworldScreen(BaseScreen):
         run = R.current()
         if run is None or not run.event or run.event["done"]:
             return
+        if self._coop_um_blocked():
+            return
         from ui.unmapped_panel import EventPanel
         self.unmapped_panel = EventPanel(self.renderer, run)
 
@@ -2960,6 +2996,8 @@ class OverworldScreen(BaseScreen):
         from world.unmapped import run as R
         run = R.current()
         if run is None or not run.chest or run.chest["opened"]:
+            return
+        if self._coop_um_blocked():
             return
         if run.boss_alive(self.zone_manager):
             self._notify(f"The lid won't lift while {run.boss} still stands.", color=(220, 180, 160))
@@ -3006,6 +3044,12 @@ class OverworldScreen(BaseScreen):
                 else:
                     self._notify(f"Depth {got.depth}. This was part of {_um_place(got.clip)} once.",
                                  color=(210, 190, 255), duration=4.0)
+                    # a group leader's run: the group's asked to come (coop/unmapped.py)
+                    try:
+                        from coop.unmapped import get_group_runs
+                        get_group_runs().begin(got)
+                    except Exception as exc:                    # noqa: BLE001
+                        print(f"co-op group run: {exc}")
             return
         if panel.choice == "leave":
             R.leave(self.zone_manager)

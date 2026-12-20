@@ -127,6 +127,7 @@ class HostFight:
         self.log_sent = 0
         self.used = {}              # pid -> {(their slot, "hotbar"/"extra", index): how many}, potions and the like
         self.sync_cap = None        # the group leader's level: everyone above it fights at it (coop/levelsync.py)
+        self.loadouts = {}          # pid -> their Unmapped loadout, in a group run (coop/unmapped.py)
 
     # ------------------------------------------------------------------ gathering
     def call(self, mates):
@@ -174,6 +175,7 @@ class HostFight:
             self.chars[pid] = got
         party._coop_home = self.home
         party.members = fighters[:SLOTS]
+        party._coop_loadouts = dict(self.loadouts)       # each player's own blessings in the Unmapped
         from coop.levelsync import leader_level, sync
         self.sync_cap = leader_level(self.co, leader_pid, player, self.joined)
         sync(party.members, self.sync_cap)
@@ -185,6 +187,8 @@ class HostFight:
         if self.home is not None:
             party.members = self.home
             self.home = None
+        if hasattr(party, "_coop_loadouts"):
+            del party._coop_loadouts
         if hasattr(party, "_coop_home"):
             del party._coop_home
 
@@ -448,6 +452,9 @@ class HostFight:
                          "boss": bool(getattr(e, "is_boss", False)),
                          "where": getattr(e, "location_type", "open_zone"),
                          "summoned": bool(getattr(e, "is_summoned", False))})
+            um = {k: getattr(e, k) for k in UNMAPPED_MARKS if getattr(e, k, None) not in (None, False)}
+            if um:
+                foes[-1]["um"] = {k: (v if isinstance(v, (bool, int, float, str)) else str(v)) for k, v in um.items()}
         snap = self.snapshot(screen.message_log)
         if eng.victory:
             self._roll_gear(screen, eng)
@@ -477,6 +484,11 @@ class HostFight:
 
 
 RARITY_ORDER = ("poor", "common", "uncommon", "rare", "epic", "legendary")
+
+#: what a depth of the Unmapped dressed an enemy with, which its kill payout reads (world/unmapped/run.loot): sent with
+#: the dead so each group mate's own game pays the same kill the same way (coop/payout._monsters)
+UNMAPPED_MARKS = ("_unmapped", "unmapped_elite", "_unmapped_mimic", "_unmapped_pays", "_unmapped_echo", "_warp",
+                  "_nemesis", "_warp_copy", "_unmapped_event")
 
 
 def _rarity(good):
@@ -541,6 +553,15 @@ class Fights:
         from coop.dungeon import get_runs
         return get_runs()
 
+    #: the game's group runs of the Unmapped (default: this game's, coop/unmapped.get_group_runs)
+    group_runs = None
+
+    def _group_runs(self):
+        if self.group_runs is not None:
+            return self.group_runs
+        from coop.unmapped import get_group_runs
+        return get_group_runs()
+
     @property
     def groups(self):
         if self._groups is None:
@@ -554,6 +575,8 @@ class Fights:
             return []
         try:
             in_run = self._runs().mates_in_run(zone)
+            if in_run is None:
+                in_run = self._group_runs().mates_in_run()   # a group run of the Unmapped: everyone in it
         except Exception:                                    # noqa: BLE001
             in_run = None
         if in_run is not None:
@@ -585,6 +608,9 @@ class Fights:
         datas = [d for d in (msg.get("chars") or []) if isinstance(d, dict) and d.get("name")][:SLOTS]
         if datas:
             h.joined[peer.id] = datas
+            lo = msg.get("um_lo")
+            if isinstance(lo, dict):
+                h.loadouts[peer.id] = {str(k): int(v) for k, v in lo.items() if isinstance(v, (int, float))}
         else:
             h.refused.add(peer.id)
 
@@ -631,7 +657,15 @@ class Fights:
             return
         self.guest = GuestFight(fid, peer.id, peer.name, mine)
         self.co._system(f"You're fighting alongside {peer.name}.")
-        self.co.send_to(peer.id, {"t": "f_join", "fid": fid, "chars": datas})
+        join = {"t": "f_join", "fid": fid, "chars": datas}
+        try:
+            from world.unmapped.run import current as _um_run
+            _run = _um_run()
+            if _run is not None and getattr(_run, "following", False):
+                join["um_lo"] = dict(_run.loadout or {})     # our own loadout covers our own characters
+        except Exception:                                    # noqa: BLE001
+            pass
+        self.co.send_to(peer.id, join)
         try:
             from core.game_states import GameState
             self.sm.transition_to(GameState.COMBAT)       # the combat screen shows "joining" till the roster's here

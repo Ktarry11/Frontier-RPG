@@ -729,6 +729,10 @@ class GameStateManager:
             runs = get_runs()                   # the group leader's dungeon run
             runs.bind(self)
             runs.tick()
+            from coop.unmapped import get_group_runs
+            group_runs = get_group_runs()       # the group leader's run of the Unmapped
+            group_runs.bind(self)
+            group_runs.tick()
             ex.bind(self)                       # whose ledger (letters and trades still on their way)
             if co.mode == "off" and co.inbox.empty():
                 return

@@ -66,6 +66,11 @@ def _monsters(sm, foes):
         m.location_type = f.get("where") or "open_zone"
         if f.get("summoned"):
             m.is_summoned = True
+        # an Unmapped kill, dressed as the depth dressed it, so our own run pays it as theirs did (world/unmapped/run.loot)
+        from coop.fight import UNMAPPED_MARKS
+        for k, v in (f.get("um") or {}).items():
+            if k in UNMAPPED_MARKS:
+                setattr(m, k, v)
         out.append(m)
     return out
 
