@@ -553,7 +553,7 @@ class ProfessionsScreen(BaseScreen):
                                 color=(180, 180, 190))
 
         if not known:
-            self.renderer.draw_text(screen, "No professions learned yet. Every town has trainers - look for the profession icon on the map.",
+            self.renderer.draw_text(screen, "No professions learned yet. Every town has trainers, marked with the profession icon on the map.",
                                     (PANEL_X, PANEL_Y + 10), color=(150, 150, 150))
             return
 
@@ -623,7 +623,7 @@ class ProfessionsScreen(BaseScreen):
             self.renderer.draw_text(screen, "You are not at a Forge. Find one to smelt.",
                                     (PANEL_X, PANEL_Y), color=(220, 160, 120))
         else:
-            self.renderer.draw_text(screen, "At a Forge - ready to smelt.",
+            self.renderer.draw_text(screen, "You're at a forge, so you can smelt.",
                                     (PANEL_X, PANEL_Y), color=(140, 220, 160))
 
         available = self.smelting_manager.available_recipes(player)
@@ -635,7 +635,7 @@ class ProfessionsScreen(BaseScreen):
             self._draw_smelt_message(screen)
             return
         if not available:
-            self.renderer.draw_text(screen, "No smelting recipes known yet - raise your Mining skill by gathering ore.",
+            self.renderer.draw_text(screen, "No smelting recipes known yet. Gathering ore raises your Mining skill.",
                                     (PANEL_X, PANEL_Y + 40), color=(150, 150, 150))
             self._draw_smelt_message(screen)
             return
@@ -787,12 +787,12 @@ class ProfessionsScreen(BaseScreen):
             pass
         elif station == "sawmill":
             if self._at_sawmill():
-                self.renderer.draw_text(screen, "At a Sawmill - ready to saw.", (PANEL_X, y), color=(140, 220, 160))
+                self.renderer.draw_text(screen, "You're at a sawmill, so you can saw.", (PANEL_X, y), color=(140, 220, 160))
             else:
                 self.renderer.draw_text(screen, "You are not at a Sawmill. Find one to saw planks.", (PANEL_X, y), color=(220, 160, 120))
             y += 30
         elif skill >= cap and cap < _top_cap():
-            self.renderer.draw_text(screen, f"Skill cap reached - visit a {label} trainer to advance.", (PANEL_X, y), color=(220, 190, 120))
+            self.renderer.draw_text(screen, f"You're at your skill cap. A {label} trainer can take you further.", (PANEL_X, y), color=(220, 190, 120))
             y += 30
         if not view and profession == "jewelcrafting" and player.get_material_quantity("jewelers_kit") < 1:
             self.renderer.draw_text(screen, "You need a Jeweler's Kit in your bags. Smiths in towns with a forge sell them.",
@@ -1030,7 +1030,7 @@ class ProfessionsScreen(BaseScreen):
         for mid, qty in recipe.get("inputs", {}).items():
             mdef = self.gathering_manager.get_material_def(mid) or {}
             rows.append(f"{mdef.get('name', mid)}: you have {player.get_material_quantity(mid)} of {qty}")
-            rows.extend(f"   {t}" for t in (source_lines(mid) or ["Nowhere obvious. Keep your eyes open."]))
+            rows.extend(f"   {t}" for t in (source_lines(mid) or ["There's nowhere obvious, so keep your eyes open."]))
         draw_hover(screen, self.renderer, "Where the materials come from", rows, mouse)
 
     def _gear_icon(self, item, size):

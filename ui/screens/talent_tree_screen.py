@@ -480,7 +480,7 @@ class TalentTreeScreen:
         # Locked-tree notice, and the transient "can't spend here" message.
         if self.is_tree_locked(self.current_tree_id):
             note = self.font_small.render(
-                f"Locked to {self._locked_spec_label()} - viewing only.",
+                f"Locked to {self._locked_spec_label()}. You can look but not spend.",
                 True, (220, 160, 160))
             surface.blit(note, (320, 42))
         if self.lock_message:

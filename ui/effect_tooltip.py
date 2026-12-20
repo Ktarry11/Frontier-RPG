@@ -55,7 +55,7 @@ _PCT_HINTS = ("_pct", "crit", "dodge", "parry", "block", "haste", "hit")
 
 #: Stats that read better as a sentence than as "+1 Silenced".
 _PLAIN_WORDS = {
-    "silenced": "Silenced - basic attacks only",
+    "silenced": "Silenced: basic attacks only",
     "next_hit_taken_pct": "{value}% damage from the next hit, then this is spent",
     "repeat_school_taken_pct": "{value}% damage from a hit of the same school as the last",
     "overheal_to_shield": "Healing past full health becomes a shield",
@@ -131,7 +131,7 @@ def effect_lines(effect, holder=None):
 
     # A FORM OR STANCE (combat/form_buff.py): say what it is and that it lasts until you leave it
     if getattr(effect, "is_posture", False):
-        lines.append((f"{getattr(effect, 'posture_kind', 'Form')} - active until you cast it again", MUTED))
+        lines.append((f"{getattr(effect, 'posture_kind', 'Form')}: on until you cast it again", MUTED))
         note = getattr(effect, "posture_note", "") or ""
         if note:
             lines.append((note, COLOR_WHITE))

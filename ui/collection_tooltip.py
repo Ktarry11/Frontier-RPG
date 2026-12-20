@@ -23,7 +23,7 @@ def collection_lines(item):
     if e.get("kind") == "mount":
         out.append(("Learned for every character. Still needs the riding skill.", GREY))
     elif e.get("kind") == "form":
-        out.append(("The party leader walks the map in this form. Looks only.", GREY))
+        out.append(("The party leader walks the map in this form. It changes how you look and nothing else.", GREY))
     elif (e.get("effect") or {}).get("raid"):
         out.append((f"Learn it and {e['effect']['raid_name']} opens for every character on your account, with no "
                     "need to do the quests that unlock it.", GREY))

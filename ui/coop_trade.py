@@ -135,7 +135,7 @@ class TradeWindow:
         self.gold.draw(r, screen)
         draw_coins(r, screen, t["copper"], (WIN.x + 290, WIN.y + 260), size="small", icon=14, show_zero=True)
         # your bags
-        r.draw_text(screen, "Your bags. Click an item to offer it, and click it in your offer to take it back.",
+        r.draw_text(screen, "These are your bags. Click an item to offer it, and click it in your offer to take it back.",
                     (WIN.x + 24, WIN.y + 306), size="small", color=theme.TEXT_DIM)
         goods = G.tradeable_goods(player)
         for i in range(self.BAG_SLOTS):

@@ -634,7 +634,7 @@ class QuestDialogScreen(BaseScreen):
                     player = self.state_manager.player
                     fit = self.quest_mgr.grant_gear_choice(self.active_quest, i, player)
                     self.result_message = (
-                        "Received!" if fit else "Your bag is full - couldn't take that item.")
+                        "Received!" if fit else "Your bags are full, so you couldn't take that item.")
                     self.gear_choice_stage = False
                     self._refresh()
                     return
@@ -1479,7 +1479,7 @@ class QuestDialogScreen(BaseScreen):
         if remaining:
             hint = f"{len(remaining)} more to ask before you're done here."
         else:
-            hint = "That's everything - come back and talk to finish up."
+            hint = "That's everything. Come back and talk to finish up."
         self.renderer.draw_text(screen, hint, (40, y + 10), font_size=16, color=(160, 160, 170))
 
     def _render_turn_in(self, screen):

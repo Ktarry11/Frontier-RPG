@@ -902,7 +902,7 @@ class PartyScreen(BaseScreen):
         col2 = panel.x + panel.width // 3 + 4
         col3 = panel.x + (2 * panel.width) // 3
 
-        self.renderer.draw_text(screen, f"{member.name} - full stats", (x, y),
+        self.renderer.draw_text(screen, f"{member.name}: full stats", (x, y),
                                 font_size=15, color=COLOR_GOLD)
         y += 26
         self.renderer.draw_text(screen, "Gear included.", (x, y),
