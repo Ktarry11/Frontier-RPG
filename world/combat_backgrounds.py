@@ -350,6 +350,12 @@ ZONE_BACKGROUND = {
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
     "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (the dungeon, when it's built)
+    "Desolace Middle": "ds_burning_road",         # the long grey between the camps
+    "The Old Kodo Trail": "ds_kodo_graveyard",    # the herd's trail, bones along it
+    "The Bone Fields": "ds_kodo_graveyard",       # the great graveyard
+    "The Shadowprey Road": "ds_shadowprey",       # the road down to the coast
+    "The Desert Gold": "ds_superbloom",           # the superbloom
+    "The Saltglass": "salt_flat",                 # the salt pan (the Shimmering Flats' pack)
     "Badlands North": "bd_slot_canyons",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Badlands South": "bd_slot_canyons",                 # hoodoos, the Scar and the keepers' field
     "Dustbelch Grotto": "mossy_dungeon",          # the ogres' warren under the mounds: a plain dug cave

@@ -123,6 +123,16 @@ DESOLACE_NORTH = {  # the Burning Road: grey dust hanging in the air, heat off t
     "light": {"layer": "light_desert_glare", "strength": 0.1, "breathe": 0.1},
 }
 ZONES["Desolace North"] = DESOLACE_NORTH
+DESOLACE_MIDDLE = {  # the Long Walk: the same grey dust and heat, the glare off the Saltglass, and now and then the
+    #                   ghost herd crossing on the old trail (claude/desolace_brief.md). The overworld has no night, so
+    #                   the herd is a passing layer like a bird, never spammed: one line of them every minute or two
+    "shade": {"layer": "shade_dust_haze", "strength": 0.11},
+    "weather": [_shimmer(0.14)],
+    "glows": {"strength": 0.8},
+    "life": {"flyers": ["life_ghost_herd"], "every": (60, 120), "size": 6.0, "speed": 34.0},
+    "light": {"layer": "light_desert_glare", "strength": 0.14, "breathe": 0.1},
+}
+ZONES["Desolace Middle"] = DESOLACE_MIDDLE
 DUNES = {           # Tanaris and the salt flats: a dusty haze, strong glare and heavy shimmer
     "shade": {"layer": "shade_dust_haze", "strength": 0.14},
     "weather": [_shimmer(0.22)],

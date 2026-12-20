@@ -612,6 +612,41 @@ def _despill_plume(cut, frac):
     return out
 
 
+#: THE SAME SPILL AT THE FOOT. Kyle's Desolace props (DS2) were drawn standing on a soft ground smudge, and the
+#: key bled pink into that smudge's semi-transparent edge: a pink halo under every bone and stake in game. The
+#: fix is _despill_plume's, applied to the bottom fraction instead of the top. Opt-in per sprite for the same
+#: reason: ds_phacelia's flowers really are purple, so it isn't on this list. {sprite: fraction from the foot}
+DESPILL_BASE = {n: 0.4 for n in (
+    "ds_burial_marker", "ds_creosote", "ds_dead_mesquite", "ds_desert_gold", "ds_desert_spring",
+    "ds_earthmother_shrine", "ds_gelkis_drum", "ds_gelkis_stones", "ds_gelkis_totem", "ds_horn_ring",
+    "ds_jars_baskets", "ds_joshua_buried", "ds_joshua_short", "ds_joshua_stand", "ds_joshua_tall",
+    "ds_kodo_ribcage", "ds_kodo_skull_giant", "ds_kodo_spine", "ds_magram_banner", "ds_magram_stakes",
+    "ds_magram_trophies", "ds_salt_pinnacles", "ds_spirit_cairn", "ds_unclaimed_tent", "ds_watch_post",
+    "ds_water_trough", "ds_badland_boulder", "ds_badland_hoodoo")}
+#: bone, salt, stone and the plants have no real purple anywhere in them, so the whole sprite is treated
+DESPILL_BASE.update({n: 1.0 for n in (
+    "ds_kodo_ribcage", "ds_kodo_skull_giant", "ds_kodo_spine", "ds_salt_pinnacles", "ds_horn_ring",
+    "ds_spirit_cairn", "ds_joshua_buried", "ds_joshua_short", "ds_joshua_stand", "ds_joshua_tall",
+    "ds_creosote", "ds_dead_mesquite", "ds_badland_boulder", "ds_badland_hoodoo", "ds_water_trough")})
+
+
+def _despill_base(cut, frac):
+    """_despill_plume on the bottom `frac` of a sprite, then a gentler pass for the weak pink the smudge keeps
+    (red over green with blue up near green: pink, where the bone and wood browns have blue well under green)."""
+    out = _despill_plume(cut[::-1].copy(), frac)[::-1].copy()
+    h = out.shape[0]
+    band = out[int(h * (1 - frac)):]
+    rgb = band[..., :3]
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    a = band[..., 3]
+    pinkish = (r - g > 10) & (b - g > 0) & (a > 8)          # b over g: pink, not red cloth (b level with g)
+    if pinkish.any():
+        lum = (0.299 * r + 0.587 * g + 0.114 * b)[pinkish]
+        for ch in range(3):
+            rgb[..., ch][pinkish] = lum
+    return out
+
+
 def _settles(name):
     """Entrance art that is a MASS - a cave mouth, a mound, a hull, a stair cut out of its wall -
     rather than something standing on posts. Kyle, 12 Nov, of the kobold dig on a riverbank and
@@ -845,6 +880,8 @@ def slice_sheet(which, sheet_path, out_dir=None, preview=None):
         cut[..., 3] *= mask[y0:y1, x0:x1]         # drop a neighbour bleeding into this bounding box
         if name in DESPILL_TOP:
             cut = _despill_plume(cut, DESPILL_TOP[name])
+        if name in DESPILL_BASE:
+            cut = _despill_base(cut, DESPILL_BASE[name])
         if _settles(name):
             cut = _settle_into_ground(cut)
         img = Image.fromarray(cut.astype(np.uint8), "RGBA")

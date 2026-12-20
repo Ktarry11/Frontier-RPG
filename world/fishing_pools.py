@@ -127,6 +127,7 @@ ZONE_POOLS = {
     # 14 Dec 2026: the zones built since the sheet, each on the water its map has
     "wetlands_north": ("pool_swamp", "pool_reeds"),        # the fens and the marsh channels
     "wetlands_south": ("pool_swamp", "pool_river"),
+    "desolace_middle": ("pool_coast", "pool_bubbling"),    # the grey sea off Shadowprey, and the springs
     "desolace_north": ("pool_coast", "pool_bubbling"),     # the grey sea off Ethel Rethor, and the last springs
     "badlands_north": ("pool_river", "pool_oasis"),        # the canyon river and the seeps under the mesas
     "badlands_south": ("pool_oasis", "pool_river"),

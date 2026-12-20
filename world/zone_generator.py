@@ -5852,6 +5852,7 @@ def _build_all_zones():
     from tools import handbuilt_wetlands_south as dwls
     from tools import handbuilt_badlands_north as dbln
     from tools import handbuilt_desolace_north as ddn
+    from tools import handbuilt_desolace_middle as ddm
     from tools import handbuilt_kargath as dkar
     from tools import handbuilt_badlands_south as dbls
     from tools import handbuilt_gorge_rim as dsgr
@@ -6135,6 +6136,7 @@ def _build_all_zones():
         "Menethil Harbor": dmen.generate_menethil_harbor(),     # the half-drowned harbour, the Wetlands' one town
         "Wetlands South": dwls.generate_wetlands_south(),       # tools/handbuilt_wetlands_south.py, the bayou, 33-37
         "Desolace North": ddn.generate_desolace_north(),         # tools/handbuilt_desolace_north.py, the Burning Road, 30-33
+        "Desolace Middle": ddm.generate_desolace_middle(),       # tools/handbuilt_desolace_middle.py, the Long Walk, 33-37
         "Badlands North": dbln.generate_badlands_north(),       # tools/handbuilt_badlands_north.py, the doubled land, 35-41
         "Kargath": dkar.generate_kargath(),                     # the Horde's canyon town, the Badlands' one town
         "Thorium Point": dthp.generate_thorium_point(),         # the Thorium Brotherhood's town, the Gorge's one town

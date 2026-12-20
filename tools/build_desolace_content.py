@@ -7,7 +7,7 @@ and dungeons come with their own builders. Idempotent.
 claude/desolace_brief.md. Kyle, 20 Dec 2026: Desolace is 30-40 over three maps (North 30-33, Middle 33-37, South
 37-40), Death Valley is the graft, and the story is the centaur clans' war, the demons at Mannoroc Coven, something
 waking in the Kodo Graveyard and the Burning Blade in Thunder Axe Fortress. Each map has one identity (the brief's
-"Making it not boring"). This file has the North now; the Middle and the South go in as their maps do.
+"Making it not boring"). This file has the North and the Middle; the South goes in as its map does.
 
 DESOLACE NORTH, THE BURNING ROAD (30-33): the Kolkar raiding the road and holding the last spring in the north-west, the
 Burning Blade's camps under Thunder Axe Ridge and the demons they've bound, ley hunters nosing through the Highborne
@@ -36,7 +36,8 @@ from tools.build_tempest_openworld import enrage, stun, shield  # noqa: E402
 RARE_LOOT = ROOT / "data/loot/desolace_rare_loot.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
 NORTH = "Desolace North"
-ZONE_LEVELS = {NORTH: [30, 33]}
+MIDDLE = "Desolace Middle"
+ZONE_LEVELS = {NORTH: [30, 33], MIDDLE: [33, 37]}
 
 
 def T(level):
@@ -109,6 +110,86 @@ ROSTER = {
     "Sandbiter":              ("beast_large", 33, 33, 1.8, "scorpion", "rare", "nature",
                                ["Sandbiter's Pincers", "Buried Strike", "Dragged Under the Sand", "Cracked Shell"],
                                NORTH),
+    # ================================================================ Desolace Middle (33-37)
+    "Long Grey Scorpid":      ("beast_large", 33, 34, None, "scorpion", "beast", "nature",
+                               ["Pincer", "Tail Sting", "Grey Venom"], MIDDLE),
+    "Long Grey Vulture":      ("beast_fast", 33, 34, None, "vulture_3", "beast", "physical",
+                               ["Peck", "Diving Rake", "Carrion Rot"], MIDDLE),
+    "Dustcoat Hyena":         ("beast_fast", 33, 34, None, "hyena_1", "beast", "physical",
+                               ["Bite", "Cackling Lunge", "Torn Flank"], MIDDLE),
+    # the Shadowprey Road: Maraudine scouts working the road down to the coast, and crabs on the strand
+    "Maraudine Wrangler":     ("humanoid_warrior", 34, 35, None, "dc_maraudine_wrangler", "warrior", "physical",
+                               ["Lasso Snap", "Dragged Off", "Stone Hide"], MIDDLE),
+    "Maraudine Stoneshaper":  ("humanoid_caster", 34, 35, None, "dc_maraudine_stoneshaper", "caster", "nature",
+                               ["Hurled Stone", "Rockslide", "Grinding Grit"], MIDDLE),
+    "Maraudine Marauder":     ("humanoid_warrior", 34, 35, None, "dc_maraudine_marauder", "warrior", "physical",
+                               ["Maul", "Trampling Rush", "Earthen Brace"], MIDDLE),
+    "Shadowprey Shore Crab":  ("beast_large", 33, 34, None, "crab_giant_2", "bruiser", "physical",
+                               ["Pincer", "Shell Slam", "Pinned"], MIDDLE),
+    # the Old Kodo Trail: the living herd still walking it, and the dead one walking it beside them
+    "Trail Kodo":             ("beast_large", 33, 34, None, "kodo_1", "bruiser", "physical",
+                               ["Horn Gore", "Stamping Charge", "Knocked Flat"], MIDDLE),
+    "Old Bull Kodo":          ("beast_large", 34, 35, None, "kodo_3", "bruiser", "physical",
+                               ["Horn Gore", "Bull Rush", "Trampled"], MIDDLE),
+    "Ghost of the Herd":      ("undead_caster", 34, 35, None, "dm_ghost_kodo", "caster", "frost",
+                               ["Cold Hooves", "Stampede of the Dead", "Grave Chill"], MIDDLE),
+    "Trail Vulture":          ("beast_fast", 33, 34, None, "vulture_1", "beast", "physical",
+                               ["Peck", "Gouge", "Carrion Rot"], MIDDLE),
+    # the Bone Fields: the graveyard, and what's waking in it
+    "Risen Kodo":             ("undead_warrior", 35, 36, None, "qg_boneknit_kodo", "bruiser", "shadow",
+                               ["Bone Horn", "Rattling Charge", "Marrow Chill"], MIDDLE),
+    "Boneyard Hyena":         ("beast_fast", 35, 36, None, "hyena_2", "beast", "physical",
+                               ["Bite", "Flanking Lunge", "Hamstring"], MIDDLE),
+    "Bone Fields Vulture":    ("beast_fast", 35, 36, None, "pl_carrion_vulture", "beast", "physical",
+                               ["Peck", "Gouge", "Carrion Rot"], MIDDLE),
+    "Restless Herdwalker":    ("undead_caster", 36, 37, None, "kh_ancestral_spirit", "caster", "frost",
+                               ["Spirit Bolt", "Call the Herd", "Cold Hands"], MIDDLE),
+    # the Desert Gold: the superbloom and what it's drawn in
+    "Goldwing Moth":          ("beast_fast", 34, 35, None, "cs_lantern_moth", "beast", "nature",
+                               ["Wing Buffet", "Pollen Cloud", "Itching Dust"], MIDDLE),
+    "Bloom Lizard":           ("beast_large", 34, 35, None, "lizard_rock", "beast", "physical",
+                               ["Bite", "Tail Lash", "Torn Hide"], MIDDLE),
+    "Bloomdrunk Kodo":        ("beast_large", 34, 35, None, "kodo_2", "bruiser", "physical",
+                               ["Horn Gore", "Stumbling Charge", "Knocked Flat"], MIDDLE),
+    # Gelkis Village
+    "Gelkis Outrunner":       ("humanoid_ranged", 34, 35, None, "dc_gelkis_outrunner", "warrior", "physical",
+                               ["Arrow", "Ride-By Shot", "Light Hooves"], MIDDLE),
+    "Gelkis Earthcaller":     ("humanoid_caster", 35, 36, None, "dc_gelkis_earthcaller", "caster", "nature",
+                               ["Earth Shock", "Tremor", "Grit in the Wound"], MIDDLE),
+    "Gelkis Windchaser":      ("humanoid_ranged", 34, 35, None, "dc_gelkis_windchaser", "warrior", "physical",
+                               ["Javelin", "Running Throw", "Second Wind"], MIDDLE),
+    "Gelkis Stamper":         ("humanoid_warrior", 35, 36, None, "dc_gelkis_stamper", "warrior", "physical",
+                               ["Hoof Strike", "Stamping Charge", "Earth's Hide"], MIDDLE),
+    "Gelkis Mystic":          ("humanoid_caster", 35, 36, None, "dc_gelkis_mystic", "caster", "nature",
+                               ["Stone Bolt", "Shaking Ground", "Earthen Curse"], MIDDLE),
+    # Magram Village
+    "Magram Wrangler":        ("humanoid_warrior", 35, 36, None, "dc_magram_wrangler", "warrior", "physical",
+                               ["Lasso Snap", "Dragged Off", "War Paint"], MIDDLE),
+    "Magram Mauler":          ("humanoid_warrior", 36, 37, None, "dc_magram_mauler", "warrior", "physical",
+                               ["Maul", "Skull Crack", "Blood Paint"], MIDDLE),
+    "Magram Scout":           ("humanoid_ranged", 35, 36, None, "dc_magram_scout", "warrior", "physical",
+                               ["Arrow", "Ride-By Shot", "Light Hooves"], MIDDLE),
+    "Magram Boneshaper":      ("humanoid_caster", 36, 37, None, "dc_magram_boneshaper", "caster", "shadow",
+                               ["Bone Shard", "Splinter Storm", "Marrow Curse"], MIDDLE),
+    "Magram Marauder":        ("humanoid_warrior", 36, 37, None, "dc_magram_marauder", "warrior", "physical",
+                               ["Axe Chop", "Trampling Rush", "Trophy Rage"], MIDDLE),
+    # the Saltglass: the salt pan
+    "Saltglass Walker":       ("elemental_bruiser", 36, 37, None, "sa_salt_walker", "bruiser", "nature",
+                               ["Salt Fist", "Crystal Burst", "Salt in the Wound"], MIDDLE),
+    "Saltglass Basilisk":     ("beast_large", 36, 37, None, "basilisk", "bruiser", "nature",
+                               ["Bite", "Glaring Gaze", "Salt-Stiff Stare"], MIDDLE),
+    "Brine Rattler":          ("beast_fast", 36, 37, None, "serpent_2", "beast", "nature",
+                               ["Fang", "Coiled Strike", "Brine Venom"], MIDDLE),
+    # ---- Desolace Middle's rares
+    "Khan Hratha":            ("humanoid_warrior", 35, 35, 1.8, "dc_rare_khan_hratha", "rare", "nature",
+                               ["Hratha's Maul", "Stone Skin", "Pinned by Stone", "Maraudine Fury"], MIDDLE),
+    "Khan Shaka":             ("humanoid_caster", 36, 36, 1.8, "dc_rare_khan_shaka", "rare", "nature",
+                               ["Shaka's Staff", "The Ground Answers", "Swallowed by Earth", "Gelkis Pride"], MIDDLE),
+    "Khan Jehn":              ("humanoid_warrior", 37, 37, 1.8, "dc_rare_khan_jehn", "rare", "physical",
+                               ["Jehn's Cleaver", "Magram War Cry", "Ridden Down", "Taker of Trophies"], MIDDLE),
+    "The Unburied Matriarch": ("undead_caster", 37, 37, 1.8, "dm_ghost_matriarch", "rare", "frost",
+                               ["Matriarch's Horn", "The Herd Remembers", "Trampled by Ghosts",
+                                "Ten Thousand Years of Walking"], MIDDLE),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
 
@@ -174,6 +255,55 @@ NODES = {
         "herb_bruiseweed": 2, "ore_iron": 4, "ore_coal": 2, "ore_gold": 2, "ore_verdant_iron": 2,
         "wood_thornveil_stump": 3, "wood_duskwood_stump": 2}},
 }
+
+MIDDLE_OPEN = {"Long Grey Scorpid": 3, "Long Grey Vulture": 3, "Dustcoat Hyena": 3}
+TABLES[MIDDLE] = {
+    "open_zone": MIDDLE_OPEN,
+    "subzones": {
+        "The Long Grey": MIDDLE_OPEN,
+        "The Old Kodo Trail": {"Trail Kodo": 4, "Old Bull Kodo": 3, "Ghost of the Herd": 4, "Trail Vulture": 3},
+        "The Bone Fields": {"Risen Kodo": 4, "Boneyard Hyena": 3, "Bone Fields Vulture": 3,
+                            "Restless Herdwalker": 4, "The Unburied Matriarch": 0},
+        "Freewater": None,
+        "The Shadowprey Road": {"Maraudine Wrangler": 4, "Maraudine Stoneshaper": 3, "Maraudine Marauder": 3,
+                                "Shadowprey Shore Crab": 3, "Khan Hratha": 0},
+        "The Desert Gold": {"Goldwing Moth": 4, "Bloom Lizard": 4, "Bloomdrunk Kodo": 3},
+        "Gelkis Village": {"Gelkis Outrunner": 3, "Gelkis Earthcaller": 3, "Gelkis Windchaser": 3,
+                           "Gelkis Stamper": 3, "Gelkis Mystic": 3, "Khan Shaka": 0},
+        "Magram Village": {"Magram Wrangler": 3, "Magram Mauler": 3, "Magram Scout": 3, "Magram Boneshaper": 3,
+                           "Magram Marauder": 3, "Khan Jehn": 0},
+        "The Saltglass": {"Saltglass Walker": 4, "Saltglass Basilisk": 3, "Brine Rattler": 3},
+    },
+}
+BANDS[MIDDLE] = {"The Long Grey": (33, 34), "The Old Kodo Trail": (33, 35), "The Bone Fields": (35, 37),
+                 "Freewater": (33, 34), "The Shadowprey Road": (33, 35), "The Desert Gold": (34, 35),
+                 "Gelkis Village": (34, 36), "Magram Village": (35, 37), "The Saltglass": (36, 37)}
+RARE_POOLS.update({
+    "Khan Hratha": [
+        ("Hratha's Stone-Headed Maul", "two_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
+        ("Maraudine Stoneshaper's Wraps", "wrist", "of the Invoker", ("a", "cloth"), "int_caster"),
+        ("Pebble-Strung Spaulders", "shoulder", "of the Physician", ("a", "mail"), "spi_healer"),
+        ("Shadowprey Road Bandana", "head", "of the Monkey", ("a", "leather"), "agi_physical")],
+    "Khan Shaka": [
+        ("Shaka's Earthbound Staff", "two_hand", "of the Owl", ("w", "staff"), "spi_healer"),
+        ("Gelkis Drumskin Vest", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
+        ("Standing Stone Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Earthcaller's Charm", "trinket", "of the Sorcerer", None, "int_caster")],
+    "Khan Jehn": [
+        ("Jehn's Trophy Cleaver", "main_hand", "of the Tiger", ("w", "axe_1h"), "agi_physical"),
+        ("Magram Bone-Studded Hauberk", "chest", "of the Gladiator", ("a", "plate"), "str_physical"),
+        ("Boneshaper's Hood", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Taken Trophy Band", "ring", "of the Sorcerer", None, "int_caster")],
+    "The Unburied Matriarch": [
+        ("Matriarch's Ghostly Horn", "off_hand", "of the Sorcerer", None, "int_caster"),
+        ("Ten Thousand Years Mantle", "shoulder", "of the Prophet", ("a", "leather"), "spi_healer"),
+        ("Herd-Walker's Treads", "feet", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Last Walk Leggings", "legs", "of the Monkey", ("a", "leather"), "agi_physical")],
+})
+NODES["desolace_middle"] = {"slots": 26, "active_percent": 0.42, "table": {
+    "herb_kingsblood": 3, "herb_liferoot": 2, "herb_wild_steelbloom": 2, "herb_goldthorn": 3,
+    "herb_khadgar": 1, "ore_iron": 4, "ore_gold": 2, "ore_mithril": 1, "ore_verdant_iron": 2,
+    "wood_thornveil_stump": 3, "wood_duskwood_stump": 2}}
 #: the grey coast
 FISH = {"slots": 8, "active_percent": 0.6, "table": {"fish_rockscale_cod": 3, "fish_firefin_snapper": 3,
                                                       "fish_oily_blackmouth": 3}}
@@ -250,8 +380,9 @@ def check(rare_loot):
     import os
     os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
     from tools import handbuilt_desolace_north as DN
+    from tools import handbuilt_desolace_middle as DM
     bad = []
-    for zone, mod in ((NORTH, DN),):
+    for zone, mod in ((NORTH, DN), (MIDDLE, DM)):
         declared = {s[0] for s in mod.SUBZONES}
         if set(TABLES[zone]["subzones"]) != declared:
             bad.append(f"{zone} subzones disagree with the map: {sorted(set(TABLES[zone]['subzones']) ^ declared)}")

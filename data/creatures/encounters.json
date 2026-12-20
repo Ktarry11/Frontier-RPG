@@ -13466,6 +13466,99 @@
           }
         }
       }
+    },
+    "Desolace Middle": {
+      "name": "Desolace Middle",
+      "open_zone": {
+        "name": "Desolace Middle",
+        "creatures": {
+          "Long Grey Scorpid": 3,
+          "Long Grey Vulture": 3,
+          "Dustcoat Hyena": 3
+        }
+      },
+      "subzones": {
+        "The Long Grey": {
+          "name": "The Long Grey",
+          "creatures": {
+            "Long Grey Scorpid": 3,
+            "Long Grey Vulture": 3,
+            "Dustcoat Hyena": 3
+          }
+        },
+        "The Old Kodo Trail": {
+          "name": "The Old Kodo Trail",
+          "creatures": {
+            "Trail Kodo": 4,
+            "Old Bull Kodo": 3,
+            "Ghost of the Herd": 4,
+            "Trail Vulture": 3
+          }
+        },
+        "The Bone Fields": {
+          "name": "The Bone Fields",
+          "creatures": {
+            "Risen Kodo": 4,
+            "Boneyard Hyena": 3,
+            "Bone Fields Vulture": 3,
+            "Restless Herdwalker": 4,
+            "The Unburied Matriarch": 0
+          }
+        },
+        "Freewater": {
+          "name": "Freewater",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Shadowprey Road": {
+          "name": "The Shadowprey Road",
+          "creatures": {
+            "Maraudine Wrangler": 4,
+            "Maraudine Stoneshaper": 3,
+            "Maraudine Marauder": 3,
+            "Shadowprey Shore Crab": 3,
+            "Khan Hratha": 0
+          }
+        },
+        "The Desert Gold": {
+          "name": "The Desert Gold",
+          "creatures": {
+            "Goldwing Moth": 4,
+            "Bloom Lizard": 4,
+            "Bloomdrunk Kodo": 3
+          }
+        },
+        "Gelkis Village": {
+          "name": "Gelkis Village",
+          "creatures": {
+            "Gelkis Outrunner": 3,
+            "Gelkis Earthcaller": 3,
+            "Gelkis Windchaser": 3,
+            "Gelkis Stamper": 3,
+            "Gelkis Mystic": 3,
+            "Khan Shaka": 0
+          }
+        },
+        "Magram Village": {
+          "name": "Magram Village",
+          "creatures": {
+            "Magram Wrangler": 3,
+            "Magram Mauler": 3,
+            "Magram Scout": 3,
+            "Magram Boneshaper": 3,
+            "Magram Marauder": 3,
+            "Khan Jehn": 0
+          }
+        },
+        "The Saltglass": {
+          "name": "The Saltglass",
+          "creatures": {
+            "Saltglass Walker": 4,
+            "Saltglass Basilisk": 3,
+            "Brine Rattler": 3
+          }
+        }
+      }
     }
   }
 }
