@@ -172,7 +172,21 @@ def main():
           f"{len(under)} vendors, {gaps} unsold best-tiers (both listed, not failed).")
     print(f"{len(hard)} hard failure(s)")
     print("vendor stock OK" if not hard else "FAILED")
+    _LAST["hard"] = [str(h) for h in hard]
     return 1 if hard else 0
+
+
+_LAST = {"hard": []}
+
+
+def findings():
+    """The hard failures, for the push gate (tools/qa_quest_overhaul.py). They kept coming back: every Caelora town
+    was built from one level-1 shop list (19 Dec 2026, 36 listings on 12 shops), and this check wasn't in the gate."""
+    import contextlib
+    import io
+    with contextlib.redirect_stdout(io.StringIO()):
+        main()
+    return list(_LAST["hard"])
 
 
 if __name__ == "__main__":

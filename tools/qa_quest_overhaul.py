@@ -71,6 +71,8 @@ def main():
     early += [f"sea factions: {x}" for x in _in_own_process("qa_sea_factions")]
     # the leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
     early += [f"leviathans: {x}" for x in _in_own_process("qa_leviathans")]
+    # Shops sell at the level of the zone they stand in (tools/qa_vendor_stock.py; tools/fix_vendor_levels.py fixes it)
+    early += [f"vendor stock: {x}" for x in _in_own_process("qa_vendor_stock")]
     world = A.World()
     bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))
