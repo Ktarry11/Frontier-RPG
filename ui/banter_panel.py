@@ -16,11 +16,15 @@ as two people talking at once.
 """
 import pygame
 
-from config import SCREEN_HEIGHT
+from config import VIEWPORT_X, VIEWPORT_Y, VIEWPORT_HEIGHT
 from ui.recruit_portrait import get_recruit_face
 
-PANEL_X = 16
-PANEL_BOTTOM = SCREEN_HEIGHT - 16
+# Inside the map's bottom-left corner (19 Dec 2026). It sat at the screen's bottom edge, over the Mount, Hearth, Eat and
+# Encounters buttons that were added under the map after it; the co-op chat steps up above it while it's showing.
+PANEL_X = VIEWPORT_X + 8
+PANEL_BOTTOM = VIEWPORT_Y + VIEWPORT_HEIGHT - 8
+#: the highest its top may go: a little under the middle of the map, where your character stands
+TOP_LIMIT = VIEWPORT_Y + VIEWPORT_HEIGHT // 2 + 40
 FACE = 52
 ROW_H = 62
 WIDTH = 560
@@ -33,9 +37,12 @@ MAX_ROWS = 3
 class BanterPanel:
     def __init__(self, renderer):
         self.renderer = renderer
+        self.last_rect = None       # where it was drawn last frame (the co-op chat keeps clear of it)
 
-    def render(self, screen, beat):
-        """Draws the beat. Returns the "wants your take" chip's rect when an argument is asking the player, else None."""
+    def render(self, screen, beat, bottom=None):
+        """Draws the beat. Returns the "wants your take" chip's rect when an argument is asking the player, else None.
+        `bottom` lifts it above something else at the foot of the map (the fishing Cast button)."""
+        self.last_rect = None
         if beat is None:
             return None
         rows = beat.lines[:beat.revealed]
@@ -47,9 +54,14 @@ class BanterPanel:
         tx_off = PAD + FACE + 10
         wrapped = [self._lines(text, WIDTH - tx_off - PAD) for _, _, text in rows]
         heights = [max(ROW_H, 20 + LINE_H * len(w) + 6) for w in wrapped]
+        foot = min(PANEL_BOTTOM, bottom or PANEL_BOTTOM)
+        # never up over your own character in the middle of the map: three long lines roll down to two
+        while len(rows) > 1 and foot - (PAD * 2 + sum(heights)) < TOP_LIMIT:
+            rows, wrapped, heights = rows[1:], wrapped[1:], heights[1:]
 
         h = PAD * 2 + sum(heights)
-        panel = pygame.Rect(PANEL_X, PANEL_BOTTOM - h, WIDTH, h)
+        panel = pygame.Rect(PANEL_X, foot - h, WIDTH, h)
+        self.last_rect = panel
 
         # Fade out over the last second so it leaves rather than vanishes.
         alpha = 255 if beat.remaining > 1.0 else max(0, int(255 * beat.remaining))

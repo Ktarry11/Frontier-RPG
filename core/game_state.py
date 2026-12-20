@@ -698,6 +698,15 @@ class GameStateManager:
                   GameState.RECRUIT_DIALOG: "talking", GameState.TRAVEL: "travelling",
                   GameState.SPIRIT_REST: "resting"}
 
+    def _coop_crew(self):
+        party = self.get_party() if hasattr(self, "get_party") else None
+        out = []
+        for m in (getattr(party, "members", None) or [])[1:]:
+            rid = getattr(m, "recruit_id", None)
+            if rid and not getattr(m, "_coop_owner", None):
+                out.append([rid, getattr(m, "name", rid)])
+        return out[:6]
+
     def _coop_tick(self, dt):
         """CO-OP (coop/session.py): once a frame, what came in from friends, and our own news out. Costs nothing
         while co-op is off."""
@@ -735,6 +744,8 @@ class GameStateManager:
             group_runs = get_group_runs()       # the group leader's run of the Unmapped
             group_runs.bind(self)
             group_runs.tick()
+            from coop.banter import get_banter
+            get_banter()                        # a friend's companions answering yours (coop/banter.py)
             from coop.towns import get_towns
             towns = get_towns()                 # visiting a friend's town (world/town/visit.py)
             towns.bind(self)
@@ -762,7 +773,9 @@ class GameStateManager:
                       "zone": presence_zone(zone, player.name),
                       "f": getattr(zm, "player_facing", "down"), "busy": busy,
                       "hp": int(getattr(player, "current_health", 0) or 0),
-                      "mhp": int(getattr(player, "health", 0) or 0)}
+                      "mhp": int(getattr(player, "health", 0) or 0),
+                      # your active companions, for banter with a friend's (coop/banter.py)
+                      "crew": self._coop_crew()}
             if player is not None and getattr(player, "name", None):
                 co._name = player.name          # known before the first position goes out (the welcome uses it)
                 from coop.session import set_town_owner

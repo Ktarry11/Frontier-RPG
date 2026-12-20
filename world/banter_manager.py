@@ -275,10 +275,23 @@ class BanterManager:
             # Stay quiet AND keep the cooldown running, so a skipped moment does not bank up into a
             # burst of three remarks the moment the dice finally land.
             return None
-        members = [m for m in (party.members if party else []) if getattr(m, "recruit_id", None)]
+        # your own companions open; a co-op friend's characters standing in a group fight are theirs, not yours
+        members = [m for m in (party.members if party else []) if getattr(m, "recruit_id", None)
+                   and not getattr(m, "_coop_owner", None)]
         if not members:
             return None
         by_id = {m.recruit_id: m for m in members}
+        # CO-OP (coop/banter.py): a group mate's companions in the same place can answer (Kyle, 19 Dec 2026: "Like
+        # solo party. Sometimes but not spam")
+        try:
+            from coop.banter import crew_near
+            friends = {rid: name for rid, name, _pid in crew_near(zone, party) if rid not in by_id}
+        except Exception:                          # noqa: BLE001
+            friends = {}
+        answer_ids = set(by_id) | set(friends)
+
+        def name_of(rid):
+            return by_id[rid].name if rid in by_id else friends.get(rid, rid)
 
         openers = self._unheard(self._eligible(trigger, set(by_id), "open", zone))
         if not openers:
@@ -288,19 +301,19 @@ class BanterManager:
             return None
         beat = [(first.recruit_id, by_id[first.recruit_id].name, first.text)]
 
-        if len(by_id) > 1:
+        if len(answer_ids) > 1:
             # A TOPICAL answer is the good case and is not left to the generic coin flip. When the
             # opener raised a shared Earth subject and somebody else in the party has a line on that
             # same subject, take it - that is the exchange Kyle asked for, and it is rare enough
             # already without a 45% gate on top of needing two matching lines in one party.
             second = None
             if first.topic:
-                same = self._eligible(trigger, set(by_id), "reply", zone,
+                same = self._eligible(trigger, answer_ids, "reply", zone,
                                       exclude=(first.recruit_id,), topic=first.topic)
                 if same:
                     second = self._pick_speaker(self._unheard(same))
             if second is None and random.random() < REPLY_CHANCE:
-                replies = self._eligible(trigger, set(by_id), "reply", zone,
+                replies = self._eligible(trigger, answer_ids, "reply", zone,
                                          exclude=(first.recruit_id,))
                 # An untopiced opener should not be answered by a line written to follow a specific
                 # subject - that is how you get a reply about Cairo after a remark about the weather.
@@ -308,7 +321,7 @@ class BanterManager:
                 if replies:
                     second = self._pick_speaker(self._unheard(replies))
             if second is not None:
-                beat.append((second.recruit_id, by_id[second.recruit_id].name, second.text))
+                beat.append((second.recruit_id, name_of(second.recruit_id), second.text))
 
         for rid, _, txt in beat:
             self.recent_speakers.append(rid)
@@ -317,6 +330,12 @@ class BanterManager:
         self.recent_lines = self.recent_lines[-LINE_MEMORY:]
         self.since_last_beat = 0.0
         self.current = BanterBeat(beat)
+        if any(rid in friends for rid, _n, _t in beat):
+            try:                                   # a friend's companion answered: their game shows it too
+                from coop.banter import share
+                share(beat, zone)
+            except Exception:                      # noqa: BLE001
+                pass
         return self.current
 
     def say(self, recruit_id, speaker_name, text, hold=6.0):

@@ -195,6 +195,7 @@ class Peer:
         self.facing = "down"
         self.busy = None
         self.hp = self.mhp = 0           # their own character's health (the group frames)
+        self.crew = []                   # [(recruit_id, name)] in their active party (coop/banter.py)
         self.seen = time.monotonic()
 
     def ease(self, dt):
@@ -343,7 +344,7 @@ class Session:
             self._broadcast({"t": "ping"})
         if me:
             self._name = me.get("name") or self._name
-            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant", "hp", "mhp")}
+            look = {k: me.get(k) for k in ("name", "level", "cls", "race", "gender", "variant", "hp", "mhp", "crew")}
             if look != self._look:
                 self._look = look
                 self._broadcast(dict(look, t="look"))
@@ -629,6 +630,10 @@ class Session:
             p.cls = str(msg.get("cls") or p.cls)[:30]
             p.race = str(msg.get("race") or p.race)[:30]
             p.gender = str(msg.get("gender") or p.gender)[:10]
+            crew = msg.get("crew")
+            if isinstance(crew, list):
+                p.crew = [(str(c[0])[:60], str(c[1])[:40]) for c in crew[:6]
+                          if isinstance(c, (list, tuple)) and len(c) == 2]
         elif t == "pos":
             try:
                 p.zone = msg.get("zone")
