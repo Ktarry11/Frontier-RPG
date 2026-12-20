@@ -333,6 +333,12 @@
      ],
      "next": [
       {
+       "to": "Desolace North",
+       "x": 4,
+       "y": 150,
+       "continent": "kalimdor"
+      },
+      {
        "to": "Stonetalon East",
        "x": 196,
        "y": 118,
@@ -1022,6 +1028,13 @@
        "x": 196,
        "y": 110,
        "continent": "kalimdor"
+      },
+      {
+       "to": "Desolace Middle",
+       "x": 62,
+       "y": 118,
+       "continent": "kalimdor",
+       "via": "Feathermoon Stronghold"
       }
      ]
     },
@@ -1431,6 +1444,62 @@
        "x": 170,
        "y": 2,
        "continent": "kalimdor"
+      }
+     ]
+    },
+    "Desolace North": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      30,
+      33
+     ],
+     "thumb": "desolace_north.png",
+     "ways": [],
+     "next": [
+      {
+       "to": "Desolace Middle",
+       "x": 94,
+       "y": 168,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "Stonetalon West",
+       "x": 197,
+       "y": 120,
+       "continent": "kalimdor"
+      }
+     ]
+    },
+    "Desolace Middle": {
+     "w": 220,
+     "h": 180,
+     "levels": [
+      33,
+      37
+     ],
+     "thumb": "desolace_middle.png",
+     "ways": [
+      {
+       "to": "Shadowprey Village",
+       "x": 20,
+       "y": 96,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "Desolace North",
+       "x": 94,
+       "y": 2,
+       "continent": "kalimdor"
+      },
+      {
+       "to": "The Forgotten Coast",
+       "x": 20,
+       "y": 96,
+       "continent": "kalimdor",
+       "via": "Shadowprey Village"
       }
      ]
     },
@@ -4387,6 +4456,12 @@
    "x": 83,
    "y": 19,
    "continent": "eastern_kingdoms"
+  },
+  "Shadowprey Village": {
+   "zone": "Desolace Middle",
+   "x": 20,
+   "y": 96,
+   "continent": "kalimdor"
   },
   "Dustwind Cave": {
    "zone": "Durotar",

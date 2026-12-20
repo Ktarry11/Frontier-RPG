@@ -1,5 +1,5 @@
 {
-  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Signed off by Kyle 2 Dec 2026 (\"these look fine. EK we keep empty for now\"). Every canvas is 2:3, the shape of the paintings (1024x1536), so a painting lays over its canvas exactly. tools/preview_world_maps.py draws the guide; tools/bake_world_maps.py bakes what the screen reads. A continent's 'planned' entries are zones not built yet (Mulgore's, at Kyle's ask, 2 Dec 2026: \"Also include ALL of mulgore please\"): they're painted and shown fogged with their name and levels, at a size that can change when they're built.",
+  "_about": "The three world maps (Kyle, 2 Dec 2026): one per continent, view only. A zone you've visited shows its own map; one you haven't is fogged but still says its name and level when you point at it, the way WoW's does. Each entry is a zone's top-left corner in continent units (one unit = one tile of that zone's map, so zones keep their real sizes against each other). Hidden zones are never listed. Towns, caves and dungeons are drawn as icons where their way in sits. Underground layers are insets marked Below. Signed off by Kyle 2 Dec 2026 (\"these look fine. EK we keep empty for now\"). Every canvas is 2:3, the shape of the paintings (1024x1536), so a painting lays over its canvas exactly. tools/preview_world_maps.py draws the guide; tools/bake_world_maps.py bakes what the screen reads. A continent's 'planned' entries are zones not built yet (Mulgore's, at Kyle's ask, 2 Dec 2026: \"Also include ALL of mulgore please\"): they're painted and shown fogged with their name and levels, at a size that can change when they're built. Desolace placed 20 Dec 2026 the WoW way (Kyle: \"Desolace is north of feralas and west of mulgore\"): its three maps in a column under Stonetalon West, Mulgore's maps moved east into a column between Desolace and the Barrens, and Feralas' three moved 45 south to make room.",
   "continents": {
     "kalimdor": {
       "title": "Kalimdor",
@@ -81,8 +81,8 @@
           1200
         ],
         "The Quillboar Ground": [
-          200,
-          1450
+          245,
+          1445
         ],
         "Southern Barrens": [
           490,
@@ -90,7 +90,7 @@
         ],
         "The Twin Colossals": [
           100,
-          1620
+          1665
         ],
         "The Aspen Wilderness": [
           520,
@@ -98,11 +98,11 @@
         ],
         "The High Wilderness": [
           300,
-          1820
+          1865
         ],
         "The Forgotten Coast": [
           100,
-          1840
+          1885
         ],
         "Southern Thousand Needles": [
           520,
@@ -139,6 +139,14 @@
         "Winterspring South": [
           790,
           360
+        ],
+        "Desolace North": [
+          10,
+          1135
+        ],
+        "Desolace Middle": [
+          0,
+          1305
         ]
       },
       "below": {
@@ -153,12 +161,12 @@
       "planned": {
         "The Fallen Bluff Approach": {
           "at": [
-            20,
-            1145
+            235,
+            1135
           ],
           "size": [
-            300,
-            190
+            230,
+            185
           ],
           "levels": [
             60,
@@ -168,8 +176,8 @@
         },
         "Bloodhoof": {
           "at": [
-            100,
-            1340
+            275,
+            1325
           ],
           "size": [
             150,
@@ -183,18 +191,33 @@
         },
         "Narache and the Gorge": {
           "at": [
-            0,
-            1455
+            285,
+            1610
           ],
           "size": [
-            200,
-            160
+            180,
+            150
           ],
           "levels": [
             60,
             60
           ],
           "note": "One map: Narache, the demons' spawning ground, and the gorge between it and Bloodhoof (map 4). Working name."
+        },
+        "Desolace South": {
+          "at": [
+            5,
+            1485
+          ],
+          "size": [
+            210,
+            170
+          ],
+          "levels": [
+            37,
+            40
+          ],
+          "note": "The Sunken Coven: Mannoroc Coven and Maraudon's door (claude/desolace_brief.md). Size can change when built."
         }
       }
     },
