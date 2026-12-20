@@ -50,7 +50,7 @@ ASP = "assets/tiles/aspen/props/"         # Kyle's DS2, when it lands
 DOORS = {(197, 120): ("Stonetalon West", (194, 120)), (94, 168): ("Desolace Middle", (94, 165)),
          (100, 22): ("Thunder Axe Fortress", (100, 25)), (36, 30): ("Hoofrock Hollow", (36, 33))}
 #: the doors whose maps exist; the rest are carved and framed but shut (qa_portals fails a door that leads nowhere)
-BUILT = {"Stonetalon West", "Desolace Middle", "Hoofrock Hollow"}
+BUILT = {"Stonetalon West", "Desolace Middle", "Hoofrock Hollow", "Thunder Axe Fortress"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

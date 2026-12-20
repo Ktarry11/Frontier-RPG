@@ -1,0 +1,447 @@
+{
+  "_notes": "Boss loot for Thunder Axe Fortress (34-38), Desolace North's dungeon, and its heroic-only boss. ONE item per kill from the boss's four; item_level = boss level + 3. Warlord Kazhrok also rolls the shared dungeon epic (tools/epic_table.py). Hand-authored in tools/build_thunder_axe_fortress_content.py.",
+  "Gate-Burner Urzog": [
+    {
+      "name": "Urzog's Gate-Ram Maul",
+      "slot": "two_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 27
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 35,
+        "crit_chance_physical": 21
+      },
+      "weapon_damage_min": 94,
+      "weapon_damage_max": 127,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "taf_urzogs_gate_ram_maul"
+    },
+    {
+      "name": "Burned Gate Hauberk",
+      "slot": "chest",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "haste": 8,
+        "attack_power": 18
+      },
+      "armor_type": "mail",
+      "armor_value": 199,
+      "stat_template": "agi_physical",
+      "item_id": "taf_burned_gate_hauberk"
+    },
+    {
+      "name": "Ash-Singed Cord",
+      "slot": "waist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 13,
+        "fire_spell_power": 13,
+        "haste": 5
+      },
+      "armor_type": "cloth",
+      "armor_value": 43,
+      "stat_template": "int_caster",
+      "item_id": "taf_ash_singed_cord"
+    },
+    {
+      "name": "Charred Gatewatch Beads",
+      "slot": "neck",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 5
+      },
+      "secondary_stats": {
+        "healing_power": 17,
+        "haste": 5
+      },
+      "stat_template": "spi_healer",
+      "item_id": "taf_charred_gatewatch_beads"
+    }
+  ],
+  "Houndmaster Skarra": [
+    {
+      "name": "Houndmaster's Skinning Knife",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 12,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "taf_houndmasters_skinning_knife"
+    },
+    {
+      "name": "Kennel-Cut Leggings",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24,
+        "crit_chance_spell": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "spi_healer",
+      "item_id": "taf_kennel_cut_leggings"
+    },
+    {
+      "name": "Felhound-Collar Girdle",
+      "slot": "waist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 10,
+        "crit_chance_physical": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 207,
+      "stat_template": "str_physical",
+      "item_id": "taf_felhound_collar_girdle"
+    },
+    {
+      "name": "Mana-Gnawed Mantle",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "haste": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "int_caster",
+      "item_id": "taf_mana_gnawed_mantle"
+    }
+  ],
+  "Felweaver Ishkara": [
+    {
+      "name": "Felweaver's Grimoire",
+      "slot": "off_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "fire_spell_power": 19,
+        "crit_chance_spell": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "taf_felweavers_grimoire"
+    },
+    {
+      "name": "Robes of the Fouled Well",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 25,
+        "crit_chance_spell": 9
+      },
+      "armor_type": "cloth",
+      "armor_value": 63,
+      "stat_template": "spi_healer",
+      "item_id": "taf_robes_of_the_fouled_well"
+    },
+    {
+      "name": "Drowned Sentinel's Greaves",
+      "slot": "legs",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "haste": 8,
+        "hit_rating": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "taf_drowned_sentinels_greaves"
+    },
+    {
+      "name": "Fel-Silver Signet",
+      "slot": "ring",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "strength": 8,
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 6
+      },
+      "stat_template": "str_int_hybrid",
+      "item_id": "taf_fel_silver_signet"
+    }
+  ],
+  "Blademaster Torvash": [
+    {
+      "name": "Torvash's Thunder-Edged Blade",
+      "slot": "two_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 33
+      },
+      "secondary_stats": {
+        "haste": 18,
+        "crit_chance_physical": 18
+      },
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 133,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "taf_torvashs_thunder_edged_blade"
+    },
+    {
+      "name": "Bladesworn Pauldrons",
+      "slot": "shoulder",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 9,
+        "armor_penetration_pct": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 177,
+      "stat_template": "agi_physical",
+      "item_id": "taf_bladesworn_pauldrons"
+    },
+    {
+      "name": "Blademaster's Mending Bracers",
+      "slot": "wrist",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12,
+        "spell_power": 10,
+        "mp5": 2
+      },
+      "armor_type": "mail",
+      "armor_value": 145,
+      "stat_template": "spi_healer",
+      "item_id": "taf_blademasters_mending_bracers"
+    },
+    {
+      "name": "Stance-Breaker's Ring",
+      "slot": "ring",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "haste": 6,
+        "spell_hit_rating": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "taf_stance_breakers_ring"
+    }
+  ],
+  "Warlord Kazhrok": [
+    {
+      "name": "Kazhrok's Thunder Axe",
+      "slot": "two_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43
+      },
+      "weapon_damage_min": 100,
+      "weapon_damage_max": 135,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "taf_kazhroks_thunder_axe"
+    },
+    {
+      "name": "Fel Pit Grips",
+      "slot": "hands",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "agility": 9
+      },
+      "secondary_stats": {
+        "nature_spell_power": 12,
+        "hit_rating": 7
+      },
+      "armor_type": "leather",
+      "armor_value": 93,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "taf_fel_pit_grips"
+    },
+    {
+      "name": "Warlord's Fel-Branded Staff",
+      "slot": "two_hand",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 53,
+        "fire_spell_power": 53,
+        "haste": 21
+      },
+      "weapon_damage_min": 40,
+      "weapon_damage_max": 55,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "taf_warlords_fel_branded_staff"
+    },
+    {
+      "name": "Mantle of the Open Pit",
+      "slot": "shoulder",
+      "item_level": 41,
+      "rarity": "rare",
+      "required_level": 38,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "holy_spell_power": 20,
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 56,
+      "stat_template": "spi_healer",
+      "item_id": "taf_mantle_of_the_open_pit"
+    }
+  ],
+  "Archivist Sael'thera": [
+    {
+      "name": "Sael'thera's Unread Codex",
+      "slot": "off_hand",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "weapon_type": "tome",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 15,
+        "spell_power": 11,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "taf_saeltheras_unread_codex"
+    },
+    {
+      "name": "Archivist's Silver Circlet",
+      "slot": "head",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "intellect": 10,
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "int_caster",
+      "item_id": "taf_archivists_silver_circlet"
+    },
+    {
+      "name": "Library-Dust Jerkin",
+      "slot": "chest",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "agility": 10
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 131,
+      "stat_template": "agi_physical",
+      "item_id": "taf_library_dust_jerkin"
+    },
+    {
+      "name": "Highborne Reading Gauntlets",
+      "slot": "hands",
+      "item_level": 40,
+      "rarity": "rare",
+      "required_level": 37,
+      "primary_stats": {
+        "stamina": 12,
+        "strength": 10
+      },
+      "secondary_stats": {
+        "parry_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 218,
+      "stat_template": "str_physical",
+      "item_id": "taf_highborne_reading_gauntlets"
+    }
+  ]
+}

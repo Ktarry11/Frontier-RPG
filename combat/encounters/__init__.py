@@ -67,6 +67,7 @@ def _load():
     from combat.encounters import oubliette  # noqa: F401  (Aurelion's second dungeon, 52-56, two floors)
     from combat.encounters import spires_root  # noqa: F401  (Aurelion's third dungeon, 60, three floors)
     from combat.encounters import sundered_bastion  # noqa: F401  (the Veyrward March's dungeon, 39-43, two wings)
+    from combat.encounters import thunder_axe_fortress  # noqa: F401  (Desolace North's dungeon, 34-38)
 
 
 def scripted(name):

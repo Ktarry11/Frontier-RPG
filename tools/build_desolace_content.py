@@ -298,25 +298,25 @@ BANDS = {
 #: rare -> four (name, slot, suffix, (a|w, type) or None, template)
 RARE_POOLS = {
     "Khan Dez'hepah": [
-        ("Dez'hepah's Curved Blade", "main_hand", "of the Tiger", ("w", "sword_1h"), "agi_physical"),
-        ("Last Spring Warhide", "chest", "of the Physician", ("a", "leather"), "spi_healer"),
-        ("Kolkar Windcaller's Beads", "neck", "of the Sorcerer", None, "int_caster"),
-        ("Road Raider's Greaves", "legs", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
+        ("Dez'hepah's Curved Blade", "main_hand", "of the Nightstalker", ("w", "sword_1h"), "agi_physical"),
+        ("Last Spring Warhide", "chest", "of the Lifebloom", ("a", "leather"), "spi_healer"),
+        ("Kolkar Windcaller's Beads", "neck", "of the Stormcaller", None, "int_caster"),
+        ("Road Raider's Greaves", "legs", "of the Viper", ("a", "mail"), "agi_int_hybrid")],
     "Ma'kesh the Unbound": [
-        ("Broken Binding Chain", "waist", "of the Champion", ("a", "plate"), "str_physical"),
-        ("Unbound Fel Glaive", "main_hand", "of the Monkey", ("w", "polearm"), "agi_physical"),
-        ("Summoner's Ash-Burned Robe", "chest", "of the Invoker", ("a", "cloth"), "int_caster"),
-        ("Ma'kesh's Iron Collar Ring", "ring", "of the Gorilla", None, "str_int_hybrid")],
+        ("Broken Binding Chain", "waist", "of the Sentinel", ("a", "plate"), "str_physical"),
+        ("Unbound Fel Glaive", "main_hand", "of the Tempest", ("w", "polearm"), "agi_physical"),
+        ("Summoner's Ash-Burned Robe", "chest", "of the Witchfire", ("a", "cloth"), "int_caster"),
+        ("Ma'kesh's Iron Collar Ring", "ring", "of the Crusade", None, "str_int_hybrid")],
     "The Thrice-Drowned": [
-        ("Thrice-Drowned Circlet", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Ethel Rethor Signet", "ring", "of the Sorcerer", None, "int_caster"),
-        ("Tide-Worn Highborne Mantle", "shoulder", "of the Owl", ("a", "leather"), "spi_healer"),
-        ("Undertow Gauntlets", "hands", "of the Gladiator", ("a", "plate"), "str_physical")],
+        ("Thrice-Drowned Circlet", "head", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
+        ("Ethel Rethor Signet", "ring", "of the Moon", None, "int_caster"),
+        ("Tide-Worn Highborne Mantle", "shoulder", "of the Oracle", ("a", "leather"), "spi_healer"),
+        ("Undertow Gauntlets", "hands", "of the Executioner", ("a", "plate"), "str_physical")],
     "Sandbiter": [
-        ("Sandbiter's Cracked Carapace", "off_hand", "of the Bear", ("w", "shield"), "str_physical"),
-        ("Golden Breaks Hauberk", "chest", "of the Hunt", ("a", "mail"), "agi_physical"),
-        ("Buried-Strike Sabatons", "feet", "of the Physician", ("a", "mail"), "spi_healer"),
-        ("Sand-Packed Bracers", "wrist", "of the Monkey", ("a", "leather"), "agi_physical")],
+        ("Sandbiter's Cracked Carapace", "off_hand", "of the Warmonger", ("w", "shield"), "str_physical"),
+        ("Golden Breaks Hauberk", "chest", "of the Quickblade", ("a", "mail"), "agi_physical"),
+        ("Buried-Strike Sabatons", "feet", "of the Dawn", ("a", "mail"), "spi_healer"),
+        ("Sand-Packed Bracers", "wrist", "of the Beastmaster", ("a", "leather"), "agi_physical")],
 }
 
 #: gathering (tools/qa_gathering_legality.py holds the tiers to the band)
@@ -351,25 +351,25 @@ BANDS[MIDDLE] = {"The Long Grey": (33, 34), "The Old Kodo Trail": (33, 35), "The
                  "Gelkis Village": (34, 36), "Magram Village": (35, 37), "The Saltglass": (36, 37)}
 RARE_POOLS.update({
     "Khan Hratha": [
-        ("Hratha's Stone-Headed Maul", "two_hand", "of the Bear", ("w", "mace_2h"), "str_physical"),
-        ("Maraudine Stoneshaper's Wraps", "wrist", "of the Invoker", ("a", "cloth"), "int_caster"),
+        ("Hratha's Stone-Headed Maul", "two_hand", "of the Executioner", ("w", "mace_2h"), "str_physical"),
+        ("Maraudine Stoneshaper's Wraps", "wrist", "of the Torrent", ("a", "cloth"), "int_caster"),
         ("Pebble-Strung Spaulders", "shoulder", "of the Physician", ("a", "mail"), "spi_healer"),
-        ("Shadowprey Road Bandana", "head", "of the Monkey", ("a", "leather"), "agi_physical")],
+        ("Shadowprey Road Bandana", "head", "of the Longbow", ("a", "leather"), "agi_physical")],
     "Khan Shaka": [
-        ("Shaka's Earthbound Staff", "two_hand", "of the Owl", ("w", "staff"), "spi_healer"),
-        ("Gelkis Drumskin Vest", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Standing Stone Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
-        ("Earthcaller's Charm", "neck", "of the Sorcerer", None, "int_caster")],
+        ("Shaka's Earthbound Staff", "two_hand", "of the Prophet", ("w", "staff"), "spi_healer"),
+        ("Gelkis Drumskin Vest", "chest", "of the Tinkerer", ("a", "mail"), "agi_int_hybrid"),
+        ("Standing Stone Girdle", "waist", "of the Sentinel", ("a", "plate"), "str_physical"),
+        ("Earthcaller's Charm", "neck", "of the Pyre", None, "int_caster")],
     "Khan Jehn": [
-        ("Jehn's Trophy Cleaver", "main_hand", "of the Tiger", ("w", "axe_1h"), "agi_physical"),
-        ("Magram Bone-Studded Hauberk", "chest", "of the Gladiator", ("a", "plate"), "str_physical"),
-        ("Boneshaper's Hood", "head", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Taken Trophy Band", "ring", "of the Sorcerer", None, "int_caster")],
+        ("Jehn's Trophy Cleaver", "main_hand", "of the Assassin", ("w", "axe_1h"), "agi_physical"),
+        ("Magram Bone-Studded Hauberk", "chest", "of the Unbroken", ("a", "plate"), "str_physical"),
+        ("Boneshaper's Hood", "head", "of the Hierophant", ("a", "cloth"), "spi_healer"),
+        ("Taken Trophy Band", "ring", "of the Hourglass", None, "int_caster")],
     "The Unburied Matriarch": [
-        ("Matriarch's Ghostly Horn", "off_hand", "of the Sorcerer", None, "int_caster"),
-        ("Ten Thousand Years Mantle", "shoulder", "of the Prophet", ("a", "leather"), "spi_healer"),
-        ("Herd-Walker's Treads", "feet", "of the Champion", ("a", "plate"), "str_physical"),
-        ("Last Walk Leggings", "legs", "of the Monkey", ("a", "leather"), "agi_physical")],
+        ("Matriarch's Ghostly Horn", "off_hand", "of the Moon", None, "int_caster"),
+        ("Ten Thousand Years Mantle", "shoulder", "of the Restorer", ("a", "leather"), "spi_healer"),
+        ("Herd-Walker's Treads", "feet", "of the Ramparts", ("a", "plate"), "str_physical"),
+        ("Last Walk Leggings", "legs", "of the Thornhide", ("a", "leather"), "agi_physical")],
 })
 NODES["desolace_middle"] = {"slots": 26, "active_percent": 0.42, "table": {
     "herb_kingsblood": 3, "herb_liferoot": 2, "herb_wild_steelbloom": 2, "herb_goldthorn": 3,
@@ -403,25 +403,25 @@ BANDS[SOUTH] = {"The Sunken Waste": (37, 38), "The Grey Strand": (37, 38), "The 
                 "Mannoroc Coven": (38, 40), "Badwater Camp": (37, 38), "The Feralas Road": (38, 40)}
 RARE_POOLS.update({
     "Hellmaster Vaal'zhor": [
-        ("Vaal'zhor's Burning Crook", "two_hand", "of the Sorcerer", ("w", "staff"), "int_caster"),
-        ("Coven-Chain Girdle", "waist", "of the Champion", ("a", "plate"), "str_physical"),
-        ("Pitfire Leggings", "legs", "of the Tiger", ("a", "leather"), "agi_physical"),
-        ("Hellmaster's Horn Ring", "ring", "of the Physician", None, "spi_healer")],
+        ("Vaal'zhor's Burning Crook", "two_hand", "of the Witchfire", ("w", "staff"), "int_caster"),
+        ("Coven-Chain Girdle", "waist", "of the Gladiator", ("a", "plate"), "str_physical"),
+        ("Pitfire Leggings", "legs", "of the Sharpshooter", ("a", "leather"), "agi_physical"),
+        ("Hellmaster's Horn Ring", "ring", "of the Wellspring", None, "spi_healer")],
     "Rift-Warden Korr": [
-        ("Korr's Faceted Fist", "main_hand", "of the Bear", ("w", "mace_1h"), "str_physical"),
-        ("Rift-Lit Mantle", "shoulder", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Violet Shard Bracers", "wrist", "of the Sorcerer", ("a", "mail"), "int_caster"),
-        ("Unopened Door Greaves", "feet", "of the Monkey", ("a", "leather"), "agi_physical")],
+        ("Korr's Faceted Fist", "main_hand", "of the Soldier", ("w", "mace_1h"), "str_physical"),
+        ("Rift-Lit Mantle", "shoulder", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
+        ("Violet Shard Bracers", "wrist", "of the Bloodpact", ("a", "mail"), "int_caster"),
+        ("Unopened Door Greaves", "feet", "of the Beastmaster", ("a", "leather"), "agi_physical")],
     "The Pilgrim of Salt": [
-        ("Pilgrim's Salt-Crusted Wraps", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
-        ("Ten Miles More Boots", "feet", "of the Champion", ("a", "plate"), "str_physical"),
+        ("Pilgrim's Salt-Crusted Wraps", "chest", "of the Lifebloom", ("a", "cloth"), "spi_healer"),
+        ("Ten Miles More Boots", "feet", "of the Squire", ("a", "plate"), "str_physical"),
         ("Mirror Flats Pendant", "neck", "of the Sorcerer", None, "int_caster"),
         ("Mirror-Crust Gloves", "hands", "of the Wolf", ("a", "mail"), "agi_int_hybrid")],
     "Old Splitjaw": [
-        ("Splitjaw's Jawbone Knife", "main_hand", "of the Monkey", ("w", "dagger"), "agi_physical"),
-        ("Old Hide Cloak", "back", "of the Champion", None, "str_physical"),
-        ("Pack-Howl Hood", "head", "of the Physician", ("a", "leather"), "spi_healer"),
-        ("Feralas Road Cord", "waist", "of the Sorcerer", ("a", "cloth"), "int_caster")],
+        ("Splitjaw's Jawbone Knife", "main_hand", "of the Nightstalker", ("w", "dagger"), "agi_physical"),
+        ("Old Hide Cloak", "back", "of the Vanquisher", None, "str_physical"),
+        ("Pack-Howl Hood", "head", "of the Oracle", ("a", "leather"), "spi_healer"),
+        ("Feralas Road Cord", "waist", "of the Invoker", ("a", "cloth"), "int_caster")],
 })
 NODES["desolace_south"] = {"slots": 26, "active_percent": 0.42, "table": {
     "herb_kingsblood": 2, "herb_liferoot": 2, "herb_goldthorn": 3, "herb_khadgar": 2, "herb_fadeleaf": 2,

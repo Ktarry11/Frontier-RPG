@@ -349,7 +349,8 @@ ZONE_BACKGROUND = {
     "Desolace North": "ds_burning_road",          # the grey waste and the road under the fortress
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers
-    "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (the dungeon, when it's built)
+    "Thunder Axe Fortress": "ds_thunder_axe",     # the Burning Blade's courtyard (tools/handbuilt_thunder_axe_fortress.py)
+    "The Fel Pit": "ds_sunken_coven",             # under the fortress's hall: the pit they're calling something up from
     "Shadowprey Village": "ds_shadowprey",        # the village on the grey coast
     "Desolace South": "ds_burning_road",          # the sunken waste
     "Mannoroc Coven": "ds_sunken_coven",          # the demons' pit

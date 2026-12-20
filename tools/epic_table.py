@@ -657,6 +657,7 @@ FINAL_BOSSES = {
     "Charlga Razorflank": ("Razorfen Kraul", 0.02),
     "Lord Falconcrest": ("Stromgarde Keep", 0.02),
     "Jen'shala, the House Favourite": ("Gurbashi Arena", 0.02),
+    "Warlord Kazhrok": ("Thunder Axe Fortress", 0.02),        # Desolace North's dungeon, 34-38 (20 Dec 2026)
     # the Scarlet Monastery: the Graveyard, Library and Armory's last bosses roll the shared pool too
     "Bloodmage Thalnos": ("Scarlet Monastery: Graveyard", 0.02),
     "Arcanist Doan": ("Scarlet Monastery: Library", 0.02),

@@ -61,6 +61,7 @@ OUT_OF = [
     (r"^The Admiralty Yards: The Flagship$", ["ent_exit_ship_hatch"]),
     (r"^The Sundered Bastion: The Keep$", ["ent_exit_keep_gate"]),      # the March (17 Dec 2026)
     (r"^The Sundered Bastion: The Footings$", ["ent_exit_stone_stairs"]),
+    (r"^Thunder Axe Fortress$", ["ent_exit_keep_gate"]),                 # Desolace North (20 Dec 2026)
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),
