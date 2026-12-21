@@ -971,6 +971,7 @@ class PortalManager:
                 (20, 96): ("Shadowprey Village", 115, 50),  # west down to the coast: arrive (115,50)
                 (106, 177): ("Desolace South", 106, 5),     # south down the road: arrive (106,5)
                 (162, 150): ("The Salt Sink", 24, 5),       # down the sinkhole under the Saltglass: arrive (24,5)
+                (156, 58): ("The Hollow Below: The Ancient Burial Grounds", 70, 125),   # down under the oldest graves
             },
             "Desolace South": {
                 (106, 2): ("Desolace Middle", 106, 174),    # north up the road: arrive (106,174)
@@ -982,6 +983,14 @@ class PortalManager:
             "Hoofrock Hollow": {(31, 107): ("Desolace North", 36, 33)},
             "The Salt Sink": {(24, 2): ("Desolace Middle", 162, 147)},
             "The Hollow of Masks": {(56, 2): ("Desolace South", 150, 87)},
+            # The Hollow Below (tools/handbuilt_hollow_below.py): three layers down, heroic only. Each layer's far end is
+            # the way down to the next, and the last one's comes back up onto the Bone Fields beside the door.
+            "The Hollow Below: The Ancient Burial Grounds": {(70, 129): ("Desolace Middle", 156, 61),
+                                                             (78, 0): ("The Hollow Below: The Hidden Depths", 86, 135)},
+            "The Hollow Below: The Hidden Depths": {(86, 139): ("The Hollow Below: The Ancient Burial Grounds", 78, 4),
+                                                    (80, 0): ("The Hollow Below: The Forgotten Sanctuary", 76, 145)},
+            "The Hollow Below: The Forgotten Sanctuary": {(76, 149): ("The Hollow Below: The Hidden Depths", 80, 4),
+                                                          (80, 0): ("Desolace Middle", 161, 61)},
             # Maraudon (tools/handbuilt_maraudon.py): the mouth and its three wings, each wing its own run
             "Maraudon": {
                 (48, 71): ("Desolace South", 36, 37),       # back out through the crystal door

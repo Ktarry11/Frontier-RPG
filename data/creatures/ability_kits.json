@@ -173023,11 +173023,11 @@
       },
       {
         "name": "Stone Remembers",
-        "kind": "heal",
-        "amount": 780,
-        "cooldown": 6,
-        "mana_cost": 12,
-        "school": "magic"
+        "kind": "damage",
+        "amount": 546,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
       }
     ],
     "hidden_the_stone_womb": [
@@ -173097,6 +173097,961 @@
         "cooldown": 5,
         "mana_cost": 0,
         "school": "physical"
+      }
+    ],
+    "bone_kept_kodo": [
+      {
+        "name": "Grave Trample",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bone Horn",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Marrow-Rot",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "burial_spirit_light": [
+      {
+        "name": "Pale Flicker",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Cold Drift",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Light of the Dead",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "unburied_rider": [
+      {
+        "name": "Barrow Spear",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Riding Down",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grave-Iron",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 720
+        },
+        "self_only": true
+      }
+    ],
+    "grave_singer": [
+      {
+        "name": "Dirge",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Song of the Barrow",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Mourner's Hex",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "deep_root_lasher": [
+      {
+        "name": "Root Lash",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Thrashing Roots",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Rootbound",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "spring_fed_crawler": [
+      {
+        "name": "Wet Pincer",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Spring-Slick Rush",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Mineral Sting",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "amberglass_stalker": [
+      {
+        "name": "Glass Claw",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Amber Pounce",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Splintered Glass",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "dispel_type": "magic"
+      }
+    ],
+    "shrinekeeper_sentinel": [
+      {
+        "name": "Shrine Fist",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Sentinel Sweep",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Crystal Dust",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "sanctuary_lancer": [
+      {
+        "name": "Old City Lance",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lancer's Charge",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Blackened Mail",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 720
+        },
+        "self_only": true
+      }
+    ],
+    "blackened_acolyte": [
+      {
+        "name": "Black Flame",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Sickly Light",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Acolyte's Rot",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "blackstone_sentinel": [
+      {
+        "name": "Blackstone Fist",
+        "kind": "damage",
+        "amount": 258,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Toppling Swing",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Cracked Stone",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "dodge_rating": -124
+        }
+      }
+    ],
+    "throne_courtier": [
+      {
+        "name": "Courtly Curse",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The King's Favour",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Old Poison",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "bone_kodo_calf": [
+      {
+        "name": "Calf's Butt",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bone Rattle",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Splintered Bone",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "tangle_sprout": [
+      {
+        "name": "Sprout Lash",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Seed Spit",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Sap Rot",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "poison"
+      }
+    ],
+    "chain_bound_horror": [
+      {
+        "name": "Grasping Feeler",
+        "kind": "damage",
+        "amount": 254,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Horror's Wail",
+        "kind": "damage",
+        "amount": 213,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Black Ichor",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      }
+    ],
+    "gravemaw": [
+      {
+        "name": "Gravemaw's Bite",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tusk Through the Ribs",
+        "kind": "damage",
+        "amount": 600,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grave Dust",
+        "kind": "dot",
+        "amount": 120,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      },
+      {
+        "name": "Last of the Old Herd",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 100
+        }
+      }
+    ],
+    "the_bone_collector": [
+      {
+        "name": "Ossuary Slam",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rattling Sweep",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Pinned Under Bone",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Brittle",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": -900
+        }
+      }
+    ],
+    "kharzul_the_unburied": [
+      {
+        "name": "Warlord's Glaive",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Charge of the Old Kraal",
+        "kind": "damage",
+        "amount": 600,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Riders of the Barrow",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Unburied Rider",
+          "template": "undead_warrior",
+          "kit": "unburied_rider",
+          "count": 1,
+          "level_offset": 0,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      },
+      {
+        "name": "Will of the Unburied",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 1200
+        },
+        "self_only": true
+      }
+    ],
+    "spiritcaller_yorga": [
+      {
+        "name": "Spirit Bolt",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Grave-Cold Wind",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Haunting",
+        "kind": "dot",
+        "amount": 120,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Drink from the Well",
+        "kind": "heal",
+        "amount": 440,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "the_deep_tangle": [
+      {
+        "name": "Crushing Coil",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Root Quake",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Snared",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "nature",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Drink the Spring",
+        "kind": "heal",
+        "amount": 400,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "high_shaman_tharok": [
+      {
+        "name": "Fouled Lightning",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Earthshock of the Old Ways",
+        "kind": "damage",
+        "amount": 560,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Spring Surge",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Corrupted Healing Wave",
+        "kind": "heal",
+        "amount": 480,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "the_crystal_devourer": [
+      {
+        "name": "Crystal Maw",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Shard Spray",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "is_aoe": true
+      },
+      {
+        "name": "Crystal Splinters",
+        "kind": "dot",
+        "amount": 120,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Glutted on Crystal",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 100
+        }
+      }
+    ],
+    "stonewarden_korgath": [
+      {
+        "name": "Warden's Fist",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lintel Smash",
+        "kind": "damage",
+        "amount": 600,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gate-Bar",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Grinding Stone",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -12
+        }
+      }
+    ],
+    "king_tharaz": [
+      {
+        "name": "Kingsblade",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Royal Charge",
+        "kind": "damage",
+        "amount": 600,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Court Rises",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "summon": {
+          "name": "Throne Courtier",
+          "template": "undead_caster",
+          "kit": "throne_courtier",
+          "count": 1,
+          "level_offset": 0,
+          "max_alive": 2,
+          "max_casts": 3
+        }
+      },
+      {
+        "name": "Kneel",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -300
+        }
+      }
+    ],
+    "the_blackened_oracle": [
+      {
+        "name": "Black Vision",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "What She Saw",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Blackglass Sight",
+        "kind": "dot",
+        "amount": 120,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Dark Communion",
+        "kind": "heal",
+        "amount": 400,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "the_chained_abomination": [
+      {
+        "name": "Chain Lash",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hurled Links",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Wrapped in Chain",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "authored_mechanic": "stun",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "is_stun": true,
+          "stat_mods": {}
+        }
+      },
+      {
+        "name": "Pulling at the Chains",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 100
+        }
+      }
+    ],
+    "the_heart_below": [
+      {
+        "name": "Pulse of the Deep",
+        "kind": "damage",
+        "amount": 480,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Sickly Green Flare",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Its Whisper",
+        "kind": "dot",
+        "amount": 120,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "magic"
+      },
+      {
+        "name": "Weight of the Herd",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 2,
+        "stat_mods": {
+          "haste": -12
+        }
+      },
+      {
+        "name": "Feed on the Fallen",
+        "kind": "heal",
+        "amount": 400,
+        "cooldown": 8,
+        "mana_cost": 0,
+        "school": "shadow"
       }
     ]
   }

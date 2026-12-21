@@ -5271,7 +5271,7 @@ ZONES["The First Kraal"] = dict(
         "The Weeping Stone": _creature("elemental_caster", 55, True, "hz_mar_boss_weeping_stone",
             DMG("A Mother's Tears", sch="nature"), DMG("Grief Like a Landslide", 2.0, 4, "nature"),
             DEB("Unforgiven", intellect=-34, agility=-28), DOT("Weeping", 0.55, sch="nature", d=4),
-            HEAL("Stone Remembers", 2.0, 6)),
+            DMG("Stone Remembers", 1.4, 5, "nature")),      # a heal here sat idle a third of her turns (qa_dungeon_boss_turns)
         "The Stone Womb": _creature("elemental_bruiser", 56, True, "hz_mar_boss_stone_womb",
             DMG("The Earth Closes"), DMG("Born Again in Stone", 2.2, 4), DEB("Swallowed", sch="physical",
                                                                               agility=-32, armor=-80),

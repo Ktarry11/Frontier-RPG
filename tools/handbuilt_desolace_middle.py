@@ -50,10 +50,12 @@ DS = "assets/tiles/desolace/props/"
 ASP = "assets/tiles/aspen/props/"
 
 DOORS = {(94, 2): ("Desolace North", (94, 5)), (20, 96): ("Shadowprey Village", (23, 96)),
-         (106, 177): ("Desolace South", (106, 174)), (162, 150): ("The Salt Sink", (162, 147))}
-BUILT = {"Desolace North", "Shadowprey Village", "Desolace South", "The Salt Sink"}
+         (106, 177): ("Desolace South", (106, 174)), (162, 150): ("The Salt Sink", (162, 147)),
+         (156, 58): ("The Hollow Below: The Ancient Burial Grounds", (156, 61))}
+BUILT = {"Desolace North", "Shadowprey Village", "Desolace South", "The Salt Sink",
+         "The Hollow Below: The Ancient Burial Grounds"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
-ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT]
+ARRIVALS = [a for xy, (dest, a) in DOORS.items() if dest in BUILT] + [(161, 61)]   # out of the Hollow Below's far end
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
 START = (94, 6)
 
@@ -259,7 +261,8 @@ def road_dist(gx, gy, names=None):
     return SPEC.road_dist(gx, gy, names)
 
 
-CAVES = {(162, 150): ("ent_salt_sinkhole", 8, 6)}
+CAVES = {(162, 150): ("ent_salt_sinkhole", 8, 6),
+         (156, 58): ("ent_burial_barrow", 8, 6)}        # the Hollow Below: under the oldest graves, south of the ring
 
 SUBZONES = [
     ("The Long Grey", 0, 0, 220, 180, "Desolace Middle"),
@@ -382,7 +385,7 @@ def dress(L):
     P("ds_horn_ring", 156, 50, 5, solid="core", nudge=6)
     P("ds_burial_marker", 164, 38, 5, solid="core", nudge=6)
     P("ds_kodo_skull_giant", 172, 62, 4, solid="core", nudge=6)
-    S("sn_kodo_skull", 152, 60, 3, solid="core")
+    S("sn_kodo_skull", 146, 64, 3, solid="core")
     S("sn_kodo_skull", 136, 48, 3, solid="core")
     # ---- Freewater: the Unclaimed's camp on the spring
     P("ds_unclaimed_tent", 70, 56, 6, solid="core", nudge=8)

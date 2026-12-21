@@ -129,6 +129,8 @@ DUNGEONS = [
     "The Sundered Bastion: The Keep", "The Sundered Bastion: The Footings",   # the Veyrward March's, two wings (17 Dec 2026)
     "Thunder Axe Fortress",                  # Desolace North's, the Burning Blade's stronghold, 34-38 (20 Dec 2026)
     "Maraudon: The Wicked Grotto", "Maraudon: Foulspore Cavern", "Maraudon: Earth Song Falls",   # Desolace South's,
+    "The Hollow Below: The Ancient Burial Grounds", "The Hollow Below: The Hidden Depths",
+    "The Hollow Below: The Forgotten Sanctuary",   # under the Bone Fields, 60, heroic only (20 Dec 2026)
                                      # three wings off one mouth, counted separately like Scarlet Monastery (20 Dec 2026)
 ]
 # Drywhisker Deeps has fixed packs too, but it's the kobolds' MINE with its own ore pool, so like Azurelode

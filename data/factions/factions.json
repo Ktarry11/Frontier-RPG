@@ -6251,12 +6251,15 @@
         ]
       },
       "dungeon_rep": {
-        "_comment": "A boss kill in Maraudon pays 75: the Maraudine took prisoners from every clan down into their mother's caves (tools/build_maraudon_content.py).",
+        "_comment": "A boss kill in Maraudon pays 75: the Maraudine took prisoners from every clan down into their mother's caves (tools/build_maraudon_content.py). The Hollow Below pays the same, heroic only, so it carries the Unclaimed past Revered (tools/build_hollow_below_content.py).",
         "per_boss": 75,
         "dungeons": [
           "Maraudon: The Wicked Grotto",
           "Maraudon: Foulspore Cavern",
-          "Maraudon: Earth Song Falls"
+          "Maraudon: Earth Song Falls",
+          "The Hollow Below: The Ancient Burial Grounds",
+          "The Hollow Below: The Hidden Depths",
+          "The Hollow Below: The Forgotten Sanctuary"
         ]
       },
       "kill_rep": {
