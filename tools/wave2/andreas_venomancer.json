@@ -8,12 +8,12 @@
    "restless": 0.8
   },
   "likes": [
-   "town",
+   "full_party",
    "quest"
   ],
   "dislikes": [
    "quest_abandoned",
-   "wipe"
+   "grinding"
   ],
   "stages": {
    "stranger": "Yia sou, and sit down, you look terrible. Andreas, a pharmacist, and I'll have something for that cough before you've finished it.",
@@ -66,24 +66,24 @@
   "lines": {
    "bored_warning": "Same road, same scrapes, same bandages. Even a pharmacist wants a new symptom.",
    "leaving_good": "Good work, my patients, and nobody needs stitches. I'm going back to Ribhold to restock my cupboard.",
-   "leaving_bored": "Walking round in circles is a prescription for blisters. Come and find me at the Midships when there's somewhere to go.",
+   "leaving_bored": "Walking round in circles is a prescription for blisters. I'll be at the Midships when there's somewhere to go.",
    "after_wipe": "Nobody stands up till I've checked them. Then we talk about what went wrong.",
    "wipe_warning": "Twice down now. At the pharmacy, after the second reaction, you stop the medicine and ask why.",
-   "wipe_leave": "No, I'm going back to Ribhold. Three bad reactions to the same treatment means it's the wrong treatment.",
-   "zone_warning": "This place is beyond my cupboard's supplies. We turn back and stock up first.",
-   "zone_leave": "I'm going back to the Midships, where I know where everything's kept. Come with me.",
+   "wipe_leave": "Three bad reactions to the same treatment means it's the wrong treatment. I'm off to Ribhold until you've found a better one.",
+   "zone_warning": "Nothing in my cupboard is ready for a place like this. We turn back and stock up first.",
+   "zone_leave": "Let's head for the Midships, where I know where everything's kept. You should come too.",
    "gear_refuse": "Efharisto, but no. These robes have pockets in exactly the right places, and I'm attached to my pockets.",
    "gear_taken": "Take it, kopelli. I've done the night rota in a cardigan with holes in it.",
-   "gear_short": "This is a dressing gown, not robes. Find me something a poison won't soak through.",
+   "gear_short": "You've handed me a dressing gown, not robes. Find me something a poison won't soak through.",
    "gear_upgrade": "Now that's beautiful work, and it has pockets. Whoever made this understands people.",
    "back": "Yia sou, you're back, and you look tired. Sit down, I'll make you something for it.",
    "send_word": "Andreas has sent word from Ribhold. The crews' burns are dressed and his cupboard's restocked, and he's ready to go.",
-   "walkout_talk": "I walked away before the course was finished, and a pharmacist never does that. Sit, and I'll explain.",
-   "neglect": "I waited so long I've treated every burn in Ribhold twice. Linnet says the herbs are running out because of me.",
-   "asked_to_stay": "One more day, then. After that the crews need their dressings changed.",
+   "walkout_talk": "A pharmacist never stops a course halfway, and I did exactly that to you. Pull up a chair and let me give you the reasons.",
+   "neglect": "I've treated every burn in Ribhold twice while I was waiting for you. Linnet says the herbs are running out because of me.",
+   "asked_to_stay": "I can give you another day. After that the crews need their dressings changed.",
    "on_break": "Andreas is in Ribhold's Midships with Herbalist Linnet Grey, compounding medicine for the yard crews. He'll be ready again in a few days.",
-   "mail_yes": "Your letter came on the timber cart, and I read it over a frappe. I'll be in {town} in a few days, with my satchel.",
-   "mail_later": "Not this week, the Foundry's sending me burns faster than I can dress them. Ask me again soon.",
+   "mail_yes": "The timber cart brought your letter, and I took it with a frappe. Look for me in {town} by the end of the week, with my satchel.",
+   "mail_later": "The Foundry's sending me burns faster than I can dress them, so I can't get away yet. Write to me again when it calms down.",
    "mail_see_me": "That's a conversation for across a counter, kopelli, not for paper. Come to Ribhold and say it there.",
    "quest_abandoned": "We stop halfway through the course? Half a course of medicine is worse than none at all."
   }
@@ -101,7 +101,7 @@
   ],
   "dungeon_clear": [
    {
-    "text": "Course complete, my patients, and nobody needs a second prescription. Yia mas!",
+    "text": "Course complete, my patients, and nobody needs a second prescription. Yia mas, and the first round's on me!",
     "kind": "open"
    }
   ],
