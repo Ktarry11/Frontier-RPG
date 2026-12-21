@@ -75,6 +75,27 @@
       "stat_template": "spi_healer",
       "item_id": "cei_sunlit_mane_wraps",
       "identity": "healer"
+    },
+    {
+      "name": "Saplingcrown Staff of the Grove",
+      "slot": "main_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "flavor_text": "A sapling is grafted to the top and it's still budding. It leans toward the sun when you set it down.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "healing_power": 51,
+        "haste": 16
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 79,
+      "attack_speed": 3.2,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Unbound Core": [

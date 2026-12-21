@@ -242,6 +242,25 @@
       "stat_template": "int_caster",
       "item_id": "bo_fletchers_black_cowl",
       "identity": "caster_crit"
+    },
+    {
+      "name": "Abyssal Helm of the Trench",
+      "slot": "head",
+      "item_level": 59,
+      "rarity": "rare",
+      "required_level": 56,
+      "flavor_text": "It was forged to take the weight of the deep sea. Up here it feels almost light.",
+      "armor_type": "mail",
+      "primary_stats": {
+        "spirit": 16
+      },
+      "secondary_stats": {
+        "spell_penetration": 12,
+        "spell_power": 18
+      },
+      "armor_value": 262,
+      "identity": "caster",
+      "stat_template": "spi_healer"
     }
   ],
   "Burnfeather": [

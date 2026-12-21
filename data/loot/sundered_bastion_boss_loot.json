@@ -350,6 +350,25 @@
       "attack_speed": 2.6,
       "stat_template": "str_physical",
       "item_id": "sdb_bonesetters_mallet"
+    },
+    {
+      "name": "Squallborn Hauberk of the Thunderhead",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "flavor_text": "The rings click against each other like rain on a roof. It crackles whenever a storm is close.",
+      "armor_type": "mail",
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "haste": 10
+      },
+      "armor_value": 231,
+      "identity": "storm",
+      "stat_template": "agi_int_hybrid"
     }
   ],
   "Chief Sapper Maudie Renn": [
@@ -641,6 +660,25 @@
       "armor_value": 167,
       "stat_template": "spi_healer",
       "item_id": "sdb_blast_shield_bracers"
+    },
+    {
+      "name": "Hospitaler's Robe of Restoration",
+      "slot": "chest",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "flavor_text": "Someone stitched a pocket inside for spare thread and another for sweets. Both are still half full.",
+      "armor_type": "cloth",
+      "primary_stats": {
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "healing_power": 36,
+        "mp5": 4
+      },
+      "armor_value": 75,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Wind in the Crack": [

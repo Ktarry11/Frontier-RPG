@@ -1386,6 +1386,24 @@
       "recipe_profession": null,
       "proc": null,
       "power_scale": 3
+    },
+    {
+      "name": "Churning Tome of the Maelstrom",
+      "slot": "off_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "flavor_text": "Its pages turn by themselves whenever you open it. You'll learn to wait for the right one.",
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "haste": 11,
+        "crit_chance_spell": 13.49
+      },
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Blackwood Drowner": [

@@ -480,6 +480,25 @@
       "stat_template": "str_int_hybrid",
       "item_id": "sg_stake_burned_spaulders",
       "identity": "crusader_crit"
+    },
+    {
+      "name": "Bonesetter's Treads of Restoration",
+      "slot": "feet",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "flavor_text": "They're built for running toward trouble instead of away from it. The soles say they did that often.",
+      "armor_type": "leather",
+      "primary_stats": {
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "healing_power": 30,
+        "mp5": 3
+      },
+      "armor_value": 124,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ]
 }

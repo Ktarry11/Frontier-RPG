@@ -544,6 +544,22 @@
       "armor_value": 0,
       "identity": "precise_caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Almoner's Gloves of Healing",
+      "slot": "hands",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "flavor_text": "The cuffs are stained with salve that never quite washed out. They smell faintly of lavender and old bandages.",
+      "armor_type": "cloth",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 35
+      },
+      "armor_value": 36,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Earthcaller Halmgar": [

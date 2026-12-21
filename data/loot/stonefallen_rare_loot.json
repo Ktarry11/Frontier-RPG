@@ -243,6 +243,23 @@
       "item_id": "sfi_scarecrows_stake",
       "armor_value": 0,
       "identity": "precise_caster"
+    },
+    {
+      "name": "Tidepool Choker of the Spring Tide",
+      "slot": "neck",
+      "item_level": 37,
+      "rarity": "rare",
+      "required_level": 34,
+      "flavor_text": "A tiny shell hangs from it and it's always full of seawater. Shake it dry and it fills right back up.",
+      "primary_stats": {
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "healing_power": 13,
+        "haste": 4
+      },
+      "identity": "tide_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Pale Skimmer": [

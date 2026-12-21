@@ -371,6 +371,25 @@
       "armor_value": 27,
       "identity": "high_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Windcut Longbow of the Gale",
+      "slot": "ranged",
+      "item_level": 24,
+      "rarity": "rare",
+      "required_level": 21,
+      "flavor_text": "The string sings when you draw it in any kind of breeze. Arrows fly a hair faster than they should.",
+      "weapon_type": "bow",
+      "primary_stats": {},
+      "secondary_stats": {
+        "haste": 5,
+        "hit_rating": 6
+      },
+      "weapon_damage_min": 34,
+      "weapon_damage_max": 60,
+      "attack_speed": 2.8,
+      "identity": "hunter",
+      "stat_template": "agi_physical"
     }
   ],
   "Curse Keeper Tael": [
