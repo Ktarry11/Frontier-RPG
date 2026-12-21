@@ -21403,6 +21403,110 @@
       ],
       "source": "drop",
       "raid": "sunless_call"
+    },
+    "rep_unc_riders_leggings": {
+      "name": "Unclaimed Rider's Leggings",
+      "inputs": {
+        "leather_chimera": 12,
+        "leather_manticore": 4,
+        "thread_silken": 2,
+        "gem_sylvan_emerald": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Kodo leather cut the way the clans cut it, with every clan's mark left off.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Unclaimed Rider's Leggings",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 39,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "attack_power": 102
+          },
+          "armor_value": 406,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "Kodo leather cut the way the clans cut it, with every clan's mark left off.",
+          "identity": "agility",
+          "icon_id": "gear_wow_legs_leather_18"
+        }
+      },
+      "skill_range": [
+        323,
+        328,
+        333,
+        338
+      ],
+      "source": "vendor",
+      "faction": "the_unclaimed"
+    },
+    "rep_unc_dustcoat_boots": {
+      "name": "Dustcoat Riding Boots",
+      "inputs": {
+        "leather_manticore": 6,
+        "thread_silken": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "manticore",
+        "identity": "agility",
+        "flavor": "Hyena hide with the dust left in the grain, soft enough that a clan scout won't hear you coming.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Dustcoat Riding Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 47
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "Hyena hide with the dust left in the grain, soft enough that a clan scout won't hear you coming.",
+          "identity": "agility",
+          "icon_id": "gear_wow_feet_desecrated_leatherboots"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "vendor",
+      "faction": "the_unclaimed"
     }
   }
 }

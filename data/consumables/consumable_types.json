@@ -4618,6 +4618,24 @@
         "mp5": 10,
         "spirit": 18
       }
+    },
+    {
+      "consumable_id": "unc_freewater_draught",
+      "name": "Freewater Draught",
+      "consumable_type": "elixir",
+      "description": "Water from Freewater's spring with a crushed leaf of grey sage in it, the way the Unclaimed drink it before a long ride. +20 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 35,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 60,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 20
+      }
     }
   ],
   "food": [

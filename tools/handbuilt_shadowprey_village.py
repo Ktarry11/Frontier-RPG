@@ -135,6 +135,11 @@ NPC_POSITIONS = {
     "pt_sp_wood":       (84, 64),     # woodcutting and woodworking
     # ---- the gate
     "sp_gate_guard":    (110, 44),    # a gate guard
+    # ---- four more for Desolace's quests (Kyle: givers spread round town, never clumped)
+    "sp_walkin_keeper": (84, 88),     # the Walk-In Camp: a tauren who keeps the list of everyone who walks in
+    "sp_shadow_hunter": (89, 26),     # the Bluff: a Darkspear shadow hunter watching the south
+    "sp_legionnaire":   (102, 62),    # the East Gate: Orgrimmar's legionnaire, counting demons
+    "sp_salvager":      (38, 76),     # the Docks: a goblin who strips the wrecks
 }
 CHESTS = []
 

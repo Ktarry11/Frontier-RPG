@@ -75,6 +75,19 @@ VENDORS = {
 }
 #: npc_id -> (name, race, gender, variant, facing, greeting)
 AMBIENT = {
+    # ---- the four who give Desolace's quests alongside the village (tools/desolace_quests.py)
+    "sp_walkin_keeper": ("Nita Longwalker", "tauren", F, 6, "down",
+                         "I keep the list. Everyone who walks in off the grey gives me their name and the names of "
+                         "the people they're looking for, and I read the whole thing out every night by the fire."),
+    "sp_shadow_hunter": ("Shadow Hunter Zal'jani", "troll", M, 6, "left",
+                         "I hunt what the loa tell me to hunt. Lately they point south, at the green light in the "
+                         "salt, and they don't stop pointing."),
+    "sp_legionnaire": ("Legionnaire Murka", "orc", F, 9, "down",
+                       "Orgrimmar sent me to count demons. I've stopped sending the count back, because nobody "
+                       "believes it, and I'm starting to think I'd rather they didn't."),
+    "sp_salvager": ("Nix Rattlegear", "goblin", M, 3, "down",
+                    "Every wreck on this coast came through with your lot, and so did half the junk in it. I'm not "
+                    "saying it's your fault the market's gone mad. I'm saying it isn't mine."),
     # ---- the Hut Ring
     "sp_headman": ("Headman Ro'tash", "troll", M, 5, "down",
                    "Shadowprey was twenty huts and a lot of fish. Now it's every centaur who quit a clan, every "

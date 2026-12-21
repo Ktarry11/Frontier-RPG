@@ -20427,6 +20427,57 @@
           ],
           "source": "drop",
           "raid": "sunless_call"
+        },
+        "rep_unc_springwoven_sash": {
+          "name": "Springwoven Sash",
+          "inputs": {
+            "bolt_dreamsilk": 4,
+            "thread_silken": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamsilk",
+            "identity": "healer",
+            "flavor": "Woven from thread soaked in the spring overnight, the way the Unclaimed's menders like it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Springwoven Sash",
+              "slot": "waist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 13,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "healing_power": 59
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "Woven from thread soaked in the spring overnight, the way the Unclaimed's menders like it.",
+              "identity": "healer",
+              "icon_id": "gear_epic_waist_cloth_1"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "vendor",
+          "faction": "the_unclaimed"
         }
       }
     },

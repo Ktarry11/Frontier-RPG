@@ -153,8 +153,10 @@ def all_achievements():
         for n in steps:
             _a(out, f"{tier}_{n}", "Factions", f"{label} with {n}", f"Reach {label} with {n} different factions.",
                "uncommon" if n < 10 else "rare", n, ("rep_count", tier))
+    # 25 is a fixed step of its own (the Concord Warstrider's, tools/build_collection.py), so a new faction moves only
+    # "Them All" and never takes a mount's achievement away
     for n, title in ((1, None), (3, None), (5, None), (10, "the Ambassador"), (15, None), (20, "Friend of Every Banner"),
-                     (len(facs), "Beloved of the World")):
+                     (25, None), (len(facs), "Beloved of the World")):
         if n > len(facs) or any(x["id"] == f"exalted_{n}" for x in out):
             continue
         _a(out, f"exalted_{n}", "Factions", f"Exalted with {n}" if n < len(facs) else "Exalted with Them All",

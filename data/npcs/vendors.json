@@ -53304,6 +53304,29 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "dm_unclaimed_quartermaster",
+      "name": "Quartermaster Sahkoa",
+      "zone": "desolace_middle",
+      "x": 76,
+      "y": 74,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 37,
+      "sells_gear": true,
+      "race": "tauren",
+      "gender": "female",
+      "appearance_variant": 5,
+      "facing": "down",
+      "greeting": "I walked here from Mulgore with a pack of everything I owned, and I gave it to the camp the day I arrived. Now I keep what the camp has. Earn the spring's trust and I'll share it with you.",
+      "sells": [
+        "meal_saltback_roast",
+        "drink_deepwell_cordial",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork"
+      ]
     }
   ]
 }
