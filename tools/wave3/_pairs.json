@@ -8560,5 +8560,185 @@
     ]
    }
   ]
+ },
+ {
+  "a": "kit_tideweaver",
+  "b": "skye_pyromancer",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "skye_pyromancer",
+      "Strewth, an accent from home! Where are you from, mate, and don't say Sydney."
+     ],
+     [
+      "kit_tideweaver",
+      "Hobart, and I was about to say the same thing to you. Victoria, is it?"
+     ],
+     [
+      "skye_pyromancer",
+      "Ballarat, volunteer brigade, four out of six on a good day. A Tassie girl, bloody hell, I'll put the kettle on."
+     ],
+     [
+      "kit_tideweaver",
+      "Strong, please, black, and I'll fix whatever's wrong with your torch while it brews."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "kit_tideweaver",
+      "Skye, your dead torch, the one you click when you're nervous. Want me to have a look at it?"
+     ],
+     [
+      "skye_pyromancer",
+      "Nah, it's dead on purpose. It was in my hand when the light came, and I like it the way it is."
+     ],
+     [
+      "kit_tideweaver",
+      "Fair enough, I get it. I've got a thermos like that, half full of terrible coffee."
+     ],
+     [
+      "skye_pyromancer",
+      "Then we're the same kind of daft, and that's settled."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "skye_pyromancer",
+      "Kit and me had a proper Aussie argument this morning, you lot, about whether a scallop pie is a pie."
+     ],
+     [
+      "kit_tideweaver",
+      "It's the best pie in the southern hemisphere, and Skye's never had one, so her vote doesn't count."
+     ],
+     [
+      "skye_pyromancer",
+      "I'll have one when we get home, and then I'll still say it's wrong."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "kit_tideweaver",
+      "Do you ever think about getting home, Skye? Properly, I mean, not as a joke."
+     ],
+     [
+      "skye_pyromancer",
+      "Every night, mate. Then I think about the crew here, and I don't know which one I'd pick."
+     ],
+     [
+      "kit_tideweaver",
+      "Same here, every night. Ben says we'll work it out when there's something to work out, and he's annoyingly sensible."
+     ],
+     [
+      "skye_pyromancer",
+      "Then until there is, you've got a Victorian at your back, and we'll argue about pies the whole way."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "mizan_tideweaver",
+  "b": "beau_druid",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "beau_druid",
+      "You check the sky before you check your boots, cher. Where I come from, that's a man who's lived through a few storms."
+     ],
+     [
+      "mizan_tideweaver",
+      "Twenty years of cyclones on the Bay of Bengal, brother. And you have the look of a man who's lived through hurricanes."
+     ],
+     [
+      "beau_druid",
+      "Rita, Gustav, Ida, and a dozen with names I forgot. Sit down, I've got coffee on, chicory in it."
+     ],
+     [
+      "mizan_tideweaver",
+      "Dhonnobad, and I'll read you the weather while it brews."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "mizan_tideweaver",
+      "Beau, in Louisiana, when the warning came, did everybody leave?"
+     ],
+     [
+      "beau_druid",
+      "Most of us. Some old folks stayed with their houses every time, and the parish sent boats after."
+     ],
+     [
+      "mizan_tideweaver",
+      "In my programme too. My grandfather was one of those who stayed, in 1991."
+     ],
+     [
+      "beau_druid",
+      "Then we both know why the warning matters, cher. Here, drink your coffee."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "beau_druid",
+      "Mizan's teaching me his flag signals, you all. I keep raising three flags when I mean lunch."
+     ],
+     [
+      "mizan_tideweaver",
+      "Three flags means everybody goes to the shelter immediately, brother, and every time he does it the crew runs."
+     ],
+     [
+      "beau_druid",
+      "And they always end up at the cooking pot, so I'd call it a working system."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "mizan_tideweaver",
+      "Beau, you never talk about your own people, the ones from home. You feed everybody instead."
+     ],
+     [
+      "beau_druid",
+      "Feeding folks is easier than talking, cher. Some things you can't say, so you make a roux."
+     ],
+     [
+      "mizan_tideweaver",
+      "Then make one tonight, and I'll sit with you while it browns, and neither of us needs to say a word."
+     ],
+     [
+      "beau_druid",
+      "That's a deal, my friend, and you can tell me if the sky changes while my hands are busy."
+     ]
+    ]
+   }
+  ]
  }
 ]

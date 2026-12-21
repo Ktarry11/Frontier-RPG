@@ -17920,3 +17920,216 @@ RECRUITS["sione_tideweaver"] = dict(
     ],
 )
 
+
+# =====================================================================================================================
+# KIT ASHBY (Tideweaver, Abyss, 25, Zoram Strand). Goal: find her husband Ben, the icebreaker's cook, who was two decks
+# up making bread when the sea went white. Ending (Kyle, 21 Dec 2026): happy. Ben came through on the coast south of
+# Zoram and has been cooking for the orcs at Zoram'gar, cut off by the naga on the coast road.
+# =====================================================================================================================
+RECRUITS["kit_tideweaver"] = dict(
+    level=25,
+    ask=("An orc from Zoram'gar came up the Strand today with a slice of meringue and cream in his pack, wrapped in a "
+         "leaf, and I asked him where he got it, and my voice did something embarrassing. His name's Grukk. Will you "
+         "come and ask him the rest with me? I'd like a witness in case I start crying at an orc."),
+    after=("He's at Zoram'gar, in an apron made out of an old tent, bossing three grunts about and calling the "
+           "warchief's men 'champ'. We drank the last of the coffee on the beach together. I'm keeping my place with "
+           "the crew, Ben says, as long as I'm home for Sunday dinner."),
+    people=[
+        ("rq_elunara_wavelamp", "Tidewatcher Elunara Wavelamp", "Zoram Strand", 36, 30, "night_elf", "female", 5,
+         "The newcomer with the tools mended my lamp, and now it burns all night without a wick. I've stopped asking how."),
+    ],
+    fights={
+        "rq_kit_zoram_coast": dict(
+            zone="Ashenvale West", sub="Zoram Coast", level=26, scales=True,
+            waves=[["Naga Coastguard", "Murloc Spearfisher", "Naga Coastguard"],
+                   ["Naga Tidecaller", "Tide-Wrecker Crab", "Naga Coastguard"],
+                   ["Naga Tidecaller", "Naga Tidecaller", "Naga Coastguard"]],
+            intro=("The coast road south from the Strand to Zoram'gar runs along a strip of shingle under the cliffs, "
+                   "and the naga have dragged a barricade of wreckage across it, spears and nets and the ribs of an old "
+                   "boat. Grukk's little supply skiff is pulled up behind it, stove in. Kit looks at the barricade the way "
+                   "she'd look at a seized engine, then sets down her pack, rolls her sleeves, and lets the cold of the "
+                   "deep come up around her feet."),
+            between=["The first naga go back into the surf, and Kit is already at the barricade, dragging out a spar to "
+                     "see what's holding it together, before the last one has stopped hissing.",
+                     "Two tidecallers rise out of the shallows chanting, and the sea pulls back from the shingle. Far "
+                     "out past the reef something vast and pale turns over in the deep, slow as a glacier, and the "
+                     "water goes very quiet."],
+            won=("The last tidecaller sinks under the surf, and the coast road is clear. Kit kicks the barricade apart, "
+                 "spar by spar, and hauls Grukk's skiff upright, and has a patch on its hull before he's finished "
+                 "thanking her. Then she sits down on the shingle and looks south down the empty road for a long time, "
+                 "with the thermos in both hands."),
+            where="the naga barricade on the coast road south of the Strand"),
+    },
+    quests=[
+        dict(id="rq_kit_cloud_cake", title="Cloud Cake", giver="zr_tf_beach_horde", turn_in="zr_tf_beach_horde",
+             zone="Zoram Strand",
+             desc=("Your human with the tools took a slice of our cook's cloud cake out of my pack this morning, sniffed "
+                   "it, and sat down hard on a boat. Then she asked me where it came from in a very small voice, which "
+                   "is strange, because her voice is usually loud. Zoram'gar has a human cook, a big one, and the naga "
+                   "have shut the coast road so he can't come up here and nobody can go down. She wants to know "
+                   "everything about him. Bring her to me on the beach and she can ask."),
+             objectives=[{"type": "dialogue", "topics": ["the_cake", "the_cook", "the_road"]}],
+             accept=("Grukk's on the Boatwrights' Beach by the hulls, pretending he isn't interested in our boats."),
+             done=("She's crying on Illyen's boat now, your human with the tools. Orcs don't cry, but I'm going to look "
+                   "at the sea for a bit. The cook talks about a woman with tools all the time, says she can fix "
+                   "anything. That was her, I'm sure of it."),
+             line=("A meringue, on this coast, there's only one person who'd bother. Come on, before I lose my nerve."),
+             topics={
+                 "the_cake": T("Where does the white cake come from?",
+                               "From our kitchen at Zoram'gar, made by the new cook. He beats eggs until they're like "
+                               "clouds and bakes them till they crack, and the grunts fight over it. The warchief's men "
+                               "call it cloud cake. He calls it something else that I can't say, a woman's name, I think."),
+                 "the_cook": T("Tell me about the cook.",
+                               "Human, big, loud, always covered in flour. He came out of the sea south of the outpost "
+                               "the day the water went white, with a bread tin under his arm, and walked straight into "
+                               "our kitchen and told the cook he was doing it wrong. The old cook tried to fight him. "
+                               "Now the old cook washes the pots, and everybody eats better."),
+                 "the_road": T("Why hasn't he come up the coast?",
+                               "Because the naga closed the coast road at the turn of the season, and nobody comes up "
+                               "or down it now without a spear in them. He tried twice. We carried him back twice. "
+                               "He keeps a little pot of white flowers on the kitchen windowsill facing north, and he "
+                               "talks to it when he thinks nobody's listening."),
+             }),
+        dict(id="rq_kit_coast_road", title="The Coast Road", giver="zr_tf_beach_horde", turn_in="zr_tf_beach_horde",
+             zone="Ashenvale West",
+             desc=("The naga have the coast road between here and Zoram'gar, a barricade of wreck and spears right across "
+                   "the shingle, and my skiff is behind it in pieces. The cook tried to get past it twice to find his "
+                   "woman, and we carried him home twice. Your human with the tools says she's going through it, "
+                   "barricade and naga and all, and I believe her. Go with her and clear the road. Then I'll take her "
+                   "south to the kitchen myself."),
+             objectives=[{"type": "fight", "target": "rq_kit_zoram_coast", "count": 1,
+                          "label": "Clear the coast road to Zoram'gar with Kit"}],
+             accept=("The barricade's an hour south along the shingle. Follow the coast till you smell naga."),
+             done=("Road's open, barricade's firewood, and my skiff's patched better than new. She did that in the time "
+                   "it took me to say thank you. Now she's sitting on the shingle looking south and won't move. I'll "
+                   "bring the cook up the coast in the morning, so she doesn't have to wait another day."),
+             line=("Righto, a barricade, I can work with a barricade. Stand back, team, I'm taking it apart."),
+             topics={}),
+        dict(id="rq_kit_last_coffee", title="The Last of the Coffee", giver="zr_tf_beach_horde",
+             turn_in="zr_tf_beach_horde", zone="Zoram Strand",
+             desc=("I'm bringing the cook up the coast road at first light, in my patched skiff, to the Boatwrights' "
+                   "Beach. He doesn't know why, I only told him there's somebody who wants to complain about his "
+                   "cooking. Your human hasn't slept, she's been polishing that dented thermos. Be on the beach when we "
+                   "land, and stand next to her. Orcs don't cry, so somebody else will have to."),
+             objectives=[{"type": "explore", "target": "Zoram Strand", "near_npc": "zoram_boatwright", "radius": 6,
+                          "count": 1, "label": "Wait with Kit on the Boatwrights' Beach"}],
+             accept=("First light, the Boatwrights' Beach. I'll bring him in by the big hulls."),
+             done=("I brought him round the point at dawn in my skiff, the cook in his tent-cloth apron in the bow, and "
+                   "your human walked into the sea up to her waist to meet us. They didn't say anything, either of "
+                   "them, for a long time. Then she unscrewed that dented flask and they drank something cold and black "
+                   "out of the lid, taking turns. Orcs don't cry, so I looked at the cliffs the whole time, and so did "
+                   "you, I noticed."),
+             line=("He'll come by water, he always comes by water. Stand with me, please, I've only got the one thermos."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# MIZAN RAHMAN (Tideweaver, Tempest, 30, Menethil Harbor). Goal: find his wife Rokeya, a cyclone volunteer on the
+# women's team, who was at the shelter that morning. Ending (Kyle, 21 Dec 2026): sad. She came through into Menethil
+# before the flood, warned the Drowned Row with her red flag, nursed the families through the fever at the Families'
+# Landing, and died of it. Her flag is still on the stilt shelter she raised at the edge of Black Water.
+# =====================================================================================================================
+RECRUITS["mizan_tideweaver"] = dict(
+    level=30,
+    ask=("Bess Tolliver on the Drowned Row told Celeste that when the water came up, a foreign woman ran down the "
+         "street waving a red flag and shouting in a language nobody knew. Everybody understood her anyway, she "
+         "says. Please, come with me and ask Bess the rest. My hands are shaking."),
+    after=("She warned the Drowned Row and saved every family on it, and then she nursed them through the fever until "
+           "it took her. Her flag flies at the Families' Landing beside mine now. I'll keep my place with the crew, "
+           "please, and I'll keep riding for both of us."),
+    people=[],
+    fights={
+        "rq_mizan_black_water": dict(
+            zone="Wetlands South", sub="Black Water", level=33, scales=True,
+            waves=[["Bayou Alligator", "Alligator Snapper"],
+                   ["Black Water Lurker", "Bayou Alligator", "Alligator Snapper"],
+                   ["The Cottonmouth Queen"]],
+            intro=("At the edge of Black Water, where the cypress stand in the dark water like pillars, there's a little "
+                   "shelter built on stilts out of salvaged boards, its roof gone, and a bamboo pole lashed to the corner "
+                   "with a faded red flag on it, stirring in the swamp air. Something big and slow moves in the water "
+                   "underneath. Mizan stops, and for a moment he can't speak. Then he raises his own flag, and the wind "
+                   "comes in off the marsh behind him, coiling, the way it always does when he calls it."),
+            between=["The alligators slide back under the black water, and Mizan wades to the foot of the stilts and "
+                     "puts his hand flat on the post where the flag is tied.",
+                     "The water around the shelter begins to churn, and a vast cottonmouth rises out of it, coil after "
+                     "coil, with her brood around her. Mizan plants his feet and shouts the warning signal in Bangla, "
+                     "very loudly, for everyone."],
+            won=("The Cottonmouth Queen sinks back into Black Water and doesn't rise again. Mizan climbs the ladder of "
+                 "the stilt shelter and unties the red flag from its pole with great care, his hands slow. In the hem, "
+                 "stitched in Bangla, are two names, his own and Rokeya's. He sits on the edge of the broken floor with "
+                 "it across his knees and prays, quietly, for a long time."),
+            where="the stilt shelter at the edge of Black Water"),
+    },
+    quests=[
+        dict(id="rq_mizan_red_flag", title="The Woman with the Red Flag", giver="pt_mh_fish",
+             turn_in="mh_tf_az_washerwoman", zone="Menethil Harbor",
+             desc=("Your weather man rings his bell on the Drowned Row every evening, and Bess Tolliver came out of her "
+                   "door last night and asked him where he got his little red flag. She said she'd seen one exactly "
+                   "like it once, the day the water came up, on a pole in a stranger's hands. He went grey, cher, and "
+                   "sat down on the boardwalk, and he hasn't got up since. Bess knows more than she said, and she'll tell "
+                   "it if somebody kind is standing there. Take him to her, and stay."),
+             objectives=[{"type": "dialogue", "topics": ["the_flag", "the_street", "the_landing"]}],
+             accept=("Bess is on the Drowned Row with her washing, three doors past the pump. She talks better with her "
+                     "hands busy."),
+             done=("That's all of it, love, all I know. I'm sorry I never knew her name, I'm so sorry. Josette nursed her "
+                   "at the end, out at the Landing, and she'll tell you the rest better than me. Her flag's still on that "
+                   "shelter at the edge of Black Water, I'm sure of it, because nobody could bear to take it down."),
+             line=("A red flag on a pole, in a stranger's hands. Please, my friend, come with me, I can't walk "
+                   "there alone."),
+             topics={
+                 "the_flag": T("Where did you see a flag like this one?",
+                               "The day the water came up out of the marsh, a woman ran down this street with a red "
+                               "flag on a bamboo pole, shouting in a language none of us knew. Small, in a green and "
+                               "white dress wrapped round her, with her hair covered, and fierce as a kettle. She "
+                               "banged on every door with the end of the pole. Everybody understood her anyway."),
+                 "the_street": T("What happened on the Drowned Row?",
+                                 "She got every family on this street up onto the roofs before the water reached the "
+                                 "doors, the old ones and the babies and the Louisiana folk who'd only just arrived. "
+                                 "Then she went back for the ones at the end who wouldn't come, twice. Not one person "
+                                 "on the Drowned Row drowned that day, love, not one. And it's called the Drowned Row."),
+                 "the_landing": T("Where did she go after the flood?",
+                                  "Out to the Families' Landing with the Louisiana folk, because the fever came after "
+                                  "the water, the way it does in the marsh. She nursed them alongside Josette Guidry, "
+                                  "night and day, and built a little shelter on stilts at the edge of Black Water to "
+                                  "keep the sick ones dry. Josette's back in town now. Ask her, love, and sit down first."),
+             }),
+        dict(id="rq_mizan_stilt_shelter", title="The Shelter on Stilts", giver="mh_tf_az_washerwoman",
+             turn_in="mh_josette", zone="Wetlands South",
+             desc=("Out at the edge of Black Water past the Families' Landing there's a little shelter on stilts that the "
+                   "flag woman built, and her red flag's still tied to the pole on the corner. Nobody's been out there "
+                   "since the fever, because the big cottonmouth and her brood have taken the water under it. Your "
+                   "weather man wants that flag, love, and I don't blame him. Go out there with him and get it, and "
+                   "bring him back to Josette Guidry in town. Josette was with her at the end."),
+             objectives=[{"type": "fight", "target": "rq_mizan_black_water", "count": 1,
+                          "label": "Bring Rokeya's flag out of Black Water with Mizan"}],
+             accept=("Follow the boardwalks out past the Families' Landing to the dark water and the cypress. You'll see "
+                     "the flag before you see the shelter."),
+             done=("Oh, that's her flag, I'd know it anywhere, she never let it out of her hand. Sit down, sir, please, "
+                   "right here. Her name was Rokeya, wasn't it, she told me at the end. The fever took her in the third "
+                   "week, after she'd nursed eleven of us through it, me included. She talked about you every night, "
+                   "about a man on a bicycle with a megaphone, and she said you'd come."),
+             line=("Her flag, it has to be her flag. Stay close to me, please, the water there's very dark."),
+             topics={}),
+        dict(id="rq_mizan_two_flags", title="Two Flags", giver="mh_josette", turn_in="ws_odile",
+             zone="Wetlands South",
+             desc=("We buried Rokeya at the Families' Landing, under the big cypress by the stilt house, where Odile "
+                   "Arceneaux could keep the grave tidy. Mizan wants to go out "
+                   "there and put up a pole with both flags on it, his and hers. Odile's said yes, and she's cut the "
+                   "bamboo already. Walk out to the Landing with him, and stand by while he does it. I'll come out "
+                   "after, but I think he should have a friend there first."),
+             objectives=[{"type": "explore", "target": "Wetlands South", "near_npc": "ws_odile", "radius": 6,
+                          "count": 1, "label": "Stand with Mizan at Rokeya's grave"}],
+             accept=("The Families' Landing is west along the boardwalks, the stilt house with the fish racks. Odile "
+                     "will be waiting."),
+             done=("He tied her flag to the top of the pole and his own just under it, and the wind came up off the "
+                   "water the minute they were tied, and both of them flew straight out together. Then he said a prayer "
+                   "in his language, and the whole Landing came out and stood with him, every family she nursed. That "
+                   "woman saved more of us than I can count, cher. We'll keep her flag flying out here, you have my "
+                   "word on it."),
+             line=("Two flags on one pole, the way we always rode. Stand with me, please, while I tie them."),
+             topics={}),
+    ],
+)
+
