@@ -56,10 +56,13 @@ def _shift(ranks, first_level):
         top["rank"] = 1
         top["level_req"] = first_level
         return [top]
-    if lo >= first_level or len(ranks) == 1:
-        if len(ranks) == 1:
-            ranks[0]["level_req"] = max(first_level, lo)
+    if len(ranks) == 1:
+        ranks[0]["level_req"] = first_level
         return ranks
+    # A template learned LATER than asked is pulled earlier the same way (21 Dec 2026). It used to keep the
+    # template's own levels, so Spring Tide stayed at Circle of Healing's 29 though it asked for 20, and Hadal
+    # Collapse at Chaos Bolt's 34: each spec's crest break arrived after level 20 (Kyle: "A class that only gets
+    # its signature after 30 is trash").
     span = max(1, hi - lo)
     for r in ranks:
         r["level_req"] = int(round(first_level + (r["level_req"] - lo) * (hi - first_level) / span))
@@ -67,6 +70,8 @@ def _shift(ranks, first_level):
 
 
 # (id, name, template, overrides). Overrides replace the template's fields; "first" moves the ranks.
+# Each spec's crest break comes between 14 and 18 (Kyle, 21 Dec 2026: "Move them to about 14-18"): Rogue Wave 14,
+# Barnacle Skin and Hadal Collapse 16, Spring Tide 18 (after Spring Rain at 14, which gets the tide there).
 SKILLS = [
     ("attack", "Attack", "mage_attack", dict(tide="none", icon_id="ability_attack",
                                              description="Strike the target with your weapon, dealing physical damage.")),
@@ -128,7 +133,7 @@ SKILLS = [
         specs=[LEV], tide="rises", requires_talent=False, first=14,
         description="Draw on the leviathan's blood to heal yourself.")),
     ("barnacle_skin", "Barnacle Skin", "mage_ice_barrier", dict(
-        specs=[LEV], tide="break", requires_talent=False, duration=3, first=20,
+        specs=[LEV], tide="break", requires_talent=False, duration=3, first=16,
         stat_mods={"damage_taken_pct": -0.10},
         description="At the crest. Every barnacle you've grown hardens into a shell that absorbs damage, more for "
                     "each one, and you take less damage for three turns. Your health per turn stops while it holds.")),
@@ -166,7 +171,7 @@ SKILLS = [
         specs=[WELL], tide="none", tide_power=0.08, first=10,
         description="A heal that rises with the water: the higher the tide, the more it heals.")),
     ("spring_tide", "Spring Tide", "priest_circle_of_healing", dict(
-        specs=[WELL], tide="break", requires_talent=False, first=20,
+        specs=[WELL], tide="break", requires_talent=False, first=18,
         description="At the crest. A great wave heals the whole party. It washes away every current you have "
                     "running, but the healing they still had left becomes a short shield on whoever they were on.")),
     ("still_pool", "Still Pool", "priest_heal", dict(
@@ -218,7 +223,7 @@ SKILLS = [
                     "Pressure.")),
     ("hadal_collapse", "Hadal Collapse", "warlock_chaos_bolt", dict(
         specs=[ABY], tide="break", damage_school="shadow", target_type="enemy_aoe", requires_talent=False,
-        first=20,
+        first=16,
         description="At the crest. Every stack of Pressure on every enemy in a row collapses at once, dealing "
                     "Shadow damage for each stack and pushing them back. You sink with them, so your own next turn "
                     "comes later.")),
@@ -266,7 +271,7 @@ SKILLS = [
         description="A whirlpool churns through a row, dealing Frost damage and dragging its enemies into the front "
                     "row for two turns.")),
     ("rogue_wave", "Rogue Wave", "mage_pyroblast", dict(
-        specs=[TEM], tide="break", damage_school="frost", requires_talent=False, first=20,
+        specs=[TEM], tide="break", damage_school="frost", requires_talent=False, first=14,
         description="At the top of the flood. A towering wave crashes into one enemy for massive Frost damage, "
                     "more for every stack of Groundswell it spends.")),
     ("calm_before", "Calm Before", "mage_presence_of_mind", dict(
