@@ -1898,7 +1898,7 @@ def write_people():
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
-             + steppes_hidden_quests() + sea_hidden_quests())
+             + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -5204,6 +5204,177 @@ def sea_hidden_quests():
     ]
 
 
+# ============================================================================ DESOLACE (20 Dec 2026)
+# Maraudon's hidden level and the frontier under it (Kyle, 20 Dec 2026: "I will want a frontier dungeon in Mara. So
+# it'll need a skull zone + frontier"). Placed blind. In a dungeon the skull's hidden map is a layer, so: a layer under
+# Earth Song Falls, and a deep frontier under that. The Unclaimed's Exalted lore is the thread: the Maraudine took
+# prisoners from every clan down into their mother's caves, and whatever's waking under Maraudon is being fed.
+_CD = (51, 53)          # The Captives' Deep (layer under Earth Song Falls, 49-52)
+_FK = (54, 56)          # The First Kraal (frontier, deep)
+
+ZONES["The Captives' Deep"] = dict(
+    kind="layer", parent="Maraudon: Earth Song Falls", region="Desolace South", levels=_CD,
+    creatures={
+        "Deep Maraudine Gaoler": _creature("humanoid_warrior", 51, False, "centaur_2", DMG("Crystal Goad"),
+                                           DEB("Hobble", sch="physical", agility=-20), BUF("Gaoler's Stance", armor=70)),
+        "Captive-Fed Stoneling": _creature("elemental_bruiser", 52, False, "elemental_earth_2", DMG("Stone Fist", 1.05),
+                                           DMG("Grown Too Heavy", 1.5, 3), BUF("Fed Crust", armor=90)),
+        "Pen Crawler": _creature("beast_large", 51, False, "cs_underhang_crawler", DMG("Mandibles"),
+                                 DOT("Crawler Venom", 0.4, sch="nature"), DEB("Pinned", sch="physical", agility=-18)),
+        "Gaolmaster Ruhk": _creature("humanoid_warrior", 52, True, "centaur_3",
+            DMG("The Key Ring"), DMG("Drag to the Pen", 1.9, 3), DEB("Shackled", sch="physical", agility=-28, attack_power=-30),
+            DOT("Lash of the Gaol", 0.5, sch="physical", d=4), BUF("Every Clan's Hate", armor=110)),
+        "The Stonefed": _creature("elemental_bruiser", 53, True, "ms_crystal_hulk",
+            DMG("Swallowing Stone"), DMG("Feeding Time", 2.0, 4), DEB("Turned to Crystal", agility=-26, armor=-60),
+            DOT("Grinding", 0.55, sch="physical", d=4), BUF("Fattened", armor=120, magic_resistance=50),
+            DMG("The Vein Shudders", 1.0, 5)),
+    },
+    weights={"Deep Maraudine Gaoler": 3, "Captive-Fed Stoneling": 2, "Pen Crawler": 2},
+    loot={
+        "Gaolmaster Ruhk": [
+            ("Gaolmaster's Ring of Keys", "ring", "of the Sentinel", "Every key to every pen in the Deep, on one iron hoop. "
+             "Some of them don't fit anything any more.", None, None, "epic"),
+            ("Pen-Warden's Hauberk", "chest", "of the Longbow", "Scratched by a hundred hands reaching through the bars.",
+             "mail", None),
+            ("Gaoler's Knapped Blade", "main_hand", "of the Executioner", "Orange crystal on a bone grip, struck once.",
+             None, "sword_1h"),
+            ("Shackle-Worn Bracers", "wrist", "of the Lifebloom", "Taken off a Gelkis healer who'd worn them a year.",
+             "leather", None),
+        ],
+        "The Stonefed": [
+            ("Vein-Crystal Greatstaff", "main_hand", "of the Oracle", "Cut from the vein the Stonefed grew along. It's warm, "
+             "and it hums very quietly.", None, "staff", "epic"),
+            ("Fed-Stone Greaves", "legs", "of the Ramparts", "Stone has grown over the plate where it touched the hall.",
+             "plate", None),
+            ("Captive's Cord", "waist", "of the Moon", "Plaited by four people from four clans, through the bars, in the dark.",
+             "cloth", None),
+            ("Feeding-Hall Mantle", "shoulder", "of the Viper", "It smells of the hall, and it won't wash out.",
+             "leather", None),
+        ],
+    },
+)
+
+ZONES["The First Kraal"] = dict(
+    kind="frontier", frontier_type="deep", parent="The Captives' Deep", region="Desolace South", levels=_FK,
+    creatures={
+        "First Kraal Shade": _creature("undead_caster", 54, False, "cs_ruin_shade", DMG("Foal's Cry", sch="magic"),
+                                       DOT("Older Than Grief", 0.45), DEB("Unborn", intellect=-24, agility=-18)),
+        "Kraal Ancestor": _creature("undead_warrior", 55, False, "ps_barrow_shade", DMG("First Hoof", 1.05),
+                                    DMG("The Old Charge", 1.5, 3), BUF("Before the Clans", armor=100)),
+        "Earthblood Elemental": _creature("elemental_bruiser", 55, False, "kh_mineral_elemental", DMG("Bleeding Rock"),
+                                          DOT("Earthblood", 0.45, sch="nature"), BUF("Warm Stone", armor=90,
+                                                                                        magic_resistance=40)),
+        "Khoraz, the First Spear": _creature("undead_warrior", 55, True, "centaur_1",
+            DMG("The Spear That Killed Zaetar"), DMG("Patricide", 2.1, 4), DEB("Father's Blood", sch="physical",
+                                                                               agility=-30, armor=-70),
+            DOT("The Wound That Never Closed", 0.6, sch="physical", d=5), BUF("First of the Clans", armor=120)),
+        "The Weeping Stone": _creature("elemental_caster", 55, True, "titan_stone_keeper",
+            DMG("A Mother's Tears", sch="nature"), DMG("Grief Like a Landslide", 2.0, 4, "nature"),
+            DEB("Unforgiven", intellect=-34, agility=-28), DOT("Weeping", 0.55, sch="nature", d=4),
+            HEAL("Stone Remembers", 2.0, 6)),
+        "The Stone Womb": _creature("elemental_bruiser", 56, True, "rl_maw_of_stone",
+            DMG("The Earth Closes"), DMG("Born Again in Stone", 2.2, 4), DEB("Swallowed", sch="physical",
+                                                                              agility=-32, armor=-80),
+            DOT("Pressed Under", 0.6, sch="physical", d=4), BUF("Older Than Anyone", armor=130, magic_resistance=70),
+            DMG("Every Foal at Once", 1.0, 5)),
+    },
+    weights={"First Kraal Shade": 3, "Kraal Ancestor": 2, "Earthblood Elemental": 2},
+    loot={
+        "Khoraz, the First Spear": [
+            ("The First Spear", "main_hand", "of the Berserker", "The spear that killed Zaetar. Nobody has ever cleaned it.",
+             None, "polearm", "epic"),
+            ("Spearhall Sabatons", "feet", "of the Unbroken", "Made for standing in one place for ten thousand years.",
+             "plate", None),
+            ("Foalhide Grips", "hands", "of the Nightstalker", "From the first kraal's own herd, older than any clan.",
+             "leather", None),
+            ("First Rider's Coif", "head", "of the Stormcaller", "The first centaur wore nothing on their heads. This is "
+             "what the second did.", "mail", None),
+        ],
+        "The Weeping Stone": [
+            ("Tear of Theradras", "neck", "of the Dawn", "A drop of stone, wept, and still wet to the touch.",
+             None, None, "epic"),
+            ("Grief-Woven Robe", "chest", "of the Witchfire", "Spun from moss that only grows where the stone weeps.",
+             "cloth", None),
+            ("Weeping Hall Legguards", "legs", "of the Torrent", "Wet all the way through, and they never get cold.",
+             "mail", None),
+            ("Stonetear Cap", "head", "of the Thornhide", "Grown over with a crust of stone at the brim.", "leather", None),
+        ],
+        "The Stone Womb": [
+            ("Womb-Stone Aegis", "off_hand", "of the Ramparts", "A shield of the warm rock the first centaur were foaled "
+             "on. It still feels alive.", None, "shield", "epic"),
+            ("Hammer of the First Kraal", "main_hand", "of the Crusade", "Stone bound to bone with sinew, older than iron.",
+             None, "mace_1h", "epic"),
+            ("Foaling-Ground Vestments", "chest", "of the Lifebloom", "Soft and warm, like something just born.",
+             "cloth", None),
+            ("Kraal-Ring Band", "ring", "of the Swift Hand", "A ring of stone cut from the kraal's oldest post.", None, None),
+            ("Earthblood Girdle", "waist", "of the Hourglass", "The rock in the buckle bleeds a little in the heat.",
+             "plate", None),
+        ],
+    },
+)
+
+NPCS["hz_kraal_tahsin"] = dict(name="Old Tahsin", zone="The First Kraal", race="tauren", gender="male", variant=7,
+                               greeting="I was Maraudine once. They took me down to meet our mother, and I kept going "
+                                        "down, and I've been sitting with the first of us ever since.")
+DROPS["First Kraal Shade"] = ("kraal_foal_token", "Foal's Hoof-Token", "A little disc of stone with a foal's hoof "
+                                                                        "pressed into it, the way the first kraal "
+                                                                        "named its young.", 0.75)
+DESOLACE_LEVELS = {"The Captives' Deep": list(_CD), "The First Kraal": list(_FK)}
+
+
+def desolace_hidden_quests():
+    fk = "the_first_kraal"
+    return [
+        Q("hz_firstkraal_quiet", "Quiet the Kraal", "hz_kraal_tahsin", fk, _FK[0],
+          [{"type": "kill", "target": "Kraal Ancestor", "count": 6},
+           {"type": "kill", "target": "Earthblood Elemental", "count": 5}],
+          "I'm Tahsin, and I was Maraudine until the day they took me down to meet our mother and I kept walking "
+          "past her. This is where the first of us were foaled, before there were clans, and before anybody had a "
+          "reason to hate anybody. The ancestors still stand guard over the kraal, and they don't know the world "
+          "above them has gone to war. The rock bleeds down here too, and what comes out of it walks. Lay the Kraal "
+          "Ancestors to rest and break the Earthblood Elementals, so the old ones can sleep.",
+          "They're on the clover's rim, between the lobes. Go round, because everything down here goes round.",
+          "The rim's quiet, and I heard the ancestors sigh when they went down.\n\nThey were good, you know, the "
+          "first of us. The worst thing any of them ever did is waiting for you at the top of the clover.",
+          R(_FK[0], ("Ancestor-Ward Gauntlets", "hands", "of the Sentinel", "plate", None, "Plate Gloves (Sta/Def)"),
+            ("Rimwalker's Boots", "feet", "of the Viper", "leather", None, "Leather Boots (Agi/Crit)"),
+            ("Kraal-Keeper's Mantle", "shoulder", "of the Oracle", "cloth", None, "Cloth Shoulders (Int/Spi)")),
+          nxt="hz_firstkraal_tokens"),
+        Q("hz_firstkraal_tokens", "The Foals' Names", "hz_kraal_tahsin", fk, _FK[0] + 1,
+          [{"type": "fetch", "target": "kraal_foal_token", "count": 6}],
+          "When a foal was born in the first kraal, its mother pressed its hoof into a disc of warm stone, and that "
+          "stone was its name until it was old enough to choose one. The shades out on the foaling ground carry "
+          "the tokens, and they can't remember whose they are. I'd like to lay them on the mother-stone where they "
+          "belong, every one I can find. It won't mend anything, but somebody ought to remember the foals. Bring me "
+          "the hoof-tokens the First Kraal Shades are carrying.",
+          "The shades wander everywhere, but most of them stay close to the foaling ground, where they were born.",
+          "Six names, and none of them a clan's name.\n\nNot one of these foals was Gelkis or Magram or Kolkar or "
+          "Maraudine. They were just foals. I'll lay them on the stone tonight, and I'll tell the elder at Freewater "
+          "if I ever climb back up.",
+          R(_FK[0] + 1, ("Foalstone Pendant", "neck", "of the Lifebloom", None, None, "Neck (Int/Spi/Healing)"),
+            ("Hoofprint Legguards", "legs", "of the Longbow", "mail", None, "Mail Legs (Agi/Int/AP)"),
+            ("Warm-Stone Bracers", "wrist", "of the Crusade", "plate", None, "Plate Bracers (Str/Int)")),
+          nxt="hz_firstkraal_first_spear"),
+        Q("hz_firstkraal_first_spear", "The First Spear", "hz_kraal_tahsin", fk, _FK[1],
+          [{"type": "kill", "target": "Khoraz, the First Spear", "count": 1},
+           {"type": "kill", "target": "The Weeping Stone", "count": 1},
+           {"type": "kill", "target": "The Stone Womb", "count": 1}],
+          "Khoraz was the first centaur to raise a spear, and he raised it against his own father. He's in the spear "
+          "hall on the west of the clover, still holding it. Theradras wept when Zaetar died, and her grief set into "
+          "stone at the top of the clover, where it's still weeping. In the middle the mother-stone the first of us "
+          "were foaled on has been fed for three years by the Maraudine upstairs, and it's waking up hungry. Put down "
+          "Khoraz, the Weeping Stone and the Stone Womb, and maybe the clans can stop paying for that first spear.",
+          "The middle opens only from the top of the clover. Take your best, because none of them will make it easy.",
+          "It's done, all three of them, and the whole kraal went still around me.\n\nThe ancestors are lying "
+          "down, the stone's stopped weeping, and the spear's just a spear. I think I'll climb back up now. I'd "
+          "like to see what the sky looks like when nobody's fighting under it.",
+          R(_FK[1], ("Clover-Walker's Hauberk", "chest", "of the Tempest", "mail", None, "Mail Chest (Int/Haste)"),
+            ("Mother-Stone Breastplate", "chest", "of the Unbroken", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Kraal-Born Jerkin", "chest", "of the Berserker", "leather", None, "Leather Chest (Agi/Crit)")),
+          elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -5244,6 +5415,7 @@ def main():
     lv["zones"].update(GORGE_LEVELS)
     lv["zones"].update(STEPPES_LEVELS)
     lv["zones"].update(SEA_LEVELS)
+    lv["zones"].update(DESOLACE_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

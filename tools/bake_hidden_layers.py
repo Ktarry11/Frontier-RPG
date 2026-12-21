@@ -228,6 +228,44 @@ SPECS["palimpsest_vault"] = lambda: dict(
 )
 
 
+# Maraudon's (20 Dec 2026): painted in Earth Song Falls' own materials, a shade darker, the way Kyle asked
+DSG = "desolace/ground/ds_"
+SPECS["captives_deep"] = lambda: dict(
+    build="build_captives_deep", seed=910, slug="captives_deep",
+    materials={
+        "floor":  M(dim("glittervein/_materials/cen_limestone_moss", 0.48)),
+        "pen":    M(dim(DSG + "grey_pebbles", 0.5)),
+        "vein":   M(dim("mulgore/ground/mu_sacred_flags", 0.5)),
+        "wall":   M(dim(DSG + "grey_cliff", 0.4), None, 2.0),
+    },
+    floor_keys=["floor", "pen", "vein"],
+    wall_keys=["wall"],
+    floors={"pen": [(29, 70, 6, 4), (24, 48, 6, 5), (73, 64, 6, 4), (63, 44, 6, 5), (88, 38, 8, 7)],
+            "vein": [(58, 15, 12, 7)]},
+    walls={},
+    pools=[],
+    cfg=dict(ao=0.52, depth=0.9, lip=14, lip_col=(0.55, 0.6, 0.55), deep_dark=0.45,
+             foam_col=(190, 210, 200), glows=[]),
+)
+
+SPECS["first_kraal"] = lambda: dict(
+    build="build_first_kraal", seed=911, slug="first_kraal",
+    materials={
+        "floor":  M(dim(DSG + "badland_red", 0.5), dim(DSG + "badland_gold", 0.5)),
+        "foal":   M(dim("mulgore/ground/mu_sacred_flags", 0.52)),
+        "stone":  M(dim(DSG + "grey_pebbles", 0.48)),
+        "wall":   M(dim(DSG + "badland_cliff", 0.42), None, 2.0),
+    },
+    floor_keys=["floor", "foal", "stone"],
+    wall_keys=["wall"],
+    floors={"foal": [(60, 86, 14, 8), (60, 54, 12, 10)], "stone": [(60, 16, 13, 8), (24, 54, 12, 10)]},
+    walls={},
+    pools=[],
+    cfg=dict(ao=0.52, depth=0.9, lip=14, lip_col=(0.75, 0.5, 0.35), deep_dark=0.45,
+             foam_col=(220, 190, 150), glows=[]),
+)
+
+
 class _C:
     BAKED = "assets/tiles/hidden/{}/baked"
 
@@ -241,7 +279,7 @@ def _attach_builds():
     from tools import handbuilt_hidden_layers as H
     for name in ("build_cinderwell", "build_dreaming_root", "build_ossuary", "build_lightless_reach",
                  "build_blood_pits", "build_unwritten_stacks", "build_world_root",
-                 "build_thornheart", "build_palimpsest"):
+                 "build_thornheart", "build_palimpsest", "build_captives_deep", "build_first_kraal"):
         setattr(_C, name, staticmethod(getattr(H, name)))
 
 

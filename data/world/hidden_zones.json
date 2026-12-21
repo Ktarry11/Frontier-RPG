@@ -812,6 +812,38 @@
       ],
       "multi_drop": 2,
       "epic_chance": 0.08
+    },
+    "The Captives' Deep": {
+      "kind": "layer",
+      "parent": "Maraudon: Earth Song Falls",
+      "levels": [
+        51,
+        53
+      ],
+      "region": "Desolace South",
+      "bosses": [
+        "Gaolmaster Ruhk",
+        "The Stonefed"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The First Kraal": {
+      "kind": "frontier",
+      "parent": "The Captives' Deep",
+      "levels": [
+        54,
+        56
+      ],
+      "region": "Desolace South",
+      "frontier_type": "deep",
+      "bosses": [
+        "Khoraz, the First Spear",
+        "The Weeping Stone",
+        "The Stone Womb"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
     }
   }
 }

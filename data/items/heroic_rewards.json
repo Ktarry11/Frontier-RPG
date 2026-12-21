@@ -64,6 +64,7 @@
     "Skrell, Mother of Ravagers": "hh_broodmothers_cleaver",
     "The First Draft": "hh_unwritten_codex",
     "The Thorn-Mother": "hh_thornmothers_embrace",
+    "The Stonefed": "hh_vein_of_the_stonefed",
     "The Brine King": "hh_crown_of_the_brine",
     "Old Blister": "hh_glassblown_choker",
     "The Widow of the Mere": "hh_mourning_veil",
@@ -94,6 +95,7 @@
     "The Lus of the Eighth Lake": "hh_eighth_lake_khadag",
     "The Olgoi-Khorkhoi": "hh_death_worm_spark",
     "The Root-Father": "hh_root_fathers_heartwood",
+    "The Stone Womb": "hh_first_kraals_foalstone",
     "The Keeper of the First Page": "hh_page_before_writing",
     "Gulpmaw": "hh_coal_forest_carapace",
     "Mother of the Herd": "hh_mammoth_mothers_mantle",
@@ -8283,6 +8285,32 @@
       "bound": true,
       "never_on_shelf": true
     },
+    "hh_vein_of_the_stonefed": {
+      "name": "Vein of the Stonefed",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "block_value": 26,
+        "defense_rating": 14
+      },
+      "armor_value": 674,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "A girdle cut from the crystal vein itself. It's heavier on the days it's hungry.",
+      "identity": "bulwark",
+      "icon_id": "gear_epic_hh_vein_of_the_stonefed",
+      "heroic_only": "The Stonefed",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
     "hh_crown_of_the_brine": {
       "name": "Crown of the Brine",
       "slot": "head",
@@ -9107,6 +9135,31 @@
       "bound": true,
       "never_on_shelf": true
     },
+    "hh_first_kraals_foalstone": {
+      "name": "The First Kraal's Foalstone",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 24
+      },
+      "secondary_stats": {
+        "nature_spell_power": 66
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A disc of warm stone with no hoofprint pressed into it yet.",
+      "identity": "nature",
+      "icon_id": "gear_epic_hh_the_first_kraal_s_foalstone",
+      "heroic_only": "The Stone Womb",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
     "hh_page_before_writing": {
       "name": "The Page Before Writing",
       "slot": "off_hand",
@@ -9702,7 +9755,7 @@
       "sell_price": 23914,
       "flavor_text": "A belt of black and gold eel-skin, and the eel's crest is still on the buckle.",
       "identity": "hunter_precise",
-      "icon_id": "gear_inv_belt_15",
+      "icon_id": "gear_inv_belt_16",
       "heroic_only": "Queen Sythara",
       "bound": true
     },

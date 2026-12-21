@@ -778,6 +778,141 @@ def build_palimpsest():
     return zone, L
 
 
+# ========================================================================== THE CAPTIVES' DEEP
+# Under Maraudon's falls (20 Dec 2026), placed blind. The Unclaimed's lore says the Maraudine took prisoners from
+# every clan down into their mother's caves, and that whatever is waking under Maraudon is waking because it's being
+# fed. This is where. A RIB-VEIN: one straight crystal vein climbing from the stair to the feeding hall, with the
+# pens cut off it on both sides like ribs off a spine, and one branch out to the gaol that loops back up to the hall.
+# No other map in the game is a spine with ribs.
+CD_PORTAL = (55, 90)
+CD_FED = (58, 14)
+CD_RUHK = (88, 38)
+CD_CHESTS = [(58, 10), (24, 48), (92, 42)]
+
+
+def build_captives_deep():
+    zone, L = _layer(
+        "The Captives' Deep", 110, 96,
+        "Below the falls the Maraudine cut a vein of crystal straight up through the rock and hung their pens off it. "
+        "Every clan's people are down here, and something at the top of the vein is eating well.",
+        "Desolace South", CD_PORTAL)
+    b = L.b
+    cavern(b, 55, 86, 9, 4, 0, 0.3)                                    # The Gaolers' Stair
+    # the vein: straight legs, each a little narrower than the last
+    tube(b, [(55, 83), (55, 70)], 5)
+    tube(b, [(55, 70), (42, 58)], 5)
+    tube(b, [(42, 58), (42, 40)], 5)
+    tube(b, [(42, 43), (57, 21)], 5)
+    cavern(b, 58, 15, 12, 7, 0, 1.2)                                   # The Feeding Hall
+    # the pens, off both sides of the vein
+    tube(b, [(52, 72), (34, 70)], 3)
+    cavern(b, 29, 70, 6, 4, 10, 0.4)                                   # The Kolkar Pen
+    tube(b, [(42, 50), (30, 48)], 3)
+    cavern(b, 24, 48, 6, 5, -10, 1.6)                                  # The Gelkis Pen
+    tube(b, [(52, 66), (68, 64)], 3)
+    cavern(b, 73, 64, 6, 4, 0, 2.1)                                    # The Magram Pen
+    tube(b, [(42, 44), (58, 44)], 3)
+    cavern(b, 63, 44, 6, 5, 5, 0.9)                                    # The Maraudine Pen
+    # the gaol, out past the last pen, and its way back up to the hall
+    tube(b, [(68, 44), (82, 40)], 4)
+    cavern(b, 88, 38, 8, 7, 0, 1.8)                                    # The Gaol
+    tube(b, [(86, 31), (70, 18)], 4)
+
+    rooms = [("The Gaolers' Stair", 45, 80, 20, 14), ("The Vein", 34, 22, 26, 60),
+             ("The Kolkar Pen", 22, 64, 14, 12), ("The Gelkis Pen", 16, 41, 16, 14),
+             ("The Magram Pen", 66, 58, 14, 12), ("The Maraudine Pen", 56, 37, 14, 14),
+             ("The Gaol", 79, 30, 18, 16), ("The Feeding Hall", 45, 6, 28, 18)]
+    lv = 51
+    packs = [
+        [(55, 76, "Deep Maraudine Gaoler", lv), (52, 75, "Pen Crawler", lv)],
+        [(29, 70, "Captive-Fed Stoneling", lv), (32, 70, "Deep Maraudine Gaoler", lv)],
+        [(42, 52, "Deep Maraudine Gaoler", lv + 1), (45, 52, "Pen Crawler", lv + 1), (24, 48, "Captive-Fed Stoneling", lv + 1)],
+        [(73, 64, "Pen Crawler", lv + 1), (70, 64, "Pen Crawler", lv + 1)],
+        [(50, 28, "Captive-Fed Stoneling", lv + 1), (48, 31, "Deep Maraudine Gaoler", lv + 1),
+         (53, 30, "Captive-Fed Stoneling", lv + 1)],
+    ]
+    bosses = [(CD_FED[0], CD_FED[1], "The Stonefed"), (CD_RUHK[0], CD_RUHK[1], "Gaolmaster Ruhk")]
+    _close(L, zone, CD_PORTAL, bosses, packs, CD_CHESTS, rooms)
+
+    p = L.prop
+    p("rf_prison_cage", 26, 66, 4, solid="core")
+    p("rf_prison_cage", 76, 60, 4, solid="core")
+    p("rf_shackle_frame", 20, 46, 4, solid="core")
+    p("rf_shackle_frame", 66, 40, 4, solid="core")
+    p("stv_chain_heap", 92, 34, 3, where=STV)
+    p("stv_chain_heap", 30, 74, 3, where=STV)
+    p("vot_beast_ribcage", 50, 11, 3)
+    p("ud_rune_stone", 66, 11, 4, solid="core", where=UDP)
+    p("rf_skull_spears", 48, 87, 4, solid="core")
+    p("rf_skull_spears", 62, 87, 4, solid="core")
+    L.finish([CD_PORTAL, CD_FED, CD_RUHK] + CD_CHESTS)
+    return zone, L
+
+
+# ============================================================================== THE FIRST KRAAL
+# A FRONTIER ZONE, under the Captives' Deep (20 Dec 2026; Kyle: "I will want a frontier dungeon in Mara"). Placed
+# blind. The place the first centaur were born, and where the first of them raised the spear that killed Zaetar.
+# A CLOVER: four lobes round a sealed middle, each lobe opening only into its two neighbours, so the party walks the
+# clover round from the bottom lobe to the top one, and the middle opens only from the top.
+FK_PORTAL = (60, 104)
+FK_WOMB = (60, 54)
+FK_KHORAZ = (24, 52)
+FK_WEEPING = (60, 14)
+FK_CHESTS = [(60, 49), (24, 47), (96, 47)]
+
+
+def build_first_kraal():
+    zone, L = _layer(
+        "The First Kraal", 120, 112,
+        "Older than any clan, older than the curse: a kraal of standing stones round a heart of warm rock, where "
+        "the first centaur were foaled, and where the first of them stood over his father with a spear.",
+        "Desolace South", FK_PORTAL)
+    b = L.b
+    cavern(b, 60, 100, 9, 4, 0, 0.6)                                   # The Foaling Stair
+    tube(b, [(60, 97), (60, 92)], 5)
+    cavern(b, 60, 86, 14, 8, 0, 1.3)                                   # The Foaling Ground
+    # the clover's rim: bottom to the two sides, the two sides to the top
+    tube(b, [(48, 84), (30, 64)], 5)
+    tube(b, [(72, 84), (90, 64)], 5)
+    cavern(b, 24, 54, 12, 10, 0, 2.2)                                  # The Spear Hall
+    cavern(b, 96, 54, 12, 10, 0, 0.8)                                  # The Ancestors' Ring
+    tube(b, [(28, 44), (48, 22)], 4)
+    tube(b, [(92, 44), (72, 22)], 4)
+    cavern(b, 60, 16, 13, 8, 0, 1.7)                                   # The Weeping Hall
+    # the middle, open only from the top lobe
+    tube(b, [(60, 22), (60, 48)], 4)
+    cavern(b, 60, 54, 12, 10, 0, 0.4)                                  # The Mother-Stone
+
+    rooms = [("The Foaling Stair", 50, 96, 20, 12), ("The Foaling Ground", 44, 76, 32, 20),
+             ("The Spear Hall", 10, 42, 28, 24), ("The Ancestors' Ring", 82, 42, 28, 24),
+             ("The Weeping Hall", 44, 6, 32, 20), ("The Mother-Stone", 46, 42, 28, 24)]
+    lv = 54
+    packs = [
+        [(56, 84, "First Kraal Shade", lv), (64, 84, "First Kraal Shade", lv)],
+        [(38, 74, "Kraal Ancestor", lv), (40, 72, "First Kraal Shade", lv)],
+        [(24, 60, "Kraal Ancestor", lv + 1), (28, 60, "Earthblood Elemental", lv + 1)],
+        [(96, 58, "Kraal Ancestor", lv + 1), (92, 56, "First Kraal Shade", lv + 1), (100, 56, "Earthblood Elemental", lv + 1)],
+        [(82, 74, "Earthblood Elemental", lv + 1), (80, 76, "First Kraal Shade", lv + 1)],
+        [(40, 30, "Kraal Ancestor", lv + 1), (80, 30, "Earthblood Elemental", lv + 1), (82, 28, "First Kraal Shade", lv + 1)],
+    ]
+    bosses = [(FK_WOMB[0], FK_WOMB[1], "The Stone Womb"), (FK_KHORAZ[0], FK_KHORAZ[1], "Khoraz, the First Spear"),
+              (FK_WEEPING[0], FK_WEEPING[1], "The Weeping Stone")]
+    _close(L, zone, FK_PORTAL, bosses, packs, FK_CHESTS, rooms)
+
+    p = L.prop
+    p("ud_statue_armless", 50, 96, 5, solid="core", where=UDP)
+    p("ud_statue_armless", 70, 96, 5, solid="core", where=UDP)
+    p("ud_rune_stone", 48, 54, 4, solid="core", where=UDP)
+    p("ud_rune_stone", 72, 54, 4, solid="core", where=UDP)
+    p("rf_skull_spears", 18, 58, 4, solid="core")
+    p("rf_skull_spears", 30, 58, 4, solid="core")
+    p("vot_beast_ribcage", 104, 58, 3)
+    p("ud_fungal_node", 52, 12, 3, where=UDP)
+    p("ud_rune_stone", 68, 12, 4, solid="core", where=UDP)
+    L.finish([FK_PORTAL, FK_WOMB, FK_KHORAZ, FK_WEEPING] + FK_CHESTS)
+    return zone, L
+
+
 # ======================================================================= registry for the world
 BUILDS = {
     "The Cinderwell": (build_cinderwell, "cinderwell"),
@@ -789,18 +924,21 @@ BUILDS = {
     "The World-Root Hollow": (build_world_root, "world_root_hollow"),
     "The Thornheart Warren": (build_thornheart, "thornheart_warren"),
     "The Palimpsest Vault": (build_palimpsest, "palimpsest_vault"),
+    "The Captives' Deep": (build_captives_deep, "captives_deep"),
+    "The First Kraal": (build_first_kraal, "first_kraal"),
 }
 
 #: the portal tile of each layer (its way in and out)
 PORTALS = {"The Cinderwell": CW_PORTAL, "The Dreaming Root": DR_PORTAL, "The Ossuary Below": OB_PORTAL,
            "The Lightless Reach": LR_PORTAL, "The Blood Pits": BP_PORTAL, "The Unwritten Stacks": US_PORTAL,
            "The World-Root Hollow": WR_PORTAL, "The Thornheart Warren": TW_PORTAL,
-           "The Palimpsest Vault": PV_PORTAL}
+           "The Palimpsest Vault": PV_PORTAL, "The Captives' Deep": CD_PORTAL, "The First Kraal": FK_PORTAL}
 
 
 #: the people living down in the frontier zones: npc id -> (zone, x, y)
 GIVERS = {"hz_root_ashka": ("The World-Root Hollow", 52, 91),
-          "hz_vault_librarian": ("The Palimpsest Vault", 64, 101)}
+          "hz_vault_librarian": ("The Palimpsest Vault", 64, 101),
+          "hz_kraal_tahsin": ("The First Kraal", 66, 101)}
 
 
 def generate_all():
