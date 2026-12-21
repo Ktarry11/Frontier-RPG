@@ -5751,6 +5751,95 @@
         "mail_see_me": "I won't dress this up, and I won't put it on paper. Come to the Bulwark, che, and I'll tell you."
       }
     },
+    "jogvan_tideweaver": {
+      "home": "Silverpine South",
+      "dials": {
+        "warmth": 0.9,
+        "nerve": 1.3,
+        "pride": 1.0,
+        "restless": 0.6
+      },
+      "likes": [
+        "quest",
+        "dungeon"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Mind the rope there, it's holding the boat and the boat's holding me. Jogvan, from the Faroes, and you're welcome to the fire if you sit quiet.",
+        "acquaintance": "Thirty winters I set lines a kilometre down off the islands, for halibut mostly, and ling when the halibut were sulking. You learn to wait, out there, and you learn that the sea isn't interested in your plans.",
+        "companion": "We were hauling at dawn, me and my sister's boy on the deck, when the water went white as milk. Something turned over far down below the boat, slow and pale. Then I was swimming in a black lake with no boat at all.",
+        "friend": "Roi was right beside me on the deck, twenty years old, baiting hooks and singing badly. If I came through into this lake then so did he, and he swims well, when he isn't showing off. I walk the shore every morning for his yellow coat.",
+        "sworn": "On the islands, when the dance gets going, everybody links arms and nobody lets go, the whole night, all hundred verses. That's you and me now, I'm afraid, and I'm not a man who lets go."
+      },
+      "moments": [
+        {
+          "id": "the_hook",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on an upturned crate with a rusty halibut hook in his palm, turning it to the firelight the way you'd turn a coin.",
+          "options": [
+            {
+              "text": "That's a big hook.",
+              "trust": 2,
+              "reply": "Halibut get bigger than a man, some of them. My grandfather gave me this one when I was fourteen and said a hook's only as good as the patience on the other end of it."
+            },
+            {
+              "text": "Who are you thinking about?",
+              "trust": 12,
+              "reply": "It's the boy I'm thinking of. Roi lost three hooks over the side his first week and I shouted at him like my father shouted at me. I'd give a great deal to shout at him once more."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he sits up slowly, checks that every finger still bends, and then looks round at each of you in turn without saying a word.",
+          "line": "Now that wasn't ideal, as my brother-in-law says when the engine catches fire.",
+          "options": [
+            {
+              "text": "Are you all right, Jogvan?",
+              "trust": 8,
+              "mood": 4,
+              "reply": "I've been knocked flat by the sea more times than you've had dinners. Ja, I'm fine, and takk for asking."
+            },
+            {
+              "text": "We'll do better.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "We will, or we won't, and either way we get up first. Give me your hand, I'm old."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked this same bit of ground so often the grass knows our names. Somewhere new would be good, if nobody minds.",
+        "leaving_good": "A good stretch, that, and everybody's still got their fingers. I'll go back to the lake a while and mend Gael's nets.",
+        "leaving_bored": "Same ground, same weather, same everything, and I've had thirty winters of that already. I'll be at the ferry when there's something new.",
+        "after_wipe": "Up slowly, all of you, and count your fingers before you count anything else.",
+        "wipe_warning": "Two times down the same hole now. A third and I'm going home to my nets, and I mean it.",
+        "wipe_leave": "Nei, that's three, and three is when a sensible man ties up the boat. I'm going back to the lake.",
+        "zone_warning": "This is weather we've no business being out in. I'd turn the boat round, if it were my boat.",
+        "zone_leave": "I'm going back to the ferry before this place drowns us all. Come with me, Gael has soup, of a sort.",
+        "gear_refuse": "Nei, takk, I'd sink like an anchor in that. Something I can row in, please.",
+        "gear_taken": "Take it, take it. I fished in the same jumper for eleven years.",
+        "gear_short": "This is thinner than a summer in Torshavn. Something with a bit more wool in it, if there's any going.",
+        "gear_upgrade": "Now that's a good bit of work, warm and it moves with me. Takk, whoever made it.",
+        "back": "There you are, then. I'd started to think the lake had you.",
+        "send_word": "Jogvan has sent word from the Decrepit Ferry. The nets are mended and he's ready when you are.",
+        "walkout_talk": "I left the crew, and that was poorly done of me. Come down to the lake and I'll explain it slowly.",
+        "neglect": "I waited long enough to teach Dockhand Pim to bait a hook properly. He's still terrible, and now he's proud of it.",
+        "asked_to_stay": "One more day, then, and after that the nets want me.",
+        "on_break": "Jogvan is mending nets on the Lordamere shore for Ferryman Gael. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came over on Gael's boat, a bit damp. I'll be in {town} in a few days, and I'll bring dried fish whether you like it or not.",
+        "mail_later": "Not yet, if you'll forgive me. Gael's caulking the ferry and he can't do the bow on his own. Write again next week.",
+        "mail_see_me": "That's a thing to say face to face, not on paper. Come down to the ferry and say it there.",
+        "quest_abandoned": "We just left it? You don't leave a line in the water, lads, something eats the bait and the hooks with it."
+      }
+    },
     "junseo_reaper": {
       "home": "Central Stranglethorn",
       "dials": {
@@ -10830,6 +10919,95 @@
         "mail_yes": "You'll find me in {town}. I'll be the one in the corner who already knows what you're going to ask.",
         "mail_later": "I'm in the middle of something that doesn't care for interruptions. Do your rounds and I'll turn up when it's done.",
         "mail_see_me": "Some things I only say out loud, and only once. Come to Ratchet. You know which pier."
+      }
+    },
+    "sione_tideweaver": {
+      "home": "Southshore",
+      "dials": {
+        "warmth": 1.6,
+        "nerve": 1.5,
+        "pride": 0.9,
+        "restless": 0.8
+      },
+      "likes": [
+        "full_party",
+        "boss"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Malo e lelei, my friend, come in out of the wind! Sione Taufa, from Tonga, and there's fish on the fire if you're hungry.",
+        "acquaintance": "In Vava'u the humpbacks come every winter to have their babies in our warm water, and I take people out to swim beside them. You hear the male singing through your whole chest, like a church organ under the sea.",
+        "companion": "I was in the water with a mother and her calf, six swimmers behind me, and Losana at the wheel of our boat. Then the sea went white, and I came up in this harbour holding a Dutch lady who was screaming in my ear.",
+        "friend": "Losana is the best skipper in Vava'u, my friend, everybody says so, even the men. If she came through, she came through with the boat and all six of them, and she's keeping them alive somewhere. I sing at the water every night so she can find me.",
+        "sworn": "In Tonga, when the whole village sings, you can't hear any one voice, only the village. You're in my village now, and your voice is in it, and I'm afraid that's for life."
+      },
+      "moments": [
+        {
+          "id": "the_pendant",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on the end of the quay with his feet in the water, holding a pendant carved like a whale's tail, humming something slow in four parts by himself.",
+          "options": [
+            {
+              "text": "That's beautiful work.",
+              "trust": 2,
+              "reply": "Losana's uncle carved it from an old whale bone that washed up on our beach, and she gave it to me in the church the day we married. I've never taken it off, not even for rugby, and the referees have tried."
+            },
+            {
+              "text": "What are you singing?",
+              "trust": 12,
+              "reply": "The hymn she always leads, the women's part. If I sing it loud enough over the water every night, maybe it reaches her. It's silly, I know, but I'm a big man and I can be silly if I want."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's on his feet before anyone else, lifting people up one at a time by their elbows and setting them on their feet like children after a fall.",
+          "line": "Up, up, up, my friends, everybody up. In the front row you get knocked down fifty times a game and you get up fifty-one.",
+          "options": [
+            {
+              "text": "You're bleeding, Sione.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "This little cut is nothing, my teammates gave me worse on Saturdays. You first, my friend, then me."
+            },
+            {
+              "text": "Fifty-one?",
+              "trust": 2,
+              "mood": 2,
+              "reply": "The last one's for the walk to the clubhouse after, and that's the hardest one. Come on, up you get."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "My friends, we've walked round this same field so many times the cows are bored of us. Somewhere new, please?",
+        "leaving_good": "A good day, everybody fed and nobody broken. I'll go back to Rose's quay for a little while and carry some nets.",
+        "leaving_bored": "Round and round like a training drill with no match at the end. I'll be on the quay at Southshore when there's a real game.",
+        "after_wipe": "Everybody up, one at a time, and I'll lift the ones who can't.",
+        "wipe_warning": "That's two times we've gone down the same way, my friends. A third time and I'm calling the match off.",
+        "wipe_leave": "Three times, and even a prop knows when to walk off the pitch. I'm going back to Southshore to rest.",
+        "zone_warning": "This place is too big for us yet, my friends, like the under-twelves playing the national side. Let's grow first.",
+        "zone_leave": "I'm going back to the quay before this place flattens all of us. Come with me, Rose makes a good stew.",
+        "gear_refuse": "Malo, but I can't even get my arm in that. Have you seen the size of me?",
+        "gear_taken": "Take it, take it, my friend. I played a whole season in boots with no laces.",
+        "gear_short": "This is like wearing a tea towel into a scrum. Something thicker, please, for the big man?",
+        "gear_upgrade": "Oh, now this fits! Look at that, the big man has proper armour, take my picture.",
+        "back": "There you are! Come here, my friend, I was getting worried and I'm a terrible worrier.",
+        "send_word": "Sione has sent word from Southshore. The nets are carried, the choir's practised, and he's ready to go.",
+        "walkout_talk": "I walked off on the crew, and I'm ashamed of it. Come and sit on the quay and I'll tell you the whole thing.",
+        "neglect": "I waited so long the Sunday choir learned a second hymn. The dwarf still sings the first one over it.",
+        "asked_to_stay": "One more day, for you, and then Rose needs her nets carried.",
+        "on_break": "Sione is carrying nets on the Southshore quay for Netmender Rose Abernathy. He'll be ready again in a few days.",
+        "mail_yes": "Your letter came and I read it out loud to the whole quay, sorry. I'll be in {town} in a few days, and I'll bring Rose's stew if it survives me.",
+        "mail_later": "Not yet, my friend, the choir has a wedding on Sunday and I promised. Write me again next week.",
+        "mail_see_me": "That one's for saying to my face, so come down to the quay and say it there.",
+        "quest_abandoned": "We just walked off? You don't leave the pitch at half time, my friend, not when people are counting on you."
       }
     },
     "sjoerd_hunter": {

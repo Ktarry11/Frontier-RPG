@@ -17705,3 +17705,218 @@ RECRUITS["nuwan_tideweaver"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# JOGVAN JOENSEN (Tideweaver, Abyss, 17, Silverpine South). Goal: find his nephew Roi, who was on the deck beside him
+# when the sea went white. Ending (Kyle, 21 Dec 2026): sad. Roi came through into Lordamere Lake and drowned, and
+# Ferryman Gael buried him on the point under an oar. Jogvan sings the whole ballad over him.
+# =====================================================================================================================
+RECRUITS["jogvan_tideweaver"] = dict(
+    level=17,
+    ask=("Gael's dockhand found a crate on the shore with a coil of orange line in it, Faroese line, the kind we use at "
+         "home. Pim's been looking at me sideways ever since, like he knows something and can't decide whether to say "
+         "it. Will you come with me and ask him? I'd sooner not ask alone."),
+    after=("He's on the point by the water, under Gael's oar, and I sang him the whole ballad, all hundred verses. I "
+           "won't walk the shore looking for him any more. I'll keep my place with the crew, if you'll have me, and "
+           "I'll walk with all of you instead."),
+    people=[],
+    fights={
+        "rq_jogvan_decrepit_ferry": dict(
+            zone="Silverpine South", sub="The Decrepit Ferry", level=18, scales=True,
+            waves=[["Drowned Deckhand", "Drowned Deckhand"],
+                   ["Rotting Ghoul", "Drowned Deckhand", "Carrion Bird"],
+                   ["Drowned Ferryman"]],
+            intro=("The point runs out into Lordamere past the old ferry landing, a narrow tongue of shingle with one oar "
+                   "stuck upright in it, and the drowned of the ferry have been crawling up out of the shallows to scrape "
+                   "at the stones round its foot. Jogvan stops when he sees the oar. Then he walks towards it without a "
+                   "word, and the lake goes cold and still around him, and something pale moves far down in the black "
+                   "water."),
+            between=["The deckhands slide back into the lake in pieces, and Jogvan kneels to set the stones straight round "
+                     "the oar before he'll take another step.",
+                     "Out on the water the old ferry's lantern lights by itself, and a figure in a rotted coat poles it "
+                     "slowly towards the point. Jogvan stands up and puts himself between the boat and the oar."],
+            won=("The Drowned Ferryman goes over the side of his own boat and doesn't come up, and the lake settles flat "
+                 "and grey. Jogvan kneels at the oar. Somebody has carved a name into the blade with a knife, badly, "
+                 "the way a man carves when he doesn't know the letters, and it says ROI. He puts his big hand flat on the "
+                 "stones and keeps it there a long time."),
+            where="the point by the Decrepit Ferry"),
+    },
+    quests=[
+        dict(id="rq_jogvan_orange_line", title="Orange Line", giver="sp_ferryman", turn_in="sp_ferry_dockhand",
+             zone="Silverpine South",
+             desc=("Your fisherman found a crate on my shore with a coil of orange rope in it, and he sat with it in his "
+                   "lap a whole hour and didn't open the lid. My dockhand Pim has been watching him do it, and Pim has "
+                   "been jumpy all week, the way the dead get jumpy when they're keeping something. What Pim's keeping, "
+                   "newcomer, he keeps on my orders. Some news is too heavy for an old ferryman to carry up a beach. Go "
+                   "and ask Pim, and stand next to your fisherman while he hears it."),
+             objectives=[{"type": "dialogue", "topics": ["the_crate", "the_coat", "the_point"]}],
+             accept=("Pim's on the landing by the crates, pretending to count them. Ask him about the orange line, and "
+                     "then ask him about the point."),
+             done=("I'm sorry, I'm sorry, Gael said to wait till he asked, and he never asked. He's out on the point "
+                   "now, your fisherman, standing very still. The drowned from the old ferry have been at those stones "
+                   "every night, and I've had to put them back each morning. You'd better go with him."),
+             line=("Ja, the line is ours, I'd know it anywhere, Faroese orange. Come with me to Pim, please, my legs don't "
+                   "want to."),
+             topics={
+                 "the_crate": T("Where did the crate with the orange line come from?",
+                                "It washed up on the shingle the same week your friend crawled out of the lake, and a "
+                                "few more bits with it. Rope, a gutting knife, a tin of something with writing on it "
+                                "nobody here can read. I stacked it with the other wreckage and forgot it. Then your "
+                                "fisherman walked past it and went white as a grave shroud."),
+                 "the_coat": T("Did anything else come out of the lake?",
+                               "A boy did, a few days after the big man came. He was face down in the reeds by the "
+                               "landing in a yellow coat, tall, all legs, and young, the way the living are young. Gael "
+                               "and I pulled him out, but the lake had already had him. Gael said a newcomer's dead "
+                               "should go in the ground, not in the Undercity, and he wouldn't hear otherwise."),
+                 "the_point": T("Where is he now?",
+                                "Out on the point, past the ferry landing, under one of Gael's own oars. Gael dug it "
+                                "himself and burned salt on the stones, an old habit from before he died. He never told "
+                                "your fisherman, because your fisherman never asked him straight out. I think Gael was "
+                                "glad of that, and ashamed of being glad."),
+             }),
+        dict(id="rq_jogvan_the_point", title="The Oar on the Point", giver="sp_ferry_dockhand", turn_in="sp_ferryman",
+             zone="Silverpine South",
+             desc=("Your fisherman's out on the point by the oar, and he won't come back off it, and I don't blame him. "
+                   "The drowned off the old ferry crawl up out of the shallows every night and scrape at the stones round "
+                   "that oar, and their boatman comes after them with his lantern. They don't want the boy, they just "
+                   "want everything that lies still. I've put those stones back every morning for weeks. Go out there "
+                   "with your fisherman tonight and put the drowned back in the lake for good."),
+             objectives=[{"type": "fight", "target": "rq_jogvan_decrepit_ferry", "count": 1,
+                          "label": "Keep the drowned off the point with Jogvan"}],
+             accept=("The point's just past the ferry landing, the narrow bit of shingle with the oar in it. Go at "
+                     "dusk, when they come up."),
+             done=("He came back up the landing with his hands cut from the stones and sat down on my dock without a "
+                   "word, and I didn't make him talk. Then he asked me, very politely, if I'd stand with him tomorrow at "
+                   "the oar while he sang something. I said I would. I've not stood at a grave in a long time, newcomer, "
+                   "and I find I want to."),
+             line=("He's there, under the oar, I'd know it. Nobody touches those stones tonight but me."),
+             topics={}),
+        dict(id="rq_jogvan_hundred_verses", title="A Hundred Verses", giver="sp_ferryman", turn_in="sp_ferryman",
+             zone="Silverpine South",
+             desc=("Your fisherman wants to sing over the boy at dawn, an old ballad from his islands that goes on for "
+                   "a hundred verses, and he's asked me to stand beside him. I've said I will. He's asked for you as "
+                   "well, and I think he'd sooner have you than me. Come down to my landing at first light and walk out "
+                   "to the point with us. Stand there till the last verse, however long it takes."),
+             objectives=[{"type": "explore", "target": "Silverpine South", "near_npc": "sp_ferryman", "radius": 6,
+                          "count": 1, "label": "Stand with Jogvan and Gael at the oar"}],
+             accept=("First light, at my landing. Dress warm, it's a long song."),
+             done=("He sang every verse, a hundred and two of them, and his voice didn't break once until the end. "
+                   "Then he took that old hook off his neck and pushed it into the stones at the foot of the oar, and "
+                   "he said something to the boy in their language that I won't ask him to translate. I've buried a lot "
+                   "of people on this shore, newcomer. That's the first time anybody sang."),
+             line=("Stand on my right, please, and Gael on my left. It's long, and I'll not stop for anything."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# SIONE TAUFA (Tideweaver, Leviathan, 22, Southshore). Goal: find his wife Losana and the six swimmers from their boat,
+# the Mohe Fiefia. Ending (Kyle, 21 Dec 2026): happy. They came through together onto the Western Strand, where
+# Losana has kept all six alive in the wreck of the boat, and singing every night.
+# =====================================================================================================================
+RECRUITS["sione_tideweaver"] = dict(
+    level=22,
+    ask=("Nan Pryce's husband came in off the night boat and says he heard women singing hymns from the Western Strand, "
+         "in four parts, a tune he's never heard in his life. My friend, I didn't sleep. Will you come with me and ask "
+         "him exactly what he heard?"),
+    after=("She's here, my friend, Losana and all six of them, alive, and she's already got Sister Agatha's choir "
+           "singing in four parts. I'm keeping my place on the team, she says I'm allowed, as long as I'm in the chapel "
+           "every Sunday in a clean shirt."),
+    people=[
+        ("rq_losana_taufa", "Losana Taufa", "Southshore", 15, 10, "human", "female", 12,
+         "Malo e lelei, and you must be one of my husband's friends. Sit down, the choir starts in an hour, and you're "
+         "singing."),
+    ],
+    fights={
+        "rq_sione_western_strand": dict(
+            zone="Western Hillsbrad", sub="The Western Strand", level=24, scales=True,
+            waves=[["Daggerspine Murloc", "Daggerspine Murloc", "Daggerspine Siren"],
+                   ["Drowned Castaway", "Daggerspine Siren", "Daggerspine Murloc"],
+                   ["Bloodtide Harpooner"]],
+            intro=("Out on the rocks at the end of the Western Strand sits a small white boat, broken on its side, with "
+                   "MOHE FIEFIA painted on the bow in blue, and a ring of murlocs crowded round it on the shingle. From "
+                   "inside the wreck comes singing, women's voices and men's, thin and tired, holding a hymn in four "
+                   "parts. Sione stops dead. Then he takes up the men's part, loud enough to shake the stones, and walks "
+                   "straight into the murlocs."),
+            between=["The first murlocs scatter into the surf, and the singing in the wreck stops, and then starts again "
+                     "louder, and Sione is crying and laughing and still swinging.",
+                     "The sirens' song cuts across the hymn from the water, and something big with a harpoon comes up out "
+                     "of the shallows to answer it. Sione sets his feet in the shingle and feels the ground behind him, "
+                     "vast and calm, like the back of something walking very slowly through the sea."],
+            won=("The Bloodtide Harpooner goes down in the surf, and the last of the murlocs flee into the waves. A woman "
+                 "climbs out of the wreck, small and sunburned and furious, with a boat hook in her hand, and six "
+                 "frightened people behind her. She looks at Sione for a long moment and says something in Tongan that "
+                 "makes him laugh so hard he falls over. Then she sits down in the shingle next to him and holds on."),
+            where="the wreck on the Western Strand"),
+    },
+    quests=[
+        dict(id="rq_sione_singing", title="Singing on the Strand", giver="hbw_ss_netmender_rose",
+             turn_in="ss_tf_quay_gutter", zone="Southshore",
+             desc=("Your big man carries my nets every morning and sings at the water every night, some hymn of his own "
+                   "people, and it's the loveliest thing this quay has heard in years. This morning Nan Pryce's husband "
+                   "came in off the night boat white as a sheet and swore he'd heard the same tune answered from the "
+                   "Western Strand, sung by women in parts. Your big man was standing right there when he said it. He "
+                   "dropped a whole net in the harbour. Go and see Nan with him, and get every word of it out of her "
+                   "husband."),
+             objectives=[{"type": "dialogue", "topics": ["the_singing", "the_strand", "the_boat"]}],
+             accept=("Nan Pryce guts fish on the quay. She'll have the whole story out of her husband already, and more "
+                     "besides."),
+             done=("There, that's all of it, every word. Bless him, your big friend is shaking like a sail in a "
+                   "squall. If that's his wife out there, she's been holding off murlocs on that strand for months with "
+                   "a choir and a boat hook. Go and get her, both of you, before Rose's nets are all at the bottom of "
+                   "the harbour."),
+             line=("It's our hymn, it has to be, nobody else knows it. Please, my friend, let's hear it from him now."),
+             topics={
+                 "the_singing": T("What did your husband hear?",
+                                  "Hymn singing, he says, in four parts, like the chapel at Harvest only better, coming "
+                                  "off the Western Strand in the dark. A tune he'd never heard, with words he couldn't make "
+                                  "out. He's been out on that water forty years and never heard a thing at night but "
+                                  "gulls and murlocs. He says it went on for an hour and then stopped all at once."),
+                 "the_strand": T("Where on the Western Strand?",
+                                 "Right at the far end, where the rocks go out into the sea, past the murloc camps. Nobody "
+                                 "lands there, it's thick with the creatures and the sirens that sing in the shallows. My "
+                                 "husband says the singing came from the rocks themselves, not the water. He's sure of "
+                                 "that, and he's never sure of anything."),
+                 "the_boat": T("Did he see anything there?",
+                               "A white boat on its side on the rocks, he says, small, the kind of thing you'd take out "
+                               "for a day and not for weather. It had blue writing on the bow, in letters he could read "
+                               "but words he couldn't. He tried to say it for me and made a hash of it. Something like "
+                               "Mohay Fee-ay-fee-ah."),
+             }),
+        dict(id="rq_sione_the_wreck", title="The Mohe Fiefia", giver="ss_tf_quay_gutter",
+             turn_in="hbw_ss_netmender_rose", zone="Western Hillsbrad",
+             desc=("Your big man's gone pale under all that brown, and he keeps saying the name of a boat over and over "
+                   "like a prayer. If his wife's on that wreck at the end of the Western Strand, she's been living among "
+                   "murlocs and sirens with six people to keep alive. My husband won't take his boat within a mile of "
+                   "those rocks, so you'll have to walk the strand. Go with the big man and fight your way to that "
+                   "boat. Then bring every soul on it back to Rose's quay."),
+             objectives=[{"type": "fight", "target": "rq_sione_western_strand", "count": 1,
+                          "label": "Fight through to the Mohe Fiefia with Sione"}],
+             accept=("Walk the Western Strand north and west to the rocks at the far end. You'll hear them before you see "
+                     "them, my husband says."),
+             done=("They came up the quay in a line, seven of them and your big man, and Losana Taufa walked straight "
+                   "past him and hugged me, because I'd fed him, she said. Then she asked where the chapel was. I took "
+                   "her to Sister Agatha myself. She's been in there an hour, and the whole town can hear them."),
+             line=("Losana, I'm coming, hold on! Everybody stay behind the big man, I'm not stopping for anything."),
+             topics={}),
+        dict(id="rq_sione_four_parts", title="Four Parts", giver="hbw_ss_netmender_rose", turn_in="rq_losana_taufa",
+             zone="Southshore",
+             desc=("Losana's turned Sister Agatha's chapel upside down in one afternoon, and the old sister's never been "
+                   "so happy. There's a service tonight, the first one in four parts that Southshore's ever heard, and "
+                   "the six from the boat are singing it with her. Your big man's been told to wear a clean shirt and "
+                   "has borrowed one off the militia captain. He's asked for you to be there, in the pew beside him. Go "
+                   "up to the chapel green tonight and sit with them."),
+             objectives=[{"type": "explore", "target": "Southshore", "near_npc": "ss_tf_chapel_sister", "radius": 6,
+                          "count": 1, "label": "Sit with Sione and Losana at the chapel"}],
+             accept=("The chapel's up on the green at the north of town. Go at dusk, and sing, even if you can't."),
+             done=("He sang the men's part so loud the cracked bell rang along with him, and he cried through every "
+                   "verse, and so did half of Southshore. Thank you for bringing him to me, and for keeping him fed. He "
+                   "says you're his team now, and his family, and that means you're mine as well. You'll come to supper "
+                   "on Sunday, and you won't argue."),
+             line=("A clean shirt, the big man in a clean shirt, Losana will faint. Sit next to me, my friend, please."),
+             topics={}),
+    ],
+)
+

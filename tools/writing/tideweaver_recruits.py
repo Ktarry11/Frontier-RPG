@@ -17,6 +17,12 @@ TRAITS = {
     "nuwan_tideweaver": "Calm, watchful and gently bossy, a lifeguard who counts heads in every room without meaning to "
                         "and can't sit with his back to the water. He's warm and funny once everybody's safe, and not "
                         "a minute before.",
+    "jogvan_tideweaver": "Slow, dry and patient, a deep-water fisherman who says three words where other men say thirty and "
+                         "means every one. He's kind in a way that doesn't announce itself, and he carries his grief like "
+                         "a man carrying a full net up a ladder, carefully and without complaint.",
+    "sione_tideweaver": "Huge, gentle and joyful, a rugby prop and whale guide who sings when he's happy and hums when he's "
+                        "worried. He leads from the front, he feeds everybody, and he cries at hymns without the slightest "
+                        "embarrassment.",
 }
 
 BATCH = {
@@ -94,5 +100,79 @@ BATCH = {
                 "black hair, clean-shaven, kind dark eyes. Clear sea-blue Wellspring robes with warm gold trim, a slim "
                 "staff topped with a small golden bell-shaped shell, a red-and-yellow lifeguard rescue tube slung "
                 "across his back.",
+    },
+    # =================================================================================================================
+    # JOGVAN JOENSEN (Tideweaver, Abyss, 17). Silverpine South, on the Lordamere shore by Ferryman Gael.
+    # =================================================================================================================
+    "jogvan_tideweaver": {
+        "greeting": "Mind the rope there, it's holding the boat and the boat's holding me. Jogvan, from the Faroes, and "
+                    "you're welcome to the fire if you sit quiet.",
+        "backstory": "Jogvan Joensen fished the deep water off the Faroe Islands for thirty winters, setting longlines a "
+                     "kilometre down for halibut and ling out of Klaksvik. He was hauling the line at dawn with his "
+                     "nephew Roi on deck beside him when the sea went white, and something pale and enormous turned "
+                     "over far below the boat. He came through in the black water of Lordamere Lake and swam until he "
+                     "touched the pilings of the Decrepit Ferry. Now he helps Ferryman Gael keep the boat running, and "
+                     "he walks the shore every morning looking for a yellow oilskin.",
+        "before": "His father and grandfather fished the same grounds, and he went out with them at fourteen and never "
+                  "really came back to land. He was married to Annika for nineteen years, and they parted as friends "
+                  "when their two girls were grown, and she still sends him a jar of rhubarb jam every autumn.\n\n"
+                  "For six years he's been with Kristian, who teaches history at the school in Torshavn and makes him "
+                  "go to the chain dance at Olavsoka every summer. Roi is his sister's boy, twenty, his deckhand for two "
+                  "seasons, loud and clumsy and the best line baiter he ever had.",
+        "adjustment": "Gael thought he was one of the lake's drowned come up early, and nearly hit him with an oar. Jogvan "
+                      "said thank you for the help in two languages and sat down on the dock to empty his boots.\n\n"
+                      "The cold came easily. The first time he reached for it, the lake went still and dark around the "
+                      "boat, and he felt something huge and pale move far down underneath, patient as a winter. He "
+                      "hasn't told Gael, who already thinks he's strange.",
+        "now": "He mends Gael's nets and caulks the ferry's seams, and he's taught Dockhand Pim to bait a hook properly, "
+               "which Pim didn't ask for. The Forsaken leave him alone, because he doesn't stare at them, and Gael has "
+               "started saying good morning.\n\n"
+               "He keeps a big old halibut hook on a cord round his neck, rusted brown, the first one his grandfather "
+               "ever gave him.",
+        "forward": "He wants Roi. The boy was on deck beside him when it happened, and if Jogvan came through into a lake "
+                   "then so did Roi, somewhere, and Roi swims well when he isn't showing off.\n\n"
+                   "After that he'd like a boat of his own again, and a way to get word to Kristian and to his sister.",
+        "look": "Faroese man from Klaksvik, 52, broad and weathered, a fisherman's heavy shoulders and big scarred "
+                "hands, sandy grey hair, a full grey-blond beard, pale blue eyes. Deep indigo and violet Abyss robes over "
+                "a cream Faroese fisherman's jumper, a gnarled staff with a pale glowing orb, a rusted halibut hook on a "
+                "cord.",
+    },
+    # =================================================================================================================
+    # SIONE TAUFA (Tideweaver, Leviathan, 22). Southshore's quay, by Netmender Rose Abernathy.
+    # =================================================================================================================
+    "sione_tideweaver": {
+        "greeting": "Malo e lelei, my friend, come in out of the wind! Sione Taufa, from Tonga, and there's fish on the "
+                    "fire if you're hungry.",
+        "backstory": "Sione Taufa guided swimmers out to the humpback whales in the warm blue water of Vava'u, in Tonga, "
+                     "every season from July to October, and played prop for his village club every Saturday. He was "
+                     "in the water beside a mother and her calf, with six tourists behind him and his wife Losana at "
+                     "the wheel of their boat, when the sea went white. He came up in the harbour at Southshore with "
+                     "his arms round a terrified Dutch tourist, and walked her out of the sea like he was carrying "
+                     "groceries. Now he hauls nets and mends the quay for Netmender Rose Abernathy, and he sings at "
+                     "the water every evening, in case.",
+        "before": "He grew up in Neiafu, the fourth of eight children, and played rugby before he could read. He started "
+                  "guiding whale swims at twenty, after a season on a fishing boat taught him he'd rather watch the "
+                  "whales than chase anything.\n\n"
+                  "Losana runs their little tour boat, the Mohe Fiefia, and leads the women's harmonies in the church "
+                  "choir. Their three children are at home in Vava'u with his mother, who will be very angry with him "
+                  "for being late.",
+        "adjustment": "Rose Abernathy gave him a blanket and a bowl of fish stew, and he ate four. When the Southshore "
+                      "militia came down the quay with spears, he stood up very slowly to his full height and asked if "
+                      "anybody needed anything carried.\n\n"
+                      "The strength came on its own. The first time he set his feet against a wave on the quay, the "
+                      "ground under him felt like the back of something vast and calm, walking very slowly through "
+                      "the sea. He grins about it and tells nobody.",
+        "now": "He carries Rose's nets, Dockmaster Pryce's crates and the militia's firewood, and he's started a choir "
+               "on the quay on Sunday evenings that's six fishermen and a very loud dwarf. The children follow him round "
+               "the square in a line.\n\n"
+               "He wears a pendant carved from whale bone in the shape of a humpback's tail, which Losana gave him on "
+               "their wedding day.",
+        "forward": "He wants Losana, and the six people on the Mohe Fiefia. She was at the wheel, and she's the best "
+                   "skipper in Vava'u, and he can't believe she's anywhere a boat can't reach.\n\n"
+                   "After that he'd like to teach this whole town to sing in four parts.",
+        "look": "Tongan man from Vava'u, 38, a huge rugby prop's frame, broad and heavy, dark brown skin, short curly "
+                "black hair, a full black beard, a big warm smile. Sea-green and cream Leviathan robes with a carved "
+                "barnacle-shell mantle, a tapa-patterned ta'ovala mat at the waist, a coral and driftwood trident, a "
+                "whale-tail bone pendant on a beaded cord.",
     },
 }

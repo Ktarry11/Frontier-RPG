@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Southshore",
+  "dials": {
+   "warmth": 1.6,
+   "nerve": 1.5,
+   "pride": 0.9,
+   "restless": 0.8
+  },
+  "likes": [
+   "full_party",
+   "boss"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Malo e lelei, my friend, come in out of the wind! Sione Taufa, from Tonga, and there's fish on the fire if you're hungry.",
+   "acquaintance": "In Vava'u the humpbacks come every winter to have their babies in our warm water, and I take people out to swim beside them. You hear the male singing through your whole chest, like a church organ under the sea.",
+   "companion": "I was in the water with a mother and her calf, six swimmers behind me, and Losana at the wheel of our boat. Then the sea went white, and I came up in this harbour holding a Dutch lady who was screaming in my ear.",
+   "friend": "Losana is the best skipper in Vava'u, my friend, everybody says so, even the men. If she came through, she came through with the boat and all six of them, and she's keeping them alive somewhere. I sing at the water every night so she can find me.",
+   "sworn": "In Tonga, when the whole village sings, you can't hear any one voice, only the village. You're in my village now, and your voice is in it, and I'm afraid that's for life."
+  },
+  "moments": [
+   {
+    "id": "the_pendant",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting on the end of the quay with his feet in the water, holding a pendant carved like a whale's tail, humming something slow in four parts by himself.",
+    "options": [
+     {
+      "text": "That's beautiful work.",
+      "trust": 2,
+      "reply": "Losana's uncle carved it from an old whale bone that washed up on our beach, and she gave it to me in the church the day we married. I've never taken it off, not even for rugby, and the referees have tried."
+     },
+     {
+      "text": "What are you singing?",
+      "trust": 12,
+      "reply": "The hymn she always leads, the women's part. If I sing it loud enough over the water every night, maybe it reaches her. It's silly, I know, but I'm a big man and I can be silly if I want."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's on his feet before anyone else, lifting people up one at a time by their elbows and setting them on their feet like children after a fall.",
+    "line": "Up, up, up, my friends, everybody up. In the front row you get knocked down fifty times a game and you get up fifty-one.",
+    "options": [
+     {
+      "text": "You're bleeding, Sione.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "This little cut is nothing, my teammates gave me worse on Saturdays. You first, my friend, then me."
+     },
+     {
+      "text": "Fifty-one?",
+      "trust": 2,
+      "mood": 2,
+      "reply": "The last one's for the walk to the clubhouse after, and that's the hardest one. Come on, up you get."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "My friends, we've walked round this same field so many times the cows are bored of us. Somewhere new, please?",
+   "leaving_good": "A good day, everybody fed and nobody broken. I'll go back to Rose's quay for a little while and carry some nets.",
+   "leaving_bored": "Round and round like a training drill with no match at the end. I'll be on the quay at Southshore when there's a real game.",
+   "after_wipe": "Everybody up, one at a time, and I'll lift the ones who can't.",
+   "wipe_warning": "That's two times we've gone down the same way, my friends. A third time and I'm calling the match off.",
+   "wipe_leave": "Three times, and even a prop knows when to walk off the pitch. I'm going back to Southshore to rest.",
+   "zone_warning": "This place is too big for us yet, my friends, like the under-twelves playing the national side. Let's grow first.",
+   "zone_leave": "I'm going back to the quay before this place flattens all of us. Come with me, Rose makes a good stew.",
+   "gear_refuse": "Malo, but I can't even get my arm in that. Have you seen the size of me?",
+   "gear_taken": "Take it, take it, my friend. I played a whole season in boots with no laces.",
+   "gear_short": "This is like wearing a tea towel into a scrum. Something thicker, please, for the big man?",
+   "gear_upgrade": "Oh, now this fits! Look at that, the big man has proper armour, take my picture.",
+   "back": "There you are! Come here, my friend, I was getting worried and I'm a terrible worrier.",
+   "send_word": "Sione has sent word from Southshore. The nets are carried, the choir's practised, and he's ready to go.",
+   "walkout_talk": "I walked off on the crew, and I'm ashamed of it. Come and sit on the quay and I'll tell you the whole thing.",
+   "neglect": "I waited so long the Sunday choir learned a second hymn. The dwarf still sings the first one over it.",
+   "asked_to_stay": "One more day, for you, and then Rose needs her nets carried.",
+   "on_break": "Sione is carrying nets on the Southshore quay for Netmender Rose Abernathy. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came and I read it out loud to the whole quay, sorry. I'll be in {town} in a few days, and I'll bring Rose's stew if it survives me.",
+   "mail_later": "Not yet, my friend, the choir has a wedding on Sunday and I promised. Write me again next week.",
+   "mail_see_me": "That one's for saying to my face, so come down to the quay and say it there.",
+   "quest_abandoned": "We just walked off? You don't leave the pitch at half time, my friend, not when people are counting on you."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Food first, my friends, then we find the church, then I'll tell you if this town's any good.",
+    "kind": "open"
+   },
+   {
+    "text": "And if there's no church, I'll start one on the steps of the inn.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Full time, and everybody walked off the pitch on their own feet! That's a win, my friends.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down it goes, like a winger who forgot to look up!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Everybody behind me, now, behind the big man!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "New ground, my friends. Stay close to me and let me go first, I'm the biggest door you've got.",
+    "kind": "open"
+   }
+  ]
+ }
+}

@@ -4115,5 +4115,58 @@
     }
    ]
   }
+ },
+ "jogvan_tideweaver": {
+  "from": "Record: 'He wants Roi. ... if Jogvan came through into a lake then so did Roi.' / Wave 3: 'I've stopped walking the shore. I'll walk with all of you instead.'",
+  "ability": {
+   "ability_id": "personal_sworn_jogvan_every_hook_comes_up",
+   "name": "Every Hook Comes Up",
+   "engine": "live: spell damage on all enemies (all_enemies reaches every enemy, as Marcus's)",
+   "effect_type": "spell_damage",
+   "damage_school": "frost",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Jogvan hauls the whole line up out of the deep at once, every hook, and the cold comes with it. Heavy frost damage to every enemy.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 120
+    }
+   ]
+  }
+ },
+ "sione_tideweaver": {
+  "from": "Wave 2: 'In Tonga, when the whole village sings, you can't hear any one voice, only the village.'",
+  "ability": {
+   "ability_id": "personal_sworn_sione_the_whole_village_sings",
+   "name": "The Whole Village Sings",
+   "engine": "live: party damage taken -20% for 3 turns, and heals_party_pct_max 20 (as Karmenu's)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "physical_damage_taken_pct": -20,
+    "magic_damage_taken_pct": -20
+   },
+   "heals_party_pct_max": 20,
+   "description": "Sione starts the hymn and the whole party sings it with him. Every ally is healed for 20% of their health, and for 3 turns the party takes 20% less damage.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
+  }
  }
 }
