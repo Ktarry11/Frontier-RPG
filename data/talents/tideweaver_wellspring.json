@@ -20,7 +20,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.4,
       "hex_y": -6,
       "effects": {
         "healing_done": 0.02
@@ -36,7 +36,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0.0,
       "hex_y": -6,
       "effects": {
         "spirit_pct": 3
@@ -52,7 +52,7 @@
       "tier": 0,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.4,
       "hex_y": -6,
       "effects": {
         "ability_tideweaver_current_duration": 1
@@ -68,7 +68,7 @@
       "tier": 0,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.8,
       "hex_y": -6,
       "effects": {
         "heal_threat_reduction_pct": 0.1
@@ -84,7 +84,7 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.8,
       "hex_y": -4,
       "effects": {
         "ability_tideweaver_spring_rain_healing": 0.05
@@ -102,13 +102,13 @@
       "tier": 1,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -0.4,
       "hex_y": -4,
       "effects": {
         "mp5": 6
       },
       "connected_to": [
-        "tideweaver_wellspring_spring_fed"
+        "tideweaver_wellspring_clear_water"
       ],
       "icon_id": "tideweaver_wellspring_deep_wells"
     },
@@ -120,13 +120,13 @@
       "tier": 1,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.0,
       "hex_y": -4,
       "effects": {
         "ability_tideweaver_high_water_crit": 2
       },
       "connected_to": [
-        "tideweaver_wellspring_long_current"
+        "tideweaver_wellspring_spring_fed"
       ],
       "icon_id": "tideweaver_wellspring_high_water_mark"
     },
@@ -138,13 +138,13 @@
       "tier": 1,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.4,
       "hex_y": -4,
       "effects": {
         "ability_tideweaver_cleanse_the_blood_cost_pct": 0.5
       },
       "connected_to": [
-        "tideweaver_wellspring_gentle_flow"
+        "tideweaver_wellspring_long_current"
       ],
       "icon_id": "tideweaver_wellspring_clean_blood"
     },
@@ -156,7 +156,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.8,
       "hex_y": -2,
       "effects": {
         "tideweaver_fewer_currents": 1
@@ -174,7 +174,7 @@
       "tier": 2,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -0.4,
       "hex_y": -2,
       "effects": {
         "unlock_ability": "tideweaver_bell_of_the_deep"
@@ -192,13 +192,13 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.4,
       "hex_y": -2,
       "effects": {
         "ability_tideweaver_still_pool_healing": 0.05
       },
       "connected_to": [
-        "tideweaver_wellspring_high_water_mark"
+        "tideweaver_wellspring_clean_blood"
       ],
       "icon_id": "tideweaver_wellspring_still_waters_run_deep"
     },
@@ -210,7 +210,7 @@
       "tier": 2,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.8,
       "hex_y": -2,
       "effects": {
         "ability_tideweaver_over_the_banks_healing": 0.05
@@ -228,7 +228,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.8,
       "hex_y": 0,
       "effects": {
         "tideweaver_spring_shield": 0.5
@@ -246,7 +246,7 @@
       "tier": 3,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -0.4,
       "hex_y": 0,
       "effects": {
         "ability_tideweaver_current_healing": 0.03
@@ -264,7 +264,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.4,
       "hex_y": 0,
       "effects": {
         "ability_tideweaver_wellspring_duration": 1
@@ -282,7 +282,7 @@
       "tier": 3,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.8,
       "hex_y": 0,
       "effects": {
         "ability_tideweaver_upwelling_cooldown": 1
@@ -300,13 +300,13 @@
       "tier": 4,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.4,
       "hex_y": 2,
       "effects": {
         "unlock_ability": "tideweaver_tidal_bloom"
       },
       "connected_to": [
-        "tideweaver_wellspring_spring_shield"
+        "tideweaver_wellspring_undercurrent"
       ],
       "icon_id": "tideweaver_tidal_bloom"
     },
@@ -318,7 +318,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": 0.0,
       "hex_y": 2,
       "effects": {
         "tideweaver_full_spring_growth": 3
@@ -336,7 +336,7 @@
       "tier": 4,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.4,
       "hex_y": 2,
       "effects": {
         "ability_tideweaver_still_pool_cost_pct": 0.05
@@ -354,7 +354,7 @@
       "tier": 4,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.8,
       "hex_y": 2,
       "effects": {
         "ability_tideweaver_leviathans_embrace_cooldown": 1
@@ -372,7 +372,7 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.8,
       "hex_y": 4,
       "effects": {
         "low_health_healing_pct": 0.03
@@ -390,13 +390,13 @@
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -0.4,
       "hex_y": 4,
       "effects": {
         "tideweaver_spring_eternal": 1
       },
       "connected_to": [
-        "tideweaver_wellspring_brimming_spring"
+        "tideweaver_wellspring_tidal_bloom"
       ],
       "icon_id": "tideweaver_wellspring_spring_eternal"
     },
@@ -408,13 +408,13 @@
       "tier": 5,
       "max_points": 2,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.0,
       "hex_y": 4,
       "effects": {
         "ability_tideweaver_sanctuary_of_water_cooldown": 1
       },
       "connected_to": [
-        "tideweaver_wellspring_calm_waters"
+        "tideweaver_wellspring_brimming_spring"
       ],
       "icon_id": "tideweaver_wellspring_sanctuary_deepened"
     },
@@ -426,13 +426,13 @@
       "tier": 5,
       "max_points": 3,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.4,
       "hex_y": 4,
       "effects": {
         "max_mana_pct": 0.02
       },
       "connected_to": [
-        "tideweaver_wellspring_bells_echo"
+        "tideweaver_wellspring_calm_waters"
       ],
       "icon_id": "tideweaver_wellspring_riverbed"
     },
@@ -444,7 +444,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -3,
+      "hex_x": -0.8,
       "hex_y": 6,
       "effects": {
         "unlock_ability": "tideweaver_the_bell_mothers_toll"
@@ -462,7 +462,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": -1,
+      "hex_x": -0.4,
       "hex_y": 6,
       "effects": {
         "tideweaver_endless_spring": 1
@@ -480,13 +480,13 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 1,
+      "hex_x": 0.4,
       "hex_y": 6,
       "effects": {
         "ability_tideweaver_current_healing": 0.05
       },
       "connected_to": [
-        "tideweaver_wellspring_sanctuary_deepened"
+        "tideweaver_wellspring_riverbed"
       ],
       "icon_id": "tideweaver_wellspring_golden_pulse"
     },
@@ -498,7 +498,7 @@
       "tier": 6,
       "max_points": 1,
       "cost_per_point": 1,
-      "hex_x": 3,
+      "hex_x": 0.8,
       "hex_y": 6,
       "effects": {
         "mp5": 8
