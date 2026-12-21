@@ -40033,6 +40033,57 @@
       "needs_art": false
     },
     {
+      "id": "heirloom_polearm_healer",
+      "name": "Faded Lightwarden's Halberd",
+      "kind": "heirloom",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "two_hand",
+        "weapon_type": "polearm",
+        "family": "healer",
+        "xp_pct": 20
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_polearm_healer",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_staff_healer",
+      "name": "Faded Lightwarden's Staff",
+      "kind": "heirloom",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "two_hand",
+        "weapon_type": "staff",
+        "family": "healer",
+        "xp_pct": 20
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_staff_healer",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_thrown_healer",
+      "name": "Faded Lightwarden's Throwing Knives",
+      "kind": "heirloom",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
+      "effect": {
+        "heirloom_slot": "ranged",
+        "weapon_type": "thrown",
+        "family": "healer",
+        "xp_pct": 0
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_thrown_healer",
+      "needs_art": false
+    },
+    {
       "id": "brine_crab",
       "name": "Reins of the Brine Crab",
       "kind": "mount",
