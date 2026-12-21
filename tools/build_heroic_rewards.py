@@ -626,6 +626,10 @@ SEA_HEROIC_ONLY = {
     "Kettleheart, the Vent's Core": ("hb_pressure_born_signet", "Pressure-Born Signet", "ring", "armor", None,
                                      "bulwark", "A ring of black glass the vents squeezed out of nothing. It's "
                                      "warm all the way through."),
+    # the Hollow Below, heroic only under Desolace's Bone Fields (20 Dec 2026)
+    "The Heart Below": ("hb_hide_of_the_oldest_herd", "Hide of the Oldest Herd", "chest", "armor", "leather", "feral",
+                        "Kodo hide from the oldest graves. The green in the veins came up from below, and it hasn't "
+                        "faded."),
     "The First Lantern": ("hb_light_the_oaren_kept", "The Light the Oaren Kept", "back", "armor", None,
                           "spirit_healer", "A cloak woven round a single pearl of cold light. It hums, very "
                           "quietly, like something counting."),
@@ -633,7 +637,44 @@ SEA_HEROIC_ONLY = {
 #: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat identity, flavour, icon or None).
 #: Kyle, 4 Dec 2026: "then make sure things are different bro". Each item names its own build_crafted_gear identity
 #: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
+#: heroic-only epics drawn for their piece (HX1, 20 Dec 2026); the rest of SEA_HEROIC_ONLY take the palette's
+SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
+
 HEROIC_ONLY = {
+    # the ten dungeons whose last boss had no piece (20 Dec 2026), each on its own HX1 icon (tools/slice_heroic_only_hx1.py)
+    "The Marrowmaw": ("hb_marrow_gnawed_bracers", "Marrow-Gnawed Bracers", "wrist", "armor", "mail", "hunter",
+                      "The Marrowmaw chewed on these for a while and gave up. The tooth marks go right through the "
+                      "links.", "gear_epic_hx_marrow_gnawed_bracers"),
+    "Hrimthal, the Bound Winter": ("hb_bindings_of_the_bound_winter", "Bindings of the Bound Winter", "hands",
+                                   "armor", "plate", "tank", "Gauntlets forged round the chains that held Hrimthal. "
+                                   "The frost on them never melts, even by a fire.",
+                                   "gear_epic_hx_bindings_of_the_bound_winter"),
+    "The Thunderwell's Heart": ("hb_thunderwell_mantle", "Thunderwell Mantle", "shoulder", "armor", "mail", "storm",
+                                "The copper rods on the shoulders still catch the odd spark, so most people "
+                                "who wear it stop wearing a hat.", "gear_epic_hx_thunderwell_mantle"),
+    "Rear Admiral Corvina Sallow": ("hb_sallows_boarding_cutlass", "Sallow's Boarding Cutlass", "main_hand",
+                                    "weapon", "sword_1h", "warblade", "Sallow led every boarding party herself, "
+                                    "and this went over the rail first.", "gear_epic_hx_sallow_s_boarding_cutlass"),
+    "Crew-Boss Maud Varrow": ("hb_gemcutters_leggings", "Gemcutter's Leggings", "legs", "armor", "cloth",
+                              "precise_caster", "Maud kept the best cuts sewn into her trousers, where nobody on "
+                              "the crew would think to look.", "gear_epic_hx_gemcutter_s_leggings"),
+    "Founder Casimir Ardenne": ("hb_the_founders_signet", "The Founder's Signet", "ring", "armor", None, "crusader",
+                                "Ardenne sealed the first charter with this ring. He never once took it off.",
+                                "gear_epic_hx_the_founder_s_signet"),
+    "The Eighth Anchor": ("hb_anchor_chain_girdle", "Anchor-Chain Girdle", "waist", "armor", "mail", "vanguard",
+                          "A few links off the chain that held the Eighth Anchor down. They still pull a little "
+                          "toward the ground.", "gear_epic_hx_anchor_chain_girdle"),
+    "Lord-Keeper Aubrec Thrane": ("hb_lord_keepers_quiet_hood", "Lord-Keeper's Quiet Hood", "head", "armor", "cloth",
+                                  "shadow", "Thrane wore it in the Chamber of Silences. The veil's sewn shut, and "
+                                  "it doesn't seem to matter.", "gear_epic_hx_lord_keeper_s_quiet_hood"),
+    "Hierarch Cassius Morvaine": ("hb_treads_of_the_bound_hierarch", "Treads of the Bound Hierarch", "feet", "armor",
+                                  "cloth", "arcane", "Morvaine's bindings went all the way down to his feet. The "
+                                  "straps still glow where the anchor touched them.",
+                                  "gear_epic_hx_treads_of_the_bound_hierarch"),
+    "Engineer-Commander Lysander Quell": ("hb_quells_blasting_rifle", "Quell's Blasting Rifle", "ranged", "weapon",
+                                          "gun", "marksman", "Quell's own rifle, with the charges he never got to "
+                                          "set still strapped along the stock.",
+                                          "gear_epic_hx_quell_s_blasting_rifle"),
     # the two dungeons built after this list (14 Dec 2026): Uldaman's titan warden and the Black Ordu's khan
     "Archaedas": ("hb_watchers_stoneplate_bracers", "Watcher's Stoneplate Bracers", "wrist", "armor", "plate",
                   "strength_hit", "Cut from the same grey stone as the watcher himself. They still feel faintly "
@@ -849,6 +890,8 @@ def build_items():
         d, b = author_unique(iid, name, slot, kind, typ, mix, 69, "epic", flav, 0)
         d.pop("price", None)
         d.update(heroic_only=boss, bound=True)
+        if boss in SEA_ICON:
+            d["icon_id"] = SEA_ICON[boss]
         items[iid] = d
         bad += b
         audit.append((name, slot, kind, typ, C.IDENTITIES[mix][1]))

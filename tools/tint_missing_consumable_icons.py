@@ -34,6 +34,7 @@ TINTS = {
     "nb_airag": ("assets/icons/consumables/drink_cooked_x16_mead_5.png", 0, 0.15, 1.15),
     "dc_salvagers_grog": ("assets/icons/consumables/drink_booty_bay_black_rum.png", 90, 1.0, 1.0),
     "oa_glowwater": ("assets/icons/consumables/elixir_of_the_current.png", -100, 1.0, 1.15),
+    "unc_freewater_draught": ("assets/icons/consumables/elixir_fortitude_greater.png", 75, 0.85, 1.05),   # the Unclaimed
     "surveyors_atlas": ("assets/icons/quest_items/qi_chart.png", 15, 0.8, 1.0),
 }
 

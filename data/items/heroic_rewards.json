@@ -3,6 +3,16 @@
   "mark": "frontier_mark",
   "heroic_only_chance": 0.2,
   "heroic_only": {
+    "The Marrowmaw": "hb_marrow_gnawed_bracers",
+    "Hrimthal, the Bound Winter": "hb_bindings_of_the_bound_winter",
+    "The Thunderwell's Heart": "hb_thunderwell_mantle",
+    "Rear Admiral Corvina Sallow": "hb_sallows_boarding_cutlass",
+    "Crew-Boss Maud Varrow": "hb_gemcutters_leggings",
+    "Founder Casimir Ardenne": "hb_the_founders_signet",
+    "The Eighth Anchor": "hb_anchor_chain_girdle",
+    "Lord-Keeper Aubrec Thrane": "hb_lord_keepers_quiet_hood",
+    "Hierarch Cassius Morvaine": "hb_treads_of_the_bound_hierarch",
+    "Engineer-Commander Lysander Quell": "hb_quells_blasting_rifle",
     "Archaedas": "hb_watchers_stoneplate_bracers",
     "Ghazrath the Patient": "hb_mantle_of_the_long_wait",
     "Warlord Kazhrok": "hb_pit_scorched_pauldrons",
@@ -56,6 +66,7 @@
     "Lady Iskarra, the Queen's Hand": "hb_hand_of_the_queen",
     "Queen Sythara": "hb_crown_eels_coil",
     "Kettleheart, the Vent's Core": "hb_pressure_born_signet",
+    "The Heart Below": "hb_hide_of_the_oldest_herd",
     "The First Lantern": "hb_light_the_oaren_kept",
     "The Furnace Heart": "hh_coalheart_greathelm",
     "Vel'dran the Unwaking": "hh_dreamers_drowse",
@@ -6860,6 +6871,254 @@
       "never_drops": true,
       "set_id": "fq_binders_covenant"
     },
+    "hb_marrow_gnawed_bracers": {
+      "name": "Marrow-Gnawed Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 11424,
+      "flavor_text": "The Marrowmaw chewed on these for a while and gave up. The tooth marks go right through the links.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hx_marrow_gnawed_bracers",
+      "heroic_only": "The Marrowmaw",
+      "bound": true
+    },
+    "hb_bindings_of_the_bound_winter": {
+      "name": "Bindings of the Bound Winter",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 21
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "Gauntlets forged round the chains that held Hrimthal. The frost on them never melts, even by a fire.",
+      "identity": "tank",
+      "icon_id": "gear_epic_hx_bindings_of_the_bound_winter",
+      "heroic_only": "Hrimthal, the Bound Winter",
+      "bound": true
+    },
+    "hb_thunderwell_mantle": {
+      "name": "Thunderwell Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "nature_spell_power": 55,
+        "haste": 16
+      },
+      "armor_value": 378,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "The copper rods on the shoulders still catch the odd spark, so most people who wear it stop wearing a hat.",
+      "identity": "storm",
+      "icon_id": "gear_epic_hx_thunderwell_mantle",
+      "heroic_only": "The Thunderwell's Heart",
+      "bound": true
+    },
+    "hb_sallows_boarding_cutlass": {
+      "name": "Sallow's Boarding Cutlass",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 10,
+        "hit_rating": 8
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 21706,
+      "flavor_text": "Sallow led every boarding party herself, and this went over the rail first.",
+      "identity": "warblade",
+      "icon_id": "gear_epic_hx_sallow_s_boarding_cutlass",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "heroic_only": "Rear Admiral Corvina Sallow",
+      "bound": true
+    },
+    "hb_gemcutters_leggings": {
+      "name": "Gemcutter's Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 50,
+        "spell_hit_rating": 20
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "Maud kept the best cuts sewn into her trousers, where nobody on the crew would think to look.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_hx_gemcutter_s_leggings",
+      "heroic_only": "Crew-Boss Maud Varrow",
+      "bound": true
+    },
+    "hb_the_founders_signet": {
+      "name": "The Founder's Signet",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "Ardenne sealed the first charter with this ring. He never once took it off.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_hx_the_founder_s_signet",
+      "heroic_only": "Founder Casimir Ardenne",
+      "bound": true
+    },
+    "hb_anchor_chain_girdle": {
+      "name": "Anchor-Chain Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 7
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 12567,
+      "flavor_text": "A few links off the chain that held the Eighth Anchor down. They still pull a little toward the ground.",
+      "identity": "vanguard",
+      "icon_id": "gear_epic_hx_anchor_chain_girdle",
+      "heroic_only": "The Eighth Anchor",
+      "bound": true
+    },
+    "hb_lord_keepers_quiet_hood": {
+      "name": "Lord-Keeper's Quiet Hood",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 61
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Thrane wore it in the Chamber of Silences. The veil's sewn shut, and it doesn't seem to matter.",
+      "identity": "shadow",
+      "icon_id": "gear_epic_hx_lord_keeper_s_quiet_hood",
+      "heroic_only": "Lord-Keeper Aubrec Thrane",
+      "bound": true
+    },
+    "hb_treads_of_the_bound_hierarch": {
+      "name": "Treads of the Bound Hierarch",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 50
+      },
+      "armor_value": 96,
+      "required_level": 60,
+      "sell_price": 14852,
+      "flavor_text": "Morvaine's bindings went all the way down to his feet. The straps still glow where the anchor touched them.",
+      "identity": "arcane",
+      "icon_id": "gear_epic_hx_treads_of_the_bound_hierarch",
+      "heroic_only": "Hierarch Cassius Morvaine",
+      "bound": true
+    },
+    "hb_quells_blasting_rifle": {
+      "name": "Quell's Blasting Rifle",
+      "slot": "ranged",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "haste": 12
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 18279,
+      "flavor_text": "Quell's own rifle, with the charges he never got to set still strapped along the stock.",
+      "identity": "marksman",
+      "icon_id": "gear_epic_hx_quell_s_blasting_rifle",
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "heroic_only": "Engineer-Commander Lysander Quell",
+      "bound": true
+    },
     "hb_watchers_stoneplate_bracers": {
       "name": "Watcher's Stoneplate Bracers",
       "slot": "wrist",
@@ -9781,6 +10040,30 @@
       "identity": "bulwark",
       "icon_id": "gear_epic_ring_3",
       "heroic_only": "Kettleheart, the Vent's Core",
+      "bound": true
+    },
+    "hb_hide_of_the_oldest_herd": {
+      "name": "Hide of the Oldest Herd",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 28,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "attack_power": 83
+      },
+      "armor_value": 430,
+      "required_level": 60,
+      "sell_price": 43479,
+      "flavor_text": "Kodo hide from the oldest graves. The green in the veins came up from below, and it hasn't faded.",
+      "identity": "feral",
+      "icon_id": "gear_epic_hx_hide_of_the_oldest_herd",
+      "heroic_only": "The Heart Below",
       "bound": true
     },
     "hb_light_the_oaren_kept": {
