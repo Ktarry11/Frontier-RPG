@@ -329,9 +329,9 @@
       "icon_id": "tideweaver_tempest_swell_rider"
     },
     {
-      "talent_id": "tideweaver_tempest_storm_wise",
-      "name": "Storm-Wise",
-      "description": "Salt Spray costs 5% less Mana per rank.",
+      "talent_id": "tideweaver_tempest_sea_quickened",
+      "name": "Sea-Quickened",
+      "description": "The sea quickens your casting: you gain haste rating equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -339,7 +339,7 @@
       "hex_x": 0.4,
       "hex_y": 2,
       "effects": {
-        "ability_tideweaver_salt_spray_cost_pct": 0.05
+        "haste_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_tempest_drenching"

@@ -206,10 +206,16 @@ FORMS = {
         "resource_type": ResourceType.MANA,
         "keeps_resource": True,
         "description": (
-            "Wakes the leviathan in your blood. Greatly increases the Armor from your gear, increases Stamina and "
-            "doubles the health you regain each turn from Spirit."
+            "Wakes the leviathan in your blood. Greatly increases the Armor from your gear, increases Stamina, turns "
+            "your Spirit into Dodge and doubles the health you regain each turn from Spirit."
         ),
-        "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 500, "max_health_pct": 0.25},
+        # Cloth carries no tank stats, so the form turns spirit into the avoidance a tank needs (Kyle, 21 Dec 2026:
+        # "Or defense from spirit. Since no cloth has tank stats bro"). Measured at 60, the Leviathan had 7% dodge
+        # against 22 to 58% avoidance for every other tank; the other armour-form tanks sit at 22 to 26% dodge
+        # (Bloodmage Eternal, Venomancer Fortitude). Dodge, not defense rating, because defense splits half into
+        # parry and this form has none. Armour trimmed 500% to 420% to pay for it: it sits near the armour cap, where more barely helps (measured beside them at 40 and 60).
+        "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 420, "max_health_pct": 0.25,
+                      "dodge_from_spirit_pct": 1.0},
     },
     "weaver": {
         "name": "Weaver Form",

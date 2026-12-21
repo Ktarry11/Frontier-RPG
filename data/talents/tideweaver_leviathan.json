@@ -276,9 +276,9 @@
       "icon_id": "tideweaver_leviathan_patience_of_the_hill"
     },
     {
-      "talent_id": "tideweaver_leviathan_briny_resolve",
-      "name": "Briny Resolve",
-      "description": "Stuns on you are 10% shorter per rank.",
+      "talent_id": "tideweaver_leviathan_hide_of_the_deep",
+      "name": "Hide of the Deep",
+      "description": "Your hide hardens with the blood in it: you gain armour equal to 50% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -286,7 +286,7 @@
       "hex_x": 0.4,
       "hex_y": 0,
       "effects": {
-        "stun_duration_reduction_pct": 0.1
+        "armor_from_spirit_pct": 0.5
       },
       "connected_to": [
         "tideweaver_leviathan_undertow_grip"
@@ -343,7 +343,7 @@
         "ability_tideweaver_brine_tremor_damage": 0.1
       },
       "connected_to": [
-        "tideweaver_leviathan_briny_resolve"
+        "tideweaver_leviathan_hide_of_the_deep"
       ],
       "icon_id": "tideweaver_leviathan_groundshaker"
     },
@@ -361,7 +361,7 @@
         "magic_damage_taken_pct": -0.02
       },
       "connected_to": [
-        "tideweaver_leviathan_briny_resolve"
+        "tideweaver_leviathan_hide_of_the_deep"
       ],
       "icon_id": "tideweaver_leviathan_saltblood"
     },

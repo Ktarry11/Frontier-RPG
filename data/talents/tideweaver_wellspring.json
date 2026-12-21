@@ -419,9 +419,9 @@
       "icon_id": "tideweaver_wellspring_sanctuary_deepened"
     },
     {
-      "talent_id": "tideweaver_wellspring_riverbed",
-      "name": "Riverbed",
-      "description": "Increases your maximum Mana by 2% per rank.",
+      "talent_id": "tideweaver_wellspring_gift_of_the_bell_mother",
+      "name": "Gift of the Bell Mother",
+      "description": "The Bell Mother's pulse runs in your blood: you gain healing equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -429,7 +429,7 @@
       "hex_x": 0.4,
       "hex_y": 4,
       "effects": {
-        "max_mana_pct": 0.02
+        "healing_power_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_wellspring_calm_waters"
@@ -486,7 +486,7 @@
         "ability_tideweaver_current_healing": 0.05
       },
       "connected_to": [
-        "tideweaver_wellspring_riverbed"
+        "tideweaver_wellspring_gift_of_the_bell_mother"
       ],
       "icon_id": "tideweaver_wellspring_golden_pulse"
     },
@@ -504,7 +504,7 @@
         "mp5": 8
       },
       "connected_to": [
-        "tideweaver_wellspring_riverbed"
+        "tideweaver_wellspring_gift_of_the_bell_mother"
       ],
       "icon_id": "tideweaver_wellspring_mothers_patience"
     }

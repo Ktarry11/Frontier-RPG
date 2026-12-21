@@ -60,8 +60,8 @@ LEVIATHAN = [
      "Bleed the Tide also forces every enemy that hit you since your last turn to attack you."),
     ("patience_of_the_hill", "Patience of the Hill", 3, 2, 3, {"tideweaver_low_tide_dr": 0.01},
      "At low tide (2 or less) you take 1% less damage per rank."),
-    ("briny_resolve", "Briny Resolve", 3, 3, 3, {"stun_duration_reduction_pct": 0.10},
-     "Stuns on you are 10% shorter per rank."),
+    ("hide_of_the_deep", "Hide of the Deep", 3, 3, 3, {"armor_from_spirit_pct": 0.5},
+     "Your hide hardens with the blood in it: you gain armour equal to 50% of your Spirit per rank."),
     ("wake_of_the_hill", "Wake of the Hill", 4, 0, 1, A("wake_of_the_hill"),
      "Teaches Wake of the Hill: a great wake rolls out, giving you threat on every enemy in a row and making them "
      "hit 10% softer for two turns."),
@@ -134,7 +134,8 @@ WELLSPRING = [
      "Spring's Return no longer ends the currents it pays for, but gives back half as much."),
     ("sanctuary_deepened", "Sanctuary Deepened", 5, 2, 2, {"ability_tideweaver_sanctuary_of_water_cooldown": 1},
      "Sanctuary of Water's cooldown is 1 turn shorter per rank."),
-    ("riverbed", "Riverbed", 5, 3, 3, {"max_mana_pct": 0.02}, "Increases your maximum Mana by 2% per rank."),
+    ("gift_of_the_bell_mother", "Gift of the Bell Mother", 5, 3, 3, {"healing_power_from_spirit_pct": 0.05},
+     "The Bell Mother's pulse runs in your blood: you gain healing equal to 5% of your Spirit per rank."),
     ("the_bell_mothers_toll", "The Bell Mother's Toll", 6, 0, 1, A("the_bell_mothers_toll"),
      "Teaches The Bell Mother's Toll: the great bell tolls, healing the party, ticking every current you have "
      "running at once and rising the tide two."),
@@ -179,8 +180,8 @@ ABYSS = [
     ("the_ghost_moves", "The Ghost Moves", 4, 0, 1, A("the_ghost_moves"),
      "Teaches The Ghost Moves: sink out of sight for a turn, where almost nothing can touch you, and come back "
      "with two points of tide."),
-    ("pressure_finds_the_seam", "Pressure Finds the Seam", 4, 1, 3, {"ability_tideweaver_hadal_collapse_damage": 0.03},
-     "Hadal Collapse deals 3% more damage per rank."),
+    ("trench_sight", "Trench Sight", 4, 1, 3, {"crit_chance_spell_from_spirit_pct": 0.05},
+     "You see the seams in the dark: you gain spell critical strike rating equal to 5% of your Spirit per rank."),
     ("drowned_light", "Drowned Light", 4, 2, 3, {"ability_tideweaver_fathom_pressure_cost_pct": 0.05},
      "Fathom Pressure costs 5% less Mana per rank."),
     ("black_glass_shell", "Black Glass Shell", 4, 3, 2, {"ability_tideweaver_abyssal_shell_cooldown": 1},
@@ -240,8 +241,8 @@ TEMPEST = [
      "damage for three turns."),
     ("swell_rider", "Swell Rider", 4, 1, 2, {"ability_tideweaver_calm_before_cooldown": 1},
      "Calm Before's cooldown is 1 turn shorter per rank."),
-    ("storm_wise", "Storm-Wise", 4, 2, 3, {"ability_tideweaver_salt_spray_cost_pct": 0.05},
-     "Salt Spray costs 5% less Mana per rank."),
+    ("sea_quickened", "Sea-Quickened", 4, 2, 3, {"haste_from_spirit_pct": 0.05},
+     "The sea quickens your casting: you gain haste rating equal to 5% of your Spirit per rank."),
     ("gathered_swell", "Gathered Swell", 4, 3, 2, {"tideweaver_rogue_per_swell": 0.02},
      "Rogue Wave deals 2% more per rank for each stack of Groundswell it spends."),
     ("slack_before_the_turn", "Slack Before the Turn", 5, 0, 3, {"tideweaver_slack": 0.05},
@@ -326,6 +327,18 @@ def _branch(tree_id, nodes):
                 break
 
 
+#: Kyle, 21 Dec 2026: "Do we have talents that convert spirit to buffs. They're critical", "How do we call it a spirit
+#: class without things like that". One conversion a spec, each into its own stat, at the rates the game's other
+#: conversions use (Arcane Fortitude's armour, Fiery Faith's crit), each in the slot of the narrowest talent the tree
+#: had; they wear that talent's art.
+ICON_REUSE = {
+    "tideweaver_leviathan_hide_of_the_deep": "tideweaver_leviathan_briny_resolve",
+    "tideweaver_wellspring_gift_of_the_bell_mother": "tideweaver_wellspring_riverbed",
+    "tideweaver_abyss_trench_sight": "tideweaver_abyss_pressure_finds_the_seam",
+    "tideweaver_tempest_sea_quickened": "tideweaver_tempest_storm_wise",
+}
+
+
 def main():
     for tree_id, spec, nodes, desc in TREES:
         assert len(nodes) == 28, (tree_id, len(nodes))
@@ -343,7 +356,7 @@ def main():
                 node["node_type"] = "active"
                 node["icon_id"] = eff["unlock_ability"]
             else:
-                node["icon_id"] = node["talent_id"]
+                node["icon_id"] = ICON_REUSE.get(node["talent_id"], node["talent_id"])
         tree["_source_note"] = ("Built by tools/build_tideweaver_talents.py from claude/tideweaver_design.md (v6). "
                                 "Values are per rank, at the game's median talent strength.")
         path = OUT / f"{tree_id}.json"
