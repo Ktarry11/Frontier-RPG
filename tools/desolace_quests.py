@@ -13,6 +13,15 @@ THE STORY
     going to help. From the village the work goes back north: the Burning Blade on the ridge and in the fortress, the
     Kolkar's spring and their den, the drowned ruins of Ethel Rethor, and the first gold badland of the graft.
 
+  THE LONG WALK (33-37). Shadowprey's road, Nita's list of everyone who walks in, the gold field nobody can explain,
+    the ghost herd walking into the salt, the Bone Fields waking, and the Unclaimed at Freewater, who won't fight for
+    any khan and send you against the warbands of every clan.
+  THE SUNKEN COVEN (37-40). The Strand's wrecks and crawlers, the Mirror Flats and the pilgrims the salt kept, the
+    kodo penned in the Valley of Spears, Maraudon's door, and Murka's count of the demons in Mannoroc Coven down to
+    Hellmaster Vaal'zhor and the Masklord under the rim. Nita's list goes on south to Camp Mojache in Feralas.
+  MARAUDON (44-52). Given in town: Vyletongue and Celebras in the Wicked Grotto, Noxxion and the Foulspore Heart, and
+    Gizlock, Glimmerback and Princess Theradras at Earth Song Falls.
+
 VOICE (Kyle): whole sentences the way a person says them, contractions, no dashes, no sentence of one or two words,
 the useful thing first, every kill target named, no count beside an objective word. ASCII only. Earth only in speech,
 and light at these levels: the Earthborn who came through with Death Valley carry it.
@@ -27,6 +36,10 @@ TOWN = "shadowprey_village"
 HOOF = "hoofrock_hollow"
 TAF = "thunder_axe_fortress"
 SINK = "salt_sink"
+MASKS = "hollow_of_masks"
+GROTTO = "maraudon:_the_wicked_grotto"
+FOULSPORE = "maraudon:_foulspore_cavern"
+FALLS = "maraudon:_earth_song_falls"
 
 # ---- Shadowprey Village (the hub)
 HEADMAN, CRIER, TERESA, ROY, WAYA = "sp_headman", "sp_crier", "sp_ranger", "sp_prospector", "sp_ghost_walker"
@@ -40,6 +53,8 @@ MAHKOH, HANOQA, KEHALA, DAKRATH = "dn_ghostwalker_elder", "dn_ghostwalker_scout"
 VAREKH, TIHRA, OSHANA, BRAKHUN = "dm_unclaimed_elder", "dm_unclaimed_scout", "dm_unclaimed_herbalist", "dm_unclaimed_smith"
 EHRENE, KADESH = "dm_unclaimed_water_keeper", "dm_unclaimed_guard"
 UNCLAIMED = {VAREKH, TIHRA, OSHANA, BRAKHUN, EHRENE, KADESH}
+# ---- Desolace South: Badwater Camp
+ASHAKI, BOSE, OHIYO, GRASHK = "dsth_aid_keeper", "dsth_geologist", "dsth_ghost_walker", "dsth_coven_scout"
 
 HUB_GIVERS = {HEADMAN, CRIER, TERESA, ROY, WAYA, HASHA, TAHWA, VASHIRA, GRENZIK, ZULDEN, TIKKI, OZENJI, SHAYNU, NAKOA,
               KAZU, NITA, ZALJANI, MURKA, NIX}
@@ -47,12 +62,13 @@ HUB_GIVERS = {HEADMAN, CRIER, TERESA, ROY, WAYA, HASHA, TAHWA, VASHIRA, GRENZIK,
 #: Teresa and Roy came through with Death Valley and pay nobody.
 FACTIONS = {**{g: "darkspear_tribe" for g in HUB_GIVERS - {TERESA, ROY, MURKA, NIX}},
             MAHKOH: "thunder_bluff", HANOQA: "thunder_bluff", KEHALA: "thunder_bluff", DAKRATH: "orgrimmar",
-            MURKA: "orgrimmar", **{g: "the_unclaimed" for g in UNCLAIMED}}
+            MURKA: "orgrimmar", **{g: "the_unclaimed" for g in UNCLAIMED},
+            ASHAKI: "darkspear_tribe", OHIYO: "thunder_bluff", GRASHK: "orgrimmar"}
 #: quests given in town that pay the Unclaimed instead of the giver's own: the ones carried to Freewater, and the ones
 #: against the clans' warbands (Kyle, 20 Dec 2026: their standing comes from fighting all four clans)
 PAYS = {qid: "the_unclaimed" for qid in (
     "dsx_timber_for_freewater", "dsx_a_sample_for_oshana", "dsx_the_last_spring", "dsx_khan_ozhars_den",
-    "dsx_maraudine_on_the_road", "dsx_khan_hratha")}
+    "dsx_maraudine_on_the_road", "dsx_khan_hratha", "dsx_the_kodo_takers", "dsx_the_pens_of_the_spears")}
 
 
 def k(target, n, zone=DN):
@@ -93,6 +109,14 @@ FETCH_DROPS.update({
     "Gelkis Earthcaller": [("dsq_earthcaller_stone", "Earthcaller's Stone", "A smooth river stone carved with the "
                             "Gelkis mark for the earth mother. It's heavier than it should be for its size.")],
 })
+FETCH_DROPS.update({
+    "Strand Crawler": [("dsq_crawler_salvage", "Crawler-Dragged Salvage", "A tangle of brass, gears and broken glass "
+                        "pulled out from under a crawler's shell, still wet. Something in it is ticking.")],
+    "Mirrorback Basilisk": [("dsq_mirrorback_steak", "Mirrorback Steak", "A dense red steak with a rind of salt "
+                             "already crusted on it. It'll keep for weeks without going bad.")],
+    "Brine Crawler": [("dsq_shell_brine", "Shell Brine", "A stoppered skin of brine from inside a crawler's shell, "
+                       "cold as well water. It smells of iron and the sea.")],
+})
 STARTER_DROPS = {
     "Burning Blade Summoner": [("dsq_summoners_letter", "A Summoner's Letter", "Orders in a cramped hand on scorched "
                                 "paper, sealed with a blade in black wax. The last line asks for more blood for the "
@@ -117,6 +141,10 @@ STRAY_BONES = (85, 146)         # Desolace North: the strays' boneyard south of 
 RIDGE_WATCH = (118, 84)         # Desolace North: the foot of the Ashen Approach, where Hanoqa counts the fires
 TRAIL_END = (146, 120)          # Desolace Middle: where the Old Kodo Trail runs into the Saltglass
 SALT_EDGE = (138, 132)          # Desolace Middle: the Saltglass's new edge, west of the Salt Sink
+RAVINE_DOOR = (42, 36)          # Desolace South: the top of Maraudon's Ravine, in front of the crystal door
+RIM_WATCH = (130, 88)           # Desolace South: the Coven Rim, looking down into the basin
+RIM_EDGE = (146, 92)            # Desolace South: the rim's edge over the basin, east of the watch
+FLATS_STATION = (176, 50)       # Desolace South: Dr. Bose's station out on the Mirror Flats
 
 
 def build():
@@ -857,4 +885,408 @@ def build():
         "Shaka's dead, and I haven't had to lift my weapon.\\n\\nI thought I'd feel something when I heard it, but I "
         "don't. Maybe that's what being free feels like, or maybe it just takes longer than I thought.",
         zone=DM, elite=True))
+
+    # ============================================================================== THE SUNKEN WASTE AND THE GREY STRAND (37-38)
+    A(Q("dsx_ashback_scorpids", "Ashback Scorpids", ZULDEN, 37, 37, "Zul'den's",
+        "The south of Desolace sank when the valley came through, and the ground down there's hotter than a forge "
+        "floor at noon. The Ashback Scorpid lives in it happily, and its shell comes off grey with ash on the back "
+        "and hard as iron underneath. I've been quenching blades in water for thirty years, and an ashback plate "
+        "laid over the steel does a better job of it than anything I've tried. They dig in all over the Sunken Waste, "
+        "south of the road down from the middle. Go out into the waste and kill the scorpids for me.",
+        [k("Ashback Scorpid", 7, zone=DSO)],
+        "The ground's hot enough to burn through your boots if you stand still, so keep moving while you fight.",
+        "I've got shell enough to quench a hundred blades, and a burn on my thumb from the first one.\\n\\nThe ash "
+        "comes off them in the forge with a smell like a burnt hillside. Smith Bazzu says it's the best smell he's "
+        "ever hated.",
+        zone=TOWN))
+    A(Q("dsx_strand_crawlers", "Strand Crawlers", HASHA, 37, 37, "Hasha's",
+        "My boats go south down the coast now, because the north's fished out, and they put in on the Grey Strand "
+        "to sleep. The Strand Crawler comes up out of the surf at night, big as a cart, and it's taken two boats "
+        "off the shingle already. It drags them into the water to get at whatever smells of fish inside them. The "
+        "families who sleep on my beach eat what my boats bring back. Go down to the Grey Strand on the south "
+        "coast and kill the crawlers.",
+        [k("Strand Crawler", 7, zone=DSO)],
+        "They're slow out of the water and quick in it, so fight them high up on the shingle.",
+        "The boats came back from the south whole, with fish in them, and the fishers slept on the Strand without "
+        "waking once.\\n\\nThat's all I've ever wanted from the sea. I'd like to think it's all the sea wants from us, but "
+        "I know better.",
+        zone=TOWN))
+    A(Q("dsx_shades_on_the_wrecks", "Shades on the Wrecks", OZENJI, 38, 38, "Ozenji's",
+        "There are ships on the Grey Strand that went down before Shadowprey had a name, and some of them were "
+        "Highborne. I strip the wrecks for timber, because the timber's the best on the coast. The Strand Highborne "
+        "Shade stands guard on the old ones, and when I lay a saw on a plank, it screams loud enough to bring the "
+        "crawlers up out of the sea. I don't like taking a dead man's ship, but I like building huts for the living. "
+        "Go down to the Grey Strand and lay the shades to rest.",
+        [k("Strand Highborne Shade", 6, zone=DSO)],
+        "They don't like being looked at, so look at them, and they'll come to you.",
+        "The wrecks are quiet, and I sawed a whole keel last night without a single scream.\\n\\nI said a few words "
+        "over it before I started, the way the Ghost Walkers would. It felt right, even if they couldn't hear me.",
+        zone=TOWN))
+    A(Q("dsx_salvage_rights", "Salvage Rights", NIX, 37, 37, "Rattlegear's",
+        "Every wreck on the Grey Strand came through with you lot, and so did half the junk in them. Gears, "
+        "fittings, little glass boxes that light up when you shake them, and I can sell every one of them in "
+        "Ratchet for twice what it's worth. The Strand Crawler drags the good stuff back down into the surf and "
+        "sits on it like a hen on eggs. I'm not saying it's your fault the market's gone mad, but you could do "
+        "something about it. Go down to the Grey Strand and get my salvage back off the crawlers.",
+        [fetch("dsq_crawler_salvage", 6)],
+        "Anything that's shiny is mine, and anything that ticks is extra mine, so don't keep it.",
+        "That's a gear box, a brass fitting and something that plays music when you open it.\\n\\nI'll sell the "
+        "music thing last, because I like it. Don't tell anyone I said that, because it's bad for business.",
+        zone=TOWN))
+
+    # ============================================================================== THE MIRROR FLATS (37-39)
+    A(Q("dsx_mirrorback_steaks", "Mirrorback Steaks", TAHWA, 37, 37, "Saltcook's",
+        "The salt flats in the south-east turn to a mirror after rain, and the Mirrorback Basilisk lies out on them "
+        "with its back shining like the sky. Its meat's dense and salty from the crust it eats, and it keeps for "
+        "weeks without going bad, which matters when you're feeding a beach. I can salt a fish, but I can't salt "
+        "a whole sea's worth. Go out to the Mirror Flats and bring me mirrorback steaks.",
+        [fetch("dsq_mirrorback_steak", 6)],
+        "It's hard to see them against the mirror, so look for the reflection that's moving the wrong way.",
+        "That's a winter's worth of meat, and it's already salted for me.\\n\\nI've never had anything delivered "
+        "to me ready to cook before. If you ever stop adventuring, I've got a job for you.",
+        zone=TOWN))
+    A(Q("dsx_wisps_on_the_mirror", "Wisps on the Mirror", TERESA, 38, 38, "Ochoa's",
+        "After rain at Badwater, the salt would flood an inch deep and turn into a mirror, and tourists would drive "
+        "a hundred miles to see it. The Mirror Flats do the same thing, but here something lives in the reflection. "
+        "The Mirror Wisp rises out of the brine when the light's right, and it shows you whatever you most want "
+        "to walk toward. Two of the walk-ins followed one into the flats, and we found them a week later, dried out "
+        "and smiling. Go out to the Mirror Flats and put out the wisps.",
+        [k("Mirror Wisp", 6, zone=DSO)],
+        "Don't look at what they show you, and if you see somebody you know out there, it isn't them.",
+        "The flats are only salt again, and that's all I want them to be.\\n\\nI saw one, you know, when I was out "
+        "there checking on you. It showed me the visitor centre at Furnace Creek, with the lights on. I didn't "
+        "follow it, and I'm still not sure why.",
+        zone=TOWN))
+    A(Q("dsx_those_who_didnt_arrive", "Those Who Didn't Arrive", NITA, 38, 38, "Nita's",
+        "Most of the people on my list walked in off the Long Grey, but the ones from the south walked across the "
+        "salt. Some of them never got here. The Salt-Lost Pilgrim walks the Mirror Flats with salt in its eyes, still "
+        "trying to reach the coast, and it goes for anyone it meets as if they're standing in its way. I've "
+        "recognised two of them from the descriptions I keep, by a coat and by a limp. Go out to the Mirror Flats and "
+        "let the pilgrims stop walking.",
+        [k("Salt-Lost Pilgrim", 6, zone=DSO)],
+        "If any of them is carrying something with a name on it, bring it to me, because I'll read it out at the fire.",
+        "Six names I can cross off the waiting side of the list, and write on the other one.\\n\\nI'll read them all "
+        "out tonight. Their families aren't here to hear it, but somebody ought to say the names out loud.",
+        nxt="dsx_the_pilgrim_of_salt", zone=TOWN))
+    A(Q("dsx_the_pilgrim_of_salt", "The Pilgrim of Salt", NITA, 39, 39, "Nita's",
+        "There's one pilgrim out on the flats the others follow, and the walk-ins who got through call it the "
+        "Pilgrim of Salt. It's taller than the rest and grown over with crystal, and it calls the others after it "
+        "with a sound like the wind across the pan. As long as it walks, the salt keeps the dead it takes. My "
+        "grandmother taught me that you finish a walk for the people who couldn't. Go out to the Mirror Flats and "
+        "end the Pilgrim of Salt's walk.",
+        [boss("The Pilgrim of Salt", DSO)],
+        "It walks the middle of the flats, so let the others come to you first, or you'll fight them all together.",
+        "The Pilgrim's down, and the others went down with it, all at once, like they'd been waiting.\\n\\nI'm "
+        "going to walk out to the flats tomorrow with the list and read it to the salt. That's not practical, "
+        "but I don't care.",
+        nxt="dsx_the_list", zone=TOWN))
+    A(Q("dsx_the_list", "The List", NITA, 40, 40, "Nita's",
+        "Half the names on my list are tauren from Mulgore, and half of the people they're looking for went south "
+        "into Feralas when Thunder Bluff fell. There's a man at Camp Mojache called Brann Tallgrass who keeps a list "
+        "like mine, and we've never been able to get one to the other. I've copied mine out, every name and every "
+        "name they're looking for. The road south goes out of Desolace past the Coven and down into the Twin "
+        "Colossals, and Mojache is beyond that. Take my list to Brann Tallgrass at Camp Mojache.",
+        [deliver("dsq_nitas_list", "Take Nita's list to Brann Tallgrass at Camp Mojache in Feralas")],
+        "Don't fold it, because the pages are older than they look and they'll split along the creases.",
+        "Nita Longwalker's list, and it's twice as long as mine.\\n\\nGive me a moment, because I need to sit down. "
+        "There's a woman on this page looking for her brother, and her brother's been sleeping in my camp for two "
+        "years. I'll copy mine out for Nita tonight, and you'll have to carry it back, because nobody else can be "
+        "trusted with it.",
+        grant_items=carry("dsq_nitas_list", "Nita's List", "A thick roll of paper pages, every one of them covered in "
+                          "names in two columns: who walked in, and who they're looking for."),
+        turn_in_npc_id="moj_brann", zone=TOWN))
+
+    # ============================================================================== THE VALLEY OF SPEARS AND THE RAVINE (37-40)
+    A(Q("dsx_the_kodo_takers", "The Kodo-Takers", CRIER, 38, 38, "Moz'ji's",
+        "Every kodo the Maraudine take off the Shadowprey Road ends up in the Valley of Spears, below Maraudon's "
+        "ravine. The Maraudine Kodo-Taker drives them in there, and nobody's ever seen one come back out. The "
+        "carters say the Maraudine eat them, and the Ghost Walkers say it's worse than that. I'd like to have "
+        "something better to shout in the mornings than another list of stolen beasts. Go down to the Valley of "
+        "Spears and break the kodo-takers.",
+        [k("Maraudine Kodo-Taker", 6, zone=DSO)],
+        "Stay clear of the kodo themselves, because they're frightened, and a frightened kodo kicks harder than a centaur.",
+        "The valley's quieter, and the kodo in the pens are still alive.\\n\\nThe Ghost Walker at Badwater says she's "
+        "going to try and walk them back north. I said I'd shout it when she does, and I'm going to shout it loud.",
+        zone=TOWN))
+    A(Q("dsx_the_ravines_door", "The Ravine's Door", TERESA, 39, 39, "Ochoa's",
+        "There's a narrow cut in the north-west of the south map that climbs between two ridges up to a door of "
+        "crystal. The Maraudine say it's their mother's house, and the rock all round it has started to walk. The "
+        "Ravine Earthshard breaks off the walls and comes down the cut at anybody who climbs it. I walked canyons for "
+        "a living for fifteen years, and I've never seen rock that wanted something before. Climb Maraudon's Ravine "
+        "to the door and break the earthshards on the way.",
+        [explore(*RAVINE_DOOR, "Climb Maraudon's Ravine to the crystal door", zone=DSO),
+         k("Ravine Earthshard", 6, zone=DSO)],
+        "The walls are loose, so keep to the middle of the cut, and don't touch the crystal when you reach it.",
+        "You went right up to the door, and it was warm, wasn't it?\\n\\nThe Maraudine guard it as if something "
+        "inside needs guarding. I've seen people guard a mine shaft like that, and it was never because of what "
+        "they'd dug out, it was because of what they'd dug into.",
+        zone=TOWN))
+
+    # ============================================================================== MANNOROC COVEN (38-40)
+    A(Q("dsx_counting_demons", "Counting Demons", MURKA, 38, 38, "Murka's",
+        "Orgrimmar sent me to count the demons in Mannoroc Coven, and I've stopped sending the count back, because "
+        "nobody believes it. The Rim Imp swarms over the Coven Rim, round the north side of the pit, and it shrieks "
+        "whenever anyone gets close enough to see down. I need a clean look into the basin from the rim, and I need "
+        "the imps quiet while I take it. Get up on the Coven Rim, kill the imps, and look down into the pit for me.",
+        [explore(*RIM_WATCH, "Look down into Mannoroc Coven from the rim", zone=DSO), k("Rim Imp", 6, zone=DSO)],
+        "Lie flat when you look over the edge, because whatever's down there looks up.",
+        "Then you saw it, and it's worse than my last count.\\n\\nI'll write it down anyway, and I'll send it to "
+        "Orgrimmar with your name on it as well as mine. Maybe two names will make them read it.",
+        nxt="dsx_hounds_of_the_coven", zone=TOWN))
+    A(Q("dsx_hounds_of_the_coven", "Hounds of the Coven", MURKA, 39, 39, "Murka's",
+        "The Coven's satyrs keep hounds, and the hounds keep the basin. The Coven Felhound runs the floor of the pit "
+        "in packs, and the Coven Houndmaster holds their leashes and sends them out at anything that comes down the "
+        "slope. Scout Grashk at Badwater lost his whole patrol to one pack. I'm not asking you to take the Coven, "
+        "because nobody could. Go down into Mannoroc Coven and kill the felhounds and the houndmasters who run them.",
+        [k("Coven Felhound", 6, zone=DSO), k("Coven Houndmaster", 3, zone=DSO)],
+        "Kill the houndmaster first if you can, because the hounds don't fight as hard without him.",
+        "That's the hounds broken, and Grashk can walk the slope again without looking behind him.\\n\\nThere's "
+        "something bigger down there than hounds, though. The satyrs aren't calling imps any more.",
+        nxt="dsx_the_coven_guard", zone=TOWN))
+    A(Q("dsx_the_coven_guard", "The Coven Guard", MURKA, 40, 40, "Murka's",
+        "The satyrs at the bottom of the Coven have started calling things through that the Blade never could. The "
+        "Coven Felguard stands watch over the summoning circles, and the Coven Doomguard walks among them on wings, "
+        "with a voice like a forge. Every one of them that comes through stays, because nothing's sending them back. "
+        "I fought demons in the Barrens before the world changed, and I've never seen so many in one place. Go to "
+        "the bottom of Mannoroc Coven and kill the felguard and the doomguard.",
+        [k("Coven Felguard", 5, zone=DSO), k("Coven Doomguard", 3, zone=DSO)],
+        "The doomguard will try to stay above you, so make it come down, because it can't fight you from up there.",
+        "That's fewer demons on the floor of the pit than there were this morning, and I'll write that down too.\\n\\n"
+        "Whoever's calling them is still down there, though. The satyrs call him the Hellmaster, and they're more "
+        "afraid of him than they are of us.",
+        nxt="dsx_hellmaster_vaalzhor", zone=TOWN))
+    A(Q("dsx_hellmaster_vaalzhor", "Hellmaster Vaal'zhor", MURKA, 40, 40, "Murka's",
+        "Hellmaster Vaal'zhor holds the bottom of Mannoroc Coven, and every demon in the pit came through on his "
+        "call. He's the reason the count keeps going up, and he'll keep calling until the basin's too full to "
+        "hold them. I've written his name to Orgrimmar four times, and they've sent me a pair of boots. Go to the "
+        "bottom of Mannoroc Coven and kill Hellmaster Vaal'zhor.",
+        [boss("Hellmaster Vaal'zhor", DSO)],
+        "He calls a guard round him when he's hurt, so save something for the end of the fight.",
+        "Vaal'zhor's dead, and the circles at the bottom of the pit went dark one after another.\\n\\nI've written "
+        "to Orgrimmar a fifth time. I told them the Coven's count has gone down for the first time since I got "
+        "here, and that I'd like better boots.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_shadows_on_the_rim", "Shadows on the Rim", NAKOA, 39, 39, "Nakoa's",
+        "I land on the Coven Rim to drop the mail for Scout Grashk, and lately somebody's been waiting for me there. "
+        "The Rim Shadowstalker hides in the rocks along the rim and takes the riders out of the saddle before the "
+        "wyvern's even landed. They're not satyrs and they're not demons, they're men who went down into the pit "
+        "and came out serving it. My wyvern can smell them, and she won't land. Go up on the Coven Rim and kill the "
+        "shadowstalkers.",
+        [k("Rim Shadowstalker", 6, zone=DSO)],
+        "They'll come out of the shadow behind you, so keep a rock at your back.",
+        "My wyvern landed on the rim this morning, and nobody came out of the rocks.\\n\\nGrashk got his letters, "
+        "and one of them was from Orgrimmar. He read it and laughed for a long time, and he wouldn't tell me why.",
+        zone=TOWN))
+    A(Q("dsx_the_masklord", "The Masklord", ZALJANI, 40, 40, "Zal'jani's",
+        "Under the Coven Rim there's a hollow where the satyrs make their masks, and the masks are how they bind "
+        "the demons they call. Masklord Xal'thoren carves every one of them, and every mask has a soul in it, "
+        "somebody's, taken off the road or out of the clans. The loa showed me his hall in a dream, and they woke me "
+        "up screaming. I hunt what the loa tell me to hunt, and this one's too much for one hunter. Go down into the "
+        "Hollow of Masks with your friends and kill Masklord Xal'thoren.",
+        [boss("Masklord Xal'thoren", MASKS)],
+        "Break the masks on the walls as you go, because every one you break is one more soul he can't use.",
+        "Xal'thoren's dead, and every mask in his hall cracked down the middle when he fell.\\n\\nThe loa let me "
+        "sleep last night. I dreamed of a road full of people walking home, and none of them were wearing faces "
+        "that weren't their own.",
+        zone=TOWN, elite=True))
+
+    # ============================================================================== THE FERALAS ROAD (38-40)
+    A(Q("dsx_coven_raiders", "Coven Raiders", NIX, 39, 39, "Rattlegear's",
+        "I run a cart down the Feralas Road to Mojache twice a month, because the tauren down there pay in gold, and "
+        "gold doesn't care who's buying. The Coven Raider and the Coven Trickster work the road together. The "
+        "trickster makes you see a cart where there isn't one, and while you're looking the wrong way, the raider "
+        "takes the real one. I lost a load of brass last week to a cart that turned out to be a rock. Go down to the "
+        "Feralas Road and clear the raiders and the tricksters off it.",
+        [k("Coven Raider", 6, zone=DSO), k("Coven Trickster", 4, zone=DSO)],
+        "If you see two of me, hit the one who isn't complaining, because I'm always complaining.",
+        "The road's clear, and my cart's going south tomorrow with a fresh load of brass on it.\\n\\nI'm going to "
+        "charge the tauren extra for the danger. Don't look at me like that, because danger costs money, and you "
+        "were the danger.",
+        zone=TOWN))
+    A(Q("dsx_old_splitjaw", "Old Splitjaw", NIX, 39, 39, "Rattlegear's",
+        "There's a hyena on the Feralas Road with a jaw split clean down the middle and both halves still working. "
+        "Old Splitjaw follows my carts from the Coven down to the Colossals, and every time the driver stops, it "
+        "takes a mule. I've had three drivers quit, and the last one quit while the cart was still moving. I can "
+        "put up with raiders, because raiders can be bargained with. Go down to the Feralas Road and kill Old "
+        "Splitjaw.",
+        [boss("Old Splitjaw", DSO)],
+        "It's always behind you and never in front, so turn round every so often, and you'll see it.",
+        "Old Splitjaw's dead, and my driver's agreed to come back for double pay.\\n\\nI'll pay it, too, because "
+        "the mules cost more than the driver does. Don't tell him I said that either.",
+        zone=TOWN))
+
+    # ============================================================================== MARAUDON (44-52), given in town
+    A(Q("dsx_lord_vyletongue", "Lord Vyletongue", TIKKI, 45, 46, "Tikki's",
+        "The satyrs who led the Coven's demons up the coast came out of Maraudon, out of the orange wing the "
+        "Maraudine call the Wicked Grotto. Lord Vyletongue leads them, and he talks the whole time he fights, "
+        "which I'm told is the worst part. His ward throws spells straight back at whoever casts them, and I've "
+        "spent my life casting. I'd like to see him silenced before I'm too old to enjoy it. Go into the Wicked "
+        "Grotto in Maraudon and kill Lord Vyletongue.",
+        [boss("Lord Vyletongue", GROTTO)],
+        "When his ward goes up, stop casting, and I mean it, because I've seen what it does to a mage.",
+        "Vyletongue's dead, and he was still talking when he went down, wasn't he?\\n\\nI'll enchant something nice "
+        "for you, something quiet. It'll be the most peaceful thing I've ever made.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_celebras_the_cursed", "Celebras the Cursed", ZALJANI, 46, 47, "Zal'jani's",
+        "At the bottom of the Wicked Grotto, chained in stone, there's a son of Zaetar called Celebras, and he's "
+        "been cursed for longer than the clans have had names. The loa say he isn't evil, only bound, and that the "
+        "curse uses him to hold the grove down there grey. The Unclaimed's elder says the same thing, and I trust "
+        "him more than I trust most loa. A thing that's been chained that long can't be freed, only released. Go "
+        "into the Wicked Grotto in Maraudon and release Celebras the Cursed.",
+        [boss("Celebras the Cursed", GROTTO)],
+        "When the curse tightens, it'll hurt more every turn, so don't let the fight run long after that.",
+        "Celebras is gone, and the loa say the grove down there turned green for a moment when he fell.\\n\\nOnly for "
+        "a moment, but they say it's the first green that grove's seen in ten thousand years. I'll take it.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_noxxion", "Noxxion", VASHIRA, 46, 47, "Vashira's",
+        "The water that comes up out of Maraudon's purple wing is poison, and it runs into every spring south of "
+        "the middle of the map. Oshana says the poison has a body down there, in Foulspore Cavern, and the "
+        "Maraudine call it Noxxion. It's the poison in the water grown big enough to walk, and it splits off spawn "
+        "whenever it likes. I make medicine, and I'm tired of making medicine against the same thing. Go into "
+        "Foulspore Cavern in Maraudon and kill Noxxion.",
+        [boss("Noxxion", FOULSPORE)],
+        "Kill its spawn as they come, because they'll pile up on you faster than you think.",
+        "Noxxion's dead, and the springs in the south will clear, slowly.\\n\\nI tasted the water at Badwater "
+        "yesterday, and it only tasted of salt. You don't know how good salt can taste until you've drunk poison.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_the_foulspore_heart", "The Foulspore Heart", ZALJANI, 48, 49, "Zal'jani's",
+        "Everything growing wrong in Desolace grows from one place, and the loa have shown it to me three nights "
+        "running. At the back of Foulspore Cavern, in Maraudon's purple wing, there's a heart of spore as big as a "
+        "hut, beating. The Foulspore Heart feeds the flowers in the gold field, the rot in the springs and the "
+        "things that walk in the Bone Fields. I've hunted a lot of things for the loa, and never a heart. Go into "
+        "Foulspore Cavern and kill the Foulspore Heart.",
+        [boss("The Foulspore Heart", FOULSPORE)],
+        "At the end it just grows, so save your best for when it starts, and don't stop.",
+        "The Heart's dead, and Oshana sent word this morning that the flowers in the gold field have started to "
+        "close.\\n\\nThey'll be ordinary flowers in a season, she says, and she sounded sorry about it. So am I, a "
+        "little, because they were beautiful.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_tinkerer_gizlock", "Tinkerer Gizlock", NIX, 49, 50, "Rattlegear's",
+        "My cousin Gizlock came out here to dig crystal out of Maraudon, and he's dug himself into Earth Song Falls "
+        "with a camp full of bots and a bomb the size of a cart. He owes me money, and he owes the Maraudine a lot "
+        "more than money. The Maraudine want his camp gone, and the falls are full of his junk. I'd go myself, but "
+        "he knows my face, and he's very fond of that bomb. Go into Earth Song Falls in Maraudon and deal with "
+        "Tinkerer Gizlock.",
+        [boss("Tinkerer Gizlock", FALLS)],
+        "Stop the big bomb before it goes off, because if it goes, the whole camp goes with it, and you'll go too.",
+        "Gizlock's dead, and I'm told the bomb didn't go off, which is a shame, because I'd have heard it from "
+        "here.\\n\\nI'll write to his mother, and I'll be kind about it. He still owes me the money, though, so his "
+        "mother's going to get that letter too.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_glimmerback", "Glimmerback", ROY, 49, 50, "Haskins's",
+        "I went down into Maraudon once, all the way to the falls, because a prospector who doesn't go and look "
+        "isn't a prospector. There's a beast down there with a shell of crystal on its back, and the light comes "
+        "through it in colours. Glimmerback grew fat on the crystal in the falls, and it chased me halfway back to "
+        "the door. I'm too old to go back, and I'd still like that shell. Go into Earth Song Falls in Maraudon and "
+        "kill Glimmerback.",
+        [boss("Glimmerback", FALLS)],
+        "While its shell's up, any spell you throw at it comes right back at you, so let the fighters work.",
+        "That's a crystal shell plate as big as a door, and it's full of light.\\n\\nI'm going to hang it in the "
+        "window of the walk-in camp, so the light comes through in colours in the mornings. That's worth more than "
+        "selling it.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_princess_theradras", "Princess Theradras", ZALJANI, 51, 52, "Zal'jani's",
+        "At the bottom of Maraudon, below the falls, Princess Theradras sits in her own grief, and she's the reason "
+        "the centaur are what they are. Her children killed Zaetar, her lover, and she cursed them for it, and her "
+        "curse has kept them killing each other ever since. The Unclaimed's elder says the war won't stop while "
+        "she's down there grieving. The loa say she's been waiting for somebody to come down to her. Go to the "
+        "bottom of Earth Song Falls in Maraudon and end Princess Theradras's grief.",
+        [boss("Princess Theradras", FALLS)],
+        "Her grief keeps coming at the end, so make sure you've got enough left in you when it starts.",
+        "Theradras is gone, and the whole of Maraudon shook when she fell.\\n\\nThe loa are quiet tonight, for "
+        "the first time since I came to Desolace. Elder Varekh sent word that the Kolkar spear at his spring is "
+        "still standing, and somebody's left a Magram one beside it.",
+        zone=TOWN, elite=True))
+
+    # ============================================================================== BADWATER CAMP (37-40)
+    A(Q("dsx_hyenas_at_badwater", "Hyenas at Badwater", ASHAKI, 37, 37, "Asha'ki's",
+        "Shadowprey sent me down here with a pack of bandages and told me to come back when they ran out. They ran "
+        "out a year ago, and I'm still here. The Saltfang Hyena follows the wounded in from the Coven and waits "
+        "outside my tents for whoever doesn't make it. Last night they didn't wait. Go out into the Sunken Waste "
+        "round the camp and drive the hyenas off.",
+        [k("Saltfang Hyena", 7, zone=DSO)],
+        "They're mostly cowards, so kill the first one quickly and the rest will think twice.",
+        "Quiet nights, and nobody dragged off, which is the best thing I can say about anywhere down here.\\n\\n"
+        "I've got a few bandages made out of old sails now. They're not good, but they're bandages.",
+        zone=DSO))
+    A(Q("dsx_brine_for_the_wounded", "Brine for the Wounded", ASHAKI, 38, 38, "Asha'ki's",
+        "Fel burns don't heal clean, and the only thing I've found that draws the green out is brine from the Mirror "
+        "Flats. Not the brine on top, but the brine the crawlers carry in their shells, which is cold and clean and "
+        "tastes of iron. The Brine Crawler lives on the flats, and every one of them is a jar of medicine walking about. "
+        "Dr. Bose tells me there's a word for what's in it, and I don't care what the word is. Go out to the Mirror "
+        "Flats and bring me the brine out of the crawlers' shells.",
+        [fetch("dsq_shell_brine", 6)],
+        "Keep the stopper in, because the brine goes bad the moment it's touched the air.",
+        "That's enough brine for every burn in the camp, and some to send back up to Shadowprey.\\n\\nI've got a "
+        "satyr's arrow wound in the next tent that's gone green to the bone. By tomorrow it'll be just a wound, "
+        "and I can work with just a wound.",
+        zone=DSO))
+    A(Q("dsx_instruments_on_the_flats", "Instruments on the Flats", BOSE, 38, 38, "Bose's",
+        "I spent nine summers in Death Valley testing rover instruments, because it was the closest thing to Mars "
+        "we had. The instruments came through with me, and the salt flats out here are behaving in ways the "
+        "valley never did. I've set up a station on the Mirror Flats to measure the brine, and I haven't been "
+        "able to read it in a month, because something keeps knocking it over. Walk out to my station on the flats "
+        "and read the gauges for me, and tell me what's lying around it.",
+        [explore(*FLATS_STATION, "Read Dr. Bose's instruments out on the Mirror Flats", zone=DSO)],
+        "The gauge on the left is the one I care about, and the one on the right's broken, so ignore it.",
+        "That number's impossible, and so is that one.\\n\\nThe brine's warmer than the air, and it's getting warmer "
+        "every week, as if something underneath is heating it. There's only one place under this map that's "
+        "hot enough, and it's got a ring of cliffs round it.",
+        nxt="dsx_readings_from_the_rim", zone=DSO))
+    A(Q("dsx_readings_from_the_rim", "Readings from the Rim", BOSE, 39, 39, "Bose's",
+        "If the heat in the brine is coming from Mannoroc Coven, the rock round the basin will tell me. I've built a "
+        "second instrument out of the first one and a kettle, and it needs to be pushed into the rim, right on the "
+        "edge where the basin drops away. Scout Grashk says nobody stands on that edge for long and lives. I'm a "
+        "scientist, and I'm also not an idiot, so I'm asking you. Take my probe up to the Coven Rim and plant it on "
+        "the edge of the basin.",
+        [explore(*RIM_EDGE, "Plant Dr. Bose's probe on the Coven Rim, over the basin", zone=DSO)],
+        "Push it in up to the kettle, and then get off the edge, because I'll read it from here.",
+        "It's reading, and it's reading hot, hotter than anything I measured on Earth outside a volcano.\\n\\nThe "
+        "demons didn't just sink the Coven into the bottom of Badwater. They're heating it. I don't know what for, "
+        "but I'd like Legionnaire Murka to know before they finish.",
+        zone=DSO))
+    A(Q("dsx_the_herd_walks_south", "The Herd Walks South", OHIYO, 37, 37, "Ohiyo's",
+        "The ghost herd walks the trail as far as the salt and stops, but some of the living kodo walked on, down "
+        "into the grey down here, following where the trail used to go. They're lost, and they're dying, and the "
+        "Scorched Vulture has learned to follow them. The vultures settle on a kodo before it's even fallen, and "
+        "they don't wait for it to die. I'm a Ghost Walker, and I can't walk a kodo home if there's nothing left of "
+        "it. Go out into the Sunken Waste and drive the vultures off the herd.",
+        [k("Scorched Vulture", 7, zone=DSO)],
+        "They fly up when you come near, so wait for them to land again, because they'll always come back down.",
+        "The herd's lying down in peace, and I'll sing them home tonight.\\n\\nWaya sent word from Shadowprey that "
+        "the herd in the north has stopped walking into the salt. I don't know what changed, but I think it's "
+        "something you did.",
+        zone=DSO))
+    A(Q("dsx_the_pens_of_the_spears", "The Pens of the Spears", OHIYO, 38, 38, "Ohiyo's",
+        "The kodo the Maraudine take off the road are penned in the Valley of Spears, below the ravine, and I've "
+        "watched them from the ridge every night for a month. The Maraudine Spearwarden guards the pens, and the "
+        "Maraudine Earthshaper takes the kodo out one at a time and leads them up toward the crystal door. None of "
+        "them come back. I'd like to walk the rest home before they're led anywhere. Go to the Valley of Spears and "
+        "kill the spearwardens and the earthshapers.",
+        [k("Maraudine Spearwarden", 6, zone=DSO), k("Maraudine Earthshaper", 4, zone=DSO)],
+        "Leave the pen gates shut until the fighting's done, or the kodo will run straight into it.",
+        "The pens are open, and I'm walking the herd north tomorrow, all forty of them.\\n\\nMoz'ji in Shadowprey "
+        "says he'll shout it on the beach when we come in. I told him to shout quietly, because the kodo don't like "
+        "noise, and he looked at me like I'd asked him to stop breathing.",
+        zone=DSO))
+    A(Q("dsx_satyrs_of_mannoroc", "Satyrs of Mannoroc", GRASHK, 39, 39, "Grashk's",
+        "Orgrimmar wants a count of every demon in that pit, and every demon in that pit was called by a satyr. The "
+        "Mannoroc Satyr runs the slopes of the basin, and the Mannoroc Hellcaller stands at the circles and does the "
+        "calling. I lost my patrol to the hounds, and I've got nobody left to send down there but you. Go down into "
+        "Mannoroc Coven and kill the satyrs and the hellcallers.",
+        [k("Mannoroc Satyr", 6, zone=DSO), k("Mannoroc Hellcaller", 4, zone=DSO)],
+        "A hellcaller who's halfway through a call will finish it even dying, so kill them before they start.",
+        "That's fewer circles burning tonight, and I'll write it down for Murka.\\n\\nShe sends my reports on to "
+        "Orgrimmar with hers. Between the two of us, they might even read one.",
+        zone=DSO))
+    A(Q("dsx_infernals_in_the_basin", "Infernals in the Basin", GRASHK, 40, 40, "Grashk's",
+        "The satyrs drop infernals into the Coven from the sky, and when they land, they don't stop burning. The "
+        "Coven Infernal stands in the basin like a burning rock, and it guards the circles while the hellcallers "
+        "work. The heat coming off them is cracking the floor of the pit, and Dr. Bose says that's not good. I don't "
+        "need a scientist to tell me that a burning rock is bad. Go down into Mannoroc Coven and break the infernals.",
+        [k("Coven Infernal", 5, zone=DSO)],
+        "They're slow, and they hit like a falling wall, so don't be standing where they're going to swing.",
+        "The infernals are rubble, and the floor of the pit's cooling, which Dr. Bose is very happy about.\\n\\nI "
+        "don't understand half of what she says, but I understand when she's happy. It's rare enough to notice.",
+        zone=DSO))
     return out
