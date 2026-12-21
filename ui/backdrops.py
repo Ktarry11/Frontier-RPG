@@ -101,6 +101,8 @@ CLASS_FAMILY = {
     "class_fire": ("pyromancer",),
     "class_lodge": ("hunter", "ranger", "barbarian"),
     "class_hex": ("witch_doctor", "venomancer"),
+    # the Leviathan's Grotto (Kyle's painting, 21 Dec 2026)
+    "class_tide": ("tideweaver",),
 }
 _CLASS_BG = {c: k for k, cs in CLASS_FAMILY.items() for c in cs}
 #: recruit talks move about, so a heart-to-heart isn't always at the same table

@@ -186,14 +186,45 @@ def _tint(src, dst, hue, sat_k, val_k):
     Image.fromarray((out * 255).clip(0, 255).astype(np.uint8), "RGBA").save(dst)
 
 
+SHEET = ROOT / "tools" / "icon_sheets" / "tideweaver_sets.png"
+
+
+def _sheet_icons():
+    """The fourteen pieces Kyle's sheet painted (21 Dec 2026), cut the way every set sheet is cut
+    (tools/slice_t0_set_icons.py): row one the T0 set's eight, row two the T1 set's six."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import slice_t0_set_icons as S
+    rgb = np.asarray(Image.open(SHEET).convert("RGB")).astype(np.float64)
+    rows = S.find_icons(rgb)
+    flat = [f for r in rows for f in r]
+    flat.sort(key=lambda f: (f[1][0].start // 100, f[1][1].start))
+    if len(flat) != len(T0_SLOTS) + len(T1_SLOTS):
+        raise SystemExit(f"{SHEET.name}: found {len(flat)} icons, want {len(T0_SLOTS) + len(T1_SLOTS)}")
+    img = np.asarray(Image.open(SHEET).convert("RGB"))
+    cut = [S.cut(img, m, sl) for m, sl in flat]
+    return dict(zip(T0_SLOTS, cut[:8])), dict(zip(T1_SLOTS, cut[8:]))
+
+
 def icons(t0, t1):
+    """One picture per piece for every version, as painted: T1 like every class's T1 (Kyle, 5 Dec 2026: "So each
+    token we only use identical looks"), and T0 too (Kyle, 21 Dec 2026: "Lets not recolor T0 to save icon space").
+    Before the sheet arrived, the Chronomancer's art was recoloured instead."""
     made = 0
+    if SHEET.exists():
+        p0, p1 = _sheet_icons()
+        # one picture for all three T0 versions too (Kyle, 21 Dec 2026: "Lets not recolor T0 to save icon space");
+        # tools/qa_t0_set_icons.py lists the set in SHARED_PICTURE
+        for slot in T0_SLOTS:
+            p0[slot].save(ICONS / f"t0_tideweaver_{slot}.png")
+            made += 1
+        for slot in T1_SLOTS:
+            p1[slot].save(ICONS / f"t1_tideweaver_{slot}.png")
+            made += 1
+        return made
     for tier, set_id, src_id, slots, tints in (("T0", "t0_tideweaver", "t0_chronomancer", T0_SLOTS, T0_TINT),
                                                ("T1", "t1_tideweaver", "t1_chronomancer", T1_SLOTS, T1_TINT)):
         definition = t0 if tier == "T0" else t1
         kinds = list(definition["variants"])
-        # T1 is one picture for every version, like every other class's T1 (Kyle, 5 Dec 2026: "So each token we only
-        # use identical looks"); T0 versions are recoloured, like every other class's T0
         if tier == "T1":
             kinds = kinds[:1]
         for vi, kind in enumerate(kinds):
