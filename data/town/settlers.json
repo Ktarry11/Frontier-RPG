@@ -4359,6 +4359,64 @@
       },
       "party_year": "A year ago I built the table in this house before the bed, long enough for twelve, and it's been full every night since. In Tonga we say a house is only a house until the table's full, and then it's a home. Losana's cooked, the choir's ready, and nobody leaves hungry. Malo 'aupito, my family, 'ofa atu to every one of you!",
       "party_sworn": "The morning the sea went white, my wife was at the wheel of our boat and I was in the water beside a whale, and for months I sang at the sea every night hoping she'd hear. She did, on the Western Strand, with all six of our swimmers alive, and she sang back. Now she leads the choir here and I keep my place with you. To Losana, the best skipper in Vava'u, and to everybody who heard somebody singing in the dark and answered."
+    },
+    "kit_tideweaver": {
+      "ask_subject": "A workshop by the water",
+      "ask_body": "G'day,\n\nIllyen tells me you've cleared land of your own past the edge of the maps. Ben says we should come and have a look, and Ben's usually right about real estate.\n\nIf there's room, I'd like a workshop near the water with a decent bench, and Ben wants a kitchen with a big oven. I'll fix anything in your town that rattles, squeaks or leaks, no charge.\n\nAsk me when you're passing.\n\nKit",
+      "yes": "Copy that, we're coming. Show me where the workbench goes first.",
+      "no_room": "Thanks, but there's no roof for us yet. Build a cabin and ask again, and I'll bring my tools.",
+      "move_in": "I bolted the workbench down before I unpacked the bed, and Ben fired up the oven before I'd finished. By sunset half the town had brought me something broken and Ben had fed all of them. It's very like the ship, really.",
+      "home": [
+        "Bench is clear, kettle's on, bring me your broken things.",
+        "Ben made pavlova for the whole street this week. The orcs from Zoram'gar heard about it and sent a formal complaint.",
+        "Come in, mind the cables, I'm building something and I'm not telling you what yet."
+      ],
+      "sworn_home": "The empty thermos sits on the shelf over the workbench now, washed out, where I can see it. Ben fills it every morning anyway, out of habit, and I drink it, terrible coffee and all.",
+      "errand_back": {
+        "any": "Back on the surface, and the parcel's all there. Fixed a farmer's pump on the way, he didn't ask.",
+        "clearing": "The ground's clear, and I've surveyed it properly with a bit of string and a plumb bob.",
+        "venture": "A week out, and the parcel's full. I found a gnome gearbox in a ditch and I'm keeping it."
+      },
+      "complain": {
+        "rival": "{name} and I grind like two badly cut gears, and our doors are too close. A house further down the line, please.",
+        "inn": "In Hobart on a Friday the whole of Salamanca's out on the street with a drink. There's nowhere here to do that. Build an inn.",
+        "home": "The cabin's fine, but my workbench and Ben's oven are fighting for the same wall. A bigger house, please.",
+        "market": "No market means no parts, and no parts means I'm taking apart furniture. Build a stall, please.",
+        "well": "I'm hauling water by hand like it's the nineteenth century. A well, please, and I'll build you a pump for it.",
+        "work": "I've fixed everything in town that moves, and a few things that don't. Build {building} and give me something new.",
+        "small": "Good little town, but I've already met everybody twice. A few more people would be good for the gene pool."
+      },
+      "party_year": "A year ago I bolted my workbench to this floor before I'd found my bed, and Ben had the oven going before I'd finished. Since then I've fixed every hinge in town, and he's fed every one of you at least once. On the ship we'd say this is a good crew, and down south that's the highest praise there is. Cheers, everybody, and somebody tell Ben the pavlova's ready.",
+      "party_sworn": "The morning the sea went white, Ben brought me a coffee at three, and I didn't say thanks. I carried that thermos for months, rationing the last of it, and we drank it together on a beach in front of a crowd of very confused orcs. I've said thanks every morning since. Here's to Ben, and to everybody who got a second chance to say the small things."
+    },
+    "mizan_tideweaver": {
+      "ask_subject": "A house that can see the sky",
+      "ask_body": "Assalamu alaikum,\n\nCeleste tells me you have land of your own now, past the edge of the maps. I hope you'll forgive a weather man for writing.\n\nIf there's room, I'd like a small house with a clear view of the sky to the west, where the weather comes from, and a pole by the door for my flag. I'll read the sky for the whole town every morning, and ring a bell if anything is coming.\n\nAsk me when you see me, inshallah.\n\nMizan",
+      "yes": "Alhamdulillah, yes, I'll come. Show me where the west is, please, before anything else.",
+      "no_room": "Dhonnobad, but there's no roof for me yet. Build a cabin, please, and ask again.",
+      "move_in": "I put the flag pole up beside the door before I unpacked anything, and tied her flag next to mine. Then I stood in the doorway and read the sky for an hour. It's a gentle sky here, and I find I'm grateful for it.",
+      "home": [
+        "Tea, please, sit, it's sweet and strong the way it should be.",
+        "I've taught the children the flag signals. Now they raise three flags every time it drizzles, and I haven't the heart to stop them.",
+        "Come in, come in, the sky is clear today, alhamdulillah."
+      ],
+      "sworn_home": "Two flags fly on the pole by my door, hers and mine, with both our names in the hem. I ring the bell every evening at sunset now, not because anything is coming, but because she'd want the town to hear it.",
+      "errand_back": {
+        "any": "I'm back, and the parcel's all here, and I warned two farmers about a squall on the way.",
+        "clearing": "The ground's clear, and I've marked the low part that will flood in the spring rains.",
+        "venture": "A week out, and the parcel's full. The weather was kind the whole way, alhamdulillah."
+      },
+      "complain": {
+        "rival": "{name} and I meet like two weather fronts, and our doors are too close. A house further along, please.",
+        "inn": "At home every evening the men drink tea at the stall and argue about cricket. There's nowhere here to argue about cricket. Build an inn, please.",
+        "home": "The cabin is good, but my flags and charts cover every wall and there's nowhere to pray. A bigger house, please.",
+        "market": "There's no market, so there's no tea and no spice, and my curry is very sad. Build a stall, please.",
+        "well": "The families carry water a long way every morning, and in a dry month that's dangerous. A well, please.",
+        "work": "I've read the sky until it's bored of me. Build {building}, please, and give me something to do with my hands.",
+        "small": "It's a lovely town, but my warning bell reaches everybody in one breath. A few more families would be a blessing."
+      },
+      "party_year": "A year ago I put up a flag pole beside my door here and tied two flags to it, and I've read this sky every morning since. In the programme we say a warning is a promise that you'll live through the storm, and every one of you has. I'm proud of this town, brothers and sisters. The tea is sweet, the sky is clear, alhamdulillah, and nobody goes home unwarned.",
+      "party_sworn": "The morning the sea went white, my wife was at the shelter bringing in the last families, and she came through into Menethil just before the flood. She ran down the Drowned Row with her red flag and got every family onto the roofs, and then she nursed them through the fever that came after, until it took her too. Her flag flies by my door with mine. To Rokeya, who warned everybody to the very end, and to every volunteer who never stopped."
     }
   }
 }

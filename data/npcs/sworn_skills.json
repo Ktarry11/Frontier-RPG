@@ -2847,6 +2847,34 @@
    }
   }
  },
+ "kit_tideweaver": {
+  "from": "Wave 2: 'On the ship we say the pilot's only as good as the tether.' / record: 'four kilometres down by remote control and came up every shift with a joke'",
+  "ability": {
+   "ability_id": "personal_sworn_kit_bring_her_up_slow",
+   "name": "Bring Her Up Slow",
+   "engine": "live: party cc_immune and damage taken reductions for 4 turns (as Berat's)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {
+    "cc_immune": 1,
+    "physical_damage_taken_pct": -15,
+    "magic_damage_taken_pct": -15
+   },
+   "description": "Kit talks the whole party up from the deep, one slow stage at a time. Anyone stunned or frightened shakes it off, and for 4 turns nobody can be stunned, feared or charmed, and every ally takes 15% less damage.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
  "kourosh_mage": {
   "from": "Wave 4: 'what he resolves is living inside the figure. ... he calculates the enemy's next move exactly, and the party takes far less from it.'",
   "ability": {
@@ -3677,6 +3705,34 @@
     "action": "rewind",
     "turns": 2
    }
+  }
+ },
+ "mizan_tideweaver": {
+  "from": "Wave 2: 'In the programme we say a warning is a promise.' / record: 'so that nobody is ever caught unwarned again'",
+  "ability": {
+   "ability_id": "personal_sworn_mizan_every_village_warned",
+   "name": "Every Village Warned",
+   "engine": "live: party damage dealt +15% and damage taken -15% for 3 turns (as Sebastian's)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 15,
+    "physical_damage_taken_pct": -15,
+    "magic_damage_taken_pct": -15
+   },
+   "description": "Mizan raises every flag he has and rings the warning for the whole party at once. For 3 turns every ally deals 15% more damage and takes 15% less.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
   }
  },
  "mohammed_chronomancer": {

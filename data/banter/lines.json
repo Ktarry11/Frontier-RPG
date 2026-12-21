@@ -3058,6 +3058,42 @@
         }
       ]
     },
+    "kit_tideweaver": {
+      "town_arrive": [
+        {
+          "text": "Right, first a workshop, then a pie, then I'll decide if this place is any good.",
+          "kind": "open"
+        },
+        {
+          "text": "And if there's no pie, I'm making a formal complaint.",
+          "kind": "reply"
+        }
+      ],
+      "dungeon_clear": [
+        {
+          "text": "Dive complete, all crew recovered, vehicle intact. Logging that as a good day.",
+          "kind": "open"
+        }
+      ],
+      "boss_down": [
+        {
+          "text": "And it's down, like a sea spider off the end of the manipulator arm.",
+          "kind": "reply"
+        }
+      ],
+      "close_call": [
+        {
+          "text": "Brace, brace, brace, everybody get low!",
+          "kind": "open"
+        }
+      ],
+      "zone_arrive": [
+        {
+          "text": "New survey area, team. Nobody touches anything that glows until I've looked at it.",
+          "kind": "open"
+        }
+      ]
+    },
     "leif_primalist": {
       "town_arrive": [
         {
@@ -3458,6 +3494,42 @@
       "zone_arrive": [
         {
           "text": "There are old dead here, sleeping. Let's be polite and not wake them.",
+          "kind": "open"
+        }
+      ]
+    },
+    "mizan_tideweaver": {
+      "town_arrive": [
+        {
+          "text": "First the tea stall, then the harbourmaster, and after that a full forecast for this town.",
+          "kind": "open"
+        },
+        {
+          "text": "And if there is no tea stall, somebody must open one.",
+          "kind": "reply"
+        }
+      ],
+      "dungeon_clear": [
+        {
+          "text": "Everybody out and everybody counted, alhamdulillah. That is a good day's work.",
+          "kind": "open"
+        }
+      ],
+      "boss_down": [
+        {
+          "text": "Down it goes, like a palm in a signal ten wind!",
+          "kind": "reply"
+        }
+      ],
+      "close_call": [
+        {
+          "text": "Everybody to me, get to cover, now, please!",
+          "kind": "open"
+        }
+      ],
+      "zone_arrive": [
+        {
+          "text": "New sky, brothers and sisters. Let me read it before anybody runs off.",
           "kind": "open"
         }
       ]

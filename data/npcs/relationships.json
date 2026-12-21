@@ -2184,6 +2184,46 @@
    "wary_of": [],
    "spar": []
   },
+  "kit_tideweaver": {
+   "talk": "middle",
+   "humour": "dry",
+   "manner": "blunt",
+   "pace": "careful",
+   "is": [
+    "maker",
+    "scholar",
+    "outdoors",
+    "worker"
+   ],
+   "likes": [
+    "honest",
+    "careful",
+    "funny",
+    "maker"
+   ],
+   "dislikes": [
+    "reckless",
+    "showoff"
+   ],
+   "tags": [
+    "machines",
+    "aussie",
+    "boats",
+    "parent"
+   ],
+   "warm_to": [
+    "diego_tinker",
+    "mantas_witchhunter",
+    "marta_tinker",
+    "skye_pyromancer"
+   ],
+   "wary_of": [
+    "rafael_tinker"
+   ],
+   "spar": [
+    "liam_suncleric"
+   ]
+  },
   "kourosh_mage": {
    "talk": "middle",
    "humour": "dry",
@@ -2789,6 +2829,46 @@
    ],
    "wary_of": [],
    "spar": []
+  },
+  "mizan_tideweaver": {
+   "talk": "middle",
+   "humour": "earnest",
+   "manner": "formal",
+   "pace": "careful",
+   "is": [
+    "teacher",
+    "honest",
+    "pious",
+    "outdoors"
+   ],
+   "likes": [
+    "careful",
+    "honest",
+    "patient",
+    "healer"
+   ],
+   "dislikes": [
+    "reckless",
+    "cynic"
+   ],
+   "tags": [
+    "rescue",
+    "faith",
+    "parent",
+    "sky"
+   ],
+   "warm_to": [
+    "beau_druid",
+    "reto_priest",
+    "yusuf_venomancer",
+    "hana_shaman"
+   ],
+   "wary_of": [
+    "silas_rogue"
+   ],
+   "spar": [
+    "cristobal_knight"
+   ]
   },
   "mohammed_chronomancer": {
    "talk": "talker",
@@ -8471,6 +8551,61 @@
    "friend_back": "{name}, you're back, khrap! I've saved up so much gossip.",
    "common_road": "Eleven years on a motorbike in Bangkok traffic. Anybody who's worked the roads knows every route has a shortcut, and every shortcut has a cost."
   },
+  "kit_tideweaver": {
+   "meet": "Kit Ashby, deep-sea robot pilot, from Hobart in Tasmania. That's the island at the bottom of Australia that the maps keep forgetting.",
+   "meet_neighbour": "Your tent's three metres from mine and your snoring registers on my seismograph, if I had one.",
+   "ask_home": "Was home somewhere cold, or somewhere with a sea, or ideally both? I'm biased towards both.",
+   "ask_work": "And what kept you fed before this? You've got the hands of somebody who fixes things.",
+   "answer_home": "Hobart, in Tasmania, at the bottom of everything. A harbour, a mountain with snow on it in January, and the Southern Ocean starting at the end of the street.",
+   "answer_work": "I flew a remote robot four kilometres down off the Antarctic icebreaker. Sitting in a dark room steering a submarine with two joysticks, for fifteen years, on purpose.",
+   "chat_food": "Scallop pies from the bakery in Salamanca on a Saturday morning, curry sauce, the works. And Ben's pavlova, obviously, which he once made in a force nine gale to prove a point.",
+   "chat_sleep": "On the ship you sleep in a bunk with a strap so you don't fall out when she rolls. Here the bed stays still and I keep waking up suspicious of it.",
+   "chat_missing": "Harry texting me photos of his terrible school lunches while I'm at the ice edge, and Ben reading them out over the galley radio.",
+   "chat_here": "The screens went white and I was on a beach with my headset on, talking to a robot that wasn't there. The elves thought I was praying.",
+   "tease_quiet": "Not much chatter from you, {name}. You'd do well on a twelve-hour dive watch.",
+   "tease_talker": "Oi, {name}, there's a word limit on the ship's radio and you'd blow it before breakfast.",
+   "tease_careful": "{name} checks the seals three times before a dive, and I like a person who distrusts water properly.",
+   "tease_bold": "{name} goes straight off the deck without checking the depth. On the ice we'd call that a short career.",
+   "tease_any": "{name}, you swing that thing like a first-year student holding a soldering iron.",
+   "tease_back": "Ha, fair cop, {name}. I'll be thinking of a comeback till Tuesday.",
+   "take_it_kindly": "My son's said worse at fifteen without looking up from his phone, {name}, so you're well within tolerance.",
+   "bristle": "Ben isn't gone, {name}, so please stop saying it like he is. He's very hard to get rid of.",
+   "needle_quiet": "Speak up, please. Silence on the comms is how you lose a vehicle.",
+   "needle_talker": "Bit less, please. I need some bandwidth for thinking.",
+   "needle_careful": "It's been checked, it's been checked again, and the battery's running down while we check it a third time.",
+   "needle_bold": "Hold, please, and wait for my go before you dive.",
+   "needle_any": "Righto, that's enough of that, it's grinding like sand in a bearing.",
+   "bite_back": "I keep every bit of kit this crew owns running, and nobody's once said thanks to the engineer.",
+   "hurt": "Copy that, going quiet for a bit. I'll be on the beach.",
+   "laugh_off": "I once dropped a whole robot arm off the back of the ship in front of a documentary crew, so laugh away.",
+   "apologise": "Bad transmission from me back there, and I'm sorry. When I'm worried I get short, like a bad cable.",
+   "double_down": "No, it stays in the log. Somebody nearly got hurt, and that needed writing down.",
+   "confide": "{name}, the morning it happened, Ben brought me a coffee at three, then went back up to make bread. I didn't say thanks, because I was busy. It was a thermos of coffee and I didn't say thanks.",
+   "listen": "Pull up an upturned bucket, {name}. Go on, I'm off the clock, I'll just listen.",
+   "look_out": "Contact on your six, {name}, move!",
+   "accept": "Thanks, {name}, I mean that, and it's going in the log.",
+   "deflect": "Only a graze, {name}, the robot arm's caught me worse. Patch up somebody squishier.",
+   "check_in": "{name}, you've gone quiet as a dead radio since the fight. What's happened to your signal?",
+   "blame": "Somebody dived without waiting for the all-clear, and the rest of us followed them down.",
+   "thank": "That would've had me, no question. You pulled me clear, so I owe you a full service on anything you own.",
+   "brush_off": "Standard procedure, anybody on the crew would've done it. Back to work.",
+   "worry": "Easy, {name}, breathe with me, nice and slow, like we're decompressing. I've got you, you're coming up fine.",
+   "handed_down": "You spotted it first on the sonar, so it's yours, fair's fair.",
+   "hand_fine": "It's yours, there'll be more salvage at the next site.",
+   "hand_sulk": "Right, engineer gets nothing, as usual. I'll make my own out of scrap.",
+   "turn_friendly": "Decent sort, you, {name}. Come and help me with Illyen's winch one morning, it's very therapeutic.",
+   "turn_friends": "On the ship we'd say you're good crew, {name}, and down south there's no higher praise.",
+   "turn_grating": "We grind like two gears that were never meant to mesh. I'll still keep you running.",
+   "turn_rivals": "Fall in the water and I'll still fish you out, because that's protocol. Don't expect a cuddle.",
+   "make_up": "This feud's draining the battery and I'm sick of it. Have a pie with me tonight, my shout, and it's done.",
+   "defend": "Back off, please. {name} carried the dive and I've got every metre of it on record.",
+   "friend_left": "Crew's running one short since {name} left, and every system's noticed.",
+   "friend_back": "{name}, back on the surface! Over here, please, I want to run a full inspection.",
+   "common_machines": "You looked at that hinge before you looked at the door. Engineer, or just a tinkerer?",
+   "common_aussie": "Hang on, that accent. Which bit of Australia, and don't say Sydney?",
+   "common_boats": "You walk like a deck's moving under you. What were you on, and how far south did it go?",
+   "common_parent": "You talk about your kids the way I talk about Harry, constantly and with photos you haven't got. How old are yours?"
+  },
   "kourosh_mage": {
    "meet": "I'm Kourosh, an arcane mage, and I'll stand at the back and be extremely precise. Before every fight I'll give you the odds, cheerfully.",
    "meet_neighbour": "The Crystalline Underdark, yes, we're nearly neighbours. I'm Kourosh, in the dry corner with the notebooks.",
@@ -9550,6 +9685,61 @@
    "common_sky": "Twenty-three years watching the sky from a dark room, through a scope. People who watch the sky for a living never quite stop counting what's in it.",
    "common_night_work": "Twenty-three years of night shifts in a radar room. I still feel most alert at three in the morning, and I don't think it'll ever change.",
    "common_parent": "I'm a parent too, of a grown child, far away. I won't say more than that yet, if you don't mind."
+  },
+  "mizan_tideweaver": {
+   "meet": "Mizan Rahman, cyclone warning volunteer, from Cox's Bazar in Bangladesh. Twenty years of telling people to go to the shelter, and most of them went.",
+   "meet_neighbour": "Your camp is two doors from mine and you leave your washing out when it's going to rain. Every time, {bhai|apa}, I've been watching.",
+   "ask_home": "Did your people live near water, or in the hills, or on the flat land where the rivers wander? It matters, for the weather.",
+   "ask_work": "Tell me your work, back home, before all of this. You carry yourself like somebody who was responsible for others.",
+   "answer_home": "Cox's Bazar, on the Bay of Bengal, with the longest beach in the world and a cyclone season every spring and autumn.",
+   "answer_work": "I worked at the port office in the day, and in every storm I rode out on my bicycle with a megaphone to warn the villages. That second job was the real one.",
+   "chat_food": "Hilsa curry with mustard, the way my mother made it, and sweet milky tea from the stall at the end of the beach road, in a little glass, standing up.",
+   "chat_sleep": "At home I slept with the radio on, low, for the weather bulletin. Here I wake every hour and look at the sky through the window.",
+   "chat_missing": "Rokeya on the back of my bicycle on a Friday evening, riding along the beach road to her sister's house, and her telling me I pedal like an old man.",
+   "chat_here": "The sea went white while I was raising the flag, and I was in a flooded street in the rain, shouting a warning in Bangla. A woman from Louisiana gave me gumbo and told me the storm was already over.",
+   "tease_quiet": "{name} says so little I could hang them on the signal pole and they'd make a fine flag.",
+   "tease_talker": "{name}, you broadcast more than the Chittagong weather station, and that one never stops.",
+   "tease_careful": "{name} checks the knots three times before we move. You'd make a fine volunteer, {bhai|apa}.",
+   "tease_bold": "{name} rides straight into the storm before the warning is even finished. I would have to chase you on the bicycle.",
+   "tease_any": "{name}, you look at the sky like a tourist looks at the sea, delighted and completely unprepared.",
+   "tease_back": "Ha, good, {name}, very good. My sons would like you.",
+   "take_it_kindly": "My wife says worse to me before breakfast, {name}, and she means it kindly too.",
+   "bristle": "Rokeya's name stays out of this, {name}, please. You never met her, and she isn't here to answer you.",
+   "needle_quiet": "Speak up when you notice something, please. A silent volunteer is no use to the village.",
+   "needle_talker": "A little less, please, the wind has things to tell me.",
+   "needle_careful": "It's checked and checked again, and the sky won't wait for us to check it once more.",
+   "needle_bold": "Wait, please, wait for the signal before you go.",
+   "needle_any": "Enough of that now, please, it scrapes like a rusty bicycle chain.",
+   "bite_back": "I read the sky for this crew every morning before anyone wakes, and nobody has ever said dhonnobad.",
+   "hurt": "That one landed hard. Excuse me, I'll be out on the boardwalk.",
+   "laugh_off": "A whole village once laughed at me for warning them about a storm that turned away at the last minute. I'd rather be laughed at than right, so go ahead.",
+   "apologise": "I spoke too sharply, and I'm sorry. When I'm afraid for people, my voice becomes a megaphone.",
+   "double_down": "No, I stand by the warning. Somebody nearly came to harm, and a warning must be given even when nobody wants it.",
+   "confide": "{name}, in 1991 a cyclone took my grandfather and a hundred and thirty thousand others, because nobody warned them in time. I was nineteen. That's why I ride the bicycle. That's why I can never stop.",
+   "listen": "Come and sit on the boardwalk, {name}. Speak, I'll be quiet, like the sky before rain.",
+   "look_out": "Danger, {name}, on your left, get down!",
+   "accept": "Dhonnobad, {name}, from the bottom of my heart.",
+   "deflect": "A little cut, {name}, the bicycle chain has done worse. Please, bandage the ones who are really bleeding.",
+   "check_in": "{name}, you've gone as still as the air before a storm since the fight. Please, tell me what is building.",
+   "blame": "Somebody ran out before the signal was given, and everybody else ran out to bring them back.",
+   "thank": "I never saw it coming, and I see everything coming, it's my job. Dhonnobad, you have my thanks and my bicycle.",
+   "brush_off": "Anybody in the programme would have done it, and you'd have done it for me. Let's ride on.",
+   "worry": "Slowly, {name}, breathe with me, in and out, like the tide. I'm here, you're safe, the storm is passing.",
+   "handed_down": "You found it first, so it belongs to you. That is the rule in every village I know.",
+   "hand_fine": "No, please, you have it. There'll be more at the next stop, inshallah.",
+   "hand_sulk": "So the weather man gets nothing again. Well, I'm used to being thanked after the storm.",
+   "turn_friendly": "You are good company, {name}, in the way a dry shelter is good company. Come and drink tea with me one evening.",
+   "turn_friends": "In my village we'd call you {bhai|apa}, {name}, and you'd be fed in every house on the street.",
+   "turn_grating": "We clash like two weather fronts meeting. I'll still warn you when the storm comes.",
+   "turn_rivals": "Should you fall, I'll still come back for you, because nobody is left unwarned. Don't expect me to smile about it.",
+   "make_up": "This quarrel is a storm that won't blow out, and I'm tired of sheltering from it. Drink tea with me tonight, please, and let it pass.",
+   "defend": "That's enough, please. {name} took the full force of the storm for us, and I saw all of it.",
+   "friend_left": "The crew feels unbalanced, like a pole with one flag missing. I keep looking up for {name}.",
+   "friend_back": "Alhamdulillah, {name}, safe and back! Come, stand in the light where I can see you're whole.",
+   "common_rescue": "You go towards trouble, not away from it. Were you a rescuer, back home, or a volunteer?",
+   "common_faith": "You pray before you sleep, I've seen it. Which faith were you raised in, {bhai|apa}?",
+   "common_parent": "You speak of your children the way I speak of my sons, with worry and pride together. How old are they?",
+   "common_sky": "You read the sky before you read the map, every morning. Where did you learn to do that?"
   },
   "mohammed_chronomancer": {
    "meet": "Ahlan wa sahlan, I'm Mohammed! Sit down, you look tired, and have some tea first. Then you can tell me where we're going.",
@@ -21401,6 +21591,186 @@
       [
        "rhodri_knight",
        "Then you'll tell him, and I'll be stood there when you do, cheering like it's the Millennium."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "kit_tideweaver",
+   "b": "skye_pyromancer",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "skye_pyromancer",
+       "Strewth, an accent from home! Where are you from, mate, and don't say Sydney."
+      ],
+      [
+       "kit_tideweaver",
+       "Hobart, and I was about to say the same thing to you. Victoria, is it?"
+      ],
+      [
+       "skye_pyromancer",
+       "Ballarat, volunteer brigade, four out of six on a good day. A Tassie girl, bloody hell, I'll put the kettle on."
+      ],
+      [
+       "kit_tideweaver",
+       "Strong, please, black, and I'll fix whatever's wrong with your torch while it brews."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "kit_tideweaver",
+       "Skye, your dead torch, the one you click when you're nervous. Want me to have a look at it?"
+      ],
+      [
+       "skye_pyromancer",
+       "Nah, it's dead on purpose. It was in my hand when the light came, and I like it the way it is."
+      ],
+      [
+       "kit_tideweaver",
+       "Fair enough, I get it. I've got a thermos like that, half full of terrible coffee."
+      ],
+      [
+       "skye_pyromancer",
+       "Then we're the same kind of daft, and that's settled."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "skye_pyromancer",
+       "Kit and me had a proper Aussie argument this morning, you lot, about whether a scallop pie is a pie."
+      ],
+      [
+       "kit_tideweaver",
+       "It's the best pie in the southern hemisphere, and Skye's never had one, so her vote doesn't count."
+      ],
+      [
+       "skye_pyromancer",
+       "I'll have one when we get home, and then I'll still say it's wrong."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "kit_tideweaver",
+       "Do you ever think about getting home, Skye? Properly, I mean, not as a joke."
+      ],
+      [
+       "skye_pyromancer",
+       "Every night, mate. Then I think about the crew here, and I don't know which one I'd pick."
+      ],
+      [
+       "kit_tideweaver",
+       "Same here, every night. Ben says we'll work it out when there's something to work out, and he's annoyingly sensible."
+      ],
+      [
+       "skye_pyromancer",
+       "Then until there is, you've got a Victorian at your back, and we'll argue about pies the whole way."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "a": "mizan_tideweaver",
+   "b": "beau_druid",
+   "steps": [
+    {
+     "when": "met",
+     "affinity": 4,
+     "lines": [
+      [
+       "beau_druid",
+       "You check the sky before you check your boots, cher. Where I come from, that's a man who's lived through a few storms."
+      ],
+      [
+       "mizan_tideweaver",
+       "Twenty years of cyclones on the Bay of Bengal, brother. And you have the look of a man who's lived through hurricanes."
+      ],
+      [
+       "beau_druid",
+       "Rita, Gustav, Ida, and a dozen with names I forgot. Sit down, I've got coffee on, chicory in it."
+      ],
+      [
+       "mizan_tideweaver",
+       "Dhonnobad, and I'll read you the weather while it brews."
+      ]
+     ]
+    },
+    {
+     "when": "gap:6",
+     "affinity": 3,
+     "lines": [
+      [
+       "mizan_tideweaver",
+       "Beau, in Louisiana, when the warning came, did everybody leave?"
+      ],
+      [
+       "beau_druid",
+       "Most of us. Some old folks stayed with their houses every time, and the parish sent boats after."
+      ],
+      [
+       "mizan_tideweaver",
+       "In my programme too. My grandfather was one of those who stayed, in 1991."
+      ],
+      [
+       "beau_druid",
+       "Then we both know why the warning matters, cher. Here, drink your coffee."
+      ]
+     ]
+    },
+    {
+     "when": "friendly",
+     "affinity": 3,
+     "lines": [
+      [
+       "beau_druid",
+       "Mizan's teaching me his flag signals, you all. I keep raising three flags when I mean lunch."
+      ],
+      [
+       "mizan_tideweaver",
+       "Three flags means everybody goes to the shelter immediately, brother, and every time he does it the crew runs."
+      ],
+      [
+       "beau_druid",
+       "And they always end up at the cooking pot, so I'd call it a working system."
+      ]
+     ]
+    },
+    {
+     "when": "close",
+     "affinity": 5,
+     "lines": [
+      [
+       "mizan_tideweaver",
+       "Beau, you never talk about your own people, the ones from home. You feed everybody instead."
+      ],
+      [
+       "beau_druid",
+       "Feeding folks is easier than talking, cher. Some things you can't say, so you make a roux."
+      ],
+      [
+       "mizan_tideweaver",
+       "Then make one tonight, and I'll sit with you while it browns, and neither of us needs to say a word."
+      ],
+      [
+       "beau_druid",
+       "That's a deal, my friend, and you can tell me if the sky changes while my hands are busy."
       ]
      ]
     }

@@ -8642,5 +8642,69 @@
     "Science says the big man faints after three sprints, Iker. {player}, please, tell him, before I eat his share too."
    ]
   ]
+ },
+ {
+  "id": "fix_or_ditch",
+  "between": [
+   "kit_tideweaver",
+   "liam_suncleric"
+  ],
+  "asker": "liam_suncleric",
+  "stakes": "low",
+  "sides": {
+   "kit_tideweaver": "stop and fix the broken cart wheel properly, because a bodge fails at the worst moment",
+   "liam_suncleric": "ditch the cart and carry the gear, because nobody's dying while we tinker"
+  },
+  "third": "Kit bodges the wheel in ten minutes flat with Liam timing her, and swears she'll fix it properly at the next stop.",
+  "lines": [
+   [
+    "liam_suncleric",
+    "Leave it, Kit, mate, it's a cart. Grab a pack each and we're off, too easy."
+   ],
+   [
+    "kit_tideweaver",
+    "It's a cracked hub, Liam, and twenty minutes fixes it. Carry the gear and we're crawling for a week."
+   ],
+   [
+    "liam_suncleric",
+    "Twenty minutes in your world is two hours in mine. I've watched you fix a hinge."
+   ],
+   [
+    "kit_tideweaver",
+    "That hinge still works, and yours fell off. {player}, settle it, before we end up carrying him as well."
+   ]
+  ]
+ },
+ {
+  "id": "wait_for_the_signal",
+  "between": [
+   "mizan_tideweaver",
+   "cristobal_knight"
+  ],
+  "asker": "mizan_tideweaver",
+  "stakes": "medium",
+  "sides": {
+   "mizan_tideweaver": "wait for the sky to show its hand before anybody moves, because a warning given early saves lives",
+   "cristobal_knight": "move now while there's still time, because fire and storms don't wait for anybody"
+  },
+  "third": "They wait exactly as long as it takes Mizan to read the sky once, and Cristobal counts it out loud.",
+  "lines": [
+   [
+    "mizan_tideweaver",
+    "Please, everybody, one moment. The sky is changing, and I'd like to read it before we commit to the road."
+   ],
+   [
+    "cristobal_knight",
+    "Hermano, I love you, but on the brigade, when you wait for the wind to decide, the fire decides for you."
+   ],
+   [
+    "mizan_tideweaver",
+    "And in my programme, brother, the ones who ran before the signal ran straight into the surge. I've counted them."
+   ],
+   [
+    "cristobal_knight",
+    "Chucha, he's got numbers. {player}, quick, call it, before the weather calls it for us."
+   ]
+  ]
  }
 ]

@@ -6273,6 +6273,95 @@
         "mail_see_me": "Softly is how I'd tell you, and a letter isn't soft. Come to the Sands and find me."
       }
     },
+    "kit_tideweaver": {
+      "home": "Zoram Strand",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 1.5,
+        "pride": 1.1,
+        "restless": 1.0
+      },
+      "likes": [
+        "dungeon",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "G'day, and mind the planks, they're mostly holes. Kit Ashby, from Hobart, and if you've got a screwdriver I'll love you forever.",
+        "acquaintance": "I flew a robot four kilometres down off Antarctica for fifteen seasons, on a cable thinner than my wrist. You sit in a dark room on the ship watching a seabed nobody's ever seen, and every now and then something swims past the camera that hasn't got a name yet.",
+        "companion": "Four in the morning, robot parked on the seabed, me with a cold coffee. Then every screen went white, and in the last frame something pale and the size of a church drifted past the camera. Next thing I was on this beach with my headset on and an elf pointing a boat hook at me.",
+        "friend": "Ben was in the galley two decks up, making the four o'clock bread. He's the ship's cook, my husband, and he makes a pavlova that'll stop your heart. If there's a kitchen anywhere on this coast, he's found it, and he's already arguing with whoever owns it.",
+        "sworn": "On the ship we say the pilot's only as good as the tether. You've been mine for a while now, so I'm clipping you on for keeps, and I check my knots."
+      },
+      "moments": [
+        {
+          "id": "the_thermos",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's sitting on an overturned hull with a battered steel thermos in her hands, unscrewing the lid, sniffing it, and screwing it shut again without drinking.",
+          "options": [
+            {
+              "text": "Is there anything left in it?",
+              "trust": 2,
+              "reply": "About two hundred millilitres of Ben's coffee, cold since the day we came through. I'm rationing it. It's terrible coffee, he's a cook, not a barista, and I'd fight a naga for it."
+            },
+            {
+              "text": "Who are you saving it for?",
+              "trust": 12,
+              "reply": "I'm saving it for Ben. I've decided we're drinking the last of it together, the morning I find him. Bit daft, I know, but an engineer's allowed one daft thing a year."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she lies flat on her back for a moment, eyes open, then calmly runs down a list of everybody's names under her breath like a pre-dive check.",
+          "line": "Right, systems check, everybody, call out if anything's missing that should be attached.",
+          "options": [
+            {
+              "text": "All present, Kit.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Copy, all present. Log it as an unscheduled stop on the seabed and keep moving."
+            },
+            {
+              "text": "My pride's missing.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "Mine went years ago, mate, you get used to it. Up you get."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've surveyed this patch of ground three times, team. Even the robot would get bored, and it doesn't have feelings.",
+        "leaving_good": "Good dive, that, everyone back on board. I'm going back to the Strand to fix Illyen's winch before it kills someone.",
+        "leaving_bored": "Same seabed, same rocks, same everything. I'll be on the Strand when you've got somewhere new to send me.",
+        "after_wipe": "Systems check, everyone, then we debrief.",
+        "wipe_warning": "That's two failures on the same dive profile. A third and I'm calling the mission and recovering the vehicle.",
+        "wipe_leave": "No, that's three, and three is when you bring the robot up and ask what you did wrong. I'm off to the Strand.",
+        "zone_warning": "This is well outside our rated depth, team. Things implode down here, and one of them could be us.",
+        "zone_leave": "I'm aborting the dive before this place crushes us. Come back up with me, Cook Faela's got soup.",
+        "gear_refuse": "No thanks, I can't work in that. If I can't bend my elbows, I can't hold a spanner.",
+        "gear_taken": "Take it, take it. I wore the same fleece for six Antarctic seasons and it never once complained.",
+        "gear_short": "This is about as warm as a tea bag. Anything with more insulation in it, please, I've done six winters on the ice.",
+        "gear_upgrade": "Oh, that's nicely made, look at the seams. Somebody knew what they were doing.",
+        "back": "There you are, back on the surface. I was about to send a search pattern.",
+        "send_word": "Kit has sent word from Zoram Strand. The winch is fixed, mostly, and she's ready to go.",
+        "walkout_talk": "I walked off the crew, and I don't do that, so you deserve an explanation. Sit down on the hull and I'll give you one.",
+        "neglect": "I waited long enough to rebuild Illyen's steam box twice. It works brilliantly now, and he's furious, because it's faster than him.",
+        "asked_to_stay": "One more shift, then, and after that the Strand needs its winch back.",
+        "on_break": "Kit is fixing everything on Zoram Strand for Boatwright Illyen. She'll be ready again in a few days.",
+        "mail_yes": "Your letter arrived via an elf, a bird and a very confused fisherman. I'll be in {town} in a few days, and I'll bring my tools.",
+        "mail_later": "Not yet, sorry, Illyen's keel's split and I promised. Write again next week and I'll be free.",
+        "mail_see_me": "That one wants saying in person, not on bark. Come to the Strand and say it there.",
+        "quest_abandoned": "We just cut the tether and left it? You don't abandon a vehicle on the seabed, team, you go back for it."
+      }
+    },
     "kourosh_mage": {
       "home": "the Crystalline Underdark",
       "dials": {
@@ -8005,6 +8094,95 @@
         "mail_yes": "Copy that, I'm coming. I'll leave the ridge, travel to {town}, and wait at the inn, in that order.",
         "mail_later": "The riverbed's doing something I need to watch for a little longer. Once it settles, I'll be ready to leave.",
         "mail_see_me": "I want to go through what happened in order, and that's better done sitting down together. Come up to the ridge in the Northern Barrens."
+      }
+    },
+    "mizan_tideweaver": {
+      "home": "Menethil Harbor",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.4,
+        "pride": 0.9,
+        "restless": 0.8
+      },
+      "likes": [
+        "quest",
+        "full_party"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Assalamu alaikum, and please, keep to the boardwalk, the water underneath runs deeper than it looks. Mizan Rahman, from Cox's Bazar, and if the sky changes I'll tell you first.",
+        "acquaintance": "For twenty years, when a cyclone came off the Bay of Bengal, I rode my bicycle from village to village with a megaphone and a set of flags. One flag for a small storm, three flags for a great danger. People came to the shelters because they knew my voice.",
+        "companion": "I was on the embankment at Kutubdia raising the third flag when the sea went white. The wind turned under me like a great coiled thing waking up, and then I was standing in a flooded street in the rain, shouting a warning in Bangla to people who had already climbed onto their roofs.",
+        "friend": "My wife Rokeya was at the shelter down the embankment that morning, bringing in the last families. She is on the women's team, braver than me, and she tells me so. If I came through into a flooded town, brother, she may have come through into one too.",
+        "sworn": "In the programme we say a warning is a promise. You tell people the storm is coming because you promise they will live through it. I'm making you that promise now, for the rest of my life."
+      },
+      "moments": [
+        {
+          "id": "the_flag",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting on the edge of the boardwalk with a faded red flag across his knees, smoothing out the creases with both hands and checking the stitching along the edge.",
+          "options": [
+            {
+              "text": "Is that your warning flag?",
+              "trust": 2,
+              "reply": "Danger signal, the highest one we raise. I was tying it to the bamboo pole when the light came. I've never put it down since, not even to sleep."
+            },
+            {
+              "text": "Who sewed the edge?",
+              "trust": 12,
+              "reply": "My wife sewed it, Rokeya. She sewed my name in the hem in Bangla, because I lose everything, and hers next to it, because she said a flag should know who it belongs to."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's up on one knee at once, counting heads under his breath in Bangla, one finger at a time, and he doesn't stop until he's counted all of you twice.",
+          "line": "Everybody, please, stay down and stay still while I count. Good, everybody is breathing, alhamdulillah.",
+          "options": [
+            {
+              "text": "You counted us twice.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Always twice, brother. In 1991 somebody counted once, and they were wrong by one, and that one was my grandfather."
+            },
+            {
+              "text": "That was a disaster.",
+              "trust": 2,
+              "mood": 2,
+              "reply": "It was a disaster that everybody walked away from, and there's no such thing as a small mercy. Up slowly, please."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Brothers and sisters, we have walked this same road so many times the dogs have stopped barking at us. Somewhere new, please?",
+        "leaving_good": "A good journey, and everybody safe. I'll go back to Menethil for a little while and ring the bell for Celeste.",
+        "leaving_bored": "The same ground, every day, and I've got twenty villages of weather in my head with nothing to do. Find me on the Drowned Row when there's somewhere new.",
+        "after_wipe": "Stay down while I count, please, then we talk.",
+        "wipe_warning": "Twice now in the same place, brothers and sisters. A third time and I raise the danger flag and we go home.",
+        "wipe_leave": "That's three, and three is the danger signal. I'm going back to Menethil, and I'm taking my flag.",
+        "zone_warning": "This sky is wrong for us, too big. I'd raise three flags over this place and tell every family to go to the shelter.",
+        "zone_leave": "I'm going back to Menethil before this place swallows us. Please, come with me, Celeste has gumbo.",
+        "gear_refuse": "Dhonnobad, but no, I couldn't ride a bicycle in that, and I can't run in it either.",
+        "gear_taken": "Please, take it. I wore the same raincoat through eleven cyclones and it never once kept me dry.",
+        "gear_short": "This is thinner than a monsoon umbrella. Something heavier, please, for an old weather man?",
+        "gear_upgrade": "Oh, this is well made, it moves like a good raincoat. Dhonnobad to whoever sewed it.",
+        "back": "There you are, alhamdulillah. I was about to ring the bell.",
+        "send_word": "Mizan has sent word from Menethil Harbor. The sky is clear, the flags are dry, and he is ready.",
+        "walkout_talk": "I left the crew, and I'm ashamed of it. Please, come and sit on the boardwalk and I'll explain.",
+        "neglect": "I waited long enough to teach the Menethil harbourmaster a signal system with eight flags. He uses three, wrongly, and is very proud.",
+        "asked_to_stay": "One more day, then, for you. After that the bell needs ringing.",
+        "on_break": "Mizan is reading the weather on the Drowned Row for Angler Celeste Boudreaux. He'll be ready again in a few days.",
+        "mail_yes": "Your letter arrived damp, like everything in Menethil. I'll be in {town} in a few days, inshallah, and I'll bring Celeste's gumbo if it survives the road.",
+        "mail_later": "Not yet, please forgive me, the squall season has started and the families need the bell. Write again next week.",
+        "mail_see_me": "That is a thing to say face to face. Please, come to the Drowned Row and say it there.",
+        "quest_abandoned": "We just left them? Brothers and sisters, you never leave a village halfway warned."
       }
     },
     "mohammed_chronomancer": {

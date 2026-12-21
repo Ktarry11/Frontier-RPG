@@ -23,6 +23,12 @@ TRAITS = {
     "sione_tideweaver": "Huge, gentle and joyful, a rugby prop and whale guide who sings when he's happy and hums when he's "
                         "worried. He leads from the front, he feeds everybody, and he cries at hymns without the slightest "
                         "embarrassment.",
+    "kit_tideweaver": "Wry, steady and very hard to rattle, a deep-sea robot pilot who spent fifteen years four kilometres "
+                      "down by remote control and came up every shift with a joke. She's practical first and tender "
+                      "second, and she says the tender things sideways so nobody notices.",
+    "mizan_tideweaver": "Earnest, organised and quietly brave, a storm-warning volunteer who has cycled into the teeth of "
+                        "twenty cyclones with a megaphone. He believes every village can be saved if somebody warns it in "
+                        "time, and he can't forgive himself for the one that wasn't.",
 }
 
 BATCH = {
@@ -174,5 +180,77 @@ BATCH = {
                 "black hair, a full black beard, a big warm smile. Sea-green and cream Leviathan robes with a carved "
                 "barnacle-shell mantle, a tapa-patterned ta'ovala mat at the waist, a coral and driftwood trident, a "
                 "whale-tail bone pendant on a beaded cord.",
+    },
+    # =================================================================================================================
+    # KIT ASHBY (Tideweaver, Abyss, 25). Zoram Strand, on the Boatwrights' Beach by Boatwright Illyen.
+    # =================================================================================================================
+    "kit_tideweaver": {
+        "greeting": "G'day, and mind the planks, they're mostly holes. Kit Ashby, from Hobart, and if you've got a "
+                    "screwdriver I'll love you forever.",
+        "backstory": "Kit Ashby piloted a deep-sea robot off the Australian Antarctic icebreaker, flying it on a four "
+                     "kilometre tether through the black water of the Southern Ocean for fifteen seasons. She was in the "
+                     "control room at four in the morning with the robot on the seabed when the screens went white, and "
+                     "something vast and pale drifted across the last frame of the camera. She came through on the "
+                     "Boatwrights' Beach at Zoram Strand with her headset still on. Now she fixes things for Boatwright "
+                     "Illyen, and she watches the sea road to the south every evening.",
+        "before": "She grew up in Hobart under the mountain, the daughter of a fisherman and a schoolteacher, and fell in "
+                  "love with the deep sea at nine watching a documentary about anglerfish. She's been going south on "
+                  "the icebreakers since she was twenty-six.\n\n"
+                  "Her husband Ben is the ship's cook, and they met on her first voyage over a pavlova he'd made in a "
+                  "force nine gale. Their son Harry is fifteen and stays with Ben's mum in Sandy Bay when they're both "
+                  "at sea, which he thinks is the best arrangement in the world.",
+        "adjustment": "Illyen thought she'd been sent by the naga, because of the headset, and kept her at the point of a "
+                      "boat hook for an hour while she explained what a robot was. By the end of the hour she'd fixed his "
+                      "steam box.\n\n"
+                      "The cold of the deep came to her like the dark on the camera, familiar. The first time she "
+                      "reached for it, she felt something huge and pale move far below the shore, slow as a glacier, "
+                      "and the sea went quiet all the way out to the horizon.",
+        "now": "She's fixed every hinge, pump and winch on the Strand, taught Apprentice Nimue to use a spirit level, "
+               "and drawn a chart of the reef in the sand that the elves have copied onto bark. The naga keep clear of "
+               "her stretch of beach, and she'd like to know why.\n\n"
+               "She keeps a battered steel thermos with the Antarctic program's logo on it, still half full of Ben's "
+               "coffee, which she's been rationing.",
+        "forward": "She wants Ben. He was in the galley two decks above her, making the four o'clock bread, and if she "
+                   "came through then so did he, and he's not a man who stays lost for long if there's a kitchen near.\n\n"
+                   "After that she wants a workshop, a boat, and a way to get a message to Harry.",
+        "look": "Australian woman from Hobart, 41, wiry and strong, a weathered outdoor face, short tousled ash-blonde "
+                "hair, grey eyes, a wry half-smile. Deep indigo and violet Abyss robes over an orange fleece-collared "
+                "expedition jacket, a slim staff hung with a glowing pearl lamp, a dented steel thermos at her belt.",
+    },
+    # =================================================================================================================
+    # MIZAN RAHMAN (Tideweaver, Tempest, 30). Menethil Harbor, on the Drowned Row by Angler Celeste Boudreaux.
+    # =================================================================================================================
+    "mizan_tideweaver": {
+        "greeting": "Assalamu alaikum, and please, keep to the boardwalk, the water underneath runs deeper than it looks. "
+                    "Mizan Rahman, from Cox's Bazar, and if the sky changes I'll tell you first.",
+        "backstory": "Mizan Rahman volunteered for the Cyclone Preparedness Programme on the coast of Bangladesh for "
+                     "twenty years, cycling from village to village with a megaphone and a set of signal flags whenever "
+                     "a storm came in off the Bay of Bengal. He was on the embankment at Kutubdia raising the danger "
+                     "flag when the sea went white, and the wind turned over beneath him like something enormous and "
+                     "coiled. He came through into the flooded streets of Menethil Harbor in the rain. Now he reads the "
+                     "weather for Angler Celeste Boudreaux and the families, and he looks for his wife in every crowd.",
+        "before": "He grew up in a fishing village south of Cox's Bazar and lost his grandfather in the cyclone of 1991, "
+                  "when nobody had warned anybody. He joined the volunteers at twenty-five, and he's been out in every "
+                  "storm since, signal flags on the handlebars.\n\n"
+                  "His wife Rokeya is a volunteer too, on the women's team, which goes door to door to the families "
+                  "the men can't speak to, and she's braver than him and tells him so. Their two sons are at university "
+                  "in Chittagong and phone their mother, not him.",
+        "adjustment": "Celeste Boudreaux found him on the boardwalk shouting warnings at a flood that had already happened, "
+                      "in a language nobody knew, and sat him down with a bowl of gumbo. The Louisiana families "
+                      "understood him better than anyone, because they'd had their own storms.\n\n"
+                      "The wind came to his hands the first time he lifted a flag. It came off the sea with something "
+                      "slow and coiling under it, and he understood it the way he understands a falling barometer.",
+        "now": "He's taught Menethil's harbourmaster a signal system with coloured flags that every boat can read, and "
+               "he rings a bell on the Drowned Row an hour before every squall. The children call him the weather man "
+               "and follow him about asking if it will rain.\n\n"
+               "He keeps a faded red danger flag tied to his staff, the one he was raising on the embankment.",
+        "forward": "He wants Rokeya. She was at the cyclone shelter down the embankment that morning, getting the last "
+                   "families inside, and if he came through into a flooded town then she might have too.\n\n"
+                   "After that he wants a signal system on every coast of this world, so that nobody is ever caught "
+                   "unwarned again.",
+        "look": "Bangladeshi man from Cox's Bazar, 45, lean and wiry, warm brown skin, short greying black hair, a "
+                "neat greying beard, tired kind eyes. Storm-grey and white Tempest robes with teal trim, a pale scarf, "
+                "a staff wound with a glowing water spiral, a small red signal flag on a pole across his back, a battered "
+                "megaphone at his belt.",
     },
 }

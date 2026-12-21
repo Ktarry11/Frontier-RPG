@@ -340,3 +340,5 @@ fourth).
 | 151 | Nuwan Perera | Tideweaver 15 | Ratchet (the fish dock, by Fishmonger Gribble) | `nuwan_perera.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
 | 152 | Jogvan Joensen | Tideweaver 17 | Silverpine South (the Decrepit Ferry, by Ferryman Gael) | `jogvan_joensen.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
 | 153 | Sione Taufa | Tideweaver 22 | Southshore (the quay, by Netmender Rose Abernathy) | `sione_taufa.md` | Happy | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
+| 154 | Kit Ashby | Tideweaver 25 | Zoram Strand (the Boatwrights' Beach, by Boatwright Illyen) | `kit_ashby.md` | Happy | Tideweaver recruits: every wave, group lines and her quest (21 Dec 2026) |
+| 155 | Mizan Rahman | Tideweaver 30 | Menethil Harbor (the Drowned Row, by Angler Celeste Boudreaux) | `mizan_rahman.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |

@@ -40,12 +40,17 @@ ROSTER = {
                           "#5B4B9A", "back"),
     "sione_tideweaver": ("Sione Taufa", "tideweaver_leviathan", "Tideweaver", 22, "Southshore", "male", "#2E8B7A",
                          "front"),
+    "kit_tideweaver": ("Kit Ashby", "tideweaver_abyss", "Tideweaver", 25, "Zoram Strand", "female", "#7A5CC2", "back"),
+    "mizan_tideweaver": ("Mizan Rahman", "tideweaver_tempest", "Tideweaver", 30, "Menethil Harbor", "male", "#3E9E9A",
+                         "back"),
 }
 PINNED = {
     "djeni_tideweaver": (225, 236),    # the Merchant Coast beach, by Beachmaster Kizzle Fuseblast
     "nuwan_tideweaver": (45, 46),      # Ratchet's fish dock, by Fishmonger Gribble
     "jogvan_tideweaver": (140, 41),    # the Lordamere shore at the Decrepit Ferry, by Ferryman Gael
     "sione_tideweaver": (63, 53),      # Southshore Quay, by Netmender Rose Abernathy
+    "kit_tideweaver": (17, 24),        # the Boatwrights' Beach at Zoram Strand, by Boatwright Illyen
+    "mizan_tideweaver": (55, 80),      # the Drowned Row in Menethil Harbor, by Angler Celeste Boudreaux
 }
 DAMAGE_TAKEN = ("physical_damage_taken_pct", "magic_damage_taken_pct")
 KITS = {
@@ -107,6 +112,36 @@ KITS = {
           "live: heals_party_pct_max (as Karmenu's Sworn)", "heal", "party", 12, 0, 40,
           "Sione starts a hymn in four parts and the party finds its breath. Heals every ally for 15% of their health.",
           heals_party_pct_max=15),
+    ]),
+    "kit_tideweaver": (P("Four Thousand Metres Down", "'flying it on a four kilometre tether through the black water'",
+                         crit_chance_spell=5, haste=3), [
+        A("kit_tideweaver", "Sonar Ping", "'flying it on a four kilometre tether through the black water'",
+          "live: reveals_intent on every enemy and magic damage taken up (as Valeria's)", "debuff", "all_enemies", 12, 3,
+          100, "Kit pings the whole fight like a seabed survey. For 3 turns every enemy takes 10% more magic damage, and "
+          "the party sees what each one means to do.", stat_mods={"magic_damage_taken_pct": 10}, reveals_intent="all"),
+        A("kit_tideweaver", "Tether", "'on a four kilometre tether'",
+          "live: death_prevent on one ally (as Stoyan's Sworn, aimed at one)", "buff", "ally", 14, 3, 100,
+          "Kit clips an ally to her line and doesn't let go. For 3 turns, the first blow that would kill them leaves them "
+          "at 1 health instead.", death_prevent={"hp": 1}),
+        A("kit_tideweaver", "Bioluminescence", "'fell in love with the deep sea at nine watching a documentary about "
+          "anglerfish'", "live: an area effect lands on the row you aim it at (as Marcus's)", "spell_dot", "enemy_aoe",
+          10, 4, 40, "Kit lights up the deep cold under an enemy row. For 4 turns everything standing in it takes frost "
+          "damage.", damage_school="frost"),
+    ]),
+    "mizan_tideweaver": (P("Twenty Years of Warnings", "'cycling from village to village with a megaphone and a set of "
+                           "signal flags'", haste=4, crit_chance_spell=4), [
+        A("mizan_tideweaver", "Signal Flags", "'a set of signal flags whenever a storm came in off the Bay of Bengal'",
+          "live: party haste and spell crit (stat_mods on a party buff)", "buff", "party", 13, 3, 100,
+          "Mizan runs the flags up and the whole party moves as one. For 3 turns every ally gains 8% haste and 5% more "
+          "chance to land a critical spell.", stat_mods={"haste": 8, "crit_chance_spell": 5}),
+        A("mizan_tideweaver", "Megaphone", "'cycling from village to village with a megaphone'",
+          "live: miss_chance_pct on every enemy (as Valeria's)", "debuff", "all_enemies", 12, 2, 100,
+          "Mizan's voice cuts through everything. For 2 turns every enemy misses 20% more often.",
+          stat_mods={"miss_chance_pct": 20}),
+        A("mizan_tideweaver", "Cyclone Shelter", "'getting the last families inside'",
+          "live: party damage taken reductions", "buff", "party", 14, 2, 100,
+          "Mizan gets everybody under cover. For 2 turns the party takes 25% less damage.",
+          stat_mods={k: -25 for k in DAMAGE_TAKEN}),
     ]),
 }
 

@@ -7269,6 +7269,75 @@
       "objective": "rq_sione_western_strand",
       "where": "the wreck on the Western Strand",
       "recruit": "sione_tideweaver"
+    },
+    "rq_kit_zoram_coast": {
+      "zone": "Ashenvale West",
+      "at": [
+        29,
+        31
+      ],
+      "radius": 3,
+      "level": 26,
+      "scales": true,
+      "waves": [
+        [
+          "Naga Coastguard",
+          "Murloc Spearfisher",
+          "Naga Coastguard"
+        ],
+        [
+          "Naga Tidecaller",
+          "Tide-Wrecker Crab",
+          "Naga Coastguard"
+        ],
+        [
+          "Naga Tidecaller",
+          "Naga Tidecaller",
+          "Naga Coastguard"
+        ]
+      ],
+      "intro": "The coast road south from the Strand to Zoram'gar runs along a strip of shingle under the cliffs, and the naga have dragged a barricade of wreckage across it, spears and nets and the ribs of an old boat. Grukk's little supply skiff is pulled up behind it, stove in. Kit looks at the barricade the way she'd look at a seized engine, then sets down her pack, rolls her sleeves, and lets the cold of the deep come up around her feet.",
+      "between": [
+        "The first naga go back into the surf, and Kit is already at the barricade, dragging out a spar to see what's holding it together, before the last one has stopped hissing.",
+        "Two tidecallers rise out of the shallows chanting, and the sea pulls back from the shingle. Far out past the reef something vast and pale turns over in the deep, slow as a glacier, and the water goes very quiet."
+      ],
+      "won": "The last tidecaller sinks under the surf, and the coast road is clear. Kit kicks the barricade apart, spar by spar, and hauls Grukk's skiff upright, and has a patch on its hull before he's finished thanking her. Then she sits down on the shingle and looks south down the empty road for a long time, with the thermos in both hands.",
+      "objective": "rq_kit_zoram_coast",
+      "where": "the naga barricade on the coast road south of the Strand",
+      "recruit": "kit_tideweaver"
+    },
+    "rq_mizan_black_water": {
+      "zone": "Wetlands South",
+      "at": [
+        105,
+        87
+      ],
+      "radius": 3,
+      "level": 33,
+      "scales": true,
+      "waves": [
+        [
+          "Bayou Alligator",
+          "Alligator Snapper"
+        ],
+        [
+          "Black Water Lurker",
+          "Bayou Alligator",
+          "Alligator Snapper"
+        ],
+        [
+          "The Cottonmouth Queen"
+        ]
+      ],
+      "intro": "At the edge of Black Water, where the cypress stand in the dark water like pillars, there's a little shelter built on stilts out of salvaged boards, its roof gone, and a bamboo pole lashed to the corner with a faded red flag on it, stirring in the swamp air. Something big and slow moves in the water underneath. Mizan stops, and for a moment he can't speak. Then he raises his own flag, and the wind comes in off the marsh behind him, coiling, the way it always does when he calls it.",
+      "between": [
+        "The alligators slide back under the black water, and Mizan wades to the foot of the stilts and puts his hand flat on the post where the flag is tied.",
+        "The water around the shelter begins to churn, and a vast cottonmouth rises out of it, coil after coil, with her brood around her. Mizan plants his feet and shouts the warning signal in Bangla, very loudly, for everyone."
+      ],
+      "won": "The Cottonmouth Queen sinks back into Black Water and doesn't rise again. Mizan climbs the ladder of the stilt shelter and unties the red flag from its pole with great care, his hands slow. In the hem, stitched in Bangla, are two names, his own and Rokeya's. He sits on the edge of the broken floor with it across his knees and prays, quietly, for a long time.",
+      "objective": "rq_mizan_black_water",
+      "where": "the stilt shelter at the edge of Black Water",
+      "recruit": "mizan_tideweaver"
     }
   }
 }
