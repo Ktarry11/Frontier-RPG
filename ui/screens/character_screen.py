@@ -181,6 +181,14 @@ class CharacterCreationScreen(BaseScreen):
         they are... some lore"). The class grid, the appearance controls, the start card, the name and Create all
         move into the left two thirds, and the right third is the class's own panel."""
         x0, y0, w, h, cs, rs = 30, 110, 148, 40, 154, 46
+        # THE 31ST CLASS (the Tideweaver, 21 Dec 2026) made a seventh row, and its button landed on the "Appearance"
+        # label (drawn 26 above the race row at 426, which the start card, name and Create all hang off). So the rows
+        # shrink just enough to end above that label; up to six rows nothing changes.
+        rows = -(-len(self.class_buttons) // 5)
+        bottom = 426 - 30
+        if y0 + rows * rs - (rs - h) > bottom:
+            rs = (bottom - y0 + (rs - h)) // rows
+            h = rs - 6
         for i, b in enumerate(self.class_buttons):
             b.update(x0 + (i % 5) * cs, y0 + (i // 5) * rs, w, h)
         self.class_btn_size = (w, h)
