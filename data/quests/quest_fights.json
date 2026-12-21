@@ -7202,6 +7202,73 @@
       "objective": "rq_nuwan_lost_fleet",
       "where": "the wrecks of the Lost Fleet",
       "recruit": "nuwan_tideweaver"
+    },
+    "rq_jogvan_decrepit_ferry": {
+      "zone": "Silverpine South",
+      "at": [
+        128,
+        39
+      ],
+      "radius": 3,
+      "level": 18,
+      "scales": true,
+      "waves": [
+        [
+          "Drowned Deckhand",
+          "Drowned Deckhand"
+        ],
+        [
+          "Rotting Ghoul",
+          "Drowned Deckhand",
+          "Carrion Bird"
+        ],
+        [
+          "Drowned Ferryman"
+        ]
+      ],
+      "intro": "The point runs out into Lordamere past the old ferry landing, a narrow tongue of shingle with one oar stuck upright in it, and the drowned of the ferry have been crawling up out of the shallows to scrape at the stones round its foot. Jogvan stops when he sees the oar. Then he walks towards it without a word, and the lake goes cold and still around him, and something pale moves far down in the black water.",
+      "between": [
+        "The deckhands slide back into the lake in pieces, and Jogvan kneels to set the stones straight round the oar before he'll take another step.",
+        "Out on the water the old ferry's lantern lights by itself, and a figure in a rotted coat poles it slowly towards the point. Jogvan stands up and puts himself between the boat and the oar."
+      ],
+      "won": "The Drowned Ferryman goes over the side of his own boat and doesn't come up, and the lake settles flat and grey. Jogvan kneels at the oar. Somebody has carved a name into the blade with a knife, badly, the way a man carves when he doesn't know the letters, and it says ROI. He puts his big hand flat on the stones and keeps it there a long time.",
+      "objective": "rq_jogvan_decrepit_ferry",
+      "where": "the point by the Decrepit Ferry",
+      "recruit": "jogvan_tideweaver"
+    },
+    "rq_sione_western_strand": {
+      "zone": "Western Hillsbrad",
+      "at": [
+        27,
+        105
+      ],
+      "radius": 3,
+      "level": 24,
+      "scales": true,
+      "waves": [
+        [
+          "Daggerspine Murloc",
+          "Daggerspine Murloc",
+          "Daggerspine Siren"
+        ],
+        [
+          "Drowned Castaway",
+          "Daggerspine Siren",
+          "Daggerspine Murloc"
+        ],
+        [
+          "Bloodtide Harpooner"
+        ]
+      ],
+      "intro": "Out on the rocks at the end of the Western Strand sits a small white boat, broken on its side, with MOHE FIEFIA painted on the bow in blue, and a ring of murlocs crowded round it on the shingle. From inside the wreck comes singing, women's voices and men's, thin and tired, holding a hymn in four parts. Sione stops dead. Then he takes up the men's part, loud enough to shake the stones, and walks straight into the murlocs.",
+      "between": [
+        "The first murlocs scatter into the surf, and the singing in the wreck stops, and then starts again louder, and Sione is crying and laughing and still swinging.",
+        "The sirens' song cuts across the hymn from the water, and something big with a harpoon comes up out of the shallows to answer it. Sione sets his feet in the shingle and feels the ground behind him, vast and calm, like the back of something walking very slowly through the sea."
+      ],
+      "won": "The Bloodtide Harpooner goes down in the surf, and the last of the murlocs flee into the waves. A woman climbs out of the wreck, small and sunburned and furious, with a boat hook in her hand, and six frightened people behind her. She looks at Sione for a long moment and says something in Tongan that makes him laugh so hard he falls over. Then she sits down in the shingle next to him and holds on.",
+      "objective": "rq_sione_western_strand",
+      "where": "the wreck on the Western Strand",
+      "recruit": "sione_tideweaver"
     }
   }
 }

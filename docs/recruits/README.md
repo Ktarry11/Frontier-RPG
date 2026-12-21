@@ -338,3 +338,5 @@ fourth).
 | 149 | Andreas Christodoulou | Venomancer 45 | Ribhold (the Midships, by Linnet Grey) | `andreas_christodoulou.md` | Happy | Caelora route: every wave, group lines and his quest (18 Dec 2026) |
 | 150 | Djeni Fortes | Tideweaver 13 | Northern Barrens (the Merchant Coast, by Beachmaster Kizzle Fuseblast) | `djeni_fortes.md` | Happy | Tideweaver recruits: every wave, group lines and her quest (21 Dec 2026) |
 | 151 | Nuwan Perera | Tideweaver 15 | Ratchet (the fish dock, by Fishmonger Gribble) | `nuwan_perera.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
+| 152 | Jogvan Joensen | Tideweaver 17 | Silverpine South (the Decrepit Ferry, by Ferryman Gael) | `jogvan_joensen.md` | Sad | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |
+| 153 | Sione Taufa | Tideweaver 22 | Southshore (the quay, by Netmender Rose Abernathy) | `sione_taufa.md` | Happy | Tideweaver recruits: every wave, group lines and his quest (21 Dec 2026) |

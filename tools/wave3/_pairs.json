@@ -8380,5 +8380,185 @@
     ]
    }
   ]
+ },
+ {
+  "a": "jogvan_tideweaver",
+  "b": "sondre_stormbringer",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "sondre_stormbringer",
+      "You tied that bowline with one hand and looked at the sky the whole time. You are a fisherman, I think."
+     ],
+     [
+      "jogvan_tideweaver",
+      "Thirty winters off the Faroes, ja. And you reef a sail like you learned it before you could walk."
+     ],
+     [
+      "sondre_stormbringer",
+      "On the Sognefjord with my father, from when I was six. He would like you, I think. He also says very little."
+     ],
+     [
+      "jogvan_tideweaver",
+      "Then he's a wise man, your father, and you can tell him a Faroese fisherman said so."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "jogvan_tideweaver",
+      "Sondre, you've been watching the glass all morning. What's it doing?"
+     ],
+     [
+      "sondre_stormbringer",
+      "Falling, a little, and the wind is backing. Rain by evening, perhaps quite a lot."
+     ],
+     [
+      "jogvan_tideweaver",
+      "That's what my knees said, and I trust my knees more than most barometers."
+     ],
+     [
+      "sondre_stormbringer",
+      "Then we have two instruments that agree. That is very good seamanship."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "jogvan_tideweaver",
+      "The lad here can splice a rope faster than me, and I've told nobody that till now."
+     ],
+     [
+      "sondre_stormbringer",
+      "Only a little faster, Jogvan, and yours doesn't come undone in a gale."
+     ],
+     [
+      "jogvan_tideweaver",
+      "Ja, well, mine's had longer to practise."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "sondre_stormbringer",
+      "When I watch you on the shore in the morning, I think you are looking for someone. You don't have to say who."
+     ],
+     [
+      "jogvan_tideweaver",
+      "My sister's boy. About your age, and a worse sailor, and he sang all day on the deck."
+     ],
+     [
+      "sondre_stormbringer",
+      "Then I'll sing on the deck sometimes, if you like, badly. My sister says I sing like a gull."
+     ],
+     [
+      "jogvan_tideweaver",
+      "A gull would do nicely, Sondre. Takk, from the bottom of the boat."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "sione_tideweaver",
+  "b": "rhodri_knight",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "rhodri_knight",
+      "Duw, look at the size of you, butt! Front row, is it? You've got a prop's neck if ever I saw one."
+     ],
+     [
+      "sione_tideweaver",
+      "Tighthead, fourteen seasons for my village! And you, my friend, you're a loosehead, I can see it in the ears."
+     ],
+     [
+      "rhodri_knight",
+      "Loosehead for Treorchy seconds, tidy little side. We'd have had a lovely scrum, us two."
+     ],
+     [
+      "sione_tideweaver",
+      "We'd have collapsed it, my friend, and laughed the whole way down."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "sione_tideweaver",
+      "Rhodri, that hymn you hum when you check the straps, the slow one. What is it?"
+     ],
+     [
+      "rhodri_knight",
+      "Calon Lan, butt. A clean heart. We sing it before the matches in Cardiff, sixty thousand of us."
+     ],
+     [
+      "sione_tideweaver",
+      "We have one just the same, a slow one before the match, and the whole village cries. Teach me yours and I'll teach you mine."
+     ],
+     [
+      "rhodri_knight",
+      "Lush, it's a deal, mun. We'll have the whole crew in four parts by Sunday."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "rhodri_knight",
+      "Me and Sione scrummed down against a cart this morning, boys, and the cart lost."
+     ],
+     [
+      "sione_tideweaver",
+      "The cart had no legs, Rhodri, it was never a fair contest."
+     ],
+     [
+      "rhodri_knight",
+      "Still counts, mind. It's in the book now."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "sione_tideweaver",
+      "My boy wants to play on the wing, Rhodri, not the front row like his father, and he thinks I'll be angry."
+     ],
+     [
+      "rhodri_knight",
+      "Angry, is it? Duw, butt, a winger in the family, you'll finally have somebody who can catch."
+     ],
+     [
+      "sione_tideweaver",
+      "That's what I keep thinking! I'm proud of him, I just never got the chance to tell him."
+     ],
+     [
+      "rhodri_knight",
+      "Then you'll tell him, and I'll be stood there when you do, cheering like it's the Millennium."
+     ]
+    ]
+   }
+  ]
  }
 ]

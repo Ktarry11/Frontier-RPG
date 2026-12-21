@@ -8578,5 +8578,69 @@
     "Bloody hell, he's got a point and so have I. {player}, you call it, quick, before the weather does."
    ]
   ]
+ },
+ {
+  "id": "fog_or_go",
+  "between": [
+   "jogvan_tideweaver",
+   "connor_shaman"
+  ],
+  "asker": "connor_shaman",
+  "stakes": "low",
+  "sides": {
+   "jogvan_tideweaver": "wait on the shore until the fog lifts and you can see where you're going",
+   "connor_shaman": "go on through the fog now, because you can hear the shore if you listen"
+  },
+  "third": "They go slowly through the fog on a rope, with Connor listening for the shore and Jogvan counting the strokes.",
+  "lines": [
+   [
+    "connor_shaman",
+    "Sure, it's only a bit of fog, Jogvan, you can hear the water on the stones from here. Right so, off we go."
+   ],
+   [
+    "jogvan_tideweaver",
+    "Fog's not only a bit of anything, Connor. My grandfather sat out a whole day in it off Fugloy and came home with every man."
+   ],
+   [
+    "connor_shaman",
+    "And my father went out in worse than this every week of his life and came home whistling."
+   ],
+   [
+    "jogvan_tideweaver",
+    "Then one of us had lucky fathers. {player}, you choose, and the other one rows."
+   ]
+  ]
+ },
+ {
+  "id": "eat_or_train",
+  "between": [
+   "sione_tideweaver",
+   "iker_guardian"
+  ],
+  "asker": "iker_guardian",
+  "stakes": "low",
+  "sides": {
+   "sione_tideweaver": "eat a proper meal first, because nobody pushes in a scrum on an empty stomach",
+   "iker_guardian": "drill first and eat after, because a full belly makes slow legs"
+  },
+  "third": "Iker runs the drill while Sione cooks, and the whole crew eats the moment the last sprint's done.",
+  "lines": [
+   [
+    "iker_guardian",
+    "Aupa, champions, ten sprints before supper, venga! Sione, you too, the big ones need it most!"
+   ],
+   [
+    "sione_tideweaver",
+    "My friend, in Tonga the front row eats before the match, a whole taro each, and we win."
+   ],
+   [
+    "iker_guardian",
+    "And in Lekeitio we eat after, so we've got something to run for! Full belly, slow legs, it's science."
+   ],
+   [
+    "sione_tideweaver",
+    "Science says the big man faints after three sprints, Iker. {player}, please, tell him, before I eat his share too."
+   ]
+  ]
  }
 ]

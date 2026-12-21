@@ -13254,6 +13254,176 @@
       "reward_gold": 5512,
       "unique_item_defs": [],
       "completes_bond": "nuwan_tideweaver"
+    },
+    {
+      "quest_id": "rq_jogvan_orange_line",
+      "title": "Orange Line",
+      "giver_npc_id": "sp_ferryman",
+      "turn_in_npc_id": "sp_ferry_dockhand",
+      "zone": "silverpine_south",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Your fisherman found a crate on my shore with a coil of orange rope in it, and he sat with it in his lap a whole hour and didn't open the lid. My dockhand Pim has been watching him do it, and Pim has been jumpy all week, the way the dead get jumpy when they're keeping something. What Pim's keeping, newcomer, he keeps on my orders. Some news is too heavy for an old ferryman to carry up a beach. Go and ask Pim, and stand next to your fisherman while he hears it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_crate",
+            "the_coat",
+            "the_point"
+          ]
+        }
+      ],
+      "accept_text": "Pim's on the landing by the crates, pretending to count them. Ask him about the orange line, and then ask him about the point.",
+      "turn_in_text": "I'm sorry, I'm sorry, Gael said to wait till he asked, and he never asked. He's out on the point now, your fisherman, standing very still. The drowned from the old ferry have been at those stones every night, and I've had to put them back each morning. You'd better go with him.",
+      "next_quest_id": "rq_jogvan_the_point",
+      "recruit": "jogvan_tideweaver",
+      "with_recruit": "jogvan_tideweaver",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_jogvan_the_point",
+      "title": "The Oar on the Point",
+      "giver_npc_id": "sp_ferry_dockhand",
+      "turn_in_npc_id": "sp_ferryman",
+      "zone": "silverpine_south",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Your fisherman's out on the point by the oar, and he won't come back off it, and I don't blame him. The drowned off the old ferry crawl up out of the shallows every night and scrape at the stones round that oar, and their boatman comes after them with his lantern. They don't want the boy, they just want everything that lies still. I've put those stones back every morning for weeks. Go out there with your fisherman tonight and put the drowned back in the lake for good.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_jogvan_decrepit_ferry",
+          "count": 1,
+          "label": "Keep the drowned off the point with Jogvan"
+        }
+      ],
+      "accept_text": "The point's just past the ferry landing, the narrow bit of shingle with the oar in it. Go at dusk, when they come up.",
+      "turn_in_text": "He came back up the landing with his hands cut from the stones and sat down on my dock without a word, and I didn't make him talk. Then he asked me, very politely, if I'd stand with him tomorrow at the oar while he sang something. I said I would. I've not stood at a grave in a long time, newcomer, and I find I want to.",
+      "next_quest_id": "rq_jogvan_hundred_verses",
+      "recruit": "jogvan_tideweaver",
+      "with_recruit": "jogvan_tideweaver",
+      "reward_exp": 1160,
+      "reward_gold": 4800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_jogvan_hundred_verses",
+      "title": "A Hundred Verses",
+      "giver_npc_id": "sp_ferryman",
+      "turn_in_npc_id": "sp_ferryman",
+      "zone": "silverpine_south",
+      "level_min": 17,
+      "level_max": 17,
+      "description": "Your fisherman wants to sing over the boy at dawn, an old ballad from his islands that goes on for a hundred verses, and he's asked me to stand beside him. I've said I will. He's asked for you as well, and I think he'd sooner have you than me. Come down to my landing at first light and walk out to the point with us. Stand there till the last verse, however long it takes.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Silverpine South",
+          "radius": 6,
+          "count": 1,
+          "label": "Stand with Jogvan and Gael at the oar",
+          "target_x": 143,
+          "target_y": 41
+        }
+      ],
+      "accept_text": "First light, at my landing. Dress warm, it's a long song.",
+      "turn_in_text": "He sang every verse, a hundred and two of them, and his voice didn't break once until the end. Then he took that old hook off his neck and pushed it into the stones at the foot of the oar, and he said something to the boy in their language that I won't ask him to translate. I've buried a lot of people on this shore, newcomer. That's the first time anybody sang.",
+      "next_quest_id": null,
+      "recruit": "jogvan_tideweaver",
+      "with_recruit": "jogvan_tideweaver",
+      "reward_exp": 1740,
+      "reward_gold": 7200,
+      "unique_item_defs": [],
+      "completes_bond": "jogvan_tideweaver"
+    },
+    {
+      "quest_id": "rq_sione_singing",
+      "title": "Singing on the Strand",
+      "giver_npc_id": "hbw_ss_netmender_rose",
+      "turn_in_npc_id": "ss_tf_quay_gutter",
+      "zone": "southshore",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Your big man carries my nets every morning and sings at the water every night, some hymn of his own people, and it's the loveliest thing this quay has heard in years. This morning Nan Pryce's husband came in off the night boat white as a sheet and swore he'd heard the same tune answered from the Western Strand, sung by women in parts. Your big man was standing right there when he said it. He dropped a whole net in the harbour. Go and see Nan with him, and get every word of it out of her husband.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_singing",
+            "the_strand",
+            "the_boat"
+          ]
+        }
+      ],
+      "accept_text": "Nan Pryce guts fish on the quay. She'll have the whole story out of her husband already, and more besides.",
+      "turn_in_text": "There, that's all of it, every word. Bless him, your big friend is shaking like a sail in a squall. If that's his wife out there, she's been holding off murlocs on that strand for months with a choir and a boat hook. Go and get her, both of you, before Rose's nets are all at the bottom of the harbour.",
+      "next_quest_id": "rq_sione_the_wreck",
+      "recruit": "sione_tideweaver",
+      "with_recruit": "sione_tideweaver",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_sione_the_wreck",
+      "title": "The Mohe Fiefia",
+      "giver_npc_id": "ss_tf_quay_gutter",
+      "turn_in_npc_id": "hbw_ss_netmender_rose",
+      "zone": "western_hillsbrad",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Your big man's gone pale under all that brown, and he keeps saying the name of a boat over and over like a prayer. If his wife's on that wreck at the end of the Western Strand, she's been living among murlocs and sirens with six people to keep alive. My husband won't take his boat within a mile of those rocks, so you'll have to walk the strand. Go with the big man and fight your way to that boat. Then bring every soul on it back to Rose's quay.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_sione_western_strand",
+          "count": 1,
+          "label": "Fight through to the Mohe Fiefia with Sione"
+        }
+      ],
+      "accept_text": "Walk the Western Strand north and west to the rocks at the far end. You'll hear them before you see them, my husband says.",
+      "turn_in_text": "They came up the quay in a line, seven of them and your big man, and Losana Taufa walked straight past him and hugged me, because I'd fed him, she said. Then she asked where the chapel was. I took her to Sister Agatha myself. She's been in there an hour, and the whole town can hear them.",
+      "next_quest_id": "rq_sione_four_parts",
+      "recruit": "sione_tideweaver",
+      "with_recruit": "sione_tideweaver",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_sione_four_parts",
+      "title": "Four Parts",
+      "giver_npc_id": "hbw_ss_netmender_rose",
+      "turn_in_npc_id": "rq_losana_taufa",
+      "zone": "southshore",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Losana's turned Sister Agatha's chapel upside down in one afternoon, and the old sister's never been so happy. There's a service tonight, the first one in four parts that Southshore's ever heard, and the six from the boat are singing it with her. Your big man's been told to wear a clean shirt and has borrowed one off the militia captain. He's asked for you to be there, in the pew beside him. Go up to the chapel green tonight and sit with them.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Southshore",
+          "radius": 6,
+          "count": 1,
+          "label": "Sit with Sione and Losana at the chapel",
+          "target_x": 12,
+          "target_y": 8
+        }
+      ],
+      "accept_text": "The chapel's up on the green at the north of town. Go at dusk, and sing, even if you can't.",
+      "turn_in_text": "He sang the men's part so loud the cracked bell rang along with him, and he cried through every verse, and so did half of Southshore. Thank you for bringing him to me, and for keeping him fed. He says you're his team now, and his family, and that means you're mine as well. You'll come to supper on Sunday, and you won't argue.",
+      "next_quest_id": null,
+      "recruit": "sione_tideweaver",
+      "with_recruit": "sione_tideweaver",
+      "reward_exp": 2340,
+      "reward_gold": 8100,
+      "unique_item_defs": [],
+      "completes_bond": "sione_tideweaver"
     }
   ],
   "topics": {
@@ -16700,6 +16870,34 @@
         "label": "Did anything else come in with it?",
         "response": "Something did, now you ask, and I should have thought of it sooner. A woman came ashore on the south beach around the same time, pale as a fish belly, with yellow hair, half drowned and asking for somebody. Zathra took her in at the troll camp. I never asked her name, and I'm sorry for that."
       }
+    },
+    "rq_jogvan_orange_line": {
+      "the_crate": {
+        "label": "Where did the crate with the orange line come from?",
+        "response": "It washed up on the shingle the same week your friend crawled out of the lake, and a few more bits with it. Rope, a gutting knife, a tin of something with writing on it nobody here can read. I stacked it with the other wreckage and forgot it. Then your fisherman walked past it and went white as a grave shroud."
+      },
+      "the_coat": {
+        "label": "Did anything else come out of the lake?",
+        "response": "A boy did, a few days after the big man came. He was face down in the reeds by the landing in a yellow coat, tall, all legs, and young, the way the living are young. Gael and I pulled him out, but the lake had already had him. Gael said a newcomer's dead should go in the ground, not in the Undercity, and he wouldn't hear otherwise."
+      },
+      "the_point": {
+        "label": "Where is he now?",
+        "response": "Out on the point, past the ferry landing, under one of Gael's own oars. Gael dug it himself and burned salt on the stones, an old habit from before he died. He never told your fisherman, because your fisherman never asked him straight out. I think Gael was glad of that, and ashamed of being glad."
+      }
+    },
+    "rq_sione_singing": {
+      "the_singing": {
+        "label": "What did your husband hear?",
+        "response": "Hymn singing, he says, in four parts, like the chapel at Harvest only better, coming off the Western Strand in the dark. A tune he'd never heard, with words he couldn't make out. He's been out on that water forty years and never heard a thing at night but gulls and murlocs. He says it went on for an hour and then stopped all at once."
+      },
+      "the_strand": {
+        "label": "Where on the Western Strand?",
+        "response": "Right at the far end, where the rocks go out into the sea, past the murloc camps. Nobody lands there, it's thick with the creatures and the sirens that sing in the shallows. My husband says the singing came from the rocks themselves, not the water. He's sure of that, and he's never sure of anything."
+      },
+      "the_boat": {
+        "label": "Did he see anything there?",
+        "response": "A white boat on its side on the rocks, he says, small, the kind of thing you'd take out for a day and not for weather. It had blue writing on the bow, in letters he could read but words he couldn't. He tried to say it for me and made a hash of it. Something like Mohay Fee-ay-fee-ah."
+      }
     }
   },
   "recruits": {
@@ -18067,6 +18265,24 @@
         "rq_nuwan_the_board": "Only one beach in the world has boards that colour, the Hikkaduwa lifeguards'. Please, let's go now.",
         "rq_nuwan_lost_fleet": "That's Kasun's board, I'd know it anywhere, and nobody's touching it but me. Stay behind me, please.",
         "rq_nuwan_the_girl": "If it's her, she'll know what happened to him. If it isn't, then I'll keep looking. Either way, please stay."
+      }
+    },
+    "jogvan_tideweaver": {
+      "ask": "Gael's dockhand found a crate on the shore with a coil of orange line in it, Faroese line, the kind we use at home. Pim's been looking at me sideways ever since, like he knows something and can't decide whether to say it. Will you come with me and ask him? I'd sooner not ask alone.",
+      "after": "He's on the point by the water, under Gael's oar, and I sang him the whole ballad, all hundred verses. I won't walk the shore looking for him any more. I'll keep my place with the crew, if you'll have me, and I'll walk with all of you instead.",
+      "lines": {
+        "rq_jogvan_orange_line": "Ja, the line is ours, I'd know it anywhere, Faroese orange. Come with me to Pim, please, my legs don't want to.",
+        "rq_jogvan_the_point": "He's there, under the oar, I'd know it. Nobody touches those stones tonight but me.",
+        "rq_jogvan_hundred_verses": "Stand on my right, please, and Gael on my left. It's long, and I'll not stop for anything."
+      }
+    },
+    "sione_tideweaver": {
+      "ask": "Nan Pryce's husband came in off the night boat and says he heard women singing hymns from the Western Strand, in four parts, a tune he's never heard in his life. My friend, I didn't sleep. Will you come with me and ask him exactly what he heard?",
+      "after": "She's here, my friend, Losana and all six of them, alive, and she's already got Sister Agatha's choir singing in four parts. I'm keeping my place on the team, she says I'm allowed, as long as I'm in the chapel every Sunday in a clean shirt.",
+      "lines": {
+        "rq_sione_singing": "It's our hymn, it has to be, nobody else knows it. Please, my friend, let's hear it from him now.",
+        "rq_sione_the_wreck": "Losana, I'm coming, hold on! Everybody stay behind the big man, I'm not stopping for anything.",
+        "rq_sione_four_parts": "A clean shirt, the big man in a clean shirt, Losana will faint. Sit next to me, my friend, please."
       }
     }
   }
