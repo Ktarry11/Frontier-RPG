@@ -1,0 +1,895 @@
+{
+  "_notes": "Boss loot for the Hollow Below (60, heroic only), under Desolace's Bone Fields: three layers, four bosses each. ONE item per kill from the boss's four; item_level 69 (world/heroic.HEROIC_ONLY). The Heart Below's four are epic. Hand-authored in tools/build_hollow_below_content.py.",
+  "Gravemaw": [
+    {
+      "name": "Gravemaw's Hoof-Splitter",
+      "slot": "two_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 76
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 147,
+        "attack_power": 110
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hb_gravemaws_hoof_splitter"
+    },
+    {
+      "name": "Gravemould Wrappings",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 30,
+        "healing_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 166,
+      "stat_template": "spi_healer",
+      "item_id": "hb_gravemould_wrappings"
+    },
+    {
+      "name": "Herd-Hide Spaulders",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 36,
+        "agility": 21
+      },
+      "secondary_stats": {
+        "dodge_rating": 20
+      },
+      "armor_type": "leather",
+      "armor_value": 281,
+      "stat_template": "agi_physical",
+      "item_id": "hb_herd_hide_spaulders"
+    },
+    {
+      "name": "Kodo-Ivory Choker",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "spell_power": 25
+      },
+      "stat_template": "int_caster",
+      "item_id": "hb_kodo_ivory_choker"
+    }
+  ],
+  "The Bone Collector": [
+    {
+      "name": "Collector's Ossuary Shield",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 46
+      },
+      "armor_value": 1033,
+      "block_value": 120,
+      "stat_template": "str_physical",
+      "item_id": "hb_collectors_ossuary_shield"
+    },
+    {
+      "name": "Bone-Picker's Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 21,
+        "armor_penetration_pct": 25
+      },
+      "armor_type": "leather",
+      "armor_value": 230,
+      "stat_template": "agi_physical",
+      "item_id": "hb_bone_pickers_gloves"
+    },
+    {
+      "name": "Calf-Bone Wand",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "stamina": 28
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 24,
+        "spell_hit_rating": 10
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "hb_calf_bone_wand"
+    },
+    {
+      "name": "Pile-Stitched Sabatons",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "healing_power": 36
+      },
+      "armor_type": "mail",
+      "armor_value": 368,
+      "stat_template": "spi_healer",
+      "item_id": "hb_pile_stitched_sabatons"
+    }
+  ],
+  "Kharzul the Unburied": [
+    {
+      "name": "Kharzul's Barrow Lance",
+      "slot": "two_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 72
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 92,
+        "crit_chance_physical": 55
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "hb_kharzuls_barrow_lance"
+    },
+    {
+      "name": "Unburied Warlord's Girdle",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "holy_spell_power": 27,
+        "healing_power": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 552,
+      "stat_template": "spi_healer",
+      "item_id": "hb_unburied_warlords_girdle"
+    },
+    {
+      "name": "Old Kraal Hexbinder",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {},
+      "secondary_stats": {
+        "shadow_spell_power": 58,
+        "fire_spell_power": 58,
+        "haste": 23
+      },
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.7,
+      "stat_template": "int_caster",
+      "item_id": "hb_old_kraal_hexbinder"
+    },
+    {
+      "name": "Rider's Barrow Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 21,
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hb_riders_barrow_cloak"
+    }
+  ],
+  "Spiritcaller Yorga": [
+    {
+      "name": "Spiritcaller's Well-Staff",
+      "slot": "two_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "spirit": 69,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "healing_power": 108
+      },
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "hb_spiritcallers_well_staff"
+    },
+    {
+      "name": "Mantle of the Drifting Lights",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "nature_spell_power": 68,
+        "haste": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 450,
+      "stat_template": "int_caster",
+      "item_id": "hb_mantle_of_the_drifting_lights"
+    },
+    {
+      "name": "Yorga's Bone-Bead Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 27
+      },
+      "secondary_stats": {
+        "haste": 17,
+        "attack_power": 40
+      },
+      "armor_type": "leather",
+      "armor_value": 230,
+      "stat_template": "agi_physical",
+      "item_id": "hb_yorgas_bone_bead_bracers"
+    },
+    {
+      "name": "Herd-Caller's Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 20,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "defense_rating": 15
+      },
+      "stat_template": "str_physical",
+      "item_id": "hb_herd_callers_signet"
+    }
+  ],
+  "The Deep Tangle": [
+    {
+      "name": "Tangleroot Maul",
+      "slot": "two_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 60,
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "attack_power": 108
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hb_tangleroot_maul"
+    },
+    {
+      "name": "Deeproot Vestment",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 40
+      },
+      "secondary_stats": {
+        "healing_power": 44,
+        "crit_chance_spell": 16
+      },
+      "armor_type": "leather",
+      "armor_value": 332,
+      "stat_template": "spi_healer",
+      "item_id": "hb_deeproot_vestment"
+    },
+    {
+      "name": "Sprout-Wound Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 34
+      },
+      "secondary_stats": {
+        "nature_spell_power": 21,
+        "hit_rating": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 368,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hb_sprout_wound_bracers"
+    },
+    {
+      "name": "Root-Knot Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "fire_spell_power": 30,
+        "nature_spell_power": 30
+      },
+      "stat_template": "int_caster",
+      "item_id": "hb_root_knot_band"
+    }
+  ],
+  "High Shaman Tharok": [
+    {
+      "name": "High Shaman's Spring Totem",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "totem",
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 31,
+        "mp5": 3
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hb_high_shamans_spring_totem"
+    },
+    {
+      "name": "Fouled Chant Headdress",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 35,
+        "spell_hit_rating": 9
+      },
+      "armor_type": "mail",
+      "armor_value": 450,
+      "stat_template": "int_caster",
+      "item_id": "hb_fouled_chant_headdress"
+    },
+    {
+      "name": "Shrine-Guard Legplates",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 47,
+        "strength": 34
+      },
+      "secondary_stats": {
+        "parry_rating": 28
+      },
+      "armor_type": "plate",
+      "armor_value": 798,
+      "stat_template": "str_physical",
+      "item_id": "hb_shrine_guard_legplates"
+    },
+    {
+      "name": "Spring-Fed Cord",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {
+        "haste": 17,
+        "hit_rating": 21
+      },
+      "armor_type": "leather",
+      "armor_value": 230,
+      "stat_template": "agi_physical",
+      "item_id": "hb_spring_fed_cord"
+    }
+  ],
+  "The Crystal Devourer": [
+    {
+      "name": "Devourer's Amber Fang",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 26
+      },
+      "secondary_stats": {
+        "hit_rating": 19,
+        "crit_chance_physical": 19
+      },
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "hb_devourers_amber_fang"
+    },
+    {
+      "name": "Violet Crystal Carapace",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 64
+      },
+      "secondary_stats": {
+        "parry_rating": 18
+      },
+      "armor_type": "plate",
+      "armor_value": 798,
+      "stat_template": "str_physical",
+      "item_id": "hb_violet_crystal_carapace"
+    },
+    {
+      "name": "Glow-Fed Circlet",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "spell_power": 63,
+        "haste": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 140,
+      "stat_template": "int_caster",
+      "item_id": "hb_glow_fed_circlet"
+    },
+    {
+      "name": "Amber-Shell Mitts",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "cloth",
+      "armor_value": 115,
+      "stat_template": "spi_healer",
+      "item_id": "hb_amber_shell_mitts"
+    }
+  ],
+  "Stonewarden Korgath": [
+    {
+      "name": "Stonewarden's Gate Hammer",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 39
+      },
+      "secondary_stats": {
+        "spell_power": 24,
+        "hit_rating": 14
+      },
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.6,
+      "stat_template": "str_int_hybrid",
+      "item_id": "hb_stonewardens_gate_hammer"
+    },
+    {
+      "name": "Crystal-Fused Greaves",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "defense_rating": 23,
+        "dodge_rating": 15
+      },
+      "armor_type": "plate",
+      "armor_value": 552,
+      "stat_template": "str_physical",
+      "item_id": "hb_crystal_fused_greaves"
+    },
+    {
+      "name": "Warden-Stone Longbow",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 10
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "hb_warden_stone_longbow"
+    },
+    {
+      "name": "Pendant of the Last Gate",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 23,
+        "spell_power": 18,
+        "mp5": 4
+      },
+      "stat_template": "spi_healer",
+      "item_id": "hb_pendant_of_the_last_gate"
+    }
+  ],
+  "King Tharaz": [
+    {
+      "name": "Tharaz's Sunken Crown",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 36
+      },
+      "secondary_stats": {
+        "hit_rating": 14,
+        "crit_chance_physical": 14
+      },
+      "armor_type": "plate",
+      "armor_value": 675,
+      "stat_template": "str_physical",
+      "item_id": "hb_tharazs_sunken_crown"
+    },
+    {
+      "name": "Court Silks of the First City",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 63,
+        "crit_chance_spell": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 166,
+      "stat_template": "int_caster",
+      "item_id": "hb_court_silks_of_the_first_city"
+    },
+    {
+      "name": "Royal Lancer's Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 41
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "hit_rating": 16
+      },
+      "armor_type": "mail",
+      "armor_value": 532,
+      "stat_template": "agi_physical",
+      "item_id": "hb_royal_lancers_leggings"
+    },
+    {
+      "name": "Sceptre of the Forgotten King",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "holy_spell_power": 33,
+        "healing_power": 28
+      },
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "hb_sceptre_of_the_forgotten_king"
+    }
+  ],
+  "The Blackened Oracle": [
+    {
+      "name": "Blackened Oracle's Veil",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 42,
+        "arcane_spell_power": 42
+      },
+      "armor_type": "cloth",
+      "armor_value": 140,
+      "stat_template": "int_caster",
+      "item_id": "hb_blackened_oracles_veil"
+    },
+    {
+      "name": "Black Mirror Buckler",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 46
+      },
+      "armor_value": 1033,
+      "block_value": 120,
+      "stat_template": "spi_healer",
+      "item_id": "hb_black_mirror_buckler"
+    },
+    {
+      "name": "Seer-Slayer's Wristguards",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 31
+      },
+      "secondary_stats": {
+        "haste": 17,
+        "crit_chance_physical": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 552,
+      "stat_template": "str_physical",
+      "item_id": "hb_seer_slayers_wristguards"
+    },
+    {
+      "name": "Oracle's Blackglass Talisman",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "intellect": 25
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "hb_oracles_blackglass_talisman"
+    }
+  ],
+  "The Chained Abomination": [
+    {
+      "name": "Chain-Snapped Shackle Axe",
+      "slot": "two_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 49
+      },
+      "secondary_stats": {
+        "attack_power": 98,
+        "hit_rating": 42
+      },
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "hb_chain_snapped_shackle_axe"
+    },
+    {
+      "name": "Links of the Abomination",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "dodge_rating": 9
+      },
+      "armor_type": "leather",
+      "armor_value": 230,
+      "stat_template": "agi_physical",
+      "item_id": "hb_links_of_the_abomination"
+    },
+    {
+      "name": "Festering-Link Handwraps",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "spell_hit_rating": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 115,
+      "stat_template": "int_caster",
+      "item_id": "hb_festering_link_handwraps"
+    },
+    {
+      "name": "Horror-Hide Bindings",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 57,
+        "haste": 16
+      },
+      "armor_type": "leather",
+      "armor_value": 230,
+      "stat_template": "spi_healer",
+      "item_id": "hb_horror_hide_bindings"
+    }
+  ],
+  "The Heart Below": [
+    {
+      "name": "The Heart's Black Edge",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "required_level": 60,
+      "flavor_text": "Cut from the black crystal round the Heart. It's warm, and it stays warm.",
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "agility": 43
+      },
+      "secondary_stats": {
+        "armor_penetration_pct": 81,
+        "attack_power": 61
+      },
+      "weapon_damage_min": 220,
+      "weapon_damage_max": 298,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "hb_the_hearts_black_edge"
+    },
+    {
+      "name": "Robes of the Thing Below",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "required_level": 60,
+      "flavor_text": "Sanctuary robes from before the city went dark. The green came into the cloth later.",
+      "primary_stats": {
+        "intellect": 53
+      },
+      "secondary_stats": {
+        "spell_power": 48,
+        "spell_hit_rating": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 215,
+      "stat_template": "int_caster",
+      "item_id": "hb_robes_of_the_thing_below"
+    },
+    {
+      "name": "Mantle of the Waking Heart",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "required_level": 60,
+      "flavor_text": "The mail rings move on their own when you stand still, like something breathing.",
+      "primary_stats": {
+        "stamina": 36,
+        "spirit": 36
+      },
+      "secondary_stats": {
+        "healing_power": 36
+      },
+      "armor_type": "mail",
+      "armor_value": 582,
+      "stat_template": "spi_healer",
+      "item_id": "hb_mantle_of_the_waking_heart"
+    },
+    {
+      "name": "Kodo-Caller's Legplates",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "epic",
+      "required_level": 60,
+      "flavor_text": "Plate the old city's guards wore. The kodo came to them, and none of them went home.",
+      "primary_stats": {},
+      "secondary_stats": {
+        "parry_rating": 16,
+        "block_rating": 38,
+        "dodge_rating": 17
+      },
+      "armor_type": "plate",
+      "armor_value": 1033,
+      "stat_template": "str_physical",
+      "item_id": "hb_kodo_callers_legplates"
+    }
+  ]
+}

@@ -35,7 +35,9 @@ SPECIAL_ITEM_LEVEL = {"skull": 68, "frontier": 69}
 #: Their bosses drop at this level and their trash three under, like the hidden places. A party that leaves and comes
 #: back the same market day picks its run up again rather than being turned away.
 HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne": 69, "The Black Chimneys": 69,
-               "The Drowned Lantern": 69}
+               "The Drowned Lantern": 69,
+               # the Hollow Below, under Desolace's Bone Fields: three layers, one dungeon (20 Dec 2026)
+               "The Hollow Below: The Ancient Burial Grounds": 69, "The Hollow Below: The Hidden Depths": 69, "The Hollow Below: The Forgotten Sanctuary": 69}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
 

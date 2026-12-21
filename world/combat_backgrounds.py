@@ -354,6 +354,9 @@ ZONE_BACKGROUND = {
     "Maraudon": "ds_maraudon",                    # Maraudon's mouth and its wings (tools/handbuilt_maraudon.py)
     "Maraudon: The Wicked Grotto": "ds_maraudon",
     "Maraudon: Foulspore Cavern": "fungal",       # the poisoned wing: spore and slime
+    "The Hollow Below: The Ancient Burial Grounds": "dark_dungeon",   # the Hollow Below's tombs
+    "The Hollow Below: The Hidden Depths": "ds_earth_song_falls",   # the spring cavern under the world
+    "The Hollow Below: The Forgotten Sanctuary": "ul_hall_of_records",   # the old centaur city's halls
     "Maraudon: Earth Song Falls": "ds_earth_song_falls",             # under the fortress's hall: the pit they're calling something up from
     "Shadowprey Village": "ds_shadowprey",        # the village on the grey coast
     "Desolace South": "ds_burning_road",          # the sunken waste

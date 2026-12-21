@@ -63,6 +63,9 @@ OUT_OF = [
     (r"^The Sundered Bastion: The Footings$", ["ent_exit_stone_stairs"]),
     (r"^Thunder Axe Fortress$", ["ent_exit_keep_gate"]),                 # Desolace North (20 Dec 2026)
     (r"^Maraudon", ["ent_exit_crystal"]),                                # Maraudon, the mouth and every wing
+    (r"^The Hollow Below: The Ancient Burial Grounds$", ["ent_exit_crypt_stairs"]),   # the Hollow Below (20 Dec 2026)
+    (r"^The Hollow Below: The Hidden Depths$", ["ent_exit_crystal"]),
+    (r"^The Hollow Below: The Forgotten Sanctuary$", ["ent_exit_stone_stairs"]),
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),

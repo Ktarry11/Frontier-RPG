@@ -67,6 +67,13 @@ def main():
         if len(comp) > 1:
             chains.append(comp)
 
+    def one_way_out(m, comp):
+        """A door off this map out of the chain that nothing leads back in through: the fast exit itself."""
+        for p, (dz, _x, _y) in links.get(m, {}).items():
+            if dz not in comp and not any(z2 == m and (x2, y2) == p for (z2, x2, y2) in links.get(dz, {}).values()):
+                return True
+        return False
+
     bad, named, hidden = [], [], 0
     for comp in chains:
         best = None
@@ -76,9 +83,12 @@ def main():
                 continue
             lv = max((creatures.get(x[2], {}).get("level_range", [0, 0])[1]
                       for x in tiles[m].boss_positions if len(x) > 2), default=0)
-            if best is None or lv > best[0]:
-                best = (lv, m, b)
-        _lv, fm, boss = best
+            # a heroic-only dungeon is level 60 all the way down (the Hollow Below's three layers, 20 Dec 2026), so
+            # on a level tie the last boss's map is the one with the one-way door out
+            key = (lv, one_way_out(m, comp))
+            if best is None or key > best[0]:
+                best = (key, m, b)
+        _key, fm, boss = best
         t = tiles[fm]
         start = next(((boss[0] + dx, boss[1] + dy) for r in range(5) for dx in range(-r, r + 1)
                       for dy in range(-r, r + 1) if 0 <= boss[0] + dx < t.width and 0 <= boss[1] + dy < t.height
