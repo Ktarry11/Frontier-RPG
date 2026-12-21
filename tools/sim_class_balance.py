@@ -349,6 +349,11 @@ def plan(char):
     heals.sort(key=lambda a: -(((getattr(a, "heal_value", 0) or 0) or (getattr(a, "effect_value", 0) or 0))
                                / (getattr(a, "cast_speed", 1.0) or 1.0)))
     attacks.sort(key=lambda a: -per_turn(a))
+    # A TIDEWEAVER BREAKS AT THE CREST (combat/tide.py, 20 Dec 2026). A break is usable only at five, so it can't
+    # be ranked on its raw value: behind a cheaper filler it was never tried, the tide sat at the crest and Tempest
+    # spammed Salt Spray for the whole fight. A player breaks the moment the crest arrives; the engine refuses it
+    # at any other height, so putting it first costs nothing.
+    attacks.sort(key=lambda a: 0 if getattr(a, "tide", None) == "break" else 1)
     return heals, attacks, setup, defensives
 
 

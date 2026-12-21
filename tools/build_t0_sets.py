@@ -78,6 +78,10 @@ SETS = {
     "Runemaster": ("Glyphwoven Regalia", "Glyphwoven"),
     "Chronomancer": ("Vestments of the Stopped Clock", "Stopped Clock"),
     "Stormbringer": ("Thunderhead Raiment", "Thunderhead"),
+    # class 31, 20 Dec 2026. Its set in the data file is written by tools/build_tideweaver_sets.py, cloned from the
+    # tuned cloth sets already there (the file has been tuned by hand since this generator last ran); it is listed
+    # here so the class roster stays whole and a future rebuild knows how it gears.
+    "Tideweaver": ("Brineward Vestments", "Brineward"),
 }
 
 #: A VERSION is a way of gearing. For each: how a piece's primary total is split, what its
@@ -133,6 +137,12 @@ PROFILES = {
     # leads with Intellect and pays attack power and spell power together, the way Retribution's does.
     "hybrid_int": dict(split={"intellect": 0.6, "stamina": 0.4}, sec={"attack_power": 6, "spell_power": 9},
                        two={"intellect": 30}, four={"attack_power": 20, "spell_power": 14}, words="hybrid"),
+    # The Tideweaver (20 Dec 2026): spirit leads in every spec, its healer and its tank included.
+    "healer_spi": dict(split={"spirit": 0.45, "stamina": 0.3, "intellect": 0.25},
+                       sec={"spell_power": 10, "healing_power": 9},
+                       two={"spirit": 30}, four={"healing_power": 40}, words="healer"),
+    "tank_spi": dict(split={"stamina": 0.5, "spirit": 0.3, "intellect": 0.2}, sec={"defense_rating": 3, "spell_power": 8},
+                     two={"stamina": 30}, four={"spell_power": 25}, words="tank"),
     # HOME-BREW: a healer who heals by doing damage - spell power first, healing behind it.
     "cryomancer": dict(split={"intellect": 0.5, "stamina": 0.3, "spirit": 0.2},
                        sec={"spell_power": 14, "healing_power": 5},
@@ -170,7 +180,10 @@ OVERRIDES = {
     "druid_feral": "tank_druid",
     "chronomancer_artificer": "caster_spi", "chronomancer_infinite": "caster_spi",
     "runemaster_engravement": "hybrid_int", "runemaster_riftblade": "hybrid_int",
-    "venomancer_venom": "caster",            # Kyle, 13 Nov 2026: "venomancer venom is pure caster"
+    "venomancer_venom": "caster",
+    # the Tideweaver's main stat is spirit in every spec (claude/tideweaver_design.md)
+    "tideweaver_abyss": "caster_spi", "tideweaver_tempest": "caster_spi",
+    "tideweaver_wellspring": "healer_spi", "tideweaver_leviathan": "tank_spi",            # Kyle, 13 Nov 2026: "venomancer venom is pure caster"
 }
 
 

@@ -19376,6 +19376,816 @@
      }
     }
    }
+  },
+  "t0_tideweaver": {
+   "name": "Brineward Vestments",
+   "class": "Tideweaver",
+   "tier": "T0",
+   "rarity": "rare",
+   "armor_type": "cloth",
+   "slots": {
+    "head": {
+     "item_level": 61,
+     "required_level": 58,
+     "armor": 88
+    },
+    "shoulder": {
+     "item_level": 59,
+     "required_level": 56,
+     "armor": 81
+    },
+    "chest": {
+     "item_level": 62,
+     "required_level": 59,
+     "armor": 110
+    },
+    "wrist": {
+     "item_level": 56,
+     "required_level": 53,
+     "armor": 63
+    },
+    "hands": {
+     "item_level": 58,
+     "required_level": 55,
+     "armor": 65
+    },
+    "waist": {
+     "item_level": 57,
+     "required_level": 54,
+     "armor": 64
+    },
+    "legs": {
+     "item_level": 60,
+     "required_level": 57,
+     "armor": 98
+    },
+    "feet": {
+     "item_level": 58,
+     "required_level": 55,
+     "armor": 65
+    }
+   },
+   "variants": {
+    "caster": {
+     "label": "Abyss / Tempest",
+     "profile": "caster_spi",
+     "pieces": {
+      "head": {
+       "name": "Brineward Circlet",
+       "primary_stats": {
+        "spirit": 12,
+        "stamina": 8,
+        "intellect": 3
+       },
+       "secondary_stats": {
+        "spell_power": 39
+       }
+      },
+      "shoulder": {
+       "name": "Brineward Mantle",
+       "primary_stats": {
+        "spirit": 14,
+        "stamina": 9,
+        "intellect": 3
+       },
+       "secondary_stats": {
+        "spell_power": 41
+       }
+      },
+      "chest": {
+       "name": "Brineward Vestments",
+       "primary_stats": {
+        "spirit": 12,
+        "stamina": 7,
+        "intellect": 3
+       },
+       "secondary_stats": {
+        "spell_power": 36
+       }
+      },
+      "wrist": {
+       "name": "Brineward Bindings",
+       "primary_stats": {
+        "spirit": 10,
+        "stamina": 6,
+        "intellect": 2
+       },
+       "secondary_stats": {
+        "spell_power": 28
+       }
+      },
+      "hands": {
+       "name": "Brineward Gloves",
+       "primary_stats": {
+        "spirit": 11,
+        "stamina": 6,
+        "intellect": 2
+       },
+       "secondary_stats": {
+        "spell_power": 30
+       }
+      },
+      "waist": {
+       "name": "Brineward Sash",
+       "primary_stats": {
+        "spirit": 12,
+        "stamina": 8,
+        "intellect": 3
+       },
+       "secondary_stats": {
+        "spell_power": 38
+       }
+      },
+      "legs": {
+       "name": "Brineward Trousers",
+       "primary_stats": {
+        "spirit": 12,
+        "stamina": 8,
+        "intellect": 3
+       },
+       "secondary_stats": {
+        "spell_power": 38
+       }
+      },
+      "feet": {
+       "name": "Brineward Slippers",
+       "primary_stats": {
+        "spirit": 11,
+        "stamina": 6,
+        "intellect": 2
+       },
+       "secondary_stats": {
+        "spell_power": 30
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "spirit": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "spell_power": 47
+       }
+      }
+     }
+    },
+    "healer": {
+     "label": "Wellspring",
+     "profile": "healer_spi",
+     "pieces": {
+      "head": {
+       "name": "Brineward Cowl",
+       "primary_stats": {
+        "spirit": 11,
+        "intellect": 6,
+        "stamina": 6
+       },
+       "secondary_stats": {
+        "spell_power": 22,
+        "healing_power": 26
+       }
+      },
+      "shoulder": {
+       "name": "Brineward Shoulderpads",
+       "primary_stats": {
+        "spirit": 12,
+        "intellect": 7,
+        "stamina": 7
+       },
+       "secondary_stats": {
+        "spell_power": 23,
+        "healing_power": 28
+       }
+      },
+      "chest": {
+       "name": "Brineward Robe",
+       "primary_stats": {
+        "spirit": 10,
+        "intellect": 6,
+        "stamina": 6
+       },
+       "secondary_stats": {
+        "spell_power": 20,
+        "healing_power": 25
+       }
+      },
+      "wrist": {
+       "name": "Brineward Wraps",
+       "primary_stats": {
+        "spirit": 8,
+        "intellect": 5,
+        "stamina": 5
+       },
+       "secondary_stats": {
+        "spell_power": 17,
+        "healing_power": 20
+       }
+      },
+      "hands": {
+       "name": "Brineward Handwraps",
+       "primary_stats": {
+        "spirit": 9,
+        "intellect": 5,
+        "stamina": 5
+       },
+       "secondary_stats": {
+        "spell_power": 17,
+        "healing_power": 20
+       }
+      },
+      "waist": {
+       "name": "Brineward Cord",
+       "primary_stats": {
+        "spirit": 11,
+        "intellect": 6,
+        "stamina": 6
+       },
+       "secondary_stats": {
+        "spell_power": 21,
+        "healing_power": 25
+       }
+      },
+      "legs": {
+       "name": "Brineward Kilt",
+       "primary_stats": {
+        "spirit": 11,
+        "intellect": 6,
+        "stamina": 6
+       },
+       "secondary_stats": {
+        "spell_power": 21,
+        "healing_power": 25
+       }
+      },
+      "feet": {
+       "name": "Brineward Sandals",
+       "primary_stats": {
+        "spirit": 9,
+        "intellect": 5,
+        "stamina": 5
+       },
+       "secondary_stats": {
+        "spell_power": 17,
+        "healing_power": 20
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "spirit": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "healing_power": 100
+       }
+      }
+     }
+    },
+    "tank": {
+     "label": "Leviathan",
+     "profile": "tank_spi",
+     "pieces": {
+      "head": {
+       "name": "Brineward Greathood",
+       "primary_stats": {
+        "spirit": 5,
+        "stamina": 13,
+        "intellect": 5
+       },
+       "secondary_stats": {
+        "defense_rating": 21,
+        "spell_power": 11
+       }
+      },
+      "shoulder": {
+       "name": "Brineward Shoulderguards",
+       "primary_stats": {
+        "spirit": 6,
+        "stamina": 14,
+        "intellect": 6
+       },
+       "secondary_stats": {
+        "defense_rating": 30,
+        "spell_power": 15
+       }
+      },
+      "chest": {
+       "name": "Brineward Chestwrap",
+       "primary_stats": {
+        "spirit": 4,
+        "stamina": 14,
+        "intellect": 4
+       },
+       "secondary_stats": {
+        "defense_rating": 32,
+        "spell_power": 16
+       }
+      },
+      "wrist": {
+       "name": "Brineward Vambraces",
+       "primary_stats": {
+        "spirit": 4,
+        "stamina": 10,
+        "intellect": 4
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "spell_power": 9
+       }
+      },
+      "hands": {
+       "name": "Brineward Handguards",
+       "primary_stats": {
+        "spirit": 4,
+        "stamina": 11,
+        "intellect": 4
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "spell_power": 8
+       }
+      },
+      "waist": {
+       "name": "Brineward Waistwrap",
+       "primary_stats": {
+        "spirit": 5,
+        "stamina": 13,
+        "intellect": 5
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "spell_power": 11
+       }
+      },
+      "legs": {
+       "name": "Brineward Legwraps",
+       "primary_stats": {
+        "spirit": 5,
+        "stamina": 13,
+        "intellect": 5
+       },
+       "secondary_stats": {
+        "defense_rating": 30,
+        "spell_power": 15
+       }
+      },
+      "feet": {
+       "name": "Brineward Footguards",
+       "primary_stats": {
+        "spirit": 4,
+        "stamina": 11,
+        "intellect": 4
+       },
+       "secondary_stats": {
+        "defense_rating": 20,
+        "spell_power": 8
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "stats": {
+        "stamina": 30
+       }
+      },
+      "4": {
+       "stats": {
+        "spell_power": 47
+       }
+      }
+     }
+    }
+   }
+  },
+  "t1_tideweaver": {
+   "name": "Raiment of the Deep Tide",
+   "class": "Tideweaver",
+   "tier": "T1",
+   "rarity": "epic",
+   "armor_type": "cloth",
+   "slots": {
+    "head": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 258
+    },
+    "shoulder": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 258
+    },
+    "chest": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 305
+    },
+    "hands": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 211
+    },
+    "legs": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 305
+    },
+    "feet": {
+     "item_level": 75,
+     "required_level": 60,
+     "armor": 211
+    }
+   },
+   "variants": {
+    "abyss": {
+     "label": "Abyss",
+     "profile": "caster_spi",
+     "pieces": {
+      "head": {
+       "name": "Deeptide Hood",
+       "primary_stats": {
+        "spirit": 33,
+        "stamina": 22,
+        "intellect": 9
+       },
+       "secondary_stats": {
+        "spell_power": 41
+       }
+      },
+      "shoulder": {
+       "name": "Deeptide Mantle",
+       "primary_stats": {
+        "spirit": 33,
+        "stamina": 22,
+        "intellect": 9
+       },
+       "secondary_stats": {
+        "spell_power": 41
+       }
+      },
+      "chest": {
+       "name": "Deeptide Robes",
+       "primary_stats": {
+        "spirit": 38,
+        "stamina": 25,
+        "intellect": 11
+       },
+       "secondary_stats": {
+        "spell_power": 47
+       }
+      },
+      "hands": {
+       "name": "Deeptide Gloves",
+       "primary_stats": {
+        "spirit": 26,
+        "stamina": 17,
+        "intellect": 7
+       },
+       "secondary_stats": {
+        "spell_power": 32
+       }
+      },
+      "legs": {
+       "name": "Deeptide Trousers",
+       "primary_stats": {
+        "spirit": 38,
+        "stamina": 25,
+        "intellect": 11
+       },
+       "secondary_stats": {
+        "spell_power": 47
+       }
+      },
+      "feet": {
+       "name": "Deeptide Slippers",
+       "primary_stats": {
+        "spirit": 26,
+        "stamina": 17,
+        "intellect": 7
+       },
+       "secondary_stats": {
+        "spell_power": 32
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Your critical strikes have a 25% chance to refund 15% of that ability's cost.",
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 25,
+        "icd": 0,
+        "crit_only": true,
+        "refund_cost_pct": 0.15
+       }
+      },
+      "4": {
+       "text": "Fathom Pressure and Blackwater Lance deal 15% more.",
+       "effects": {
+        "ability_tideweaver_fathom_pressure_damage": 0.15,
+        "ability_tideweaver_blackwater_lance_damage": 0.15
+       }
+      },
+      "6": {
+       "text": "Hadal Collapse deals 20% more.",
+       "effects": {
+        "ability_tideweaver_hadal_collapse_damage": 0.2
+       }
+      }
+     }
+    },
+    "tempest": {
+     "label": "Tempest",
+     "profile": "caster_spi",
+     "pieces": {
+      "head": {
+       "name": "Deeptide Coif",
+       "primary_stats": {
+        "spirit": 33,
+        "stamina": 22,
+        "intellect": 9
+       },
+       "secondary_stats": {
+        "spell_power": 41
+       }
+      },
+      "shoulder": {
+       "name": "Deeptide Epaulets",
+       "primary_stats": {
+        "spirit": 33,
+        "stamina": 22,
+        "intellect": 9
+       },
+       "secondary_stats": {
+        "spell_power": 41
+       }
+      },
+      "chest": {
+       "name": "Deeptide Raiment",
+       "primary_stats": {
+        "spirit": 38,
+        "stamina": 25,
+        "intellect": 11
+       },
+       "secondary_stats": {
+        "spell_power": 47
+       }
+      },
+      "hands": {
+       "name": "Deeptide Mitts",
+       "primary_stats": {
+        "spirit": 26,
+        "stamina": 17,
+        "intellect": 7
+       },
+       "secondary_stats": {
+        "spell_power": 32
+       }
+      },
+      "legs": {
+       "name": "Deeptide Kilt",
+       "primary_stats": {
+        "spirit": 38,
+        "stamina": 25,
+        "intellect": 11
+       },
+       "secondary_stats": {
+        "spell_power": 47
+       }
+      },
+      "feet": {
+       "name": "Deeptide Boots",
+       "primary_stats": {
+        "spirit": 26,
+        "stamina": 17,
+        "intellect": 7
+       },
+       "secondary_stats": {
+        "spell_power": 32
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Your critical strikes have a 25% chance to refund 15% of that ability's cost.",
+       "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 25,
+        "icd": 0,
+        "crit_only": true,
+        "refund_cost_pct": 0.15
+       }
+      },
+      "4": {
+       "text": "Salt Spray and Shorebreak deal 15% more.",
+       "effects": {
+        "ability_tideweaver_salt_spray_damage": 0.15,
+        "ability_tideweaver_shorebreak_damage": 0.15
+       }
+      },
+      "6": {
+       "text": "Rogue Wave deals 20% more.",
+       "effects": {
+        "ability_tideweaver_rogue_wave_damage": 0.2
+       }
+      }
+     }
+    },
+    "wellspring": {
+     "label": "Wellspring",
+     "profile": "healer_spi",
+     "pieces": {
+      "head": {
+       "name": "Deeptide Diadem",
+       "primary_stats": {
+        "spirit": 26,
+        "intellect": 19,
+        "stamina": 19
+       },
+       "secondary_stats": {
+        "spell_power": 23,
+        "healing_power": 27
+       }
+      },
+      "shoulder": {
+       "name": "Deeptide Spaulders",
+       "primary_stats": {
+        "spirit": 26,
+        "intellect": 19,
+        "stamina": 19
+       },
+       "secondary_stats": {
+        "spell_power": 23,
+        "healing_power": 27
+       }
+      },
+      "chest": {
+       "name": "Deeptide Vestments",
+       "primary_stats": {
+        "spirit": 30,
+        "intellect": 22,
+        "stamina": 22
+       },
+       "secondary_stats": {
+        "spell_power": 26,
+        "healing_power": 32
+       }
+      },
+      "hands": {
+       "name": "Deeptide Handwraps",
+       "primary_stats": {
+        "spirit": 20,
+        "intellect": 15,
+        "stamina": 15
+       },
+       "secondary_stats": {
+        "spell_power": 18,
+        "healing_power": 21
+       }
+      },
+      "legs": {
+       "name": "Deeptide Leggings",
+       "primary_stats": {
+        "spirit": 30,
+        "intellect": 22,
+        "stamina": 22
+       },
+       "secondary_stats": {
+        "spell_power": 26,
+        "healing_power": 32
+       }
+      },
+      "feet": {
+       "name": "Deeptide Sandals",
+       "primary_stats": {
+        "spirit": 20,
+        "intellect": 15,
+        "stamina": 15
+       },
+       "secondary_stats": {
+        "spell_power": 18,
+        "healing_power": 21
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Your heals on an ally below 35% health are 15% stronger.",
+       "effects": {
+        "low_health_healing_pct": 0.15
+       }
+      },
+      "4": {
+       "text": "Current heals 15% more.",
+       "effects": {
+        "ability_tideweaver_current_healing": 0.15
+       }
+      },
+      "6": {
+       "text": "The shields Spring Tide leaves are 25% larger. The cap stays.",
+       "effects": {
+        "tideweaver_spring_shield": 0.25
+       }
+      }
+     }
+    },
+    "leviathan": {
+     "label": "Leviathan",
+     "profile": "tank_spi",
+     "pieces": {
+      "head": {
+       "name": "Deeptide Crown",
+       "primary_stats": {
+        "spirit": 36,
+        "stamina": 28
+       },
+       "secondary_stats": {
+        "defense_rating": 36,
+        "spell_power": 24
+       }
+      },
+      "shoulder": {
+       "name": "Deeptide Shellguards",
+       "primary_stats": {
+        "spirit": 36,
+        "stamina": 28
+       },
+       "secondary_stats": {
+        "defense_rating": 36,
+        "spell_power": 24
+       }
+      },
+      "chest": {
+       "name": "Deeptide Carapace",
+       "primary_stats": {
+        "spirit": 41,
+        "stamina": 33
+       },
+       "secondary_stats": {
+        "defense_rating": 42,
+        "spell_power": 28
+       }
+      },
+      "hands": {
+       "name": "Deeptide Grips",
+       "primary_stats": {
+        "spirit": 28,
+        "stamina": 22
+       },
+       "secondary_stats": {
+        "defense_rating": 28,
+        "spell_power": 19
+       }
+      },
+      "legs": {
+       "name": "Deeptide Legguards",
+       "primary_stats": {
+        "spirit": 41,
+        "stamina": 33
+       },
+       "secondary_stats": {
+        "defense_rating": 42,
+        "spell_power": 28
+       }
+      },
+      "feet": {
+       "name": "Deeptide Treads",
+       "primary_stats": {
+        "spirit": 28,
+        "stamina": 22
+       },
+       "secondary_stats": {
+        "defense_rating": 28,
+        "spell_power": 19
+       }
+      }
+     },
+     "bonuses": {
+      "2": {
+       "text": "Leviathan's Blood heals you 10% more each turn.",
+       "effects": {
+        "tideweaver_blood_pct": 0.1
+       }
+      },
+      "4": {
+       "text": "Barnacle Skin's shell absorbs 15% more.",
+       "effects": {
+        "tideweaver_shell_pct": 0.15
+       }
+      },
+      "6": {
+       "text": "Bleed the Tide heals you 25% more.",
+       "effects": {
+        "tideweaver_bleed_pct": 0.25
+       }
+      }
+     }
+    }
+   }
   }
  }
 }

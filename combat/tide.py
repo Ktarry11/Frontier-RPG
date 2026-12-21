@@ -435,7 +435,8 @@ def after_cast(engine, char, ability, target, enemies_before=None):
     if role == "ebb":
         let_go = empty(char, "Ebb", engine)
         if spec == LEVIATHAN:
-            heal = int(BLEED_PER_POINT * let_go * max(1, getattr(char, "health", 1)))
+            heal = int(BLEED_PER_POINT * let_go * max(1, getattr(char, "health", 1))
+                       * (1.0 + _t(char, "tideweaver_bleed_pct")))
             if heal > 0 and hasattr(char, "heal"):
                 char.heal(heal)
                 _log(engine, char, f"Bleed the Tide heals {heal}")
@@ -908,7 +909,7 @@ def hp5_factor(char):
 
 #: Health per turn from each point of spirit, every Tideweaver (Leviathan's Blood). On the OLD straight line: the
 #: per-turn regen multiplies hp5 by combat.world_curve.world_scale, so this stays a plain per-point number.
-HP5_PER_SPIRIT = 0.05
+HP5_PER_SPIRIT = 0.12
 #: Leviathan Form doubles it ("spirit's health per turn doubled"). All health-per-turn bonuses ADD and apply once
 #: (design v6: Leviathan Form +100% and Old Hide +100% make three times the base, not four).
 HP5_FORM_BONUS = 1.0
