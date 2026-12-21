@@ -41,8 +41,12 @@ LEVIATHAN = [
     ("barnacle_growth", "Barnacle Growth", 1, 0, 3, {"tideweaver_shell_pct": 0.05},
      "Barnacle Skin's shell absorbs 5% more per rank."),
     ("ponderous", "Ponderous", 1, 1, 3, {"threat_generation_pct": 0.05}, "Increases the threat you cause by 5% per rank."),
-    ("undertow_strength", "Undertow Strength", 1, 2, 3, {"spell_power_from_spirit_pct": 0.05},
-     "The pull of the deep is in every blow: you gain spell power equal to 5% of your Spirit per rank, and with it threat."),
+    ("undertow_strength", "Undertow Strength", 1, 2, 3,
+     {"spell_power_from_spirit_pct": 0.05, "tideweaver_spirit_spell_pen": 0.03},
+     # spell penetration baked in (Kyle, 21 Dec 2026: "bake it into spi to spellpower"), so the magic tank's frost
+     # still lands on resistant enemies
+     "The pull of the deep is in every blow: you gain spell power equal to 5% of your Spirit and spell penetration "
+     "equal to 3% of your Spirit per rank."),
     ("deep_bellow", "Deep Bellow", 1, 3, 2, {"ability_tideweaver_bellow_of_the_deep_cooldown": 1},
      "Bellow of the Deep's cooldown is 1 turn shorter per rank."),
     ("overflowing_blood", "Overflowing Blood", 2, 0, 1, {"tideweaver_overflow": 0.10},

@@ -1937,7 +1937,11 @@ class Character(StatusEffectMixin):
         self.hp5 = bonuses.get("hp5", 0)
         # CAPPED (Kyle, 3 Dec 2026: "we should have spell pen cap so people dont go over"). 30 cancels the
         # worst resistance in the game, so anything past it is kept only to show how far over the gear is.
-        self.spell_penetration_raw = bonuses.get("spell_penetration", 0)
+        # the Leviathan's Undertow Strength also turns spirit into spell penetration, added here so the cap below
+        # holds it like any other source
+        _spirit_pen = (self.get_talent_effect("tideweaver_spirit_spell_pen", 0)
+                       if self.char_class == "Tideweaver" and getattr(self, "talent_trees", None) else 0)
+        self.spell_penetration_raw = bonuses.get("spell_penetration", 0) + int(eff_spirit * _spirit_pen)
         self.spell_penetration = min(self.spell_penetration_raw, self.SPELL_PEN_USEFUL_MAX)
         self.fire_spell_power = bonuses.get("fire_spell_power", 0)
         self.frost_spell_power = bonuses.get("frost_spell_power", 0)
