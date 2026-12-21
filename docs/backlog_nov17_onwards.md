@@ -19,7 +19,8 @@ How this file works:
   bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`), plan in `docs/raid_tier1_design.md` and
   `docs/mulgore_act7_plan.md`. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
   Underforge of the First House are in `data/raids/raids.json`.
-- **Dire Maul** (Feralas, 55-60). No zone or dungeon exists yet.
+- **Dire Maul** (Feralas, 58-60). Being built now: three wings and a deep floor, 6 bosses a wing. Kyle's calls are in
+  `docs/dire_maul_brief.md`.
 - **Un'Goro Crater.** Nothing exists yet.
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 
@@ -53,10 +54,9 @@ How this file works:
 
 ## 6. Found by the full QA sweep (21 Dec 2026: all 344 tools, one at a time)
 305 passed, 36 failed and 3 ran out of memory. What was fixed is on `docs/backlog_fixed.md`. Still open:
-- **"X% of a stat as Y" talents are counted twice** for spell power, healing, attack power, armour, haste, crit and
-  block (`Character._apply_stat_conversions` and the pass at the end of `_recalculate_derived_stats` both add it).
-  About 100 talents give double what they say. Dodge and parry are fixed. The rest needs a balance pass, because every
-  spec was tuned with the doubling in.
+- **Sun Cleric Valkyrie's kit is weak at 20 to 60.** Its hidden damage aura sits at the top of the allowed range and it's
+  still 18% low at 40. It needs a look by hand. Runemaster's Glyphic and Riftblade lean on it at 40 too.
+- **Tideweaver's Wellspring** puts out 20 to 40% more healing than other healers on a single target (`sim_heal_parity`).
 - **23 bosses spend their turns harmlessly** (`qa_dungeon_boss_turns`; `tools/fix_dungeon_boss_turns.py` is the fixer).
   Silka, Kresh, Skum, Stonespine and Old Ironshell are among them.
 - **34 authored pieces missing from their maps**, over the ceiling of 30 (`qa_authored_pieces_appear`).

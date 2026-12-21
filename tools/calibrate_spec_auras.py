@@ -46,9 +46,13 @@ def main():
                     help="measure WITH the current auras and nudge each toward the median (damped) - for measures "
                          "that are not linear in the aura, like party survival")
     ap.add_argument("--damp", type=float, default=0.7)
+    ap.add_argument("--hold", default="",
+                    help="aim at these damages a turn instead of today's median, e.g. 20:597,60:4659 - so fixing a "
+                         "bug that lowered everyone doesn't quietly make every fight in the game longer")
     ap.add_argument("--kind", default="damage", choices=("damage", "healing"),
                     help="damage specs (sim_dps_parity) or healer specs (sim_heal_parity)")
     args = ap.parse_args()
+    hold = {int(k): float(v) for k, v in (x.split(":") for x in args.hold.split(",") if x)}
     from combat import ability_scaling as S
     S.USE_SPEC_AURAS = bool(args.iterate)
     current = {}
@@ -115,6 +119,7 @@ def main():
     table, clamped = {}, []
     for lv in levels:
         med = statistics.median([v for (s, l), v in dpt.items() if l == lv and s not in share])
+        med = hold.get(lv, med)
         for spec in specs:
             v = dpt.get((spec, lv))
             if not v:

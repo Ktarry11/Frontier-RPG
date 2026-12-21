@@ -7,6 +7,14 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 21 Dec 2026 (before Dire Maul)
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| About 100 "X% of a stat as Y" talents paid twice (spell power, healing, attack power, armour, haste, crit, block) | `Character._apply_stat_conversions` is the only pass that pays them; the older one keeps dodge and parry | `tools/qa_stat_conversions.py`, in the gate |
+| A Warlock's Felguard crashed the game on its first swing (mana pool, energy strikes) | Its strikes use mana and still cost nothing | same check: every pet owns the pool it spends |
+| Damage specs had drifted far outside 10% of each other (136 of 216 readings) | Every damage aura recalibrated at 10 to 60, holding the typical spec's damage where it was (`calibrate_spec_auras.py --iterate --hold`): 13 readings are outside now | `tools/sim_dps_parity.py` |
+
 ## 21 Dec 2026 (the records audit: done but still listed as open)
 
 Checked against the code on 21 Dec 2026 and taken off the open list.

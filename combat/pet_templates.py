@@ -2036,9 +2036,9 @@ PET_TEMPLATES["water_elemental"] = _talent_summon(
 
 PET_TEMPLATES["felguard"] = _talent_summon(
     "voidwalker", "Felguard", "warlock", 50, [
-        _pa("pet_felguard_strike", "Felstrike", "damage", 52, cost=0,
+        _pa("pet_felguard_strike", "Felstrike", "damage", 52, cost=0, res="mana",
             description="The Felguard's axe."),
-        _pa("pet_felguard_cleave", "Cleave", "damage", 36, cost=0, cd=2, target_type="enemy_aoe",
+        _pa("pet_felguard_cleave", "Cleave", "damage", 36, cost=0, cd=2, res="mana", target_type="enemy_aoe",
             description="A sweeping axe blow that strikes several enemies.", icon_id="ability_warrior_cleave")],
     base_hp=200, base_attack=26)
 

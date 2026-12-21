@@ -1515,8 +1515,8 @@ class Character(StatusEffectMixin):
         [(target, pct)] for the caller to apply once attack power is known."""
         import re as _re
         later = []
-        effects = self.get_talent_effects() if getattr(self, "talent_trees", None) else {}
-        for key, pct in effects.items():
+        # the whole pool, not only the talents: a form or a buff can carry one of these keys too
+        for key, pct in list(bonuses.items()):
             m = _re.match(r"^([a-z_]+?)_from_([a-z_]+)_pct$", key)
             if not m or not isinstance(pct, (int, float)) or not pct:
                 continue
@@ -2110,6 +2110,10 @@ class Character(StatusEffectMixin):
             src = _conv_sources.get(src_name)
             if attr is None or src is None:
                 continue  # unknown pairing - left to the dead-key audit
+            # everything else was already folded in by _apply_stat_conversions, on the scale gear uses. Until
+            # 21 Dec 2026 this pass paid it all a second time, so about 100 talents gave double what they said.
+            if tgt_name in self.CONVERSION_TARGETS:
+                continue
             current = getattr(self, attr, 0) or 0
             gained = src * pct
             # A PERCENTAGE target gets RATING, not percentage points. "5% of your Intellect
