@@ -3807,15 +3807,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "stamina": 5
           },
           "secondary_stats": {
-            "spell_power": 14
+            "spell_power": 10,
+            "crit_chance_spell": 5
           },
           "armor_value": 34,
           "required_level": 22,
           "sell_price": 2380,
-          "identity": "caster",
+          "identity": "battlemage",
           "icon_id": "gear_inv_shoulder_05"
         },
         {
@@ -3827,16 +3828,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 4
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 13,
+            "hit_rating": 6
           },
           "armor_value": 82,
           "required_level": 22,
           "sell_price": 2975,
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_pants_14"
         },
         {
@@ -3848,16 +3849,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 8,
-            "strength": 3
+            "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 5,
+            "dodge_rating": 5
           },
           "armor_value": 136,
           "required_level": 22,
           "sell_price": 1488,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_bracer_14"
         }
       ],
@@ -3899,16 +3900,16 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "stamina": 4
           },
           "secondary_stats": {
-            "spell_power": 9,
-            "haste": 5
+            "spell_power": 7,
+            "crit_chance_spell": 5
           },
           "armor_value": 153,
           "required_level": 22,
           "sell_price": 2380,
-          "identity": "haste_caster",
+          "identity": "battlemage",
           "icon_id": "gear_inv_shield_11",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -3945,16 +3946,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 6
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 19
           },
           "armor_value": 41,
           "required_level": 22,
           "sell_price": 2975,
-          "identity": "spirit_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_chest_cloth_46"
         }
       ],
@@ -3996,16 +3997,16 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 7
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 34
+            "attack_power": 29,
+            "hit_rating": 11
           },
           "armor_value": 0,
           "required_level": 24,
           "sell_price": 4371,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_weapon_halberd_09",
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
@@ -4021,16 +4022,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 4,
-            "intellect": 3
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 15
           },
           "armor_value": 37,
           "required_level": 24,
           "sell_price": 2798,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_helmet_55"
         },
         {

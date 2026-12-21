@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Leveling gear, varied (Kyle, 7-8 Dec 2026). Idempotent.
 
-    PYTHONPATH=. python3 tools/pass_leveling_variety.py [--check] [--report]
+    PYTHONPATH=. python3 tools/pass_leveling_variety.py [--check] [--report] [--only data/quests/desolace.json]
 
 Kyle, on the rep shelves' clone weapons: "I suggest going through leveling gear too bro. It's systemic tbh". What it
 found (8 Dec 2026): of 8,110 authored quest rewards, 3,170 rolled the very same stats as another piece; 4,096 didn't
@@ -304,6 +304,12 @@ def main():
     print(f"leveling variety: in scope {dict(seen)}; re-mixed {dict(changed)}")
     if check:
         return 0
+    # --only <text>: write just the files whose path contains it (a zone builder varies its own rewards and leaves
+    # everyone else's loot as their builders and checks left it)
+    only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+    if only:
+        fmts = {p: d for p, d in fmts.items() if only in str(p)}
+        overrides = {}
     for path, doc in fmts.items():
         ind, ea, tail = fmt_of(path)
         path.write_text(json.dumps(doc, indent=ind, ensure_ascii=ea) + tail, encoding="utf-8")

@@ -49,6 +49,10 @@ def main():
         # the reward items onto the game's one curve (the push's own check holds every item to it)
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)
+        # and varied, so no reward rolls the same stats as another piece under a different name
+        # (tools/qa_leveling_variety.py, part of the push); only this zone's file is written
+        subprocess.run([sys.executable, str(ROOT / "tools/pass_leveling_variety.py"), "--only",
+                        "data/quests/desolace.json"], check=True, stdout=subprocess.DEVNULL)
     return rc
 
 
