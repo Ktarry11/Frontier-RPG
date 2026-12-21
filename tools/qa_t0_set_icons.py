@@ -5,8 +5,9 @@
 
 Kyle sent seven of the eight set sheets on 13 Nov 2026 (tools/slice_t0_set_icons.py). FOUR CLAIMS:
   1. Every set whose sheet is in tools/icon_sheets has all eight icons, 64x64 with alpha.
-  2. Every OTHER version of such a set has its own recoloured icon for all eight slots, and it is
-     not the same picture as the first version's.
+  2. Every version of a piece shows ONE picture, as every T1 does (Kyle, 21 Dec 2026: "Lets not recolor T0 to save
+     icon space"): no recoloured <set>_<slot>__<version>.png is left, and world/gear_sets.icon_for falls back to the
+     first picture by itself.
   3. gear_sets.make_piece() hands out the right icon, exchange() swaps it, and a piece loaded from
      an old save (no icon_id) picks its icon up.
   4. A set with no sheet yet makes a piece with no icon, which draws the plain slot box - it does
@@ -54,18 +55,14 @@ def main():
                 bad.append(f"{base.name}: {im.size} {im.mode}")
             for v in versions[1:]:
                 alt = T.OUT / f"{sid}_{slot}__{v}.png"
-                if not alt.exists():
-                    bad.append(f"{alt.name} missing")
-                elif Image.open(alt).tobytes() == im.tobytes():
-                    bad.append(f"{alt.name} is the same picture as the first version")
-                else:
-                    files += 1
+                if alt.exists():
+                    bad.append(f"{alt.name}: versions share one picture, so no recolour should be left")
             piece = G.make_piece(sid, slot)
             if piece.icon_id != f"{sid}_{slot}":
                 bad.append(f"{sid} {slot}: make_piece gave icon {piece.icon_id!r}")
             if len(versions) > 1:
                 G.exchange(piece, versions[1])
-                want = f"{sid}_{slot}__{versions[1]}"
+                want = f"{sid}_{slot}"
                 if piece.icon_id != want:
                     bad.append(f"{sid} {slot}: after exchange the icon is {piece.icon_id!r}, wanted {want!r}")
                 old = Item.from_dict({**piece.to_dict(), "icon_id": None})
@@ -79,7 +76,7 @@ def main():
     print(f"{len(drawn)} sets drawn ({files} icon files), {len(waiting)} waiting on art: {', '.join(waiting) or 'none'}")
     for b in bad[:30]:
         print("  FAIL", b)
-    print("\nT0 set icons OK - every drawn piece and version has its picture." if not bad else f"\n{len(bad)} problems")
+    print("\nT0 set icons OK - every drawn piece has its picture, shared by all its versions." if not bad else f"\n{len(bad)} problems")
     return 1 if bad else 0
 
 

@@ -119,10 +119,10 @@ def main():
                 icon = cut(rgb, mask, sl)
                 icon.save(OUT / f"{sid}_{slot}.png")
                 base += 1
-                for k, version in enumerate(versions[1:]):
-                    turn_hue(icon, HUE_TURNS[k % len(HUE_TURNS)]).save(OUT / f"{sid}_{slot}__{version}.png")
-                    extra += 1
-    print(f"{base} set-piece icons and {extra} recoloured versions written to {OUT.relative_to(ROOT)}")
+                # no recoloured versions any more (Kyle, 21 Dec 2026: "Lets not recolor T0 to save icon space", for
+                # every class): every version shows this picture, as every T1 does, through world/gear_sets.icon_for's
+                # fallback. turn_hue stays for anyone who wants them back.
+    print(f"{base} set-piece icons written to {OUT.relative_to(ROOT)} (one picture for every version)")
     for n, classes in waiting:
         print(f"  waiting on sheet {n}: {', '.join(classes)}")
     for p in problems:
