@@ -8,12 +8,12 @@
    "restless": 0.9
   },
   "likes": [
-   "town",
+   "full_party",
    "quest"
   ],
   "dislikes": [
    "quest_abandoned",
-   "wipe"
+   "demon"
   ],
   "stages": {
    "stranger": "Mela, a new face on the Breakwater! Karmenu Borg, from Gozo, and if you can lift a stone, I've got a wall that needs you.",
@@ -66,42 +66,42 @@
   "lines": {
    "bored_warning": "We keep sailing the same bit of water, and even the gulls are bored of us. There's a whole sea out there.",
    "leaving_good": "Good work, the whole crew, and nobody drowned. I'm going back to my wall for a bit, the stones miss me.",
-   "leaving_bored": "Round and round like a boat with no eyes. Come and find me on the Breakwater when there's somewhere to go.",
+   "leaving_bored": "We're going round and round like a boat with no eyes. I'll be on the Breakwater when there's somewhere to go.",
    "after_wipe": "Count your fingers, everybody, then we stand, then we talk about it.",
    "wipe_warning": "Twice in the water now. On Gozo, the second time the sea knocks you down, you go home and mend nets.",
    "wipe_leave": "Le, that's enough for me, I'm going back to the Breakwater. Even a fool doesn't put out three times into the same squall.",
    "zone_warning": "This water is too deep for our little boat yet. Turn the bow round before it gets ideas.",
    "zone_leave": "I'm turning back to the Breakwater, qalbi. Come with me, there's rabbit if Doran caught one.",
    "gear_refuse": "Grazzi, but no. This coat has seen me through two storms already, and I don't change coats in a storm.",
-   "gear_taken": "Take it, take it, my nanna fished in a cardigan, and I'll manage fine.",
+   "gear_taken": "Keep it, keep it, my nanna fished in a cardigan, and I'll manage fine.",
    "gear_short": "This robe is thinner than a priest's patience. Find me something with a bit of weather in it.",
    "gear_upgrade": "Mela, look at that, proper work! Whoever stitched this knew the sea.",
-   "back": "There you are! I was painting an eye on everything so you'd find the way back, and look, it worked.",
+   "back": "You found us! I was painting an eye on everything so you'd find the way back, and look, it worked.",
    "send_word": "Karmenu has sent word from the Breakwater. Another length of wall is up, and he's ready to go.",
-   "walkout_talk": "I walked off the crew, and that's not like me. Sit on the wall, and I'll tell you why.",
-   "neglect": "I waited so long I built forty metres of sea wall. Hale Brennick says he's going to name it after me.",
-   "asked_to_stay": "One more day, then. After that the wall needs me before the next big sea.",
+   "walkout_talk": "It isn't like me to abandon the crew. Sit on the wall, and I'll tell you what happened.",
+   "neglect": "I built forty metres of sea wall while you were away. Hale Brennick says he's going to name it after me.",
+   "asked_to_stay": "I'll give you another day. After that the wall needs me before the next big sea.",
    "on_break": "Karmenu is rebuilding the sea wall on the Breakwater beside Stormwarden Hale Brennick. He'll be ready again in a few days.",
-   "mail_yes": "Your letter came on Doran's skiff, wet, like everything here. I'll be in {town} in a few days, and I'll bring salt.",
+   "mail_yes": "Doran's skiff dropped off your letter wet, like everything here. I'm coming to {town} with a bag of salt.",
    "mail_later": "Not yet, the big seas are coming and the wall's half done. Ask me again when it's built.",
-   "mail_see_me": "Le, that one wants saying with a face. Come down to the Breakwater and say it there.",
+   "mail_see_me": "Le, that one wants saying with a face. Sit on the Breakwater with me and say it there.",
    "quest_abandoned": "We leave it half built? A half wall is worse than no wall, because people trust it."
   }
  },
  "banter": {
   "town_arrive": [
    {
-    "text": "Mela, first a church, then a baker, then I'll tell you if this place is any good.",
+    "text": "Mela, first a church, then a baker, and then I can judge the place properly.",
     "kind": "open"
    },
    {
-    "text": "And if there's no church, the baker will do for both.",
+    "text": "If the town hasn't got a church, the baker will do for both.",
     "kind": "reply"
    }
   ],
   "dungeon_clear": [
    {
-    "text": "Back in harbour, the whole crew, and every boat with its eyes open. Sahha!",
+    "text": "Back in harbour, the whole crew, and every boat with its eyes open. Sahha, my friends, that's how it's done!",
     "kind": "open"
    }
   ],
