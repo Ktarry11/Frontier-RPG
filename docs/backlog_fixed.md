@@ -7,6 +7,32 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 21 Dec 2026 (the records audit: done but still listed as open)
+
+Checked against the code on 21 Dec 2026 and taken off the open list.
+
+| Was listed as open | Where it is now |
+|---|---|
+| Winterspring's two recruits waiting for the zone | Wade and Ximena are placed in Winterspring North and South |
+| Callboards and daily quests (the Collection's next wave) | `world/callboard.py`, `world/faction_dailies.py` |
+| Feralas, the World Tree and the sky to 60 | Built: Camp Mojache, Feathermoon, the Boughs, the Great Settlement, the Sunward Crown, the Celestial Expanse, Aurelion, the Fading Firmament |
+| A sky race's starting zone, 1 to 24 | The Caelora start route: the White Expanse, the Shattered Reaches, the Gilded Canopy, the Lenswold and the Crownlands |
+| The forward base, an endless descent | The Unmapped and the player town (`world/unmapped`, `world/town`) |
+| Tier 1's three new raids, their names and themes | Gallery Zero, the Sunless Call, the Underforge of the First House (`data/raids/raids.json`); class sets in `data/items/gear_sets.json` |
+| Heroics stage 2 (badges, badge gear, heroic-only items) | `data/items/heroic_rewards.json`, `qa_heroic_rewards` |
+| Heroics stage 3 (a heroic trick per boss) | `combat/boss_tricks.py`, `data/balance/heroic_tricks.json` |
+| Skull zone and frontier zone heroics at 68 and 69 | `world/heroic.py` `hidden_place` |
+| The turn timeline | `ui/screens/combat_screen.py` `_draw_turn_timeline` |
+| The caster and tank shield split | `tools/curve_pass.py` `NON_TANK_SHIELD` |
+| Quest rewards off the item curve | `tools/curve_pass.py` puts every item on one curve; the gate fails anything off it |
+| Quest mail | `world/quest_mail.py` |
+| Recruit personal quests | `world/recruit_quests.py`, `tools/recruit_quests_content.py` |
+| Reworking found gear with your trade (research from duplicates) | `world/rework.py`, Kyle's calls of 2 Dec 2026 |
+| Environment effects: shade, weather, particles, ambient life, sky | `ui/tilemap_renderer.py` (`_draw_shade`, `_draw_weather`, `_draw_particles`, `_draw_life`, `_draw_sky`) |
+| Mulgore acts 1 to 7 | Built; only the Fallen Bluff raid is open |
+| Winterspring | Built (four zones, Everlook, Mazthoril, Darkwhisper Gorge) |
+| Recruit bond lines failing qa_recruit_bonds (113 findings) | Rewritten 21 Dec 2026; `tools/wave2_text.py` |
+
 ## 21 Nov 2026
 
 | Was | Fixed by | Guarded by |
