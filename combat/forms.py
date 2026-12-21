@@ -209,7 +209,7 @@ FORMS = {
             "Wakes the leviathan in your blood. Greatly increases the Armor from your gear, increases Stamina and "
             "doubles the health you regain each turn from Spirit."
         ),
-        "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 600, "max_health_pct": 0.25},
+        "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 500, "max_health_pct": 0.25},
     },
     "weaver": {
         "name": "Weaver Form",

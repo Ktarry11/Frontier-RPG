@@ -1357,5 +1357,61 @@
       "off_hand": "sword_1h",
       "ranged": "crossbow"
     }
+  },
+  "tideweaver_leviathan": {
+    "class": "Tideweaver",
+    "role": "tank",
+    "role_source": "Kyle 20 Dec 2026: a magic regen tank, spirit heavy; a trident and a harpoon",
+    "stat_template": "spi_healer",
+    "armor_type": "cloth",
+    "school": "frost",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "polearm",
+      "off_hand": null,
+      "ranged": "thrown"
+    }
+  },
+  "tideweaver_wellspring": {
+    "class": "Tideweaver",
+    "role": "healer",
+    "role_source": "Kyle 20 Dec 2026: the healer, spirit heavy",
+    "stat_template": "spi_healer",
+    "armor_type": "cloth",
+    "school": null,
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "mace_1h",
+      "off_hand": "tome",
+      "ranged": "wand"
+    }
+  },
+  "tideweaver_abyss": {
+    "class": "Tideweaver",
+    "role": "ranged_dps",
+    "role_source": "Kyle 20 Dec 2026: 'Abyss is shadow and frost', spirit heavy",
+    "stat_template": "spi_healer",
+    "armor_type": "cloth",
+    "school": "shadow",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
+  },
+  "tideweaver_tempest": {
+    "class": "Tideweaver",
+    "role": "ranged_dps",
+    "role_source": "Kyle 20 Dec 2026: 'Tempest is nature and frost', spirit heavy",
+    "stat_template": "spi_healer",
+    "armor_type": "cloth",
+    "school": "nature",
+    "dual_wield": false,
+    "weapons": {
+      "main_hand": "staff",
+      "off_hand": null,
+      "ranged": "wand"
+    }
   }
 }

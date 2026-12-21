@@ -3,7 +3,7 @@
 
     PYTHONPATH=. python3 tools/qa_t1_sets.py
 
-  1  every one of the 78 versions: six pieces of its class's armour, the 2, 4 and 6-piece bonuses all switch on,
+  1  every one of the 82 versions (78, and the Tideweaver's four from 20 Dec 2026): six pieces of its class's armour, the 2, 4 and 6-piece bonuses all switch on,
      their per-ability effects reach the talent channel, every proc is carried, every bonus has its text
   2  the builder's own check: every named ability exists, every reset lands on a cooldown of 2 or more, no kill bonus
   3  the new mechanics in a real fight: a per-ability bonus raises damage; an empowered cast is free and spent by it;
@@ -59,8 +59,8 @@ def findings():
             for b in v['bonuses'].values():
                 if not b.get('text'): bad.append(f"{sid}/{vk}: bonus without text")
             n+=1
-    if n != 78:
-        bad.append(f"{n} T1 versions, want 78")
+    if n != 82:
+        bad.append(f"{n} T1 versions, want 82")
 
     def kit(cls, sid, vk, level=60):
         with contextlib.redirect_stdout(io.StringIO()):
@@ -160,7 +160,7 @@ def main():
         bad = findings()
     for b in bad:
         print("  -", b)
-    print("T1 sets OK: 78 versions, every bonus on, the new mechanics in a fight" if not bad
+    print("T1 sets OK: 82 versions, every bonus on, the new mechanics in a fight" if not bad
           else f"T1 sets: {len(bad)} problem(s)")
     return 1 if bad else 0
 

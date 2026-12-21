@@ -1718,12 +1718,20 @@ class Character(StatusEffectMixin):
         # takes Intellect's place for spell power and spell crit. Healing already counts both; the mana pool still
         # comes mostly from Intellect, so a Tideweaver runs a small pool on big regen and has to dance the tide for it.
         _power_stat = eff_spirit if self.char_class == "Tideweaver" else eff_intellect
-        self.spell_power = int((int(_power_stat * 0.2 * _PS.SPELL) + int(bonuses.get("spell_power", 0)))
+        # ONE KIND OF SPIRIT GEAR FOR ALL FOUR SPECS (design v6 watch list: "spirit gear being too narrow"). Spirit
+        # gear's suffixes split between spell power and healing power, so a Tideweaver caster wasted half its gear's
+        # power and a Wellspring the other half. For a Tideweaver each counts as the other at Kyle's own rate
+        # (14 Nov 2026: "1 Int = 1.5 spell power = 2 healing"), so every spirit piece is worth the same to every spec.
+        _tw_sp, _tw_hp = 0, 0
+        if self.char_class == "Tideweaver":
+            _tw_sp = int(bonuses.get("healing_power", 0) * 0.75)
+            _tw_hp = int(bonuses.get("spell_power", 0) / 0.75)
+        self.spell_power = int((int(_power_stat * 0.2 * _PS.SPELL) + int(bonuses.get("spell_power", 0)) + _tw_sp)
                                * (1.0 + bonuses.get("spell_power_pct", 0) / 100.0))
         # healing_power_pct (Starcaller's Aspect of the Goddess: "+15%
         # Healing Power") - same final-multiplier shape as attack_power_pct.
         self.healing_power = int((int((eff_intellect * 0.2 + eff_spirit * 0.2) * _PS.HEALING)
-                                  + int(bonuses.get("healing_power", 0)))
+                                  + int(bonuses.get("healing_power", 0)) + _tw_hp)
                                   * (1.0 + bonuses.get("healing_power_pct", 0) / 100.0))
         
         # Crits. The stat term is level-scaled (see AGI_PER_CRIT); gear and
