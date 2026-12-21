@@ -8200,5 +8200,185 @@
     ]
    }
   ]
+ },
+ {
+  "a": "djeni_tideweaver",
+  "b": "rafael_tinker",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "rafael_tinker",
+      "Bah, that kite's beautiful, tche! Give me ten minutes and a little motor, and it'll fly with no wind at all."
+     ],
+     [
+      "djeni_tideweaver",
+      "Put a motor on my kite and I'll put your little drone in the sea. The whole point is the wind, mano."
+     ],
+     [
+      "rafael_tinker",
+      "Okay, okay, no motor! But the frame's cracked in two places, and I can fix that, I promise."
+     ],
+     [
+      "djeni_tideweaver",
+      "Fix it, then, and if it flies crooked I'm telling everyone it was you."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "djeni_tideweaver",
+      "Rafael, what did you do to my frame? It turns like it's reading my mind."
+     ],
+     [
+      "rafael_tinker",
+      "Construct struts from Lowstair, light and stiff, and I balanced it like a racing quad. Valeu, I know I'm brilliant."
+     ],
+     [
+      "djeni_tideweaver",
+      "You are, and that's very annoying, because now I've got to say obrigada."
+     ],
+     [
+      "rafael_tinker",
+      "Say it twice, my sister never says it once."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "rafael_tinker",
+      "Race you to the headland, Djeni, my drone against your kite. Loser buys the guarana."
+     ],
+     [
+      "djeni_tideweaver",
+      "There's no guarana in this whole world, mano, so you've already lost twice."
+     ],
+     [
+      "rafael_tinker",
+      "Then the loser buys whatever's closest, and I'm sure it's going to be you."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "djeni_tideweaver",
+      "My father had a little boat in Palmeira with a kite painted on the bow. That's why I fly one, I think, I never told anybody that."
+     ],
+     [
+      "rafael_tinker",
+      "My grandmother says the things we build are just letters to the people who taught us. I never believed her until now."
+     ],
+     [
+      "djeni_tideweaver",
+      "Then make me a kite for the bow of a boat one day, Rafael, and I'll fly it for him."
+     ],
+     [
+      "rafael_tinker",
+      "Beleza, I'll make it, and it'll be the best one either of our islands ever saw."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "a": "nuwan_tideweaver",
+  "b": "hana_shaman",
+  "steps": [
+   {
+    "when": "met",
+    "affinity": 4,
+    "lines": [
+     [
+      "hana_shaman",
+      "Oi, you're counting heads, mate. Every five minutes, I clocked it, you're a lifeguard, aren't you?"
+     ],
+     [
+      "nuwan_tideweaver",
+      "Ten summers on Tower 3 in Hikkaduwa, and you're counting too. Where was your beach?"
+     ],
+     [
+      "hana_shaman",
+      "Port Waikato, black sand and a rip that eats tourists. Kia ora, tower boy, I'm Hana, and I'm louder than you."
+     ],
+     [
+      "nuwan_tideweaver",
+      "I can hear that, Hana. It's lovely to meet you, and please stay between the flags."
+     ]
+    ]
+   },
+   {
+    "when": "gap:6",
+    "affinity": 3,
+    "lines": [
+     [
+      "hana_shaman",
+      "How are you so calm out there, Nuwan? I yell at everything that moves and you don't even raise your voice."
+     ],
+     [
+      "nuwan_tideweaver",
+      "A frightened swimmer copies whoever's talking to them, so I talk slowly, and they breathe slowly."
+     ],
+     [
+      "hana_shaman",
+      "Huh, that's actually smart. I'm still yelling, though, it's my whole thing."
+     ],
+     [
+      "nuwan_tideweaver",
+      "Yell at the rip, then, and talk to the swimmer, and you'll be better than me in a year."
+     ]
+    ]
+   },
+   {
+    "when": "friendly",
+    "affinity": 3,
+    "lines": [
+     [
+      "hana_shaman",
+      "Me and Nuwan patrolled the whole beach this morning, team, and not one of you went past the flags."
+     ],
+     [
+      "nuwan_tideweaver",
+      "There were no flags, Hana, we made them from your shirt and my towel."
+     ],
+     [
+      "hana_shaman",
+      "And they worked, didn't they? Sweet as, tower boy."
+     ]
+    ]
+   },
+   {
+    "when": "close",
+    "affinity": 5,
+    "lines": [
+     [
+      "hana_shaman",
+      "Why'd you start, Nuwan? On the tower, I mean. My uncle Rawiri put me up there at fourteen, and that was that."
+     ],
+     [
+      "nuwan_tideweaver",
+      "The sea came in on Boxing Day when I was nine, and my father had gone to the market. I watched it from a roof, and I decided I'd never just watch again."
+     ],
+     [
+      "hana_shaman",
+      "Aw, mate, that's heavy. Come here, you're getting a hug whether you like it or not."
+     ],
+     [
+      "nuwan_tideweaver",
+      "I like it, Hana, and thank you. Now please let go before I drown."
+     ]
+    ]
+   }
+  ]
  }
 ]

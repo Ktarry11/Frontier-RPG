@@ -4243,6 +4243,64 @@
       },
       "party_year": "A year ago I put shelves on every wall of my house and labelled everything, including the chair, and a week later half of you were queueing at my counter, mostly for the aniseed sweets. In a whole year nobody in this town has gone without what they needed, and I've slept through most nights, which my doctor would call a miracle. My grandmother would say the town is too thin, and she'd be wrong, and she'd feed you anyway. Yia mas, my patients, and take with food.",
       "party_sworn": "My son Stavros is ten, and he's on another world with his mother, and I count the days, and I always will. But a dispensary in Ribhold has a green cross over the door now, and so does my house here, and nobody leaves either without their medicine. That's the dose I can give, and it's enough to sleep on. Yia mas, to Stavros, wherever he's having his dinner, and to all of you."
+    },
+    "djeni_tideweaver": {
+      "ask_subject": "A beach and a bit of wind",
+      "ask_body": "Oi,\n\nKizzle says you've got land of your own past the edge of the maps, and that there's water there, and if there's water there's wind, and if there's wind I'm coming.\n\nI don't need much, a little place near the shore and somewhere to hang a kite to dry. I'll teach anybody in your town to stand on a board, even the ones who say they can't.\n\nAsk me when you see me. I'll bring Kizzle's fried crab.\n\nDjeni",
+      "yes": "Yes, yes, I'm coming! Show me where the wind comes from first, I want to face my door the right way.",
+      "no_room": "Obrigada, but there's no roof for me yet. Build a cabin, and I'll be there before the trade wind turns.",
+      "move_in": "I hung the kite over the door before I'd even opened a bag, and the wind came and filled it straight away, like it was saying hello. I'm calling this house Kite Beach, and nobody gets a vote.",
+      "home": [
+        "There's cachupa on the stove, nearly, if you don't mind that I used whatever beans I found.",
+        "I taught three of your settlers to stand on a plank in the stream this week. They all fell in, and they all laughed, and that's the lesson.",
+        "Come in, come in, sit down and tell me about the weather. I always want the weather first."
+      ],
+      "sworn_home": "Edson comes over on the full moon and sells bracelets to everybody in town, and haggles them down himself because he likes them. The kite over the door has a new patch on it now, a red one, from his cap.",
+      "errand_back": {
+        "any": "Back, and the parcel's all there, and I only got blown off the path once.",
+        "clearing": "The ground's clear, and I found the best spot in town for flying, so don't build anything on it.",
+        "venture": "A week out, and the parcel's full. I flew the kite every morning and saw the whole coast from up there."
+      },
+      "complain": {
+        "rival": "{name} and I tangle like two kites in a crosswind, and our doors are far too close. A house further down, please.",
+        "inn": "On Sal every evening there's funana on the pier and everybody dances, even the grandmothers. There's nowhere here to dance. Build an inn, please.",
+        "home": "I love the cabin, but I can't stand up in it with the kite open. A bigger house, please, with a high ceiling.",
+        "market": "There's no market, so there's nowhere for Edson to sell his bracelets, and he's very upset about it. Build a stall, please.",
+        "well": "I carry water up from the stream every morning like Nha Bia did, and she complained every morning too. A well, please.",
+        "work": "I've taught everybody in town to fall off a board. Build {building}, and give my hands something new to do.",
+        "small": "It's a lovely little town, and I know every face in it already. A few more people to teach would be good."
+      },
+      "party_year": "A year ago I hung my kite over the door of this house and the wind filled it, and it hasn't stopped since. On Sal we say morabeza, the warmth you give a stranger till they're not one, and this town has more of it than any beach I know. Edson's selling bracelets at the door, and Kizzle sent crab. Saude, everybody, and tomorrow morning I'm teaching all of you to fly!",
+      "party_sworn": "The morning the light came, my little brother was on the sand behind me, and for a long time I flew every morning looking for his red cap. Then a tray of shell bracelets came off a pirate with his name burned in the bottom, and he was on the Echo Isles, haggling. I keep my place with you, and I watch him fish on the full moon. Saude, to Edson, and to everybody who looked for somebody and found them."
+    },
+    "nuwan_tideweaver": {
+      "ask_subject": "Somewhere to watch the water",
+      "ask_body": "Ayubowan,\n\nGribble tells me you've cleared land past the edge of the maps, and that there's water nearby. I hope you don't mind me writing.\n\nIf there's room, I'd like a small place where I can see the water from the window, please. I'll teach anyone in town to float, and I'll keep an eye on the children by the stream, because somebody should.\n\nAsk me when you see me. I'll bring tea.\n\nNuwan",
+      "yes": "Yes, istuti, I'd love to. Show me where the water is first, please, and then the house.",
+      "no_room": "That's very kind, but there's no roof for me yet. Build a cabin, and ask me again.",
+      "move_in": "I put a chair by the window that faces the water before I unpacked anything else. Then I sat in it for an hour and counted everybody who walked past, out of habit, and everyone came home.",
+      "home": [
+        "There's tea on, strong, the way my mother makes it for the guests. Sit down, please.",
+        "I taught four of the children to float in the stream this week. Their parents were frightened, and the children weren't, and that's the right way round.",
+        "Come in, please, and close the door gently, I'm watching the water."
+      ],
+      "sworn_home": "Kasun's board hangs on the wall over my table, red and yellow, with his writing on it. I don't watch the water for him any more. I watch it for all of you, and I sleep at night now, most nights.",
+      "errand_back": {
+        "any": "I'm back, and the parcel's all there. I counted it twice, I'm afraid.",
+        "clearing": "The ground's clear, and I've marked the soft bit by the stream with a flag, so nobody falls in.",
+        "venture": "A week out, and the parcel's full. I pulled a farmer's boy out of a river on the way, he was fine, he was very embarrassed."
+      },
+      "complain": {
+        "rival": "{name} and I pull in opposite directions, and our doors are too close. A house a little further along, please.",
+        "inn": "In Hikkaduwa every evening there's music on the beach and everyone eats kottu. There's nowhere here to sit together. Build an inn, please.",
+        "home": "The cabin's lovely, but when Dilan's letters come there's nowhere to keep them. A bigger house, please, with a shelf.",
+        "market": "There's no market, so there's no coconut and no spice, and my cooking is very sad. Build a stall, please.",
+        "well": "The children drink from the stream, and I'd rather they didn't. A well, please, for their sake.",
+        "work": "I've watched the stream so long the fish know me. Build {building}, please, and give me something to do.",
+        "small": "It's a lovely town, and I can count everybody in it in one breath. A few more people would be nice."
+      },
+      "party_year": "A year ago I put a chair by my window here and counted everybody who walked past, and everyone came home, and they've kept coming home all year. At home the lifeguards had one rule, nobody drowns on our beach, and this town is my beach now. Dilan sent a parcel of spices, so there's kottu for everyone tonight. Istuti, everyone, for letting an old lifeguard watch over you.",
+      "party_sworn": "My best friend Kasun went out into a rip for a girl and got her in on his board, and then he went back for the boy behind her, because that was always Kasun. He didn't come back. I watched the harbour for him for a long time, and now I watch all of you instead. To Kasun, who always went back for one more, and to everyone who pulls somebody out."
     }
   }
 }

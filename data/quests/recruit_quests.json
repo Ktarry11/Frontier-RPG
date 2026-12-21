@@ -13084,6 +13084,176 @@
       "reward_gold": 19800,
       "unique_item_defs": [],
       "completes_bond": "andreas_venomancer"
+    },
+    {
+      "quest_id": "rq_djeni_shell_bracelets",
+      "title": "Shell Bracelets",
+      "giver_npc_id": "nb_coast_sergeant",
+      "turn_in_npc_id": "rt_tf_troll_charm_seller",
+      "zone": "ratchet",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "I took a bracelet off a Southsea brigand this morning, shells on a string, worth about a copper, and I threw it on the sand. Your kite girl picked it up and went white as a sail. She says it's tied with her brother's knot. The only person on this coast who buys shell junk by the tray is Mama Jinju in Ratchet, who sells sea charms to sailors. Go and ask Jinju where her shells come from, and take the kid with you before she flies off and does it alone.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_bracelets",
+            "the_maker",
+            "the_boat"
+          ]
+        }
+      ],
+      "accept_text": "Mama Jinju's stall is by the Ratchet bazaar, all bones and shells. Show her the bracelet, and don't let her sell you a charm.",
+      "turn_in_text": "Dat's my boy's work, yes, I'd know it anywhere. Your friend's brother, you say? Den you better go and get his tray back from dem pirates, because I paid for it already, and he's gonna want to see his sister more dan his money.",
+      "next_quest_id": "rq_djeni_the_tray",
+      "recruit": "djeni_tideweaver",
+      "with_recruit": "djeni_tideweaver",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_djeni_the_tray",
+      "title": "Two for a Silver",
+      "giver_npc_id": "rt_tf_troll_charm_seller",
+      "turn_in_npc_id": "nb_coast_sergeant",
+      "zone": "northern_barrens",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Your kite girl's brother made every bracelet on dat tray, mon, and de Southsea have it in deir camp on de Merchant Coast wit' what's left of Zulraka's boat. I'd like my bracelets back, and she'd like somet'ing wit' his hands on it. Go down dere wit' her and take it off dem. Dey got a captain who thinks de whole beach is his, so be careful wit' him. She been holdin' dat one bracelet so tight de shells cut her hand, and she didn't even notice.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_djeni_merchant_coast",
+          "count": 1,
+          "label": "Take the bracelet tray back from the Southsea with Djeni"
+        }
+      ],
+      "accept_text": "De Southsea camp is down on de Merchant Coast, where Kizzle points her cannons. Bring de tray back to Kizzle and she'll send me word.",
+      "turn_in_text": "She came up the beach with a pirate's hat on her head and a tray of shells on her back, singing at the top of her voice. She showed me the bottom of the tray and I read it twice, and then she cried on my best jacket. Go on, both of you, get across to the Echo Isles. I'll keep her kite.",
+      "next_quest_id": "rq_djeni_echo_isles",
+      "recruit": "djeni_tideweaver",
+      "with_recruit": "djeni_tideweaver",
+      "reward_exp": 860,
+      "reward_gold": 3300,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_djeni_echo_isles",
+      "title": "The Boy in the Red Cap",
+      "giver_npc_id": "nb_coast_sergeant",
+      "turn_in_npc_id": "echo_isles_net_mender",
+      "zone": "echo_isles",
+      "level_min": 13,
+      "level_max": 13,
+      "description": "Your kite girl's been standing at the end of my dock since sunrise with her harness hook in her fist and a tray of shells under her arm. Talra Saltbraid mends nets at the orc camp on the Echo Isles, and that's where the boy lives, by the sound of it. Take her across and stand next to her when she sees him, because she's going to fall over, and I want my best lookout back in one piece. She asked me this morning if she looked all right, and that girl has never once asked me that. I told her she looked like a lookout, which made her laugh, which was the point.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Echo Isles",
+          "radius": 6,
+          "count": 1,
+          "label": "Go with Djeni to Talra Saltbraid's nets",
+          "target_x": 84,
+          "target_y": 55
+        }
+      ],
+      "accept_text": "Talra's nets are at the orc camp on the Echo Isles. Get the kid there and let her do the rest.",
+      "turn_in_text": "He saw her from the end of the beach and dropped a whole net in the water, and I didn't even shout at him. They ran at each other like two gulls fighting over a fish and fell over in the sand, and then she shook him by the shoulders and asked him why he hadn't sent a message, and he said he'd been selling them every week. He calls me his auntie. I suppose she's my niece now too.",
+      "next_quest_id": null,
+      "recruit": "djeni_tideweaver",
+      "with_recruit": "djeni_tideweaver",
+      "reward_exp": 1290,
+      "reward_gold": 4950,
+      "unique_item_defs": [],
+      "completes_bond": "djeni_tideweaver"
+    },
+    {
+      "quest_id": "rq_nuwan_the_board",
+      "title": "A Red and Yellow Board",
+      "giver_npc_id": "ratchet_fishmonger",
+      "turn_in_npc_id": "echo_isles_fisher",
+      "zone": "echo_isles",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Your lifeguard's been watching my harbour like a heron for weeks, and he's never once asked me for anything except the time the boats come in. This morning a Darkspear on the Echo Isles boat told me Tarna Swiftwave saw a red and yellow board out in the Lost Fleet wrecks, and I told him, because I'm not a monster. He went the colour of a dead fish. Take him across to Tarna and let him ask her himself, before he swims. He thanked me afterwards, very politely, and then he stood at the end of the dock for an hour.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_board",
+            "the_wrecks",
+            "the_woman"
+          ]
+        }
+      ],
+      "accept_text": "Tarna fishes off the orc camp on the Echo Isles. Zulraka's boat goes over every week, so get on it and keep him out of the water.",
+      "turn_in_text": "It was a board like that, I'd swear it, long and red and yellow with a rope round the edge. I'd go and get it for you myself, but the drowned walk out there and I've only got the one spear. Your friend can heal, I hear. Good, because he'll need it.",
+      "next_quest_id": "rq_nuwan_lost_fleet",
+      "recruit": "nuwan_tideweaver",
+      "with_recruit": "nuwan_tideweaver",
+      "reward_exp": 1000,
+      "reward_gold": 3675,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_nuwan_lost_fleet",
+      "title": "Tower 4",
+      "giver_npc_id": "echo_isles_fisher",
+      "turn_in_npc_id": "echo_isles_fisher",
+      "zone": "echo_isles",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "Your friend stood on the end of my jetty and looked out at the wrecks with a face I've seen on widows. He says the board belongs to somebody he loves, and he won't leave the island without it. The drowned of the Lost Fleet stand between him and it, and their captain keeps the big wreck. Go out on the reef with him, and bring him and the board back to me in one piece. He asked me how deep the water is round the big wreck and how fast the tide turns there, and he wrote both answers on his arm. I've never seen a man get ready for a fight like that.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_nuwan_lost_fleet",
+          "count": 1,
+          "label": "Bring the board out of the Lost Fleet with Nuwan"
+        }
+      ],
+      "accept_text": "The wrecks are on the reef at the north end of the island. Wade out on the low tide, and stay close to him, because he won't watch his own back.",
+      "turn_in_text": "He came back up the beach carrying it like a child, and he put it down on the sand and asked me, very politely, where the yellow haired woman was. I told him Zathra's hut in the troll camp. He hasn't put the board down since, and I don't think he's going to.",
+      "next_quest_id": "rq_nuwan_the_girl",
+      "recruit": "nuwan_tideweaver",
+      "with_recruit": "nuwan_tideweaver",
+      "reward_exp": 1000,
+      "reward_gold": 3675,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_nuwan_the_girl",
+      "title": "The Girl in the Rip",
+      "giver_npc_id": "echo_isles_fisher",
+      "turn_in_npc_id": "rq_hanna_berg",
+      "zone": "echo_isles",
+      "level_min": 15,
+      "level_max": 15,
+      "description": "A yellow haired woman came ashore on the south beach around the time that board turned up, and Zathra Voodoo-Eye has had her at the troll camp ever since, rolling bandages and talking. Your friend thinks she's the girl he and his friend went out to save. Walk with him to the troll camp, and stay with him while she talks, whatever she says. He's carried that board up and down my beach all morning and he won't put it down. I don't think he's ready for what she'll tell him, and I don't think anybody would be.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Echo Isles",
+          "radius": 6,
+          "count": 1,
+          "label": "Walk with Nuwan to Hanna Berg at the troll camp",
+          "target_x": 121,
+          "target_y": 60
+        }
+      ],
+      "accept_text": "Zathra's hut is at the troll camp in the east. The woman's always outside it, talking to anyone who'll stand still.",
+      "turn_in_text": "You're from Tower 3, I remember you, you were the one with the whistle. The other one got to me first. He put me on his board and told me to hold on and not let go, and then he pushed me in on a wave, all the way to the sand. I looked back and he was going out again, for the German boy behind me. I heard a bell under the water, a big slow bell, and the sea went white, and I woke up here on the board. He wasn't on it. I'm so sorry. He told me his name was Kasun and that he'd buy me a coconut when we got in.",
+      "next_quest_id": null,
+      "recruit": "nuwan_tideweaver",
+      "with_recruit": "nuwan_tideweaver",
+      "reward_exp": 1500,
+      "reward_gold": 5512,
+      "unique_item_defs": [],
+      "completes_bond": "nuwan_tideweaver"
     }
   ],
   "topics": {
@@ -16502,6 +16672,34 @@
         "label": "Where will it be?",
         "response": "In the Stern, the old chart room, with a window over the drop and shelves the shipwrights built for charts that nobody draws any more. It's dry, it's warm, and it's got a counter if you stand a plank across the chart table. Ione's offered to stitch something for the door. All it needs is medicine, and that's the hard part."
       }
+    },
+    "rq_djeni_shell_bracelets": {
+      "the_bracelets": {
+        "label": "Where do these shell bracelets come from?",
+        "response": "Every week Zulraka brings me a tray of dem from de Echo Isles, mon, shells on a string, all tied wit' a funny little knot I never seen before. Sailors love dem, dey say dey bring you home. I don't tell dem dat's a lie, because maybe it ain't. I sell more of dose dan my own charms, and I ain't proud of it, mon."
+      },
+      "the_maker": {
+        "label": "Who makes them?",
+        "response": "A human boy, skinny, all elbows, wit' a red cap he won't take off for nobody. He washed up on de Echo Isles one morning wit' a tray of bracelets round his neck and not a drop of sea in him, like de island just put him dere. Talra Saltbraid took him in. He haggles like a goblin, dat boy, and he talks about his sister all day long."
+      },
+      "the_boat": {
+        "label": "Why did a Southsea brigand have one?",
+        "response": "Because de Southsea took Zulraka's boat off de Merchant Coast three days ago, tray and all, and Zulraka swam to shore cursing. Dey dragged it up to deir camp on de beach. If you want de rest of dose bracelets, mon, dat's where dey are, and so is a lot of pirates. Dey got a captain called Saltspray who thinks de whole beach is his."
+      }
+    },
+    "rq_nuwan_the_board": {
+      "the_board": {
+        "label": "What did you see in the wrecks?",
+        "response": "A long board, red and yellow, the colours of a warning, wedged in the ribs of the nearest wreck on the reef. It's no boat and it's no raft, and nobody on this island made it. I've been fishing round those wrecks for nine years and it wasn't there in the spring. It turned up after that strange white morning, when half the coast found something on its beach."
+      },
+      "the_wrecks": {
+        "label": "Why hasn't anyone fetched it?",
+        "response": "Because the Lost Fleet's crews never stopped sailing, they just stopped breathing. The drowned stand up out of the shallows if you go near, and their captain still walks the deck of the big one in his coat. We fish round them, not through them. Anyone who wants that board will have to walk through the lot of them."
+      },
+      "the_woman": {
+        "label": "Did anything else come in with it?",
+        "response": "Something did, now you ask, and I should have thought of it sooner. A woman came ashore on the south beach around the same time, pale as a fish belly, with yellow hair, half drowned and asking for somebody. Zathra took her in at the troll camp. I never asked her name, and I'm sorry for that."
+      }
     }
   },
   "recruits": {
@@ -17851,6 +18049,24 @@
         "rq_andreas_the_cupboard": "He told me the right dose for my cough, and then he told me the wrong one, so I'd know the difference. I've never felt so looked after.",
         "rq_andreas_the_foundry_stores": "Wet cloths on, my patients, and breathe through your nose. Siga siga, and nobody touches the slag.",
         "rq_andreas_the_green_cross": "In Cyprus every pharmacy has a green cross over the door, kopelli, so you can find it at three in the morning. Now Ribhold has one."
+      }
+    },
+    "djeni_tideweaver": {
+      "ask": "Kizzle took a shell bracelet off a Southsea brigand this morning and threw it on the sand like rubbish, and I picked it up. It's tied with the knot my brother ties, the one Nha Bia taught him. Will you come and ask where it came from? I'm too scared to ask on my own.",
+      "after": "He's on the Echo Isles, mending nets with Talra and spear fishing with the trolls, and he's grown two centimetres and got very full of himself. I'm keeping my place with the crew, and he says that's fine, as long as I come and watch him fish on the full moon.",
+      "lines": {
+        "rq_djeni_shell_bracelets": "It's his knot, I'd know it in the dark. Please let it be his knot.",
+        "rq_djeni_the_tray": "He's alive and he's selling bracelets. Of course he's selling bracelets. Hold on to something, the wind's coming with us.",
+        "rq_djeni_echo_isles": "If it's him, I'm going to kill him, and then I'm going to hold on to him and not let go. Stay close in case I need help with both."
+      }
+    },
+    "nuwan_tideweaver": {
+      "ask": "Gribble says a Darkspear fisher saw a red and yellow rescue board out in the Lost Fleet wrecks. There's only one beach in the world with boards that colour. Would you come with me to ask about it, please? I don't trust my hands to be steady.",
+      "after": "Kasun saved her and went back for one more, because that was always Kasun. I'm going to stop watching the harbour mouth for him now. I'll keep my place with the crew, if you'll have me, and I'll keep watching all of you instead.",
+      "lines": {
+        "rq_nuwan_the_board": "Only one beach in the world has boards that colour, the Hikkaduwa lifeguards'. Please, let's go now.",
+        "rq_nuwan_lost_fleet": "That's Kasun's board, I'd know it anywhere, and nobody's touching it but me. Stay behind me, please.",
+        "rq_nuwan_the_girl": "If it's her, she'll know what happened to him. If it isn't, then I'll keep looking. Either way, please stay."
       }
     }
   }

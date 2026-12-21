@@ -8514,5 +8514,69 @@
     "Because somebody measured it for you, my friend. {player}, choose, the whole fog or the careful dose?"
    ]
   ]
+ },
+ {
+  "id": "wind_or_wall",
+  "between": [
+   "djeni_tideweaver",
+   "hugo_guardian"
+  ],
+  "asker": "hugo_guardian",
+  "stakes": "low",
+  "sides": {
+   "djeni_tideweaver": "go along the shore, where the wind tells you what's coming before it arrives",
+   "hugo_guardian": "hold the high ground and let them come at us, like a keeper on his line"
+  },
+  "third": "Djeni flies the kite along the shore to call it early, and Hugo holds the rise with the rest of the crew.",
+  "lines": [
+   [
+    "hugo_guardian",
+    "Up on the ridge, everyone, my back four. From up there we see it all coming and we just wait for it."
+   ],
+   [
+    "djeni_tideweaver",
+    "Wait for it? Hugo, the wind on the shore tells me what's coming an hour before your eyes do, and then we're not waiting, we're ready."
+   ],
+   [
+    "hugo_guardian",
+    "A keeper who runs out of his box gets chipped, Djeni. Every single time, I promise you."
+   ],
+   [
+    "djeni_tideweaver",
+    "And a kite that sits on the sand never sees anything. {player}, ridge or shore, and the loser carries the other's bag."
+   ]
+  ]
+ },
+ {
+  "id": "red_flag_or_go",
+  "between": [
+   "nuwan_tideweaver",
+   "skye_pyromancer"
+  ],
+  "asker": "nuwan_tideweaver",
+  "stakes": "medium",
+  "sides": {
+   "nuwan_tideweaver": "wait for the weather to turn before anyone crosses, because a red flag means nobody goes in",
+   "skye_pyromancer": "go now, before the wind changes and the whole thing gets worse"
+  },
+  "third": "They wait one hour and not a minute more, with Nuwan watching the water and Skye watching the wind.",
+  "lines": [
+   [
+    "nuwan_tideweaver",
+    "Please, everyone, not yet. On my beach this is a red flag day, and on a red flag day nobody goes in."
+   ],
+   [
+    "skye_pyromancer",
+    "Mate, I can smell that wind turning, and when it turns it gets worse, not better. We go now or we don't go."
+   ],
+   [
+    "nuwan_tideweaver",
+    "And if somebody goes under halfway, Skye, then who goes in after them? It'll be me, and I'd rather not."
+   ],
+   [
+    "skye_pyromancer",
+    "Bloody hell, he's got a point and so have I. {player}, you call it, quick, before the weather does."
+   ]
+  ]
  }
 ]

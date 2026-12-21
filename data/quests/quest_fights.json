@@ -1712,6 +1712,114 @@
       "where": "the Court's pen in the Spawning Pens",
       "scales": false
     },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        30,
+        153
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        43,
+        23
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        152,
+        94
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
     "rq_kesten_sorting_house": {
       "zone": "Eastern Tirisfal",
       "at": [
@@ -7029,113 +7137,71 @@
       "where": "the Foundry's storehouse behind the furnace floor",
       "recruit": "andreas_venomancer"
     },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
+    "rq_djeni_merchant_coast": {
+      "zone": "Northern Barrens",
       "at": [
-        30,
-        153
+        232,
+        223
       ],
       "radius": 3,
-      "level": 58,
-      "scales": false,
+      "level": 15,
+      "scales": true,
       "waves": [
         [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
+          "Southsea Brigand",
+          "Pool Murloc"
         ],
         [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
+          "Southsea Cannoneer",
+          "Tide-Wrecker Crab",
+          "Southsea Brigand"
         ],
         [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
+          "Captain Saltspray"
         ]
       ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "intro": "The Southsea have pulled Zulraka's little trading boat up the sand below their camp and broken it open like a crab, and the lid of a wooden tray is sticking out of the wreck with shells glued round its edge. Djeni sees it and stops smiling. The wind comes in off the sea behind her all at once, hard and warm, with a long slow sound underneath it like something very big turning over.",
       "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+        "The brigands go down in the surf, and Djeni walks straight past them to the boat and pulls the tray out of the wreck with both hands. Half the bracelets are still on it.",
+        "A voice roars from the camp about his property, and a big man in a red coat comes down the beach with a cutlass in each hand. Djeni ties the tray to her back and picks up her staff."
       ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
+      "won": "Captain Saltspray goes down on his back in the shallows, and the wind drops as fast as it came. Djeni kneels in the wet sand and turns the tray over. Burned into the bottom of it, with a hot nail, is a little kite and the words EDSON, ECHO ISLES, TWO FOR A SILVER. She reads it three times out loud, and then she laughs so hard she has to sit down.",
+      "objective": "rq_djeni_merchant_coast",
+      "where": "the Southsea camp on the Merchant Coast",
+      "recruit": "djeni_tideweaver"
     },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
+    "rq_nuwan_lost_fleet": {
+      "zone": "Echo Isles",
       "at": [
-        43,
-        23
+        147,
+        21
       ],
       "radius": 3,
-      "level": 58,
-      "scales": false,
+      "level": 15,
+      "scales": true,
       "waves": [
         [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
+          "Drowned Crewman",
+          "Wreck Scavenger"
         ],
         [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
+          "Waterlogged Gunner",
+          "Drowned Crewman",
+          "Wreck Scavenger"
         ],
         [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
+          "Captain Morrow"
         ]
       ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "intro": "The wrecks of the Lost Fleet lie broken on the reef, and wedged in the ribs of the nearest hull is a long red and yellow board with a rope handle, faded by the sun. Nuwan wades out towards it without waiting for anyone. The drowned sailors stand up out of the shallows between him and it.",
       "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+        "The first of them fall back into the water, and Nuwan counts the crew with two fingers before he takes another step towards the board.",
+        "A bell rings somewhere out past the reef, deep and slow, under the water. Something in a captain's coat climbs over the side of the wreck with the board behind him."
       ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        152,
-        94
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
+      "won": "Captain Morrow comes apart in the surf, and Nuwan pulls the board out of the wreck with both arms. Painted on the underside in white, peeling, is TOWER 4, HIKKADUWA, and underneath it, in a careless hand and a felt pen, KASUN WAS HERE. He sits down in the water with it across his knees and doesn't say anything at all for a long time.",
+      "objective": "rq_nuwan_lost_fleet",
+      "where": "the wrecks of the Lost Fleet",
+      "recruit": "nuwan_tideweaver"
     }
   }
 }
