@@ -17901,7 +17901,7 @@ RECRUITS["sione_tideweaver"] = dict(
                    "her to Sister Agatha myself. She's been in there an hour, and the whole town can hear them."),
              line=("Losana, I'm coming, hold on! Everybody stay behind the big man, I'm not stopping for anything."),
              topics={}),
-        dict(id="rq_sione_four_parts", title="Four Parts", giver="hbw_ss_netmender_rose", turn_in="rq_losana_taufa",
+        dict(id="rq_sione_four_parts", title="Four Parts", giver="hbw_ss_netmender_rose", turn_in="hbw_ss_netmender_rose",
              zone="Southshore",
              desc=("Losana's turned Sister Agatha's chapel upside down in one afternoon, and the old sister's never been "
                    "so happy. There's a service tonight, the first one in four parts that Southshore's ever heard, and "
@@ -17912,9 +17912,9 @@ RECRUITS["sione_tideweaver"] = dict(
                           "count": 1, "label": "Sit with Sione and Losana at the chapel"}],
              accept=("The chapel's up on the green at the north of town. Go at dusk, and sing, even if you can't."),
              done=("He sang the men's part so loud the cracked bell rang along with him, and he cried through every "
-                   "verse, and so did half of Southshore. Thank you for bringing him to me, and for keeping him fed. He "
-                   "says you're his team now, and his family, and that means you're mine as well. You'll come to supper "
-                   "on Sunday, and you won't argue."),
+                   "verse, and so did half of Southshore, me included. Losana came down to the quay afterwards and "
+                   "thanked me for keeping him fed, as if anybody could. She says you're family now, the pair of them "
+                   "do, so you'll be at their table on Sunday. I'd go, love, she doesn't take no."),
              line=("A clean shirt, the big man in a clean shirt, Losana will faint. Sit next to me, my friend, please."),
              topics={}),
     ],
