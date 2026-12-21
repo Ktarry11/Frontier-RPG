@@ -1,0 +1,2792 @@
+{
+  "quests": [
+    {
+      "quest_id": "dsx_the_road_opens",
+      "title": "The Road Opens",
+      "giver_npc_id": "dn_road_warden",
+      "zone": "desolace_north",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "That road behind me was shut for three years, and the day it opened the Kolkar found it before the caravans did. The Kolkar Waylayer sits in the rocks along the Stonetalon Road and waits for anyone who looks tired. I've buried two traders since the rockfall came down, and I didn't know either of their names. Orgrimmar gave me one grunt and a gate, and the grunt's in Kehala's tent with an arrow in his leg. Walk the road west of the gate and put the waylayers down.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kolkar Waylayer",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They like to come at you two at a time from the same rock, so don't stop to catch your breath beside one.",
+      "turn_in_text": "That's the first quiet the road's had since it opened.\n\nYou'll want to head down to the Ghost Walkers' camp next, because that's where anything on this road ends up. Wait while I write you up for the elder.",
+      "next_quest_id": "dsx_dakraths_tally",
+      "reward_exp": 2040,
+      "reward_gold": 8400,
+      "unique_item_defs": [
+        {
+          "name": "Dakrath's Cap",
+          "slot": "head",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 5
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 65,
+          "required_level": 30,
+          "sell_price": 2493,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_18"
+        },
+        {
+          "name": "Dakrath's Band",
+          "slot": "ring",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 2,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 1870,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        },
+        {
+          "name": "Dakrath's Gauntlets",
+          "slot": "hands",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 86,
+          "required_level": 30,
+          "sell_price": 2025,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_dakraths_tally",
+      "title": "Dakrath's Tally",
+      "giver_npc_id": "dn_road_warden",
+      "zone": "desolace_north",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "Elder Mahkoh Stillwind keeps the Ghost Walkers' camp down the road, and he keeps a count of everyone who comes through the gate. I mark them on a board, and every few days somebody carries the board down to him. Today that's you, because my grunt can't walk and I can't leave. Tell him the waylayers are cleared off the road for now. Tell him as well that I've stopped counting the arrows, because he'll ask.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_gate_tally",
+          "count": 1,
+          "label": "Take Dakrath's tally board to Elder Mahkoh Stillwind at Ghost Walker Post"
+        }
+      ],
+      "accept_text": "It's a long walk with a board under your arm, but the camp's right on the road and you won't miss it.",
+      "turn_in_text": "Dakrath's board, and four more names than last time.\n\nThree years that gate was a wall of rock, and every one of us on this side of it thought Desolace had been forgotten. Now the world's coming through it, and the first thing the world meets is the Kolkar. Rest a while, because I've got work for you.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dsq_gate_tally",
+            "name": "Dakrath's Tally Board",
+            "description": "A slab of planed board with notches cut down one edge and names scratched beside them. The last few notches are deeper than the rest.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "dn_ghostwalker_elder",
+      "requires_quests": [
+        "dsx_the_road_opens"
+      ],
+      "reward_exp": 2040,
+      "reward_gold": 8400,
+      "unique_item_defs": [
+        {
+          "name": "Dakrath's Staff",
+          "slot": "main_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 3895,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_02",
+          "weapon_damage_min": 24,
+          "weapon_damage_max": 33,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Dakrath's Jerkin",
+          "slot": "chest",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 77,
+          "required_level": 30,
+          "sell_price": 3116,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Dakrath's Waistguard",
+          "slot": "waist",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 129,
+          "required_level": 30,
+          "sell_price": 1714,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_hyenas_round_the_post",
+      "title": "Hyenas Round the Post",
+      "giver_npc_id": "dn_ghostwalker_elder",
+      "zone": "desolace_north",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "The Ashen Hyena hunts the grey in packs, and since the road opened they've learned that this camp means food. They circle the tents at night and dig under the hides for whatever we've hung up to dry. Last week they dragged off a calf from the herd Sun Rock sent with me, and we found what was left of it by morning. I'm a Ghost Walker, and I walk the dead home, but I won't feed the living to the hyenas. Go out into the waste around the camp and break up the packs.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ashen Hyena",
+          "count": 7,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They laugh when they've found something weak, so if you hear them laughing, make sure it isn't you.",
+      "turn_in_text": "The camp slept through the night, which it hasn't done since we raised the tents.\n\nThe calves will be glad of it, and so will I. Kehala's been asking for you as well, and she won't ask twice.",
+      "next_quest_id": null,
+      "reward_exp": 2040,
+      "reward_gold": 8400,
+      "unique_item_defs": [
+        {
+          "name": "Mahkoh's Mantle",
+          "slot": "shoulder",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 32,
+          "required_level": 30,
+          "sell_price": 2493,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Mahkoh's Breeches",
+          "slot": "legs",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 77,
+          "required_level": 30,
+          "sell_price": 3116,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Mahkoh's Vambraces",
+          "slot": "wrist",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 7,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 129,
+          "required_level": 30,
+          "sell_price": 1558,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_the_stray_bones",
+      "title": "The Stray Bones",
+      "giver_npc_id": "dn_ghostwalker_elder",
+      "zone": "desolace_north",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "For as long as my people have walked Desolace, the kodo have walked to the Graveyard to die, and we've walked with them. When the land moved three years ago it cut the old trail, and some of the herd lost the way and lay down south of the Burning Road instead. We call that place the Stray Bones. The Bonepicker Vulture strips them before we can sing them home, and I can't send a Ghost Walker down there alone. Walk out to the Stray Bones for me and drive the vultures off the dead.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "desolace_north",
+          "target_x": 85,
+          "target_y": 146,
+          "radius": 4,
+          "label": "Walk out to the Stray Bones, south of the Burning Road"
+        },
+        {
+          "type": "kill",
+          "target": "Bonepicker Vulture",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "The bones there are too big to step over, so walk round them, and don't take anything from that place.",
+      "turn_in_text": "The bones lie quiet for a little while, at least, and I'll go down tonight and sing over them.\n\nThey shouldn't be there at all. Some day I'd like to know who moved the land, and whether they knew what was walking on it when they did.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": [
+        {
+          "name": "Mahkoh's Shield",
+          "slot": "off_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 8,
+            "haste": 5
+          },
+          "armor_value": 149,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_01",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 17
+        },
+        {
+          "name": "Mahkoh's Greaves",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_07"
+        },
+        {
+          "name": "Mahkoh's Robe",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 40,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_38"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_venom_for_the_wounded",
+      "title": "Venom for the Wounded",
+      "giver_npc_id": "dn_ghostwalker_healer",
+      "zone": "desolace_north",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "Every Kolkar arrow I've pulled out of somebody's back has been dipped in something, and a clean dressing isn't enough on its own. The Waste Scorpid's venom is the cure, if you boil it down long enough, the same way my mother made it at Sun Rock. I've got three people on bedrolls in this tent and no sacs left to boil. The scorpids dig in all over the grey waste around the camp, and they're not hard to find. Bring me their venom sacs, and try not to need any of the medicine yourself.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dsq_scorpid_venom",
+          "count": 6
+        }
+      ],
+      "accept_text": "Cut the sac out from under the sting, not the sting itself, or you'll have nothing worth bringing back.",
+      "turn_in_text": "These are good, fat ones, and they'll keep the rot out of three wounds at least.\n\nThe smell when it boils is enough to wake the dead, and the Ghost Walkers in the next tent have asked me to stop joking about that.",
+      "next_quest_id": null,
+      "reward_exp": 2040,
+      "reward_gold": 8400,
+      "unique_item_defs": [
+        {
+          "name": "Kehala's Spear",
+          "slot": "main_hand",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 3895,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_02",
+          "weapon_damage_min": 60,
+          "weapon_damage_max": 81,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Kehala's Hood",
+          "slot": "head",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 32,
+          "required_level": 30,
+          "sell_price": 2493,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_36"
+        },
+        {
+          "name": "Kehala's Grips",
+          "slot": "hands",
+          "item_level": 31,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 3,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 53,
+          "required_level": 30,
+          "sell_price": 2025,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 31,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_arrows_from_the_road",
+      "title": "Arrows from the Road",
+      "giver_npc_id": "dn_ghostwalker_healer",
+      "zone": "desolace_north",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Every one of my patients was shot from the same stretch of the Burning Road, west of the camp where it bends round the rocks. The Kolkar Road Raider lies up on the high ground there, shoots whatever passes, and rides off before anyone can reach him. I'm a healer, and I'd rather sew people up than send them out to kill. I'd rather do neither again this week, though, and that means the archers have to go. Ride the Burning Road and clear the raiders off the rocks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kolkar Road Raider",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They're better shots from the rocks than they are fighters on the ground, so close the distance first.",
+      "turn_in_text": "Nobody came in with an arrow in them today, and I don't remember the last day I could say that.\n\nI've made up a dressing kit for you as well. You'll need it further down the road, because the Kolkar aren't the worst thing on it.",
+      "next_quest_id": null,
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": [
+        {
+          "name": "Kehala's Legguards",
+          "slot": "legs",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 16,
+            "haste": 6
+          },
+          "armor_value": 128,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Kehala's Cloak",
+          "slot": "back",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 24,
+          "required_level": 31,
+          "sell_price": 1832,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Kehala's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 13
+          },
+          "armor_value": 163,
+          "required_level": 31,
+          "sell_price": 2665,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_fires_on_the_ridge",
+      "title": "Fires on the Ridge",
+      "giver_npc_id": "dn_ghostwalker_scout",
+      "zone": "desolace_north",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "The Horde drove the Burning Blade off Thunder Axe years before the world changed, and the fortress sat dark ever since. The week the sky split, the fires came back on the ridge. I count the summoners every night from the bottom of the Ashen Approach, where the road runs closest, and every night there are more of them. I need somebody else to see what I'm seeing before I send word south, because a scout's count is only worth what she's willing to swear to. Go to the foot of the Approach after dark and count the fires with me.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "desolace_north",
+          "target_x": 118,
+          "target_y": 84,
+          "radius": 4,
+          "label": "Count the fires from the foot of the Ashen Approach"
+        }
+      ],
+      "accept_text": "Stay below the line of the rocks while you count, because they've got eyes on that slope as well.",
+      "turn_in_text": "Then you've seen it, and I'm not losing my mind out here.\n\nThat's more fires than the Blade ever kept on that ridge in the old days, and they keep adding to them. I'll write it down, and you can help me get it to someone who'll do something about it.",
+      "next_quest_id": "dsx_word_to_shadowprey",
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": [
+        {
+          "name": "Hanoqa's Staff",
+          "slot": "main_hand",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4163,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 34,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Hanoqa's Belt",
+          "slot": "waist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 55,
+          "required_level": 31,
+          "sell_price": 1832,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_18"
+        },
+        {
+          "name": "Hanoqa's Band",
+          "slot": "ring",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 1998,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_word_to_shadowprey",
+      "title": "Word to Shadowprey",
+      "giver_npc_id": "dn_ghostwalker_scout",
+      "zone": "desolace_north",
+      "level_min": 31,
+      "level_max": 31,
+      "description": "Sun Rock is too far, Orgrimmar sent us one grunt, and the only people close enough to help are the trolls at Shadowprey Village. Shadowprey sits on the west coast, down the Burning Road and across the middle of Desolace, and it's grown into a proper town since everyone who lost a home started walking there. Headman Ro'tash runs it, and he's the kind who answers letters. Take him my count of the fires on Thunder Axe. Tell him that I'll swear to every one of them, and so will you.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_fire_count",
+          "count": 1,
+          "label": "Take Hanoqa's count of the fires to Headman Ro'tash in Shadowprey Village"
+        }
+      ],
+      "accept_text": "Follow the road south past the stray bones and then west at the fork, and you'll smell the fish before you see the huts.",
+      "turn_in_text": "A Ghost Walker scout's count, and it's worse than the last one she sent.\n\nShadowprey was twenty huts when I was a boy, and now I've got every centaur who quit a clan and every tauren who lost a home sleeping on my beach. I can't send an army north. What I can send is people who can do a job, and you look like one of them.",
+      "next_quest_id": null,
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dsq_fire_count",
+            "name": "Hanoqa's Count",
+            "description": "A strip of hide with rows of small knots tied along it, one row for every night. The rows get longer toward the end.",
+            "count": 1
+          }
+        ]
+      },
+      "turn_in_npc_id": "sp_headman",
+      "requires_quests": [
+        "dsx_fires_on_the_ridge"
+      ],
+      "reward_exp": 2120,
+      "reward_gold": 8700,
+      "unique_item_defs": [
+        {
+          "name": "Hanoqa's Breastplate",
+          "slot": "chest",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 192,
+          "required_level": 31,
+          "sell_price": 3331,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Hanoqa's Slippers",
+          "slot": "feet",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 12
+          },
+          "armor_value": 27,
+          "required_level": 31,
+          "sell_price": 2165,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Hanoqa's Wristguards",
+          "slot": "wrist",
+          "item_level": 32,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": 88,
+          "required_level": 31,
+          "sell_price": 1665,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 32,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_the_blade_on_the_approach",
+      "title": "The Blade on the Approach",
+      "giver_npc_id": "sp_headman",
+      "zone": "shadowprey_village",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "If the Burning Blade are filling that ridge with fires, then they're filling it with demons, and they need bodies on the slope to keep the summoning going. The Burning Blade Reaver guards the camps on the Ashen Approach, and the Burning Blade Summoner stands at the stones and calls things through. I fought the Blade once, before I was anybody's headman, and the only thing that ever slowed them down was losing people faster than they could replace them. North up the Burning Road, under the ridge, you'll find the camps. Cut down the reavers and the summoners together, so neither one can cover the other.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Burning Blade Reaver",
+          "count": 6,
+          "zone": "desolace_north"
+        },
+        {
+          "type": "kill",
+          "target": "Burning Blade Summoner",
+          "count": 4,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "Kill a summoner mid-chant if you can, because whatever he's calling goes back where it came from.",
+      "turn_in_text": "Fewer fires on the slope tonight, and Hanoqa will see the difference from the road.\n\nThe ones higher up on the ridge are worse, though. Those are the Blade's sworn, and they don't break.",
+      "next_quest_id": "dsx_felsworn_on_the_ridge",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Ro'tash's Longbow",
+          "slot": "ranged",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 54,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Ro'tash's Coif",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 112,
+          "required_level": 31,
+          "sell_price": 2842,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Ro'tash's Leggings",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 41,
+          "required_level": 31,
+          "sell_price": 3553,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_felsworn_on_the_ridge",
+      "title": "Felsworn on the Ridge",
+      "giver_npc_id": "sp_headman",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "Above the camps, right up under the fortress walls, the Blade keeps its sworn. The Burning Blade Felsworn have given themselves over to the fel, and the Burning Blade Augur reads the fires for them and tells them where to strike. Those two together are the reason the fortress keeps growing. My grandmother used to say you don't fight a fire by sweeping up the ash. Climb Thunder Axe Ridge and put down the felsworn and the augurs who guide them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Burning Blade Felsworn",
+          "count": 6,
+          "zone": "desolace_north"
+        },
+        {
+          "type": "kill",
+          "target": "Burning Blade Augur",
+          "count": 4,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "The augurs see you coming in the fires, so they'll be ready, and you might as well walk straight in.",
+      "turn_in_text": "The ridge is burning a little lower, and that's the best news I've had out of the north.\n\nWhatever they're doing inside the fortress, though, they're still doing it. That one's a job for more than one pair of hands.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsx_the_blade_on_the_approach"
+      ],
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Ro'tash's Knife",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3594,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_16",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 65,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Ro'tash's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 72,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Ro'tash's Sabatons",
+          "slot": "feet",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 141,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_05"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_imps_in_the_grey",
+      "title": "Imps in the Grey",
+      "giver_npc_id": "sp_gate_guard",
+      "zone": "shadowprey_village",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "The Blade summons more than it can keep, and the little ones slip their leashes and wander. The Blade-Bound Imp comes down off the Ashen Approach and runs wild along the Burning Road, setting fire to whatever will burn. Two of our carts came back last week with their covers burned away and the drivers' eyebrows gone. I keep this gate, and everything that comes along that road ends up in front of me sooner or later. Go north to the Approach and catch the imps before they reach the road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blade-Bound Imp",
+          "count": 8,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They're quick and they're cowards, so don't chase one into a camp full of its friends.",
+      "turn_in_text": "No fires on the road this week, and the drivers are growing their eyebrows back.\n\nI'll tell the carters the way north is safe, and they'll tell me I'm lying, but they'll go anyway, because we need what they bring.",
+      "next_quest_id": null,
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Kazu's Tome",
+          "slot": "off_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_3",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Kazu's Handguards",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_value": 137,
+          "required_level": 31,
+          "sell_price": 2310,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_10"
+        },
+        {
+          "name": "Kazu's Girdle",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 91,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_hounds_off_the_leash",
+      "title": "Hounds off the Leash",
+      "giver_npc_id": "sp_wind_rider",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "I fly the mail north to the Ghost Walkers, and I land on the ridge road because it's the only flat ground for miles. The Blade-Bound Felhound has learned what a wind rider landing looks like. They wait in the rocks on Thunder Axe Ridge, and when we touch down they go for the beast's throat before we're out of the saddle. My wyvern still won't land north of the Stray Bones, and I don't blame her. Go up on the ridge and kill the felhounds, so the mail can get through.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blade-Bound Felhound",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They drink magic, so if you've got any, they'll smell it and come for you first.",
+      "turn_in_text": "My wyvern landed on the ridge road this morning and didn't flinch once.\n\nThe Ghost Walkers got their letters, and the elder sent one back for you. I couldn't read it, because tauren write with the pen held wrong, but it looked friendly.",
+      "next_quest_id": null,
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Nakoa's Mace",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3594,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 48,
+          "weapon_damage_max": 65,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Nakoa's Jerkin",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 85,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Nakoa's Pendant",
+          "slot": "neck",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_the_summoners_letter",
+      "title": "A Summoner's Letter",
+      "giver_npc_id": "item:dsq_summoners_letter",
+      "zone": "desolace_north",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "The letter's written in Orcish, in a cramped hand, and it's sealed with a blade pressed into black wax. It orders the summoners on the Approach to send their captives up to the fortress, and not to waste any more on the small summonings. It promises them the Warlord's own reward when the pit is full. Somebody inside Thunder Axe is collecting blood, and it's for something bigger than imps. Headman Ro'tash in Shadowprey should see this before anyone else does.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dsq_summoners_letter",
+          "count": 1,
+          "label": "Take the summoner's letter to Headman Ro'tash in Shadowprey Village"
+        }
+      ],
+      "accept_text": "It's still warm, and the wax hasn't quite set, which means the summoner who carried it was due somewhere soon.",
+      "turn_in_text": "Warlord Kazhrok, and a pit, and a lot of blood that isn't his.\n\nI've heard that name before. He's the one who brought the Blade back up that ridge, and if he's filling a pit, he's opening a door. Whatever comes through that door will come to my beach next.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "sp_headman",
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Summoner's Greatsword",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4729,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_42",
+          "weapon_damage_min": 65,
+          "weapon_damage_max": 88,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Summoner's Bracers",
+          "slot": "wrist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 59,
+          "required_level": 32,
+          "sell_price": 1891,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Summoner's Hood",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 36,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_44"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_the_warlords_pit",
+      "title": "The Warlord's Pit (Elite)",
+      "giver_npc_id": "sp_headman",
+      "zone": "shadowprey_village",
+      "level_min": 37,
+      "level_max": 38,
+      "description": "Warlord Kazhrok holds Thunder Axe Fortress, and he's filling the Fel Pit at the back of it with blood. When it's full he'll open something, and nobody who's read the Blade's orders thinks it'll be small. My village is three days' march from that pit, and there are more children on my beach than there are huts to put them in. I can't send soldiers, but I can send you, and you can bring friends. Go into Thunder Axe Fortress, through the Burned Gate and down to the pit, and kill Warlord Kazhrok.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Warlord Kazhrok",
+          "count": 1,
+          "zone": "thunder_axe_fortress"
+        }
+      ],
+      "accept_text": "The way to the pit goes through the library or round the yard, so pick one, but don't try both.",
+      "turn_in_text": "Kazhrok's dead, and the pit's just a hole full of something nobody should touch.\n\nThe fires on the ridge went out last night, one after another, from the top of the slope down. Half my village stood on the beach watching them go. Come and eat with us before you go anywhere else.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 4020,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Ro'tash's Hauberk",
+          "slot": "chest",
+          "item_level": 40,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 210,
+          "required_level": 37,
+          "sell_price": 7983,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Ro'tash's Sash",
+          "slot": "waist",
+          "item_level": 40,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 45,
+          "required_level": 37,
+          "sell_price": 4390,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Ro'tash's Stompers",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 218,
+          "required_level": 37,
+          "sell_price": 5189,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 40,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_kennel_cut",
+      "title": "The Kennel Cut (Elite)",
+      "giver_npc_id": "ct_shadowprey",
+      "zone": "shadowprey_village",
+      "level_min": 35,
+      "level_max": 36,
+      "description": "I train the village's hunters, and I've lost two of them to the same pack. The felhounds that run the grey round Thunder Axe are bred in the fortress, in the Kennel Cut, by a woman called Houndmaster Skarra. She feeds them on fel and on whatever her raiders bring back, and every litter is hungrier than the last. A hunter knows you can't thin a pack forever when somebody's breeding it. Go into Thunder Axe Fortress, find the Kennel Cut, and kill Houndmaster Skarra.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Houndmaster Skarra",
+          "count": 1,
+          "zone": "thunder_axe_fortress"
+        }
+      ],
+      "accept_text": "She'll set the hounds on your healer before she sets them on you, so keep them off whoever's keeping you alive.",
+      "turn_in_text": "Skarra's dead, and the kennels are empty.\n\nThe hounds that are already loose will die off now that nobody's feeding them fel. I'll give my two hunters' names to the sea tonight, and I'll tell them it's done.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 3780,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Shaynu's Grips",
+          "slot": "hands",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 86,
+          "required_level": 35,
+          "sell_price": 4659,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Shaynu's Spaulders",
+          "slot": "shoulder",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 168,
+          "required_level": 35,
+          "sell_price": 5734,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Shaynu's Pendant",
+          "slot": "neck",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 35,
+          "sell_price": 4300,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_fouled_moonwell",
+      "title": "The Fouled Moonwell (Elite)",
+      "giver_npc_id": "pt_sp_herbs",
+      "zone": "shadowprey_village",
+      "level_min": 36,
+      "level_max": 36,
+      "description": "Inside Thunder Axe there's a moonwell older than the fortress, from when the night elves held this coast. Felweaver Ishkara has fouled it with fel, and she's drawing the poison up out of it to weave into the Blade's charms. Every spring in the north tastes of it now, all the way to Kolkar Village. I make medicine out of what grows by water, and nothing I've picked north of the Stray Bones this season has been fit to use. Go into Thunder Axe Fortress, find the Fouled Moonwell, and kill Felweaver Ishkara.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Felweaver Ishkara",
+          "count": 1,
+          "zone": "thunder_axe_fortress"
+        }
+      ],
+      "accept_text": "When she's nearly finished, the well boils over, so make sure your healers are ready for it before you push her.",
+      "turn_in_text": "Ishkara's dead, and the well will clear in a season or two, if nobody else fouls it.\n\nI tasted the water at the Kolkar spring on my way back, and it's already sweeter. The Kolkar won't thank you for it, but I will.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 3780,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Vashira's Cloak",
+          "slot": "back",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 5
+          },
+          "armor_value": 38,
+          "required_level": 36,
+          "sell_price": 3942,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Vashira's Cuffs",
+          "slot": "wrist",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 43,
+          "required_level": 36,
+          "sell_price": 3584,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Vashira's Legplates",
+          "slot": "legs",
+          "item_level": 38,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 299,
+          "required_level": 36,
+          "sell_price": 7167,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 38,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_last_spring",
+      "title": "The Last Spring",
+      "giver_npc_id": "ct_shadowprey",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "The Kolkar hold the last good spring in the north of Desolace, in their village in the north-west corner of the map. Every raider who shoots at our carts on the Burning Road goes home to drink from it. The Kolkar Hoofbreaker leads the raids, and the Kolkar Spring-Warden stands guard over the water. I'm not asking you to take the spring from them, because nobody could hold it. Go to Kolkar Village and break the warriors who keep it, so their raids stay home for a season.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kolkar Hoofbreaker",
+          "count": 6,
+          "zone": "desolace_north"
+        },
+        {
+          "type": "kill",
+          "target": "Kolkar Spring-Warden",
+          "count": 4,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "The wardens fight hardest close to the water, so you'll want to draw them out onto the dry ground first.",
+      "turn_in_text": "That's a lot of empty saddles in Kolkar Village, and the carters will notice it before I do.\n\nThe khan's still in his den behind the village, though, and he'll want to know who emptied them.",
+      "next_quest_id": "dsx_khan_ozhars_den",
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Shaynu's Cap",
+          "slot": "head",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "dodge_rating": 5
+          },
+          "armor_value": 72,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_19"
+        },
+        {
+          "name": "Shaynu's Band",
+          "slot": "ring",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 2
+          },
+          "secondary_stats": {
+            "healing_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        },
+        {
+          "name": "Shaynu's Gauntlets",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 4,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 94,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_khan_ozhars_den",
+      "title": "Khan Ozhar's Den (Elite)",
+      "giver_npc_id": "ct_shadowprey",
+      "zone": "shadowprey_village",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "Behind Kolkar Village there's a cave the Kolkar call Hoofrock Hollow, and Khan Ozhar keeps his war council in it. Every raid on the Burning Road is planned in that hall, and every captive they take goes into the pens down there. As long as he's alive, the Kolkar will keep coming, however many riders we break. I've hunted most things in this land, but I'm too old now to hunt a khan in his own hole. Take some friends into Hoofrock Hollow and kill Khan Ozhar in his hall.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Khan Ozhar",
+          "count": 1,
+          "zone": "hoofrock_hollow"
+        }
+      ],
+      "accept_text": "The windcaller's spring has two ways in, so take the one the Kolkar aren't watching.",
+      "turn_in_text": "Ozhar's dead, and the war fire in the hollow has gone out.\n\nThe Kolkar will choose another khan, they always do, but it'll take them a long time to agree on one. Long enough for the road to get some use.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "dsx_the_last_spring"
+      ],
+      "reward_exp": 3540,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Shaynu's Staff",
+          "slot": "main_hand",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "spell_power": 45
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 7998,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_06",
+          "weapon_damage_min": 36,
+          "weapon_damage_max": 49,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Shaynu's Jerkin",
+          "slot": "chest",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 118,
+          "required_level": 33,
+          "sell_price": 6398,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Shaynu's Waistguard",
+          "slot": "waist",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 196,
+          "required_level": 33,
+          "sell_price": 3519,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_gnashmaw",
+      "title": "Gnashmaw (Elite)",
+      "giver_npc_id": "pt_sp_hide",
+      "zone": "shadowprey_village",
+      "level_min": 33,
+      "level_max": 34,
+      "description": "The Kolkar keep a hyena in Hoofrock Hollow bigger than any I've ever skinned, and they call it Gnashmaw. They feed it on what's left of the people they take off the road, and they let it loose on the pens when the captives get loud. I'm a tanner, and I'll tell you honestly that I want the hide. I want that beast dead even more, though, because one of the carters it ate owed me money and was my friend. Go into Hoofrock Hollow and kill Gnashmaw.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gnashmaw",
+          "count": 1,
+          "zone": "hoofrock_hollow"
+        }
+      ],
+      "accept_text": "It's in the pens, off to the side, so you can leave it until last or kill it first, depending on your nerve.",
+      "turn_in_text": "Gnashmaw's dead, and it was even bigger than they said.\n\nI'm not making anything out of it, in the end. Some hides you burn, and I'll do that on the beach tonight for the carter who never paid me back.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 3540,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Grenzik's Mantle",
+          "slot": "shoulder",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 49,
+          "required_level": 33,
+          "sell_price": 5119,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Grenzik's Breeches",
+          "slot": "legs",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 118,
+          "required_level": 33,
+          "sell_price": 6398,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Grenzik's Vambraces",
+          "slot": "wrist",
+          "item_level": 36,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 196,
+          "required_level": 33,
+          "sell_price": 3199,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 36,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_runners_satchels",
+      "title": "The Runners' Satchels",
+      "giver_npc_id": "sp_crier",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "Before the wind riders came, the village sent its letters north on foot, and some runners still go that way. The Kolkar Windcaller rides out from Kolkar Village and calls a dust storm down on them, and while the runners can't see, the raiders take everything. Three satchels have gone missing this month, and one of them had my sister's letter in it. News is my job, and I can't shout news that never arrived. Go to Kolkar Village and take the satchels back off the windcallers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dsq_mail_satchel",
+          "count": 5
+        }
+      ],
+      "accept_text": "The windcallers keep the satchels on their saddles, because they've taken to reading the letters out loud.",
+      "turn_in_text": "That's the mail, and my sister's letter is still sealed.\n\nShe's in Orgrimmar and she's fine, and she wants to know why I never write. I've got a few things to tell her now, and you're in most of them.",
+      "next_quest_id": null,
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Moz'ji's Shield",
+          "slot": "off_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 9,
+            "haste": 5
+          },
+          "armor_value": 159,
+          "required_level": 32,
+          "sell_price": 3026,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 18
+        },
+        {
+          "name": "Moz'ji's Greaves",
+          "slot": "feet",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 94,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Moz'ji's Robe",
+          "slot": "chest",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 42,
+          "required_level": 32,
+          "sell_price": 3783,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_01"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_ley_hunters",
+      "title": "Ley Hunters",
+      "giver_npc_id": "pt_sp_cloth",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "Ethel Rethor was a Highborne town on the west coast before the Sundering, and the ley lines still run under its stones. The Ley Hunter is a fel beast that sniffs them out and drinks them, and every time one feeds, the old enchantments in the ruins go dark for good. I enchant for a living, and I've been picking dust out of those ruins since I was a girl. If the hunters drain it all, there'll be nothing left for anyone. Go up the coast to Ethel Rethor and kill the ley hunters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ley Hunter",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They go for magic before they go for meat, so a caster's the bait, and everyone else should stand ready to hit them.",
+      "turn_in_text": "The stones at Ethel Rethor are humming again, which means the ley's coming back up.\n\nI'll go north next week and pick the dust before the hunters breed again. Come with me, and you can carry the bag.",
+      "next_quest_id": "dsx_echoes_at_ethel_rethor",
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Tikki's Spear",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4441,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_05",
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Tikki's Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 35,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_14"
+        },
+        {
+          "name": "Tikki's Grips",
+          "slot": "hands",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 4,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 32,
+          "sell_price": 2310,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_echoes_at_ethel_rethor",
+      "title": "Echoes at Ethel Rethor",
+      "giver_npc_id": "pt_sp_cloth",
+      "zone": "shadowprey_village",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "With the hunters gone, the ley's come back up, and it's woken something. The Highborne Echo walks the ruins at Ethel Rethor now, a shadow of somebody who lived there before the sea came in, doing the same thing over and over again. They don't know they're dead, and they don't like company. I went up to pick dust and one of them threw me into the harbour for being in its parlour. Go back to Ethel Rethor and lay the echoes to rest, so the living can work in the ruins.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Highborne Echo",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They're angriest in the rooms that still have walls, so you'll find most of them there.",
+      "turn_in_text": "The ruins are quiet, and the echoes are only echoes again.\n\nI'm sorry for them, a little. Ten thousand years of sweeping the same floor is a long time, and nobody ever came to tell them to stop.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dsx_ley_hunters"
+      ],
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Tikki's Legguards",
+          "slot": "legs",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "nature_spell_power": 19,
+            "haste": 6
+          },
+          "armor_value": 136,
+          "required_level": 33,
+          "sell_price": 3783,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Tikki's Cloak",
+          "slot": "back",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 11
+          },
+          "armor_value": 26,
+          "required_level": 33,
+          "sell_price": 2081,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Tikki's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 173,
+          "required_level": 33,
+          "sell_price": 3026,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_04"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_strider_drumsticks",
+      "title": "Strider Drumsticks",
+      "giver_npc_id": "pt_sp_fish",
+      "zone": "shadowprey_village",
+      "level_min": 31,
+      "level_max": 32,
+      "description": "The grey birds that wade the shallows at Ethel Rethor have the best meat on this coast, if you're quick enough to catch one. The Grey Shore Strider stands taller than you, kicks like a kodo, and runs off across the water when it sees you coming. Half the village has never eaten one, because nobody here is fast enough. I cook for a town of refugees, and I'd like to give them something better than fish for once. Go up the coast to Ethel Rethor and bring me strider drumsticks.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dsq_strider_drumstick",
+          "count": 6
+        }
+      ],
+      "accept_text": "Come at them from the land side, because they'll only ever run toward the water.",
+      "turn_in_text": "Look at the size of those, and there's real fat on them, which you don't see out here.\n\nThe refugees on the beach are going to eat well tonight. Sit at the front of the line, because I'll make sure nobody argues with you.",
+      "next_quest_id": null,
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Tahwa's Staff",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 4441,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 25,
+          "weapon_damage_max": 35,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Tahwa's Belt",
+          "slot": "waist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 31,
+          "sell_price": 1954,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Tahwa's Band",
+          "slot": "ring",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 31,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_the_thrice_drowned",
+      "title": "The Thrice-Drowned",
+      "giver_npc_id": "sp_net_mender",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "My nets come back empty from the north, and my fishers won't go past Ethel Rethor any more. Something sings from the ruins at night, and it sounds like a woman calling the boats in. The two who followed it came back with their lungs full of water and no idea how. The Ghost Walkers call it The Thrice-Drowned, because the sea's taken it three times and it keeps walking back out. Find it in the ruins at Ethel Rethor and put it down for the fourth time, and the last.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Thrice-Drowned",
+          "count": 1,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "Don't answer it when it calls your name, because the fishers who answered were the ones who went into the water.",
+      "turn_in_text": "No singing last night, and the boats went north for the first time this month.\n\nThe catch came back full of things I've never seen before, but it came back. That's more than I could say yesterday.",
+      "next_quest_id": null,
+      "reward_exp": 2964,
+      "reward_gold": 12090,
+      "unique_item_defs": [
+        {
+          "name": "Hasha's Breastplate",
+          "slot": "chest",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 275,
+          "required_level": 32,
+          "sell_price": 6031,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate10"
+        },
+        {
+          "name": "Hasha's Slippers",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 39,
+          "required_level": 32,
+          "sell_price": 3920,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Hasha's Wristguards",
+          "slot": "wrist",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 127,
+          "required_level": 32,
+          "sell_price": 3015,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_mules_of_stone",
+      "title": "Mules of Stone",
+      "giver_npc_id": "sp_prospector",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "My granddad hauled borax out of Death Valley with twenty mules, and when the valley came through here, it brought the mules' great-great-grandkids with it. I run a team of eight out to the Golden Breaks for the gold in the banded rock. The Breaks Basilisk sits in the narrow cuts out there, and anything it stares at turns grey and stiff and doesn't come back. I've lost three mules to them already, and the last one is still standing in the cut like a statue. Go out to the Golden Breaks and kill the basilisks before I lose the rest of the team.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breaks Basilisk",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "Don't look it in the eye, because that's how it gets you, and I mean that for real.",
+      "turn_in_text": "Eight mules went out this morning and eight came back, which is a better day than I've had in a month.\n\nThe one in the cut is still stone. I've been bringing it water anyway, and I know how that sounds.",
+      "next_quest_id": null,
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Haskins's Longbow",
+          "slot": "ranged",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 3,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 54,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Haskins's Coif",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 112,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Haskins's Leggings",
+          "slot": "legs",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 41,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_sandbiter",
+      "title": "Sandbiter",
+      "giver_npc_id": "sp_prospector",
+      "zone": "shadowprey_village",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "There's one basilisk in the Golden Breaks bigger than the rest, and my team won't go near the eastern cuts because of it. Sandbiter doesn't stare, because it doesn't need to. It buries itself in the gravel and comes up under you, and it took my driver's leg clean off at the knee. Out in the valley, back home, the worst thing under the ground was a rattler. Go out to the Golden Breaks and find Sandbiter.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sandbiter",
+          "count": 1,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "You'll know it's close when the gravel starts moving, so stand on rock and let it come up to you.",
+      "turn_in_text": "Sandbiter's dead, and my driver says the leg's itching, which the healer says is a good sign.\n\nI've never paid anybody to kill something before. I guess there's a first time for everything out here.",
+      "next_quest_id": null,
+      "reward_exp": 2964,
+      "reward_gold": 12090,
+      "unique_item_defs": [
+        {
+          "name": "Haskins's Knife",
+          "slot": "main_hand",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 33,
+          "sell_price": 5729,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 87,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Haskins's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 97,
+          "required_level": 33,
+          "sell_price": 4824,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Haskins's Sabatons",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 190,
+          "required_level": 33,
+          "sell_price": 3920,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_dust_devils",
+      "title": "Dust Devils",
+      "giver_npc_id": "sp_ranger",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 33,
+      "description": "I was a ranger at Furnace Creek for fifteen years, and the valley had dust devils every afternoon in summer. They'd lift a tent, maybe, and then fall apart. The Breaks Dust Devil out in the Golden Breaks doesn't fall apart, and it has a mind. It knocked one of Roy's drivers off a ledge and sat on him till he stopped breathing. Something about the graft woke the air out there, and I'd like it to go back to sleep. Go out to the Golden Breaks and break up the dust devils.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Breaks Dust Devil",
+          "count": 6,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "They're mostly grit and wind, so hit them hard and fast before they can pull themselves back together.",
+      "turn_in_text": "The Breaks are just wind again, and that's how it should be.\n\nIn the valley we used to tell visitors that Death Valley wasn't trying to kill them, it just didn't care. Out here I'm less sure of that than I was.",
+      "next_quest_id": null,
+      "reward_exp": 2280,
+      "reward_gold": 9300,
+      "unique_item_defs": [
+        {
+          "name": "Ochoa's Tome",
+          "slot": "off_hand",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 15
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2270,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Ochoa's Handguards",
+          "slot": "hands",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_value": 141,
+          "required_level": 32,
+          "sell_price": 2459,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Ochoa's Girdle",
+          "slot": "waist",
+          "item_level": 34,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 94,
+          "required_level": 32,
+          "sell_price": 2081,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_16"
+        }
+      ],
+      "gear_reward_gear_level": 34,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_rattler_skins",
+      "title": "Rattler Skins",
+      "giver_npc_id": "pt_sp_hide",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "The Earthborn who came through with the valley wear hatbands out of snakeskin, and now everybody on the beach wants one. The Breaks Rattler is the only snake out here with the right colours, all gold and rust in bands, like the rock it lives in. I've got orders from half the village and nothing to fill them with. I'm a tanner, and I'll pay you fair for every skin you bring. Go out to the Golden Breaks and bring me rattler skins.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dsq_rattler_skin",
+          "count": 6
+        }
+      ],
+      "accept_text": "Take the skins off whole, because a hatband with a hole in it won't sell.",
+      "turn_in_text": "Those are perfect, and the banding's even all the way down.\n\nI'll have hatbands on half the beach by the end of the week. Roy says they're the wrong kind of rattler, but Roy says that about everything.",
+      "next_quest_id": null,
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Grenzik's Mace",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 4,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "healing_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 3375,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 47,
+          "weapon_damage_max": 63,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Grenzik's Jerkin",
+          "slot": "chest",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 82,
+          "required_level": 32,
+          "sell_price": 3553,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_09"
+        },
+        {
+          "name": "Grenzik's Pendant",
+          "slot": "neck",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 4,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 2132,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_hyenas_on_the_strays",
+      "title": "Hyenas on the Strays",
+      "giver_npc_id": "sp_ghost_walker",
+      "zone": "shadowprey_village",
+      "level_min": 32,
+      "level_max": 32,
+      "description": "I'm a Ghost Walker, like the elder at the post, and I read the kodo trail. The strays who lost the way and lay down south of the Burning Road can't walk any more, and the Grey Hyena knows it. The hyenas run them down before they're dead, and they don't wait for them to finish. I can sing the dead home, but I can't do anything for a kodo that dies screaming. Go out to the Stray Bones and drive the hyenas off the strays.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grey Hyena",
+          "count": 7,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "The strays will try to stand when you come near, so go slowly and they'll lie down again.",
+      "turn_in_text": "The strays can lie down in peace now, and that's all any of them wanted.\n\nThe elder will sing for them at the post. I'll sing for them here, facing north, so that the songs meet somewhere in the middle.",
+      "next_quest_id": null,
+      "reward_exp": 2200,
+      "reward_gold": 9000,
+      "unique_item_defs": [
+        {
+          "name": "Waya's Greatsword",
+          "slot": "main_hand",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 32,
+          "sell_price": 4441,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_22",
+          "weapon_damage_min": 63,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Waya's Bracers",
+          "slot": "wrist",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5,
+            "stamina": 2
+          },
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "armor_value": 57,
+          "required_level": 32,
+          "sell_price": 1777,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Waya's Hood",
+          "slot": "head",
+          "item_level": 33,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 35,
+          "required_level": 32,
+          "sell_price": 2842,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_10"
+        }
+      ],
+      "gear_reward_gear_level": 33,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dsx_makesh_the_unbound",
+      "title": "Ma'kesh the Unbound (Elite)",
+      "giver_npc_id": "sp_gate_guard",
+      "zone": "shadowprey_village",
+      "level_min": 33,
+      "level_max": 33,
+      "description": "The summoners on the Ashen Approach called something through that they couldn't hold. The thing they called is Ma'kesh the Unbound, and it broke its chains and killed the summoner who made them. Now it walks the Approach on its own, and even the Blade keeps out of its way. Two carters saw it from the road last week and haven't spoken since. Go up to the Ashen Approach and kill Ma'kesh before it decides the road is more interesting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ma'kesh the Unbound",
+          "count": 1,
+          "zone": "desolace_north"
+        }
+      ],
+      "accept_text": "It pulls the shadows in around itself before it strikes, so that's when you've got to hit it hardest.",
+      "turn_in_text": "Ma'kesh is gone, and the Blade's summoners are a little more careful now about what they call.\n\nThe carters have started talking again. They mostly talk about you, and I'd let them, if I were you.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 3420,
+      "reward_gold": 13950,
+      "unique_item_defs": [
+        {
+          "name": "Kazu's Hauberk",
+          "slot": "chest",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 183,
+          "required_level": 33,
+          "sell_price": 6031,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_04"
+        },
+        {
+          "name": "Kazu's Sash",
+          "slot": "waist",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 39,
+          "required_level": 33,
+          "sell_price": 3317,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_14"
+        },
+        {
+          "name": "Kazu's Sabatons",
+          "slot": "feet",
+          "item_level": 35,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_value": 190,
+          "required_level": 33,
+          "sell_price": 3920,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 35,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}
