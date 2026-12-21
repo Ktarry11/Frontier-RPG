@@ -17485,3 +17485,223 @@ RECRUITS["andreas_venomancer"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# DJENI FORTES (Tideweaver, Tempest, 13, the Merchant Coast). Goal: find her little brother Edson, who was on the sand
+# behind her when the light came. Ending (Kyle, 21 Dec 2026, "3 sad, 3 happy"): happy. Edson is on the Echo Isles,
+# taken in by Talra Saltbraid, fishing with the Darkspear and selling his shell bracelets in Ratchet.
+# =====================================================================================================================
+RECRUITS["djeni_tideweaver"] = dict(
+    level=13,
+    ask=("Kizzle took a shell bracelet off a Southsea brigand this morning and threw it on the sand like rubbish, and I "
+         "picked it up. It's tied with the knot my brother ties, the one Nha Bia taught him. Will you come and ask where "
+         "it came from? I'm too scared to ask on my own."),
+    after=("He's on the Echo Isles, mending nets with Talra and spear fishing with the trolls, and he's grown two "
+           "centimetres and got very full of himself. I'm keeping my place with the crew, and he says that's fine, as "
+           "long as I come and watch him fish on the full moon."),
+    people=[
+        ("rq_edson_fortes", "Edson Fortes", "Echo Isles", 87, 57, "human", "male", 6,
+         "Shell bracelets, two for a silver, and if you haggle I'll tell my sister, and she's terrifying."),
+    ],
+    fights={
+        "rq_djeni_merchant_coast": dict(
+            zone="Northern Barrens", sub="Merchant Coast", level=15, scales=True,
+            waves=[["Southsea Brigand", "Pool Murloc"],
+                   ["Southsea Cannoneer", "Tide-Wrecker Crab", "Southsea Brigand"],
+                   ["Captain Saltspray"]],
+            intro=("The Southsea have pulled Zulraka's little trading boat up the sand below their camp and broken it "
+                   "open like a crab, and the lid of a wooden tray is sticking out of the wreck with shells glued round "
+                   "its edge. Djeni sees it and stops smiling. The wind comes in off the sea behind her all at once, hard "
+                   "and warm, with a long slow sound underneath it like something very big turning over."),
+            between=["The brigands go down in the surf, and Djeni walks straight past them to the boat and pulls the "
+                     "tray out of the wreck with both hands. Half the bracelets are still on it.",
+                     "A voice roars from the camp about his property, and a big man in a red coat comes down the beach "
+                     "with a cutlass in each hand. Djeni ties the tray to her back and picks up her staff."],
+            won=("Captain Saltspray goes down on his back in the shallows, and the wind drops as fast as it came. Djeni "
+                 "kneels in the wet sand and turns the tray over. Burned into the bottom of it, with a hot nail, is a "
+                 "little kite and the words EDSON, ECHO ISLES, TWO FOR A SILVER. She reads it three times out loud, and "
+                 "then she laughs so hard she has to sit down."),
+            where="the Southsea camp on the Merchant Coast"),
+    },
+    quests=[
+        dict(id="rq_djeni_shell_bracelets", title="Shell Bracelets", giver="nb_coast_sergeant",
+             turn_in="rt_tf_troll_charm_seller", zone="Ratchet",
+             desc=("I took a bracelet off a Southsea brigand this morning, shells on a string, worth about a copper, and "
+                   "I threw it on the sand. Your kite girl picked it up and went white as a sail. She says it's tied with "
+                   "her brother's knot. The only person on this coast who buys shell junk by the tray is Mama Jinju in "
+                   "Ratchet, who sells sea charms to sailors. Go and ask Jinju where her shells come from, and take the "
+                   "kid with you before she flies off and does it alone."),
+             objectives=[{"type": "dialogue", "topics": ["the_bracelets", "the_maker", "the_boat"]}],
+             accept=("Mama Jinju's stall is by the Ratchet bazaar, all bones and shells. Show her the bracelet, and "
+                     "don't let her sell you a charm."),
+             done=("Dat's my boy's work, yes, I'd know it anywhere. Your friend's brother, you say? Den you better go and "
+                   "get his tray back from dem pirates, because I paid for it already, and he's gonna want to see his "
+                   "sister more dan his money."),
+             line=("It's his knot, I'd know it in the dark. Please let it be his knot."),
+             topics={
+                 "the_bracelets": T("Where do these shell bracelets come from?",
+                                    "Every week Zulraka brings me a tray of dem from de Echo Isles, mon, shells on a "
+                                    "string, all tied wit' a funny little knot I never seen before. Sailors love dem, "
+                                    "dey say dey bring you home. I don't tell dem dat's a lie, because maybe it ain't. I sell "
+                                    "more of dose dan my own charms, and I ain't proud of it, mon."),
+                 "the_maker": T("Who makes them?",
+                                "A human boy, skinny, all elbows, wit' a red cap he won't take off for nobody. He washed "
+                                "up on de Echo Isles one morning wit' a tray of bracelets round his neck and not a drop "
+                                "of sea in him, like de island just put him dere. Talra Saltbraid took him in. He haggles "
+                                "like a goblin, dat boy, and he talks about his sister all day long."),
+                 "the_boat": T("Why did a Southsea brigand have one?",
+                               "Because de Southsea took Zulraka's boat off de Merchant Coast three days ago, tray and "
+                               "all, and Zulraka swam to shore cursing. Dey dragged it up to deir camp on de beach. If "
+                               "you want de rest of dose bracelets, mon, dat's where dey are, and so is a lot of pirates. Dey got a "
+                               "captain called Saltspray who thinks de whole beach is his."),
+             }),
+        dict(id="rq_djeni_the_tray", title="Two for a Silver", giver="rt_tf_troll_charm_seller",
+             turn_in="nb_coast_sergeant", zone="Northern Barrens",
+             desc=("Your kite girl's brother made every bracelet on dat tray, mon, and de Southsea have it in deir camp on "
+                   "de Merchant Coast wit' what's left of Zulraka's boat. I'd like my bracelets back, and she'd like "
+                   "somet'ing wit' his hands on it. Go down dere wit' her and take it off dem. Dey got a captain who "
+                   "thinks de whole beach is his, so be careful wit' him. She been "
+                   "holdin' dat one bracelet so tight de shells cut her hand, and she didn't even notice."),
+             objectives=[{"type": "fight", "target": "rq_djeni_merchant_coast", "count": 1,
+                          "label": "Take the bracelet tray back from the Southsea with Djeni"}],
+             accept=("De Southsea camp is down on de Merchant Coast, where Kizzle points her cannons. Bring de tray back "
+                     "to Kizzle and she'll send me word."),
+             done=("She came up the beach with a pirate's hat on her head and a tray of shells on her back, singing at "
+                   "the top of her voice. She showed me the bottom of the tray and I read it twice, and then she cried on "
+                   "my best jacket. Go on, both of you, get across to the Echo Isles. I'll keep her kite."),
+             line=("He's alive and he's selling bracelets. Of course he's selling bracelets. Hold on to something, the "
+                   "wind's coming with us."),
+             topics={}),
+        dict(id="rq_djeni_echo_isles", title="The Boy in the Red Cap", giver="nb_coast_sergeant",
+             turn_in="echo_isles_net_mender", zone="Echo Isles",
+             desc=("Your kite girl's been standing at the end of my dock since sunrise with her harness hook in her fist "
+                   "and a tray of shells under her arm. Talra Saltbraid mends nets at the orc camp on the Echo Isles, "
+                   "and that's where the boy lives, by the sound of it. Take her across and stand next to her when she "
+                   "sees him, because she's going to fall over, and I want my best lookout back in one piece. She asked me "
+                   "this morning if she looked all right, and that girl has never once asked me that. I told her she "
+                   "looked like a lookout, which made her laugh, which was the point."),
+             objectives=[{"type": "explore", "target": "Echo Isles", "near_npc": "echo_isles_net_mender", "radius": 6,
+                          "count": 1, "label": "Go with Djeni to Talra Saltbraid's nets"}],
+             accept=("Talra's nets are at the orc camp on the Echo Isles. Get the kid there and let her do the rest."),
+             done=("He saw her from the end of the beach and dropped a whole net in the water, and I didn't even shout "
+                   "at him. They ran at each other like two gulls fighting over a fish and fell over in the sand, and "
+                   "then she shook him by the shoulders and asked him why he hadn't sent a message, and he said he'd "
+                   "been selling them every week. He calls me his auntie. I suppose she's my niece now too."),
+             line=("If it's him, I'm going to kill him, and then I'm going to hold on to him and not let go. Stay close "
+                   "in case I need help with both."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# NUWAN PERERA (Tideweaver, Wellspring, 15, Ratchet). Goal: find Kasun, his best friend, who was nearer the girl in the
+# rip when the light came. Ending (Kyle, 21 Dec 2026): sad. The girl, Hanna Berg, is alive on the Echo Isles. Kasun got
+# her onto his board and pushed her in, then went back out for the swimmer behind her, and didn't come up.
+# =====================================================================================================================
+RECRUITS["nuwan_tideweaver"] = dict(
+    level=15,
+    ask=("Gribble says a Darkspear fisher saw a red and yellow rescue board out in the Lost Fleet wrecks. There's only "
+         "one beach in the world with boards that colour. Would you come with me to ask about it, please? I don't trust "
+         "my hands to be steady."),
+    after=("Kasun saved her and went back for one more, because that was always Kasun. I'm going to stop watching the "
+           "harbour mouth for him now. I'll keep my place with the crew, if you'll have me, and I'll keep watching all of "
+           "you instead."),
+    people=[
+        ("rq_hanna_berg", "Hanna Berg", "Echo Isles", 119, 62, "human", "female", 7,
+         "Hej, sorry, I'm helping Zathra with the bandages, and she says if I talk too much she'll curse my feet."),
+    ],
+    fights={
+        "rq_nuwan_lost_fleet": dict(
+            zone="Echo Isles", sub="The Lost Fleet", level=15, scales=True,
+            waves=[["Drowned Crewman", "Wreck Scavenger"],
+                   ["Waterlogged Gunner", "Drowned Crewman", "Wreck Scavenger"],
+                   ["Captain Morrow"]],
+            intro=("The wrecks of the Lost Fleet lie broken on the reef, and wedged in the ribs of the nearest hull is a "
+                   "long red and yellow board with a rope handle, faded by the sun. Nuwan wades out towards it without "
+                   "waiting for anyone. The drowned sailors stand up out of the shallows between him and it."),
+            between=["The first of them fall back into the water, and Nuwan counts the crew with two fingers before he "
+                     "takes another step towards the board.",
+                     "A bell rings somewhere out past the reef, deep and slow, under the water. Something in a captain's "
+                     "coat climbs over the side of the wreck with the board behind him."],
+            won=("Captain Morrow comes apart in the surf, and Nuwan pulls the board out of the wreck with both arms. "
+                 "Painted on the underside in white, peeling, is TOWER 4, HIKKADUWA, and underneath it, in a careless hand "
+                 "and a felt pen, KASUN WAS HERE. He sits down in the water with it across his knees and doesn't say "
+                 "anything at all for a long time."),
+            where="the wrecks of the Lost Fleet"),
+    },
+    quests=[
+        dict(id="rq_nuwan_the_board", title="A Red and Yellow Board", giver="ratchet_fishmonger",
+             turn_in="echo_isles_fisher", zone="Echo Isles",
+             desc=("Your lifeguard's been watching my harbour like a heron for weeks, and he's never once asked me for "
+                   "anything except the time the boats come in. This morning a Darkspear on the Echo Isles boat told me "
+                   "Tarna Swiftwave saw a red and yellow board out in the Lost Fleet wrecks, and I told him, because I'm "
+                   "not a monster. He went the colour of a dead fish. Take him across to Tarna and let him ask her "
+                   "himself, before he swims. He thanked me "
+                   "afterwards, very politely, and then he stood at the end of the dock for an hour."),
+             objectives=[{"type": "dialogue", "topics": ["the_board", "the_wrecks", "the_woman"]}],
+             accept=("Tarna fishes off the orc camp on the Echo Isles. Zulraka's boat goes over every week, so get on "
+                     "it and keep him out of the water."),
+             done=("It was a board like that, I'd swear it, long and red and yellow with a rope round the edge. I'd go "
+                   "and get it for you myself, but the drowned walk out there and I've only got the one spear. Your "
+                   "friend can heal, I hear. Good, because he'll need it."),
+             line=("Only one beach in the world has boards that colour, the Hikkaduwa lifeguards'. Please, let's go now."),
+             topics={
+                 "the_board": T("What did you see in the wrecks?",
+                                "A long board, red and yellow, the colours of a warning, wedged in the ribs of the "
+                                "nearest wreck on the reef. It's no boat and it's no raft, and nobody on this island "
+                                "made it. I've been fishing round those wrecks for nine years and it wasn't there in "
+                                "the spring. It turned up after that strange white morning, when half the coast "
+                                "found something on its beach."),
+                 "the_wrecks": T("Why hasn't anyone fetched it?",
+                                 "Because the Lost Fleet's crews never stopped sailing, they just stopped breathing. "
+                                 "The drowned stand up out of the shallows if you go near, and their captain still "
+                                 "walks the deck of the big one in his coat. We fish round them, not through them. Anyone who "
+                                 "wants that board will have to walk through the lot of them."),
+                 "the_woman": T("Did anything else come in with it?",
+                                "Something did, now you ask, and I should have thought of it sooner. A woman came "
+                                "ashore on the south beach around the same time, pale as a fish belly, with yellow "
+                                "hair, half drowned and asking for somebody. Zathra took her in at the troll camp. I "
+                                "never asked her name, and I'm sorry for that."),
+             }),
+        dict(id="rq_nuwan_lost_fleet", title="Tower 4", giver="echo_isles_fisher", turn_in="echo_isles_fisher",
+             zone="Echo Isles",
+             desc=("Your friend stood on the end of my jetty and looked out at the wrecks with a face I've seen on widows. "
+                   "He says the board belongs to somebody he loves, and he won't leave the island without it. The drowned "
+                   "of the Lost Fleet stand between him and it, and their captain keeps the big wreck. Go out on the reef "
+                   "with him, and bring him and the board back to me in one piece. He asked me how "
+                   "deep the water is round the big wreck and how fast the tide turns there, and he wrote both answers "
+                   "on his arm. I've never seen a man get ready for a fight like that."),
+             objectives=[{"type": "fight", "target": "rq_nuwan_lost_fleet", "count": 1,
+                          "label": "Bring the board out of the Lost Fleet with Nuwan"}],
+             accept=("The wrecks are on the reef at the north end of the island. Wade out on the low tide, and stay "
+                     "close to him, because he won't watch his own back."),
+             done=("He came back up the beach carrying it like a child, and he put it down on the sand and asked me, very "
+                   "politely, where the yellow haired woman was. I told him Zathra's hut in the troll camp. He hasn't "
+                   "put the board down since, and I don't think he's going to."),
+             line=("That's Kasun's board, I'd know it anywhere, and nobody's touching it but me. Stay behind me, please."),
+             topics={}),
+        dict(id="rq_nuwan_the_girl", title="The Girl in the Rip", giver="echo_isles_fisher", turn_in="rq_hanna_berg",
+             zone="Echo Isles",
+             desc=("A yellow haired woman came ashore on the south beach around the time that board turned up, and "
+                   "Zathra Voodoo-Eye has had her at the troll camp ever since, rolling bandages and talking. Your friend "
+                   "thinks she's the girl he and his friend went out to save. Walk with him to the troll camp, and stay "
+                   "with him while she talks, whatever she says. He's carried that "
+                   "board up and down my beach all morning and he won't put it down. I don't think he's ready for what "
+                   "she'll tell him, and I don't think anybody would be."),
+             objectives=[{"type": "explore", "target": "Echo Isles", "near_npc": "echo_isles_troll_healer", "radius": 6,
+                          "count": 1, "label": "Walk with Nuwan to Hanna Berg at the troll camp"}],
+             accept=("Zathra's hut is at the troll camp in the east. The woman's always outside it, talking to anyone "
+                     "who'll stand still."),
+             done=("You're from Tower 3, I remember you, you were the one with the whistle. The other one got to me "
+                   "first. He put me on his board and told me to hold on and not let go, and then he pushed me in on a "
+                   "wave, all the way to the sand. I looked back and he was going out again, for the German boy behind "
+                   "me. I heard a bell under the water, a big slow bell, and the sea went white, and I woke up here on "
+                   "the board. He wasn't on it. I'm so sorry. He told me his name was Kasun and that he'd buy me a "
+                   "coconut when we got in."),
+             line=("If it's her, she'll know what happened to him. If it isn't, then I'll keep looking. Either way, "
+                   "please stay."),
+             topics={}),
+    ],
+)

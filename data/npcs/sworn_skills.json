@@ -922,6 +922,32 @@
    "absorb": 120
   }
  },
+ "djeni_tideweaver": {
+  "from": "Record: 'Edson is on the Echo Isles, fishing with the Darkspear ... she makes a beach of her own, and everybody on it is family.'",
+  "ability": {
+   "ability_id": "personal_sworn_djeni_sodade",
+   "name": "Sodade",
+   "engine": "live: party damage dealt +20% for 3 turns (stat_mods on a party buff, as Saoirse's)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 20
+   },
+   "description": "Djeni sings the old morna her grandmother sings when she misses someone, and the whole party fights like they're going home. For 3 turns every ally deals 20% more damage.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
  "doina_starcaller": {
   "from": "Wave 4: 'what she resolves is the empty glass she keeps at the table. ... she pours it for her mother, and drinks it, and the light comes down.'",
   "ability": {
@@ -1238,25 +1264,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ],
    "damage_school": "fire",
@@ -1395,25 +1421,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 210
+     "effect_value": 207
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 296
+     "effect_value": 289
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 382
+     "effect_value": 371
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 467
+     "effect_value": 453
     }
    ],
    "damage_school": "frost",
@@ -1757,25 +1783,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 236
+     "effect_value": 232
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 332
+     "effect_value": 324
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 427
+     "effect_value": 415
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 523
+     "effect_value": 507
     }
    ],
    "damage_school": "holy",
@@ -2036,25 +2062,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 236
+     "effect_value": 232
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 332
+     "effect_value": 324
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 427
+     "effect_value": 415
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 523
+     "effect_value": 507
     }
    ],
    "damage_school": "shadow",
@@ -2296,25 +2322,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 202
+     "effect_value": 199
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 284
+     "effect_value": 278
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 366
+     "effect_value": 356
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 448
+     "effect_value": 435
     }
    ],
    "damage_school": "arcane",
@@ -2950,25 +2976,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ],
    "damage_school": "nature",
@@ -3291,25 +3317,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ]
   }
@@ -3393,25 +3419,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 236
+     "effect_value": 232
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 332
+     "effect_value": 324
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 427
+     "effect_value": 415
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 523
+     "effect_value": 507
     }
    ],
    "damage_school": "arcane",
@@ -3551,25 +3577,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 219
+     "effect_value": 215
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 308
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 397
+     "effect_value": 386
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 486
+     "effect_value": 471
     }
    ],
    "damage_school": "shadow",
@@ -3689,25 +3715,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 236
+     "effect_value": 232
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 332
+     "effect_value": 324
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 427
+     "effect_value": 415
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 523
+     "effect_value": 507
     }
    ],
    "damage_school": "fire",
@@ -3764,6 +3790,34 @@
      "rank": 1,
      "level_req": 1,
      "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "nuwan_tideweaver": {
+  "from": "Record: 'Nobody drowns on my beach, that was the only rule Kasun and I ever made.'",
+  "ability": {
+   "ability_id": "personal_sworn_nuwan_nobody_drowns_on_my_beach",
+   "name": "Nobody Drowns on My Beach",
+   "engine": "live: party on_low_health catch, 4 turns (as Ines's)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "on_low_health": {
+    "pct": 30,
+    "heal_pct": 35
+   },
+   "description": "Nuwan blows his whistle once and watches every one of you. For 4 turns, the first time any ally drops below 30% health they are pulled out and healed for 35% of their maximum.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
      "effect_value": 100
     }
    ]
@@ -4298,25 +4352,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 40,
-     "effect_value": 219
+     "effect_value": 215
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 40,
-     "effect_value": 308
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 40,
-     "effect_value": 397
+     "effect_value": 386
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 40,
-     "effect_value": 486
+     "effect_value": 471
     }
    ],
    "damage_school": "shadow",
@@ -4694,25 +4748,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 157
+     "effect_value": 154
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 224
+     "effect_value": 219
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 292
+     "effect_value": 284
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 359
+     "effect_value": 348
     }
    ],
    "damage_school": "nature",
@@ -4746,25 +4800,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ],
    "damage_school": "arcane",
@@ -4911,25 +4965,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ],
    "damage_school": "fire",
@@ -4963,25 +5017,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 253
+     "effect_value": 248
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 356
+     "effect_value": 346
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 458
+     "effect_value": 445
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 561
+     "effect_value": 543
     }
    ]
   }
@@ -5456,25 +5510,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 236
+     "effect_value": 232
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 332
+     "effect_value": 324
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 427
+     "effect_value": 415
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 523
+     "effect_value": 507
     }
    ],
    "damage_school": "arcane",

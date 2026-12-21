@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Ratchet",
+  "dials": {
+   "warmth": 1.5,
+   "nerve": 1.2,
+   "pride": 0.8,
+   "restless": 0.7
+  },
+  "likes": [
+   "full_party",
+   "quest"
+  ],
+  "dislikes": [
+   "grinding",
+   "wipe"
+  ],
+  "stages": {
+   "stranger": "Ayubowan, and mind the end of the dock, please, the boards are rotten. Nuwan Perera, a lifeguard from Hikkaduwa in Sri Lanka, at your service.",
+   "acquaintance": "I sat on Tower 3 for ten summers, watching swimmers and pulling the foolish ones out of the rip. The tourists called me the quiet one, because I only ever spoke into a whistle.",
+   "companion": "It was a red flag morning and Kasun and I were out on the boards for a girl caught in the rip. The water went white underneath us, and I came up in Ratchet harbour with Gribble's net round my legs.",
+   "friend": "Kasun is my best friend since we were boys, from the tower next to mine. I don't know if he came through with me, and every boat that comes into this harbour, I go down to look at who's on it.",
+   "sworn": "Nobody drowns on my beach, that was the only rule Kasun and I ever made. You're on my beach now, wherever we are, so I'm afraid you're stuck with it."
+  },
+  "moments": [
+   {
+    "id": "the_whistle",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting on an upturned crate at the end of the dock, turning a scratched orange whistle over in his fingers and watching the harbour mouth.",
+    "options": [
+     {
+      "text": "Do you still use it?",
+      "trust": 2,
+      "reply": "Every morning, once, very quietly, so Gribble doesn't throw a fish at me. It's how I start a shift, and I don't know how else to start one."
+     },
+     {
+      "text": "Who are you watching for?",
+      "trust": 12,
+      "reply": "Kasun, always Kasun, and the girl we went out for. He was nearer to her than I was, and I'd like to know she got to shore. I'd like to know he did."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's on his knees going from one of you to the next, two fingers at every throat, before he'll let anyone say a word.",
+    "line": "Everyone stay down a moment, please, and let me count. One, two, three, all breathing, good.",
+    "options": [
+     {
+      "text": "We're fine, Nuwan.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "You're fine because I counted. Humour an old lifeguard, please, it's the only thing that lets me sleep."
+     },
+     {
+      "text": "That was bad.",
+      "trust": 2,
+      "mood": 2,
+      "reply": "It was, and everyone's still here, and those are both true at once. Let's have some water and go again slowly."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've walked this same stretch so many times I could put a flag on it. Is there somewhere new we could go, please?",
+   "leaving_good": "That was a good day and everyone came home. I'm going back to Ratchet for a little while to sit with the harbour.",
+   "leaving_bored": "I'm sorry, my friends, I can't watch the same water all day any more. Come and find me on Gribble's dock when there's somewhere new.",
+   "after_wipe": "Everyone stay down while I count, please, and then we talk.",
+   "wipe_warning": "That's twice we've gone under the same way. A third time and I'm closing this beach for the day.",
+   "wipe_leave": "No, I'm sorry, I'm closing the beach. Three times is the rule, and I don't break the rule.",
+   "zone_warning": "The water's too big here for us yet, and I'd put the red flag up and keep everyone out. Somewhere gentler first, please.",
+   "zone_leave": "I'm going back to Ratchet before somebody gets hurt here. Come with me, Gribble's got fried fish.",
+   "gear_refuse": "No, istuti, that's far too heavy for me. If I can't swim in it, I can't pull anyone out in it.",
+   "gear_taken": "Please, take it. I wore the same red shorts for ten summers and nobody complained.",
+   "gear_short": "This is thinner than a tourist's sunscreen. Could we find something warmer for me, please?",
+   "gear_upgrade": "Oh, this is lovely, it's light and it moves with me. Istuti, really, I mean it.",
+   "back": "There you are, I was counting heads and coming up one short. It's good to have you back.",
+   "send_word": "Nuwan has sent word from Ratchet. He's rested and ready, and asks politely when you're coming.",
+   "walkout_talk": "I left the crew, and I'm sorry for it. Come down to the shore with me and I'll tell you why.",
+   "neglect": "I waited so long Gribble's started paying me in fish to watch his nets. They're very good nets, and very bad fish.",
+   "asked_to_stay": "One more day, then, for you. After that I'm going back to watch my harbour.",
+   "on_break": "Nuwan is watching the harbour at Ratchet with Fishmonger Gribble. He'll be ready again in a few days.",
+   "mail_yes": "Your letter came, and it smelled of the harbour, which was nice. I'll be in {town} in a few days, and I'll bring Gribble's fish if it survives the road.",
+   "mail_later": "Not just yet, please. Gribble's lost a deckhand and I've promised to watch the boats come in. Ask me again next week.",
+   "mail_see_me": "That's a question I'd rather answer to your face, if you don't mind. Come down to the dock and ask me there.",
+   "quest_abandoned": "We just left them there? On my beach we don't leave anyone in the water halfway."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Let's find somewhere to sit and eat, and I'll count everyone while we do.",
+    "kind": "open"
+   },
+   {
+    "text": "And then perhaps somebody here knows where the sea is.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "We're out, and I counted, and everyone's here. That's the only number that matters.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "It's down, and nobody's in the water, so that's a good rescue.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Everyone get clear of the water's edge, please, right now!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "New water, everyone, so stay close and stay where I can see you, please.",
+    "kind": "open"
+   }
+  ]
+ }
+}

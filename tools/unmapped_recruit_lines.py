@@ -900,4 +900,16 @@ LINES = {
         "wipe": "We had a bad reaction, that's all, and everybody's alive. Pulses first, then we go back down.",
         "remember": "We made it to depth {depth}, and I left a labelled bottle on a ledge at the bottom, so the next one knows what's safe.",
     },
+    "djeni_tideweaver": {
+        "first": "No wind down here at all, not even a breath, and I don't like it. Everybody stay where I can see you, please.",
+        "deep": "This is deeper than the reef at Ponta Preta, and that's as deep as I ever went. Keep close, my people.",
+        "wipe": "Wipeout, that's all it was. Everybody count your fingers, then we go back down and steer better.",
+        "remember": "We got down to depth {depth}, and I tied a shell bracelet on a pipe at the bottom, so the next crew would know.",
+    },
+    "nuwan_tideweaver": {
+        "first": "It's very quiet down here, and on a beach quiet is how people drown. Everyone stay close, please, and let me count you.",
+        "deep": "We're a long way from the shore now. Nobody goes ahead alone, please, and I'll keep counting.",
+        "wipe": "Everyone stay still while I count. Good, all breathing, so we go back down slowly.",
+        "remember": "We reached depth {depth}, and I left a whistle on a stone at the bottom, so whoever comes next knows somebody was watching.",
+    },
 }
