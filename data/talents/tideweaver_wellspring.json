@@ -329,9 +329,9 @@
       "icon_id": "tideweaver_wellspring_brimming_spring"
     },
     {
-      "talent_id": "tideweaver_wellspring_calm_waters",
-      "name": "Calm Waters",
-      "description": "Still Pool costs 5% less Mana per rank.",
+      "talent_id": "tideweaver_wellspring_bells_gleam",
+      "name": "Bell's Gleam",
+      "description": "The Bell Mother's light catches in your healing: you gain spell critical strike rating equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -339,7 +339,7 @@
       "hex_x": 0.4,
       "hex_y": 2,
       "effects": {
-        "ability_tideweaver_still_pool_cost_pct": 0.05
+        "crit_chance_spell_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_wellspring_pooling"
@@ -432,7 +432,7 @@
         "healing_power_from_spirit_pct": 0.05
       },
       "connected_to": [
-        "tideweaver_wellspring_calm_waters"
+        "tideweaver_wellspring_bells_gleam"
       ],
       "icon_id": "tideweaver_wellspring_riverbed"
     },

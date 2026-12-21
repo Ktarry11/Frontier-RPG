@@ -113,9 +113,9 @@
       "icon_id": "tideweaver_leviathan_ponderous"
     },
     {
-      "talent_id": "tideweaver_leviathan_heavy_fluke",
-      "name": "Heavy Fluke",
-      "description": "Fluke Sweep deals 5% more damage per rank.",
+      "talent_id": "tideweaver_leviathan_undertow_strength",
+      "name": "Undertow Strength",
+      "description": "The pull of the deep is in every blow: you gain spell power equal to 5% of your Spirit per rank, and with it threat.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -123,7 +123,7 @@
       "hex_x": 0.4,
       "hex_y": -4,
       "effects": {
-        "ability_tideweaver_fluke_sweep_damage": 0.05
+        "spell_power_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_leviathan_brinebound"
@@ -198,7 +198,7 @@
         "ability_tideweaver_leviathans_grip_damage": 0.05
       },
       "connected_to": [
-        "tideweaver_leviathan_heavy_fluke"
+        "tideweaver_leviathan_undertow_strength"
       ],
       "icon_id": "tideweaver_leviathan_undertow_grip"
     },
