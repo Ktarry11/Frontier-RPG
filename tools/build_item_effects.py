@@ -301,6 +301,8 @@ TABLE = {
     "Khan's Spirit Totem": ("relic_mana", "Spirit of the Khans", ("TOTEM_NUKE",)),
     "Ashkesh's Fungal Totem": ("relic_buff", "Spore Shock", ("TOTEM_SHOCK", "spell_power")),
     "Totem of the Rotting Bloom": ("relic_buff", "Bloom of the Heart", ("TOTEM_NUKE", "spell_power")),
+    # the Hollow Below (20 Dec 2026)
+    "High Shaman's Spring Totem": ("relic_splash", "Water of the Old Spring", ("TOTEM_HEAL",)),
     # ---- 60s
     "Every Gun Loaded": ("sp_use", "Every Gun", None),
     "Black Lattice Shard": ("sp_proc", "Lattice Light", None),
