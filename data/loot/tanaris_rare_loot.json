@@ -29,11 +29,12 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "stamina": 17,
-        "strength": 7
+        "stamina": 16,
+        "strength": 6
       },
       "secondary_stats": {
-        "defense_rating": 13
+        "defense_rating": 12,
+        "dodge_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 306,
@@ -385,6 +386,7 @@
       "stat_template": "int_caster"
     },
     {
+      "item_id": "sfx_pilgrim_s_cord_of_healing",
       "name": "Pilgrim's Cord of Healing",
       "slot": "waist",
       "item_level": 47,

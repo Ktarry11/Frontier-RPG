@@ -474,11 +474,11 @@
           "flavor_text": "There's a moon stamped inside it, worn half away.",
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 17
+            "stamina": 18
           },
           "secondary_stats": {
-            "hit_rating": 6,
-            "defense_rating": 8
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "weapon_damage_min": 72,
           "weapon_damage_max": 98,
@@ -764,11 +764,10 @@
           "required_level": 52,
           "flavor_text": "Sentinel issue, made for the north.",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 16,
-            "crit_chance_spell": 6
+            "spell_power": 18
           },
           "label": "Ring (SP/Crit/Int)",
           "armor_value": 0,
@@ -996,10 +995,11 @@
           "required_level": 51,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "stamina": 17
+            "stamina": 18
           },
           "secondary_stats": {
-            "dodge_rating": 11
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "mail",
           "armor_value": 180,
@@ -3308,10 +3308,11 @@
           "required_level": 53,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "stamina": 17
+            "stamina": 21
           },
           "secondary_stats": {
-            "dodge_rating": 14
+            "defense_rating": 12,
+            "dodge_rating": 7
           },
           "armor_type": "mail",
           "armor_value": 220,
@@ -4304,11 +4305,12 @@
           "flavor_text": "Taken back out of Jaedenar.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 20,
-            "stamina": 27
+            "strength": 26,
+            "stamina": 35
           },
           "secondary_stats": {
-            "defense_rating": 59
+            "defense_rating": 32,
+            "dodge_rating": 19
           },
           "weapon_damage_min": 132,
           "weapon_damage_max": 179,
@@ -4596,10 +4598,11 @@
           "required_level": 54,
           "flavor_text": "Highborne work under it, and the Council's work over it.",
           "primary_stats": {
-            "stamina": 17
+            "stamina": 20
           },
           "secondary_stats": {
-            "dodge_rating": 13
+            "defense_rating": 11,
+            "dodge_rating": 6
           },
           "armor_type": "mail",
           "armor_value": 207,

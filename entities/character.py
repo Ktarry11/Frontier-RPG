@@ -1470,10 +1470,25 @@ class Character(StatusEffectMixin):
         "crit_chance_spell": [("crit_chance_spell", "rating")],
         "crit_chance": [("crit_chance_physical", "rating")],
         "crit": [("crit_chance_physical", "rating"), ("crit_chance_spell", "rating")],
-        "dodge": [("dodge", "rating")], "parry": [("parry", "rating")], "block": [("block", "rating")],
+        # dodge and parry aren't here: the pass at the end of the recalculation converts them, and with both a Leviathan
+        # got its Spirit as dodge twice (21 Dec 2026)
+        "block": [("block", "rating")],
         "haste": [("haste", "rating")], "hit": [("hit_rating", "rating")],
         "spell_hit": [("spell_hit_rating", "rating")],
     }
+
+    def _gear_bend(self):
+        """How far past the level 60 line the worn gear has grown: 1.0 in greens and early blues, about 1.9 in item
+        level 75 epics (entities/item_budget.gear_level). Dodge and parry bought with stats or ratings are divided by
+        it, the way a point already buys less at 60 than at 20, so raid gear lifts avoidance without a cap."""
+        from entities.item_budget import gear_level
+        worn = [i for i in self.equipment.slots.values()
+                if i is not None and getattr(i, "item_level", 0) and getattr(i, "slot", "") not in ("bag", "tabard")]
+        base = sum(min(60, i.item_level) for i in worn)
+        if not base:
+            return 1.0
+        return max(1.0, sum(gear_level(i.item_level, getattr(i, "rarity", "common")) * min(60, i.item_level)
+                            / i.item_level for i in worn) / base)
 
     def _main_hand_average(self):
         try:
@@ -1821,7 +1836,8 @@ class Character(StatusEffectMixin):
         # "harder to hit overall" stat, since the doc pairs it with
         # Dodge/Parry in suffixes like "of Eluding" rather than treating
         # it as its own distinct mechanic.
-        defense_bonus = bonuses.get("defense_rating", 0) * 0.5
+        bend = self._gear_bend()
+        defense_bonus = bonuses.get("defense_rating", 0) * 0.5 / bend
         # BASE_DODGE: everybody can get out of the way of something. Kyle, 2026-10-28: "its
         # impossible for no tanks to have no dodge. agility should give dodge and each class
         # should have baseline 5% dodge." Agility already fed dodge at a quarter point each; what
@@ -1839,21 +1855,21 @@ class Character(StatusEffectMixin):
         # weak, broken, or working.
         #
         # The runaway that DR existed to prevent is still prevented, by the
-        # joint AVOIDANCE_COMBINED_CAP below. That is the better guardrail of
+        # joint 50% ceiling until 21 Dec 2026. That was the better guardrail of
         # the two: it is a number a player can be told ("dodge and parry
         # together cap at 60%") rather than a curve that quietly shaves every
         # point by a different amount.
         # A BEAR TURNS AGILITY INTO DODGE FASTER (Kyle, 27 Nov 2026: "Bears should be high armor dodge tanks", and "My
         # friend always geared his bear with pure agi and got insane dodge rate"): a form's agility_dodge_mult scales
-        # the agility share of dodge. AVOIDANCE_COMBINED_CAP still holds dodge and parry together at 50%.
+        # the agility share of dodge. Raid gear can take a bear past 50%.
         _agi_mult = 1.0
         if getattr(self, "current_form", None):
             from combat.forms import get_form as _gf
             _agi_mult = float((_gf(self.current_form) or {}).get("agility_dodge_mult", 1.0))
         self.dodge = (self.BASE_DODGE
-                      + self._from_stat(self.AGI_PER_DODGE, eff_agility) * _agi_mult
+                      + self._from_stat(self.AGI_PER_DODGE, eff_agility) * _agi_mult / bend
                       + bonuses.get("dodge", 0)
-                      + bonuses.get("dodge_rating", 0)
+                      + bonuses.get("dodge_rating", 0) / bend
                       + defense_bonus)
         # the Anvil (a Capstone rune, world/runes.py): you never dodge
         if bonuses.get("rune_no_dodge"):
@@ -1896,30 +1912,20 @@ class Character(StatusEffectMixin):
         # and Agility, so every Agility point bought crit AND dodge AND
         # parry, which is how a Rogue ended up out-avoiding a Warrior.
         self.parry = (self.BASE_PARRY
-                      + self._from_stat(self.STR_PER_PARRY, eff_strength)
+                      + self._from_stat(self.STR_PER_PARRY, eff_strength) / bend
                       + bonuses.get("parry", 0)
-                      + bonuses.get("parry_rating", 0)
+                      + bonuses.get("parry_rating", 0) / bend
                       + defense_bonus)
 
-        # Joint ceiling on outright avoidance. Scaled proportionally rather
-        # than clipped one stat at a time, so a build that leaned on parry
-        # keeps leaning on parry instead of having whichever stat is checked
-        # second silently zeroed. Block is excluded - it reduces a hit by
-        # 30%, it does not erase it, and it has its own cap.
         # THE ARMOUR FORMS CANNOT PARRY OR BLOCK (Kyle, 26 Oct and 12 Nov 2026: bears, beetles and the Eternal "can
         # block OR parry" none of it, which is why their armour runs past the plate tanks'; and 27 Nov: "is that parry
-        # I see in bear form"). A form with no_parry zeroes both, before the avoidance cap, so all of a bear's cap is
-        # dodge.
+        # I see in bear form"). A form with no_parry zeroes both, so all of a bear's
+        # avoidance is dodge.
         if getattr(self, "current_form", None):
             from combat.forms import get_form as _gf2
             if (_gf2(self.current_form) or {}).get("no_parry"):
                 self.parry = 0.0
                 self.block_chance = 0.0
-        total_avoid = self.dodge + self.parry
-        if total_avoid > self.AVOIDANCE_COMBINED_CAP:
-            scale = self.AVOIDANCE_COMBINED_CAP / total_avoid
-            self.dodge *= scale
-            self.parry *= scale
 
         # Haste is the fourth member of the same family and was left flat at
         # 0.1% per point of Intellect AND of Agility, so a geared 60 caster
@@ -2112,13 +2118,19 @@ class Character(StatusEffectMixin):
             # (measured, 12 Nov: Berat Yilmaz, 72% spell crit in blues, 27 of it from this).
             # The share of the stat is the same; it now buys percentage at the rating rate.
             if attr in self.PERCENT_ATTRS:
-                gained = self._from_stat(self.RATING_PER_PERCENT, gained)
+                if attr in ("dodge", "parry"):
+                    gained = self._from_stat(self.STAT_PER_AVOID, gained) / bend
+                else:
+                    gained = self._from_stat(self.RATING_PER_PERCENT, gained)
             # a conversion INTO spell power or healing was written on the old scale too
             gained = gained * _PS.LIFT.get(attr, 1.0)
             # Integer stats stay integers; the percentage ones (crit, haste,
             # parry, dodge) are floats and keep their precision.
             setattr(self, attr, int(current + gained)
                     if isinstance(current, int) else current + gained)
+
+        if bonuses.get("rune_no_dodge"):
+            self.dodge = 0.0
 
         # Per-school resistances: purely bonus-pool driven (talents, gear,
         # buffs via the same `bonuses` dict every other derived stat reads
@@ -3339,7 +3351,9 @@ class Character(StatusEffectMixin):
     #: (5, 14) since 18 Nov 2026, was (5, 10): a rogue in greens with its three dodge talents sat at 45% dodge plus
     #: parry at level 40 and 49% at 60, against "a tank should struggle to reach 40% avoidance before lvl 60". At 14 the
     #: same rogue is 38% at 40 and 41% at 60, still the dodgiest class there is.
-    AGI_PER_DODGE = (5.0, 14.0)
+    #:
+    #: (5, 26) since 21 Dec 2026, when the 50% ceiling came out: agility tanks in blues ran to 70 and past without it.
+    AGI_PER_DODGE = (5.0, 26.0)
     #: Strength -> parry, and ONLY Strength. It used to be the average of
     #: Strength and Agility, which handed every Rogue and Hunter a large
     #: free parry for stacking the stat that was already buying them dodge
@@ -3422,21 +3436,14 @@ class Character(StatusEffectMixin):
     #: buys a fraction of what the first did.
     AVOIDANCE_DR_K = 40.0
 
-    #: Dodge and parry together cannot exceed this. The DR curve alone still
-    #: has an asymptote of K (40 each, 80 combined on top of base), and
-    #: dodge and parry both negate a hit outright, so without a joint
-    #: ceiling a stacked tank can still converge on never being hit. Block
-    #: is excluded because it only reduces a hit by 30% rather than erasing
-    #: it, and it already has its own cap above. 60% leaves two in five
-    #: attacks landing on even the most avoidance-stacked build, which is
-    #: roughly where a well-geared Classic tank sat.
-    #:
-    #: 60 -> 50 on Kyle's "a tank should struggle to reach 40% avoidance
-    #: before lvl 60". This is a BACKSTOP, not the fix: the conversions
-    #: above are what keep a level-26 character off it, and before them two
-    #: of five archetypes were pinned here by level 40, which means the cap
-    #: was doing the balancing and the formula was doing none.
-    AVOIDANCE_COMBINED_CAP = 50.0
+    #: NO AVOIDANCE CAP. There was a joint 50% ceiling here until 21 Dec 2026, written from a note of mine and not from
+    #: Kyle: "I never said 50% avoidance cap or crit cap. I said fresh 60s should never just get above 45% to 50%
+    #: avoidance or crit etc." So a fresh 60 stacking for it in greens or dungeon blues lands at 45 to 50 by the rates
+    #: above, and raid gear goes past (tools/qa_fresh_60.py measures every tank).
+
+    #: "N% of <stat> as dodge / parry" (Leviathan Form, five talents): points of the converted stat per 1%, at level 1
+    #: and at level 60. Dearer than crit and haste (RATING_PER_PERCENT), since a dodge is the whole hit.
+    STAT_PER_AVOID = (5.0, 22.0)
 
     #: Stats that are COUNTS and must be whole numbers on a character sheet.
     #: Kyle, 7 Nov, with a ring reading "+3.43 Healing Power": "Lets make it
@@ -3507,7 +3514,7 @@ class Character(StatusEffectMixin):
         UNUSED SINCE 7 Nov 2026 and deliberately kept. Kyle: "if a talent says
         a certain %, it should deliver that. no diminishing." Dodge and parry
         now take their bonuses at face value and are held in check by
-        AVOIDANCE_COMBINED_CAP instead.
+        the rates themselves instead (a joint ceiling did it until 21 Dec 2026).
 
         Left in place because the curve itself is sound and may be wanted for
         a stat where a stated number is NOT promised to the player. Do not

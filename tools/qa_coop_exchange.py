@@ -56,6 +56,10 @@ def main():
     port = 47331
     sA, sB = Session(), Session()
     gA, gB = _SM("Kyle"), _SM("Marco")
+    # both markets open before anyone connects: opening one takes seconds, this test runs both games on one thread,
+    # and ten silent seconds is a lost link
+    market_of(gA.party).ensure_started()
+    market_of(gB.party).ensure_started()
     xA, xB = X.Exchange(sA), X.Exchange(sB)
     xA.bind(gA)
     xB.bind(gB)

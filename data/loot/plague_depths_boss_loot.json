@@ -271,6 +271,26 @@
       "armor_value": 0,
       "identity": "caster_crit",
       "stat_template": "int_caster"
+    },
+    {
+      "item_id": "sfx_riptide_wraps_of_the_undertow",
+      "name": "Riptide Wraps of the Undertow",
+      "slot": "wrist",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "flavor_text": "They tug at your wrists like a current you can't see. It's oddly comforting.",
+      "armor_type": "cloth",
+      "primary_stats": {
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 6,
+        "spell_power": 9
+      },
+      "armor_value": 39,
+      "identity": "caster",
+      "stat_template": "spi_healer"
     }
   ],
   "Vile Plague Abomination": [

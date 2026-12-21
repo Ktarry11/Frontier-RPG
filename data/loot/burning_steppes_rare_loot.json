@@ -405,11 +405,12 @@
       "required_level": 57,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "intellect": 9,
+        "spirit": 9
       },
       "secondary_stats": {
-        "healing_power": 29
+        "healing_power": 28,
+        "crit_chance_spell": 7
       },
       "stat_template": "spi_healer",
       "item_id": "bs_unegens_grave_drum"
@@ -537,6 +538,7 @@
       "item_id": "bs_molten_rage_loop"
     },
     {
+      "item_id": "sfx_whalebone_girdle_of_the_leviathan",
       "name": "Whalebone Girdle of the Leviathan",
       "slot": "waist",
       "item_level": 62,
@@ -545,12 +547,10 @@
       "flavor_text": "It's carved from a rib longer than a man's arm. The sea still hasn't forgiven whoever took it.",
       "armor_type": "mail",
       "primary_stats": {
-        "stamina": 15,
+        "stamina": 22,
         "spirit": 15
       },
-      "secondary_stats": {
-        "armor": 37
-      },
+      "secondary_stats": {},
       "armor_value": 245,
       "identity": "tank_any",
       "stat_template": "spi_healer"

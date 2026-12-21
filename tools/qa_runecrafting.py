@@ -245,8 +245,12 @@ def main():
     p.crit_chance_spell, p.hit_chance_spell = 100.0, 1000
     foe = Monster("Mottled Boar", "beast_basic", level=60)
     foe.current_health = foe.health = 10 ** 6
-    with contextlib.redirect_stdout(io.StringIO()):
-        out = ab_of(p, "priest_smite").use(p, foe, free=True)
+    # this is about the crit, not the hit: a miss (always possible) can't echo, so cast until one lands
+    for _ in range(20):
+        with contextlib.redirect_stdout(io.StringIO()):
+            out = ab_of(p, "priest_smite").use(p, foe, free=True)
+        if "misses" not in str(out):
+            break
     check("Echo:" in str(out), f"a crit didn't echo: {out}")
     check(abs(p.get_talent_effect("all_damage") + 0.25) < 1e-9, "the Echo's 25% damage cost is missing")
 

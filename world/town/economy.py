@@ -13,6 +13,7 @@ Numbers are first passes for tuning. Gold here is in gold pieces; the party hold
 The goods are materials like the Frontier Mark, but they live here rather than in data/gathering/materials.json
 (dozens of builder tools rewrite that file), and world/gathering_manager.py adds them on load.
 """
+import math
 GOLD = 10000      # copper per gold
 
 #: id -> material record. Each has its own icon at assets/gathering_nodes/reagents/<id>.png (sheet TI1,
@@ -149,7 +150,7 @@ def _scaled(cost):
     out = dict(cost)
     g = int(out.get("gold", 0) or 0)
     if g:
-        out["gold"] = max(1, -(-g * int(GOLD_SCALE * 100) // 100))
+        out["gold"] = max(1, math.ceil(g * GOLD_SCALE))
     return out
 
 

@@ -65,11 +65,11 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "spirit": 3,
-        "intellect": 2
+        "spirit": 5,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 12
       },
       "armor_value": 0,
       "identity": "healer",
@@ -104,10 +104,13 @@
       "required_level": 24,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 11
+        "stamina": 9
       },
       "armor_value": 275,
-      "block_value": 32
+      "block_value": 32,
+      "secondary_stats": {
+        "defense_rating": 8
+      }
     },
     {
       "name": "Gloomcap Bracers",

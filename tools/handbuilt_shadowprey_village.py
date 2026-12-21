@@ -122,13 +122,13 @@ NPC_POSITIONS = {
     # ---- the Docks
     "sp_dockmaster":    (14, 48),     # the boat to Feathermoon
     "sp_net_mender":    (40, 34),     # a fisher mending nets
-    "pt_sp_fish":       (42, 62),     # cooking and fishing
+    "pt_sp_fish":       (38, 63),     # cooking and fishing
     # ---- the Walk-In Camp
     "sp_ranger":        (56, 80),     # an Earthborn park ranger out of Death Valley
     "sp_prospector":    (72, 86),     # an Earthborn borax miner
     "sp_ghost_walker":  (62, 90),     # a Ghost Walker reading the trail
     "pt_sp_herbs":      (50, 74),     # herbalism and alchemy
-    "pt_sp_hide":       (78, 76),     # skinning and leatherworking
+    "pt_sp_hide":       (76, 76),     # skinning and leatherworking
     # ---- trainers by trade, round the ring
     "pt_sp_works":      (94, 50),     # mining and blacksmithing
     "pt_sp_cloth":      (52, 50),     # tailoring and enchanting

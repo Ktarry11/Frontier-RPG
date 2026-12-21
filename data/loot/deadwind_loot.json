@@ -163,11 +163,11 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "stamina": 16
+        "stamina": 19
       },
       "secondary_stats": {
         "defense_rating": 11,
-        "dodge_rating": 7
+        "dodge_rating": 6
       },
       "stat_template": "str_physical",
       "item_id": "dw_three_age_pelt",
@@ -181,10 +181,13 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 15,
-        "intellect": 15
+        "strength": 10,
+        "intellect": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 5
+      },
       "stat_template": "str_int_hybrid",
       "item_id": "dw_pups_tooth_necklace"
     },
@@ -195,10 +198,13 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 21,
-        "spirit": 21
+        "agility": 15,
+        "spirit": 15
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "haste": 8
+      },
       "armor_type": "mail",
       "armor_value": 282,
       "stat_template": "agi_int_hybrid",
@@ -299,11 +305,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 12,
+        "spirit": 12
       },
       "secondary_stats": {
-        "healing_power": 38
+        "healing_power": 35,
+        "crit_chance_spell": 9
       },
       "armor_type": "cloth",
       "armor_value": 98,
@@ -390,7 +397,8 @@
         "intellect": 17
       },
       "secondary_stats": {
-        "attack_power": 28
+        "crit_chance_physical": 10,
+        "hit_rating": 10
       },
       "armor_type": "mail",
       "armor_value": 315,
@@ -579,12 +587,16 @@
       "required_level": 58,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 29
+        "stamina": 24
       },
       "armor_value": 648,
       "block_value": 75,
       "stat_template": "str_physical",
-      "item_id": "dw_glow_eaters_gullet_shield"
+      "item_id": "dw_glow_eaters_gullet_shield",
+      "secondary_stats": {
+        "dodge_rating": 10,
+        "parry_rating": 8
+      }
     },
     {
       "name": "Slag-Plated Leggings",
@@ -689,11 +701,12 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "spirit": 7,
-        "intellect": 6
+        "spirit": 9,
+        "intellect": 8
       },
       "secondary_stats": {
-        "healing_power": 30
+        "healing_power": 25,
+        "crit_chance_spell": 6
       },
       "stat_template": "spi_healer",
       "item_id": "dw_stopped_watch_pendant",

@@ -7,8 +7,8 @@ done and not and clean up old stuff that's still 'to do' even though it's done."
 How this file works:
 - **Only open work lives here.** The moment something's finished, it comes off this list in the same commit and goes
   on `docs/backlog_fixed.md` with what did it.
-- **Every item below was checked against the code on 21 Dec 2026.** Anything marked *not re-checked* is carried over
-  from the November list and needs a look before anyone works on it.
+- **Sections 1 to 5 were checked against the code on 21 Dec 2026.** Section 7 was not: it's carried over from the
+  November list and needs a look before anyone works on it.
 - **Secrets are counts and names only, never where.**
 - **Check it's still open before starting it** (Kyle, 18 Nov: "Update fixed things so they don't get fixed 50 times").
 
@@ -51,14 +51,36 @@ How this file works:
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
 
-## 6. Not re-checked since November (look before working on them)
+## 6. Found by the full QA sweep (21 Dec 2026: all 344 tools, one at a time)
+305 passed, 36 failed and 3 ran out of memory. What was fixed is on `docs/backlog_fixed.md`. Still open:
+- **"X% of a stat as Y" talents are counted twice** for spell power, healing, attack power, armour, haste, crit and
+  block (`Character._apply_stat_conversions` and the pass at the end of `_recalculate_derived_stats` both add it).
+  About 100 talents give double what they say. Dodge and parry are fixed. The rest needs a balance pass, because every
+  spec was tuned with the doubling in.
+- **23 bosses spend their turns harmlessly** (`qa_dungeon_boss_turns`; `tools/fix_dungeon_boss_turns.py` is the fixer).
+  Silka, Kresh, Skum, Stonespine and Old Ironshell are among them.
+- **34 authored pieces missing from their maps**, over the ceiling of 30 (`qa_authored_pieces_appear`).
+- **Silverpine: 69% of quests come from town**, one point under the floor (`qa_quest_hubs`).
+- **The "????" faction has no cloth piece for a spirit tank** (`qa_unnamed_faction`). Its seller isn't in the game yet.
+- **The Tideweaver healer gives its party no mana**, unlike every other healing class (`qa_long_party_buffs`). Kyle's
+  call: Tidebond gives health per turn, on purpose.
+- **Three water textures show a seam when tiled** (`qa_water_tiles_wrap`).
+- **Working out every achievement takes 69 ms** against a limit of 60, a small hitch every four seconds
+  (`qa_quest_marker_speed`).
+- **Three checks need more than 8 GB of memory** (`qa_exits_framed`, `qa_map_vendor_icons`, `qa_start_zones`): they load
+  all 446 maps at once and have no result.
+- **Opening the auction house for the first time takes about 7 seconds** on the test machine, and co-op calls a friend
+  lost after 10 silent ones. Worth starting the market on a loading screen.
+- **About 390 sets of low-level items still share stats under different names**, nearly all under item level 23, where
+  there's little room to differ. From item level 23 up there are none (`tools/vary_clones.py`, in the push gate).
+
+## 7. Not re-checked since November (look before working on them)
 - **Banks, auction houses and mailboxes standing together** in Orgrimmar, the Undercity, Freewind Post, Booty Bay,
   Ratchet and Steamwheedle Port.
 - **Screen backgrounds**: a faint per-zone underlay in the quest dialog, then the profession and Soul screens.
 - **Earth people in the older zones**: transplants with a purpose, more of them the higher the zone.
 - **New chains that connect zones and build to something.**
 - **The Crossing**: a visual pass on the Booty Bay to Ratchet boat.
-- **33 authored pieces missing from their maps** (17 Nov): only put back what a town of that size needs.
 - **Fourth Peg** and **Glittervein**: Kyle to look at the old camp ground and the empty sand ring.
 - **Isle epics** sit in the global pool; fire resistance gear waits on the player-side resistance rescale.
 - **Recipe sources rebalanced** so the best crafted pieces are found rather than trained; higher-end frontier dusts,
@@ -69,6 +91,6 @@ How this file works:
 - **Tanks on the armour curve**: block, dodge and parry re-tuned to carry more once Kyle has played a tank (the
   caster and tank shield split itself is built).
 
-## 7. Parked by Kyle (not anytime soon)
+## 8. Parked by Kyle (not anytime soon)
 - **The prestige constellation** (design only, `docs/prestige_constellation.md`).
 - **An hp5 tank.**

@@ -4983,7 +4983,7 @@ NPCS["hz_taniwha_moana"] = dict(name="Whaea Moana", zone="The Taniwha's Deep", r
                                 greeting="Kia ora, and keep your voice down. I came down here to speak with the "
                                          "guardian, not to fight it, and it hasn't decided what it thinks of me yet.")
 NPCS["hz_challenger_listener"] = dict(name="The Last Listener", zone="The Challenger Deep", race="oaren",
-                                      gender="male", variant=30,
+                                      gender="male", variant=24,
                                       greeting="My light's almost out so the sound can't find me, and I've been "
                                                "listening to it for a very long time. You can hear it too, can't you? "
                                                "Low, under everything.")

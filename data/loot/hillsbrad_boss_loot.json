@@ -512,10 +512,11 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 6
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 8
+      }
     }
   ],
   "Grimewick the Drowned": [
@@ -605,10 +606,13 @@
       "required_level": 25,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 13
+        "stamina": 10
       },
       "armor_value": 285,
-      "block_value": 33
+      "block_value": 33,
+      "secondary_stats": {
+        "defense_rating": 8
+      }
     },
     {
       "name": "Deepmuck Hide Leggings",
@@ -1090,10 +1094,13 @@
       "required_level": 26,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 13
+        "stamina": 10
       },
       "armor_value": 295,
-      "block_value": 34
+      "block_value": 34,
+      "secondary_stats": {
+        "defense_rating": 8
+      }
     },
     {
       "name": "Threshold-Warden's Greaves",
@@ -1630,6 +1637,23 @@
       "identity": "tank",
       "stat_template": "str_physical",
       "spread_role": "tank"
+    },
+    {
+      "item_id": "sfx_almoner_s_gloves_of_healing",
+      "name": "Almoner's Gloves of Healing",
+      "slot": "hands",
+      "item_level": 32,
+      "rarity": "rare",
+      "required_level": 29,
+      "flavor_text": "The cuffs are stained with salve that never quite washed out. They smell faintly of lavender and old bandages.",
+      "armor_type": "cloth",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_value": 36,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Baron Aliden Perenolde": [

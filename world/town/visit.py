@@ -178,7 +178,7 @@ def shop_cut(vendor, copper, what=""):
     v = visiting()
     if v is None or copper <= 0 or not is_town_shop(vendor):
         return 0
-    cut = max(1, int(copper) * SHARE // 100)
+    cut = max(1, int(int(copper) * (SHARE / 100.0)))
     try:
         from coop.exchange import get_exchange
         get_exchange().send_cut(v["owner"], cut, str(getattr(vendor, "name", "") or "a shop"), str(what or ""))

@@ -111,8 +111,7 @@ def main():
                         f"must be 100 (or 0, read as 'as written')")
 
             # fresh character per ability, so one cast cannot colour the next
-            ch = built.get(kid) or r.build_character()
-            built[kid] = ch
+            ch = r.build_character()
             ab = next((x for x in ch.ability_book.get_all_abilities()
                        if x.ability_id == aid), None)
             if ab is None:

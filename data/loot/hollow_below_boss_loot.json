@@ -83,12 +83,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 46
+        "stamina": 35
       },
       "armor_value": 1033,
       "block_value": 120,
       "stat_template": "str_physical",
-      "item_id": "hb_collectors_ossuary_shield"
+      "item_id": "hb_collectors_ossuary_shield",
+      "secondary_stats": {
+        "defense_rating": 19,
+        "dodge_rating": 11
+      }
     },
     {
       "name": "Bone-Picker's Gloves",

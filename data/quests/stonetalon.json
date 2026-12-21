@@ -1547,11 +1547,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 2
+            "spirit": 5,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 11
           },
           "armor_value": 83,
           "required_level": 28,
@@ -4592,11 +4592,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 4,
-            "intellect": 3
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 11,
+            "haste": 5
           },
           "armor_value": 108,
           "required_level": 30,
@@ -5560,11 +5561,10 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 7
+            "stamina": 9
           },
           "secondary_stats": {
-            "dodge_rating": 5,
-            "defense_rating": 5
+            "defense_rating": 7
           },
           "armor_value": 137,
           "required_level": 31,
@@ -6070,11 +6070,11 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "intellect": 3,
-            "strength": 3
+            "intellect": 7,
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 11
+            "haste": 5
           },
           "armor_value": 86,
           "required_level": 30,

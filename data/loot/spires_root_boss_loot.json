@@ -82,12 +82,15 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 25
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "str_physical",
-      "item_id": "srt_root_sentinels_bulwark"
+      "item_id": "srt_root_sentinels_bulwark",
+      "secondary_stats": {
+        "defense_rating": 19
+      }
     },
     {
       "name": "Foundation-Stone Pendant",

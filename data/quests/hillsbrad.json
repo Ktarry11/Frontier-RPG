@@ -1602,7 +1602,7 @@
             "stamina": 11
           },
           "secondary_stats": {
-            "dodge_rating": 5
+            "defense_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 111,
@@ -2047,11 +2047,14 @@
           "required_level": 23,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 5
           },
           "armor_value": 187,
           "block_value": 21,
-          "label": "Shield (Sta/Block/BV)"
+          "label": "Shield (Sta/Block/BV)",
+          "secondary_stats": {
+            "defense_rating": 7
+          }
         }
       ]
     },
@@ -3676,11 +3679,14 @@
           "required_level": 24,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 7
           },
           "armor_value": 187,
           "block_value": 21,
-          "label": "Shield (Sta/Block/BV)"
+          "label": "Shield (Sta/Block/BV)",
+          "secondary_stats": {
+            "defense_rating": 5
+          }
         }
       ]
     },
@@ -3712,10 +3718,10 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "agility": 5
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 9
           },
           "armor_type": "leather",
           "armor_value": 18,
@@ -3789,11 +3795,10 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "stamina": 2
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 5,
-            "hit_rating": 5
+            "defense_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 41,
@@ -3808,9 +3813,11 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "stamina": 9
+            "stamina": 7
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "defense_rating": 5
+          },
           "armor_type": "mail",
           "armor_value": 66,
           "label": "Mail Boots (Sta/Dodge/Parry)"
@@ -4133,9 +4140,11 @@
           "rarity": "uncommon",
           "required_level": 25,
           "primary_stats": {
-            "stamina": 11
+            "stamina": 8
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "defense_rating": 7
+          },
           "armor_type": "mail",
           "armor_value": 84,
           "label": "Mail Shoulders (Sta/Def/Dodge)"
@@ -4289,11 +4298,10 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "agility": 4
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 10,
-            "crit_chance_physical": 5
+            "attack_power": 12
           },
           "armor_type": "leather",
           "armor_value": 60,

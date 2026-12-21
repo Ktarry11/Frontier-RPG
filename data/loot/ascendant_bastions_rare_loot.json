@@ -406,10 +406,13 @@
       "required_level": 57,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 21,
-        "agility": 21
+        "strength": 13,
+        "agility": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 7
+      },
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,
       "attack_speed": 2.1,
@@ -423,11 +426,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "intellect": 10,
+        "spirit": 10
       },
       "secondary_stats": {
-        "healing_power": 32
+        "healing_power": 30,
+        "crit_chance_spell": 8
       },
       "armor_type": "cloth",
       "armor_value": 83,

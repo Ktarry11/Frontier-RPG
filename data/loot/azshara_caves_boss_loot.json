@@ -188,10 +188,13 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 24,
-        "spirit": 24
+        "agility": 15,
+        "spirit": 15
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 8
+      },
       "armor_type": "leather",
       "armor_value": 196,
       "stat_template": "agi_int_hybrid",
@@ -205,11 +208,12 @@
       "required_level": 57,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 40,
-        "stamina": 40
+        "intellect": 24,
+        "stamina": 24
       },
       "secondary_stats": {
-        "spell_power": 32
+        "spell_power": 62,
+        "crit_chance_spell": 17
       },
       "weapon_damage_min": 57,
       "weapon_damage_max": 77,

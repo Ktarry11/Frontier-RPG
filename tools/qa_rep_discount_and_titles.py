@@ -89,8 +89,9 @@ def main():
             out = {}
             from ui.screens.vendor_screen import VendorScreen
             vs = VendorScreen.__new__(VendorScreen)
-            vs.vendor = types.SimpleNamespace()       # _unit_price reads the vendor's own price list now
+            vs.vendor = types.SimpleNamespace(vendor_id="qa_vendor")       # _unit_price reads the vendor's own price list now
             vs._barter = lambda: None
+            vs.state_manager = types.SimpleNamespace(get_party=lambda: None)     # the shop price asks who is buying
             out["vendor"] = vs._unit_price(types.SimpleNamespace(vendor_price=10000, sell_price=2500))
             from world import training_manager as TM
             ch.trained_ranks = {}

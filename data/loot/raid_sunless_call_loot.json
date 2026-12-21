@@ -324,8 +324,8 @@
         "stamina": 18
       },
       "secondary_stats": {
-        "crit_chance_physical": 18,
-        "hit_rating": 18
+        "attack_power": 42,
+        "crit_chance_physical": 13
       },
       "armor_value": 1014,
       "required_level": 60,
@@ -1045,11 +1045,12 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 60,
-        "spirit": 40
+        "intellect": 52,
+        "spirit": 42
       },
       "secondary_stats": {
-        "healing_power": 60
+        "healing_power": 50,
+        "crit_chance_spell": 16
       },
       "armor_value": 0,
       "required_level": 60,

@@ -50,7 +50,7 @@
       },
       "secondary_stats": {
         "nature_spell_power": 13,
-        "haste": 4
+        "haste": 5
       },
       "stat_template": "int_caster",
       "item_id": "des_kolkar_windcallers_beads"
@@ -229,12 +229,16 @@
       "required_level": 33,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 16
+        "stamina": 12
       },
       "armor_value": 367,
       "block_value": 42,
       "stat_template": "str_physical",
-      "item_id": "des_sandbiters_cracked_carapace"
+      "item_id": "des_sandbiters_cracked_carapace",
+      "secondary_stats": {
+        "defense_rating": 7,
+        "dodge_rating": 5
+      }
     },
     {
       "name": "Golden Breaks Hauberk",
@@ -441,6 +445,7 @@
       "item_id": "des_earthcallers_charm"
     },
     {
+      "item_id": "sfx_spellscar_leggings_of_the_hexblade",
       "name": "Spellscar Leggings of the Hexblade",
       "slot": "legs",
       "item_level": 39,
@@ -453,7 +458,7 @@
         "intellect": 9
       },
       "secondary_stats": {
-        "crit_chance_physical": 9.22
+        "crit_chance_physical": 9
       },
       "armor_value": 204,
       "identity": "hex",
@@ -524,11 +529,11 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "intellect": 10
+        "intellect": 9
       },
       "secondary_stats": {
-        "haste": 6,
-        "spell_hit_rating": 7
+        "spell_power": 12,
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
       "item_id": "des_taken_trophy_band"

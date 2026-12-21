@@ -15044,7 +15044,7 @@ RECRUITS["rafa_guardian"] = dict(
     after=("Toni's behind the kit at Molka's, late on every bar, and I've never heard anything better. I played "
            "something of my own tonight, the whole thing, start to finish. Nobody requested it, and nobody walked out."),
     people=[
-        ("rq_toni_ferrer", "Toni Ferrer", "Ratchet", 18, 38, "human", "male", 6,
+        ("rq_toni_ferrer", "Toni Ferrer", "Ratchet", 15, 36, "human", "male", 6,
          "Sorry, sorry, I'm late, I know. I'm always late, ask anyone. The singer's going to kill me."),
     ],
     fights={

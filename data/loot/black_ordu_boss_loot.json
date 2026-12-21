@@ -160,6 +160,25 @@
       "item_id": "bo_ash_pressed_band",
       "armor_value": 0,
       "identity": "rogue_crit"
+    },
+    {
+      "item_id": "sfx_emberfeather_cowl_of_the_phoenix",
+      "name": "Emberfeather Cowl of the Phoenix",
+      "slot": "head",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "flavor_text": "A single red feather is sewn above the brow and it's warm to the touch. People say it burned and came back twice.",
+      "armor_type": "cloth",
+      "primary_stats": {
+        "intellect": 14,
+        "spirit": 15,
+        "stamina": 16
+      },
+      "secondary_stats": {},
+      "armor_value": 80,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Arslan the Black Bow": [
@@ -242,25 +261,6 @@
       "stat_template": "int_caster",
       "item_id": "bo_fletchers_black_cowl",
       "identity": "caster_crit"
-    },
-    {
-      "name": "Abyssal Helm of the Trench",
-      "slot": "head",
-      "item_level": 59,
-      "rarity": "rare",
-      "required_level": 56,
-      "flavor_text": "It was forged to take the weight of the deep sea. Up here it feels almost light.",
-      "armor_type": "mail",
-      "primary_stats": {
-        "spirit": 26
-      },
-      "secondary_stats": {
-        "spell_penetration": 12,
-        "spell_power": 18
-      },
-      "armor_value": 262,
-      "identity": "caster",
-      "stat_template": "spi_healer"
     }
   ],
   "Burnfeather": [
@@ -384,11 +384,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 17
+        "strength": 12,
+        "stamina": 15
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 14,
+        "parry_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 327,
@@ -493,10 +494,13 @@
       "required_level": 57,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 47,
-        "stamina": 47
+        "strength": 28,
+        "stamina": 28
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 51,
+        "crit_chance_physical": 15
+      },
       "weapon_damage_min": 141,
       "weapon_damage_max": 191,
       "attack_speed": 3.3,
@@ -685,11 +689,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 8,
+        "spirit": 8
       },
       "secondary_stats": {
-        "healing_power": 24
+        "healing_power": 23,
+        "crit_chance_spell": 6
       },
       "stat_template": "spi_healer",
       "item_id": "bo_ninth_banner_keepsake"
@@ -741,10 +746,13 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "agility": 11,
+        "stamina": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 6
+      },
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "agi_physical",

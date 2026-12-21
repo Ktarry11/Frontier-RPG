@@ -348,9 +348,12 @@
       "required_level": 21,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "stamina": 29
+        "stamina": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 7
+      },
       "weapon_damage_min": 63,
       "weapon_damage_max": 86,
       "attack_speed": 3.7,
@@ -515,11 +518,10 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 7
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
+        "defense_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 136,

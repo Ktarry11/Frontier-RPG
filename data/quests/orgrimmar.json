@@ -940,11 +940,14 @@
           "required_level": 31,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 8
           },
           "armor_value": 241,
           "block_value": 28,
-          "label": "Shield (Parry/Block/Dodge)"
+          "label": "Shield (Parry/Block/Dodge)",
+          "secondary_stats": {
+            "defense_rating": 7
+          }
         }
       ]
     },

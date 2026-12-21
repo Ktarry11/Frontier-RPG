@@ -247,6 +247,11 @@ def main():
     # The sea's playability pass: quest floors, boards, weeklies, sets and patterns (tools/qa_sea_playability.py)
     from qa_sea_playability import findings as seaplay_findings
     bad += [f"sea playability: {x}" for x in seaplay_findings()]
+    # No item is another item under a new name, and none carries a fraction (Kyle, 21 Dec 2026: "no reskinned same item
+    # over and over"; tools/vary_clones.py fixes them)
+    import vary_clones as _VC
+    _clones = sorted({i["name"] for v in _VC.groups(_VC.load()).values() for i in v})
+    bad += [f"reskinned item: {n} (run tools/vary_clones.py --write)" for n in _clones]
     # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
     from qa_boss_loot_spread import findings as spread_findings
     bad += [f"boss loot spread: {x}" for x in spread_findings()]

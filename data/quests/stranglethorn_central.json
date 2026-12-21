@@ -1013,11 +1013,14 @@
           "required_level": 36,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 10
           },
           "armor_value": 280,
           "block_value": 32,
-          "label": "Shield (Sta/Def/Dodge)"
+          "label": "Shield (Sta/Def/Dodge)",
+          "secondary_stats": {
+            "dodge_rating": 6
+          }
         }
       ],
       "gear_reward_gear_level": 36,
@@ -1076,11 +1079,10 @@
           "rarity": "uncommon",
           "required_level": 34,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 7,
-            "dodge_rating": 5
+            "defense_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 173,

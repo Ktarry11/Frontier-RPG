@@ -253,12 +253,13 @@ def main():
     labels += [S.label(f"unmapped|{w}|{t}") for w in ("five", "25", "50", "100") for t in ("levelling", "60")]
     rec.discovered.clear()
     rec.discovered.update(was)
-    widest = max(f.size(t)[0] for t in labels)
-    check(12 + widest < list_box.width - 16 - 8, f"every run's name fits the list ({widest} px in {list_box.width - 36})")
+    from ui.coop_panel import _fit                 # what the panel draws: a long wing name is cut to fit
+    widest = max(f.size(_fit(f, t, list_box.width - 36))[0] for t in labels)
+    check(12 + widest <= list_box.width - 16 - 8, f"every run's name fits the list ({widest} px in {list_box.width - 36})")
     name_w = max(210, box.width - 2 * 150 - 30)
     fn = rend._get_font("normal")
-    widest_n = max(fn.size(t)[0] for t in labels)
-    check(16 + widest_n < box.width - 16, f"the run's name fits on its own line ({16 + widest_n} in {box.width - 16})")
+    widest_n = max(fn.size(_fit(fn, t, box.width - 32))[0] for t in labels)
+    check(16 + widest_n <= box.width - 16, f"the run's name fits on its own line ({16 + widest_n} in {box.width - 16})")
     names_w = max(f.size(n + "  (you)")[0] for n, *_ in rows)
     check(52 + names_w < name_w, "names stay left of the columns")
     check(f.size("offline, last known times")[0] + 52 < name_w, "the offline note stays left of the columns")

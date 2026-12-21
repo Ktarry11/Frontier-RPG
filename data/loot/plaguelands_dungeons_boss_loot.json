@@ -137,11 +137,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 18
+        "strength": 11,
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 14,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 346,
@@ -653,11 +654,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 23,
-        "stamina": 29
+        "strength": 19,
+        "stamina": 24
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "defense_rating": 17,
+        "hit_rating": 12
       },
       "armor_type": "plate",
       "armor_value": 562,
@@ -722,10 +724,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 17,
-        "intellect": 17
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 6
+      },
       "stat_template": "str_int_hybrid",
       "item_id": "pld_ring_of_the_barov_line"
     },
@@ -809,12 +814,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 27
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "str_physical",
-      "item_id": "pld_gandlings_expulsion_shield"
+      "item_id": "pld_gandlings_expulsion_shield",
+      "secondary_stats": {
+        "defense_rating": 14,
+        "parry_rating": 9
+      }
     }
   ],
   "Skul": [
@@ -860,11 +869,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 19,
+        "crit_chance_physical": 6
       },
       "armor_type": "mail",
       "armor_value": 218,
@@ -1072,10 +1082,13 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 18,
-        "intellect": 18
+        "strength": 12,
+        "intellect": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 6
+      },
       "armor_type": "plate",
       "armor_value": 367,
       "stat_template": "str_int_hybrid",
@@ -1374,11 +1387,12 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "stamina": 13,
-        "intellect": 13
+        "stamina": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 21
+        "healing_power": 28,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
       "armor_value": 76,
@@ -1487,10 +1501,13 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 18,
-        "intellect": 18
+        "strength": 12,
+        "intellect": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 6
+      },
       "armor_type": "plate",
       "armor_value": 367,
       "stat_template": "str_int_hybrid",
@@ -1615,11 +1632,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 14
+        "intellect": 24
       },
       "secondary_stats": {
-        "spell_power": 35,
-        "crit_chance_spell": 9
+        "spell_power": 30,
+        "crit_chance_spell": 8
       },
       "armor_type": "cloth",
       "armor_value": 99,
@@ -1636,12 +1653,16 @@
       "required_level": 58,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 29
+        "stamina": 24
       },
       "armor_value": 648,
       "block_value": 75,
       "stat_template": "str_physical",
-      "item_id": "pld_gate_of_hearthglen_shield"
+      "item_id": "pld_gate_of_hearthglen_shield",
+      "secondary_stats": {
+        "defense_rating": 13,
+        "parry_rating": 8
+      }
     },
     {
       "name": "Tarsen's Mastiff Leash",
@@ -1771,11 +1792,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 13,
+        "spirit": 13
       },
       "secondary_stats": {
-        "healing_power": 39
+        "healing_power": 37,
+        "mp5": 3
       },
       "armor_type": "cloth",
       "armor_value": 104,
@@ -1810,11 +1832,12 @@
       "required_level": 59,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "spirit": 10,
-        "intellect": 8
+        "spirit": 13,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 45
+        "healing_power": 33,
+        "crit_chance_spell": 9
       },
       "weapon_damage_min": 116,
       "weapon_damage_max": 157,
@@ -2191,11 +2214,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 17
+        "intellect": 28
       },
       "secondary_stats": {
-        "spell_power": 41,
-        "crit_chance_spell": 11
+        "spell_power": 35,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 117,

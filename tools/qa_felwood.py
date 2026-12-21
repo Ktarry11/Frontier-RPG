@@ -59,9 +59,10 @@ def main():
     check(is_dungeon("Jaedenar"), "Jaedenar isn't classed as a dungeon")
 
     # ---- backdrops: the reclaimed South is woodland, the North and the Fel Line are dead country
+    DEAD = ("blighted", "fw_demon_wastes")      # Felwood's own backdrop took over from the shared one
     check(resolve_place("South Felwood")[0] == "fantasy_forest", "South Felwood's backdrop isn't woodland")
-    check(resolve_place("North Felwood")[0] == "blighted", "North Felwood fights in a living forest")
-    check(resolve_place("South Felwood", "The Fel Line")[0] == "blighted", "the Fel Line fights in a living forest")
+    check(resolve_place("North Felwood")[0] in DEAD, "North Felwood fights in a living forest")
+    check(resolve_place("South Felwood", "The Fel Line")[0] in DEAD, "the Fel Line fights in a living forest")
     check("dungeon" in resolve_place("Jaedenar")[0], "Jaedenar's backdrop isn't a dungeon")
 
     # ---- every safe settlement in the open maps has somebody standing in it

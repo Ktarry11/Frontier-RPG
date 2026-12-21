@@ -333,7 +333,7 @@ def dress(L):
 
     # ---- the Furnace: the Kharad forge-core, steam pipes out toward the spokes, coal at its mouth, vents round it
     P("kh_forge", 64, 61, 21, nudge=0)
-    for (x, y) in [(55, 56), (73, 66), (56, 68)]:
+    for (x, y) in [(48, 57), (76, 66), (50, 67)]:
         P("di_steam_pipes", x, y, 6, nudge=1)
     P("kh_ore_pile", 72, 70, 4)
     # the heat pipes run out under the streets: steam where they vent, all the way to the middle ring

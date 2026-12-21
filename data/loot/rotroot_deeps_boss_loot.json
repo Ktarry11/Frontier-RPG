@@ -225,6 +225,26 @@
       },
       "stat_template": "int_caster",
       "item_id": "rrd_chainwhip_cloak"
+    },
+    {
+      "item_id": "sfx_conqueror_s_greaves_of_the_warlord",
+      "name": "Conqueror's Greaves of the Warlord",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "flavor_text": "These marched in front of an army that didn't stop for anything. The knees are scraped to bare metal.",
+      "armor_type": "plate",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "haste": 12
+      },
+      "armor_value": 472,
+      "identity": "strength_haste",
+      "stat_template": "str_physical"
     }
   ],
   "Thornblight": [
@@ -269,11 +289,11 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 14
+        "intellect": 23
       },
       "secondary_stats": {
-        "spell_power": 35,
-        "crit_chance_spell": 10
+        "spell_power": 30,
+        "crit_chance_spell": 8
       },
       "armor_type": "cloth",
       "armor_value": 98,
@@ -307,11 +327,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 22,
-        "stamina": 22
+        "intellect": 14,
+        "stamina": 14
       },
       "secondary_stats": {
-        "spell_power": 23
+        "spell_power": 34,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 104,
@@ -342,11 +363,12 @@
       "required_level": 58,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 38,
-        "stamina": 49
+        "strength": 30,
+        "stamina": 38
       },
       "secondary_stats": {
-        "defense_rating": 29
+        "defense_rating": 37,
+        "dodge_rating": 22
       },
       "weapon_damage_min": 149,
       "weapon_damage_max": 201,

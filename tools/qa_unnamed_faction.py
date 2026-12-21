@@ -132,7 +132,7 @@ def main():
     with quiet():
         chars = {sp["class"]: Character("QA", sp["class"], 60) for sp in specs.values()}
         built = {k: make_unique(k) for k in items}
-    check(len(chars) == 30, f"{len(chars)} classes in spec_gear.json, not 30")
+    check(len(chars) == 31, f"{len(chars)} classes in spec_gear.json, not 31")
     thin = []
     for sid, sp in specs.items():
         total = 0

@@ -33,6 +33,20 @@ Checked against the code on 21 Dec 2026 and taken off the open list.
 | Winterspring | Built (four zones, Everlook, Mazthoril, Darkwhisper Gorge) |
 | Recruit bond lines failing qa_recruit_bonds (113 findings) | Rewritten 21 Dec 2026; `tools/wave2_text.py` |
 
+## 21 Dec 2026 (the full QA sweep)
+
+| Was | Fixed by | Guarded by |
+|---|---|---|
+| The Leviathan dodged 81% in blues and 123% in raid epics: Spirit counted as dodge twice, and over the ceiling | Counted once; the ceiling is gone (Kyle never asked for one) and the rates put a fresh 60 at about 45 to 50% | `qa_fresh_60` |
+| 1,010 items were another item under a new name | Each has stats of its own on the same curve | `tools/vary_clones.py`, in the gate |
+| 18 ratings under 5, and fractions and armour-as-a-stat on ten new suffix pieces | Whole numbers, ratings of 5 or more | `qa_rating_stats`, `qa_whole_number_gear` |
+| Tideweavers could heal and not revive | The Tide Gives Back | `qa_revival` |
+| Two pairs of buildings through each other, seven people standing on roofs or out of reach | Moved | `qa_building_overlap`, `qa_npcs_clear_of_props`, `qa_region_south` |
+| Pedlars selling food above their level, two gathering nodes and a fish at the wrong level | Swapped for ones that fit | `qa_food_drink`, `qa_node_levels`, `qa_fishing` |
+| Recruit skill ranks behind their classes; the Tideweaver's gear plan not in the builder; Smith Bazzu with no shop type | Rebuilt | `qa_kit_ranks`, `qa_starting_gear`, `qa_shops` |
+| Long wing names ran off the co-op speedrun board | Cut to fit | `qa_coop_speedruns` |
+| Fourteen checks that were out of date or failed on a random miss | Brought up to date | themselves |
+
 ## 21 Nov 2026
 
 | Was | Fixed by | Guarded by |
