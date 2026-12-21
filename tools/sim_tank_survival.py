@@ -101,6 +101,8 @@ def make_tank(spec, level, gen, rarity):
             t.guardian_stance_active = True
         elif t.char_class == "Bloodmage" and getattr(t, "current_form", None) != "eternal":
             t.shift_form("eternal")
+        elif t.char_class == "Tideweaver" and getattr(t, "current_form", None) != "leviathan":
+            t.shift_form("leviathan")
         elif hasattr(t, "toggle_tank_stance") and not getattr(t, "tank_stance", None):
             from combat.tank_stance import stance_for_class, in_tank_posture
             if stance_for_class(t.char_class) and not in_tank_posture(t):

@@ -783,7 +783,7 @@ BLURBS.update({
             ("Abyss", "Ranged damage", ["Shadow", "Frost"],
              "Abyss casters push enemies back down the turn order with Pressure, then crush them. Holding the crest "
              "is The Crush; breaking it is Hadal Collapse; Surface lets the tide go for Mana and a quicker turn. "
-             "There's no damage over time in it at all."),
+             "Black Brine, Leech of the Deep and Silt Plume keep the cold working between the big hits."),
             ("Tempest", "Ranged damage", ["Nature", "Frost"],
              "Tempest casters ride a tide that floods and ebbs on its own: single-target spells hit harder on the "
              "way up, row spells on the way down. Groundswell grows every wave cast in a row, and Rogue Wave crashes "

@@ -729,6 +729,69 @@
       "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_arcane_explosion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
     },
     {
+      "ability_id": "tideweaver_rime_lash",
+      "name": "Rime Lash",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "dot",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Lash an enemy with the leviathan's frozen tail. The cold bites into it as Frost damage every turn for three turns, and the lash itself draws its attention to you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 13,
+          "cost": 34,
+          "effect_value": 109
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 48,
+          "effect_value": 148
+        },
+        {
+          "rank": 3,
+          "level_req": 29,
+          "cost": 59,
+          "effect_value": 176
+        },
+        {
+          "rank": 4,
+          "level_req": 36,
+          "cost": 70,
+          "effect_value": 205
+        },
+        {
+          "rank": 5,
+          "level_req": 43,
+          "cost": 81,
+          "effect_value": 237
+        },
+        {
+          "rank": 6,
+          "level_req": 50,
+          "cost": 92,
+          "effect_value": 269
+        },
+        {
+          "rank": 7,
+          "level_req": 58,
+          "cost": 104,
+          "effect_value": 301
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_rime_lash",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "bonus_threat": 8,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warrior_rend: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
       "ability_id": "tideweaver_bloodtide",
       "name": "Bloodtide",
       "resource_type": "mana",
@@ -1534,7 +1597,7 @@
       "target_type": "ally",
       "buff_scope": "combat",
       "stat_mods": {},
-      "description": "Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health. There's no healing in it.",
+      "description": "Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health.",
       "ranks": [
         {
           "rank": 1,
@@ -1569,7 +1632,7 @@
       "stat_mods": {
         "damage_taken_pct": -0.2
       },
-      "description": "Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns. There's no healing in it.",
+      "description": "Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns.",
       "ranks": [
         {
           "rank": 1,
@@ -1898,6 +1961,195 @@
       "tide": "none",
       "pressure": 1,
       "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_arcane_explosion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_black_brine",
+      "name": "Black Brine",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_dot",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "Soak an enemy in black brine from the trench floor. It takes Frost damage every turn for four turns and a stack of Pressure that pushes it back in the turn order.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 11,
+          "cost": 19,
+          "effect_value": 69
+        },
+        {
+          "rank": 2,
+          "level_req": 15,
+          "cost": 25,
+          "effect_value": 91
+        },
+        {
+          "rank": 3,
+          "level_req": 20,
+          "cost": 30,
+          "effect_value": 114
+        },
+        {
+          "rank": 4,
+          "level_req": 25,
+          "cost": 36,
+          "effect_value": 134
+        },
+        {
+          "rank": 5,
+          "level_req": 30,
+          "cost": 42,
+          "effect_value": 158
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 48,
+          "effect_value": 178
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 53,
+          "effect_value": 201
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 59,
+          "effect_value": 223
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 65,
+          "effect_value": 245
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_black_brine",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "pressure": 1,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_corruption: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_leech_of_the_deep",
+      "name": "Leech of the Deep",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "dot",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "Something pale fastens on an enemy from far below. It takes Shadow damage every turn, and the bite grows heavier the longer it holds.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 40,
+          "effect_value": 75
+        },
+        {
+          "rank": 2,
+          "level_req": 25,
+          "cost": 46,
+          "effect_value": 87
+        },
+        {
+          "rank": 3,
+          "level_req": 30,
+          "cost": 53,
+          "effect_value": 100
+        },
+        {
+          "rank": 4,
+          "level_req": 37,
+          "cost": 62,
+          "effect_value": 116
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 70,
+          "effect_value": 133
+        },
+        {
+          "rank": 6,
+          "level_req": 51,
+          "cost": 79,
+          "effect_value": 149
+        },
+        {
+          "rank": 7,
+          "level_req": 58,
+          "cost": 88,
+          "effect_value": 165
+        }
+      ],
+      "is_instant": true,
+      "damage_school": "shadow",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_leech_of_the_deep",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_curse_of_agony: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_silt_plume",
+      "name": "Silt Plume",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "spell_dot",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Stir up a choking cloud of silt over a whole row. Every enemy in it takes Shadow damage each turn for three turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 28,
+          "cost": 65,
+          "effect_value": 89
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 75,
+          "effect_value": 102
+        },
+        {
+          "rank": 3,
+          "level_req": 39,
+          "cost": 93,
+          "effect_value": 125
+        },
+        {
+          "rank": 4,
+          "level_req": 47,
+          "cost": 114,
+          "effect_value": 154
+        },
+        {
+          "rank": 5,
+          "level_req": 56,
+          "cost": 139,
+          "effect_value": 187
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "damage_school": "shadow",
+      "cast_speed": "long",
+      "icon_id": "tideweaver_silt_plume",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_blizzard: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
     },
     {
       "ability_id": "tideweaver_hadal_collapse",
@@ -2396,6 +2648,80 @@
       "target_type": "enemy_aoe",
       "max_targets": 2,
       "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_mind_blast: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_sleet_squall",
+      "name": "Sleet Squall",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_dot",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "A squall of freezing sleet settles over an enemy and won't blow out. It takes Frost damage every turn for four turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 23,
+          "effect_value": 67
+        },
+        {
+          "rank": 2,
+          "level_req": 25,
+          "cost": 29,
+          "effect_value": 89
+        },
+        {
+          "rank": 3,
+          "level_req": 29,
+          "cost": 34,
+          "effect_value": 110
+        },
+        {
+          "rank": 4,
+          "level_req": 33,
+          "cost": 40,
+          "effect_value": 130
+        },
+        {
+          "rank": 5,
+          "level_req": 36,
+          "cost": 46,
+          "effect_value": 152
+        },
+        {
+          "rank": 6,
+          "level_req": 41,
+          "cost": 53,
+          "effect_value": 172
+        },
+        {
+          "rank": 7,
+          "level_req": 46,
+          "cost": 59,
+          "effect_value": 195
+        },
+        {
+          "rank": 8,
+          "level_req": 51,
+          "cost": 65,
+          "effect_value": 215
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 70,
+          "effect_value": 237
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_sleet_squall",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_shadow_word_pain: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
     },
     {
       "ability_id": "tideweaver_whirlpool",

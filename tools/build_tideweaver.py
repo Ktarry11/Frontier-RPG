@@ -129,6 +129,12 @@ SKILLS = [
         specs=[LEV], tide="rises", damage_school="frost", first=12, threat_mult=1.5,
         description="Strike the seabed. Brine bursts up under every enemy in a row, dealing a little Frost damage "
                     "and plenty of threat.")),
+    ("rime_lash", "Rime Lash", "warrior_rend", dict(
+        specs=[LEV], tide="rises", resource_type="mana", damage_school="frost", bonus_threat=8, first=13,
+        # Rend's ranks, with its 10 rage turned into mana on Leviathan's Grip's line (about 14 + 1.55 a level)
+        ranks=[{"rank": 1, "level_req": 13, "cost": 34, "effect_value": 109}, {"rank": 2, "level_req": 22, "cost": 48, "effect_value": 148}, {"rank": 3, "level_req": 29, "cost": 59, "effect_value": 176}, {"rank": 4, "level_req": 36, "cost": 70, "effect_value": 205}, {"rank": 5, "level_req": 43, "cost": 81, "effect_value": 237}, {"rank": 6, "level_req": 50, "cost": 92, "effect_value": 269}, {"rank": 7, "level_req": 58, "cost": 104, "effect_value": 301}],
+        description="Lash an enemy with the leviathan's frozen tail. The cold bites into it as Frost damage every "
+                    "turn for three turns, and the lash itself draws its attention to you.")),
     ("bloodtide", "Bloodtide", "priest_desperate_prayer", dict(
         specs=[LEV], tide="rises", requires_talent=False, first=14,
         description="Draw on the leviathan's blood to heal yourself.")),
@@ -194,12 +200,10 @@ SKILLS = [
     ("leviathans_embrace", "Leviathan's Embrace", "priest_guardian_spirit", dict(
         specs=[WELL], tide="none", requires_talent=False, duration=2, stat_mods={},
         death_prevent={"hp": 1, "uses": 99}, first=36,
-        description="Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health. There's "
-                    "no healing in it.")),
+        description="Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health.")),
     ("sanctuary_of_water", "Sanctuary of Water", "paladin_divine_sacrifice", dict(
         specs=[WELL], tide="none", requires_talent=False, stat_mods={"damage_taken_pct": -0.20}, first=40,
-        description="Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns. "
-                    "There's no healing in it.")),
+        description="Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns.")),
     ("over_the_banks", "Over the Banks", "druid_rejuvenation", dict(
         specs=[WELL], tide="ebb", current=True, cooldown=2, first=10,
         description="Ebb. The spring spills over its banks. Every point you let go becomes a short healing current, "
@@ -221,6 +225,21 @@ SKILLS = [
         specs=[ABY], tide="none", damage_school="shadow", pressure=1, first=18,
         description="Drag a whole row down into the dark. Every enemy in it takes Shadow damage and a stack of "
                     "Pressure.")),
+    # Three damage-over-time spells (Kyle, 21 Dec 2026: "I'd like a few dots if possible... not just another
+    # affliction Warlock"). Each one is tied to the deep: Black Brine lays Pressure, Leech of the Deep grows heavier,
+    # Silt Plume hangs over a whole row. Cloned from Corruption, Curse of Agony and Blizzard.
+    ("black_brine", "Black Brine", "warlock_corruption", dict(
+        specs=[ABY], tide="none", damage_school="frost", pressure=1, first=11,
+        description="Soak an enemy in black brine from the trench floor. It takes Frost damage every turn for four "
+                    "turns and a stack of Pressure that pushes it back in the turn order.")),
+    ("leech_of_the_deep", "Leech of the Deep", "warlock_curse_of_agony", dict(
+        specs=[ABY], tide="none", damage_school="shadow", first=20,
+        description="Something pale fastens on an enemy from far below. It takes Shadow damage every turn, and the "
+                    "bite grows heavier the longer it holds.")),
+    ("silt_plume", "Silt Plume", "mage_blizzard", dict(
+        specs=[ABY], tide="none", damage_school="shadow", target_type="enemy_aoe", first=28,
+        description="Stir up a choking cloud of silt over a whole row. Every enemy in it takes Shadow damage each "
+                    "turn for three turns.")),
     ("hadal_collapse", "Hadal Collapse", "warlock_chaos_bolt", dict(
         specs=[ABY], tide="break", damage_school="shadow", target_type="enemy_aoe", requires_talent=False,
         first=16,
@@ -265,6 +284,10 @@ SKILLS = [
         specs=[TEM], tide="rises", damage_school="nature", wave=True, target_type="enemy_aoe", max_targets=2,
         first=14,
         description="Two currents cross, striking two different enemies for Nature damage.")),
+    ("sleet_squall", "Sleet Squall", "priest_shadow_word_pain", dict(
+        specs=[TEM], tide="rises", damage_school="frost", first=22,
+        description="A squall of freezing sleet settles over an enemy and won't blow out. It takes Frost damage "
+                    "every turn for four turns.")),
     ("whirlpool", "Whirlpool", "mage_blast_wave", dict(
         specs=[TEM], tide="rises", damage_school="frost", wave=True, first=18, stat_mods={"forced_front": 1},
         duration=2,
