@@ -228,6 +228,12 @@ DESIGNS = {
          P("on_weapon_swing", 10, 3, "Thundering Hooves", {"haste": 60})),
         ("legs", "the Felt Wall", ("agi_tank",), "agi1 sta2 def1", "dodge"),
     ]),
+    "the_unclaimed": ("Stitched at Freewater, with no clan's mark anywhere on it.", [
+        ("shoulder", "the Deserter's Ride", ("agi_melee", "agi_ranged"), "ap1 agi2 haste1", "crit"),
+        ("shoulder", "the Water Carrier", ("healer",), "hp2 int1 mp5 2", "sta"),
+        ("legs", "the Unpainted Shaman", ("caster", "str_int_melee"), "sp1 nature2 int1", "scrit"),
+        ("legs", "the Unraised Guard", ("str_tank",), "sta2 str1 parry1", "def"),
+    ]),
     "deepcallers": ("Rung under the sea before it was sold. It hums when you're near water.", [
         ("shoulder", "the Diver's Knife", ("agi_melee",), "ap1 agi1 hit1 haste1", "crit"),
         ("shoulder", "the Bell-Tone", ("caster", "int_melee"), "arcane1 frost1 spi1", "int"),
