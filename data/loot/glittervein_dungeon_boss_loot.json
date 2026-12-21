@@ -221,6 +221,25 @@
       "armor_value": 74,
       "identity": "sturdy_caster",
       "stat_template": "int_caster"
+    },
+    {
+      "name": "Fervent Gauntlets of the Zealot",
+      "slot": "hands",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "flavor_text": "The knuckles are scorched from a fight that went on far too long. They're still warm.",
+      "armor_type": "plate",
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "haste": 7
+      },
+      "armor_value": 294,
+      "identity": "crusader",
+      "stat_template": "str_int_hybrid"
     }
   ],
   "Resonance": [

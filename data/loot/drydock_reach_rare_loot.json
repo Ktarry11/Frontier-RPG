@@ -161,6 +161,27 @@
       "stat_template": "agi_physical",
       "item_id": "dri_felling_ground_boots",
       "identity": "physical"
+    },
+    {
+      "name": "Warbanner Axe of the Warlord",
+      "slot": "main_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "flavor_text": "Its haft is wrapped in the faded colours of a war band long gone. It still swings like it's leading the charge.",
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "haste": 8
+      },
+      "weapon_damage_min": 86,
+      "weapon_damage_max": 171,
+      "attack_speed": 3.6,
+      "identity": "strength_haste",
+      "stat_template": "str_physical"
     }
   ],
   "Foreman Grisholt": [

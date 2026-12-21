@@ -399,6 +399,24 @@
       "stat_template": "agi_physical",
       "item_id": "uld_margin_note_leggings",
       "identity": "agility"
+    },
+    {
+      "name": "Saltworn Totem of the Tidecaller",
+      "slot": "ranged",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "flavor_text": "It's carved from driftwood that washed up during a storm. You can hear the tide in it if you hold it close.",
+      "weapon_type": "totem",
+      "primary_stats": {
+        "spirit": 6
+      },
+      "secondary_stats": {
+        "nature_spell_power": 8,
+        "frost_spell_power": 8
+      },
+      "identity": "storm",
+      "stat_template": "spi_healer"
     }
   ],
   "Archaedas": [

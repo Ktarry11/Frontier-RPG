@@ -320,6 +320,27 @@
       "armor_value": 91,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
+    },
+    {
+      "name": "Fleetfoot Dirk of the Skirmisher",
+      "slot": "main_hand",
+      "item_level": 33,
+      "rarity": "rare",
+      "required_level": 30,
+      "flavor_text": "It's light enough to forget you're carrying it. The last owner never got caught, as far as anyone knows.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 7,
+        "stamina": 6
+      },
+      "secondary_stats": {
+        "haste": 5
+      },
+      "weapon_damage_min": 58,
+      "weapon_damage_max": 87,
+      "attack_speed": 1.7,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Felguard Overseer": [

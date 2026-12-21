@@ -900,6 +900,25 @@
       },
       "armor_type": "mail",
       "armor_value": 218
+    },
+    {
+      "name": "Conqueror's Greaves of the Warlord",
+      "slot": "legs",
+      "item_level": 60,
+      "rarity": "rare",
+      "required_level": 57,
+      "flavor_text": "These marched in front of an army that didn't stop for anything. The knees are scraped to bare metal.",
+      "armor_type": "plate",
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "haste": 12
+      },
+      "armor_value": 472,
+      "identity": "strength_haste",
+      "stat_template": "str_physical"
     }
   ],
   "The Molten Serpent": [
@@ -2043,6 +2062,24 @@
       "identity": "high_healer",
       "stat_template": "spi_healer",
       "spread_role": "heal"
+    },
+    {
+      "name": "Emberfeather Cowl of the Phoenix",
+      "slot": "head",
+      "item_level": 58,
+      "rarity": "rare",
+      "required_level": 55,
+      "flavor_text": "A single red feather is sewn above the brow and it's warm to the touch. People say it burned and came back twice.",
+      "armor_type": "cloth",
+      "primary_stats": {
+        "intellect": 12,
+        "spirit": 13,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_value": 80,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Grimbark the Chained": [

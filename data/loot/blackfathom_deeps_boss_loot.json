@@ -532,6 +532,27 @@
       "armor_value": 193,
       "identity": "strength_crit",
       "stat_template": "str_physical"
+    },
+    {
+      "name": "Harrowing Cleaver of the Reaver",
+      "slot": "main_hand",
+      "item_level": 29,
+      "rarity": "rare",
+      "required_level": 26,
+      "flavor_text": "It's notched along the edge from every fight it didn't lose. Somebody kept it very sharp.",
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 8,
+        "agility": 6
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 5.8
+      },
+      "weapon_damage_min": 48,
+      "weapon_damage_max": 82,
+      "attack_speed": 2.6,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ]
 }

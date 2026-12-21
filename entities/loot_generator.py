@@ -908,9 +908,9 @@ class LootGenerator:
     #: tools/audit_stat_coherence flagged both: it was priced in
     #: stat_budget_costs at 12.0 and claimed by no template, so it was a stat
     #: that existed only on items somebody typed by hand. Shared is the
-    #: honest home for it - every class wants haste. Note there is still no
-    #: haste SUFFIX in Kyle's list, so haste reaches gear only by bonus roll
-    #: or by hand; that is his table to extend, not mine to invent.
+    #: honest home for it - every class wants haste. Since 21 Dec 2026 haste
+    #: also rolls by suffix (of Swiftness, of the Gale, of the Zealot and the
+    #: other haste blends Kyle asked for when he widened the table).
     _SHARED_SECONDARY = {"stamina", "spirit", "armor", "haste"}
 
     #: The two physical templates each admit the OTHER's primary stat, which
