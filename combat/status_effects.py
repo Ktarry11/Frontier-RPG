@@ -2063,18 +2063,8 @@ class StatusEffectMixin:
         fight doesn't lose 3 turns of its real-world duration just because
         combat happened.
 
-        THREAT GAP (Shaman Tank / Earthen Guardian, Phase 6): DoT/HoT ticks
-        here do NOT generate threat. This method runs on the TARGET
-        (self.take_damage/self.heal) with no reference to who originally
-        cast the effect or which CombatEngine/enemy to credit - status
-        effects only store potency/duration/school, not a caster or engine
-        handle. Every other damage/heal path (Ability._apply_effect,
-        called with caster+engine both in scope) DOES generate threat - see
-        CombatEngine.gain_threat and Ability._last_threat_events. None of
-        the initial Shaman Tank talent kit depends on DoT/HoT threat, so
-        this is a documented gap rather than a blocker; closing it would
-        mean threading a (caster, combat_engine) reference through every
-        StatusEffect, which is a bigger change than this pass needs.
+        THREAT: a DoT or HoT tick credits its caster through CombatEngine.credit_tick_threat (Kyle, 21 Dec 2026),
+        using the source_caster and source_engine every effect is given when it's cast.
         """
         messages = list(self._settle_attack_conditionals())
         for effect in list(self._effects()):
@@ -2116,6 +2106,14 @@ class StatusEffectMixin:
                         pass
                 dealt = self.take_damage(_amount, _school, attacker_level=_lvl,
                                          attacker=_src if (_src is not None and _src is not self) else None)
+                # A TICK MAKES THREAT (Kyle, 21 Dec 2026): credited to its caster through the engine that cast it.
+                _eng = getattr(effect, "source_engine", None)
+                if dealt > 0 and _src is not None and _src is not self and _eng is not None \
+                        and hasattr(_eng, "credit_tick_threat"):
+                    try:
+                        _eng.credit_tick_threat(_src, self, dealt, True)
+                    except Exception:                          # noqa: BLE001
+                        pass
                 # A CURSE THAT TENDS THE PARTY (Wave 4, Graham): each tick heals the caster's side.
                 heal_pct = getattr(effect, "party_heal_pct", 0) or 0
                 healer = getattr(effect, "source_caster", None)
@@ -2167,6 +2165,12 @@ class StatusEffectMixin:
                         messages.append(f"{effect.name} clears {harm.name} from {self.name}.")
                         if hasattr(self, "_on_status_effects_changed"):
                             self._on_status_effects_changed()
+                _heng = getattr(effect, "source_engine", None)
+                if healed > 0 and _hsrc is not None and _heng is not None and hasattr(_heng, "credit_tick_threat"):
+                    try:
+                        _heng.credit_tick_threat(_hsrc, None, healed, False)
+                    except Exception:                          # noqa: BLE001
+                        pass
                 messages.append(f"{self.name} is healed {healed} by {effect.name}.")
                 effect.duration -= 1
                 if effect.is_expired():

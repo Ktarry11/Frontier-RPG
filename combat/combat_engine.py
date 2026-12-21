@@ -513,7 +513,15 @@ class CombatEngine:
             # A stray swing, at anyone this mob can reach. THREAT_FLOOR is no longer what keeps a low-threat ally
             # hittable; this is.
             if len(entries) > 1 and random.random() < self.STRAY_CHANCE:
-                pick = random.choice([a for a, _ in entries])
+                # A STRAY NEVER LANDS ON A PET (Kyle, 21 Dec 2026: "enemies were still sometimes hitting pets or
+                # summons before tank"). It used to be a flat pick among everyone in reach, and since a melee mob
+                # can't reach the back row, the pets and summons standing in front caught nearly every stray. A
+                # stray now picks evenly among the party members it can reach, the tank included, as it always did
+                # for people. A pet or summon is still hit when it really takes aggro past the 110% bar, or by
+                # anything that hits a whole row.
+                people = [a for a, _t in entries if not getattr(a, "is_pet", False)]
+                if len(people) > 1:
+                    pick = random.choice(people)
         return pick
 
     def _enemy_attack_profile(self, enemy):
@@ -1000,6 +1008,22 @@ class CombatEngine:
                 self._end_turn(actor)
         
         return success, message
+
+    def credit_tick_threat(self, actor, target, amount, is_damage):
+        """A DoT or HoT tick makes threat like the cast that laid it (Kyle, 21 Dec 2026: "Dots should create
+        threat! Dots and hots still deal damage or heal"). A damage tick threatens the enemy it hurt; a healing tick
+        threatens every enemy in the fight at the heal rate. It goes through the same multipliers as a cast: the
+        tank posture, threat talents, the healer's heal-threat talents and the half rate for pets."""
+        if actor is None or amount <= 0 or not getattr(actor, "is_alive", lambda: False)():
+            return
+        if is_damage and (target is None or self.is_ally(target) or not target.is_alive()):
+            return
+        if not is_damage and self.is_ally(actor) is False:
+            return
+        from types import SimpleNamespace
+        tick = SimpleNamespace(_last_threat_events=[(target, amount, bool(is_damage))], threat_mult=1.0,
+                               bonus_threat=0)
+        self._generate_threat_from_ability(actor, tick, target)
 
     def _generate_threat_from_ability(self, actor, ability, target=None):
         """Convert the damage/healing an ability's cast actually dealt
