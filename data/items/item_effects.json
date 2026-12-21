@@ -1873,6 +1873,29 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
+    "High Shaman's Spring Totem": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_healing_wave",
+          "shaman_lesser_healing_wave",
+          "shaman_chain_heal",
+          "shaman_riptide",
+          "primalist_hand_of_the_earthmother",
+          "primalist_primal_pulse",
+          "primalist_grove_tender"
+        ],
+        "splash_heal": {
+          "pct": 0.25,
+          "max_targets": 3
+        },
+        "describe": "Healing Wave, Lesser Healing Wave, Chain Heal, Riptide, Hand of the Earthmother, Primal Pulse and Grove Tender have a chance to also heal up to three other allies for a quarter as much."
+      },
+      "slot": "ranged",
+      "kind": "relic_splash"
+    },
     "Every Gun Loaded": {
       "use": {
         "is_instant": true,
