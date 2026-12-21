@@ -99,11 +99,11 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "stamina": 17
+        "stamina": 23
       },
       "secondary_stats": {
-        "defense_rating": 11,
-        "dodge_rating": 8
+        "defense_rating": 12,
+        "parry_rating": 7
       },
       "stat_template": "str_physical",
       "item_id": "dpl_ring_of_the_palace_keys",
@@ -133,10 +133,13 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 26,
-        "agility": 26
+        "strength": 17,
+        "agility": 17
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "crit_chance_physical": 9
+      },
       "armor_type": "leather",
       "armor_value": 221,
       "stat_template": "agi_physical",
@@ -152,11 +155,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 43,
-        "stamina": 54
+        "strength": 34,
+        "stamina": 43
       },
       "secondary_stats": {
-        "defense_rating": 32
+        "defense_rating": 41,
+        "dodge_rating": 25
       },
       "weapon_damage_min": 165,
       "weapon_damage_max": 223,
@@ -187,11 +191,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 13,
-        "intellect": 13
+        "agility": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 22,
+        "crit_chance_physical": 7
       },
       "armor_type": "mail",
       "armor_value": 259,
@@ -222,12 +227,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 27
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "str_physical",
-      "item_id": "dpl_moonguard_bulwark"
+      "item_id": "dpl_moonguard_bulwark",
+      "secondary_stats": {
+        "dodge_rating": 11,
+        "parry_rating": 9
+      }
     },
     {
       "name": "Revenant's Silver Greaves",
@@ -236,10 +245,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 19,
-        "intellect": 19
+        "strength": 12,
+        "intellect": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 389,
       "stat_template": "str_int_hybrid",
@@ -268,11 +280,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 21,
-        "stamina": 21
+        "intellect": 13,
+        "stamina": 13
       },
       "secondary_stats": {
-        "spell_power": 21
+        "spell_power": 32,
+        "spell_hit_rating": 9
       },
       "armor_type": "cloth",
       "armor_value": 99,
@@ -289,11 +302,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 47,
-        "stamina": 47
+        "intellect": 29,
+        "stamina": 29
       },
       "secondary_stats": {
-        "spell_power": 37
+        "spell_power": 73,
+        "crit_chance_spell": 20
       },
       "weapon_damage_min": 67,
       "weapon_damage_max": 91,
@@ -308,11 +322,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 17,
-        "spirit": 17
+        "intellect": 18,
+        "spirit": 18
       },
       "secondary_stats": {
-        "healing_power": 44
+        "healing_power": 30,
+        "mp5": 5
       },
       "armor_type": "cloth",
       "armor_value": 117,
@@ -326,10 +341,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "agility": 12,
+        "spirit": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
       "armor_value": 259,
       "stat_template": "agi_int_hybrid",
@@ -342,11 +360,11 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 11
+        "intellect": 19
       },
       "secondary_stats": {
-        "spell_power": 29,
-        "crit_chance_spell": 8
+        "spell_power": 24,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
       "armor_value": 81,
@@ -381,11 +399,12 @@
       "required_level": 60,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 43,
-        "stamina": 54
+        "strength": 34,
+        "stamina": 43
       },
       "secondary_stats": {
-        "defense_rating": 32
+        "defense_rating": 41,
+        "dodge_rating": 25
       },
       "weapon_damage_min": 165,
       "weapon_damage_max": 223,

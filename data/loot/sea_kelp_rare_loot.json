@@ -42,10 +42,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 24,
-        "stamina": 24
+        "agility": 15,
+        "stamina": 15
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26,
+        "crit_chance_physical": 8
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_physical",
@@ -74,10 +77,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 24,
-        "stamina": 24
+        "strength": 15,
+        "stamina": 15
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26,
+        "crit_chance_physical": 8
+      },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_physical",
@@ -93,10 +99,13 @@
       "required_level": 60,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 29,
-        "agility": 29
+        "strength": 18,
+        "agility": 18
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32,
+        "crit_chance_physical": 10
+      },
       "weapon_damage_min": 144,
       "weapon_damage_max": 195,
       "attack_speed": 2.4,
@@ -356,11 +365,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 29,
-        "spirit": 29
+        "intellect": 26,
+        "spirit": 26
       },
       "secondary_stats": {
-        "healing_power": 43
+        "healing_power": 45,
+        "crit_chance_spell": 12
       },
       "armor_type": "cloth",
       "armor_value": 156,

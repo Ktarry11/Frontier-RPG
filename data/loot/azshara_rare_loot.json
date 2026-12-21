@@ -236,10 +236,13 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 20,
-        "intellect": 20
+        "strength": 13,
+        "intellect": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 399,
       "stat_template": "str_int_hybrid",
@@ -252,11 +255,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 17,
-        "intellect": 17
+        "agility": 19,
+        "intellect": 19
       },
       "secondary_stats": {
-        "attack_power": 28
+        "crit_chance_physical": 12,
+        "haste": 11
       },
       "armor_type": "mail",
       "armor_value": 315,
@@ -383,11 +387,12 @@
       "required_level": 58,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 34,
-        "intellect": 34
+        "agility": 30,
+        "intellect": 30
       },
       "secondary_stats": {
-        "attack_power": 60
+        "attack_power": 54,
+        "crit_chance_physical": 16
       },
       "weapon_damage_min": 149,
       "weapon_damage_max": 201,
@@ -420,11 +425,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "stamina": 12,
-        "intellect": 12
+        "stamina": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 21
+        "healing_power": 25,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
       "armor_value": 72,
@@ -492,10 +498,13 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 14,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 176,
       "stat_template": "agi_physical",
@@ -619,12 +628,16 @@
       "required_level": 59,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 26
       },
       "armor_value": 687,
       "block_value": 80,
       "stat_template": "str_int_hybrid",
-      "item_id": "azw_priestesss_coral_shield"
+      "item_id": "azw_priestesss_coral_shield",
+      "secondary_stats": {
+        "dodge_rating": 10,
+        "parry_rating": 8
+      }
     },
     {
       "name": "Temple Scale Boots",

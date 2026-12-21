@@ -13,7 +13,7 @@
         "stamina": 6
       },
       "secondary_stats": {
-        "defense_rating": 4
+        "defense_rating": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
@@ -172,11 +172,11 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "stamina": 8
+        "stamina": 7
       },
       "secondary_stats": {
         "defense_rating": 5,
-        "dodge_rating": 3
+        "dodge_rating": 5
       },
       "stat_template": "str_physical",
       "item_id": "ohb_pack_hide_cloak"
@@ -191,8 +191,8 @@
         "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 10,
-        "crit_chance_spell": 3
+        "spell_power": 9,
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
       "item_id": "ohb_moonlit_fang_pendant"
@@ -276,11 +276,12 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "intellect": 3,
+        "stamina": 3
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 7,
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
       "item_id": "ohb_spiral_ring"
@@ -494,11 +495,12 @@
       "required_level": 34,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 12,
+        "crit_chance_spell": 5
       },
       "weapon_damage_min": 57,
       "weapon_damage_max": 78,
@@ -519,7 +521,7 @@
       },
       "secondary_stats": {
         "spell_power": 13,
-        "crit_chance_spell": 4
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
       "item_id": "ohb_forged_seal_ring"
@@ -1068,11 +1070,12 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 8,
+        "spirit": 8
       },
       "secondary_stats": {
-        "healing_power": 24
+        "healing_power": 22,
+        "mp5": 2
       },
       "stat_template": "spi_healer",
       "item_id": "ohb_ember_heart_charm"
@@ -1159,11 +1162,11 @@
       "required_level": 58,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 6
+        "spell_power": 19,
+        "crit_chance_spell": 5
       },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
@@ -1249,12 +1252,15 @@
       "required_level": 59,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 23
       },
       "armor_value": 687,
       "block_value": 80,
       "stat_template": "str_physical",
-      "item_id": "ohb_tolling_bell_shield"
+      "item_id": "ohb_tolling_bell_shield",
+      "secondary_stats": {
+        "defense_rating": 18
+      }
     },
     {
       "name": "Belfry Silk Leggings",

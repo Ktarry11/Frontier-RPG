@@ -294,10 +294,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 38,
-        "stamina": 38
+        "agility": 29,
+        "stamina": 29
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 10
+      },
       "armor_type": "leather",
       "armor_value": 313,
       "stat_template": "agi_physical",
@@ -346,10 +349,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 38,
-        "spirit": 38
+        "agility": 29,
+        "spirit": 29
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 10
+      },
       "armor_type": "mail",
       "armor_value": 502,
       "stat_template": "agi_int_hybrid",
@@ -362,10 +368,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 27,
-        "stamina": 27
+        "strength": 16,
+        "stamina": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "crit_chance_physical": 9
+      },
       "armor_type": "plate",
       "armor_value": 521,
       "stat_template": "str_physical",

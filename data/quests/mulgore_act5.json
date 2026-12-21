@@ -420,11 +420,11 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 37
+            "strength": 79
           },
           "secondary_stats": {
-            "attack_power": 99,
-            "crit_chance_physical": 37
+            "attack_power": 72,
+            "crit_chance_physical": 22
           },
           "armor_value": 0,
           "required_level": 60,
@@ -590,11 +590,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 17,
-            "stamina": 10
+            "strength": 20,
+            "stamina": 12
           },
           "secondary_stats": {
-            "attack_power": 44
+            "attack_power": 30,
+            "crit_chance_physical": 9
           },
           "armor_value": 521,
           "required_level": 60,
@@ -730,11 +731,12 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 21,
-            "strength": 8
+            "stamina": 30,
+            "strength": 12
           },
           "secondary_stats": {
-            "block_value": 19
+            "defense_rating": 15,
+            "dodge_rating": 9
           },
           "armor_value": 975,
           "required_level": 60,
@@ -812,11 +814,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 20
+            "agility": 42
           },
           "secondary_stats": {
-            "attack_power": 54,
-            "hit_rating": 20
+            "attack_power": 38,
+            "crit_chance_physical": 12
           },
           "armor_value": 502,
           "required_level": 60,
@@ -856,11 +858,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 24,
-            "stamina": 14
+            "agility": 39,
+            "stamina": 23
           },
           "secondary_stats": {
-            "attack_power": 64
+            "attack_power": 36,
+            "haste": 12
           },
           "armor_value": 313,
           "required_level": 60,

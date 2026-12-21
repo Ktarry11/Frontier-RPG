@@ -239,11 +239,12 @@
       "required_level": 41,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 7,
+        "stamina": 7
       },
       "secondary_stats": {
-        "spell_power": 12
+        "spell_power": 19,
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
       "item_id": "sdb_sealed_orders_of_the_south_bastion"
@@ -352,6 +353,7 @@
       "item_id": "sdb_bonesetters_mallet"
     },
     {
+      "item_id": "sfx_squallborn_hauberk_of_the_thunderhead",
       "name": "Squallborn Hauberk of the Thunderhead",
       "slot": "chest",
       "item_level": 44,
@@ -662,6 +664,7 @@
       "item_id": "sdb_blast_shield_bracers"
     },
     {
+      "item_id": "sfx_hospitaler_s_robe_of_restoration",
       "name": "Hospitaler's Robe of Restoration",
       "slot": "chest",
       "item_level": 46,

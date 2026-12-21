@@ -1575,6 +1575,7 @@
         "form_name": "Carrion Vulture",
         "sprite": "assets/creatures/pl_carrion_vulture.png",
         "worn_by": [
+          "Bone Fields Vulture",
           "Bone-Picker Vulture",
           "Carrion Vulture",
           "Plaguewing Vulture",
@@ -3244,16 +3245,17 @@
     },
     {
       "id": "form_az_doomguard_sentinel",
-      "name": "Charm of the Forlorn Doomguard",
+      "name": "Charm of the Coven Doomguard",
       "kind": "form",
-      "price": 2830000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Forlorn Doomguard.",
+      "price": 890000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Doomguard.",
       "effect": {
         "form_id": "form_az_doomguard_sentinel",
-        "form_name": "Forlorn Doomguard",
+        "form_name": "Coven Doomguard",
         "sprite": "assets/creatures/az_doomguard_sentinel.png",
         "worn_by": [
+          "Coven Doomguard",
           "Forlorn Doomguard",
           "Gatekeeper Azgaroth"
         ]
@@ -3316,6 +3318,7 @@
         "sprite": "assets/creatures/az_ghost_arcanist.png",
         "worn_by": [
           "Archmage Vaelthas",
+          "Highborne Echo",
           "Highborne Spellbinder",
           "Magus Valethion",
           "Rider-Captain Aelthir",
@@ -3354,24 +3357,25 @@
     },
     {
       "id": "form_az_ghost_handmaiden",
-      "name": "Charm of the Bound Highborne Servant",
+      "name": "Charm of the Strand Highborne Shade",
       "kind": "form",
-      "price": 3380000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Bound Highborne Servant.",
+      "price": 1140000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Strand Highborne Shade.",
       "effect": {
         "form_id": "form_az_ghost_handmaiden",
-        "form_name": "Bound Highborne Servant",
+        "form_name": "Strand Highborne Shade",
         "sprite": "assets/creatures/az_ghost_handmaiden.png",
         "worn_by": [
           "Bound Highborne Servant",
           "Lingering Highborne",
           "Promenade Handmaiden",
           "Queen's Handmaiden",
+          "Strand Highborne Shade",
           "The Weeping Duchess"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_az_ghost_handmaiden",
       "needs_art": false
     },
@@ -3412,7 +3416,8 @@
           "Promenade Noble",
           "Ravencrest Shade",
           "The Choirmaster",
-          "The Conductor"
+          "The Conductor",
+          "The Thrice-Drowned"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -3454,6 +3459,7 @@
         "sprite": "assets/creatures/az_ley_beast.png",
         "worn_by": [
           "Ley Beast",
+          "Ley Hunter",
           "Leyline Prowler"
         ]
       },
@@ -3726,36 +3732,38 @@
     },
     {
       "id": "form_az_satyr_cursed",
-      "name": "Charm of the Haldarr Cursed",
+      "name": "Charm of the Masked Satyr",
       "kind": "form",
-      "price": 2290000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Haldarr Cursed.",
+      "price": 640000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Masked Satyr.",
       "effect": {
         "form_id": "form_az_satyr_cursed",
-        "form_name": "Haldarr Cursed",
+        "form_name": "Masked Satyr",
         "sprite": "assets/creatures/az_satyr_cursed.png",
         "worn_by": [
           "Haldarr Cursed",
-          "Legash Satyr"
+          "Legash Satyr",
+          "Masked Satyr"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_demon",
       "art": "col_form_az_satyr_cursed",
       "needs_art": false
     },
     {
       "id": "form_az_satyr_houndmaster",
-      "name": "Charm of the Haldarr Houndmaster",
+      "name": "Charm of the Coven Houndmaster",
       "kind": "form",
-      "price": 3420000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Haldarr Houndmaster.",
+      "price": 1170000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Houndmaster.",
       "effect": {
         "form_id": "form_az_satyr_houndmaster",
-        "form_name": "Haldarr Houndmaster",
+        "form_name": "Coven Houndmaster",
         "sprite": "assets/creatures/az_satyr_houndmaster.png",
         "worn_by": [
+          "Coven Houndmaster",
           "Haldarr Houndmaster"
         ]
       },
@@ -3765,18 +3773,19 @@
     },
     {
       "id": "form_az_satyr_sorcerer",
-      "name": "Charm of the Legash Shadowcaster",
+      "name": "Charm of the Mask-Weaver",
       "kind": "form",
-      "price": 2780000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Legash Shadowcaster.",
+      "price": 870000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Mask-Weaver.",
       "effect": {
         "form_id": "form_az_satyr_sorcerer",
-        "form_name": "Legash Shadowcaster",
+        "form_name": "Mask-Weaver",
         "sprite": "assets/creatures/az_satyr_sorcerer.png",
         "worn_by": [
           "Haldarr Fel-Sorcerer",
-          "Legash Shadowcaster"
+          "Legash Shadowcaster",
+          "Mask-Weaver"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -4101,16 +4110,19 @@
           "Ashback Basilisk",
           "Ashdune Basilisk",
           "Ashplain Basilisk",
+          "Breaks Basilisk",
           "Dryhollow Basilisk",
           "Glassback Basilisk",
           "Gravelmaw",
           "Hoodoo Basilisk",
           "Kopje Basilisk",
           "Mirage Basilisk",
+          "Mirrorback Basilisk",
           "Old Ashback the Basilisk",
           "Old Blister",
           "Redstone Basilisk",
           "Rubble Basilisk",
+          "Saltglass Basilisk",
           "Sunbleached Basilisk",
           "Terrace Basilisk"
         ]
@@ -4134,6 +4146,7 @@
           "Blind Cave Bat",
           "Limewing Bat",
           "Rotfruit Bat",
+          "Saltwing Bat",
           "Sapdrunk Bat",
           "Steamwing Bat",
           "Strand Bat"
@@ -4890,22 +4903,24 @@
     },
     {
       "id": "form_br_grunt",
-      "name": "Charm of the Blackrock Gate Sentry",
+      "name": "Charm of the Burning Blade Reaver",
       "kind": "form",
-      "price": 3380000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Blackrock Gate Sentry.",
+      "price": 1140000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Reaver.",
       "effect": {
         "form_id": "form_br_grunt",
-        "form_name": "Blackrock Gate Sentry",
+        "form_name": "Burning Blade Reaver",
         "sprite": "assets/creatures/br_grunt.png",
         "worn_by": [
           "Blackrock Gate Sentry",
+          "Burning Blade Felsworn",
+          "Burning Blade Reaver",
           "Stronghold Grunt",
           "Warcamp Grunt"
         ]
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_br_grunt",
       "needs_art": false
     },
@@ -4972,22 +4987,23 @@
     },
     {
       "id": "form_br_warlock",
-      "name": "Charm of the Scar Cultist",
+      "name": "Charm of the Burning Blade Summoner",
       "kind": "form",
-      "price": 1520000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Scar Cultist.",
+      "price": 790000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Summoner.",
       "effect": {
         "form_id": "form_br_warlock",
-        "form_name": "Scar Cultist",
+        "form_name": "Burning Blade Summoner",
         "sprite": "assets/creatures/br_warlock.png",
         "worn_by": [
+          "Burning Blade Summoner",
           "Scar Cultist",
           "Stronghold Shadowcaster",
           "Warcamp Warlock"
         ]
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_br_warlock",
       "needs_art": false
     },
@@ -5024,10 +5040,13 @@
         "worn_by": [
           "Galak Outrider",
           "Khan Saltmane",
+          "Kolkar Den-Guard",
           "Kolkar Drudge",
+          "Kolkar Spring-Warden",
           "Kolkar Stormcaller",
           "Kolkar Stormer",
           "Kolkar Warrider",
+          "Kolkar Waylayer",
           "Kragg the Wall-Breaker",
           "Verog the Dervish",
           "Warbringer Gorrak"
@@ -5051,9 +5070,12 @@
         "worn_by": [
           "Bloodhoof the Lamed",
           "Galak Wrangler",
+          "Khan Dez'hepah",
           "Kolkar Dervish",
+          "Kolkar Hoofbreaker",
           "Kolkar Marauder",
           "Kolkar Pack Runner",
+          "Kolkar Pen-Keeper",
           "Kolkar Raider",
           "Kolkar Taskmaster",
           "Kolkar Windseer",
@@ -5081,8 +5103,11 @@
           "Galak Stormcaller",
           "Galak Windcatcher",
           "Kolkar Outrunner",
+          "Kolkar Road Raider",
           "Kolkar Scoutrider",
+          "Kolkar Stormspeaker",
           "Kolkar Warbrand",
+          "Kolkar Windcaller",
           "Kolkar Windchaser",
           "Kolkar Wrangler"
         ]
@@ -5469,12 +5494,15 @@
         "form_name": "Hollow Crab",
         "sprite": "assets/creatures/crab_giant_1.png",
         "worn_by": [
+          "Grey Shore Strider",
           "Hollow Crab",
           "Isle Coconut Crab",
           "Old Ironshell",
           "Saltcrust Crab",
           "Saltgrave Crab",
           "Scourcoast Crab",
+          "Sink Crawler",
+          "Strand Crawler",
           "The Barge-Eater"
         ]
       },
@@ -5484,17 +5512,19 @@
     },
     {
       "id": "form_crab_giant_2",
-      "name": "Charm of the Spit Scavenger Crab",
+      "name": "Charm of the Shadowprey Shore Crab",
       "kind": "form",
       "price": 960000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Spit Scavenger Crab.",
+      "blurb": "Walk the map as a Shadowprey Shore Crab.",
       "effect": {
         "form_id": "form_crab_giant_2",
-        "form_name": "Spit Scavenger Crab",
+        "form_name": "Shadowprey Shore Crab",
         "sprite": "assets/creatures/crab_giant_2.png",
         "worn_by": [
           "Bargebreaker Crab",
+          "Old Greyshell",
+          "Shadowprey Shore Crab",
           "Spit Scavenger Crab"
         ]
       },
@@ -5702,6 +5732,7 @@
         "sprite": "assets/creatures/crystal_sentinel.png",
         "worn_by": [
           "Amber Sentinel",
+          "Rift-Warden Korr",
           "The Calling Stone",
           "Vault Golem"
         ]
@@ -5725,7 +5756,8 @@
           "Crystalbound Husk",
           "Geode Tender",
           "Grotto Shardling",
-          "Quartz Shardling"
+          "Quartz Shardling",
+          "Rift Crystalback"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -7742,6 +7774,7 @@
         "form_name": "Lantern Moth",
         "sprite": "assets/creatures/cs_lantern_moth.png",
         "worn_by": [
+          "Goldwing Moth",
           "Hoist-Lantern Moth",
           "Lantern Moth"
         ]
@@ -8748,7 +8781,8 @@
         "sprite": "assets/creatures/cs_root_spawn.png",
         "worn_by": [
           "Rootmat Spawn",
-          "Rootward Spawn"
+          "Rootward Spawn",
+          "Tangle Sprout"
         ]
       },
       "icon_id": "col_charm_plant",
@@ -8844,6 +8878,7 @@
         "form_name": "Ruin Shade",
         "sprite": "assets/creatures/cs_ruin_shade.png",
         "worn_by": [
+          "First Kraal Shade",
           "Ruin Shade"
         ]
       },
@@ -9620,6 +9655,7 @@
         "form_name": "Underhang Crawler",
         "sprite": "assets/creatures/cs_underhang_crawler.png",
         "worn_by": [
+          "Pen Crawler",
           "Underhang Crawler",
           "Underside Skitter"
         ]
@@ -10052,6 +10088,7 @@
         "sprite": "assets/creatures/cultist_robed_2.png",
         "worn_by": [
           "Archivist Thelun, Unlisted",
+          "Burning Blade Augur",
           "Dreadmist Warlock",
           "Hagra Stormcrown",
           "Kirin Tor Mage",
@@ -10724,6 +10761,466 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_dark_iron_warlord",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_boss_celebras",
+      "name": "Charm of Celebras the Cursed",
+      "kind": "form",
+      "price": 6150000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Celebras the Cursed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dc_boss_celebras",
+        "form_name": "Celebras the Cursed",
+        "sprite": "assets/creatures/dc_boss_celebras.png",
+        "worn_by": [
+          "Celebras the Cursed"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dc_boss_celebras",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_boss_shrouded_khan",
+      "name": "Charm of The Shrouded Khan",
+      "kind": "form",
+      "price": 3290000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Shrouded Khan, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dc_boss_shrouded_khan",
+        "form_name": "The Shrouded Khan",
+        "sprite": "assets/creatures/dc_boss_shrouded_khan.png",
+        "worn_by": [
+          "The Shrouded Khan"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dc_boss_shrouded_khan",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_gelkis_earthcaller",
+      "name": "Charm of the Gelkis Earthcaller",
+      "kind": "form",
+      "price": 1000000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelkis Earthcaller.",
+      "effect": {
+        "form_id": "form_dc_gelkis_earthcaller",
+        "form_name": "Gelkis Earthcaller",
+        "sprite": "assets/creatures/dc_gelkis_earthcaller.png",
+        "worn_by": [
+          "Gelkis Earthcaller"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_dc_gelkis_earthcaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_gelkis_mystic",
+      "name": "Charm of the Gelkis Mystic",
+      "kind": "form",
+      "price": 840000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelkis Mystic.",
+      "effect": {
+        "form_id": "form_dc_gelkis_mystic",
+        "form_name": "Gelkis Mystic",
+        "sprite": "assets/creatures/dc_gelkis_mystic.png",
+        "worn_by": [
+          "Gelkis Mystic"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dc_gelkis_mystic",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_gelkis_outrunner",
+      "name": "Charm of the Gelkis Outrunner",
+      "kind": "form",
+      "price": 990000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelkis Outrunner.",
+      "effect": {
+        "form_id": "form_dc_gelkis_outrunner",
+        "form_name": "Gelkis Outrunner",
+        "sprite": "assets/creatures/dc_gelkis_outrunner.png",
+        "worn_by": [
+          "Gelkis Outrunner"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_gelkis_outrunner",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_gelkis_stamper",
+      "name": "Charm of the Gelkis Stamper",
+      "kind": "form",
+      "price": 810000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelkis Stamper.",
+      "effect": {
+        "form_id": "form_dc_gelkis_stamper",
+        "form_name": "Gelkis Stamper",
+        "sprite": "assets/creatures/dc_gelkis_stamper.png",
+        "worn_by": [
+          "Gelkis Stamper"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_gelkis_stamper",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_gelkis_windchaser",
+      "name": "Charm of the Gelkis Windchaser",
+      "kind": "form",
+      "price": 830000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelkis Windchaser.",
+      "effect": {
+        "form_id": "form_dc_gelkis_windchaser",
+        "form_name": "Gelkis Windchaser",
+        "sprite": "assets/creatures/dc_gelkis_windchaser.png",
+        "worn_by": [
+          "Gelkis Windchaser"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_gelkis_windchaser",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_magram_boneshaper",
+      "name": "Charm of the Magram Boneshaper",
+      "kind": "form",
+      "price": 750000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Magram Boneshaper.",
+      "effect": {
+        "form_id": "form_dc_magram_boneshaper",
+        "form_name": "Magram Boneshaper",
+        "sprite": "assets/creatures/dc_magram_boneshaper.png",
+        "worn_by": [
+          "Magram Boneshaper"
+        ]
+      },
+      "icon_id": "col_charm_undead",
+      "art": "col_form_dc_magram_boneshaper",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_magram_marauder",
+      "name": "Charm of the Magram Marauder",
+      "kind": "form",
+      "price": 1050000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Magram Marauder.",
+      "effect": {
+        "form_id": "form_dc_magram_marauder",
+        "form_name": "Magram Marauder",
+        "sprite": "assets/creatures/dc_magram_marauder.png",
+        "worn_by": [
+          "Magram Marauder"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dc_magram_marauder",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_magram_mauler",
+      "name": "Charm of the Magram Mauler",
+      "kind": "form",
+      "price": 960000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Magram Mauler.",
+      "effect": {
+        "form_id": "form_dc_magram_mauler",
+        "form_name": "Magram Mauler",
+        "sprite": "assets/creatures/dc_magram_mauler.png",
+        "worn_by": [
+          "Magram Mauler"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_magram_mauler",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_magram_scout",
+      "name": "Charm of the Magram Scout",
+      "kind": "form",
+      "price": 930000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Magram Scout.",
+      "effect": {
+        "form_id": "form_dc_magram_scout",
+        "form_name": "Magram Scout",
+        "sprite": "assets/creatures/dc_magram_scout.png",
+        "worn_by": [
+          "Magram Scout"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dc_magram_scout",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_magram_wrangler",
+      "name": "Charm of the Magram Wrangler",
+      "kind": "form",
+      "price": 690000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Magram Wrangler.",
+      "effect": {
+        "form_id": "form_dc_magram_wrangler",
+        "form_name": "Magram Wrangler",
+        "sprite": "assets/creatures/dc_magram_wrangler.png",
+        "worn_by": [
+          "Magram Wrangler"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_magram_wrangler",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_maraudine_marauder",
+      "name": "Charm of the Maraudine Marauder",
+      "kind": "form",
+      "price": 740000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Maraudine Marauder.",
+      "effect": {
+        "form_id": "form_dc_maraudine_marauder",
+        "form_name": "Maraudine Marauder",
+        "sprite": "assets/creatures/dc_maraudine_marauder.png",
+        "worn_by": [
+          "Maraudine Gatewarden",
+          "Maraudine Marauder",
+          "Maraudine Spearwarden"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dc_maraudine_marauder",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_maraudine_stoneshaper",
+      "name": "Charm of the Maraudine Stoneshaper",
+      "kind": "form",
+      "price": 920000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Maraudine Stoneshaper.",
+      "effect": {
+        "form_id": "form_dc_maraudine_stoneshaper",
+        "form_name": "Maraudine Stoneshaper",
+        "sprite": "assets/creatures/dc_maraudine_stoneshaper.png",
+        "worn_by": [
+          "Maraudine Earthshaper",
+          "Maraudine Stoneshaper"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_dc_maraudine_stoneshaper",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_maraudine_wrangler",
+      "name": "Charm of the Maraudine Wrangler",
+      "kind": "form",
+      "price": 830000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Maraudine Wrangler.",
+      "effect": {
+        "form_id": "form_dc_maraudine_wrangler",
+        "form_name": "Maraudine Wrangler",
+        "sprite": "assets/creatures/dc_maraudine_wrangler.png",
+        "worn_by": [
+          "Maraudine Kodo-Taker",
+          "Maraudine Wrangler"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dc_maraudine_wrangler",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_rare_khan_hratha",
+      "name": "Charm of Khan Hratha",
+      "kind": "form",
+      "price": 4230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Khan Hratha, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dc_rare_khan_hratha",
+        "form_name": "Khan Hratha",
+        "sprite": "assets/creatures/dc_rare_khan_hratha.png",
+        "worn_by": [
+          "Khan Hratha"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_dc_rare_khan_hratha",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_rare_khan_jehn",
+      "name": "Charm of Khan Jehn",
+      "kind": "form",
+      "price": 5230000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Khan Jehn, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dc_rare_khan_jehn",
+        "form_name": "Khan Jehn",
+        "sprite": "assets/creatures/dc_rare_khan_jehn.png",
+        "worn_by": [
+          "Khan Jehn"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dc_rare_khan_jehn",
+      "needs_art": false
+    },
+    {
+      "id": "form_dc_rare_khan_shaka",
+      "name": "Charm of Khan Shaka",
+      "kind": "form",
+      "price": 4710000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Khan Shaka, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dc_rare_khan_shaka",
+        "form_name": "Khan Shaka",
+        "sprite": "assets/creatures/dc_rare_khan_shaka.png",
+        "worn_by": [
+          "Khan Shaka"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dc_rare_khan_shaka",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_gnashmaw",
+      "name": "Charm of Gnashmaw",
+      "kind": "form",
+      "price": 3670000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Gnashmaw, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_gnashmaw",
+        "form_name": "Gnashmaw",
+        "sprite": "assets/creatures/dch_boss_gnashmaw.png",
+        "worn_by": [
+          "Gnashmaw"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_gnashmaw",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_ozhar",
+      "name": "Charm of Khan Ozhar",
+      "kind": "form",
+      "price": 4730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Khan Ozhar, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_ozhar",
+        "form_name": "Khan Ozhar",
+        "sprite": "assets/creatures/dch_boss_ozhar.png",
+        "worn_by": [
+          "Khan Ozhar"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_ozhar",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_qethra",
+      "name": "Charm of Sister Qethra",
+      "kind": "form",
+      "price": 4970000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Sister Qethra, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_qethra",
+        "form_name": "Sister Qethra",
+        "sprite": "assets/creatures/dch_boss_qethra.png",
+        "worn_by": [
+          "Sister Qethra"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_qethra",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_teshra",
+      "name": "Charm of Windcaller Teshra",
+      "kind": "form",
+      "price": 5260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Windcaller Teshra, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_teshra",
+        "form_name": "Windcaller Teshra",
+        "sprite": "assets/creatures/dch_boss_teshra.png",
+        "worn_by": [
+          "Windcaller Teshra"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_teshra",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_xalthoren",
+      "name": "Charm of Masklord Xal'thoren",
+      "kind": "form",
+      "price": 5280000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Masklord Xal'thoren, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_xalthoren",
+        "form_name": "Masklord Xal'thoren",
+        "sprite": "assets/creatures/dch_boss_xalthoren.png",
+        "worn_by": [
+          "Masklord Xal'thoren"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_xalthoren",
+      "needs_art": false
+    },
+    {
+      "id": "form_dch_boss_zyrelle",
+      "name": "Charm of Sister Zyrelle",
+      "kind": "form",
+      "price": 4770000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Sister Zyrelle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dch_boss_zyrelle",
+        "form_name": "Sister Zyrelle",
+        "sprite": "assets/creatures/dch_boss_zyrelle.png",
+        "worn_by": [
+          "Sister Zyrelle"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dch_boss_zyrelle",
       "needs_art": false
     },
     {
@@ -11855,6 +12352,44 @@
       },
       "icon_id": "col_charm_dragonkin",
       "art": "col_form_dm_chain_handler",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_ghost_kodo",
+      "name": "Charm of the Ghost of the Herd",
+      "kind": "form",
+      "price": 1130000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Ghost of the Herd.",
+      "effect": {
+        "form_id": "form_dm_ghost_kodo",
+        "form_name": "Ghost of the Herd",
+        "sprite": "assets/creatures/dm_ghost_kodo.png",
+        "worn_by": [
+          "Ghost of the Herd"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_dm_ghost_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_ghost_matriarch",
+      "name": "Charm of The Unburied Matriarch",
+      "kind": "form",
+      "price": 4120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Unburied Matriarch, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dm_ghost_matriarch",
+        "form_name": "The Unburied Matriarch",
+        "sprite": "assets/creatures/dm_ghost_matriarch.png",
+        "worn_by": [
+          "The Unburied Matriarch"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dm_ghost_matriarch",
       "needs_art": false
     },
     {
@@ -13092,6 +13627,7 @@
           "Half-Coal Shambler",
           "Hoodoo Rumbler",
           "Mossrock Elemental",
+          "Ravine Earthshard",
           "The Mountain's Heart"
         ]
       },
@@ -13811,21 +14347,22 @@
     },
     {
       "id": "form_fe_hyena",
-      "name": "Charm of the Ridge Huntress",
+      "name": "Charm of the Den Hyena",
       "kind": "form",
-      "price": 1620000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Ridge Huntress.",
+      "price": 850000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Den Hyena.",
       "effect": {
         "form_id": "form_fe_hyena",
-        "form_name": "Ridge Huntress",
+        "form_name": "Den Hyena",
         "sprite": "assets/creatures/fe_hyena.png",
         "worn_by": [
+          "Den Hyena",
           "Ridge Huntress",
           "Woodpaw Hyena"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_beast",
       "art": "col_form_fe_hyena",
       "needs_art": false
     },
@@ -14318,6 +14855,7 @@
         "form_name": "Felstalker Whelp",
         "sprite": "assets/creatures/felhound_1.png",
         "worn_by": [
+          "Blade-Bound Felhound",
           "Cinder Hound",
           "Corrupted Felhound",
           "Felstalker Whelp",
@@ -14342,6 +14880,7 @@
         "sprite": "assets/creatures/felhound_2.png",
         "worn_by": [
           "Black Grass Hound",
+          "Coven Felhound",
           "Felhound",
           "Kiln Hound"
         ]
@@ -14365,6 +14904,7 @@
           "Dim-Walker",
           "Fel Pup",
           "Felstalker",
+          "Hollow Felhound",
           "Pack-Alpha Cinderhound",
           "Pit Lord Emissary",
           "Scorch Hound",
@@ -15076,20 +15616,22 @@
     },
     {
       "id": "form_fw_felguard",
-      "name": "Charm of the Felguard Sentry",
+      "name": "Charm of the Coven Felguard",
       "kind": "form",
-      "price": 2530000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Felguard Sentry.",
+      "price": 750000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Felguard.",
       "effect": {
         "form_id": "form_fw_felguard",
-        "form_name": "Felguard Sentry",
+        "form_name": "Coven Felguard",
         "sprite": "assets/creatures/fw_felguard.png",
         "worn_by": [
+          "Coven Felguard",
           "Darkwhisper Felguard",
           "Felbrand Felguard",
           "Felguard Sentry",
           "Jaedenar Felguard",
+          "Ma'kesh the Unbound",
           "Seal-Breaker Felguard"
         ]
       },
@@ -15162,16 +15704,17 @@
     },
     {
       "id": "form_fw_infernal",
-      "name": "Charm of the Felbrand Infernal",
+      "name": "Charm of the Coven Infernal",
       "kind": "form",
-      "price": 2970000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Felbrand Infernal.",
+      "price": 960000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Infernal.",
       "effect": {
         "form_id": "form_fw_infernal",
-        "form_name": "Felbrand Infernal",
+        "form_name": "Coven Infernal",
         "sprite": "assets/creatures/fw_infernal.png",
         "worn_by": [
+          "Coven Infernal",
           "Felbrand Infernal",
           "Gorge Infernal",
           "Jaedenar Infernal",
@@ -15203,38 +15746,41 @@
     },
     {
       "id": "form_fw_satyr_felsworn",
-      "name": "Charm of the Haldarr Felsworn",
+      "name": "Charm of the Mannoroc Satyr",
       "kind": "form",
-      "price": 2690000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Haldarr Felsworn.",
+      "price": 830000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Mannoroc Satyr.",
       "effect": {
         "form_id": "form_fw_satyr_felsworn",
-        "form_name": "Haldarr Felsworn",
+        "form_name": "Mannoroc Satyr",
         "sprite": "assets/creatures/fw_satyr_felsworn.png",
         "worn_by": [
           "Haldarr Felsworn",
           "Jadefire Felsworn",
+          "Mannoroc Satyr",
           "Vor'alith the Turncloak"
         ]
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_bird",
       "art": "col_form_fw_satyr_felsworn",
       "needs_art": false
     },
     {
       "id": "form_fw_satyr_hellcaller",
-      "name": "Charm of the Jadefire Hellcaller",
+      "name": "Charm of the Mask Hellcaller",
       "kind": "form",
-      "price": 3330000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Jadefire Hellcaller.",
+      "price": 1120000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Mask Hellcaller.",
       "effect": {
         "form_id": "form_fw_satyr_hellcaller",
-        "form_name": "Jadefire Hellcaller",
+        "form_name": "Mask Hellcaller",
         "sprite": "assets/creatures/fw_satyr_hellcaller.png",
         "worn_by": [
           "Jadefire Hellcaller",
+          "Mannoroc Hellcaller",
+          "Mask Hellcaller",
           "Vrexx the Hornbreaker"
         ]
       },
@@ -15244,17 +15790,18 @@
     },
     {
       "id": "form_fw_satyr_lord",
-      "name": "Charm of Prince Aelvorn the Unmade",
+      "name": "Charm of Hellmaster Vaal'zhor",
       "kind": "form",
-      "price": 5520000,
+      "price": 4860000,
       "rarity": "epic",
-      "blurb": "Walk the map as Prince Aelvorn the Unmade, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Hellmaster Vaal'zhor, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fw_satyr_lord",
-        "form_name": "Prince Aelvorn the Unmade",
+        "form_name": "Hellmaster Vaal'zhor",
         "sprite": "assets/creatures/fw_satyr_lord.png",
         "worn_by": [
           "Haldarr the Hornlord",
+          "Hellmaster Vaal'zhor",
           "Prince Aelvorn the Unmade",
           "Warlord Seth'rak"
         ]
@@ -15265,61 +15812,64 @@
     },
     {
       "id": "form_fw_satyr_rogue",
-      "name": "Charm of the Jadefire Rogue",
+      "name": "Charm of the Coven Raider",
       "kind": "form",
-      "price": 3260000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Jadefire Rogue.",
+      "price": 1090000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Raider.",
       "effect": {
         "form_id": "form_fw_satyr_rogue",
-        "form_name": "Jadefire Rogue",
+        "form_name": "Coven Raider",
         "sprite": "assets/creatures/fw_satyr_rogue.png",
         "worn_by": [
+          "Coven Raider",
           "Haldarr Rogue",
           "Jadefire Rogue"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_fw_satyr_rogue",
       "needs_art": false
     },
     {
       "id": "form_fw_satyr_shadowstalker",
-      "name": "Charm of the Jadefire Shadowstalker",
+      "name": "Charm of the Rim Shadowstalker",
       "kind": "form",
-      "price": 2430000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Jadefire Shadowstalker.",
+      "price": 700000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Rim Shadowstalker.",
       "effect": {
         "form_id": "form_fw_satyr_shadowstalker",
-        "form_name": "Jadefire Shadowstalker",
+        "form_name": "Rim Shadowstalker",
         "sprite": "assets/creatures/fw_satyr_shadowstalker.png",
         "worn_by": [
           "Gloomhollow Satyr",
-          "Jadefire Shadowstalker"
+          "Jadefire Shadowstalker",
+          "Rim Shadowstalker"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_beast",
       "art": "col_form_fw_satyr_shadowstalker",
       "needs_art": false
     },
     {
       "id": "form_fw_satyr_trickster",
-      "name": "Charm of the Jadefire Trickster",
+      "name": "Charm of the Coven Trickster",
       "kind": "form",
-      "price": 3320000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Jadefire Trickster.",
+      "price": 1120000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Coven Trickster.",
       "effect": {
         "form_id": "form_fw_satyr_trickster",
-        "form_name": "Jadefire Trickster",
+        "form_name": "Coven Trickster",
         "sprite": "assets/creatures/fw_satyr_trickster.png",
         "worn_by": [
+          "Coven Trickster",
           "Haldarr Trickster",
           "Jadefire Trickster"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_fw_satyr_trickster",
       "needs_art": false
     },
@@ -16204,6 +16754,25 @@
       "needs_art": false
     },
     {
+      "id": "form_hb_amberglass_stalker",
+      "name": "Charm of the Amberglass Stalker",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Amberglass Stalker.",
+      "effect": {
+        "form_id": "form_hb_amberglass_stalker",
+        "form_name": "Amberglass Stalker",
+        "sprite": "assets/creatures/hb_amberglass_stalker.png",
+        "worn_by": [
+          "Amberglass Stalker"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_hb_amberglass_stalker",
+      "needs_art": false
+    },
+    {
       "id": "form_hb_appendix",
       "name": "Charm of The Appendix",
       "kind": "form",
@@ -16258,6 +16827,291 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_hb_bellringer",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_blackened_acolyte",
+      "name": "Charm of the Blackened Acolyte",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blackened Acolyte.",
+      "effect": {
+        "form_id": "form_hb_blackened_acolyte",
+        "form_name": "Blackened Acolyte",
+        "sprite": "assets/creatures/hb_blackened_acolyte.png",
+        "worn_by": [
+          "Blackened Acolyte"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hb_blackened_acolyte",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_blackstone_sentinel",
+      "name": "Charm of the Blackstone Sentinel",
+      "kind": "form",
+      "price": 2700000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blackstone Sentinel.",
+      "effect": {
+        "form_id": "form_hb_blackstone_sentinel",
+        "form_name": "Blackstone Sentinel",
+        "sprite": "assets/creatures/hb_blackstone_sentinel.png",
+        "worn_by": [
+          "Blackstone Sentinel"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hb_blackstone_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_bone_kept_kodo",
+      "name": "Charm of the Bone-Kept Kodo",
+      "kind": "form",
+      "price": 2830000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bone-Kept Kodo.",
+      "effect": {
+        "form_id": "form_hb_bone_kept_kodo",
+        "form_name": "Bone-Kept Kodo",
+        "sprite": "assets/creatures/hb_bone_kept_kodo.png",
+        "worn_by": [
+          "Bone-Kept Kodo"
+        ]
+      },
+      "icon_id": "col_charm_undead",
+      "art": "col_form_hb_bone_kept_kodo",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_blackened_oracle",
+      "name": "Charm of The Blackened Oracle",
+      "kind": "form",
+      "price": 6940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Blackened Oracle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_blackened_oracle",
+        "form_name": "The Blackened Oracle",
+        "sprite": "assets/creatures/hb_boss_blackened_oracle.png",
+        "worn_by": [
+          "The Blackened Oracle"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hb_boss_blackened_oracle",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_bone_collector",
+      "name": "Charm of The Bone Collector",
+      "kind": "form",
+      "price": 5020000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Bone Collector, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_bone_collector",
+        "form_name": "The Bone Collector",
+        "sprite": "assets/creatures/hb_boss_bone_collector.png",
+        "worn_by": [
+          "The Bone Collector"
+        ]
+      },
+      "icon_id": "col_charm_undead",
+      "art": "col_form_hb_boss_bone_collector",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_chained_abomination",
+      "name": "Charm of The Chained Abomination",
+      "kind": "form",
+      "price": 5740000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Chained Abomination, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_chained_abomination",
+        "form_name": "The Chained Abomination",
+        "sprite": "assets/creatures/hb_boss_chained_abomination.png",
+        "worn_by": [
+          "The Chained Abomination"
+        ]
+      },
+      "icon_id": "col_charm_undead",
+      "art": "col_form_hb_boss_chained_abomination",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_crystal_devourer",
+      "name": "Charm of The Crystal Devourer",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Crystal Devourer, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_crystal_devourer",
+        "form_name": "The Crystal Devourer",
+        "sprite": "assets/creatures/hb_boss_crystal_devourer.png",
+        "worn_by": [
+          "The Crystal Devourer"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hb_boss_crystal_devourer",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_deep_tangle",
+      "name": "Charm of The Deep Tangle",
+      "kind": "form",
+      "price": 5030000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Deep Tangle, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_deep_tangle",
+        "form_name": "The Deep Tangle",
+        "sprite": "assets/creatures/hb_boss_deep_tangle.png",
+        "worn_by": [
+          "The Deep Tangle"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_hb_boss_deep_tangle",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_gravemaw",
+      "name": "Charm of Gravemaw",
+      "kind": "form",
+      "price": 5690000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Gravemaw, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_gravemaw",
+        "form_name": "Gravemaw",
+        "sprite": "assets/creatures/hb_boss_gravemaw.png",
+        "worn_by": [
+          "Gravemaw"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_boss_gravemaw",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_heart_below",
+      "name": "Charm of The Heart Below",
+      "kind": "form",
+      "price": 4500000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Heart Below, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_heart_below",
+        "form_name": "The Heart Below",
+        "sprite": "assets/creatures/hb_boss_heart_below.png",
+        "worn_by": [
+          "The Heart Below"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_boss_heart_below",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_kharzul",
+      "name": "Charm of Kharzul the Unburied",
+      "kind": "form",
+      "price": 7360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Kharzul the Unburied, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_kharzul",
+        "form_name": "Kharzul the Unburied",
+        "sprite": "assets/creatures/hb_boss_kharzul.png",
+        "worn_by": [
+          "Kharzul the Unburied"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_boss_kharzul",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_korgath",
+      "name": "Charm of Stonewarden Korgath",
+      "kind": "form",
+      "price": 3650000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Stonewarden Korgath, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_korgath",
+        "form_name": "Stonewarden Korgath",
+        "sprite": "assets/creatures/hb_boss_korgath.png",
+        "worn_by": [
+          "Stonewarden Korgath"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hb_boss_korgath",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_tharaz",
+      "name": "Charm of King Tharaz",
+      "kind": "form",
+      "price": 3140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as King Tharaz, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_tharaz",
+        "form_name": "King Tharaz",
+        "sprite": "assets/creatures/hb_boss_tharaz.png",
+        "worn_by": [
+          "King Tharaz"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_boss_tharaz",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_tharok",
+      "name": "Charm of High Shaman Tharok",
+      "kind": "form",
+      "price": 6650000,
+      "rarity": "epic",
+      "blurb": "Walk the map as High Shaman Tharok, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_tharok",
+        "form_name": "High Shaman Tharok",
+        "sprite": "assets/creatures/hb_boss_tharok.png",
+        "worn_by": [
+          "High Shaman Tharok"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_hb_boss_tharok",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_boss_yorga",
+      "name": "Charm of Spiritcaller Yorga",
+      "kind": "form",
+      "price": 6350000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Spiritcaller Yorga, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_hb_boss_yorga",
+        "form_name": "Spiritcaller Yorga",
+        "sprite": "assets/creatures/hb_boss_yorga.png",
+        "worn_by": [
+          "Spiritcaller Yorga"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_hb_boss_yorga",
       "needs_art": false
     },
     {
@@ -16334,6 +17188,25 @@
       },
       "icon_id": "col_charm_elemental",
       "art": "col_form_hb_firstborn_ember",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_grave_singer",
+      "name": "Charm of the Grave-Singer",
+      "kind": "form",
+      "price": 3160000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grave-Singer.",
+      "effect": {
+        "form_id": "form_hb_grave_singer",
+        "form_name": "Grave-Singer",
+        "sprite": "assets/creatures/hb_grave_singer.png",
+        "worn_by": [
+          "Grave-Singer"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_grave_singer",
       "needs_art": false
     },
     {
@@ -16470,6 +17343,63 @@
       "needs_art": false
     },
     {
+      "id": "form_hb_root_lasher",
+      "name": "Charm of the Deep Root Lasher",
+      "kind": "form",
+      "price": 2940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Deep Root Lasher.",
+      "effect": {
+        "form_id": "form_hb_root_lasher",
+        "form_name": "Deep Root Lasher",
+        "sprite": "assets/creatures/hb_root_lasher.png",
+        "worn_by": [
+          "Deep Root Lasher"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_hb_root_lasher",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_sanctuary_lancer",
+      "name": "Charm of the Sanctuary Lancer",
+      "kind": "form",
+      "price": 2230000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Sanctuary Lancer.",
+      "effect": {
+        "form_id": "form_hb_sanctuary_lancer",
+        "form_name": "Sanctuary Lancer",
+        "sprite": "assets/creatures/hb_sanctuary_lancer.png",
+        "worn_by": [
+          "Sanctuary Lancer"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_sanctuary_lancer",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_shrinekeeper",
+      "name": "Charm of the Shrinekeeper Sentinel",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Shrinekeeper Sentinel.",
+      "effect": {
+        "form_id": "form_hb_shrinekeeper",
+        "form_name": "Shrinekeeper Sentinel",
+        "sprite": "assets/creatures/hb_shrinekeeper.png",
+        "worn_by": [
+          "Shrinekeeper Sentinel"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_shrinekeeper",
+      "needs_art": false
+    },
+    {
       "id": "form_hb_smokewing",
       "name": "Charm of Smokewing, Keeper of the Bargain",
       "kind": "form",
@@ -16489,6 +17419,44 @@
       "needs_art": false
     },
     {
+      "id": "form_hb_spirit_light",
+      "name": "Charm of the Burial Spirit-Light",
+      "kind": "form",
+      "price": 2530000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Burial Spirit-Light.",
+      "effect": {
+        "form_id": "form_hb_spirit_light",
+        "form_name": "Burial Spirit-Light",
+        "sprite": "assets/creatures/hb_spirit_light.png",
+        "worn_by": [
+          "Burial Spirit-Light"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_hb_spirit_light",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_spring_crawler",
+      "name": "Charm of the Spring-Fed Crawler",
+      "kind": "form",
+      "price": 2790000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spring-Fed Crawler.",
+      "effect": {
+        "form_id": "form_hb_spring_crawler",
+        "form_name": "Spring-Fed Crawler",
+        "sprite": "assets/creatures/hb_spring_crawler.png",
+        "worn_by": [
+          "Spring-Fed Crawler"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_hb_spring_crawler",
+      "needs_art": false
+    },
+    {
       "id": "form_hb_tabulus",
       "name": "Charm of Custodian Tabulus",
       "kind": "form",
@@ -16505,6 +17473,44 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_hb_tabulus",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_throne_courtier",
+      "name": "Charm of the Throne Courtier",
+      "kind": "form",
+      "price": 2580000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Throne Courtier.",
+      "effect": {
+        "form_id": "form_hb_throne_courtier",
+        "form_name": "Throne Courtier",
+        "sprite": "assets/creatures/hb_throne_courtier.png",
+        "worn_by": [
+          "Throne Courtier"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_throne_courtier",
+      "needs_art": false
+    },
+    {
+      "id": "form_hb_unburied_rider",
+      "name": "Charm of the Unburied Rider",
+      "kind": "form",
+      "price": 3290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Unburied Rider.",
+      "effect": {
+        "form_id": "form_hb_unburied_rider",
+        "form_name": "Unburied Rider",
+        "sprite": "assets/creatures/hb_unburied_rider.png",
+        "worn_by": [
+          "Unburied Rider"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hb_unburied_rider",
       "needs_art": false
     },
     {
@@ -16855,12 +17861,15 @@
         "form_name": "Barrens Hyena",
         "sprite": "assets/creatures/hyena_1.png",
         "worn_by": [
+          "Ashen Hyena",
           "Badlands Hyena",
           "Barrens Hyena",
           "Bonefield Hyena",
           "Cindermaw",
+          "Dustcoat Hyena",
           "Pit Hyena",
-          "Rimfall Jackal"
+          "Rimfall Jackal",
+          "Saltfang Hyena"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -16880,15 +17889,186 @@
         "sprite": "assets/creatures/hyena_2.png",
         "worn_by": [
           "Ash Hyena",
+          "Boneyard Hyena",
           "Broken Tooth",
           "Dustmane Hyena",
           "Dustwind Jackal",
+          "Grey Hyena",
+          "Old Splitjaw",
           "Rustfang Hyena"
         ]
       },
       "icon_id": "col_charm_elemental",
       "art": "col_form_hyena_2",
       "needs_art": false
+    },
+    {
+      "id": "form_hz_mar_ancestor",
+      "name": "Charm of the Kraal Ancestor",
+      "kind": "form",
+      "price": 3430000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Kraal Ancestor. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_ancestor",
+        "form_name": "Kraal Ancestor",
+        "sprite": "assets/creatures/hz_mar_ancestor.png",
+        "worn_by": [
+          "Kraal Ancestor"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hz_mar_ancestor",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_boss_first_spear",
+      "name": "Charm of Khoraz, the First Spear",
+      "kind": "form",
+      "price": 3630000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Khoraz, the First Spear. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_boss_first_spear",
+        "form_name": "Khoraz, the First Spear",
+        "sprite": "assets/creatures/hz_mar_boss_first_spear.png",
+        "worn_by": [
+          "Khoraz, the First Spear"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hz_mar_boss_first_spear",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_boss_gaolmaster",
+      "name": "Charm of Gaolmaster Ruhk",
+      "kind": "form",
+      "price": 4450000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Gaolmaster Ruhk. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_boss_gaolmaster",
+        "form_name": "Gaolmaster Ruhk",
+        "sprite": "assets/creatures/hz_mar_boss_gaolmaster.png",
+        "worn_by": [
+          "Gaolmaster Ruhk"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_hz_mar_boss_gaolmaster",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_boss_stone_womb",
+      "name": "Charm of The Stone Womb",
+      "kind": "form",
+      "price": 6770000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Stone Womb. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_boss_stone_womb",
+        "form_name": "The Stone Womb",
+        "sprite": "assets/creatures/hz_mar_boss_stone_womb.png",
+        "worn_by": [
+          "The Stone Womb"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hz_mar_boss_stone_womb",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_boss_stonefed",
+      "name": "Charm of The Stonefed",
+      "kind": "form",
+      "price": 5090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Stonefed. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_boss_stonefed",
+        "form_name": "The Stonefed",
+        "sprite": "assets/creatures/hz_mar_boss_stonefed.png",
+        "worn_by": [
+          "The Stonefed"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hz_mar_boss_stonefed",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_boss_weeping_stone",
+      "name": "Charm of The Weeping Stone",
+      "kind": "form",
+      "price": 5850000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Weeping Stone. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_boss_weeping_stone",
+        "form_name": "The Weeping Stone",
+        "sprite": "assets/creatures/hz_mar_boss_weeping_stone.png",
+        "worn_by": [
+          "The Weeping Stone"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hz_mar_boss_weeping_stone",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_gaoler",
+      "name": "Charm of the Deep Maraudine Gaoler",
+      "kind": "form",
+      "price": 2710000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Deep Maraudine Gaoler. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_gaoler",
+        "form_name": "Deep Maraudine Gaoler",
+        "sprite": "assets/creatures/hz_mar_gaoler.png",
+        "worn_by": [
+          "Deep Maraudine Gaoler"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_hz_mar_gaoler",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
+    },
+    {
+      "id": "form_hz_mar_stoneling",
+      "name": "Charm of the Captive-Fed Stoneling",
+      "kind": "form",
+      "price": 2780000,
+      "rarity": "rare",
+      "blurb": "Walk the map as Captive-Fed Stoneling. Nobody sells this one.",
+      "effect": {
+        "form_id": "form_hz_mar_stoneling",
+        "form_name": "Captive-Fed Stoneling",
+        "sprite": "assets/creatures/hz_mar_stoneling.png",
+        "worn_by": [
+          "Captive-Fed Stoneling"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_hz_mar_stoneling",
+      "needs_art": false,
+      "found_only": true,
+      "secret": true
     },
     {
       "id": "form_imp_1",
@@ -16903,6 +18083,7 @@
         "sprite": "assets/creatures/imp_1.png",
         "worn_by": [
           "Arcane-Bound Imp",
+          "Blade-Bound Imp",
           "Cinder Imp",
           "Darkwhisper Imp",
           "Vile Familiar"
@@ -16927,7 +18108,8 @@
           "Dread Imp",
           "Dreadmist Imp",
           "Fel Imp",
-          "Rift Imp"
+          "Rift Imp",
+          "Rim Imp"
         ]
       },
       "icon_id": "col_charm_demon",
@@ -17272,17 +18454,18 @@
     },
     {
       "id": "form_kh_ancestral_spirit",
-      "name": "Charm of the Ancestral Smith",
+      "name": "Charm of the Restless Herdwalker",
       "kind": "form",
-      "price": 2180000,
-      "rarity": "rare",
-      "blurb": "Walk the map as an Ancestral Smith.",
+      "price": 1190000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Restless Herdwalker.",
       "effect": {
         "form_id": "form_kh_ancestral_spirit",
-        "form_name": "Ancestral Smith",
+        "form_name": "Restless Herdwalker",
         "sprite": "assets/creatures/kh_ancestral_spirit.png",
         "worn_by": [
           "Ancestral Smith",
+          "Restless Herdwalker",
           "The Seedbed Warden"
         ]
       },
@@ -17442,6 +18625,7 @@
         "sprite": "assets/creatures/kh_mineral_elemental.png",
         "worn_by": [
           "Cold Slag Golem",
+          "Earthblood Elemental",
           "Golem-Field Rubble",
           "Slipstone Elemental",
           "Wreck-Rubble Elemental"
@@ -17590,7 +18774,8 @@
         "worn_by": [
           "Barrens Kodo",
           "Saltpan Kodo",
-          "The Last Kodo"
+          "The Last Kodo",
+          "Trail Kodo"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -17610,9 +18795,11 @@
         "sprite": "assets/creatures/kodo_2.png",
         "worn_by": [
           "Aged Kodo",
+          "Bloomdrunk Kodo",
           "Caldera Bison",
           "Pitfall Kodo",
-          "Seam-Struck Kodo"
+          "Seam-Struck Kodo",
+          "Stray Kodo"
         ]
       },
       "icon_id": "col_charm_beast",
@@ -17631,6 +18818,7 @@
         "form_name": "Sightless Kodo",
         "sprite": "assets/creatures/kodo_3.png",
         "worn_by": [
+          "Old Bull Kodo",
           "Old Thunder, the Herd Bull",
           "Sightless Kodo"
         ]
@@ -17826,6 +19014,7 @@
         "sprite": "assets/creatures/lizard_rock.png",
         "worn_by": [
           "Basalt Lizard",
+          "Bloom Lizard",
           "Crag Lizard",
           "Greater Plainstrider",
           "Hoodoo Lizard",
@@ -17860,6 +19049,766 @@
       },
       "icon_id": "col_charm_plant",
       "art": "col_form_maggot",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_ashkesh",
+      "name": "Charm of Ashkesh the Rot-Shaman",
+      "kind": "form",
+      "price": 5650000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ashkesh the Rot-Shaman, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_ashkesh",
+        "form_name": "Ashkesh the Rot-Shaman",
+        "sprite": "assets/creatures/mar_boss_ashkesh.png",
+        "worn_by": [
+          "Ashkesh the Rot-Shaman"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_mar_boss_ashkesh",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_foulspore_heart",
+      "name": "Charm of The Foulspore Heart",
+      "kind": "form",
+      "price": 6270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Foulspore Heart, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_foulspore_heart",
+        "form_name": "The Foulspore Heart",
+        "sprite": "assets/creatures/mar_boss_foulspore_heart.png",
+        "worn_by": [
+          "The Foulspore Heart"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_foulspore_heart",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_gizlock",
+      "name": "Charm of Tinkerer Gizlock",
+      "kind": "form",
+      "price": 5510000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Tinkerer Gizlock, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_gizlock",
+        "form_name": "Tinkerer Gizlock",
+        "sprite": "assets/creatures/mar_boss_gizlock.png",
+        "worn_by": [
+          "Tinkerer Gizlock"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_gizlock",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_glimmerback",
+      "name": "Charm of Glimmerback",
+      "kind": "form",
+      "price": 3560000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Glimmerback, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_glimmerback",
+        "form_name": "Glimmerback",
+        "sprite": "assets/creatures/mar_boss_glimmerback.png",
+        "worn_by": [
+          "Glimmerback"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_glimmerback",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_kolk",
+      "name": "Charm of Kolk, the First Khan's Ghost",
+      "kind": "form",
+      "price": 4350000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Kolk, the First Khan's Ghost, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_kolk",
+        "form_name": "Kolk, the First Khan's Ghost",
+        "sprite": "assets/creatures/mar_boss_kolk.png",
+        "worn_by": [
+          "Kolk, the First Khan's Ghost"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_mar_boss_kolk",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_landslide",
+      "name": "Charm of Landslide",
+      "kind": "form",
+      "price": 5300000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Landslide, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_landslide",
+        "form_name": "Landslide",
+        "sprite": "assets/creatures/mar_boss_landslide.png",
+        "worn_by": [
+          "Landslide"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_landslide",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_maraudos",
+      "name": "Charm of Maraudos, Last of the Four Khans",
+      "kind": "form",
+      "price": 3890000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Maraudos, Last of the Four Khans, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_maraudos",
+        "form_name": "Maraudos, Last of the Four Khans",
+        "sprite": "assets/creatures/mar_boss_maraudos.png",
+        "worn_by": [
+          "Maraudos, Last of the Four Khans"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_maraudos",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_meliora",
+      "name": "Charm of Meliora, Daughter of the Falls",
+      "kind": "form",
+      "price": 3130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Meliora, Daughter of the Falls, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_meliora",
+        "form_name": "Meliora, Daughter of the Falls",
+        "sprite": "assets/creatures/mar_boss_meliora.png",
+        "worn_by": [
+          "Meliora, Daughter of the Falls"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_meliora",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_meshlok",
+      "name": "Charm of Meshlok the Harvester",
+      "kind": "form",
+      "price": 5270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Meshlok the Harvester, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_meshlok",
+        "form_name": "Meshlok the Harvester",
+        "sprite": "assets/creatures/mar_boss_meshlok.png",
+        "worn_by": [
+          "Meshlok the Harvester"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_mar_boss_meshlok",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_noxxion",
+      "name": "Charm of Noxxion",
+      "kind": "form",
+      "price": 5590000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Noxxion, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_noxxion",
+        "form_name": "Noxxion",
+        "sprite": "assets/creatures/mar_boss_noxxion.png",
+        "worn_by": [
+          "Noxxion"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_noxxion",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_razorlash",
+      "name": "Charm of Razorlash",
+      "kind": "form",
+      "price": 5380000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Razorlash, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_razorlash",
+        "form_name": "Razorlash",
+        "sprite": "assets/creatures/mar_boss_razorlash.png",
+        "worn_by": [
+          "Razorlash"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_razorlash",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_rotgrip",
+      "name": "Charm of Rotgrip",
+      "kind": "form",
+      "price": 3830000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Rotgrip, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_rotgrip",
+        "form_name": "Rotgrip",
+        "sprite": "assets/creatures/mar_boss_rotgrip.png",
+        "worn_by": [
+          "Rotgrip"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_rotgrip",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_sludge_tyrant",
+      "name": "Charm of The Sludge Tyrant",
+      "kind": "form",
+      "price": 6520000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Sludge Tyrant, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_sludge_tyrant",
+        "form_name": "The Sludge Tyrant",
+        "sprite": "assets/creatures/mar_boss_sludge_tyrant.png",
+        "worn_by": [
+          "The Sludge Tyrant"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_mar_boss_sludge_tyrant",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_sporethroat",
+      "name": "Charm of Old Sporethroat",
+      "kind": "form",
+      "price": 6140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Sporethroat, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_sporethroat",
+        "form_name": "Old Sporethroat",
+        "sprite": "assets/creatures/mar_boss_sporethroat.png",
+        "worn_by": [
+          "Old Sporethroat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_sporethroat",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_theradras",
+      "name": "Charm of Princess Theradras",
+      "kind": "form",
+      "price": 4910000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Princess Theradras, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_theradras",
+        "form_name": "Princess Theradras",
+        "sprite": "assets/creatures/mar_boss_theradras.png",
+        "worn_by": [
+          "Princess Theradras"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_theradras",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_thessala",
+      "name": "Charm of Thessala the Thorn-Wed",
+      "kind": "form",
+      "price": 5720000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Thessala the Thorn-Wed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_thessala",
+        "form_name": "Thessala the Thorn-Wed",
+        "sprite": "assets/creatures/mar_boss_thessala.png",
+        "worn_by": [
+          "Thessala the Thorn-Wed"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_mar_boss_thessala",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_veshka",
+      "name": "Charm of Veshka, the Blighted Daughter",
+      "kind": "form",
+      "price": 6190000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Veshka, the Blighted Daughter, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_veshka",
+        "form_name": "Veshka, the Blighted Daughter",
+        "sprite": "assets/creatures/mar_boss_veshka.png",
+        "worn_by": [
+          "Veshka, the Blighted Daughter"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_veshka",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_vyletongue",
+      "name": "Charm of Lord Vyletongue",
+      "kind": "form",
+      "price": 5360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lord Vyletongue, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_vyletongue",
+        "form_name": "Lord Vyletongue",
+        "sprite": "assets/creatures/mar_boss_vyletongue.png",
+        "worn_by": [
+          "Lord Vyletongue"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_boss_vyletongue",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_boss_zaetar",
+      "name": "Charm of The Echo of Zaetar",
+      "kind": "form",
+      "price": 4860000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Echo of Zaetar, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mar_boss_zaetar",
+        "form_name": "The Echo of Zaetar",
+        "sprite": "assets/creatures/mar_boss_zaetar.png",
+        "worn_by": [
+          "The Echo of Zaetar"
+        ]
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_mar_boss_zaetar",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_constrictor_vine",
+      "name": "Charm of the Constrictor Vine",
+      "kind": "form",
+      "price": 3060000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Constrictor Vine.",
+      "effect": {
+        "form_id": "form_mar_constrictor_vine",
+        "form_name": "Constrictor Vine",
+        "sprite": "assets/creatures/mar_constrictor_vine.png",
+        "worn_by": [
+          "Constrictor Vine"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_mar_constrictor_vine",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_deepstone_behemoth",
+      "name": "Charm of the Deepstone Behemoth",
+      "kind": "form",
+      "price": 1920000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Deepstone Behemoth.",
+      "effect": {
+        "form_id": "form_mar_deepstone_behemoth",
+        "form_name": "Deepstone Behemoth",
+        "sprite": "assets/creatures/mar_deepstone_behemoth.png",
+        "worn_by": [
+          "Deepstone Behemoth"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_mar_deepstone_behemoth",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_falls_crocolisk",
+      "name": "Charm of the Falls Crocolisk",
+      "kind": "form",
+      "price": 2840000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Falls Crocolisk.",
+      "effect": {
+        "form_id": "form_mar_falls_crocolisk",
+        "form_name": "Falls Crocolisk",
+        "sprite": "assets/creatures/mar_falls_crocolisk.png",
+        "worn_by": [
+          "Falls Crocolisk"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_mar_falls_crocolisk",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_foulspore_creeper",
+      "name": "Charm of the Foulspore Creeper",
+      "kind": "form",
+      "price": 1460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Foulspore Creeper.",
+      "effect": {
+        "form_id": "form_mar_foulspore_creeper",
+        "form_name": "Foulspore Creeper",
+        "sprite": "assets/creatures/mar_foulspore_creeper.png",
+        "worn_by": [
+          "Foulspore Creeper"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_mar_foulspore_creeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_foulspore_ooze",
+      "name": "Charm of the Foulspore Ooze",
+      "kind": "form",
+      "price": 1860000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Foulspore Ooze.",
+      "effect": {
+        "form_id": "form_mar_foulspore_ooze",
+        "form_name": "Foulspore Ooze",
+        "sprite": "assets/creatures/mar_foulspore_ooze.png",
+        "worn_by": [
+          "Foulspore Ooze"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_mar_foulspore_ooze",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_gizlock_bot",
+      "name": "Charm of the Gizlock's Bot",
+      "kind": "form",
+      "price": 1770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gizlock's Bot.",
+      "effect": {
+        "form_id": "form_mar_gizlock_bot",
+        "form_name": "Gizlock's Bot",
+        "sprite": "assets/creatures/mar_gizlock_bot.png",
+        "worn_by": [
+          "Gizlock's Bot"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_gizlock_bot",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_gizlock_digger",
+      "name": "Charm of the Gizlock's Digger",
+      "kind": "form",
+      "price": 1880000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gizlock's Digger.",
+      "effect": {
+        "form_id": "form_mar_gizlock_digger",
+        "form_name": "Gizlock's Digger",
+        "sprite": "assets/creatures/mar_gizlock_digger.png",
+        "worn_by": [
+          "Gizlock's Digger"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_gizlock_digger",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_grotto_felhound",
+      "name": "Charm of the Grotto Felhound",
+      "kind": "form",
+      "price": 1740000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grotto Felhound.",
+      "effect": {
+        "form_id": "form_mar_grotto_felhound",
+        "form_name": "Grotto Felhound",
+        "sprite": "assets/creatures/mar_grotto_felhound.png",
+        "worn_by": [
+          "Grotto Felhound"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_mar_grotto_felhound",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_grotto_satyr",
+      "name": "Charm of the Grotto Satyr",
+      "kind": "form",
+      "price": 2010000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grotto Satyr.",
+      "effect": {
+        "form_id": "form_mar_grotto_satyr",
+        "form_name": "Grotto Satyr",
+        "sprite": "assets/creatures/mar_grotto_satyr.png",
+        "worn_by": [
+          "Grotto Satyr"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_mar_grotto_satyr",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_grotto_trickster",
+      "name": "Charm of the Grotto Trickster",
+      "kind": "form",
+      "price": 1270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Grotto Trickster.",
+      "effect": {
+        "form_id": "form_mar_grotto_trickster",
+        "form_name": "Grotto Trickster",
+        "sprite": "assets/creatures/mar_grotto_trickster.png",
+        "worn_by": [
+          "Grotto Trickster"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_grotto_trickster",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_mire_toad",
+      "name": "Charm of the Bloated Mire Toad",
+      "kind": "form",
+      "price": 1330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bloated Mire Toad.",
+      "effect": {
+        "form_id": "form_mar_mire_toad",
+        "form_name": "Bloated Mire Toad",
+        "sprite": "assets/creatures/mar_mire_toad.png",
+        "worn_by": [
+          "Bloated Mire Toad"
+        ]
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_mar_mire_toad",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_noxious_slime",
+      "name": "Charm of the Noxious Slime",
+      "kind": "form",
+      "price": 2050000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Noxious Slime.",
+      "effect": {
+        "form_id": "form_mar_noxious_slime",
+        "form_name": "Noxious Slime",
+        "sprite": "assets/creatures/mar_noxious_slime.png",
+        "worn_by": [
+          "Noxious Slime"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_mar_noxious_slime",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_noxxion_spawn",
+      "name": "Charm of the Noxxion's Spawn",
+      "kind": "form",
+      "price": 1500000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Noxxion's Spawn.",
+      "effect": {
+        "form_id": "form_mar_noxxion_spawn",
+        "form_name": "Noxxion's Spawn",
+        "sprite": "assets/creatures/mar_noxxion_spawn.png",
+        "worn_by": [
+          "Noxxion's Spawn"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_noxxion_spawn",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_orange_shardling",
+      "name": "Charm of the Orange Crystal Shardling",
+      "kind": "form",
+      "price": 1940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Orange Crystal Shardling.",
+      "effect": {
+        "form_id": "form_mar_orange_shardling",
+        "form_name": "Orange Crystal Shardling",
+        "sprite": "assets/creatures/mar_orange_shardling.png",
+        "worn_by": [
+          "Orange Crystal Shardling"
+        ]
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_mar_orange_shardling",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_raider",
+      "name": "Charm of the Deep Maraudine Raider",
+      "kind": "form",
+      "price": 1470000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Deep Maraudine Raider.",
+      "effect": {
+        "form_id": "form_mar_raider",
+        "form_name": "Deep Maraudine Raider",
+        "sprite": "assets/creatures/mar_raider.png",
+        "worn_by": [
+          "Deep Maraudine Raider"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_mar_raider",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_rot_beetle",
+      "name": "Charm of the Rot Beetle",
+      "kind": "form",
+      "price": 2000000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Rot Beetle.",
+      "effect": {
+        "form_id": "form_mar_rot_beetle",
+        "form_name": "Rot Beetle",
+        "sprite": "assets/creatures/mar_rot_beetle.png",
+        "worn_by": [
+          "Rot Beetle"
+        ]
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_mar_rot_beetle",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_spore_shambler",
+      "name": "Charm of the Spore Shambler",
+      "kind": "form",
+      "price": 2180000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spore Shambler.",
+      "effect": {
+        "form_id": "form_mar_spore_shambler",
+        "form_name": "Spore Shambler",
+        "sprite": "assets/creatures/mar_spore_shambler.png",
+        "worn_by": [
+          "Spore Shambler"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_spore_shambler",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_stonecaller",
+      "name": "Charm of the Deep Maraudine Stonecaller",
+      "kind": "form",
+      "price": 1460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Deep Maraudine Stonecaller.",
+      "effect": {
+        "form_id": "form_mar_stonecaller",
+        "form_name": "Deep Maraudine Stonecaller",
+        "sprite": "assets/creatures/mar_stonecaller.png",
+        "worn_by": [
+          "Deep Maraudine Stonecaller"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_mar_stonecaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_theradrim_guardian",
+      "name": "Charm of the Theradrim Guardian",
+      "kind": "form",
+      "price": 1990000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Theradrim Guardian.",
+      "effect": {
+        "form_id": "form_mar_theradrim_guardian",
+        "form_name": "Theradrim Guardian",
+        "sprite": "assets/creatures/mar_theradrim_guardian.png",
+        "worn_by": [
+          "Theradrim Guardian"
+        ]
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_mar_theradrim_guardian",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_theradrim_shardling",
+      "name": "Charm of the Theradrim Shardling",
+      "kind": "form",
+      "price": 2050000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Theradrim Shardling.",
+      "effect": {
+        "form_id": "form_mar_theradrim_shardling",
+        "form_name": "Theradrim Shardling",
+        "sprite": "assets/creatures/mar_theradrim_shardling.png",
+        "worn_by": [
+          "Theradrim Shardling"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mar_theradrim_shardling",
+      "needs_art": false
+    },
+    {
+      "id": "form_mar_thornlasher",
+      "name": "Charm of the Cursed Thornlasher",
+      "kind": "form",
+      "price": 1410000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cursed Thornlasher.",
+      "effect": {
+        "form_id": "form_mar_thornlasher",
+        "form_name": "Cursed Thornlasher",
+        "sprite": "assets/creatures/mar_thornlasher.png",
+        "worn_by": [
+          "Cursed Thornlasher"
+        ]
+      },
+      "icon_id": "col_charm_plant",
+      "art": "col_form_mar_thornlasher",
       "needs_art": false
     },
     {
@@ -18513,6 +20462,7 @@
         "form_name": "Penitent Kodo",
         "sprite": "assets/creatures/na_penitent_kodo.png",
         "worn_by": [
+          "Bone Kodo Calf",
           "Penitent Kodo"
         ]
       },
@@ -20939,7 +22889,8 @@
         "form_name": "Boneknit Kodo",
         "sprite": "assets/creatures/qg_boneknit_kodo.png",
         "worn_by": [
-          "Boneknit Kodo"
+          "Boneknit Kodo",
+          "Risen Kodo"
         ]
       },
       "icon_id": "col_charm_undead",
@@ -23079,24 +25030,23 @@
     },
     {
       "id": "form_sa_boss_salt_memory",
-      "name": "Charm of The Salt That Remembers",
+      "name": "Charm of The Brine Mourner",
       "kind": "form",
-      "price": 1820000,
-      "rarity": "rare",
-      "blurb": "Walk the map as The Salt That Remembers. Nobody sells this one.",
+      "price": 4620000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Brine Mourner, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_sa_boss_salt_memory",
-        "form_name": "The Salt That Remembers",
+        "form_name": "The Brine Mourner",
         "sprite": "assets/creatures/sa_boss_salt_memory.png",
         "worn_by": [
+          "The Brine Mourner",
           "The Salt That Remembers"
         ]
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_drowned",
       "art": "col_form_sa_boss_salt_memory",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_sa_flamingo",
@@ -23121,24 +25071,24 @@
     },
     {
       "id": "form_sa_salt_walker",
-      "name": "Charm of the Salt Crust Walker",
+      "name": "Charm of the Salt Sink Wanderer",
       "kind": "form",
-      "price": 250000,
+      "price": 610000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as Salt Crust Walker. Nobody sells this one.",
+      "blurb": "Walk the map as a Salt Sink Wanderer.",
       "effect": {
         "form_id": "form_sa_salt_walker",
-        "form_name": "Salt Crust Walker",
+        "form_name": "Salt Sink Wanderer",
         "sprite": "assets/creatures/sa_salt_walker.png",
         "worn_by": [
-          "Salt Crust Walker"
+          "Salt Crust Walker",
+          "Salt Sink Wanderer",
+          "Saltglass Walker"
         ]
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_sa_salt_walker",
-      "needs_art": false,
-      "found_only": true,
-      "secret": true
+      "needs_art": false
     },
     {
       "id": "form_saber_cat",
@@ -24210,6 +26160,7 @@
         "form_name": "Heap Dust Devil",
         "sprite": "assets/creatures/sc_heap_dust_devil.png",
         "worn_by": [
+          "Breaks Dust Devil",
           "Flash-Flood Dust Devil",
           "Heap Dust Devil",
           "Singing Dune Whirl",
@@ -25300,6 +27251,7 @@
         "sprite": "assets/creatures/scorpion.png",
         "worn_by": [
           "Armored Scorpid",
+          "Ashback Scorpid",
           "Ashscree Scorpion",
           "Blacksand Scorpion",
           "Butte Scorpid",
@@ -25308,15 +27260,18 @@
           "Gobi Scorpion",
           "Kargath Road Scorpid",
           "Labyrinth Scorpion",
+          "Long Grey Scorpid",
           "Old Stinger",
           "Redstone Scorpid",
           "Rimstalker Scorpid",
+          "Sandbiter",
           "Sandscour Scorpid",
           "Scorpid Worker",
           "Stair Scorpid",
           "Thornback Scorpid",
           "Venomtail Scorpid",
-          "Wash Scorpid"
+          "Wash Scorpid",
+          "Waste Scorpid"
         ]
       },
       "icon_id": "col_charm_insect",
@@ -26403,6 +28358,8 @@
         "form_name": "Spur Crab",
         "sprite": "assets/creatures/sea_spur_crab.png",
         "worn_by": [
+          "Brine Crawler",
+          "Brine Spur Crab",
           "Shell-Picker Crab",
           "Sinkhole Crab",
           "Spur Crab"
@@ -26713,6 +28670,7 @@
         "form_name": "Isle Serpent",
         "sprite": "assets/creatures/serpent_1.png",
         "worn_by": [
+          "Breaks Rattler",
           "Deviate Viper",
           "Green Anaconda",
           "Isle Serpent",
@@ -26739,6 +28697,7 @@
         "sprite": "assets/creatures/serpent_2.png",
         "worn_by": [
           "Boiuna",
+          "Brine Rattler",
           "Deviate Adder",
           "Greenwater Adder",
           "Hetaera",
@@ -30955,6 +32914,348 @@
       "needs_art": false
     },
     {
+      "id": "form_taf_bladesworn",
+      "name": "Charm of the Burning Blade Bladesworn",
+      "kind": "form",
+      "price": 790000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Bladesworn.",
+      "effect": {
+        "form_id": "form_taf_bladesworn",
+        "form_name": "Burning Blade Bladesworn",
+        "sprite": "assets/creatures/taf_bladesworn.png",
+        "worn_by": [
+          "Burning Blade Bladesworn"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_bladesworn",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_ishkara",
+      "name": "Charm of Felweaver Ishkara",
+      "kind": "form",
+      "price": 4130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Felweaver Ishkara, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_ishkara",
+        "form_name": "Felweaver Ishkara",
+        "sprite": "assets/creatures/taf_boss_ishkara.png",
+        "worn_by": [
+          "Felweaver Ishkara"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_ishkara",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_kazhrok",
+      "name": "Charm of Warlord Kazhrok",
+      "kind": "form",
+      "price": 3890000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Warlord Kazhrok, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_kazhrok",
+        "form_name": "Warlord Kazhrok",
+        "sprite": "assets/creatures/taf_boss_kazhrok.png",
+        "worn_by": [
+          "Warlord Kazhrok"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_kazhrok",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_saelthera",
+      "name": "Charm of Archivist Sael'thera",
+      "kind": "form",
+      "price": 5580000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Archivist Sael'thera, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_saelthera",
+        "form_name": "Archivist Sael'thera",
+        "sprite": "assets/creatures/taf_boss_saelthera.png",
+        "worn_by": [
+          "Archivist Sael'thera"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_saelthera",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_skarra",
+      "name": "Charm of Houndmaster Skarra",
+      "kind": "form",
+      "price": 5360000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Houndmaster Skarra, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_skarra",
+        "form_name": "Houndmaster Skarra",
+        "sprite": "assets/creatures/taf_boss_skarra.png",
+        "worn_by": [
+          "Houndmaster Skarra"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_skarra",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_torvash",
+      "name": "Charm of Blademaster Torvash",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Blademaster Torvash, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_torvash",
+        "form_name": "Blademaster Torvash",
+        "sprite": "assets/creatures/taf_boss_torvash.png",
+        "worn_by": [
+          "Blademaster Torvash"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_torvash",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_boss_urzog",
+      "name": "Charm of Gate-Burner Urzog",
+      "kind": "form",
+      "price": 4730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Gate-Burner Urzog, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_taf_boss_urzog",
+        "form_name": "Gate-Burner Urzog",
+        "sprite": "assets/creatures/taf_boss_urzog.png",
+        "worn_by": [
+          "Gate-Burner Urzog"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_boss_urzog",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_cutthroat",
+      "name": "Charm of the Burning Blade Cutthroat",
+      "kind": "form",
+      "price": 1170000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Cutthroat.",
+      "effect": {
+        "form_id": "form_taf_cutthroat",
+        "form_name": "Burning Blade Cutthroat",
+        "sprite": "assets/creatures/taf_cutthroat.png",
+        "worn_by": [
+          "Burning Blade Cutthroat"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_cutthroat",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_felcaller",
+      "name": "Charm of the Burning Blade Felcaller",
+      "kind": "form",
+      "price": 1180000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Felcaller.",
+      "effect": {
+        "form_id": "form_taf_felcaller",
+        "form_name": "Burning Blade Felcaller",
+        "sprite": "assets/creatures/taf_felcaller.png",
+        "worn_by": [
+          "Burning Blade Felcaller"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_felcaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_felhound",
+      "name": "Charm of the Fortress Felhound",
+      "kind": "form",
+      "price": 780000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Fortress Felhound.",
+      "effect": {
+        "form_id": "form_taf_felhound",
+        "form_name": "Fortress Felhound",
+        "sprite": "assets/creatures/taf_felhound.png",
+        "worn_by": [
+          "Fortress Felhound"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_taf_felhound",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_gate_reaver",
+      "name": "Charm of the Gate Reaver",
+      "kind": "form",
+      "price": 900000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gate Reaver.",
+      "effect": {
+        "form_id": "form_taf_gate_reaver",
+        "form_name": "Gate Reaver",
+        "sprite": "assets/creatures/taf_gate_reaver.png",
+        "worn_by": [
+          "Gate Reaver"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_gate_reaver",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_gatewatch",
+      "name": "Charm of the Burning Blade Gatewatch",
+      "kind": "form",
+      "price": 1060000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Burning Blade Gatewatch.",
+      "effect": {
+        "form_id": "form_taf_gatewatch",
+        "form_name": "Burning Blade Gatewatch",
+        "sprite": "assets/creatures/taf_gatewatch.png",
+        "worn_by": [
+          "Burning Blade Gatewatch"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_gatewatch",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_kennel_felhound",
+      "name": "Charm of the Kennel Felhound",
+      "kind": "form",
+      "price": 1170000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Kennel Felhound.",
+      "effect": {
+        "form_id": "form_taf_kennel_felhound",
+        "form_name": "Kennel Felhound",
+        "sprite": "assets/creatures/taf_kennel_felhound.png",
+        "worn_by": [
+          "Kennel Felhound"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_taf_kennel_felhound",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_moon_sentinel",
+      "name": "Charm of the Moon-Drowned Sentinel",
+      "kind": "form",
+      "price": 830000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Moon-Drowned Sentinel.",
+      "effect": {
+        "form_id": "form_taf_moon_sentinel",
+        "form_name": "Moon-Drowned Sentinel",
+        "sprite": "assets/creatures/taf_moon_sentinel.png",
+        "worn_by": [
+          "Moon-Drowned Sentinel"
+        ]
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_taf_moon_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_pit_imp",
+      "name": "Charm of the Pit Imp",
+      "kind": "form",
+      "price": 770000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pit Imp.",
+      "effect": {
+        "form_id": "form_taf_pit_imp",
+        "form_name": "Pit Imp",
+        "sprite": "assets/creatures/taf_pit_imp.png",
+        "worn_by": [
+          "Pit Imp"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_taf_pit_imp",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_pit_infernal",
+      "name": "Charm of the Pit Infernal",
+      "kind": "form",
+      "price": 700000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pit Infernal.",
+      "effect": {
+        "form_id": "form_taf_pit_infernal",
+        "form_name": "Pit Infernal",
+        "sprite": "assets/creatures/taf_pit_infernal.png",
+        "worn_by": [
+          "Pit Infernal"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_taf_pit_infernal",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_pit_voidwalker",
+      "name": "Charm of the Pit Voidwalker",
+      "kind": "form",
+      "price": 1010000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pit Voidwalker.",
+      "effect": {
+        "form_id": "form_taf_pit_voidwalker",
+        "form_name": "Pit Voidwalker",
+        "sprite": "assets/creatures/taf_pit_voidwalker.png",
+        "worn_by": [
+          "Pit Voidwalker"
+        ]
+      },
+      "icon_id": "col_charm_demon",
+      "art": "col_form_taf_pit_voidwalker",
+      "needs_art": false
+    },
+    {
+      "id": "form_taf_unquiet_highborne",
+      "name": "Charm of the Unquiet Highborne",
+      "kind": "form",
+      "price": 740000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Unquiet Highborne.",
+      "effect": {
+        "form_id": "form_taf_unquiet_highborne",
+        "form_name": "Unquiet Highborne",
+        "sprite": "assets/creatures/taf_unquiet_highborne.png",
+        "worn_by": [
+          "Unquiet Highborne"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_taf_unquiet_highborne",
+      "needs_art": false
+    },
+    {
       "id": "form_tauren_brave",
       "name": "Charm of Old Mother Longhorn",
       "kind": "form",
@@ -30985,6 +33286,7 @@
         "form_name": "Lupine Horror",
         "sprite": "assets/creatures/tentacle_horror_1.png",
         "worn_by": [
+          "Chain-Bound Horror",
           "Lupine Horror",
           "Pool Horror"
         ]
@@ -32928,16 +35230,18 @@
     },
     {
       "id": "form_um_salt_saint",
-      "name": "Charm of The Salt Saint",
+      "name": "Charm of the Salt-Lost Pilgrim",
       "kind": "form",
-      "price": 3940000,
-      "rarity": "epic",
-      "blurb": "Walk the map as The Salt Saint, which most people only ever see at the end of a dungeon.",
+      "price": 730000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Salt-Lost Pilgrim.",
       "effect": {
         "form_id": "form_um_salt_saint",
-        "form_name": "The Salt Saint",
+        "form_name": "Salt-Lost Pilgrim",
         "sprite": "assets/creatures/um_salt_saint.png",
         "worn_by": [
+          "Salt-Lost Pilgrim",
+          "The Pilgrim of Salt",
           "The Salt Saint"
         ]
       },
@@ -33467,6 +35771,7 @@
         "sprite": "assets/creatures/voidwalker_1.png",
         "worn_by": [
           "Arugal's Voidwalker",
+          "Blade-Bound Voidwalker",
           "Corrupted Void Construct",
           "The Shadow of the Forge",
           "Voidwalker Minion",
@@ -33512,8 +35817,10 @@
           "Ash Vulture",
           "Badlands Buzzard",
           "Carrion Vulture of Tanaris",
+          "Desolace Vulture",
           "Gravegull",
-          "Thermal Vulture"
+          "Thermal Vulture",
+          "Trail Vulture"
         ]
       },
       "icon_id": "col_charm_bird",
@@ -33533,6 +35840,7 @@
         "sprite": "assets/creatures/vulture_2.png",
         "worn_by": [
           "Bone Field Vulture",
+          "Bonepicker Vulture",
           "Boneyard Vulture",
           "Butte Vulture",
           "Carrion Bird",
@@ -33542,6 +35850,7 @@
           "King Vulture",
           "Pink Cliff Condor",
           "Salt Vulture",
+          "Scorched Vulture",
           "Stonepeck Vulture",
           "Sunbaked Vulture",
           "Yard Vulture"
@@ -33566,6 +35875,7 @@
           "Altiplano Condor",
           "Badlands Vulture",
           "Ledge Crag-Crow",
+          "Long Grey Vulture",
           "Rim Carrion Bird",
           "Steppe Ash Vulture",
           "Zaricotl"
@@ -34362,6 +36672,7 @@
           "Ember Wisp",
           "Gloomwisp",
           "Hyjal Border Wisp",
+          "Mirror Wisp",
           "Nightmare Wisp",
           "Restless Wisp",
           "Vein-Lit Wisp"
@@ -39659,6 +41970,23 @@
       "needs_art": false
     },
     {
+      "id": "heirloom_polearm_healer",
+      "name": "Faded Lightwarden's Halberd",
+      "kind": "heirloom",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "two_hand",
+        "weapon_type": "polearm",
+        "family": "healer",
+        "xp_pct": 20
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_polearm_healer",
+      "needs_art": false
+    },
+    {
       "id": "heirloom_shield_agi",
       "name": "Worn Nightstalker's Shield",
       "kind": "heirloom",
@@ -39707,6 +42035,23 @@
       },
       "icon_id": "col_heirloom_two_hand",
       "art": "col_heirloom_staff_caster",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_staff_healer",
+      "name": "Faded Lightwarden's Staff",
+      "kind": "heirloom",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
+      "effect": {
+        "heirloom_slot": "two_hand",
+        "weapon_type": "staff",
+        "family": "healer",
+        "xp_pct": 20
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_staff_healer",
       "needs_art": false
     },
     {
@@ -39826,6 +42171,23 @@
       },
       "icon_id": "col_heirloom_two_hand",
       "art": "col_heirloom_thrown_agi",
+      "needs_art": false
+    },
+    {
+      "id": "heirloom_thrown_healer",
+      "name": "Faded Lightwarden's Throwing Knives",
+      "kind": "heirloom",
+      "price": 1200000,
+      "rarity": "uncommon",
+      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
+      "effect": {
+        "heirloom_slot": "ranged",
+        "weapon_type": "thrown",
+        "family": "healer",
+        "xp_pct": 0
+      },
+      "icon_id": "col_heirloom_two_hand",
+      "art": "col_heirloom_thrown_healer",
       "needs_art": false
     },
     {
@@ -40030,57 +42392,6 @@
       },
       "icon_id": "col_heirloom_two_hand",
       "art": "col_heirloom_wand_str",
-      "needs_art": false
-    },
-    {
-      "id": "heirloom_polearm_healer",
-      "name": "Faded Lightwarden's Halberd",
-      "kind": "heirloom",
-      "price": 3000000,
-      "rarity": "rare",
-      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
-      "effect": {
-        "heirloom_slot": "two_hand",
-        "weapon_type": "polearm",
-        "family": "healer",
-        "xp_pct": 20
-      },
-      "icon_id": "col_heirloom_two_hand",
-      "art": "col_heirloom_polearm_healer",
-      "needs_art": false
-    },
-    {
-      "id": "heirloom_staff_healer",
-      "name": "Faded Lightwarden's Staff",
-      "kind": "heirloom",
-      "price": 3000000,
-      "rarity": "rare",
-      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives the whole party +20% experience while the leader wields it.",
-      "effect": {
-        "heirloom_slot": "two_hand",
-        "weapon_type": "staff",
-        "family": "healer",
-        "xp_pct": 20
-      },
-      "icon_id": "col_heirloom_two_hand",
-      "art": "col_heirloom_staff_healer",
-      "needs_art": false
-    },
-    {
-      "id": "heirloom_thrown_healer",
-      "name": "Faded Lightwarden's Throwing Knives",
-      "kind": "heirloom",
-      "price": 1200000,
-      "rarity": "uncommon",
-      "blurb": "An heirloom with intellect, spirit and healing. It levels with whoever wields it and gives no experience bonus (it's a ranged-slot piece).",
-      "effect": {
-        "heirloom_slot": "ranged",
-        "weapon_type": "thrown",
-        "family": "healer",
-        "xp_pct": 0
-      },
-      "icon_id": "col_heirloom_two_hand",
-      "art": "col_heirloom_thrown_healer",
       "needs_art": false
     },
     {
@@ -41889,6 +44200,22 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:oaren"
+    },
+    {
+      "id": "title_exalted_the_unclaimed",
+      "name": "Title: Claimed by No Khan",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Claimed by No Khan. Earned at Exalted with The Unclaimed.",
+      "effect": {
+        "title": "{name}, Claimed by No Khan"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_exalted_the_unclaimed",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:the_unclaimed"
     },
     {
       "id": "title_wc_the_long_count",
@@ -45776,108 +48103,6 @@
       "source": "sworn:karmenu_runemaster"
     },
     {
-      "id": "keepsake_kit_tideweaver",
-      "name": "Kit's Thermos",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A dented steel thermos with the Antarctic program's logo worn half off the side. Ben filled it at three in the morning the day the sea went white, and Kit rationed the last of his terrible coffee until they could drink it together.",
-      "effect": {
-        "recruit_id": "kit_tideweaver",
-        "from": "Kit Ashby"
-      },
-      "icon_id": "col_keepsake_kit",
-      "art": "col_keepsake_kit",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:kit_tideweaver"
-    },
-    {
-      "id": "keepsake_mizan_tideweaver",
-      "name": "Mizan's Signal Flag",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A faded red danger flag on a short bamboo pole, its hem stitched with two names in Bangla, his and his wife Rokeya's. He was raising it on the embankment at Kutubdia when the sea went white, and he has never once put it down.",
-      "effect": {
-        "recruit_id": "mizan_tideweaver",
-        "from": "Mizan Rahman"
-      },
-      "icon_id": "col_keepsake_mizan",
-      "art": "col_keepsake_mizan",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:mizan_tideweaver"
-    },
-    {
-      "id": "keepsake_jogvan_tideweaver",
-      "name": "Jogvan's Halibut Hook",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A rusted halibut hook as long as a hand, on a cord worn smooth. Jogvan's grandfather gave it to him at fourteen on the quay at Klaksvik and told him a hook's only as good as the patience on the other end of it.",
-      "effect": {
-        "recruit_id": "jogvan_tideweaver",
-        "from": "Jogvan Joensen"
-      },
-      "icon_id": "col_keepsake_jogvan",
-      "art": "col_keepsake_jogvan",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:jogvan_tideweaver"
-    },
-    {
-      "id": "keepsake_sione_tideweaver",
-      "name": "Sione's Whale Bone Pendant",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A humpback's tail carved from old whale bone on a cord of black and white beads. Losana's uncle carved it, and she put it round Sione's neck in the church in Neiafu on their wedding day. He's never taken it off, not even for rugby.",
-      "effect": {
-        "recruit_id": "sione_tideweaver",
-        "from": "Sione Taufa"
-      },
-      "icon_id": "col_keepsake_sione",
-      "art": "col_keepsake_sione",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:sione_tideweaver"
-    },
-    {
-      "id": "keepsake_djeni_tideweaver",
-      "name": "Djeni's Harness Hook",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A scratched steel hook off Djeni's kite harness, the one Kizzle Fuseblast cut her loose from. She taught a thousand people to stand on a board with that hook at her waist.",
-      "effect": {
-        "recruit_id": "djeni_tideweaver",
-        "from": "Djeni Fortes"
-      },
-      "icon_id": "col_keepsake_djeni",
-      "art": "col_keepsake_djeni",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:djeni_tideweaver"
-    },
-    {
-      "id": "keepsake_nuwan_tideweaver",
-      "name": "Nuwan's Tower Logbook",
-      "kind": "keepsake",
-      "price": 0,
-      "rarity": "epic",
-      "blurb": "A swollen school exercise book from Tower 3 at Hikkaduwa, ten summers of rescues in Nuwan's careful hand and Kasun's untidy one. The last page is a red flag morning and only half written.",
-      "effect": {
-        "recruit_id": "nuwan_tideweaver",
-        "from": "Nuwan Perera"
-      },
-      "icon_id": "col_keepsake_nuwan",
-      "art": "col_keepsake_nuwan",
-      "needs_art": false,
-      "found_only": true,
-      "source": "sworn:nuwan_tideweaver"
-    },
-    {
       "id": "keepsake_stoyan_warlock",
       "name": "Stoyan's Martenitsa",
       "kind": "keepsake",
@@ -45995,6 +48220,108 @@
       "needs_art": false,
       "found_only": true,
       "source": "sworn:andreas_venomancer"
+    },
+    {
+      "id": "keepsake_djeni_tideweaver",
+      "name": "Djeni's Harness Hook",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A scratched steel hook off Djeni's kite harness, the one Kizzle Fuseblast cut her loose from. She taught a thousand people to stand on a board with that hook at her waist.",
+      "effect": {
+        "recruit_id": "djeni_tideweaver",
+        "from": "Djeni Fortes"
+      },
+      "icon_id": "col_keepsake_djeni",
+      "art": "col_keepsake_djeni",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:djeni_tideweaver"
+    },
+    {
+      "id": "keepsake_nuwan_tideweaver",
+      "name": "Nuwan's Tower Logbook",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A swollen school exercise book from Tower 3 at Hikkaduwa, ten summers of rescues in Nuwan's careful hand and Kasun's untidy one. The last page is a red flag morning and only half written.",
+      "effect": {
+        "recruit_id": "nuwan_tideweaver",
+        "from": "Nuwan Perera"
+      },
+      "icon_id": "col_keepsake_nuwan",
+      "art": "col_keepsake_nuwan",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:nuwan_tideweaver"
+    },
+    {
+      "id": "keepsake_jogvan_tideweaver",
+      "name": "Jogvan's Halibut Hook",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A rusted halibut hook as long as a hand, on a cord worn smooth. Jogvan's grandfather gave it to him at fourteen on the quay at Klaksvik and told him a hook's only as good as the patience on the other end of it.",
+      "effect": {
+        "recruit_id": "jogvan_tideweaver",
+        "from": "Jogvan Joensen"
+      },
+      "icon_id": "col_keepsake_jogvan",
+      "art": "col_keepsake_jogvan",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:jogvan_tideweaver"
+    },
+    {
+      "id": "keepsake_sione_tideweaver",
+      "name": "Sione's Whale Bone Pendant",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A humpback's tail carved from old whale bone on a cord of black and white beads. Losana's uncle carved it, and she put it round Sione's neck in the church in Neiafu on their wedding day. He's never taken it off, not even for rugby.",
+      "effect": {
+        "recruit_id": "sione_tideweaver",
+        "from": "Sione Taufa"
+      },
+      "icon_id": "col_keepsake_sione",
+      "art": "col_keepsake_sione",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:sione_tideweaver"
+    },
+    {
+      "id": "keepsake_kit_tideweaver",
+      "name": "Kit's Thermos",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A dented steel thermos with the Antarctic program's logo worn half off the side. Ben filled it at three in the morning the day the sea went white, and Kit rationed the last of his terrible coffee until they could drink it together.",
+      "effect": {
+        "recruit_id": "kit_tideweaver",
+        "from": "Kit Ashby"
+      },
+      "icon_id": "col_keepsake_kit",
+      "art": "col_keepsake_kit",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:kit_tideweaver"
+    },
+    {
+      "id": "keepsake_mizan_tideweaver",
+      "name": "Mizan's Signal Flag",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A faded red danger flag on a short bamboo pole, its hem stitched with two names in Bangla, his and his wife Rokeya's. He was raising it on the embankment at Kutubdia when the sea went white, and he has never once put it down.",
+      "effect": {
+        "recruit_id": "mizan_tideweaver",
+        "from": "Mizan Rahman"
+      },
+      "icon_id": "col_keepsake_mizan",
+      "art": "col_keepsake_mizan",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:mizan_tideweaver"
     },
     {
       "id": "keepsake_mural_shard",

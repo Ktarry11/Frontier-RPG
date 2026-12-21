@@ -24,10 +24,13 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 38,
-        "spirit": 38
+        "agility": 29,
+        "spirit": 29
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 10
+      },
       "armor_type": "mail",
       "armor_value": 502,
       "stat_template": "agi_int_hybrid",
@@ -97,10 +100,13 @@
       "required_level": 60,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 33,
-        "agility": 33
+        "strength": 20,
+        "agility": 20
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 36,
+        "crit_chance_physical": 11
+      },
       "weapon_damage_min": 161,
       "weapon_damage_max": 218,
       "attack_speed": 1.7,
@@ -185,11 +191,12 @@
       "required_level": 60,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 58,
-        "stamina": 58
+        "intellect": 50,
+        "stamina": 50
       },
       "secondary_stats": {
-        "spell_power": 74
+        "spell_power": 78,
+        "crit_chance_spell": 22
       },
       "weapon_damage_min": 88,
       "weapon_damage_max": 119,
@@ -293,11 +300,12 @@
       "required_level": 60,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 58,
-        "stamina": 72
+        "strength": 46,
+        "stamina": 57
       },
       "secondary_stats": {
-        "defense_rating": 44
+        "defense_rating": 55,
+        "dodge_rating": 33
       },
       "weapon_damage_min": 217,
       "weapon_damage_max": 294,
@@ -328,11 +336,12 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "intellect": 26,
-        "stamina": 26
+        "intellect": 22,
+        "stamina": 22
       },
       "secondary_stats": {
-        "spell_power": 33
+        "spell_power": 36,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 132,

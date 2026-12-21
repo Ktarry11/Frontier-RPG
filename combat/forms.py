@@ -57,8 +57,8 @@ from combat.abilities import ResourceType
 FORMS = {
     "bear": {
         "no_parry": True,          # an armour form: no parry, no block (entities/character.py)
-        # agility buys dodge 1.5x as fast in this form (entities/character.py, the dodge formula)
-        "agility_dodge_mult": 1.5,
+        # agility buys dodge 1.2x as fast in this form (entities/character.py, the dodge formula)
+        "agility_dodge_mult": 1.2,
         "name": "Bear Form",
         "class": "Druid",
         "level_req": 10,
@@ -71,8 +71,8 @@ FORMS = {
     },
     "dire_bear": {
         "no_parry": True,          # an armour form: no parry, no block (entities/character.py)
-        # agility buys dodge 1.75x as fast in this form (entities/character.py, the dodge formula)
-        "agility_dodge_mult": 1.75,
+        # agility buys dodge 1.3x as fast in this form (entities/character.py, the dodge formula)
+        "agility_dodge_mult": 1.3,
         "name": "Dire Bear Form",
         "class": "Druid",
         "level_req": 40,
@@ -214,8 +214,9 @@ FORMS = {
         # against 22 to 58% avoidance for every other tank; the other armour-form tanks sit at 22 to 26% dodge
         # (Bloodmage Eternal, Venomancer Fortitude). Dodge, not defense rating, because defense splits half into
         # parry and this form has none. Armour trimmed 500% to 420% to pay for it: it sits near the armour cap, where more barely helps (measured beside them at 40 and 60).
+        # 200% of Spirit since 21 Dec 2026: it was being counted twice at 100%, and a point of it buys less now.
         "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 420, "max_health_pct": 0.25,
-                      "dodge_from_spirit_pct": 1.0},
+                      "dodge_from_spirit_pct": 2.0},
     },
     "weaver": {
         "name": "Weaver Form",

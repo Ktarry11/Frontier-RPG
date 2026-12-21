@@ -9,11 +9,11 @@
       "required_level": 35,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 27
+        "strength": 31
       },
       "secondary_stats": {
-        "armor_penetration_pct": 35,
-        "crit_chance_physical": 21
+        "attack_power": 29,
+        "crit_chance_physical": 9
       },
       "weapon_damage_min": 94,
       "weapon_damage_max": 127,
@@ -73,6 +73,25 @@
       },
       "stat_template": "spi_healer",
       "item_id": "taf_charred_gatewatch_beads"
+    },
+    {
+      "item_id": "sfx_wellspring_mantle_of_regeneration",
+      "name": "Wellspring Mantle of Regeneration",
+      "slot": "shoulder",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "flavor_text": "Moss grows along the seams and nobody has managed to kill it. It seems happier that way.",
+      "armor_type": "leather",
+      "primary_stats": {
+        "spirit": 10
+      },
+      "secondary_stats": {
+        "mp5": 4
+      },
+      "armor_value": 105,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Houndmaster Skarra": [
@@ -442,26 +461,6 @@
       "armor_value": 218,
       "stat_template": "str_physical",
       "item_id": "taf_highborne_reading_gauntlets"
-    },
-    {
-      "name": "Vowcarved Greathammer of the Templar",
-      "slot": "main_hand",
-      "item_level": 40,
-      "rarity": "rare",
-      "required_level": 37,
-      "flavor_text": "Its head is engraved with a vow nobody can read anymore. It still feels like it means it.",
-      "weapon_type": "mace_2h",
-      "primary_stats": {
-        "strength": 24,
-        "intellect": 24,
-        "stamina": 23
-      },
-      "secondary_stats": {},
-      "weapon_damage_min": 77,
-      "weapon_damage_max": 154,
-      "attack_speed": 3.6,
-      "identity": "crusader",
-      "stat_template": "str_int_hybrid"
     }
   ]
 }

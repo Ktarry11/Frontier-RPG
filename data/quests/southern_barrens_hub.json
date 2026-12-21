@@ -618,11 +618,12 @@
           "required_level": 21,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 5
+            "intellect": 8,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 29
+            "healing_power": 21,
+            "crit_chance_spell": 5
           },
           "weapon_damage_min": 19,
           "weapon_damage_max": 26,
@@ -3285,11 +3286,14 @@
           "required_level": 32,
           "weapon_type": "shield",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 9
           },
           "armor_value": 273,
           "block_value": 31,
-          "label": "Shield (Sta)"
+          "label": "Shield (Sta)",
+          "secondary_stats": {
+            "defense_rating": 8
+          }
         },
         {
           "name": "Beastcaller's Fang-Dagger",
@@ -3422,11 +3426,10 @@
           "required_level": 34,
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 3
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 9,
-            "crit_chance_physical": 5
+            "attack_power": 11
           },
           "weapon_damage_min": 44,
           "weapon_damage_max": 59,
@@ -3602,9 +3605,11 @@
           "rarity": "uncommon",
           "required_level": 25,
           "primary_stats": {
-            "stamina": 9
+            "stamina": 7
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "defense_rating": 5
+          },
           "armor_type": "plate",
           "armor_value": 104,
           "label": "Plate Gloves (Sta/Def/Dodge)"

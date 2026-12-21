@@ -318,6 +318,7 @@ CLASS_ABILITY_TREE_OVERRIDES = {
     "shaman_lesser_healing_wave": "shaman_restoration",
     "shaman_chain_heal": "shaman_restoration",
     "shaman_ancestral_spirit": "shaman_restoration",
+    "tideweaver_the_tide_gives_back": "tideweaver_wellspring",
     "shaman_cure_toxins": "shaman_restoration",
     # Strength of Earth/Stoneskin/Grounding Totem, Hex, Reincarnation:
     # real all-spec utility, no single tree owns them - correctly Core.

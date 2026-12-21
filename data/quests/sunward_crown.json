@@ -1371,10 +1371,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 13,
-            "agility": 9
+            "stamina": 11,
+            "agility": 8
           },
           "secondary_stats": {
+            "defense_rating": 10,
             "dodge_rating": 6
           },
           "armor_value": 104,
@@ -2889,10 +2890,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 16
+            "spell_power": 8,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 49,

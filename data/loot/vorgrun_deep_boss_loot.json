@@ -397,6 +397,25 @@
       "stat_template": "agi_physical",
       "item_id": "vhd_blizzard_shoulder_spaulders",
       "identity": "rogue_crit"
+    },
+    {
+      "item_id": "sfx_gatehouse_pauldrons_of_defense",
+      "name": "Gatehouse Pauldrons of Defense",
+      "slot": "shoulder",
+      "item_level": 42,
+      "rarity": "rare",
+      "required_level": 39,
+      "flavor_text": "These were bolted on for a long night at a gate that held. The dents are all on the outside.",
+      "armor_type": "plate",
+      "primary_stats": {
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "armor_value": 279,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ]
 }

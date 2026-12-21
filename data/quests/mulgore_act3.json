@@ -877,11 +877,12 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 39,
+            "stamina": 38,
             "agility": 26
           },
           "secondary_stats": {
-            "dodge_rating": 20
+            "defense_rating": 18,
+            "hit_rating": 12
           },
           "armor_value": 313,
           "required_level": 60,
@@ -921,11 +922,12 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 21,
-            "strength": 8
+            "stamina": 30,
+            "strength": 11
           },
           "secondary_stats": {
-            "block_value": 19
+            "defense_rating": 22,
+            "parry_rating": 13
           },
           "armor_value": 975,
           "required_level": 60,

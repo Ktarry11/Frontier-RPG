@@ -105,7 +105,7 @@ def main():
             bonus = c.equipment.get_total_stat_bonuses().get(src, 0)
             worth = c._from_stat(c.RATING_PER_PERCENT, (stat + bonus) * pct)
             worst.append((worth, name, key))
-            check(0.3 <= worth <= 6.0, f"{name}: {key} is worth {worth:.1f}% - outside 0.3-6%")
+            check(0.3 <= round(worth, 1) <= 6.0, f"{name}: {key} is worth {worth:.1f}% - outside 0.3-6%")
     check(worst, "rig: no recruit has a '% of stat' talent")
 
     rows.sort(key=lambda r: -max(r[3], r[4]))

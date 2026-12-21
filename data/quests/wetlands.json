@@ -46,7 +46,8 @@
             "agility": 5
           },
           "secondary_stats": {
-            "dodge_rating": 5
+            "defense_rating": 7,
+            "parry_rating": 5
           },
           "armor_value": 65,
           "required_level": 30,
@@ -325,11 +326,10 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 10,
-            "spell_hit_rating": 5
+            "spell_power": 10
           },
           "armor_value": 149,
           "required_level": 30,
@@ -981,11 +981,11 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 2
+            "intellect": 7,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 13
           },
           "armor_value": 0,
           "required_level": 31,
@@ -1391,10 +1391,10 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 21
           },
           "armor_value": 155,
           "required_level": 32,
@@ -1855,11 +1855,10 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 10,
-            "hit_rating": 5
+            "attack_power": 12
           },
           "armor_value": 94,
           "required_level": 32,
@@ -3086,11 +3085,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 9,
-            "agility": 7
+            "stamina": 8,
+            "agility": 6
           },
           "secondary_stats": {
-            "dodge_rating": 5
+            "defense_rating": 11
           },
           "armor_value": 78,
           "required_level": 35,

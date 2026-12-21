@@ -96,7 +96,7 @@ QM_RECORD = {
     "race": "tauren", "gender": "female", "appearance_variant": 5, "facing": "down",
     "greeting": ("I walked here from Mulgore with a pack of everything I owned, and I gave it to the camp the day I "
                  "arrived. Now I keep what the camp has. Earn the spring's trust and I'll share it with you."),
-    "sells": ["meal_saltback_roast", "drink_deepwell_cordial", "healing_potion_masterwork", "mana_potion_masterwork"],
+    "sells": ["meal_kodo_ribs", "drink_birch_wine", "healing_potion_masterwork", "mana_potion_masterwork"],
 }
 
 

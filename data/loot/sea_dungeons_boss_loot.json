@@ -766,11 +766,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "stamina": 32,
+        "strength": 12
       },
       "secondary_stats": {
-        "block_value": 20
+        "defense_rating": 16,
+        "dodge_rating": 10
       },
       "armor_value": 1033,
       "required_level": 60,
@@ -1194,11 +1195,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 36,
-        "agility": 24
+        "stamina": 33,
+        "agility": 22
       },
       "secondary_stats": {
-        "dodge_rating": 18
+        "defense_rating": 21,
+        "dodge_rating": 12
       },
       "armor_value": 281,
       "required_level": 60,
@@ -2283,11 +2285,12 @@
       "weapon_type": "mace_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 49,
-        "stamina": 29
+        "strength": 59,
+        "stamina": 35
       },
       "secondary_stats": {
-        "attack_power": 127
+        "attack_power": 85,
+        "crit_chance_physical": 26
       },
       "armor_value": 0,
       "required_level": 60,
@@ -2331,10 +2334,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 26
+        "intellect": 41
       },
       "secondary_stats": {
-        "fire_spell_power": 72
+        "spell_power": 33,
+        "crit_chance_spell": 9
       },
       "armor_value": 140,
       "required_level": 60,
@@ -2472,11 +2476,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "stamina": 30,
+        "strength": 11
       },
       "secondary_stats": {
-        "block_value": 20
+        "defense_rating": 16,
+        "hit_rating": 11
       },
       "armor_value": 1033,
       "required_level": 60,
@@ -3260,11 +3265,12 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 28,
-        "intellect": 25
+        "agility": 32,
+        "intellect": 29
       },
       "secondary_stats": {
-        "attack_power": 56
+        "attack_power": 36,
+        "crit_chance_physical": 11
       },
       "armor_value": 332,
       "required_level": 60,
@@ -3353,11 +3359,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "stamina": 28,
+        "strength": 10
       },
       "secondary_stats": {
-        "block_value": 20
+        "defense_rating": 21,
+        "dodge_rating": 13
       },
       "armor_value": 1033,
       "required_level": 60,

@@ -81,7 +81,7 @@ def main():
     thin = []
     for n in sorted(referenced):
         c = cre.get(n)
-        if not c or not c.get("is_boss"):
+        if not c or not c.get("is_boss") or c.get("heroic_only"):
             continue
         lo = c["level_range"][0]
         k = kits.get(c.get("ability_kit"), [])
@@ -95,7 +95,8 @@ def main():
     print("\n== loot pools")
     bosses = sorted(n for n in referenced if cre.get(n, {}).get("is_boss"))
     # a raid's bosses (Gallery Zero, under the Underdark) drop from the raid's own tables, not a boss pool
-    nopool = [n for n in bosses if n not in pools and not cre.get(n, {}).get("raid")]
+    nopool = [n for n in bosses if n not in pools and not cre.get(n, {}).get("raid")
+              and not cre.get(n, {}).get("heroic_only")]     # those drop from old_heroic_bosses_loot.json
     print(f"  {len(bosses)} bosses/rares, {len(nopool)} without a pool")
     if nopool:
         fails.append(f"no loot pool: {nopool}")

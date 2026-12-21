@@ -320,27 +320,6 @@
       "armor_value": 91,
       "identity": "spirit_healer",
       "stat_template": "spi_healer"
-    },
-    {
-      "name": "Fleetfoot Dirk of the Skirmisher",
-      "slot": "main_hand",
-      "item_level": 33,
-      "rarity": "rare",
-      "required_level": 30,
-      "flavor_text": "It's light enough to forget you're carrying it. The last owner never got caught, as far as anyone knows.",
-      "weapon_type": "dagger",
-      "primary_stats": {
-        "agility": 12,
-        "stamina": 11
-      },
-      "secondary_stats": {
-        "haste": 5
-      },
-      "weapon_damage_min": 58,
-      "weapon_damage_max": 87,
-      "attack_speed": 1.7,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
     }
   ],
   "Felguard Overseer": [
@@ -414,6 +393,25 @@
         "spell_power": 14
       },
       "armor_value": 0,
+      "identity": "caster",
+      "stat_template": "int_caster"
+    },
+    {
+      "item_id": "sfx_lamplit_circlet_of_concentration",
+      "name": "Lamplit Circlet of Concentration",
+      "slot": "head",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "flavor_text": "A reader wore this through more long nights than anyone should. It hums softly when the room goes quiet.",
+      "armor_type": "cloth",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "mp5": 4
+      },
+      "armor_value": 47,
       "identity": "caster",
       "stat_template": "int_caster"
     }

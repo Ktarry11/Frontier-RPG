@@ -410,10 +410,11 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 20
+            "intellect": 28
           },
           "secondary_stats": {
-            "spell_power": 46
+            "spell_power": 35,
+            "crit_chance_spell": 10
           },
           "armor_value": 0,
           "required_level": 47,
@@ -1992,11 +1993,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 3
+            "intellect": 8,
+            "spirit": 6
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 11,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 47,

@@ -56,7 +56,9 @@ SCREENS = {
 #: the real prestige bug through if it had happened to land exactly on another
 #: button.
 EXCLUSIVE = {
-    "quest_journal": [{"abandon_button", "abandon_yes_button"}],
+    "quest_journal": [{"abandon_button", "abandon_yes_button"},
+                      # Share Quest is only drawn and only clickable while no abandon is being confirmed
+                      {"abandon_no_button", "share_button"}, {"abandon_yes_button", "share_button"}],
 }
 
 

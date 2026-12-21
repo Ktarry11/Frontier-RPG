@@ -64,11 +64,12 @@
       "required_level": 60,
       "flavor_text": "A carved bone on a cord of bramble.",
       "primary_stats": {
-        "intellect": 19,
-        "stamina": 19
+        "intellect": 11,
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 14
+        "spell_power": 29,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
       "item_id": "mr_gorefield_fetish"
@@ -84,11 +85,11 @@
       "flavor_text": "It wriggles, very faintly.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 40
+        "intellect": 62
       },
       "secondary_stats": {
-        "spell_power": 100,
-        "crit_chance_spell": 27
+        "spell_power": 79,
+        "crit_chance_spell": 22
       },
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
@@ -309,10 +310,13 @@
       "required_level": 60,
       "flavor_text": "It went down. Something came up.",
       "primary_stats": {
-        "strength": 24,
-        "stamina": 24
+        "strength": 17,
+        "stamina": 17
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "haste": 9
+      },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_physical",
@@ -326,11 +330,12 @@
       "required_level": 60,
       "flavor_text": "It's damp, and it doesn't dry.",
       "primary_stats": {
-        "intellect": 25,
-        "spirit": 25
+        "intellect": 23,
+        "spirit": 23
       },
       "secondary_stats": {
-        "healing_power": 42
+        "healing_power": 41,
+        "mp5": 3
       },
       "armor_type": "cloth",
       "armor_value": 139,
@@ -366,11 +371,12 @@
       "required_level": 60,
       "flavor_text": "Cut from the well's lip.",
       "primary_stats": {
-        "intellect": 19,
-        "stamina": 19
+        "intellect": 11,
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 14
+        "spell_power": 29,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
       "item_id": "mr_narache_well_stone"
@@ -533,10 +539,13 @@
       "required_level": 60,
       "flavor_text": "Worn leather, with a little brass tag that still says KYLE.",
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 13,
+        "stamina": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 7
+      },
       "stat_template": "agi_physical",
       "item_id": "mr_kyle_s_collar"
     },
@@ -780,11 +789,11 @@
       "required_level": 60,
       "flavor_text": "Barred, like a cage.",
       "primary_stats": {
-        "stamina": 43
+        "stamina": 44
       },
       "secondary_stats": {
-        "defense_rating": 19,
-        "dodge_rating": 13
+        "defense_rating": 18,
+        "hit_rating": 12
       },
       "armor_type": "plate",
       "armor_value": 670,
@@ -1023,10 +1032,13 @@
       "flavor_text": "Brambles grow from the haft.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 74,
-        "stamina": 74
+        "strength": 45,
+        "stamina": 45
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 81,
+        "crit_chance_physical": 24
+      },
       "weapon_damage_min": 217,
       "weapon_damage_max": 294,
       "attack_speed": 3.3,
@@ -1167,11 +1179,12 @@
       "required_level": 60,
       "flavor_text": "Stitched with lines of music.",
       "primary_stats": {
-        "intellect": 25,
-        "spirit": 25
+        "intellect": 21,
+        "spirit": 21
       },
       "secondary_stats": {
-        "healing_power": 42
+        "healing_power": 37,
+        "mp5": 5
       },
       "armor_type": "cloth",
       "armor_value": 139,
@@ -1269,10 +1282,13 @@
       "flavor_text": "Sewn at the pommel, once.",
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 29,
-        "agility": 29
+        "strength": 20,
+        "agility": 20
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37,
+        "haste": 12
+      },
       "weapon_damage_min": 144,
       "weapon_damage_max": 195,
       "attack_speed": 2.4,
@@ -1391,11 +1407,11 @@
       "flavor_text": "Still sharp at the seam.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 32
+        "agility": 31
       },
       "secondary_stats": {
-        "hit_rating": 11,
-        "crit_chance_physical": 11
+        "attack_power": 29,
+        "crit_chance_physical": 9
       },
       "weapon_damage_min": 144,
       "weapon_damage_max": 195,
@@ -1452,11 +1468,12 @@
       "flavor_text": "Its feathers are still bright.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 50,
-        "stamina": 66
+        "strength": 39,
+        "stamina": 52
       },
       "secondary_stats": {
-        "defense_rating": 39
+        "defense_rating": 49,
+        "dodge_rating": 30
       },
       "weapon_damage_min": 195,
       "weapon_damage_max": 263,

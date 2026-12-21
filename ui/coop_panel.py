@@ -38,6 +38,15 @@ def _save_last(address):
         pass
 
 
+def _fit(font, text, width):
+    """The text, cut with an ellipsis if the font runs it past the width (a few wings have very long names)."""
+    if font.size(text)[0] <= width:
+        return text
+    while text and font.size(text.rstrip() + "...")[0] > width:
+        text = text[:-1]
+    return text.rstrip() + "..."
+
+
 class CoopPanel:
     W, H = 780, 560
 
@@ -528,7 +537,7 @@ class CoopPanel:
         y = list_box.y + 8
         for k in keys[self.speed_scroll:self.speed_scroll + fits]:
             chip = pygame.Rect(list_box.x + 8, y, list_box.width - 16, row_h - 4)
-            text = label(k)                      # the longest fits with room to spare (tools/qa_coop_speedruns.py)
+            text = _fit(f, label(k), chip.width - 20)
             if k == self.speed_run:
                 K.pill(r, screen, chip, None)
                 r.draw_text(screen, text, (chip.x + 12, chip.y + 5), size="small", color=(255, 246, 222))
@@ -544,7 +553,7 @@ class CoopPanel:
         name_w = max(210, box.width - 2 * 150 - 30)
         colw = (box.width - name_w - 30) // len(self.SPEED)
         y = box.y + 10
-        title = label(self.speed_run)                       # the run, on a line of its own above the headings
+        title = _fit(r._get_font("normal"), label(self.speed_run), box.width - 32)                       # the run, on a line of its own above the headings
         r.draw_text(screen, title, (box.x + 16, y), color=theme.TEXT_HEADING)
         y += 34
         for i, (key, head_label) in enumerate(self.SPEED):

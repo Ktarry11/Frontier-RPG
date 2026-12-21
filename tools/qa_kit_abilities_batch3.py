@@ -149,7 +149,10 @@ def main():
         a2.current_health = max(1, int(a2.health * 0.2))
         h1, h2 = a1.current_health, a2.current_health
         before = m.current_health
-        ok, msg = ab.use(c, m, party=[c, a1, a2], free=True)
+        for _ in range(20):          # about what a hit does, so a miss is thrown again
+            ok, msg = ab.use(c, m, party=[c, a1, a2], free=True)
+            if "misses" not in str(msg):
+                break
         dealt = before - m.current_health
         got = a2.current_health - h2
         check(ok and dealt > 0, f"She Hits Things did no damage ({msg})")

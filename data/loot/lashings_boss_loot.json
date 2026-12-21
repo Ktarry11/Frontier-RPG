@@ -394,6 +394,7 @@
       "flavor_text": "Signed by every hand aboard. Article the first: everyone gets a share. Article the second: the captain decides what a share is."
     },
     {
+      "item_id": "sfx_barnacled_breastplate_of_the_leviathan",
       "name": "Barnacled Breastplate of the Leviathan",
       "slot": "chest",
       "item_level": 52,
@@ -402,12 +403,10 @@
       "flavor_text": "Barnacles have grown over the plates in a pattern that almost looks deliberate. It's heavy, cold and very hard to hurt.",
       "armor_type": "mail",
       "primary_stats": {
-        "stamina": 16,
+        "stamina": 25,
         "spirit": 16
       },
-      "secondary_stats": {
-        "armor": 41
-      },
+      "secondary_stats": {},
       "armor_value": 273,
       "identity": "tank_any",
       "stat_template": "spi_healer"

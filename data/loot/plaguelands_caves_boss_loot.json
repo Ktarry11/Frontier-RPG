@@ -402,11 +402,11 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 12
+        "intellect": 20
       },
       "secondary_stats": {
-        "spell_power": 30,
-        "crit_chance_spell": 8
+        "spell_power": 25,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
       "armor_value": 83,
@@ -453,11 +453,12 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 10,
-        "intellect": 10
+        "agility": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "attack_power": 17
+        "attack_power": 17,
+        "crit_chance_physical": 5
       },
       "stat_template": "agi_physical",
       "item_id": "plc_requiem_chain"
@@ -491,11 +492,11 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "stamina": 30
+        "stamina": 33
       },
       "secondary_stats": {
-        "defense_rating": 19,
-        "dodge_rating": 13
+        "defense_rating": 18,
+        "dodge_rating": 11
       },
       "armor_type": "plate",
       "armor_value": 530,
@@ -530,12 +531,16 @@
       "required_level": 59,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 25
       },
       "armor_value": 687,
       "block_value": 80,
       "stat_template": "str_physical",
-      "item_id": "plc_pit_bosss_bulwark"
+      "item_id": "plc_pit_bosss_bulwark",
+      "secondary_stats": {
+        "defense_rating": 14,
+        "parry_rating": 8
+      }
     }
   ],
   "The Ossifier": [
@@ -547,11 +552,12 @@
       "required_level": 59,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 45,
-        "stamina": 45
+        "intellect": 27,
+        "stamina": 27
       },
       "secondary_stats": {
-        "spell_power": 36
+        "spell_power": 69,
+        "crit_chance_spell": 19
       },
       "weapon_damage_min": 64,
       "weapon_damage_max": 86,

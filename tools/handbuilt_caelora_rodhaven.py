@@ -242,7 +242,7 @@ def _dir(name):
 HOMES = [
     (30, 46, "tb_home_stone_1_night", 8), (34, 62, "tb_home_stone_3_night", 8), (40, 72, "tb_home_timber_1_night", 8),
     (36, 86, "tb_home_stone_2_night", 8), (24, 74, "tb_home_timber_3_night", 7),
-    (90, 50, "tb_home_stone_4_night", 8), (90, 76, "tb_home_stone_1_night", 8), (84, 92, "tb_home_timber_4_night", 8),
+    (93, 49, "tb_home_stone_4_night", 8), (90, 76, "tb_home_stone_1_night", 8), (84, 92, "tb_home_timber_4_night", 8),
     (96, 64, "tb_home_timber_3_night", 7),
 ]
 

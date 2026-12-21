@@ -223,6 +223,7 @@
       "stat_template": "int_caster"
     },
     {
+      "item_id": "sfx_fervent_gauntlets_of_the_zealot",
       "name": "Fervent Gauntlets of the Zealot",
       "slot": "hands",
       "item_level": 54,
@@ -306,11 +307,14 @@
       "required_level": 52,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 25
+        "stamina": 21
       },
       "armor_value": 561,
       "block_value": 65,
-      "secondary_stats": null
+      "secondary_stats": {
+        "defense_rating": 11,
+        "parry_rating": 7
+      }
     }
   ],
   "The Siphon": [

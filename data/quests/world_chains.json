@@ -1026,11 +1026,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 18,
-            "strength": 8
+            "stamina": 16,
+            "strength": 7
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 13,
+            "dodge_rating": 7
           },
           "armor_value": 327,
           "required_level": 58,
@@ -2728,11 +2729,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 7
+            "agility": 11,
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 19,
+            "crit_chance_physical": 6
           },
           "armor_value": 136,
           "required_level": 58,

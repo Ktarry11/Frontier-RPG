@@ -2842,11 +2842,12 @@
           "weapon_type": "bow",
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 5
+            "agility": 11,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "haste": 6,
+            "hit_rating": 6
           },
           "armor_value": 0,
           "required_level": 60,
@@ -2867,10 +2868,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 21
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 18,
+            "haste": 8
           },
           "armor_value": 207,
           "required_level": 60,
@@ -2887,10 +2889,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 26
           },
           "secondary_stats": {
-            "spell_power": 33
+            "crit_chance_spell": 9,
+            "haste": 9
           },
           "armor_value": 76,
           "required_level": 60,

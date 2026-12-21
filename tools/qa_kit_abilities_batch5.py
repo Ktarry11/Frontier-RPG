@@ -182,7 +182,10 @@ def main():
     c, ab = kit("Sondre Haugen", "Something He Had Not Asked For")
     if ab:
         m = mob()
-        ab.use(c, m, party=[c], free=True)
+        for _ in range(20):          # about what a hit does, so a miss is thrown again
+            _ok, msg = ab.use(c, m, party=[c], free=True)
+            if "misses" not in str(msg):
+                break
         check(m.current_health < m.health, "Something He Had Not Asked For did no damage")
         check(c.is_stunned, "Something He Had Not Asked For did not stun Sondre")
         c.tick_status_effects()          # the end of the turn he cast on: the stun is still to come

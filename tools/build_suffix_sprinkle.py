@@ -203,7 +203,8 @@ def _candidates():
 
 def make(piece, level):
     suf, _w, _t, base, slot, kind, ident, tmpl, flavour = piece
-    A.BLENDS["_sprinkle"] = dict(SUFFIXES[suf]["stats"])
+    # bonus armour isn't a stat line on an authored piece (Kyle, 10 Nov), and its armour value is the formula's
+    A.BLENDS["_sprinkle"] = {k: v for k, v in SUFFIXES[suf]["stats"].items() if k != "armor"}
     item = {
         "name": f"{base} {suf}",
         "slot": slot,
@@ -217,32 +218,30 @@ def make(piece, level):
     elif kind != "accessory":
         item["armor_type"] = kind
     A._solve(item, "_sprinkle")
-    # Ratings, power and armour are whole numbers on every other piece in the game; only the percentages
-    # (crit chance) carry decimals. Round, then settle what rounding moved on the biggest line so the spend
-    # still lands on the budget.
-    sec = item["secondary_stats"]
-    for k, v in list(sec.items()):
-        if not k.startswith("crit_chance"):
-            sec[k] = max(1, int(round(v)))
-    budget = A.budget_for(item)[0]
-    if not item["primary_stats"]:
-        whole = [k for k in sec if not k.startswith("crit_chance")]
-        if whole:
-            big = max(whole, key=lambda k: sec[k] * A._COSTS.get(k, 1.0))
-            drift = budget - A.spend(item)
-            sec[big] = max(1, sec[big] + int(round(drift / A._COSTS.get(big, 1.0))))
     item["identity"] = ident
     item["stat_template"] = tmpl
     # The game's own line (entities/item_budget, through tools/curve_pass) is the gate, not the build formula:
     # whole ratings of at least 5, no drips, inside 0.90 to 1.10. Fit to it the same way every other piece was.
-    C.fit_stats(item)
+    for _ in range(2):
+        for block in ("primary_stats", "secondary_stats"):
+            for k, v in item[block].items():
+                item[block][k] = max(C.MIN_RATING if k in C.RATING_KEYS else 1, int(round(v)))
+        C.fit_stats(item)
     C.fix_armour(item)
+    item = {"item_id": "sfx_" + "".join(c if c.isalnum() else "_" for c in item["name"].lower()), **item}
     return item
 
 
 def plan():
     dun, rare = _candidates()
     files = {}
+    # every file that holds one of our pieces is rebuilt, so a piece that moves never leaves a copy behind
+    for path in sorted(LOOT.glob("*_loot.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        kept = {k: ([i for i in v if i.get("name") not in NAMES] if not k.startswith("_") and isinstance(v, list)
+                    else v) for k, v in data.items()}
+        if kept != data:
+            files[path] = kept
 
     def pool(path, boss):
         if path not in files:
@@ -264,6 +263,10 @@ def plan():
             items = pool(path, boss)
             item = make(piece, lv)
             trial = items + [item]
+            if path.name == "underdark_boss_loot.json":
+                continue        # four to a pool, held there by qa_underdark_content
+            if where == "dungeon" and len(items) != 4:
+                continue        # pools of three, five and nine are that size on purpose, and their checks hold them there
             if S.leans(trial) and not S.leans(items):
                 continue
             if _school(item) and sum(_school(i) for i in items) >= 2:

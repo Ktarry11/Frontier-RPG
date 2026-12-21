@@ -539,6 +539,7 @@ EXALTED_TITLES = {
     "nine_banners": "{name}, Rider of the Nine Banners",
     "deepcallers": "{name}, Bell-Diver of Pearlwatch",
     "oaren": "{name}, Who Speaks in Light",
+    "the_unclaimed": "{name}, Claimed by No Khan",
 }
 _FACTIONS = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"]
 for _fid, _fmt in EXALTED_TITLES.items():

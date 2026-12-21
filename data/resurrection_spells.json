@@ -448,6 +448,38 @@
       ],
       "target_type": "ally",
       "icon_id": null
+    },
+    "tideweaver": {
+      "ability_id": "tideweaver_the_tide_gives_back",
+      "name": "The Tide Gives Back",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "revive",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Asks the sea to return what it took. A fallen ally washes up breathing.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 140,
+          "effect_value": 35
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 250,
+          "effect_value": 50
+        },
+        {
+          "rank": 3,
+          "level_req": 50,
+          "cost": 350,
+          "effect_value": 65
+        }
+      ],
+      "target_type": "ally",
+      "icon_id": null
     }
   }
 }
