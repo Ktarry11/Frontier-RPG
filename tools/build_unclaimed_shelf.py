@@ -83,7 +83,7 @@ CONSUMABLES = {FID: ("elixirs", {
     "description": ("Water from Freewater's spring with a crushed leaf of grey sage in it, the way the Unclaimed drink "
                     "it before a long ride. +20 Stamina for 30 minutes. Guardian elixir: one at a time."),
     "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 35,
-    "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 0, "sell_price": 60, "buff_category": "guardian",
+    "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 4000, "sell_price": 60, "buff_category": "guardian",
     "stat_bonuses": {"stamina": 20},
 })}
 HONORED_SUPPLIES = {FID: ["flask_mending"]}
@@ -171,6 +171,9 @@ def main():
     import subprocess
     subprocess.run([sys.executable, str(ROOT / "tools/build_tabards.py"), "--write"], check=True,
                    stdout=subprocess.DEVNULL)
+    # the shoulder and leg scrolls on the shelf (tools/faction_enchants.py DESIGNS), and every piece onto the curve
+    subprocess.run([sys.executable, str(ROOT / "tools/faction_enchants.py")], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)
     print(f"The Unclaimed: 7 blues, 3 epics, 2 recipes, 2 patterns, a supply, a tabard and a quartermaster; "
           f"{swapped} patterns on their real ingredients")
     return 0

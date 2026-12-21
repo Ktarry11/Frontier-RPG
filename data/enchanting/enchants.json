@@ -9233,6 +9233,182 @@
         "defense_rating": 5
       },
       "hybrid": true
+    },
+    "inscription_the_unclaimed_deserters_ride": {
+      "name": "Inscription of the Deserter's Ride",
+      "title": "Deserter's Ride",
+      "group": "shoulder",
+      "family": "rep_the_unclaimed_deserters_ride",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 7,
+        "agility": 7,
+        "haste": 3
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "rare",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ]
+    },
+    "inscription_the_unclaimed_deserters_ride_greater": {
+      "name": "Greater Inscription of the Deserter's Ride",
+      "title": "Deserter's Ride",
+      "group": "shoulder",
+      "family": "rep_the_unclaimed_deserters_ride",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "attack_power": 9,
+        "agility": 8,
+        "haste": 4,
+        "crit_chance_physical": 4
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "epic",
+      "for": [
+        "agi_melee",
+        "agi_ranged"
+      ]
+    },
+    "inscription_the_unclaimed_water_carrier": {
+      "name": "Inscription of the Water Carrier",
+      "title": "Water Carrier",
+      "group": "shoulder",
+      "family": "rep_the_unclaimed_water_carrier",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 11,
+        "intellect": 3,
+        "mp5": 2
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "rare",
+      "for": [
+        "healer"
+      ]
+    },
+    "inscription_the_unclaimed_water_carrier_greater": {
+      "name": "Greater Inscription of the Water Carrier",
+      "title": "Water Carrier",
+      "group": "shoulder",
+      "family": "rep_the_unclaimed_water_carrier",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "healing_power": 12,
+        "intellect": 4,
+        "mp5": 3,
+        "stamina": 4
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "epic",
+      "for": [
+        "healer"
+      ]
+    },
+    "legwrap_the_unclaimed_unpainted_shaman": {
+      "name": "Runic Legwrap of the Unpainted Shaman",
+      "title": "Unpainted Shaman",
+      "group": "legs",
+      "family": "rep_the_unclaimed_unpainted_shaman",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 7,
+        "nature_spell_power": 17,
+        "intellect": 5
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "rare",
+      "for": [
+        "caster",
+        "str_int_melee"
+      ]
+    },
+    "legwrap_the_unclaimed_unpainted_shaman_greater": {
+      "name": "Greater Runic Legwrap of the Unpainted Shaman",
+      "title": "Unpainted Shaman",
+      "group": "legs",
+      "family": "rep_the_unclaimed_unpainted_shaman",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "spell_power": 9,
+        "nature_spell_power": 19,
+        "intellect": 6,
+        "crit_chance_spell": 5
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "epic",
+      "for": [
+        "caster",
+        "str_int_melee"
+      ]
+    },
+    "legwrap_the_unclaimed_unraised_guard": {
+      "name": "Runic Legwrap of the Unraised Guard",
+      "title": "Unraised Guard",
+      "group": "legs",
+      "family": "rep_the_unclaimed_unraised_guard",
+      "tier": 5,
+      "rank": 1,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 9,
+        "strength": 5,
+        "parry_rating": 4
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "rare",
+      "for": [
+        "str_tank"
+      ]
+    },
+    "legwrap_the_unclaimed_unraised_guard_greater": {
+      "name": "Greater Runic Legwrap of the Unraised Guard",
+      "title": "Unraised Guard",
+      "group": "legs",
+      "family": "rep_the_unclaimed_unraised_guard",
+      "tier": 6,
+      "rank": 2,
+      "level": 60,
+      "skill": 1,
+      "stats": {
+        "stamina": 10,
+        "strength": 6,
+        "parry_rating": 5,
+        "defense_rating": 7
+      },
+      "hybrid": false,
+      "faction": "the_unclaimed",
+      "quality": "epic",
+      "for": [
+        "str_tank"
+      ]
     }
   },
   "disenchant": [
