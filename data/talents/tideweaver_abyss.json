@@ -329,9 +329,9 @@
       "icon_id": "tideweaver_abyss_pressure_finds_the_seam"
     },
     {
-      "talent_id": "tideweaver_abyss_drowned_light",
-      "name": "Drowned Light",
-      "description": "Fathom Pressure costs 5% less Mana per rank.",
+      "talent_id": "tideweaver_abyss_weight_of_the_blood",
+      "name": "Weight of the Blood",
+      "description": "The deep presses through your spells: you gain spell power equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 3,
@@ -339,7 +339,7 @@
       "hex_x": 0.4,
       "hex_y": 2,
       "effects": {
-        "ability_tideweaver_fathom_pressure_cost_pct": 0.05
+        "spell_power_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_abyss_weight_of_fathoms"
@@ -414,7 +414,7 @@
         "tideweaver_surface_mana": 0.01
       },
       "connected_to": [
-        "tideweaver_abyss_drowned_light"
+        "tideweaver_abyss_weight_of_the_blood"
       ],
       "icon_id": "tideweaver_abyss_long_breath"
     },

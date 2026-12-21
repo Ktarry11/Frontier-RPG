@@ -257,9 +257,9 @@
       "icon_id": "tideweaver_tempest_second_wake"
     },
     {
-      "talent_id": "tideweaver_tempest_drenching",
-      "name": "Drenching",
-      "description": "Salt Spray deals 3% more damage per rank.",
+      "talent_id": "tideweaver_tempest_storm_glint",
+      "name": "Storm Glint",
+      "description": "Lightning on the water sharpens your aim: you gain spell critical strike rating equal to 5% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 3,
       "max_points": 3,
@@ -267,7 +267,7 @@
       "hex_x": 0.0,
       "hex_y": 0,
       "effects": {
-        "ability_tideweaver_salt_spray_damage": 0.03
+        "crit_chance_spell_from_spirit_pct": 0.05
       },
       "connected_to": [
         "tideweaver_tempest_flood_surge"
@@ -324,7 +324,7 @@
         "ability_tideweaver_calm_before_cooldown": 1
       },
       "connected_to": [
-        "tideweaver_tempest_drenching"
+        "tideweaver_tempest_storm_glint"
       ],
       "icon_id": "tideweaver_tempest_swell_rider"
     },
@@ -342,7 +342,7 @@
         "haste_from_spirit_pct": 0.05
       },
       "connected_to": [
-        "tideweaver_tempest_drenching"
+        "tideweaver_tempest_storm_glint"
       ],
       "icon_id": "tideweaver_tempest_storm_wise"
     },
