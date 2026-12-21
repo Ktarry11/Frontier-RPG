@@ -115,7 +115,7 @@
     {
       "talent_id": "tideweaver_leviathan_undertow_strength",
       "name": "Undertow Strength",
-      "description": "The pull of the deep is in every blow: you gain spell power equal to 5% of your Spirit per rank, and with it threat.",
+      "description": "The pull of the deep is in every blow: you gain spell power equal to 5% of your Spirit and spell penetration equal to 3% of your Spirit per rank.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -123,7 +123,8 @@
       "hex_x": 0.4,
       "hex_y": -4,
       "effects": {
-        "spell_power_from_spirit_pct": 0.05
+        "spell_power_from_spirit_pct": 0.05,
+        "tideweaver_spirit_spell_pen": 0.03
       },
       "connected_to": [
         "tideweaver_leviathan_brinebound"
