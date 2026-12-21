@@ -8234,6 +8234,557 @@
       "gear_reward_rarity": "rare"
     },
     {
+      "quest_id": "dsx_down_under_the_bone_fields",
+      "title": "Down Under the Bone Fields (Elite)",
+      "giver_npc_id": "sp_wind_rider",
+      "zone": "shadowprey_village",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I fly over the Bone Fields every week, and last week I watched an old kodo walk into a barrow under the oldest graves and not come out. I went down after it on foot, which I'll never do again. There's a whole world down there, and a dead kodo the size of a hill standing at the bottom of the stair. The Ghost Walkers call it Gravemaw, and they say it's kept that door longer than they've kept their camp. Nobody gets past it to see what's below. Go down into the Hollow Below and kill Gravemaw.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gravemaw",
+          "count": 1,
+          "zone": "the_hollow_below:_the_ancient_burial_grounds"
+        }
+      ],
+      "accept_text": "It hits like a landslide, so brace when it rears up, and don't stand bunched up behind your tank.",
+      "turn_in_text": "Gravemaw's dead, and I flew over the barrow this morning and saw lights moving under the ground.\\n\\nI don't know if that's good news, but it's news. Somebody has to go further down now, and I'm glad it won't be me.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Nakoa's Legguards",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "nature_spell_power": 51,
+            "haste": 15
+          },
+          "armor_value": 353,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Nakoa's Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 68,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_13"
+        },
+        {
+          "name": "Nakoa's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 449,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_08"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_wardens_heart",
+      "title": "The Warden's Heart (Elite)",
+      "giver_npc_id": "pt_sp_works",
+      "zone": "shadowprey_village",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A Ghost Walker brought me a chip of crystal from under the Bone Fields, violet with amber running through it, and I've never seen ore like it. She said it came off a stone guard at the bottom of the second cave, a thing built into the gate it keeps. Stonewarden Korgath has a crystal in his chest the size of an anvil. Whoever made him knew more about stone than any smith alive, and that includes me. I want to see that crystal before I die. Go down through the Hollow Below and bring Stonewarden Korgath down.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Stonewarden Korgath",
+          "count": 1,
+          "zone": "the_hollow_below:_the_hidden_depths"
+        }
+      ],
+      "accept_text": "He'll throw everything he's got at you at the end, so keep something back for when the gate comes down.",
+      "turn_in_text": "That's his heart, and it's still warm.\\n\\nI've been turning it over all morning. The grain runs the wrong way for anything that grew, so somebody made it, and I'd give a lot to know who.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Zul'den's Staff",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 33,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 85
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_19",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Zul'den's Belt",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Zul'den's Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_what_the_kodo_hear",
+      "title": "What the Kodo Hear (Elite)",
+      "giver_npc_id": "sp_crier",
+      "zone": "shadowprey_village",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every runner in Desolace carries the same news, and it's the kodo. They walk to the Bone Fields from as far as Mulgore and lie down, and nobody's ever known why. The Ghost Walkers say something under the graveyard calls them, and that the deepest cave down there holds a city older than any clan. The Heart Below sits at the bottom of that city, and it's been calling for thousands of years. I'd like to be the one who shouts that it's stopped. Go to the bottom of the Hollow Below and silence the Heart Below.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Heart Below",
+          "count": 1,
+          "zone": "the_hollow_below:_the_forgotten_sanctuary"
+        }
+      ],
+      "accept_text": "At the end it wakes up and hits harder every turn, so don't let the fight drag once that starts.",
+      "turn_in_text": "It's quiet, isn't it? I mean the Bone Fields.\\n\\nThere's an old kodo standing at the edge of the graves this morning, and it hasn't lain down. It's just standing there, looking round like it's wondering how it got there. That's my news for the week, and it's the best I've had all year.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Moz'ji's Breastplate",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 57
+          },
+          "armor_value": 530,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate15"
+        },
+        {
+          "name": "Moz'ji's Slippers",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 32
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Moz'ji's Wristguards",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_where_the_herd_goes",
+      "title": "Where the Herd Goes (Elite)",
+      "giver_npc_id": "mj_tf_kodo_herder",
+      "zone": "camp_mojache",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My grandmother's kodo walked out of Mulgore the year before it fell, and she always said it had gone to the graveyard in Desolace to die with its herd. Last month my own old bull did the same, and I followed him as far as the Bone Fields. The Ghost Walkers there told me the spirits of the dead kodo don't move on any more. A shaman called Yorga bound them to a well under the graves, and she won't let them go. I want my grandmother's kodo to be free, and mine too. Go down into the Hollow Below and kill Spiritcaller Yorga.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Spiritcaller Yorga",
+          "count": 1,
+          "zone": "the_hollow_below:_the_ancient_burial_grounds"
+        }
+      ],
+      "accept_text": "Stop her calling the well when you can, and don't leave anyone she binds stuck for long.",
+      "turn_in_text": "The spirit tender says she felt them go past last night, a whole herd of them.\\n\\nI'd like to think my grandmother's kodo was at the front. She'd have been, too. She never once let another kodo walk ahead of her.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Takoda's Longbow",
+          "slot": "ranged",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 133,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Takoda's Coif",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_10"
+        },
+        {
+          "name": "Takoda's Leggings",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "spell_power": 47
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_the_fouled_spring",
+      "title": "The Fouled Spring (Elite)",
+      "giver_npc_id": "org_tf_old_shaman",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "When I was young, before the Horde came across the sea, I heard of a centaur shaman who kept a spring under Desolace that no orc had ever seen. Thrall's shamans laughed at me for believing it. A Ghost Walker came through Orgrimmar this week and told me the spring's real, and that its keeper still lives. His name is Tharok, and whatever sleeps under that spring has got into him and into the water. A shaman who poisons a spring has broken the oldest rule we have. Go down into the Hollow Below and put High Shaman Tharok to rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "High Shaman Tharok",
+          "count": 1,
+          "zone": "the_hollow_below:_the_hidden_depths"
+        }
+      ],
+      "accept_text": "When he starts his chant, stop him, and when his ward goes up, stop casting. He'll make you pay for either.",
+      "turn_in_text": "Then the spring can go back to being a spring.\\n\\nI'm too old to go and see it for myself. Tell me what the water looked like. Was it clear when you left?",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Morok's Knife",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19036,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_02",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Morok's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 187,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Morok's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dsx_who_stitched_it",
+      "title": "Who Stitched It? (Elite)",
+      "giver_npc_id": "uc_market_embalmer",
+      "zone": "undercity",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've stitched more bodies than anyone in this city, and I know every hand that's ever done it, living or dead. A Deathstalker came back from Desolace with a drawing of something chained in a pit under an old centaur city, and I don't know the hand. The seams are older than the Scourge, and older than anything I've read about. The Chained Abomination was held down there with chains and crystal, and the crystal's gone black. I want to know who made it, and you'll have to kill it before I can look. Go to the bottom of the Hollow Below and kill the Chained Abomination.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Chained Abomination",
+          "count": 1,
+          "zone": "the_hollow_below:_the_forgotten_sanctuary"
+        }
+      ],
+      "accept_text": "When it rears back to snap a chain, brace, and don't let its horrors pile up on your healer.",
+      "turn_in_text": "These are the stitches, then. Look at the knots.\\n\\nNobody's tied a knot like that in a thousand years. Whoever made it wasn't a necromancer at all. I think it was a surgeon, and I think they were trying to save something.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Pell's Tome",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Pell's Handguards",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Pell's Girdle",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
       "quest_id": "dsx_hyenas_at_badwater",
       "title": "Hyenas at Badwater",
       "giver_npc_id": "dsth_aid_keeper",

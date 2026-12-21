@@ -40,6 +40,9 @@ MASKS = "hollow_of_masks"
 GROTTO = "maraudon:_the_wicked_grotto"
 FOULSPORE = "maraudon:_foulspore_cavern"
 FALLS = "maraudon:_earth_song_falls"
+HB_BURIAL = "the_hollow_below:_the_ancient_burial_grounds"
+HB_DEPTHS = "the_hollow_below:_the_hidden_depths"
+HB_SANCTUARY = "the_hollow_below:_the_forgotten_sanctuary"
 
 # ---- Shadowprey Village (the hub)
 HEADMAN, CRIER, TERESA, ROY, WAYA = "sp_headman", "sp_crier", "sp_ranger", "sp_prospector", "sp_ghost_walker"
@@ -55,15 +58,20 @@ EHRENE, KADESH = "dm_unclaimed_water_keeper", "dm_unclaimed_guard"
 UNCLAIMED = {VAREKH, TIHRA, OSHANA, BRAKHUN, EHRENE, KADESH}
 # ---- Desolace South: Badwater Camp
 ASHAKI, BOSE, OHIYO, GRASHK = "dsth_aid_keeper", "dsth_geologist", "dsth_ghost_walker", "dsth_coven_scout"
+# ---- further away, for the Hollow Below (Kyle, 20 Dec 2026: "Quests can come from other places to lead too... especially
+#      with hollow below"): a kodo herder in Camp Mojache, an old shaman in Orgrimmar, an embalmer in the Undercity
+TAKODA, MOROK, PELL = "mj_tf_kodo_herder", "org_tf_old_shaman", "uc_market_embalmer"
 
 HUB_GIVERS = {HEADMAN, CRIER, TERESA, ROY, WAYA, HASHA, TAHWA, VASHIRA, GRENZIK, ZULDEN, TIKKI, OZENJI, SHAYNU, NAKOA,
-              KAZU, NITA, ZALJANI, MURKA, NIX}
+              KAZU, NITA, ZALJANI, MURKA, NIX,
+              TAKODA, MOROK, PELL}         # the other towns' givers stand in a hub too
 #: who pays: Shadowprey is the Darkspear's, the Ghost Walkers answer to Thunder Bluff, the grunt to Orgrimmar.
 #: Teresa and Roy came through with Death Valley and pay nobody.
 FACTIONS = {**{g: "darkspear_tribe" for g in HUB_GIVERS - {TERESA, ROY, MURKA, NIX}},
             MAHKOH: "thunder_bluff", HANOQA: "thunder_bluff", KEHALA: "thunder_bluff", DAKRATH: "orgrimmar",
             MURKA: "orgrimmar", **{g: "the_unclaimed" for g in UNCLAIMED},
-            ASHAKI: "darkspear_tribe", OHIYO: "thunder_bluff", GRASHK: "orgrimmar"}
+            ASHAKI: "darkspear_tribe", OHIYO: "thunder_bluff", GRASHK: "orgrimmar",
+            TAKODA: "orgrimmar", MOROK: "orgrimmar", PELL: "the_forsaken"}
 #: quests given in town that pay the Unclaimed instead of the giver's own: the ones carried to Freewater, and the ones
 #: against the clans' warbands (Kyle, 20 Dec 2026: their standing comes from fighting all four clans)
 PAYS = {qid: "the_unclaimed" for qid in (
@@ -1197,6 +1205,80 @@ def build():
         "the first time since I came to Desolace. Elder Varekh sent word that the Kolkar spear at his spring is "
         "still standing, and somebody's left a Magram one beside it.",
         zone=TOWN, elite=True))
+
+    # ============================================================================== THE HOLLOW BELOW (60, heroic only)
+    # Three from Shadowprey, and three from further away to lead players in (Kyle, 20 Dec 2026)
+    A(Q("dsx_down_under_the_bone_fields", "Down Under the Bone Fields", NAKOA, 60, 60, "Nakoa's",
+        "I fly over the Bone Fields every week, and last week I watched an old kodo walk into a barrow under the "
+        "oldest graves and not come out. I went down after it on foot, which I'll never do again. There's a whole "
+        "world down there, and a dead kodo the size of a hill standing at the bottom of the stair. The Ghost Walkers "
+        "call it Gravemaw, and they say it's kept that door longer than they've kept their camp. Nobody gets past it "
+        "to see what's below. Go down into the Hollow Below and kill Gravemaw.",
+        [boss("Gravemaw", HB_BURIAL)],
+        "It hits like a landslide, so brace when it rears up, and don't stand bunched up behind your tank.",
+        "Gravemaw's dead, and I flew over the barrow this morning and saw lights moving under the ground.\\n\\nI "
+        "don't know if that's good news, but it's news. Somebody has to go further down now, and I'm glad it won't "
+        "be me.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_the_wardens_heart", "The Warden's Heart", ZULDEN, 60, 60, "Zul'den's",
+        "A Ghost Walker brought me a chip of crystal from under the Bone Fields, violet with amber running through "
+        "it, and I've never seen ore like it. She said it came off a stone guard at the bottom of the second cave, a "
+        "thing built into the gate it keeps. Stonewarden Korgath has a crystal in his chest the size of an anvil. "
+        "Whoever made him knew more about stone than any smith alive, and that includes me. I want to see that "
+        "crystal before I die. Go down through the Hollow Below and bring Stonewarden Korgath down.",
+        [boss("Stonewarden Korgath", HB_DEPTHS)],
+        "He'll throw everything he's got at you at the end, so keep something back for when the gate comes down.",
+        "That's his heart, and it's still warm.\\n\\nI've been turning it over all morning. The grain runs the "
+        "wrong way for anything that grew, so somebody made it, and I'd give a lot to know who.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_what_the_kodo_hear", "What the Kodo Hear", CRIER, 60, 60, "Moz'ji's",
+        "Every runner in Desolace carries the same news, and it's the kodo. They walk to the Bone Fields from as far "
+        "as Mulgore and lie down, and nobody's ever known why. The Ghost Walkers say something under the graveyard "
+        "calls them, and that the deepest cave down there holds a city older than any clan. The Heart Below sits "
+        "at the bottom of that city, and it's been calling for thousands of years. I'd like to be the one who shouts that it's "
+        "stopped. Go to the bottom of the Hollow Below and silence the Heart Below.",
+        [boss("The Heart Below", HB_SANCTUARY)],
+        "At the end it wakes up and hits harder every turn, so don't let the fight drag once that starts.",
+        "It's quiet, isn't it? I mean the Bone Fields.\\n\\nThere's an old kodo standing at the edge of the "
+        "graves this morning, and it hasn't lain down. It's just standing there, looking round like it's wondering "
+        "how it got there. That's my news for the week, and it's the best I've had all year.",
+        zone=TOWN, elite=True))
+    A(Q("dsx_where_the_herd_goes", "Where the Herd Goes", TAKODA, 60, 60, "Takoda's",
+        "My grandmother's kodo walked out of Mulgore the year before it fell, and she always said it had gone to the "
+        "graveyard in Desolace to die with its herd. Last month my own old bull did the same, and I followed him as "
+        "far as the Bone Fields. The Ghost Walkers there told me the spirits of the dead kodo don't move on any "
+        "more. A shaman called Yorga bound them to a well under the graves, and she won't let them go. I want my "
+        "grandmother's kodo to be free, and mine too. Go down into the Hollow Below and kill Spiritcaller Yorga.",
+        [boss("Spiritcaller Yorga", HB_BURIAL)],
+        "Stop her calling the well when you can, and don't leave anyone she binds stuck for long.",
+        "The spirit tender says she felt them go past last night, a whole herd of them.\\n\\nI'd like to think "
+        "my grandmother's kodo was at the front. She'd have been, too. She never once let another kodo walk ahead "
+        "of her.",
+        zone="camp_mojache", elite=True))
+    A(Q("dsx_the_fouled_spring", "The Fouled Spring", MOROK, 60, 60, "Morok's",
+        "When I was young, before the Horde came across the sea, I heard of a centaur shaman who kept a spring under "
+        "Desolace that no orc had ever seen. Thrall's shamans laughed at me for believing it. A Ghost Walker came "
+        "through Orgrimmar this week and told me the spring's real, and that its keeper still lives. His name is "
+        "Tharok, and whatever sleeps under that spring has got into him and into the water. A shaman who poisons a "
+        "spring has broken the oldest rule we have. Go down into the Hollow Below and put High Shaman Tharok to rest.",
+        [boss("High Shaman Tharok", HB_DEPTHS)],
+        "When he starts his chant, stop him, and when his ward goes up, stop casting. He'll make you pay for either.",
+        "Then the spring can go back to being a spring.\\n\\nI'm too old to go and see it for myself. Tell me "
+        "what the water looked like. Was it clear when you left?",
+        zone="orgrimmar", elite=True))
+    A(Q("dsx_who_stitched_it", "Who Stitched It?", PELL, 60, 60, "Pell's",
+        "I've stitched more bodies than anyone in this city, and I know every hand that's ever done it, living or "
+        "dead. A Deathstalker came back from Desolace with a drawing of something chained in a pit under an old "
+        "centaur city, and I don't know the hand. The seams are older than the Scourge, and older than anything I've "
+        "read about. The Chained Abomination was held down there with chains and crystal, and the crystal's gone black. I want to know "
+        "who made it, and you'll have to kill it before I can look. Go to the bottom of the Hollow Below and kill the "
+        "Chained Abomination.",
+        [boss("The Chained Abomination", HB_SANCTUARY)],
+        "When it rears back to snap a chain, brace, and don't let its horrors pile up on your healer.",
+        "These are the stitches, then. Look at the knots.\\n\\nNobody's tied a knot like that in a thousand "
+        "years. Whoever made it wasn't a necromancer at all. I think it was a surgeon, and I think they were trying "
+        "to save something.",
+        zone="undercity", elite=True))
 
     # ============================================================================== BADWATER CAMP (37-40)
     A(Q("dsx_hyenas_at_badwater", "Hyenas at Badwater", ASHAKI, 37, 37, "Asha'ki's",
