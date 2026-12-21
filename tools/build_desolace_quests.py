@@ -44,8 +44,12 @@ B.MAPS = {
     SQ.GROTTO: (None, None, ("Desolace South", "Maraudon: The Wicked Grotto")),
     SQ.FOULSPORE: (None, None, ("Desolace South", "Maraudon: Foulspore Cavern")),
     SQ.FALLS: (None, None, ("Desolace South", "Maraudon: Earth Song Falls")),
+    SQ.HB_BURIAL: (None, None, ("Desolace Middle", "The Hollow Below: The Ancient Burial Grounds")),
+    SQ.HB_DEPTHS: (None, None, ("Desolace Middle", "The Hollow Below: The Hidden Depths")),
+    SQ.HB_SANCTUARY: (None, None, ("Desolace Middle", "The Hollow Below: The Forgotten Sanctuary")),
 }
-B.CAVES = {SQ.HOOF, SQ.TAF, SQ.SINK, SQ.MASKS, SQ.GROTTO, SQ.FOULSPORE, SQ.FALLS}
+B.CAVES = {SQ.HOOF, SQ.TAF, SQ.SINK, SQ.MASKS, SQ.GROTTO, SQ.FOULSPORE, SQ.FALLS, SQ.HB_BURIAL, SQ.HB_DEPTHS,
+           SQ.HB_SANCTUARY}
 
 
 def repay():
