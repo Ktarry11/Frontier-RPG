@@ -27,6 +27,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import build_arathi_boss_loot as A  # noqa: E402
 import spread_boss_loot as S  # noqa: E402
+import curve_pass as C  # noqa: E402
 
 LOOT = ROOT / "data" / "loot"
 SUFFIXES = json.loads((ROOT / "data/items/gear_suffixes.json").read_text(encoding="utf-8"))["suffixes"]
@@ -113,7 +114,7 @@ PIECES = [
      "The hem stays damp no matter how long it hangs by the fire. It smells of salt and black water."),
     ("of the Deep", "rare", 40, "Netcaught Signet", "ring", "accessory", "caster", "spi_healer",
      "It came up in a net with nothing else in it. The fisherman who found it never went back out."),
-    ("of the Tidecaller", "dungeon", 44, "Saltworn Totem", "ranged", "totem", "storm", "spi_healer",
+    ("of the Tidecaller", "dungeon", 44, "Saltworn Cudgel", "main_hand", "mace_1h", "storm", "spi_healer",
      "It's carved from driftwood that washed up during a storm. You can hear the tide in it if you hold it close."),
     ("of the Tidecaller", "rare", 56, "Reefknit Gloves", "hands", "mail", "storm", "spi_healer",
      "Tiny coral polyps are still alive in the weave. They close up shyly whenever you make a fist."),
@@ -232,6 +233,10 @@ def make(piece, level):
             sec[big] = max(1, sec[big] + int(round(drift / A._COSTS.get(big, 1.0))))
     item["identity"] = ident
     item["stat_template"] = tmpl
+    # The game's own line (entities/item_budget, through tools/curve_pass) is the gate, not the build formula:
+    # whole ratings of at least 5, no drips, inside 0.90 to 1.10. Fit to it the same way every other piece was.
+    C.fit_stats(item)
+    C.fix_armour(item)
     return item
 
 
