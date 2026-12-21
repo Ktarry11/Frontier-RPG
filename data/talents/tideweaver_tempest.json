@@ -1,0 +1,513 @@
+{
+  "spec_name": "Tempest",
+  "tree_id": "tideweaver_tempest",
+  "description": "Nature and frost. Blood of Grandmother Coil: waves that break across rows on a tide that floods and ebbs.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "tideweaver_tempest_salt_wind",
+      "name": "Salt Wind",
+      "description": "Increases your Nature damage by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -6,
+      "effects": {
+        "nature_spell_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_tempest_salt_wind"
+    },
+    {
+      "talent_id": "tideweaver_tempest_spindrift",
+      "name": "Spindrift",
+      "description": "Increases your Frost damage by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -6,
+      "effects": {
+        "frost_spell_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_tempest_spindrift"
+    },
+    {
+      "talent_id": "tideweaver_tempest_rolling_swell",
+      "name": "Rolling Swell",
+      "description": "Each step of Groundswell is worth 1% more damage.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -6,
+      "effects": {
+        "tideweaver_swell_step": 0.01
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_tempest_rolling_swell"
+    },
+    {
+      "talent_id": "tideweaver_tempest_rolling_deck",
+      "name": "Rolling Deck",
+      "description": "Increases your spell hit rating by 10 per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -6,
+      "effects": {
+        "spell_hit_rating": 10
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_tempest_rolling_deck"
+    },
+    {
+      "talent_id": "tideweaver_tempest_shore_pounder",
+      "name": "Shore Pounder",
+      "description": "Shorebreak deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_shorebreak_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_tempest_salt_wind"
+      ],
+      "icon_id": "tideweaver_tempest_shore_pounder"
+    },
+    {
+      "talent_id": "tideweaver_tempest_crosswind_wake",
+      "name": "Crosswind Wake",
+      "description": "Crosscurrent deals 7% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_crosscurrent_damage": 0.07
+      },
+      "connected_to": [
+        "tideweaver_tempest_spindrift"
+      ],
+      "icon_id": "tideweaver_tempest_crosswind_wake"
+    },
+    {
+      "talent_id": "tideweaver_tempest_coils_patience",
+      "name": "Coil's Patience",
+      "description": "Increases your chance to strike critically with spells by 1% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -4,
+      "effects": {
+        "crit_chance_spell": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_rolling_swell"
+      ],
+      "icon_id": "tideweaver_tempest_coils_patience"
+    },
+    {
+      "talent_id": "tideweaver_tempest_kelp_drag",
+      "name": "Kelp Drag",
+      "description": "Whirlpool deals 10% more damage.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_whirlpool_damage": 0.1
+      },
+      "connected_to": [
+        "tideweaver_tempest_rolling_deck"
+      ],
+      "icon_id": "tideweaver_tempest_kelp_drag"
+    },
+    {
+      "talent_id": "tideweaver_tempest_kept_swell",
+      "name": "Kept Swell",
+      "description": "When Groundswell breaks, it keeps 1 stack per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_kept_swell": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_shore_pounder"
+      ],
+      "icon_id": "tideweaver_tempest_kept_swell"
+    },
+    {
+      "talent_id": "tideweaver_tempest_flood_surge",
+      "name": "Flood Surge",
+      "description": "Your single-target spells deal 3% more per rank while the tide is flooding.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_flood_bonus": 0.03
+      },
+      "connected_to": [
+        "tideweaver_tempest_crosswind_wake"
+      ],
+      "icon_id": "tideweaver_tempest_flood_surge"
+    },
+    {
+      "talent_id": "tideweaver_tempest_breakers_falling",
+      "name": "Breakers Falling",
+      "description": "Your row spells deal 3% more per rank while the tide is ebbing.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_ebb_bonus": 0.03
+      },
+      "connected_to": [
+        "tideweaver_tempest_coils_patience"
+      ],
+      "icon_id": "tideweaver_tempest_breakers_falling"
+    },
+    {
+      "talent_id": "tideweaver_tempest_coils_thrash",
+      "name": "Coil's Thrash",
+      "description": "Teaches Coil's Thrash: the old serpent's tail thrashes through a row, dealing Nature damage to every enemy in it.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "tideweaver_coils_thrash"
+      },
+      "connected_to": [
+        "tideweaver_tempest_kelp_drag"
+      ],
+      "icon_id": "tideweaver_coils_thrash"
+    },
+    {
+      "talent_id": "tideweaver_tempest_spring_tides",
+      "name": "Spring Tides",
+      "description": "You get two actions at the top of the flood instead of one before the tide turns.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_top_actions": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_kept_swell"
+      ],
+      "icon_id": "tideweaver_tempest_spring_tides"
+    },
+    {
+      "talent_id": "tideweaver_tempest_second_wake",
+      "name": "Second Wake",
+      "description": "Ebbing Wake deals 15% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 0,
+      "effects": {
+        "ability_tideweaver_ebbing_wake_damage": 0.15
+      },
+      "connected_to": [
+        "tideweaver_tempest_flood_surge"
+      ],
+      "icon_id": "tideweaver_tempest_second_wake"
+    },
+    {
+      "talent_id": "tideweaver_tempest_drenching",
+      "name": "Drenching",
+      "description": "Salt Spray deals 3% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "ability_tideweaver_salt_spray_damage": 0.03
+      },
+      "connected_to": [
+        "tideweaver_tempest_breakers_falling"
+      ],
+      "icon_id": "tideweaver_tempest_drenching"
+    },
+    {
+      "talent_id": "tideweaver_tempest_foam_and_fury",
+      "name": "Foam and Fury",
+      "description": "Your spell critical strikes deal 20% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 0,
+      "effects": {
+        "crit_damage_spell": 0.2
+      },
+      "connected_to": [
+        "tideweaver_tempest_coils_thrash"
+      ],
+      "icon_id": "tideweaver_tempest_foam_and_fury"
+    },
+    {
+      "talent_id": "tideweaver_tempest_kelp_snare",
+      "name": "Kelp Snare",
+      "description": "Teaches Kelp Snare: kelp tangles a row, holding its enemies in the front row, where they take 5% more magic damage for three turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "tideweaver_kelp_snare"
+      },
+      "connected_to": [
+        "tideweaver_tempest_spring_tides"
+      ],
+      "icon_id": "tideweaver_kelp_snare"
+    },
+    {
+      "talent_id": "tideweaver_tempest_swell_rider",
+      "name": "Swell Rider",
+      "description": "Calm Before's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_calm_before_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_second_wake"
+      ],
+      "icon_id": "tideweaver_tempest_swell_rider"
+    },
+    {
+      "talent_id": "tideweaver_tempest_storm_wise",
+      "name": "Storm-Wise",
+      "description": "Salt Spray costs 5% less Mana per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_salt_spray_cost_pct": 0.05
+      },
+      "connected_to": [
+        "tideweaver_tempest_drenching"
+      ],
+      "icon_id": "tideweaver_tempest_storm_wise"
+    },
+    {
+      "talent_id": "tideweaver_tempest_gathered_swell",
+      "name": "Gathered Swell",
+      "description": "Rogue Wave deals 2% more per rank for each stack of Groundswell it spends.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "tideweaver_rogue_per_swell": 0.02
+      },
+      "connected_to": [
+        "tideweaver_tempest_foam_and_fury"
+      ],
+      "icon_id": "tideweaver_tempest_gathered_swell"
+    },
+    {
+      "talent_id": "tideweaver_tempest_slack_before_the_turn",
+      "name": "Slack Before the Turn",
+      "description": "After you Turn the Tide, your next spell deals 5% more per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 4,
+      "effects": {
+        "tideweaver_slack": 0.05
+      },
+      "connected_to": [
+        "tideweaver_tempest_kelp_snare"
+      ],
+      "icon_id": "tideweaver_tempest_slack_before_the_turn"
+    },
+    {
+      "talent_id": "tideweaver_tempest_front_breaker",
+      "name": "Front Breaker",
+      "description": "Rogue Wave deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "ability_tideweaver_rogue_wave_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_tempest_swell_rider"
+      ],
+      "icon_id": "tideweaver_tempest_front_breaker"
+    },
+    {
+      "talent_id": "tideweaver_tempest_swell_unbroken",
+      "name": "Swell Unbroken",
+      "description": "Once a fight, being stunned or silenced leaves a full Groundswell untouched.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "tideweaver_swell_unbroken": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_storm_wise"
+      ],
+      "icon_id": "tideweaver_tempest_swell_unbroken"
+    },
+    {
+      "talent_id": "tideweaver_tempest_storm_front_rising",
+      "name": "Storm Front Rising",
+      "description": "Storm Front's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "ability_tideweaver_storm_front_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_gathered_swell"
+      ],
+      "icon_id": "tideweaver_tempest_storm_front_rising"
+    },
+    {
+      "talent_id": "tideweaver_tempest_grandmothers_coil",
+      "name": "Grandmother's Coil",
+      "description": "Teaches Grandmother's Coil: for three turns every spell counts as both flood and ebb, and Groundswell can't break.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "tideweaver_grandmothers_coil"
+      },
+      "connected_to": [
+        "tideweaver_tempest_slack_before_the_turn"
+      ],
+      "icon_id": "tideweaver_grandmothers_coil"
+    },
+    {
+      "talent_id": "tideweaver_tempest_endless_wave",
+      "name": "Endless Wave",
+      "description": "Rogue Wave can also be cast at the bottom of the ebb, dealing half damage.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 6,
+      "effects": {
+        "tideweaver_endless_wave": 1
+      },
+      "connected_to": [
+        "tideweaver_tempest_front_breaker"
+      ],
+      "icon_id": "tideweaver_tempest_endless_wave"
+    },
+    {
+      "talent_id": "tideweaver_tempest_kelp_halls",
+      "name": "Kelp Halls",
+      "description": "Your row spells deal 5% more damage.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 6,
+      "effects": {
+        "aoe_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_tempest_swell_unbroken"
+      ],
+      "icon_id": "tideweaver_tempest_kelp_halls"
+    },
+    {
+      "talent_id": "tideweaver_tempest_sea_serpents_hunger",
+      "name": "Sea Serpent's Hunger",
+      "description": "Increases your chance to strike critically with spells by 2%.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 6,
+      "effects": {
+        "crit_chance_spell": 2
+      },
+      "connected_to": [
+        "tideweaver_tempest_storm_front_rising"
+      ],
+      "icon_id": "tideweaver_tempest_sea_serpents_hunger"
+    }
+  ],
+  "_source_note": "Built by tools/build_tideweaver_talents.py from claude/tideweaver_design.md (v6). Values are per rank, at the game's median talent strength."
+}

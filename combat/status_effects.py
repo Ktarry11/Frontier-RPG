@@ -1050,6 +1050,10 @@ class StatusEffectMixin:
         Skitter" told the player nothing about what Skitter actually did.
         """
         effects = self._effects()
+        # BRINEBREAK (the Tideweaver): a new shield on an enemy the salt is eating through is half as strong
+        if getattr(effect, "absorb", 0):
+            from combat.tide import halve_new_shield
+            halve_new_shield(self, effect)
 
         # MARK IT AS LANDING THIS TURN, so the end-of-turn tick that
         # immediately follows a non-instant cast does not expire it before

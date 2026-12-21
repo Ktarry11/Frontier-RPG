@@ -1,0 +1,514 @@
+{
+  "spec_name": "Leviathan",
+  "tree_id": "tideweaver_leviathan",
+  "description": "The tank. Blood of the Walking Hill: a hide that won't break and a body that keeps knitting itself back together. The harder you're hit, the faster the tide rises.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "tideweaver_leviathan_hide_like_stone",
+      "name": "Hide Like Stone",
+      "description": "Increases your Armor by 3% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -6,
+      "effects": {
+        "armor_pct": 3
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_leviathan_hide_like_stone"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_old_blood",
+      "name": "Old Blood",
+      "description": "Leviathan's Blood heals you 5% more each turn per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -6,
+      "effects": {
+        "tideweaver_blood_pct": 0.05
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_leviathan_old_blood"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_brinebound",
+      "name": "Brinebound",
+      "description": "Increases your Stamina by 3% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -6,
+      "effects": {
+        "stamina_pct": 3
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_leviathan_brinebound"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_salt_in_the_scars",
+      "name": "Salt in the Scars",
+      "description": "Reduces all damage you take by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -6,
+      "effects": {
+        "damage_taken_pct": -0.02
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_leviathan_salt_in_the_scars"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_barnacle_growth",
+      "name": "Barnacle Growth",
+      "description": "Barnacle Skin's shell absorbs 5% more per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -4,
+      "effects": {
+        "tideweaver_shell_pct": 0.05
+      },
+      "connected_to": [
+        "tideweaver_leviathan_hide_like_stone"
+      ],
+      "icon_id": "tideweaver_leviathan_barnacle_growth"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_ponderous",
+      "name": "Ponderous",
+      "description": "Increases the threat you cause by 5% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -4,
+      "effects": {
+        "threat_generation_pct": 0.05
+      },
+      "connected_to": [
+        "tideweaver_leviathan_old_blood"
+      ],
+      "icon_id": "tideweaver_leviathan_ponderous"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_heavy_fluke",
+      "name": "Heavy Fluke",
+      "description": "Fluke Sweep deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_fluke_sweep_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_leviathan_brinebound"
+      ],
+      "icon_id": "tideweaver_leviathan_heavy_fluke"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_deep_bellow",
+      "name": "Deep Bellow",
+      "description": "Bellow of the Deep's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_bellow_of_the_deep_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_salt_in_the_scars"
+      ],
+      "icon_id": "tideweaver_leviathan_deep_bellow"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_overflowing_blood",
+      "name": "Overflowing Blood",
+      "description": "While you're at full health, the health you'd regain each turn becomes a shield instead, up to 10% of your maximum health.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_overflow": 0.1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_barnacle_growth"
+      ],
+      "icon_id": "tideweaver_leviathan_overflowing_blood"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_coral_plating",
+      "name": "Coral Plating",
+      "description": "Teaches Coral Plating: grow coral over an ally's armor, raising it by 15% for three turns.",
+      "node_type": "active",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -2,
+      "effects": {
+        "unlock_ability": "tideweaver_coral_plating"
+      },
+      "connected_to": [
+        "tideweaver_leviathan_ponderous"
+      ],
+      "icon_id": "tideweaver_coral_plating"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_undertow_grip",
+      "name": "Undertow Grip",
+      "description": "Leviathan's Grip deals 5% more damage per rank, and with it more threat.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -2,
+      "effects": {
+        "ability_tideweaver_leviathans_grip_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_leviathan_heavy_fluke"
+      ],
+      "icon_id": "tideweaver_leviathan_undertow_grip"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_restless_hill",
+      "name": "Restless Hill",
+      "description": "When the restless tide rises twice, it also heals you for 3% of your maximum health per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_restless_heal": 0.03
+      },
+      "connected_to": [
+        "tideweaver_leviathan_deep_bellow"
+      ],
+      "icon_id": "tideweaver_leviathan_restless_hill"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_ironbarnacle",
+      "name": "Ironbarnacle",
+      "description": "Holding the crest, Sea-Swollen's Armor climbs 2% faster each turn per rank, and your regen falls 2% faster.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_swollen_armor": 2,
+        "tideweaver_swollen_cut": 0.02
+      },
+      "connected_to": [
+        "tideweaver_leviathan_overflowing_blood"
+      ],
+      "icon_id": "tideweaver_leviathan_ironbarnacle"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_bloodied_waters",
+      "name": "Bloodied Waters",
+      "description": "Bleed the Tide also forces every enemy that hit you since your last turn to attack you.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_bleed_taunts": 1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_coral_plating"
+      ],
+      "icon_id": "tideweaver_leviathan_bloodied_waters"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_patience_of_the_hill",
+      "name": "Patience of the Hill",
+      "description": "At low tide (2 or less) you take 1% less damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_low_tide_dr": 0.01
+      },
+      "connected_to": [
+        "tideweaver_leviathan_undertow_grip"
+      ],
+      "icon_id": "tideweaver_leviathan_patience_of_the_hill"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_briny_resolve",
+      "name": "Briny Resolve",
+      "description": "Stuns on you are 10% shorter per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 0,
+      "effects": {
+        "stun_duration_reduction_pct": 0.1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_restless_hill"
+      ],
+      "icon_id": "tideweaver_leviathan_briny_resolve"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_wake_of_the_hill",
+      "name": "Wake of the Hill",
+      "description": "Teaches Wake of the Hill: a great wake rolls out, giving you threat on every enemy in a row and making them hit 10% softer for two turns.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "tideweaver_wake_of_the_hill"
+      },
+      "connected_to": [
+        "tideweaver_leviathan_ironbarnacle"
+      ],
+      "icon_id": "tideweaver_wake_of_the_hill"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_ancient_hide",
+      "name": "Ancient Hide",
+      "description": "Shed the Hide's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_shed_the_hide_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_bloodied_waters"
+      ],
+      "icon_id": "tideweaver_leviathan_ancient_hide"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_groundshaker",
+      "name": "Groundshaker",
+      "description": "Brine Tremor deals 10% more damage per rank, and with it more threat.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_brine_tremor_damage": 0.1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_patience_of_the_hill"
+      ],
+      "icon_id": "tideweaver_leviathan_groundshaker"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_saltblood",
+      "name": "Saltblood",
+      "description": "You take 2% less magic damage per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "magic_damage_taken_pct": -0.02
+      },
+      "connected_to": [
+        "tideweaver_leviathan_briny_resolve"
+      ],
+      "icon_id": "tideweaver_leviathan_saltblood"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_second_skin",
+      "name": "Second Skin",
+      "description": "When Barnacle Skin forms, the old skin beneath it heals you for 8% of your maximum health.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 4,
+      "effects": {
+        "tideweaver_second_skin_heal": 0.08
+      },
+      "connected_to": [
+        "tideweaver_leviathan_wake_of_the_hill"
+      ],
+      "icon_id": "tideweaver_leviathan_second_skin"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_breakwater_hide",
+      "name": "Breakwater Hide",
+      "description": "Reduces all damage you take by 1% per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "damage_taken_pct": -0.01
+      },
+      "connected_to": [
+        "tideweaver_leviathan_ancient_hide"
+      ],
+      "icon_id": "tideweaver_leviathan_breakwater_hide"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_long_weight_of_the_sea",
+      "name": "Long Weight of the Sea",
+      "description": "Call of the Leviathan's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "ability_tideweaver_call_of_the_leviathan_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_leviathan_groundshaker"
+      ],
+      "icon_id": "tideweaver_leviathan_long_weight_of_the_sea"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_deep_reservoir",
+      "name": "Deep Reservoir",
+      "description": "Increases your maximum health by 2% per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "max_health_pct": 0.02
+      },
+      "connected_to": [
+        "tideweaver_leviathan_saltblood"
+      ],
+      "icon_id": "tideweaver_leviathan_deep_reservoir"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_the_hill_rises",
+      "name": "The Hill Rises",
+      "description": "Teaches The Hill Rises: for three turns the tide can't fall, every blow on you rises it once more, and each crest breaks into a half-strength Barnacle Skin by itself.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "tideweaver_the_hill_rises"
+      },
+      "connected_to": [
+        "tideweaver_leviathan_second_skin"
+      ],
+      "icon_id": "tideweaver_the_hill_rises"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_unsinkable",
+      "name": "Unsinkable",
+      "description": "Teaches Unsinkable: for three turns, the next blow that would kill you leaves you at 1 health and fills the tide.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "tideweaver_unsinkable"
+      },
+      "connected_to": [
+        "tideweaver_leviathan_breakwater_hide"
+      ],
+      "icon_id": "tideweaver_unsinkable"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_mountain_under_the_sea",
+      "name": "Mountain Under the Sea",
+      "description": "Increases your Armor by 5%.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 6,
+      "effects": {
+        "armor_pct": 5
+      },
+      "connected_to": [
+        "tideweaver_leviathan_long_weight_of_the_sea"
+      ],
+      "icon_id": "tideweaver_leviathan_mountain_under_the_sea"
+    },
+    {
+      "talent_id": "tideweaver_leviathan_old_as_the_ocean",
+      "name": "Old as the Ocean",
+      "description": "Leviathan's Blood heals you 5% more each turn.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 6,
+      "effects": {
+        "tideweaver_blood_pct": 0.05
+      },
+      "connected_to": [
+        "tideweaver_leviathan_deep_reservoir"
+      ],
+      "icon_id": "tideweaver_leviathan_old_as_the_ocean"
+    }
+  ],
+  "_source_note": "Built by tools/build_tideweaver_talents.py from claude/tideweaver_design.md (v6). Values are per rank, at the game's median talent strength."
+}

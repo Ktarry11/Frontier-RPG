@@ -1594,6 +1594,7 @@ class CombatScreen(BaseScreen):
         "combo": (255, 160, 60),
         "archery_points": (200, 180, 120),
         "vitality": (200, 60, 60),
+        "tide": (90, 200, 190),
     }
 
     #: Human-readable resource names for ability-cost display (Kyle: "cost
@@ -1616,6 +1617,7 @@ class CombatScreen(BaseScreen):
         "felfury": "Felfury",
         "archery_points": "Archery Points",
         "vitality": "Vitality",
+        "tide": "Tide",
     }
 
     #: Text keeps this far inside a button's border on each side.
@@ -1819,6 +1821,20 @@ class CombatScreen(BaseScreen):
             from ui.rune_pips import draw_rune_pips
             draw_rune_pips(screen, player, pygame.Rect(x + 60, y, 180, 18))
             return 35
+        if secondary.value == "tide":
+            # the Tideglass, not pips (Kyle, 20 Dec 2026: "No little plips like combo. Something cool")
+            from ui import tideglass
+            if tideglass.ready():
+                used = tideglass.draw_tideglass(screen, player, pygame.Rect(x + 52, y - 6, 196, 26))
+                rect = pygame.Rect(x + 52, y - 6, 196, used)
+                try:
+                    if rect.collidepoint(pygame.mouse.get_pos()):
+                        self._tide_hover = (rect, tideglass.tooltip_lines(player))
+                    elif getattr(self, "_tide_hover", None) and self._tide_hover[0] == rect:
+                        self._tide_hover = None
+                except Exception:                                  # noqa: BLE001
+                    pass
+                return max(35, used + 6)
         self.renderer.draw_health_bar(screen, (x + 60, y), current, maximum,
                                       width=180, height=18, bar_color=color)
         return 35
@@ -2261,6 +2277,15 @@ class CombatScreen(BaseScreen):
             self.renderer.draw_text(screen, label, (x + w - 10 - lw, ty), size="small", color=colour)
             ty += row_h
 
+    def _draw_tide_hover(self, screen):
+        """The Tideglass's hover: the tide and the last three changes with their reasons (ui/tideglass.py)."""
+        hov = getattr(self, "_tide_hover", None)
+        pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
+        if hov and hov[0].collidepoint(pos):
+            from ui.market_widgets import draw_tooltip
+            lines = [(hov[1][0], COLOR_GOLD)] + [(l, COLOR_WHITE) for l in hov[1][1:]]
+            draw_tooltip(self.renderer, screen, lines, (pos[0], max(10, pos[1] - 18 * len(lines))), width=220)
+
     def _draw_pet_hover(self, screen):
         """A pet's stats on hover over its chip (Kyle, 1 Dec 2026: "Pets should have stats"; entities/pet.stat_card)."""
         pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
@@ -2454,6 +2479,25 @@ class CombatScreen(BaseScreen):
                         pygame.draw.rect(screen, (90, 80, 70), r, 1)
                     ty += 29
                     return
+                if getattr(rtype, "value", rtype) == "tide":
+                    # THE TIDEGLASS, not a bar or pips (Kyle, 20 Dec 2026: "No little plips like combo. Something
+                    # cool"; ui/tideglass.py). Hovering it lists the last three changes and why.
+                    from ui import tideglass
+                    if tideglass.ready():
+                        self.renderer.draw_text(screen, f"Tide {int(current)}/{int(maximum)}", (tx, ty),
+                                                font_size=11, color=color)
+                        gw = min(bar_w, int(17 * tideglass.FRAME_ASPECT))
+                        rect = pygame.Rect(tx + (bar_w - gw) // 2, ty + 12, gw, 17)
+                        used = tideglass.draw_tideglass(screen, member, rect)
+                        rect.height = used
+                        try:
+                            pos = getattr(self, "mouse_pos", None) or pygame.mouse.get_pos()
+                            if rect.collidepoint(pos):
+                                self._tide_hover = (rect, tideglass.tooltip_lines(member))
+                        except Exception:                          # noqa: BLE001
+                            pass
+                        ty += 12 + used + 1
+                        return
                 if getattr(rtype, "value", rtype) == "runes":
                     # FOUR PIPS IN THEIR ELEMENTS' COLOURS, oldest first (combat/rune_elements.py, 3 Dec 2026)
                     from ui.rune_pips import draw_rune_pips
@@ -2856,6 +2900,7 @@ class CombatScreen(BaseScreen):
             self._draw_effect_hover(screen)
             self._draw_pet_hover(screen)
             self._draw_threat_hover(screen)
+            self._draw_tide_hover(screen)
         
         # Combat over overlay. Result text is now measured and truly
         # centered (the old fixed "-80" offset only centered "Victory!" by

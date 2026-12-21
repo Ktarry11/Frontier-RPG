@@ -123,6 +123,7 @@ class ResourceType(Enum):
     ARCHERY_POINTS = "archery_points"  # Ranger: banks toward a payoff
     SOLAR_POWER = "solar_power"     # Sun Cleric: builds from spells, unleashed at threshold
     VITALITY = "vitality"           # Bloodmage: HP spent as a resource alongside Rage
+    TIDE = "tide"                   # Tideweaver: 0-5, rises a different way for each spec, back to 0 after a fight
     SCRAP = "scrap"                 # Tinker: salvage banked by Makeshift Dynamite and
                                      # friends, spent to enter and sustain Mechsuit
                                      # form. CoA is explicit that this is a real
@@ -237,6 +238,9 @@ CLASS_RESOURCE_MAP = {
     "Knight of Xoroth": (ResourceType.RAGE, ResourceType.DEATHFIRE),
     "Templar": (ResourceType.COMBO, None),
     "Ranger": (ResourceType.ARCHERY_POINTS, None),
+    # Class 31 (Kyle, 20 Dec 2026: "they use mana and tide"). Mana pays for almost everything; the Tide is 0-5 and
+    # rises a different way for each spec (combat/tide.py). Design: claude/tideweaver_design.md.
+    "Tideweaver": (ResourceType.MANA, ResourceType.TIDE),
 }
 
 
@@ -1149,7 +1153,15 @@ class Ability:
                 and self.is_available()
                 and self.is_form_ready(character)
                 and self.is_ranged_weapon_ready(character)
-                and self._has_resource(character, self.talented_cost(character)))
+                and self._has_resource(character, self.talented_cost(character))
+                and self._tide_ready(character))
+
+    def _tide_ready(self, character):
+        """The Tideweaver's tide gates (combat/tide.gate): low-tide spells, crest breaks and Ebbs."""
+        if not getattr(self, "tide", None) or getattr(character, "char_class", None) != "Tideweaver":
+            return True
+        from combat.tide import gate
+        return gate(character, self)[0]
 
     @property
     def stat_mods(self):
@@ -2996,10 +3008,11 @@ class Ability:
                 elif cur_hp / max_hp > 0.8:
                     need = self._talent(caster, "heal_healthy_target_pct")
             # the aura balances healers' kits against each other, so it sits outside the cap (ability_scaling)
-            return spec * aura * (1.0 + buff_pct / 100.0) * (1.0 + need)
+            return spec * aura * (1.0 + buff_pct / 100.0) * (1.0 + need) * _tide_power(self, caster, school, recipient)
         # stacks a spend-all spender used multiply the whole hit, so +20% a stack is +20% a stack (1.0 otherwise)
         spent = self._spend_all_factor() if school != "healing" else 1.0
-        return (1.0 + per_ability) * (1.0 + global_key) * (1.0 + buff_pct / 100.0) * aura * spent * _crew_bonus(caster)
+        return ((1.0 + per_ability) * (1.0 + global_key) * (1.0 + buff_pct / 100.0) * aura * spent * _crew_bonus(caster)
+                * _tide_power(self, caster, school, recipient))
 
     def is_available(self):
         """Check if ability is off cooldown."""
@@ -3085,6 +3098,13 @@ class Ability:
         # clock just because this specific cast didn't start it).
         if not free and not self.is_available():
             return False, f"{self.name} is on cooldown ({self.turns_remaining} turns remaining)"
+
+        # THE TIDE (Tideweaver): a low-tide spell, a crest break or an Ebb asks for the tide to be right
+        if in_combat and getattr(self, "tide", None) and getattr(caster, "char_class", None) == "Tideweaver":
+            from combat.tide import gate as _tide_gate
+            _ok, _why = _tide_gate(caster, self)
+            if not _ok:
+                return False, _why
 
         # AIMED AT A PET. "pet" was authored as a target and nothing read it, so the cast fell
         # through to the caster: Ryan's "his demon deals 30% more" buffed Ryan. It lands on the
@@ -6697,6 +6717,18 @@ def cast_speed_value(v):
     return CAST_SPEEDS.get(str(v or "medium").lower(), MEDIUM_SPEED)
 
 
+def _tide_power(ability, caster, school, recipient):
+    """The Tideweaver's tide on this cast (combat/tide.power): a break's barnacles, Pressure or swell, High Water's
+    height, Tempest's flood and ebb. 1.0 for everyone else."""
+    if getattr(caster, "char_class", None) != "Tideweaver":
+        return 1.0
+    try:
+        from combat.tide import power
+        return power(caster, ability, school, recipient)
+    except Exception:                                           # noqa: BLE001
+        return 1.0
+
+
 def _crew_bonus(caster):
     """Wave 4 crew perk (world/group_dynamics.py): +3% for a crew all in the party, +5% for a found family."""
     rid = getattr(caster, "recruit_id", None)
@@ -6874,6 +6906,12 @@ def _ability_from_data(entry):
     # one copy per caster at a time (Earth Shield): casting it on someone takes it off whoever had it
     ability.unique_target = bool(entry.get("unique_target"))
     ability.dispel_each = bool(entry.get("dispel_each"))
+    # THE TIDEWEAVER'S TIDE (combat/tide.py; tools/build_tideweaver.py says what each means)
+    ability.tide = entry.get("tide")
+    ability.tide_current = bool(entry.get("current"))
+    ability.tide_wave = bool(entry.get("wave"))
+    ability.tide_pressure = int(entry.get("pressure", 0) or 0)
+    ability.tide_power = float(entry.get("tide_power", 0) or 0)
     ability.hit_debuff = bool(entry.get("hit_debuff"))
     ability.self_stack = dict(entry["self_stack"]) if isinstance(entry.get("self_stack"), dict) else None
     ability.spends_stacks = dict(entry["spends_stacks"]) if isinstance(entry.get("spends_stacks"), dict) else None

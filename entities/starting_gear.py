@@ -80,6 +80,8 @@ CLASS_WEAPON_TYPE = {
     "Guardian": "mace_1h", "Stormbringer": "staff", "Felsworn": "fist_weapon",
     "Barbarian": "axe_1h", "Witch Doctor": "staff", "Witch Hunter": "crossbow",
     "Knight of Xoroth": "sword_1h", "Templar": "sword_1h", "Ranger": "bow",
+    # Class 31
+    "Tideweaver": "staff",
 }
 
 #: weapon_types that occupy the Ranged equipment slot rather than

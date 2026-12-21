@@ -8,7 +8,8 @@
         "agi_physical",
         "int_caster",
         "agi_int_hybrid",
-        "str_int_hybrid"
+        "str_int_hybrid",
+        "spi_healer"
       ],
       "budget_multiplier": 1.0,
       "base_attack_speed": 2.4,
@@ -76,7 +77,8 @@
       "valid_stat_templates": [
         "str_physical",
         "agi_physical",
-        "int_caster"
+        "int_caster",
+        "spi_healer"
       ],
       "budget_multiplier": 1.0,
       "base_attack_speed": 3.6,
@@ -89,7 +91,8 @@
       "valid_stat_templates": [
         "agi_physical",
         "int_caster",
-        "agi_int_hybrid"
+        "agi_int_hybrid",
+        "spi_healer"
       ],
       "budget_multiplier": 0.85,
       "base_attack_speed": 1.7,
@@ -102,7 +105,8 @@
       "valid_stat_templates": [
         "str_physical",
         "agi_physical",
-        "agi_int_hybrid"
+        "agi_int_hybrid",
+        "spi_healer"
       ],
       "budget_multiplier": 0.85,
       "base_attack_speed": 1.8,
@@ -138,7 +142,8 @@
       "display_name": "Throwing Knife",
       "hand": "ranged",
       "valid_stat_templates": [
-        "agi_physical"
+        "agi_physical",
+        "spi_healer"
       ],
       "budget_multiplier": 0.727,
       "base_attack_speed": 1.8,
@@ -206,7 +211,8 @@
       "hand": "two_hand",
       "valid_stat_templates": [
         "str_physical",
-        "agi_physical"
+        "agi_physical",
+        "spi_healer"
       ],
       "budget_multiplier": 1.0,
       "base_attack_speed": 3.3,
@@ -622,6 +628,18 @@
       "tome",
       "libram",
       "wand"
+    ],
+    "Tideweaver": [
+      "mace_1h",
+      "mace_2h",
+      "staff",
+      "polearm",
+      "dagger",
+      "sword_1h",
+      "fist_weapon",
+      "tome",
+      "wand",
+      "thrown"
     ]
   },
   "damage_tiers": {

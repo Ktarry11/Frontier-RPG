@@ -639,6 +639,16 @@ class CombatEngine:
                 # rather than as a mechanic working.
                 if self.is_ally(actor):
                     self.announce_intents()
+                    # THE TIDE at the start of a Tideweaver's turn: holding the crest, currents rising it
+                    try:
+                        from combat import tide as _tide
+                        if _tide.is_tideweaver(actor):
+                            if getattr(actor, "is_stunned", False):
+                                _tide.on_forced_skip(self, actor)
+                            else:
+                                _tide.on_turn_start(self, actor)
+                    except Exception as _e:                        # noqa: BLE001
+                        self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
                 if getattr(actor, "is_stunned", False):
                     from combat.encounters.base import is_removed
                     if is_removed(actor):
@@ -679,7 +689,16 @@ class CombatEngine:
             _ab = _book.get_ability(ability_id) if _book is not None else None
             if _ab is not None and getattr(_ab, "target_type", None) != "enemy_aoe":
                 return False, f"{target.name} is phased out. Single-target attacks can't hit it until its next turn."
+        from combat import tide as _tide
+        _tide_before = _tide.snapshot_enemies(self) if _tide.is_tideweaver(actor) else None
         result = self._execute_ability_core(actor, ability_id, target)
+        if result and result[0] and _tide.is_tideweaver(actor):
+            try:
+                book = getattr(actor, "ability_book", None)
+                _tide.after_cast(self, actor, book.get_ability(ability_id) if book is not None else None, target,
+                                 _tide_before)
+            except Exception as _e:                                # noqa: BLE001
+                self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
         if self.is_ally(actor):
             try:
                 from combat import encounters as _enc
@@ -1123,6 +1142,20 @@ class CombatEngine:
                     self.gain_threat(actor, e, heal_threat)
 
     def execute_monster_action(self):
+        """Execute the current enemy's turn (_execute_monster_action_core). A Leviathan it lands a blow on rises its
+        Tide once for the whole turn, however many times it was hit (combat/tide.py, design v6)."""
+        enemy = self.current_actor
+        from combat import tide as _tide
+        snap = _tide.snapshot(self.party.members if self.party else [])
+        try:
+            self._execute_monster_action_core()
+        finally:
+            try:
+                _tide.after_enemy_action(self, enemy, snap)
+            except Exception as _e:                                # noqa: BLE001
+                self.combat_log.append(f"(tide error: {type(_e).__name__}: {_e})")
+
+    def _execute_monster_action_core(self):
         """Execute the current enemy's turn using Monster's own AI/abilities."""
         enemy = self.current_actor
         if not enemy or self.is_ally(enemy) or not enemy.is_alive():
@@ -1279,6 +1312,8 @@ class CombatEngine:
 
     def execute_defend(self, actor):
         """Execute defend action."""
+        from combat import tide as _tide
+        _tide.on_pass(self, actor)
         log_entry = f"{actor.name} takes a defensive stance!"
         # In a tank posture, Defend is a shout: threat on every enemy (Kyle, 27 Nov 2026).
         from combat.tank_stance import in_tank_posture

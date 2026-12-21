@@ -31,7 +31,7 @@ TANK_THREAT_PCT = 200.0
 TANK_DAMAGE = -0.15
 
 #: the shapeshift forms that are tank postures
-TANK_FORMS = frozenset({"bear", "dire_bear", "beetle", "eternal", "void_monstrosity"})
+TANK_FORMS = frozenset({"bear", "dire_bear", "beetle", "eternal", "void_monstrosity", "leviathan"})
 #: the Warrior stance that is a tank posture
 TANK_WARRIOR_STANCE = "defensive"
 
