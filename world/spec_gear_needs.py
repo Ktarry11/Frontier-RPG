@@ -236,6 +236,16 @@ SPEC_GEAR = {
         "derived: ranged physical - the class carries a bow, gun or crossbow"),
     "witch_hunter_inquisition": ("mail", "agi_physical", "melee_dps",
         "derived: melee or tank on the class's own template"),
+    # Class 31, the Tideweaver (Kyle, 20 Dec 2026): cloth, and "each spec uses spirit. So spirit heavy" - spirit is
+    # spell power for the casters, healing for the healer and health per turn for the tank.
+    "tideweaver_leviathan": ("cloth", "spi_healer", "tank",
+        "Kyle 20 Dec: 'Tank is a magic style regen Tank. So heavy into hp/5 from spirit'; cloth, armour from its form"),
+    "tideweaver_wellspring": ("cloth", "spi_healer", "healer",
+        "Kyle 20 Dec: every Tideweaver spec is spirit heavy"),
+    "tideweaver_abyss": ("cloth", "spi_healer", "ranged_dps",
+        "Kyle 20 Dec: every Tideweaver spec is spirit heavy; 'Abyss is shadow and frost'"),
+    "tideweaver_tempest": ("cloth", "spi_healer", "ranged_dps",
+        "Kyle 20 Dec: every Tideweaver spec is spirit heavy; 'Tempest is nature and frost'"),
 }
 
 

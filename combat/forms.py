@@ -193,6 +193,24 @@ FORMS = {
         ),
         "stat_mods": {"armor": 90, "stamina": 25, "armor_pct": 140, "max_health_pct": 0.20},
     },
+    # TIDEWEAVER - LEVIATHAN FORM, the tank's shapeshift (Kyle, 20 Dec 2026: "So tank will naturally get boosts to
+    # armor to offset low cloth armor", and on forms: "No caster forms. Tank is fine"). A cloth tank, so its armour
+    # multiplier is the largest of the armour forms: cloth starts lowest of all. It keeps Mana (the Tide is its second
+    # resource) and doubles Leviathan's Blood's health per turn (combat/tide.HP5_FORM_BONUS). Out of combat the
+    # Leviathan walks the map as the sea giant (assets/forms/leviathan_<facing>.png, sheet F11).
+    "leviathan": {
+        "no_parry": True,          # an armour form: no parry, no block (entities/character.py)
+        "name": "Leviathan Form",
+        "class": "Tideweaver",
+        "level_req": 10,
+        "resource_type": ResourceType.MANA,
+        "keeps_resource": True,
+        "description": (
+            "Wakes the leviathan in your blood. Greatly increases the Armor from your gear, increases Stamina and "
+            "doubles the health you regain each turn from Spirit."
+        ),
+        "stat_mods": {"armor": 120, "stamina": 30, "armor_pct": 600, "max_health_pct": 0.25},
+    },
     "weaver": {
         "name": "Weaver Form",
         "class": "Venomancer",

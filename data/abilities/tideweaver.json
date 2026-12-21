@@ -1,0 +1,3287 @@
+{
+  "class": "Tideweaver",
+  "_source_note": "Class 31 (Kyle, 20 Dec 2026). Built by tools/build_tideweaver.py from claude/tideweaver_design.md: every skill is a clone of an existing class's skill that does the same job, so its numbers are the game's own; combat/tide.py adds the Tide.",
+  "abilities": [
+    {
+      "ability_id": "tideweaver_attack",
+      "name": "Attack",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Strike the target with your weapon, dealing physical damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 1,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "icon_id": "ability_attack",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_attack: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_saltlash",
+      "name": "Saltlash",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Lash an enemy with freezing brine, dealing Frost damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 1,
+          "cost": 16,
+          "effect_value": 29
+        },
+        {
+          "rank": 2,
+          "level_req": 6,
+          "cost": 20,
+          "effect_value": 37
+        },
+        {
+          "rank": 3,
+          "level_req": 12,
+          "cost": 26,
+          "effect_value": 44
+        },
+        {
+          "rank": 4,
+          "level_req": 18,
+          "cost": 31,
+          "effect_value": 52
+        },
+        {
+          "rank": 5,
+          "level_req": 24,
+          "cost": 36,
+          "effect_value": 60
+        },
+        {
+          "rank": 6,
+          "level_req": 32,
+          "cost": 39,
+          "effect_value": 67
+        },
+        {
+          "rank": 7,
+          "level_req": 40,
+          "cost": 44,
+          "effect_value": 74
+        },
+        {
+          "rank": 8,
+          "level_req": 48,
+          "cost": 50,
+          "effect_value": 82
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 54,
+          "effect_value": 90
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "short",
+      "icon_id": "tideweaver_saltlash",
+      "tide": "rises",
+      "wave": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_frostbolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_mending_current",
+      "name": "Mending Current",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "hot",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "Wrap an ally in a small current that heals them each turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 8,
+          "cost": 29,
+          "effect_value": 59
+        },
+        {
+          "rank": 2,
+          "level_req": 15,
+          "cost": 34,
+          "effect_value": 75
+        },
+        {
+          "rank": 3,
+          "level_req": 21,
+          "cost": 40,
+          "effect_value": 87
+        },
+        {
+          "rank": 4,
+          "level_req": 28,
+          "cost": 46,
+          "effect_value": 101
+        },
+        {
+          "rank": 5,
+          "level_req": 34,
+          "cost": 53,
+          "effect_value": 116
+        },
+        {
+          "rank": 6,
+          "level_req": 41,
+          "cost": 59,
+          "effect_value": 130
+        },
+        {
+          "rank": 7,
+          "level_req": 47,
+          "cost": 65,
+          "effect_value": 144
+        },
+        {
+          "rank": 8,
+          "level_req": 54,
+          "cost": 72,
+          "effect_value": 158
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_mending_current",
+      "tide": "rises",
+      "current": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_renew: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_ward_of_brine",
+      "name": "Ward of Brine",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Cover an ally in a skin of brine that absorbs damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 8,
+          "cost": 45,
+          "effect_value": 33
+        },
+        {
+          "cost": 45,
+          "rank": 2,
+          "level_req": 18,
+          "effect_value": 46
+        },
+        {
+          "cost": 45,
+          "rank": 3,
+          "level_req": 27,
+          "effect_value": 60
+        },
+        {
+          "cost": 45,
+          "rank": 4,
+          "level_req": 37,
+          "effect_value": 73
+        },
+        {
+          "cost": 45,
+          "rank": 5,
+          "level_req": 46,
+          "effect_value": 87
+        },
+        {
+          "cost": 45,
+          "rank": 6,
+          "level_req": 56,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "absorb_pct_max_health": 0.3,
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_ward_of_brine",
+      "tide": "rises",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_power_word_shield: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_cleanse_the_blood",
+      "name": "Cleanse the Blood",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "dispel",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Wash the blood clean, removing a poison and a disease from an ally.",
+      "target_type": "ally",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 22,
+          "effect_value": 0
+        }
+      ],
+      "dispel_type": [
+        "poison",
+        "disease"
+      ],
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_cleanse_the_blood",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_elunes_purification: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_still_water",
+      "name": "Still Water",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "hit_chance_spell": -80
+      },
+      "description": "Still the water round an enemy caster, interrupting them. They can't cast for a turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 45,
+          "effect_value": 100
+        }
+      ],
+      "is_instant": true,
+      "is_stun": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_still_water",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_counterspell: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_drag_of_the_deep",
+      "name": "Drag of the Deep",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {},
+      "description": "Low tide only. The deep pulls at one enemy and it loses its next turn. The current holds you too, so the next spell you cast can't rise the tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 35,
+          "effect_value": 43
+        },
+        {
+          "rank": 2,
+          "level_req": 28,
+          "cost": 53,
+          "effect_value": 71
+        },
+        {
+          "rank": 3,
+          "level_req": 44,
+          "cost": 71,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_drag_of_the_deep",
+      "tide": "low",
+      "is_stun": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_entangling_roots: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_deep_breath",
+      "name": "Deep Breath",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Breathe in the sea. You recover a large share of your Mana.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 0,
+          "mana_restore_pct": 18
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "tideweaver_deep_breath",
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_dispersion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_tidebond",
+      "name": "Tidebond",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "buff",
+      "duration": 0,
+      "stat_mods": {
+        "hp5": 1
+      },
+      "description": "Bind the party to your tide. Everyone regains a little health every turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 6,
+          "cost": 60,
+          "effect_value": 33
+        },
+        {
+          "cost": 60,
+          "rank": 2,
+          "level_req": 15,
+          "effect_value": 44
+        },
+        {
+          "cost": 60,
+          "rank": 3,
+          "level_req": 24,
+          "effect_value": 55
+        },
+        {
+          "cost": 60,
+          "rank": 4,
+          "level_req": 33,
+          "effect_value": 66
+        },
+        {
+          "cost": 60,
+          "rank": 5,
+          "level_req": 42,
+          "effect_value": 78
+        },
+        {
+          "cost": 60,
+          "rank": 6,
+          "level_req": 52,
+          "effect_value": 89
+        },
+        {
+          "cost": 60,
+          "rank": 7,
+          "level_req": 58,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "party",
+      "buff_scope": "raid",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_tidebond",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_power_word_fortitude: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_brinebreak",
+      "name": "Brinebreak",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 3,
+      "stat_mods": {
+        "spell_damage_taken_pct": 3
+      },
+      "description": "Salt eats through an enemy's protection. Its magic shields are stripped away, any new one it gains for three turns is only half as strong, and it takes 3% more spell damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 15,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 15,
+          "effect_value": 121
+        },
+        {
+          "rank": 3,
+          "level_req": 27,
+          "cost": 15,
+          "effect_value": 141
+        },
+        {
+          "rank": 4,
+          "level_req": 32,
+          "cost": 15,
+          "effect_value": 162
+        },
+        {
+          "rank": 5,
+          "level_req": 36,
+          "cost": 15,
+          "effect_value": 183
+        },
+        {
+          "rank": 6,
+          "level_req": 42,
+          "cost": 15,
+          "effect_value": 210
+        },
+        {
+          "rank": 7,
+          "level_req": 48,
+          "cost": 15,
+          "effect_value": 238
+        },
+        {
+          "rank": 8,
+          "level_req": 54,
+          "cost": 15,
+          "effect_value": 266
+        }
+      ],
+      "is_instant": true,
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "bonus_threat": 10,
+      "icon_id": "tideweaver_brinebreak",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warrior_sunder_armor: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_tidewater_shroud",
+      "name": "Tidewater Shroud",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {
+        "damage_taken_pct": -0.4
+      },
+      "description": "Slip beneath the surface. You take less damage this turn and enemies lose interest in you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_tidewater_shroud",
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_fade: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_leviathan_form",
+      "name": "Leviathan Form",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "shapeshift",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Wake the leviathan in your blood. Your armor from gear is greatly increased, you take on more Stamina, and the health you regain each turn from Spirit is doubled. Your threat is tripled and your damage is lower while you hold this shape.",
+      "target_type": "self",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 20,
+          "effect_value": 0
+        }
+      ],
+      "shapeshift_form": "leviathan",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_leviathan_form",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_bear_form: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_bellow_of_the_deep",
+      "name": "Bellow of the Deep",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 1,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Taunt. A bellow from the deep forces an enemy to attack you.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "enemy",
+      "buff_scope": "combat",
+      "cast_speed": "fast",
+      "is_instant": true,
+      "icon_id": "tideweaver_bellow_of_the_deep",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "requires_form": [
+        "leviathan"
+      ],
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_growl: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_leviathans_grip",
+      "name": "Leviathan's Grip",
+      "resource_type": "mana",
+      "cooldown": 1,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Crush an enemy in the leviathan's grip, dealing Frost damage and a great deal of threat.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 30,
+          "effect_value": 55
+        },
+        {
+          "rank": 2,
+          "level_req": 21,
+          "cost": 48,
+          "effect_value": 77
+        },
+        {
+          "rank": 3,
+          "level_req": 28,
+          "cost": 57,
+          "effect_value": 91
+        },
+        {
+          "rank": 4,
+          "level_req": 35,
+          "cost": 66,
+          "effect_value": 106
+        },
+        {
+          "rank": 5,
+          "level_req": 43,
+          "cost": 75,
+          "effect_value": 122
+        },
+        {
+          "rank": 6,
+          "level_req": 51,
+          "cost": 84,
+          "effect_value": 138
+        },
+        {
+          "rank": 7,
+          "level_req": 58,
+          "cost": 93,
+          "effect_value": 152
+        }
+      ],
+      "consumes_seal": true,
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "threat_mult": 2.0,
+      "icon_id": "tideweaver_leviathans_grip",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from paladin_judgement: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_fluke_sweep",
+      "name": "Fluke Sweep",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Sweep the great tail through an enemy and up to two beside it, dealing Frost damage.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 42,
+          "effect_value": 80
+        },
+        {
+          "rank": 2,
+          "level_req": 20,
+          "cost": 56,
+          "effect_value": 97
+        },
+        {
+          "rank": 3,
+          "level_req": 28,
+          "cost": 70,
+          "effect_value": 113
+        },
+        {
+          "rank": 4,
+          "level_req": 36,
+          "cost": 87,
+          "effect_value": 130
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 104,
+          "effect_value": 146
+        },
+        {
+          "rank": 6,
+          "level_req": 56,
+          "cost": 127,
+          "effect_value": 171
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_fluke_sweep",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "max_targets": 3,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_celestial_cleave: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_brine_tremor",
+      "name": "Brine Tremor",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Strike the seabed. Brine bursts up under every enemy in a row, dealing a little Frost damage and plenty of threat.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 14,
+          "cost": 19,
+          "effect_value": 19
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 29,
+          "effect_value": 28
+        },
+        {
+          "rank": 3,
+          "level_req": 34,
+          "cost": 34,
+          "effect_value": 32
+        },
+        {
+          "rank": 4,
+          "level_req": 42,
+          "cost": 39,
+          "effect_value": 37
+        },
+        {
+          "rank": 5,
+          "level_req": 51,
+          "cost": 44,
+          "effect_value": 41
+        },
+        {
+          "rank": 6,
+          "level_req": 60,
+          "cost": 49,
+          "effect_value": 45
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "damage_school": "frost",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_brine_tremor",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "threat_mult": 1.5,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_arcane_explosion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_bloodtide",
+      "name": "Bloodtide",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "heal",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Draw on the leviathan's blood to heal yourself.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 101
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 117
+        },
+        {
+          "rank": 3,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 130
+        },
+        {
+          "rank": 4,
+          "level_req": 38,
+          "cost": 0,
+          "effect_value": 141
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 0,
+          "effect_value": 155
+        },
+        {
+          "rank": 6,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 170
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 181
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "tideweaver_bloodtide",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_desperate_prayer: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_barnacle_skin",
+      "name": "Barnacle Skin",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "damage_taken_pct": -0.1
+      },
+      "description": "At the crest. Every barnacle you've grown hardens into a shell that absorbs damage, more for each one, and you take less damage for three turns. Your health per turn stops while it holds.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 45,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 50,
+          "effect_value": 60
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 76,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "buff_scope": "combat",
+      "absorb_pct_max_health": 0.18,
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_barnacle_skin",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "break",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_ice_barrier: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_old_hide",
+      "name": "Old Hide",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "threat_generation_pct": -30
+      },
+      "description": "Low tide only. Settle into your old hide. Your health per turn is doubled for two turns, but your threat drops while it lasts.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 0,
+          "effect_value": 53
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 0,
+          "effect_value": 65
+        },
+        {
+          "rank": 3,
+          "level_req": 28,
+          "cost": 0,
+          "effect_value": 77
+        },
+        {
+          "rank": 4,
+          "level_req": 35,
+          "cost": 0,
+          "effect_value": 89
+        },
+        {
+          "rank": 5,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_old_hide",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "low",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_call_of_the_leviathan",
+      "name": "Call of the Leviathan",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 2,
+      "stat_mods": {
+        "taunt": 1
+      },
+      "description": "Call out with the leviathan's voice. Every enemy in a row turns to attack you.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 26,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_call_of_the_leviathan",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_chosen_of_the_moon: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_shed_the_hide",
+      "name": "Shed the Hide",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 4,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "max_health_pct": 0.3
+      },
+      "description": "Tear off the old hide. Your maximum health rises by 30% for four turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 28,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "tideweaver_shed_the_hide",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warrior_last_stand: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_abyssal_endurance",
+      "name": "Abyssal Endurance",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_taken_pct": -0.5
+      },
+      "description": "Endure like the deep endures. You take half damage for two turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_abyssal_endurance",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warrior_shield_wall: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_bleed_the_tide",
+      "name": "Bleed the Tide",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "heal",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Ebb. Let the tide bleed out of you and heal yourself, more for every point you let go.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 15,
+          "cost": 0,
+          "effect_value": 101
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 0,
+          "effect_value": 117
+        },
+        {
+          "rank": 3,
+          "level_req": 32,
+          "cost": 0,
+          "effect_value": 130
+        },
+        {
+          "rank": 4,
+          "level_req": 38,
+          "cost": 0,
+          "effect_value": 141
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 0,
+          "effect_value": 155
+        },
+        {
+          "rank": 6,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 170
+        },
+        {
+          "rank": 7,
+          "level_req": 56,
+          "cost": 0,
+          "effect_value": 181
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "tideweaver_bleed_the_tide",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "ebb",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_desperate_prayer: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_current",
+      "name": "Current",
+      "resource_type": "mana",
+      "cooldown": 1,
+      "effect_type": "hot",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Lay a strong current on an ally. It heals them each turn and washes out a poison or a disease as it runs.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 40,
+          "effect_value": 41
+        },
+        {
+          "rank": 2,
+          "level_req": 16,
+          "cost": 51,
+          "effect_value": 51
+        },
+        {
+          "rank": 3,
+          "level_req": 22,
+          "cost": 65,
+          "effect_value": 65
+        },
+        {
+          "rank": 4,
+          "level_req": 29,
+          "cost": 78,
+          "effect_value": 77
+        },
+        {
+          "rank": 5,
+          "level_req": 35,
+          "cost": 91,
+          "effect_value": 89
+        },
+        {
+          "rank": 6,
+          "level_req": 41,
+          "cost": 103,
+          "effect_value": 101
+        },
+        {
+          "rank": 7,
+          "level_req": 48,
+          "cost": 116,
+          "effect_value": 114
+        },
+        {
+          "rank": 8,
+          "level_req": 54,
+          "cost": 130,
+          "effect_value": 126
+        },
+        {
+          "rank": 9,
+          "level_req": 60,
+          "cost": 141,
+          "effect_value": 138
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_current",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "current": true,
+      "cleanses_each_tick": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_rejuvenation: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_spring_rain",
+      "name": "Spring Rain",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "hot",
+      "duration": 2,
+      "stat_mods": {},
+      "description": "Gentle rain on the whole party, healing everyone a little each turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 34,
+          "cost": 118,
+          "effect_value": 156
+        },
+        {
+          "rank": 2,
+          "level_req": 40,
+          "cost": 130,
+          "effect_value": 171
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 142,
+          "effect_value": 188
+        },
+        {
+          "rank": 4,
+          "level_req": 52,
+          "cost": 155,
+          "effect_value": 204
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 167,
+          "effect_value": 220
+        }
+      ],
+      "target_type": "party",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_spring_rain",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "current": true,
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_wild_growth: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_high_water",
+      "name": "High Water",
+      "resource_type": "mana",
+      "cooldown": 1,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A heal that rises with the water: the higher the tide, the more it heals.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 48,
+          "effect_value": 74
+        },
+        {
+          "rank": 2,
+          "level_req": 16,
+          "cost": 65,
+          "effect_value": 96
+        },
+        {
+          "rank": 3,
+          "level_req": 22,
+          "cost": 80,
+          "effect_value": 119
+        },
+        {
+          "rank": 4,
+          "level_req": 28,
+          "cost": 97,
+          "effect_value": 140
+        },
+        {
+          "rank": 5,
+          "level_req": 34,
+          "cost": 114,
+          "effect_value": 162
+        },
+        {
+          "rank": 6,
+          "level_req": 40,
+          "cost": 130,
+          "effect_value": 184
+        },
+        {
+          "rank": 7,
+          "level_req": 46,
+          "cost": 146,
+          "effect_value": 206
+        },
+        {
+          "rank": 8,
+          "level_req": 52,
+          "cost": 163,
+          "effect_value": 227
+        },
+        {
+          "rank": 9,
+          "level_req": 58,
+          "cost": 177,
+          "effect_value": 247
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "long",
+      "icon_id": "tideweaver_high_water",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "tide_power": 0.08,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from shaman_healing_wave: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_spring_tide",
+      "name": "Spring Tide",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "At the crest. A great wave heals the whole party. It washes away every current you have running, but the healing they still had left becomes a short shield on whoever they were on.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 29,
+          "cost": 75,
+          "effect_value": 68
+        },
+        {
+          "rank": 2,
+          "level_req": 40,
+          "cost": 90,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 100,
+          "effect_value": 90
+        },
+        {
+          "rank": 4,
+          "level_req": 52,
+          "cost": 109,
+          "effect_value": 99
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 117,
+          "effect_value": 107
+        }
+      ],
+      "target_type": "party",
+      "is_instant": true,
+      "icon_id": "tideweaver_spring_tide",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "break",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_circle_of_healing: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_still_pool",
+      "name": "Still Pool",
+      "resource_type": "mana",
+      "cooldown": 1,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Low tide only. A cheap, gentle heal that settles on an ally at the start of your next turn.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 40,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 54,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
+          "level_req": 23,
+          "cost": 67,
+          "effect_value": 86
+        },
+        {
+          "rank": 4,
+          "level_req": 29,
+          "cost": 81,
+          "effect_value": 102
+        },
+        {
+          "rank": 5,
+          "level_req": 35,
+          "cost": 95,
+          "effect_value": 118
+        },
+        {
+          "rank": 6,
+          "level_req": 40,
+          "cost": 109,
+          "effect_value": 134
+        },
+        {
+          "rank": 7,
+          "level_req": 46,
+          "cost": 122,
+          "effect_value": 150
+        },
+        {
+          "rank": 8,
+          "level_req": 52,
+          "cost": 136,
+          "effect_value": 166
+        },
+        {
+          "rank": 9,
+          "level_req": 58,
+          "cost": 150,
+          "effect_value": 183
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_still_pool",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "low",
+      "delayed": {
+        "turns": 1
+      },
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_heal: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_wellspring",
+      "name": "Wellspring",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "hot",
+      "duration": 4,
+      "description": "Call up a spring beneath the party that heals everyone each turn.",
+      "target_type": "party",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 29,
+          "cost": 67,
+          "effect_value": 99
+        },
+        {
+          "rank": 2,
+          "level_req": 37,
+          "cost": 77,
+          "effect_value": 113
+        },
+        {
+          "rank": 3,
+          "level_req": 48,
+          "cost": 90,
+          "effect_value": 133
+        },
+        {
+          "rank": 4,
+          "level_req": 56,
+          "cost": 116,
+          "effect_value": 147
+        }
+      ],
+      "cast_speed": "short",
+      "stat_mods": {},
+      "icon_id": "tideweaver_wellspring",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_pond: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_springs_return",
+      "name": "Spring's Return",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Low tide only. Your currents on allies who are already well run back to you as Mana. The currents it pays for end.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 0,
+          "effect_value": 0,
+          "mana_restore_pct": 1
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "tideweaver_springs_return",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "low",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_dispersion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_grace_of_the_leviathan",
+      "name": "Grace of the Leviathan",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "party",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "hp5": 8,
+        "mp5": 6
+      },
+      "description": "The Bell Mother's grace. The whole party regains health and Mana each turn for three turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "tideweaver_grace_of_the_leviathan",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from paladin_divine_sacrifice: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_upwelling",
+      "name": "Upwelling",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Emergency. Water surges up under an ally and heals them for a great deal at once.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 140,
+          "effect_value": 174
+        },
+        {
+          "rank": 2,
+          "level_req": 46,
+          "cost": 153,
+          "effect_value": 190
+        },
+        {
+          "rank": 3,
+          "level_req": 52,
+          "cost": 168,
+          "effect_value": 205
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 182,
+          "effect_value": 221
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_upwelling",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "is_instant": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_greater_heal: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_leviathans_embrace",
+      "name": "Leviathan's Embrace",
+      "resource_type": "mana",
+      "cooldown": 12,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "stat_mods": {},
+      "description": "Emergency. The leviathan holds an ally. For two turns they can't fall below 1 health. There's no healing in it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "tideweaver_leviathans_embrace",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "death_prevent": {
+        "hp": 1,
+        "uses": 99
+      },
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_guardian_spirit: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_sanctuary_of_water",
+      "name": "Sanctuary of Water",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 2,
+      "target_type": "party",
+      "buff_scope": "combat",
+      "stat_mods": {
+        "damage_taken_pct": -0.2
+      },
+      "description": "Emergency. A dome of water over the whole party. Everyone takes 20% less damage for two turns. There's no healing in it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "tideweaver_sanctuary_of_water",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from paladin_divine_sacrifice: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_over_the_banks",
+      "name": "Over the Banks",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "hot",
+      "duration": 3,
+      "stat_mods": {},
+      "description": "Ebb. The spring spills over its banks. Every point you let go becomes a short healing current, most injured ally first, one each before anyone gets a second.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 40,
+          "effect_value": 41
+        },
+        {
+          "rank": 2,
+          "level_req": 16,
+          "cost": 51,
+          "effect_value": 51
+        },
+        {
+          "rank": 3,
+          "level_req": 22,
+          "cost": 65,
+          "effect_value": 65
+        },
+        {
+          "rank": 4,
+          "level_req": 29,
+          "cost": 78,
+          "effect_value": 77
+        },
+        {
+          "rank": 5,
+          "level_req": 35,
+          "cost": 91,
+          "effect_value": 89
+        },
+        {
+          "rank": 6,
+          "level_req": 41,
+          "cost": 103,
+          "effect_value": 101
+        },
+        {
+          "rank": 7,
+          "level_req": 48,
+          "cost": 116,
+          "effect_value": 114
+        },
+        {
+          "rank": 8,
+          "level_req": 54,
+          "cost": 130,
+          "effect_value": 126
+        },
+        {
+          "rank": 9,
+          "level_req": 60,
+          "cost": 141,
+          "effect_value": 138
+        }
+      ],
+      "target_type": "ally",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_over_the_banks",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "ebb",
+      "current": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_rejuvenation: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_fathom_pressure",
+      "name": "Fathom Pressure",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Crush an enemy with the weight of the deep, dealing Shadow damage and laying a stack of Pressure that pushes it back in the turn order.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 31,
+          "effect_value": 45
+        },
+        {
+          "rank": 2,
+          "level_req": 14,
+          "cost": 39,
+          "effect_value": 55
+        },
+        {
+          "rank": 3,
+          "level_req": 19,
+          "cost": 48,
+          "effect_value": 66
+        },
+        {
+          "rank": 4,
+          "level_req": 24,
+          "cost": 56,
+          "effect_value": 77
+        },
+        {
+          "rank": 5,
+          "level_req": 29,
+          "cost": 66,
+          "effect_value": 88
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 75,
+          "effect_value": 98
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 84,
+          "effect_value": 111
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 93,
+          "effect_value": 122
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 102,
+          "effect_value": 132
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_fathom_pressure",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "pressure": 1,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_shadow_bolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_blackwater_lance",
+      "name": "Blackwater Lance",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A lance of black water and ice. It deals Frost damage, more for each stack of Pressure on the target.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 33,
+          "effect_value": 38
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 52,
+          "effect_value": 55
+        },
+        {
+          "rank": 3,
+          "level_req": 33,
+          "cost": 70,
+          "effect_value": 71
+        },
+        {
+          "rank": 4,
+          "level_req": 47,
+          "cost": 87,
+          "effect_value": 90
+        },
+        {
+          "rank": 5,
+          "level_req": 60,
+          "cost": 106,
+          "effect_value": 106
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "short",
+      "icon_id": "tideweaver_blackwater_lance",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_mind_blast: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_fathom_spike",
+      "name": "Fathom Spike",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A spike of black ice through an enemy and the one beside it, dealing Frost damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 8,
+          "effect_value": 17
+        },
+        {
+          "rank": 2,
+          "level_req": 32,
+          "cost": 13,
+          "effect_value": 22
+        },
+        {
+          "rank": 3,
+          "level_req": 40,
+          "cost": 15,
+          "effect_value": 25
+        },
+        {
+          "rank": 4,
+          "level_req": 48,
+          "cost": 17,
+          "effect_value": 28
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 20,
+          "effect_value": 32
+        }
+      ],
+      "is_instant": true,
+      "damage_school": "frost",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_fathom_spike",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "target_type": "enemy_aoe",
+      "max_targets": 2,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_ice_lance: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_sinking_field",
+      "name": "Sinking Field",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Drag a whole row down into the dark. Every enemy in it takes Shadow damage and a stack of Pressure.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 19,
+          "effect_value": 19
+        },
+        {
+          "rank": 2,
+          "level_req": 29,
+          "cost": 29,
+          "effect_value": 28
+        },
+        {
+          "rank": 3,
+          "level_req": 36,
+          "cost": 34,
+          "effect_value": 32
+        },
+        {
+          "rank": 4,
+          "level_req": 44,
+          "cost": 39,
+          "effect_value": 37
+        },
+        {
+          "rank": 5,
+          "level_req": 52,
+          "cost": 44,
+          "effect_value": 41
+        },
+        {
+          "rank": 6,
+          "level_req": 60,
+          "cost": 49,
+          "effect_value": 45
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "damage_school": "shadow",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_sinking_field",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "pressure": 1,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_arcane_explosion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_hadal_collapse",
+      "name": "Hadal Collapse",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "At the crest. Every stack of Pressure on every enemy in a row collapses at once, dealing Shadow damage for each stack and pushing them back. You sink with them, so your own next turn comes later.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 34,
+          "cost": 85,
+          "effect_value": 84
+        },
+        {
+          "rank": 2,
+          "level_req": 42,
+          "cost": 96,
+          "effect_value": 95
+        },
+        {
+          "rank": 3,
+          "level_req": 50,
+          "cost": 107,
+          "effect_value": 106
+        },
+        {
+          "rank": 4,
+          "level_req": 58,
+          "cost": 118,
+          "effect_value": 117
+        }
+      ],
+      "damage_school": "shadow",
+      "cast_speed": "long",
+      "icon_id": "tideweaver_hadal_collapse",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "break",
+      "target_type": "enemy_aoe",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_chaos_bolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_cold_dark",
+      "name": "Cold Dark",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {
+        "crit_chance_spell": 100
+      },
+      "description": "Low tide only. The cold of the trench settles in. Your next Abyss spell is certain to strike critically, but it can't rise the tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 16,
+          "cost": 0,
+          "effect_value": 53
+        },
+        {
+          "rank": 2,
+          "level_req": 22,
+          "cost": 0,
+          "effect_value": 65
+        },
+        {
+          "rank": 3,
+          "level_req": 28,
+          "cost": 0,
+          "effect_value": 77
+        },
+        {
+          "rank": 4,
+          "level_req": 35,
+          "cost": 0,
+          "effect_value": 89
+        },
+        {
+          "rank": 5,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_cold_dark",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "low",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_benthic_prison",
+      "name": "Benthic Prison",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "debuff",
+      "duration": 2,
+      "stat_mods": {},
+      "description": "Low tide only. Seal an enemy in a bubble of black water for two turns. Damage breaks it, and it acts the moment it's free.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "is_instant": true,
+      "is_stun": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_benthic_prison",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "low",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_polymorph: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_hadal_gaze",
+      "name": "Hadal Gaze",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "dispel",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "The Trench Ghost's stare removes a magic effect from an enemy.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 26,
+          "cost": 30,
+          "effect_value": 0
+        }
+      ],
+      "dispel_type": "magic",
+      "is_instant": true,
+      "icon_id": "tideweaver_hadal_gaze",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from shaman_purge: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_anchor",
+      "name": "Anchor",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "debuff",
+      "duration": 4,
+      "stat_mods": {
+        "magic_damage_taken_pct": 5
+      },
+      "description": "Chain an enemy to the seabed. It takes 5% more magic damage for four turns.",
+      "dispel_type": "curse",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 25,
+          "effect_value": 33
+        },
+        {
+          "cost": 25,
+          "rank": 2,
+          "level_req": 28,
+          "effect_value": 46
+        },
+        {
+          "cost": 25,
+          "rank": 3,
+          "level_req": 35,
+          "effect_value": 60
+        },
+        {
+          "cost": 25,
+          "rank": 4,
+          "level_req": 41,
+          "effect_value": 73
+        },
+        {
+          "cost": 25,
+          "rank": 5,
+          "level_req": 48,
+          "effect_value": 87
+        },
+        {
+          "cost": 25,
+          "rank": 6,
+          "level_req": 54,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_anchor",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_curse_of_weakness: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_abyssal_shell",
+      "name": "Abyssal Shell",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "Wrap yourself in a shell of black ice that absorbs damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 45,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 50,
+          "effect_value": 60
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 76,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "buff_scope": "combat",
+      "absorb_pct_max_health": 0.18,
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_abyssal_shell",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_ice_barrier: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_ten_thousand_fathoms",
+      "name": "Ten Thousand Fathoms",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 20
+      },
+      "description": "For three turns every stack of Pressure you lay counts twice, and you cast faster.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_ten_thousand_fathoms",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_surface",
+      "name": "Surface",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "restore_resource",
+      "duration": 0,
+      "target_type": "self",
+      "description": "Ebb. Gasp for air. You recover Mana, and your next turn comes sooner, more for every point you let go.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 0,
+          "mana_restore_pct": 2
+        }
+      ],
+      "cast_speed": "instant",
+      "stat_mods": {},
+      "is_instant": true,
+      "icon_id": "tideweaver_surface",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "ebb",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_dispersion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_salt_spray",
+      "name": "Salt Spray",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A quick burst of stinging spray, dealing Nature damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 16,
+          "effect_value": 29
+        },
+        {
+          "rank": 2,
+          "level_req": 14,
+          "cost": 20,
+          "effect_value": 37
+        },
+        {
+          "rank": 3,
+          "level_req": 19,
+          "cost": 26,
+          "effect_value": 44
+        },
+        {
+          "rank": 4,
+          "level_req": 24,
+          "cost": 31,
+          "effect_value": 52
+        },
+        {
+          "rank": 5,
+          "level_req": 29,
+          "cost": 36,
+          "effect_value": 60
+        },
+        {
+          "rank": 6,
+          "level_req": 36,
+          "cost": 39,
+          "effect_value": 67
+        },
+        {
+          "rank": 7,
+          "level_req": 43,
+          "cost": 44,
+          "effect_value": 74
+        },
+        {
+          "rank": 8,
+          "level_req": 49,
+          "cost": 50,
+          "effect_value": 82
+        },
+        {
+          "rank": 9,
+          "level_req": 56,
+          "cost": 54,
+          "effect_value": 90
+        }
+      ],
+      "damage_school": "nature",
+      "cast_speed": "short",
+      "icon_id": "tideweaver_salt_spray",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "wave": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_frostbolt: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_shorebreak",
+      "name": "Shorebreak",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A wave breaks across a whole row, dealing Frost damage to every enemy in it.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 12,
+          "cost": 42,
+          "effect_value": 80
+        },
+        {
+          "rank": 2,
+          "level_req": 20,
+          "cost": 56,
+          "effect_value": 97
+        },
+        {
+          "rank": 3,
+          "level_req": 28,
+          "cost": 70,
+          "effect_value": 113
+        },
+        {
+          "rank": 4,
+          "level_req": 36,
+          "cost": 87,
+          "effect_value": 130
+        },
+        {
+          "rank": 5,
+          "level_req": 44,
+          "cost": 104,
+          "effect_value": 146
+        },
+        {
+          "rank": 6,
+          "level_req": 56,
+          "cost": 127,
+          "effect_value": 171
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_shorebreak",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "wave": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_celestial_cleave: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_crosscurrent",
+      "name": "Crosscurrent",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Two currents cross, striking two different enemies for Nature damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 14,
+          "cost": 33,
+          "effect_value": 38
+        },
+        {
+          "rank": 2,
+          "level_req": 23,
+          "cost": 52,
+          "effect_value": 55
+        },
+        {
+          "rank": 3,
+          "level_req": 34,
+          "cost": 70,
+          "effect_value": 71
+        },
+        {
+          "rank": 4,
+          "level_req": 47,
+          "cost": 87,
+          "effect_value": 90
+        },
+        {
+          "rank": 5,
+          "level_req": 60,
+          "cost": 106,
+          "effect_value": 106
+        }
+      ],
+      "damage_school": "nature",
+      "cast_speed": "short",
+      "icon_id": "tideweaver_crosscurrent",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "wave": true,
+      "target_type": "enemy_aoe",
+      "max_targets": 2,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_mind_blast: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_whirlpool",
+      "name": "Whirlpool",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "spell_damage",
+      "duration": 2,
+      "stat_mods": {
+        "forced_front": 1
+      },
+      "description": "A whirlpool churns through a row, dealing Frost damage and dragging its enemies into the front row for two turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 18,
+          "cost": 54,
+          "effect_value": 61
+        },
+        {
+          "rank": 2,
+          "level_req": 23,
+          "cost": 62,
+          "effect_value": 70
+        },
+        {
+          "rank": 3,
+          "level_req": 32,
+          "cost": 76,
+          "effect_value": 86
+        },
+        {
+          "rank": 4,
+          "level_req": 43,
+          "cost": 94,
+          "effect_value": 106
+        },
+        {
+          "rank": 5,
+          "level_req": 56,
+          "cost": 114,
+          "effect_value": 129
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "damage_school": "frost",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_whirlpool",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "wave": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_blast_wave: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_rogue_wave",
+      "name": "Rogue Wave",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "At the top of the flood. A towering wave crashes into one enemy for massive Frost damage, more for every stack of Groundswell it spends.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 41,
+          "effect_value": 53
+        },
+        {
+          "rank": 2,
+          "level_req": 26,
+          "cost": 50,
+          "effect_value": 65
+        },
+        {
+          "rank": 3,
+          "level_req": 33,
+          "cost": 59,
+          "effect_value": 77
+        },
+        {
+          "rank": 4,
+          "level_req": 41,
+          "cost": 72,
+          "effect_value": 94
+        },
+        {
+          "rank": 5,
+          "level_req": 47,
+          "cost": 91,
+          "effect_value": 106
+        },
+        {
+          "rank": 6,
+          "level_req": 54,
+          "cost": 111,
+          "effect_value": 119
+        },
+        {
+          "rank": 7,
+          "level_req": 60,
+          "cost": 149,
+          "effect_value": 130
+        }
+      ],
+      "damage_school": "frost",
+      "cast_speed": "long",
+      "icon_id": "tideweaver_rogue_wave",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "break",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_pyroblast: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_calm_before",
+      "name": "Calm Before",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "enable_instant_cast",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Low tide only. The calm before the storm. Your next spell is instant, but this one doesn't move the tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 0
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "icon_id": "tideweaver_calm_before",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "low",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_presence_of_mind: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_ebbing_wake",
+      "name": "Ebbing Wake",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "spell_damage",
+      "duration": 2,
+      "stat_mods": {
+        "forced_back": 1
+      },
+      "description": "Low tide only. The wake shoves an enemy into the back row for two turns. The backwash pulls one from the back row forward to take its place.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 22,
+          "cost": 35,
+          "effect_value": 22
+        },
+        {
+          "rank": 2,
+          "level_req": 34,
+          "cost": 53,
+          "effect_value": 36
+        },
+        {
+          "rank": 3,
+          "level_req": 49,
+          "cost": 71,
+          "effect_value": 50
+        },
+        {
+          "rank": 4,
+          "level_req": 56,
+          "cost": 85,
+          "effect_value": 58
+        }
+      ],
+      "target_type": "enemy",
+      "damage_school": "nature",
+      "is_stun": false,
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_ebbing_wake",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "low",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_frost_nova: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_sea_spray",
+      "name": "Sea Spray",
+      "resource_type": "mana",
+      "cooldown": 3,
+      "effect_type": "debuff",
+      "duration": 4,
+      "stat_mods": {
+        "nature_damage_taken_pct": 5,
+        "frost_damage_taken_pct": 5
+      },
+      "description": "Drench an enemy in freezing spray. It takes 5% more Nature and Frost damage from everyone for four turns.",
+      "dispel_type": "curse",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 25,
+          "effect_value": 33
+        },
+        {
+          "cost": 25,
+          "rank": 2,
+          "level_req": 30,
+          "effect_value": 46
+        },
+        {
+          "cost": 25,
+          "rank": 3,
+          "level_req": 36,
+          "effect_value": 60
+        },
+        {
+          "cost": 25,
+          "rank": 4,
+          "level_req": 42,
+          "effect_value": 73
+        },
+        {
+          "cost": 25,
+          "rank": 5,
+          "level_req": 48,
+          "effect_value": 87
+        },
+        {
+          "cost": 25,
+          "rank": 6,
+          "level_req": 54,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_sea_spray",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "none",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_curse_of_weakness: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_stormwall",
+      "name": "Stormwall",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 4,
+      "stat_mods": {},
+      "description": "A wall of storm water circles you, absorbing damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 24,
+          "cost": 45,
+          "effect_value": 54
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 50,
+          "effect_value": 60
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 76,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "buff_scope": "combat",
+      "absorb_pct_max_health": 0.18,
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_stormwall",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_ice_barrier: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_storm_front",
+      "name": "Storm Front",
+      "resource_type": "mana",
+      "cooldown": 6,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 20
+      },
+      "description": "For three turns one spell a turn moves the tide an extra step, Groundswell can't break, and you cast faster.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_storm_front",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "none",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_turn_the_tide",
+      "name": "Turn the Tide",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "buff",
+      "duration": 2,
+      "stat_mods": {
+        "haste": 10
+      },
+      "description": "Ebb. Turn the tide early, from any height between low and high. You cast a little faster for two turns as it swings.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_turn_the_tide",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "turn",
+      "requires_talent": false,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_coral_plating",
+      "name": "Coral Plating",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "armor_pct": 15
+      },
+      "description": "Grow coral over an ally's armor, raising it by 15% for three turns.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 45,
+          "effect_value": 33
+        },
+        {
+          "cost": 45,
+          "rank": 2,
+          "level_req": 27,
+          "effect_value": 46
+        },
+        {
+          "cost": 45,
+          "rank": 3,
+          "level_req": 34,
+          "effect_value": 60
+        },
+        {
+          "cost": 45,
+          "rank": 4,
+          "level_req": 42,
+          "effect_value": 73
+        },
+        {
+          "cost": 45,
+          "rank": 5,
+          "level_req": 49,
+          "effect_value": 87
+        },
+        {
+          "cost": 45,
+          "rank": 6,
+          "level_req": 56,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "ally",
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_coral_plating",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_power_word_shield: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_wake_of_the_hill",
+      "name": "Wake of the Hill",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "debuff",
+      "duration": 2,
+      "stat_mods": {
+        "damage_dealt_pct": -10
+      },
+      "description": "A great wake rolls out from you. Every enemy in a row gives you threat and hits 10% softer for two turns.",
+      "target_type": "enemy_aoe",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 22,
+          "effect_value": 100
+        },
+        {
+          "rank": 2,
+          "level_req": 34,
+          "cost": 26,
+          "effect_value": 116
+        },
+        {
+          "rank": 3,
+          "level_req": 38,
+          "cost": 29,
+          "effect_value": 132
+        },
+        {
+          "rank": 4,
+          "level_req": 43,
+          "cost": 34,
+          "effect_value": 154
+        },
+        {
+          "rank": 5,
+          "level_req": 48,
+          "cost": 39,
+          "effect_value": 176
+        },
+        {
+          "rank": 6,
+          "level_req": 53,
+          "cost": 43,
+          "effect_value": 197
+        },
+        {
+          "rank": 7,
+          "level_req": 58,
+          "cost": 48,
+          "effect_value": 219
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_wake_of_the_hill",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "rises",
+      "requires_talent": true,
+      "threat_mult": 1.5,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from starcaller_eclipse_of_fury: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_the_hill_rises",
+      "name": "The Hill Rises",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "armor_pct": 10
+      },
+      "description": "The Walking Hill rises in you. For three turns the tide can't fall, every blow on you rises it, and every crest breaks into a half-strength Barnacle Skin by itself.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_the_hill_rises",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_unsinkable",
+      "name": "Unsinkable",
+      "resource_type": "mana",
+      "cooldown": 15,
+      "effect_type": "buff",
+      "duration": 3,
+      "target_type": "self",
+      "buff_scope": "combat",
+      "stat_mods": {},
+      "description": "For three turns, the next blow that would kill you leaves you at 1 health and fills the tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 50,
+          "effect_value": 100
+        }
+      ],
+      "cast_speed": "instant",
+      "is_instant": true,
+      "icon_id": "tideweaver_unsinkable",
+      "specs": [
+        "tideweaver_leviathan"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "death_prevent": {
+        "hp": 1,
+        "uses": 1
+      },
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_guardian_spirit: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_bell_of_the_deep",
+      "name": "Bell of the Deep",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "dispel",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "A bell rings under the water, removing one magic effect from every member of the party.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 30,
+          "effect_value": 0
+        }
+      ],
+      "target_type": "party",
+      "dispel_type": "magic",
+      "is_instant": true,
+      "icon_id": "tideweaver_bell_of_the_deep",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "dispel_each": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_dispel_magic: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_tidal_bloom",
+      "name": "Tidal Bloom",
+      "resource_type": "mana",
+      "cooldown": 4,
+      "effect_type": "hot",
+      "duration": 2,
+      "stat_mods": {},
+      "description": "Water flowers open round the whole party, laying a healing current on everyone.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 34,
+          "cost": 118,
+          "effect_value": 156
+        },
+        {
+          "rank": 2,
+          "level_req": 40,
+          "cost": 130,
+          "effect_value": 171
+        },
+        {
+          "rank": 3,
+          "level_req": 46,
+          "cost": 142,
+          "effect_value": 188
+        },
+        {
+          "rank": 4,
+          "level_req": 52,
+          "cost": 155,
+          "effect_value": 204
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 167,
+          "effect_value": 220
+        }
+      ],
+      "target_type": "party",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_tidal_bloom",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "current": true,
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from druid_wild_growth: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_the_bell_mothers_toll",
+      "name": "The Bell Mother's Toll",
+      "resource_type": "mana",
+      "cooldown": 8,
+      "effect_type": "heal",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "The great bell tolls. The whole party is healed, every current you have running ticks at once, and the tide rises two.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 75,
+          "effect_value": 68
+        },
+        {
+          "rank": 2,
+          "level_req": 53,
+          "cost": 90,
+          "effect_value": 82
+        },
+        {
+          "rank": 3,
+          "level_req": 55,
+          "cost": 100,
+          "effect_value": 90
+        },
+        {
+          "rank": 4,
+          "level_req": 56,
+          "cost": 109,
+          "effect_value": 99
+        },
+        {
+          "rank": 5,
+          "level_req": 58,
+          "cost": 117,
+          "effect_value": 107
+        }
+      ],
+      "target_type": "party",
+      "is_instant": true,
+      "icon_id": "tideweaver_the_bell_mothers_toll",
+      "specs": [
+        "tideweaver_wellspring"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_circle_of_healing: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_the_ghost_moves",
+      "name": "The Ghost Moves",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 1,
+      "stat_mods": {
+        "damage_taken_pct": -0.8
+      },
+      "description": "Sink out of sight. For a turn almost nothing can touch you, and you come back with two points of tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_the_ghost_moves",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from priest_fade: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_call_of_the_trench_ghost",
+      "name": "Call of the Trench Ghost",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 10
+      },
+      "description": "The Trench Ghost rises behind you for three turns, pushing every enemy back a little each turn and rising the tide.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_call_of_the_trench_ghost",
+      "specs": [
+        "tideweaver_abyss"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_coils_thrash",
+      "name": "Coil's Thrash",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "The old serpent's tail thrashes through a row, dealing Nature damage to every enemy in it.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 19,
+          "effect_value": 19
+        },
+        {
+          "rank": 2,
+          "level_req": 30,
+          "cost": 29,
+          "effect_value": 28
+        },
+        {
+          "rank": 3,
+          "level_req": 37,
+          "cost": 34,
+          "effect_value": 32
+        },
+        {
+          "rank": 4,
+          "level_req": 44,
+          "cost": 39,
+          "effect_value": 37
+        },
+        {
+          "rank": 5,
+          "level_req": 52,
+          "cost": 44,
+          "effect_value": 41
+        },
+        {
+          "rank": 6,
+          "level_req": 60,
+          "cost": 49,
+          "effect_value": 45
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "damage_school": "nature",
+      "cast_speed": "instant",
+      "icon_id": "tideweaver_coils_thrash",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "rises",
+      "wave": true,
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_arcane_explosion: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_kelp_snare",
+      "name": "Kelp Snare",
+      "resource_type": "mana",
+      "cooldown": 5,
+      "effect_type": "debuff",
+      "duration": 3,
+      "stat_mods": {
+        "forced_front": 1,
+        "magic_damage_taken_pct": 5
+      },
+      "description": "Kelp tangles a row. Its enemies are held in the front row and take 5% more magic damage for three turns.",
+      "dispel_type": "curse",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 30,
+          "cost": 25,
+          "effect_value": 33
+        },
+        {
+          "cost": 25,
+          "rank": 2,
+          "level_req": 35,
+          "effect_value": 46
+        },
+        {
+          "cost": 25,
+          "rank": 3,
+          "level_req": 40,
+          "effect_value": 60
+        },
+        {
+          "cost": 25,
+          "rank": 4,
+          "level_req": 44,
+          "effect_value": 73
+        },
+        {
+          "cost": 25,
+          "rank": 5,
+          "level_req": 49,
+          "effect_value": 87
+        },
+        {
+          "cost": 25,
+          "rank": 6,
+          "level_req": 54,
+          "effect_value": 100
+        }
+      ],
+      "buff_scope": "combat",
+      "cast_speed": "medium",
+      "icon_id": "tideweaver_kelp_snare",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "target_type": "enemy_aoe",
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from warlock_curse_of_weakness: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    },
+    {
+      "ability_id": "tideweaver_grandmothers_coil",
+      "name": "Grandmother's Coil",
+      "resource_type": "mana",
+      "cooldown": 10,
+      "effect_type": "buff",
+      "duration": 3,
+      "stat_mods": {
+        "haste": 20
+      },
+      "description": "Grandmother Coil wraps round you. For three turns every spell counts as both flood and ebb, and Groundswell can't break.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 50,
+          "cost": 0,
+          "effect_value": 100
+        }
+      ],
+      "target_type": "self",
+      "is_instant": true,
+      "buff_scope": "combat",
+      "icon_id": "tideweaver_grandmothers_coil",
+      "specs": [
+        "tideweaver_tempest"
+      ],
+      "tide": "none",
+      "requires_talent": true,
+      "_source": "Tideweaver (claude/tideweaver_design.md v6), cloned from mage_icy_veins: its ranks, values, costs, cooldown and speed, so the skill sits where the game's own does (tools/build_tideweaver.py)"
+    }
+  ]
+}

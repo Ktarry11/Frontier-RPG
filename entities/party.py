@@ -364,6 +364,9 @@ class Party:
             # its own turns, so a fight that ended first left it following the party for good.
             if hasattr(member, "release_temporary_pets"):
                 member.release_temporary_pets()
+            # LOW TIDE BETWEEN FIGHTS (Kyle, 20 Dec 2026: "Upon exiting battle we revert to low tide (0/5)")
+            from combat.tide import reset as _reset_tide
+            _reset_tide(member)
 
     # ------------------------------------------------------------------
     # Progression

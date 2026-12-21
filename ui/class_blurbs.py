@@ -759,6 +759,39 @@ BLURBS.update({
     },
 })
 
+# ---------------------------------------------------------------------------------------------- class 31 (20 Dec 2026)
+BLURBS.update({
+    "Tideweaver": {
+        "roles": "Tank, healer or ranged damage", "schools": ["Frost", "Shadow", "Nature"],
+        "summary": "Tideweavers wear cloth and fight with Mana and the Tide. Spirit is everything to them: it's their "
+                   "spell power, their healing and, for the tank, the health they win back every turn. The Tide rises "
+                   "to five and falls back to nothing, and each specialisation plays it a different way.",
+        "lore": "When the worlds joined, raw magic sank into the sea and woke the leviathans sleeping at the bottom. "
+                "Some of them bled, and the blood spread along every coast. A fisherman cut on a net, a swimmer "
+                "who came through in open water, a dockhand who fell off a pier: months later they could feel the "
+                "tide turning a hundred miles away. Nobody trains them in a hall. They find each other on docks and "
+                "beaches, and the older ones teach the newer ones how not to drown in it.",
+        "specs": [
+            ("Leviathan", "Tank", ["Frost"],
+             "Leviathans take Leviathan Form, a hulking sea giant whose armour and regeneration hold the line. Every "
+             "blow that lands on you rises the tide. At the crest you can swell up for a big hit, break into "
+             "Barnacle Skin, or Bleed the Tide to heal. Bellow of the Deep taunts and Fluke Sweep cleaves."),
+            ("Wellspring", "Healer", ["Frost"],
+             "Wellsprings keep currents flowing on the party, and with three of them running the tide rises by "
+             "itself. Spring Tide is the great wave at the crest; Over the Banks spills the tide out as fresh "
+             "currents. Current washes poison and disease away as it heals."),
+            ("Abyss", "Ranged damage", ["Shadow", "Frost"],
+             "Abyss casters push enemies back down the turn order with Pressure, then crush them. Holding the crest "
+             "is The Crush; breaking it is Hadal Collapse; Surface lets the tide go for Mana and a quicker turn. "
+             "There's no damage over time in it at all."),
+            ("Tempest", "Ranged damage", ["Nature", "Frost"],
+             "Tempest casters ride a tide that floods and ebbs on its own: single-target spells hit harder on the "
+             "way up, row spells on the way down. Groundswell grows every wave cast in a row, and Rogue Wave crashes "
+             "at the top of the flood."),
+        ],
+    },
+})
+
 
 def info(class_name):
     return BLURBS.get(class_name) or {"roles": "", "schools": [], "summary": "", "lore": "", "specs": []}

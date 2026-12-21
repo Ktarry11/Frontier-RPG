@@ -1,0 +1,513 @@
+{
+  "spec_name": "Abyss",
+  "tree_id": "tideweaver_abyss",
+  "description": "Shadow and frost. Blood of the Trench Ghost: push enemies down the turn order, then crush them.",
+  "tier_requirements": {
+    "0": 0,
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30
+  },
+  "nodes": [
+    {
+      "talent_id": "tideweaver_abyss_rimed_fingers",
+      "name": "Rimed Fingers",
+      "description": "Increases your Frost damage by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -6,
+      "effects": {
+        "frost_spell_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_abyss_rimed_fingers"
+    },
+    {
+      "talent_id": "tideweaver_abyss_born_in_black_water",
+      "name": "Born in Black Water",
+      "description": "Increases your Shadow damage by 2% per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -6,
+      "effects": {
+        "shadow_spell_damage": 0.02
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_abyss_born_in_black_water"
+    },
+    {
+      "talent_id": "tideweaver_abyss_fathom_weight",
+      "name": "Fathom-Weight",
+      "description": "Fathom Pressure deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -6,
+      "effects": {
+        "ability_tideweaver_fathom_pressure_damage": 0.05
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_abyss_fathom_weight"
+    },
+    {
+      "talent_id": "tideweaver_abyss_lightless",
+      "name": "Lightless",
+      "description": "Increases your spell hit rating by 10 per rank.",
+      "node_type": "passive",
+      "tier": 0,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -6,
+      "effects": {
+        "spell_hit_rating": 10
+      },
+      "connected_to": [],
+      "icon_id": "tideweaver_abyss_lightless"
+    },
+    {
+      "talent_id": "tideweaver_abyss_deep_lance",
+      "name": "Deep Lance",
+      "description": "Blackwater Lance deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_blackwater_lance_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_abyss_rimed_fingers"
+      ],
+      "icon_id": "tideweaver_abyss_deep_lance"
+    },
+    {
+      "talent_id": "tideweaver_abyss_ghost_of_the_trench",
+      "name": "Ghost of the Trench",
+      "description": "Increases your chance to strike critically with spells by 1% per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -4,
+      "effects": {
+        "crit_chance_spell": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_born_in_black_water"
+      ],
+      "icon_id": "tideweaver_abyss_ghost_of_the_trench"
+    },
+    {
+      "talent_id": "tideweaver_abyss_black_ice",
+      "name": "Black Ice",
+      "description": "Fathom Spike deals 7% more damage per rank.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -4,
+      "effects": {
+        "ability_tideweaver_fathom_spike_damage": 0.07
+      },
+      "connected_to": [
+        "tideweaver_abyss_fathom_weight"
+      ],
+      "icon_id": "tideweaver_abyss_black_ice"
+    },
+    {
+      "talent_id": "tideweaver_abyss_sinking_fast",
+      "name": "Sinking Fast",
+      "description": "Sinking Field lays a second stack of Pressure on the first enemy it hits.",
+      "node_type": "passive",
+      "tier": 1,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -4,
+      "effects": {
+        "tideweaver_sinking_fast": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_lightless"
+      ],
+      "icon_id": "tideweaver_abyss_sinking_fast"
+    },
+    {
+      "talent_id": "tideweaver_abyss_abyssal_hunger",
+      "name": "Abyssal Hunger",
+      "description": "Your Shadow spells deal 1% more damage for each stack of Pressure on their target.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_abyssal_hunger": 0.01
+      },
+      "connected_to": [
+        "tideweaver_abyss_deep_lance"
+      ],
+      "icon_id": "tideweaver_abyss_abyssal_hunger"
+    },
+    {
+      "talent_id": "tideweaver_abyss_surface_tension",
+      "name": "Surface Tension",
+      "description": "Surface also pushes the enemy with the most Pressure back a quarter of a turn as you rise.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": -2,
+      "effects": {
+        "tideweaver_surface_push": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_ghost_of_the_trench"
+      ],
+      "icon_id": "tideweaver_abyss_surface_tension"
+    },
+    {
+      "talent_id": "tideweaver_abyss_benthic_depths",
+      "name": "Benthic Depths",
+      "description": "Benthic Prison's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": -2,
+      "effects": {
+        "ability_tideweaver_benthic_prison_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_black_ice"
+      ],
+      "icon_id": "tideweaver_abyss_benthic_depths"
+    },
+    {
+      "talent_id": "tideweaver_abyss_trench_cold",
+      "name": "Trench Cold",
+      "description": "Sinking Field deals 5% more damage per rank.",
+      "node_type": "passive",
+      "tier": 2,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": -2,
+      "effects": {
+        "ability_tideweaver_sinking_field_damage": 0.05
+      },
+      "connected_to": [
+        "tideweaver_abyss_sinking_fast"
+      ],
+      "icon_id": "tideweaver_abyss_trench_cold"
+    },
+    {
+      "talent_id": "tideweaver_abyss_patient_crush",
+      "name": "Patient Crush",
+      "description": "The Crush hits 5% harder per rank for every turn you've held it.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_crush_growth": 0.05
+      },
+      "connected_to": [
+        "tideweaver_abyss_abyssal_hunger"
+      ],
+      "icon_id": "tideweaver_abyss_patient_crush"
+    },
+    {
+      "talent_id": "tideweaver_abyss_hadal_echo",
+      "name": "Hadal Echo",
+      "description": "Hadal Collapse leaves 1 point of tide behind per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_collapse_keeps_tide": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_surface_tension"
+      ],
+      "icon_id": "tideweaver_abyss_hadal_echo"
+    },
+    {
+      "talent_id": "tideweaver_abyss_weight_of_fathoms",
+      "name": "Weight of Fathoms",
+      "description": "Your spell critical strikes deal 20% more damage per rank.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 5,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 0,
+      "effects": {
+        "crit_damage_spell": 0.2
+      },
+      "connected_to": [
+        "tideweaver_abyss_benthic_depths"
+      ],
+      "icon_id": "tideweaver_abyss_weight_of_fathoms"
+    },
+    {
+      "talent_id": "tideweaver_abyss_darker_still",
+      "name": "Darker Still",
+      "description": "Cold Dark also lays a stack of Pressure on your target.",
+      "node_type": "passive",
+      "tier": 3,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 0,
+      "effects": {
+        "tideweaver_darker_still": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_trench_cold"
+      ],
+      "icon_id": "tideweaver_abyss_darker_still"
+    },
+    {
+      "talent_id": "tideweaver_abyss_the_ghost_moves",
+      "name": "The Ghost Moves",
+      "description": "Teaches The Ghost Moves: sink out of sight for a turn, where almost nothing can touch you, and come back with two points of tide.",
+      "node_type": "active",
+      "tier": 4,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 2,
+      "effects": {
+        "unlock_ability": "tideweaver_the_ghost_moves"
+      },
+      "connected_to": [
+        "tideweaver_abyss_patient_crush"
+      ],
+      "icon_id": "tideweaver_the_ghost_moves"
+    },
+    {
+      "talent_id": "tideweaver_abyss_pressure_finds_the_seam",
+      "name": "Pressure Finds the Seam",
+      "description": "Hadal Collapse deals 3% more damage per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_hadal_collapse_damage": 0.03
+      },
+      "connected_to": [
+        "tideweaver_abyss_hadal_echo"
+      ],
+      "icon_id": "tideweaver_abyss_pressure_finds_the_seam"
+    },
+    {
+      "talent_id": "tideweaver_abyss_drowned_light",
+      "name": "Drowned Light",
+      "description": "Fathom Pressure costs 5% less Mana per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_fathom_pressure_cost_pct": 0.05
+      },
+      "connected_to": [
+        "tideweaver_abyss_weight_of_fathoms"
+      ],
+      "icon_id": "tideweaver_abyss_drowned_light"
+    },
+    {
+      "talent_id": "tideweaver_abyss_black_glass_shell",
+      "name": "Black Glass Shell",
+      "description": "Abyssal Shell's cooldown is 1 turn shorter per rank.",
+      "node_type": "passive",
+      "tier": 4,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 2,
+      "effects": {
+        "ability_tideweaver_abyssal_shell_cooldown": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_darker_still"
+      ],
+      "icon_id": "tideweaver_abyss_black_glass_shell"
+    },
+    {
+      "talent_id": "tideweaver_abyss_ten_thousand_more",
+      "name": "Ten Thousand More",
+      "description": "Ten Thousand Fathoms lasts 1 turn longer.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 4,
+      "effects": {
+        "ability_tideweaver_ten_thousand_fathoms_duration": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_the_ghost_moves"
+      ],
+      "icon_id": "tideweaver_abyss_ten_thousand_more"
+    },
+    {
+      "talent_id": "tideweaver_abyss_hadal_patience",
+      "name": "Hadal Patience",
+      "description": "Hadal Collapse deals 4% more damage per rank for every turn you held The Crush before it.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 3,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 4,
+      "effects": {
+        "tideweaver_collapse_patience": 0.04
+      },
+      "connected_to": [
+        "tideweaver_abyss_pressure_finds_the_seam"
+      ],
+      "icon_id": "tideweaver_abyss_hadal_patience"
+    },
+    {
+      "talent_id": "tideweaver_abyss_long_breath",
+      "name": "Long Breath",
+      "description": "Surface gives back 1% more of your maximum Mana for every point you let go.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 4,
+      "effects": {
+        "tideweaver_surface_mana": 0.01
+      },
+      "connected_to": [
+        "tideweaver_abyss_drowned_light"
+      ],
+      "icon_id": "tideweaver_abyss_long_breath"
+    },
+    {
+      "talent_id": "tideweaver_abyss_rime_of_the_trench",
+      "name": "Rime of the Trench",
+      "description": "Blackwater Lance's chance to strike critically is 2% higher per rank.",
+      "node_type": "passive",
+      "tier": 5,
+      "max_points": 2,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 4,
+      "effects": {
+        "ability_tideweaver_blackwater_lance_crit": 2
+      },
+      "connected_to": [
+        "tideweaver_abyss_black_glass_shell"
+      ],
+      "icon_id": "tideweaver_abyss_rime_of_the_trench"
+    },
+    {
+      "talent_id": "tideweaver_abyss_call_of_the_trench_ghost",
+      "name": "Call of the Trench Ghost",
+      "description": "Teaches Call of the Trench Ghost: for three turns the Trench Ghost rises behind you, pushing every enemy back a little each turn and rising the tide.",
+      "node_type": "active",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -3,
+      "hex_y": 6,
+      "effects": {
+        "unlock_ability": "tideweaver_call_of_the_trench_ghost"
+      },
+      "connected_to": [
+        "tideweaver_abyss_ten_thousand_more"
+      ],
+      "icon_id": "tideweaver_call_of_the_trench_ghost"
+    },
+    {
+      "talent_id": "tideweaver_abyss_pressure_without_end",
+      "name": "Pressure Without End",
+      "description": "Hadal Collapse leaves a stack of Pressure on every enemy.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": -1,
+      "hex_y": 6,
+      "effects": {
+        "tideweaver_collapse_leaves": 1
+      },
+      "connected_to": [
+        "tideweaver_abyss_hadal_patience"
+      ],
+      "icon_id": "tideweaver_abyss_pressure_without_end"
+    },
+    {
+      "talent_id": "tideweaver_abyss_glass_heart",
+      "name": "Glass Heart",
+      "description": "Increases your chance to strike critically with spells by 2%.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 1,
+      "hex_y": 6,
+      "effects": {
+        "crit_chance_spell": 2
+      },
+      "connected_to": [
+        "tideweaver_abyss_long_breath"
+      ],
+      "icon_id": "tideweaver_abyss_glass_heart"
+    },
+    {
+      "talent_id": "tideweaver_abyss_lamps_of_the_trench",
+      "name": "Lamps of the Trench",
+      "description": "Pressure pushes enemies back 10% further, still inside the limits.",
+      "node_type": "passive",
+      "tier": 6,
+      "max_points": 1,
+      "cost_per_point": 1,
+      "hex_x": 3,
+      "hex_y": 6,
+      "effects": {
+        "tideweaver_push_pct": 0.1
+      },
+      "connected_to": [
+        "tideweaver_abyss_rime_of_the_trench"
+      ],
+      "icon_id": "tideweaver_abyss_lamps_of_the_trench"
+    }
+  ],
+  "_source_note": "Built by tools/build_tideweaver_talents.py from claude/tideweaver_design.md (v6). Values are per rank, at the game's median talent strength."
+}

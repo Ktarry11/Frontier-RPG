@@ -32,6 +32,8 @@ STAT_CONVERSION_TARGETS = {
     "parry": "parry", "dodge": "dodge", "haste": "haste",
     "crit_chance": "crit_chance_physical", "crit": "crit_chance_physical",
     "crit_chance_spell": "crit_chance_spell",
+    # health per turn: the Tideweaver's Leviathan's Blood turns spirit into hp5 (combat/tide.py)
+    "hp5": "hp5",
 }
 
 #: Talent/stance/form effect keys that name a stat under a DIFFERENT name than
@@ -581,6 +583,9 @@ class Character(StatusEffectMixin):
             },
             "Venomancer": {  # Mail, Intellect/Stamina, Mana or Rage (spec-dependent)
                 "strength": 9, "stamina": 14, "intellect": 15, "spirit": 10, "agility": 10
+            },
+            "Tideweaver": {  # Cloth, SPIRIT (its spell power), Mana and Tide; the Chronomancer's line, spirit and intellect swapped
+                "strength": 7, "stamina": 11, "intellect": 12, "spirit": 18, "agility": 8
             },
             "Chronomancer": {  # Cloth, Intellect, Mana
                 "strength": 7, "stamina": 10, "intellect": 18, "spirit": 12, "agility": 9
@@ -1709,7 +1714,11 @@ class Character(StatusEffectMixin):
         # the conversions FROM attack power, now that it exists (on the old scale: combat applies the world curve)
         for _target, _pct in _conv_ap:
             self._add_conversion(bonuses, _target, _pct * (self.attack_power / max(1e-9, _ws)))
-        self.spell_power = int((int(eff_intellect * 0.2 * _PS.SPELL) + int(bonuses.get("spell_power", 0)))
+        # SPIRIT IS THE TIDEWEAVER'S MAIN STAT (Kyle, 20 Dec 2026: "each spec uses spirit. So spirit heavy"): spirit
+        # takes Intellect's place for spell power and spell crit. Healing already counts both; the mana pool still
+        # comes mostly from Intellect, so a Tideweaver runs a small pool on big regen and has to dance the tide for it.
+        _power_stat = eff_spirit if self.char_class == "Tideweaver" else eff_intellect
+        self.spell_power = int((int(_power_stat * 0.2 * _PS.SPELL) + int(bonuses.get("spell_power", 0)))
                                * (1.0 + bonuses.get("spell_power_pct", 0) / 100.0))
         # healing_power_pct (Starcaller's Aspect of the Goddess: "+15%
         # Healing Power") - same final-multiplier shape as attack_power_pct.
@@ -1726,7 +1735,7 @@ class Character(StatusEffectMixin):
                                      + self._from_stat(self.AGI_PER_CRIT, eff_agility)
                                      + bonuses.get("crit_chance_physical", 0))
         self.crit_chance_spell = (self.BASE_CRIT_SPELL
-                                  + self._from_stat(self.INT_PER_CRIT, eff_intellect)
+                                  + self._from_stat(self.INT_PER_CRIT, _power_stat)
                                   + bonuses.get("crit_chance_spell", 0))
 
         # Hit Rating (Phase 5c): gear-only secondary stat, 1 rating = 1% less
@@ -1934,6 +1943,11 @@ class Character(StatusEffectMixin):
         # Resources (conservative scaling for long-term progression)
         old_health_max = self.health
         self.health = int((100 + eff_stamina * 8) * (1.0 + bonuses.get("max_health_pct", 0)) * _ws)
+        # LEVIATHAN'S BLOOD: every Tideweaver heals a little each turn from spirit, the Leviathan most of all
+        # (combat/tide.py owns the numbers and the soft cap, which needs max health, so it comes after it)
+        if self.char_class == "Tideweaver":
+            from combat.tide import leviathans_blood_hp5
+            self.hp5 += leviathans_blood_hp5(self, eff_spirit)
         old_mana_max = self.mana
 
         # Only Mana-resource classes actually get a Mana pool. Rage/Energy
@@ -3088,6 +3102,9 @@ class Character(StatusEffectMixin):
         # Every builder, spender and talent amount was divided by 10 in the same change (Infernal Strike +2, Sever +1,
         # Skulltaker 4, Hellstorm 5).
         "deathfire": 6,
+        # THE TIDE IS FIVE (Kyle, 20 Dec 2026: "We should have 5 points and High tide and low tide"). It drops back
+        # to 0 when a fight ends (Party.restore_after_combat), never carried into the next one.
+        "tide": 5,
     }
 
     #: RAGE AND STATIC BLEED AWAY OUTSIDE COMBAT, a share of the pool every real second, walking or standing still
@@ -4582,8 +4599,13 @@ class Character(StatusEffectMixin):
         return max(0, getattr(self, "mp5", 0) or 0)
 
     def hp5_total(self):
-        """hp5 from gear and talents plus buffs - health back per turn, or per five seconds."""
-        return max(0, getattr(self, "hp5", 0) or 0)
+        """hp5 from gear and talents plus buffs - health back per turn, or per five seconds. A Tideweaver's own
+        regen moves with the tide (combat/tide.hp5_factor: Old Hide, Sea-Swollen, Barnacle Skin)."""
+        base = max(0, getattr(self, "hp5", 0) or 0)
+        if self.char_class == "Tideweaver":
+            from combat.tide import hp5_factor
+            base *= hp5_factor(self)
+        return base
 
     #: THE FIVE-SECOND RULE (TBC). Kyle, 15 Nov 2026: casters shouldn't be able to "spam their abilities and
     #: have 0 chance to run out of mana. Same with a Healer. This will force casters to think about mana regen.
