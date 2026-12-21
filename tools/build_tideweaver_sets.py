@@ -18,7 +18,7 @@ only its stat SPLIT is turned to spirit, the Tideweaver's main stat:
                                      Druid's bear (tank); 2-, 4- and 6-piece bonuses written for the Tideweaver
                                      (the caster and healer 2-pieces are the ones every caster and healer T1 has)
 
-ICONS: a recolour of the Chronomancer's set art per version (Kyle, 19 Dec 2026: "an item doesn't need a brand-new
+ICONS: a recolour of the Chronomancer's set art; T0 gets one per version, T1 one for all versions as every T1 does (Kyle, 19 Dec 2026: "an item doesn't need a brand-new
 icon; colour-tinting or reusing existing icons is fine"), in the Tideweaver's own palettes. Each version gets its
 own picture (world/gear_sets.icon_for; tools/qa_t0_set_icons.py claim 2).
 """
@@ -88,8 +88,8 @@ T1_BONUSES = {
 
 #: hue (degrees), saturation scale and value scale for each version's icon recolour
 T0_TINT = {"caster": (185, 1.0, 1.0), "healer": (205, 0.9, 1.05), "tank": (150, 0.55, 1.0)}
-T1_TINT = {"leviathan": (150, 0.55, 1.0), "wellspring": (205, 0.9, 1.05), "abyss": (255, 0.8, 0.85),
-           "tempest": (200, 0.25, 0.95)}
+#: T1 has one picture for all four versions, so it takes the class's sea-teal rather than one spec's colour
+T1_TINT = {"abyss": (185, 1.0, 1.0)}
 
 
 def _spirit_first(stats, swap):
@@ -192,6 +192,10 @@ def icons(t0, t1):
                                                ("T1", "t1_tideweaver", "t1_chronomancer", T1_SLOTS, T1_TINT)):
         definition = t0 if tier == "T0" else t1
         kinds = list(definition["variants"])
+        # T1 is one picture for every version, like every other class's T1 (Kyle, 5 Dec 2026: "So each token we only
+        # use identical looks"); T0 versions are recoloured, like every other class's T0
+        if tier == "T1":
+            kinds = kinds[:1]
         for vi, kind in enumerate(kinds):
             hue, sk, vk = tints[kind]
             for slot in slots:
