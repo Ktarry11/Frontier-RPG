@@ -263,11 +263,14 @@ def _more(out):
     kinds = {"skull": sum(1 for v in reg.values() if v.get("kind") == "skull"),
              "frontier": sum(1 for v in reg.values() if v.get("kind") == "frontier"),
              "layer": sum(1 for v in reg.values() if v.get("kind") == "layer")}
-    for kind, label, steps, titles in (("skull", "Skull Zone", (1, 5, 10, 20, kinds["skull"]),
+    for kind, label, steps, titles in (("skull", "Skull Zone", (1, 5, 10, 20, 32, kinds["skull"]),
                                         {10: "the Skull Seeker", kinds["skull"]: "Who Fears No Skull"}),
-                                       ("frontier", "Frontier Zone", (1, 3, 5, kinds["frontier"]),
+                                       # 10 frontiers and 7 depths are fixed steps of their own (the Frontier
+                                       # Twinskull's and the Deepdelver Burrower's, tools/build_collection.py), so a
+                                       # new hidden place moves only "Every" and never takes a mount's goal away
+                                       ("frontier", "Frontier Zone", (1, 3, 5, 10, kinds["frontier"]),
                                         {kinds["frontier"]: "Beyond the Frontier"}),
-                                       ("layer", "Hidden Depth", (1, 3, kinds["layer"]),
+                                       ("layer", "Hidden Depth", (1, 3, 7, kinds["layer"]),
                                         {kinds["layer"]: "the Deep Delver"})):
         for n in sorted(set(x for x in steps if x)):
             every = n == kinds[kind]

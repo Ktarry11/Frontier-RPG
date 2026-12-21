@@ -172599,6 +172599,505 @@
           "dodge_rating": -108
         }
       }
+    ],
+    "hidden_deep_maraudine_gaoler": [
+      {
+        "name": "Crystal Goad",
+        "kind": "damage",
+        "amount": 207,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hobble",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20
+        }
+      },
+      {
+        "name": "Gaoler's Stance",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_captivefed_stoneling": [
+      {
+        "name": "Stone Fist",
+        "kind": "damage",
+        "amount": 219,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Grown Too Heavy",
+        "kind": "damage",
+        "amount": 313,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fed Crust",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_pen_crawler": [
+      {
+        "name": "Mandibles",
+        "kind": "damage",
+        "amount": 207,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crawler Venom",
+        "kind": "dot",
+        "amount": 83,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Pinned",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_gaolmaster_ruhk": [
+      {
+        "name": "The Key Ring",
+        "kind": "damage",
+        "amount": 388,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drag to the Pen",
+        "kind": "damage",
+        "amount": 738,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shackled",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -28,
+            "attack_power": -30
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Lash of the Gaol",
+        "kind": "dot",
+        "amount": 194,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Every Clan's Hate",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 110
+          }
+        },
+        "boss_rework": "turns_pass"
+      }
+    ],
+    "hidden_the_stonefed": [
+      {
+        "name": "Swallowing Stone",
+        "kind": "damage",
+        "amount": 389,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Feeding Time",
+        "kind": "damage",
+        "amount": 778,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Turned to Crystal",
+        "kind": "damage",
+        "amount": 331,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -26,
+            "armor": -60
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Grinding",
+        "kind": "dot",
+        "amount": 214,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Fattened",
+        "kind": "damage",
+        "amount": 331,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 120,
+            "magic_resistance": 50
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "The Vein Shudders",
+        "kind": "damage",
+        "amount": 389,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_first_kraal_shade": [
+      {
+        "name": "Foal's Cry",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Older Than Grief",
+        "kind": "dot",
+        "amount": 95,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Unborn",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -24,
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_kraal_ancestor": [
+      {
+        "name": "First Hoof",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Old Charge",
+        "kind": "damage",
+        "amount": 321,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Before the Clans",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_earthblood_elemental": [
+      {
+        "name": "Bleeding Rock",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Earthblood",
+        "kind": "dot",
+        "amount": 96,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Warm Stone",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_khoraz_the_first_spear": [
+      {
+        "name": "The Spear That Killed Zaetar",
+        "kind": "damage",
+        "amount": 390,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Patricide",
+        "kind": "damage",
+        "amount": 819,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Father's Blood",
+        "kind": "damage",
+        "amount": 332,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -30,
+            "armor": -70
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "The Wound That Never Closed",
+        "kind": "dot",
+        "amount": 234,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 5
+      },
+      {
+        "name": "First of the Clans",
+        "kind": "damage",
+        "amount": 332,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 120
+          }
+        },
+        "boss_rework": "turns_pass"
+      }
+    ],
+    "hidden_the_weeping_stone": [
+      {
+        "name": "A Mother's Tears",
+        "kind": "damage",
+        "amount": 390,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Grief Like a Landslide",
+        "kind": "damage",
+        "amount": 780,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Unforgiven",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -34,
+          "agility": -28
+        }
+      },
+      {
+        "name": "Weeping",
+        "kind": "dot",
+        "amount": 215,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Stone Remembers",
+        "kind": "heal",
+        "amount": 780,
+        "cooldown": 6,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_the_stone_womb": [
+      {
+        "name": "The Earth Closes",
+        "kind": "damage",
+        "amount": 394,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Born Again in Stone",
+        "kind": "damage",
+        "amount": 867,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swallowed",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": -32,
+            "armor": -80
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Pressed Under",
+        "kind": "dot",
+        "amount": 236,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Older Than Anyone",
+        "kind": "damage",
+        "amount": 335,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor": 130,
+            "magic_resistance": 70
+          }
+        },
+        "boss_rework": "turns_pass"
+      },
+      {
+        "name": "Every Foal at Once",
+        "kind": "damage",
+        "amount": 394,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

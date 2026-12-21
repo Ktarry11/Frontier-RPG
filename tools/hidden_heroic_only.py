@@ -33,6 +33,8 @@ HIDDEN_HEROIC_ONLY = {
                         "Every page is blank until you need it, and then it isn't.", "skull"),
     "The Thorn-Mother": ("hh_thornmothers_embrace", "Thorn-Mother's Embrace", "chest", "armor", "leather",
                          "hunter", "Grown, not stitched. It still puts out a thorn now and then.", "skull"),
+    "The Stonefed": ("hh_vein_of_the_stonefed", "Vein of the Stonefed", "waist", "armor", "plate", "bulwark",
+                     "A girdle cut from the crystal vein itself. It's heavier on the days it's hungry.", "skull"),
     # ---- skull zones (68)
     "The Brine King": ("hh_crown_of_the_brine", "Crown of the Brine", "head", "armor", "mail", "hunter_crit",
                        "Salt crusts back over it however often you scrub it.", "skull"),
@@ -106,6 +108,8 @@ HIDDEN_HEROIC_ONLY = {
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),
+    "The Stone Womb": ("hh_first_kraals_foalstone", "The First Kraal's Foalstone", "neck", "armor", None, "nature",
+                       "A disc of warm stone with no hoofprint pressed into it yet.", "frontier"),
     "The Keeper of the First Page": ("hh_page_before_writing", "The Page Before Writing", "off_hand", "weapon", "tome", "void",
                                      "One page, older than writing, and you can almost read it.", "frontier"),
     "Gulpmaw": ("hh_coal_forest_carapace", "Coal-Forest Carapace", "chest", "armor", "plate", "earthen",

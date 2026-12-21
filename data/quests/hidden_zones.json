@@ -12851,6 +12851,243 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_firstkraal_quiet",
+      "title": "Quiet the Kraal",
+      "giver_npc_id": "hz_kraal_tahsin",
+      "zone": "the_first_kraal",
+      "level_min": 54,
+      "level_max": 56,
+      "elite": false,
+      "description": "I'm Tahsin, and I was Maraudine until the day they took me down to meet our mother and I kept walking past her. This is where the first of us were foaled, before there were clans, and before anybody had a reason to hate anybody. The ancestors still stand guard over the kraal, and they don't know the world above them has gone to war. The rock bleeds down here too, and what comes out of it walks. Lay the Kraal Ancestors to rest and break the Earthblood Elementals, so the old ones can sleep.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kraal Ancestor",
+          "count": 6
+        },
+        {
+          "type": "kill",
+          "target": "Earthblood Elemental",
+          "count": 5
+        }
+      ],
+      "reward_exp": 5899,
+      "reward_gold": 22572,
+      "accept_text": "They're on the clover's rim, between the lobes. Go round, because everything down here goes round.",
+      "turn_in_text": "The rim's quiet, and I heard the ancestors sigh when they went down.\n\nThey were good, you know, the first of us. The worst thing any of them ever did is waiting for you at the top of the clover.",
+      "unique_item_defs": [
+        {
+          "name": "Ancestor-Ward Gauntlets",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 14
+          },
+          "secondary_stats": {
+            "parry_rating": 8
+          },
+          "armor_type": "plate",
+          "armor_value": 316,
+          "label": "Plate Gloves (Sta/Def)"
+        },
+        {
+          "name": "Rimwalker's Boots",
+          "slot": "feet",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {
+            "agility": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 17,
+            "hit_rating": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 131,
+          "label": "Leather Boots (Agi/Crit)"
+        },
+        {
+          "name": "Kraal-Keeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 58,
+          "rarity": "rare",
+          "required_level": 54,
+          "primary_stats": {},
+          "secondary_stats": {
+            "healing_power": 23,
+            "spell_power": 17,
+            "mp5": 4
+          },
+          "armor_type": "cloth",
+          "armor_value": 80,
+          "label": "Cloth Shoulders (Int/Spi)"
+        }
+      ],
+      "next_quest_id": "hz_firstkraal_tokens"
+    },
+    {
+      "quest_id": "hz_firstkraal_tokens",
+      "title": "The Foals' Names",
+      "giver_npc_id": "hz_kraal_tahsin",
+      "zone": "the_first_kraal",
+      "level_min": 55,
+      "level_max": 57,
+      "elite": false,
+      "description": "When a foal was born in the first kraal, its mother pressed its hoof into a disc of warm stone, and that stone was its name until it was old enough to choose one. The shades out on the foaling ground carry the tokens, and they can't remember whose they are. I'd like to lay them on the mother-stone where they belong, every one I can find. It won't mend anything, but somebody ought to remember the foals. Bring me the hoof-tokens the First Kraal Shades are carrying.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kraal_foal_token",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6008,
+      "reward_gold": 22990,
+      "accept_text": "The shades wander everywhere, but most of them stay close to the foaling ground, where they were born.",
+      "turn_in_text": "Six names, and none of them a clan's name.\n\nNot one of these foals was Gelkis or Magram or Kolkar or Maraudine. They were just foals. I'll lay them on the stone tonight, and I'll tell the elder at Freewater if I ever climb back up.",
+      "unique_item_defs": [
+        {
+          "name": "Foalstone Pendant",
+          "slot": "neck",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 21,
+            "crit_chance_spell": 8
+          },
+          "label": "Neck (Int/Spi/Healing)"
+        },
+        {
+          "name": "Hoofprint Legguards",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "crit_chance_physical": 12
+          },
+          "armor_type": "mail",
+          "armor_value": 309,
+          "label": "Mail Legs (Agi/Int/AP)"
+        },
+        {
+          "name": "Warm-Stone Bracers",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "rare",
+          "required_level": 55,
+          "primary_stats": {
+            "strength": 13,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 10
+          },
+          "armor_type": "plate",
+          "armor_value": 321,
+          "label": "Plate Bracers (Str/Int)"
+        }
+      ],
+      "next_quest_id": "hz_firstkraal_first_spear"
+    },
+    {
+      "quest_id": "hz_firstkraal_first_spear",
+      "title": "The First Spear (Elite)",
+      "giver_npc_id": "hz_kraal_tahsin",
+      "zone": "the_first_kraal",
+      "level_min": 56,
+      "level_max": 58,
+      "elite": true,
+      "description": "Khoraz was the first centaur to raise a spear, and he raised it against his own father. He's in the spear hall on the west of the clover, still holding it. Theradras wept when Zaetar died, and her grief set into stone at the top of the clover, where it's still weeping. In the middle the mother-stone the first of us were foaled on has been fed for three years by the Maraudine upstairs, and it's waking up hungry. Put down Khoraz, the Weeping Stone and the Stone Womb, and maybe the clans can stop paying for that first spear.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Khoraz, the First Spear",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Weeping Stone",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Stone Womb",
+          "count": 1
+        }
+      ],
+      "reward_exp": 10640,
+      "reward_gold": 42560,
+      "accept_text": "The middle opens only from the top of the clover. Take your best, because none of them will make it easy.",
+      "turn_in_text": "It's done, all three of them, and the whole kraal went still around me.\n\nThe ancestors are lying down, the stone's stopped weeping, and the spear's just a spear. I think I'll climb back up now. I'd like to see what the sky looks like when nobody's fighting under it.",
+      "unique_item_defs": [
+        {
+          "name": "Clover-Walker's Hauberk",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "agility": 27
+          },
+          "secondary_stats": {
+            "haste": 12,
+            "attack_power": 28
+          },
+          "armor_type": "mail",
+          "armor_value": 315,
+          "label": "Mail Chest (Int/Haste)"
+        },
+        {
+          "name": "Mother-Stone Breastplate",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "stamina": 24,
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 19
+          },
+          "armor_type": "plate",
+          "armor_value": 472,
+          "label": "Plate Chest (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Kraal-Born Jerkin",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "rare",
+          "required_level": 56,
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "haste": 12,
+            "crit_chance_physical": 12
+          },
+          "armor_type": "leather",
+          "armor_value": 196,
+          "label": "Leather Chest (Agi/Crit)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

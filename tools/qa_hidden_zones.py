@@ -252,7 +252,11 @@ def main():
     # Kyle: "They will only be in 10% of the skull zones" - and then asked for a second, in the
     # Underdark dungeon. So rare, not a rule of exactly one in ten: never more than one in four.
     # One in four, rounded up (Kyle, 14 Dec 2026, at 10 against 39: "Loosen the rule to fit").
-    if kinds.get("frontier", 0) > max(1, -(-(kinds.get("skull", 0) + kinds.get("layer", 0)) // 4)):
+    # Frontiers Kyle asked for by name sit outside the count: Maraudon's (20 Dec 2026, "I will want a frontier
+    # dungeon in Mara. So it'll need a skull zone + frontier").
+    asked = {"The First Kraal"}
+    n_front = sum(1 for z, i in reg.items() if i.get("kind") == "frontier" and z not in asked)
+    if n_front > max(1, -(-(kinds.get("skull", 0) + kinds.get("layer", 0)) // 4)):
         bad.append("frontier zones are getting common")
     print(f"{kinds.get('layer', 0)} hidden layers, {kinds.get('skull', 0)} skull zones, "
           f"{kinds.get('frontier', 0)} frontier zones, {len(ck)} creatures, "
