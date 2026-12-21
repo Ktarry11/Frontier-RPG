@@ -275,6 +275,57 @@ TREES = [
 ]
 
 
+#: Kyle, 21 Dec 2026: "Branch it slightly, but not wildly", "So they all look different", and of the old CoA trees,
+#: "before was an absolute mess of horizontal and zig zags". So each tree stays a waterfall (every line runs UP to the
+#: row above, never sideways), on five columns with one slot empty in every row. Where the empty slot moves, a line
+#: steps one column diagonally, and each tree moves its gap its own way, so the four have their own shapes:
+#:   Leviathan, the Walking Hill: a broad shoulder that narrows to a spine and spreads again at the base
+#:   Wellspring, the spring: one source at the top that splits into two streams and meets again
+#:   Abyss, the trench: the gap sinks steadily from one side to the other, a slope into the dark
+#:   Tempest, the waves: the gap rocks from side to side like a swell
+#: Each list is the empty column (0 to 4) for tiers 0 to 6.
+GAPS = {
+    "tideweaver_leviathan": [2, 2, 0, 4, 0, 4, 2],
+    "tideweaver_wellspring": [0, 4, 2, 2, 0, 4, 2],
+    "tideweaver_abyss": [4, 4, 3, 2, 1, 0, 0],
+    "tideweaver_tempest": [1, 3, 1, 3, 1, 3, 2],
+}
+#: the talent screen stretches every tree to the full width (with a fixed margin), so columns this close keep the
+#: tree narrower and each one-column diagonal falls steeply instead of running nearly flat
+COLS = [-0.8, -0.4, 0.0, 0.4, 0.8]
+
+
+def _branch(tree_id, nodes):
+    """Re-seat each row on five columns, skipping that row's gap and keeping its order, then hang every talent from
+    the talent straight above it, or, if that slot is the gap, from the nearer neighbour above (one column over)."""
+    gaps = GAPS[tree_id]
+    by_tier = {}
+    for n in nodes:
+        by_tier.setdefault(n["tier"], []).append(n)
+    col_of = {}
+    for t, row in by_tier.items():
+        row.sort(key=lambda n: n["hex_x"])
+        cols = [c for c in range(5) if c != gaps[t]]
+        assert len(cols) == len(row), (tree_id, t, len(row))
+        for n, c in zip(row, cols):
+            n["hex_x"] = COLS[c]
+            col_of[n["talent_id"]] = (t, c)
+    at = {v: k for k, v in col_of.items()}
+    for n in nodes:
+        t, c = col_of[n["talent_id"]]
+        if t == 0:
+            n["connected_to"] = []
+            continue
+        if (t - 1, c) in at:
+            n["connected_to"] = [at[(t - 1, c)]]
+            continue
+        # the slot above is empty: step to a neighbour, the side the gap moved from first
+        for dc in ((-1, 1) if gaps[t - 1] - gaps[t] >= 0 else (1, -1)):
+            if (t - 1, c + dc) in at:
+                n["connected_to"] = [at[(t - 1, c + dc)]]
+                break
+
+
 def main():
     for tree_id, spec, nodes, desc in TREES:
         assert len(nodes) == 28, (tree_id, len(nodes))
@@ -285,6 +336,7 @@ def main():
             n["connected_to"] = [c for c in n["connected_to"]
                                  if next(m for m in tree["nodes"] if m["talent_id"] == c)["tier"] < n["tier"]]
         waterfall(tree["nodes"])
+        _branch(tree_id, tree["nodes"])
         for node in tree["nodes"]:
             eff = node["effects"]
             if "unlock_ability" in eff:
