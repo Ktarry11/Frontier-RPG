@@ -39,13 +39,30 @@ B.MAPS = {
     SQ.TOWN: ("tools.handbuilt_shadowprey_village", "START", None),            # the town: reachability only
     SQ.HOOF: (None, None, ("Desolace North", "Hoofrock Hollow")),
     SQ.TAF: (None, None, ("Desolace North", "Thunder Axe Fortress")),
+    SQ.SINK: (None, None, ("Desolace Middle", "The Salt Sink")),
 }
-B.CAVES = {SQ.HOOF, SQ.TAF}
+B.CAVES = {SQ.HOOF, SQ.TAF, SQ.SINK}
+
+
+def repay():
+    """Move the quests in SQ.PAYS onto the faction named there (the shared builder pays by giver)."""
+    import json
+    path = ROOT / "data/factions/factions.json"
+    t = path.read_text(encoding="utf-8")
+    fd = json.loads(t)
+    for fid, f in fd["factions"].items():
+        qr = f.get("quest_rep") or {}
+        if "also" in qr:
+            qr["also"] = [q for q in qr["also"] if q not in SQ.PAYS]
+    for qid, fid in SQ.PAYS.items():
+        fd["factions"][fid]["quest_rep"].setdefault("also", []).append(qid)
+    path.write_text(json.dumps(fd, indent=2, ensure_ascii=False) + ("\n" if t.endswith("\n") else ""), encoding="utf-8")
 
 
 def main():
     rc = B.main()
     if rc == 0:
+        repay()
         # the reward items onto the game's one curve (the push's own check holds every item to it)
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, stdout=subprocess.DEVNULL)

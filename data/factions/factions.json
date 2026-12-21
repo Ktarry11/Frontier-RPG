@@ -602,8 +602,6 @@
           "dsx_the_warlords_pit",
           "dsx_the_kennel_cut",
           "dsx_the_fouled_moonwell",
-          "dsx_the_last_spring",
-          "dsx_khan_ozhars_den",
           "dsx_gnashmaw",
           "dsx_the_runners_satchels",
           "dsx_ley_hunters",
@@ -612,7 +610,24 @@
           "dsx_the_thrice_drowned",
           "dsx_rattler_skins",
           "dsx_hyenas_on_the_strays",
-          "dsx_makesh_the_unbound"
+          "dsx_makesh_the_unbound",
+          "dsx_crabs_on_the_shingle",
+          "dsx_the_stoneshapers",
+          "dsx_names_on_the_long_grey",
+          "dsx_vultures_on_the_timber",
+          "dsx_dustcoat_hides",
+          "dsx_lizard_tails",
+          "dsx_goldwing_dust",
+          "dsx_the_long_walk",
+          "dsx_ghosts_of_the_herd",
+          "dsx_the_bone_fields",
+          "dsx_the_unburied_matriarch",
+          "dsx_the_old_bulls",
+          "dsx_crystal_spearheads",
+          "dsx_magram_scouts",
+          "dsx_windchaser_feathers",
+          "dsx_old_greyshell",
+          "dsx_the_brine_mourner"
         ]
       },
       "kill_rep": {
@@ -6153,6 +6168,223 @@
         "The Lightwell flickered because the watchers are failing, and the pale lights that mean nothing are the first things to have slipped past them. The First Light has worked out, slowly, that the Deepcallers' Last Bell ringing on its own and the drowned city rising on the Azshara shore are the same thing seen from two sides. The dark is waking, and it's calling to the ones it has called before.",
         "The First Light has decided that the Oaren can't wait any longer, which for the Oaren is the most frightening decision they've made in living memory. It has asked the people the Oaren trust most to go down with the wardens to the Lantern Floor when the time comes, and to carry a light past the door for the first time in ten thousand years, so the watchers will know they aren't alone."
       ]
+    },
+    "the_unclaimed": {
+      "name": "The Unclaimed",
+      "description": "Centaur who walked away from Desolace's four clans, and the tauren and trolls who came to drink with them. They keep a spring called Freewater in the middle of the grey, and they won't fight for any khan.",
+      "home_zone": "desolace_middle",
+      "home_name": "Freewater, in Desolace Middle",
+      "leader": {
+        "title": "Elder",
+        "name": "Varekh",
+        "npc_id": "dm_unclaimed_elder",
+        "location": "Freewater, Desolace Middle",
+        "line": "Everyone who drinks at this spring left a clan to get here. We don't ask which one, and you won't either."
+      },
+      "_lore_note": "Kyle, 20 Dec 2026: one new faction for Desolace, led by centaur who quit the clan war and live alongside tauren and trolls; rep comes from fighting all four clans' warbands. Named the Unclaimed in the brief (claude/desolace_brief.md).",
+      "lore": [
+        "Desolace has four centaur clans, and they've been at war with each other for longer than anyone alive can remember. The Kolkar hold the north, the Gelkis and the Magram the middle, and the Maraudine the ravine in the south, at the door of the caves they call their mother's. They fight over water, and over which of them the earth loves best, and over every insult any of them has ever thrown.",
+        "Three years ago the world changed, and a desert from the other side of it landed on Desolace. Its salt pan swallowed springs that had been sweet since before the clans had names. There was less water than ever, and the clans did what they'd always done when there was less of something, which was to fight harder for what was left.",
+        "Freewater is a spring in the open grey between the Gelkis and the Magram, too exposed for either clan to hold. The first centaur to stop there was a Gelkis elder called Varekh, who had walked out of his village on the night his khan sent his sons to poison a Magram well. Others followed him, one or two at a time: a Magram rider, a Maraudine stone-worker, a Kolkar who'd been a raider since he could hold a bow.",
+        "They call themselves the Unclaimed, because no khan can claim them. There's no war paint at Freewater, no clan mark and no khan, and nobody asks a newcomer where they came from. The tauren who lost their homes in Mulgore drink there too, and so do the Darkspear from Shadowprey, who send food up the road when they've got any to spare. Every clan in Desolace would like them dead, because to a centaur a deserter is worse than an enemy."
+      ],
+      "lore_revered": [
+        "Every one of the Unclaimed gave up something to drink at Freewater. Most of them gave up everyone they had ever known. A centaur who leaves a clan isn't allowed to go back, and the clan sings the deserter's name at the fire as if they'd died, so that the foals will grow up thinking they had.",
+        "Scout Tihra rode for the Magram until the day she was ordered to burn a Gelkis camp with the foals still in it. She turned her horse round in front of her whole band and rode away, and three of her old friends chased her halfway across the grey. She keeps the trail for Freewater now, and she knows every rider who's sworn to bring her head back to Khan Jehn by name.",
+        "Brakhun learned stone from the Maraudine, who can knap a spear out of crystal sharper than steel. He left them because they took him down into their mother's caves, and he didn't like what he heard there. He's teaching himself iron at a forge he built out of a wreck's boiler, and he's still very bad at it, and everyone at Freewater carries one of his knives anyway.",
+        "Mother Ehrene carries water. Every night she walks out of Freewater with skins on her back, and she leaves them where the clans' wounded lie after a raid, whichever clan they belong to. All four clans have shot at her, and none of them has ever hit her. Some of the riders who've drunk from her skins have turned up at Freewater a season later, with no paint on their faces, asking if there's room.",
+        "Kadesh killed for a khan for twenty years. He stands guard at Freewater now and won't raise his weapon unless someone comes into the camp, and so far nobody has. He says that's the hardest thing he's ever done, and the Unclaimed believe him."
+      ],
+      "lore_exalted": [
+        "The Unclaimed know a thing the clans don't say out loud. The centaur are the children of Zaetar, the son of Cenarius, and of Theradras, the earth princess, and the first thing the first centaur ever did was kill their father. Theradras cursed them for it. The clans have their own stories about the curse, and every clan's story says the curse fell on the other three.",
+        "Elder Varekh believes the war is the curse, and has been all along. He says the clans don't fight because they're centaur, but because they've been told for ten thousand years that a centaur's whole worth is the blood of whoever stands across the water from them. He says nobody's born a Gelkis, and that it's something you're taught, the same as anything else, and that a thing that's taught can be unlearned.",
+        "The salt changed something nobody expected. For the first time in their history, all four clans are dying of the same thing. The springs that went to brine were Kolkar springs and Gelkis springs and Magram springs alike. The salt doesn't care which of them the earth loves best, and some of the younger riders in every clan have started to notice.",
+        "The Maraudine went further down into their mother's caves after the salt came, and they took prisoners with them, from every clan. Brakhun says that whatever's waking under Maraudon is waking because it's being fed. Oshana says the gold flowers in the middle of the grey are growing on whatever is leaking up out of it.",
+        "Varekh wants to call a moot, the four clans at one fire, at Freewater, under no khan's banner. Nobody's come to it yet. Last month, though, somebody left a Kolkar spear at the edge of the spring, with its point in the ground, which is how centaur say that they're ready to talk. Varekh hasn't touched it, and he goes out every morning to make sure it's still standing."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/build_desolace_quests.py): the Unclaimed at Freewater.",
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": [],
+        "also": [
+          "dsx_neither_clan",
+          "dsx_the_shamans_drums",
+          "dsx_tihras_old_band",
+          "dsx_khan_jehn",
+          "dsx_the_bloomdrunk",
+          "dsx_earthcallers_stones",
+          "dsx_the_salt_is_coming",
+          "dsx_khan_shaka",
+          "dsx_timber_for_freewater",
+          "dsx_a_sample_for_oshana",
+          "dsx_the_last_spring",
+          "dsx_khan_ozhars_den",
+          "dsx_maraudine_on_the_road",
+          "dsx_khan_hratha"
+        ]
+      },
+      "dungeon_rep": {
+        "_comment": "A boss kill in Maraudon pays 75: the Maraudine took prisoners from every clan down into their mother's caves (tools/build_maraudon_content.py).",
+        "per_boss": 75,
+        "dungeons": [
+          "Maraudon: The Wicked Grotto",
+          "Maraudon: Foulspore Cavern",
+          "Maraudon: Earth Song Falls"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "Kyle, 20 Dec 2026: rep comes from fighting all four clans' warbands. The Kolkar, Gelkis, Magram and Maraudine on Desolace's maps and in Hoofrock Hollow: 10 a kill to Honored. The Maraudine on the ravine and in Maraudon's grotto: 10 a kill to Revered."
+        ],
+        "creatures": {
+          "Kolkar Waylayer": [
+            10,
+            "honored"
+          ],
+          "Kolkar Road Raider": [
+            10,
+            "honored"
+          ],
+          "Kolkar Hoofbreaker": [
+            10,
+            "honored"
+          ],
+          "Kolkar Windcaller": [
+            10,
+            "honored"
+          ],
+          "Kolkar Spring-Warden": [
+            10,
+            "honored"
+          ],
+          "Kolkar Den-Guard": [
+            10,
+            "honored"
+          ],
+          "Kolkar Pen-Keeper": [
+            10,
+            "honored"
+          ],
+          "Kolkar Stormspeaker": [
+            10,
+            "honored"
+          ],
+          "Gelkis Outrunner": [
+            10,
+            "honored"
+          ],
+          "Gelkis Windchaser": [
+            10,
+            "honored"
+          ],
+          "Gelkis Earthcaller": [
+            10,
+            "honored"
+          ],
+          "Gelkis Stamper": [
+            10,
+            "honored"
+          ],
+          "Gelkis Mystic": [
+            10,
+            "honored"
+          ],
+          "Magram Wrangler": [
+            10,
+            "honored"
+          ],
+          "Magram Scout": [
+            10,
+            "honored"
+          ],
+          "Magram Mauler": [
+            10,
+            "honored"
+          ],
+          "Magram Boneshaper": [
+            10,
+            "honored"
+          ],
+          "Magram Marauder": [
+            10,
+            "honored"
+          ],
+          "Maraudine Wrangler": [
+            10,
+            "honored"
+          ],
+          "Maraudine Stoneshaper": [
+            10,
+            "honored"
+          ],
+          "Maraudine Marauder": [
+            10,
+            "honored"
+          ],
+          "Maraudine Spearwarden": [
+            10,
+            "honored"
+          ],
+          "Maraudine Earthshaper": [
+            10,
+            "honored"
+          ],
+          "Maraudine Kodo-Taker": [
+            10,
+            "honored"
+          ],
+          "Maraudine Gatewarden": [
+            10,
+            "revered"
+          ],
+          "Deep Maraudine Raider": [
+            10,
+            "revered"
+          ],
+          "Deep Maraudine Stonecaller": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "dm_unclaimed_quartermaster": {
+            "friendly": [
+              "unique:tabard_the_unclaimed",
+              "unc_freewater_draught"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:unc_freewater_cord",
+              "rep_unc_springwoven_sash"
+            ],
+            "revered": [
+              "unique:unc_deserters_riding_jerkin",
+              "unique:unc_spring_keepers_wraps",
+              "unique:unc_unraised_guard",
+              "unique:unc_moot_cowl",
+              "unique:unc_unpainted_grips",
+              "unique:unc_brakhuns_iron_band",
+              "rep_unc_dustcoat_boots"
+            ],
+            "exalted": [
+              "unique:unc_the_spear_left_standing",
+              "unique:unc_ehrenes_waterstaff",
+              "unique:unc_hammer_of_no_khan",
+              "rep_unc_riders_leggings",
+              "rep_unc_freewater_ironhelm"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_unclaimed_shelf.py, 20 Dec 2026): friendly the Freewater Draught, honored a neck piece and a pattern, revered six blues and a pattern, exalted three epics and two recipes."
+        ],
+        "quests": {}
+      }
     }
   }
 }

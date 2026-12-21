@@ -158,6 +158,9 @@ FB1 = ["argent_dawn", "booty_bay_authority", "crimson_codex", "darkspear_tribe",
        "the_forsaken", "the_liquidators", "thorium_brotherhood", "thunder_bluff", "unbroken_horn"]
 for _fid in FB1:
     BANNERS[_fid] = f"assets/buildings/fb_{_fid}.png"
+# the Unclaimed (20 Dec 2026): the Nine Banners' banner with its eagle taken off and the cloth turned the grey-blue of
+# the waste, because there's no clan mark at Freewater (data/factions/factions.json, their lore)
+BANNERS["the_unclaimed"] = "assets/buildings/fb_the_unclaimed.png"
 BANNER_HEIGHT = 3.2
 
 
