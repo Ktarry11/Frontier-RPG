@@ -152,8 +152,11 @@ SKILLS = [
         description="Ebb. Let the tide bleed out of you and heal yourself, more for every point you let go.")),
 
     # ---------------------------------------------------------------- Wellspring (healer)
+    # 4 turns, not Rejuvenation's 3 (21 Dec 2026 smoke test): the tide rises with three allies under currents, and
+    # before Spring Rain (40) a 3-turn Current on a 1-turn cooldown kept only about two covered, so a party
+    # Wellspring took nine turns to rise once. effect_value is the TOTAL, so a cast heals the same, spread wider.
     ("current", "Current", "druid_rejuvenation", dict(
-        specs=[WELL], tide="none", current=True, cleanses_each_tick=True, first=10,
+        specs=[WELL], tide="none", current=True, cleanses_each_tick=True, first=10, duration=4,
         description="Lay a strong current on an ally. It heals them each turn and washes out a poison or a disease "
                     "as it runs.")),
     ("spring_rain", "Spring Rain", "druid_wild_growth", dict(
