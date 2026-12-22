@@ -59,4 +59,4 @@ stuff", "But hidden and subtle..."
 - **Placed blind like any secret**, in one with no seller and no door yet, outside the hidden zones.
 
 The eggs so far: Tiny Tina, a goblin sapper with a brick she's very fond of (`tools/build_easter_eggs.py`), and four in Un'Goro Crater
-(`tools/build_ungoro_secrets.py`).
+(`tools/build_ungoro_secrets.py`), and three in Silithus (`tools/build_silithus_secrets.py`).

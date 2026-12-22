@@ -1898,7 +1898,8 @@ def write_people():
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
-             + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests())
+             + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests()
+             + silithus_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -5502,6 +5503,128 @@ def ungoro_hidden_quests():
     ]
 
 
+# ============================================================================ SILITHUS (22 Dec 2026)
+# A hollow with Earth's night still over it. Placed blind (Kyle is never told where).
+_OS = (58, 60)
+
+ZONES["The Old Sky"] = dict(
+    kind="skull", parent="The Drowned Dunes", levels=_OS,
+    creatures={
+        "Night-Blue Jackal": _creature("beast_fast", 58, False, "cs_rift_jackal", DMG("Snap in the Dark"),
+                                       DMG("Two From the Left", 1.4, 3), DOT("Cold Bite", 0.42, sch="frost")),
+        "Star-Licking Addax": _creature("beast_large", 58, False, "si_addax", DMG("Bright Horn", 1.05),
+                                        DMG("Run at the Reflection", 1.5, 3), BUF("Starlit Hide", armor=80)),
+        "Fallen Spark": _creature("elemental_caster", 59, False, "cs_star_wisp", DMG("Pinprick of Light", sch="arcane"),
+                                  DMG("Burns Going Down", 1.5, 3, "fire"), DEB("Dazzled", agility=-18, intellect=-18)),
+        "Tally-Keeper": _creature("beast_large", 59, False, "si_longleg", DMG("Scratches a Mark"),
+                                  DMG("Crosses One Off", 1.6, 3, "shadow"), DEB("Lost Count", intellect=-18, spirit=-18)),
+        "The One Who Counts Them": _creature("beast_large", 60, True, "si_boss_teacher",
+            DMG("Four Thousand and Nine", sch="shadow"), DMG("Four Thousand and Ten", 1.8, 3, "shadow"),
+            DEB("Start Again", agility=-22, intellect=-22), BUF("Do Not Interrupt", sch="arcane", armor=100, magic_resistance=60),
+            DMG("Puts One Out", 1.0, 5, "shadow")),
+        "The Star That Wouldn't Set": _creature("elemental_bruiser", 60, True, "sk_falling_star",
+            DMG("Very Old Light", sch="arcane"), DMG("Falls, and Keeps Falling", 1.8, 3, "arcane"), DOT("Homesick", 0.5, sch="arcane", d=4),
+            DEB("Too Bright to Look At", agility=-20, strength=-20), DMG("One Last Time Round", 1.3, 4, "fire")),
+    },
+    encounters=_skull_table("The Old Sky", {"Night-Blue Jackal": 3, "Star-Licking Addax": 2}, {
+        "The Old Sky": {"Night-Blue Jackal": 3, "Star-Licking Addax": 2},
+        "The Blanket": {"Night-Blue Jackal": 2},
+        "The First Crescent": {"Night-Blue Jackal": 4, "Star-Licking Addax": 3},
+        "The Second Crescent": {"Fallen Spark": 4, "Star-Licking Addax": 2},
+        "The Quiet Tip": {"Fallen Spark": 3, "Night-Blue Jackal": 2},
+        "The Counting Place": {"Tally-Keeper": 4, "The One Who Counts Them": 0},
+        "The Lake of Stars": {"Fallen Spark": 4, "Star-Licking Addax": 2, "The Star That Wouldn't Set": 0}}),
+    weights={},
+    loot={
+        "The One Who Counts Them": [
+            ("Tally of the Whole Sky", "off_hand", "of the Sorcerer", "Every star that was up that night, scratched on black shell. It's got one too many.", None, "tome", "epic"),
+            ("Night-Counter's Sabatons", "feet", "of the Defender", "They don't make any noise at all until you want them to.", "plate", None),
+            ("Mitts of the Long Sum", "hands", "of the Prophet", "The fingers are chalky, and it doesn't come off.", "cloth", None),
+            ("Crossed-Out Leggings", "legs", "of the Monkey", "There's a neat line through each of the seams.", "leather", None),
+            ("Spyglass-Lens Pendant", "neck", "of the Hunt", "Hold it up, and there's one more star than there was.", None, None),
+        ],
+        "The Star That Wouldn't Set": [
+            ("Homesick Light", "main_hand", "of the Prophet", "It always leans the same way, and it isn't north.", None, "mace_1h", "epic"),
+            ("Skyfall Hauberk", "chest", "of the Hunt", "It's warm in the middle, about the size of a hand.", "mail", None),
+            ("Cloak of the Right Stars", "back", "of the Tiger", "Bilal would know every one of them.", None, None),
+            ("Lakeshine Helm", "head", "of the Bear", "You can see the sky in it, and it isn't this one.", "plate", None),
+            ("Ring of the Pole Star", "ring", "of the Sorcerer", "It doesn't turn on your finger, whichever way you do.", None, None),
+        ],
+    },
+)
+NPCS["hz_oldsky_storyteller"] = dict(name="Grandmother Fatoumata", zone="The Old Sky", race="human", gender="female", variant=6,
+                                     greeting="Lie down, there's room. No, on your back, or you'll miss it. Don't say anything for a "
+                                              "minute. There. That one's the camel, and those are her feet.")
+DROPS["Fallen Spark"] = ("oldsky_spark", "Spark in a Jar", "A speck of light that's still trying to go up. The jar's quite light, too.", 0.75)
+NODE_PARENT.update({"The Old Sky": "drowned_dunes"})
+SILITHUS_LEVELS = {"The Old Sky": list(_OS)}
+
+
+def silithus_hidden_quests():
+    z = "the_old_sky"
+    return [
+        Q("hz_oldsky_who_goes_there", "Keep Your Voice Down", "hz_oldsky_storyteller", z, _OS[0],
+          [{"type": "kill", "target": "Night-Blue Jackal", "count": 7},
+           {"type": "kill", "target": "Star-Licking Addax", "count": 5}],
+          "I tell the stories for the Caravan, and I couldn't sleep, so I walked. I'm old, and nobody stops me. I came over a dune, "
+          "and I looked up, and I sat straight down in the sand like a child. That's our sky. It isn't this place's, it's ours. The "
+          "hunter's there, and the seven sisters, and they're in the right order. I think that it was caught on us when we came through, "
+          "the way a thorn catches your sleeve. I haven't told anyone. I'm afraid that if ninety people came to look, there wouldn't "
+          "be enough of it. But the animals have found it, and they're drinking the lake. Would you chase some of them off for me?",
+          "Go softly, and walk along the inside of the dune, where the sand's firm. Look up now and then.",
+          "They'd only got to the edge of it, so there's no harm done.\n\nMy husband showed me the camel the night that we were "
+          "married. He had her back legs wrong. I never told him, and I'm sorry now, because I'd like to have had the argument.",
+          R(_OS[0], ("Storyteller's Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Crescent-Walker's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Low-Fire Bracers", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)")),
+          nxt="hz_oldsky_put_them_back"),
+        Q("hz_oldsky_put_them_back", "Put Them Back", "hz_oldsky_storyteller", z, _OS[0] + 1,
+          [{"type": "fetch", "target": "oldsky_spark", "count": 6}],
+          "Some of them have come loose. You'll have seen them, along the second dune, going round and round in the dark and burning "
+          "whoever comes close. They don't mean it. You'd be the same if you'd fallen that far and nobody had come. My "
+          "mother used to say that when a star falls somebody ought to pick it up, and I've never known what you're meant to do with it "
+          "after that. I've got some jars. The Fallen Spark'll go into a jar if you're quick, and once it's in there it settles. Bring "
+          "them here to me, and we'll see if we can't get them home.",
+          "Put your hand over the top straight away. They're fast, and they're very hopeful.",
+          "Stand back, and let me take the lids off. Go on, up you go, all of you.\n\nDid you see that one? It went straight to its "
+          "place, as if it had never been away. All that time on the ground, and it still knew.",
+          R(_OS[0] + 1, ("Jar-Carrier's Belt", "waist", "of the Hunt", "mail", None, "Mail Belt (Agi/Int/AP)"),
+            ("Lid of the Night", "head", "of the Prophet", "cloth", None, "Cloth Hood (Int/Spi/Healing)"),
+            ("Upward Ring", "ring", "of the Tiger", None, None, "Ring (Agi/Crit)")),
+          nxt="hz_oldsky_one_who_counts"),
+        Q("hz_oldsky_one_who_counts", "The One Who Counts Them", "hz_oldsky_storyteller", z, _OS[1],
+          [{"type": "kill", "target": "The One Who Counts Them", "count": 1},
+           {"type": "kill", "target": "Tally-Keeper", "count": 4}],
+          "I'm not the only one who comes here to look. There's one of the black ones, up at the east end, with a wall that it's "
+          "scratched all over. I thought at first that it might be like me. I went and stood near it, and I listened. It counts them. It "
+          "gets as far as four thousand and something, and then it picks one, and it crosses it off the wall. And I looked up, and that "
+          "one was gone. It isn't angry. I think it's only tidying up. But that was the star over my mother's house. It's called the "
+          "One Who Counts Them, and it's got its helpers with it. Please don't let it get to the end.",
+          "It'll tell you what number you are. Don't stay to hear the next one.",
+          "It's stopped counting. I sat and I waited all night to see if they'd come back.\n\nOne of them did. It's very faint, and you've got "
+          "to look a little to the side of it. That's all right. I've got nothing else to do but look.",
+          R(_OS[1], ("Star Over Her House", "neck", "of the Sorcerer", None, None, "Necklace (Int/Sta)"),
+            ("Tally-Broken Spaulders", "shoulder", "of the Bear", "plate", None, "Plate Shoulders (Str/Sta)"),
+            ("Vest of the Four Thousand", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)")),
+          nxt="hz_oldsky_wouldnt_set", elite=True),
+        Q("hz_oldsky_wouldnt_set", "The Star That Wouldn't Set", "hz_oldsky_storyteller", z, _OS[1],
+          [{"type": "kill", "target": "The Star That Wouldn't Set", "count": 1}],
+          "I've left this one until last, because I don't want to ask it. A sky's meant to turn. That's how you know it's alive. This one's "
+          "been stuck on the same hour since the night we came, and I thought that was a gift, and I've lain here under it like a "
+          "greedy old woman. It's the big one that's holding it, the one down on the lake. It's the last star that was up over the desert "
+          "when we left, and it won't go down. It thinks that if it sets, then we're really gone. I know just how it feels. Go down to "
+          "the lake, to the Star That Wouldn't Set, and help it to let go.",
+          "It'll burn, and it'll cry. Do it before I change my mind.",
+          "There it goes. Do you see? The hunter's moving. He's got one foot over the dune already.\n\nIt'll be morning here, in a "
+          "bit. I haven't seen a morning in this place. Then I suppose it'll be night again, and they'll all come back round. That's what "
+          "they do. I'd forgotten that's what they do.",
+          R(_OS[1], ("Let It Go Down", "main_hand", "of the Prophet", None, "staff", "Staff (Int/Spi/Healing)"),
+            ("Hunter's Foot", "main_hand", "of the Tiger", None, "sword_1h", "Sword (Agi/Crit)"),
+            ("Morning-After Mail", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)")),
+          elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -5544,6 +5667,7 @@ def main():
     lv["zones"].update(SEA_LEVELS)
     lv["zones"].update(DESOLACE_LEVELS)
     lv["zones"].update(UNGORO_LEVELS)
+    lv["zones"].update(SILITHUS_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

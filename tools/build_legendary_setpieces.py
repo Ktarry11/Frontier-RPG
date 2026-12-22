@@ -50,6 +50,12 @@ PICK = {
  "Narache": ["na_orchard_heart", "mu_floating_stones"],
  "Rootmother's Hollow": ["cs_root_heart", "cs_root_arch", "cs_amber_sap_pool"],
  "Rootwater Isle": ["wt_root_arch", "wt_root_coral"],
+ "The Salt Road": ["si_tent_market", "si_camel_resting"],
+ "The Drowned Dunes": ["si_buried_tower", "si_tent_large", "si_unjoined_mound"],
+ "The Hivelands": ["si_word_wall", "si_hive_crystal_large", "si_hive_chimney"],
+ "The Lakkari Basin": ["vy_rune_pillar_lit"],
+ "The Terror Run": ["ent_runed_waygate"],
+ "Fire Plume Ridge": ["st_cinder_cone"],
  "Stonetalon East": ["st_wind_spire", "st_sequoia_rootplate", "st_rim_cairn"],
  "The Celestial Expanse": ["sk_giant_sword", "kh_earth_core", "sk_float_ruin"],
  "The Fading Firmament": ["ff_giant_hand", "ff_last_tree", "ff_toy_bird"],
@@ -76,6 +82,10 @@ NAMES = {"mg_blossom_tree": "Moonglade Blossom Tree", "mg_dreaming_arch": "The D
          "ff_giant_hand": "The Giant's Hand", "dino_skeleton": "Ancient Beast Skeleton",
          "fe_dream_bough": "The Dream Bough", "tm_hive_tree": "The Honey Tree", "mg_shrine_of_remulos": "Shrine of the Dreamer",
          "sk_giant_sword": "The Fallen Blade", "hg_organ": "The Chapel Organ", "strat_fountain": "Old Fountain",
+         "si_tent_market": "Caravan Market Tent", "si_camel_resting": "The Resting Camel", "si_buried_tower": "The Drowned Tower",
+         "si_tent_large": "The Long Tent", "si_unjoined_mound": "A Quiet Mound", "si_word_wall": "The Wall of First Words",
+         "si_hive_crystal_large": "Hive Crystal", "si_hive_chimney": "Hive Chimney", "vy_rune_pillar_lit": "Lit Titan Pillar",
+         "ent_runed_waygate": "Runed Waygate", "st_cinder_cone": "Little Fire Plume",
          "ash_sleeping_nightsaber": "The Sleeping Nightsaber", "ae_colossus": "The Colossus"}
 PREFIX = re.compile(r"^(mg|dh|ashx|ash|ae|dw|fm|fe|hg|bud|ff|cs|na|mu|wt|st|sk|kh|vy|tm|wm|ps|strat|den)_")
 

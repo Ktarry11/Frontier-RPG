@@ -2694,6 +2694,56 @@ SPECS["Lost Property"] = dict(
     ],
 )
 
+# ============================================================================ SILITHUS (22 Dec 2026)
+# THE OLD SKY. When the piece of the Sahara landed, a little of the night over it came down as well, and it's caught here in
+# a hollow where nobody's thought to look up. A new topology, THE THREE CRESCENTS: three long curved dunes, one behind the
+# other with their backs to the wind, so you walk along the inside of one, round its tip and back along the next. The lake
+# in the last of them holds the stars. Wide lanes all the way: the crescents never close.
+OS_SI, OS_SF, OS_SN = "assets/tiles/silithus/props/", "assets/tiles/shimmering_flats/props/", "assets/tiles/southern_needles/props/"
+OS_SK = "assets/tiles/sky/props/"
+SPECS["The Old Sky"] = dict(
+    slug="old_sky", scatter_clear=True, W=124, H=104, region="The Drowned Dunes", seed=1161,
+    desc="A hollow in the dunes where it's always the middle of the night. The sky over it isn't the one you walked in "
+         "under, and somebody has laid out a blanket so that you can look at it properly.",
+    mode="canyon", shore_w=2.2, lakes=[(62, 24, 19, 9, 6)], rivers=[], flats=[],
+    open=[(62, 92, 13, 8, 0), (18, 74, 9, 8, 0), (106, 72, 10, 9, 0), (18, 34, 10, 10, 0), (106, 34, 10, 10, 0),
+          (62, 25, 31, 17, 6)],
+    outline=[],
+    passes=[([(62, 102), (62, 90)], 8),
+            ([(62, 90), (38, 86), (18, 74)], 11), ([(62, 90), (88, 86), (106, 72)], 11),       # the first crescent
+            ([(18, 74), (40, 64), (62, 61), (84, 63), (106, 72)], 12),                         # the second
+            ([(18, 74), (14, 54), (18, 34)], 9), ([(106, 72), (111, 54), (106, 34)], 9),
+            ([(18, 34), (40, 44), (62, 46), (84, 44), (106, 34)], 11)],                        # the third, and the lake behind
+    rocks=[],
+    roads=[],
+    portal=(62, 101),
+    giver=("hz_oldsky_storyteller", (52, 91)),
+    subzones=[("The Old Sky", 0, 0, 124, 104), ("The Blanket", 46, 82, 34, 18), ("The First Crescent", 6, 62, 112, 20),
+              ("The Second Crescent", 28, 52, 70, 16), ("The Counting Place", 94, 22, 26, 26), ("The Quiet Tip", 6, 22, 26, 26),
+              ("The Lake of Stars", 28, 6, 68, 34)],
+    materials={"land": ("shimmering_flats/materials/tan_dune_ripple", "shimmering_flats/materials/tan_sand_gold"),
+               "sand": ("shimmering_flats/materials/tan_sand_gold", None),
+               "water_s": ("stonetalon/materials/st_crater_shallow", None),
+               "water_d": ("stonetalon/materials/st_crater_deep", None),
+               "rock": ("shimmering_flats/materials/tan_sandstone_floor", None)},
+    regions={},
+    night=True, tint=(0.84, 0.86, 0.93), dark=0.12,
+    scatter=[("tan_dune_grass", OS_SF, 2, False, 14, "edge", 1162, 7), ("si_hive_crystal", OS_SI, 2, "core", 4, "edge", 1163, 14),
+             ("sn_dead_shrub", OS_SN, 3, "core", 7, "edge", 1164, 9), ("sn_stone_pile", OS_SN, 2, "core", 7, "edge", 1165, 9)],
+    props=[
+        # the Blanket: a fire kept low, so as not to spoil it
+        ("si_rug_cushions", OS_SI, 55, 90, 3, False), ("si_tea_fire", OS_SI, 48, 93, 2, "core"),
+        ("si_tent_small", OS_SI, 72, 88, 5, "core"), ("si_camel_resting", OS_SI, 74, 95, 4, "core"),
+        # palms along the lake, on their own reflections
+        ("si_date_palm", OS_SI, 36, 24, 8, "core"), ("si_date_palm", OS_SI, 40, 16, 8, "core"), ("si_date_palm", OS_SI, 86, 18, 8, "core"),
+        ("si_date_palm", OS_SI, 89, 27, 8, "core"), ("si_date_palm", OS_SI, 48, 38, 7, "core"), ("si_date_palm", OS_SI, 78, 37, 7, "core"),
+        ("si_acacia", OS_SI, 14, 28, 7, "core"), ("si_acacia", OS_SI, 40, 65, 6, "core"), ("si_acacia", OS_SI, 86, 64, 6, "core"),
+        # the Counting Place: where one of the hive has been keeping a tally
+        ("si_word_wall", OS_SI, 101, 29, 7, "core"), ("si_word_wall", OS_SI, 110, 28, 7, "core"), ("sn_cairn", OS_SN, 100, 40, 3, "core"),
+        ("tan_skeleton", OS_SF, 24, 78, 3, "core"), ("sn_rib_bones", OS_SN, 100, 76, 4, "core"),
+    ],
+)
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 

@@ -182921,6 +182921,227 @@
           "intellect": -120
         }
       }
+    ],
+    "hidden_nightblue_jackal": [
+      {
+        "name": "Snap in the Dark",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two From the Left",
+        "kind": "damage",
+        "amount": 316,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cold Bite",
+        "kind": "dot",
+        "amount": 95,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      }
+    ],
+    "hidden_starlicking_addax": [
+      {
+        "name": "Bright Horn",
+        "kind": "damage",
+        "amount": 237,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Run at the Reflection",
+        "kind": "damage",
+        "amount": 339,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Starlit Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_fallen_spark": [
+      {
+        "name": "Pinprick of Light",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Burns Going Down",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Dazzled",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_tallykeeper": [
+      {
+        "name": "Scratches a Mark",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Crosses One Off",
+        "kind": "damage",
+        "amount": 368,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Lost Count",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18,
+          "spirit": -18
+        }
+      }
+    ],
+    "hidden_the_one_who_counts_them": [
+      {
+        "name": "Four Thousand and Nine",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Four Thousand and Ten",
+        "kind": "damage",
+        "amount": 738,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Start Again",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "Do Not Interrupt",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100,
+          "magic_resistance": 60
+        },
+        "self_only": true
+      },
+      {
+        "name": "Puts One Out",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "hidden_the_star_that_wouldnt_set": [
+      {
+        "name": "Very Old Light",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Falls, and Keeps Falling",
+        "kind": "damage",
+        "amount": 738,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Homesick",
+        "kind": "dot",
+        "amount": 205,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 4
+      },
+      {
+        "name": "Too Bright to Look At",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "strength": -20
+        }
+      },
+      {
+        "name": "One Last Time Round",
+        "kind": "damage",
+        "amount": 533,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
     ]
   }
 }

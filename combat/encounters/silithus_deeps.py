@@ -140,7 +140,7 @@ class Amberheart(SilithusBoss):
 
 @boss("Aunt Many-Knees")
 class AuntManyKnees(SilithusBoss):
-    KIT = (0.62, 0.62)
+    KIT = (0.62, 0.66)
     MECHS = [M("remove", "Tucked In", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.1), dot=(0.4, 0.5), school="nature"),
              M("blow", "All Her Weight", at="tank", every=(5, 4), first=3, turns=2, power=(1.3, 2.4), spill=(0.3, 0.45),
                punish=(4, 10)),

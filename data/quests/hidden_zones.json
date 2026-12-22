@@ -13489,6 +13489,309 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_oldsky_who_goes_there",
+      "title": "Keep Your Voice Down",
+      "giver_npc_id": "hz_oldsky_storyteller",
+      "zone": "the_old_sky",
+      "level_min": 58,
+      "level_max": 60,
+      "elite": false,
+      "description": "I tell the stories for the Caravan, and I couldn't sleep, so I walked. I'm old, and nobody stops me. I came over a dune, and I looked up, and I sat straight down in the sand like a child. That's our sky. It isn't this place's, it's ours. The hunter's there, and the seven sisters, and they're in the right order. I think that it was caught on us when we came through, the way a thorn catches your sleeve. I haven't told anyone. I'm afraid that if ninety people came to look, there wouldn't be enough of it. But the animals have found it, and they're drinking the lake. Would you chase some of them off for me?",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Night-Blue Jackal",
+          "count": 7
+        },
+        {
+          "type": "kill",
+          "target": "Star-Licking Addax",
+          "count": 5
+        }
+      ],
+      "reward_exp": 6336,
+      "reward_gold": 24244,
+      "accept_text": "Go softly, and walk along the inside of the dune, where the sand's firm. Look up now and then.",
+      "turn_in_text": "They'd only got to the edge of it, so there's no harm done.\n\nMy husband showed me the camel the night that we were married. He had her back legs wrong. I never told him, and I'm sorry now, because I'd like to have had the argument.",
+      "unique_item_defs": [
+        {
+          "name": "Storyteller's Shawl",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 9
+          },
+          "label": "Cloak (Int/Spi)",
+          "secondary_stats": {
+            "spell_power": 23,
+            "crit_chance_spell": 6
+          }
+        },
+        {
+          "name": "Crescent-Walker's Boots",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 13
+          },
+          "armor_type": "leather",
+          "armor_value": 153,
+          "label": "Leather Boots (Agi/Sta)",
+          "secondary_stats": {
+            "crit_chance_physical": 8,
+            "hit_rating": 7
+          }
+        },
+        {
+          "name": "Low-Fire Bracers",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 367,
+          "label": "Plate Bracers (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_oldsky_put_them_back"
+    },
+    {
+      "quest_id": "hz_oldsky_put_them_back",
+      "title": "Put Them Back",
+      "giver_npc_id": "hz_oldsky_storyteller",
+      "zone": "the_old_sky",
+      "level_min": 59,
+      "level_max": 61,
+      "elite": false,
+      "description": "Some of them have come loose. You'll have seen them, along the second dune, going round and round in the dark and burning whoever comes close. They don't mean it. You'd be the same if you'd fallen that far and nobody had come. My mother used to say that when a star falls somebody ought to pick it up, and I've never known what you're meant to do with it after that. I've got some jars. The Fallen Spark'll go into a jar if you're quick, and once it's in there it settles. Bring them here to me, and we'll see if we can't get them home.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "oldsky_spark",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6445,
+      "reward_gold": 24662,
+      "accept_text": "Put your hand over the top straight away. They're fast, and they're very hopeful.",
+      "turn_in_text": "Stand back, and let me take the lids off. Go on, up you go, all of you.\n\nDid you see that one? It went straight to its place, as if it had never been away. All that time on the ground, and it still knew.",
+      "unique_item_defs": [
+        {
+          "name": "Jar-Carrier's Belt",
+          "slot": "waist",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "haste": 8
+          },
+          "armor_type": "mail",
+          "armor_value": 259,
+          "label": "Mail Belt (Agi/Int/AP)"
+        },
+        {
+          "name": "Lid of the Night",
+          "slot": "head",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "intellect": 16,
+            "spirit": 16
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_type": "cloth",
+          "armor_value": 99,
+          "label": "Cloth Hood (Int/Spi/Healing)"
+        },
+        {
+          "name": "Upward Ring",
+          "slot": "ring",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "strength": 11,
+            "agility": 11
+          },
+          "label": "Ring (Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 6
+          }
+        }
+      ],
+      "next_quest_id": "hz_oldsky_one_who_counts"
+    },
+    {
+      "quest_id": "hz_oldsky_one_who_counts",
+      "title": "The One Who Counts Them (Elite)",
+      "giver_npc_id": "hz_oldsky_storyteller",
+      "zone": "the_old_sky",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "I'm not the only one who comes here to look. There's one of the black ones, up at the east end, with a wall that it's scratched all over. I thought at first that it might be like me. I went and stood near it, and I listened. It counts them. It gets as far as four thousand and something, and then it picks one, and it crosses it off the wall. And I looked up, and that one was gone. It isn't angry. I think it's only tidying up. But that was the star over my mother's house. It's called the One Who Counts Them, and it's got its helpers with it. Please don't let it get to the end.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The One Who Counts Them",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Tally-Keeper",
+          "count": 4
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "It'll tell you what number you are. Don't stay to hear the next one.",
+      "turn_in_text": "It's stopped counting. I sat and I waited all night to see if they'd come back.\n\nOne of them did. It's very faint, and you've got to look a little to the side of it. That's all right. I've got nothing else to do but look.",
+      "unique_item_defs": [
+        {
+          "name": "Star Over Her House",
+          "slot": "neck",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 16,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "spell_power": 14
+          },
+          "label": "Necklace (Int/Sta)"
+        },
+        {
+          "name": "Tally-Broken Spaulders",
+          "slot": "shoulder",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 26,
+            "stamina": 26
+          },
+          "armor_type": "plate",
+          "armor_value": 504,
+          "label": "Plate Shoulders (Str/Sta)"
+        },
+        {
+          "name": "Vest of the Four Thousand",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 31,
+            "stamina": 31
+          },
+          "armor_type": "leather",
+          "armor_value": 248,
+          "label": "Leather Chest (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_oldsky_wouldnt_set"
+    },
+    {
+      "quest_id": "hz_oldsky_wouldnt_set",
+      "title": "The Star That Wouldn't Set (Elite)",
+      "giver_npc_id": "hz_oldsky_storyteller",
+      "zone": "the_old_sky",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "I've left this one until last, because I don't want to ask it. A sky's meant to turn. That's how you know it's alive. This one's been stuck on the same hour since the night we came, and I thought that was a gift, and I've lain here under it like a greedy old woman. It's the big one that's holding it, the one down on the lake. It's the last star that was up over the desert when we left, and it won't go down. It thinks that if it sets, then we're really gone. I know just how it feels. Go down to the lake, to the Star That Wouldn't Set, and help it to let go.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Star That Wouldn't Set",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "It'll burn, and it'll cry. Do it before I change my mind.",
+      "turn_in_text": "There it goes. Do you see? The hunter's moving. He's got one foot over the dune already.\n\nIt'll be morning here, in a bit. I haven't seen a morning in this place. Then I suppose it'll be night again, and they'll all come back round. That's what they do. I'd forgotten that's what they do.",
+      "unique_item_defs": [
+        {
+          "name": "Let It Go Down",
+          "slot": "main_hand",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 45,
+            "spirit": 45
+          },
+          "secondary_stats": {
+            "healing_power": 61
+          },
+          "weapon_damage_min": 71,
+          "weapon_damage_max": 96,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/Spi/Healing)"
+        },
+        {
+          "name": "Hunter's Foot",
+          "slot": "main_hand",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "strength": 26,
+            "agility": 26
+          },
+          "weapon_damage_min": 129,
+          "weapon_damage_max": 175,
+          "attack_speed": 2.4,
+          "label": "Sword (Agi/Crit)"
+        },
+        {
+          "name": "Morning-After Mail",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 24,
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_type": "mail",
+          "armor_value": 397,
+          "label": "Mail Chest (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

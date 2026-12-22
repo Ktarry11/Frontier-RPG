@@ -367,6 +367,14 @@ def main():
     for rid, blocks in UNGORO.items():
         for trigger, entries in blocks.items():
             LINES.setdefault(rid, {}).setdefault(trigger, []).extend(entries)
+    # Silithus's (tools/silithus_banter.py). A giant's lines there are the worm's, and Un'Goro's are for its own animals
+    from tools.silithus_banter import LINES as SILITHUS
+    wrong = [f"{rid}: {p}" for rid, b in SILITHUS.items() for es in b.values() for e in es for p in voice_problems(e["text"])]
+    if wrong:
+        raise SystemExit("Silithus banter:\n  " + "\n  ".join(wrong))
+    for rid, blocks in SILITHUS.items():
+        for trigger, entries in blocks.items():
+            LINES.setdefault(rid, {}).setdefault(trigger, []).extend(entries)
     names = {r["recruit_id"]: r["name"].split()[0]
              for r in json.loads((ROOT / "data/npcs/recruits.json").read_text(encoding="utf-8"))["recruits"]}
     unknown = set(LINES) - set(names)
