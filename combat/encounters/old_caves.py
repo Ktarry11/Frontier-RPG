@@ -70,6 +70,27 @@ DEADWIND AND DAWNHAVEN (Dawnhaven's are the first bosses anyone meets, 3-9, so t
   Old Saltspine          Pulls His Legs In: every blow that lands is answered (stop hitting him); the little ones go for the healer (pull them off).
   The Starved Light      Any Light at All, a healing absorb (heal them free); Goes Dark, shared by everyone (all brace).
   Archivist Lorethas     The Same Page (interrupt it); See Below, shades (kill them).
+AZSHARA
+  Haldarr the Hornlord   Off the Chain: more of them (kill them); Mind the Horns: a warned blow (brace).
+  The Bound Magister     As Far as the Chain Goes: a doom (dispel the magic); The Same Line Again: (interrupt it).
+  Tide-Priestess Sel'thi Reads It Aloud: (interrupt it); The Sea Wants It Back: on a row (brace).
+  Hetaera                One Head, Then Another: stacks on the tank (cover them); The Little Ones Eat First: they go for the healer (pull them off).
+DESOLACE
+  Khan Ozhar             The Home Straight: on a row (brace); Council of War: more of them (kill them).
+  Gnashmaw               Dragged to the Stall: takes somebody (burst them free); Something in the Bite: jumps (dispel the disease).
+  Windcaller Teshra      The Sky Answers Her: (interrupt it); Rain Down Your Neck: a healing absorb (heal them free).
+  The Brine Mourner      A Stone With Your Name On: a doom (dispel the magic); Everybody Cries: shared by everyone (all brace).
+  Old Greyshell          In for the Night: every blow that lands is answered (stop hitting); Under the Claw: takes somebody (burst them free).
+  Masklord Xal'thoren    Somebody Else's Face: slows the healer (dispel the curse); Every Mask at Once: shared by everyone (all brace).
+  Sister Zyrelle         Can't Stop Laughing: (interrupt it); Go On, Fetch: they go for the healer (pull them off).
+  Sister Qethra          Cry It Out: a healing absorb (heal them free); Runs Down the Mask: jumps (dispel the magic).
+THE SEARING GORGE
+  The Chainmistress      On the Wall With You: takes somebody (burst them free); Counts the Lashes: stacks on the tank (cover them).
+  Slag-Fed Golem         Goes Hard on Top: every blow that lands is answered (stop hitting); Boils Over the Top: shared by everyone (all brace).
+  Overseer Maltorius     Nobody Goes Home: mends the boss (interrupt it); All Hands to the Office: more of them (kill them).
+  Lathoric the Black     Grace Before Dinner: (interrupt it); Marked for the Lake: a doom (dispel the magic).
+  Emberwyrm              Cinders Under the Skin: jumps (dispel the disease); Out of the Vents: they go for the healer (pull them off).
+  Obsidion               The Lake Comes Up: on a row (brace); Glazed Over: a healing absorb (heal them free).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -434,3 +455,119 @@ class TheStarvedLight(FirstCaveBoss):
 class ArchivistLorethas(FirstCaveBoss):
     MECHS = [M("cast", "The Same Page", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 8)),
              M("summon", "See Below", creature="Lorebound Shade", every=(8, 6), first=4, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6))]
+
+# ============================================================================== AZSHARA
+@boss("Haldarr the Hornlord")
+class HaldarrTheHornlord(OldCaveBoss):
+    MECHS = [M("summon", "Off the Chain", creature="Crystalback Felhound", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "Mind the Horns", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Bound Magister")
+class TheBoundMagister(OldCaveBoss):
+    MECHS = [M("doom", "As Far as the Chain Goes", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="arcane", punish=(4, 8)),
+             M("cast", "The Same Line Again", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8))]
+
+
+@boss("Tide-Priestess Sel'thira")
+class TidePriestessSelthira(OldCaveBoss):
+    MECHS = [M("cast", "Reads It Aloud", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="frost", punish=(3, 8)),
+             M("row", "The Sea Wants It Back", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="frost")]
+
+
+@boss("Hetaera")
+class Hetaera(OldCaveBoss):
+    MECHS = [M("vuln", "One Head, Then Another", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("fixate", "The Little Ones Eat First", every=(5, 4), first=3, creatures=["Hetaera's Brood"])]
+
+# ============================================================================== DESOLACE
+@boss("Khan Ozhar")
+class KhanOzhar(OldCaveBoss):
+    MECHS = [M("row", "The Home Straight", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+             M("summon", "Council of War", creature="Kolkar Den-Guard", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Gnashmaw")
+class Gnashmaw(OldCaveBoss):
+    MECHS = [M("remove", "Dragged to the Stall", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("spread", "Something in the Bite", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Windcaller Teshra")
+class WindcallerTeshra(OldCaveBoss):
+    KIT = (0.62, 0.62)
+    MECHS = [M("cast", "The Sky Answers Her", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("absorb", "Rain Down Your Neck", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8))]
+
+
+@boss("The Brine Mourner")
+class TheBrineMourner(OldCaveBoss):
+    MECHS = [M("doom", "A Stone With Your Name On", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="frost", punish=(4, 8)),
+             M("soak", "Everybody Cries", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost")]
+
+
+@boss("Old Greyshell")
+class OldGreyshell(OldCaveBoss):
+    MECHS = [M("wall", "In for the Night", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("remove", "Under the Claw", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("Masklord Xal'thoren")
+class MasklordXalthoren(OldCaveBoss):
+    MECHS = [M("slow", "Somebody Else's Face", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse"),
+             M("soak", "Every Mask at Once", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="shadow")]
+
+
+@boss("Sister Zyrelle")
+class SisterZyrelle(OldCaveBoss):
+    KIT = (0.62, 0.62)
+    MECHS = [M("cast", "Can't Stop Laughing", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="shadow", punish=(3, 8)),
+             M("fixate", "Go On, Fetch", every=(5, 4), first=3, creatures=["Hollow Felhound"])]
+
+
+@boss("Sister Qethra")
+class SisterQethra(OldCaveBoss):
+    MECHS = [M("absorb", "Cry It Out", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
+               punish=(3, 8)),
+             M("spread", "Runs Down the Mask", every=(4, 3), first=3, power=(0.2, 0.4), dispel="magic", school="shadow")]
+
+# ============================================================================== THE SEARING GORGE
+@boss("The Chainmistress")
+class TheChainmistress(OldCaveBoss):
+    MECHS = [M("remove", "On the Wall With You", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("vuln", "Counts the Lashes", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Slag-Fed Golem")
+class SlagFedGolem(OldCaveBoss):
+    MECHS = [M("wall", "Goes Hard on Top", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("soak", "Boils Over the Top", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]
+
+
+@boss("Overseer Maltorius")
+class OverseerMaltorius(OldCaveBoss):
+    MECHS = [M("cast", "Nobody Goes Home", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="fire"),
+             M("summon", "All Hands to the Office", creature="Tunnel Slaver", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Lathoric the Black")
+class LathoricTheBlack(OldCaveBoss):
+    MECHS = [M("cast", "Grace Before Dinner", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
+             M("doom", "Marked for the Lake", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="fire", punish=(4, 8))]
+
+
+@boss("Emberwyrm")
+class Emberwyrm(OldCaveBoss):
+    MECHS = [M("spread", "Cinders Under the Skin", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="fire"),
+             M("fixate", "Out of the Vents", every=(5, 4), first=3, creatures=["Lava Tube Spider"])]
+
+
+@boss("Obsidion")
+class Obsidion(OldCaveBoss):
+    MECHS = [M("row", "The Lake Comes Up", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("absorb", "Glazed Over", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
+               punish=(3, 8))]

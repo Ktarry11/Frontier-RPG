@@ -670,13 +670,13 @@ class PortalManager:
                 (40, 150): ("Talrendis Landing", 30, 7),       # arrive (30,5), under the Landing's gate
                 (62, 4): ("Timbermaw Hold", 120, 196),         # arrive (120,194), inside the Hold's south gate
                 (196, 96): ("Central Azshara", 4, 96),         # arrive (6,96), on the west road in (18 Nov 2026)
-                (166, 154): ("Haldarr Den", 48, 97),           # the satyrs' cave (tools/handbuilt_azshara_caves.py)
+                (166, 154): ("Haldarr Den", 70, 131),           # the satyrs' cave (tools/handbuilt_azshara_caves.py)
             },
             "Central Azshara": {
                 # tools/handbuilt_azshara_central.py.
                 (4, 96): ("West Azshara", 196, 96),            # arrive (194,96), on West's east road
                 (196, 130): ("East Azshara", 4, 130),          # arrive (4,128), on the coast road in (18 Nov 2026)
-                (186, 58): ("Hetaera's Grotto", 50, 97),       # the naga's sea cave (tools/handbuilt_azshara_caves.py)
+                (186, 58): ("Hetaera's Grotto", 80, 129),       # the naga's sea cave (tools/handbuilt_azshara_caves.py)
             },
             "East Azshara": {
                 # tools/handbuilt_azshara_east.py
@@ -734,7 +734,7 @@ class PortalManager:
                 (30, 84): ("Deadwind East", 152, 93),              # the fast exit past the Wound's Heart, one way
             },
             # Azshara's caves: one door each, back out to the mouth (arrive two tiles north of it)
-            "Haldarr Den": {(48, 97): ("West Azshara", 166, 154)},
+            "Haldarr Den": {(70, 135): ("West Azshara", 166, 154)},
             # ===== DAWNHAVEN (docs/dawnhaven_brief.md, 21 Nov 2026): the blood elves' isle =====
             "Amberleaf Glade": {
                 (75, 4): ("Dawnrest", 45, 69),                 # up the road into Dawnrest's south gate
@@ -913,7 +913,7 @@ class PortalManager:
             "The Quiet Vault": {(60, 123): ("Amberleaf Glade", 34, 23)},
             "Saltspine Hollow": {(65, 131): ("Duskfall Woods", 20, 35)},
             "The Lightwell Deep": {(62, 125): ("Duskfall Woods", 124, 47)},
-            "Hetaera's Grotto": {(50, 97): ("Central Azshara", 186, 58)},
+            "Hetaera's Grotto": {(80, 133): ("Central Azshara", 186, 58)},
             # ===== FELWOOD (claude/felwood_brief.md): north out of Ashenvale East =====
             "South Felwood": {
                 (74, 196): ("Ashenvale East", 40, 4),
@@ -1019,26 +1019,26 @@ class PortalManager:
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)
                 (94, 168): ("Desolace Middle", 94, 5),      # south down the road: arrive (94,5)
-                (36, 30): ("Hoofrock Hollow", 31, 104),     # down into the Kolkar's den: arrive (31,104)
+                (36, 30): ("Hoofrock Hollow", 44, 139),     # down into the Kolkar's den: arrive (44,139)
                 (100, 22): ("Thunder Axe Fortress", 85, 156),   # through the fortress gate: arrive (85,156)
             },
             "Desolace Middle": {
                 (94, 2): ("Desolace North", 94, 165),       # north up the road: arrive (94,165)
                 (20, 96): ("Shadowprey Village", 115, 50),  # west down to the coast: arrive (115,50)
                 (106, 177): ("Desolace South", 106, 5),     # south down the road: arrive (106,5)
-                (162, 150): ("The Salt Sink", 24, 5),       # down the sinkhole under the Saltglass: arrive (24,5)
+                (162, 150): ("The Salt Sink", 76, 135),       # down the sinkhole under the Saltglass: arrive (76,135)
                 (156, 58): ("The Hollow Below: The Ancient Burial Grounds", 70, 125),   # down under the oldest graves
             },
             "Desolace South": {
                 (106, 2): ("Desolace Middle", 106, 174),    # north up the road: arrive (106,174)
                 (155, 168): ("The Twin Colossals", 60, 5),  # south into Feralas: arrive (60,5)
-                (150, 84): ("The Hollow of Masks", 56, 5),  # down under the Coven's rim: arrive (56,5)
+                (150, 84): ("The Hollow of Masks", 74, 5),  # down under the Coven's rim: arrive (74,5)
                 (36, 34): ("Maraudon", 48, 68),             # through the crystal door: arrive (48,68)
             },
             # Desolace's caves (tools/handbuilt_desolace_caves.py)
-            "Hoofrock Hollow": {(31, 107): ("Desolace North", 36, 33)},
-            "The Salt Sink": {(24, 2): ("Desolace Middle", 162, 147)},
-            "The Hollow of Masks": {(56, 2): ("Desolace South", 150, 87)},
+            "Hoofrock Hollow": {(44, 143): ("Desolace North", 36, 33)},
+            "The Salt Sink": {(76, 139): ("Desolace Middle", 162, 147)},
+            "The Hollow of Masks": {(74, 0): ("Desolace South", 150, 87)},
             # The Hollow Below (tools/handbuilt_hollow_below.py): three layers down, heroic only. Each layer's far end is
             # the way down to the next, and the last one's comes back up onto the Bone Fields beside the door.
             "The Hollow Below: The Ancient Burial Grounds": {(70, 129): ("Desolace Middle", 156, 61),
@@ -1627,7 +1627,7 @@ class PortalManager:
             "The Gorge Rim": {
                 (198, 124): ("Badlands South", 5, 150),      # back east through the Gorge pass: arrive (5,150)
                 (60, 168): ("Thorium Point", 70, 5),         # down the Thorium road to the north gate: arrive (70,5)
-                (172, 18): ("The Slave Tunnels", 10, 86),    # down the mine head into the slave workings: arrive (10,86)
+                (172, 18): ("The Slave Tunnels", 20, 131),    # down the mine head into the slave workings: arrive (20,131)
             },
             "Thorium Point": {
                 (70, 2): ("The Gorge Rim", 60, 165),         # out of the north gate: arrive (60,165)
@@ -1635,7 +1635,7 @@ class PortalManager:
             },
             "The Cauldron": {
                 (100, 2): ("Thorium Point", 70, 105),        # back up to Thorium Point's south gate: arrive (70,105)
-                (184, 120): ("The Seam Below", 64, 105),     # down the fissure into the lava tube: arrive (64,105)
+                (184, 120): ("The Seam Below", 74, 131),     # down the fissure into the lava tube: arrive (74,131)
                 (198, 150): ("The East Steppes", 5, 64),     # east out onto the Steppes road: arrive (5,64)
             },
             # ===== THE BURNING STEPPES (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): the East Steppes 51-54,
@@ -1674,8 +1674,8 @@ class PortalManager:
             "The Kurgan": {(70, 131): ("The West Steppes", 25, 124)},
             "The Ember Clutch": {(22, 131): ("The Scorch", 176, 21)},
             # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
-            "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},
-            "The Seam Below": {(64, 107): ("The Cauldron", 184, 123)},
+            "The Slave Tunnels": {(20, 135): ("The Gorge Rim", 172, 21)},
+            "The Seam Below": {(74, 135): ("The Cauldron", 184, 123)},
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {
                 (80, 118): ("Badlands North", 46, 19),       # back out through the titan doors

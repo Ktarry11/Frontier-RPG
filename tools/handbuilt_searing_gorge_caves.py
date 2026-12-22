@@ -1,259 +1,113 @@
 """
-Hand-built Searing Gorge caves (claude/badlands_gorge_steppes_brief.md). Caves, not dungeons: bosses pinned by the map,
-trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Blackrock Mountain stays a sealed door
-(Kyle: "we set it up but no dungeon yet").
+Hand-built Searing Gorge caves (claude/badlands_gorge_steppes_brief.md). Caves, not dungeons: three bosses pinned by the map, trash
+rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Kyle, 8 Dec 2026: "Dont make them bare bones", "still want
+quality". Rebuilt 22 Dec 2026
+(Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same
+names, bosses, loot and quests.
 
-Kyle, 8 Dec 2026: "Dont make them bare bones", "still want quality". One cave on each of the Gorge's two maps, each with
-real sections and more than one boss, in a shape not already in the game (the fan, the paw, the arch, the roots, the
-shell, the web, the ladder, the grid, the switchback, the trident, the cell row, the hourglass, the fishbone):
+  THE SLAVE TUNNELS  under the slag pits on the Gorge Rim (172,18), 46-48. THE CHAIN. Four great galleries, each dug round the pillars of
+                     ore they left standing, with cart roads between them. What you remember: the hide on the wall of the slave pen.
+                     They've been digging behind it, and it comes up in the overseer's office.
+  THE SEAM BELOW     under the cinder rise in the Cauldron (184,120), 50-52. THE CROSSING. A lake of the Seam's own fire with an island in
+                     the middle, four causeways out to it, and a road all the way round. What you remember: you fight Obsidion on the
+                     island, and the causeway you walk in on is the one they carry its dinner over.
 
-  THE SLAVE TUNNELS  under the slag pits on the Gorge Rim (172,18), 46-48. THE CHAIN. The Dark Irons cut their slave
-                     workings as a run of oval galleries, each one dug round a pillar of ore they left standing, joined
-                     end to end like the links of a chain and bending back on itself. You walk round each pillar to
-                     find the way on. Three bosses: the Chainmistress in the second link (optional), a slag golem the
-                     slaves were made to feed in the third (optional), and Overseer Maltorius in the last.
-  THE SEAM BELOW     under the cinder rise in the Cauldron (184,120), 50-52. THE RING. A lava tube that runs in one great
-                     loop round a lake of the Seam's own fire, with a single spur in from the door and short tubes
-                     breaking outward off the ring. Go either way round. Three bosses: Lathoric the Black, the
-                     loyalists' high priest, at his altar on the far side; Emberwyrm in a side tube (optional); and
-                     Obsidion, the thing they've been feeding, where the ring meets the lake.
-
-Every way in and out is a portal; you arrive two tiles inside it.
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-import math
-
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-
-DP = "assets/tiles/dungeon_props/"
-SR = "assets/tiles/skull_rock/props/"
-ST = "assets/tiles/stonetalon/props/"
-BLD = "assets/buildings/"
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 TUNNELS, BELOW = "The Slave Tunnels", "The Seam Below"
 CAVES = (TUNNELS, BELOW)
 SLUG = {TUNNELS: "slave_tunnels", BELOW: "seam_below"}
 BAKED = {n: f"assets/tiles/searing_gorge/baked_{SLUG[n]}" for n in CAVES}
 PARENT = {TUNNELS: "The Gorge Rim", BELOW: "The Cauldron"}
-DESC = {
-    TUNNELS: "The Dark Irons' slave workings under the slag pits: oval galleries dug round pillars of ore, joined end "
-             "to end like a chain. The chains on the walls are real ones.",
-    BELOW: "A lava tube under the cinder rise that runs in one great ring round a lake of the Seam's own fire. The "
-           "loyalists come down here to pray, and to feed something.",
-}
-SIZE = {TUNNELS: (120, 96), BELOW: (130, 110)}
-PORTALS = {TUNNELS: [(10, 88)], BELOW: [(64, 107)]}
-BOSSES = {n: {} for n in CAVES}
-CHESTS = {n: [] for n in CAVES}
-ROOM_NAMES = {n: {} for n in CAVES}
-POOLS = {n: [] for n in CAVES}
+CS, ST = "caves/seamless/", "stonetalon/materials/st_"
 
 
-def _near_walkable(zone, x, y, rad=5, dry=True):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if dry and zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
+def _plan(name, seed, **kw):
+    return dict(region=PARENT[name], slug=SLUG[name], baked=BAKED[name], seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, **kw):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, **kw) if p else L.skipped.append((name, x, y, "no floor near"))
-    return P
+_WORKS = [("rf_ore_cart", 3), ("rf_shackle_frame", 4), ("di_slag_heap", 3), ("rf_tool_rack", 3), ("di_crane_hook", 5), ("rf_supply_crates", 3), ("di_ore_cart", 3)]
+#: every pillar's been left with a brazier on it so they can see to dig
+P_TUNNELS = _plan(
+    TUNNELS, 1061, size=(148, 136), door=(20, 135), start=(20, 131),
+    desc="The Dark Irons' slave workings under the slag pits: four big galleries dug round the pillars of ore they've left standing, joined up "
+         "like the links of a chain. The chains on the walls are real ones. It's louder than you'd think, and nobody's singing.",
+    rooms={
+        "The Mine Ramp": room(rect(8, 110, 34, 126, 2), "ore"),
+        "The First Link": room(rect(8, 66, 50, 100, 5), "ore"),
+        "The Second Link": room(rect(8, 14, 50, 50, 5), "ore"),
+        "The Third Link": room(rect(62, 14, 104, 50, 5), "molten", "wall_hot", [("di_slag_heap", 4), ("rf_ore_cart", 3), ("di_crucible", 4), ("rf_lava_stalagmite", 3)]),
+        "The Last Link": room(rect(62, 66, 104, 100, 5), "ore"),
+        "The Slave Pen": room(rect(64, 112, 100, 128, 2), "pen", edge=[]),
+        "The Overseer's Office": room(rect(116, 58, 141, 84, 2), "office", "wall_brick", []),
+        "The Way Out": room(lobes((124, 112, 13, 10)), "dirt", edge=[]),
+    },
+    links=[([(22, 114), (24, 94)], 11, "ore"), ([(29, 70), (29, 46)], 12, "ore"), ([(46, 32), (66, 32)], 12, "ore"), ([(83, 46), (83, 70)], 12, "ore"), ([(46, 83), (66, 83)], 9, "ore"),
+           ([(83, 96), (83, 118)], 8, "pen"), ([(100, 74), (120, 72)], 9, "office"), ([(96, 120), (116, 114)], 6, "dirt"), ([(126, 106), (130, 80)], 6, "dirt")],
+    floors={"ore": (CS + "rf_ore_floor_a", 1.06), "molten": (CS + "rf_molten_floor_a", .74), "pen": (CS + "rf_trogg_floor_a", .74), "office": (CS + "rf_scaffold_floor_a", .84), "dirt": (CS + "rf_trogg_floor_a", .62)},
+    walls={"wall": (ST + "basalt_cliff", .66), "wall_hot": (CS + "rf_lava_wall_a", .60), "wall_brick": (CS + "rf_brick_wall_a", .84)},
+    rocks=[(24, 79, 34, 87), (24, 28, 34, 37), (78, 28, 88, 37), (78, 79, 88, 87)],
+    bosses=[(129, 70, "Overseer Maltorius"), (29, 22, "The Chainmistress"), (95, 32, "Slag-Fed Golem")], final="Overseer Maltorius", chests=[(70, 124), (98, 18), (136, 80)],
+    edge=_WORKS, bits=[("den_rock_rubble", 1), ("den_leg_bones", 1)],
+    dressing=[
+        # a light at every pillar's foot
+        *[("rf_brazier", x, y, 3, "core") for x, y in ((22, 90), (37, 90), (22, 40), (37, 40), (76, 90), (91, 90))],
+        # the chainmistress's wall
+        *[("bbc_chains", x, 20, 4, "core") for x in (16, 22, 37, 43)],
+        # the golem's supper
+        ("di_blast_furnace", 68, 22, 7, "core"), ("di_crucible", 72, 42, 4, "core"), ("di_bellows", 99, 44, 4, "core"), ("di_steam_pipes", 78, 20, 4, "core"), ("rf_golem_husk", 98, 24, 3, "core"),
+        # the pen, and what's behind the hide
+        ("di_cage", 68, 117, 4, "core"), ("di_cage", 74, 117, 4, "core"), ("rf_shackle_frame", 78, 126, 4, "core"), ("dh_bedrolls", 88, 124, 2, False),
+        ("dh_bedrolls", 80, 121, 2, False), ("vot_hide_rack", 98, 116, 4, "core"), ("dw_names_board", 90, 116, 3, "core"),
+        ("rf_tool_rack", 118, 107, 3, "core"), ("den_rock_rubble", 132, 114, 2, False), ("den_rock_rubble", 122, 119, 2, False), ("den_torch", 116, 119, 3, "core"), ("den_rock_rubble", 130, 118, 3, "core"),
+        # the office
+        ("bbc_warlock_desk", 129, 64, 4, "core"), ("bbc_bookshelf", 121, 62, 4, "core"), ("bbc_bookshelf", 137, 62, 4, "core"), ("di_brazier", 119, 79, 3, "core"), ("di_brazier", 138, 74, 3, "core"),
+        ("loot_crate_barrel", 122, 80, 3, "core"),
+    ])
 
+LX, LY = 74, 66
+_VENT = [("rf_lava_stalagmite", 4), ("rf_obsidian_spikes", 4), ("lava_spikes", 3), ("rf_lava_fissure", 3)]
+P_BELOW = _plan(
+    BELOW, 1063, size=(156, 136), door=(74, 135), start=(74, 131),
+    desc="A lava tube under the cinder rise, with a lake of the Seam's own fire in the middle of it and an island in the middle of that. The "
+         "loyalists come down here to pray, and to feed something. There's a queue of carts at the near side.",
+    rooms={
+        "The Spur": room(lobes((74, 119, 18, 9)), "scoria"),
+        "The Ring": room(rect(22, 28, 126, 106, 16), "scoria", edge=[]),
+        "The Lake of Fire": room(lobes((LX, LY, 17, 13)), "glass", edge=[]),
+        "Lathoric's Altar": room(lobes((LX, 18, 28, 12)), "cult", "wall_hot", []),
+        "The Wyrm's Tube": room(lobes((16, 66, 12, 16)), "scoria", "wall_hot", []),
+        "The Offering Shelf": room(lobes((138, 66, 13, 16)), "scoria"),
+    },
+    links=[([(74, 114), (74, 100)], 12, "scoria"), ([(74, 34), (74, 22)], 13, "cult"), ([(20, 66), (30, 66)], 11, "scoria"), ([(118, 66), (132, 66)], 11, "scoria"),
+           ([(14, 56), (30, 26), (54, 18)], 8, "scoria"), ([(136, 54), (118, 26), (96, 18)], 8, "scoria")],
+    floors={"scoria": (ST + "scoria", .72), "glass": (ST + "obsidian", .84), "cult": (CS + "rf_cult_floor_a", .76)},
+    walls={"wall": (CS + "rf_basalt_wall_a", .72), "wall_hot": (CS + "rf_lava_wall_a", .66)},
+    pools=[(51, 50, 17, 11, 0), (97, 50, 17, 11, 0), (51, 83, 17, 11, 0), (97, 83, 17, 11, 0)],
+    water=(ST + "obsidian", .62, CS + "rf_lava_floor_a", 1.05), glows=[("pool", (255, 120, 34), 3.4, .36)],
+    bosses=[(LX, LY, "Obsidion"), (LX, 19, "Lathoric the Black"), (17, 66, "Emberwyrm")], final="Obsidion", chests=[(144, 60), (10, 58), (98, 16)],
+    edge=_VENT, bits=[("den_rock_rubble", 1)],
+    dressing=[
+        # its dinner, in a line
+        *[("rf_ore_cart", 66, y, 3, "core") for y in (95, 101, 114)], ("rf_ore_cart", 82, 101, 3, "core"), ("di_crane_hook", 82, 94, 5, "core"),
+        # the island
+        ("rf_golem_husk", 62, 60, 3, "core"), ("rf_golem_husk", 86, 72, 3, "core"), ("rf_obsidian_spikes", 62, 73, 4, "core"), ("rf_obsidian_spikes", 86, 60, 4, "core"),
+        # the altar
+        ("rf_obsidian_throne", LX, 10, 6, "core"), ("rf_sacrificial_altar", 62, 14, 4, "core"), ("rf_sacrificial_altar", 87, 14, 4, "core"), *[("rf_cult_banner", x, 13, 5, "core") for x in (54, 95)],
+        ("ritual_brazier", 60, 25, 4, "core"), ("ritual_brazier", 88, 25, 4, "core"), ("di_rune_obelisk", 48, 18, 5, "core"), ("di_rune_obelisk", 101, 21, 5, "core"),
+        # the road round
+        *[("di_rune_obelisk", x, y, 5, "core") for x, y in ((29, 44), (120, 44), (29, 92), (120, 92))], *[("rf_lava_stalagmite", x, y, 4, "core") for x, y in ((40, 34), (108, 34), (40, 102), (108, 102), (27, 80), (122, 80))],
+        # the wyrm
+        ("bone_pile", 12, 76, 3, "core"), ("vot_beast_ribcage", 20, 54, 4, "core"), ("rf_obsidian_spikes", 9, 62, 4, "core"),
+    ])
 
-def _new(name):
-    W, H = SIZE[name]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = PARENT[name]
-    zone.fixed_spawns = False
-    px, py = PORTALS[name][0]
-    start = (px, py - 2) if py > H // 2 else (px + 2, py)
-    return zone, CaveLayout(zone, start)
-
-
-def _place(zone, L, name, bosses, chests, rooms):
-    for (px, py) in PORTALS[name]:
-        zone.collision_layer[py][px] = None
-        L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y, dry=False)
-        assert p, (name, n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES[name].clear()
-    BOSSES[name].update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[name][:] = []
-    for (x, y) in chests:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, x, y)
-        CHESTS[name].append(p)
-        L.mark("chest", *p)
-    W, H = SIZE[name]
-    zone.add_subzone(name, 0, 0, W, H)
-    ROOM_NAMES[name].clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[name][rname] = (x, y, w, h)
-
-
-def _ring(b, cx, cy, rx, ry, w, rot, ph):
-    """An oval gallery dug round a pillar left standing in the middle: a band rx/ry out from the centre, w wide."""
-    pts = []
-    for i in range(25):
-        a = 2 * math.pi * i / 24
-        c, s = math.cos(math.radians(rot)), math.sin(math.radians(rot))
-        dx, dy = rx * math.cos(a), ry * math.sin(a)
-        pts.append((cx + c * dx - s * dy, cy + s * dx + c * dy))
-    tube(b, pts, w, w, ph=ph)
-
-
-# ============================================================================================ THE SLAVE TUNNELS
-#: the links of the chain, from the door: each an oval gallery round its pillar
-LINKS = [(26, 70, 14, 9, -20), (50, 46, 14, 9, 35), (80, 34, 14, 9, -10), (98, 62, 12, 10, 60)]
-
-
-def build_tunnels():
-    name = TUNNELS
-    zone, L = _new(name)
-    b = L.b
-    # in from the mine head: a ramp down to the first link
-    tube(b, [PORTALS[name][0], (12, 82), (16, 76)], 3.4, 3.4, ph=0.2)
-    for i, (cx, cy, rx, ry, rot) in enumerate(LINKS):
-        _ring(b, cx, cy, rx, ry, 3.8, rot, 0.6 + i)
-    # where the links overlap they open into each other; a short throat makes sure of it
-    for (a, c) in zip(LINKS, LINKS[1:]):
-        mx, my = (a[0] + c[0]) / 2, (a[1] + c[1]) / 2
-        tube(b, [((a[0] + mx) / 2, (a[1] + my) / 2), ((c[0] + mx) / 2, (c[1] + my) / 2)], 3.0, 3.0, ph=2.2)
-    # the overseer's office, off the last link, and the slaves' pen off the first
-    cavern(b, 108, 84, 8, 6, 0, 3.0)
-    tube(b, [(104, 70), (108, 80)], 3.0, 3.0, ph=3.3)
-    cavern(b, 8, 52, 6, 5, 0, 3.6)
-    tube(b, [(16, 72), (12, 64), (8, 54)], 2.8, 2.8, ph=3.8)
-    POOLS[name][:] = []
-    _place(zone, L, name, [(108, 84, "Overseer Maltorius"),
-                           (LINKS[1][0], LINKS[1][1] - LINKS[1][3], "The Chainmistress"),
-                           (LINKS[2][0] + LINKS[2][2], LINKS[2][1], "Slag-Fed Golem")],
-           [(8, 52), (LINKS[2][0] - LINKS[2][2], LINKS[2][1]), (114, 88)],
-           {"The Mine Ramp": (4, 72, 20, 24), "The First Link": (8, 56, 38, 28), "The Second Link": (32, 32, 38, 28),
-            "The Third Link": (62, 20, 38, 28), "The Last Link": (82, 46, 34, 34),
-            "The Overseer's Office": (98, 76, 20, 18), "The Slave Pen": (0, 44, 16, 16)})
-    return zone, L
-
-
-def dress_tunnels(zone, L):
-    P = _snapped(zone, L)
-    for i, (cx, cy, rx, ry, rot) in enumerate(LINKS):
-        if i == 2:                       # the golem's link: its own floor is the slag golem's
-            continue
-        P("rf_shackle_frame", cx + rx * 0.9, cy, 3, solid="core")
-        P("rf_ore_cart", cx - rx * 0.9, cy, 3, solid="core")
-    P("rf_ore_cart", LINKS[2][0], LINKS[2][1] + LINKS[2][3], 3, solid="core")
-    P("di_cage", 11, 49, 3, where=BLD, solid="core")
-    P("den_dead_recruit", 10, 56, 2, solid="core")
-    P("rf_tool_rack", 40, 40, 3, solid="core")
-    P("di_slag_heap", 92, 30, 3, where=BLD, solid="core")
-    P("di_brazier", 104, 80, 3, where=BLD, solid="core")
-    P("bbc_warlock_desk", 112, 82, 3, solid="core")
-    P("bbc_chains", 100, 88, 3, solid="core")
-    return zone, L
-
-
-# ============================================================================================ THE SEAM BELOW
-LAKE = (64, 50)               # the lake of the Seam's fire the ring runs round
-RING = (64, 50, 40, 30)       # the tube's loop (cx, cy, rx, ry)
-
-
-def build_below():
-    name = BELOW
-    zone, L = _new(name)
-    b = L.b
-    cx, cy, rx, ry = RING
-    # the spur in from the door, up to the ring's south side
-    tube(b, [PORTALS[name][0], (64, 98), (64, cy + ry)], 4.0, 4.0, ph=0.3)
-    # the ring itself: one lava tube all the way round
-    _ring(b, cx, cy, rx, ry, 4.2, 0, 1.1)
-    # the lake in the middle: walkable crust at its edge on the north side only, where Obsidion stands
-    cavern(b, cx, cy, rx - 10, ry - 8, 0, 1.8)
-    tube(b, [(cx, cy - ry), (cx, cy - ry + 16)], 3.6, 3.6, ph=2.1)
-    # short tubes breaking outward: Lathoric's altar east, the wyrm's tube west, a dead end north-west
-    cavern(b, cx + rx + 12, cy, 8, 7, 0, 2.6)
-    tube(b, [(cx + rx, cy), (cx + rx + 6, cy)], 3.4, 3.4, ph=2.8)
-    cavern(b, cx - rx - 10, cy + 10, 7, 6, 0, 3.0)
-    tube(b, [(cx - rx, cy + 6), (cx - rx - 5, cy + 9)], 3.0, 3.0, ph=3.2)
-    cavern(b, cx - 30, cy - ry - 6, 5, 4, 0, 3.5)
-    tube(b, [(cx - 26, cy - ry + 4), (cx - 30, cy - ry - 4)], 2.6, 2.6, ph=3.7)
-    # the lake: molten in the middle, a crust rim you can stand on
-    pools = [(cx, cy + 2, rx - 14, ry - 11, 0.4)]
-    POOLS[name][:] = pools
-    _apply_pools(zone, pools, shallow_only=False)
-    _place(zone, L, name, [(cx, cy - ry + 8, "Obsidion"),
-                           (cx + rx + 12, cy, "Lathoric the Black"),
-                           (cx - rx - 10, cy + 10, "Emberwyrm")],
-           [(cx - 30, cy - ry - 6), (cx + rx + 16, cy + 4), (cx, cy + ry)],
-           {"The Spur": (54, 78, 22, 32), "The Ring": (18, 14, 94, 72), "The Lake of Fire": (34, 28, 60, 44),
-            "Lathoric's Altar": (106, 40, 24, 22), "The Wyrm's Tube": (8, 50, 26, 22)})
-    return zone, L
-
-
-def dress_below(zone, L):
-    P = _snapped(zone, L)
-    cx, cy, rx, ry = RING
-    for a in (0, 45, 135, 180, 225, 270, 315):          # not at 90: the spur comes in there
-        x = cx + (rx + 2) * math.cos(math.radians(a))
-        y = cy + (ry + 2) * math.sin(math.radians(a))
-        P("rf_lava_stalagmite", x, y, 3, solid="core")
-    P("rf_sacrificial_altar", cx + rx + 14, cy - 3, 3, solid="core")
-    P("ritual_brazier", cx + rx + 9, cy - 5, 3, where=SR, solid="core")
-    P("ritual_brazier", cx + rx + 9, cy + 5, 3, where=SR, solid="core")
-    P("rf_cult_banner", cx + rx + 18, cy, 4, solid="core")
-    P("rf_obsidian_spikes", cx - rx - 13, cy + 6, 3, solid="core")
-    P("bone_pile", cx - rx - 8, cy + 14, 2, where=SR, solid="core")
-    P("rf_golem_husk", cx - 8, cy - ry + 6, 3, solid="core")
-    P("rf_lava_fissure", cx + 8, cy - ry + 6, 3, solid="core")
-    return zone, L
-
-
-BUILD = {TUNNELS: (build_tunnels, dress_tunnels), BELOW: (build_below, dress_below)}
-
-
-def build(name):
-    zone, L = BUILD[name][0]()
-    BUILD[name][1](zone, L)
-    L.finish(list(PORTALS[name]) + list(BOSSES[name].values()) + CHESTS[name])
-    return zone, L
-
-
-def generate(name):
-    zone, _L = build(name)
-    register_baked(zone, BAKED[name])
-    return zone
-
-
-def build_tunnels_baked():
-    return build(TUNNELS)
-
-
-def build_below_baked():
-    return build(BELOW)
-
-
-if __name__ == "__main__":
-    for n in CAVES:
-        z, L = build(n)
-        walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES[n], "| skipped", L.skipped)
+KIT = CaveKit("searing_gorge", {TUNNELS: P_TUNNELS, BELOW: P_BELOW})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+SIZE = {n: p["size"] for n, p in KIT.plans.items()}
+DESC = {n: p["desc"] for n, p in KIT.plans.items()}
+PORTAL = {n: p["door"] for n, p in KIT.plans.items()}
+PORTALS = {n: [d] for n, d in PORTAL.items()}
+START = {n: p["start"] for n, p in KIT.plans.items()}
+build, generate = KIT.build, KIT.generate
