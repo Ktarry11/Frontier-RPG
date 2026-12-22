@@ -279,7 +279,7 @@ VOICE = {
         "The gate's thin, and I had a clear look at the back of the camp for the first time.\n\nThe tent's a map table, just a map table, with our road on it and a lot of marks around Brill.\n\nI'd have preferred something sinister. Sinister is usually slower.",
     ),
     "eth_brennic": (
-        "Crusader Brennic commands the outpost, and he's the reason it works.\n\nI'll give him this much: he's good. He's strong, he keeps his men fed, and he's merciless in the specific way that doesn't come from temper. He's never once lost control up there, which makes him much harder to fight and much harder to wait out.\n\nHis recruits will throw themselves at you for him, and they'll mean it. Get through them and finish it with Brennic himself. That garrison is one man's discipline in the shape of a camp, and when he goes it'll go with him.",
+        "Crusader Brennic commands the outpost, and he's the reason it works.\n\nI'll give him this much: he's good. He's strong, he keeps his men fed, and he's merciless in the specific way that doesn't come from temper. He's never lost control up there, which makes him much harder to fight and much harder to wait out.\n\nHis recruits will throw themselves at you for him, and they'll mean it. Get through them and finish it with Brennic himself. That garrison is one man's discipline in the shape of a camp, and when he goes it'll go with him.",
         None,
         "Hallam watches through the thorns a long time before he lowers the glass.\n\nThey've struck the map tent. There were no orders given that I saw. Somebody just started doing it, and the rest joined in.\n\nThat's a garrison turning back into people. The road's ours for a season at least. That was good work.",
     ),

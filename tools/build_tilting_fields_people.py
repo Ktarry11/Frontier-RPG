@@ -33,7 +33,7 @@ AMBIENT = {
                      "Welcome to Bracewell. Keep to the stair road going down, because the grass on the slope is "
                      "steeper than it looks, and it was steeper yesterday than the day before.", {}),
     "bw_reeve": (BW, "Reeve Hester Dunmore", "aetherian", F, 17, "down",
-                 "My family has kept Bracewell's grain books for six hundred years, and the town has never once missed "
+                 "My family has kept Bracewell's grain books for six hundred years, and the town has never missed "
                  "a harvest. If the islands keep leaning, this will be the first year we do.", {}),
     "bw_innkeeper": (BW, "Innkeeper Corra Fentiman", "aetherian", F, 21, "down",
                      "This is the Level Best, the only floor in Bracewell that's still flat, because my husband shims "

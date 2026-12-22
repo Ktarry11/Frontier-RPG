@@ -24,7 +24,7 @@ STORY = {
         "Take a measure of the yard while you're there, if you've got the time. I'll want the length.",
     ),
     'dg_brannic': (
-        "The outer gate of Dun Garok has a warden, and the warden is the reason it's a gate rather than a doorway. Gatewarden Brannic has held the threshold long enough that the Stormpike stopped posting a second man on it. He's there now, south of the mill, with a bearded axe and a shield scarred in a band at exactly shoulder height, and in fifteen years that axe has only ever swung in one doorway. He won't come out to you, because he's never once come out. I've measured that gate twice, and I'd like to walk through it once before I'm too old to enjoy it.",
+        "The outer gate of Dun Garok has a warden, and the warden is the reason it's a gate rather than a doorway. Gatewarden Brannic has held the threshold long enough that the Stormpike stopped posting a second man on it. He's there now, south of the mill, with a bearded axe and a shield scarred in a band at exactly shoulder height, and in fifteen years that axe has only ever swung in one doorway. He won't come out to you, because he's never come out. I've measured that gate twice, and I'd like to walk through it once before I'm too old to enjoy it.",
         "You'll have to go to him, in the one place he's had fifteen years to practise standing. Don't fight him on his terms if you can help it.",
     ),
     'dg_dunmar': (

@@ -363,7 +363,7 @@ LORE_TEXT = {
                             "crystal grows out through its hide. It's fed on the glow so long that it's started "
                             "feeding on the living too.",
     "Stonewarden Korgath": "Korgath was made to guard the passage down to the sanctuary. The crystal in his chest and "
-                           "the stones of the gate have grown into each other, and he's never once let anything "
+                           "the stones of the gate have grown into each other, and he's never let anything "
                            "through.",
     "King Tharaz": "Tharaz was the last king of the city under the graveyard. He's still on his throne, and his court "
                    "still stands around him waiting for orders. He doesn't know his kingdom is gone, or he doesn't "

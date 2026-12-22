@@ -447,7 +447,7 @@ def build():
         "cloths out again.",
         [k("Monument Sentinel", 6)],
         "They don't leave their post. Pull them off it, and they lose their footing.",
-        "Cleared, and I've done the second islet already.\n\nForty years I've polished them, and I never once thought "
+        "Cleared, and I've done the second islet already.\n\nForty years I've polished them, and I never thought "
         "about what they were guarding. The archivist told me it's the oath. I'll think about that while I polish.",
         requires_quests=["cwx_plinth_wisps"], zone=CL))
     A(Q("cwx_what_the_household_fears", "What the Household Fears", LINNET, 22, 23, "Maid's",

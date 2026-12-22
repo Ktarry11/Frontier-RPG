@@ -102,7 +102,7 @@ FACTION = {
         "They came through with their grass. One night a whole steppe came down round Blackrock Mountain, with its "
         "families, their felt tents, their horses and their eagles. By morning the black dragonflight had found it.",
         "Aigerim was an eagle huntress from the Altai before she was anyone's leader. The families chose her because "
-        "her eagle could see the fire coming before anyone else, and because she never once told them to stand and "
+        "her eagle could see the fire coming before anyone else, and because she never told them to stand and "
         "fight it.",
         "Flame Crest needs the Banners' riders, who see more of the steppe in a day than the Horde's wolves see in a "
         "week. The Banners need the Horde's walls when the dragons come low. Neither side has said so out loud.",

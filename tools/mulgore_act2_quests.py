@@ -238,7 +238,7 @@ def build():
     # ============================================================================== INGRID: KEIKO
     A(Q("mq2_paths_in_the_dark", "Paths in the Dark", KEIKO,
         "Back on Earth I spent nine years finding hikers who'd walked off the trail in the Japanese Alps, and I've "
-        "never once been lost myself. Here I'm the only person in camp who still sleeps through the night, and every "
+        "never been lost myself. Here I'm the only person in camp who still sleeps through the night, and every "
         "night I walk these plains in my dreams. Dr. Sandvik thinks I'm mapping something, and she's asked me to check. "
         "Three places keep coming back: a kodo standing up out of the ground, a tent torn clean in two near the edge, "
         "and a handprint on a stone where the road goes west into nothing. If they're real, I'd like to know before I "
@@ -269,7 +269,7 @@ def build():
 
     # ============================================================================== AELYRA: SYLVORIN
     A(Q("mq2_what_answers_the_bear", "What Answers the Bear", SYLVORIN,
-        "Forty years I've worn the bear in Felwood, and I've never once been afraid of it until I came here. When I "
+        "Forty years I've worn the bear in Felwood, and I've never been afraid of it until I came here. When I "
         "reach for that shape on these plains, something in the red growth reaches back, and it's glad to see me. The "
         "Arch Druid's cuttings told her what the growth is, and now I need to know what it wants. The Bramblesows carry "
         "it raw on their backs, and the Bramble Horrors grow a heart of dark wood when it takes them over completely. "
@@ -285,7 +285,7 @@ def build():
     A(Q("mq2_sit_with_sylvorin", "Sit with Sylvorin", SYLVORIN,
         "The Arch Druid thinks I should talk about what the growth said to me, and she's usually right about such "
         "things. Felwood taught me to keep my fears to myself, because a warden who's afraid makes the whole grove "
-        "afraid. Most of my life I've spent among trees, and they never once asked me how I felt. You seem the sort "
+        "afraid. Most of my life I've spent among trees, and they never asked me how I felt. You seem the sort "
         "who'll listen without making a fuss of it. Sit down, ask me what you like, and I'll tell you what I can.",
         [dialogue("felwood", "the_bear", "what_the_growth_said")],
         "The tea's bitter on purpose. It keeps you awake, and out here that's a kindness, whatever Ingrid says.",
@@ -318,7 +318,7 @@ def build():
         nxt="mq2_the_old_wolf", requires_quests=["mq2_stand_or_go_home"]))
     A(Q("mq2_the_old_wolf", "The Old Wolf", TORVAH,
         "On Palemane Rock there's a wolf older than the quillboar who live there, grey to the muzzle and the size of a "
-        "kodo calf. The Palemane call it Old Palemane and leave it meat, and it's never once been hunted down. It "
+        "kodo calf. The Palemane call it Old Palemane and leave it meat, and it's never been hunted down. It "
         "should have died years ago, and the eclipse won't let it. Kill it, and bring me its pelt. It won't come out "
         "for anyone who's afraid of it, so don't be.",
         [boss("Old Palemane", QG)],

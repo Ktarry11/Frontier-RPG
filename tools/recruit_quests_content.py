@@ -273,7 +273,7 @@ RECRUITS["adrian_templar"] = dict(
              topics={
                  "who_he_was": T(
                      "Who was Jaime to you?",
-                     "Jaime fixed lorries in Zaragoza and he fixed everything here, and he never once charged anybody "
+                     "Jaime fixed lorries in Zaragoza and he fixed everything here, and he never charged anybody "
                      "for it. We came through in the same field, eleven of us, in the rain, and he was the one who got "
                      "a fire going with wet wood and a lot of swearing. He sang every song wrong, on purpose, until "
                      "you sang it right to shut him up. That first month he kept us alive with jokes. Then he went to "
@@ -356,7 +356,7 @@ RECRUITS["adrian_templar"] = dict(
              desc=("Adrian has ruled, and Jaime's things have gone to the Windrunners, all but the slate. The "
                    "transplants are furious with him, and some of them are people he plays cards with. That night "
                    "he stands at the edge of the south path for a long time, looking at their fire. In three years "
-                   "he's never once walked up to a fire and sat down without somebody waving him over first. Tonight "
+                   "he's never walked up to a fire and sat down without somebody waving him over first. Tonight "
                    "he's going to, and he's going to be ready for them to tell him to leave. Walk to the fire with "
                    "him. You don't have to say anything."),
              objectives=[{"type": "explore", "target": "Astranaar", "target_x": 66, "target_y": 82, "radius": 3,
@@ -502,7 +502,7 @@ RECRUITS["freja_priest"] = dict(
                      "doctor. I've decided not to faint, out of pride."),
                  "the_doc": T(
                      "Are you all right, Doc?",
-                     "I fix salt sores and sunburn and the things the bugs do to a hand, and I've never once done "
+                     "I fix salt sores and sunburn and the things the bugs do to a hand, and I've never done "
                      "this, not ever. I came out to the Flats because nobody gets born here, nobody's been born in "
                      "Saltwheel for six years. I thought I'd be the doctor who never had to do the frightening part. "
                      "Ask me again in an hour."),
@@ -653,7 +653,7 @@ RECRUITS["graham_warlock"] = dict(
              accept=("Go on in. They won't stop for you, they never stop for anybody, and I've given up asking."),
              done=("I saw him at the back. I knew him by the way he stands, like he's on a ward and somebody might "
                    "need him. I finished the verse, love, I had to, the lads would've been lost without me. Then I "
-                   "walked down the aisle and he couldn't say a word, not one, and he's never once been short of "
+                   "walked down the aisle and he couldn't say a word, not one, and he's never been short of "
                    "something to say. You're late, Graham. You're always late off nights. Now come here and sing the "
                    "harmony, I've kept it free for three years."),
              line=("That's him, love, that's his voice. Nobody else on either world sings that flat that proudly. Walk in "
@@ -752,7 +752,7 @@ RECRUITS["diego_tinker"] = dict(
                  "the_core": T(
                      "And the governor?",
                      "There's an old Venture Company pumpjack out in the Sludge Fen, in the Northern Barrens, the "
-                     "first one they ever built. It ran for twenty years on a goblin governor that never once "
+                     "first one they ever built. It ran for twenty years on a goblin governor that never "
                      "missed a beat, and then the sludge came up out of the oil and broke it. They never got it "
                      "back, because the sludge never left. If that governor's still in there, it's the best one on "
                      "this side of the sea."),
@@ -814,7 +814,7 @@ RECRUITS["diego_tinker"] = dict(
              topics={
                  "is_he_all_right": T(
                      "Is he all right?",
-                     "He's quiet, and I've never once heard him quiet. Normally he talks to a machine the whole time "
+                     "He's quiet, and I've never heard him quiet. Normally he talks to a machine the whole time "
                      "he works on it, she's tired, she's being difficult, all of that. Tonight he's just looking at "
                      "the pieces. Every so often he stops and holds the beetle up to the lamp like he's checking it's "
                      "still there. I'd leave him be, if I were you."),
@@ -930,7 +930,7 @@ RECRUITS["ama_priest"] = dict(
                    "time, the whole way, and she never said a word about it. She's been asleep on a cot in her own "
                    "infirmary for two days now, and for those two days the infirmary has been run by Grasha. Grasha "
                    "is Shenra's daughter, a young orc who's carried water and watched Ama work for a year, and who "
-                   "Ama has never once looked at properly. Eleven children with the red fever, and one healer who "
+                   "Ama has never looked at properly. Eleven children with the red fever, and one healer who "
                    "won't wake up. Stay, and see how Grasha's doing."),
              objectives=[{"type": "dialogue", "topics": ["the_children", "how_she_knew", "about_ama"]}],
              accept=("She's breathing, and she's sleeping, and that's what she needs. Keep your voice down, and "
@@ -975,7 +975,7 @@ RECRUITS["ama_priest"] = dict(
 # =====================================================================================================================
 RECRUITS["marco_paladin"] = dict(
     level=10,
-    ask=("Ragazzo, I've fixed every lock in the Trade Quarter, and I've never once gone to read the lists. I'm going "
+    ask=("Ragazzo, I've fixed every lock in the Trade Quarter, and I've never gone to read the lists. I'm going "
          "today, before I find another lock. Come and stand next to me while I read them, please."),
     after=("Matteo held my finger the whole way to the mill and back, and then he fell asleep on my shoulder, and I "
            "didn't move for an hour. I stopped counting how many times I've held him. Allora, I'll be going to Tarren "
@@ -1011,7 +1011,7 @@ RECRUITS["marco_paladin"] = dict(
         dict(id="rq_marco_lists", title="The Lists", giver="rq_lists_quince", turn_in="rq_lists_quince",
              zone="Undercity",
              desc=("Marco has lived in the Undercity for three years, in two rooms off the Trade Quarter, and he's "
-                   "fixed nearly every lock in it. In all that time he's never once gone to read the lists of the "
+                   "fixed nearly every lock in it. In all that time he's never gone to read the lists of the "
                    "people who came through. He'll tell you he's been busy, and it's true, and it's not why. While "
                    "he doesn't look, his wife Carmela, his daughters Giulia and Sara and his grandson Matteo are all "
                    "alive, and he's held Matteo four times. Today he's decided to stop putting it off. Clerk of Lists "
@@ -1188,7 +1188,7 @@ RECRUITS["carolina_shaman"] = dict(
              done=("I felt it from here, you know, an hour ago, when the black water stopped. Like a held breath "
                    "let go. The river's still angry, and it'll stay angry a while, rivers remember. Your friend wants "
                    "to sit with it tonight, at the long ford below the falls, and talk to it. I've told her the "
-                   "druids have tried that for a thousand years and it's never once answered us. She laughed and "
+                   "druids have tried that for a thousand years and it's never answered us. She laughed and "
                    "said maybe we've been asking the wrong questions."),
              line=("Whatever they're putting in my river, querida, I want to see it before I take it out. Then I "
                    "want to take it out."),
@@ -1209,7 +1209,7 @@ RECRUITS["carolina_shaman"] = dict(
                    "was made. She got in it like she'd been invited. She took it down the white stretch below the "
                    "falls, the one that's drowned every elf who ever tried, and she laughed the whole way down. I "
                    "heard her laughing from here. I've watched this river for six hundred years, and it's never "
-                   "once let anybody on."),
+                   "let anybody on."),
              line=("Don't wait up for me, querida, but don't go too far either. I'll call if it says anything worth "
                    "hearing."),
              topics={
@@ -1443,7 +1443,7 @@ RECRUITS["berat_tinker"] = dict(
                  "how_many": T(
                      "How many medics would help?",
                      "A dozen would turn it, if they're good. Six would keep us standing. Your friend says he's got "
-                     "forty in that notebook and that half of them owe him a favour. I've never once heard a newcomer "
+                     "forty in that notebook and that half of them owe him a favour. I've never heard a newcomer "
                      "say a thing like that and mean it. He means it."),
              }),
         dict(id="rq_berat_gold_road", title="The Medics' Wagons", giver="rq_zeynep_kaplan",
@@ -1493,7 +1493,7 @@ RECRUITS["berat_tinker"] = dict(
                      "Where are they now?",
                      "Here, abi, they're here. They've got a carpet stall and a tea house in the Crossroads market, two "
                      "streets from where you're sitting, and his mother pours tea for every orc caravan that comes "
-                     "through. They've been here for two years. I've drunk tea there a hundred times and never once "
+                     "through. They've been here for two years. I've drunk tea there a hundred times and never "
                      "thought to ask if they'd lost a son who was a dentist."),
                  "who_is_missing": T(
                      "Is anybody missing?",
@@ -1550,7 +1550,7 @@ RECRUITS["silas_rogue"] = dict(
                      "can decide what it's worth."),
              done=("Go on, then, and take the morning boat, it's quicker than the coast road. Tell Brek on the dock "
                    "that Maggie sent you, he owes me for a crate of oranges. And Silas, put that coin away before I "
-                   "throw it in the harbour, I've watched you flip it for three years and I've never once seen you "
+                   "throw it in the harbour, I've watched you flip it for three years and I've never seen you "
                    "happy about how it landed."),
              line=("Ask her what she saw, mate, all of it. I'll stand here and look at the boats and not flip "
                    "anything."),
@@ -1642,7 +1642,7 @@ RECRUITS["silas_rogue"] = dict(
 # =====================================================================================================================
 RECRUITS["ryan_warlock"] = dict(
     level=12,
-    ask=("I've been on the Echo Isles three years and I've never once put my name on a list, because a man who isn't "
+    ask=("I've been on the Echo Isles three years and I've never put my name on a list, because a man who isn't "
          "on a list can't be found by his son and told no. I'm going to put it on today. Come and watch me do it, "
          "so I can't back out."),
     after=("That was the most honest thing anybody's ever said to me, and the boy turned out better than me without "
@@ -1725,7 +1725,7 @@ RECRUITS["ryan_warlock"] = dict(
                    "came for you on de Ratchet boat while you were gone, sealed with army wax, and de boy who brought "
                    "it said it was from Orgrimmar. Your friend's been staring at it for ten minutes and he hasn't "
                    "opened it. I think you'd better read it to him."),
-             line=("I read every contract twice, mate, and I've never once broken one. This is going to cost me, and "
+             line=("I read every contract twice, mate, and I've never broken one. This is going to cost me, and "
                    "I'd like a witness to the fact that I paid it."),
              topics={}),
         dict(id="rq_ryan_conor", title="Conor", giver="rq_conor_murphy", turn_in="rq_conor_murphy",
@@ -1779,7 +1779,7 @@ RECRUITS["amber_druid"] = dict(
          "It's going to take a season, and I'd like you there for the fast part and the slow part both. Mostly the "
          "slow part, if I'm honest."),
     after=("Birds came to the Pools this morning, a whole flock of them, and Tala counted them without being asked. "
-           "Thirty years I spent on the Oregon coast and never once finished a basin. I finished one. I'm going to "
+           "Thirty years I spent on the Oregon coast and never finished a basin. I finished one. I'm going to "
            "sit here and look at it for a while."),
     people=[],
     fights={
@@ -1802,7 +1802,7 @@ RECRUITS["amber_druid"] = dict(
         dict(id="rq_amber_worst_oasis", title="The One Nobody Wants", giver="cb_waterkeeper", turn_in="cb_waterkeeper",
              zone="Central Barrens",
              desc=("Amber spent her working life on the Oregon coast restoring tidal marsh, always three years into a "
-                   "thirty year job, always losing the grant before the basin came back. She never once saw one "
+                   "thirty year job, always losing the grant before the basin came back. She never saw one "
                    "through. Here she's got power and time together, and for two years she's been working the "
                    "Barrens oases one at a time, slowly, while the tauren and the druids watch to see if she knows "
                    "what she's doing. Now she's chosen the worst of them, the Forgotten Pools, where the rot keeps "
@@ -1836,12 +1836,12 @@ RECRUITS["amber_druid"] = dict(
                      "Where does the rot come from?",
                      "From below, I've always thought. The Pools are fed by a spring that comes up out of the rock at "
                      "the bottom, and whatever's wrong is in that spring, not in the pools. The druids cleaned the "
-                     "water and never once went down to where it comes from. She's the first who's asked me that "
+                     "water and never went down to where it comes from. She's the first who's asked me that "
                      "question. I suppose that's the difference."),
              }),
         dict(id="rq_amber_poisoned_spring", title="Where the Water Comes From", giver="cb_waterkeeper",
              turn_in="cb_waterkeeper", zone="Central Barrens",
-             desc=("The druids cleaned the Forgotten Pools three times and never once went down to the spring that "
+             desc=("The druids cleaned the Forgotten Pools three times and never went down to the spring that "
                    "feeds them, where the water comes up out of the rock at the bottom. Amber says that's like "
                    "bailing a boat without looking for the hole. Whatever's poisoning the spring has been feeding "
                    "things for years, and they won't want it stopped. Go down to the spring under the Pools with her "
@@ -1956,7 +1956,7 @@ RECRUITS["ivan_warrior"] = dict(
         dict(id="rq_ivan_the_bet", title="Route Thirteen", giver="rq_urgha_redmane", turn_in="rq_urgha_redmane",
              zone="Orgrimmar",
              desc=("Ivan drove a tram on Route 13 in Novosibirsk for nearly thirty years, through snow that would "
-                   "stop a city, and he never once missed a stop. His wife Natasha and his daughters Sonya and Katya "
+                   "stop a city, and he never missed a stop. His wife Natasha and his daughters Sonya and Katya "
                    "were somewhere in that city when the worlds joined, and he's never found them on a list. He "
                    "talks about them in the present tense every day. Here he directs Orgrimmar's traffic at the worst "
                    "hour, because nobody else will, and the orcs do what he says. What he wants is a route, a fixed "
@@ -2062,7 +2062,7 @@ RECRUITS["ivan_warrior"] = dict(
                  "how_she_knew": T(
                      "How did you know it was him?",
                      "A wagon in the Barrens that comes at the same time every day? Nobody else in two worlds would do "
-                     "that. Ivan drove the same route for nearly thirty years and never once missed a stop, not in "
+                     "that. Ivan drove the same route for nearly thirty years and never missed a stop, not in "
                      "snow, not in anything. If a thing was on time, it was him. I told the girls that if their papa "
                      "was alive, he'd be keeping a timetable somewhere."),
              }),
@@ -3061,7 +3061,7 @@ RECRUITS["rosa_hunter"] = dict(
          "twice, joder, twice. I'm going after her again, and this time I'm going to think like her. Come with me, "
          "pole pole, and keep quiet."),
     after=("I've seen the sea now, you were there, and I'm still not over it. Eight years guiding in Tanzania and I "
-           "never once went to the coast. I'm owed one more thing, I've decided. The far side of the mountain, "
+           "never went to the coast. I'm owed one more thing, I've decided. The far side of the mountain, "
            "someday."),
     people=[],
     fights={
@@ -3141,7 +3141,7 @@ RECRUITS["rosa_hunter"] = dict(
              zone="Ratchet",
              desc=("The road's clean, the pack's gone south, and four caravan masters are furious with Rosa for not "
                    "collecting the bounty. She doesn't care in the slightest. She grew up in Madrid, spent eight years "
-                   "in the Tanzanian bush and three years in the Barrens, and she's never once seen the sea, not "
+                   "in the Tanzanian bush and three years in the Barrens, and she's never seen the sea, not "
                    "properly, not up close. She's walking to Ratchet, which is the nearest bit of coast, and she says "
                    "she's going to take her boots off. Walk down to the water with her."),
              objectives=[{"type": "explore", "target": "Ratchet", "near_npc": "rt_tf_az_sailor", "radius": 6,
@@ -3273,7 +3273,7 @@ RECRUITS["pavlo_knight"] = dict(
                      "I landed in Tirisfal in the middle of the dead, Papa's friend, the walking dead, and they came for "
                      "me and I ran. For a week I hid in a ditch eating roots, and the dead walked past every night. Then "
                      "the brothers found me. They fed me and washed me and gave me a bed and a reason to get up. They "
-                     "never once asked what I was before. They just asked if I could help."),
+                     "never asked what I was before. They just asked if I could help."),
                  "why_the_crusade": T(
                      "Why did you join the Crusade?",
                      "Because they were right about what I saw in that ditch, and because they gave me a reason to live "
@@ -3301,7 +3301,7 @@ RECRUITS["haruto_runemaster"] = dict(
     ask=("My right hand has started to shake. Only a little, and only when I'm tired. I haven't told my students. The "
          "oldest stones are near the keep, and they must be copied before they fade. Will you take me there?"),
     after=("His name was Kenji Mori. He was a potter in Kyoto, and for twenty years I took the train to his workshop "
-           "every month and never once said aloud what he was to me. I'm saying it now, to you, because I've decided "
+           "every month and never said aloud what he was to me. I'm saying it now, to you, because I've decided "
            "not to waste any more time. That was careless of me, for twenty years."),
     people=[
         ("rq_edrin", "Edrin Corve", "Silverpine South", 79, 56, "forsaken", "male", 5,
@@ -3338,7 +3338,7 @@ RECRUITS["haruto_runemaster"] = dict(
              accept=("Master Nakamura's friend. He doesn't bring friends, so you'll forgive me for staring. What does he "
                      "need?"),
              done=("I'll lend you my rubbings of the approach, though they're poor next to his. Take him in the "
-                   "morning, when he's rested, if you can. I've watched him work for a year, and I've never once seen "
+                   "morning, when he's rested, if you can. I've watched him work for a year, and I've never seen "
                    "his hand do anything it didn't mean to. Last week I did, for a moment. I didn't say anything, and "
                    "I'm not going to."),
              line=("Please ask him. I'd rather not explain why I'm in a hurry. I'll wait by the fence and correct "
@@ -3470,7 +3470,7 @@ RECRUITS["marta_tinker"] = dict(
                  "about_marta": T(
                      "What do you make of Marta?",
                      "She undercuts me by a third and does it properly, which is very bad for business. She listens to a "
-                     "machine for ten seconds and tells you what's broken, and she's never once been wrong. She swears in a "
+                     "machine for ten seconds and tells you what's broken, and she's never been wrong. She swears in a "
                      "language nobody here speaks. Every single morning she stands at the mine door for a minute before she "
                      "goes in, like she's waiting for somebody, and then she goes in."),
              }),
@@ -3601,7 +3601,7 @@ RECRUITS["minh_chronomancer"] = dict(
              zone="Northern Barrens",
              desc=("The time slip in the dry riverbed below Minh's ridge is growing every night, and now whole stretches of "
                    "some other year are coming through it, water and beasts and harpies in mid dive. Minh has held that "
-                   "riverbed alone for three years, and he's never once let anybody else take a side. Tonight he can't "
+                   "riverbed alone for three years, and he's never let anybody else take a side. Tonight he can't "
                    "hold both. Take the right bank while he holds the left, and keep whatever comes through off him while "
                    "he closes it. He's training two young orc shamans to help him, and one of them is waiting on the "
                    "ridge to see if he comes back."),
@@ -3645,7 +3645,7 @@ RECRUITS["minh_chronomancer"] = dict(
                  "the_watch": T(
                      "Who keeps the watch now?",
                      "Me and Thokk, when he lets us, which is never. He's trained us for a year, one to look and one to doubt "
-                     "the first, and he's never once left us alone with it. He says a handover goes wrong when the man "
+                     "the first, and he's never left us alone with it. He says a handover goes wrong when the man "
                      "handing over isn't sure of the one taking it. I think he's sure of us. I think he's just never been "
                      "sure he was allowed to stop."),
              }),
@@ -3824,7 +3824,7 @@ RECRUITS["matias_reaper"] = dict(
                      "May I read the letter?",
                      "Here, read it slowly, his hand's careful but small. He's written it four times. The first three he "
                      "burned himself, he says, because they were angry. This one isn't. It took him a year of lessons to be "
-                     "able to write it at all, and he never once told me what it was for. I only found out last week."),
+                     "able to write it at all, and he never told me what it was for. I only found out last week."),
                  "what_it_says": T(
                      "What does it say?",
                      "It says, Papa, I was wrong about the buses. It says he punches the ticket twice before every fight the "
@@ -4028,7 +4028,7 @@ RECRUITS["cristobal_knight"] = dict(
     people=[
         ("rq_ines_munoz", "Ines Munoz", "Northern Stranglethorn", "The Vine Road", None, "human", "female", 21,
          "Sit, eat, you're too thin. My son's too thin as well, wherever he is. He fights fires, that one, he never "
-         "once listened when I told him to be careful."),
+         "listened when I told him to be careful."),
     ],
     fights={
         "rq_cristobal_fire_line": dict(
@@ -4105,7 +4105,7 @@ RECRUITS["cristobal_knight"] = dict(
                    "to the roundhouse, and he's standing there now, black with soot, with his helmet under his arm, more "
                    "nervous than he was in the fire. Hear what the elder has to say."),
              objectives=[{"type": "dialogue", "topics": ["the_brigade", "the_camp", "his_mother"]}],
-             accept=("Come in, both of you, and sit. He's never once been inside the roundhouse, you know. He says he's not "
+             accept=("Come in, both of you, and sit. He's never been inside the roundhouse, you know. He says he's not "
                      "the type."),
              done=("I told him what I've told nobody since we left the old city. That we came here because of fire, one way "
                    "and another, and that for three dry seasons we've slept because of him. I told him his brigade will be "
@@ -4123,7 +4123,7 @@ RECRUITS["cristobal_knight"] = dict(
                      "Not one of them ran."),
                  "the_camp": T(
                      "What does the camp think of him now?",
-                     "We were afraid of fire before we came here, and he knows why, though he's never once asked. The first "
+                     "We were afraid of fire before we came here, and he knows why, though he's never asked. The first "
                      "season he arrived, the children ran when he lit his hands. Now they follow him round asking him to do "
                      "it again. After yesterday, the whole camp would follow him into a fire, and he'd tell them not to."),
                  "his_mother": T(
@@ -4274,7 +4274,7 @@ RECRUITS["giorgi_primalist"] = dict(
              accept=("The shepherd with the bell he never rings. He's been up on my hill reading the grass all week."),
              done=("Go and find them, then, and if he brings my sheep home, I'll give him the whole flock to keep for the "
                    "summer, on the high pasture, the way he's been asking. The Forsaken won't go up there, and my sister's "
-                   "lads are useless with sheep. He's never once asked me for anything else, you know, in three years. He "
+                   "lads are useless with sheep. He's never asked me for anything else, you know, in three years. He "
                    "just asks for the flock, every spring, and he takes his hat off to do it, and every spring I say no."),
              line=("You ask him, please. When I ask, he hears a foreigner who talks slow. When you ask, he hears a question."),
              topics={
@@ -4409,7 +4409,7 @@ RECRUITS["camille_ranger"] = dict(
              zone="Central Barrens",
              desc=("The French courier rides the Southfury crossing past Raider's Rest Oasis twice a week, because it's the "
                    "fastest road in the Barrens, and the bandits at the oasis have been trying to catch him for a month. "
-                   "Camille rides exactly the same road, and she's mapped every stone of it, and she's never once met him "
+                   "Camille rides exactly the same road, and she's mapped every stone of it, and she's never met him "
                    "on it. She hasn't said his name out loud. She's gone off down the road so fast you'll have to run to keep "
                    "up. If the bandits have caught him, get him out."),
              objectives=[{"type": "fight", "target": "rq_camille_ambush", "count": 1,
@@ -4455,7 +4455,7 @@ RECRUITS["camille_ranger"] = dict(
                      "What happened with the swapped shift?",
                      "She swapped my shift so she could sleep in, the night before, and I took the Part-Dieu road that morning, "
                      "and then the world ended. She's carried that like a sack of stones for three years, she just told me. I "
-                     "never once thought of it. I always took the Part-Dieu road if I could get it. It's the best road in Lyon, "
+                     "never thought of it. I always took the Part-Dieu road if I could get it. It's the best road in Lyon, "
                      "everybody knows that."),
              }),
     ],
@@ -4523,7 +4523,7 @@ RECRUITS["liam_suncleric"] = dict(
                    "lines long and wrong in at least one place, and it's the only one there is. Now a wave of corruption is "
                    "coming, worse than anything, and for once he's asked for help. Elder Varza will tell you what's coming."),
              objectives=[{"type": "dialogue", "topics": ["the_wave", "the_protocol", "the_children"]}],
-             accept=("You're the one he asked. He's never once asked anybody for anything in fourteen months, so I'd like "
+             accept=("You're the one he asked. He's never asked anybody for anything in fourteen months, so I'd like "
                      "to look at you properly."),
              done=("Three of ours have stood up to learn his four lines this morning: my nephew Durg, old Tasha, and the "
                    "smith's girl, who faints at blood but says she'll get over it. He drilled them for an hour, calm as "
@@ -4580,7 +4580,7 @@ RECRUITS["liam_suncleric"] = dict(
              accept=("Bring them home. All four of you."),
              done=("You brought them home, and the crew had the whole village settled by the time you came back. Ishka fell "
                    "asleep against his arm by the fire, and he didn't move all night, not once, sitting up against the wall "
-                   "with his eyes shut. I've never once seen him sleep. In the morning we asked him to take the children in. "
+                   "with his eyes shut. I've never seen him sleep. In the morning we asked him to take the children in. "
                    "He said yes before I'd finished asking. Then he went to the board by the well and scratched a fifth line on "
                    "his protocol. It says nobody goes in alone."),
              line=("Come on, mate. With me, this time. I've gone in on my own enough times to know I shouldn't."),
@@ -5170,7 +5170,7 @@ RECRUITS["saoirse_starcaller"] = dict(
                  "the_seven": T(
                      "How are the girls?",
                      "Older, every one of them, the youngest was twelve when they came and she's fifteen now. They've worked my "
-                     "fields two years and never once complained about the work, only about each other. Aoife, the tall one, "
+                     "fields two years and never complained about the work, only about each other. Aoife, the tall one, "
                      "kept them together, and drilled them on Sundays with sticks, the way their coach used to. I never knew "
                      "what for. Now I do."),
                  "the_four": T(
@@ -5417,7 +5417,7 @@ RECRUITS["nicolas_bloodmage"] = dict(
                      "Where did you land, Gladys?",
                      "In the Barrens, on my knees, with a stranger's blood on my hands from the call we were both racing to. I "
                      "never found out if that one lived. The orcs found me patching up one of theirs with my scarf a week later and "
-                     "took me home. I've been at Mor'shan ever since, shouting at their healers, and they've never once told me to "
+                     "took me home. I've been at Mor'shan ever since, shouting at their healers, and they've never told me to "
                      "stop."),
                  "the_notes": T(
                      "Did you leave notes for him?",
@@ -5584,7 +5584,7 @@ RECRUITS["mateo_starcaller"] = dict(
                      "A great sheet of every star in this sky, drawn by hand, with lines and circles and numbers, and the seasons "
                      "marked round the edge. He says it's a calendar and a clock and a compass all at once. He held it up to the "
                      "sky last night and showed me where the road to the Shimmering Flats lies by the stars. I've driven that road "
-                     "forty years and never once looked up."),
+                     "forty years and never looked up."),
                  "the_caravans": T(
                      "Why would caravans use it?",
                      "Because the day crossings are murder in the heat, and the night crossings get lost. My drivers follow the "
@@ -5998,7 +5998,7 @@ RECRUITS["rhys_ranger"] = dict(
                    "them from up here for a whole summer, and then one morning they were gone, every one of them, and the sheep too. "
                    "I never saw which way they went. Nobody's camped there since, and I'm sorry for it. Your friend's already walking down "
                    "the slope with his hawk."),
-             line=("Quiet, now, in the woods, and let Tegan look. If she comes back low, get behind me. She's never once been "
+             line=("Quiet, now, in the woods, and let Tegan look. If she comes back low, get behind me. She's never been "
                    "wrong, mind."),
              topics={}),
         dict(id="rq_rhys_empty_camp", title="A Hawk on the Gatepost", giver="asp_meadow_scout",
@@ -6153,7 +6153,7 @@ RECRUITS["eino_barbarian"] = dict(
              objectives=[{"type": "dialogue", "topics": ["the_clearing", "the_foreman", "the_brothers"]}],
              accept=("The big quiet one wants to argue with the foreman about trees? Pal, this I've got to hear. He's by the "
                      "saw pit. Don't let them throw anything heavy."),
-             done=("It's me, yes, Juha. I've run clear cuts for these goblins for two years and I never once heard he was in "
+             done=("It's me, yes, Juha. I've run clear cuts for these goblins for two years and I never heard he was in "
                    "the same jungle. He's standing there shouting at me in our father's voice about our father's forest, and "
                    "I'm shouting back, and you're watching. That's a fine family reunion. Listen, what are those drums?"),
              line=("I'll do the talking. You stand there, in case. It's a lot of words for me, this."),
@@ -6441,7 +6441,7 @@ RECRUITS["thiago_paladin"] = dict(
                    "says you should go and sit with them. Hear what Julio has to tell."),
              objectives=[{"type": "dialogue", "topics": ["three_streets", "the_first_winter", "thiago"]}],
              accept=("Go and sit with them, querido. He's told plenty of people in this camp the same news, and it's never "
-                     "once been easy."),
+                     "been easy."),
              done=("He sat on the sand a long time, and you sat there with him, and he let you, which I've never seen him let "
                    "anybody do. Then he looked at me and told me I'm not dying today, and that this one he promises. He's "
                    "staying a month, he says, to teach every fisherman here how to carry a hurt man without breaking him. I "
@@ -6624,7 +6624,7 @@ RECRUITS["skye_pyromancer"] = dict(
                      "Who's in the brigade?",
                      "Six of us, two tauren, a goblin, an orc and two newcomers, and usually four turn up, which Skye says is "
                      "going extremely well. She trains us every Tuesday on the Long Mesa. We dig fire lines, we beat out grass "
-                     "fires, and we practise carrying each other. She's never once shouted at anybody for being late, only for "
+                     "fires, and we practise carrying each other. She's never shouted at anybody for being late, only for "
                      "not coming."),
                  "the_rule": T(
                      "Does Skye have a rule?",
@@ -6737,7 +6737,7 @@ RECRUITS["enzo_cultist"] = dict(
                    "be watching from the gate."),
              objectives=[{"type": "fight", "target": "rq_enzo_duel", "count": 1,
                           "label": "Stand second to Enzo at the duel"}],
-             accept=("You're his second? Then watch the gate as well as the duel. I've never once seen the Crusade lose a fair "
+             accept=("You're his second? Then watch the gate as well as the duel. I've never seen the Crusade lose a fair "
                      "fight with good grace."),
              done=("I've stood witness at a good many things since I died, and I've never seen a man of theirs go down that "
                    "fast. Three passes, and their seconds broke the rules before he'd hit the ground. Your friend's sitting on "
@@ -6896,7 +6896,7 @@ RECRUITS["alonso_pyromancer"] = dict(
              accept=("He's going to build his kiln, then. Good, God bless him, it's a sin to have hands like his and nothing to "
                      "fire."),
              done=("Da kiln's built, an' it's beautiful, mon, round like an egg. He let me carry stones da whole night an' he "
-                   "never once told me to go away. He's lighting it at sunrise, an' he says it's four hours exactly, no more an' "
+                   "never told me to go away. He's lighting it at sunrise, an' he says it's four hours exactly, no more an' "
                    "no less. I'm going to watch it all. You come too, he say."),
              line=("Pass me the stones, and keep the trolls out of my mortar, and give me room. Andale, before the light goes."),
              topics={}),
@@ -6909,7 +6909,7 @@ RECRUITS["alonso_pyromancer"] = dict(
              objectives=[{"type": "dialogue", "topics": ["the_plate", "the_apprentice", "the_market"]}],
              accept=("He's opening it now, mon. Come quick, an' stand where he says, he's very fussy about da heat."),
              done=("He hung da plate on da kiln wall, where da sun hit it in da morning. Den he sat down an' talked to you about "
-                   "his wife for a long time, about da market an' her stall an' her laughing at da customers, an' he never once "
+                   "his wife for a long time, about da market an' her stall an' her laughing at da customers, an' he never "
                    "changed da subject. I never heard him talk so much. He cried a little an' he said da smoke did it. I let him "
                    "say dat."),
              line=("Stay right there, both of you, and don't touch anything, it's hotter than it looks. Here she comes."),
@@ -7347,7 +7347,7 @@ RECRUITS["hector_witchdoctor"] = dict(
                      "What's on the poster?",
                      "Him, in that mask, black with the silver flames, arms up, the way he stands when he wants applause, which is "
                      "always. El Relampago de Plata, Lucha Night, Gurbashi Arena, in letters as tall as a goblin. I'll admit it's "
-                     "the best poster I've ever paid for. He sat for the painter for six hours and never once took the mask off."),
+                     "the best poster I've ever paid for. He sat for the painter for six hours and never took the mask off."),
              }),
         dict(id="rq_hector_posters", title="El Relampago de Plata, One Night Only", giver="rq_razzle_gimbletooth",
              turn_in="rq_razzle_gimbletooth", zone="Booty Bay",
@@ -7392,7 +7392,7 @@ RECRUITS["hector_witchdoctor"] = dict(
                    "he's doing."),
              objectives=[{"type": "dialogue", "topics": ["the_boys", "the_ring", "the_face"]}],
              accept=("Stay and watch, please. He's about to do something he's never done, and he'll want you to see it."),
-             done=("Fifteen years I sewed that mask, and I never once thought I'd see him take it off in front of a crowd. The "
+             done=("Fifteen years I sewed that mask, and I never thought I'd see him take it off in front of a crowd. The "
                    "arena went mad, completely mad, the goblins are still shouting. Tono won't take it off to eat, and Beto's "
                    "sulking, so I'll be sewing him one tonight. My husband says he doesn't need a mask any more. I think he's "
                    "right, for once."),
@@ -7406,7 +7406,7 @@ RECRUITS["hector_witchdoctor"] = dict(
                  "the_ring": T(
                      "What's Hector doing?",
                      "He's taken the boys up into the ring, one on each side, in front of the whole arena, and the crowd's gone "
-                     "quiet. He's standing in the middle with his hand on his mask. He's never once taken it off in public, not in "
+                     "quiet. He's standing in the middle with his hand on his mask. He's never taken it off in public, not in "
                      "fifteen years, not even for a photograph. I think he's going to now."),
                  "the_face": T(
                      "Did he take off his mask?",
@@ -7618,7 +7618,7 @@ RECRUITS["ratih_ranger"] = dict(
                          {"type": "explore", "target": "The Shimmering Flats", "sub": "The Brine", "radius": 6,
                           "count": 1, "label": "Follow the tracks down into the Brine"}],
              accept=("Ratih found something? Then it's real. She leaves her reports under a stone at my post every week, no name "
-                     "on them, and she's never once been wrong."),
+                     "on them, and she's never been wrong."),
              done=("Animal tracks and cart tracks together, all the way from the Crust to the Brine, and then turning for the "
                    "old raceway, where no honest cart's got business. Cages, she says, from the drag marks, and something heavy "
                    "in crates. That's a smuggling ring, under our noses, trapping and selling and hiding goods for somebody. "
@@ -8606,7 +8606,7 @@ RECRUITS["camila_venomancer"] = dict(
             intro=("Camila sits on a rock above the dunes for two hours without moving, with a scorpid on her shoulder, watching "
                    "the sand. Then the sand moves. She stands up slowly, pushes her glasses up into her hair, and tells you to "
                    "stand still, and not to kill the big one, whatever happens."),
-            between=["Camila takes the small scorpids off the field one by one, quick and precise, and never once steps on one "
+            between=["Camila takes the small scorpids off the field one by one, quick and precise, and never steps on one "
                      "she doesn't have to.",
                      "A basilisk comes into it from the glare. Camila says orale, very quietly, and waits for exactly the right "
                      "moment, and it's the right moment."],
@@ -8856,7 +8856,7 @@ RECRUITS["kiet_rogue"] = dict(
                      "anything for nothing."),
              done=("Right, they'll be camped at the First Hole by tonight, and the raiders will go round by the Long Collapse to "
                    "come at them from the rise. If your friend knows a faster road, and he always does, you can beat them there. "
-                   "I'll keep my mouth shut about where I heard it. He's never once told anybody what he hears from me."),
+                   "I'll keep my mouth shut about where I heard it. He's never told anybody what he hears from me."),
              line=("Ask him quietly, please. Everybody talks near the courier, and that's the trouble with this town."),
              topics={
                  "the_caravan": T(
@@ -8873,7 +8873,7 @@ RECRUITS["kiet_rogue"] = dict(
                      "Can we beat the raiders there?",
                      "The raiders will go round by the Long Collapse, the long way, because they don't know the Sands. Your friend "
                      "knows every route in this desert by how long it takes at every hour. He says there's a way through Cartfall "
-                     "that'll save an hour. I've never once known him wrong about a road."),
+                     "that'll save an hour. I've never known him wrong about a road."),
              }),
         dict(id="rq_kiet_race", title="An Hour Faster", giver="ab_teamster", turn_in="ab_teamster",
              zone="The Abyssal Sands",
@@ -10249,7 +10249,7 @@ RECRUITS["zofia_cultist"] = dict(
                      "What happened in the first winter?",
                      "She and her grandmother were starving in the snow, and the old woman was sick. The Cult found them and offered "
                      "Zofia power, so she'd never be powerless again, and her grandmother food and medicine. She said yes, for both of "
-                     "them. She's never once pretended it was anything but a choice."),
+                     "them. She's never pretended it was anything but a choice."),
                  "the_farmhouse": T(
                      "Where's the Cult house?",
                      "A farmhouse in Gahrron's Withering, in the north, with a sign on the gate offering food and medicine to anybody "
@@ -10468,7 +10468,7 @@ RECRUITS["santiago_runemaster"] = dict(
                  "santiago": T(
                      "Who's he hoping to find?",
                      "His little brother, Julian, he says, at a school in Bogota when the worlds joined, a long way from their mother. "
-                     "He paid for that school with nine years of tattoos and never once complained, his cousin told him, and he "
+                     "He paid for that school with nine years of tattoos and never complained, his cousin told him, and he "
                      "told me. He doesn't talk about the brother much. He draws, mostly."),
              }),
         dict(id="rq_santiago_cinder_flats", title="Scoria", giver="ar_works_assayer", turn_in="ar_works_assayer",
@@ -10561,7 +10561,7 @@ RECRUITS["emiliano_pyromancer"] = dict(
              desc=("Emiliano breathed fire at the traffic lights by the zocalo in Oaxaca for eleven years, two minutes a red light, "
                    "for coins from car windows, and helped his mother raise his four sisters on it. Every year he auditioned for the "
                    "travelling circus, and every year they said next year. Here the fire took to him at once, dragon coloured, and "
-                   "he's never once burned himself. Now a goblin circus with a real tent has come to Cinderwharf. Ringmistress "
+                   "he's never burned himself. Now a goblin circus with a real tent has come to Cinderwharf. Ringmistress "
                    "Bellweather has an offer, so hear it."),
              objectives=[{"type": "dialogue", "topics": ["the_offer", "dragonfire", "emiliano"]}],
              accept=("The fire boy's manager, are you? Sit, sit down, sugar, let's talk about the main slot."),
@@ -11036,14 +11036,14 @@ RECRUITS["taras_witchhunter"] = dict(
         dict(id="rq_taras_tour", title="Stay on the Path", giver="rq_bohdan_melnyk", turn_in="rq_bohdan_melnyk",
              zone="Ariden's Watch",
              desc=("Taras guided tourists through the Chernobyl Exclusion Zone for nine years, from a minibus that smelled of instant "
-                   "coffee, and ended every tour under the yellow Ferris wheel in Pripyat that never once turned. His father was a "
+                   "coffee, and ended every tour under the yellow Ferris wheel in Pripyat that never turned. His father was a "
                    "liquidator who died of the cleanup. Kashtan, a brown stray he fed at the checkpoint gate, came through with him. "
                    "When the same yellow wheel turned up in Deadwind, he was the first to volunteer for the liquidators' camp. Gate "
                    "Warden Melnyk knows why he's asked for a day off, so ask him."),
              objectives=[{"type": "dialogue", "topics": ["the_wheel", "the_way", "taras"]}],
              accept=("Taras wants to walk to the wheel? Sit, and listen, and then decide if you're mad enough to go with him."),
              done=("Through the Rupture, then, Kashtan in front, and you step where the dog steps, not where you think is safe. He's "
-                   "never once asked for a day off in two years, and he's asked for this one. Wash at the troughs on the way back, both "
+                   "never asked for a day off in two years, and he's asked for this one. Wash at the troughs on the way back, both "
                    "of you. And the dog."),
              line=("Ask him, please. I'll only give you the tour patter, and you've heard it already, I think."),
              topics={
@@ -11156,7 +11156,7 @@ RECRUITS["mariana_priest"] = dict(
              objectives=[{"type": "dialogue", "topics": ["danylo", "the_treatment", "the_blackcap"]}],
              accept=("You're going with the doctor? Good, sit down here, and I'll read you the chart. She'll want you to know it."),
              done=("Blackcap, then, from the Black Tarn, eleven caps, and three weeks of the Light every morning, the same time, the same "
-                   "dose. Nobody's ever tried it. She says the log says it'll work, and she's never once been wrong about a dose. Go "
+                   "dose. Nobody's ever tried it. She says the log says it'll work, and she's never been wrong about a dose. Go "
                    "and help her pick it, and bring her back."),
              line=("Ask her for the chart, please. I'd like you to know exactly what we're doing before we do it."),
              topics={
@@ -11326,7 +11326,7 @@ RECRUITS["dale_reaper"] = dict(
                  "late": T(
                      "What did you say to him?",
                      "I told him he was late, the way I've told him every harvest for twenty six years. He said the row wasn't done, the "
-                     "way he always says it. Then I cried, and he stood there holding the bread. He's never once known what to do when "
+                     "way he always says it. Then I cried, and he stood there holding the bread. He's never known what to do when "
                      "I cry."),
              }),
     ],
@@ -11374,7 +11374,7 @@ RECRUITS["wes_warrior"] = dict(
         dict(id="rq_wes_records", title="By the Book", giver="rq_rutger_hals", turn_in="rq_rutger_hals",
              zone="Deadwind West",
              desc=("Wes worked the Hanford tank farms in Washington for twenty years, cleaning up nuclear waste in a suit, by the "
-                   "procedure, and never once had an incident. His wife died when their girls were small, and he raised Kelsey and "
+                   "procedure, and never had an incident. His wife died when their girls were small, and he raised Kelsey and "
                    "Jenna alone, with lunches packed the night before and every softball game attended. Both girls were away at "
                    "college when the worlds joined. Here he checks suits at the quarantine fence, and nobody's been hurt going past "
                    "since he started. Now he means to map the whole Zone, starting at its edges, so walk the first of them with him."),
@@ -11652,7 +11652,7 @@ RECRUITS["marisol_priest"] = dict(
              topics={
                  "the_building": T(
                      "Why are you giving her the building?",
-                     "Because I was asked to, by somebody who's carried every message I've sent south for two years and never once lost "
+                     "Because I was asked to, by somebody who's carried every message I've sent south for two years and never lost "
                      "one. He came to my office the night before last and stood there till I listened. He said his sister needs four beds "
                      "and a roof. I didn't know he had a sister."),
                  "andres": T(
@@ -11731,8 +11731,8 @@ RECRUITS["valentina_starcaller"] = dict(
                  "the_sun": T(
                      "What's she hoping to find?",
                      "Her own sun, the one her world went round, she says. If it's up there, somewhere, a little yellow star in the "
-                     "right place, then her world is out there too, in a way. She's never once said she expects to find it. She's "
-                     "never once stopped looking either."),
+                     "right place, then her world is out there too, in a way. She's never said she expects to find it. She's "
+                     "never stopped looking either."),
              }),
         dict(id="rq_valentina_ridge", title="Seven Clear Nights", giver="mg_arch_watcher", turn_in="mg_arch_watcher",
              zone="North Felwood",
@@ -12485,7 +12485,7 @@ RECRUITS["yiannis_paladin"] = dict(
              desc=("Yiannis has the little boat at the water's edge, with a second pair of oars for you, and nobody else will go out in "
                    "this. The wreck on the reef off Brinecoil Cove is breaking up, with twenty or thirty people in its rigging, and the "
                    "deep has come up to feed. On the way out he's going to tell you about the morning with Manolis. Row hard, keep the deep "
-                   "off the boat, and bring them all in. He's never once lost anybody he reached."),
+                   "off the boat, and bring them all in. He's never lost anybody he reached."),
              objectives=[{"type": "fight", "target": "rq_yiannis_reef", "count": 1,
                           "label": "Row out to the wreck with Yiannis and bring them in"}],
              accept=("Bring them in, and bring yourselves in. I'll keep the fire burning till you do."),
@@ -12716,7 +12716,7 @@ RECRUITS["matthias_necromancer"] = dict(
                  "katrin": T(
                      "Who is Katrin?",
                      "His partner, from Leipzig, eleven years, he says, and they never married because neither of them saw the point. "
-                     "He told me he wishes they had. He's never once said where she might be. He just keeps writing names."),
+                     "He told me he wishes they had. He's never said where she might be. He just keeps writing names."),
              }),
     ],
 )
@@ -13021,7 +13021,7 @@ RECRUITS["andres_felsworn"] = dict(
                  "andres": T(
                      "Why does he trust you?",
                      "Because when he first came to the Canopy he asked my leave before he set foot in our sanctuary, the only newcomer "
-                     "who ever has. He guards our hanging villages now, and he's never once raised his voice to a keeper. He doesn't "
+                     "who ever has. He guards our hanging villages now, and he's never raised his voice to a keeper. He doesn't "
                      "lie, either. That's rarer than you'd think."),
              }),
         dict(id="rq_andres_approach", title="Through the Sanctuary", giver="rq_iselde_vantor", turn_in="rq_iselde_vantor",
@@ -13429,7 +13429,7 @@ RECRUITS["samir_stormbringer"] = dict(
            "what it was. I've decided to believe they landed safely, inshallah. It's the only belief that lets me keep working."),
     people=[
         ("rq_bryony_kittredge", "Lamplighter Bryony Kittredge", "The Coffer Ring", 104, 24, "human", "female", 7,
-         "Samir taught me to read the clouds the way he read his screens back home. He's never once raised his voice in a storm."),
+         "Samir taught me to read the clouds the way he read his screens back home. He's never raised his voice in a storm."),
     ],
     fights={
         "rq_samir_rim": dict(
@@ -14443,7 +14443,7 @@ RECRUITS["etienne_mage"] = dict(
 
 # =====================================================================================================================
 # MAURICIO PENA (Reaper 49, the Sunward Crown, the Annex). Goal: to grieve his father. He ran his father's funeral himself,
-# every detail, and never once stopped to grieve him; up here the Earthborn have nowhere to put their dead and nothing to
+# every detail, and never stopped to grieve him; up here the Earthborn have nowhere to put their dead and nothing to
 # remember them by; an altar for all of them, for the Day of the Dead; gold blooms from the Goldenwood for marigolds. Ending
 # (bonds sworn line: happy): every Earthborn at the Annex brings something; at the end he puts his father's picture in the
 # middle and cries in front of everyone, twenty years late; the Aetherians take notes, and he lets them. Happy.
@@ -14482,7 +14482,7 @@ RECRUITS["mauricio_reaper"] = dict(
              zone="Lenswatch",
              desc=("Mauricio's family has buried Guadalajara for three generations, from a funeral home with blue tiles on the front, "
                    "and every Day of the Dead he built the biggest altar in the barrio, with marigolds from the door to the street. When "
-                   "his father died, he ran the funeral himself, every detail, and never once stopped to grieve him. Up here the "
+                   "his father died, he ran the funeral himself, every detail, and never stopped to grieve him. Up here the "
                    "Earthborn have nowhere to put their dead and nothing to remember them by. He wants to build an altar for all of "
                    "them, at the Annex. Dora Saldana is helping him, so ask her."),
              objectives=[{"type": "dialogue", "topics": ["the_altar", "the_marigolds", "mauricio"]}],
@@ -14968,7 +14968,7 @@ RECRUITS["tariq_bloodmage"] = dict(
                      "What's Coach Tariq like?",
                      "Slow, calm, and never in a hurry, newcomer, and he never finishes your sentence for you, however long you take. He "
                      "makes tea for everybody and gives them two biscuits, always two. He's the strongest man I've ever seen. He's never "
-                     "once raised his voice."),
+                     "raised his voice."),
              }),
         dict(id="rq_tariq_weights", title="Shwaya Shwaya", giver="rq_kestrel_arkwright", turn_in="rq_kestrel_arkwright",
              zone="The Celestial Expanse",
@@ -15422,7 +15422,7 @@ RECRUITS["beau_druid"] = dict(
                  "the_letters": T("Why hasn't he looked for them?",
                                   "Because looking means finding out, and finding out might mean they're gone. "
                                   "Josette up in Menethil keeps a list of every Earthborn name that comes through the "
-                                  "harbour, and he's never once gone to read it. I don't blame him. But I think he's "
+                                  "harbour, and he's never gone to read it. I don't blame him. But I think he's "
                                   "ready now, because he asked you to come to me, and that's the first time he's "
                                   "asked anybody for anything."),
              }),
@@ -15743,7 +15743,7 @@ RECRUITS["gilberto_paladin"] = dict(
                                  "have liked it."),
                  "the_mason": T("What's Gilberto like?",
                                 "Courteous, like men used to be, and patient as stone. He's the only person in this "
-                                "desert who's never once told me to stop coming out here to stand with Harold. When "
+                                "desert who's never told me to stop coming out here to stand with Harold. When "
                                 "the ogres came he stood in the chapel door with a hammer, and something came down "
                                 "and answered him. I saw it from the rows, a light like sunrise. He doesn't talk "
                                 "about it much."),
@@ -16166,7 +16166,7 @@ RECRUITS["saif_hunter"] = dict(
              line=("Enkhjin sees everything from that cairn. If anyone knows what's wrong with Aigerim, it's her."),
              topics={
                  "the_falconer": T("What do you make of Saif?",
-                                   "Courteous, patient, proud as a khan, and he's never once raised his voice, not "
+                                   "Courteous, patient, proud as a khan, and he's never raised his voice, not "
                                    "even when Aigerim laughs at his bird. He prays five times a day toward a "
                                    "direction he guessed, and I've never seen a man so sure of something so "
                                    "uncertain. He brought in more meat that first winter than any eagle. The cooks "
@@ -16196,7 +16196,7 @@ RECRUITS["saif_hunter"] = dict(
                    "won't let my own sister touch her. Enkhjin's set the wing, and she'll fly again by spring. I "
                    "stood there with nothing to say for the first time in my life. Then I asked him to ride out with "
                    "me tomorrow at dawn, both birds. Tell him that's not a favour. It's a hunt."),
-             line=("Najma will find her. She's small, and she's fast, and she's never once failed me. Stay close to me "
+             line=("Najma will find her. She's small, and she's fast, and she's never failed me. Stay close to me "
                    "in the smoke."),
              topics={}),
         dict(id="rq_saif_wing_to_wing", title="Wing to Wing", giver="ws_aigerim", turn_in="ws_banners_shaman",
@@ -16427,7 +16427,7 @@ RECRUITS["doina_starcaller"] = dict(
                    "drank the last of the bottle herself, and told her mother it was better than the 2018, and laughed "
                    "until she cried, and walked home. I've never seen anyone grieve like that, all at once and out loud. "
                    "I think it was the right way."),
-             line=("My mother never once let me pour for her, she said a guide pours for the guests. Tonight I'm pouring, "
+             line=("My mother never let me pour for her, she said a guide pours for the guests. Tonight I'm pouring, "
                    "and she can complain about it."),
              topics={}),
     ],
@@ -16444,7 +16444,7 @@ RECRUITS["doina_starcaller"] = dict(
 RECRUITS["urska_chronomancer"] = dict(
     level=28,
     ask=("Dolores says the Catchkeeper's net caught something from home last spring. I've asked every Earthborn I've met "
-         "about my brother, and I've never once asked the net. Will you go and find out what it caught?"),
+         "about my brother, and I've never asked the net. Will you go and find out what it caught?"),
     after=("He was alive when he wrote that note, and he was looking for me. That's more than I had. My note's on the net "
            "now, where everything that falls ends up, and some days I believe he'll read it. I've stopped counting him "
            "with the group in the mornings, and I think that's all right."),
@@ -16591,7 +16591,7 @@ RECRUITS["tibor_reaper"] = dict(
              accept=("Halric's in the ward-hall past the Warrens, the last of the wardens. He'll tell you to leave him "
                      "alone, and then he'll tell you everything."),
              done=("Two men, little brass lamps, chalk on the timbers, and I couldn't reach them, and I've carried that four "
-                   "winters. Tell your miner. Tell him they never once stopped fighting, and that the light in there went out "
+                   "winters. Tell your miner. Tell him they never stopped fighting, and that the light in there went out "
                    "slow, a day at a time, the way a careful man's would."),
              line=("He props our tunnels better than any warden ever did, and he looks down every one of them like he's "
                    "lost something. Now I know what."),
@@ -16736,7 +16736,7 @@ RECRUITS["karmenu_runemaster"] = dict(
         dict(id="rq_karmenu_salt", title="Salt", giver="sb_stormwarden", turn_in="au_embassy_aide",
              zone="Aurelion",
              desc=("Your fisherman is on Doran's skiff with his good shirt on and a boat eye in his fist, and he's been "
-                   "sick over the side twice, which he says has never once happened to him at sea. The salt seller in "
+                   "sick over the side twice, which he says has never happened to him at sea. The salt seller in "
                    "Aurelion's Earthborn market is registered at the Ground Embassy, and Hamid Sadeghi there keeps the "
                    "names of everyone from below. Karmenu wants to see her name written down before he sees her face, "
                    "in case it isn't her. Go with him to the Embassy, and stand beside him at the desk. I'll keep his "
@@ -16792,7 +16792,7 @@ RECRUITS["stoyan_warlock"] = dict(
              turn_in="rh_runaway", zone="Rodhaven",
              desc=("Your lineman has checked every rod in this town twice and rewired half of them, and I'd marry him if he "
                    "were the marrying kind, which he tells me he isn't, not for me. He's asked for his son at every skiff "
-                   "landing in the Stormbelt. He has never once asked Kasimir Doyle, who got out of the Press Yards and "
+                   "landing in the Stormbelt. He has never asked Kasimir Doyle, who got out of the Press Yards and "
                    "lives forty paces from him. Last night I saw Kasimir look at the thread on Stoyan's wrist and go grey "
                    "and walk away. Go and ask Kasimir what he knows, gently, because he's barely twenty and he's had "
                    "enough of people asking."),
@@ -17045,7 +17045,7 @@ RECRUITS["edgars_cultist"] = dict(
              accept=("Follow the flattened line in the rows. You won't miss it, and you won't forget it."),
              done=("He came up out of the barley with a whiteboard under his arm and a frozen cardboard tray in his hand, "
                    "and he sat at my stove a long while and told me every one of their names, and what position, and one "
-                   "story each. The coach had put him on the first pair for the next game, he said, and he'd never once "
+                   "story each. The coach had put him on the first pair for the next game, he said, and he'd never "
                    "made the first pair. He wants the names cut somewhere that'll last. Young Torgun on the Steps cuts "
                    "stone."),
              line=("Behind me, please, all the way to the end of the line. Whatever's down there, I see it first."),
@@ -17576,7 +17576,7 @@ RECRUITS["djeni_tideweaver"] = dict(
                    "and a tray of shells under her arm. Talra Saltbraid mends nets at the orc camp on the Echo Isles, "
                    "and that's where the boy lives, by the sound of it. Take her across and stand next to her when she "
                    "sees him, because she's going to fall over, and I want my best lookout back in one piece. She asked me "
-                   "this morning if she looked all right, and that girl has never once asked me that. I told her she "
+                   "this morning if she looked all right, and that girl has never asked me that. I told her she "
                    "looked like a lookout, which made her laugh, which was the point."),
              objectives=[{"type": "explore", "target": "Echo Isles", "near_npc": "echo_isles_net_mender", "radius": 6,
                           "count": 1, "label": "Go with Djeni to Talra Saltbraid's nets"}],
@@ -17631,7 +17631,7 @@ RECRUITS["nuwan_tideweaver"] = dict(
     quests=[
         dict(id="rq_nuwan_the_board", title="A Red and Yellow Board", giver="ratchet_fishmonger",
              turn_in="echo_isles_fisher", zone="Echo Isles",
-             desc=("Your lifeguard's been watching my harbour like a heron for weeks, and he's never once asked me for "
+             desc=("Your lifeguard's been watching my harbour like a heron for weeks, and he's never asked me for "
                    "anything except the time the boats come in. This morning a Darkspear on the Echo Isles boat told me "
                    "Tarna Swiftwave saw a red and yellow board out in the Lost Fleet wrecks, and I told him, because I'm "
                    "not a monster. He went the colour of a dead fish. Take him across to Tarna and let him ask her "

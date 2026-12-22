@@ -3,7 +3,7 @@
 
 WHY THIS EXISTS, and why it is not another qa_recruits.py. tools/qa_recruits.py
 is an INSPECTION tool: it reads recruits.json and checks each companion stands
-on a walkable tile at a sensible level. It has never once put one in a fight.
+on a walkable tile at a sensible level. It has never put one in a fight.
 Everything below needed a fight, a level-up or a save to actually HAPPEN:
 
   - four of the five tank-theme recruits were hired with an EMPTY main hand

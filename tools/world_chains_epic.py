@@ -690,7 +690,7 @@ def add_epic(CHAINS, T):
                          "Then I noticed."),
                      "ro": T(
                          "What did you notice?",
-                         "He calls me Ro, in every one of them. Elias never once called me Ro in thirty years of marriage. "
+                         "He calls me Ro, in every one of them. Elias never called me Ro in thirty years of marriage. "
                          "He called me Wena, because my mother called me Ro and he couldn't stand my mother. Whatever's "
                          "writing these knows everything about him except the one thing nobody wrote down."),
                  },
@@ -845,7 +845,7 @@ def add_epic(CHAINS, T):
                          "Burn them, here, on the path, with a bit of pyre tallow from Deadwind so they go back where they "
                          "came from. Then I'll put this one in the ground with him, where it belongs, under the stone. And "
                          "then I'm going to go and find out whether that cooper's still in Brill, because Elias said so, "
-                         "and I've never once done what he told me. I think he'd find that very funny."),
+                         "and I've never done what he told me. I think he'd find that very funny."),
                  },
                  accept=("Sit on the grass, not the stone. I want to read it again with somebody next to me, and then I "
                          "want to tell you what I'm going to do."),
@@ -1248,7 +1248,7 @@ def add_epic(CHAINS, T):
                      "the_captain": T(
                          "Who was Three-Fingers Moll?",
                          "The meanest goblin who ever sailed this coast, and she lost two fingers in a bet with a shark, "
-                         "and she won the bet. She took more ships than the Bloodsail and never once paid a fee to the "
+                         "and she won the bet. She took more ships than the Bloodsail and never paid a fee to the "
                          "Baron, and he still goes red when you mention her. She buried her hoard the week before the "
                          "world changed, and then she choked on a fishbone at her own victory dinner. Nobody in Booty Bay "
                          "has ever told that story without laughing, and nobody's ever found the hoard."),
@@ -1427,7 +1427,7 @@ def add_epic(CHAINS, T):
                          "There's a strongbox, and a will.",
                          "Read it out, I can't, my hands are shaking. It says, I leave everything I own, every coin and every "
                          "jewel, to my first mate and dearest friend, Admiral Squawks, and to Revvy I leave the chair, "
-                         "because he never once got up out of it to come and find me. And there's a rubber duck in the box, "
+                         "because he never got up out of it to come and find me. And there's a rubber duck in the box, "
                          "her lucky duck, and it's got my name on the bottom. I'm going to need a minute."),
                  },
                  accept=("I'm not coming in, I'm just standing very near the door. The Baron doesn't like me. The Baron "
@@ -1964,7 +1964,7 @@ def add_epic(CHAINS, T):
                          "everyone sings the chorus."),
                  },
                  accept=("The goblins in Booty Bay talk during the fado and Tereza hates them for it, so Sparkle says don't "
-                         "talk while she sings. Sparkle has never once in her life taken her own advice."),
+                         "talk while she sings. Sparkle has never in her life taken her own advice."),
                  done=("Take the song. Tell them I'll sing it myself next Thursday, here, for nobody, at the same time as "
                        "their wedding, so the song's being sung in two places at once. That's very fado, being in two places "
                        "at once.")),
@@ -2791,7 +2791,7 @@ def add_epic(CHAINS, T):
                                   "generations of Prys hands. One end has been chewed."),
                      dict(slot="feet", kind="armor", type="leather", ident="agility",
                           name="Bridge-Walker's Soft Boots", icon="gear_inv_boots_03",
-                          flavour="Freewind bridge boots, soft-soled for the planks. Whoever wears them never once "
+                          flavour="Freewind bridge boots, soft-soled for the planks. Whoever wears them never "
                                   "looks down."),
                      dict(slot="neck", kind="armor", type=None, ident="tank", name="Myfanwy's Bell",
                           icon="gear_inv_jewelry_necklace_08",
@@ -2992,7 +2992,7 @@ def add_epic(CHAINS, T):
                  desc=("The next name in Gorza's notes is the Guest Hall at Halcyon Rest, far up the river in the sky, "
                        "and the review is blank. Gorza's never been, and she's heard the beds are soft and the bells are "
                        "loud. Innkeeper Sela Marrin has had twelve beds and a roof the wind can't lift for twenty years, "
-                       "and she's never once been reviewed. The pavilions where the refugees sleep have been overrun with "
+                       "and she's never been reviewed. The pavilions where the refugees sleep have been overrun with "
                        "crashfall scuttlers off the cliffs. Clear them, then sit down with Sela."),
                  objectives=[{"type": "kill", "target": "Crashfall Scuttler", "count": 8, "zone": "The Celestial Expanse",
                               "label": "Clear the crashfall scuttlers from below the Rest"},
@@ -3380,7 +3380,7 @@ def add_epic(CHAINS, T):
                      "the_baron": T(
                          "Will you let it go?",
                          "Nothing leaves this cove without my name on it, so give it to me, and I'll sign it there on the lip. "
-                         "I've never once signed anything away for nothing, and it feels very strange. It's left the cove, with my "
+                         "I've never signed anything away for nothing, and it feels very strange. It's left the cove, with my "
                          "blessing, which nobody's ever had. Don't tell anyone."),
                  },
                  accept=("Eat that, it's hot, and then go south. If you see the Bloodsail careening, they're upside down "
@@ -4083,7 +4083,7 @@ def add_epic(CHAINS, T):
                                   "smells of salt and dog."),
                      dict(slot="feet", kind="armor", type="mail", ident="hunter",
                           name="Barnacle Bill's Sea Boots", icon="gear_inv_boots_plate_03",
-                          flavour="Salt-stained mail boots that have never once made it onto a boat on time. Bosun slept "
+                          flavour="Salt-stained mail boots that have never made it onto a boat on time. Bosun slept "
                                   "on them for a winter."),
                      dict(slot="dagger", kind="weapon", type="dagger", ident="rogue_crit",
                           name="The Dog-Watch Knife", icon="gear_inv_weapon_shortblade_15",
@@ -4161,7 +4161,7 @@ def add_epic(CHAINS, T):
                          "Elena Vasile on first violin, who was the best of us and knew it, Hana Kovarova on second, from "
                          "Brno, who was better than she knew. Toni Ferrer on viola, a Catalan, who was late for everything "
                          "including his own wedding. Me on the cello, the old man, the one who carried the music stands. "
-                         "Twelve years together, and we never once had a fight that lasted past supper."),
+                         "Twelve years together, and we never had a fight that lasted past supper."),
                      "the_coach": T(
                          "What happened on the coach?",
                          "We were on the motorway outside Budapest, at night, and Elena was asleep against the window with her "
@@ -4235,7 +4235,7 @@ def add_epic(CHAINS, T):
                          "Is that your violin?",
                          "No, and that's the thing, it's not mine, it's Elena's. When I woke in Ashenvale, I was holding her "
                          "case, not mine, the one she was holding on the coach. I've been playing my own part on her violin "
-                         "for three years, and it's cracked, and it sounds like her. I've never once played her part on it."),
+                         "for three years, and it's cracked, and it sounds like her. I've never played her part on it."),
                      "elena": T(
                          "Do you know what happened to Elena?",
                          "No, and I've asked everybody, the sentinels and the druids and every ship's crew that comes through. "
@@ -4310,7 +4310,7 @@ def add_epic(CHAINS, T):
                          "Will you play it on Sundays?",
                          "At dusk, every Sunday, in the inn, at the same hour as the others play theirs a world away. I'll put "
                          "a chair for Elena next to me, wherever she is, and I'll play her part on her fiddle. Tell the old "
-                         "man I'll do it properly. I've never once played anything properly in my life, and I'll do this."),
+                         "man I'll do it properly. I've never played anything properly in my life, and I'll do this."),
                  },
                  accept=("Carry it in both arms, like a baby, that's how Elena carried it. Ask him for me, and tell him "
                          "there's a chair."),
@@ -5414,7 +5414,7 @@ def add_epic(CHAINS, T):
                          "What happened the night it sank?",
                          "I was at the inn in Brill, drinking on my wages, and I meant to go, I had my coat on. I heard the "
                          "bell for the midnight boat, and I couldn't make my feet go out of the door. In the morning they "
-                         "were all gone, and I went to sea, and I've never once made a boat on time since. My feet won't let "
+                         "were all gone, and I went to sea, and I've never made a boat on time since. My feet won't let "
                          "me."),
                      "the_ticket": T(
                          "Do you still have your ticket?",
@@ -5745,7 +5745,7 @@ def add_epic(CHAINS, T):
                      dict(slot="sword_1h", kind="weapon", type="sword_1h", ident="strength",
                           name="Blade of the Coast Watch", icon="gear_inv_weapon_shortblade_23",
                           flavour="A short Arathorian blade in green bronze, laid on the grass at the Far Cairn by a captain "
-                                  "Morag called Hamish. It's never once been sheathed."),
+                                  "Morag called Hamish. It's never been sheathed."),
                      dict(slot="shoulder", kind="armor", type="mail", ident="healer", name="Mantle of the Relieved",
                           icon="gear_inv_shoulder_20",
                           flavour="Green-bronze watch mail from the Drowned Barrow, with a strip of Skye tartan tied at the "

@@ -82,7 +82,7 @@ WAVE2 = {
    "zone_warning": "This sky is wrong for us, too big. I'd raise three flags over this place and tell every family to go to the shelter.",
    "zone_leave": "I'm going back to Menethil before this place swallows us. Please, come with me, Celeste has gumbo.",
    "gear_refuse": "Dhonnobad, but no, I couldn't ride a bicycle in that, and I can't run in it either.",
-   "gear_taken": "Please, take it. I wore the same raincoat through eleven cyclones and it never once kept me dry.",
+   "gear_taken": "Please, take it. I wore the same raincoat through eleven cyclones and it never kept me dry.",
    "gear_short": "This is thinner than a monsoon umbrella. Something heavier, please, for an old weather man?",
    "gear_upgrade": "Oh, this is well made, it moves like a good raincoat. Dhonnobad to whoever sewed it.",
    "back": "There you are, alhamdulillah. I was about to ring the bell.",

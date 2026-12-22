@@ -16,7 +16,7 @@ LAYERS = {
             "friend": "There was a bloke or two after Kate, and a woman or two, and none of them lasted past a season. "
                       "He'd get restless round the third month and take the next drive going. He tells it as a joke, "
                       "and he's stopped laughing at the punchline.",
-            "sworn": "His father never once said he was proud of him. When the old man died, Jack was on a drive in the"
+            "sworn": "His father never said he was proud of him. When the old man died, Jack was on a drive in the"
                      " Tanami and didn't hear for a fortnight. He missed the funeral. His brothers forgave him for it, "
                      "and he's never managed to forgive himself.",
         },
@@ -86,7 +86,7 @@ LAYERS = {
                       "when she wanted to move to Buenos Aires and he wouldn't leave his students. He says she was "
                       "right to go, and he was right to stay, and they were both lonely.",
             "sworn": "Every year he taught the same unit, on how ordinary people come to do terrible things. He was "
-                     "good at teaching it. He made the kids understand it could be any of them. He never once thought "
+                     "good at teaching it. He made the kids understand it could be any of them. He never thought "
                      "it could be him, and he finds that the hardest part to look at.",
         },
         "adjustment": {
@@ -169,7 +169,7 @@ LAYERS = {
                          "passengers would say.",
             "friend": "Ivana and Marko were on Brač, and he was on the water between. He's gone over it a thousand "
                       "times, the distance, the minutes. He says if he'd been ten minutes faster, he'd have been at the"
-                      " dock, and he's never once been ten minutes faster.",
+                      " dock, and he's never been ten minutes faster.",
             "sworn": "He misses his family like a missing limb, and he makes jokes about it. He's aware that the jokes "
                      "are a habit, like smiling at frightened passengers. He's afraid that if he stops making them, he "
                      "won't be able to start again.",
@@ -286,7 +286,7 @@ LAYERS = {
                          "who didn't smile got the flames a little closer.",
             "friend": "Every year he auditioned for the travelling circus that came through Oaxaca, and every year they"
                       " said next year. He went eight times. The ringmaster knew him by name and still said no, and he "
-                      "never once missed the audition.",
+                      "never missed the audition.",
             "sworn": "The old man who taught him died at the corner, mid-trick, of his heart. Emiliano was there. He "
                      "took over the corner the next day, and he's never told his mother how the old man died, since "
                      "she'd never have let him go back.",
@@ -318,7 +318,7 @@ LAYERS = {
                          "Friday nights as a kid. Héctor smelled the lamp oil on him straight away. They toast the kids"
                          " with their mouths open, every time they share a table.",
             "friend": "He wants a real show, in a real tent, with an audience that paid to get in. The bottle of lamp "
-                      "oil on his belt is the one he carried at home, and the label's nearly gone. He's never once "
+                      "oil on his belt is the one he carried at home, and the label's nearly gone. He's never "
                       "burned himself, and he'll show you his hands.",
             "sworn": "A goblin circus came through Cinderwharf, and the ringmaster offered him the main slot for a fire"
                      " act nobody had ever seen, with real dragonfire in it. You went with him somewhere dangerous to "
@@ -331,7 +331,7 @@ LAYERS = {
                             "his sisters. It sounds like his mother complaining about his job. He says he'd let her "
                             "tell him to be careful, once, and he'd even listen.",
             "companion": "He'd love to hear a whole crowd gasp at once, the sound a tent makes when it forgets to "
-                         "breathe. He heard it at red lights a thousand times, from car windows, and never once from a "
+                         "breathe. He heard it at red lights a thousand times, from car windows, and never from a "
                          "crowd that had paid to hear it.",
             "friend": "The money in the drawer keeps him up at night. He's afraid it'll be full one day and he'll have "
                       "to look at it, and understand what it means, and stop. He'd rather send money to nobody forever "

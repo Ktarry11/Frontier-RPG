@@ -84,7 +84,7 @@ AMBIENT = {
                         "one with the crest, because when she flies, the whole flock flies with her."),
     "ub_scout_wreck": ("Scout Neema", "troll", F, 13, "down",
                        "The wreck's guards don't sleep and they don't eat. I've watched them for nine days. They walk "
-                       "the same circle round the boat, and they've never once stepped off it."),
+                       "the same circle round the boat, and they've never stepped off it."),
 }
 
 

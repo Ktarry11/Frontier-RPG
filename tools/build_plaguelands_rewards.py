@@ -75,7 +75,7 @@ EXALTED = {
         ("pf_shield_of_the_walkout", "Shield of the Walkout", "off_hand", "weapon", "shield", "healer", 295,
          "Carried out of the Crusade the night the Order left, and never repainted."),
         ("pf_staff_of_the_pale_flame", "Staff of the Pale Flame", "main_hand", "weapon", "staff", "spirit_healer", 310,
-         "A white flame burns at the head of it, and it has never once burned anyone."),
+         "A white flame burns at the head of it, and it has never burned anyone."),
     ],
     "argent_dawn": [
         ("ad_light_hope_greatbow", "Light's Hope Greatbow", "ranged", "weapon", "bow", "hunter_crit", 300,

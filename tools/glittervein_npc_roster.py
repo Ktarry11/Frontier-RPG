@@ -15,7 +15,7 @@ up against a doorway nobody wants to be the one to close.
 
   THE COMPANY want it reopened. Every day the workings stay flooded is a day the only magic-proof
   crystal in Kalimdor stays in the ground while somebody else looks for their own. They are not
-  stupid and they are not villains - they have simply never once in their lives been the people who
+  stupid and they are not villains - they have simply never in their lives been the people who
   decide that a thing is not worth it.
   THE SURVEY want it understood first. Not closed. UNDERSTOOD. The water in this pool did not
   gather here, it was PULLED here, across five zones and three years, and until somebody can say

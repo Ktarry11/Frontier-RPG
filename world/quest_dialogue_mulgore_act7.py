@@ -57,7 +57,7 @@ QUEST_TOPICS = {
             "response": (
                 "She knew it would come for whoever led, and she made very sure that was her. When I offered to go "
                 "first, she told me the Warchief doesn't plant flags, he holds the ground after. Then she asked me to "
-                "check the straps on her pauldron, which she'd never once asked anyone to do. She knew, I think."
+                "check the straps on her pauldron, which she'd never asked anyone to do. She knew, I think."
             ),
         },
         "what_she_asked": {

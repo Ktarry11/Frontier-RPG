@@ -160,7 +160,7 @@ def build():
                "The salvage broker keeps being offered things she sold last month.",
                [k("Southsea Rigger", 8), fetch("lsh_prize_tag", 5)],
                "I buy what came off something and I sell it onto something else and I have never "
-               "once pretended otherwise.\n\nWhat I will not do is buy my own stock back. Twice "
+               "pretended otherwise.\n\nWhat I will not do is buy my own stock back. Twice "
                "this season somebody has put a crate on my counter that I SOLD, out of this shop, "
                "six weeks before.\n\nGet me the tags off them. Hesper inks every crate that leaves "
                "this port and they have been re-inking over the top, and badly.",
@@ -174,7 +174,7 @@ def build():
                [k("Southsea Powdermonkey", 8), fetch("lsh_short_keg", 5)],
                "I build things that mostly work and I am honest about the mostly, so I am going to "
                "be honest about this: I sold them the powder.\n\nNot knowingly. A freight agent I "
-               "will not name, a standing order, four years of it, and I never once asked where it "
+               "will not name, a standing order, four years of it, and I never asked where it "
                "went because the money was good and I had a workshop to replace.\n\nGo and get me "
                "a keg back. I want to see my own cooperage mark with a scrape through it.",
                "There it is. Scraped, not sanded - they were in a hurry and they did not care.\n\n"

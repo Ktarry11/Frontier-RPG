@@ -9,7 +9,7 @@ LAYERS = {
                         "listen to the rock, which most people take as a joke.",
             "acquaintance": "The Cerro Rico has been mined since the Spanish came, five hundred years of men going into"
                             " one mountain. His father and grandfather went in before him. He started at nineteen, on "
-                            "twelve-hour shifts, for a cooperative that never once paid on time.",
+                            "twelve-hour shifts, for a cooperative that never paid on time.",
             "companion": "He married Rosario at twenty-two. She ran a juice stall in the market and could make anything"
                          " out of a papaya. They had two daughters, Maribel and Sonia, and a football match on the "
                          "radio after every shift, with the girls arguing about the referee.",
@@ -128,7 +128,7 @@ LAYERS = {
                         " checking an appointment, calmly, and then he winds the watch on his chest again, though it's "
                         "already wound.",
             "acquaintance": "His wants are modest: a garden, a proper cup of tea, Tom's terrible singing and a quiet "
-                            "night. He says he's never once had all four at the same time, and he's not greedy, so any "
+                            "night. He says he's never had all four at the same time, and he's not greedy, so any "
                             "three would do nicely.",
             "companion": "He'd love to see someone frightened stop being frightened. It happens at the end more often "
                          "than people think, a moment when the face goes easy, and he's never got used to how much it "
@@ -234,7 +234,7 @@ LAYERS = {
                         "he'd won.",
             "acquaintance": "He joined the Scarlet Crusade in the first months, since it was the only army winning, and"
                             " they took in big men who could fight. They taught him the Light, and that's the part he "
-                            "kept. He says the Light never once asked him to be cruel.",
+                            "kept. He says the Light never asked him to be cruel.",
             "companion": "He trained the Crusade's young recruits to box in their camp, and he was good at it. One of "
                          "them was Kleber, a skinny Brazilian kid with fast hands who reminded Bruno of himself. He "
                          "taught him everything Valdir had taught him.",
@@ -334,7 +334,7 @@ LAYERS = {
             "stranger": "He'd like to train healers properly, and to see the sea again. He says the order doesn't "
                         "matter, and then he says the sea first, and laughs at himself, and doesn't take it back.",
             "acquaintance": "On Sundays his mother fed twenty people, and in the evenings he rode the Corniche at "
-                            "sunset on a motorbike that never once started on the first try. He loved it more for that,"
+                            "sunset on a motorbike that never started on the first try. He loved it more for that,"
                             " and he'd kick it into life again tomorrow.",
             "companion": "He'd love to hear a frightened patient laugh. It's his favourite sound after the sea. He says"
                          " it means the fear's broken, and once it's broken, the rest is easy for both of them. He "

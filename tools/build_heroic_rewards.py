@@ -662,7 +662,7 @@ HEROIC_ONLY = {
                               "precise_caster", "Maud kept the best cuts sewn into her trousers, where nobody on "
                               "the crew would think to look.", "gear_epic_hx_gemcutter_s_leggings"),
     "Founder Casimir Ardenne": ("hb_the_founders_signet", "The Founder's Signet", "ring", "armor", None, "crusader",
-                                "Ardenne sealed the first charter with this ring. He never once took it off.",
+                                "Ardenne sealed the first charter with this ring. He never took it off.",
                                 "gear_epic_hx_the_founder_s_signet"),
     "The Eighth Anchor": ("hb_anchor_chain_girdle", "Anchor-Chain Girdle", "waist", "armor", "mail", "vanguard",
                           "A few links off the chain that held the Eighth Anchor down. They still pull a little "
@@ -792,7 +792,7 @@ HEROIC_ONLY = {
     "Lord Falconcrest": ("hb_falconcrest_longbow", "Falconcrest Longbow", "ranged", "weapon", "bow", "hunter_precise",
                          "A Stromgarde hunting bow with falcons carved down its length.", "hb_falconcrest"),
     "Dark Sorcerer Zul'keth": ("hb_zulketh_plague_sash", "Zul'keth's Plague Sash", "waist", "armor", "cloth",
-                               "spirit_healer", "Zul'keth wore it through the worst of the plague and never once "
+                               "spirit_healer", "Zul'keth wore it through the worst of the plague and never "
                                "caught it.", "hb_zulketh"),
     "Charlga Razorflank": ("hb_razorflank_thornmail", "Razorflank Thornmail", "chest", "armor", "mail",
                            "hunter_crit", "Mail woven through with the Kraul's thorns, which still grow a little "

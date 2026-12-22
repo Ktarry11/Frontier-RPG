@@ -20,7 +20,7 @@ PEOPLE = [
     ("aw_tf_cart_hand", "Cart Hand Dmytro Savchenko", "human", M, "The Pyre",
      "The body cart runs from the gate to the pyre, and somebody's got to push it. Ukraine gave me a strong back and a steady stomach, and this camp uses both."),
     ("aw_tf_command_clerk", "Clerk Natalia Kuznetsova", "human", F, "The Command House",
-     "Every reading, every patrol and every name goes in Halyna's logbook, written by me. She reads it every night, and she's never once skipped a page."),
+     "Every reading, every patrol and every name goes in Halyna's logbook, written by me. She reads it every night, and she's never skipped a page."),
     ("aw_tf_survey_assistant", "Haruto Sato", "human", M, "The Command House",
      "I help Kenji with the survey readings, and we walk the gorge's edge with the counters every morning. Fukushima's where I learned to read one, and Deadwind's where I learned to fear one."),
     ("aw_tf_infirmary_nurse", "Nurse Gulnara Abenova", "human", F, "The Infirmary",

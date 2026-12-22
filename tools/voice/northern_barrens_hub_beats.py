@@ -24,7 +24,7 @@ BEATS = {
     'nb_scout_captain_vrek': 'Kill the hawk if you get the chance. Half of what he knows comes through that bird.',
     'nb_pickets_past_the_wall': "Use the gate's shadow to get in close. The archers can't see straight down.",
     'nb_moonspeakers': "Interrupt them when the light starts gathering. That's the moment they're open.",
-    'nb_warden_ilthae': "If she offers you a clean fight, take it. She's never once fought dirty, and I'd like her ended the same way.",
+    'nb_warden_ilthae': "If she offers you a clean fight, take it. She's never fought dirty, and I'd like her ended the same way.",
     'nb_feathers_on_the_wind': 'Turn round every few steps. It looks foolish, and it works.',
     'nb_hexed_totems': "Burn them where you find them if you can. I'd rather not have them in my camp, even in a sack.",
     'nb_hillcrest_stalkers': "Skin them carefully along the spine. The grey's thickest there, and that's what fetches the coin.",

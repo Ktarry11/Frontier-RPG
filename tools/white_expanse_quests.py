@@ -140,7 +140,7 @@ def build():
         "Scholar Anselm says you're to go to Lumen Reach, and I'm to make sure you get there, so here's how it goes. "
         "The path runs down off the terraces to the Reach Gate, and it's the white wall with the lamps, you can't miss "
         "it. Elder Teodora Fallowe runs the House of Open Hands, and she'll want this note, because Anselm writes down "
-        "everyone he finds. I've carried eleven of these before yours and I've never once read one. I'm going to read "
+        "everyone he finds. I've carried eleven of these before yours and I've never read one. I'm going to read "
         "this one the moment you're out of sight, so you might as well take it.",
         [deliver("wex_q_anselm_note", "Take Anselm's note to Elder Teodora in Lumen Reach")],
         "Follow the path downhill. If you get to the stream, you've gone too far.",

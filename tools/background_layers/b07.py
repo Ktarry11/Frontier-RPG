@@ -300,7 +300,7 @@ LAYERS = {
             "stranger": "He was up in the grid of a Prague concert hall at four in the morning, and then he was forty "
                         "feet up in the air over Fenris Isle, and then he was in a tree. He had a steel carabiner "
                         "clipped to his belt loop.",
-            "acquaintance": "He arrived forty feet up, which should have killed him, and he's never once managed to "
+            "acquaintance": "He arrived forty feet up, which should have killed him, and he's never managed to "
                             "tell the story without it coming out as a brag. He's given up fixing the delivery and just"
                             " gets it over with early.",
             "companion": "People here build fast and tie off badly, and he physically can't leave it alone. He fixes it"
@@ -317,7 +317,7 @@ LAYERS = {
             "stranger": "He lives on Fenris Isle in a lean-to he built himself and checks every morning. He fixes "
                         "whatever scaffolding he can reach, and he's paid in food and the occasional argument.",
             "acquaintance": "He swings a two-handed sword like a man who's spent his life moving heavy things through "
-                            "small gaps, with leverage and timing and no wasted effort. He's never once been the reason"
+                            "small gaps, with leverage and timing and no wasted effort. He's never been the reason"
                             " something fell, and he intends to keep it that way.",
             "companion": "He wants something that stays up, properly. He looks at the way people here hold their roofs "
                          "on with an expression they find difficult to read. He's been sketching a bridge to the shore "

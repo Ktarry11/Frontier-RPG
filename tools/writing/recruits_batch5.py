@@ -43,7 +43,7 @@ BATCH = {
              "oven, and then it will feel like nothing.",
     backstory=(
         "A hot shop off a side street in Guadalajara, his father's before it was his: three "
-        "benches and a furnace they fed in shifts so it never once went cold. He made vases "
+        "benches and a furnace they fed in shifts so it never went cold. He made vases "
         "nobody needed and one window for a church that is still standing. Fire was a tool you "
         "respected rather than a thing you feared, so healing with it was not a leap for him at "
         "all. Everybody else finds it a leap, and he has given up on the explanation."),
@@ -74,7 +74,7 @@ BATCH = {
         "fissure in the first year, before there was a path worn into the lip, not looking for "
         "safety but for the only people he had met who were also writing things down. The Codex "
         "did not turn him away and did not quite take him in. They gave him a catalogue number — "
-        "the most anybody has ever formally given him — and he has never once objected."),
+        "the most anybody has ever formally given him — and he has never objected."),
     before=(
         "A yard, a mallet, and a good tradesman's reputation in a city that did not otherwise "
         "notice him. He was, by any measure that matters, fairly lonely.\n\n"

@@ -69,7 +69,7 @@ THIRD = {
             "shields him, so keep at him.",
         ),
         "sm_a_letter_for_brill": (
-            "I've got a friend in Brill who isn't Forsaken and isn't Horde, and who's never once asked me what I am. His "
+            "I've got a friend in Brill who isn't Forsaken and isn't Horde, and who's never asked me what I am. His "
             "name's Flamewarden Teodor Novak. He watches the Scarlet Monastery for an order called the Pale Flame, and "
             "he needs people who can fight. I've written to him about you. I'd like you to carry the letter yourself, "
             "so he can see who I mean.",

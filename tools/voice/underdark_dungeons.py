@@ -66,7 +66,7 @@ VOICE = {
     "db_portico": (
         "The mycelium under the Sporefall has spent three years in a mana-saturated cavern underneath a library, and it's started building. It isn't nesting or spreading. It's building, in courses, with columns, in a plan that anyone who's stood in a reading room will recognise within about four paces.",
         "Go down the throat and into the first hall. You won't need telling when you're in it.\n\nWalk to the far end and then turn round and look at what you came through. The proportions are right. The columns are spaced right. It's never seen a building or a column, and the only stone it has to go on is what's in the Colonnade, and it's got it almost right. Almost is worse than wrong. I want you to feel that before you go any deeper.",
-        "Everyone says the same thing. Four paces and you stop walking.\n\nThe Codex-Master calls it an achievement. I've been in there eleven times, and I've never once got further than that hall without wanting to be outside.",
+        "Everyone says the same thing. Four paces and you stop walking.\n\nThe Codex-Master calls it an achievement. I've been in there eleven times, and I've never got further than that hall without wanting to be outside.",
     ),
     "db_thralls": (
         "The Bloom doesn't kill for food. It grows through, keeps the shape, and puts itself inside it. What's standing in the stacks was walking three years ago, and some of it was Codex.",

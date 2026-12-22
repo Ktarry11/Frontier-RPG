@@ -448,7 +448,7 @@ ZONES["The Saltgrave"] = dict(
         "The Brine King": [
             ("Crown of the Drowned Thane", "head", "of the Champion", "Salt-crusted gold. It still fits somebody.", "plate", None, "epic"),
             ("Barrow-King's Bane", "main_hand", "of the Vanquisher", "Buried with him so nobody else could have it.", None, "sword_2h"),
-            ("Saltgrave Shroud", "back", "of the Eagle", "Grey wool, and never once dry.", None, None),
+            ("Saltgrave Shroud", "back", "of the Eagle", "Grey wool, and never dry.", None, None),
             ("Lantern-Keeper's Wraps", "wrist", "of the Invoker", "Warm, which is the strangest thing about them.", "cloth", None),
             ("Tidewalker's Treads", "feet", "of the Monkey", "Sand runs out of them forever.", "leather", None),
         ],
@@ -846,7 +846,7 @@ ZONES["The Moonless Glade"] = dict(
     weights={},
     loot={
         "The Unlit Priestess": [
-            ("Moonless Glaive", "main_hand", "of the Assassin", "A sentinel's glaive that has never once caught the moonlight.", None, "polearm"),
+            ("Moonless Glaive", "main_hand", "of the Assassin", "A sentinel's glaive that has never caught the moonlight.", None, "polearm"),
             ("Robes of the Unlit Temple", "chest", "of the Prophet", "Silver thread gone black.", "cloth", None),
             ("Vigil-Keeper's Helm", "head", "of the Defender", "The eyes are blindfolded on the inside.", "plate", None),
             ("Shard of a Dead Moon", "neck", "of the Owl", "Cold enough to frost the skin.", None, None),
@@ -2371,7 +2371,7 @@ ZONES["The Kapok Crowns"] = dict(
     loot={
         "Boiuna": [
             ("Scale of the River's Mother", "off_hand", "of the Defender", "Gold-black, as big as a shield, and warm from the sun on the water.", None, "shield", "epic"),
-            ("Flood-Season Robes", "chest", "of the Prophet", "The river rises every year. These have never once been dry.", "cloth", None),
+            ("Flood-Season Robes", "chest", "of the Prophet", "The river rises every year. These have never been dry.", "cloth", None),
             ("Igapo Wader's Leggings", "legs", "of the Monkey", "Made for the flooded forest, where the river walks through the trees.", "leather", None),
             ("Coil-Crushed Girdle", "waist", "of the Champion", "Bent in a shape nothing should have survived.", "plate", None),
             ("River-Mother's Eye", "neck", "of the Sorcerer", "It still watches the water.", None, None),
@@ -2725,7 +2725,7 @@ ZONES["The Lost Tepui"] = dict(
 NPCS["hz_stormroost_kelsey"] = dict(name="Kelsey Draper", zone="The Stormroost", race="human", gender="female",
                                     greeting="Keep low when you cross the quill, the birds take anything that stands "
                                              "up tall. I chased storms out of Norman, Oklahoma for nine years, and "
-                                             "I've never once seen one sit still.")
+                                             "I've never seen one sit still.")
 NPCS["hz_orrery_tessaly"] = dict(name="Tessaly Ombrine", zone="The Orrery", race="aetherian", gender="female",
                                  greeting="You found it too? Then don't tell the House, please. I've measured every "
                                           "ring in this place twice, and I'm not ready to share it with anyone.")
@@ -4006,7 +4006,7 @@ ZONES["The Rougarou's Run"] = dict(
         "Le Grand Feu Follet": [
             ("Lantern of the Lost", "off_hand", "of the Invoker", "It always knows the way. It doesn't always tell you.", None, "tome", "epic"),
             ("Marsh-Light Robe", "chest", "of the Prophet", "It glows a little in the dark, and that's all it does.", "cloth", None),
-            ("Ford-Walker's Treads", "feet", "of the Wolf", "They've never once stepped off a ford.", "leather", None),
+            ("Ford-Walker's Treads", "feet", "of the Wolf", "They've never stepped off a ford.", "leather", None),
             ("Swamp-Gas Gauntlets", "hands", "of the Champion", "Blackened from the inside out.", "plate", None),
             ("Will-o'-Ring", "ring", "of the Tiger", "It's never where you left it.", None, None),
         ],
@@ -4073,7 +4073,7 @@ ZONES["The Grand Stair"] = dict(
 )
 
 NPCS["hz_stair_ezra"] = dict(name="Ezra Holcombe", zone="The Grand Stair", race="human", gender="male",
-                             greeting="Thirty years I surveyed the Grand Staircase for the government, and I never once "
+                             greeting="Thirty years I surveyed the Grand Staircase for the government, and I never "
                                       "got the whole thing in one look. Now it's all right here. Mind the edges.")
 DROPS["Banded Stone Walker"] = ("stair_benchmark", "Brass Benchmark", "A brass survey disc stamped with an elevation "
                                                                     "and a warning not to disturb it. Something did.",
@@ -4549,7 +4549,7 @@ def wetlands_hidden_quests():
           [{"type": "kill", "target": "The Rougarou", "count": 1},
            {"type": "kill", "target": "Rougarou-Bitten Trapper", "count": 5}],
           "Every family in south Louisiana has a rougarou story, and I've told mine a thousand times to keep the "
-          "children home after dark. I never once believed it. Then we came through, and the story came with us, and "
+          "children home after dark. I never believed it. Then we came through, and the story came with us, and "
           "now he hunts the far hummock with the trappers he's bitten running at his heels. I treated two of them "
           "before they turned, and I couldn't save either one. Go to the far hummock and end the Rougarou, and his "
           "bitten with him.",

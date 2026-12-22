@@ -39,7 +39,7 @@ BATCH = {
         "greeting": "Oi, mind the lines, they're everywhere. If you're staying on this beach, you can hold the other "
                     "end of my kite while I fix it.",
         "backstory": "Djeni Fortes taught kitesurfing on Kite Beach in Santa Maria, on the island of Sal in Cape Verde, "
-                     "where the trade wind blows hard from November to June and never once says sorry. She was out on "
+                     "where the trade wind blows hard from November to June and never says sorry. She was out on "
                      "the water with a beginner the morning the sea lit up white, and her little brother Edson was "
                      "walking the sand behind her selling shell bracelets to the tourists. The wind took her kite "
                      "straight up into the light, and she came down tangled in a goblin crane on the Merchant Coast. "
@@ -99,7 +99,7 @@ BATCH = {
                "He keeps a small lifeguard logbook with a blue plastic cover, every rescue on Tower 3 in pencil and "
                "every rescue in Ratchet in ink.",
         "forward": "He wants Kasun, and the woman Kasun was bringing in on the board. Kasun was the stronger swimmer of "
-                   "the two of them, and he had the board, and he'd never once let go of anybody.\n\n"
+                   "the two of them, and he had the board, and he'd never let go of anybody.\n\n"
                    "After that he wants to get word to his mother, and to Dilan, that he's on a tower again and the "
                    "water here is warm.",
         "look": "Sri Lankan man from Hikkaduwa, 31, lean swimmer's build with broad shoulders, warm brown skin, short "

@@ -55,7 +55,7 @@ BATCH = {
              "and I've never meant it more.",
     backstory=(
         "Taras took tourists into the Chernobyl Exclusion Zone for nine years. He walked them through Pripyat, past "
-        "the school and the swimming pool, and every tour ended under the yellow Ferris wheel that never once "
+        "the school and the swimming pool, and every tour ended under the yellow Ferris wheel that never "
         "turned. He's dry, morbid and very gentle with animals, and he came through with Kashtan, a Zone stray he'd "
         "been feeding at the checkpoint for years. When the wheel turned up in Deadwind, he was the first to "
         "volunteer, because he's the one person on this world who knows it by heart."),
@@ -114,7 +114,7 @@ BATCH = {
     before=(
         "A house in Richland with a boat in the driveway that he took out twice a year, and two daughters in "
         "college.\n\n"
-        "He coached his younger girl's softball team for six seasons and never once raised his voice."),
+        "He coached his younger girl's softball team for six seasons and never raised his voice."),
     adjustment=(
         "The fighting came easy, because the shield works like the procedure does. You hold it, you don't panic "
         "and you don't step out of line.\n\n"
@@ -416,7 +416,7 @@ BATCH = {
     before=(
         "A parrilla with forty tables, a football club he'd die for and a grandmother who ran the kitchen before "
         "him.\n\n"
-        "Every Sunday he cooked asado for his whole family, twenty people, and he never once sat down."),
+        "Every Sunday he cooked asado for his whole family, twenty people, and he never sat down."),
     adjustment=(
         "The Forsaken don't eat much, which was the hardest thing he's ever had to accept.\n\n"
         "Blood magic came easy, because he's been reading blood on a grill his whole life. He knows when it's "

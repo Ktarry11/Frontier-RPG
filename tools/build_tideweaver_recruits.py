@@ -55,7 +55,7 @@ PINNED = {
 DAMAGE_TAKEN = ("physical_damage_taken_pct", "magic_damage_taken_pct")
 KITS = {
     "djeni_tideweaver": (P("Ten Thousand Hours on Kite Beach", "'the trade wind blows hard from November to June and "
-                           "never once says sorry'", haste=5, crit_chance_spell=4), [
+                           "never says sorry'", haste=5, crit_chance_spell=4), [
         A("djeni_tideweaver", "Trade Wind", "'the trade wind blows hard from November to June'",
           "live: party haste (stat_mods on a party buff, as Directing Traffic)", "buff", "party", 12, 3, 100,
           "Djeni calls the trade wind in behind the party. For 3 turns every ally gains 10% haste.",

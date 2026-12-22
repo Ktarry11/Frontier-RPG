@@ -79,7 +79,7 @@ VOICE = {
             "Sarandi, with a brass seal, a fountain pen and a queue of people signing the biggest papers of their "
             "lives. His wife taught piano in the next room, and their grandson played with the seal on Saturdays. He "
             "read every contract aloud before anyone signed it, all of it, because he believed people deserved to "
-            "know what they were promising. He has never once broken his word.",
+            "know what they were promising. He has never broken his word.",
         "adjustment":
             "He came through with his notary's seal in his pocket. He climbed the World Tree with a party that "
             "needed someone to hold the line, and he's held it ever since. The first time he promised to keep a "

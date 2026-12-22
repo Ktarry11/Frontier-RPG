@@ -174,7 +174,7 @@ def build():
          [deliver("sm_q_stanes_signet_carried", "Bring Stane's signet to Flamekeeper Rory Callahan at the Bulwark")],
          "Take the east road out of Tirisfal to the Bulwark. The Order's banners are on the south side of the "
          "street, and Rory stands at the keep's door. Don't go before you're ready. I mean that.",
-         "That's Elric Stane's ring.\n\nI stood next to him for a year, God help me, and I never once stopped him. "
+         "That's Elric Stane's ring.\n\nI stood next to him for a year, God help me, and I never stopped him. "
          "Sit yourself down, because there's a lot of work out here, and the Order could use someone who finishes things.",
          [("back", "armor", None, "caster"), ("neck", "armor", None, "physical"),
           ("ring", "armor", None, "healer")],
@@ -306,7 +306,7 @@ def build():
 
     # ==================================================================================== KALIMDOR
     A_(Q("sm_a_letter_for_brill", "A Letter for Brill", MERROW, 28, 29, "Sun Rock",
-         "Apothecary Merrow Vane has a friend in Brill who isn't Forsaken and isn't Horde, and who's never once "
+         "Apothecary Merrow Vane has a friend in Brill who isn't Forsaken and isn't Horde, and who's never "
          "asked Merrow what he is. Flamewarden Teodor Novak watches the Scarlet Monastery for an order called "
          "the Pale Flame, and he needs people who can fight.\n\nMerrow has written to him about you. He'd like "
          "you to carry the letter yourself.",

@@ -497,7 +497,7 @@ LORE_TEXT = {
     "King Gordok": "Every king of the Gordok is called Gordok, and this is the latest one. He got the job by beating "
                    "the last one, and his advisor Cho'Rush helped him keep it. On a heroic run, a challenger who walks "
                    "past his guards and beats him anyway wins more than his respect.",
-    "Majordomo Saelhir": "Saelhir has run this palace for four hundred years and he's never once raised his voice. On "
+    "Majordomo Saelhir": "Saelhir has run this palace for four hundred years and he's never raised his voice. On "
                          "a heroic run you'll find him in the Hall of Guests, serving dinner to nobody. He's noticed "
                          "that you were rude to his ogres.",
     "Captain Thalendir": "Thalendir has the gate tonight, and nobody's told him it's the last night there'll be one. "

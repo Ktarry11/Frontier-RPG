@@ -125,7 +125,7 @@ LAYERS = {
             "acquaintance": "Failing that, he'd like to buy his team the coffee he owes them. He knows that means the same "
                             "thing. He says it anyway, deadpan, since it's easier than the other way of saying it, and he's had a lot of practice.",
             "companion": "A full rink, a Saturday game and his mother in the stand pretending she understands offside are the "
-                         "things he'd take back. He says she never once understood offside, and she never once missed a "
+                         "things he'd take back. He says she never understood offside, and she never missed a "
                          "game.",
             "friend": "He's afraid the bus waited for him, that they sat with the engine running at the petrol station, "
                       "waiting for the coffee, and that's why they were where they were. He knows it doesn't work like that, "

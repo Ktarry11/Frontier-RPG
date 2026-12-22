@@ -39,7 +39,7 @@ QUEST_TOPICS = {
             "response": (
                 "Then it still got written, and that matters to me more than you'd think. Brother Bertrand says a "
                 "prayer's still a prayer even if nobody's sure who's listening. My dad used to write to my grandma every "
-                "Sunday after she passed, and he'd burn them in the yard, and Mom never once told him it was silly. If "
+                "Sunday after she passed, and he'd burn them in the yard, and Mom never told him it was silly. If "
                 "anything happens to me up here, the letter's in my pack, in the oilskin. Rory knows where it is. You "
                 "should know too, just in case."
             ),

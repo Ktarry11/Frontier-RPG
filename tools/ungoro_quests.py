@@ -567,7 +567,7 @@ def build():
         [boss("The Arbiter of Kinds", HALL)],
         "If it asks what you are, then you tell it the truth, and I'd like to see its face.",
         "I've been out to the First Pylon to look. The column's got a heading at last, one word long, and I sat down on the grass "
-        "and laughed until my ribs hurt.\n\nThere are two marks for where a thing belongs. It's never once used them together "
+        "and laughed until my ribs hurt.\n\nThere are two marks for where a thing belongs. It's never used them together "
         "before. It says 'both'.",
         elite=True))
     return out

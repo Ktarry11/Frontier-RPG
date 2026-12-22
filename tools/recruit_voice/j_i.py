@@ -122,7 +122,7 @@ VOICE = {
         "forward":
             "Kesten means to write a complete record of how the Scourge worked, by something that was inside it. He "
             "knows what he's for now, and he's decided to be for that on purpose rather than by default. He doesn't "
-            "expect to finish. The expectation has never once slowed him down.",
+            "expect to finish. The expectation has never slowed him down.",
     },
     "khalid_hunter": {
         "greeting":

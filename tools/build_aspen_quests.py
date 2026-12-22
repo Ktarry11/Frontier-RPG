@@ -331,7 +331,7 @@ def camp():
         "Get that off true and every board after it is off true and you will not see it until the wall "
         "is up and the door does not close. Take your time on the first one and the rest follow.",
         "That is a stack of boards. That is an actual stack of boards.\n\nMy father built a tent frame "
-        "every spring of his life and never once needed a plank. I am going to think about that later, "
+        "every spring of his life and never needed a plank. I am going to think about that later, "
         "when I am less pleased."))
 
     A.append(Q("asp_winter_meat", "Meat for a Winter We Do Not Know", HUNTER, ASP, 27, 28, "aspen",

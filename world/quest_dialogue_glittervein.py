@@ -70,7 +70,7 @@ QUEST_TOPICS = {
                 "us has ever had a bad barrel. There's just something about standing in a desert four days "
                 "from anywhere, forty-six feet down, with your hands in water that's colder than the night "
                 "air.\n\nUlla says that's the most important thing about this place. She says it like it's "
-                "good news, and it's never once sounded like good news."),
+                "good news, and it's never sounded like good news."),
         },
     },
 
@@ -207,7 +207,7 @@ QUEST_TOPICS = {
                 "There was never a day when leaving was obviously right, until there was a day when staying "
                 "was obviously fatal. Those aren't the same day, and nobody gets to live in between "
                 "them.\n\nThere's a man in Steamwheedle who was carried out on a door. He'll tell you he "
-                "didn't leave. He's correct, it matters to him enormously, and I've never once heard anybody "
+                "didn't leave. He's correct, it matters to him enormously, and I've never heard anybody "
                 "let him finish the sentence."),
         },
     },

@@ -551,7 +551,7 @@ def quests_south():
         nxt="cb_silas_quickfinger", span=3))
     a(Q("cb_silas_quickfinger", "Quickfinger", "cb_caravan_master", 18,
         ("The smugglers have a captain, and the captain has a name: Silas Quickfinger. He's been the single "
-         "most expensive man on the south road for two years, and he's never once been caught holding "
+         "most expensive man on the south road for two years, and he's never been caught holding "
          "anything. Dogan has finally had enough."),
         [kill("Raider's Rest Smuggler", 6), boss("Silas Quickfinger")],
         ("He runs the oasis-island camp. You'll know him by the lack of anything in his hands. "

@@ -152,7 +152,7 @@ LAYERS = {
                             "of ten, with her knuckles already scraped.",
             "companion": "At seventeen she walked into a gym above a tyre shop and asked to learn to box. The owner "
                          "laughed and then let her stay. She fought amateur for nineteen years and won more than she "
-                         "lost, and never once made money from it.",
+                         "lost, and never made money from it.",
             "friend": "Same six streets her whole life: the quay at five, the gym at six in the evening, home by ten. "
                       "She says she never wanted anything bigger, and she means a ring with a proper count, and she "
                       "never found one.",

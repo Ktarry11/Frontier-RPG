@@ -17,7 +17,7 @@ LAYERS = {
                       "for money. Number One was the first calf they raised together, and he still carries her yellow ear "
                       "tag on a cord.",
             "sworn": "They'd tried for children for six years and stopped talking about it in the seventh. Anke made the joke "
-                     "about the cows so he wouldn't have to. He let her make it every time and never once told her he knew "
+                     "about the cows so he wouldn't have to. He let her make it every time and never told her he knew "
                      "why she did.",
         },
         "adjustment": {
@@ -27,7 +27,7 @@ LAYERS = {
             "acquaintance": "Anke was at home doing the five o'clock milking. He knew that the moment he stood up in the wheat, "
                             "and he's known it every morning since at five. He still wakes at half past four, and he gets up, "
                             "since lying awake in the dark is worse.",
-            "companion": "Edda Fernhill gave him work in the first month and never once asked him to talk, which he says was "
+            "companion": "Edda Fernhill gave him work in the first month and never asked him to talk, which he says was "
                          "the kindest thing anyone did. He's literal, and people take that for rudeness. He says it saves time "
                          "and most of them come round.",
             "friend": "Whole farms have come through onto these islands, he's seen them. So he looks for a long roof on the low "
@@ -251,7 +251,7 @@ LAYERS = {
             "stranger": "He'd like to find his kids, all ninety, and he means the school, every one of them. He says it like a "
                         "coach announcing the next drill, as if wanting it hard enough will get everyone moving.",
             "acquaintance": "He'd like the moment a kid does something they didn't know they could, over and over. To him it's "
-                            "the best feeling in the world, and it's never once worn off in twelve years of coaching.",
+                            "the best feeling in the world, and it's never worn off in twelve years of coaching.",
             "companion": "Unai coming in on the boat at noon, the coffee ready and his mother's cheesecake on the table is what "
                          "he'd take back first. He says the cheesecake is always burnt on top, and that's the whole point of it.",
             "friend": "He fears his ninety being coached by nobody, growing up with no one telling them they can run one more "
@@ -281,7 +281,7 @@ LAYERS = {
             "stranger": "He was eighty metres down the Glanzenberg adit with Rudo and Peter. He climbed the ladder for a tape "
                         "measure, and at the top the light went white, and the ladder went down into nothing.",
             "acquaintance": "He came through onto the Rootdark with a brass carbide lamp in his hand. It was Rudo's father's, lent "
-                            "that morning since Tibor's own was out of carbide. He's kept it lit ever since, and he's never once "
+                            "that morning since Tibor's own was out of carbide. He's kept it lit ever since, and he's never "
                             "let it go out.",
             "companion": "He brought his miner's habits with him and says them as plain fact. Nobody whistles underground. The "
                          "Permonik gets his bread. You count your crew out and you count them back. The Hangfolk took to the "

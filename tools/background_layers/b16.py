@@ -67,7 +67,7 @@ LAYERS = {
     },
     "markus_warlock": {
         "before": {
-            "stranger": "Markus spent twenty years as the blaster at a limestone quarry outside Graz, in Styria, and never once "
+            "stranger": "Markus spent twenty years as the blaster at a limestone quarry outside Graz, in Styria, and never "
                         "hurt anybody. He's loud, warm and a little deaf, and careful to the bone with anything that goes "
                         "bang.",
             "acquaintance": "He set off his first explosion at ten, with his father's fireworks and his mother's compost heap, and "
@@ -145,7 +145,7 @@ LAYERS = {
                       "the set, and she made him black beans and told him he played too loud. He never married. He says he was "
                       "married to the band, and the band was always cheating on him.",
             "sworn": "Rubén was offered a place at a conservatory in Madrid at twenty and turned it down to stay in the band with "
-                     "his little brother. Osvaldo has always known why. He's never thanked him, and they've never once "
+                     "his little brother. Osvaldo has always known why. He's never thanked him, and they've never "
                      "mentioned Madrid.",
         },
         "adjustment": {

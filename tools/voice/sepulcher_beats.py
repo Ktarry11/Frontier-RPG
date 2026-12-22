@@ -7,7 +7,7 @@ BEATS = {
     'sep_relic_shards': 'Wrap each shard separately. If two knock together, I lose the story on both.',
     'sep_marrow': 'Break them at the joint, not the shaft. The marrow comes out cleaner.',
     'sep_wasp_stings': "If anyone at the orchard asks what you're doing, say you're lost. It's true enough of most people out there.",
-    'sep_stone_names': "Say each name clearly, even if it feels foolish. I've never once regretted saying one.",
+    'sep_stone_names': "Say each name clearly, even if it feels foolish. I've never regretted saying one.",
     'sep_ellowyn_sleepers': 'Lay them face up if you can. The ones who end up face down get back up sooner.',
     'sep_gate_crows': "If you catch the one that opens the latch, bring it back alive. I'd like a word with it.",
     'sep_osk_road': "Thank you for listening. I haven't said that to anyone in eleven years either.",

@@ -16,7 +16,7 @@ PEOPLE = [
     ("fwp_tf_goblin_hauler", "Fizz Rattlecog", "goblin", M, "The Landing",
      "The lift that brings the goods up the mesa runs on my gears. Tauren built the platform, goblins built the winch, and everybody blames me when it squeaks."),
     ("fwp_tf_lodge_sweeper", "Sweeper Nawat", "tauren", M, "The Lodge Circle",
-     "The great lodge gets swept every morning before the High Elder wakes. She's never once said thank you, and she's never once found a speck of dust."),
+     "The great lodge gets swept every morning before the High Elder wakes. She's never said thank you, and she's never found a speck of dust."),
     ("fwp_tf_bonfire_singer", "Singer Aiyana Tallgrass", "tauren", F, "The Lodge Circle",
      "Songs at the bonfire every evening, the old ones about the plains before the canyons cut them. The wind carries them right across all three mesas."),
     ("fwp_tf_elder_grandson", "Young Mato", "tauren", M, "The Lodge Circle",

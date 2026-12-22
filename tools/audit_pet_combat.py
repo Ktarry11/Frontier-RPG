@@ -21,7 +21,7 @@ die, and let it take twenty turns. Then report:
   basic     how many were the slot-0 fallback (choose_action's last resort)
   dry       the first turn of the terminal run where it could no longer
             act at all - it hesitated from here to the end of the fight
-  unreached abilities it has learned, is paying for, and never once cast
+  unreached abilities it has learned, is paying for, and never cast
 
 The last two columns are the point. A pet that reports "dry at turn 5" has
 a resource bug, not a tuning problem: nothing in the engine regenerates a

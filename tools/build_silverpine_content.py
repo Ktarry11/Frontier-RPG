@@ -235,7 +235,7 @@ def south_pools():
     ]
     P["Deathguard Captain"] = [            # L18 -> ilvl 21
         mk("Deathguard Captain's Longsword", "main_hand", "of the Champion", 21,
-           "Issued in the Rotunda, carried since the Third War, never once sheathed.", weapon_type="sword_1h"),
+           "Issued in the Rotunda, carried since the Third War, never sheathed.", weapon_type="sword_1h"),
         mk("Captain's Gorget of Duty", "neck", "of the Tactician", 21,
            "A gorget engraved with a motto in Common that no one now remembers."),
         mk("Deathguard Plate Cuirass", "chest", "of the Defender", 21,

@@ -388,7 +388,7 @@ VOICE = {
     "fe_the_hatecrest_shore": (
         "Since the merge, the Hatecrest naga have come up onto the beaches north of the landing, and they come at "
         "night. Their Raiders hold the sand, and their Ruin-Diggers aren't fighting at all, they're digging. The naga "
-        "have raided this coast before, but in all the years I've held it, they've never once stopped to dig. This morning I counted eleven fresh holes below the landing. I want "
+        "have raided this coast before, but in all the years I've held it, they've never stopped to dig. This morning I counted eleven fresh holes below the landing. I want "
         "to know why, but first I want them off my coast.",
         "Hit the Raiders first. The Diggers won't stop to help them, which tells you how much the digging matters.",
         None,
@@ -552,7 +552,7 @@ VOICE = {
     ),
     # --- Jalara and the north coast ---
     "fe_chimaeras_and_the_boats": (
-        "The Dread Chimaeras have nested on the Isle of Dread for as long as I've been alive, and they've never once "
+        "The Dread Chimaeras have nested on the Isle of Dread for as long as I've been alive, and they've never "
         "come out over the water. Now they're going for the Sentinels' boats on the way to the landing. I count them by "
         "their scales, because I can't count them in the air. Wade out over the sandbar and kill them. Bring me their "
         "scales so I know how many are left.",

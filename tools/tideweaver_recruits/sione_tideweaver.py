@@ -284,7 +284,7 @@ GROUP = {
   "talk_re_aftermath_comfort": ["Malo, {player}, that was kind, and the big man needed kind today."],
   "talk_re_aftermath_honest": ["Yes, true, and it's easier to swallow from a friend."],
   "talk_re_aftermath_joke": ["Ha, that's awful, my friend, and I'm laughing like a fool!"],
-  "talk_re_aftermath_listen": ["You let the big man go on and on, and you never once looked for the door. Malo for that."],
+  "talk_re_aftermath_listen": ["You let the big man go on and on, and you never looked for the door. Malo for that."],
   "talk_re_aftermath_tough": ["Yes, a hard day, and tomorrow we play again."],
   "talk_re_clear_comfort": ["A beautiful day, and the whole team came home."],
   "talk_re_clear_honest": ["Good game, though back there God carried us once, and He doesn't play every Saturday."],

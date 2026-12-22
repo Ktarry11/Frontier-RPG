@@ -45,7 +45,7 @@ AMBIENT = {
                     "work moving, so if you're here to help with the work, we'll get along.", {}),
     "rb_wright": (RH, "Master Shipwright Adair Coll", "aetherian", M, 16, "down",
                   "Every hull on the Long Slips came off my drawing board. I've built warships for thirty years and "
-                  "I've never once asked who they were for, and lately I can't stop asking.", {}),
+                  "I've never asked who they were for, and lately I can't stop asking.", {}),
     "mailbox_rb": (RH, "Mailbox", "aetherian", M, 0, "down",
                    "This is Ribhold's mailbox. The post goes out on the timber carts, and half of what comes back is "
                    "the Admiralty telling us to work faster.",

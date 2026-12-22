@@ -51,7 +51,7 @@ VOICE = {
     "asp_first_planks": (
         "Knowing which way the rot runs won't give you a floor. Longstand has a saw, a pile of bolts stacked the right way up at last, and not one person who's cut a board that came out true. Hateg would like the first honest stack this camp has produced, and he'd like somebody else's hands on the saw while he stands behind them and watches what they do wrong.",
         "I want boards I'd put in a wall, not attempts. The whole thing is the first cut. Get that off true and every board after that comes off true, and you won't find out until the wall is up and the door won't close. Take your time on the first one. The rest follow it whether you want them to or not.",
-        "That's a stack of boards. That's an actual stack of actual boards. My father raised a tent frame every spring of his life and never once needed a plank for anything. I'm going to think about that later, when I'm less pleased with myself.",
+        "That's a stack of boards. That's an actual stack of actual boards. My father raised a tent frame every spring of his life and never needed a plank for anything. I'm going to think about that later, when I'm less pleased with myself.",
     ),
     "asp_winter_meat": (
         "Sani Quietstep hunted open plain her whole life, where you find a herd at dawn and you have it by noon, and the only question is how far you want to carry it. Up here the elk walk into timber and stop existing. She's got better at it. She isn't good at it yet, and the camp has to eat through a winter nobody has measured.",
@@ -64,7 +64,7 @@ VOICE = {
         "The camp will sleep tonight. That's worth more than people who've always slept would guess at. And you left some, which is right. A place with nothing in the dark only feels safer. It's emptier, and I've seen what empty looks like.",
     ),
     "asp_uphill_boar": (
-        "Owen Tallgrass watches Elkhorn because it's the only place in this zone where you can see anything at all. What he's been watching is quilboar coming up out of the Barrens in numbers, into a cold they've no clothing for and no word for. They were pushed. The mountain took their ground the same week it took the Lift. He points this out to people, and it's never once made anybody friendlier.",
+        "Owen Tallgrass watches Elkhorn because it's the only place in this zone where you can see anything at all. What he's been watching is quilboar coming up out of the Barrens in numbers, into a cold they've no clothing for and no word for. They were pushed. The mountain took their ground the same week it took the Lift. He points this out to people, and it's never made anybody friendlier.",
         "The highrunners come up off the Slide, west of this meadow, and work its edges at first light. They're fast and they're desperate, and that's two problems arriving at once. Drop the frostspeakers first. Three years they've been trying to pray the cold back down, and whatever they're actually doing, it's what keeps the rest of them on their feet.",
         "That'll hold them off the meadow until the thaw. Then they'll come back, because they still have nowhere else to be, and we'll do all of this again. I'd like somebody cleverer than me to think about that part. I've been waiting three years for somebody to volunteer.",
     ),
@@ -201,7 +201,7 @@ STORY = {
         "I watch Elkhorn, because it's the only place in this zone where you can see anything at all. What I've been "
         "watching is quilboar coming up out of the Barrens in numbers, into a cold they've no clothing for. They were "
         "pushed, because the mountain took their ground the same week it took the Lift, and pointing that out has never "
-        "once made anybody friendlier. The highrunners come up off the Slide, west of this meadow, at first light. Drop the "
+        "made anybody friendlier. The highrunners come up off the Slide, west of this meadow, at first light. Drop the "
         "frostspeakers first, because whatever they're doing, it keeps the rest of them on their feet.",
         "They're fast and they're desperate. That's two problems arriving at once.",
     ),

@@ -4,7 +4,7 @@ beat; the rest were written fresh. Turn-ins untouched."""
 
 STORY = {
     'ashenvale_grizzly_problem': (
-        "Bears keep to the trees. A bear wants cover and distance and no part of whatever we're doing. That's what a bear is.\n\nThese ones come down to the lake and stand in the open and watch this post. They aren't pacing and they aren't feeding. They stand facing us for as long as it suits them, and then they go back up.\n\nI've held Maestra's Post for eleven years, and I've never once been watched by something that couldn't tell me why.\n\nPut the boldest of them down before one of them walks into Astranaar's market and we find out what the next stage of this is.",
+        "Bears keep to the trees. A bear wants cover and distance and no part of whatever we're doing. That's what a bear is.\n\nThese ones come down to the lake and stand in the open and watch this post. They aren't pacing and they aren't feeding. They stand facing us for as long as it suits them, and then they go back up.\n\nI've held Maestra's Post for eleven years, and I've never been watched by something that couldn't tell me why.\n\nPut the boldest of them down before one of them walks into Astranaar's market and we find out what the next stage of this is.",
         'The boldest ones first, the ones that stand and watch you.',
     ),
     'ashenvale_timberling_bark': (

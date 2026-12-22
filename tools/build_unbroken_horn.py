@@ -50,7 +50,7 @@ HONORED = [
     ("horn_braves_torc", "Brave's Torc of the Horn", "neck", "armor", None, "tank_any", 70,
      "Every brave who stood at the west wall got one, hammered out of a broken spearhead."),
     ("horn_lookout_band", "Lookout's Band", "ring", "armor", None, "caster", 70,
-     "Worn by the watchers on Bloodhoof's roofs, who never once looked away."),
+     "Worn by the watchers on Bloodhoof's roofs, who never looked away."),
     ("horn_kodohide_drape", "Kodohide Drape", "back", "armor", "cloth", "agility", 70,
      "Stitched from the hide of a kodo that carried the wounded out of Narache."),
     ("horn_menders_cuffs", "Mender's Cuffs", "wrist", "armor", "cloth", "healer", 64,

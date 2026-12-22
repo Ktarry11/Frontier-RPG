@@ -12,7 +12,7 @@ PEOPLE = [
      "dying, and by supper they're soldiers."),
     ("rzh_tf_brewer", "Brewer Ozga", "orc", F, "The Barracks Yard",
      "The brew house makes the strongest ale in Durotar, and the grunts drink it like water. I water it down "
-     "for the young ones, and they've never once noticed."),
+     "for the young ones, and they've never noticed."),
     ("rzh_tf_smokehouse", "Old Kurgh", "orc", M, "The Barracks Yard",
      "The trolls on the Echo Isles swear they can smell my smokehouse from their beach. Boar and scorpid tail,"
      " and the smoke carries all the way to the coast."),
@@ -29,7 +29,7 @@ PEOPLE = [
      "Half of Prizzle's errands are just to keep me away from the shop when something's about to explode. You "
      "can hear it from the well."),
     ("rzh_tf_well_old", "Grandfather Durn", "orc", M, "The Well Square",
-     "This well was dug by these hands when we first came to Durotar, and it's never once run dry. Somebody "
+     "This well was dug by these hands when we first came to Durotar, and it's never run dry. Somebody "
      "has to make sure nobody spits in it."),
     ("rzh_tf_gate_watcher", "Watcher Bru", "orc", M, "The South Gate",
      "Everyone coming up the road from the Valley of Trials looks lost. They look a bit less lost by the time "

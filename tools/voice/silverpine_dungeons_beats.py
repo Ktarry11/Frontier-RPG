@@ -18,7 +18,7 @@ BEATS = {
     'sps_sfk_razorclaw': "Don't look at what's on his table. I don't need to know, and neither do you.",
     'sps_sfk_guards': "Salute the officers before you strike, if you can bear it. It's what they're waiting for.",
     'sps_sfk_keys': 'Tie the rings shut before you carry them. Loose keys rattle, and the servitors listen for keys.',
-    'sps_sfk_silverlaine': "Approach him the way a petitioner would. He's never once been surprised by one.",
+    'sps_sfk_silverlaine': "Approach him the way a petitioner would. He's never been surprised by one.",
     'sps_sfk_moonwalkers': 'Stay out of the moonlight through the windows. It does something to the ones still turning.',
     'sps_sfk_cloister': "If the door's open, don't go through it. Just look, and come back to me.",
     'sps_sfk_fenrus': 'Bring a light that burns long. Nobody knows how deep that crypt goes.',

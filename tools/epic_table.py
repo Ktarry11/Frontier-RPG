@@ -110,7 +110,7 @@ WORLD = [
      "An iron ring given to Stromgarde's knights when they swore the oath of the wall.",
      "gear_inv_jewelry_ring_05"),
     ("Fisherman's Lucky Knot", "trinket", "armor", "accessory", 40, "agi_physical",
-     "A sailor's knot of tarred cord, tied by a Booty Bay fisherman and never once undone.",
+     "A sailor's knot of tarred cord, tied by a Booty Bay fisherman and never undone.",
      "gear_inv_jewelry_talisman_06"),
     ("Thunderhoof", "main_hand", "weapon", "mace_1h", 39, "str_int_hybrid",
      "A tauren war-mace with a head of bronze, blessed at the Freewind shrine.", "gear_inv_hammer_11"),
@@ -363,7 +363,7 @@ WORLD = [
 # ---------------------------------------------------------------------------------------------------------------
 WORLD += [
     ("Freewind Gambler's Charm", 'trinket', 'armor', 'accessory', 32, 'agi_int_hybrid',
-     'A carved kodo-bone die that the Freewind traders swear has never once rolled a one.', 'gear_inv_misc_quiver_05'),
+     'A carved kodo-bone die that the Freewind traders swear has never rolled a one.', 'gear_inv_misc_quiver_05'),
     ('Boulderfist Splitter', 'main_hand', 'weapon', 'axe_2h', 31, 'str_physical',
      "An ogre's axe from Boulderfist Hall, too heavy for the ogre who last carried it.", 'gear_inv_axe_13'),
     ("Grom'gol Hatchet", 'main_hand', 'weapon', 'axe_1h', 31, 'str_physical',
@@ -954,7 +954,7 @@ DUNGEON = [
      "Theradras never wore a crown. The Maraudine made this one for her anyway, out of the stone she rose from.",
      "gear_wow_head_160", "Princess Theradras"),
     ("Leggings of the Falls", "legs", "armor", "cloth", 55, "spi_healer",
-     "Woven by the falls' keepers from thread that's never once been dry.", "gear_epic_legs_cloth_1",
+     "Woven by the falls' keepers from thread that's never been dry.", "gear_epic_legs_cloth_1",
      "Princess Theradras"),
     # ---- the Sundered Bastion: the Keep (Castellan Odo Brevard, 41)
     ("Castellan's Bastion Plate", "chest", "armor", "plate", 44, "str_physical",

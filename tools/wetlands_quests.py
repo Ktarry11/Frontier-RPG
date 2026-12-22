@@ -407,7 +407,7 @@ def build():
         "My nephew Etienne went into the Cypress Deeps after a gator four days ago and hasn't come back. He's "
         "nineteen, he's stubborn, and he thinks he's better on the water than he is. The deeps are the oldest part "
         "of the bayou, and the bog lords grow out of the cypress there and walk. I've got a bad feeling, and I've "
-        "never once had a bad feeling turn out wrong. Go into the deeps, find whatever's left of him, and clear the "
+        "never had a bad feeling turn out wrong. Go into the deeps, find whatever's left of him, and clear the "
         "Cypress Bog Lords from the old stand.",
         [explore(DEEPS_HUMMOCK, "The old cypress in the deeps", WS), k("Cypress Bog Lord", 6, WS)],
         "He was in a green pirogue. If you see that boat, you're close.",

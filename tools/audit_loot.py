@@ -14,7 +14,7 @@ So this does not read the tables and check them. It calls the real
 generators - LootGenerator, boss_loot.get_fixed_boss_loot, epic_drops.
 roll_epic, cloth/skinning/meat/essence/recipe/vendor-trash roll_* - tens of
 thousands of times with real creature names and real player classes, and
-reports every authored entry that never once came out.
+reports every authored entry that never came out.
 
 The same distinction runs through the stat check. A stat key on an item is
 not live because the engine mentions the string somewhere: it is live if

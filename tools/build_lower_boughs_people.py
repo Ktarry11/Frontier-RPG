@@ -53,7 +53,7 @@ AMBIENT = {
                   "The apes on the west bough have been drinking the sap, and the spiders on the east have been eating "
                   "the apes. I hunt both, and I never run on a branch I haven't walked first."),
     "lb_shaman": ("Rivercaller Jinda", "troll", F, 13, "left",
-                  "A river shouldn't run along a branch, but this one does, and it's never once run dry. I listen to it. "
+                  "A river shouldn't run along a branch, but this one does, and it's never run dry. I listen to it. "
                   "Lately it's been saying the Bloodscalp are climbing again."),
     "lb_ropemaster": ("Bridgekeeper Ozzu", "troll", M, 2, "down",
                       "Every rope and every plank between the boughs is mine to keep. If a bridge sways, that's the "

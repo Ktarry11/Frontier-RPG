@@ -94,7 +94,7 @@ SKARN_LOOT = [
      "Plaited from the rope that hauled the gate shut. Nobody's untied the knot.", None),
     ("Thanesguard Wristwraps", "wrist", "mail", None, "agi_physical", {"agility": 3, "stamina": 1},
      {"crit_chance_physical": 1, "hit_rating": 1}, "agility_crit_hit",
-     "Mail rings over hide, worn by the archers on the gatehouse wall. They never once had to shoot.", None),
+     "Mail rings over hide, worn by the archers on the gatehouse wall. They never had to shoot.", None),
     ("Cloak of the Kharad Watch", "back", "cloth", None, "str_int_hybrid", {"stamina": 3, "strength": 1},
      {"defense_rating": 1, "block_value": 1}, "tank_block",
      "Grey wool, heavy as a blanket. The wardens slept in them on the wall.", None),
@@ -306,7 +306,7 @@ CORV_LOOT = [
 KAED_LOOT = [
     ("Lancer Prime's Greaves", "legs", "mail", None, "agi_physical", {"agility": 3, "stamina": 2},
      {"hit_rating": 1, "armor_penetration_pct": 1}, "agility_armpen_legs",
-     "Mail made in a mould, every ring the same. He mirrored whoever he fought, and his legs never once tired.", None),
+     "Mail made in a mould, every ring the same. He mirrored whoever he fought, and his legs never tired.", None),
     ("Mirrored Wristguards", "wrist", "plate", None, "str_physical", {"strength": 3, "stamina": 1},
      {"haste": 1, "hit_rating": 1}, "strength_haste_hit",
      "Polished so bright that whoever you face sees themselves first.", None),

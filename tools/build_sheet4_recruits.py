@@ -250,7 +250,7 @@ KITS = {
           "live: mark", "debuff", "enemy_aoe", 12, 5, 30,
           "Marks one enemy row for 5 turns. The party deals 30% more damage to marked enemies.", mark={"pct": 30}),
     ]),
-    "emiliano_pyromancer": (P("Never Once Burned Himself", "'He never once burned himself'", fire_damage_pct=10,
+    "emiliano_pyromancer": (P("Never Once Burned Himself", "'He never burned himself'", fire_damage_pct=10,
                               fire_resistance=10), [
         A("emiliano_pyromancer", "Two Minutes a Red Light", "'two minutes a red light, for coins from the windows'",
           "live: on_kill_repeat_pct", "spell_damage", "enemy_aoe", 12, 0, 120,

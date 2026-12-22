@@ -10,7 +10,7 @@ M, F = "male", "female"
 PEOPLE = [
     # ---- the Quay
     ("swp_tf_crane_hand", "Crane-Hand Bolt", "goblin", M, "The Quay",
-     "The dock cranes swing a ton of cargo over people's heads all day, and the cartel's never once paid for a hat. Mine's got three dents in it, and I'm still here."),
+     "The dock cranes swing a ton of cargo over people's heads all day, and the cartel's never paid for a hat. Mine's got three dents in it, and I'm still here."),
     ("swp_tf_fish_gutter", "Gutter Mag", "goblin", F, "The Quay",
      "Oda's fish come in at dawn, and by noon they're gutted, salted and sold to the desert caravans. The sand eats everything, but salted fish lasts forever."),
     ("swp_tf_sailor_orc", "Bosun Krugga", "orc", F, "The Quay",

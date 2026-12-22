@@ -83,7 +83,7 @@ LAYERS = {
                          "a man who never came home from his shift, even when he was sitting next to her.",
             "friend": "In his ninth year a riot broke out on his wing, and a young officer named Julián was killed. Andrés "
                       "held a stairwell for forty minutes with his back to a door. He got a commendation for it, and he "
-                      "never once felt he'd earned it.",
+                      "never felt he'd earned it.",
             "sworn": "During the riot he heard Julián calling from the floor below and chose to hold the stairwell. If he'd "
                      "gone down, the men behind the door would have got out. He chose the door. He's never known if that "
                      "was right, and the photo of Julián has been on his key ring ever since.",
@@ -127,7 +127,7 @@ LAYERS = {
                         "kitchen in Bosa in great detail, the radio, the plastic tablecloth, the way she shouted at the "
                         "news.",
             "acquaintance": "His dream is Sunday lunch at his mother's table with nobody to watch and nowhere to be. He's "
-                            "never once sat through a meal without checking the door. He says he'd like to try it, once, to "
+                            "never sat through a meal without checking the door. He says he'd like to try it, once, to "
                             "see what it's like.",
             "companion": "He wants to be sure he's the one in charge of what's inside him. He's nearly sure, most days. He "
                          "says nearly sure is how every officer at La Picota felt about his wing, right up to the day it "
@@ -176,7 +176,7 @@ LAYERS = {
         },
         "now": {
             "stranger": "He lives in Orgrimmar near the forges, since the heat and the hammering feel like home, in a bunk "
-                        "he keeps very tidy. He takes the front of whatever goes out, and he's never once asked to be paid "
+                        "he keeps very tidy. He takes the front of whatever goes out, and he's never asked to be paid "
                         "differently for it.",
             "acquaintance": "He says he's a shield, and that's the whole arrangement. He stands in front and the rest of you "
                             "get on with it. He's plain-spoken, and if something's daft, he'll tell you it's daft, and then "

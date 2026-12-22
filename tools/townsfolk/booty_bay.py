@@ -56,7 +56,7 @@ PEOPLE = [
      "You'd be amazed what turns up inside a shark. Last week it was a boot with the foot still in it, and the"
      " week before a very nice ring."),
     ("bb_tf_fish_buyer", "Old Pearl", "human", F, "The Fish Market",
-     "Thirty years of coming down before the cooks to buy the best of the catch. The goblins have never once "
+     "Thirty years of coming down before the cooks to buy the best of the catch. The goblins have never "
      "palmed me the second-best fish."),
     ("bb_tf_shipwright_hand", "Apprentice Splint", "goblin", M, "The Fish Market",
      "The tar from caulking hulls never comes off. Vella says there'll be ships of my own one day, and every "

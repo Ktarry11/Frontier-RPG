@@ -25,7 +25,7 @@ QUEST_TOPICS = {
             "label": "Tell me about Danny.",
             "response": (
                 "He came to me after Red Rocks, shaking so hard he couldn't hold his cup, and asked me if the Light "
-                "minded him being scared. I told him the Light had never once minded anyone being scared. After that "
+                "minded him being scared. I told him the Light had never minded anyone being scared. After that "
                 "he walked the pyres with me most nights, and he talked the whole time, about his mother and his kids "
                 "and the van. He went back in for that grunt because it was the same thing he'd always done. There's "
                 "nothing about it I'd change, except the ending."

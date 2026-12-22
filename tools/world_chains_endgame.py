@@ -570,7 +570,7 @@ def add_endgame(CHAINS, T):
                          "He tells her what he's eaten and what the weather's doing and what broke that day, because "
                          "he fixes things, or sorts them, I can't quite tell which. He asks if she finished her "
                          "thesis, which was something about kelp. In every single letter he tells her to eat properly "
-                         "and to stop worrying about him. He never once says he's worried about her, which is how I "
+                         "and to stop worrying about him. He never says he's worried about her, which is how I "
                          "know he's terrified."),
                      "the_register": T(
                          "Is Lindiwe on your register?",

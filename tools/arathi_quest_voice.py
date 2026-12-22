@@ -403,7 +403,7 @@ VOICE.update({
         "decade, just to dig deeper. I want to know what they were digging for."),
     "arc_dry_the_candles": V(
         "Go into Drywhisker Deeps and kill Grubbis Tallow and the Drywhisker Tunnelers in the upper gallery.",
-        "There's a kobold in the first gallery of Drywhisker Deeps who's never once let his candle go out, and "
+        "There's a kobold in the first gallery of Drywhisker Deeps who's never let his candle go out, and "
         "won't let anyone else carry it. His name's Grubbis Tallow. Two different scouts told me about him, and "
         "it's the most useful thing I know about that place.\n\nA mine run by someone that frightened of the dark "
         "is a mine with a reason. Every lamp hook and candle stub in that level goes back to him.\n\nTake the "

@@ -61,7 +61,7 @@ AMBIENT = {
                   "The wards were Kharad. They woke when the seal cracked, and they fired on the first Aetherian ship "
                   "they saw, which was ours. We made it this far up the river, and Aurelion is only the rest of the way."),
     "ce_leandro": ("Leandro Arrieta", "human", M, 15, "left",
-                   "Three years in the sky and I've never once been in a crash. I've been in a lot of falls, but a crash "
+                   "Three years in the sky and I've never been in a crash. I've been in a lot of falls, but a crash "
                    "is different. We got everyone up to the Rest without losing one over the edge, and I'll owe you a drink in Aurelion if you help me keep it that way."),
     "ce_pilot": ("Skiff-Pilot Varo Senn", "aetherian", M, 4, "down",
                  "Something on the islands below lit up and the skiff's crystal went dark in my hands. I put her down "

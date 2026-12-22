@@ -40,7 +40,7 @@ _S = {
         "Take it to Scholar Innik Barrowmouth in Arathi.",
     ),
     "hf_singing_mithril_2": (
-        "I've measured these stones for nine years, and I've never once heard them make a sound until your shard. I'd bet "
+        "I've measured these stones for nine years, and I've never heard them make a sound until your shard. I'd bet "
         "my notes it was cut from the vein the builders used. I need you to carry it round the circle on the Ring Road, "
         "slowly, and listen for where the note changes. Don't hurry it. If it means what I think it means, the stones "
         "were never a calendar at all.",

@@ -627,7 +627,7 @@ def build():
                "kill Thane Morrun the Unmade, and I know what I'm asking.",
                "You've done it, then, and I find I need to sit down.\n\nI've carried "
                "that deed since I was a boy. I slept on it in rented rooms and I kept "
-               "it dry on a goblin barge. I never once let myself picture the day it "
+               "it dry on a goblin barge. I never let myself picture the day it "
                "would mean something.\n\nKhaz Varun has one thane tonight. Morn will "
                "light a flame for the old one, and I'll stand beside him while he does "
                "it. Whatever the Ashclaim owes you, it won't be enough, but take it "

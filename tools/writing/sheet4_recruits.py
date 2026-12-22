@@ -347,7 +347,7 @@ BATCH = {
         "and he's cocky about it, and he's earned some of that."),
     before=(
         "A corner by the zócalo, four younger sisters, and a dream of a circus that would take him on.\n\n"
-        "He never once burned himself, and he'll show you the hands to prove it."),
+        "He never burned himself, and he'll show you the hands to prove it."),
     adjustment=(
         "He says the Integration finally gave him the stage he wanted, and he only half means it.\n\n"
         "The Ashclaim hired him the day he lit their forge from across the yard."),

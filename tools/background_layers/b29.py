@@ -62,7 +62,7 @@ LAYERS = {
                             "most, followed by Arif chattering in the back of Dewi's car. She says the birds were "
                             "quieter, and she misses Arif more.",
             "companion": "She'd love to be part of a line, rostered and briefed, with someone on her left and someone "
-                         "on her right. She's never once had that. She says it sounds restful, and the tauren laugh, "
+                         "on her right. She's never had that. She says it sounds restful, and the tauren laugh, "
                          "and she doesn't.",
             "friend": "Missing the one wrong thing is the fear she carries onto the salt every morning. The day she "
                       "misses it, somebody else pays for it. She's afraid she'll always be a woman alone in the wild, "
@@ -151,7 +151,7 @@ LAYERS = {
                             "Daniela, six years younger, was loud where Camila was quiet.",
             "companion": "She went to work at the lab at twenty-two: a thousand scorpions in jars, tweezers and a "
                          "steady hand. She milked them ten thousand times, and the venom became the antivenom that "
-                         "saved children all over Mexico. She never once got stung.",
+                         "saved children all over Mexico. She never got stung.",
             "friend": "She lived in a flat over a bakery. Daniela called every night to complain about boys, for an "
                       "hour at a time, and Camila listened to every word. She says she knows more about Daniela's love "
                       "life than Daniela does.",
@@ -195,7 +195,7 @@ LAYERS = {
         },
         "forward": {
             "stranger": "She wants an antivenom for every sting in Tanaris, and she's keeping a list on the back of a "
-                        "map. She says there are about forty to go, and she's in no hurry, and she's never once hurried"
+                        "map. She says there are about forty to go, and she's in no hurry, and she's never hurried"
                         " anything.",
             "acquaintance": "Gorditas from the stand by the lab, a cold night in the desert and Daniela's voice on the "
                             "phone at nine would make it a perfect evening. She says she'd even listen to the part "

@@ -137,7 +137,7 @@ def build():
         [fetch("tfq_stolen_bulb", 8)],
         "They're slower with their cheeks full. That's the only time you'll catch one.",
         "That's my reds back, and a few yellows I didn't know I'd lost.\n\nThey'll go back in the ground tonight. My "
-        "mother planted these strips, and her mother before her, and they've never once missed a market. I don't "
+        "mother planted these strips, and her mother before her, and they've never missed a market. I don't "
         "intend to be the one who breaks that."))
     A(Q("tfx_wasps_in_the_tulips", "Wasps in the Tulips", EDDA, 24, 25, "Flower-Farmer's",
         "The Tulip Wasp nests in the hedges at the end of the strips, and it's never been a trouble before. This year "
@@ -249,7 +249,7 @@ def build():
         zone=TOWN, nxt="tfx_the_seedvault_gone_quiet"))
     A(Q("tfx_the_seedvault_gone_quiet", "The Seedvault Gone Quiet", GIDEON, 24, 25, "Smokemaster's",
         "The Seedvault holds a thousand years of seed, every grain the Fields has ever planted, in drawers under the "
-        "Long Furrows. My sister's kept it for twenty years, and she's never once missed the planting. The hatch is "
+        "Long Furrows. My sister's kept it for twenty years, and she's never missed the planting. The hatch is "
         "by the granary on the Furrows. Go down and find out what's happened. If the Seedgrub and the Seedvault "
         "Borer have got into the drawers, clear them out.",
         [k("Seedgrub", 6, zone=SEED), k("Seedvault Borer", 4, zone=SEED)],
@@ -282,7 +282,7 @@ def build():
         "if someone finds out what's pulling it. I've lived here forty years, and I've never heard of an island "
         "being pulled. I'd like to know who thinks they can."))
     A(Q("tfx_the_mantis_in_the_branches", "The Mantis in the Branches", SORREL, 25, 26, "Orchard-Keeper's",
-        "The Orchard Mantis has always lived in the trees, and it's always kept the beetles down, and I've never once "
+        "The Orchard Mantis has always lived in the trees, and it's always kept the beetles down, and I've never "
         "minded it. This year they're as big as the pickers and twice as hungry. They hang in the branches, still as "
         "a twig, and take whatever comes under them, and they've taken my dog. Go into the orchard on the Acre's high "
         "side and clear them out of the trees.",

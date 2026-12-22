@@ -88,7 +88,7 @@ tirisfal_gear.THEMES.update({
                  "Dug out of the Archive and signed for twice.", "Somebody wanted this forgotten."]),
     "codex": (["Codex", "Crimson", "Bastion-Cut", "Kael's", "Indexed"],
               ["Crimson Codex issue, and they count every piece.", "Carried down a fissure on somebody's back.",
-               "Blood elf work, under a ceiling instead of a sky.", "Stamped, entered, and never once used."]),
+               "Blood elf work, under a ceiling instead of a sky.", "Stamped, entered, and never used."]),
     "dim": (["Dim", "Unlit", "Lightless", "Lumen-Forsaken", "Unseen"],
             ["The Lumen does not land on it. It simply does not.", "Taken off something nobody has described.",
              "Cold, and it does not warm in the hand.", "Out past where anyone maps."]),
@@ -584,7 +584,7 @@ def bastion():
         "full strength, then it is not my technique and it is not the stock. It is the ground.",
         "Full strength. All four, and one of them over.\n\nThere is an argument in the Hall that this cavern "
         "is simply rich. Rich ground does not make a fussy elixir MORE forgiving. Something down here is "
-        "doing half my work and I have never once been asked for anything in return."))
+        "doing half my work and I have never been asked for anything in return."))
     A.append(Q("kb_naturalist_funding", "The Largest Living Thing Any of Us Has Stood On", ORIE, KB, 34, 35,
         "sporefall",
         "Naturalist Orienne has applied for a survey of the mycelial network four times in three years. The "
@@ -755,7 +755,7 @@ def bloom():
         "stone it has to go on is what is in the Colonnade - and it has got it ALMOST right, and almost is "
         "worse than wrong. I want you to feel that before you go any deeper.",
         "Four paces. That is what everyone says. Four paces and you stop walking.\n\nThe Codex-Master calls "
-        "it an achievement. I have been in there eleven times and I have never once got further than that "
+        "it an achievement. I have been in there eleven times and I have never got further than that "
         "hall without wanting to be outside."))
     A.append(Q("db_thralls", "What It Grew Through", YSOL, DB, 37, 38, "bloom",
         "The Bloom does not kill for food. It grows through, keeps the shape, and puts itself inside it. "
@@ -915,7 +915,7 @@ DROPS = {
                      "It holds the light at the phase you cut it, and the phase is never its own.", 0.36)],
     "Archive Revenant": [
         ("dalaran_fragment", "Worked Dalaran Fragment",
-         "Kirin Tor jointing. Cut, not broken, and never once weathered.", 0.34),
+         "Kirin Tor jointing. Cut, not broken, and never weathered.", 0.34),
         ("unissued_slip", "Unissued Catalogue Slip",
          "Codex paper, Codex ink, and a number four hundred ahead of anything they have issued.", 0.10,
          "ud_archive_unissued"),

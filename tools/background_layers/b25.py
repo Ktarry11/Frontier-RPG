@@ -64,7 +64,7 @@ LAYERS = {
             "companion": "She'd love to deliver a baby here. Six years of her life were about the first ninety seconds "
                          "of somebody else's, and she wants to know whether that still works in a place with this much "
                          "dying in it.",
-            "friend": "Freezing at the wrong moment is the fear she won't shake. It's never once happened. She thinks "
+            "friend": "Freezing at the wrong moment is the fear she won't shake. It's never happened. She thinks "
                       "about it every time she kneels down, and she's afraid it'll happen the one time it matters most,"
                       " with a mother looking up at her.",
             "sworn": "William rolled out from under a flying machine and said she took her time. She hit him on the arm"
@@ -230,7 +230,7 @@ LAYERS = {
         "adjustment": {
             "stranger": "She was on the river, piloting a cargo boat, when it happened. She landed on the Echo Isles in"
                         " the shallows, with her grandfather's old brass compass in her pocket. She always carried it, "
-                        "and she never once used it.",
+                        "and she never used it.",
             "acquaintance": "The water spirits started talking to her within days. She describes it as the same "
                             "conversation she'd always had with the river, in an accent she had to work at for a while.",
             "companion": "Her three years have been gentle, and she's clear-eyed about why. Half the transplants she "

@@ -209,7 +209,7 @@ def aspen_pools():
             mk("Frost-Bitten Bracers", "wrist", "of the Monkey", 33,
                "The hide under them never did grow back right.", armor_type="mail"),
             mk("Thornspeaker's Kilt", "legs", "of the Sorcerer", 33,
-               "They are praying to something that has never once answered up here.",
+               "They are praying to something that has never answered up here.",
                armor_type="cloth"),
         ],
     }

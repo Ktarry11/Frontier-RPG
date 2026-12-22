@@ -96,7 +96,7 @@ VOICE = {
     "fw_the_road_is_open": (
         "Namka has something she hasn't had in three years: a road, and somebody to talk to at both ends of it.\n\nThe Galak will let a caravan through, and the price is written down. The thing at the bottom of the hole under Broadback is dead. There's nothing left between Camp Taurajo and this city except distance, and the tauren have solved distance before.",
         "Take this north, all of it: the terms, the toll, the schedule, and the Galak's own hand at the bottom, which took longer to get than the rest put together.\n\nTull asked whether kodo could go down. Tell him yes. Tell him what it costs and who it costs, and tell him we're paying it and think the price is fair, and watch his face while you say that last part.",
-        "It's signed by a centaur. There's a centaur's mark on a tauren document, and somebody expects me to read it out at the corral gate.\n\nI drove that road for twenty years and never once paid a toll on it. I also never once had to ask who kept it up. All right, then, we'll pay.",
+        "It's signed by a centaur. There's a centaur's mark on a tauren document, and somebody expects me to read it out at the corral gate.\n\nI drove that road for twenty years and never paid a toll on it. I also never had to ask who kept it up. All right, then, we'll pay.",
     ),
 }
 

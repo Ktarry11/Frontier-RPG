@@ -32,7 +32,7 @@ PEOPLE = [
     ("blw_tf_vat_hand", "Vat Hand Silas Grey", "forsaken", M, "The Apothecary's Yard",
      "The vats bubble day and night, and Dorian won't say what's brewing in them. The smell would kill a living man, and that might be the point."),
     ("blw_tf_wagon_driver", "Wagoner Ruth Cole", "forsaken", F, "The Apothecary's Yard",
-     "The wagon shed sends supplies east to the Pale Watch and the Dawn's chapel. The Order pays for the hauling, and they've never once paid late."),
+     "The wagon shed sends supplies east to the Pale Watch and the Dawn's chapel. The Order pays for the hauling, and they've never paid late."),
     ("blw_tf_store_keeper", "Storekeeper Abel Dunn", "forsaken", M, "The Apothecary's Yard",
      "Everything in the storehouse is sealed, labelled and watched, because the apothecaries' stores are worth killing for. Nobody's tried yet."),
     ("blw_tf_apoth_student", "Student Imogen Vale", "forsaken", F, "The Apothecary's Yard",

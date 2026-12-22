@@ -52,7 +52,7 @@ EXALTED = {FID: [
      "Strung with Silkwood silk and carved from a branch the tree let fall. It shoots farther than it should, the "
      "way everything from the tree grows bigger than it should."),
     ("hbt_bough_breaker_greataxe", "Bough-Breaker Greataxe", "main_hand", "weapon", "axe_2h", "strength", 320,
-     "A troll war-axe with a haft of heartwood, made for the Highbough's champions and never once used on the tree."),
+     "A troll war-axe with a haft of heartwood, made for the Highbough's champions and never used on the tree."),
     ("hbt_shadow_hunters_fetish", "Shadow Hunter's Fetish", "off_hand", "weapon", "tome", "caster", 280,
      "A bundle of bone, feather and painted bark that the shadow hunters of the Settlement carry into the dark."),
 ]}

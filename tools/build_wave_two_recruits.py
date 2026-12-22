@@ -82,7 +82,7 @@ NEW = [
       "down was the only part he is proud of.",
       "The Vine Road, where the Grom'gol convoys come south and the Stonehand come down off the "
       "crag at them. He stands at the front of whoever is walking. He is unhurried in a way that "
-      "reads as calm and is actually just a man who has never once been able to rush.",
+      "reads as calm and is actually just a man who has never been able to rush.",
       "He wants to see the Zul'Marosh stonework properly, not at a run, with somebody holding a "
       "lamp. He has not asked anyone yet because he knows how it sounds."),
 
@@ -278,7 +278,7 @@ NEW = [
       "salmon.",
       "Welded pipeline in Lapland and then in places colder, in two-week rotations, in weather "
       "where a mistake takes a hand off. He talks about as much as the job required, which is "
-      "almost not at all, and he fights with both hands because he has never once been able to "
+      "almost not at all, and he fights with both hands because he has never been able to "
       "pick a favourite.",
       "Two axes. You will not need to tell me twice. If I stop talking it is because there is "
       "nothing to say, not because something is wrong.",

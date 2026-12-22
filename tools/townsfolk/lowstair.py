@@ -23,7 +23,7 @@ PEOPLE = [
      "Three sittings for dinner, and the high table eats last. The Provost and the Dean sit at opposite ends now, "
      "and the salt has to go the long way round."),
     ("ls_tf_refect_fellow", "Fellow Doran Kell", "aetherian", M, "The Refectory Terrace",
-     "Forty years a fellow here, and I've never once seen the Athenaeum's lamps lit. Now I can see them "
+     "Forty years a fellow here, and I've never seen the Athenaeum's lamps lit. Now I can see them "
      "from my window every night. I've started sleeping with the curtains shut."),
     ("ls_tf_refect_stallkeep", "Hester Quay", "aetherian", F, "The Refectory Terrace",
      "Ink and paper sell faster than bread this month. Everybody's writing to somebody about the Athenaeum."),

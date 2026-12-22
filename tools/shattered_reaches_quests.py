@@ -262,7 +262,7 @@ def build():
         [k("Storm Roc", 5), k("Spark Imp", 5)],
         "Stand back from the rods when the sky goes green. That's a strike coming, and they don't miss.",
         "The rods are clear and singing, which is how they should sound.\n\nThe next storm's due tonight. I've been "
-        "doing this twenty years, and the storms have never once come from below until this year. Tell the surveyor "
+        "doing this twenty years, and the storms have never come from below until this year. Tell the surveyor "
         "at the fort, he'll want to know."))
     A(Q("srx_feathers_for_the_fletchers", "Feathers for the Fletchers", FENWICK, 8, 9, "Fletcher",
         "I'm teaching these people to defend themselves, and I've got bows and no arrows to put in them. The harpies "

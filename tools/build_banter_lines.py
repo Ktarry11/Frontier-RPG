@@ -175,7 +175,7 @@ LINES = {
    "dungeon_clear": [L("That tunnel was cut by somebody in a hurry. It'll be down inside five years.")],
    "boss_down": [L("Loud. I've heard louder, and I measured that one too.")],
    "close_call": [L("You were surprised. Don't be surprised. Surprised means somebody measured wrong.", R)],
-   "town_arrive": [L("Nineteen years of blasting. I've never once jumped. People find that rude.")],
+   "town_arrive": [L("Nineteen years of blasting. I've never jumped. People find that rude.")],
  },
  "callum_venomancer": {
    "boss_down": [L("Poor thing was terrified the whole time. They always are. Doesn't help anyone.")],
@@ -269,7 +269,7 @@ LINES = {
    "zone_arrive": [L("Everything here is slightly out of tune and I'm the only one it bothers.")],
  },
  "alonso_pyromancer": {
-   "boss_down": [L("Fire'll do what you ask if you ask properly. Twenty years and it never once surprised me.", O, FIRE)],
+   "boss_down": [L("Fire'll do what you ask if you ask properly. Twenty years and it never surprised me.", O, FIRE)],
    "close_call": [L("Burns I can do. Burns are the easy part, which nobody believes.", R)],
    "town_arrive": [L("Guadalajara. Three benches and a furnace we never let go out.", O, CITIES)],
    "dungeon_clear": [L("Cold in there. I don't like a place with no fire in it.", R)],

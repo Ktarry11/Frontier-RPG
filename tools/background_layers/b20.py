@@ -15,7 +15,7 @@ LAYERS = {
                          "they all slept in the summer heat, side by side, arguing until they fell asleep.",
             "friend": "Zainab, the youngest, wanted to be a pharmacist like him. She sat behind the counter every "
                       "afternoon doing her homework and counting pills on his brass tray. He pretended to check her "
-                      "counts and never once found a mistake.",
+                      "counts and never found a mistake.",
             "sworn": "Half his work in Basra was medicine, and the other half was listening to people with no money for"
                      " a doctor. He gave away more than he sold in the bad years, and Suhad kept a second set of books "
                      "so he wouldn't see how much. He found them once and put them back.",
@@ -27,9 +27,9 @@ LAYERS = {
                             "other countries. He says a pharmacist is useful anywhere people get sick, and people get "
                             "sick everywhere, so he was never in any danger of being idle, and he hasn't been once.",
             "companion": "The venoms came to him through the work. He'd always known exactly how much of a thing heals "
-                         "and how much kills. Here he can see it in a drop, and he doses by eye and never once by "
+                         "and how much kills. Here he can see it in a drop, and he doses by eye and never by "
                          "guess. He's the only one in the party whose numbers are always right.",
-            "friend": "He talks about his family easily and often, in the present tense, and he's never once been heard"
+            "friend": "He talks about his family easily and often, in the present tense, and he's never been heard"
                       " to speculate about where they are. He's one of the very few here who says plainly that he "
                       "expects to see them again.",
             "sworn": "He's quieter at night than he lets anyone see. He sits up on whatever roof he can find, the way "
@@ -85,7 +85,7 @@ LAYERS = {
                          "her before the puck dropped.",
             "friend": "He was supposed to play properly, in the Q. At nineteen he wrecked his knee in a junior game, "
                       "and that was it. The Zamboni was the closest he could get to the ice after that, and he's never "
-                      "once said so out loud.",
+                      "said so out loud.",
             "sworn": "The scout from the Q was in the stands that night, and Étienne knew it, and tried a hit he had no"
                      " business trying to impress him. That's what wrecked the knee. He's never told his mémère it was "
                      "his own fault, and she still blames the other boy.",
@@ -151,7 +151,7 @@ LAYERS = {
                          "away. His wife Lupita sang at the services, and people chose the home for her voice. Their "
                          "daughters Paloma, Carmen and Lucero wouldn't touch the business, and he's glad.",
             "friend": "When his father died twenty-two years ago, Mauricio ran the funeral himself, every detail, and "
-                      "he never once stopped to grieve him. He was too busy being good at it. People still talk about "
+                      "he never stopped to grieve him. He was too busy being good at it. People still talk about "
                       "that funeral in the barrio as the most beautiful they'd seen.",
             "sworn": "He never put his father on the family altar. Every November he built the biggest altar in the "
                      "barrio and left his own father's photograph in a drawer. Lupita asked him every year, and every "
@@ -203,7 +203,7 @@ LAYERS = {
                          "honour a father can receive.",
             "friend": "The drawer frightens him more than any grave. His father's photograph is still in a drawer in "
                       "Guadalajara, and he'll never get it out now. He's afraid he left his father in the dark for "
-                      "twenty-two years and never once noticed.",
+                      "twenty-two years and never noticed.",
             "sworn": "On the night every Earthborn at the Annex brought something, photos, a ring, a ticket stub, a "
                      "child's drawing. At the end he put his father's picture in the middle and cried in front of "
                      "everyone, twenty years late. The Aetherians took notes at the back, and he let them. His paper "
@@ -287,7 +287,7 @@ LAYERS = {
                         "to sit down.",
             "acquaintance": "The shop was a narrow place between a bakery and a shoe repairer, under a sign nobody had "
                             "painted in fifty years. He sat at the bench by the window with a loupe in his eye. The "
-                            "wall of clocks struck noon a few seconds apart, and he never once fixed it.",
+                            "wall of clocks struck noon a few seconds apart, and he never fixed it.",
             "companion": "His wife Rocío taught mathematics at the secondary school. She said he was the only man in "
                          "Argentina who was never late. They argued every evening about whether clocks should run a "
                          "little fast or a little slow, and he says she was wrong every time.",

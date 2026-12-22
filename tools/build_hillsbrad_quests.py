@@ -201,7 +201,7 @@ def western():
     A.append(Q("hbw_militia", "The Militia Question", CMDR, HBW, 21, 23, "fields",
         "Twice a week Hillsbrad's militia walk up the tower road, stand at a respectful distance, look at "
         "Southpoint, and walk away. Rethven's orders say hold the tower. They say nothing about men who come to "
-        "count her walls and never once draw.",
+        "count her walls and never draw.",
         [k("Hillsbrad Militiaman", 10, HBW)],
         "Ten of them, in the fields, and I want you to understand I've thought about this longer than it sounds.\n\n"
         "They're farmers with billhooks and a grievance, and the grievance is fair - we are standing in their "
@@ -227,7 +227,7 @@ def western():
         "You've got hands and you've got a bench. Five batches of rough shafts and we'll call the ram I owe you "
         "square.\n\nI'll tell you what I tell the Marshal: my grandfather took rams off that hill when Alterac "
         "still had a king, and nobody's shown me the paper that changed it. They dissolved a whole kingdom up "
-        "there and never once came down here to say who owns the sheep.",
+        "there and never came down here to say who owns the sheep.",
         "That's my month. And you're a better fletcher than you are a liar - I watched you count the feathers."))
     A.append(Q("hbw_yeti", "Off the Snowline", HERDER, HBW, 21, 23, "pastures",
         "Maud Kellen has read weather off her animals for thirty years. Her rams have been bunching at the low "
@@ -245,7 +245,7 @@ def western():
         "of her patience, and it is old enough now to be white around the muzzle. She has driven it off four "
         "times. She would like this to be the last conversation about it.",
         [boss("Old Icehide", HBW)],
-        "Top gully, where the stream comes out of the rock. He won't run - he has never once run, and that's the "
+        "Top gully, where the stream comes out of the rock. He won't run - he has never run, and that's the "
         "thing I've never been able to explain to anyone. Eleven years and he has never run.\n\nTake the cloak "
         "off the peg by the door before you go. It was my husband's and it's seen that gully before.",
         "Eleven years.\n\nI thought I'd feel lighter. Keep the cloak - it's been up that hill twice now and come "
@@ -269,7 +269,7 @@ def western():
         [k("Daggerspine Murloc", 10, HBW)],
         "Ten off the shingle, and while you're down there keep half an eye on the water behind them.\n\nThey "
         "come up the beach facing inland. Every one of them. Whatever they're running from is seaward, and I've "
-        "been watching that water for three weeks and it has never once looked back at me.",
+        "been watching that water for three weeks and it has never looked back at me.",
         "Ten down, and the count's still rising.\n\nThat's the answer, and it's the one I didn't want. They "
         "aren't taking the strand. They're being pushed onto it."))
     A.append(Q("hbw_harpooner", "Barbed Line", TIDE_W, HBW, 23, 24, "strand",
@@ -338,7 +338,7 @@ def western():
         "otherwise.",
         exp=2300, gold=9400))
     A.append(Q("hbw_southshore_watch", "Count the Hulls", SPY, HBW, 23, 24, "southshore",
-        "Lia Marrow has watched Southshore from the treeline for a year and never once walked into it. It is one "
+        "Lia Marrow has watched Southshore from the treeline for a year and never walked into it. It is one "
         "of the last living human towns left standing in the north, it knows it, and it has three hundred "
         "marines who know it too.",
         [explore(HBW, 96, 128, 8)],
@@ -523,7 +523,7 @@ def eastern():
         "Ten, in the hollow proper. They den in the low wet ground, so go in from the high side and let them "
         "come up to you.\n\nThey left the STAKES. Do you understand what that means? They didn't miss them. "
         "They pulled the line, coiled the wire, and left me the bits I'd have to dig out. That's not scavenging.",
-        "Ten. Good.\n\nI've been doing this eleven years and I've never once been mocked by the wildlife. I'd "
+        "Ten. Good.\n\nI've been doing this eleven years and I've never been mocked by the wildlife. I'd "
         "like it on record that I'm handling it well."))
     A.append(Q("hbe_snares", "Eleven Years of Wire", TRAPPER, HBE, 24, 25, "hollow",
         "The snares the gnolls took were made by hand, one at a time, over eleven winters. Gus is realistic "
@@ -620,7 +620,7 @@ def eastern():
         "who are frightened, which they are. They're a garrison a very long way from Dun Morogh holding a ridge "
         "nobody in Ironforge has thought about in a decade.",
         "Dwarven make, that hammer, and it shows in the balance - you can feel where they put the weight.\n\n"
-        "Keep it. I measure things. I've never once had cause to swing one.",
+        "Keep it. I measure things. I've never had cause to swing one.",
         exp=2550, gold=10530))
     A.append(Q("hbe_wall_watch", "Thoradin's Wall", SENTRY, HBE, 27, 28, "dungarok",
         "Thoradin's Wall was raised by Arathor - the first human empire, the one every kingdom since was carved "
@@ -632,7 +632,7 @@ def eastern():
         "to this world. That wall was old when Lordaeron was founded. It was old when Alterac was founded. "
         "Everything you've watched fall this year was built in its shadow.",
         "Still shut.\n\nAn empire falls, then the kingdoms it made fall, and the wall outlives all of them "
-        "without a garrison. There's a lesson in that and I have never once enjoyed it."))
+        "without a garrison. There's a lesson in that and I have never enjoyed it."))
     A.append(Q("hbe_teague", "Wall-Watcher Teague", SENTRY, HBE, 28, 29, "dungarok",
         "Somebody else watches the wall. Thirty years by the state of his gear, on a stretch of stone no army "
         "has come near in living memory, and he will not let anyone approach the gap - including, Ada has "
@@ -872,7 +872,7 @@ def dun_garok():
         "on it.",
         [boss("Gatewarden Brannic", DG)],
         "The outer gate. Bearded axe, a shield scarred in a band at exactly shoulder height, and in fifteen "
-        "years that axe has only ever swung in one doorway.\n\nHe will not come out to you. He has never once "
+        "years that axe has only ever swung in one doorway.\n\nHe will not come out to you. He has never "
         "come out. You'll have to go to him, in the one place he's had fifteen years to practise standing.",
         "He held the threshold until he didn't.\n\nThere's a measurement in that too, if you want it: a hold "
         "is only as deep as the man at its door is stubborn.",

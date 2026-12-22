@@ -91,7 +91,7 @@ BATCH = {
     before=(
         "Coos Bay, where everybody's dad worked in timber, a daughter who fights wildfires, and a pickup that smelled "
         "of saw oil and coffee.\n\n"
-        "His grandfather came over from Norway to work the mills. Leif went up the trees instead, and he never once "
+        "His grandfather came over from Norway to work the mills. Leif went up the trees instead, and he never "
         "fell."),
     adjustment=(
         "He spent two years with the druids in Ashenvale learning that the forest would rather he didn't. He hasn't "

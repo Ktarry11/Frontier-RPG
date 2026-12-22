@@ -28,7 +28,7 @@ STORY = {
         "Don't go past the mouth. I'm asking for an opinion, not a body.",
     ),
     'gv_the_other_two_pumps': (
-        "Two of the pumps work, and they aren't the Company's two. I can clear the first gallery in nine days, and I've been able to clear it in nine days for eleven months. What I can't do is cast new housings out of nothing, and the Shardback Crawlers have been eating the iron off the spoil heap faster than I can pick it over. I've run pumps since before most of this crew could walk, and I've never once been short of iron until this hole. Get me the salvaged iron off the heap, and get the crawlers off it.",
+        "Two of the pumps work, and they aren't the Company's two. I can clear the first gallery in nine days, and I've been able to clear it in nine days for eleven months. What I can't do is cast new housings out of nothing, and the Shardback Crawlers have been eating the iron off the spoil heap faster than I can pick it over. I've run pumps since before most of this crew could walk, and I've never been short of iron until this hole. Get me the salvaged iron off the heap, and get the crawlers off it.",
         "Bring me the heavy pieces first. Light iron's no good for a housing.",
     ),
     'gv_the_book': (
@@ -124,7 +124,7 @@ STORY = {
         "Bring me the shard it strikes, if you can find it. I'd like to hear what note it plays.",
     ),
     'gv_ci_the_siphon': (
-        "You've found the works. Sanna's description is the first thing anybody has told me in four years that I couldn't have predicted.\n\nWater doesn't rise. I've built an argument on that sentence across five zones and a thousand miles, and I've never once been able to show anybody the thing that breaks it.\n\nGo and break it. Sanna calls it the Siphon.",
+        "You've found the works. Sanna's description is the first thing anybody has told me in four years that I couldn't have predicted.\n\nWater doesn't rise. I've built an argument on that sentence across five zones and a thousand miles, and I've never been able to show anybody the thing that breaks it.\n\nGo and break it. Sanna calls it the Siphon.",
         "Come back and tell me what it looked like before anything else. I've waited four years to hear it.",
     ),
     'gv_ci_standing_water': (

@@ -210,7 +210,7 @@ def build():
         [fetch("kcq_bell_supplies", 6, "Swallowed Bell Supplies")],
         "The fat ones have eaten the most. You'll know them by the dents in their bellies.",
         "Six tins, slimy but sealed. Noz says the stew's back on, and he's even talking about dessert, which he's "
-        "never once made.", requires_quests=IN))
+        "never made.", requires_quests=IN))
 
     # =================================================================== THE CORAL GARDENS
     a(Q("cw_good_morning_in_light", "Good Morning in Light", HALIA, "Lightreader's",

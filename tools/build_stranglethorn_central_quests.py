@@ -139,7 +139,7 @@ first, and the difference is the point:
                          the same seam and works it better.  Bexxil's "nobody down here knows what you
                          people can do ... nobody has a form line on you lot" is now "nobody down here
                          has a form line on you.  The rim prices a stranger generously and a known
-                         quantity honestly, and I have never once made a living off honest."  The
+                         quantity honestly, and I have never made a living off honest."  The
                          quest's spine is untouched - she still staked somebody she has never watched
                          fight because an unpriced fighter is where a bookmaker's margin is - and the
                          goblin is arguably sharper for having to say it about a stranger rather than
@@ -469,7 +469,7 @@ def vine_road():
         "card, thin crowd, thin money, and I am the one holding paper on a thin afternoon.\n\nNine of "
         "the drovers and four of their tallies. And before you ask why I bet on somebody I have never "
         "watched fight - that is the entire reason. Nobody down here has a form line on you. The rim "
-        "prices a stranger generously and a known quantity honestly, and I have never once made a "
+        "prices a stranger generously and a known quantity honestly, and I have never made a "
         "living off honest.",
         "You did it where they could see you.\n\nThe price came in. Do you understand what that means? "
         "The price coming in is the money going out, and the money was going to come to me.\n\nI have "
@@ -563,7 +563,7 @@ def cave():
         "Four stones, four names, and the fourth one is not a name for the cave at all.\n\nIt is a name "
         "for the water. And it is the same word the Gurbashi use for the sand on their arena floor - the "
         "exact same word, same two sounds, and one lot means a river and the other lot means a "
-        "killing-ground.\n\nI have known both of those words my whole life and never once put them next "
+        "killing-ground.\n\nI have known both of those words my whole life and never put them next "
         "to each other. Go and ask the gatehouse what they think they are saying.", nxt="stvc_zuljana_font"))
 
     A.append(Q("stvc_zuljana_font", "The Font, and the Argument With It", ZULJANA, VF, 36, 37, "veilfall",

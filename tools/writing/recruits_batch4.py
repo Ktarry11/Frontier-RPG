@@ -102,7 +102,7 @@ BATCH = {
              "repeat herself and I am writing it down.",
     backstory=(
         "Fourteen years of night shifts at a radio array in the Atacama, listening to a sky that "
-        "never once answered. That is not a tragic job if you are built for it, and he was. He "
+        "never answered. That is not a tragic job if you are built for it, and he was. He "
         "kept notebooks — every pulse, every candidate, every eventual boring explanation — in "
         "Spanish or English depending on how tired he was. Then the sky answered, in moonlight, "
         "and it knew his name. He did not have a crisis. He had the opposite, alone on a ridge, "
@@ -200,7 +200,7 @@ BATCH = {
         "about it, which took two years and was deliberate work."),
     adjustment=(
         "He arrived in rotation gear with a flask of coffee that stayed hot for the first hour. "
-        "That is the detail he always mentions, every time, and he has never once gone past it."),
+        "That is the detail he always mentions, every time, and he has never gone past it."),
     forward=(
         "The cabin again. Properly badly.\n\n"
         "He has been pricing timber out of Grom'gol with a seriousness nobody expected from him "
@@ -227,7 +227,7 @@ BATCH = {
     adjustment=(
         "He arrived underground. Two hundred feet up inside a tower, and he came out of it "
         "underground.\n\n"
-        "He has never once found that funny and has stopped pretending to when other people do."),
+        "He has never found that funny and has stopped pretending to when other people do."),
     forward=(
         "Somewhere with weather, permanently. He has found it, which means the question he has "
         "been deferring for three years — what he actually does now — has finally arrived and "

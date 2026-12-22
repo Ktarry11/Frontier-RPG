@@ -34,7 +34,7 @@ PEOPLE = [
     # ---- the Treehouse Inn
     ("lw_tf_inn_regular", "Gaffer Moss", "aetherian", M, "The Treehouse Inn",
      "Best seat in the Canopy, this. You can watch the Pruners and the Bloomwardens drink at opposite ends of the room "
-     "and never once look at each other."),
+     "and never look at each other."),
     ("lw_tf_inn_singer", "Rhosyn Tell", "aetherian", F, "The Treehouse Inn",
      "The old canopy songs are mine to sing on the inn's porch. Half the verses are about the trees growing tall enough to touch "
      "the sun, and lately nobody's sure if that's a blessing or a warning."),

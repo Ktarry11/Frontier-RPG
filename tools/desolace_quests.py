@@ -1252,7 +1252,7 @@ def build():
         [boss("Spiritcaller Yorga", HB_BURIAL)],
         "Stop her calling the well when you can, and don't leave anyone she binds stuck for long.",
         "The spirit tender says she felt them go past last night, a whole herd of them.\\n\\nI'd like to think "
-        "my grandmother's kodo was at the front. She'd have been, too. She never once let another kodo walk ahead "
+        "my grandmother's kodo was at the front. She'd have been, too. She never let another kodo walk ahead "
         "of her.",
         zone="camp_mojache", elite=True))
     A(Q("dsx_the_fouled_spring", "The Fouled Spring", MOROK, 60, 60, "Morok's",

@@ -188,7 +188,7 @@ def check(rid, entry, recruits, keys, pkeys, seen):
             probs.append("passive _text states no number")
     blob = json.dumps(entry, ensure_ascii=False).lower()
     if re.search(r"once (a|per|each) (fight|combat|battle)", blob):
-        probs.append("'once a fight' (Kyle: 10 to 15 turn cooldowns, never once per fight)")
+        probs.append("'once a fight' (Kyle: 10 to 15 turn cooldowns, never per fight)")
     if "—" in text or "–" in text or " - " in text:
         probs.append("dash in the description")
     return probs

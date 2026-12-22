@@ -57,7 +57,7 @@ AMBIENT = {
                 "My family's worked these rows since before the Reach had a wall. The stream's never run this low, not "
                 "in my grandmother's time and not in hers.", {}),
     "we_farmhand": (WE, "Tobias Lindqvist", "human", M, 7, "right",
-                    "I sold tractors in Uppsala for eleven years and never once drove one. Now I dig potatoes for an "
+                    "I sold tractors in Uppsala for eleven years and never drove one. Now I dig potatoes for an "
                     "Aetherian who thinks a spade is cutting-edge, and I'm happier than I've been in ages.", {}),
     # ---- the Fallen Arches
     "we_corin": (WE, "Mason Corin Dask", "aetherian", M, 10, "down",

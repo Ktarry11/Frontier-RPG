@@ -103,7 +103,7 @@ FREEWIND_AMBIENT = {
         "my mother did and I would rather she were here to be annoyed about it."),
     "fw_carver": (
         "Carver Oyat", "tauren", "male", 25,
-        "Pale wood. Wrong wood. It carves like a dream and I have never once got used to the colour."),
+        "Pale wood. Wrong wood. It carves like a dream and I have never got used to the colour."),
     "fw_potter": (
         "Potter Hesha", "tauren", "female", 26,
         "Clay comes up the ramp in sacks. Everything comes up the ramp. If you ever want to understand "

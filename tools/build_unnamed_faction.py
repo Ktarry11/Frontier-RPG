@@ -77,7 +77,7 @@ HONORED = [   # blue, ilvl 69
     ("un_lamplighters_wand", "Lamplighter's Wand", "ranged", "weapon", "wand", "caster", 150,
      "It was a lamp-lighting taper once. It still finds the dark."),
     ("un_compass_of_bad_directions", "Compass of Bad Directions", "trinket", "armor", None, "physical", 160,
-     "It points at trouble. It has never once been wrong."),
+     "It points at trouble. It has never been wrong."),
     ("un_surveyors_gloves", "Surveyor's Gloves", "hands", "armor", "leather", "caster_crit", 150,
      "Ink-stained at the fingertips from maps nobody finished."),
     ("un_the_last_handhold", "The Last Handhold", "main_hand", "weapon", "axe_1h", "wildheart", 170,

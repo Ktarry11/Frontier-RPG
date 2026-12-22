@@ -34,7 +34,7 @@ PEOPLE = [
     ("hmf_tf_armoury_clerk", "Clerk Varn", "orc", M, "Hammerfall War Yard",
      "Every axe, shield and helm in the armoury is numbered and signed for. The grunts lose them anyway, and somehow it's always my fault."),
     ("hmf_tf_tanner_hand", "Tanner's Mate Ogra", "orc", F, "Hammerfall War Yard",
-     "The tannery hall smells worse than the battlefield, the grunts say. They wear the leather anyway, and it's never once split on them."),
+     "The tannery hall smells worse than the battlefield, the grunts say. They wear the leather anyway, and it's never split on them."),
     ("hmf_tf_smokehouse", "Smoker Durk", "orc", M, "Hammerfall War Yard",
      "Raptor and boar smoked in the smokehouse, enough to feed a war band for a week. The scouts say they can smell Hammerfall from the Alliance lines."),
     # ---- the Market Row

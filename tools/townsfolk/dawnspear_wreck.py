@@ -16,7 +16,7 @@ PEOPLE = [
      " The stew's better since we stopped saluting before supper."),
     ("dw_tf_mess_widow", "Ama Corriden", "aetherian", F, "The Stern Mess",
      "My husband was a gunner on the Dawnspear. He was on the deck when she came down, and he didn't get up. "
-     "The captain found me a bunk here and never once asked me to forgive her, which is why I have."),
+     "The captain found me a bunk here and never asked me to forgive her, which is why I have."),
     ("dw_tf_sailmender", "Sailmender Ottilie Brae", "aetherian", F, "The Sail Market",
      "These awnings were the Dawnspear's mainsail. I cut it into eight pieces with the knife I used to mend "
      "it, and I cried the whole time. It keeps the rain off the market now, which is a better job than the one"

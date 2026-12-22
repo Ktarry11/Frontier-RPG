@@ -10,7 +10,7 @@ LAYERS = {
                         "arithmetic, not courage.",
             "acquaintance": "His father was a mine safety officer outside Pretoria, and Pieter went into the same work. At "
                             "twenty-three he met Anneke, a Dutch nurse on a working holiday, and followed her back to "
-                            "Rotterdam, and he's never once regretted the rain.",
+                            "Rotterdam, and he's never regretted the rain.",
             "companion": "He had a clipboard, a hard hat and a reputation as the most tedious man on the dock. He fought for every "
                          "rule. Some of the men he saved never knew it, some hated him for it, and he didn't mind either way.",
             "friend": "He and Anneke had two daughters, Lotte and Sanne, both grown and both still in Rotterdam, both taller "
@@ -71,11 +71,11 @@ LAYERS = {
                         "you his name.",
             "acquaintance": "The farm grew coffee and plantains with a long line of hives along the fence. His grandfather taught "
                             "him the bees, and the old rule that you tell them the news every morning or they leave. He's "
-                            "never once doubted the rule.",
+                            "never doubted the rule.",
             "companion": "His wife Marisela sold the honey off the back of a pickup on the coast road, and she sold it better than "
                          "he ever kept it. The pickup had no second gear, and neither of them ever fixed it, and he says it was "
                          "the best truck in Colombia.",
-            "friend": "Twenty years of opening hives taught him that panic is what gets you stung. He's never once panicked about "
+            "friend": "Twenty years of opening hives taught him that panic is what gets you stung. He's never panicked about "
                       "anything. He says the bees can feel your heart, and he learned to keep his slow for them.",
             "sworn": "His uncle died the week before the light, and Álvaro never told the bees. He meant to, every morning, and "
                      "every morning he couldn't make the words come. He's sure the bees knew anyway, and he's never forgiven "
@@ -181,7 +181,7 @@ LAYERS = {
             "acquaintance": "Failing that, he wants to find the boy's work, a weld with a little hook at the end of it. He's afraid "
                             "of the day he does, and he says so plainly, and he goes on looking.",
             "companion": "Rasa playing piano after supper, the boys arguing about basketball and amber on the windowsill after a "
-                         "storm are what he'd take back. He says the amber was always the best part of a bad storm, and the boys never once believed him.",
+                         "storm are what he'd take back. He says the amber was always the best part of a bad storm, and the boys never believed him.",
             "friend": "He fears welding all night for the Admiralty so his hands never stop. He's caught himself doing it twice. "
                       "Odette sent him home both times and told him a tired welder makes holes, and he knows she's right.",
             "sworn": "Jonas was pressed into the Admiralty's yards and died pushing Sabine clear when a plate came off the gantry. "
@@ -213,7 +213,7 @@ LAYERS = {
                             "anything at all with a moving part. He says he coped well, and everybody agrees, and he's said once that he simply hasn't "
                             "got to it yet.",
             "companion": "The Light came in the second year, during nothing in particular, while he was fixing a cart. He's never "
-                         "once presented it as a sign. He treats it as a tool that showed up, and he's been learning its "
+                         "presented it as a sign. He treats it as a tool that showed up, and he's been learning its "
                          "tolerances ever since.",
             "friend": "He hasn't found Yamila or his family. He hasn't really looked, since looking would mean getting to it, and he isn't ready. He "
                       "knows he's putting it off. He says he'll get to it, in the same calm voice he uses for everything.",
@@ -238,7 +238,7 @@ LAYERS = {
         },
         "forward": {
             "stranger": "He'd like to build the shelter on the coast, stone by stone, with a stove that draws properly and a "
-                        "door that shuts tight. He says he's built a hundred engines and never once built a room for anybody to sleep in.",
+                        "door that shuts tight. He says he's built a hundred engines and never built a room for anybody to sleep in.",
             "acquaintance": "A bike running sweet, bachata on the radio and a full church on Sunday are the things he'd take back. "
                             "He'd take Junior's merengue too, he says, if it came with Junior.",
             "companion": "He'd like to tell his grandmother about Yamila, properly, and let her say whatever she likes. He says "
@@ -285,7 +285,7 @@ LAYERS = {
         },
         "now": {
             "stranger": "He keeps his family's chapel among the hoodoos of Badlands South, near Lorraine Pike. He's patient and "
-                        "slow, and he says a wall built fast is a wall built twice, and he's never once built one twice.",
+                        "slow, and he says a wall built fast is a wall built twice, and he's never built one twice.",
             "acquaintance": "Lorraine stands with her husband Harold, who was turned to stone in the rows, and she sits in the "
                             "chapel every afternoon. Gilberto keeps a chair for her. They don't talk much, and they don't need "
                             "to.",

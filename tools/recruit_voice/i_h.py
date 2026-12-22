@@ -105,7 +105,7 @@ VOICE = {
             "little glass fish for the tourists. Once she spent a whole summer making a chandelier for a church. Her "
             "workshop doors stood open to the lagoon, and her furnace never went out. She could tell the heat of "
             "the glass to within a few degrees by its colour, and she never used a thermometer. Her brother surfed "
-            "all day and never once helped.",
+            "all day and never helped.",
         "adjustment":
             "She woke on a sky island next to a humming crystal, and when she touched it, it sang. The Aetherian who "
             "found her went pale and sent for three scholars. They brought her to Aurelion to find out why the "
@@ -135,7 +135,7 @@ VOICE = {
         "now":
             "She's at Light's Hope Chapel with the Order's camp now, keeping watch over the eastern road. She's "
             "sharp and level, and quietly kind once the shooting stops. The steel buckle on her crossbow strap came "
-            "off her old biathlon rifle sling. She's never once thought about replacing it.",
+            "off her old biathlon rifle sling. She's never thought about replacing it.",
         "forward":
             "Isla wants Stratholme cleared, properly, and she means to be there when it happens. She'd also like to "
             "hear her dad laugh again. She keeps that one to herself. On quiet nights she still checks the weather "

@@ -319,7 +319,7 @@ LOOT_ROWS = {
          "A filament from the lure's edge, sealed in deepglass. It points at whatever is hiding.",
          {"arcane_spell_power": .3, "frost_spell_power": .2, "spell_penetration": .3, "intellect": .2, "arcane_resistance": 5}, None),
         ("Abyssal Crossbow", "ranged", W, "crossbow", "deadeye",
-         "Strung with her jaw sinew. It has never once missed a light in the dark.",
+         "Strung with her jaw sinew. It has never missed a light in the dark.",
          {"agility": .4, "attack_power": .35, "hit_rating": .25, "arcane_resistance": 5},
          dict(_buff("lev_lure_sighted", "Lure-Sighted", "on_weapon_swing", 12, 3, {"attack_power": 140}),
               describe="Your attacks have a chance to grant 140 attack power for 3 turns.")),

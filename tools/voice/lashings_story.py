@@ -8,11 +8,11 @@ STORY = {
         "Mind the planks between the hulls. They're slick, and nobody's going to fish you out.",
     ),
     'lsh_recognising_my_own_stock': (
-        "I buy what came off something and I sell it onto something else, and I've never once pretended otherwise.\n\nWhat I won't do is buy my own stock back. Twice this season somebody has put a crate on my counter that I sold, out of this shop, six weeks before.\n\nGet me the tags off them. Hesper inks every crate that leaves this port, and they've been re-inking over the top, badly.\n\nThe ones doing the re-inking are the Southsea riggers. The prize tags are on them.",
+        "I buy what came off something and I sell it onto something else, and I've never pretended otherwise.\n\nWhat I won't do is buy my own stock back. Twice this season somebody has put a crate on my counter that I sold, out of this shop, six weeks before.\n\nGet me the tags off them. Hesper inks every crate that leaves this port, and they've been re-inking over the top, badly.\n\nThe ones doing the re-inking are the Southsea riggers. The prize tags are on them.",
         "Bring the crates too if you can carry them. I'd enjoy selling them a third time.",
     ),
     'lsh_my_own_powder': (
-        "I build things that mostly work and I'm honest about the mostly, so I'm going to be honest about this. I sold them the powder.\n\nI didn't know it was them. It was a freight agent I won't name and a standing order, four years of it, and I never once asked where it went, because the money was good and I had a workshop to replace.\n\nGo and get me a keg back. I want to see my own cooperage mark with a scrape through it.\n\nThe Southsea powdermonkeys keep the kegs. You won't get one without a fight.",
+        "I build things that mostly work and I'm honest about the mostly, so I'm going to be honest about this. I sold them the powder.\n\nI didn't know it was them. It was a freight agent I won't name and a standing order, four years of it, and I never asked where it went, because the money was good and I had a workshop to replace.\n\nGo and get me a keg back. I want to see my own cooperage mark with a scrape through it.\n\nThe Southsea powdermonkeys keep the kegs. You won't get one without a fight.",
         "Roll the keg, don't carry it on your shoulder. If somebody takes a shot at you, I'd rather it wasn't next to your ear.",
     ),
     'lsh_the_boarding_nets': (

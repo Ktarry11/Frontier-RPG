@@ -73,7 +73,7 @@ KITS = {
           "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
           "For 3 turns, shows what the target will do next, and the party's attacks on it can't miss.",
           reveals_intent="all", sure_target=True),
-        A("leif_primalist", "Never Once Fell", "'Leif went up the trees instead, and he never once fell.'",
+        A("leif_primalist", "Never Once Fell", "'Leif went up the trees instead, and he never fell.'",
           "existing (self buff stat_mods)", "buff", "self", 12, 4, 100,
           "For 4 turns, Leif dodges far more often and deals 15% more damage.",
           stat_mods={"dodge": 15, "damage_dealt_pct": 15}),

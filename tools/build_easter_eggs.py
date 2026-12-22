@@ -37,7 +37,7 @@ EGGS = {
         name="Tiny Tina", race="goblin", gender="female", appearance_variant=4,
         greeting=("Ohhh, a visitor! Nobody finds Tina's hidey-hole unless they're super sneaky or super lost, and "
                   "either way that makes you my new best friend. This is Brick. Say hello to Brick. He doesn't talk "
-                  "much, but he's the strongest friend I've ever had, and he's never once blown up on me, which is "
+                  "much, but he's the strongest friend I've ever had, and he's never blown up on me, which is "
                   "more than I can say for the others. Wanna buy something that goes boom?"),
         seed=2011,
         unique=("egg_brick", "Brick", "main_hand", "of the Bear", dict(weapon_type="mace_1h")),

@@ -39,7 +39,7 @@ VOICE = {
     ),
     "dg_brannic": (
         None,
-        "He's at the outer gate of Dun Garok, south of the mill, with a bearded axe and a shield scarred in a band at exactly shoulder height. In fifteen years that axe has only ever swung in one doorway.\n\nHe won't come out to you. He's never once come out. You'll have to go to him, in the one place he's had fifteen years to practise standing.",
+        "He's at the outer gate of Dun Garok, south of the mill, with a bearded axe and a shield scarred in a band at exactly shoulder height. In fifteen years that axe has only ever swung in one doorway.\n\nHe won't come out to you. He's never come out. You'll have to go to him, in the one place he's had fifteen years to practise standing.",
         None,
     ),
     "dg_dunmar": (

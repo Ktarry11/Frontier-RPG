@@ -240,7 +240,7 @@ def west_pools():
             mk("Bloodtide Scale Vest", "chest", "of the Monkey", 28,
                "Scales overlapping the wrong way, like a fish turned inside out.", armor_type="leather"),
             mk("Daggerspine Siren's Sash", "waist", "of the Owl", 28,
-               "Kelp-fibre, woven wet and never once dried.", armor_type="cloth"),
+               "Kelp-fibre, woven wet and never dried.", armor_type="cloth"),
             mk("Strand-Drowned Pearl", "neck", "of the Owl", 28,
                "Grey, and warm, which a pearl should not be."),
         ],

@@ -94,7 +94,7 @@ VOICE = {
         "Every one is salt-stiff, which is what makes them good for grading. They don't bend, so they don't lie about the line they drew.\n\nYou'll have heard a lot of complaining in this town and most of that's fair. Mine is the one ledger that went up, and I'm not going to pretend otherwise just to be sociable.",
     ),
     "swf_salt_graded": (
-        "Salt from the shore is clean and salt from the crust isn't, and the difference is money.\n\nJixa grades it herself, by eye, with a vulture quill, and she's never once been wrong in a way the buyer noticed.",
+        "Salt from the shore is clean and salt from the crust isn't, and the difference is money.\n\nJixa grades it herself, by eye, with a vulture quill, and she's never been wrong in a way the buyer noticed.",
         "Go out onto the Crust and bring me what the tunnelers have thrown up. It's the deepest salt anybody can get at without digging, and the deepest salt is the cleanest. I've believed that for twenty years on no evidence at all.\n\nAnd put the scorpids off the drying ground while you're out there. They get into the stacks and they don't come out, and then somebody finds one in a barrel in Freewind Post and I hear about it for a year.",
         "That's the cleanest I've graded. Twenty years of guessing and it turns out I was right, which is worth less than being able to prove it, but it's worth something.\n\nNow for the problem.\n\nI've got the best salt I've ever had and no way to get it anywhere, because the cart doesn't come any more.",
     ),
@@ -105,7 +105,7 @@ VOICE = {
     ),
     "swf_salt_crossing": (
         "Freewind Post sits over a long drop at the far end of the mesas, and between it and Saltwheel there's a pan, a range, and nothing that flies for hire.\n\nJixa has been shipping to Spice-Trader Ovi for eleven years, and the two of them have never met.",
-        "These are the sacks, graded and sealed. Ovi has been buying off me since before the sky changed and she's never once haggled, which told me everything I needed to know about her and nothing about what she looks like.\n\nWhen you get up there, ask her the question I've never been able to put in a letter. She'll know which one. If she doesn't, she isn't the woman I've been trading with.",
+        "These are the sacks, graded and sealed. Ovi has been buying off me since before the sky changed and she's never haggled, which told me everything I needed to know about her and nothing about what she looks like.\n\nWhen you get up there, ask her the question I've never been able to put in a letter. She'll know which one. If she doesn't, she isn't the woman I've been trading with.",
         "Ovi turns one of the sacks so the seal faces her, and she doesn't open it.\n\nEleven years, and she wants to know whether I still think it's boring.\n\nTell her yes. Tell her I've got three climates on one table now, and the only thing on it that's never caused me a day's trouble is her salt. The mountain can do what it likes as long as the pan keeps drying.\n\nAnd tell her the caravans will come. Bohl has been saying it for a year, and one of these years he'll be right.",
     ),
     "swf_salt_back": (
@@ -176,7 +176,7 @@ VOICE = {
     "swf_solo_crew": (
         "Pit-Boss Grizzik Vane keeps a crew of hands on the payroll for a race that hasn't run since the Integration.\n\nTozzik pays half and she pays half, and neither has said out loud what they're paying for.",
         "My crew haven't touched a running machine since the track died, and two of them have started forgetting things you can't relearn off a book.\n\nSo I'm sending you out to bring me work. Go after the wheelmen and bring me wheels and tags. The wheels go on my benches, my hands strip them and rebuild them and put them on a shelf, and then I pay them.\n\nI'm not doing it for a race. I'm doing it so their hands remember the work.\n\nThe tags are the Dustwheel's salvage tags. They tell me which machine a wheel came off.",
-        "They had all of them apart before I'd finished telling them what they were.\n\nOne of them cried about it, in the shed, where he thought I couldn't see. I let him, and then I handed him the second one.\n\nThat's my whole management philosophy, and it's never once failed me.",
+        "They had all of them apart before I'd finished telling them what they were.\n\nOne of them cried about it, in the shed, where he thought I couldn't see. I let him, and then I handed him the second one.\n\nThat's my whole management philosophy, and it's never failed me.",
     ),
     "swf_solo_shrinking": (
         "Every cart in, every cart out, every barrel of salt, written down twice.\n\nTally-Clerk Winnow is the least popular person in Saltwheel, because she's the only one who can answer the question the town asks itself at night.",
@@ -189,7 +189,7 @@ VOICE = {
         "Tozzik reads it, and reads it again, and doesn't look up.\n\nThat's his hand. He entered the year it died and pulled out, and entered, and pulled out, and entered.\n\nI never processed the third one. It came in after the date and I'm a man who keeps the date, so I put it in a drawer and said nothing, and he's spent three winters believing nobody wanted him on the line.\n\nNazzik is in the inn. I'm not going over there tonight. I'll go tomorrow, and I'm not saying that to get out of it.",
     ),
     "swf_item_sealed_tin": (
-        "You turn the tin over. It's lead-sealed at every seam, and it was dug up out of pan that's been bone dry for longer than anyone has been counting.\n\nSomething rattles inside. Whatever is in it has never once been wet.",
+        "You turn the tin over. It's lead-sealed at every seam, and it was dug up out of pan that's been bone dry for longer than anyone has been counting.\n\nSomething rattles inside. Whatever is in it has never been wet.",
         None,
         "Nissa holds it up to the lamp and turns it slowly, and she doesn't open it.\n\nThat's my seam. It isn't my work, but it's my seam, the double fold. My mother taught me it, her people brought it here from somewhere else entirely, and I've never seen it on anything I didn't make.\n\nIt came up out of ground that's been dry for a very long time.\n\nI'm not opening it in front of you, and I'm not opening it tonight. Come back in the spring and I'll tell you what my family was doing under this pan before there was a town on it.",
     ),
@@ -351,7 +351,7 @@ STORY = {
     ),
     "swf_salt_graded": (
         "Salt from the shore is clean and salt from the crust isn't, and the difference is money. I grade it myself, by "
-        "eye, with a vulture quill, and I've never once been wrong in a way the buyer noticed. Go out onto the Crust and "
+        "eye, with a vulture quill, and I've never been wrong in a way the buyer noticed. Go out onto the Crust and "
         "bring me what the tunnelers have thrown up, because it's the deepest salt anybody can get at without digging, "
         "and I've believed for twenty years the deepest is the cleanest. Put the crustback scorpids off the drying ground "
         "while you're out there. They get into the stacks, and then somebody finds one in a barrel in Freewind Post and I "
@@ -369,7 +369,7 @@ STORY = {
     "swf_salt_crossing": (
         "Freewind Post sits over a long drop at the far end of the mesas, and between it and Saltwheel there's a pan, a "
         "range, and nothing that flies for hire. I've been shipping to Spice-Trader Ovi there for eleven years, and we've "
-        "never met. She's never once haggled, which told me everything I needed to know about her and nothing about what "
+        "never met. She's never haggled, which told me everything I needed to know about her and nothing about what "
         "she looks like. These are the sacks, graded and sealed. When you get up there, ask her the question I've never "
         "been able to put in a letter.",
         "She'll know which question. If she doesn't, she isn't the woman I've been trading with.",
@@ -502,7 +502,7 @@ STORY = {
     ),
     "swf_item_sealed_tin": (
         "You turn the tin over. It's lead-sealed at every seam, and it was dug up out of pan that's been bone dry for "
-        "longer than anyone has been counting. Something rattles inside, and whatever's in there has never once been wet. The "
+        "longer than anyone has been counting. Something rattles inside, and whatever's in there has never been wet. The "
         "tunnelers bring these up and leave them, which means there are more, and somebody was sealing things in lead on "
         "this pan before anybody in Saltwheel was born. Go back to where the spoil comes up on the Brine, then put the "
         "tin in front of the only person in town who seals things in lead.",

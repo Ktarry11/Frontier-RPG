@@ -6,6 +6,9 @@
 Kyle, 22 Dec 2026: "why do you always use the tic 'politely'". It was in the game 329 times, nearly always as the punchline:
 something rude or frightening, done "very politely". What's left is there for a reason (a father who's polite to his own
 daughter because he doesn't know her any more). A new one has to earn its place by taking an old one's.
+
+"Cut never once" (Kyle, the same day): it was in 610 sentences, and nearly all of them only meant "never". What's left is
+people answering a question with it.
 """
 import json
 import re
@@ -14,7 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 #: word -> (what counts, how many sentences the whole game may hold)
-WORN = {"polite": (re.compile(r"\b(im)?polite(ly|ness|r|st)?\b", re.I), 32)}
+WORN = {"polite": (re.compile(r"\b(im)?polite(ly|ness|r|st)?\b", re.I), 32),
+        "never once": (re.compile(r"\bnever once\b", re.I), 14)}
 
 
 def _strings(x):
