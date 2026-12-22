@@ -1,259 +1,119 @@
 """
-Hand-built underground of the Crownlands (docs/crownlands_brief.md). Kyle's standing rules: rooms with loops, no
-hallway simulators, no blobs, and shapes that vary across a zone and from the zones before (the Shardcut had a mine
-plan and a vein of geodes, the Coffer Ring a hanging pocket and a comb, the Lenswold a lab grid and a rift).
+Hand-built underground of the Crownlands (docs/crownlands_brief.md). Rebuilt 22 Dec 2026 (Kyle: "make them
+more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE FOLLY GROTTOES  under the Hanging Gardens (20,86), 20-21, a cave: one boss.
-                      MAN-MADE, FOR PLEASURE. The grottoes an old house dug under its gardens for parties: a SERPENTINE
-                      walk looping round the Nymphaeum and its island pool, a Shell Room off the north side, the long
-                      Cascade stepping down east with water in every step, the Hermit's Cell tucked away, and at the
-                      far end the Menagerie Grotto, where the house kept its gilded beasts. Both the serpentine and the
-                      cascade reach it, so the cave loops. The menagerie's last beast is still there: Sovereign, the
-                      gilded lion the house left behind when it fled.
+  THE FOLLY GROTTOES  under the Hanging Gardens (20,86), 20-21. THE GARDEN. What a rich house dug under its lawns for parties: the
+                      Nymphaeum and its pool in the middle with a wide walk all round it, a Shell Room, a Cascade, a Hermit's Cell,
+                      and the Menagerie Grotto at the head. What you remember: Sovereign's gate. He's been leaving presents by it
+                      for the family, in a heap, for when they come home.
+  THE LEVY VAULTS     under the Valcrest Bastide (28,214), 23-24. THE WHEEL. The Counting Hall at the hub, a broad ring passage round it,
+                      strongrooms off the ring and the Seal Room at the north. What you remember: the council table in the Counting
+                      Hall. It's got eleven chairs round it, and he sits in all of them in turn.
 
-  THE LEVY VAULTS     under the Valcrest Bastide (28,214), 23-24, the Crownlands' story cave and its finale: one boss.
-                      MAN-MADE, A WHEEL. The strongrooms where the levy goes: a round Counting Hall at the hub, six
-                      strongrooms off it like spokes, an outer ring passage joining the spokes' ends so you can go round
-                      the rim or cut across the hub, and the Seal Room, the largest spoke, at the north. Lord-Warden
-                      Ilvane Kestrane keeps the house seals there.
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Folly Grottoes  (4,36)  <-> the Crownlands (20,86)
-  the Levy Vaults     (48,77) <-> the Crownlands (28,214)
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
-
-SKP = "assets/tiles/sky/props/"
-CSP = "assets/tiles/caelora/props/"
-BLD = "assets/buildings/"
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 PARENT = "The Crownlands"
-GROTTOES = "The Folly Grottoes"
-VAULTS = "The Levy Vaults"
+GROTTOES, VAULTS = "The Folly Grottoes", "The Levy Vaults"
+CS, SK = "caelora/ground/", "sky/ground/"
 
 
-def _dir(name):
-    import os
-    for d in (CSP, SKP, BLD):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    raise FileNotFoundError(name)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/caelora/baked_{slug}", seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
+def _air(shade, light, breathe, sprites, count, size, fall, wind, sway, spin=0):
+    return dict(shade={"layer": "shade_cave_vignette", "strength": shade}, light={"layer": "light_crystal_cave", "strength": light, "breathe": breathe},
+                particles={"sprites": sprites, "count": count, "size": size, "fall": fall, "wind": wind, "sway": sway, "spin": spin})
 
 
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
+_HEDGE = [("cs_flower_box", 2), ("cs_cube_hedge", 3), ("cs_marble_planter", 2), ("cs_spiral_topiary", 4), ("cs_star_bench", 2), ("cs_crystal_lantern", 4), ("cs_tub_tree", 4)]
+P_GROT = _plan(
+    "folly_grottoes", 1071, size=(142, 130), door=(70, 129), start=(70, 125),
+    desc="The grottoes an old house dug under its gardens for parties. The glasses are still on the tables, and the fountains are still going. "
+         "There's a gate at the far end, and a heap of something in front of it that's been put there one piece at a time.",
+    rooms={
+        "The Serpentine": room(lobes((70, 82, 44, 31)), "path", edge=_HEDGE),
+        "The Nymphaeum": room(lobes((70, 80, 25, 16)), "sun", edge=[]),
+        "The Shell Room": room(poly((9, 34), (21, 24), (39, 24), (45, 36), (39, 52), (21, 52), (9, 44)), "shell", "wall_shell", []),
+        "The Hermit's Cell": room(lobes((16, 92, 10, 10)), "moss", "wall_shell", []),
+        "The Cascade": room(rect(100, 26, 130, 62, 2), "stone", edge=[]),
+        "The Menagerie Grotto": room(lobes((70, 24, 25, 15)), "gold", "wall_gold", []),
+    },
+    links=[([(70, 122), (70, 106)], 12, "path"), ([(40, 64), (32, 44)], 9, "path"), ([(102, 68), (112, 54)], 10, "path"), ([(32, 86), (18, 92)], 8, "moss"),
+           ([(70, 56), (70, 30)], 12, "path"), ([(38, 34), (54, 26)], 8, "path"), ([(106, 34), (86, 26)], 9, "path")],
+    floors={"path": (CS + "cs_sandstone_paving", .70), "sun": (CS + "cs_sun_mosaic", .72), "shell": (CS + "cs_glazed_tiles", .70), "moss": (CS + "cs_mossy_courtyard", .70),
+            "stone": (CS + "cs_travertine", .68), "gold": (CS + "cs_gold_leaf_floor", .66)},
+    walls={"wall": (CS + "cs_wall_marble_vines", .56), "wall_shell": (CS + "cs_wall_lichen_drip", .60), "wall_gold": (CS + "cs_wall_palace_gold", .56)},
+    pools=[(70, 82, 13, 7, 0), (115, 34, 10, 3.6, 0), (115, 45, 10, 3.6, 0), (115, 56, 10, 3.6, 0)], water=(CS + "cs_turquoise_pool", .94, CS + "cs_turquoise_pool", .64),
+    glows=[("pool", (110, 225, 220), 2.4, .30)], cfg=dict(lip_col=(0.95, 0.90, 0.78)), effects=_air(0.40, 0.22, 0.20, ["p_wisp_light"], 5, 0.4, -2, 0, 6),
+    bosses=[(70, 23, "Sovereign")], final="Sovereign", chests=[(14, 40), (14, 98), (124, 62)], bits=[("cs_mote_bush", 1)],
+    dressing=[
+        # the party, as it was left
+        ("ab_banquet_table", 54, 98, 5, "core"), ("ab_banquet_table", 86, 98, 5, "core"), ("cs_star_fountain", 70, 66, 6, "core"), *[("sk_vine_column", x, y, 5, "core") for x, y in ((50, 74), (90, 74), (50, 88), (90, 88))],
+        ("cs_pergola_bench", 34, 74, 5, "core"), ("cs_pergola_bench", 107, 80, 5, "core"), ("cs_tea_kiosk", 98, 98, 5, "core"), ("sk_toppled_statue", 42, 96, 3, "core"),
+        # his gate, and the presents
+        ("cs_estate_gate", 57, 35, 6, "core"), ("ae_belongings", 82, 37, 3, "core"), ("cs_overturned_cart", 86, 34, 3, "core"), ("bone_pile", 79, 34, 2, "core"), ("cs_fruit_baskets", 88, 31, 2, "core"), ("cs_trunk_stack", 84, 30, 3, "core"),
+        ("ab_cage", 50, 20, 5, "core"), ("ab_cage", 58, 14, 5, "core"), ("ab_cage", 82, 14, 5, "core"), ("ab_cage", 90, 20, 5, "core"), ("ae_golden_throne", 70, 13, 5, "core"), ("cs_crystal_lantern", 62, 31, 4, "core"),
+        # the shell room
+        ("cs_offering_bowl", 27, 36, 4, "core"), *[("grotto_giant_clam", x, y, 3, "core") for x, y in ((16, 34), (37, 34), (17, 47), (36, 47))], ("ae_arched_window", 27, 28, 4, "core"),
+        # the hermit they paid to live there
+        ("dh_bedrolls", 12, 90, 2, "core"), ("cs_camp_kettle", 19, 94, 3, "core"), ("ab_lectern", 14, 85, 3, "core"), ("cs_glow_mushrooms", 21, 86, 2, "core"),
+        # the cascade
+        ("cs_travertine_lip", 104, 31, 4, "core"), ("cs_travertine_lip", 127, 41, 4, "core"), ("sk_lantern_pillar", 103, 52, 4, "core"), ("sk_lantern_pillar", 127, 52, 4, "core"), ("sk_lantern_pillar", 103, 42, 4, "core"),
+    ])
+
+HX, HY = 72, 76
+#: eleven chairs, one for every house that can't vote
+_chairs = [("ae_captain_chair", round(HX + 11 * math.cos(math.radians(a))), round(HY + 8 * math.sin(math.radians(a))) + 1, 3, "core") for a in
+           (270, 304, 338, 12, 46, 74, 106, 134, 168, 202, 236)]
+_STRONG = [("ae_supply_crates", 3), ("tl_vault_crate", 3), ("ae_guard_statue", 5), ("cs_banner_pole", 5), ("ae_crystal_crates", 3)]
+P_VAULTS = _plan(
+    "levy_vaults", 1073, size=(146, 140), door=(72, 139), start=(72, 135),
+    desc="The strongrooms where the levy goes. The Counting Hall's in the middle, the passage runs right round it, and every door off the passage "
+         "is thicker than the last. There's a council table in the hall, set for eleven, and only one of the chairs has been sat in.",
+    rooms={
+        "The South Stair": room(rect(60, 118, 84, 130, 2), "paving"),
+        "The Ring Passage": room(poly((28, 56), (50, 34), (94, 34), (116, 56), (116, 96), (94, 118), (50, 118), (28, 96)), "paving", edge=[]),
+        "The Counting Hall": room(lobes((HX, HY, 22, 18)), "vault", edge=[]),
+        "The Coin Room": room(rect(118, 42, 140, 66, 2), "gold", "wall_gold", [("cs_trunk_stack", 3), ("ae_supply_crates", 3), ("vz_treasure_pile", 3)]),
+        "The Plate Room": room(rect(118, 84, 140, 108, 2), "gold", "wall_gold", [("ab_plate_shelves", 4), ("ab_armour_rack", 4), ("cs_offering_bowl", 3)]),
+        "The Grain Room": room(rect(5, 42, 27, 66, 2), "straw", edge=[("cs_hay_cart", 3), ("cs_wheat_stook", 3), ("cs_fruit_baskets", 3), ("cs_cider_barrel", 3)]),
+        "The Deed Room": room(rect(5, 84, 27, 108, 2), "vault", edge=[("ab_plate_shelves", 4), ("cs_scroll_crate", 3), ("ae_instrument_shelf", 4)]),
+        "The Seal Room": room(rect(46, 6, 98, 30, 3), "marble", "wall_gold", []),
+    },
+    links=[([(72, 122), (72, 108)], 11, "paving"), ([(72, 42), (72, 20)], 11, "marble"), ([(108, 60), (124, 56)], 9, "gold"), ([(108, 92), (124, 95)], 9, "gold"), ([(36, 60), (20, 56)], 9, "straw"),
+           ([(36, 92), (20, 95)], 9, "vault")],
+    floors={"paving": (CS + "cs_sandstone_paving", .66), "vault": (CS + "cs_vault_floor", .78), "gold": (SK + "ae_gold_floor", .62), "straw": (CS + "cs_camp_straw", .66), "marble": (SK + "ab_gold_black_marble", .80)},
+    walls={"wall": (CS + "cs_wall_vault", .56), "wall_gold": (CS + "cs_wall_palace_gold", .54)},
+    # what's left standing between the hall and the passage: four quarters of the hub, with four ways through
+    rocks=[(44, 52, 62, 55), (82, 52, 100, 55), (44, 97, 62, 100), (82, 97, 100, 100), (44, 56, 46, 69), (98, 56, 100, 69), (44, 84, 46, 96), (98, 84, 100, 96)],
+    cfg=dict(lip_col=(0.95, 0.88, 0.70)), effects=_air(0.42, 0.24, 0.15, ["p_mote_arcane"], 4, 0.4, 2, 0, 4),
+    bosses=[(72, 19, "Lord-Warden Ilvane Kestrane")], final="Lord-Warden Ilvane Kestrane", chests=[(134, 48), (10, 62), (134, 102)],
+    edge=_STRONG, bits=[],
+    dressing=_chairs + [
+        ("ae_council_table", HX, HY + 1, 6, "core"), ("ab_standard", 56, 66, 4, "core"), ("ab_standard", 88, 66, 4, "core"), ("ae_candelabra", 56, 86, 4, "core"), ("ae_candelabra", 88, 86, 4, "core"),
+        # the ring: a statue at every turn, and a lamp between
+        *[("ae_guard_statue", x, y, 5, "core") for x, y in ((38, 54), (107, 54), (38, 100), (107, 100), (54, 40), (91, 40), (54, 114), (91, 114))],
+        *[("ae_lamp_post", x, y, 4, "core") for x, y in ((33, 76), (111, 76), (62, 104), (83, 104), (62, 48), (83, 48))],
+        # the seal room: eleven seals on their stands, and his seat
+        ("ab_command_seat", 72, 11, 6, "core"), *[("cs_spell_pedestal", x, 12, 3, "core") for x in (51, 57, 63, 81, 87, 93)], *[("cs_spell_pedestal", x, 27, 3, "core") for x in (51, 58, 64, 80, 87)],
+        ("ab_scroll_brazier", 66, 14, 3, "core"), ("ab_scroll_brazier", 78, 14, 3, "core"), ("cs_quiet_lens_banner", 48, 20, 5, "core"), ("cs_quiet_lens_banner", 96, 20, 5, "core"),
+        ("vz_treasure_pile", 129, 52, 4, "core"), ("vz_treasure_pile", 126, 60, 3, "core"), ("ab_lectern", 16, 96, 3, "core"), ("cs_notetaking_desk", 14, 102, 3, "core"),
+    ])
+
+KIT = CaveKit("caelora_crownlands", {GROTTOES: P_GROT, VAULTS: P_VAULTS})
 
 
-def _ring(cx, cy, rx, ry, n=16, start=0.0):
-    return [(cx + rx * math.cos(start + 2 * math.pi * i / n), cy + ry * math.sin(start + 2 * math.pi * i / n))
-            for i in range(n + 1)]
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-def _octagon(b, cx, cy, r):
-    k = r * 0.42
-    for y in range(int(cy - r), int(cy + r) + 1):
-        for x in range(int(cx - r), int(cx + r) + 1):
-            dx, dy = abs(x - cx), abs(y - cy)
-            if dx <= r and dy <= r and dx + dy <= r + k:
-                b._open(x, y)
-
-
-# ============================================================================================ THE FOLLY GROTTOES
-GROT_SIZE = (92, 62)
-GROT_PORTAL = (4, 36)
-GROT_BAKED = "assets/tiles/caelora/baked_folly_grottoes"
-GROT_BOSSES = {}
-GROT_CHESTS = []
-GROT_ROOMS = {}
-NYMPH = (34, 36)                     # the Nymphaeum: the serpentine loops round it, the island pool in the middle
-SERPENTINE = _ring(*NYMPH, 18, 14, n=18)
-SHELL = (34, 8, 6)                   # the Shell Room: an octagon off the serpentine's north side
-CASCADE = [(52, 40), (60, 46), (68, 50), (76, 52), (82, 46)]
-HERMIT = (70, 14, 4)                 # the Hermit's Cell
-MENAGERIE = (80, 32, 9, 11, 10)      # the Menagerie Grotto, the boss's den
-GROT_POOLS = [(34, 36, 4, 2, 0.6), (60, 47, 2, 2, 1.2), (68, 51, 2, 2, 1.7), (76, 52, 2, 2, 2.2)]
-
-
-def build_grottoes():
-    W, H = GROT_SIZE
-    zone = Tilemap(GROTTOES, W, H, "The grottoes an old house dug under its gardens for parties: a serpentine walk round "
-                                   "a pool, a room of shells, a cascade, and the den where it kept its gilded beasts.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = GROT_PORTAL
-    L = CaveLayout(zone, (px + 2, py))
-    b = L.b
-    _rect(b, 3, 34, 16, 38)                                   # the way in, cut square
-    tube(b, SERPENTINE, 4.2, 4.2, ph=0.3)                     # the serpentine walk
-    cavern(b, NYMPH[0], NYMPH[1], 8, 5, 0, ph=0.6)            # the Nymphaeum, walled off from the walk
-    tube(b, [(34, 24), (34, 31)], 2.4, 2.4, ph=0.8)           # ...but for two openings, north and south
-    tube(b, [(34, 41), (34, 48)], 2.4, 2.4, ph=1.1)
-    _octagon(b, SHELL[0], SHELL[1], SHELL[2])                 # the Shell Room
-    tube(b, [(34, 14), (34, 22)], 3.0, 3.0, ph=0.9)
-    tube(b, CASCADE, 4.0, 4.6, ph=1.4)                        # the Cascade, stepping down east
-    tube(b, [(50, 30), (58, 22), (66, 16)], 2.8, 2.8, ph=2.0)  # the hermit's passage
-    _octagon(b, HERMIT[0], HERMIT[1], HERMIT[2])
-    tube(b, [(72, 18), (78, 24)], 2.6, 2.6, ph=2.5)           # the cell's back way into the menagerie
-    cavern(b, *MENAGERIE, ph=3.1)                             # the Menagerie Grotto
-    tube(b, [(82, 44), (80, 40)], 3.4, 3.4, ph=3.6)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    _apply_pools(zone, GROT_POOLS, deep_ok=False, shallow_only=True)
-    rooms = {"The Serpentine": (14, 20, 40, 32), "The Nymphaeum": (27, 31, 14, 10),
-             "The Shell Room": (27, 1, 14, 14), "The Cascade": (50, 38, 36, 20),
-             "The Hermit's Cell": (64, 8, 12, 12), "The Menagerie Grotto": (70, 20, 20, 24)}
-    _place(zone, L, GROTTOES, "Sovereign", (82, 30), [(34, 6), (70, 12), (60, 56)],
-           rooms, GROT_BOSSES, GROT_CHESTS, GROT_ROOMS)
-    return zone, L
-
-
-def dress_grottoes(zone, L):
-    """Follies: shells and statues in niches, a nymph's fountain, garden benches gone green, the menagerie's cages."""
-    P = _snapped(zone, L)
-    P("sk_mist_fountain", 34, 26, 3)                 # the serpentine
-    P("sk_toppled_statue", 18, 30, 3)
-    P("ae_bench", 22, 46, 2, solid=False)
-    P("sk_small_arch", 46, 44, 4)
-    P("cs_crystal_lantern", 30, 8, 3, solid=False)   # the Shell Room
-    P("sk_ivy_wall", 30, 12, 3)
-    P("cs_tiered_fountain", 84, 50, 3)               # the Cascade's foot
-    P("ae_lamp_post", 58, 42, 3, solid=False)
-    P("ab_lectern", 68, 16, 3)                       # the Hermit's Cell
-    P("ab_cage", 74, 26, 3)                          # the Menagerie
-    P("di_cage", 86, 38, 3)
-    P("sk_gold_boulder", 76, 40, 3)
-    return zone, L
-
-
-def build_grottoes_full():
-    zone, L = build_grottoes()
-    dress_grottoes(zone, L)
-    L.finish([GROT_PORTAL] + list(GROT_BOSSES.values()) + GROT_CHESTS)
-    return zone, L
-
-
-def build_grottoes_baked():
-    return build_grottoes_full()
-
-
-GROT_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
-                    light={"layer": "light_crystal_cave", "strength": 0.22, "breathe": 0.20},
-                    particles={"sprites": ["p_wisp_light"], "count": 4, "size": 0.4, "fall": -2,
-                               "wind": 0, "sway": 6, "spin": 0})
-
-
-def generate_grottoes():
-    zone, _L = build_grottoes_full()
-    register_baked(zone, GROT_BAKED)
-    for k, v in GROT_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE LEVY VAULTS
-VAULT_SIZE = (96, 80)
-VAULT_PORTAL = (48, 77)
-VAULT_BAKED = "assets/tiles/caelora/baked_levy_vaults"
-VAULT_BOSSES = {}
-VAULT_CHESTS = []
-VAULT_ROOMS = {}
-HUB = (48, 42)                       # the Counting Hall
-RIM_R = 30                           # the outer ring passage
-#: the six strongrooms, by angle round the hub (degrees, 0 = east, -90 = north); the Seal Room is the north one
-SPOKES = {"The Seal Room": -90, "The Coin Room": -30, "The Plate Room": 30, "The South Stair": 90,
-          "The Grain Room": 150, "The Ledger Room": 210}
-
-
-def build_vaults():
-    W, H = VAULT_SIZE
-    zone = Tilemap(VAULTS, W, H, "The strongrooms under the Valcrest Bastide where the levy goes: a counting hall at the "
-                                 "hub, six strongrooms off it like the spokes of a wheel, and a ring passage round "
-                                 "them all.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = VAULT_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    hx, hy = HUB
-    _octagon(b, hx, hy, 9)                                    # the Counting Hall
-    rooms = {"The Counting Hall": (hx - 9, hy - 9, 19, 19)}
-    for name, ang in SPOKES.items():
-        a = math.radians(ang)
-        ex, ey = hx + RIM_R * math.cos(a), hy + RIM_R * 0.92 * math.sin(a)
-        tube(b, [(hx + 8 * math.cos(a), hy + 8 * math.sin(a)), (ex, ey)], 3.2, 3.2, ph=ang / 40.0)
-        if name == "The South Stair":
-            _rect(b, int(ex) - 3, int(ey), int(ex) + 3, H - 2)          # the stair up to the Bastide
-            continue
-        r = 8 if name == "The Seal Room" else 5
-        _octagon(b, ex, ey, r)
-        rooms[name] = (int(ex - r), int(ey - r), 2 * r + 1, 2 * r + 1)
-    tube(b, _ring(hx, hy, RIM_R, RIM_R * 0.92, n=24), 3.0, 3.0, ph=0.7)   # the ring passage
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms["The Ring Passage"] = (hx - RIM_R - 3, hy - RIM_R - 3, 2 * RIM_R + 6, 2 * RIM_R + 6)
-    seal = (hx, int(hy - RIM_R * 0.92) - 2)
-    coin = (int(hx + RIM_R * math.cos(math.radians(-30))), int(hy + RIM_R * 0.92 * math.sin(math.radians(-30))))
-    grain = (int(hx + RIM_R * math.cos(math.radians(150))), int(hy + RIM_R * 0.92 * math.sin(math.radians(150))))
-    plate = (int(hx + RIM_R * math.cos(math.radians(30))), int(hy + RIM_R * 0.92 * math.sin(math.radians(30))))
-    _place(zone, L, VAULTS, "Lord-Warden Ilvane Kestrane", seal, [coin, grain, plate],
-           rooms, VAULT_BOSSES, VAULT_CHESTS, VAULT_ROOMS)
-    return zone, L
-
-
-def dress_vaults(zone, L):
-    """Levied goods in every strongroom: coin chests, plate, grain sacks, ledgers; the counting tables at the hub; the
-    house seals on their stands in the Seal Room."""
-    P = _snapped(zone, L)
-    hx, hy = HUB
-    P("ae_crystal_crates", hx - 5, hy - 4, 3)        # the Counting Hall
-    P("ab_lectern", hx + 5, hy + 4, 3)
-    P("ae_sigil_banner", hx, hy - 7, 4)
-    P("tl_vault_crate", hx + 26, hy - 18, 3)         # the Coin Room
-    P("ae_supply_crates", hx + 24, hy + 18, 3)       # the Plate Room
-    P("ae_supply_crates", hx - 26, hy - 14, 3)       # the Grain Room
-    P("ab_lectern", hx - 24, hy + 18, 3)             # the Ledger Room
-    P("ae_golden_throne", hx, hy - 34, 4)            # the Seal Room
-    P("ae_guard_statue", hx - 6, hy - 30, 4)
-    P("ae_guard_statue", hx + 6, hy - 30, 4)
-    return zone, L
-
-
-def build_vaults_full():
-    zone, L = build_vaults()
-    dress_vaults(zone, L)
-    L.finish([VAULT_PORTAL] + list(VAULT_BOSSES.values()) + VAULT_CHESTS)
-    return zone, L
-
-
-def build_vaults_baked():
-    return build_vaults_full()
-
-
-VAULT_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                     light={"layer": "light_crystal_cave", "strength": 0.24, "breathe": 0.15},
-                     particles={"sprites": ["p_mote_arcane"], "count": 3, "size": 0.4, "fall": 2,
-                                "wind": 0, "sway": 4, "spin": 0})
-
-
-def generate_vaults():
-    zone, _L = build_vaults_full()
-    register_baked(zone, VAULT_BAKED)
-    for k, v in VAULT_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
+GROT_SIZE, GROT_PORTAL, GROT_BAKED, GROT_BOSSES, GROT_CHESTS, GROT_ROOMS, build_grottoes_full, generate_grottoes = _exports(GROTTOES)
+VAULT_SIZE, VAULT_PORTAL, VAULT_BAKED, VAULT_BOSSES, VAULT_CHESTS, VAULT_ROOMS, build_vaults_full, generate_vaults = _exports(VAULTS)
+CAVES = {GROTTOES: generate_grottoes, VAULTS: generate_vaults}

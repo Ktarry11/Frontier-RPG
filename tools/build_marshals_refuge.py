@@ -119,7 +119,7 @@ AMBIENT = {
     "rfg_torwa": ("Torwa Pathfinder", "tauren", M, 16, "down",
                  "I've hunted this crater since before there was a town in it. I knew every animal here by its "
                  "footprint. Now I find a new one most mornings, and some of them are deeper than my knee."),
-    "rfg_gate_guard": ("Gate Warden Dudley Rudd", "human", M, 34, "down",
+    "rfg_gate_guard": ("Gate Warden Dudley Mabbott", "human", M, 34, "down",
                       "The gate's shut at dusk and it stays shut, whoever's knocking. If you're outside when it "
                       "closes, knock anyway. I like to know who I'm looking for in the morning."),
 }
@@ -155,7 +155,7 @@ OUTSIDE = {
     "ugu_lamp_keeper": (UU, "Lampwright Odda Kettlestone", "dwarf", F, 7, "down",
                         "I've counted four hundred and six lamps down here, and I've put a chalk mark on every one. This "
                         "morning somebody had rubbed out the first ninety. I'd like to think it was you."),
-    "ugu_cradle_reader": (UU, "Dr. Ines Vidal", "human", F, 47, "right",
+    "ugu_cradle_reader": (UU, "Dr. Pilar Almagro", "human", F, 47, "right",
                           "I think they're nests. I don't care what the dwarf says about lamps and glass, I know a nest when I "
                           "see one. Something was hatched in every one of those, and it was hatched on purpose."),
 }

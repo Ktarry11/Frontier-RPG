@@ -758,13 +758,13 @@ class PortalManager:
             # ===== THE WHITE EXPANSE (claude/white_expanse_brief.md): the Aetherian start zone, 1-6 =====
             "The White Expanse": {
                 (94, 49): ("Lumen Reach", 62, 102),             # through the Reach Gate: arrive (62,100) off the gangway
-                (112, 52): ("The Wellstone Cistern", 42, 87),   # down the Spillgate into the waterworks
-                (22, 124): ("The Shardlight Grotto", 40, 81),   # into the crystal under the Glasswater Terraces
+                (112, 52): ("The Wellstone Cistern", 56, 121),   # down the Spillgate into the waterworks
+                (22, 124): ("The Shardlight Grotto", 62, 119),   # into the crystal under the Glasswater Terraces
                 (98, 168): ("The Shattered Reaches", 100, 7),   # down the Southspan: arrive (100,5) on its end
             },
             "Lumen Reach": {(62, 103): ("The White Expanse", 94, 54)},     # back out of the gate: arrive (94,52)
-            "The Wellstone Cistern": {(42, 89): ("The White Expanse", 112, 55)},
-            "The Shardlight Grotto": {(40, 83): ("The White Expanse", 22, 127)},
+            "The Wellstone Cistern": {(56, 125): ("The White Expanse", 112, 55)},
+            "The Shardlight Grotto": {(62, 123): ("The White Expanse", 22, 127)},
             # ===== THE SHATTERED REACHES (docs/shattered_reaches_brief.md): the route's second map, 6-11 =====
             "The Shattered Reaches": {
                 (100, 2): ("The White Expanse", 98, 167),       # back up the Southspan: arrive (98,165)
@@ -778,16 +778,16 @@ class PortalManager:
             "The Gilded Canopy": {
                 (108, 2): ("The Shattered Reaches", 116, 177),  # back over the Long Bough: arrive (116,175)
                 (98, 58): ("Loftwood", 60, 103),                # up the lift into the Sunmother: arrive (60,101)
-                (22, 96): ("The Glimmerpools", 42, 77),         # down into the pool grotto under the Sanctuary
-                (60, 150): ("Rootmother's Hollow", 46, 89),     # down among the fastest tree's roots
+                (22, 96): ("The Glimmerpools", 68, 133),         # down into the pool grotto under the Sanctuary
+                (60, 150): ("Rootmother's Hollow", 74, 137),     # down among the fastest tree's roots
                 (110, 178): ("The Lenswold", 100, 7),           # down the Long Branch: arrive (100,5)
             },
             # ===== THE LENSWOLD (docs/lenswold_brief.md): the route's fourth map, 15-20 =====
             "The Lenswold": {
                 (100, 2): ("The Gilded Canopy", 110, 177),      # back up the Long Branch: arrive (110,175)
                 (66, 27): ("Lowstair", 126, 45),                # through the gatehouse: arrive (124,45)
-                (22, 118): ("The Specimen Vaults", 40, 73),     # down into the old labs under the Specimen Steps
-                (58, 188): ("The Undercroft", 44, 85),          # down the stair under the Athenaeum's terrace
+                (22, 118): ("The Specimen Vaults", 72, 123),     # down into the old labs under the Specimen Steps
+                (58, 188): ("The Undercroft", 74, 141),          # down the stair under the Athenaeum's terrace
                 (100, 200): ("The Meridian Athenaeum", 85, 134),  # the Athenaeum's door: arrive (85,134)
                 (198, 123): ("The Coffer Ring", 5, 46),         # out along the light bridge off Drift B: arrive (5,46)
                 (1, 32): ("The South Shardcut", 152, 146),      # west over the Hoist Bridge: arrive (152,144)
@@ -796,20 +796,20 @@ class PortalManager:
             # ===== THE COFFER RING (docs/coffer_ring_brief.md): the island off the Lenswold, 18-22 =====
             "The Coffer Ring": {
                 (1, 46): ("The Lenswold", 193, 122),            # back along the light bridge to Drift B
-                (16, 112): ("The Underhang", 40, 74),           # down under the Gnawed Rim
-                (48, 160): ("The Bonded Vaults", 9, 40),        # down the loading stair under the Tithe Yards
+                (16, 112): ("The Underhang", 72, 127),           # down under the Gnawed Rim
+                (48, 160): ("The Bonded Vaults", 18, 117),        # down the loading stair under the Tithe Yards
                 (184, 186): ("The Crownlands", 193, 234),       # up the Sunward Causeway: arrive (193,232)
             },
-            "The Underhang": {(40, 77): ("The Coffer Ring", 19, 112),
-                              (42, 46): ("The Rootdark", 30, 173)},       # down the rope through the Drop: arrive (30,171)
+            "The Underhang": {(72, 131): ("The Coffer Ring", 19, 112),
+                              (72, 62): ("The Rootdark", 30, 173)},       # down the rope through the Drop: arrive (30,171)
             # ===== THE ROOTDARK (claude/caelora_24_48_brief.md): under Caelora and into it, 25-31 =====
             "The Rootdark": {
                 (218, 168): ("The Tilting Fields", 30, 158),    # up the hoist: arrive (30,156) on the Sinking Pasture
-                (30, 166): ("The Underhang", 41, 50),           # up the rope into the Drop: arrive on the neck
+                (30, 166): ("The Underhang", 72, 67),           # up the rope into the Drop: arrive on the neck
                 (118, 198): ("Lanternhang", 60, 7),             # down the ladder off the Rootmat: arrive (60,5)
-                (24, 80): ("The Spore Gallery", 87, 36),        # into the spore beds off the Shelves
-                (228, 120): ("The Chain Socket", 4, 46),        # into the old anchor socket off the Chainwood
-                (80, 19): ("The Wardens' Deep", 48, 67),        # down the wardens' stair: arrive on it
+                (24, 80): ("The Spore Gallery", 120, 127),        # into the spore beds off the Shelves
+                (228, 120): ("The Chain Socket", 66, 133),        # into the old anchor socket off the Chainwood
+                (80, 19): ("The Wardens' Deep", 74, 133),        # down the wardens' stair: arrive on it
                 (108, 12): ("The Marrow Shaft", 80, 145),       # up the bore from the Crystal Heart
                 (1, 40): ("The Stonefallen", 242, 112),          # up the hollow stair into the cold
             },
@@ -838,20 +838,20 @@ class PortalManager:
             "The Snapped Chain": {(1, 58): ("The Stonefallen", 70, 124)},
             "Kindlewatch": {(127, 64): ("The Stonefallen", 160, 117)},   # back out of the gate
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
-            "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},
-            "The Chain Socket": {(1, 46): ("The Rootdark", 224, 121)},
-            "The Wardens' Deep": {(48, 69): ("The Rootdark", 80, 24)},
+            "The Spore Gallery": {(120, 131): ("The Rootdark", 28, 82)},
+            "The Chain Socket": {(66, 137): ("The Rootdark", 224, 121)},
+            "The Wardens' Deep": {(74, 137): ("The Rootdark", 80, 24)},
             # The Marrow Shaft (tools/handbuilt_marrow_shaft.py): the Rootdark's dungeon, a fast exit past the Marrowmaw
             "The Marrow Shaft": {
                 (80, 149): ("The Rootdark", 108, 17),            # back down the bore: arrive (108,16)
                 (158, 22): ("The Rootdark", 108, 17),            # the fast exit past the Marrowmaw
             },
-            "The Bonded Vaults": {(6, 40): ("The Coffer Ring", 50, 157)},
+            "The Bonded Vaults": {(18, 121): ("The Coffer Ring", 50, 157)},
             # ===== THE SHARDCUT (docs/shardcut_brief.md): the crystal quarries, 9-17, cut in half by Low Hoist =====
             "The North Shardcut": {
                 (75, 1): ("The Shattered Reaches", 5, 146),     # back over the Cutters' Span: arrive (5,144)
                 (75, 198): ("Low Hoist", 35, 7),                # down the haul road into town: arrive (35,5)
-                (26, 160): ("The Old Workings", 6, 42),         # into the abandoned mine off the haul road
+                (26, 160): ("The Old Workings", 30, 125),         # into the abandoned mine off the haul road
             },
             "Low Hoist": {
                 (35, 1): ("The North Shardcut", 75, 196),       # back up the haul road: arrive (75,194)
@@ -860,11 +860,11 @@ class PortalManager:
             "The South Shardcut": {
                 (1, 40): ("Low Hoist", 114, 74),                # back to town: arrive (114,72)
                 (152, 148): ("The Lenswold", 5, 34),            # over the Hoist Bridge: arrive (5,32)
-                (186, 96): ("The Seam Heart", 80, 12),          # down along the vein under the Brightvein
+                (186, 96): ("The Seam Heart", 124, 5),          # down along the vein under the Brightvein
                 (110, 56): ("The Lapidary", 12, 106),           # down the crews' blast hole under the camp
             },
-            "The Old Workings": {(4, 40): ("The North Shardcut", 29, 160)},
-            "The Seam Heart": {(80, 8): ("The South Shardcut", 183, 96)},
+            "The Old Workings": {(30, 129): ("The North Shardcut", 29, 160)},
+            "The Seam Heart": {(124, 0): ("The South Shardcut", 183, 96)},
             # the Founders' Deep (tools/handbuilt_founders_deep.py): the Crownlands' dungeon, a fast exit past the founder
             "The Founders' Deep": {
                 (76, 129): ("The Crownlands", 184, 192),
@@ -879,15 +879,15 @@ class PortalManager:
             "The Crownlands": {
                 (100, 2): ("The Lenswold", 130, 216),           # back up the Crown Stair: arrive (130,214)
                 (194, 114): ("Ardenhall", 5, 52),               # through House Ardenne's gate: arrive (5,50)
-                (20, 86): ("The Folly Grottoes", 6, 38),        # down into the grottoes under the Hanging Gardens
-                (28, 214): ("The Levy Vaults", 48, 77),         # down the stair under the Valcrest Bastide
+                (20, 86): ("The Folly Grottoes", 70, 125),        # down into the grottoes under the Hanging Gardens
+                (28, 214): ("The Levy Vaults", 72, 135),         # down the stair under the Valcrest Bastide
                 (100, 258): ("Aurelion", 130, 10),               # through the north gate: arrive (130,8)
                 (198, 232): ("The Coffer Ring", 180, 185),      # down the Sunward Causeway: arrive (180,183)
                 (184, 196): ("The Founders' Deep", 76, 124),    # down the Ascendancy's dig on the middle founder's islet
             },
             "Ardenhall": {(1, 50): ("The Crownlands", 189, 116)},
-            "The Folly Grottoes": {(4, 36): ("The Crownlands", 22, 90)},
-            "The Levy Vaults": {(48, 77): ("The Crownlands", 30, 210)},
+            "The Folly Grottoes": {(70, 129): ("The Crownlands", 22, 90)},
+            "The Levy Vaults": {(72, 139): ("The Crownlands", 30, 210)},
             # The Meridian Athenaeum (tools/handbuilt_meridian_athenaeum.py): two floors, a stair between, a fast exit
             "The Meridian Athenaeum": {
                 (85, 139): ("The Lenswold", 100, 198),          # out of the door: arrive (100,197)
@@ -897,11 +897,11 @@ class PortalManager:
                 (20, 2): ("The Meridian Athenaeum", 85, 6),     # back up the stair: arrive (85,6)
                 (158, 111): ("The Lenswold", 100, 198),         # the fast exit past Archmagister Solenne
             },
-            "The Specimen Vaults": {(40, 73): ("The Lenswold", 22, 123)},
-            "The Undercroft": {(44, 85): ("The Lenswold", 63, 188)},
+            "The Specimen Vaults": {(72, 127): ("The Lenswold", 22, 123)},
+            "The Undercroft": {(74, 145): ("The Lenswold", 63, 188)},
             "Lowstair": {(127, 45): ("The Lenswold", 72, 28)},  # back out of the gate: arrive (70,28)
-            "The Glimmerpools": {(42, 77): ("The Gilded Canopy", 22, 101)},
-            "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
+            "The Glimmerpools": {(68, 137): ("The Gilded Canopy", 22, 101)},
+            "Rootmother's Hollow": {(74, 141): ("The Gilded Canopy", 60, 155)},
             "Loftwood": {(60, 104): ("The Gilded Canopy", 98, 63)},       # back down the lift: arrive (98,61)
             "Anchorhold": {(60, 89): ("The Shattered Reaches", 62, 57)},    # back down the ramp: arrive (62,55)
             "The Severed Vein": {(64, 133): ("The Shattered Reaches", 122, 115)},

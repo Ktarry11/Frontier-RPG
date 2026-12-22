@@ -71,6 +71,7 @@ P_DEN = _plan(
     floors={"dirt": (CS + "rf_trogg_floor_a", .92), "ash": (CS + "rf_ash_floor_a", .95), "straw": (CS + "keep_kennel_a", .86),
             "dark": (CS + "castle_floor_a", .70), "hall": (CS + "rf_scaffold_floor_a", .82), "grass": ("tirisfal/materials/tf_withered_meadow", .80)},
     walls={"wall": (CS + "cave_wall_2_a", .66), "wall_hall": (CS + "dg_wall_a", .74)},
+    solid_pools=True,
     pools=[(22, 46, 5.5, 3.6, 0)], water=(CS + "rf_ash_floor_a", .60, CS + "rf_lava_floor_a", 1.0),
     glows=[("pool", (255, 120, 40), 3.2, .60)],
     bosses=[(30, 54, "Old Spit"), (124, 50, "Stormcaller Mok'gash"), (74, 58, "Warlord Krull Dreadmaul")],

@@ -215,7 +215,7 @@ ZONES["fire_plume_ridge"] = dict(name="Fire Plume Ridge", sets=[
 ])
 
 # =====================================================================================================================
-# THE UNDERSTORY (53-55). The posters: Lampwright Odda Kettlestone, Dr. Ines Vidal, Runekeeper Brunna Flintlock, Karna
+# THE UNDERSTORY (53-55). The posters: Lampwright Odda Kettlestone, Dr. Pilar Almagro, Runekeeper Brunna Flintlock, Karna
 # Marshal, Torwa Pathfinder, Dr. Renata Falk, Clem Priddy, Herbalist Suri Wexley, Spraggle Frock.
 # =====================================================================================================================
 ZONES["understory"] = dict(name="The Understory", sets=[
@@ -249,7 +249,7 @@ ZONES["understory"] = dict(name="The Understory", sets=[
                    "the Blind Water has ever needed eyes, so everything that lives in it listens instead. The crocolisks lie on the "
                    "bottom and wait for a footstep. The crabs feel you through the stones. The drones walk through the "
                    "shallows as if none of that mattered, and the keepers from the Long Gallery come down to see what "
-                   "the noise is. I've got samples to take on that shore. Signed, Ines Vidal, the Nursery."),
+                   "the noise is. I've got samples to take on that shore. Signed, Pilar Almagro, the Nursery."),
              objectives=[K("Blind Water Crocolisk", 4, UNDER, "Blind Water Crocolisks"),
                          K("Blind Water Crab", 4, UNDER, "Blind Water Crabs"),
                          K("Garden Sorting Drone", 3, UNDER, "Garden Sorting Drones along the shore"),
@@ -313,7 +313,7 @@ ZONES["understory"] = dict(name="The Understory", sets=[
                    "empty, and every bed gets made again each morning. The attendants do it. I'd leave them to it, but "
                    "yesterday one of them tried to put me in. The keepers hold the door for them, the drones write down "
                    "that I'm here, and a mossback's fallen asleep in the doorway. I'd like to do my work without being "
-                   "tucked in. Signed, Ines Vidal, the Nursery."),
+                   "tucked in. Signed, Pilar Almagro, the Nursery."),
              objectives=[K("Nursery Attendant", 5, UNDER, "Nursery Attendants in the Nursery"),
                          K("Gallery Keeper", 2, UNDER, "Gallery Keepers"),
                          K("Garden Sorting Drone", 3, UNDER, "Garden Sorting Drones"),
@@ -404,7 +404,7 @@ ZONES["understory"] = dict(name="The Understory", sets=[
              desc=("The professor from the Nursery, in green ink: the Blind Water goes up and down, and there isn't any rain "
                    "in here and there isn't any moon. I want to know what it's listening to. Go and stand on the shore of "
                    "the Blind Water and see where the wet line is. Do the same down at the Pale Wood, where it seeps in "
-                   "among the roots, and once more at the Broken Wall. Signed, Ines Vidal, the Nursery."),
+                   "among the roots, and once more at the Broken Wall. Signed, Pilar Almagro, the Nursery."),
              objectives=[X(UNDER, "The Blind Water", "Find the wet line at the Blind Water"),
                          X(UNDER, "The Pale Wood", "Find the wet line in the Pale Wood"),
                          X(UNDER, "The Broken Wall", "Find the wet line at the Broken Wall")],

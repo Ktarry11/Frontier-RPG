@@ -17,6 +17,7 @@ A plan is a dict:
     walls       wall key -> (texture, brightness); "wall" is what the links get
     floors      floor key -> (texture, brightness)
     pools       [(cx, cy, rx, ry, turn)], water=(shallow, brightness, deep, brightness)
+    solid_pools True where the pools are lava or a hole, so nobody wades across them (or how much of the pool is, 0 to 1)
     effects     what the air's like (shade, light, weather), where world/zone_effects.py doesn't already say
     glows       [("pool" or a floor key, colour, tiles, strength)]; torches, lamps and the rest light themselves
     bosses      [(x, y, name)], final=, chests=[(x, y)]
@@ -210,6 +211,14 @@ class CaveKit:
         from tools.handbuilt_vot_caves import register_baked
         zone, _b = self.build(name)
         register_baked(zone, self.plans[name]["baked"])
+        if self.plans[name].get("solid_pools"):
+            k = {True: 0.80}.get(self.plans[name]["solid_pools"], self.plans[name]["solid_pools"])
+            # lava, or a hole with nothing under it: you go round. (Painted as a pool; only the game's own copy is solid.)
+            for (cx, cy, rx, ry, _t) in self.plans[name]["pools"]:
+                for y in range(int(cy - ry), int(cy + ry) + 1):
+                    for x in range(int(cx - rx), int(cx + rx) + 1):
+                        if ((x - cx) / (rx * k)) ** 2 + ((y - cy) / (ry * k)) ** 2 <= 1:
+                            zone.collision_layer[y][x] = "rock"
         for (x, y) in self.CHESTS[name]:
             if zone.get_tile(x, y, "interaction") is None:
                 zone.set_tile(x, y, "chest", "interaction")
