@@ -22,7 +22,8 @@ How this file works:
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
-- **Un'Goro Crater.** Nothing exists yet.
+- **Un'Goro Crater** (48-55, three maps outside, one underground, Marshal's Refuge and two dungeons). Designed, not
+  built: `docs/ungoro_brief.md`. Old art first, one new sheet (UG1), 40 MB at most, and its crafting ships with it.
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 
 ## 2. Dungeons whose doors are already on the map
@@ -49,6 +50,9 @@ How this file works:
   `claude/unmapped_build_plan.md`.
 
 ## 5. Tools
+- **The game is about 2.5 GB** (counted 21 Dec 2026), and about half of it is PNG art. Most of that could be saved as
+  lossless WebP, the way the baked ground already is, without changing a pixel. It touches every loader, so it's a job of
+  its own.
 - **The baker darkens a whole map when any tile is sealed.** `tools/bake_ashenvale.py` still lifts the woods field
   to at least 0.4 everywhere once a map has a sealed tile (checked 21 Dec). The fix is one line, but it re-lights
   every zone baked with sealed tiles, so it needs a before-and-after look at each.
