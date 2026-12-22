@@ -113,6 +113,10 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Eldest Sequoia | The goblins have sold the tree already, room by room, and the roc's nest at the top has a pay cart in it and somebody's boat |
 | Vorgrun Hall: The Upper Hall | There's a giant kneeling at every pillar the whole length of the hall, and one of them's got up |
 | Vorgrun Hall: The Frozen Deep | Four chains as thick as you are run across the floor and straight through the rock to him |
+| The Drowned Palace | Dinner's laid the whole length of the hall, and the sea's come up through the middle of it |
+| The Queen's Vault | There's ten thousand years of presents heaped round an empty throne, and a chair in front of every mirror |
+| Uldaman | The troggs have copied the dwarves' camp, tents in a row and a map table, and they've no idea what any of it's for |
+| Uldaman: The Hall of Records | The shelves are full from one end of the hall to the other, and they've got the next one ready |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

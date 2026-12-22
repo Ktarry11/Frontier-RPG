@@ -681,7 +681,7 @@ class PortalManager:
             "East Azshara": {
                 # tools/handbuilt_azshara_east.py
                 (4, 130): ("Central Azshara", 196, 130),       # arrive (196,128), on Central's east road
-                (178, 92): ("The Drowned Palace", 90, 146),    # the door in the Drowned Court: arrive (90,144)
+                (178, 92): ("The Drowned Palace", 90, 143),    # the door in the Drowned Court: arrive (90,144)
             },
             "Timbermaw Hold": {
                 # The Timbermaw's caldera city (tools/handbuilt_timbermaw_hold.py, 17 Nov 2026).
@@ -693,7 +693,7 @@ class PortalManager:
             "The Rotroot Deeps": {(22, 3): ("Timbermaw Hold", 129, 100)},   # arrive (129,98), before the deep gate
             # The Drowned Palace (tools/handbuilt_drowned_palace.py): two floors, a stair between, a fast exit
             "The Drowned Palace": {
-                (90, 148): ("East Azshara", 178, 96),                    # out to the Drowned Court: arrive (178,94)
+                (90, 149): ("East Azshara", 178, 96),                    # out to the Drowned Court: arrive (178,94)
                 (162, 12): ("The Drowned Palace: The Queen's Vault", 20, 8),   # the flooded stair down: arrive (20,6)
             },
             "The Drowned Palace: The Queen's Vault": {
@@ -1607,7 +1607,7 @@ class PortalManager:
                 (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
                 (46, 168): ("Kargath", 70, 5),               # down the Kargath road to the north gate: arrive (70,5)
                 (176, 24): ("Dustbelch Grotto", 64, 139),    # down into the ogres' warren: arrive (64,139)
-                (46, 16): ("Uldaman", 80, 116),              # through the titan doors at the top of the dig: arrive (80,116)
+                (46, 16): ("Uldaman", 80, 113),              # through the titan doors at the top of the dig: arrive (80,116)
             },
             "Kargath": {
                 (70, 2): ("Badlands North", 46, 165),        # out of the north gate: arrive (46,165)
@@ -1678,7 +1678,7 @@ class PortalManager:
             "The Seam Below": {(74, 135): ("The Cauldron", 184, 123)},
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {
-                (80, 118): ("Badlands North", 46, 19),       # back out through the titan doors
+                (80, 119): ("Badlands North", 46, 19),       # back out through the titan doors
                 (150, 8): ("Uldaman: The Hall of Records", 20, 6),   # the stair down to the vault
             },
             "Uldaman: The Hall of Records": {
