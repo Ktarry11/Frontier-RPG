@@ -443,7 +443,7 @@ def _props():
     import os
     _more_props()
     for f in glob.glob("assets/tiles/dire_maul/props/*.png") + glob.glob("assets/tiles/feralas/writhing_deep_props/*.png") \
-            + glob.glob("assets/props/interiors/*.png"):
+            + glob.glob("assets/props/interiors/*.png") + glob.glob("assets/tiles/cave_entrances/ent_*.png"):
         _LP._PROP_INDEX.setdefault(os.path.basename(f)[:-4], f)
 
 

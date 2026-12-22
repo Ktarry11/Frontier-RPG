@@ -1068,7 +1068,7 @@ class PortalManager:
             "Stonetalon West": {
                 (4, 150): ("Desolace North", 194, 120),     # west down the old road: arrive (194,120)
                 (196, 118): ("Stonetalon East", 4, 118),
-                (150, 40): ("The Ashvent", 48, 80),
+                (150, 40): ("The Ashvent", 74, 131),
                 (96, 70): ("The Eldest Sequoia", 50, 120),
             },
             # THE ELDEST SEQUOIA (tools/handbuilt_eldest_sequoia.py): in at the foot of the trunk, up through
@@ -1097,7 +1097,7 @@ class PortalManager:
             "Scarlet Monastery: Armory": {(55, 87): ("Scarlet Monastery Grounds", 32, 15)},
             "Scarlet Monastery: Cathedral": {(60, 107): ("Scarlet Monastery Grounds", 50, 15)},
             "The Ashvent": {
-                (48, 80): ("Stonetalon West", 150, 40),
+                (74, 135): ("Stonetalon West", 150, 40),
             },
             "Windshear Mine": {
                 (45, 76): ("Stonetalon East", 188, 44),
@@ -1161,7 +1161,7 @@ class PortalManager:
                 (197, 92): ("Everlook", 4, 60),                     # Everlook's west gate: arrive (4,60)
                 (176, 2): ("Winterspring North", 30, 174),          # the north way: arrive (30,174)
                 (176, 177): ("Winterspring South", 30, 5),          # the south way: arrive (30,5)
-                (130, 152): ("The Frostfire Grotto", 50, 85),       # down under the springs: arrive (50,85)
+                (130, 152): ("The Frostfire Grotto", 70, 125),       # down under the springs: arrive (50,85)
             },
             "Everlook": {
                 (1, 60): ("Winterspring West", 194, 92),            # out of the west gate: arrive (194,92)
@@ -1171,20 +1171,20 @@ class PortalManager:
                 (2, 92): ("Everlook", 155, 60),                     # Everlook's east gate: arrive (155,60)
                 (26, 2): ("Winterspring North", 170, 174),          # the north way: arrive (170,174)
                 (26, 177): ("Winterspring South", 170, 5),          # the south way: arrive (170,5)
-                (170, 140): ("The Ice Thistle Caves", 50, 91),      # into the yetis' cave: arrive (50,91)
+                (170, 140): ("The Ice Thistle Caves", 72, 133),      # into the yetis' cave: arrive (50,91)
             },
             "Winterspring North": {
                 (30, 177): ("Winterspring West", 176, 5),           # down to West's north way: arrive (176,5)
                 (170, 177): ("Winterspring East", 26, 5),           # down to East's north way: arrive (26,5)
-                (44, 148): ("The Winterfall Deeps", 22, 107),       # the Deeps' west door: arrive (22,107)
-                (156, 148): ("The Winterfall Deeps", 138, 107),     # the Deeps' east door: arrive (138,107)
+                (44, 148): ("The Winterfall Deeps", 34, 139),       # the Deeps' west door: arrive (34,139)
+                (156, 148): ("The Winterfall Deeps", 146, 139),     # the Deeps' east door: arrive (146,139)
             },
             # Winterspring's caves (tools/handbuilt_winterspring_caves.py)
-            "The Frostfire Grotto": {(50, 87): ("Winterspring West", 130, 155)},
-            "The Ice Thistle Caves": {(50, 93): ("Winterspring East", 170, 143)},
+            "The Frostfire Grotto": {(70, 129): ("Winterspring West", 130, 155)},
+            "The Ice Thistle Caves": {(72, 137): ("Winterspring East", 170, 143)},
             "The Winterfall Deeps": {
-                (22, 109): ("Winterspring North", 44, 151),         # out the west door
-                (138, 109): ("Winterspring North", 156, 151),       # out the east door: one cave, two doors
+                (34, 143): ("Winterspring North", 44, 151),         # out the west door
+                (146, 143): ("Winterspring North", 156, 151),       # out the east door: one cave, two doors
             },
             "Winterspring South": {
                 (30, 2): ("Winterspring West", 176, 174),           # up to West's south way: arrive (176,174)
@@ -1217,7 +1217,7 @@ class PortalManager:
             },
             "The Lower Boughs": {
                 (40, 16): ("Rootwater Isle", 114, 51),              # down the Root Stair: arrive (114,49) at its foot
-                (62, 16): ("The Knothollow", 40, 6),                # into the trunk: arrive (40,4) inside the knot
+                (62, 16): ("The Knothollow", 72, 5),                # into the trunk: arrive (72,5) inside the knot
                 (130, 16): ("The Great Settlement", 24, 20),        # up the Great Lift: arrive (24,18) at the Liftfoot
                 (80, 16): ("Mossroof", 50, 66),                     # up the ladders: arrive (50,64) at the Ladderfoot
             },
@@ -1229,11 +1229,11 @@ class PortalManager:
                 (162, 14): ("The Middle Boughs", 20, 130),          # up the High Lift: arrive (20,128) on the terraces
             },
             "The Knothollow": {
-                (40, 2): ("The Lower Boughs", 62, 22),              # out of the knot: arrive (62,20) on the ledge
+                (72, 0): ("The Lower Boughs", 62, 22),              # out of the knot: arrive (62,20) on the ledge
             },
             "The Middle Boughs": {
                 (16, 128): ("The Great Settlement", 162, 20),       # down the High Lift: arrive (162,18) at its foot
-                (16, 82): ("Shriekhollow", 40, 6),                  # into the hollow: arrive (40,4) inside the split
+                (16, 82): ("Shriekhollow", 72, 5),                  # into the hollow: arrive (72,5) inside the split
                 (16, 18): ("The Upper Boughs", 76, 91),             # up the Root Stair: arrive (76,89) on the ring
                 (44, 42): ("Heartwatch", 46, 66),                   # into the hold: arrive (46,64) at the Watch Gate
             },
@@ -1241,7 +1241,7 @@ class PortalManager:
                 (46, 69): ("The Middle Boughs", 44, 48),            # back out of the hold: arrive (44,46) on the platform
             },
             "Shriekhollow": {
-                (40, 2): ("The Middle Boughs", 20, 84),             # out of the hollow: arrive (20,82) on the terraces
+                (72, 0): ("The Middle Boughs", 20, 84),             # out of the hollow: arrive (20,82) on the terraces
             },
             "The Upper Boughs": {
                 (74, 86): ("The Middle Boughs", 20, 20),            # down the Root Stair: arrive (20,18) on the terraces
@@ -1293,7 +1293,7 @@ class PortalManager:
             },
             "The Celestial Expanse": {
                 (103, 206): ("Lenswatch", 114, 16),                 # the skiff back: arrive (114,14) on the Roost
-                (90, 156): ("The Golem Vault", 42, 6),              # down into the Kharad's vault: arrive (42,4)
+                (90, 156): ("The Golem Vault", 70, 5),              # down into the Kharad's vault: arrive (70,5)
                 (295, 30): ("The Anchorfields", 10, 76),            # east along the aqueduct arm: arrive (10,74)
                 (226, 2): ("Aurelion", 130, 243),                   # up the sky-bridge: arrive (130,241) at the Bridgefoot
                 (196, 74): ("Halcyon Rest", 7, 50),                 # through the Rest's gate: arrive (7,48) at the Rest Gate
@@ -1449,21 +1449,21 @@ class PortalManager:
                 (122, 257): ("The Ascendant Bastions", 160, 10),    # back down the Firmament Road: arrive (160,8)
                 (100, 190): ("Lastlight", 60, 90),                  # through Lastlight's gate: arrive (60,88) on the Lamp Walk
                 # the two doors stand out on the Firmament itself, not in the 120x96 town, and their way back lands here
-                (178, 14): ("The Hearthdeep", 48, 6),               # down into the Threefold Forge's roots: arrive (48,4)
-                (244, 50): ("The Hollow Engine", 46, 6),            # in through the dead engine's hatch: arrive (46,4)
+                (178, 14): ("The Hearthdeep", 74, 5),               # down into the Threefold Forge's roots: arrive (74,5)
+                (244, 50): ("The Hollow Engine", 74, 5),            # in through the dead engine's hatch: arrive (74,5)
             },
             "Lastlight": {
                 (60, 93): ("The Fading Firmament", 100, 196),       # back out of the gate: arrive (100,194) at the road's end
             },
             "The Hearthdeep": {
-                (48, 2): ("The Fading Firmament", 178, 20),         # back up to the Threefold Forge: arrive (178,18)
-                (48, 97): ("The Wellspring", 44, 6),                # down the Deep Stair: arrive (44,4)
+                (74, 0): ("The Fading Firmament", 178, 20),         # back up to the Threefold Forge: arrive (178,18)
+                (74, 145): ("The Wellspring", 71, 5),                # down the Deep Stair: arrive (71,5)
             },
             "The Wellspring": {
-                (44, 2): ("The Hearthdeep", 48, 96),                # back up the Deep Stair: arrive (48,94)
+                (71, 0): ("The Hearthdeep", 74, 141),                # back up the Deep Stair: arrive (74,141)
             },
             "The Hollow Engine": {
-                (46, 2): ("The Fading Firmament", 244, 56),         # back out of the hatch: arrive (244,54)
+                (74, 0): ("The Fading Firmament", 244, 56),         # back out of the hatch: arrive (244,54)
             },
             # The Citadel of Ascent's two dungeons (tools/handbuilt_gravity_foundry.py, handbuilt_ascendant_spire.py):
             # two floors each, a stair between, a fast exit out past the last boss
@@ -1492,11 +1492,11 @@ class PortalManager:
                 (60, 97): ("The Anchorfields", 168, 86),            # back out of the gate: arrive (168,84) on the plaza
             },
             "The Golem Vault": {
-                (42, 2): ("The Celestial Expanse", 90, 161),        # back up to the Golem Fields: arrive (90,159)
-                (42, 97): ("The Storm-Well", 42, 6),                # down the Deep Stair: arrive (42,4)
+                (70, 0): ("The Celestial Expanse", 90, 161),        # back up to the Golem Fields: arrive (90,159)
+                (70, 141): ("The Storm-Well", 74, 5),                # down the Deep Stair: arrive (74,5)
             },
             "The Storm-Well": {
-                (42, 2): ("The Golem Vault", 42, 96),               # back up the Deep Stair: arrive (42,94)
+                (74, 0): ("The Golem Vault", 70, 137),               # back up the Deep Stair: arrive (70,137)
             },
             "The Keel": {
                 (42, 2): ("The Anchorfields", 188, 212),            # back up to the Slipping Anchor: arrive (188,210)
@@ -1606,7 +1606,7 @@ class PortalManager:
             "Badlands North": {
                 (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
                 (46, 168): ("Kargath", 70, 5),               # down the Kargath road to the north gate: arrive (70,5)
-                (176, 24): ("Dustbelch Grotto", 50, 105),    # down into the ogres' warren: arrive (50,105)
+                (176, 24): ("Dustbelch Grotto", 64, 139),    # down into the ogres' warren: arrive (64,139)
                 (46, 16): ("Uldaman", 80, 116),              # through the titan doors at the top of the dig: arrive (80,116)
             },
             "Kargath": {
@@ -1615,12 +1615,12 @@ class PortalManager:
             },
             "Badlands South": {
                 (2, 60): ("Kargath", 135, 72),               # back to Kargath's east gate: arrive (135,72)
-                (172, 16): ("The Bone Hollow", 6, 20),       # down into the cult's hollow: arrive (6,20)
+                (172, 16): ("The Bone Hollow", 5, 66),       # down into the cult's hollow: arrive (5,66)
                 (2, 150): ("The Gorge Rim", 195, 124),       # west through the Gorge pass: arrive (195,124)
             },
             # the Badlands' caves (tools/handbuilt_badlands_caves.py)
-            "Dustbelch Grotto": {(50, 107): ("Badlands North", 176, 27)},
-            "The Bone Hollow": {(4, 20): ("Badlands South", 172, 19)},
+            "Dustbelch Grotto": {(64, 143): ("Badlands North", 176, 27)},
+            "The Bone Hollow": {(0, 66): ("Badlands South", 172, 19)},
             # ===== THE SEARING GORGE (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): the Rim 44-48, Thorium
             # Point, the Cauldron 48-52. Thorium Point and the Slave Tunnels go in as each map is built; until then
             # their tiles fail safe.

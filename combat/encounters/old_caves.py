@@ -108,6 +108,38 @@ CAELORA: THE SHARDCUT, THE CANOPY, THE COFFER RING, THE LENSWOLD
   Depot-Marshal Hadria V Books You In: (interrupt it); A Number On You: slows the healer (dispel the magic).
   Specimen Nine          Back in the Case: every blow that lands is answered (stop hitting); It's in the Bite: jumps (dispel the disease).
   The Meridian Engine    All Down the Line: on a row (brace); Counts Back Up: mends the boss (interrupt it).
+WINTERSPRING
+  Ragepaw the Steam-Mad  Throws You In: a warned blow (brace); Too Hot to Think: stacks on the tank (cover them).
+  The Scalding Spring    Lovely Once You're In: a healing absorb (heal them free); Boils All at Once: shared by everyone (all brace).
+  Matriarch Icemaw       Show Them How: more of them (kill them); The Big Snowball: on a row (brace).
+  Old Shatterhide        Thick as a Mattress: every blow that lands is answered (stop hitting); Under the Paw: takes somebody (burst them free).
+  Den-Warden Ursok       No Way Through: a warned blow (brace); Thrown in the Burrow: takes somebody (burst them free).
+  The Thaw-Mother        Still Half Asleep: every blow that lands is answered (stop hitting); Bring Me That One: they go for the healer (pull them off).
+  Grumbar the Rot-Speake Have a Cup: (interrupt it); The Rot Goes Round: jumps (dispel the disease).
+  Rimecaller Vosh        Sealed In With Them: a healing absorb (heal them free); The Glacier Leans In: slows the healer (dispel the magic).
+  High Chieftain Snowmaw His Word Is Law: shared by everyone (all brace); Breaks Your Guard Down: stacks on the tank (cover them).
+THE WORLD TREE AND AURELION'S SKY
+  Vault-Thane Brask      Calls the Roll: (interrupt it); Hammers You Flat: stacks on the tank (cover them).
+  Stormwright Yrvald     Lets Out Some Slack: on a row (brace); The Storm Takes to You: jumps (dispel the magic).
+  The Bellows-Warden     Full Draught: shared by everyone (all brace); Clinker in the Lungs: jumps (dispel the disease).
+  Salvage-Master Corin H Get It Crated: more of them (kill them); Crated Up: takes somebody (burst them free).
+  The Unsung             What Nobody Sang: (interrupt it); Stuck on One Note: slows the healer (dispel the magic).
+  The Seedbed Warden     Off the Beds: a warned blow (brace); Planted Out: a healing absorb (heal them free).
+  The Black Lattice      Grows Into You: a doom (dispel the magic); Every Facet at Once: every blow that lands is answered (stop hitting).
+  The Last Governor      Tries the Starter Again: mends the boss (interrupt it); Blows Every Valve: shared by everyone (all brace).
+  Gnawmother Ixx         Another Clutch of Them: more of them (kill them); Bores Straight In: a warned blow (brace).
+  The Amber Glut         Up to the Neck in It: a healing absorb (heal them free); Sticks to Your Shield: stacks on the tank (cover them).
+  Matron Vyssa           Off the Perch: on a row (brace); The Girls Want a Word: they go for the healer (pull them off).
+  Old Splinterheart      Grown Into the Wall: takes somebody (burst them free); A Splinter Works In: jumps (dispel the disease).
+STONETALON AND THE BADLANDS
+  Magmacore              The Crust Gives Way: on a row (brace); Skin of Black Glass: every blow that lands is answered (stop hitting).
+  The Ash Mother         Makes Another One: more of them (kill them); Made of Ash Now: a healing absorb (heal them free).
+  Gorlash the Glutton    Seconds, and Thirds: mends the boss (interrupt it); You Look Tasty: takes somebody (burst them free).
+  Brawlmaster Urg        The Big Right Hand: a warned blow (brace); Plays to the Crowd: stacks on the tank (cover them).
+  Krog and Vagga, the Tw They Both Hit You: shared by everyone (all brace); An Argument in Your Ear: slows the healer (dispel the curse).
+  Cinderwing             Burning All Day: on a row (brace); The Young Come Running: they go for the healer (pull them off).
+  Flamecaller Ozrath     Calls It Up the Crack: (interrupt it); Next on the Fire: a doom (dispel the magic).
+  Ashvex, Brood of the S Buried in the Scar: a healing absorb (heal them free); Under Both Wings: shared by everyone (all brace).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -598,14 +630,14 @@ class Sovereign(OldCaveBoss):
 
 @boss("Lord-Warden Ilvane Kestrane")
 class LordWardenIlvaneKestrane(OldCaveBoss):
-    KIT = (0.66, 0.66)
+    KIT = (0.52, 0.52)
     MECHS = [M("cast", "Burns a Seal", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
              M("slow", "Voted Down", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
 
 
 @boss("The Sporebound Warden")
 class TheSporeboundWarden(OldCaveBoss):
-    KIT = (0.55, 0.55)
+    KIT = (0.5, 0.5)
     MECHS = [M("remove", "Grown Over", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
              M("spread", "It Gets In the Lungs", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
 
@@ -650,7 +682,7 @@ class TheSeamEater(OldCaveBoss):
 
 @boss("Lanternjaw")
 class Lanternjaw(OldCaveBoss):
-    KIT = (0.66, 0.66)
+    KIT = (0.42, 0.42)
     MECHS = [M("remove", "Drinks You In", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
              M("doom", "Your Light Next", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
                school="nature", punish=(4, 8))]
@@ -670,6 +702,7 @@ class TheRimEater(OldCaveBoss):
 
 @boss("Depot-Marshal Hadria Vence")
 class DepotMarshalHadriaVence(OldCaveBoss):
+    KIT = (0.52, 0.52)
     MECHS = [M("cast", "Books You In", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
              M("slow", "A Number On You", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
 
@@ -682,5 +715,188 @@ class SpecimenNine(OldCaveBoss):
 
 @boss("The Meridian Engine")
 class TheMeridianEngine(OldCaveBoss):
+    KIT = (0.62, 0.62)
     MECHS = [M("row", "All Down the Line", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="arcane"),
              M("cast", "Counts Back Up", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="arcane")]
+
+# ============================================================================== WINTERSPRING
+@boss("Ragepaw the Steam-Mad")
+class RagepawTheSteamMad(OldCaveBoss):
+    MECHS = [M("blow", "Throws You In", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("vuln", "Too Hot to Think", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Scalding Spring")
+class TheScaldingSpring(OldCaveBoss):
+    MECHS = [M("absorb", "Lovely Once You're In", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
+               punish=(3, 8)),
+             M("soak", "Boils All at Once", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]
+
+
+@boss("Matriarch Icemaw")
+class MatriarchIcemaw(OldCaveBoss):
+    MECHS = [M("summon", "Show Them How", creature="Ice Thistle Yeti", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("row", "The Big Snowball", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="frost")]
+
+
+@boss("Old Shatterhide")
+class OldShatterhide(OldCaveBoss):
+    MECHS = [M("wall", "Thick as a Mattress", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("remove", "Under the Paw", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("Den-Warden Ursok")
+class DenWardenUrsok(OldCaveBoss):
+    MECHS = [M("blow", "No Way Through", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("remove", "Thrown in the Burrow", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("The Thaw-Mother")
+class TheThawMother(OldCaveBoss):
+    MECHS = [M("wall", "Still Half Asleep", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("fixate", "Bring Me That One", every=(5, 4), first=3, creatures=["Rot-Gnawed Den Bear"])]
+
+
+@boss("Grumbar the Rot-Speaker")
+class GrumbarTheRotSpeaker(OldCaveBoss):
+    MECHS = [M("cast", "Have a Cup", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("spread", "The Rot Goes Round", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Rimecaller Vosh")
+class RimecallerVosh(OldCaveBoss):
+    MECHS = [M("absorb", "Sealed In With Them", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="frost",
+               punish=(3, 8)),
+             M("slow", "The Glacier Leans In", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("High Chieftain Snowmaw")
+class HighChieftainSnowmaw(OldCaveBoss):
+    MECHS = [M("soak", "His Word Is Law", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost"),
+             M("vuln", "Breaks Your Guard Down", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+# ============================================================================== THE WORLD TREE AND AURELION'S SKY
+@boss("Vault-Thane Brask")
+class VaultThaneBrask(OldCaveBoss):
+    MECHS = [M("cast", "Calls the Roll", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="physical", punish=(3, 8)),
+             M("vuln", "Hammers You Flat", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Stormwright Yrvald")
+class StormwrightYrvald(OldCaveBoss):
+    MECHS = [M("row", "Lets Out Some Slack", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="nature"),
+             M("spread", "The Storm Takes to You", every=(4, 3), first=3, power=(0.2, 0.4), dispel="magic", school="nature")]
+
+
+@boss("The Bellows-Warden")
+class TheBellowsWarden(OldCaveBoss):
+    MECHS = [M("soak", "Full Draught", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire"),
+             M("spread", "Clinker in the Lungs", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="fire")]
+
+
+@boss("Salvage-Master Corin Hask")
+class SalvageMasterCorinHask(OldCaveBoss):
+    MECHS = [M("summon", "Get It Crated", creature="Ascendancy Salvage-Cutter", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("remove", "Crated Up", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("The Unsung")
+class TheUnsung(OldCaveBoss):
+    MECHS = [M("cast", "What Nobody Sang", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
+             M("slow", "Stuck on One Note", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("The Seedbed Warden")
+class TheSeedbedWarden(OldCaveBoss):
+    MECHS = [M("blow", "Off the Beds", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("absorb", "Planted Out", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8))]
+
+
+@boss("The Black Lattice")
+class TheBlackLattice(OldCaveBoss):
+    MECHS = [M("doom", "Grows Into You", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="shadow", punish=(4, 8)),
+             M("wall", "Every Facet at Once", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("The Last Governor")
+class TheLastGovernor(OldCaveBoss):
+    MECHS = [M("cast", "Tries the Starter Again", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="arcane"),
+             M("soak", "Blows Every Valve", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]
+
+
+@boss("Gnawmother Ixx")
+class GnawmotherIxx(OldCaveBoss):
+    MECHS = [M("summon", "Another Clutch of Them", creature="Borer Grub", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "Bores Straight In", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Amber Glut")
+class TheAmberGlut(OldCaveBoss):
+    MECHS = [M("absorb", "Up to the Neck in It", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8)),
+             M("vuln", "Sticks to Your Shield", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Matron Vyssa")
+class MatronVyssa(OldCaveBoss):
+    MECHS = [M("row", "Off the Perch", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+             M("fixate", "The Girls Want a Word", every=(5, 4), first=3, creatures=["Brood-Harpy"])]
+
+
+@boss("Old Splinterheart")
+class OldSplinterheart(OldCaveBoss):
+    MECHS = [M("remove", "Grown Into the Wall", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("spread", "A Splinter Works In", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+# ============================================================================== STONETALON AND THE BADLANDS
+@boss("Magmacore")
+class Magmacore(OldCaveBoss):
+    MECHS = [M("row", "The Crust Gives Way", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("wall", "Skin of Black Glass", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
+
+
+@boss("The Ash Mother")
+class TheAshMother(OldCaveBoss):
+    MECHS = [M("summon", "Makes Another One", creature="Ashvent Cinderwraith", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("absorb", "Made of Ash Now", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
+               punish=(3, 8))]
+
+
+@boss("Gorlash the Glutton")
+class GorlashTheGlutton(OldCaveBoss):
+    MECHS = [M("cast", "Seconds, and Thirds", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="physical"),
+             M("remove", "You Look Tasty", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical")]
+
+
+@boss("Brawlmaster Urg")
+class BrawlmasterUrg(OldCaveBoss):
+    MECHS = [M("blow", "The Big Right Hand", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("vuln", "Plays to the Crowd", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Krog and Vagga, the Two Heads")
+class KrogAndVaggaTheTwoHeads(OldCaveBoss):
+    MECHS = [M("soak", "They Both Hit You", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="physical"),
+             M("slow", "An Argument in Your Ear", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
+
+
+@boss("Cinderwing")
+class Cinderwing(OldCaveBoss):
+    MECHS = [M("row", "Burning All Day", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("fixate", "The Young Come Running", every=(5, 4), first=3, creatures=["Hollow Whelp"])]
+
+
+@boss("Flamecaller Ozrath")
+class FlamecallerOzrath(OldCaveBoss):
+    MECHS = [M("cast", "Calls It Up the Crack", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
+             M("doom", "Next on the Fire", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="fire", punish=(4, 8))]
+
+
+@boss("Ashvex, Brood of the Scar")
+class AshvexBroodOfTheScar(OldCaveBoss):
+    MECHS = [M("absorb", "Buried in the Scar", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
+               punish=(3, 8)),
+             M("soak", "Under Both Wings", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]

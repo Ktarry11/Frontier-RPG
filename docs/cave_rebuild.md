@@ -81,8 +81,20 @@ the Searing Gorge, Winterspring and Desolace.
 ## After every batch
 `tools/build_recruit_quests.py` and `tools/build_unmapped_clips.py`, because recruits' scenes and the Unmapped's stretches are placed on
 these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in the push check).
+| The Frostfire Grotto | It's a bath-house, each bath's hotter than the last, and somebody's still sat in the fifth one |
+| The Ice Thistle Caves | There's a merchant's cart in the middle that she had dragged in so the young ones could practise |
+| The Winterfall Deeps | There's a line of cups from both dens to the old shaman's pot, and he's filled every one for whoever's next |
+| The Golem Vault | There's an army of golems laid out in rows, and there's one missing from the front rank |
+| The Storm-Well | The storm's in the floor, going round, and he's stood in the middle of it on four bridges |
+| The Hearthdeep | There's a table with a bench for giants, chairs for people and perches for whatever had wings, and they all ate at it |
+| The Wellspring | There's a marker at the head of every seedbed, like you'd do for beans |
+| The Hollow Engine | The Governor's laid out the whole crew's tools for the morning shift |
+| The Knothollow | There's a whole branch inside the tree with the leaves still on, that fell and got grown over |
+| Shriekhollow | You can see the forest floor down the shaft, and the wind chimes round it are made of spoons and keys |
+| The Ashvent | The side cave's full of people made out of ash, and they're all looking at the way in |
+| Dustbelch Grotto | There's a line of skulls down the middle of the two heads' den, and one half's spotless |
+| The Bone Hollow | You walk down a dragon's backbone under its ribs, and you fight the thing at the end inside its head |
 
 ## Next
-Winterspring's three, then the odd ones: the Storm-Well, the Knothollow, the Ashvent, Shriekhollow, the Hollow Engine, the Wellspring,
-Dustbelch Grotto, the Zukk'ash Hive, the Drowned Pens, Thelgen Rock, Windshear Mine, the Venture Co. Mine and the Keel. After the caves, the dungeons by the same list: Khaz Varun, the
+The odd ones: the Zukk'ash Hive, the Drowned Pens, Thelgen Rock, Windshear Mine, the Venture Co. Mine and the Keel. After the caves, the dungeons by the same list: Khaz Varun, the
 Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.

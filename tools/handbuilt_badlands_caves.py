@@ -1,302 +1,102 @@
 """
-Hand-built Badlands caves (claude/badlands_gorge_steppes_brief.md, "One cave per half"). Caves, not dungeons: bosses
-pinned by the map, trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Uldaman, the
-dungeon, is its own module.
+Hand-built Badlands caves (claude/badlands_gorge_steppes_brief.md, "One cave per half"). Caves, not dungeons: three bosses pinned by the
+map, trash rolled from the cave's own table (zone.fixed_spawns = False). Uldaman is its own module. Kyle, 8 Dec 2026: "Dont make them bare
+bones", "still want quality". Rebuilt 22 Dec 2026
+(Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same
+names, bosses, loot and quests.
 
-Kyle, 8 Dec 2026: "even if we go through these areas quick, we can still get some caves or even a dungeon if needed.
-Dont make them bare bones", and "still want quality". One cave on each half, each with real sections and more than one
-boss, in a shape not already in the game (the fan, the paw, the arch, the roots, the shell, the web, the ladder, the
-grid, the switchback, the trident, the cell row):
+  DUSTBELCH GROTTO  under the ogre mounds in Badlands North (176,24), 39-41. THE HOURGLASS. The Brawl Pit at the bottom with standing room all
+                    round it, a neck, and the Feasting Hall above with its larders; the chieftains' den's behind the pit. What you remember:
+                    there's a line of skulls down the middle of the den, and one half's spotless and the other's a tip.
+  THE BONE HOLLOW   under the dragon bones in the Scar, Badlands South (172,16), 45-47. THE BACKBONE. One great hall down a buried dragon's
+                    spine, rib chambers off both sides, the Heart Cavity below and the Skull at the end. What you remember: those are its
+                    ribs you're walking under, all the way along, and you fight the thing at the end inside its head.
 
-  DUSTBELCH GROTTO  under the ogre mounds in Badlands North (176,24), 39-41. THE HOURGLASS. The ogres dug two great
-                    hollows one under the other and joined them with a single narrow neck. The upper bulb is the
-                    Feasting Hall, all fire pits and bones, with the larders dug off its rim. Through the neck, the lower
-                    bulb is the Brawl Pit, sunk in the middle, with a ring gallery running right round its rim where the
-                    crowd stands. Behind the pit, a short tunnel goes up to the chieftains' den. Three bosses: Gorlash the
-                    Glutton in the hall (optional), Brawlmaster Urg in the pit, and Krog and Vagga, the two heads of the
-                    Dustbelch chieftain, in the den.
-  THE BONE HOLLOW   under the dragon bones in the Scar, Badlands South (172,16), 45-47. THE FISHBONE. The black
-                    dragonflight's cult dug in along a buried dragon's spine: one long curving passage down the
-                    backbone, with short rib chambers off it in pairs, left and right. Halfway down, the rock is cracked
-                    open into the Heart Cavity below, where the cult keeps its fire. The spine ends in the Skull, a domed
-                    chamber inside the dragon's own skull. Three bosses: Cinderwing in the last rib (optional),
-                    Flamecaller Ozrath in the Heart Cavity (optional), and Ashvex, Brood of the Scar, in the Skull.
-
-Every way in and out is a portal; you arrive two tiles inside it.
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-import math
-
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-
-DP = "assets/tiles/dungeon_props/"
-SN = "assets/tiles/southern_needles/props/"
-DW = "assets/tiles/deadwind/props/"
-FE = "assets/tiles/feralas/props/"
-SR = "assets/tiles/skull_rock/props/"
-BLD = "assets/buildings/"
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 GROTTO, HOLLOW = "Dustbelch Grotto", "The Bone Hollow"
 CAVES = (GROTTO, HOLLOW)
 SLUG = {GROTTO: "dustbelch_grotto", HOLLOW: "bone_hollow"}
 BAKED = {n: f"assets/tiles/badlands/baked_{SLUG[n]}" for n in CAVES}
 PARENT = {GROTTO: "Badlands North", HOLLOW: "Badlands South"}
-DESC = {
-    GROTTO: "The ogres' warren under the Dustbelch mounds: a feasting hall on top, a brawling pit underneath, and one "
-            "tight neck of rock between them that every ogre has to squeeze through.",
-    HOLLOW: "A black dragonflight cult dug into the rock along a buried dragon's spine. The ribs are rooms, and the "
-            "skull is the cult's temple. Something down here still breathes fire.",
-}
-SIZE = {GROTTO: (100, 110), HOLLOW: (130, 96)}
-PORTALS = {GROTTO: [(50, 107)], HOLLOW: [(4, 20)]}
-BOSSES = {n: {} for n in CAVES}
-CHESTS = {n: [] for n in CAVES}
-ROOM_NAMES = {n: {} for n in CAVES}
-POOLS = {n: [] for n in CAVES}
+SN, STM, CS = "southern_needles/materials/sn_", "stonetalon/materials/st_", "caves/seamless/"
 
 
-def _near_walkable(zone, x, y, rad=5, dry=True):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if dry and zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
+def _plan(name, seed, **kw):
+    return dict(region=PARENT[name], slug=SLUG[name], baked=BAKED[name], seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, **kw):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, **kw) if p else L.skipped.append((name, x, y, "no floor near"))
-    return P
+_OGRE = [("fe_ogre_skull_totem", 4), ("fe_ogre_hut", 5), ("dw_carcass_heap", 3), ("fe_woodpile", 3), ("dw_ogre_banner", 4), ("fe_bone_pile", 3), ("vot_hide_rack", 3)]
+#: the line down the middle of the den
+_line = [("bbc_skull_pile", 124, y, 3, "core") for y in (68, 73, 78, 88, 93, 98)]
+P_GROTTO = _plan(
+    GROTTO, 1237, size=(152, 144), door=(64, 143), start=(64, 139),
+    desc="The ogres' warren under the Dustbelch mounds: a feasting hall on top, a brawling pit underneath, and a neck of rock between them that they've had to widen "
+         "with their shoulders. Somebody in the back is having an argument, and it sounds like he's losing it to himself.",
+    rooms={
+        "The Mound Tunnel": room(lobes((64, 126, 18, 9)), "dirt"),
+        "The Brawl Pit": room(lobes((60, 88, 42, 27)), "dirt", edge=[]),
+        "_sand": room(lobes((60, 88, 25, 14)), "sand", edge=[]),
+        "The Neck": room(rect(51, 52, 69, 66, 2), "stone", edge=[]),
+        "The Feasting Hall": room(lobes((60, 30, 42, 20)), "hall", edge=[]),
+        "The Larders": room(lobes((118, 30, 16, 15)), "stone", edge=[("fe_smokehouse", 5), ("dw_carcass_heap", 3), ("fe_ogre_spit", 4), ("vot_hide_rack", 3), ("mu_kodo_ribcage", 4)]),
+        "The Chieftains' Den": room(rect(106, 62, 142, 102, 4), "stone", "wall_den", []),
+    },
+    links=[([(64, 122), (62, 106)], 14, "dirt"), ([(60, 74), (60, 40)], 13, "stone"), ([(96, 30), (108, 30)], 11, "hall"), ([(98, 84), (114, 82)], 12, "stone"), ([(120, 42), (122, 68)], 10, "stone")],
+    floors={"dirt": (SN + "camp_dirt", .76), "sand": (SN + "camp_dirt", 1.02), "stone": (SN + "scree", .74), "hall": (SN + "hoof_churned", .76)},
+    walls={"wall": (SN + "undercut", .58), "wall_den": (SN + "layered_stone", .60)},
+    bosses=[(60, 88, "Brawlmaster Urg"), (124, 83, "Krog and Vagga, the Two Heads"), (60, 24, "Gorlash the Glutton")], final="Krog and Vagga, the Two Heads", chests=[(126, 22), (24, 84), (138, 66)],
+    edge=_OGRE, bits=[("den_leg_bones", 1), ("den_rock_rubble", 1)],
+    dressing=_line + [
+        # one half
+        ("bbc_throne", 113, 72, 6, "core"), ("dh_bedrolls", 111, 92, 3, "core"), ("bbc_weapon_rack", 111, 82, 3, "core"), ("bbc_candelabra", 118, 68, 3, "core"), ("bbc_bookshelf", 118, 97, 4, "core"),
+        # and the other
+        ("bbc_throne", 135, 72, 6, "core"), ("dw_carcass_heap", 132, 90, 4, "core"), ("vot_broken_cart", 138, 82, 3, "core"), ("fe_bone_pile", 130, 80, 3, "core"), ("den_leg_bones", 134, 96, 2, False), ("den_leg_bones", 129, 74, 2, False), ("loot_crate_barrel", 138, 98, 3, "core"),
+        # the pit, and the crowd's side of it
+        *[("rf_skull_spears", x, y, 4, "core") for x, y in ((38, 80), (82, 80), (38, 99), (82, 99))], *[("ds_gelkis_drum", x, y, 4, "core") for x, y in ((24, 78), (96, 74))], *[("dw_ogre_banner", x, 68, 5, "core") for x in (44, 77)], ("rf_brazier", 28, 96, 4, "core"), ("rf_brazier", 92, 98, 4, "core"),
+        # the feast
+        ("fe_ogre_bonfire", 60, 34, 6, "core"), ("fe_ogre_spit", 44, 32, 5, "core"), ("fe_ogre_spit", 77, 32, 5, "core"), ("dw_ogre_cookpot", 32, 26, 4, "core"), ("dw_ogre_cookpot", 88, 26, 4, "core"), ("dw_mess_table", 46, 20, 5, "core"), ("dw_mess_table", 75, 20, 5, "core"), ("mu_kodo_ribcage", 60, 15, 6, "core"),
+        ("mu_kodo_ribcage", 30, 38, 4, "core"), ("mu_kodo_ribcage", 92, 38, 4, "core"), ("fe_bone_pile", 52, 42, 3, "core"),
+    ])
 
+#: the ribs: a pair every so often, all the way along
+_ribs = [("fz_rib_arch", x, y, 9, "core") for x in (30, 52, 96, 118) for y in (56, 78)]
+_vert = [("ds_kodo_spine", x, 67, 4, False) for x in range(24, 128, 13)]
+_CULT = [("rf_cult_banner", 4), ("fz_carcass_heap", 3), ("den_egg_cluster", 3), ("den_nest_mound", 3), ("fz_rib_arch", 5), ("rf_obsidian_spikes", 4), ("rf_brazier", 3)]
+P_HOLLOW = _plan(
+    HOLLOW, 1249, size=(180, 136), door=(0, 66), start=(5, 66),
+    desc="Down under the dragon bones there are more of them. You're walking up a backbone. The black flight's cult have cut rooms out between the ribs, and "
+         "there's a red light coming up through a crack about halfway along.",
+    rooms={
+        "The Tail": room(lobes((18, 66, 14, 11)), "dirt"),
+        "The Spine": room(rect(20, 50, 142, 84, 4), "bone", edge=[]),
+        "The Ribs": room(lobes((40, 26, 17, 15), (106, 26, 17, 15), (40, 108, 17, 14), (124, 108, 16, 13)), "dirt"),
+        "The Heart Cavity": room(lobes((82, 111, 25, 15)), "ash", "wall_hot", []),
+        "The Skull": room(lobes((152, 62, 23, 25)), "skull", "wall_skull", []),
+    },
+    links=[([(40, 36), (40, 54)], 12, "dirt"), ([(106, 36), (106, 54)], 12, "dirt"), ([(40, 80), (40, 98)], 12, "dirt"), ([(80, 80), (82, 100)], 15, "ash"), ([(122, 80), (124, 98)], 11, "dirt"), ([(54, 26), (92, 26)], 9, "dirt"), ([(54, 110), (62, 111)], 9, "dirt"),
+           ([(102, 111), (112, 110)], 9, "dirt")],
+    floors={"dirt": (SN + "shaded_red", .72), "bone": ("desolace/ground/ds_bone_dust", .70), "ash": (CS + "rf_ash_floor_a", .74), "skull": ("desolace/ground/ds_bone_dust", .84)},
+    walls={"wall": (SN + "undercut", .52), "wall_hot": (CS + "rf_lava_wall_a", .62), "wall_skull": ("desolace/ground/ds_salt_cliff", .46)},
+    solid_pools=True, pools=[(68, 112, 6, 5, 0), (96, 112, 6, 5, 0)], water=(CS + "rf_ash_floor_a", .60, CS + "rf_lava_floor_a", 1.05), glows=[("pool", (255, 120, 34), 3.4, .44)],
+    bosses=[(153, 62, "Ashvex, Brood of the Scar"), (82, 112, "Flamecaller Ozrath"), (107, 25, "Cinderwing")], final="Ashvex, Brood of the Scar", chests=[(34, 18), (130, 112), (150, 82)],
+    edge=_CULT, bits=[("den_leg_bones", 1), ("den_rock_rubble", 1)],
+    dressing=_ribs + _vert + [
+        # its head
+        ("fz_bone_altar", 160, 46, 5, "core"), ("ds_kodo_skull_giant", 164, 62, 6, "core"), *[("rf_obsidian_spikes", x, y, 5, "core") for x, y in ((140, 46), (140, 80), (168, 76))], ("den_egg_cluster", 156, 80, 4, "core"), ("den_egg_cluster", 148, 44, 4, "core"), ("den_eggshell_pile", 162, 52, 2, False),
+        # the fire
+        ("rf_sacrificial_altar", 82, 101, 5, "core"), ("rf_cult_circle", 82, 118, 6, False), ("rf_cult_banner", 66, 103, 5, "core"), ("rf_cult_banner", 98, 103, 5, "core"),
+        # the drake's chains
+        *[("bbc_chains", x, 16, 4, "core") for x in (98, 116)], ("rf_shackle_frame", 118, 30, 4, "core"), ("rf_shackle_frame", 95, 30, 4, "core"),
+    ])
 
-def _new(name):
-    W, H = SIZE[name]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = PARENT[name]
-    zone.fixed_spawns = False
-    px, py = PORTALS[name][0]
-    start = (px, py - 2) if py > H // 2 else (px + 2, py)
-    return zone, CaveLayout(zone, start)
-
-
-def _place(zone, L, name, bosses, chests, rooms):
-    for (px, py) in PORTALS[name]:
-        zone.collision_layer[py][px] = None
-        L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y, dry=False)
-        assert p, (name, n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES[name].clear()
-    BOSSES[name].update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[name][:] = []
-    for (x, y) in chests:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, x, y)
-        CHESTS[name].append(p)
-        L.mark("chest", *p)
-    W, H = SIZE[name]
-    zone.add_subzone(name, 0, 0, W, H)
-    ROOM_NAMES[name].clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[name][rname] = (x, y, w, h)
-
-
-# ============================================================================================ DUSTBELCH GROTTO
-#: the hourglass stands upright: in at the bottom, the brawl pit is the lower bulb, the feasting hall the upper one
-PIT = (50, 70)           # the Brawl Pit's middle (the lower bulb)
-NECK = (50, 48)          # the neck between the bulbs
-HALL = (50, 26)          # the Feasting Hall (the upper bulb)
-DEN = (84, 84)           # the chieftains' den, up a tunnel behind the pit
-LARDERS = [(24, 16), (76, 14), (20, 34)]     # dug off the hall's rim
-
-
-def build_grotto():
-    name = GROTTO
-    zone, L = _new(name)
-    b = L.b
-    # in from the mound: a short dug tunnel up into the bottom of the lower bulb
-    tube(b, [PORTALS[name][0], (50, 100), (49, 92), (50, 86)], 4.0, 4.6, ph=0.3)
-    # the lower bulb: the ring gallery (the bulb's outer edge) round a sunk pit in the middle
-    cavern(b, PIT[0], PIT[1], 22, 16, 0, 0.7)
-    # the neck: one narrow squeeze, three wide
-    tube(b, [(PIT[0], PIT[1] - 14), NECK, (HALL[0], HALL[1] + 14)], 3.0, 3.0, ph=1.1)
-    # the upper bulb: the feasting hall, as wide as the pit's bulb
-    cavern(b, HALL[0], HALL[1], 22, 14, 0, 1.6)
-    # the larders off the hall's rim
-    for i, (lx, ly) in enumerate(LARDERS):
-        cavern(b, lx, ly, 6, 4.5, 15 * i, 2.0 + i)
-        tube(b, [(lx, ly), (HALL[0] + (lx - HALL[0]) * 0.55, HALL[1] + (ly - HALL[1]) * 0.55)], 3.0, 3.0,
-             ph=2.4 + i)
-    # behind the pit, a tunnel climbs east and up to the chieftains' den
-    tube(b, [(PIT[0] + 20, PIT[1] + 4), (76, 78), DEN], 3.6, 3.6, ph=2.9)
-    cavern(b, DEN[0], DEN[1], 10, 8, 10, 3.3)
-    # the pit itself: the floor drops into a ring of standing ogre-muck in the middle, which you wade
-    pools = [(PIT[0], PIT[1] + 1, 7.0, 4.6, 0.4)]
-    POOLS[name][:] = pools
-    _apply_pools(zone, pools, shallow_only=True)
-    _place(zone, L, name, [(DEN[0], DEN[1] - 3, "Krog and Vagga, the Two Heads"),
-                           (PIT[0], PIT[1] - 6, "Brawlmaster Urg"),
-                           (HALL[0], HALL[1] - 7, "Gorlash the Glutton")],
-           [(LARDERS[1][0], LARDERS[1][1]), (DEN[0] + 6, DEN[1] + 4), (PIT[0] - 18, PIT[1] + 6)],
-           {"The Mound Tunnel": (40, 84, 20, 26), "The Brawl Pit": (26, 52, 48, 34),
-            "The Neck": (42, 38, 16, 16), "The Feasting Hall": (26, 10, 48, 30),
-            "The Larders": (12, 6, 76, 34), "The Chieftains' Den": (70, 72, 28, 24)})
-    return zone, L
-
-
-def dress_grotto(zone, L):
-    P = _snapped(zone, L)
-    # the tunnel in: ogre totems at the foot of the climb
-    P("fe_ogre_skull_totem", 46, 94, 4, where=FE, solid="core")
-    P("dw_bone_heap", 54, 88, 3, where=DW, solid="core")
-    # the brawl pit: the crowd's ring, banners and a cookpot, weapon racks where the fighters wait
-    P("dw_ogre_banner", PIT[0] - 18, PIT[1] - 6, 4, where=DW, solid="core")
-    P("dw_ogre_banner", PIT[0] + 18, PIT[1] - 6, 4, where=DW, solid="core")
-    P("bbc_weapon_rack", PIT[0] - 19, PIT[1] + 2, 3, solid="core")
-    P("dw_ogre_cookpot", PIT[0] + 15, PIT[1] + 9, 3, where=DW, solid="core")
-    P("skull_pile", PIT[0] + 6, PIT[1] + 12, 2, solid="core")
-    # the neck: stalagmites pinching it
-    P("den_stalagmite_pair", NECK[0] - 4, NECK[1], 4, solid="core")
-    # the feasting hall: fire pits, carcasses, bones everywhere
-    P("vot_fire_pit", HALL[0] - 10, HALL[1] + 2, 2, solid="core")
-    P("vot_fire_pit", HALL[0] + 10, HALL[1] + 2, 2, solid="core")
-    P("fz_carcass_heap", HALL[0] - 4, HALL[1] + 7, 3, solid="core")
-    P("dw_bone_heap", HALL[0] + 15, HALL[1] - 6, 3, where=DW, solid="core")
-    P("dw_ogre_cookpot", HALL[0] + 4, HALL[1] - 2, 3, where=DW, solid="core")
-    # the larders: hanging meat, stolen crates, a kodo carcass
-    P("vot_hide_rack", LARDERS[0][0], LARDERS[0][1] - 2, 3, solid="core")
-    P("rf_supply_crates", LARDERS[1][0] - 3, LARDERS[1][1] + 1, 3, solid="core")
-    P("mu_kodo_ribcage", LARDERS[2][0], LARDERS[2][1], 3, where="assets/tiles/mulgore/props/", solid="core")
-    # the chieftains' den: a throne for two, the trophies
-    P("bbc_throne", DEN[0], DEN[1] - 6, 4, solid="core")
-    P("fe_ogre_skull_totem", DEN[0] - 7, DEN[1] - 3, 4, where=FE, solid="core")
-    P("bbc_skull_pile", DEN[0] + 6, DEN[1] - 2, 2, solid="core")
-    return zone, L
-
-
-# ============================================================================================ THE BONE HOLLOW
-#: the spine runs east from the door, curving gently; ribs hang off it in pairs
-def _spine(t):
-    """The backbone's line, t in 0..1, from the door to the skull."""
-    x = 14 + t * 88
-    y = 30 + 12 * math.sin(t * math.pi * 1.1)
-    return (x, y)
-
-
-SPINE = [_spine(i / 10) for i in range(11)]
-RIB_T = [0.18, 0.36, 0.72, 0.88]          # where along the spine each rib pair hangs (the heart crack is at 0.54)
-HEART = (64, 74)                         # the Heart Cavity, below the crack
-SKULL = (112, 36)
-
-
-def build_hollow():
-    name = HOLLOW
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTALS[name][0], (10, 22), SPINE[0]], 3.8, 3.8, ph=0.2)
-    # the spine: one long curving passage
-    tube(b, SPINE, 4.6, 4.2, ph=0.8)
-    # the ribs: a short chamber left (north) and right (south) at each station
-    ribs = []
-    for i, t in enumerate(RIB_T):
-        sx, sy = _spine(t)
-        for side in (-1, 1):
-            rx, ry = sx + 3 * side, sy + 15 * side
-            tube(b, [(sx, sy), (rx, ry)], 2.8, 2.8, ph=1.3 + i + side * 0.2)
-            cavern(b, rx, ry, 6, 4.2, 20 * side, 1.7 + i + side)
-            ribs.append((rx, ry))
-    # the crack down to the heart cavity
-    cx, cy = _spine(0.54)
-    tube(b, [(cx, cy), (cx + 2, cy + 18), (HEART[0], HEART[1] - 8)], 3.4, 3.8, ph=2.7)
-    cavern(b, HEART[0], HEART[1], 15, 10, 0, 3.0)
-    # the skull: a domed chamber at the spine's end
-    cavern(b, SKULL[0], SKULL[1], 13, 13, 0, 3.5)
-    # the heart cavity's fire: a ring of lava round the cult's altar
-    pools = []
-    POOLS[name][:] = pools
-    _place(zone, L, name, [(SKULL[0] + 4, SKULL[1], "Ashvex, Brood of the Scar"),
-                           (HEART[0], HEART[1] - 2, "Flamecaller Ozrath"),
-                           (ribs[-2][0], ribs[-2][1], "Cinderwing")],
-           [(ribs[0][0], ribs[0][1]), (HEART[0] + 11, HEART[1] + 4), (ribs[5][0], ribs[5][1])],
-           {"The Spine": (8, 14, 100, 34), "The Ribs": (8, 0, 104, 64), "The Heart Cavity": (46, 54, 36, 34),
-            "The Skull": (96, 20, 34, 34)})
-    RIBS[:] = ribs
-    return zone, L
-
-
-RIBS = []
-
-
-def dress_hollow(zone, L):
-    P = _snapped(zone, L)
-    # the spine: the dragon's own vertebrae showing through the walls
-    for i, t in enumerate((0.1, 0.3, 0.46, 0.64, 0.8)):
-        x, y = _spine(t)
-        P("fz_rib_arch", x, y - 3 if i % 2 else y + 3, 4, solid="core")
-    P("rf_cult_banner", 20, 26, 4, solid="core")
-    # the ribs: the cult's cells, eggs in one, bones in another, supplies
-    P("den_egg_cluster", RIBS[1][0], RIBS[1][1], 3, solid="core")
-    P("bbc_skull_pile", RIBS[2][0], RIBS[2][1], 2, solid="core")
-    P("rf_supply_crates", RIBS[3][0], RIBS[3][1], 3, solid="core")
-    P("den_eggshell_pile", RIBS[4][0], RIBS[4][1], 2, solid="core")
-    P("bone_pile", RIBS[7][0], RIBS[7][1], 3, where=SR, solid="core")
-    # the heart cavity: the cult's fire and altar
-    P("rf_cult_circle", HEART[0], HEART[1] + 3, 3, solid="core")
-    P("rf_lava_pool", HEART[0] - 9, HEART[1] + 1, 3, solid="core")
-    P("rf_lava_pool", HEART[0] + 9, HEART[1] + 1, 3, solid="core")
-    P("rf_brazier", HEART[0] - 5, HEART[1] - 7, 3, solid="core")
-    P("rf_brazier", HEART[0] + 5, HEART[1] - 7, 3, solid="core")
-    P("rf_obsidian_spikes", HEART[0] + 12, HEART[1] - 4, 3, solid="core")
-    # the skull: the dome, the eye sockets' light, the brood's nest
-    P("den_nest_mound", SKULL[0] + 6, SKULL[1] + 6, 3, solid="core")
-    P("rf_sacrificial_altar", SKULL[0] - 6, SKULL[1], 3, solid="core")
-    P("rf_obsidian_spikes", SKULL[0] + 2, SKULL[1] - 10, 3, solid="core")
-    P("fz_bone_altar", SKULL[0] - 3, SKULL[1] + 9, 3, solid="core")
-    return zone, L
-
-
-BUILD = {GROTTO: (build_grotto, dress_grotto), HOLLOW: (build_hollow, dress_hollow)}
-
-
-def build(name):
-    zone, L = BUILD[name][0]()
-    BUILD[name][1](zone, L)
-    L.finish(list(PORTALS[name]) + list(BOSSES[name].values()) + CHESTS[name])
-    return zone, L
-
-
-def generate(name):
-    zone, _L = build(name)
-    register_baked(zone, BAKED[name])
-    return zone
-
-
-def build_grotto_baked():
-    return build(GROTTO)
-
-
-def build_hollow_baked():
-    return build(HOLLOW)
-
-
-if __name__ == "__main__":
-    for n in CAVES:
-        z, L = build(n)
-        walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES[n], "| skipped", L.skipped)
+KIT = CaveKit("badlands", {GROTTO: P_GROTTO, HOLLOW: P_HOLLOW})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+SIZE = {n: p["size"] for n, p in KIT.plans.items()}
+DESC = {n: p["desc"] for n, p in KIT.plans.items()}
+PORTAL = {n: p["door"] for n, p in KIT.plans.items()}
+PORTALS = {n: [d] for n, d in PORTAL.items()}
+START = {n: p["start"] for n, p in KIT.plans.items()}
+build, generate = KIT.build, KIT.generate
