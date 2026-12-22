@@ -708,18 +708,18 @@ class PortalManager:
                 (34, 177): ("Northern Stranglethorn", 182, 119),  # arrive (182,117), out of the tunnel's mouth
                 (96, 74): ("Ariden's Watch", 48, 7),               # arrive (48,5), inside the Watch's gate
                 (196, 62): ("Deadwind East", 4, 62),               # arrive on East's west road
-                (150, 24): ("The Widows' Nest", 48, 97),           # the spiders' cave (tools/handbuilt_deadwind_caves.py)
+                (150, 24): ("The Widows' Nest", 68, 133),           # the spiders' cave (tools/handbuilt_deadwind_caves.py)
             },
             "Deadwind East": {
                 (4, 62): ("Deadwind West", 196, 62),               # arrive on West's east road
                 (152, 93): ("The Exclusion Zone", 100, 194),       # the door at the wheel's foot: arrive (100,192)
-                (30, 145): ("The Drowned Seep", 50, 97),           # the drain under the Drowned Hollow
+                (30, 145): ("The Drowned Seep", 24, 129),           # the drain under the Drowned Hollow
             },
             "Ariden's Watch": {
                 (48, 1): ("Deadwind West", 96, 74),                # arrive (96,72), outside the Watch's gate
             },
-            "The Widows' Nest": {(48, 97): ("Deadwind West", 150, 24)},
-            "The Drowned Seep": {(50, 97): ("Deadwind East", 30, 145)},
+            "The Widows' Nest": {(68, 137): ("Deadwind West", 150, 24)},
+            "The Drowned Seep": {(24, 133): ("Deadwind East", 30, 145)},
             # The Exclusion Zone (tools/handbuilt_exclusion_zone.py): three floors, a stair down each hub, a fast exit
             "The Exclusion Zone": {
                 (100, 196): ("Deadwind East", 152, 93),            # back up into the crater under the wheel
@@ -738,14 +738,14 @@ class PortalManager:
             # ===== DAWNHAVEN (docs/dawnhaven_brief.md, 21 Nov 2026): the blood elves' isle =====
             "Amberleaf Glade": {
                 (75, 4): ("Dawnrest", 45, 69),                 # up the road into Dawnrest's south gate
-                (126, 94): ("Brinecoil Grotto", 40, 79),       # the naga's sea cave
-                (34, 20): ("The Quiet Vault", 40, 85),         # the garrison crypt under the Silent Barrow
+                (126, 94): ("Brinecoil Grotto", 58, 109),       # the naga's sea cave
+                (34, 20): ("The Quiet Vault", 60, 119),         # the garrison crypt under the Silent Barrow
             },
             "Duskfall Woods": {
                 (80, 136): ("Dawnrest", 45, 6),                # back down the road into Dawnrest's north gate
                 (80, 4): ("Firstlight Spire", 52, 86),         # inside the Spire's south gate
-                (20, 32): ("Saltspine Hollow", 46, 91),        # the naga's hold
-                (124, 44): ("The Lightwell Deep", 46, 87),     # under the Lightwell
+                (20, 32): ("Saltspine Hollow", 65, 127),        # the naga's hold
+                (124, 44): ("The Lightwell Deep", 62, 121),     # under the Lightwell
             },
             "Dawnrest": {
                 (45, 73): ("Amberleaf Glade", 75, 7),          # down the road to the Glade
@@ -909,10 +909,10 @@ class PortalManager:
                 (90, 3): ("The Shattered Reaches", 134, 161),   # back up the chains: arrive (134,159)
                 (128, 146): ("The Shattered Reaches", 126, 152),  # the fast exit past the Underjaw, one way
             },
-            "Brinecoil Grotto": {(40, 81): ("Amberleaf Glade", 126, 97)},
-            "The Quiet Vault": {(40, 87): ("Amberleaf Glade", 34, 23)},
-            "Saltspine Hollow": {(46, 93): ("Duskfall Woods", 20, 35)},
-            "The Lightwell Deep": {(46, 89): ("Duskfall Woods", 124, 47)},
+            "Brinecoil Grotto": {(58, 113): ("Amberleaf Glade", 126, 97)},
+            "The Quiet Vault": {(60, 123): ("Amberleaf Glade", 34, 23)},
+            "Saltspine Hollow": {(65, 131): ("Duskfall Woods", 20, 35)},
+            "The Lightwell Deep": {(62, 125): ("Duskfall Woods", 124, 47)},
             "Hetaera's Grotto": {(50, 97): ("Central Azshara", 186, 58)},
             # ===== FELWOOD (claude/felwood_brief.md): north out of Ashenvale East =====
             "South Felwood": {

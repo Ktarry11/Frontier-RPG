@@ -1,281 +1,102 @@
 """
-Hand-built Deadwind's two caves (docs/deadwind_brief.md, docs/deadwind_quest_plan.md). Caves, not dungeons: one boss
-pinned by the map, trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs.
+Hand-built Deadwind's two caves (docs/deadwind_brief.md, docs/deadwind_quest_plan.md). Caves, not dungeons: one boss pinned by the
+map, trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Rebuilt 22 Dec 2026
+(Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same
+names, bosses, loot and quests.
 
-Neither shape is a string of round rooms (Kyle: "You default to blobs"), and neither repeats a shape already in the
-game (the Plaguelands' web, ladder, grid and switchback, Azshara's roots and shell):
+  THE WIDOWS' NEST   off Deadwind West (150,24), 56-58. THE FUNNEL. You come in on the Sheet, a wide fan of silk that narrows as you
+                     cross it into the Throat, with the widows' retreat holes either side and the brood chamber at the top. What
+                     you remember: there's a coach in there, with the horses still in front of it, all wrapped up for later.
+  THE DROWNED SEEP   off Deadwind East (30,145), 57-58. THE DRAIN. The channel that the fallout pools cut on their way out of the
+                     hill, with a bank down each side and places to wade across. What you remember: the street lamp. It's stood
+                     up in the mud at the end of the sump, and it's lit, and something's been keeping it clean.
 
-  THE WIDOWS' NEST   off Deadwind West (150,24), 56-58. THE FUNNEL. Built the way a funnel-web spider builds: you
-                     come in onto the Sheet, a wide fan of silk-floored cave that narrows as you cross it, and it
-                     funnels you into the Throat, one long winding tube with the widows' retreat holes bored off its
-                     sides. At the top of the Throat is the brood chamber, where the Silk Mother has grown into her
-                     own cocoon.
-  THE DROWNED SEEP   off Deadwind East (30,145), 57-58. THE DRAIN. The fallout pools in the Drowned Hollow and drains
-                     down through the hill, and the cave is the channel it cut: one long meander, the seep running
-                     down the middle of it between two banks, deep in the bends and shallow where you can wade
-                     across. The bends left oxbow pools behind them. It ends in the sump, a flooded round chamber
-                     with a mud shelf, where the Drowned Thing has been growing for months.
-
-Every cave's way in and out is its one portal; you arrive two tiles inside it.
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-import math
-
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-
-DWP = "assets/tiles/deadwind/props/"
-FZP = "assets/tiles/dungeon_props/"
+from tools.cave_kit import CaveKit, lobes, poly, room
 
 NEST, SEEP = "The Widows' Nest", "The Drowned Seep"
 CAVES = (NEST, SEEP)
 SLUG = {NEST: "widows_nest", SEEP: "drowned_seep"}
 BAKED = {n: f"assets/tiles/deadwind/baked_{SLUG[n]}" for n in CAVES}
 PARENT = {NEST: "Deadwind West", SEEP: "Deadwind East"}
-DESC = {
-    NEST: "The Deadwind widows' nest, bored into the crag above their wood. The silk funnels everything that walks "
-          "in toward the brood, and the eggs glow.",
-    SEEP: "The channel the fallout cut draining down through the hill under the Drowned Hollow. It all ends up in "
-          "the sump at the bottom, and so does everything it carried.",
-}
-SIZE = {NEST: (96, 100), SEEP: (100, 100)}
-PORTAL = {NEST: (48, 97), SEEP: (50, 97)}
-#: the way in from the open map: cave -> (parent tile, the mouth's sprite, w, h), drawn by the parent map
+#: the way in from the open map: cave -> (parent tile, the mouth's sprite, w, h)
 MOUTHS = {NEST: ((150, 24), "ent_spider_lair", 8, 6), SEEP: ((30, 145), "ent_plague_cave", 8, 6)}
-BOSSES = {n: {} for n in CAVES}
-CHESTS = {n: [] for n in CAVES}
-ROOM_NAMES = {n: {} for n in CAVES}
-POOLS = {n: [] for n in CAVES}
+DW = "deadwind/ground/dw_"
 
 
-def _near_walkable(zone, x, y, rad=5, dry=True):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if dry and zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
+def _plan(name, seed, **kw):
+    return dict(region=PARENT[name], slug=SLUG[name], baked=BAKED[name], seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    """L.prop, but standing on the nearest dry floor: the tunnels wind, so a spot named on the plan can sit a tile or
-    two off the floor that was actually cut."""
-    def P(name, x, y, h, **kw):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, **kw) if p else L.skipped.append((name, x, y, "no floor near"))
-    return P
+_SILK = [("den_web_boulder", 3), ("dw_web_cocoon", 4), ("spider_husk", 3), ("den_web_wall", 4), ("dw_bone_heap", 2), ("dw_web_mass", 4)]
+P_NEST = _plan(
+    NEST, 1011, size=(136, 138), door=(68, 137), start=(68, 133),
+    desc="The funnel-web spiders of the Widows' Wood live in here. The floor's silk from one wall to the other, and it all slopes the same way. "
+         "There's something very big hung up on the left, and it takes a moment to see that it's a coach.",
+    rooms={
+        "The Sheet": room(poly((8, 118), (128, 118), (82, 78), (54, 78)), "web", edge=[]),
+        "The Mouth": room(lobes((68, 122, 26, 10)), "web"),
+        "The West Holes": room(lobes((22, 72, 13, 11), (26, 42, 12, 10)), "silk", "wall_seep"),
+        "The East Holes": room(lobes((114, 72, 13, 11), (110, 42, 12, 10)), "silk", "wall_seep"),
+        "The Brood Chamber": room(lobes((68, 20, 27, 16)), "egg", "wall_seep", []),
+    },
+    links=[([(68, 84), (74, 66), (62, 50), (68, 28)], 11, "web"), ([(28, 112), (18, 94), (20, 78)], 8, "silk"), ([(108, 112), (118, 94), (116, 78)], 8, "silk"),
+           ([(30, 70), (66, 64)], 7, "silk"), ([(106, 70), (72, 66)], 7, "silk"), ([(22, 64), (24, 48)], 8, "silk"), ([(114, 64), (112, 48)], 8, "silk"),
+           ([(30, 36), (46, 24)], 7, "silk"), ([(106, 36), (90, 24)], 7, "silk")],
+    floors={"web": (DW + "web_floor", .86), "silk": (DW + "cave_floor", .88), "egg": (DW + "egg_floor", .84)},
+    walls={"wall": (DW + "black_rock", .60), "wall_seep": (DW + "cave_wall", .72)},
+    pools=[(50, 15, 4, 2.6, 0), (87, 15, 4, 2.6, 0)], water=(DW + "toxic_water", .7, DW + "toxic_water", 1.0), glows=[("pool", (190, 225, 70), 3.0, .55)],
+    bosses=[(68, 21, "The Silk Mother")], final="The Silk Mother", chests=[(16, 74), (120, 74), (110, 38)],
+    edge=_SILK, bits=[("web_tangle", 2), ("den_leg_bones", 1), ("den_eggshell_pile", 1)],
+    dressing=[
+        # the coach, put by
+        ("dw_wagon_wreck", 42, 108, 5, "core"), ("dw_horse_skeleton", 52, 108, 4, "core"), ("dw_horse_skeleton", 58, 110, 4, "core"), ("den_web_wall", 36, 108, 5, "core"),
+        ("den_web_wall", 47, 103, 5, "core"), ("web_curtain", 55, 104, 4, "core"), ("cocoon_victim", 40, 114, 4, "core"), ("cocoon_victim", 46, 114, 4, "core"),
+        ("dw_iron_lamp", 33, 113, 3, "core"),
+        ("dw_web_mass", 88, 104, 5, "core"), ("dw_ogre_cocoon", 96, 110, 4, "core"), ("dw_carcass_heap", 80, 112, 3, "core"), ("dw_web_cocoon", 74, 92, 4, "core"),
+        ("dw_web_cocoon", 60, 88, 4, "core"), ("dw_stopped_crow", 104, 114, 3, "core"),
+        # the brood
+        *[("dw_egg_sacs", x, y, 4, "core") for x, y in ((56, 12), (68, 9), (80, 12), (50, 24), (86, 24))], ("dw_shed_skin", 58, 29, 4, "core"), ("dw_shed_skin", 78, 29, 4, "core"),
+        ("spider_nest", 45, 20, 4, "core"), ("spider_nest", 91, 20, 4, "core"),
+    ])
 
+_MUD = [("dw_seep_boulder", 3), ("dw_fungus_log", 3), ("dw_eye_mushrooms", 3), ("dw_hand_roots", 3), ("dw_thornbush", 3), ("dw_bone_heap", 2), ("dw_flesh_pods", 3)]
+P_SEEP = _plan(
+    SEEP, 1013, size=(140, 134), door=(24, 133), start=(24, 129),
+    desc="The drain under the Drowned Hollow. The channel winds down through the hill with a bank on either side of it, and all sorts of things "
+         "have come down with the water and stopped here. There's a light on at the far end.",
+    rooms={
+        "The Mouth": room(lobes((24, 119, 14, 11)), "mud"),
+        "The First Bend": room(lobes((40, 98, 30, 16)), "mud"),
+        "The Oxbow": room(lobes((112, 104, 16, 13)), "vein"),
+        "The Middle Reach": room(lobes((84, 78, 32, 16)), "mud"),
+        "The Dead Bend": room(lobes((22, 58, 15, 14)), "vein"),
+        "The Last Bend": room(lobes((62, 46, 28, 14)), "mud"),
+        "The Sump": room(lobes((104, 26, 28, 19)), "flesh", "wall_flesh", []),
+    },
+    links=[([(26, 114), (32, 102)], 10, "mud"), ([(60, 92), (68, 84)], 16, "mud"), ([(66, 66), (60, 56)], 16, "mud"), ([(80, 38), (90, 32)], 14, "mud"),
+           ([(66, 104), (98, 106)], 7, "vein"), ([(112, 94), (106, 86)], 8, "vein"), ([(20, 88), (20, 70)], 8, "vein"), ([(32, 52), (42, 48)], 8, "vein"),
+           ([(112, 70), (118, 54), (112, 42)], 7, "vein")],
+    floors={"mud": (DW + "ooze_mud", .90), "vein": (DW + "cave_seep", .86), "flesh": (DW + "flesh_mat", .80)},
+    walls={"wall": (DW + "cave_wall", .66), "wall_flesh": (DW + "flesh_growth", .58)},
+    pools=[(28, 98, 10, 5, 0), (50, 96, 10, 5, 0), (74, 80, 11, 5, 0), (96, 78, 11, 5, 0), (54, 47, 11, 4.4, 0), (74, 45, 8, 4, 0), (112, 105, 7, 4, 0), (104, 22, 12, 7, 0)],
+    water=(DW + "toxic_water", .66, DW + "black_pond", .80), glows=[("pool", (180, 215, 60), 2.0, .20)],
+    bosses=[(100, 36, "The Drowned Thing")], final="The Drowned Thing", chests=[(116, 110), (16, 56), (122, 32)],
+    edge=_MUD, bits=[("den_leg_bones", 1), ("den_rock_rubble", 1), ("dw_bone_heap", 1)],
+    dressing=[
+        # what's come down, and what's been kept
+        ("dw_iron_lamp", 119, 22, 6, "core"), ("dw_black_well", 86, 24, 4, "core"), ("dw_wagon_wreck", 90, 15, 4, "core"), ("dw_rotted_signpost", 122, 28, 4, "core"),
+        ("dw_rotted_angel", 113, 37, 5, "core"), ("dw_sample_crate", 87, 34, 3, "core"), ("dw_iron_fence", 118, 35, 3, "core"), ("dw_flesh_mass", 80, 28, 5, "core"),
+        ("dw_wagon_wreck", 58, 104, 4, "core"), ("dw_rotted_signpost", 40, 88, 4, "core"), ("dw_dissolved_deer", 104, 88, 3, "core"), ("dw_carcass_heap", 86, 68, 3, "core"),
+        ("dw_quarantine_stake", 18, 116, 4, "core"), ("dw_quarantine_stake", 32, 118, 4, "core"), ("dw_split_tree", 24, 50, 5, "core"), ("dw_tumour_growth", 64, 36, 5, "core"),
+        ("dw_slag_crystals", 118, 98, 4, "core"), ("dw_slag_crystals", 14, 62, 4, "core"), ("dw_fume_vent", 68, 70, 3, "core"), ("dw_fume_vent", 110, 70, 3, "core"),
+    ])
 
-def _new(name):
-    W, H = SIZE[name]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = PARENT[name]
-    zone.fixed_spawns = False
-    px, py = PORTAL[name]
-    return zone, CaveLayout(zone, (px, py - 2))
-
-
-def _place(zone, L, name, bosses, chests, rooms):
-    px, py = PORTAL[name]
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES[name].clear()
-    BOSSES[name].update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[name][:] = []
-    for (x, y) in chests:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, x, y)
-        CHESTS[name].append(p)
-        L.mark("chest", *p)
-    W, H = SIZE[name]
-    zone.add_subzone(name, 0, 0, W, H)
-    ROOM_NAMES[name].clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[name][rname] = (x, y, w, h)
-
-
-# ============================================================================================ THE WIDOWS' NEST
-#: the Sheet: a fan, widest at the way in (the bottom), narrowing to the Throat's mouth
-SHEET_BOTTOM, SHEET_TOP = 86, 60
-SHEET_HALF = (32, 6)          # the fan's half-width at the bottom, and at the top
-#: the Throat: one long winding tube up from the Sheet to the brood chamber
-THROAT = [(48, 62), (42, 52), (52, 42), (44, 32), (50, 22), (48, 16)]
-#: the retreat holes bored off the Throat: (where they leave it, their line, the pocket at the end)
-RETREATS = [
-    ((42, 52), [(30, 50)], (20, 52)),
-    ((52, 42), [(64, 40)], (74, 44)),
-    ((44, 32), [(32, 28)], (22, 24)),
-    ((50, 22), [(62, 20)], (72, 16)),
-]
-BROOD = (48, 10, 14, 7)
-#: little egg alcoves bitten out of the Sheet's two edges
-EGG_ALCOVES = [(19, 80), (29, 71), (36, 64), (77, 80), (67, 71), (60, 64)]
-
-
-def _fan(b, ph=0.6):
-    """Open the Sheet: a trapezoid whose two slanting sides breathe a little, so it reads as silk and not a ruler."""
-    for y in range(SHEET_TOP, SHEET_BOTTOM + 1):
-        t = (y - SHEET_TOP) / (SHEET_BOTTOM - SHEET_TOP)
-        half = SHEET_HALF[1] + (SHEET_HALF[0] - SHEET_HALF[1]) * t ** 0.8
-        half += 1.2 * math.sin(y * 0.55 + ph) + 0.6 * math.sin(y * 1.3)
-        for x in range(int(48 - half), int(48 + half) + 1):
-            b._open(x, y)
-    # the bottom edge isn't straight either: a few bites out of it
-    for (x, r) in ((22, 3.5), (36, 3.0), (60, 3.0), (74, 3.5)):
-        cavern(b, x, SHEET_BOTTOM + 1, r, 2.2, 0, x * 0.1)
-
-
-def build_nest():
-    name = NEST
-    zone, L = _new(name)
-    b = L.b
-    _fan(b)
-    tube(b, [PORTAL[name], (48, 88)], 5.0, 6.0, ph=0.3)
-    for i, (x, y) in enumerate(EGG_ALCOVES):
-        cavern(b, x, y, 3.6, 2.8, 20 * i, 0.4 + i)
-    tube(b, THROAT, 5.2, 4.4, ph=0.9)
-    for i, (start, line, pocket) in enumerate(RETREATS):
-        tube(b, [start] + line + [pocket], 3.2, 2.8, ph=1.4 + i)
-        cavern(b, pocket[0], pocket[1], 4.2, 3.4, 25 * i, 0.8 + i)
-    cavern(b, *BROOD, 0, 1.3)
-    _place(zone, L, name, [(48, 8, "The Silk Mother")],
-           [RETREATS[0][2], RETREATS[1][2], RETREATS[3][2]],
-           {"The Sheet": (12, 58, 72, 34), "The Throat": (34, 14, 28, 50), "The Retreats": (14, 12, 68, 46),
-            "The Brood": (32, 2, 32, 16)})
-    return zone, L
-
-
-def dress_nest(zone, L):
-    P = _snapped(zone, L)
-    # the brood: the Silk Mother's cocoon wall, and the egg sacs heaped round it
-    P("dw_web_mass", 38, 9, 4, where=DWP, solid="core")
-    P("dw_web_mass", 58, 9, 4, where=DWP, solid="core")
-    P("dw_egg_sacs", 42, 14, 3, where=DWP, solid="core")
-    P("dw_egg_sacs", 54, 14, 3, where=DWP, solid="core")
-    P("dw_ogre_cocoon", 36, 13, 4, where=DWP, solid="core")
-    # the Sheet: cocooned kills hung in the alcoves, eggs in the edges
-    for i, (x, y) in enumerate(EGG_ALCOVES):
-        P(("dw_egg_sacs", "dw_web_cocoon", "dw_bone_nest")[i % 3], x, y, 3, where=DWP, solid="core")
-    P("dw_dissolved_deer", 40, 78, 3, where=DWP, solid="core")
-    P("dw_shed_skin", 58, 76, 3, where=DWP, solid="core")
-    # the retreats: something left behind in every hole
-    for i, (_s, _l, (x, y)) in enumerate(RETREATS):
-        P(("dw_shed_skin", "dw_web_cocoon", "dw_bone_nest", "dw_egg_sacs")[i], x + (3 if x < 48 else -3), y + 1, 3,
-          where=DWP, solid="core")
-    P("dw_web_cocoon", 46, 36, 4, where=DWP, solid="core")
-    return zone, L
-
-
-# ============================================================================================ THE DROWNED SEEP
-#: the channel the seep cut: one long meander down from the way in to the sump
-MEANDER = [(50, 92), (34, 86), (24, 74), (34, 62), (56, 60), (74, 52), (72, 38), (52, 32), (30, 28), (26, 16),
-           (40, 10)]
-SUMP = (62, 12, 13, 9)
-#: the oxbow pools the bends left behind, each in its own pocket off the channel: (cx, cy, rx, ry)
-OXBOWS = [(14, 82, 7, 5), (86, 58, 6, 6), (18, 36, 6, 5)]
-#: where the seep is shallow enough to wade: the channel's deep core stops short of these
-RIFFLES = [(26, 70), (66, 56), (40, 30)]
-
-
-def _meander_pools():
-    """The seep down the channel's middle: a chain of small pools along the meander, deep in the long stretches and
-    left out at the riffles, so the deep water never closes the channel."""
-    pools = []
-    pts = MEANDER
-    for i in range(len(pts) - 1):
-        (x0, y0), (x1, y1) = pts[i], pts[i + 1]
-        n = max(2, int(math.hypot(x1 - x0, y1 - y0) / 2))
-        for k in range(n):
-            t = k / n
-            x, y = x0 + (x1 - x0) * t, y0 + (y1 - y0) * t
-            if min(math.hypot(x - rx, y - ry) for (rx, ry) in RIFFLES) < 5:
-                continue
-            pools.append((x, y, 3.2, 3.2, 0.3 * i + k))
-    return pools
-
-
-def build_seep():
-    name = SEEP
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTAL[name], MEANDER[0]], 5.0, 7.0, ph=0.2)
-    tube(b, MEANDER, 11.0, 9.0, ph=0.7)
-    for i, (cx, cy, rx, ry) in enumerate(OXBOWS):
-        cavern(b, cx, cy, rx + 3, ry + 2.5, 15 * i, 1.1 + i)
-        near = min(MEANDER, key=lambda p: math.hypot(p[0] - cx, p[1] - cy))
-        tube(b, [(cx, cy), near], 6.0, 6.0, ph=0.4 + i)       # the old bend it was cut off from
-    cavern(b, *SUMP, 0, 2.2)
-    tube(b, [MEANDER[-1], (SUMP[0] - 8, SUMP[1])], 7.0, 7.0, ph=1.7)
-    # the water: the seep down the channel, the oxbows, and the sump with its mud shelf on the near side
-    pools = _meander_pools()
-    pools += [(cx, cy, rx, ry, 0.5 + i) for i, (cx, cy, rx, ry) in enumerate(OXBOWS)]
-    pools.append((SUMP[0] + 3, SUMP[1] - 1, 8.5, 5.5, 1.9))
-    POOLS[name][:] = pools
-    _apply_pools(zone, pools)
-    _place(zone, L, name, [(SUMP[0] - 7, SUMP[1] + 3, "The Drowned Thing")],
-           [(OXBOWS[0][0] + 2, OXBOWS[0][1] - 5), (OXBOWS[1][0] - 1, OXBOWS[1][1] + 6), (OXBOWS[2][0], OXBOWS[2][1] - 5)],
-           {"The Drain": (14, 22, 70, 76), "The Oxbows": (4, 26, 92, 64), "The Sump": (44, 0, 40, 24)})
-    return zone, L
-
-
-def dress_seep(zone, L):
-    P = _snapped(zone, L)
-    sx, sy = SUMP[0], SUMP[1]
-    P("dw_flesh_mass", sx - 12, sy - 3, 4, where=DWP, solid="core")
-    P("dw_tumour_growth", sx + 8, sy + 6, 4, where=DWP, solid="core")
-    P("dw_hand_roots", sx - 4, sy + 7, 3, where=DWP, solid="core")
-    P("dw_dissolved_deer", 30, 80, 3, where=DWP, solid="core")
-    P("dw_carcass_heap", 60, 58, 3, where=DWP, solid="core")
-    P("dw_eye_mushrooms", 22, 60, 3, where=DWP, solid="core")
-    P("dw_eye_mushrooms", 76, 44, 3, where=DWP, solid="core")
-    P("dw_fume_vent", 46, 34, 3, where=DWP, solid="core")
-    P("dw_tumour_growth", 32, 20, 3, where=DWP, solid="core")
-    P("dw_horse_skeleton", 82, 66, 3, where=DWP, solid="core")
-    return zone, L
-
-
-BUILD = {NEST: (build_nest, dress_nest), SEEP: (build_seep, dress_seep)}
-
-
-def build(name):
-    zone, L = BUILD[name][0]()
-    BUILD[name][1](zone, L)
-    L.finish([PORTAL[name]] + list(BOSSES[name].values()) + CHESTS[name])
-    return zone, L
-
-
-def generate(name):
-    zone, _L = build(name)
-    register_baked(zone, BAKED[name])
-    return zone
-
-
-def build_nest_baked():
-    return build(NEST)
-
-
-def build_seep_baked():
-    return build(SEEP)
-
-
-if __name__ == "__main__":
-    for n in CAVES:
-        z, L = build(n)
-        walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES[n], "| skipped", L.skipped)
+KIT = CaveKit("deadwind", {NEST: P_NEST, SEEP: P_SEEP})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+SIZE = {n: p["size"] for n, p in KIT.plans.items()}
+DESC = {n: p["desc"] for n, p in KIT.plans.items()}
+PORTAL = {n: p["door"] for n, p in KIT.plans.items()}
+START = {n: p["start"] for n, p in KIT.plans.items()}
+build, generate = KIT.build, KIT.generate
