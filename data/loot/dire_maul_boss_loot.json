@@ -205,12 +205,15 @@
       "required_level": 59,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 23
       },
       "armor_value": 687,
       "block_value": 80,
       "stat_template": "str_physical",
-      "item_id": "dm_lily_pad_buckler"
+      "item_id": "dm_lily_pad_buckler",
+      "secondary_stats": {
+        "dodge_rating": 14
+      }
     }
   ],
   "Glasskeeper Naevrin": [
@@ -241,11 +244,12 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "intellect": 14,
+        "spirit": 14
       },
       "secondary_stats": {
-        "healing_power": 39
+        "healing_power": 40,
+        "mp5": 3
       },
       "armor_type": "cloth",
       "armor_value": 110,
@@ -1492,12 +1496,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 29
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "spi_healer",
-      "item_id": "dm_silver_serving_dome"
+      "item_id": "dm_silver_serving_dome",
+      "secondary_stats": {
+        "defense_rating": 11,
+        "parry_rating": 6
+      }
     },
     {
       "name": "Under-Butler's Waistcoat",
@@ -1881,12 +1889,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 26
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "str_physical",
-      "item_id": "dm_clockface_guard"
+      "item_id": "dm_clockface_guard",
+      "secondary_stats": {
+        "defense_rating": 10,
+        "hit_rating": 7
+      }
     }
   ]
 }

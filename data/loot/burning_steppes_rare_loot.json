@@ -565,12 +565,16 @@
       "required_level": 60,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 32
+        "stamina": 28
       },
       "armor_value": 728,
       "block_value": 85,
       "stat_template": "str_physical",
-      "item_id": "bs_colossus_glass_shield"
+      "item_id": "bs_colossus_glass_shield",
+      "secondary_stats": {
+        "defense_rating": 10,
+        "dodge_rating": 6
+      }
     },
     {
       "name": "Shattered-Glass Cowl",

@@ -1925,11 +1925,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 14,
-            "strength": 6
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 11
+            "defense_rating": 10,
+            "dodge_rating": 6
           },
           "armor_value": 246,
           "required_level": 57,
@@ -1946,11 +1947,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "agility": 15
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 7
+            "crit_chance_physical": 5,
+            "hit_rating": 5
           },
           "armor_value": 164,
           "required_level": 57,
@@ -3509,11 +3510,12 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 9
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 22
+            "healing_power": 21,
+            "crit_chance_spell": 6
           },
           "armor_value": 0,
           "required_level": 58,

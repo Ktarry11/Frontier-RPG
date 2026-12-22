@@ -638,6 +638,9 @@ SEA_HEROIC_ONLY = {
 #: Kyle, 4 Dec 2026: "then make sure things are different bro". Each item names its own build_crafted_gear identity
 #: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
 #: heroic-only epics drawn for their piece (HX1, 20 Dec 2026); the rest of SEA_HEROIC_ONLY take the palette's
+#: pictures these already wear, held still: the picker deals from a pool, so a new item shuffles everybody behind it
+ICON_PINS = {"hb_admirals_long_coat": "gear_inv_chest_leather_02", "hb_underjaw_chain_belt": "gear_inv_belt_33",
+             "hb_crown_eels_coil": "gear_inv_belt_15"}
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
 HEROIC_ONLY = {
@@ -912,6 +915,8 @@ def build_items():
         audit.append((name, slot, kind, typ, C.IDENTITIES[mix][1]))
     keep_off_epics(items)
     own_epic_icons(items)
+    for iid, icon in ICON_PINS.items():
+        items[iid]["icon_id"] = icon
     return items, bad, audit
 
 

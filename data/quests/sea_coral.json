@@ -4087,10 +4087,10 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 19
           },
           "secondary_stats": {
-            "healing_power": 48
+            "healing_power": 40
           },
           "armor_value": 299,
           "required_level": 60,
@@ -4107,10 +4107,11 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 29
+            "spell_power": 20,
+            "spell_hit_rating": 6
           },
           "armor_value": 0,
           "required_level": 60,
