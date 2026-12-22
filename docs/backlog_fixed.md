@@ -18,6 +18,7 @@ Secrets stay counts and names only here too.
 | Silithus had no secrets, recruit lines or achievements | Nine caches, three Easter eggs and one hidden zone, the Old Sky (four quests, two bosses, a painted night sky); lines from 20 recruits, eight landmarks for the player town | `tools/qa_hidden_zones.py`, `tools/qa_secrets.py`, `tools/qa_banter.py` |
 | Un'Goro's quest zones were missing from the achievements | `tools/build_legendary_setpieces.py` run again, with three landmarks of its own | the same builder |
 | Un'Goro's lines about its dinosaurs could have been said about the Landlord | A giant's line with no map of its own belongs to Un'Goro's (`world/banter_manager._elsewhere`) | `tools/build_banter_lines.py` |
+| The Plaguelands' four caves had good shapes and about ten things standing in each | Rebuilt with `tools/cave_kit.py`: bigger, lit, furnished, a way round in each, and a fight of its own for all eight bosses (`docs/cave_rebuild.md`) | `tools/audit_interiors.py` |
 | The Dungeon Atlas showed every heroic drop at item level 66, even in the water's dungeons, which pay 69 | It asks what the boss's own dungeon pays (`world/heroic.item_level_for`) | `world/atlas.drop_item` |
 | Every silithid in the game shared nine orange pictures | Silithus's hive is ink-black with its own 12 looks, and the Unjoined are white | `tools/qa_town.py`: every creature drops its look |
 | The pass out of Un'Goro was shut, and a notice in Marshal's Refuge said so | It's open, and the notice says who's been through | `tools/qa_portals.py` |

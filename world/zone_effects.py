@@ -425,7 +425,7 @@ CAVES = [
             "Scholomance: Lower Halls", "Scarlet Crypt", "The Marris Crypt", "Shadowfang Keep",
             "The Ossuary Below", "Scourge Cave", "The Kurgan")),
     (PLAGUE_CAVE, ("Thelgen Rock", "Stratholme", "Stratholme: Service Entrance", "Stratholme: Slaughter Square", "Plague Depths",
-                  "The Writhing Deep", "The Weeping Cave", "The Bone Mines")),
+                  "The Writhing Deep", "The Bone Mines")),
     (HALLS, ("Hearthglen", "Hearthglen: Mardenholde Keep", "Scarlet Monastery: Graveyard",
             "Scarlet Monastery: Library", "Scarlet Monastery: Armory", "Durnholde Keep", "Dun Garok",
             "Dire Maul: The Gordok Commons", "Dire Maul: The Evening Before",
@@ -457,6 +457,9 @@ CAVES = [
 for _p, _names in CAVES:
     for _n in _names:
         ZONES[_n] = _p
+#: it never stops raining in there (rebuilt 22 Dec 2026)
+ZONES["The Weeping Cave"] = _cave(0.26, tint={"layer": "shade_underwater", "strength": 0.12},
+                                  weather=[{"layer": "wx_rain_light", "strength": 0.24, "floor": 0.1, "tile": 14, "speed": (-20, 220)}])
 ZONES["The Widows' Nest"] = FALLOUT_CAVE(0.0)
 ZONES["The Drowned Seep"] = FALLOUT_CAVE(0.15)
 ZONES["The Exclusion Zone"] = FALLOUT_CAVE(0.1)

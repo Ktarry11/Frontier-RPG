@@ -72,6 +72,7 @@ def _load():
     from combat.encounters import dire_maul  # noqa: F401  (Dire Maul, 58-60, three wings and the evening)
     from combat.encounters import silithus_deeps  # noqa: F401  (Silithus: Tin Tamat and the Hive's Throat)
     from combat.encounters import ungoro_deeps  # noqa: F401  (Un'Goro: the Hall of Sorting, the Plume's Throat, three caves)
+    from combat.encounters import old_caves  # noqa: F401  (the rebuilt caves, 22 Dec 2026 on)
     from combat.encounters import hollow_below  # noqa: F401  (under the Bone Fields, 60, heroic only, three layers)
 
 

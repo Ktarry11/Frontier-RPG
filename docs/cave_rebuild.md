@@ -1,0 +1,32 @@
+# Rebuilding the old dungeons and caves
+
+Kyle, 22 Dec 2026: "the most use of your time on your own could be revamping old Dungeons and caves. Like all of them
+throughout the game." "make them more unique or beautiful etc. Make them memorable when possible. Eventually go through each
+one." "keep in mind movement when possible. That's why I don't like tight spirals." "Dungeons can be multiple levels / floors too."
+
+## How it's done
+- **The order** comes from `tools/audit_interiors.py`, worst first. It counts how much stands on the floor, how much is bare, how
+  narrow it is, how many ways round there are, and which bosses have a fight of their own. The look on the screen decides.
+- **The building** is `tools/cave_kit.py`: one plan a cave, holding its shape, ground, walls, water, light, props and bosses. No
+  passage is under 5 wide. Torches, lamps and pools light the ground round them.
+- **What's kept:** names, bosses, loot, quests, and everything the people outside say about the place. Its secrets are the same ones,
+  moved into the new walls (`cave_kit.py secrets`).
+- **What each one gets:** a shape no neighbour has, a way round as well as a way through, a fight that asks something from every
+  boss (`combat/encounters/old_caves.py`), and one thing you'd tell a friend about.
+
+## What the audit found (22 Dec 2026, 222 maps)
+The weak ones aren't the oldest. The first caves (Durotar, Deathknell, Tirisfal) and the early dungeons are well dressed. The bare
+ones are the caves made fast alongside the big zones: the Plaguelands, the Burning Steppes, the sea, Caelora, Deadwind, Dawnhaven,
+the Searing Gorge, Winterspring and Desolace.
+
+## Done
+| Cave | What you'd tell a friend |
+|---|---|
+| The Writhing Deep | The spider's laid out a wedding, pews and all, and the guests are wrapped up in their seats |
+| The Weeping Cave | It rains in there, and people have been leaving lanterns round the pool for her |
+| The Marris Crypt | A whole church with an organ and a choir, and the sexton's dug one grave more than he needs |
+| The Bone Mines | You're walking about inside a giant they're building, and its eyes are lit |
+
+## Next
+The Kurgan, the Dreadmaul Den, the Ember Clutch (Burning Steppes); the Whale Fall, the Humming Hole, the Bladder Grotto, the Pale
+Meander (the sea); the Stormsplit; then Caelora's.
