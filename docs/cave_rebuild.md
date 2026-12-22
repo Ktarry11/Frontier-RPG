@@ -117,6 +117,8 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Queen's Vault | There's ten thousand years of presents heaped round an empty throne, and a chair in front of every mirror |
 | Uldaman | The troggs have copied the dwarves' camp, tents in a row and a map table, and they've no idea what any of it's for |
 | Uldaman: The Hall of Records | The shelves are full from one end of the hall to the other, and they've got the next one ready |
+| Hearthglen | There's a Scarlet banner outside every house in town but one, and that one's been burned down |
+| Hearthglen: Mardenholde Keep | The general's sleeping on a camp bed behind her own throne, because he's got her rooms |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

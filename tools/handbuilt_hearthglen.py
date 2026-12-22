@@ -23,8 +23,13 @@ barracks off it, the great hall, and the stair up the tower.
         the Barracks                  8 Drillmaster Osric Pell        a whistle, and the barracks empties
         the Great Hall                9 High General Abbendis         the general who let Hale take her keep
         the Tower Top                10 Grand Crusader Victor Hale    the last boss; past him, the fast exit (one way)
+
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible") on
+tools/cave_kit.py: the same places, bosses, fights, loot and quests, and it's a town now, with streets and houses. What you remember: there's a
+Scarlet banner outside every house in Hearthglen but one, and that one's been burned down. Up at the keep the general's sleeping on a camp bed behind
+the throne, because he's got her rooms.
 """
-from tools.plaguelands_dungeon_kit import build_floor, generate_floor, preview
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 TOWN = "Hearthglen"
 KEEP = "Hearthglen: Mardenholde Keep"
@@ -34,126 +39,98 @@ BAKED = {TOWN: "assets/tiles/hearthglen/baked_town", KEEP: "assets/tiles/hearthg
 LEVELS = {TOWN: [58, 59], KEEP: [59, 60]}
 #: the door in North WPL (tools/handbuilt_wpl_north.LATER_PORTALS)
 OUTSIDE = {TOWN: (100, 6)}
+D = "durotar_caves/materials/"
 
-FLOOR = {
+#: the houses, and a banner by every door but one
+_HOUSES = [("sc_town_house", 37, 95), ("ek_townhouse", 95, 95), ("sc_town_house", 104, 95), ("sc_barracks", 113, 96), ("ek_village_inn", 28, 96), ("sc_town_house", 27, 47), ("ek_townhouse", 36, 47), ("sc_town_house", 104, 47), ("ek_trading_post", 113, 47)]
+_houses = [(n, x, y, 7, "core") for n, x, y in _HOUSES] + [("hg_banner", x + 5, y, 4, "core") for _n, x, y in _HOUSES] + [("ek_burnt_cottage", 47, 95, 6, "core"), ("strat_rubble", 51, 98, 2, "core")]
+PLANS = {
     TOWN: dict(
-        size=(140, 112),
-        desc="Hearthglen, the Scarlet Crusade's town on the hill: the lower street, the kennels and the infirmary, "
-             "the square and the chapel, and the barbican under the keep.",
-        rooms={"The Hearthglen Gate": ("rect", 58, 94, 82, 109, 2),
-               "The Kennels": ("rect", 4, 66, 30, 84, 2),
-               "The Infirmary": ("rect", 110, 64, 136, 84, 2),
-               "The Town Square": ("rect", 50, 40, 90, 60, 3),
-               "The Chapel of the Flame": ("rect", 56, 16, 84, 34, 2),
-               "The Barbican": ("rect", 98, 10, 126, 28, 2)},
-        links=[# the lower street, out from the gate to either end of the hill
-               ([(58, 98), (40, 94), (24, 90), (16, 84)], 3), ([(82, 98), (100, 94), (116, 90), (124, 84)], 3),
-               # the upper street, back across the hill above it
-               ([(16, 66), (28, 58), (50, 52)], 3), ([(124, 64), (110, 58), (90, 52)], 3),
-               ([(70, 40), (70, 34)], 2),
-               ([(90, 44), (102, 36), (110, 28)], 2)],
-        solids=[(67, 47, 73, 53),                               # the square's fountain
-                (10, 70, 14, 74), (20, 70, 24, 74),             # the kennel runs
-                (116, 68, 120, 72), (126, 68, 130, 72),         # the infirmary's wards
-                (64, 98, 66, 100), (74, 98, 76, 100)],          # the gatehouse's towers
-        pillars=[(61, 20), (77, 20), (61, 28), (77, 28)],
-        doors={"in": (70, 109), "down": (112, 12)},
-        bosses=[(70, 98, "High Protector Tarsen"), (17, 78, "Huntsman Radley"),
-                (124, 76, "Chirurgeon Maeve Ostrowski"), (70, 22, "High Clerist Hendrick"),
-                (112, 18, "High Protector Lorik")],
-        final="High Protector Lorik",
-        chests=[(6, 82), (134, 82), (82, 18)],
-        trash=[[(62, 104, "Hearthglen Templar", 58), (78, 104, "Hearthglen Arbalest", 58)],
-               [(44, 94, "Hearthglen Zealot", 58), (36, 92, "Hearthglen Templar", 58)],
-               [(96, 94, "Hearthglen Cleric", 58), (104, 92, "Hearthglen Arbalest", 58)],
-               [(8, 80, "Hearthglen Mastiff", 58), (26, 80, "Hearthglen Mastiff", 58)],
-               [(114, 80, "Hearthglen Field Medic", 58), (132, 78, "Hearthglen Templar", 58)],
-               [(30, 58, "Hearthglen Zealot", 59), (40, 54, "Hearthglen Arbalest", 59)],
-               [(108, 58, "Hearthglen Cleric", 59), (100, 54, "Hearthglen Zealot", 59)],
-               [(56, 44, "Hearthglen Templar", 59), (84, 56, "Hearthglen Cleric", 59)],
-               [(60, 30, "Hearthglen Zealot", 59), (80, 30, "Hearthglen Cleric", 59)],
-               [(104, 22, "Hearthglen Templar", 59), (120, 22, "Hearthglen Arbalest", 59)]],
-    ),
+        region=REGION, slug="hg_town", baked=BAKED[TOWN], seed=926, size=(140, 112), door=(70, 111), start=(70, 105), more_doors=[(112, 12)],
+        desc="Hearthglen, the Scarlet Crusade's town on the hill: the lower street, the kennels and the infirmary, the square and the chapel, and the barbican under the keep.",
+        rooms={"_lower_street": room(rect(6, 88, 134, 108, 3), "cobble", edge=[]), "The Hearthglen Gate": room(rect(56, 89, 84, 110, 2), "gravel", edge=[]),
+               "The Kennels": room(rect(3, 61, 35, 82, 2), "kennel", edge=[("hg_kennel", 3), ("hg_kennel", 3), ("sm_supply_crates", 3)]), "The Infirmary": room(rect(105, 61, 137, 82, 2), "wood", edge=[("scholo_specimen_jars", 3), ("sm_supply_crates", 3), ("sm_bookshelf", 4)]),
+               "_upper_street": room(rect(18, 40, 122, 56, 3), "cobble", edge=[]), "The Town Square": room(rect(46, 36, 94, 60, 3), "square", edge=[]),
+               "The Chapel of the Flame": room(rect(50, 7, 90, 31, 2), "chapel", edge=[]), "The Barbican": room(rect(98, 6, 134, 29, 2), "flag", edge=[("sm_weapon_rack", 3), ("hg_banner", 4), ("sm_supply_crates", 3)])},
+        links=[([(18, 96), (18, 74)], 11, "cobble"), ([(122, 96), (122, 74)], 11, "cobble"), ([(20, 68), (28, 50)], 11, "cobble"), ([(120, 68), (112, 50)], 11, "cobble"), ([(70, 44), (70, 24)], 12, "square"), ([(94, 46), (106, 36), (114, 22)], 11, "cobble")],
+        floors={"cobble": (D + "hg_cobble_dgsl", .92), "gravel": (D + "hg_gravel_dgsl", .92), "kennel": (D + "mh_kennel_dgsl", .95), "wood": (D + "hg_barracks_dgsl", .92), "square": (D + "strat_market_dgsl", .95), "chapel": (D + "hg_chapel_dgsl", .95), "flag": (D + "mh_flag_dgsl", .92)},
+        walls={"wall": (D + "mh_wall_dgsl", .90)}, cfg=dict(ao=0.42, lip_col=(0.62, 0.56, 0.52), deep_dark=0.46),
+        bosses=[(70, 97, "High Protector Tarsen"), (18, 70, "Huntsman Radley"), (122, 70, "Chirurgeon Maeve Ostrowski"), (70, 20, "High Clerist Hendrick"), (118, 19, "High Protector Lorik")], final="High Protector Lorik",
+        chests=[(7, 79), (133, 79), (86, 12)], bits=[("den_rock_rubble", 1)],
+        packs=[
+            (58, [(62, 104, "Hearthglen Templar"), (78, 104, "Hearthglen Arbalest")]),
+            (58, [(44, 94, "Hearthglen Zealot"), (36, 92, "Hearthglen Templar")]),
+            (58, [(96, 94, "Hearthglen Cleric"), (104, 92, "Hearthglen Arbalest")]),
+            (58, [(8, 80, "Hearthglen Mastiff"), (26, 80, "Hearthglen Mastiff")]),
+            (58, [(114, 80, "Hearthglen Field Medic"), (132, 78, "Hearthglen Templar")]),
+            (59, [(30, 58, "Hearthglen Zealot"), (40, 54, "Hearthglen Arbalest")]),
+            (59, [(108, 58, "Hearthglen Cleric"), (100, 54, "Hearthglen Zealot")]),
+            (59, [(56, 44, "Hearthglen Templar"), (84, 56, "Hearthglen Cleric")]),
+            (59, [(60, 30, "Hearthglen Zealot"), (80, 30, "Hearthglen Cleric")]),
+            (59, [(104, 22, "Hearthglen Templar"), (120, 22, "Hearthglen Arbalest")]),
+        ],
+        dressing=_houses + [("ek_scarlet_banner", 60, 93, 5, "core"), ("ek_scarlet_banner", 80, 93, 5, "core"), ("dw_iron_lamp", 58, 106, 4, "core"), ("dw_iron_lamp", 82, 106, 4, "core"), *[("dw_iron_lamp", x, 106, 4, "core") for x in (22, 42, 98, 118)], ("strat_grain_cart", 32, 105, 3, "core"), ("sc_supply_cart", 108, 105, 4, "core"),
+                            ("ek_farm_well", 12, 99, 4, "core"), ("ek_pillory", 128, 100, 4, "core"), ("sc_stable", 26, 66, 6, "core"),
+                            # the wards: beds in rows
+                            *[("mw_letter_bedroll", x, y, 2, "core") for x in (112, 118, 126, 132) for y in (68, 77)], ("scholo_alchemy_table", 122, 65, 3, "core"),
+                            ("strat_fountain", 70, 50, 6, "core"), *[("strat_stall_burned", x, y, 4, "core") for x, y in ((52, 57), (88, 57))], *[("dw_iron_lamp", x, y, 4, "core") for x in (56, 84) for y in (41, 57)], ("sc_pyre", 58, 48, 5, "core"), ("sc_pyre", 83, 48, 5, "core"),
+                            ("hg_organ", 70, 13, 5, "core"), ("sm_altar", 70, 17, 3, "core"), ("sm_glass_window", 58, 11, 5, "wall"), ("sm_glass_window", 82, 11, 5, "wall"), ("hg_reliquary", 62, 13, 4, "core"), ("hg_choir_stall", 78, 13, 3, "core"),
+                            *[("sm_pew", x, y, 3, "core") for x in (58, 82) for y in (20, 24, 28)], *[("sm_candelabra", x, 16, 4, "core") for x in (65, 75)], ("hg_war_table", 106, 14, 4, "core")]),
     KEEP: dict(
-        size=(120, 100),
-        desc="Mardenholde Keep, the citadel at the top of Hearthglen: the muster yard, the armoury and the barracks, "
-             "the great hall, and the tower where the Grand Crusader keeps his rooms.",
-        rooms={"The Keep Gate": ("rect", 50, 86, 70, 97, 2),
-               "The Muster Yard": ("rect", 20, 52, 100, 86, 4),
-               "The Armoury": ("rect", 3, 54, 15, 80, 2),
-               "The Barracks": ("rect", 105, 54, 117, 80, 2),
-               "The Great Hall": ("rect", 30, 20, 90, 44, 3),
-               "The Tower Top": ("lobes", [(100, 10, 9, 7)])},
-        links=[([(16, 66), (20, 66)], 2), ([(104, 66), (100, 66)], 2), ([(60, 52), (60, 44)], 3),
-               # the tower stair, narrow and climbing out of the hall's east end
-               ([(90, 32), (98, 28), (100, 17)], 2)],
-        solids=[(56, 66, 64, 72),                         # the yard's statue
-                (3, 66, 9, 68), (111, 66, 117, 68)],     # each side room's racks and bunks across its middle
-        pillars=[(38, 26), (50, 26), (68, 26), (80, 26), (38, 36), (50, 36), (68, 36), (80, 36)],
-        doors={"up": (60, 97), "exit": (108, 10)},
-        bosses=[(60, 78, "Scarlet Commander Marjhan"), (9, 60, "Armsmaster Grell"),
-                (111, 74, "Drillmaster Osric Pell"), (60, 30, "High General Abbendis"),
-                (100, 9, "Grand Crusader Victor Hale")],
-        final="Grand Crusader Victor Hale",
-        chests=[(6, 78), (114, 56), (34, 40)],
-        trash=[[(54, 90, "Mardenholde Halberdier", 59), (66, 90, "Mardenholde Halberdier", 59)],
-               [(30, 60, "Mardenholde Knight", 59), (36, 78, "Mardenholde Crossbowman", 59)],
-               [(90, 60, "Mardenholde Knight", 59), (84, 78, "Mardenholde Battle Priest", 59)],
-               [(46, 58, "Mardenholde Crossbowman", 59), (74, 58, "Mardenholde Halberdier", 59)],
-               [(6, 72, "Mardenholde Knight", 60), (12, 56, "Mardenholde Halberdier", 60)],
-               [(114, 62, "Mardenholde Crossbowman", 60), (108, 78, "Mardenholde Knight", 60)],
-               [(36, 30, "Mardenholde Battle Priest", 60), (44, 40, "Mardenholde Knight", 60)],
-               [(84, 30, "Mardenholde Halberdier", 60), (76, 40, "Mardenholde Battle Priest", 60)],
-               [(96, 22, "Mardenholde Knight", 60), (104, 16, "Mardenholde Crossbowman", 60)]],
-    ),
+        region=REGION, slug="hg_keep", baked=BAKED[KEEP], seed=927, size=(120, 100), door=(60, 99), start=(60, 93), more_doors=[(108, 10)],
+        desc="Mardenholde Keep, the citadel at the top of Hearthglen: the muster yard, the armoury and the barracks, the great hall, and the tower where the Grand Crusader keeps his rooms.",
+        rooms={"The Keep Gate": room(rect(44, 85, 76, 98, 2), "flag", edge=[]), "The Muster Yard": room(rect(20, 49, 100, 81, 3), "gravel", edge=[]), "The Armoury": room(rect(1, 51, 15, 81, 1), "ash", edge=[("sm_weapon_rack", 4), ("cs_armour_pile", 3), ("sm_supply_crates", 3)]),
+               "The Barracks": room(rect(105, 51, 119, 81, 1), "wood", edge=[]), "The Great Hall": room(rect(22, 13, 80, 42, 2), "carpet", edge=[]), "The Tower Top": room(lobes((102, 13, 15, 12)), "mosaic", edge=[])},
+        links=[([(60, 90), (60, 72)], 15, "flag"), ([(10, 66), (26, 66)], 9, "flag"), ([(110, 66), (94, 66)], 9, "flag"), ([(60, 56), (60, 36)], 15, "flag"), ([(74, 34), (94, 34), (102, 18)], 9, "flag")],
+        floors={"flag": (D + "mh_flag_dgsl", .92), "gravel": (D + "hg_gravel_dgsl", .90), "ash": (D + "strat_ash_dgsl", .95), "wood": (D + "hg_barracks_dgsl", .92), "carpet": (D + "mh_throne_carpet_dgsl", .92), "mosaic": (D + "hg_mosaic_dgsl", .95)},
+        walls={"wall": (D + "mh_wall_dgsl", .90)}, cfg=dict(ao=0.42, lip_col=(0.62, 0.56, 0.52), deep_dark=0.46),
+        bosses=[(60, 75, "Scarlet Commander Marjhan"), (8, 62, "Armsmaster Grell"), (112, 72, "Drillmaster Osric Pell"), (50, 26, "High General Abbendis"), (99, 12, "Grand Crusader Victor Hale")], final="Grand Crusader Victor Hale",
+        chests=[(5, 78), (115, 55), (26, 39)], bits=[("den_rock_rubble", 1)],
+        packs=[
+            (59, [(54, 90, "Mardenholde Halberdier"), (66, 90, "Mardenholde Halberdier")]),
+            (59, [(30, 60, "Mardenholde Knight"), (36, 78, "Mardenholde Crossbowman")]),
+            (59, [(90, 60, "Mardenholde Knight"), (84, 78, "Mardenholde Battle Priest")]),
+            (59, [(46, 58, "Mardenholde Crossbowman"), (74, 58, "Mardenholde Halberdier")]),
+            (60, [(6, 72, "Mardenholde Knight"), (12, 56, "Mardenholde Halberdier")]),
+            (60, [(114, 62, "Mardenholde Crossbowman"), (108, 78, "Mardenholde Knight")]),
+            (60, [(36, 30, "Mardenholde Battle Priest"), (44, 40, "Mardenholde Knight")]),
+            (60, [(84, 30, "Mardenholde Halberdier"), (76, 40, "Mardenholde Battle Priest")]),
+            (60, [(96, 22, "Mardenholde Knight"), (104, 16, "Mardenholde Crossbowman")]),
+        ],
+        dressing=[("hg_banner", 50, 89, 4, "core"), ("hg_banner", 70, 89, 4, "core"), ("den_torch", 47, 95, 3, "core"), ("den_torch", 73, 95, 3, "core"),
+                  # the yard: drawn up in ranks, and the straw ones they practise on
+                  *[("sm_training_dummy", x, y, 4, "core") for x in (28, 36, 44) for y in (59, 69)], *[("sm_training_dummy", x, 59, 4, "core") for x in (78, 86, 94)], ("tl_sparring_ring", 84, 74, 6, "core"), ("sm_weapon_rack", 24, 54, 3, "core"), ("sm_weapon_rack", 96, 54, 3, "core"), ("sm_saint_statue", 60, 63, 6, "core"),
+                  *[("ek_scarlet_banner", x, 53, 5, "core") for x in (48, 72)], ("sc_supply_cart", 28, 79, 4, "core"), ("dw_iron_lamp", 40, 79, 4, "core"), ("dw_iron_lamp", 80, 79, 4, "core"), ("dw_iron_lamp", 40, 53, 4, "core"), ("dw_iron_lamp", 80, 53, 4, "core"),
+                  # the armoury
+                  *[("sm_weapon_rack", x, y, 3, "core") for x in (4, 12) for y in (55, 71, 76)], ("bbc_weapon_rack", 4, 67, 3, "core"),
+                  # bunks
+                  *[("mw_letter_bedroll", x, y, 2, "core") for x in (108, 116) for y in (56, 60, 78)], ("sm_supply_crates", 116, 66, 3, "core"),
+                  # the great hall: the council's table, the throne, and her bed behind it
+                  ("hg_throne", 50, 21, 5, "core"), ("mw_letter_bedroll", 41, 17, 2, "core"), ("sm_candelabra", 37, 18, 3, "core"), ("dm_tribute_chest", 45, 17, 2, "core"), ("bbc_weapon_rack", 34, 17, 3, "core"),
+                  ("hg_war_table", 66, 24, 5, "core"), ("hg_war_table", 36, 30, 5, "core"), *[("sm_stone_column", x, y, 6, "core") for x in (28, 44, 72) for y in (24, 38)], *[("hg_banner", x, 17, 4, "core") for x in (56, 64, 72)], ("sm_candelabra", 44, 23, 4, "core"), ("sm_candelabra", 57, 23, 4, "core"),
+                  # his rooms
+                  ("ae_captain_chair", 94, 8, 3, "core"), ("sm_bookshelf", 100, 6, 4, "core"), ("scholo_desk", 90, 13, 3, "core"), ("sm_candelabra", 112, 17, 4, "core"), ("dm_tribute_chest", 107, 20, 3, "core"), ("si_rug_cushions", 95, 17, 3, False), ("hg_banner", 90, 19, 4, "core")]),
 }
-
-
-#: Kyle's dungeon props (sheet 8), set into the rooms by tools/plaguelands_dungeon_kit.auto_dress:
-#: room -> [(prop, height in tiles, "wall" | "free" | "floor", how many)]
-FLOOR[TOWN]["decor"] = {
-    "The Hearthglen Gate": [("hg_banner", 4, "wall", 2), ("dg_wall_torch", 3, "wall", 2)],
-    "The Kennels": [("hg_kennel", 3, "wall", 3), ("hg_kennel", 3, "free", 1)],
-    "The Infirmary": [("scholo_alchemy_table", 3, "free", 1), ("scholo_specimen_jars", 4, "wall", 2),
-                      ("sm_supply_crates", 3, "wall", 1)],
-    "The Town Square": [("strat_fountain", 4, "free", 1), ("hg_banner", 4, "wall", 3),
-                        ("strat_grain_cart", 3, "free", 1)],
-    "The Chapel of the Flame": [("sm_pew", 3, "free", 4), ("hg_organ", 4, "wall", 1), ("hg_choir_stall", 3, "wall", 2),
-                                ("sm_altar", 4, "wall", 1), ("hg_reliquary", 4, "wall", 1)],
-    "The Barbican": [("sm_weapon_rack", 4, "wall", 2), ("hg_banner", 4, "wall", 2)],
-}
-FLOOR[KEEP]["decor"] = {
-    "The Keep Gate": [("hg_banner", 4, "wall", 2), ("dg_wall_torch", 3, "wall", 2)],
-    "The Muster Yard": [("sm_training_dummy", 4, "free", 3), ("sm_weapon_rack", 4, "wall", 2)],
-    "The Armoury": [("sm_weapon_rack", 4, "wall", 4), ("sm_supply_crates", 3, "wall", 2)],
-    "The Barracks": [("sm_supply_crates", 3, "wall", 2), ("sm_training_dummy", 4, "free", 1)],
-    "The Great Hall": [("hg_throne", 4, "wall", 1), ("hg_banner", 4, "wall", 4), ("hg_war_table", 3, "free", 1),
-                       ("dg_wall_torch", 3, "wall", 2)],
-    "The Tower Top": [("hg_banner", 4, "wall", 2), ("sm_candelabra", 4, "floor", 2)],
-}
+KIT = CaveKit("hearthglen", PLANS)
+BOSSES = KIT.BOSSES
+#: what the content builders ask about each floor
+FLOOR = {n: dict(size=p["size"], bosses=p["bosses"], final=p["final"], trash=[[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in p["packs"]],
+                 rooms={k: r["shape"] for k, r in p["rooms"].items() if not k.startswith("_")}) for n, p in PLANS.items()}
 
 
 def build(name):
-    return build_floor(name, FLOOR[name], REGION)
+    return KIT.build(name)
 
 
-def build_baked(name):
-    """The bare floor the painter works from (tools/bake_plaguelands_dungeons.py)."""
-    return build_floor(name, FLOOR[name], REGION)
+build_baked = build
 
 
 def generate(name):
     """The floor as the game loads it (world/zone_generator.py)."""
-    return generate_floor(name, FLOOR[name], REGION, BAKED[name])
+    return KIT.generate(name)
 
 
 if __name__ == "__main__":
-    import sys
-    out = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     for n in FLOORS:
-        z, b = build(n)
-        door = z.door_tiles.get("in") or z.door_tiles.get("up")
-        print(f"{n}: {z.width}x{z.height} | bosses {len(z.boss_positions)} | reachable "
-              f"{len(b.reachable((door[0], door[1] - 2)))}")
-        if out:
-            preview(z, FLOOR[n], f"{out}/{n.replace(':', '').replace(' ', '_').lower()}.png")
+        z = generate(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in KIT.E.SKIPPED if k[0] == n])
