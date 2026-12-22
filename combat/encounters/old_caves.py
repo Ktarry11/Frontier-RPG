@@ -140,6 +140,30 @@ STONETALON AND THE BADLANDS
   Cinderwing             Burning All Day: on a row (brace); The Young Come Running: they go for the healer (pull them off).
   Flamecaller Ozrath     Calls It Up the Crack: (interrupt it); Next on the Fire: a doom (dispel the magic).
   Ashvex, Brood of the S Buried in the Scar: a healing absorb (heal them free); Under Both Wings: shared by everyone (all brace).
+FERALAS, THE ANCHORFIELDS, WINDSHEAR, THE WETLANDS
+  The Deep Mother        Lays Another Row: more of them (kill them); Waxed Over: a healing absorb (heal them free).
+  Tunnelmaster Zix'tal   Digs Straight Through You: a warned blow (brace); Breaks New Ground: stacks on the tank (cover them).
+  Warden-Captain Oris Ha Who Goes There: (interrupt it); Held for the Morning: takes somebody (burst them free).
+  The Keel-Heart         Crystal in the Blood: jumps (dispel the magic); The Shelf Drops an Inch: shared by everyone (all brace).
+  Driller Mozzik         Fire in the Hole, Probably: on a row (brace); Kicks the Boiler: mends the boss (interrupt it).
+  Old Pumice             Full of Holes: a healing absorb (heal them free); Blows Its Top: shared by everyone (all brace).
+  The Mother of Ooze     Something in the Water: jumps (dispel the disease); Comes Apart in Two: more of them (kill them).
+  Foreman Grisk          Shouts for the Shift: (interrupt it); Swings at the Wall: a warned blow (brace).
+  The Slime-Glutted Lurk In Up to the Elbow: takes somebody (burst them free); The Pit Slops Over: shared by everyone (all brace).
+  Kaelthrasa the Unchain Stretches Her Wings: on a row (brace); Everything She's Owed: a doom (dispel the magic).
+  Pen-Master Grukhar     Good Girl, Get Them: they go for the healer (pull them off); Hooded and Muzzled: slows the healer (dispel the curse).
+  Chainscale             Behind the Chain: every blow that lands is answered (stop hitting); The End of His Chain: stacks on the tank (cover them).
+ARATHI
+  Gor'mok the Pit Chief  Still Never Lost: a warned blow (brace); Goes to the Body: stacks on the tank (cover them).
+  Gruln Stonejaw         Between His Teeth: takes somebody (burst them free); Whistles the Birds Down: they go for the healer (pull them off).
+  Boulderfist Hal'dun    Speaks for the Stone: (interrupt it); Stone Round the Ankles: a healing absorb (heal them free).
+  Mauler Krakk           Clears the Table: on a row (brace); The Big Slow Swing: stacks on the tank (cover them).
+  The Barrow Warden      Back Down the Stair: takes somebody (burst them free); Words Over the Dead: slows the healer (dispel the curse).
+  Thane Aldric's Shade   The March Is Called: on a row (brace); The Water Comes Up: shared by everyone (all brace).
+  Captain Mory Vane      Runs Out the Guns: on a row (brace); All Hands on My Side: more of them (kill them).
+  Ledger-Keeper Ashkin   Reads Out Your Account: (interrupt it); Settles It Tonight: a doom (dispel the magic).
+  The Wrack-Drowned      Wound Into the Chain: takes somebody (burst them free); Rolls Right Over: shared by everyone (all brace).
+  Brinemaw               Salt in the Bite: jumps (dispel the poison); Barnacled Shut: every blow that lands is answered (stop hitting).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -682,7 +706,7 @@ class TheSeamEater(OldCaveBoss):
 
 @boss("Lanternjaw")
 class Lanternjaw(OldCaveBoss):
-    KIT = (0.42, 0.42)
+    KIT = (0.34, 0.34)
     MECHS = [M("remove", "Drinks You In", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
              M("doom", "Your Light Next", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
                school="nature", punish=(4, 8))]
@@ -853,6 +877,7 @@ class OldSplinterheart(OldCaveBoss):
 # ============================================================================== STONETALON AND THE BADLANDS
 @boss("Magmacore")
 class Magmacore(OldCaveBoss):
+    KIT = (0.7, 0.7)
     MECHS = [M("row", "The Crust Gives Way", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
              M("wall", "Skin of Black Glass", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]
 
@@ -900,3 +925,145 @@ class AshvexBroodOfTheScar(OldCaveBoss):
     MECHS = [M("absorb", "Buried in the Scar", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
                punish=(3, 8)),
              M("soak", "Under Both Wings", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]
+
+# ============================================================================== FERALAS, THE ANCHORFIELDS, WINDSHEAR, THE WETLANDS
+@boss("The Deep Mother")
+class TheDeepMother(OldCaveBoss):
+    MECHS = [M("summon", "Lays Another Row", creature="Zukk'ash Hive Worker", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("absorb", "Waxed Over", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8))]
+
+
+@boss("Tunnelmaster Zix'tal")
+class TunnelmasterZixtal(OldCaveBoss):
+    MECHS = [M("blow", "Digs Straight Through You", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("vuln", "Breaks New Ground", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Warden-Captain Oris Hale")
+class WardenCaptainOrisHale(OldCaveBoss):
+    KIT = (0.66, 0.66)
+    MECHS = [M("cast", "Who Goes There", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
+             M("remove", "Held for the Morning", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="arcane")]
+
+
+@boss("The Keel-Heart")
+class TheKeelHeart(OldCaveBoss):
+    MECHS = [M("spread", "Crystal in the Blood", every=(4, 3), first=3, power=(0.2, 0.4), dispel="magic", school="arcane"),
+             M("soak", "The Shelf Drops an Inch", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="arcane")]
+
+
+@boss("Driller Mozzik")
+class DrillerMozzik(OldCaveBoss):
+    MECHS = [M("row", "Fire in the Hole, Probably", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("cast", "Kicks the Boiler", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="fire")]
+
+
+@boss("Old Pumice")
+class OldPumice(OldCaveBoss):
+    MECHS = [M("absorb", "Full of Holes", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
+               punish=(3, 8)),
+             M("soak", "Blows Its Top", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="fire")]
+
+
+@boss("The Mother of Ooze")
+class TheMotherOfOoze(OldCaveBoss):
+    MECHS = [M("spread", "Something in the Water", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature"),
+             M("summon", "Comes Apart in Two", creature="Gelatinous Spawn", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Foreman Grisk")
+class ForemanGrisk(OldCaveBoss):
+    KIT = (0.6, 0.6)
+    MECHS = [M("cast", "Shouts for the Shift", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
+             M("blow", "Swings at the Wall", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Slime-Glutted Lurker")
+class TheSlimeGluttedLurker(OldCaveBoss):
+    KIT = (0.6, 0.6)
+    MECHS = [M("remove", "In Up to the Elbow", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("soak", "The Pit Slops Over", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="nature")]
+
+
+@boss("Kaelthrasa the Unchained")
+class KaelthrasaTheUnchained(OldCaveBoss):
+    MECHS = [M("row", "Stretches Her Wings", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("doom", "Everything She's Owed", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="fire", punish=(4, 8))]
+
+
+@boss("Pen-Master Grukhar")
+class PenMasterGrukhar(OldCaveBoss):
+    MECHS = [M("fixate", "Good Girl, Get Them", every=(5, 4), first=3, creatures=["Drowned-Pen Whelp"]),
+             M("slow", "Hooded and Muzzled", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
+
+
+@boss("Chainscale")
+class Chainscale(OldCaveBoss):
+    MECHS = [M("wall", "Behind the Chain", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("vuln", "The End of His Chain", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+# ============================================================================== ARATHI
+@boss("Gor'mok the Pit Chief")
+class GormokThePitChief(OldCaveBoss):
+    MECHS = [M("blow", "Still Never Lost", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("vuln", "Goes to the Body", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Gruln Stonejaw")
+class GrulnStonejaw(OldCaveBoss):
+    MECHS = [M("remove", "Between His Teeth", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("fixate", "Whistles the Birds Down", every=(5, 4), first=3, creatures=["Highland Fleshripper"])]
+
+
+@boss("Boulderfist Hal'dun")
+class BoulderfistHaldun(OldCaveBoss):
+    KIT = (0.64, 0.64)
+    MECHS = [M("cast", "Speaks for the Stone", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("absorb", "Stone Round the Ankles", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="nature",
+               punish=(3, 8))]
+
+
+@boss("Mauler Krakk")
+class MaulerKrakk(OldCaveBoss):
+    MECHS = [M("row", "Clears the Table", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+             M("vuln", "The Big Slow Swing", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Barrow Warden")
+class TheBarrowWarden(OldCaveBoss):
+    MECHS = [M("remove", "Back Down the Stair", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="shadow"),
+             M("slow", "Words Over the Dead", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
+
+
+@boss("Thane Aldric's Shade")
+class ThaneAldricsShade(OldCaveBoss):
+    MECHS = [M("row", "The March Is Called", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="shadow"),
+             M("soak", "The Water Comes Up", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost")]
+
+
+@boss("Captain Mory Vane")
+class CaptainMoryVane(OldCaveBoss):
+    MECHS = [M("row", "Runs Out the Guns", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
+             M("summon", "All Hands on My Side", creature="Wrackline Cutter", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Ledger-Keeper Ashkin")
+class LedgerKeeperAshkin(OldCaveBoss):
+    KIT = (0.64, 0.64)
+    MECHS = [M("cast", "Reads Out Your Account", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="shadow", punish=(3, 8)),
+             M("doom", "Settles It Tonight", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="shadow", punish=(4, 8))]
+
+
+@boss("The Wrack-Drowned")
+class TheWrackDrowned(OldCaveBoss):
+    MECHS = [M("remove", "Wound Into the Chain", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="frost"),
+             M("soak", "Rolls Right Over", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="frost")]
+
+
+@boss("Brinemaw")
+class Brinemaw(OldCaveBoss):
+    MECHS = [M("spread", "Salt in the Bite", every=(4, 3), first=3, power=(0.2, 0.4), dispel="poison", school="nature"),
+             M("wall", "Barnacled Shut", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25))]

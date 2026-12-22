@@ -19,8 +19,8 @@ from world.portal_art import is_entrance_art
 
 #: map name -> share of its repeated props to remove
 THIN = {
-    "Boulderfist Hall": 0.30, "Boulder'gor": 0.30, "Drywhisker Deeps": 0.30, "Stromgarde Keep": 0.30,
-    "The Drowned Barrow": 0.30, "Wrackline Hold": 0.30, "The Tidewrack": 0.30,
+    "Drywhisker Deeps": 0.30, "Stromgarde Keep": 0.30,
+    # Arathi's five caves were rebuilt with room in them (22 Dec 2026, tools/handbuilt_arathi_caves.py)
     "The Drownbell": 0.30,
 }
 #: map name -> (subzone, share): only the props inside that subzone are thinned

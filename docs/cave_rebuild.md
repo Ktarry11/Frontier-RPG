@@ -94,7 +94,18 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | The Ashvent | The side cave's full of people made out of ash, and they're all looking at the way in |
 | Dustbelch Grotto | There's a line of skulls down the middle of the two heads' den, and one half's spotless |
 | The Bone Hollow | You walk down a dragon's backbone under its ribs, and you fight the thing at the end inside its head |
+| The Zukk'ash Hive | They've put all the dirt in heaps, in rows, and every heap's exactly the same size |
+| The Keel | The captain's got a bed turned down for whoever's coming to relieve him, and he's kept the lamp lit |
+| Windshear Mine | There's a board by the door for days since the last explosion, and a whole crate of noughts under it |
+| Thelgen Rock | The foreman's put a fence of spikes across the dig, and they're pointing at his own side |
+| The Drowned Pens | There's a number on every pen, and somebody's crossed them out and written names |
+| Boulder'gor | He's kept a weapon off everybody he's beaten, and they're racked all the way round the pit |
+| Boulderfist Hall | They've sat a stone giant down at the head of the table |
+| The Drowned Barrow | The lamps are lit all the way down the stair, and they're still lit under the water |
+| Wrackline Hold | They gave her a cave instead of a ship, so she's built the front half of one onto the end of it |
+| The Tidewrack | Every bell off every ship it's pulled down is hung up round the edge, and they ring when it moves |
 
 ## Next
-The odd ones: the Zukk'ash Hive, the Drowned Pens, Thelgen Rock, Windshear Mine, the Venture Co. Mine and the Keel. After the caves, the dungeons by the same list: Khaz Varun, the
+The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and
+Howling Barrows (starter ones Kyle's walked a lot, so go gently). After the caves, the dungeons by the same list: Khaz Varun, the
 Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
