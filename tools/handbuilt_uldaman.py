@@ -15,19 +15,16 @@ ULDAMAN: THE HALL OF RECORDS (150x120, 43-45)
     the far end) -> south-west, the Reading Room (the Archivist) -> the Chamber of Khaz'mul (Archaedas) -> the fast exit
     up to Badlands North
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible")
+on tools/cave_kit.py: the same rooms, bosses, fights, loot and quests. What you remember: the troggs have copied the dwarves' camp, tents in a row,
+tool rack, map table and all, and they've no idea what any of it's for. Downstairs the shelves are full from one end of the hall to the other, and
+they've got the next one ready.
+
 HARD CONTRACTS (world/portal_manager.py)
-  The Excavation (80,118) <-> Badlands North (46,16); its STAIR_DOWN <-> the Hall's STAIR_UP; the Hall's FAST_EXIT
+  The Excavation (80,119) <-> Badlands North (46,16); its STAIR_DOWN <-> the Hall's STAIR_UP; the Hall's FAST_EXIT
   -> Badlands North.
 """
-from collections import deque
-
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-
-DP = "assets/tiles/dungeon_props/"
-SN = "assets/tiles/southern_needles/props/"
-BLD = "assets/buildings/"
-UD = "assets/tiles/underdark/props/"
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 EXC = "Uldaman"
 HALL = "Uldaman: The Hall of Records"
@@ -41,252 +38,91 @@ DESC = {
     HALL: "The vault under the dig: long halls of carved stone tablets, every one of them full, and stone keepers "
           "still at work on them. The newest tablets describe a world with one moon, and they're still being written.",
 }
-
-DOOR = {EXC: (80, 118)}
+DOOR = {EXC: (80, 119)}
 STAIR_DOWN = {EXC: (150, 8)}
 STAIR_UP = {HALL: (20, 2)}
 FAST_EXIT = {HALL: (147, 100)}
+SN, CS, KV, UD = "southern_needles/materials/sn_", "caves/seamless/", "tempest/materials/kv_", "underdark/materials/ud_"
 
-FLOOR = {
+_DIG = [("sn_scaffold", 6), ("rf_supply_crates", 3), ("di_ore_cart", 3), ("di_rubble", 3), ("rf_tool_rack", 3)]
+_TROGG = [("rf_trogg_nest", 3), ("bbc_skull_pile", 2), ("di_rubble", 3), ("rf_trogg_totem", 4)]
+_IRON = [("di_ore_cart", 3), ("di_crane_hook", 5), ("bbc_weapon_rack", 3), ("rf_supply_crates", 3), ("di_slag_heap", 3)]
+#: theirs, and the copy
+_camp = [("dh_camp_hearth", 80, 104, 3, "core"), ("dw_map_table", 88, 100, 3, "core"), ("rf_tool_rack", 74, 98, 3, "core"), ("dw_canvas_tent", 94, 107, 5, "core"), ("dw_mess_table", 66, 98, 3, "core"), ("sn_pulley_hoist", 98, 100, 6, "core"), ("sf_signboard", 90, 112, 3, "core")]
+_copy = [("rf_trogg_tent", x, 76, 4, "core") for x in (20, 27, 34, 41)] + [("dw_ogre_cookpot", 32, 83, 3, "core"), ("sf_signboard", 42, 84, 3, "core"), ("rf_tool_rack", 24, 84, 3, "core"), ("dw_map_table", 38, 88, 3, "core"), ("bone_pile", 28, 88, 3, "core")]
+#: the records, every shelf of them, and the one that's ready
+_shelves = [("fz_rune_stone" if (x // 7) % 3 else "ud_rune_stone", x, y, 4, "core") for x in range(12, 122, 7) for y in (41, 55) if not (x in range(15, 30) and y == 41 or x in range(30, 46) and y == 55 or x in range(94, 111) and y == 55 or x in range(110, 124) and y == 41)]
+PLANS = {
     EXC: dict(
-        size=(160, 120), start=(80, 114),
-        rooms={
-            "The Dig Face":          ("rect", 62, 96, 98, 116, 3),
-            "The Trogg Warrens":     ("lobes", [(34, 80, 16, 10), (20, 66, 8, 7), (44, 64, 7, 6)]),
-            "The Shadowforge Camp":  ("lobes", [(126, 80, 17, 10), (142, 66, 8, 6), (114, 64, 7, 5)]),
-            "The Long Gallery":      ("rect", 38, 40, 122, 50, 2),
-            "The Map Chamber":       ("lobes", [(80, 18, 20, 11), (60, 12, 6, 5), (100, 12, 6, 5)]),
-        },
-        deep=[],
-        land=[],
-        passages=[([(80, 119), (80, 112)], 2), ([(64, 104), (48, 92), (40, 88)], 2),
-                  ([(96, 104), (112, 92), (120, 88)], 2), ([(30, 72), (34, 58), (42, 48)], 2),
-                  ([(130, 72), (126, 58), (118, 48)], 2), ([(80, 40), (80, 28)], 2),
-                  ([(104, 12), (124, 10), (150, 8)], 1)],
-        cells=[(4, 30, 14, 40), (146, 38, 156, 48), (74, 56, 86, 64)],
-        cell_links=[([(12, 40), (16, 60)], 1), ([(150, 48), (144, 62)], 1), ([(80, 50), (80, 57)], 1)],
-        pillars=[(52, 42), (52, 47), (66, 42), (66, 47), (94, 42), (94, 47), (108, 42), (108, 47)],
-        bosses=[(22, 64, "Revelosh"), (142, 64, "Galgann Firehammer"), (80, 14, "Ironaya")],
-        final="Ironaya",
-        doors=[DOOR[EXC], STAIR_DOWN[EXC]],
-        dressing=[(SN + "sn_scaffold", 68, 100, 7, False), (SN + "sn_scaffold", 92, 100, 7, False),
-                  (SN + "sn_pulley_hoist", 86, 110, 6, False), (DP + "rf_tool_rack", 72, 110, 3, False),
-                  (DP + "rf_supply_crates", 90, 112, 3, False), (BLD + "di_ore_cart", 66, 112, 3, False),
-                  (DP + "rf_trogg_tent", 28, 84, 4, False), (DP + "rf_trogg_totem", 42, 76, 4, False),
-                  (DP + "rf_trogg_nest", 16, 70, 3, False), (DP + "bbc_skull_pile", 46, 84, 2, False),
-                  (BLD + "di_brazier", 118, 78, 3, False), (BLD + "di_forge_anvil", 132, 84, 3, False),
-                  (DP + "bbc_weapon_rack", 138, 76, 3, False), (BLD + "di_rubble", 112, 84, 3, False),
-                  (DP + "rf_fallen_pillar", 58, 46, 3, False), (DP + "rf_fallen_pillar", 102, 44, 3, False),
-                  (BLD + "di_dwarf_statue", 66, 18, 7, False), (BLD + "di_dwarf_statue", 94, 18, 7, False),
-                  (BLD + "di_rune_obelisk", 80, 24, 6, False)],
-    ),
+        region=REGION, slug="uldaman_excavation", baked=BAKED[EXC], seed=661, size=(160, 120), door=DOOR[EXC], start=(80, 113), more_doors=[STAIR_DOWN[EXC]], desc=DESC[EXC],
+        rooms={"The Dig Face": room(rect(56, 92, 104, 117, 3), "plank", edge=_DIG), "The Trogg Warrens": room(lobes((32, 80, 21, 13), (16, 63, 11, 10), (45, 63, 10, 9)), "trogg", edge=_TROGG),
+               "The Shadowforge Camp": room(lobes((128, 80, 21, 13), (144, 63, 11, 10), (113, 63, 10, 9)), "ash", edge=_IRON), "The Long Gallery": room(rect(34, 36, 126, 52, 2), "flag", "stone", edge=[]),
+               "The Map Chamber": room(lobes((80, 17, 27, 13), (54, 13, 9, 8), (106, 13, 9, 8)), "map", "stone", edge=[("di_rune_obelisk", 5), ("rf_fallen_pillar", 4)]),
+               "_c1": room(rect(4, 28, 18, 42, 1), "trogg", edge=[]), "_c2": room(rect(142, 32, 157, 45, 1), "ash", edge=[]), "_c3": room(rect(70, 59, 90, 71, 1), "flag", "stone", edge=[])},
+        links=[([(64, 106), (36, 86)], 10, "scree"), ([(96, 106), (124, 86)], 10, "scree"), ([(44, 62), (44, 46)], 10, "trogg"), ([(114, 62), (114, 46)], 10, "ash"), ([(80, 44), (80, 24)], 12, "flag"), ([(106, 13), (150, 8)], 7, "scree"),
+               ([(15, 60), (11, 36)], 6, "trogg"), ([(146, 60), (150, 40)], 6, "ash"), ([(80, 48), (80, 64)], 7, "flag")],
+        floors={"scree": (SN + "dust_pebbles", .74), "trogg": (CS + "rf_trogg_floor_a", .90), "plank": (CS + "rf_scaffold_floor_a", .92), "flag": (SN + "stone_terrace", .80), "ash": (CS + "rf_ore_floor_a", .86), "map": (UD + "dalaran_floor", .78)},
+        walls={"wall": (SN + "undercut", .74), "stone": (KV + "wall", .86)}, cfg=dict(ao=0.46, lip_col=(0.85, 0.65, 0.45), deep_dark=0.38),
+        bosses=[(18, 63, "Revelosh"), (142, 63, "Galgann Firehammer"), (80, 14, "Ironaya")], final="Ironaya", chests=[(9, 33), (150, 36), (80, 66)], bits=[("den_rock_rubble", 1), ("den_leg_bones", 1)],
+        packs=[
+            (40, [(74, 102, "Stonevault Ambusher"), (86, 102, "Stonevault Ambusher"), (80, 98, "Stonevault Oracle")]),
+            (40, [(48, 90, "Stonevault Ambusher"), (52, 94, "Stonevault Brute")]),
+            (41, [(34, 82, "Stonevault Brute"), (28, 78, "Stonevault Oracle"), (40, 78, "Stonevault Ambusher")]),
+            (41, [(44, 64, "Stonevault Oracle"), (40, 60, "Stonevault Brute")]),
+            (41, [(112, 92, "Shadowforge Surveyor"), (116, 94, "Shadowforge Sharpshooter")]),
+            (41, [(126, 82, "Shadowforge Surveyor"), (120, 78, "Shadowforge Sharpshooter"), (132, 78, "Shadowforge Surveyor")]),
+            (42, [(114, 64, "Shadowforge Sharpshooter"), (118, 60, "Earthen Custodian")]),
+            (42, [(46, 45, "Earthen Custodian"), (58, 44, "Stonevault Brute")]),
+            (42, [(80, 45, "Earthen Custodian"), (74, 44, "Shadowforge Surveyor"), (86, 46, "Stonevault Oracle")]),
+            (42, [(114, 45, "Earthen Custodian"), (100, 46, "Shadowforge Sharpshooter")]),
+            (42, [(64, 16, "Earthen Custodian"), (96, 16, "Earthen Custodian")]),
+        ],
+        dressing=_camp + _copy + [("di_smithy", 124, 74, 6, "core"), ("di_brazier", 118, 80, 4, "core"), ("di_brazier", 138, 80, 4, "core"), ("di_forge_anvil", 132, 88, 4, "core"), ("di_vault", 146, 57, 5, "core"), ("gob_strongbox_safe", 137, 59, 3, "core"),
+                                  *[("di_dwarf_statue", x, 42, 6, "core") for x in (52, 66, 94, 104)], *[("bbc_rune_pillar", x, 51, 5, "core") for x in (56, 68, 92, 102)], ("rf_fallen_pillar", 60, 47, 3, "core"), ("rf_fallen_pillar", 98, 47, 3, "core"),
+                                  ("di_dwarf_statue", 62, 14, 8, "core"), ("di_dwarf_statue", 98, 14, 8, "core"), ("ud_geode_open", 70, 24, 4, "core"), ("ud_arcane_brazier", 70, 10, 4, "core"), ("ud_arcane_brazier", 90, 10, 4, "core")]),
     HALL: dict(
-        size=(150, 120), start=(20, 6),
-        rooms={
-            "The Stair of Ages":        ("rect", 8, 4, 34, 22, 2),
-            "The Catalogue Galleries":  ("rect", 14, 40, 136, 54, 2),
-            "The Reading Room":         ("lobes", [(40, 82, 14, 10), (24, 88, 6, 5), (54, 74, 6, 4)]),
-            "The Chamber of Khaz'mul":  ("lobes", [(100, 92, 24, 15), (124, 96, 8, 6), (80, 84, 6, 5)]),
-        },
-        deep=[],
-        land=[],
-        passages=[([(20, 2), (20, 8)], 2), ([(22, 22), (22, 40)], 2), ([(40, 54), (40, 72)], 2),
-                  ([(100, 54), (100, 77)], 2), ([(54, 84), (76, 88)], 1), ([(132, 96), (147, 100)], 2)],
-        cells=[(110, 14, 120, 24), (6, 96, 16, 106)],
-        cell_links=[([(115, 40), (115, 24)], 1), ([(22, 90), (12, 98)], 1)],
-        pillars=[(30, 42), (30, 51), (46, 42), (46, 51), (62, 42), (62, 51), (78, 42), (78, 51), (94, 42), (94, 51),
-                 (110, 42), (110, 51)],
-        bosses=[(128, 47, "The Obsidian Sentinel"), (38, 78, "The Archivist"), (100, 86, "Archaedas")],
-        final="Archaedas",
-        doors=[STAIR_UP[HALL], FAST_EXIT[HALL]],
-        dressing=[(BLD + "di_rune_obelisk", 12, 8, 6, False), (BLD + "di_rune_obelisk", 30, 8, 6, False),
-                  (DP + "fz_rune_stone", 38, 44, 3, False), (DP + "fz_rune_stone", 70, 50, 3, False),
-                  (DP + "fz_rune_stone", 102, 44, 3, False), (DP + "rf_fallen_pillar", 86, 50, 3, False),
-                  (DP + "bbc_bookshelf", 30, 80, 4, False), (DP + "bbc_bookshelf", 48, 76, 4, False),
-                  (DP + "bbc_warlock_desk", 44, 86, 3, False), (DP + "bbc_candelabra", 32, 90, 3, False),
-                  (BLD + "di_dwarf_statue", 84, 82, 7, False), (BLD + "di_dwarf_statue", 116, 82, 7, False),
-                  (DP + "bbc_rune_pillar", 92, 100, 5, False), (DP + "bbc_rune_pillar", 108, 100, 5, False),
-                  (DP + "rf_summoning_circle", 100, 94, 3, False)],
-    ),
+        region=REGION, slug="uldaman_records", baked=BAKED[HALL], seed=662, size=(150, 120), door=STAIR_UP[HALL], start=(20, 6), more_doors=[FAST_EXIT[HALL]], desc=DESC[HALL],
+        rooms={"The Stair of Ages": room(rect(4, 3, 38, 25, 2), "pale", "band", edge=[("di_rune_obelisk", 6), ("ud_rune_stone", 4)]), "The Catalogue Galleries": room(rect(6, 35, 144, 57, 2), "terrace", edge=[]),
+               "The Reading Room": room(lobes((38, 85, 20, 14), (20, 91, 10, 9)), "pale", "band", edge=[("bbc_bookshelf", 4), ("fz_rune_stone", 4), ("bbc_candelabra", 3)]),
+               "The Chamber of Khaz'mul": room(lobes((102, 93, 29, 18), (128, 98, 12, 10)), "rune", edge=[("bbc_rune_pillar", 5), ("di_rune_obelisk", 5), ("ud_rune_stone", 4)]),
+               "_c1": room(rect(108, 12, 126, 26, 1), "terrace", edge=[]), "_c2": room(rect(4, 105, 18, 117, 1), "pale", "band", edge=[])},
+        links=[([(22, 18), (22, 44)], 12, "terrace"), ([(38, 50), (38, 80)], 11, "pale"), ([(102, 50), (102, 84)], 13, "rune"), ([(56, 86), (78, 91)], 8, "terrace"), ([(130, 98), (147, 100)], 8, "terrace"), ([(117, 20), (117, 42)], 6, "terrace"), ([(18, 95), (11, 111)], 6, "pale")],
+        floors={"terrace": (SN + "stone_terrace", .74), "pale": (SN + "sandstone_pale", .74), "rune": (UD + "rune_floor", .90)}, walls={"wall": (KV + "wall", .84), "band": (SN + "layered_stone", .66)}, cfg=dict(ao=0.44, lip_col=(0.80, 0.80, 0.95), deep_dark=0.38),
+        bosses=[(130, 47, "The Obsidian Sentinel"), (36, 82, "The Archivist"), (102, 87, "Archaedas")], final="Archaedas", chests=[(120, 17), (10, 112)], bits=[("den_rock_rubble", 1)],
+        packs=[
+            (43, [(14, 14, "Stone Steward"), (26, 16, "Stone Steward"), (20, 10, "Vault Warder")]),
+            (43, [(24, 46, "Vault Warder"), (36, 48, "Record Keeper")]),
+            (44, [(54, 46, "Stone Steward"), (58, 50, "Waking Earthen"), (52, 50, "Stone Steward")]),
+            (44, [(72, 46, "Record Keeper"), (84, 48, "Vault Warder")]),
+            (44, [(100, 46, "Waking Earthen"), (104, 50, "Record Keeper"), (98, 50, "Stone Steward")]),
+            (44, [(118, 46, "Vault Warder"), (120, 50, "Vault Warder")]),
+            (44, [(40, 66, "Record Keeper"), (44, 70, "Stone Steward")]),
+            (45, [(24, 86, "Waking Earthen"), (52, 74, "Record Keeper")]),
+            (45, [(100, 72, "Vault Warder"), (96, 76, "Waking Earthen")]),
+            (45, [(82, 92, "Waking Earthen"), (120, 94, "Waking Earthen"), (118, 98, "Record Keeper")]),
+        ],
+        dressing=_shelves + [("ab_lectern", 124, 55, 3, "core"), ("rf_tool_rack", 138, 40, 3, "core"), ("mw_engineer_bench", 133, 55, 3, "core"), ("sn_scaffold", 140, 54, 5, "core"),
+                             *[("ud_arcane_brazier", x, 46, 4, "core") for x in (30, 58, 86, 112)], ("bbc_warlock_desk", 38, 92, 3, "core"), ("bbc_warlock_desk", 30, 92, 3, "core"), ("bbc_warlock_desk", 46, 92, 3, "core"), ("ab_lectern", 38, 76, 3, "core"),
+                             ("di_dwarf_statue", 86, 84, 8, "core"), ("di_dwarf_statue", 118, 84, 8, "core"), ("rf_summoning_circle", 102, 97, 7, False), ("ud_arcane_brazier", 92, 104, 4, "core"), ("ud_arcane_brazier", 112, 104, 4, "core"), ("vz_treasure_pile", 114, 18, 3, "core")]),
 }
-
-BOSSES = {}
-
-
-def _shape(b, spec, base=None):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0), base=base)
-    elif spec[0] == "lobes":
-        b.lobes(spec[1], base=base)
-        hub = spec[1][0][:2]
-        for lobe in spec[1][1:]:                # each side lobe opens off the main one
-            b.corridor([hub, lobe[:2]], width=2)
-    else:
-        b.lobes([spec], base=base)
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (path, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            raise AssertionError((z.name, "prop with no floor within reach", path, x, y))
-        b.prop(f"{path}.png", spot[1], spot[2], h, solid=solid, fraction=0.3)
+KIT = CaveKit("uldaman", PLANS)
+BOSSES = KIT.BOSSES
 
 
 def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for d in spec["deep"]:
-        _shape(b, d, base="lava")
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec.get("pillars", []):
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    BOSSES[name] = {n: (x, y) for (x, y, n) in fixed}
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    return zone, b
-
-
-def _baked(name):
-    def f():
-        return build_floor(name)[0], None
-    return f
-
-
-build_exc_baked, build_hall_baked = _baked(EXC), _baked(HALL)
-
-
-def _trash(name):
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == EXC:
-        pack(40, (74, 102, "Stonevault Ambusher"), (86, 102, "Stonevault Ambusher"), (80, 98, "Stonevault Oracle"))
-        pack(40, (48, 90, "Stonevault Ambusher"), (52, 94, "Stonevault Brute"))
-        pack(41, (34, 82, "Stonevault Brute"), (28, 78, "Stonevault Oracle"), (40, 78, "Stonevault Ambusher"))
-        pack(41, (44, 64, "Stonevault Oracle"), (40, 60, "Stonevault Brute"))
-        pack(41, (112, 92, "Shadowforge Surveyor"), (116, 94, "Shadowforge Sharpshooter"))
-        pack(41, (126, 82, "Shadowforge Surveyor"), (120, 78, "Shadowforge Sharpshooter"),
-             (132, 78, "Shadowforge Surveyor"))
-        pack(42, (114, 64, "Shadowforge Sharpshooter"), (118, 60, "Earthen Custodian"))
-        pack(42, (46, 45, "Earthen Custodian"), (58, 44, "Stonevault Brute"))
-        pack(42, (80, 45, "Earthen Custodian"), (74, 44, "Shadowforge Surveyor"), (86, 46, "Stonevault Oracle"))
-        pack(42, (114, 45, "Earthen Custodian"), (100, 46, "Shadowforge Sharpshooter"))
-        pack(42, (64, 16, "Earthen Custodian"), (96, 16, "Earthen Custodian"))
-    else:
-        pack(43, (14, 14, "Stone Steward"), (26, 16, "Stone Steward"), (20, 10, "Vault Warder"))
-        pack(43, (24, 46, "Vault Warder"), (36, 48, "Record Keeper"))
-        pack(44, (54, 46, "Stone Steward"), (58, 50, "Waking Earthen"), (52, 50, "Stone Steward"))
-        pack(44, (72, 46, "Record Keeper"), (84, 48, "Vault Warder"))
-        pack(44, (100, 46, "Waking Earthen"), (104, 50, "Record Keeper"), (98, 50, "Stone Steward"))
-        pack(44, (118, 46, "Vault Warder"), (120, 50, "Vault Warder"))
-        pack(44, (40, 66, "Record Keeper"), (44, 70, "Stone Steward"))
-        pack(45, (24, 86, "Waking Earthen"), (52, 74, "Record Keeper"))
-        pack(45, (100, 72, "Vault Warder"), (96, 76, "Waking Earthen"))
-        pack(45, (82, 92, "Waking Earthen"), (120, 94, "Waking Earthen"), (118, 98, "Record Keeper"))
-    return T
-
-
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
+    return KIT.build(name)
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = list(FLOOR[name]["doors"]) + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in _trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    return zone
+    return KIT.generate(name)
+
+
+def _trash(name):
+    """The packs as (x, y, creature, level), for the content builder."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
 
 
 if __name__ == "__main__":
     for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
-        for y in range(0, z.height, 2):
-            print(''.join('B' if any(abs(x - bx) < 2 and abs(y - by) < 2 for bx, by, _n in z.boss_positions)
-                          else ('.' if z.is_walkable(x, y) else ' ') for x in range(0, z.width)))
+        z = generate_floor(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in KIT.E.SKIPPED if k[0] == n])

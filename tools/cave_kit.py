@@ -24,6 +24,7 @@ A plan is a dict:
     effects     what the air's like (shade, light, weather), where world/zone_effects.py doesn't already say
     glows       [("pool" or a floor key, colour, tiles, strength)]; torches, lamps and the rest light themselves
     bosses      [(x, y, name)], final=, chests=[(x, y)]
+    areas       {name: (x0, y0, x1, y1)} a named place made of more than one room
     packs       [(level, [(x, y, creature)])] a dungeon's trash, placed by hand; without it a cave rolls its own
     dressing    [(prop, x, y, height, "core" | "wall" | False)]
     bits        [(prop, height)] low things lying about in the middle of the floor, walked straight over
@@ -78,8 +79,8 @@ PALE = (190, 255, 215)
 LIGHTS = {"pale": (PALE, 2.4, .30), "warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2, .34), "green": (GREEN, 2.4, .34), "violet": (VIOLET, 2.4, .32),
           "red": (RED, 2.2, .34)}
 SHINES = {
-    "pale": ("dc_bleached_cluster", "pw_float_lantern"),
-    "warm": ("dw_iron_lamp", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
+    "pale": ("dc_bleached_cluster", "pw_float_lantern", "dm_lamp_w", "vz_water_mirror"),
+    "warm": ("dw_iron_lamp", "dm_candelabrum", "dh_lamp_post", "dh_street_lamp", "dh_camp_hearth", "dh_memorial_stone", "dh_lightwell_lit", "cs_camp_kettle", "wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
              "sk_stone_lantern", "campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier", "di_brazier", "kh_brazier", "na_barrel_brazier", "gs_brazier", "ip_brazier", "orc_brazier", "di_blast_furnace", "di_smeltery", "di_forge_anvil", "kh_forge", "kh_ancestor_shrine"),
@@ -88,7 +89,7 @@ SHINES = {
              "wt_glow_crystals", "wt_glow_ferns", "wt_light_seed", "sk_crystal_blue", "ff_last_crystal", "sk_rune_circle_storm", "lk_updraft",
              "ab_quench_tank", "ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
              "dc_oaren_lightpost", "dc_oaren_lantern_shrine", "ab_oaren_shrine", "ps_bog_lantern_post", "ps_fallen_lantern", "den_glow_mushrooms", "grotto_blue_brazier", "spirit_brazier", "grotto_glow_coral",
-             "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein", "fm_silver_brazier", "ud_arcane_brazier", "mz_frozen_eggs", "ud_crystal_float", "kh_lantern", "ashx_spirit_brazier"),
+             "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein", "fm_silver_brazier", "ud_arcane_brazier", "mz_frozen_eggs", "ud_crystal_float", "kh_lantern", "ashx_spirit_brazier", "dm_pylon_live", "vz_ancient_well"),
     "green": ("dw_egg_sacs", "dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms", "fw_fel_brazier", "fw_fel_crystals", "fw_fel_obelisk", "fw_demon_portal", "fw_shard_cage", "fw_summoning_dais"),
     "violet": ("ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
@@ -117,7 +118,7 @@ class CaveKit:
             assert not thin, (n, "too narrow to move in", thin)
             q = dict(p)
             q["links"] = [(pts, w, fl, "ruin") for (pts, w, fl) in p["links"]]
-            first = next(iter(p["rooms"].values()))
+            first = next(r for rn, r in p["rooms"].items() if not rn.startswith("_under"))      # not the lake: the way in
             cx, cy = (first["shape"][1][0][:2] if first["shape"][0] == "lobes" else
                       ((first["shape"][1] + first["shape"][3]) // 2, (first["shape"][2] + first["shape"][4]) // 2))
             q["links"].append(([p["door"], p["start"], (cx, cy)], 6, first["floor"], "ruin"))      # the way in
@@ -221,6 +222,8 @@ class CaveKit:
             _d, cx, cy = min((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-5, 6) for dx in range(-5, 6)
                              if (x + dx, y + dy) in reach)
             self.CHESTS[name].append((cx, cy))
+        for sub, (x0, y0, x1, y1) in P.get("areas", {}).items():      # a named place that's more than one room
+            zone.add_subzone(sub, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
         self.ROOM_NAMES[name].clear()
         for s in getattr(zone, "subzones", []) or []:
             if s["table_key"] != name:

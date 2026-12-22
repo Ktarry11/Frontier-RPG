@@ -25,299 +25,123 @@ THE QUEEN'S VAULT (170x140), 59-60: the Highborne dead's.
         5 Magistrix Elaria         the sorceress at the well: blue fire, and she drinks the well to heal
         6 Echo of the Queen        moonlight and water in the queen's shape: calls her court, then the sea
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"):
+the same rooms, bosses, fights, loot and quests on tools/cave_kit.py. The fallen columns were three tiles wide and they're seven. What you
+remember: upstairs, dinner's still laid the whole length of the Collapsed Gallery, and the sea's come up through the middle of the table. Downstairs,
+there's ten thousand years of presents heaped round the empty throne, and nobody's opened one.
+
 HARD CONTRACTS (world/portal_manager.py)
-  (90,148) <-> East Azshara (178,92), the Vault door in the Drowned Court
+  (90,149) <-> East Azshara (178,92), the Vault door in the Drowned Court
   STAIR_DOWN (162,12) on the Flooded Halls <-> STAIR_UP (20,2) on the Queen's Vault
   FAST_EXIT (164,117) on the Queen's Vault -> East Azshara, past the Echo of the Queen
 """
-from collections import deque
-
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 NAME = "The Drowned Palace"
 HALLS, VAULT = NAME, "The Drowned Palace: The Queen's Vault"
 FLOORS = (HALLS, VAULT)
 BAKED = {HALLS: "assets/tiles/azshara/baked_drowned_halls", VAULT: "assets/tiles/azshara/baked_queens_vault"}
 REGION = "East Azshara"
+DOOR, STAIR_DOWN, STAIR_UP, FAST_EXIT = (90, 149), (162, 12), (20, 2), (164, 117)
+AZ = "azshara/ground/az_"
 
-DOOR = (90, 148)
-STAIR_DOWN = (162, 12)
-STAIR_UP = (20, 2)
-FAST_EXIT = (164, 117)
-VZ = "assets/tiles/dungeon_props/vz_"
-
-FLOOR = {
+_WET = [("az_barnacle_statue", 5), ("sea_barnacle_rock", 3), ("dm_column_r", 5), ("sea_kelp_clump", 4), ("az_coral_cluster", 4)]
+_SEA = [("az_coral_cluster", 4), ("sea_table_coral", 3), ("kf_kelp_stalk", 5), ("sea_sea_fan", 4)]
+_SHELVES = [("vz_drowned_shelf", 5), ("vz_drowned_shelf", 5), ("dm_reading_desk", 3), ("sea_kelp_clump", 4)]
+#: dinner, laid from one end of the gallery to the other, with the sea through the middle of it
+_dinner = [("dm_banquet_w", 43, y, 3, "core") for y in (78, 84, 90, 96, 106)] + [("dm_chair", x, y, 2, "core") for y in (81, 87, 93) for x in (39, 47)] + \
+          [("dm_banquet_w", 17, y, 3, "core") for y in (62, 68, 74, 86)] + [("dm_chair", x, y, 2, "core") for y in (65, 71) for x in (13, 21)] + [("dm_banquet_r", 43, y, 3, "core") for y in (62,)] + [("dm_chair", 39, 66, 2, "core")]
+#: what's been brought her
+_presents = [(n, x, y, h, "core") for n, x, y, h in (
+    ("dm_tribute_chest", 138, 110, 3), ("vz_treasure_pile", 144, 107, 5), ("az_relic_crate", 151, 108, 4), ("dm_tribute_chest", 155, 111, 3), ("ae_belongings", 138, 127, 4), ("vz_treasure_pile", 145, 129, 5), ("dm_tribute_chest", 151, 128, 3), ("az_relic_crate", 155, 124, 4),
+    ("dm_tribute_chest", 130, 107, 3), ("az_relic_crate", 130, 130, 4), ("vz_treasure_pile", 124, 107, 4), ("ae_belongings", 123, 130, 4), ("dm_tribute_chest", 116, 106, 3), ("dm_tribute_chest", 115, 130, 3), ("az_relic_crate", 107, 107, 3), ("dm_harp", 137, 104, 4), ("dm_orrery", 137, 133, 4))]
+PLANS = {
     HALLS: dict(
-        size=(180, 150), start=(90, 144),
-        rooms={
-            "The Sunken Gate":      ("rect", 70, 122, 110, 144, 3),
-            "The Siren's Court":    ("lobes", [(90, 96, 26, 15)]),
-            "The Collapsed Gallery": ("rect", 14, 40, 46, 110, 2),
-            "The Drowned Archive":  ("rect", 10, 8, 60, 30, 2),
-            "The Throne of Tides":  ("lobes", [(118, 30, 34, 19)]),
-        },
-        # the sea, over the floor (impassable)
-        deep=[(76, 132, 3, 6), (104, 132, 3, 6),              # the gate's two drowned basins
-              (90, 96, 20, 10),                               # the court's pool
-              ("rect", 13, 41, 47, 109),                      # the gallery: all of it gone into the sea...
-              (118, 30, 35, 20)],                             # the Tidelord's sea, wall to wall
-        # ...and the floor laid back over it: ledges, islands, fallen columns
-        land=[("rect", 38, 74, 46, 110), ("rect", 14, 50, 22, 86), ("rect", 38, 40, 46, 64),   # the gallery's ledges
-              ("rect", 14, 40, 46, 46),                       # its north landing
-              (90, 92, 6, 4),                                 # Ssiriss's coral dais
-              (118, 27, 10, 7),                               # the Tidelord's island
-              (90, 25, 6, 5), (148, 22, 5, 4)],               # the landings either side of it
-        # widths are _carve_path's: about 2w + 1 tiles across, so a fallen column (w 1) is three tiles wide
-        passages=[([(90, 149), (90, 140)], 2),                # the door, up the sunken steps
-                  ([(90, 124), (90, 108)], 2),                # gate -> court
-                  ([(90, 109), (90, 94)], 1),                 # the fallen column out to the dais
-                  ([(68, 100), (42, 100)], 2),                # court -> gallery (onto the east ledge)
-                  ([(42, 80), (18, 80)], 1),                  # fallen column, east ledge -> west
-                  ([(18, 56), (42, 56)], 1),                  # fallen column, west ledge -> east
-                  ([(26, 44), (26, 26)], 2),                  # gallery -> archive
-                  ([(58, 18), (86, 24)], 2),                  # archive -> throne of tides
-                  ([(84, 30), (112, 27)], 1),                 # the column bridge out to the throne island
-                  ([(124, 27), (150, 22), (158, 15), (162, 12)], 1)],   # island -> the flooded stair
-        cells=[(62, 8, 72, 16), (2, 62, 10, 72), (156, 28, 166, 36)],
-        cell_links=[([(58, 12), (64, 12)], 1), ([(8, 67), (16, 67)], 1), ([(151, 24), (158, 31)], 1)],
-        bosses=[(90, 91, "Lady Ssiriss"), (35, 14, "The Drowned Chamberlain"), (118, 25, "Tidelord Vashj'ren")],
-        final="Tidelord Vashj'ren",
-        doors=[DOOR, STAIR_DOWN],
-        dressing=[("flooded_stair", 90, 141, 6, False), ("drowned_colonnade", 78, 126, 5, False),
-                  ("drowned_colonnade", 102, 126, 5, False), ("coral_throne", 90, 89, 5, False),
-                  ("fallen_chandelier", 72, 108, 4, False), ("naga_shrine", 108, 86, 5, False),
-                  ("drowned_shelf", 14, 11, 5, False), ("drowned_shelf", 22, 11, 5, False),
-                  ("drowned_shelf", 48, 11, 5, False), ("drowned_shelf", 56, 11, 5, False),
-                  ("drowned_shelf", 14, 29, 5, False), ("drowned_shelf", 56, 29, 5, False),
-                  ("naga_shrine", 90, 22, 5, False), ("naga_shrine", 148, 20, 4, False),
-                  ("flooded_stair", 162, 15, 5, False)],
-    ),
+        region=REGION, slug="drowned_halls", baked=BAKED[HALLS], seed=691, size=(180, 150), door=DOOR, start=(90, 143), more_doors=[STAIR_DOWN],
+        desc="Queen Azshara's palace in Zin-Azshari, half fallen into the sea. The naga hold its flooded halls.",
+        rooms={"_under_gallery": room(rect(8, 36, 52, 114), "sea", edge=[]), "_under_tides": room(lobes((120, 30, 40, 24)), "sea", edge=[]),
+               "The Sunken Gate": room(rect(64, 119, 116, 145, 3), "barnacle", edge=_WET), "_basin_w": room(lobes((77, 132, 5, 6)), "sea", edge=[]), "_basin_e": room(lobes((103, 132, 5, 6)), "sea", edge=[]),
+               "The Siren's Court": room(lobes((90, 93, 32, 20)), "mosaic", edge=_WET), "_pool": room(lobes((90, 92, 22, 12)), "sea", edge=[]), "_dais": room(lobes((90, 90, 10, 6.5)), "coral", edge=[]), "_column": room(rect(86, 92, 94, 108), "marble", edge=[]),
+               "_ledge_e": room(rect(36, 73, 52, 114), "seaweed", edge=[]), "_ledge_w": room(rect(8, 53, 25, 91), "seaweed", edge=[]), "_ledge_n": room(rect(36, 36, 52, 67), "seaweed", edge=[]), "_landing": room(rect(8, 36, 52, 47), "seaweed", edge=[]),
+               "The Drowned Archive": room(rect(6, 5, 66, 32, 2), "kelp", edge=_SHELVES), "_isle": room(lobes((120, 27, 15, 10)), "coral", edge=_SEA), "_near": room(lobes((87, 25, 10, 9)), "marble", edge=_SEA), "_far": room(lobes((153, 23, 10, 9)), "marble", edge=_SEA)},
+        areas={"The Collapsed Gallery": (8, 36, 52, 114), "The Throne of Tides": (78, 6, 160, 54)},
+        links=[([(90, 126), (90, 106)], 11, "barnacle"), ([(66, 100), (44, 100)], 9, "marble"), ([(44, 80), (16, 80)], 7, "marble"), ([(16, 58), (44, 58)], 7, "marble"), ([(26, 40), (26, 24)], 11, "kelp"), ([(60, 18), (88, 24)], 10, "kelp"), ([(88, 27), (120, 27)], 7, "marble"),
+               ([(120, 27), (153, 23)], 7, "marble"), ([(153, 22), (162, 12)], 8, "marble")],
+        solid_floors=("sea",), glows=[("sea", (40, 130, 150), 2.6, .24)],
+        floors={"sea": (AZ + "sea_deep", .92), "marble": (AZ + "wet_marble", .92), "barnacle": (AZ + "barnacle_marble", .86), "mosaic": (AZ + "drowned_mosaic", .92), "seaweed": (AZ + "seaweed_marble", .88), "kelp": (AZ + "kelp_floor", .84), "coral": (AZ + "coral_stone", .92)},
+        walls={"wall": (AZ + "tidepool_rock", .55)}, cfg=dict(ao=0.46, lip_col=(0.70, 0.90, 0.95), deep_dark=0.42),
+        bosses=[(90, 90, "Lady Ssiriss"), (35, 14, "The Drowned Chamberlain"), (120, 25, "Tidelord Vashj'ren")], final="Tidelord Vashj'ren", chests=[(68, 92), (12, 57), (158, 26)], bits=[("sea_sea_stars", 1), ("den_rock_rubble", 1)],
+        packs=[
+            (59, [(82, 136, "Zin-Azshari Myrmidon"), (98, 136, "Zin-Azshari Myrmidon"), (90, 130, "Zin-Azshari Siren")]),
+            (59, [(80, 124, "Zin-Azshari Royal Guard"), (100, 124, "Zin-Azshari Tidecaller")]),
+            (59, [(70, 100, "Zin-Azshari Siren"), (72, 92, "Zin-Azshari Siren"), (68, 96, "Zin-Azshari Royal Guard")]),
+            (59, [(110, 100, "Zin-Azshari Myrmidon"), (110, 92, "Drowned Highborne"), (112, 96, "Zin-Azshari Tidecaller")]),
+            (60, [(90, 84, "Zin-Azshari Royal Guard"), (82, 84, "Zin-Azshari Siren")]),
+            (59, [(42, 100, "Hydra Spawn"), (42, 92, "Hydra Spawn"), (42, 86, "Zin-Azshari Tidecaller")]),
+            (60, [(18, 74, "Zin-Azshari Myrmidon"), (18, 66, "Drowned Highborne"), (18, 60, "Zin-Azshari Siren")]),
+            (60, [(42, 50, "Zin-Azshari Royal Guard"), (42, 44, "Hydra Spawn")]),
+            (60, [(20, 22, "Drowned Highborne"), (24, 18, "Drowned Highborne"), (16, 18, "Zin-Azshari Tidecaller")]),
+            (60, [(48, 22, "Drowned Highborne"), (52, 16, "Zin-Azshari Siren"), (44, 18, "Drowned Highborne")]),
+            (60, [(88, 22, "Zin-Azshari Royal Guard"), (92, 26, "Zin-Azshari Royal Guard"), (86, 18, "Zin-Azshari Tidecaller")]),
+            (60, [(114, 32, "Zin-Azshari Myrmidon"), (122, 32, "Hydra Spawn"), (118, 33, "Zin-Azshari Siren")]),
+            (60, [(148, 22, "Zin-Azshari Royal Guard"), (150, 20, "Zin-Azshari Myrmidon")]),
+        ],
+        dressing=_dinner + [("vz_flooded_stair", 90, 139, 6, False), ("vz_drowned_colonnade", 71, 123, 6, "core"), ("vz_drowned_colonnade", 109, 123, 6, "core"), ("az_naga_banner", 82, 122, 5, "core"), ("az_naga_banner", 99, 122, 5, "core"),
+                            ("vz_coral_throne", 90, 88, 5, "core"), ("vz_fallen_chandelier", 74, 107, 5, "core"), ("vz_naga_shrine", 113, 84, 5, "core"), ("vz_naga_shrine", 67, 84, 5, "core"), ("az_giant_clam", 80, 77, 4, "core"), ("az_giant_clam", 100, 77, 4, "core"),
+                            ("vz_drowned_shelf", 20, 20, 5, "core"), ("vz_drowned_shelf", 48, 20, 5, "core"), ("vz_drowned_shelf", 34, 28, 5, "core"), ("dm_reading_desk", 35, 10, 4, "core"), ("dm_stopped_clock", 28, 9, 5, "core"), ("dm_stopped_clock", 43, 9, 5, "core"),
+                            ("dc_throne_door", 120, 20, 6, "core"), ("vz_coral_throne", 120, 23, 6, "core"), ("dc_sythara_statue", 110, 24, 6, "core"), ("dc_sythara_statue", 130, 24, 6, "core"), ("vz_naga_shrine", 87, 20, 5, "core"), ("vz_naga_shrine", 150, 17, 5, "core"),
+                            # what's sticking up out of the sea
+                            ("az_drowned_spire", 30, 72, 7, "wall"), ("dm_column_r", 30, 98, 6, "wall"), ("dm_column_r", 31, 52, 5, "wall"), ("az_drowned_spire", 103, 44, 7, "wall"), ("az_drowned_obelisk", 136, 45, 7, "wall"), ("dm_column_r", 104, 14, 6, "wall"), ("dm_column_r", 138, 13, 6, "wall"), ("vz_fallen_chandelier", 29, 86, 4, "wall")]),
     VAULT: dict(
-        size=(170, 140), start=(20, 6),
-        rooms={
-            "The Air Pocket":             ("rect", 6, 4, 34, 26, 2),
-            "The Moonguard Processional": ("rect", 40, 9, 132, 25, 2),
-            "The Arcanum":                ("lobes", [(120, 64, 26, 18)]),
-            "The Hall of Mirrors":        ("rect", 30, 52, 84, 74, 2),
-            "The Queen's Throne Room":    ("rect", 20, 100, 154, 134, 4),
-        },
-        deep=[(122, 66, 8, 6)],                               # the ancient well's arcane water
-        land=[],
-        passages=[([(20, 2), (20, 8)], 2),                    # down from the flooded stair
-                  ([(32, 16), (42, 16)], 2),
-                  ([(126, 22), (126, 52)], 2),                # processional -> arcanum
-                  ([(97, 64), (82, 64)], 2),                  # arcanum -> hall of mirrors
-                  ([(56, 72), (56, 102)], 3),                 # mirrors -> throne room
-                  ([(152, 117), (165, 117)], 2)],             # past the throne: the fast exit
-        cells=[(30, 80, 44, 92), (66, 80, 80, 92), (140, 44, 150, 54)],
-        cell_links=[([(37, 72), (37, 82)], 1), ([(73, 72), (73, 82)], 1), ([(142, 52), (134, 60)], 1)],
-        pillars=[(56, 12), (56, 21), (74, 12), (74, 21), (92, 12), (92, 21), (110, 12), (110, 21),
-                 (44, 104), (44, 129), (70, 104), (70, 129), (96, 104), (96, 129), (122, 104), (122, 129)],
-        bosses=[(126, 17, "The Moonguard Revenant"), (122, 55, "Magistrix Elaria the Undying"),
-                (146, 117, "Echo of the Queen")],
-        final="Echo of the Queen",
-        doors=[STAIR_UP, FAST_EXIT],
-        dressing=[("vault_door", 20, 10, 5, False), ("ancient_well", 122, 74, 7, False),
-                  ("artifact_pedestal", 104, 56, 4, False), ("artifact_pedestal", 140, 72, 4, False),
-                  ("water_mirror", 38, 55, 5, False), ("water_mirror", 50, 55, 5, False),
-                  ("water_mirror", 64, 55, 5, False), ("water_mirror", 76, 55, 5, False),
-                  ("treasure_pile", 37, 90, 4, False), ("treasure_pile", 73, 90, 4, False),
-                  ("treasure_pile", 145, 52, 3, False),
-                  ("queens_throne", 150, 116, 8, False), ("artifact_pedestal", 134, 106, 4, False),
-                  ("artifact_pedestal", 134, 128, 4, False)],
-    ),
+        region=REGION, slug="queens_vault", baked=BAKED[VAULT], seed=692, size=(170, 140), door=STAIR_UP, start=(20, 6), more_doors=[FAST_EXIT],
+        desc="A dry vault under the sea, held up by the queen's wards, gold and violet and untouched. The Highborne dead still keep it for her.",
+        rooms={"The Air Pocket": room(rect(4, 3, 38, 28, 2), "wet", edge=[("dm_planter_w", 3), ("az_coral_cluster", 4), ("dm_column_w", 5)]), "The Moonguard Processional": room(rect(42, 6, 138, 28, 2), "moon", edge=[]),
+               "The Arcanum": room(lobes((122, 64, 31, 20)), "violet", edge=[("vz_artifact_pedestal", 4), ("dm_pylon_live", 5), ("az_arcane_crystal", 4), ("dm_bookcase", 5)]), "The Hall of Mirrors": room(rect(24, 49, 90, 77, 2), "slab", edge=[]),
+               "The Queen's Throne Room": room(rect(12, 98, 158, 136, 4), "paving", edge=[]), "_t1": room(rect(22, 82, 42, 94, 1), "slab", edge=[]), "_t2": room(rect(68, 82, 88, 94, 1), "slab", edge=[]), "_t3": room(rect(142, 34, 158, 46, 1), "violet", edge=[])},
+        links=[([(32, 16), (50, 16)], 11, "wet"), ([(126, 22), (124, 50)], 12, "moon"), ([(100, 64), (82, 64)], 11, "violet"), ([(55, 68), (55, 106)], 12, "slab"), ([(150, 117), (164, 117)], 8, "paving"), ([(32, 74), (32, 86)], 6, "slab"), ([(78, 74), (78, 86)], 6, "slab"), ([(138, 54), (148, 42)], 6, "violet")],
+        pools=[(122, 68, 9, 5.5, 0)], solid_pools=True, water=(AZ + "wet_marble", .9, AZ + "arcane_water", 1.0), glows=[("pool", (120, 120, 255), 3.0, .46)],
+        floors={"wet": (AZ + "wet_marble", .90), "moon": (AZ + "moon_mosaic", .92), "violet": (AZ + "violet_tile", .90), "slab": (AZ + "plaza_slab", .84), "paving": (AZ + "highborne_paving", .88)}, walls={"wall": (AZ + "sea_deep", .86)},
+        cfg=dict(ao=0.35, lip_col=(0.75, 0.95, 1.0), deep_dark=0.55),
+        bosses=[(126, 17, "The Moonguard Revenant"), (122, 55, "Magistrix Elaria the Undying"), (140, 117, "Echo of the Queen")], final="Echo of the Queen", chests=[(28, 90), (82, 90), (152, 38)], bits=[],
+        packs=[
+            (59, [(14, 18, "Vault Hound"), (24, 20, "Vault Hound"), (20, 16, "Tormented Courtier")]),
+            (59, [(50, 16, "Moonguard Sentinel"), (52, 20, "Moonguard Sentinel"), (48, 12, "Highborne Spellbinder")]),
+            (60, [(82, 16, "Moonguard Sentinel"), (84, 20, "Queen's Handmaiden"), (80, 12, "Tormented Courtier")]),
+            (60, [(102, 16, "Arcane Sentry"), (104, 20, "Moonguard Sentinel")]),
+            (60, [(104, 66, "Mana Wyrm"), (106, 72, "Mana Wyrm"), (100, 64, "Highborne Spellbinder")]),
+            (60, [(138, 66, "Ley Beast"), (136, 74, "Arcane Sentry"), (140, 60, "Highborne Spellbinder")]),
+            (60, [(122, 78, "Arcane Sentry"), (116, 80, "Mana Wyrm")]),
+            (60, [(70, 62, "Queen's Handmaiden"), (74, 66, "Tormented Courtier"), (66, 66, "Highborne Spellbinder")]),
+            (60, [(40, 64, "Moonguard Sentinel"), (44, 68, "Vault Hound"), (36, 60, "Queen's Handmaiden")]),
+            (60, [(40, 112, "Moonguard Sentinel"), (40, 122, "Moonguard Sentinel"), (34, 117, "Highborne Spellbinder")]),
+            (60, [(82, 110, "Queen's Handmaiden"), (82, 124, "Tormented Courtier"), (88, 117, "Arcane Sentry")]),
+            (60, [(112, 112, "Moonguard Sentinel"), (112, 122, "Ley Beast"), (118, 117, "Queen's Handmaiden")]),
+        ],
+        dressing=_presents + [("vz_vault_door", 20, 11, 6, "core"), *[("az_noble_statue", x, y, 6, "core") for x in (54, 70, 86, 102) for y in (12, 27)], *[("dm_lamp_w", x, y, 5, "core") for x in (62, 78, 94, 110) for y in (12, 27)],
+                              ("vz_ancient_well", 122, 77, 6, "core"), ("dm_orrery", 106, 54, 5, "core"), ("dm_reading_desk", 138, 54, 4, "core"),
+                              # the mirrors, and a chair in front of every one
+                              *[("vz_water_mirror", x, 55, 6, "core") for x in (32, 44, 56, 68, 80)], *[("dm_chair", x, 60, 2, "core") for x in (32, 44, 56, 68, 80)], *[("dm_candelabrum", x, 75, 4, "core") for x in (40, 68, 86)], ("dm_harp", 28, 73, 4, "core"),
+                              ("vz_treasure_pile", 36, 88, 5, "core"), ("vz_treasure_pile", 74, 88, 5, "core"), ("vz_treasure_pile", 148, 41, 4, "core"), ("dm_tribute_chest", 25, 86, 3, "core"), ("dm_tribute_chest", 85, 86, 3, "core"),
+                              ("vz_queens_throne", 149, 118, 9, "core"), *[("dm_column_w", x, y, 7, "core") for x in (22, 40, 72, 88, 104) for y in (106, 133)], *[("dm_lamp_w", x, y, 5, "core") for x in (31, 64, 80, 96) for y in (106, 133)], ("dm_fountain_w", 28, 119, 6, "core")]),
 }
-
-BOSSES = {}
-
-
-def _shape(b, spec, base=None):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0), base=base)
-    elif spec[0] == "lobes":
-        b.lobes(spec[1], base=base)
-    else:
-        b.lobes([spec], base=base)
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            raise AssertionError((z.name, "prop with no floor within reach", name, x, y))
-        b.prop(f"{VZ}{name}.png", spot[1], spot[2], h, solid=solid, fraction=0.3)
+KIT = CaveKit("drowned_palace", PLANS)
+BOSSES = KIT.BOSSES
 
 
 def build_floor(name):
-    spec = FLOOR[name]
-    W, H = spec["size"]
-    zone = Tilemap(name, W, H, {
-        HALLS: "Queen Azshara's palace in Zin-Azshari, half fallen into the sea. The naga hold its flooded halls.",
-        VAULT: "A dry vault under the sea, held up by the queen's wards, gold and violet and untouched. The "
-               "Highborne dead still keep it for her.",
-    }[name])
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for d in spec["deep"]:
-        _shape(b, d, base="lava")
-    for d in spec["land"]:
-        _shape(b, d)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec.get("pillars", []):
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((name, "boss standing in rock or sea", n, x, y))
-        fixed.append((x, y, n))
-    BOSSES[name] = {n: (x, y) for (x, y, n) in fixed}
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((name, "unreachable", missing))
-    zone.add_subzone(name, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
-    return zone, b
-
-
-def build_halls_baked():
-    return build_floor(HALLS)[0], None
-
-
-def build_vault_baked():
-    return build_floor(VAULT)[0], None
-
-
-def _trash(name):
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    if name == HALLS:
-        # the Sunken Gate
-        pack(59, (82, 136, "Zin-Azshari Myrmidon"), (98, 136, "Zin-Azshari Myrmidon"), (90, 130, "Zin-Azshari Siren"))
-        pack(59, (80, 124, "Zin-Azshari Royal Guard"), (100, 124, "Zin-Azshari Tidecaller"))
-        # the Siren's Court, round the rim
-        pack(59, (70, 100, "Zin-Azshari Siren"), (72, 92, "Zin-Azshari Siren"), (68, 96, "Zin-Azshari Royal Guard"))
-        pack(59, (110, 100, "Zin-Azshari Myrmidon"), (110, 92, "Drowned Highborne"), (112, 96, "Zin-Azshari Tidecaller"))
-        pack(60, (90, 84, "Zin-Azshari Royal Guard"), (82, 84, "Zin-Azshari Siren"))
-        # the Collapsed Gallery, on its ledges
-        pack(59, (42, 100, "Hydra Spawn"), (42, 92, "Hydra Spawn"), (42, 86, "Zin-Azshari Tidecaller"))
-        pack(60, (18, 74, "Zin-Azshari Myrmidon"), (18, 66, "Drowned Highborne"), (18, 60, "Zin-Azshari Siren"))
-        pack(60, (42, 50, "Zin-Azshari Royal Guard"), (42, 44, "Hydra Spawn"))
-        # the Drowned Archive
-        pack(60, (20, 22, "Drowned Highborne"), (24, 18, "Drowned Highborne"), (16, 18, "Zin-Azshari Tidecaller"))
-        pack(60, (48, 22, "Drowned Highborne"), (52, 16, "Zin-Azshari Siren"), (44, 18, "Drowned Highborne"))
-        # the Throne of Tides
-        pack(60, (88, 22, "Zin-Azshari Royal Guard"), (92, 26, "Zin-Azshari Royal Guard"), (86, 18, "Zin-Azshari Tidecaller"))
-        pack(60, (114, 32, "Zin-Azshari Myrmidon"), (122, 32, "Hydra Spawn"), (118, 33, "Zin-Azshari Siren"))
-        pack(60, (148, 22, "Zin-Azshari Royal Guard"), (150, 20, "Zin-Azshari Myrmidon"))
-    else:
-        # the Air Pocket
-        pack(59, (14, 18, "Vault Hound"), (24, 20, "Vault Hound"), (20, 16, "Tormented Courtier"))
-        # the Moonguard Processional
-        pack(59, (50, 16, "Moonguard Sentinel"), (52, 20, "Moonguard Sentinel"), (48, 12, "Highborne Spellbinder"))
-        pack(60, (82, 16, "Moonguard Sentinel"), (84, 20, "Queen's Handmaiden"), (80, 12, "Tormented Courtier"))
-        pack(60, (102, 16, "Arcane Sentry"), (104, 20, "Moonguard Sentinel"))
-        # the Arcanum, round the well
-        pack(60, (104, 66, "Mana Wyrm"), (106, 72, "Mana Wyrm"), (100, 64, "Highborne Spellbinder"))
-        pack(60, (138, 66, "Ley Beast"), (136, 74, "Arcane Sentry"), (140, 60, "Highborne Spellbinder"))
-        pack(60, (122, 78, "Arcane Sentry"), (116, 80, "Mana Wyrm"))
-        # the Hall of Mirrors and its treasuries
-        pack(60, (70, 62, "Queen's Handmaiden"), (74, 66, "Tormented Courtier"), (66, 66, "Highborne Spellbinder"))
-        pack(60, (40, 64, "Moonguard Sentinel"), (44, 68, "Vault Hound"), (36, 60, "Queen's Handmaiden"))
-        # the Queen's Throne Room
-        pack(60, (40, 112, "Moonguard Sentinel"), (40, 122, "Moonguard Sentinel"), (34, 117, "Highborne Spellbinder"))
-        pack(60, (82, 110, "Queen's Handmaiden"), (82, 124, "Tormented Courtier"), (88, 117, "Arcane Sentry"))
-        pack(60, (112, 112, "Moonguard Sentinel"), (112, 122, "Ley Beast"), (118, 117, "Queen's Handmaiden"))
-    return T
-
-
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
+    return KIT.build(name)
 
 
 def generate_floor(name):
-    zone, _b = build_floor(name)
-    from world.dungeon_packs import attach_packs
-    avoid = list(FLOOR[name]["doors"]) + [tuple(b[:2]) for b in zone.boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in _trash(name)], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED[name])
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    return zone
+    return KIT.generate(name)
+
+
+def _trash(name):
+    """The packs as (x, y, creature, level), for tools/build_drowned_palace_content.py."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLANS[name]["packs"]]
 
 
 if __name__ == "__main__":
     for n in FLOORS:
-        z, _b = build_floor(n)
-        walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions))
+        z = generate_floor(n)
+        print(n, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", [k[1:] for k in KIT.E.SKIPPED if k[0] == n])
