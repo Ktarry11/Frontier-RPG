@@ -769,7 +769,7 @@ class PortalManager:
             "The Shattered Reaches": {
                 (100, 2): ("The White Expanse", 98, 167),       # back up the Southspan: arrive (98,165)
                 (62, 52): ("Anchorhold", 60, 88),               # up the ramp through the Breach: arrive (60,86)
-                (122, 110): ("The Severed Vein", 40, 81),       # down into the crack under the Pylon Fields
+                (122, 110): ("The Severed Vein", 64, 129),       # down into the crack under the Pylon Fields
                 (134, 162): ("The Hanging Deep", 90, 7),        # down the Tether's chains onto Veyl: arrive (90,5)
                 (116, 178): ("The Gilded Canopy", 108, 7),      # across the Long Bough: arrive (108,5)
                 (1, 144): ("The North Shardcut", 75, 7),        # west over the Cutters' Span: arrive (75,5)
@@ -817,14 +817,14 @@ class PortalManager:
             "The Stonefallen": {
                 (247, 112): ("The Rootdark", 5, 40),             # back down the hollow stair
                 (160, 112): ("Kindlewatch", 121, 64),            # through the camp's gate: arrive inside the cut
-                (150, 18): ("The Sleeping Tomb", 44, 81),        # down into the giants' tomb off the Steps
-                (176, 196): ("The Rime Cellars", 45, 4),         # down into the grain cellars under the Rimefields
-                (70, 128): ("The Snapped Chain", 4, 44),         # down where the chain tore out
+                (150, 18): ("The Sleeping Tomb", 64, 135),        # down into the giants' tomb off the Steps
+                (176, 196): ("The Rime Cellars", 66, 6),         # down into the grain cellars under the Rimefields
+                (70, 128): ("The Snapped Chain", 6, 58),         # down where the chain tore out
                 (40, 26): ("Vorgrun Hall: The Upper Hall", 75, 132),    # through the great doors
                 (26, 66): ("Vorgrun Hall: The Frozen Deep", 75, 6),     # down the Breath's mouth under the hall
                 (1, 46): ("The Veyrward March", 226, 44),         # west down the road to the March
             },
-            "The Sleeping Tomb": {(44, 84): ("The Stonefallen", 150, 22)},
+            "The Sleeping Tomb": {(64, 139): ("The Stonefallen", 150, 22)},
             # Vorgrun Hall (tools/handbuilt_vorgrun_upper.py, tools/handbuilt_vorgrun_deep.py): two wings, two doors
             "Vorgrun Hall: The Upper Hall": {
                 (75, 137): ("The Stonefallen", 40, 31),          # back out of the great doors
@@ -834,8 +834,8 @@ class PortalManager:
                 (75, 1): ("The Stonefallen", 26, 70),            # back up the Breath's throat
                 (75, 89): ("The Stonefallen", 26, 70),           # the fast exit from the Binding, past Hrimthal
             },
-            "The Rime Cellars": {(45, 1): ("The Stonefallen", 176, 192)},
-            "The Snapped Chain": {(1, 44): ("The Stonefallen", 70, 124)},
+            "The Rime Cellars": {(66, 1): ("The Stonefallen", 176, 192)},
+            "The Snapped Chain": {(1, 58): ("The Stonefallen", 70, 124)},
             "Kindlewatch": {(127, 64): ("The Stonefallen", 160, 117)},   # back out of the gate
             "Lanternhang": {(60, 1): ("The Rootdark", 118, 195)},   # back up the ladder: arrive (118,193)
             "The Spore Gallery": {(90, 36): ("The Rootdark", 28, 82)},
@@ -904,7 +904,7 @@ class PortalManager:
             "Rootmother's Hollow": {(46, 89): ("The Gilded Canopy", 60, 155)},
             "Loftwood": {(60, 104): ("The Gilded Canopy", 98, 63)},       # back down the lift: arrive (98,61)
             "Anchorhold": {(60, 89): ("The Shattered Reaches", 62, 57)},    # back down the ramp: arrive (62,55)
-            "The Severed Vein": {(40, 81): ("The Shattered Reaches", 122, 115)},
+            "The Severed Vein": {(64, 133): ("The Shattered Reaches", 122, 115)},
             "The Hanging Deep": {
                 (90, 3): ("The Shattered Reaches", 134, 161),   # back up the chains: arrive (134,159)
                 (128, 146): ("The Shattered Reaches", 126, 152),  # the fast exit past the Underjaw, one way
@@ -1346,17 +1346,17 @@ class PortalManager:
                 (219, 104): ("Aurelion", 6, 178),                   # back over the West Gate's span: arrive (6,176)
                 (126, 100): ("Bracewell", 60, 7),                   # through Bracewell's gate: arrive (60,5)
                 (30, 160): ("The Rootdark", 214, 174),              # down the Sinking Pasture's hoist: arrive (214,172)
-                (150, 30): ("The Seedvault", 48, 71),               # down the hatch: arrive (48,69) on the stair
-                (196, 176): ("Slip Hollow", 5, 30),                 # into the tear: arrive (5,28)
-                (30, 24): ("The Anchor Pit", 50, 7),                # down the works: arrive (50,5)
+                (150, 30): ("The Seedvault", 64, 111),               # down the hatch
+                (196, 176): ("Slip Hollow", 6, 54),                 # into the tear
+                (30, 24): ("The Anchor Pit", 70, 6),                # down the works
                 (1, 44): ("The Stormbelt", 194, 88),                # west over the span into the storm
             },
             # ===== THE STORMBELT (claude/caelora_24_48_brief.md): a hurricane of islands, 29-33 =====
             "The Stormbelt": {
                 (199, 88): ("The Tilting Fields", 5, 44),          # back east out of the storm
                 (174, 104): ("Rodhaven", 7, 22),                   # through Rodhaven's gate
-                (41, 99): ("Strikeglass Hollow", 48, 4),            # down the bolt's hole into the glass
-                (36, 46): ("The Flooded Adit", 2, 7),              # into the drowned mine
+                (41, 99): ("Strikeglass Hollow", 66, 6),            # down the bolt's hole into the glass
+                (36, 46): ("The Flooded Adit", 6, 14),              # into the drowned mine
                 (100, 82): ("The Thunderwell", 3, 112),            # down the Eye into the Ascendancy's well
                 (0, 88): ("The Veyrward March", 226, 140),          # west off the outer arm to the March
             },
@@ -1416,21 +1416,21 @@ class PortalManager:
                 (0, 55): ("The Drydock Reach", 150, 193),        # out of the stern windows, past the Rear Admiral
             },
             "Rodhaven": {(2, 22): ("The Stormbelt", 171, 105)},     # back out onto the Breakwater
-            "Strikeglass Hollow": {(48, 1): ("The Stormbelt", 41, 102)},
-            "The Flooded Adit": {(2, 4): ("The Stormbelt", 36, 49)},
+            "Strikeglass Hollow": {(66, 1): ("The Stormbelt", 41, 102)},
+            "The Flooded Adit": {(1, 14): ("The Stormbelt", 36, 49)},
             # The Thunderwell (tools/handbuilt_thunderwell.py): the Stormbelt's dungeon, a fast exit past the Heart
             "The Thunderwell": {
                 (0, 112): ("The Stormbelt", 100, 85),            # back up into the Eye
                 (149, 40): ("The Stormbelt", 100, 85),           # the fast exit past the Thunderwell's Heart
             },
             "The Seedvault": {
-                (48, 71): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
+                (64, 115): ("The Tilting Fields", 150, 36),          # up the hatch: arrive (150,34)
             },
             "Slip Hollow": {
-                (3, 28): ("The Tilting Fields", 192, 178),          # out of the tear: arrive (192,176)
+                (1, 54): ("The Tilting Fields", 192, 178),          # out of the tear: arrive (192,176)
             },
             "The Anchor Pit": {
-                (50, 3): ("The Tilting Fields", 30, 30),            # up out of the works: arrive (30,28)
+                (70, 1): ("The Tilting Fields", 30, 30),            # up out of the works: arrive (30,28)
             },
             "Bracewell": {
                 (60, 1): ("The Tilting Fields", 126, 107),          # back out of the gate: arrive (126,105)

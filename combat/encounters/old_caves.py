@@ -52,6 +52,15 @@ CAELORA, a boss a cave
   Grandfather Pith       Once Upon a Time slows the healer (remove the curse); Breathes Out jumps (cure the disease).
   Idris Kade             Chained to the Keel, takes somebody (burst them free); Marks You Down, stacks on the tank (cover them).
   Clinkerhide            Skin of Clinker: every blow that lands is answered (stop hitting it); Sets Round Your Feet, a healing absorb.
+  The Root-Gnawer        Grinds Its Teeth (interrupt it); Straight Through, a warned blow (brace).
+  The Fulgurite          Looking for the Ground jumps (dispel the magic); Branches, on a row (brace).
+  Overseer Kalla Venn    Hand on the Wheel (interrupt it); Under You Go, takes somebody (burst them free).
+  Tombwarden Askar       The Next Bed, one of the dead (kill them); Lie Down Now slows the healer (remove the curse).
+  The Cellar Queen       Put By for the Winter, a healing absorb (heal them free); Another One Hatches (kill them).
+  Linkbreaker            One More Link, stacks on the tank (cover them); The Whole Chain, shared by everyone (all brace).
+  The Pale Shoot         Drinks the Dark mends it (interrupt it); Planted, takes somebody (burst them free).
+  Rook Hallam            Mind the Roof, a warned blow that carries (brace); Stone Dust jumps (cure the disease).
+  Venna Crale            Through the Root (interrupt it); The Weight Comes Off, a doom (dispel the magic).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -301,3 +310,60 @@ class Clinkerhide(OldCaveBoss):
     MECHS = [M("wall", "Skin of Clinker", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
              M("absorb", "Sets Round Your Feet", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
                punish=(3, 8))]
+
+
+# ============================================================================== CAELORA: THE REACHES, THE FIELDS, THE BELT, THE STONEFALLEN
+@boss("The Root-Gnawer")
+class TheRootGnawer(OldCaveBoss):
+    MECHS = [M("cast", "Grinds Its Teeth", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="physical", punish=(3, 8)),
+             M("blow", "Straight Through", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("The Fulgurite")
+class TheFulgurite(OldCaveBoss):
+    MECHS = [M("spread", "Looking for the Ground", every=(4, 3), first=3, power=(0.2, 0.4), dispel="magic", school="nature"),
+             M("row", "Branches", every=(5, 4), first=2, turns=2, power=(0.45, 1.1), school="nature")]
+
+
+@boss("Overseer Kalla Venn")
+class OverseerKallaVenn(OldCaveBoss):
+    MECHS = [M("cast", "Hand on the Wheel", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="frost", punish=(3, 8)),
+             M("remove", "Under You Go", every=(6, 6), first=3, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="frost")]
+
+
+@boss("Tombwarden Askar")
+class TombwardenAskar(OldCaveBoss):
+    MECHS = [M("summon", "The Next Bed", creature="Tomb-Risen Kharad", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("slow", "Lie Down Now", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
+
+
+@boss("The Cellar Queen")
+class TheCellarQueen(OldCaveBoss):
+    MECHS = [M("absorb", "Put By for the Winter", every=(7, 6), first=3, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="frost",
+               punish=(3, 8)),
+             M("summon", "Another One Hatches", creature="Cellar Crawler", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("Linkbreaker")
+class Linkbreaker(OldCaveBoss):
+    MECHS = [M("vuln", "One More Link", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("soak", "The Whole Chain", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="physical")]
+
+
+@boss("The Pale Shoot")
+class ThePaleShoot(OldCaveBoss):
+    MECHS = [M("cast", "Drinks the Dark", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="nature"),
+             M("remove", "Planted", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature")]
+
+
+@boss("Sapper-Sergeant Rook Hallam")
+class SapperSergeantRookHallam(OldCaveBoss):
+    MECHS = [M("blow", "Mind the Roof", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8)),
+             M("spread", "Stone Dust", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="physical")]
+
+
+@boss("Master Sapper Venna Crale")
+class MasterSapperVennaCrale(OldCaveBoss):
+    MECHS = [M("cast", "Through the Root", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
+             M("doom", "The Weight Comes Off", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="arcane", punish=(4, 8))]
