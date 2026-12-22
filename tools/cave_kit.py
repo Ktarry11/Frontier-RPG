@@ -17,6 +17,7 @@ A plan is a dict:
     walls       wall key -> (texture, brightness); "wall" is what the links get
     floors      floor key -> (texture, brightness)
     pools       [(cx, cy, rx, ry, turn)], water=(shallow, brightness, deep, brightness)
+    effects     what the air's like (shade, light, weather), where world/zone_effects.py doesn't already say
     glows       [("pool" or a floor key, colour, tiles, strength)]; torches, lamps and the rest light themselves
     bosses      [(x, y, name)], final=, chests=[(x, y)]
     dressing    [(prop, x, y, height, "core" | "wall" | False)]
@@ -73,16 +74,19 @@ LIGHTS = {"pale": (PALE, 2.4, .30), "warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2
           "red": (RED, 2.2, .34)}
 SHINES = {
     "pale": ("dc_bleached_cluster", "pw_float_lantern"),
-    "warm": ("campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
+    "warm": ("wt_root_offerings", "wt_sap_blister", "wt_sap_drip", "ab_furnace", "ff_camp_fire", "wt_cook_shelter", "wt_skull_bonfire",
+             "sk_stone_lantern", "campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier"),
-    "blue": ("ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
+    "blue": ("sk_lightning_breach", "vy_lightning_spire", "vy_rune_pillar_lit", "ab_scroll_brazier", "ae_candelabra", "ab_storm_pillar",
+             "wt_glow_crystals", "wt_glow_ferns", "wt_light_seed", "sk_crystal_blue", "ff_last_crystal", "sk_rune_circle_storm", "lk_updraft",
+             "ab_quench_tank", "ab_glow_fan", "ab_sea_pen", "ab_glass_sponge", "ab_deep_clam", "sea_glow_clam", "dc_pillar_coral", "dc_giant_clam",
              "dc_oaren_lightpost", "dc_oaren_lantern_shrine", "ab_oaren_shrine", "ps_bog_lantern_post", "ps_fallen_lantern", "den_glow_mushrooms", "grotto_blue_brazier", "spirit_brazier", "grotto_glow_coral",
              "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein"),
     "green": ("dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms"),
     "violet": ("ab_glow_anemones", "ab_vent_cluster", "kf_naga_shrine", "fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
-    "red": ("ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
+    "red": ("ab_crucible", "ab_casting_mould", "ab_slag_heap", "ab_black_smoker", "ab_vent_rock", "ab_ore_vent", "ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
 }
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}
 
@@ -208,6 +212,8 @@ class CaveKit:
         for (x, y) in self.CHESTS[name]:
             if zone.get_tile(x, y, "interaction") is None:
                 zone.set_tile(x, y, "chest", "interaction")
+        for k, v in self.plans[name].get("effects", {}).items():
+            setattr(zone, k, list(v) if isinstance(v, list) else dict(v))
         return zone
 
     # ------------------------------------------------------------------------------------------ the painting

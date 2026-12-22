@@ -33,7 +33,15 @@ the Searing Gorge, Winterspring and Desolace.
 | The Bladder Grotto | There's a room full of open shells, and they're all turned to the thing in the middle, like ears |
 | The Pale Meander | One pale light, then two, then three, and you find yourself counting |
 | The Whale Fall | There's a whole whaling crew in its belly with the boat tied up and the lamps on, still clocking on |
+| The Stormsplit | There were two wyverns in the nest, and the second strike turned the other one to glass |
+| The Hollow Bole | Grandfather Pith's got the little ones sat round him on stumps, and he's telling them a story |
+| The Ballast Hold | He's kept the bell off every ship he's stripped, and you walk past all of them |
+| The Slag Run | The two missing drain-keepers are sat by their fire with their lunch, and they're made of slag |
+| The Sallyports | All the hidden doors have gone, and her nest's made out of them |
+| The Bastion Undercroft | The dead garrison's armour is stood up along the chapel, and somebody's been polishing it |
+| The Hollow Nest | There's a row of small perches by the drop, and it's a queue |
 
 ## Next
-The Stormsplit (Azshara); then Caelora's caves, Deadwind's, Dawnhaven's, the Searing Gorge's, Winterspring's and Desolace's. After the
-caves, the dungeons by the same list: Khaz Varun, the Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
+The rest of Caelora's caves (the Stormbelt, the Shattered Reaches, Stonefallen, the Tilting Fields, the Crownlands, Rootdark), then
+Deadwind's, Dawnhaven's, the Searing Gorge's, Winterspring's and Desolace's. After the caves, the dungeons by the same list: Khaz Varun,
+the Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.
