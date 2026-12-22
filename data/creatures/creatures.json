@@ -43071,6 +43071,34 @@
       "is_boss": true,
       "ability_kit": "kilnback",
       "boss_multiplier": 2.5
+    },
+    "King Mosh": {
+      "template": "beast_large",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "king_mosh",
+      "boss_multiplier": 2.6,
+      "tune": {
+        "health": 2.0,
+        "damage": 6.5
+      }
+    },
+    "The Duchess": {
+      "template": "beast_large",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "the_duchess",
+      "boss_multiplier": 2.6,
+      "tune": {
+        "health": 2.0,
+        "damage": 6.5
+      }
     }
   }
 }

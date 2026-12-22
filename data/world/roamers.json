@@ -1,0 +1,24 @@
+{
+  "_notes": "Creatures that walk the open world where you can see them (world/roaming.py). maps: map -> the points its loop passes through, in order; the way between them is found on the real map. With more than one map it spends `stays` seconds of play on each in turn. walk and chase are tiles a second (a hero runs 10). sight, tires, back_after: see the module. The screen shows about eight tiles to each side and six up and down, so sight stays inside that: you always see it first. tiles: how tall it's drawn. Checked by tools/qa_roaming.py.",
+  "roamers": {
+    "King Mosh": {
+      "tiles": 5.6, "walk": 2.6, "chase": 12.5, "sight": 6.5, "tires": 10, "back_after": 1800, "stays": 900,
+      "near": "The ground's shaking. King Mosh is walking somewhere to the {way}.",
+      "seen": "King Mosh has seen you. Get in among the trees!",
+      "lost": "King Mosh has lost you, and he goes back to his walk.",
+      "maps": {
+        "The Lakkari Basin": [[116, 90], [94, 92], [72, 90], [44, 94], [34, 118], [54, 133], [76, 137], [98, 130], [118, 132], [142, 124], [158, 104], [158, 74], [140, 52], [126, 66]],
+        "Fire Plume Ridge": [[110, 22], [132, 36], [150, 52], [164, 74], [166, 96], [150, 115], [128, 123], [104, 116], [80, 123], [58, 117], [38, 98], [33, 72], [40, 46], [56, 27], [84, 28]]
+      }
+    },
+    "The Duchess": {
+      "tiles": 5.8, "walk": 2.9, "chase": 13.0, "sight": 7, "tires": 9, "back_after": 1800, "stays": 900,
+      "near": "The grass is trembling. The Duchess is out there to the {way}.",
+      "seen": "The Duchess has turned her head toward you. Get in among the trees!",
+      "lost": "The Duchess stops and tastes the air, and then she turns back to her walk.",
+      "maps": {
+        "The Terror Run": [[74, 91], [56, 106], [45, 126], [58, 146], [86, 146], [110, 138], [128, 116], [140, 87], [118, 92], [98, 94]]
+      }
+    }
+  }
+}

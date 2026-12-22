@@ -3624,6 +3624,282 @@
       "gear_reward_rarity": "rare"
     },
     {
+      "quest_id": "ugx_the_king_is_walking",
+      "title": "The King Is Walking (Elite)",
+      "giver_npc_id": "rfg_torwa",
+      "zone": "marshals_refuge",
+      "level_min": 54,
+      "level_max": 56,
+      "description": "You'll have felt him by now. The cups on Dossie's shelf start to rattle, and everybody in the Refuge stops talking until they've finished. That's King Mosh. He walks the Basin and he walks Fire Plume Ridge, always the same way round, and for years he let the road alone. Since the young ones hatched he's been coming right up to the gate. I don't want him dead, and I'm not sure you could manage it. He has to be beaten once, properly, by something that lives here, and then he'll remember where his ground stops. Take your friends and go and stand up to King Mosh.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "King Mosh",
+          "count": 1,
+          "zone": "lakkari_basin"
+        }
+      ],
+      "accept_text": "He can't follow you between the trees, because he's too wide. If it's going badly, that's the way to run.",
+      "turn_in_text": "He got up again. I watched him from the ridge, and he shook himself like a wet dog and went off the long way round.\n\nHe'll keep his distance from the gate for a while, and then one day he won't, and we'll do this again. My father had it out with his mother, you know. It's how you live next to somebody like that.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [
+        {
+          "name": "Kingwalker's Shield",
+          "slot": "off_hand",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 11
+          },
+          "armor_value": 591,
+          "required_level": 54,
+          "sell_price": 13935,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 69
+        },
+        {
+          "name": "Kingwalker's Breeches",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 23,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "dodge_rating": 12
+          },
+          "armor_value": 190,
+          "required_level": 54,
+          "sell_price": 17419,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Kingwalker's Gloves",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 33
+          },
+          "armor_value": 65,
+          "required_level": 54,
+          "sell_price": 11322,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_a_spears_throw",
+      "title": "A Spear's Throw (Elite)",
+      "giver_npc_id": "ugr_camp_guard",
+      "zone": "terror_run",
+      "level_min": 54,
+      "level_max": 56,
+      "description": "She came by again last night. I was on watch, and the Duchess walked past the end of the tents, near enough to hit with a spear, and I had one in my hand and I didn't throw it. The professors slept through the whole thing. In the morning they measured the prints and cheered. She's not angry with us. I think she's working out whether we're food, and it won't take her much longer. Doctor Balogun won't hear of killing her. So go out on the Terror Run and hurt the Duchess badly enough that she decides we aren't worth it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Duchess",
+          "count": 1,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "You'll feel her before you see her. She walks the whole plain round, and she never leaves the trail for long.",
+      "turn_in_text": "She's lying down by the creek, and she's breathing, and three of my scholars are crying about it.\n\nI told them what you did and why. The oldest one asked me whether you were frightened. I said that I hoped so, and he wrote it down.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [
+        {
+          "name": "Longspear's Spear",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 23
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "crit_chance_physical": 23
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 21773,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 136,
+          "weapon_damage_max": 185,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Longspear's Hood",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 80,
+          "required_level": 54,
+          "sell_price": 13935,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Longspear's Grips",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 131,
+          "required_level": 54,
+          "sell_price": 11322,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_the_same_water",
+      "title": "The Same Water (Elite)",
+      "giver_npc_id": "rfg_ferrante",
+      "zone": "marshals_refuge",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "I want you to picture something. King Mosh walks the Basin, and the Duchess walks the Terror Run, and there's one gap in the rock between the two of them. The creek's low this month, so they've both started coming to that gap to drink. Torwa's seen the prints cross. Neither one's ever met another animal its own size that wasn't family. When they do meet, one of them's going to die there, and then I'll have lost either the last king of this crater or the only grown Tyrannosaurus anybody's ever going to see. So get in between them, please, and give them both something worse to worry about.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "ugx_the_same_water",
+          "count": 1,
+          "label": "Break up the fight where the Terror Run meets the Basin"
+        }
+      ],
+      "accept_text": "It's the gap at the east end of the plain, where the Basin road comes through. I know what I'm asking, and I've got no right to.",
+      "turn_in_text": "They both walked away. I had Torwa tell me twice, and then I had to go and sit with the drawers for a bit.\n\nWhen I was a girl there was a painting on my wall of two of them fighting over something, and I used to lie there and wish I could see it. I'd forgotten that. I think I'd like it better if somebody painted this one.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [
+        {
+          "name": "Both Crowns Legguards",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "nature_spell_power": 43,
+            "haste": 13
+          },
+          "armor_value": 304,
+          "required_level": 55,
+          "sell_price": 17419,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Both Crowns Cloak",
+          "slot": "back",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_value": 58,
+          "required_level": 55,
+          "sell_price": 9580,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Both Crowns Pauldrons",
+          "slot": "shoulder",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 10
+          },
+          "armor_value": 386,
+          "required_level": 55,
+          "sell_price": 13935,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_06"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "rare"
+    },
+    {
       "quest_id": "ugx_both",
       "title": "Both (Elite)",
       "giver_npc_id": "rfg_pylon_reader",
@@ -3650,70 +3926,71 @@
       "reward_gold": 23850,
       "unique_item_defs": [
         {
-          "name": "Runekeeper's Shield",
-          "slot": "off_hand",
+          "name": "Runekeeper's Staff",
+          "slot": "main_hand",
           "item_level": 57,
           "rarity": "rare",
           "armor_type": null,
-          "weapon_type": "shield",
-          "stat_template": "str_physical",
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 12,
-            "strength": 4
+            "stamina": 18
           },
           "secondary_stats": {
-            "block_value": 11
+            "attack_power": 72,
+            "hit_rating": 18
           },
-          "armor_value": 581,
+          "armor_value": 0,
           "required_level": 55,
-          "sell_price": 13435,
-          "identity": "shield_tank",
-          "icon_id": "gear_inv_shield_12",
-          "weapon_damage_min": 0,
-          "weapon_damage_max": 0,
-          "attack_speed": 0.0,
-          "block_value": 67
+          "sell_price": 20993,
+          "identity": "physical",
+          "icon_id": "gear_inv_staff_04",
+          "weapon_damage_min": 54,
+          "weapon_damage_max": 74,
+          "attack_speed": 3.6,
+          "block_value": 0
         },
         {
-          "name": "Runekeeper's Leggings",
-          "slot": "legs",
+          "name": "Runekeeper's Belt",
+          "slot": "waist",
           "item_level": 57,
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 23,
-            "agility": 15
+            "stamina": 7
           },
           "secondary_stats": {
-            "dodge_rating": 12
+            "attack_power": 26,
+            "hit_rating": 7
           },
-          "armor_value": 187,
+          "armor_value": 129,
           "required_level": 55,
-          "sell_price": 16794,
-          "identity": "bear",
-          "icon_id": "gear_inv_pants_12"
+          "sell_price": 9237,
+          "identity": "physical",
+          "icon_id": "gear_inv_belt_14"
         },
         {
-          "name": "Runekeeper's Gloves",
-          "slot": "hands",
+          "name": "Runekeeper's Band",
+          "slot": "ring",
           "item_level": 57,
           "rarity": "rare",
-          "armor_type": "cloth",
+          "armor_type": "accessory",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "intellect": 12
+            "strength": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "arcane_spell_power": 33
+            "attack_power": 23
           },
-          "armor_value": 64,
+          "armor_value": 0,
           "required_level": 55,
-          "sell_price": 10916,
-          "identity": "arcane",
-          "icon_id": "gear_inv_gauntlets_02"
+          "sell_price": 10076,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_24"
         }
       ],
       "gear_reward_gear_level": 57,

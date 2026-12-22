@@ -12,6 +12,12 @@ Kyle, 21 Dec 2026: "Let's do dire maul, then ugoro (4 maps)". His answers the sa
 | Dungeons | **A Titan ruin** and **one inside the volcano**, plus smaller caves |
 | Art | **"Use old art and props first. We have a lot. Likely won't need much of anything bro."** |
 
+## Where it stands (21 Dec 2026)
+
+Built and in the game: all four maps, Marshal's Refuge, both dungeons and the three caves, 42 quests, the materials and
+recipes, and the two giants. Still to come: the Refuge's callboard, its townsfolk, hidden finds, achievements and what the
+recruits have to say. The crater came to about 46 MB with its art, against the 40 MB it was given.
+
 ## The idea: who belongs here?
 
 The Titans built the crater to raise living things in, and they left pylons to keep it tidy. When the Integration hit, a
@@ -40,8 +46,8 @@ The rim is a wall all the way round. The ways in are the slope from the Abyssal 
 
 ## The ones that hunt you
 
-One giant walks each outside map on a route of its own. You see it from a long way off, the screen shakes a little as it
-gets near, and if it spots you it comes. Trees and the Refuge's gate stop it; running along the road doesn't.
+One giant walks each outside map on a route of its own. You feel it before you see it: the ground shakes
+and a line says which way it is. You always see it before it sees you, and if it does it comes. Trees and the Refuge's gate stop it; running along the road doesn't.
 
 - **King Mosh**, the devilsaur, in the Lakkari Basin and on the Ridge.
 - **The Duchess**, an old Tyrannosaurus from Earth, on the Terror Run.

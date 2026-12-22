@@ -487,6 +487,8 @@ class GameStateManager:
             get_cutscenes().load_dict((world or {}).get("cutscenes"))
             from world import speedruns as _speed
             _speed.load_dict((world or {}).get("speedruns"))
+            from world.roaming import get_roaming as _get_roaming
+            _get_roaming().load_dict((world or {}).get("roamers"))
             # your town (world/town): its map has to exist before the save can put you back in it
             from world import town as _town
             from world.town.state import end_visit as _end_visit, own_town as _own_town

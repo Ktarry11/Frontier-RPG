@@ -22,8 +22,9 @@ How this file works:
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
-- **Un'Goro Crater** (48-55, three maps outside, one underground, Marshal's Refuge and two dungeons). Designed, not
-  built: `docs/ungoro_brief.md`. Old art first, one new sheet (UG1), 40 MB at most, and its crafting ships with it.
+- **Un'Goro Crater, what's left of it** (`docs/ungoro_brief.md`; the maps, dungeons, quests, crafting and roaming giants
+  are in): a callboard in the Refuge with its own dailies, townsfolk to fill its streets, hidden finds (counts only),
+  achievements, and recruits talking about the place.
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 
 ## 2. Dungeons whose doors are already on the map

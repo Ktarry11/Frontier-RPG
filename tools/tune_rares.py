@@ -131,7 +131,9 @@ def main():
     for name, zone, _sz in _W["world"].rares:
         rares.setdefault(name, zone)                   # a rare in two subzones is one creature, fitted once
     if args.only:
-        rares = {k: v for k, v in rares.items() if k == args.only}
+        rares = {k: v for k, v in rares.items() if k in args.only.split(";")}
+    from world.roaming import names as walkers
+    rares = {k: v for k, v in rares.items() if k not in walkers()}      # met by a group, and fitted by hand
     jobs = [(n, z, args.fights) for n, z in sorted(rares.items())]
     print(f"{len(jobs)} rares, {args.fights} fights a class at each step", flush=True)
     if args.jobs > 1 and len(jobs) > 1:

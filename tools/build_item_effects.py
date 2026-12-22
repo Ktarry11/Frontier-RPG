@@ -319,6 +319,8 @@ TABLE = {
     "Lap-Marker Totem": ("relic_buff", "Running Fire", ("TOTEM_SHOCK", "spell_power")),
     "Idol of the Broken Wall": ("relic_buff", "Through the Wall", ("DRUID_CAT", "attack_power")),
     "Ember of the Open Roof": ("sp_proc", "Up and Out", None),
+    "Tooth of King Mosh": ("ap_use", "Bigger Than You", None),
+    "Eye of the Duchess": ("sp_proc", "She's Seen You", None),
     "Pylon Regulator": ("sp_use", "All Four Lit", None),
     "Libram of the Last Column": ("relic_dmg", "Entered in the List", ("LIB_STRIKE",)),
     # Maraudon (20 Dec 2026)

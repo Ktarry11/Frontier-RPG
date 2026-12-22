@@ -7,6 +7,7 @@ fight; a quest fight is the one way a fight starts there, and only while a quest
 HOW IT WORKS
   data/quests/quest_fights.json   fight id -> {zone, at: [x, y], radius, waves: [[creature, ...], ...], level,
                                    intro, between: [line per wave after the first], won}
+  "tune": {health, damage} (optional) scales everything in the fight: a creature built to be met alone, with company.
   A quest objective of type "fight" with target <fight id> is what arms it: step within `radius` of `at` while that
   objective is unfinished and wave 1 starts. Win it and wave 2 starts straight away, no rest, and so on. Win the last
   and the objective completes (QuestManager.record_fight_won), so it can never fire again. Lose or flee and the fight
@@ -103,6 +104,12 @@ class QuestFightRunner:
                     from world.creature_manager import rescale_kit
                     rescale_kit(m, sum(d["level_range"]) / 2.0)
             if m is not None:
+                # "tune": {health, damage}: a creature built to be met alone, met here with company
+                for what, by in (f.get("tune") or {}).items():
+                    setattr(m, f"_fight_{what}", float(by))
+                if f.get("tune"):
+                    from world.difficulty import apply_health
+                    apply_health(m)
                 m.location_type = "open"
                 out.append(m)
         return out

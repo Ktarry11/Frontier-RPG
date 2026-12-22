@@ -47,6 +47,18 @@ def main():
     B.HUB_SHARE = 0.6
     rc = B.main()
     if rc == 0:
+        import json
+        from tools.build_tempest_quests import voice_problems
+        path = ROOT / "data/quests/quest_fights.json"
+        raw = path.read_text(encoding="utf-8")
+        d = json.loads(raw)
+        for fid, f in SQ.FIGHTS.items():
+            for line in [f["intro"], f["won"], *f["between"]]:
+                if voice_problems(line):
+                    print("FAILED - fight line:", fid, voice_problems(line))
+                    return 1
+            d["fights"][fid] = f
+        path.write_text(json.dumps(d, indent=1 if raw[2:4] != "  " else 2, ensure_ascii=False) + "\n", encoding="utf-8")
         for args in (["curve_pass.py"], ["pass_leveling_variety.py", "--only", "data/quests/ungoro.json"]):
             subprocess.run([sys.executable, str(ROOT / "tools" / args[0])] + args[1:], check=True, stdout=subprocess.DEVNULL)
     return rc

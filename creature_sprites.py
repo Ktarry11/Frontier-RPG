@@ -463,6 +463,8 @@ _RULES = [
     (r"^Golakka\ Bather$", "elemental_water"),
     (r"^Springs\ Diemetradon$", "ug_diemetradon"),
     (r"^Run\ Ravasaur$", "raptor_2"),
+    (r"^King\ Mosh$", "ug_king_mosh"),
+    (r"^The\ Duchess$", "ug_the_duchess"),
     (r"^Run\ Devilsaur$", "ug_devilsaur"),
     (r"^Pylon\ Sorting\ Drone$", "ug_sorting_drone"),
     (r"^Way\-Down\ Keeper$", "titan_stone_keeper"),

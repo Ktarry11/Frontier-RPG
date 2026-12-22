@@ -732,7 +732,7 @@ class TilemapRenderer:
     def render_tilemap(self, screen, tilemap, player_pos=None, camera=None, viewport_rect=None,
                         vendors=None, recruits=None, ambient_npcs=None, cave_spawns=None,
                         gathering_nodes=None,
-                        player=None, player_facing="down", quest_indicators=None, player_draw_pos=None,
+                        player=None, player_facing="down", quest_indicators=None, player_draw_pos=None, roamers=None,
                         creature_manager=None):
         """Render tilemap using camera viewport.
         
@@ -1597,6 +1597,9 @@ class TilemapRenderer:
                     rect = pygame.Rect(screen_x, screen_y, self.tile_size, self.tile_size)
                     pygame.draw.rect(screen, (200, 60, 60), rect)  # dull red = trash mob
 
+        if roamers:
+            self._draw_roamers(screen, camera, viewport_rect, roamers, player_draw_pos or player_pos)
+
         # BEHIND A BUILDING. Every character is drawn after every landmark, so somebody standing in
         # the ground a building's picture covers used to stand on its roof. Kyle, 14 Nov: "people
         # behind buildings and exploration is rewarded." A building is drawn again, over the top, when
@@ -2353,6 +2356,51 @@ class TilemapRenderer:
         surf = self._effect("light", light.get("layer", "sun_rays"), (viewport_rect.width, viewport_rect.height), k)
         if surf is not None:
             screen.blit(surf, viewport_rect.topleft, special_flags=pygame.BLEND_ADD)
+
+    def _draw_roamers(self, screen, camera, viewport_rect, roamers, hero=None):
+        """The ones that walk (world/roaming.py): big, facing the way they're going, rocking as they step, with a mark
+        over the head of one that's seen you."""
+        import math
+
+        from creature_sprites import sprite_for
+        from ui.sprite_loader import get_creature_sprite_by_id
+        ts = self.tile_size
+        for r in roamers:
+            tall = float(r.d.get("tiles", 5))
+            art = get_creature_sprite_by_id(sprite_for(r.name, "beast_large"), ts, tall)
+            if art is None:
+                continue
+            sx, sy = camera.world_to_screen(r.x, r.y, ts)
+            foot = (sx + viewport_rect.x + ts // 2, sy + viewport_rect.y + ts + ts // 4)
+            if not viewport_rect.inflate(art.get_width() * 2, art.get_height() * 2).collidepoint(foot):
+                continue
+            if not r.left:
+                art = self._flipped(art)
+            pace = {"chase": 0.34, "roar": 9.0}.get(r.state, 0.95)
+            swing = math.sin((r.steps + r.step / pace) * math.pi)
+            lift = int(abs(swing) * ts * (0.16 if r.state == "chase" else 0.07))
+            shadow = self._shadow(int(art.get_width() * 0.7), int(ts * 1.1))
+            screen.blit(shadow, shadow.get_rect(center=(foot[0], foot[1] - ts // 5)))
+            rect = art.get_rect(midbottom=(foot[0], foot[1] - lift))
+            if hero is not None and hero[1] < r.y:
+                hx, hy = camera.world_to_screen(hero[0], hero[1], ts)
+                if rect.inflate(-ts, -ts // 2).collidepoint(hx + viewport_rect.x + ts // 2, hy + viewport_rect.y + ts // 2):
+                    art = art.copy()
+                    art.set_alpha(150)               # you're behind it, and you can still see yourself, as with a building
+            screen.blit(art, rect)
+            if r.state in ("roar", "chase"):
+                f = pygame.font.Font(None, int(ts * 3))
+                at = (rect.left + rect.width * (0.2 if r.left else 0.8), rect.top - ts * 0.1)
+                for off, colour in (((-3, 0), (40, 4, 0)), ((3, 0), (40, 4, 0)), ((0, 4), (40, 4, 0)),
+                                    ((0, 0), (255, 92, 60))):
+                    mark = f.render("!", True, colour)
+                    screen.blit(mark, mark.get_rect(center=(at[0] + off[0], at[1] + off[1])))
+
+    def _flipped(self, art):
+        cache = self.__dict__.setdefault("_flip_cache", {})
+        if id(art) not in cache:
+            cache[id(art)] = (art, pygame.transform.flip(art, True, False))     # holds the original, so its id stays its own
+        return cache[id(art)][1]
 
     def _draw_occluders(self, screen, camera, viewport_rect, tilemap, player_pos, vendors):
         from world import npc_clearance as NC
