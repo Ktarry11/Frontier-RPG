@@ -639,7 +639,7 @@ SEA_HEROIC_ONLY = {
 #: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
 #: heroic-only epics drawn for their piece (HX1, 20 Dec 2026); the rest of SEA_HEROIC_ONLY take the palette's
 #: pictures these already wear, held still: the picker deals from a pool, so a new item shuffles everybody behind it
-ICON_PINS = {"hb_admirals_long_coat": "gear_inv_chest_leather_02", "hb_underjaw_chain_belt": "gear_inv_belt_33",
+ICON_PINS = {"hb_hand_of_the_queen": "gear_inv_gauntlets_15", "hb_admirals_long_coat": "gear_inv_chest_leather_02", "hb_underjaw_chain_belt": "gear_inv_belt_33",
              "hb_crown_eels_coil": "gear_inv_belt_15"}
 SEA_ICON = {"The Heart Below": "gear_epic_hx_hide_of_the_oldest_herd"}
 
@@ -704,6 +704,13 @@ HEROIC_ONLY = {
                                                "armor", "cloth", "caster", "The blue is the exact colour of the "
                                                "sky over Eldre'Thalas at the moment it stopped.",
                                                "gear_epic_chest_cloth_1"),
+    # Un'Goro's two dungeons (21 Dec 2026)
+    "The Arbiter of Kinds": ("hb_seal_of_an_unsorted_kind", "Seal of an Unsorted Kind", "ring", "armor", None, "caster",
+                             "The Arbiter had a mark ready for every living thing in the crater. This is the one it made "
+                             "for you, and it's blank.", "gear_epic_hx_reserve_ring_1"),
+    "The Plume": ("hb_crater_forged_warplate", "Crater-Forged Warplate", "chest", "armor", "plate", "strength_haste",
+                  "It set in the shape of a person because there was a person standing there at the time. They're fine. "
+                  "They'd like it back.", "gear_epic_hx_reserve_plate_chest"),
     # Maraudon's three wings (20 Dec 2026), one piece each from the wing's last boss
     "Celebras the Cursed": ("hb_hood_of_the_grey_grove", "Hood of the Grey Grove", "head", "armor", "leather",
                             "wildheart", "Celebras wore this hood through all the years his grove lay cursed. The "

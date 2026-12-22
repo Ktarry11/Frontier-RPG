@@ -169,6 +169,14 @@
       "dungeon": "Dire Maul: The Evening Before",
       "chance": 0.05
     },
+    "The Arbiter of Kinds": {
+      "dungeon": "The Hall of Sorting",
+      "chance": 0.05
+    },
+    "The Plume": {
+      "dungeon": "The Plume's Throat",
+      "chance": 0.05
+    },
     "Celebras the Cursed": {
       "dungeon": "Maraudon: The Wicked Grotto",
       "chance": 0.05
@@ -16908,6 +16916,226 @@
       "heirloom_id": null,
       "power_scale": 3,
       "boss": "Hierarch Cassius Morvaine"
+    },
+    {
+      "item_id": "epic_libram_of_the_last_column",
+      "name": "Libram of the Last Column",
+      "slot": "ranged",
+      "item_level": 58,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "libram",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "haste": 13,
+        "crit_chance_spell": 16
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_libram_3",
+      "required_level": 56,
+      "sell_price": 24154,
+      "flavor_text": "The pylons' newest column, copied out by hand. The last line just says 'both'.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Arbiter of Kinds"
+    },
+    {
+      "item_id": "epic_balance-beam_greatstaff",
+      "name": "Balance-Beam Greatstaff",
+      "slot": "two_hand",
+      "item_level": 58,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 93,
+        "haste": 26
+      },
+      "armor_value": 0,
+      "weapon_damage_min": 72,
+      "weapon_damage_max": 97,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_staff_1",
+      "required_level": 56,
+      "sell_price": 37741,
+      "flavor_text": "It weighs exactly nothing at the middle and rather a lot at both ends.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "intellect": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Arbiter of Kinds"
+    },
+    {
+      "item_id": "epic_fire_plume_gauntlets",
+      "name": "Fire Plume Gauntlets",
+      "slot": "hands",
+      "item_level": 58,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 28
+      },
+      "secondary_stats": {},
+      "armor_value": 272,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_hands_mail_1",
+      "required_level": 56,
+      "sell_price": 19625,
+      "flavor_text": "The inside's lined with asbestos cloth from Montana. The person who sewed it in asked not to be told what it was for.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "red",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "agility": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Plume"
+    },
+    {
+      "item_id": "epic_mantle_of_the_open_roof",
+      "name": "Mantle of the Open Roof",
+      "slot": "shoulder",
+      "item_level": 58,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 28
+      },
+      "secondary_stats": {},
+      "armor_value": 104,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "required_level": 56,
+      "sell_price": 24154,
+      "flavor_text": "For one second the roof of the mountain cracked and the daylight came in, and this is what it landed on.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "blue",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "spirit": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "The Plume"
     },
     {
       "item_id": "epic_idol_of_the_last_shape",

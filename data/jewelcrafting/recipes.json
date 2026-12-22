@@ -9706,6 +9706,109 @@
       ],
       "source": "drop",
       "found_on": "Chamberlain Ilveran"
+    },
+    "ugp_four_crystal_pendant": {
+      "name": "Four-Crystal Pendant",
+      "inputs": {
+        "ug_red_power_crystal": 1,
+        "ug_blue_power_crystal": 1,
+        "ug_green_power_crystal": 1,
+        "ug_yellow_power_crystal": 1,
+        "bar_thorium": 3
+      },
+      "skill_required": 280,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 57,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "caster",
+        "flavor": "Each crystal thinks it's the important one.",
+        "fixed_item_level": true,
+        "required_level": 54,
+        "armor_type": "accessory",
+        "item": {
+          "name": "Four-Crystal Pendant",
+          "slot": "neck",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 24
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 10076,
+          "flavor_text": "Each crystal thinks it's the important one.",
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        280,
+        285,
+        290,
+        295
+      ],
+      "source": "drop",
+      "found_on": "Curator Threnn"
+    },
+    "ugp_fly_in_tar_ring": {
+      "name": "Fly-in-Tar Ring",
+      "inputs": {
+        "ug_jungle_tar": 4,
+        "bar_thorium": 2
+      },
+      "skill_required": 266,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 54,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "agility",
+        "flavor": "There's a fly in it. It landed there this morning.",
+        "fixed_item_level": true,
+        "required_level": 51,
+        "armor_type": "accessory",
+        "item": {
+          "name": "Fly-in-Tar Ring",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 8995,
+          "flavor_text": "There's a fly in it. It landed there this morning.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        266,
+        271,
+        276,
+        281
+      ],
+      "source": "trainer"
     }
   }
 }

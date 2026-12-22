@@ -28,6 +28,14 @@ def findings():
                 wanted.setdefault(d["item_id"], name)
             if d.get("starts_quest_id") and not d.get("starts_quest") and starter is None and d.get("category") != "quest":
                 starter = (name, d)
+    # and something is made with it (Kyle, 21 Dec 2026: "we need to ensure crafting is keeping up with everything we build")
+    used = set()
+    for p in (ROOT / "data").rglob("recipes.json"):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        for book in (d.get("professions") or {"": d}).values():
+            for r in (book.get("recipes") or {}).values():
+                used |= set((r.get("inputs") or {}))
+    bad += [f"{mats[mid]['name']} drops off {who} and no recipe uses it" for mid, who in wanted.items() if mid not in used]
     with contextlib.redirect_stdout(io.StringIO()):
         from combat.combat_engine import CombatEngine
         from entities.character import Character

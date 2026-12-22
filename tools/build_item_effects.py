@@ -312,6 +312,15 @@ TABLE = {
     "Ilthalas's Pocket Orrery": ("sp_use", "Aligned Stars", None),
     "The Stopped Clock, Restarted": ("sp_use", "Catching Up", None),
     "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
+    # Un'Goro (21 Dec 2026)
+    "Lock of the Forty-First Cell": ("tank_use", "Locked In", None),
+    "Scale-Pan of the Arbiter": ("mana_heal", "Balanced", None),
+    "Blazerunner's Heel": ("agi_use", "One More Lap", None),
+    "Lap-Marker Totem": ("relic_buff", "Running Fire", ("TOTEM_SHOCK", "spell_power")),
+    "Idol of the Broken Wall": ("relic_buff", "Through the Wall", ("DRUID_CAT", "attack_power")),
+    "Ember of the Open Roof": ("sp_proc", "Up and Out", None),
+    "Pylon Regulator": ("sp_use", "All Four Lit", None),
+    "Libram of the Last Column": ("relic_dmg", "Entered in the List", ("LIB_STRIKE",)),
     # Maraudon (20 Dec 2026)
     "Khan's Spirit Totem": ("relic_mana", "Spirit of the Khans", ("TOTEM_NUKE",)),
     "Ashkesh's Fungal Totem": ("relic_buff", "Spore Shock", ("TOTEM_SHOCK", "spell_power")),

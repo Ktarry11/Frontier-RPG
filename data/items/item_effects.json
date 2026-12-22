@@ -2002,6 +2002,159 @@
       "slot": "ranged",
       "kind": "relic_buff"
     },
+    "Lock of the Forty-First Cell": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 12,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 812,
+          "stamina": 35
+        },
+        "name": "Locked In",
+        "describe": "Use: gain 812 armour and 35 stamina for 3 turns. A free action, every 12 turns."
+      },
+      "slot": "trinket",
+      "kind": "tank_use"
+    },
+    "Scale-Pan of the Arbiter": {
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 15,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.04
+        },
+        "describe": "Your heals have a chance to give back 4% of your mana."
+      },
+      "slot": "trinket",
+      "kind": "mana_heal"
+    },
+    "Blazerunner's Heel": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "agility": 50
+        },
+        "name": "One More Lap",
+        "describe": "Use: gain 50 agility for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "agi_use"
+    },
+    "Lap-Marker Totem": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "shaman_earth_shock",
+          "shaman_flame_shock",
+          "shaman_frost_shock",
+          "primalist_primal_rush"
+        ],
+        "apply_effect": {
+          "effect_id": "item_running_fire",
+          "name": "Running Fire",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 39
+          },
+          "on_target": false
+        },
+        "describe": "Earth Shock, Flame Shock, Frost Shock and Primal Rush have a chance to grant 39 spell power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Idol of the Broken Wall": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 4,
+        "ability_filter": [
+          "druid_shred",
+          "druid_claw",
+          "druid_rake",
+          "druid_mangle",
+          "druid_ferocious_bite"
+        ],
+        "apply_effect": {
+          "effect_id": "item_through_the_wall",
+          "name": "Through the Wall",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 40
+          },
+          "on_target": false
+        },
+        "describe": "Shred, Claw, Rake, Mangle and Ferocious Bite have a chance to grant 40 attack power for 3 turns."
+      },
+      "slot": "ranged",
+      "kind": "relic_buff"
+    },
+    "Ember of the Open Roof": {
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "item_up_and_out",
+          "name": "Up and Out",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 46
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 46 spell power for 3 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_proc"
+    },
+    "Pylon Regulator": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 80
+        },
+        "name": "All Four Lit",
+        "describe": "Use: gain 80 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
+    "Libram of the Last Column": {
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 25,
+        "icd": 3,
+        "ability_filter": [
+          "paladin_crusader_strike",
+          "paladin_divine_storm",
+          "sun_cleric_justice",
+          "sun_cleric_gavel_of_light",
+          "templar_righteous_lunge",
+          "templar_vindication",
+          "templar_sacred_swing"
+        ],
+        "damage_flat": 147,
+        "describe": "Crusader Strike, Divine Storm, Justice, Gavel of Light, Righteous Lunge, Vindication and Sacred Swing have a chance to deal 147 extra damage."
+      },
+      "slot": "ranged",
+      "kind": "relic_dmg"
+    },
     "Khan's Spirit Totem": {
       "proc": {
         "trigger": "on_cast",

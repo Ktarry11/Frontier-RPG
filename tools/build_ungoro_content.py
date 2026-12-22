@@ -33,8 +33,8 @@ from tools.build_return_voyage_content import (  # noqa: E402
 
 RARE_LOOT = ROOT / "data/loot/ungoro_rare_loot.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
-BASIN, RUN, RIDGE = "The Lakkari Basin", "The Terror Run", "Fire Plume Ridge"
-ZONE_LEVELS = {BASIN: [48, 50], RUN: [50, 52], RIDGE: [52, 54], "Marshal's Refuge": [48, 55]}
+BASIN, RUN, RIDGE, UNDER = "The Lakkari Basin", "The Terror Run", "Fire Plume Ridge", "The Understory"
+ZONE_LEVELS = {BASIN: [48, 50], RUN: [50, 52], RIDGE: [52, 54], UNDER: [53, 55], "Marshal's Refuge": [48, 55]}
 
 #: name -> (template, lo, hi, multiplier or None, sprite, kit shape, school, [ability names], where)
 ROSTER = {
@@ -147,12 +147,49 @@ ROSTER = {
                                ["Ssirk's Scythes", "Call the Clutch", "Resin Snare", "Below You Already"], RIDGE),
     "Clinkerback":            ("beast_large", 54, 54, 1.8, "ug_ankylosaurus", "rare", "fire",
                                ["Clinkerback's Club", "Shower of Embers", "Bowled Into the Ash", "Red-Hot Plates"], RIDGE),
+    # ================================================================ the Understory (53-55)
+    "Lampless Stalker":       ("beast_fast", 53, 54, None, "ug_lampless_stalker", "beast", "physical",
+                               ["Blind Bite", "Leap at the Sound", "Ragged Wound"], UNDER),
+    "Understory Mossback":    ("beast_large", 53, 54, None, "ug_mossback", "bruiser", "nature",
+                               ["Slow Bite", "Shell Shove", "Glowing Spores"], UNDER),
+    "Garden Moth":            ("beast_fast", 53, 54, None, "cs_lantern_moth", "beast", "nature",
+                               ["Wing Buffet", "Glowing Dust", "Itching Scales"], UNDER),
+    "Lamplit Bloodpetal":     ("beast_large", 53, 54, None, "ug_bloodpetal", "beast", "nature",
+                               ["Petal Bite", "Vine Whip", "Digestive Sap"], UNDER),
+    "Garden Sorting Drone":   ("elemental_caster", 53, 54, None, "ug_sorting_drone", "caster", "arcane",
+                               ["Measuring Beam", "Clear the Area", "Marked for Removal"], UNDER),
+    "Nursery Attendant":      ("elemental_caster", 53, 54, None, "cs_archive_sentinel", "caster", "arcane",
+                               ["Attendant's Light", "Hush", "Kept Still"], UNDER),
+    "Gallery Keeper":         ("elemental_bruiser", 54, 55, None, "titan_stone_keeper", "bruiser", "arcane",
+                               ["Stone Palm", "Grinding Step", "Turned Away"], UNDER),
+    "Blind Water Crocolisk":  ("beast_large", 53, 54, None, "crocolisk_1", "bruiser", "physical",
+                               ["Blind Snap", "Death Roll", "Dragged Under"], UNDER),
+    "Blind Water Crab":       ("beast_large", 53, 54, None, "crab_giant_2", "bruiser", "physical",
+                               ["Pincer", "Shell Slam", "Pinned"], UNDER),
+    "Pale Wood Spinner":      ("beast_fast", 53, 54, None, "spider_3", "beast", "nature",
+                               ["Fang", "Dropped From Above", "Pale Venom"], UNDER),
+    "Gorishi Wallbreaker":    ("beast_large", 54, 55, None, "fe_silithid_tunneler", "bruiser", "nature",
+                               ["Shovel Claw", "Break Through", "Loose Ground"], UNDER),
+    "Gorishi Vanguard":       ("beast_large", 54, 55, None, "fe_silithid_warrior", "bruiser", "physical",
+                               ["Scythe Claw", "Reaping Sweep", "Cut Down"], UNDER),
+    "Gorishi Swarmer":        ("beast_fast", 54, 55, None, "fe_silithid_swarmer", "beast", "nature",
+                               ["Dive Sting", "Darting Cut", "Hive Venom"], UNDER),
+    # ---- the Understory's rares
+    "Moss-and-Lantern":       ("beast_large", 54, 54, 1.8, "ug_mossback", "rare", "nature",
+                               ["Moss-and-Lantern's Bite", "Every Spore at Once", "Sat Upon", "Older Than the Lamps"], UNDER),
+    "The One That Listens":   ("beast_fast", 55, 55, 1.8, "ug_lampless_stalker", "rare", "physical",
+                               ["The Listener's Claws", "Not a Sound", "Pinned in the Dark", "It Heard That"], UNDER),
+    "Attendant Zero":         ("elemental_caster", 55, 55, 1.8, "cs_archive_sentinel", "rare", "arcane",
+                               ["Zero's Light", "Bedtime", "Tucked In", "Nobody Left to Mind"], UNDER),
+    "Wall-Mother Zeshk":      ("beast_large", 55, 55, 1.8, "fe_boss_deep_mother", "rare", "nature",
+                               ["Zeshk's Mandibles", "Hatch", "Sealed in Resin", "Half a Hive Behind Her"], UNDER),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
 
 BASIN_OPEN = {"Ravasaur Runner": 4, "Crater Stegodon": 3, "Young Diemetradon": 3, "Bloodpetal Snapper": 2}
 RUN_OPEN = {"Run Ravasaur": 4, "Springs Diemetradon": 3, "Rookery Pterrordax": 2, "Run Devilsaur": 1}
 RIDGE_OPEN = {"Ridge Gorilla": 4, "Ridge Pterrordax": 3, "Ridge Devilsaur": 1}
+UNDER_OPEN = {"Lampless Stalker": 3, "Blind Water Crab": 3, "Pale Wood Spinner": 2}
 #: map subzone -> its table (None = safe)
 TABLES = {
     BASIN: {"open_zone": BASIN_OPEN, "subzones": {
@@ -180,8 +217,19 @@ TABLES = {
         "The Slithering Scar": {"Gorishi Worker": 3, "Gorishi Wasp": 3, "Gorishi Reaver": 4, "Gorishi Tunneler": 4,
                                 "Clutch-Lord Ssirk": 0},
         "The Silithus Pass": {"Gorishi Worker": 4, "Gorishi Wasp": 3, "Ridge Gorilla": 2}}},
+    UNDER: {"open_zone": UNDER_OPEN, "subzones": {
+        "The Old Stair": {"Garden Sorting Drone": 4, "Garden Moth": 3},
+        "The Lamp Garden": {"Garden Moth": 4, "Lamplit Bloodpetal": 4, "Garden Sorting Drone": 2},
+        "Lampside Camp": None,
+        "The Nursery": {"Nursery Attendant": 5, "Gallery Keeper": 2, "Attendant Zero": 0},
+        "The Hall Door": {"Gallery Keeper": 4, "Garden Sorting Drone": 3},
+        "The Blind Water": {"Blind Water Crocolisk": 4, "Blind Water Crab": 4},
+        "The Moss Fields": {"Understory Mossback": 5, "Garden Moth": 3, "Moss-and-Lantern": 0},
+        "The Pale Wood": {"Lampless Stalker": 5, "Pale Wood Spinner": 4, "The One That Listens": 0},
+        "The Long Gallery": {"Gallery Keeper": 4, "Garden Sorting Drone": 4},
+        "The Broken Wall": {"Gorishi Wallbreaker": 4, "Gorishi Vanguard": 4, "Gorishi Swarmer": 4, "Wall-Mother Zeshk": 0}}},
 }
-BANDS = {BASIN: (48, 50), RUN: (50, 52), RIDGE: (52, 54)}
+BANDS = {BASIN: (48, 50), RUN: (50, 52), RIDGE: (52, 54), UNDER: (53, 55)}
 
 #: rare -> four (name, slot, suffix, (a|w, type) or None, template)
 RARE_POOLS = {
@@ -209,7 +257,7 @@ RARE_POOLS = {
         ("Rampart's Broken Horn", "two_hand", "of the Executioner", ("w", "polearm"), "str_physical"),
         ("Frill-Hide Spaulders", "shoulder", "of the Longbow", ("a", "mail"), "agi_physical"),
         ("Hell Creek River Beads", "neck", "of the Dawn", None, "spi_healer"),
-        ("Herdleader's Girdle", "waist", "of the Warmonger", ("a", "plate"), "str_physical")],
+        ("Herdleader's Cord", "waist", "of the Tempest", ("a", "cloth"), "int_caster")],
     "Two Sisters' Mother": [
         ("The Mother's Toe Claw", "main_hand", "of the Nightstalker", ("w", "fist_weapon"), "agi_physical"),
         ("Hawk-Feather Cloak", "back", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
@@ -219,7 +267,7 @@ RARE_POOLS = {
         ("Spear-Beak Longbow", "ranged", "of the Longbow", ("w", "bow"), "agi_physical"),
         ("Wing-Membrane Robe", "chest", "of the Tempest", ("a", "cloth"), "int_caster"),
         ("High Rookery Helm", "head", "of the Tinkerer", ("a", "mail"), "agi_int_hybrid"),
-        ("Shadow-Crossed Gauntlets", "hands", "of the Crusade", ("a", "plate"), "str_int_hybrid")],
+        ("Shadow-Crossed Handwraps", "hands", "of the Dawn", ("a", "cloth"), "spi_healer")],
     "Pebblecount": [
         ("Pebblecount's Tally Stone", "off_hand", "of the Physician", None, "spi_healer"),
         ("Set-Aside Greaves", "legs", "of the Sentinel", ("a", "plate"), "str_physical"),
@@ -245,6 +293,26 @@ RARE_POOLS = {
         ("Ember-Plate Helm", "head", "of the Crusade", ("a", "plate"), "str_int_hybrid"),
         ("Cinder Field Gloves", "hands", "of the Witchfire", ("a", "cloth"), "int_caster"),
         ("Scoria-Weighted Boots", "feet", "of the Thornhide", ("a", "leather"), "agi_physical")],
+    "Moss-and-Lantern": [
+        ("Lantern-Moss Shield", "off_hand", "of the Bulwark", ("w", "shield"), "str_physical"),
+        ("Spore-Lit Cowl", "head", "of the Lifebloom", ("a", "cloth"), "spi_healer"),
+        ("Mossback Trail Belt", "waist", "of the Falcon", ("a", "leather"), "agi_physical"),
+        ("Glow-Cap Pendant", "neck", "of the Moon", None, "int_caster")],
+    "The One That Listens": [
+        ("The Listener's Whisker-Bow", "ranged", "of the Longbow", ("w", "bow"), "agi_physical"),
+        ("Pale-Skin Jerkin", "chest", "of the Nightstalker", ("a", "leather"), "agi_physical"),
+        ("Not-a-Sound Slippers", "feet", "of the Swift Hand", ("a", "cloth"), "spi_healer"),
+        ("Echoless Sabatons", "feet", "of the Champion", ("a", "plate"), "str_physical")],
+    "Attendant Zero": [
+        ("Zero's Night-Light", "off_hand", "of the Archmage", None, "int_caster"),
+        ("Nursery Keeper's Robe", "chest", "of the Prophet", ("a", "cloth"), "spi_healer"),
+        ("Cradle-Glass Ring", "ring", "of the Vanquisher", None, "str_physical"),
+        ("Attendant's Mail Gloves", "hands", "of the Tidecaller", ("a", "mail"), "int_caster")],
+    "Wall-Mother Zeshk": [
+        ("Zeshk's Mandible", "main_hand", "of the Berserker", ("w", "axe_1h"), "str_physical"),
+        ("Wall-Mother's Carapace", "chest", "of the Soldier", ("a", "plate"), "str_physical"),
+        ("Hatchling-Silk Mantle", "shoulder", "of the Void", ("a", "cloth"), "int_caster"),
+        ("Resin-Drop Signet", "ring", "of the Oracle", None, "spi_healer")],
 }
 
 #: gathering (tools/qa_gathering_legality.py holds the tiers to the band)
@@ -258,6 +326,9 @@ NODES = {
     "fire_plume_ridge": {"slots": 26, "active_percent": 0.42, "table": {
         "herb_firebloom": 3, "herb_dreamfoil": 3, "herb_golden_sansam": 2,
         "ore_thorium": 4, "ore_dark_iron": 3, "ore_ashen_steel": 2, "wood_emberwood_stump": 3, "wood_ebonthorn_stump": 2}},
+    "the_understory": {"slots": 22, "active_percent": 0.42, "table": {
+        "herb_blindweed": 4, "herb_dreamfoil": 3, "herb_golden_sansam": 1,
+        "ore_thorium": 4, "ore_ashen_steel": 3, "ore_truesilver": 1}},
 }
 FISH = {"slots": 6, "active_percent": 0.6, "table": {"fish_sunscale_salmon": 3, "fish_nightfin_snapper": 3,
                                                       "fish_redgill": 2, "fish_stonescale_eel": 1}}
@@ -275,10 +346,11 @@ def _other_item_names():
 
 def check(rare_loot):
     from tools import handbuilt_ungoro_basin as A, handbuilt_ungoro_run as B, handbuilt_ungoro_ridge as C
+    from tools import handbuilt_ungoro_understory as U
     import creature_sprites as CS
     bad = []
     named = set()
-    for zone, mod in ((BASIN, A), (RUN, B), (RIDGE, C)):
+    for zone, mod in ((BASIN, A), (RUN, B), (RIDGE, C), (UNDER, U)):
         t = TABLES[zone]
         declared = {s[0] for s in mod.SUBZONES}
         if set(t["subzones"]) != declared:
@@ -299,7 +371,8 @@ def check(rare_loot):
         if not (ROOT / "assets/creatures" / f"{r[4]}.png").exists():
             bad.append(f"{name}'s sprite {r[4]} is not on disk")
         prev = existing.get(name)
-        if prev and prev.get("ability_kit") != kit_slug(name):
+        if prev and (prev.get("ability_kit"), prev.get("template")) != (kit_slug(name), r[0]) or \
+                prev and abs(prev["level_range"][1] - r[2]) > 2:      # the kit id alone let a namesake through once
             bad.append(f"{name} is already a different creature in creatures.json")
         if CS.sprite_for(name, r[0]) != r[4]:
             bad.append(f"creature_sprites.py draws {name} as {CS.sprite_for(name, r[0])}, not {r[4]}")

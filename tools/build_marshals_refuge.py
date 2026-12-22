@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 from tools import build_shadowprey as BS  # noqa: E402
 from tools import handbuilt_marshals_refuge as MR  # noqa: E402
-from tools import handbuilt_ungoro_basin as UB, handbuilt_ungoro_ridge as UF, handbuilt_ungoro_run as UR  # noqa: E402
+from tools import handbuilt_ungoro_basin as UB, handbuilt_ungoro_ridge as UF, handbuilt_ungoro_run as UR, handbuilt_ungoro_understory as UU  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
@@ -38,18 +38,18 @@ MAILBOX = ("mailbox_rfg_innkeeper", (52, 66), "assets/tiles/market/props/mailbox
 #: vendor_id -> (name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
 VENDORS = {
     "rfg_innkeeper": ("Innkeeper Dossie Pratt", "human", F, 21, "down", 50, False,
-                     ["meal_spiced_haunch", "drink_honeyed_mead", "spiced_stew", "cook_flour", "cook_honey",
+                     ["meal_saltback_roast", "drink_deepwell_cordial", "hunters_brace_platter", "cook_flour", "cook_honey",
                       "cook_spice", "cook_mushroom", "cook_cheese", "cook_ale", "cook_fruit", "cook_roots", "cook_water"],
                      "I built this inn for twelve hunters and a cat. I've got ninety scientists in it now, and they "
                      "all want to eat at the same table so they can keep arguing. I'll bind your hearth here if you "
                      "don't mind the noise."),
     "rfg_flightmaster": ("Gryphon Keeper Orla Stonewing", "dwarf", F, 5, "down", 50, False,
-                        ["meal_spiced_haunch", "drink_honeyed_mead", "healing_potion_major", "mana_potion_major"],
+                        ["meal_saltback_roast", "drink_deepwell_cordial", "healing_potion_masterwork", "mana_potion_masterwork"],
                         "My gryphons fly high and they don't fly at dusk. There's something out over the rookery with "
                         "forty feet of wing on it, and they've seen it eat. Tell me where you're headed."),
     "rfg_general": ("Nergal Stitchpocket", "goblin", M, 11, "down", 50, False,
-                   ["parchment", "healing_potion_major", "mana_potion_major", "beast_lure", "heavy_arrows",
-                    "heavy_bolts", "meal_spiced_haunch", "drink_honeyed_mead", "verdant_reagent_case"],
+                   ["parchment", "healing_potion_masterwork", "mana_potion_masterwork", "beast_lure", "broadhead_arrows",
+                    "quarrel_bolts", "meal_saltback_roast", "drink_deepwell_cordial", "verdant_reagent_case"],
                    "I sell rope, lamp oil, bandages and boots. You'd be amazed how often it's just the one boot "
                    "somebody needs."),
     "rfg_smith": ("Smith Garrik Holloway", "human", M, 30, "down", 50, True, ["whetstone", "flux_medium", "coal"],
@@ -152,6 +152,12 @@ OUTSIDE = {
     "ugf_hive_reader": (UF, "Quintis Jonespyre", "night_elf", M, 6, "down",
                        "The pylons mark every creature that doesn't belong here. The silithids have been digging for a "
                        "month and not one of them has been marked. I'd very much like to know why."),
+    "ugu_lamp_keeper": (UU, "Lampwright Odda Kettlestone", "dwarf", F, 7, "down",
+                        "I've counted four hundred and six lamps down here, and I've put a chalk mark on every one. This "
+                        "morning somebody had rubbed out the first ninety. I'd like to think it was you."),
+    "ugu_cradle_reader": (UU, "Dr. Ines Vidal", "human", F, 47, "right",
+                          "I think they're nests. I don't care what the dwarf says about lamps and glass, I know a nest when I "
+                          "see one. Something was hatched in every one of those, and it was hatched on purpose."),
 }
 
 
@@ -162,7 +168,7 @@ def main():
     from tools.build_tempest_quests import voice_problems
     bad = []
     BS.people(bad)
-    for mod in (UB, UR, UF):
+    for mod in (UB, UR, UF, UU):
         want, have = set(mod.NPC_POSITIONS), {k for k, v in OUTSIDE.items() if v[0] is mod}
         if want != have:
             bad.append(f"{mod.NAME}: roster and layout disagree: {sorted(want ^ have)}")

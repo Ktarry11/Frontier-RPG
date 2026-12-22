@@ -20,6 +20,8 @@
     "Prince Tortheldrin": "hb_pylonglass_girdle",
     "King Gordok": "hb_breastplate_of_the_challenger",
     "Prince Tortheldrin, the Evening Before": "hb_evening_dyed_vestments",
+    "The Arbiter of Kinds": "hb_seal_of_an_unsorted_kind",
+    "The Plume": "hb_crater_forged_warplate",
     "Celebras the Cursed": "hb_hood_of_the_grey_grove",
     "The Foulspore Heart": "hb_heartroot_leggings",
     "Princess Theradras": "hb_mossbound_sabatons",
@@ -7289,6 +7291,53 @@
       "identity": "caster",
       "icon_id": "gear_epic_chest_cloth_1",
       "heroic_only": "Prince Tortheldrin, the Evening Before",
+      "bound": true
+    },
+    "hb_seal_of_an_unsorted_kind": {
+      "name": "Seal of an Unsorted Kind",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "spell_power": 36
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 13709,
+      "flavor_text": "The Arbiter had a mark ready for every living thing in the crater. This is the one it made for you, and it's blank.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hx_reserve_ring_1",
+      "heroic_only": "The Arbiter of Kinds",
+      "bound": true
+    },
+    "hb_crater_forged_warplate": {
+      "name": "Crater-Forged Warplate",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 23
+      },
+      "secondary_stats": {
+        "attack_power": 62,
+        "haste": 19
+      },
+      "armor_value": 670,
+      "required_level": 60,
+      "sell_price": 22849,
+      "flavor_text": "It set in the shape of a person because there was a person standing there at the time. They're fine. They'd like it back.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_hx_reserve_plate_chest",
+      "heroic_only": "The Plume",
       "bound": true
     },
     "hb_hood_of_the_grey_grove": {

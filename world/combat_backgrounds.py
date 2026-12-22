@@ -356,6 +356,16 @@ ZONE_BACKGROUND = {
     "The Fire Runs": "sg_gorge_rim",
     "The Cinder Fields": "sg_gorge_rim",
     "The Slithering Scar": "hive",
+    "The Golakka Springs": "ws_hot_springs",
+    "The Understory": "mossy_dungeon",
+    "The Broken Wall": "hive",
+    "The Hall of Sorting": "cb_athenaeum_sealed_wing",
+    "The Breach": "hive",
+    "The Plume's Throat": "st_ashvent",
+    "The Dug Gallery": "hive",
+    "The Dripping Seep": "dark_dungeon",
+    "The Steaming Hollow": "ws_hot_springs",
+    "The Glass Pipes": "st_ashvent",
     "Desolace North": "ds_burning_road",          # the grey waste and the road under the fortress
     "Ethel Rethor": "coast",                      # the Highborne ruins on the grey coast
     "The Golden Breaks": "ds_superbloom",         # the graft: badland, Joshua trees, the first flowers

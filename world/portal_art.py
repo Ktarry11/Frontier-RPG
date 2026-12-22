@@ -30,7 +30,9 @@ _ENTRANCE = re.compile(
     # Gallery Zero's shaft: the Breach Seal over it in Kael's Bastion, the headframe at its foot in the raid
     r"gz_breach_seal|gz_shaft_winch|"
     # the Highborne city's own gate in the High Wilderness: the door to Dire Maul stands in it
-    r"fe_dire_maul_gate)"
+    r"fe_dire_maul_gate|"
+    # Un'Goro: the hive's hole down into the Understory, and the lava tube's mouth
+    r"fe_hive_mound|st_lava_tube_mouth)"
 )
 
 

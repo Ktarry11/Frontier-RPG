@@ -57,6 +57,7 @@ UNDERDARK = {
     "light": {"layer": "light_crystal_cave", "strength": 0.2, "breathe": 0.1},
 }
 ZONES["The Crystalline Underdark"] = UNDERDARK
+ZONES["The Understory"] = UNDERDARK              # Un'Goro's cavern, lit the same way (21 Dec 2026)
 ZONES["Kael's Bastion"] = dict(UNDERDARK, shade=[{"layer": "shade_night", "strength": 0.14}])
 ZONES["The Hollow Geode"] = dict(UNDERDARK, shade=[{"layer": "shade_cave_vignette", "strength": 0.38},
                                                    {"layer": "shade_night", "strength": 0.14}])
@@ -407,14 +408,14 @@ FALLOUT_CAVE = lambda k: _cave(  # noqa: E731
     glows={"strength": 0.85, "kinds": DEADWIND_GLOWS}, light=_lt("light_plague_miasma", 0.14 + k * 0.4))
 
 CAVES = [
-    (EARTH, ("The Den", "Dustwind Cave", "Boulder'gor", "Boulderfist Hall", "Razorfen Kraul", "The Broodspiral",
+    (EARTH, ("The Dripping Seep", "The Den", "Dustwind Cave", "Boulder'gor", "Boulderfist Hall", "Razorfen Kraul", "The Broodspiral",
             "The Thornheart Warren", "Dustbelch Grotto", "Uldaman", "Uldaman: The Hall of Records", "The Dreadmaul Den",
             "Hoofrock Hollow")),
     (MINE, ("Azurelode Mine", "Boulder Lode Mine", "Windshear Mine", "Drywhisker Deeps")),
     (DAYLIT, ("Thunder Ridge", "Drygulch Ravine", "Serena's Hollow", "The Eldest's Crown", "The Eldest Sequoia",
              "Shriekhollow", "The Sunken Kraal")),
     (FIRE, ("Ragefire Chasm", "The Emberdeep", "The Ashvent", "The Cinderwell", "The Bone Hollow", "The Slave Tunnels",
-            "The Seam Below", "The Ember Clutch", "The Black Ordu: The Kiln Below")),
+            "The Seam Below", "The Plume's Throat", "The Glass Pipes", "The Ember Clutch", "The Black Ordu: The Kiln Below")),
     (ASH_HOLLOW, ("The Black Ordu",)),
     (GROTTO, ("Sunken Grotto of the Deep", "The Tidewrack", "Wrackline Hold", "Sunken Temple Grotto",
              "Hetaera's Grotto", "The Lashings", "The Drownbell")),
@@ -437,10 +438,10 @@ CAVES = [
     (HIVE, ("The Royal Hive", "The Undercrust", "The Dry Deep")),
     (ICE, ("The Frostward Descent", "The Weeping Ice", "Howling Barrows", "The Ice Thistle Caves",
            "The Winterfall Deeps", "Mazthoril", "Mazthoril: The Deep Lair")),
-    (CRYSTAL, ("The Mother Vein", "The Hollow Below: The Hidden Depths",
+    (CRYSTAL, ("The Hall of Sorting", "The Mother Vein", "The Hollow Below: The Hidden Depths",
                "The Cistern", "The Severed Vein", "Gallery Zero", "The Salt Sink", "Maraudon",
                "Maraudon: The Wicked Grotto", "Maraudon: Earth Song Falls")),
-    (GREEN, ("Wailing Caverns", "Rotvine Hollow", "Veilfall Cave", "The Knothollow", "The World-Root Hollow",
+    (GREEN, ("The Steaming Hollow", "Wailing Caverns", "Rotvine Hollow", "Veilfall Cave", "The Knothollow", "The World-Root Hollow",
             "Maraudon: Foulspore Cavern", "Dire Maul", "Dire Maul: The Warpwood Quarter")),
     (MOONWELL, ("Moonwell Hollow",)),
     (SHIP, ("The Bloodsail Raider", "The Raider's Hold", "The Galleon's Hold", "The Captain's Cabin")),

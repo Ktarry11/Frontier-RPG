@@ -5949,6 +5949,7 @@ def _build_all_zones():
     from tools import handbuilt_ungoro_basin as dugb           # UN'GORO CRATER (docs/ungoro_brief.md, 21 Dec 2026)
     from tools import handbuilt_ungoro_run as dugr
     from tools import handbuilt_marshals_refuge as dmrf
+    from tools import handbuilt_ungoro_understory as dugu
     from tools import handbuilt_ungoro_ridge as dugf
     from tools import handbuilt_feralas_high_wilderness as dfhw   # FERALAS (docs/feralas_brief.md, 19 Nov 2026)
     from tools import handbuilt_feralas_forgotten_coast as dffc
@@ -6144,6 +6145,7 @@ def _build_all_zones():
         "The Lakkari Basin": dugb.generate_ungoro_basin(),       # Un'Goro's north and east, 48-50
         "Marshal's Refuge": dmrf.generate_marshals_refuge(),     # Un'Goro's one town, in under the north wall
         "The Terror Run": dugr.generate_ungoro_run(),            # its west, with Montana in it, 50-52
+        "The Understory": dugu.generate_ungoro_understory(),     # the cavern under all of it, 53-55
         "Fire Plume Ridge": dugf.generate_ungoro_ridge(),        # the volcano and the hive, 52-54
         "Desolace North": ddn.generate_desolace_north(),         # tools/handbuilt_desolace_north.py, the Burning Road, 30-33
         "Desolace Middle": ddm.generate_desolace_middle(),       # tools/handbuilt_desolace_middle.py, the Long Walk, 33-37
@@ -6523,6 +6525,9 @@ def _build_all_zones():
     from tools import handbuilt_maraudon as dmara               # Desolace South's dungeon: the mouth and three wings, 44-52
     for _floor in dmara.FLOORS:
         zones[_floor] = dmara.generate_floor(_floor)
+    from tools import handbuilt_ungoro_deeps as dugd            # Un'Goro's two dungeons and three caves, 49-55 (21 Dec 2026)
+    for _floor in dugd.FLOORS:
+        zones[_floor] = dugd.generate_floor(_floor)
     from tools import handbuilt_dire_maul as ddm                # the High Wilderness's dungeon: the mouth, three wings
     for _floor in ddm.FLOORS:                                   # and the evening under the city, 58-60 (21 Dec 2026)
         zones[_floor] = ddm.generate_floor(_floor)

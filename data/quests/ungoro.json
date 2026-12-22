@@ -1,0 +1,3723 @@
+{
+  "quests": [
+    {
+      "quest_id": "ugx_a_page_from_the_slope",
+      "title": "A Page From the Slope",
+      "giver_npc_id": "ugb_slope_warden",
+      "zone": "lakkari_basin",
+      "level_min": 48,
+      "level_max": 48,
+      "description": "I keep a book of everyone who walks down off the Sands, and I cross each name out when it walks back up. This page has thirty one names on it from last month. I've crossed out twenty two. I don't think the other nine are lost, not all of them, because people do come down here and stay, but somebody in the Refuge ought to check. Williden Marshal knows everyone who sleeps in town. Follow the road down off the Slope and west along the cliff to Marshal's Refuge, and give him the page.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ugq_slope_page",
+          "count": 1,
+          "label": "Take the Slope Warden's page to Williden Marshal in Marshal's Refuge"
+        }
+      ],
+      "accept_text": "Stay on the road until you see the gate, and if the birds go quiet, don't stay on the road.",
+      "turn_in_text": "Seven of these are upstairs at the inn arguing about a jawbone, so you can tell Idris to stop worrying about them.\n\nThe other two went to look at the tar. I'll cross those out myself, thank you. Sit down a minute, because if you're staying I've got work for you.",
+      "next_quest_id": "ugx_keep_the_road_open",
+      "turn_in_npc_id": "rfg_williden",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ugq_slope_page",
+            "name": "Page From the Slope Book",
+            "description": "A page of names in careful handwriting. Most have a line through them, and nine don't.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "unique_item_defs": [
+        {
+          "name": "Slope-Worn Cap",
+          "slot": "head",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 104,
+          "required_level": 48,
+          "sell_price": 6520,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_57"
+        },
+        {
+          "name": "Slope-Worn Band",
+          "slot": "ring",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 12,
+            "haste": 5
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 4890,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        },
+        {
+          "name": "Slope-Worn Gauntlets",
+          "slot": "hands",
+          "item_level": 49,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 136,
+          "required_level": 48,
+          "sell_price": 5297,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 49,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_keep_the_road_open",
+      "title": "Keep the Road Open",
+      "giver_npc_id": "rfg_williden",
+      "zone": "marshals_refuge",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "Everything this town eats comes down one road, and the ravasaurs have worked that out. They used to hunt in threes. Since the new animals turned up on the other side of the crater they've been pushed east, all of them at once, and now there's a pack of them behind every tree between here and the Slope. The Ravasaur Runner goes for the mules first and whoever's holding the mule second. Get out on the road and thin them down before the next wagon comes through.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ravasaur Runner",
+          "count": 8,
+          "zone": "lakkari_basin"
+        }
+      ],
+      "accept_text": "They'll let you see one of them, and it's never the one you've got to worry about.",
+      "turn_in_text": "The wagon came in this morning with all four wheels and both mules, and the driver only swore at me once.\n\nThey aren't bad animals, you know. Something bigger's moved into their house, and they've had to move into ours.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ugx_a_page_from_the_slope"
+      ],
+      "reward_exp": 3560,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Refuge Staff",
+          "slot": "main_hand",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "spell_power": 37,
+            "crit_chance_spell": 19
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 10629,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Refuge Jerkin",
+          "slot": "chest",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 125,
+          "required_level": 48,
+          "sell_price": 8503,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Refuge Waistguard",
+          "slot": "waist",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 208,
+          "required_level": 48,
+          "sell_price": 4677,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_15"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_deeper_than_my_knee",
+      "title": "Deeper Than My Knee",
+      "giver_npc_id": "rfg_torwa",
+      "zone": "marshals_refuge",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "There's a print by the water south of the tar pits, and when I stood in it, it came up past my knee. I know every devilsaur in this crater, and I've known King Mosh since he was small enough to run from. It isn't his. There's a big nest on that side of the Basin that's sat empty for years, and I think somebody's moved back into it. Go to the Great Nest in the south-east of the Lakkari Basin, tell me what's in it, and take the young Crater Devilsaur down while it's still young.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lakkari_basin",
+          "target_x": 170,
+          "target_y": 138,
+          "radius": 4,
+          "label": "Find the Great Nest"
+        },
+        {
+          "type": "kill",
+          "target": "Crater Devilsaur",
+          "count": 3,
+          "zone": "lakkari_basin"
+        }
+      ],
+      "accept_text": "If the ground starts to shake, stop and find out which way it's coming from before you run.",
+      "turn_in_text": "Eggs, and fresh ones, and you got out again with both your legs.\n\nThen the devilsaurs are breeding like they haven't in ten years. An animal only does that when it's found plenty to eat, or when it thinks it's going to lose.",
+      "next_quest_id": null,
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Pathfinder's Mantle",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 54,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Pathfinder's Breeches",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 9
+          },
+          "armor_value": 127,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "assassin",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Pathfinder's Vambraces",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 212,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_tar_for_fizzy",
+      "title": "Tar for Fizzy",
+      "giver_npc_id": "rfg_tinker",
+      "zone": "marshals_refuge",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "I've got an order for forty jars, and I've got nine jars, and the customer's the sort who counts. The stuff on top of the pools is no good, because it's full of leaves and somebody's hat. What I want is the live tar, and the Lakkari Tar Lurker is made of nothing else. It'll reach up out of the edge of a pool to get hold of you, which saves you the bother of looking for it. Go to the Lakkari Tar Pits, east of the crater road, and fill me some jars.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_jar_of_tar",
+          "count": 8
+        }
+      ],
+      "accept_text": "Put the lid on quickly, and don't leave your thumb in the way, because it bites.",
+      "turn_in_text": "Oh, that's lovely, that is, and look at it go round and round in there.\n\nYou didn't hear this from me, but if you leave one on a warm shelf it spells things. I've told the customer that's a feature.",
+      "next_quest_id": null,
+      "reward_exp": 3560,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Tar-Proof Shield",
+          "slot": "off_hand",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 234,
+          "required_level": 49,
+          "sell_price": 6802,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 27
+        },
+        {
+          "name": "Tar-Proof Greaves",
+          "slot": "feet",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 13,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 138,
+          "required_level": 49,
+          "sell_price": 5527,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_09"
+        },
+        {
+          "name": "Tar-Proof Robe",
+          "slot": "chest",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 62,
+          "required_level": 49,
+          "sell_price": 8503,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_09"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_ones_who_leaned",
+      "title": "The Ones Who Leaned (Elite)",
+      "giver_npc_id": "rfg_tinker",
+      "zone": "marshals_refuge",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "My crew boss Gritz started with nine diggers and he's down to six. He says they leaned, and that's what he always says. I went and had a look, and there's a tunnel behind the pits where all the tar comes from, with drag marks going into it. I paid for those boots, so I know whose they were. There's a pool at the back that the crew call the Swallowed, and they've stopped going anywhere near it. Go into the Dripping Seep, off the east side of the tar pits, and kill the Swallowed for me.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Swallowed",
+          "count": 1,
+          "zone": "dripping_seep"
+        }
+      ],
+      "accept_text": "Take friends, stay off the soft bits, and don't shake hands with anything.",
+      "turn_in_text": "That's three pairs of boots and one good hat, and I'd know that hat anywhere.\n\nI'm going to tell Gritz it's done, and then I'm going to buy the crew a drink, and if you tell anybody I paid for it I'll deny it.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5460,
+      "reward_gold": 21600,
+      "unique_item_defs": [
+        {
+          "name": "Tar-Proof Buckler",
+          "slot": "off_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 530,
+          "required_level": 50,
+          "sell_price": 11079,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_06",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 61
+        },
+        {
+          "name": "Tar-Proof Breeches",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "agility": 15
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 170,
+          "required_level": 50,
+          "sell_price": 13849,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Tar-Proof Gloves",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 27
+          },
+          "armor_value": 59,
+          "required_level": 50,
+          "sell_price": 9002,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_07"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_somebody_elses_bones",
+      "title": "Somebody Else's Bones (Elite)",
+      "giver_npc_id": "rfg_priddy",
+      "zone": "marshals_refuge",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "There's a thing in the Dripping Seep that's made of tar, and it keeps its shape by picking up bones and sticking them in wherever they'll hold. The diggers call it Old Stickfast. One of them drew me a picture, and I've been looking at it for two days, because there's a shoulder blade in its left knee that doesn't belong to any animal I know from either world. I can't put a fossil together if it's still walking about. Go into the Dripping Seep and put Old Stickfast down, and I'll see to the rest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Stickfast",
+          "count": 1,
+          "zone": "dripping_seep"
+        }
+      ],
+      "accept_text": "Try not to hit it in the left knee, though I'll understand if you're busy.",
+      "turn_in_text": "Well, would you look at that. It's a wing, or it was going to be one.\n\nNobody's going to believe me about this, so I'll need a very long table and somebody to hold the lamp. You needn't stay, unless you'd like to.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5460,
+      "reward_gold": 21600,
+      "unique_item_defs": [
+        {
+          "name": "Preparator's Spear",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 20
+          },
+          "secondary_stats": {
+            "attack_power": 53,
+            "crit_chance_physical": 20
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 17312,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_weapon_halberd_07",
+          "weapon_damage_min": 124,
+          "weapon_damage_max": 167,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Preparator's Hood",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 72,
+          "required_level": 50,
+          "sell_price": 11079,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_19"
+        },
+        {
+          "name": "Preparator's Grips",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 118,
+          "required_level": 50,
+          "sell_price": 9002,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_one_of_them_gave_me_a_rash",
+      "title": "One of Them Gave Me a Rash",
+      "giver_npc_id": "pt_rfg_herbs",
+      "zone": "marshals_refuge",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "I walked through the Bloodpetal Hollow in short sleeves, and I'd like that not to be the thing I'm remembered for. The sap got on my arm and it's been trying to digest me since Tuesday. The funny thing is that the edges have healed up better than anything I've ever brewed. It melts what's dead and it leaves what's living, once you've got it to calm down. The Bloodpetal Lasher has the most of it, up in the Hollow between the crater road and the first pylon. Bring me some vials, and wear sleeves.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_bloodpetal_sap",
+          "count": 6
+        }
+      ],
+      "accept_text": "It aims for your wrists, and it's a good deal quicker than anything with roots ought to be.",
+      "turn_in_text": "These are perfect, and you've still got all your skin, so you've already done better than I did.\n\nI've got a hunter in the back room with a bite that won't close. Give me an hour with this, and I think it will.",
+      "next_quest_id": null,
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Bloodpetal Legguards",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "nature_spell_power": 29,
+            "haste": 9
+          },
+          "armor_value": 204,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Bloodpetal Cloak",
+          "slot": "back",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "haste": 6
+          },
+          "armor_value": 39,
+          "required_level": 49,
+          "sell_price": 4875,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Bloodpetal Pauldrons",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 259,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_10"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_a_very_large_chicken",
+      "title": "A Very Large Chicken",
+      "giver_npc_id": "rfg_cook",
+      "zone": "marshals_refuge",
+      "level_min": 48,
+      "level_max": 49,
+      "description": "Three professors sat at my table last night and told me a bird and a dinosaur are the same family. I said that I'd been saying so for years, and that I'd cook them one to prove it. Now I've promised ninety people a roast. The Crater Stegodon is slow and fat and there are plenty of them, all through the Basin and down in the marsh. Mind the tail, because it's got four spikes on it and it knows where they are. Bring me enough haunches to feed a room full of arguing people.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_stegodon_haunch",
+          "count": 6
+        }
+      ],
+      "accept_text": "Cut above the knee, and if it's still kicking then you've started too soon.",
+      "turn_in_text": "Look at the size of those, and there's a good layer of fat on every one.\n\nCome back at supper. I'm going to put it on the table, I'm going to say nothing at all, and I'm going to watch three clever faces while they chew.",
+      "next_quest_id": null,
+      "reward_exp": 3560,
+      "reward_gold": 14100,
+      "unique_item_defs": [
+        {
+          "name": "Camp-Cook's Staff",
+          "slot": "main_hand",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 50,
+            "hit_rating": 12
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 10629,
+          "identity": "physical",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 37,
+          "weapon_damage_max": 50,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Camp-Cook's Belt",
+          "slot": "waist",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 86,
+          "required_level": 48,
+          "sell_price": 4677,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_belt_18"
+        },
+        {
+          "name": "Camp-Cook's Band",
+          "slot": "ring",
+          "item_level": 50,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 48,
+          "sell_price": 5102,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        }
+      ],
+      "gear_reward_gear_level": 50,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_a_green_hat",
+      "title": "A Green Hat",
+      "giver_npc_id": "rfg_spraggle",
+      "zone": "marshals_refuge",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "My friend Linken came down here to save the world, or he thought so, and he doesn't always wait to find out whose world it is. I got here two days behind him. I found his camp, and I found one of his boots, and all the way round it there were footprints with thumbs on them. The Lakkari Gorilla likes anything bright, and he does wear a very green hat. They live down in the Marshlands, in the south-west of the Basin. If one of them's got it, could you bring it back to me?",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_green_hat",
+          "count": 1
+        }
+      ],
+      "accept_text": "It's quite a silly hat, so I don't think you'll mistake it for anybody else's.",
+      "turn_in_text": "Oh, that's it, that's his, and look, he's mended the end of it with fishing line.\n\nIt isn't torn, and there's no blood on it. I'm going to choose to think he lost it running. He was always very good at running. Thank you ever so much.",
+      "next_quest_id": null,
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Frock's Breastplate",
+          "slot": "chest",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 307,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_plate13"
+        },
+        {
+          "name": "Frock's Slippers",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "haste": 5
+          },
+          "armor_value": 44,
+          "required_level": 49,
+          "sell_price": 5762,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Frock's Wristguards",
+          "slot": "wrist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "armor_value": 141,
+          "required_level": 49,
+          "sell_price": 4432,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_its_reading_me_back",
+      "title": "It's Reading Me Back",
+      "giver_npc_id": "ugb_pylon_watcher",
+      "zone": "lakkari_basin",
+      "level_min": 49,
+      "level_max": 50,
+      "description": "When the pylon came on it sent out its helpers, and they've been over every inch of this corner of the crater. They've measured the ferns, and they've measured my tent. This morning one of them measured me, and then it wrote something down, and it wouldn't show me what. They keep everything they've seen in the lens. If we had a few of those, the Runekeeper in Marshal's Refuge could read what they've been writing. Take the lenses out of the Basin Sorting Drone, here round the First Pylon, and carry them to Brunna.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_drone_lens",
+          "count": 6
+        }
+      ],
+      "accept_text": "They'll try to tidy you up before they try to hurt you, so you'll have a moment.",
+      "turn_in_text": "Tessy's sent me drones' eyes in a sandwich box, has she? Give them here, then, and hold the lamp steady.\n\nThat's a fern, and a gorilla, and another fern. Now that's a mark I've never seen, and here's another one. That's her tent. That one's her. They've made up a new word for people.",
+      "next_quest_id": "ugx_the_new_column",
+      "turn_in_npc_id": "rfg_pylon_reader",
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Wobblecog Longbow",
+          "slot": "ranged",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 0,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_weapon_bow_05",
+          "weapon_damage_min": 58,
+          "weapon_damage_max": 79,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Wobblecog Coif",
+          "slot": "head",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 173,
+          "required_level": 49,
+          "sell_price": 7091,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Wobblecog Leggings",
+          "slot": "legs",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 63,
+          "required_level": 49,
+          "sell_price": 8864,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_09"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_new_column",
+      "title": "The New Column",
+      "giver_npc_id": "rfg_pylon_reader",
+      "zone": "marshals_refuge",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Each pylon keeps a list of what lives round it, and every list's got two columns. One's for what belongs here, and one's for what'll be removed. I've read Titan work my whole life and it's always two. The lenses you brought have a third, with no heading, and there's nothing in it but us. I want to know if it's only the one pylon that's done it. Go to the First Pylon in the north-west of the Lakkari Basin, stand close enough for it to look at you, and tell me what lights up.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lakkari_basin",
+          "target_x": 48,
+          "target_y": 41,
+          "radius": 5,
+          "label": "Stand in front of the First Pylon and let it look at you"
+        }
+      ],
+      "accept_text": "It won't hurt you, or at least it hasn't hurt anybody yet, and I'd be interested to hear.",
+      "turn_in_text": "It lit the third column for you, then, and it left the heading blank.\n\nYou'd think it'd be simple. I was born on Azeroth, so put me on the left, and Doctor Falk was born in Leipzig, so put her on the right. It won't do it. It keeps us together, and it can't think of a word for it.",
+      "next_quest_id": "ugx_the_second_list",
+      "requires_quests": [
+        "ugx_its_reading_me_back"
+      ],
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Runekeeper's Knife",
+          "slot": "main_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 8
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 8421,
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_shortblade_19",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Runekeeper's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 108,
+          "required_level": 50,
+          "sell_price": 7091,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Runekeeper's Sabatons",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 212,
+          "required_level": 50,
+          "sell_price": 5762,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_06"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_river_i_knew",
+      "title": "The River I Knew",
+      "giver_npc_id": "rfg_ferrante",
+      "zone": "marshals_refuge",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "I'd like you to go and look at something for me, and then come back and tell me I'm not mad. West of the Basin the jungle stops in a line. On the other side there's a river I've known since I was twenty three, only when I knew it, it was a stripe of mud in a cliff in Montana. Now it's got water in it. Doctor Balogun has a camp on the bank, and she's stopped writing to me in whole sentences. Go to Hell Creek, on the Terror Run, and find her at Cutbank Camp.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "terror_run",
+          "target_x": 94,
+          "target_y": 116,
+          "radius": 4,
+          "label": "Stand on the bank of Hell Creek"
+        },
+        {
+          "type": "deliver",
+          "target": "ugq_renatas_note",
+          "count": 1,
+          "label": "Take Renata's note to Dr. Balogun at Cutbank Camp"
+        }
+      ],
+      "accept_text": "Look at the trees by the water, please, because I think the big pale flowers'll be out.",
+      "turn_in_text": "Renata wants to know whether it's real. She's been out here four times, and she asks me every single time.\n\nYes, the magnolias are out, and you can tell her that. Tell her the duckbills are eating them, too, because she'll like that, and we both had money on it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ugr_camp_lead",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ugq_renatas_note",
+            "name": "Renata's Note",
+            "description": "A page torn out of a field notebook. It says 'IS IT REAL' and it's underlined three times.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "unique_item_defs": [
+        {
+          "name": "Bone-Yard Tome",
+          "slot": "off_hand",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 5318,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_5",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Bone-Yard Handguards",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 6
+          },
+          "armor_value": 212,
+          "required_level": 50,
+          "sell_price": 5762,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_gauntlets_17"
+        },
+        {
+          "name": "Bone-Yard Girdle",
+          "slot": "waist",
+          "item_level": 51,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 141,
+          "required_level": 50,
+          "sell_price": 4875,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 51,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_counting_the_calves",
+      "title": "Counting the Calves",
+      "giver_npc_id": "rfg_halvard",
+      "zone": "marshals_refuge",
+      "level_min": 51,
+      "level_max": 51,
+      "description": "I count the herds each morning, and this week my knee won't take me as far as the river. I'll tell you why I do it. In the rock back home there's a line about as thick as your thumb. These animals are under it, and nobody has ever found one above it. They had a spring just like this one, and it was the last. So I count the young ones, because every calf that's born this week is news to the rock. Walk the plain at Hell Creek for me, by the bend, the far bank and the old bones, and count them properly.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "terror_run",
+          "target_x": 76,
+          "target_y": 142,
+          "radius": 4,
+          "label": "Count the calves at the south bend"
+        },
+        {
+          "type": "explore",
+          "target": "terror_run",
+          "target_x": 54,
+          "target_y": 116,
+          "radius": 4,
+          "label": "Count the calves on the west bank"
+        },
+        {
+          "type": "explore",
+          "target": "terror_run",
+          "target_x": 100,
+          "target_y": 134,
+          "radius": 4,
+          "label": "Count the calves by the east trees"
+        }
+      ],
+      "accept_text": "Count the little ones twice, because they do run about, and I'd hate to be one out.",
+      "turn_in_text": "Fourteen, you say, and you're sure of it, and you counted twice?\n\nIt was eleven last week. Excuse me a moment, there's something in my eye, and it's sixty six million years old.",
+      "next_quest_id": null,
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": [
+        {
+          "name": "Herd-Counter's Mace",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 8771,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Herd-Counter's Jerkin",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 11,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 130,
+          "required_level": 51,
+          "sell_price": 9233,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Herd-Counter's Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 5540,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_they_walk_up_to_things",
+      "title": "They Walk Up to Things",
+      "giver_npc_id": "ugr_camp_guard",
+      "zone": "terror_run",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "I guard eleven scholars, and every one of them has a favourite animal, and every one of them wants to touch it. This week it's the Dakotaraptor. They've got feathers, and the scholars think that's wonderful, and the raptors think that a man crouching in the reeds with a notebook is wonderful too. They hunt along the west side of the plain, in the big female's ground. I can't leave the camp to go after them, because somebody would wander off. Thin them out for me before one of my professors gets his wish.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dakotaraptor",
+          "count": 8,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "They'll jump and hold you down with the big claw, so don't let them get you on your back.",
+      "turn_in_text": "Good, that's the reeds clear for a few days, and I might even sleep.\n\nI haven't told the scholars. They'd want to know exactly how each of them died and what its face was doing, and I'm just not ready for that conversation.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Longspear Greatsword",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 21,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 52
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 12012,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_43",
+          "weapon_damage_min": 96,
+          "weapon_damage_max": 130,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Longspear Bracers",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "hit_rating": 5
+          },
+          "armor_value": 92,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "physical",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Longspear Hood",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 56,
+          "required_level": 51,
+          "sell_price": 7688,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_ive_been_a_tree",
+      "title": "I've Been a Tree",
+      "giver_npc_id": "ugr_herd_watcher",
+      "zone": "terror_run",
+      "level_min": 50,
+      "level_max": 51,
+      "description": "I've got a blind down by the water, and I built it out of branches, and it took me two days. The Bonehead Ram walked up and looked at it. Then he lowered his head and knocked it flat, and he looked very pleased with himself. I put it back up and his brothers came. It isn't hunger, you understand, it's a hobby. I can't watch the herds with my nose in the mud. They live all over the plain at Hell Creek, and I'd be glad of a few less of them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bonehead Ram",
+          "count": 6,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "Don't stand in front of anything you're fond of, because he'll come through it.",
+      "turn_in_text": "My blind's still standing, and it's been the whole morning.\n\nThere's a calf asleep against the back wall of it, so now I can't get out. I don't mind it at all. Would you hand me that sandwich?",
+      "next_quest_id": null,
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": [
+        {
+          "name": "Watcher's Hauberk",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_value": 208,
+          "required_level": 50,
+          "sell_price": 9233,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Watcher's Sash",
+          "slot": "waist",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 45,
+          "required_level": 50,
+          "sell_price": 5078,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Watcher's Sabatons",
+          "slot": "feet",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 5
+          },
+          "armor_value": 216,
+          "required_level": 50,
+          "sell_price": 6001,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_water_is_angry",
+      "title": "The Water Is Angry",
+      "giver_npc_id": "ugr_springs_healer",
+      "zone": "terror_run",
+      "level_min": 50,
+      "level_max": 51,
+      "description": "Dese springs been good to me, mon. Dey fix my back and my bad shoulder, and dey fix a professor who don't stop talkin' for three days. Den dat pylon lights up over de hill, and now de water gets up and walks about, and it's boilin' when it gets hold of ya. The Golakka Bather comes out of every pool from here to de cliff. I tried talkin' to one, and it threw me in a bush. Go on up to de Golakka Springs and calm dem down for me, de way ya do.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Golakka Bather",
+          "count": 6,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "Don't let it hug ya, mon, no matter how nice and warm it looks.",
+      "turn_in_text": "Ya hear dat? De pools are just bubblin' away like dey should, and nobody's shoutin'.\n\nCome sit down, and I'll put a hot stone on ya neck. Ya got de shoulders of somebody who carries everybody else's problems.",
+      "next_quest_id": null,
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": [
+        {
+          "name": "Spring-Blessed Grips",
+          "slot": "hands",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
+          "armor_value": 90,
+          "required_level": 50,
+          "sell_price": 6001,
+          "identity": "assassin",
+          "icon_id": "gear_inv_gauntlets_24"
+        },
+        {
+          "name": "Spring-Blessed Spaulders",
+          "slot": "shoulder",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 176,
+          "required_level": 50,
+          "sell_price": 7386,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Spring-Blessed Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "nature_spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 5540,
+          "identity": "nature",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_mostly_brown",
+      "title": "Mostly Brown",
+      "giver_npc_id": "rfg_priddy",
+      "zone": "marshals_refuge",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "I've glued together nine of these animals in my life, and every one of them went in a glass case with a painted backdrop. The painter always asked what colour to do them, and I always said that nobody knows, and it bothered me each time. Now I know a woman who can post a parcel to anywhere. I'd like to send that painter some feathers. The Dakotaraptor's got the best ones, out on the west side of the plain at Hell Creek. Good clean ones, if you can, with the pattern showing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_raptor_feather",
+          "count": 6
+        }
+      ],
+      "accept_text": "Pick them up by the shaft, the way you would a goose feather, and don't put them in a pocket with anything sticky.",
+      "turn_in_text": "It's brown and white, in bars, just like a hawk's.\n\nHe did one in green once, with orange spots, and it stood in the main hall for thirty years. I'm going to wrap these up very carefully, and I'm going to write 'told you so' on the box, even though I didn't.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Preparator's Cloak",
+          "slot": "back",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 40,
+          "required_level": 51,
+          "sell_price": 5285,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Preparator's Cuffs",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 46,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Preparator's Legplates",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 319,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_a_tooth_with_the_root_on",
+      "title": "A Tooth With the Root On",
+      "giver_npc_id": "rfg_ferrante",
+      "zone": "marshals_refuge",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "When we find a tyrant's tooth it's nearly always broken off, because they shed them, and they grew new ones all their lives. If you want to know how old an animal was and what it was eating, you need the root. I've held two in thirty years. There are young ones out on the Duchess's Ground, on the far side of Hell Creek, throwing their weight about where their mother can't see. The Young Tyrant loses a tooth every time it bites something harder than it expected. I'm told that you're quite hard.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_rooted_tooth",
+          "count": 3
+        }
+      ],
+      "accept_text": "If an old grey one with a torn lip looks up, then you're finished for the day, whatever you've got.",
+      "turn_in_text": "It's still got the root on, and the nerve, and oh, that's disgusting. That's the best thing anybody's ever given me.\n\nThis one was four years old. She'd been eating duckbill, and fish, and what I think is part of a tent.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Bone-Yard Cap",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 112,
+          "required_level": 52,
+          "sell_price": 7688,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Bone-Yard Band",
+          "slot": "ring",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 5766,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_22"
+        },
+        {
+          "name": "Bone-Yard Gauntlets",
+          "slot": "hands",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 147,
+          "required_level": 52,
+          "sell_price": 6246,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_forty_feet_of_wing",
+      "title": "Forty Feet of Wing",
+      "giver_npc_id": "rfg_flightmaster",
+      "zone": "marshals_refuge",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "I lost a gryphon in the spring and I nearly lost a second last night. There's a cliff on the north side of the Terror Run that we used to rest them on, and it's taken now. The Rookery Quetzalcoatlus stands as tall as a house, it walks about on its knuckles, and when it opens up you can't see the sky. My birds won't go past it. That's the only safe line I've got between here and Feralas. Go up to the Rookery and clear me enough of that ledge to land on.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rookery Quetzalcoatlus",
+          "count": 6,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "They're no use at all in a tight space, so get in among the rocks and make them fold up.",
+      "turn_in_text": "I flew the line this morning with my best girl, and she put her feet down on that ledge as if it was her own.\n\nShe brought me back a fish that long. It wasn't a kind either of us had ever seen, and she'd eaten the good half.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Stonewing Staff",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 43,
+            "crit_chance_spell": 17
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 12012,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 53,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Stonewing Jerkin",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12
+          },
+          "secondary_stats": {
+            "attack_power": 29,
+            "haste": 10
+          },
+          "armor_value": 133,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Stonewing Waistguard",
+          "slot": "waist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 221,
+          "required_level": 51,
+          "sell_price": 5285,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_second_list",
+      "title": "The Second List",
+      "giver_npc_id": "rfg_pylon_reader",
+      "zone": "marshals_refuge",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "The First Pylon's got us in a column with no name on it. I need to see if they agree with each other, because if they do, then something's telling them what to write. The Second Pylon's on the far side of the plain at Hell Creek, on the Terror Run, and it's had a great deal more to think about, with the whole of Montana to go through. It's got more helpers, too, and they've started clearing. Go and stand in front of it, and break enough of the Pylon Sorting Drone to slow it down while you're there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "terror_run",
+          "target_x": 28,
+          "target_y": 108,
+          "radius": 5,
+          "label": "Stand in front of the Second Pylon"
+        },
+        {
+          "type": "kill",
+          "target": "Pylon Sorting Drone",
+          "count": 6,
+          "zone": "terror_run"
+        }
+      ],
+      "accept_text": "Look at the ground when you get close, and see whether it's been swept.",
+      "turn_in_text": "It's swept clean, down to the stone, and there's a pile of bones at the edge with the pieces put in order of size.\n\nIt put the raptors on the left and the tyrants on the right. Then it came to you, and it used the same blank column as the other one. They're all copying from somewhere.",
+      "next_quest_id": "ugx_the_one_that_went_dark",
+      "requires_quests": [
+        "ugx_the_new_column"
+      ],
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Runekeeper's Mantle",
+          "slot": "shoulder",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 27,
+            "haste": 8
+          },
+          "armor_value": 56,
+          "required_level": 51,
+          "sell_price": 7688,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Runekeeper's Breeches",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 7
+          },
+          "armor_value": 133,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "physical",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Runekeeper's Vambraces",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 221,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_nobody_comes_out_clean",
+      "title": "Nobody Comes Out Clean (Elite)",
+      "giver_npc_id": "rfg_innkeeper",
+      "zone": "marshals_refuge",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "I've got ninety people and one bathtub. There's a cave behind the Golakka Springs with warm water in it from front to back, and I had it all worked out, with towels and a little sign and somebody on the door. I sent two lads in to measure it. They came out without the tape measure, and they won't tell me what they heard. The hunters say there's something white in the steam that hasn't got any eyes, and they call it Whitescald. Go into the Steaming Hollow, kill it, and get me my bath house.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Whitescald",
+          "count": 1,
+          "zone": "steaming_hollow"
+        }
+      ],
+      "accept_text": "The lads said the worst part was when the dripping stopped, so I'd listen out for that.",
+      "turn_in_text": "It's dead, and you're cleaner than I've ever seen you, so I'd say the place works.\n\nI'm calling it Whitescald's. People like a bit of a story with their soap. You can go in free for life, as long as you wipe your feet.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5700,
+      "reward_gold": 22500,
+      "unique_item_defs": [
+        {
+          "name": "Innkeeper's Shield",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 26,
+            "haste": 7
+          },
+          "armor_value": 330,
+          "required_level": 52,
+          "sell_price": 11993,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 38
+        },
+        {
+          "name": "Innkeeper's Greaves",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 196,
+          "required_level": 52,
+          "sell_price": 9744,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Innkeeper's Robe",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_value": 88,
+          "required_level": 52,
+          "sell_price": 14992,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_cloth_02"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_where_the_ground_stays_put",
+      "title": "Where the Ground Stays Put",
+      "giver_npc_id": "rfg_williden",
+      "zone": "marshals_refuge",
+      "level_min": 52,
+      "level_max": 52,
+      "description": "I've got one scout left who'll go south of the Basin, and that's Merrin. She sits up on the road above the volcano, and she sends me a note every other day to tell me whether the mountain's in a mood. Yesterday's note was one word long, and I'm not going to repeat it. I'd like her to have some company, and some of Hanno's cooking, because she forgets to eat when she's worried. Take the crater road all the way south until it comes out on Fire Plume Ridge, and give her this basket.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ugq_hannos_basket",
+          "count": 1,
+          "label": "Take Hanno's basket to Ash Scout Merrin Vale on Fire Plume Ridge"
+        }
+      ],
+      "accept_text": "Once the trees stop, look where you're putting your feet, because some of the black bits aren't finished.",
+      "turn_in_text": "Is that Hanno's roast? You can put it down there, and slowly, please, because I haven't had a hot meal since the ground started humming.\n\nI'll tell you what I couldn't fit in the note. The mountain's always breathed a bit. It used to breathe out, and now it's holding it in.",
+      "next_quest_id": "ugx_before_it_lets_go",
+      "turn_in_npc_id": "ugf_ash_scout",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ugq_hannos_basket",
+            "name": "Hanno's Basket",
+            "description": "A covered basket that smells wonderful and weighs about as much as a small child.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Refuge Shield",
+          "slot": "off_hand",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 6
+          },
+          "armor_value": 413,
+          "required_level": 52,
+          "sell_price": 7688,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 48
+        },
+        {
+          "name": "Refuge Breeches",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 133,
+          "required_level": 52,
+          "sell_price": 9610,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Refuge Gloves",
+          "slot": "hands",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 26
+          },
+          "armor_value": 46,
+          "required_level": 52,
+          "sell_price": 6246,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_before_it_lets_go",
+      "title": "Before It Lets Go",
+      "giver_npc_id": "ugf_ash_scout",
+      "zone": "fire_plume_ridge",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "There are two streams of fire coming off the sides of the mountain, and they've both moved since I got here. The lava doesn't do that by itself. The Fire Run Scorcher walks along the edge and pushes it, and the Living Slag piles up behind it, and between the two of them they're digging it a new road. If they get it round the south side it'll come straight up the crater to the Refuge. Get down to the Fire Runs and break them up, and use the black crust to cross.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Fire Run Scorcher",
+          "count": 6,
+          "zone": "fire_plume_ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Living Slag",
+          "count": 5,
+          "zone": "fire_plume_ridge"
+        }
+      ],
+      "accept_text": "The crust holds if it's dull, and if it's shiny then it's only just got there.",
+      "turn_in_text": "It's running back in the old bed, and I can see it from here.\n\nThey'll start again, because they're fire and they haven't got anything else on. It buys us a few weeks, though, and I'd like you to know that I ate the whole basket.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "ugx_where_the_ground_stays_put"
+      ],
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Ash-Scout's Spear",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 20,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 54
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 12493,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_08",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 132,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Ash-Scout's Hood",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 57,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_24"
+        },
+        {
+          "name": "Ash-Scout's Grips",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 93,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_it_rings_when_you_tap_it",
+      "title": "It Rings When You Tap It",
+      "giver_npc_id": "rfg_smith",
+      "zone": "marshals_refuge",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "I've been a smith for twenty six years, and I thought I knew what iron was. One of Merrin's scouts brought me a lump off the volcano that's been melted and cooled so often there's nothing left in it but the good part. I tapped it with a hammer and it rang for a full minute, and the dog left. It came out of a Living Slag. They crawl along the Fire Runs and the Cinder Fields on Fire Plume Ridge, and there's one of those lumps in the middle of each of them. Get me enough for one good blade.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_slag_heart",
+          "count": 6
+        }
+      ],
+      "accept_text": "Let them go grey before you reach in, or you'll be picking things up with your other hand from now on.",
+      "turn_in_text": "Listen to that, all six of them, and every one's a slightly different note.\n\nI don't know who I'm making it for yet. A thing like this, you make it first, and then you wait and see who comes in looking for it.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Holloway Legguards",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "nature_spell_power": 34,
+            "haste": 12
+          },
+          "armor_value": 216,
+          "required_level": 53,
+          "sell_price": 9994,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Holloway Cloak",
+          "slot": "back",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 41,
+          "required_level": 53,
+          "sell_price": 5497,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Holloway Pauldrons",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 275,
+          "required_level": 53,
+          "sell_price": 7995,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_29"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_a_hide_without_a_hole",
+      "title": "A Hide Without a Hole",
+      "giver_npc_id": "pt_rfg_hide",
+      "zone": "marshals_refuge",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "I've tanned devilsaur for thirty winters, and I'll tell you what's wrong with every hide I've ever been brought. There's a hole in it where somebody put a spear. I'd like to make one coat before I'm done that hasn't got a patch on it. The Ridge Devilsaur is the biggest of them, and it's got the thickest skin, and it walks about up in the trees north of the volcano. How you kill it without spoiling the leather is your own business, and I'd only slow you down with advice.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ugq_whole_hide",
+          "count": 2
+        }
+      ],
+      "accept_text": "Its throat's no use for leather, if that helps you make up your mind.",
+      "turn_in_text": "There isn't a mark on either of them. I've turned them over twice, and I'm going to turn them over again after you've gone.\n\nMy father used to say you could tell a good hunter by what was left. I wish you'd met him, because he'd have been very rude to you, and he'd have meant it kindly.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Tarrow's Staff",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 18
+          },
+          "secondary_stats": {
+            "attack_power": 47,
+            "hit_rating": 16
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 12984,
+          "identity": "assassin",
+          "icon_id": "gear_inv_staff_04",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Tarrow's Belt",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 95,
+          "required_level": 53,
+          "sell_price": 5713,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Tarrow's Band",
+          "slot": "ring",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 6232,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_not_on_the_list",
+      "title": "Not on the List",
+      "giver_npc_id": "ugf_hive_reader",
+      "zone": "fire_plume_ridge",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "The pylons have marked the raptors, the gorillas, the volcano's own fire, and me. I've stood here for a month and watched the silithids come up out of the ground, and not one of them has been marked. The drones fly round them. I don't believe the Titans put them here, and I don't like what's left if they didn't. I can't answer that from up here, and in the meantime they're still digging. The Gorishi Reaver guards the Slithering Scar, and the Gorishi Tunneler makes it wider. Drive them back into the ground.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gorishi Reaver",
+          "count": 6,
+          "zone": "fire_plume_ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Tunneler",
+          "count": 5,
+          "zone": "fire_plume_ridge"
+        }
+      ],
+      "accept_text": "They'll feel you walking before they see you, so expect the first one to come from underneath.",
+      "turn_in_text": "That's the digging stopped for tonight, and I can hear the crickets again.\n\nWhile you were down there I watched a drone go over. It stopped, and it measured the ones you'd killed, and it still didn't write anything down.",
+      "next_quest_id": "ugx_where_the_dirt_goes",
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Cenarion Breastplate",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 331,
+          "required_level": 53,
+          "sell_price": 10387,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Cenarion Slippers",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 47,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Cenarion Wristguards",
+          "slot": "wrist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 152,
+          "required_level": 53,
+          "sell_price": 5193,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_where_the_dirt_goes",
+      "title": "Where the Dirt Goes",
+      "giver_npc_id": "ugf_hive_reader",
+      "zone": "fire_plume_ridge",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "When you dig a hole you get a heap, and I've been round the whole of the Slithering Scar looking for theirs. There isn't one. Everything they've dug out has gone down instead of up, which means there's somewhere for it to go. There's a large mound in the middle of the Scar with a way into it, and warm air comes up out of it that smells of ferns. Go to the mouth of that mound and have a look. If there's a cavern under this crater, somebody ought to tell Lampwright Odda, because she's been down there for a week and thinks she's alone.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "target_x": 127,
+          "target_y": 147,
+          "radius": 5,
+          "label": "Look into the mound in the middle of the Slithering Scar"
+        },
+        {
+          "type": "deliver",
+          "target": "ugq_quintis_warning",
+          "count": 1,
+          "label": "Warn Lampwright Odda Kettlestone at Lampside Camp, in the Understory"
+        }
+      ],
+      "accept_text": "She's camped near the old stair, on the other side of the lake, and she sings when she's working.",
+      "turn_in_text": "So that's what I've been hearing. I thought it was the pipes, and I've been humming along with it for a week.\n\nWell, that puts a different face on things. I came down here to count lamps, and I've got a hive at the end of the corridor.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ugu_lamp_keeper",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ugq_quintis_warning",
+            "name": "Quintis's Warning",
+            "description": "A note on birch bark in a very elegant hand. It says 'you have neighbours'.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ugx_not_on_the_list"
+      ],
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Cenarion Longbow",
+          "slot": "ranged",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 5
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 8310,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 62,
+          "weapon_damage_max": 85,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Cenarion Coif",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 186,
+          "required_level": 54,
+          "sell_price": 8310,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_40"
+        },
+        {
+          "name": "Cenarion Leggings",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 69,
+          "required_level": 54,
+          "sell_price": 10387,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_one_that_went_dark",
+      "title": "The One That Went Dark",
+      "giver_npc_id": "rfg_pylon_reader",
+      "zone": "marshals_refuge",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "There are three pylons in this crater, and the third one's gone out. It lit up along with the others and it burned for a week, and then it stopped in the middle of a line. I've never heard of a Titan machine giving up. The Third Pylon's on the east side of Fire Plume Ridge, off the road by the cliff. If it was writing when it stopped, then the last thing it wrote will still be cut into the stone. Go and read me the bottom of the list, and be quick about it, because I don't know why it went out either.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fire_plume_ridge",
+          "target_x": 178,
+          "target_y": 62,
+          "radius": 5,
+          "label": "Read the last line on the Third Pylon"
+        }
+      ],
+      "accept_text": "Start at the bottom and go up, and copy the marks exactly, even if one looks like it's a mistake.",
+      "turn_in_text": "It's got as far as us, and it's written 'ask', and that's the last line.\n\nThen there's somebody down there it means to ask. They aren't copying, they're waiting for an answer. I think I know where it's got to come from, and it isn't on any map of mine.",
+      "next_quest_id": "ugx_the_old_way_down",
+      "requires_quests": [
+        "ugx_the_second_list"
+      ],
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Dark-Pylon Knife",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 9495,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_throwingknife_04",
+          "weapon_damage_min": 72,
+          "weapon_damage_max": 98,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Dark-Pylon Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 114,
+          "required_level": 53,
+          "sell_price": 7995,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Dark-Pylon Sabatons",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 225,
+          "required_level": 53,
+          "sell_price": 6496,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_the_pipes_are_singing",
+      "title": "The Pipes Are Singing (Elite)",
+      "giver_npc_id": "pt_rfg_cloth",
+      "zone": "marshals_refuge",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "There's a wasp on Fire Plume Ridge with wings like window glass, and if you could sew with that, you'd have a cloak that nobody'd see until you wanted them to. I asked one of the hunters to bring me a pair. He came back with a lump on his neck the size of an egg, and Suri says that it was an egg. They all come from one queen, and she lives in the Glass Pipes, in the cliff past the Cinder Fields. I still want the wings. I want the Glasswing Matron dead rather more.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Glasswing Matron",
+          "count": 1,
+          "zone": "glass_pipes"
+        }
+      ],
+      "accept_text": "Turn your collar up and keep it up, and have somebody look at the back of your neck when you're done.",
+      "turn_in_text": "The wings came through without a scratch, and so did you, so let me see your neck. Good, that's fine.\n\nI've put the first one under the lamp, and I can read my pattern book straight through it. Our poor hunter's getting the first cloak, once he can bear to hear the word wing.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5940,
+      "reward_gold": 23400,
+      "unique_item_defs": [
+        {
+          "name": "Croft's Tome",
+          "slot": "off_hand",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 9709,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Croft's Handguards",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 305,
+          "required_level": 54,
+          "sell_price": 10518,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Croft's Girdle",
+          "slot": "waist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 8
+          },
+          "armor_value": 203,
+          "required_level": 54,
+          "sell_price": 8900,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_27"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_holding_its_breath",
+      "title": "Holding Its Breath (Elite)",
+      "giver_npc_id": "rfg_williden",
+      "zone": "marshals_refuge",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "Merrin says the mountain's holding its breath, and my grandmother wrote the same thing in her book the year before the south side came down. She drew what she saw when she went in to look. There's a way inside, on the south face, and a ring of ledges, and a lake, and there's something standing up in the lake. She called it the Plume. I've got a town now, with a school in it. Take some people you trust into the Plume's Throat, and knock the wind out of that thing before it lets go.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Plume",
+          "count": 1,
+          "zone": "plumes_throat"
+        }
+      ],
+      "accept_text": "Both ways round the lake come out in the same place, so take whichever one's got less on fire.",
+      "turn_in_text": "It breathed out at sundown, one long breath, and every window in the Refuge rattled, and then it was quiet.\n\nI've written it in my grandmother's book, under hers, with your name. Nobody'd ever put anything on that page but her, and I don't think she'd mind.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6060,
+      "reward_gold": 23850,
+      "unique_item_defs": [
+        {
+          "name": "Refuge Mace",
+          "slot": "main_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 15954,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 99,
+          "weapon_damage_max": 135,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Refuge Tunic",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 14,
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 35
+          },
+          "armor_value": 187,
+          "required_level": 54,
+          "sell_price": 16794,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Refuge Pendant",
+          "slot": "neck",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 10076,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_it_went_too_deep",
+      "title": "It Went Too Deep (Elite)",
+      "giver_npc_id": "pt_rfg_works",
+      "zone": "marshals_refuge",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "A miner knows when she's hit something she shouldn't, and she stops. There's a digger in the back of the volcano that didn't. The hive cut its way in behind the Plume's Throat, and their biggest one went through the wall of the lake, and the fire went in at its joints. The dwarf in me feels a bit sorry for it. The rest of me's noticed that it's still digging, and that it's between me and the best thorium in the crater. Go into the Plume's Throat and kill Hivebreaker Kryzz.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Hivebreaker Kryzz",
+          "count": 1,
+          "zone": "plumes_throat"
+        }
+      ],
+      "accept_text": "It's burning from the inside, so don't stand behind it either.",
+      "turn_in_text": "It's done, then, and I hope it was quick.\n\nI've dug in some bad places because somebody told me to. If I'm ever that far down with the fire in my boots and still swinging, I'd want someone to come and tell me I could stop.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 5940,
+      "reward_gold": 23400,
+      "unique_item_defs": [
+        {
+          "name": "Copperlode Greatsword",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 28
+          },
+          "secondary_stats": {
+            "attack_power": 74,
+            "haste": 23
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 20227,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_sword_32",
+          "weapon_damage_min": 132,
+          "weapon_damage_max": 179,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Copperlode Bracers",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 127,
+          "required_level": 54,
+          "sell_price": 8091,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Copperlode Hood",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_value": 77,
+          "required_level": 54,
+          "sell_price": 12945,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_helmet_21"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_the_old_way_down",
+      "title": "The Old Way Down",
+      "giver_npc_id": "rfg_pylon_reader",
+      "zone": "marshals_refuge",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "The pylons are asking somebody a question. There's an old Titan gate in the west cliff of the Terror Run that's never opened for anyone, and last week Odda Kettlestone leaned on it and fell through. She's my cousin, so of course she did. She says there's a whole valley under the crater with lamps in it. If the list gets written anywhere, it's written there. Go down the old way and find her at Lampside Camp, in the Understory, and give her my rubbings of all three lists.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "ugq_three_rubbings",
+          "count": 1,
+          "label": "Take Brunna's rubbings to Lampwright Odda Kettlestone at Lampside Camp, in the Understory"
+        }
+      ],
+      "accept_text": "If she offers to show you every lamp, tell her you've got a bad foot.",
+      "turn_in_text": "Brunna's sent her homework, bless her, and it's all in the right order.\n\nI've seen these marks. They're cut over a door at the far end of the Nursery, as tall as I am. I didn't go in. I've leaned on enough things for one month.",
+      "next_quest_id": "ugx_both",
+      "turn_in_npc_id": "ugu_lamp_keeper",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "ugq_three_rubbings",
+            "name": "Three Rubbings",
+            "description": "Three long sheets of charcoal rubbings, tied with a bootlace. The last one stops halfway down.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "ugx_the_one_that_went_dark"
+      ],
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Kettlestone Hauberk",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 29
+          },
+          "armor_value": 220,
+          "required_level": 53,
+          "sell_price": 10387,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain"
+        },
+        {
+          "name": "Kettlestone Sash",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 15,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 47,
+          "required_level": 53,
+          "sell_price": 5713,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_30"
+        },
+        {
+          "name": "Kettlestone Sabatons",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 229,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_somebody_rubs_them_out",
+      "title": "Somebody Rubs Them Out",
+      "giver_npc_id": "ugu_lamp_keeper",
+      "zone": "understory",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "I put a chalk mark on each lamp when I've counted it, and somebody keeps rubbing them out. I sat up last night to catch them at it. It's the drones. They come along the garden with a little cloth, they wipe off my chalk, and then they stand there looking at the lamp as if they're proud of it. I'd find it sweet if they hadn't started on my tent. The Garden Sorting Drone works all round the Lamp Garden and up the Old Stair. Break a few of them so I can finish my count.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Sorting Drone",
+          "count": 7,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "They're polite right up until you're in the way, and you'll be in the way.",
+      "turn_in_text": "Four hundred and nineteen lamps, and I've counted every one of them twice with nobody helping.\n\nHalf of them are still burning. I've no idea on what. When I was an apprentice I couldn't get a lamp to last a week, and I had a great deal to say about it.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Lampwright's Grips",
+          "slot": "hands",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "hit_rating": 5
+          },
+          "armor_value": 95,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "physical",
+          "icon_id": "gear_inv_gauntlets_06"
+        },
+        {
+          "name": "Lampwright's Spaulders",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 186,
+          "required_level": 53,
+          "sell_price": 8310,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Lampwright's Pendant",
+          "slot": "neck",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 6232,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_i_know_a_nest",
+      "title": "I Know a Nest",
+      "giver_npc_id": "ugu_cradle_reader",
+      "zone": "understory",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "I've dug up more nests than anybody living, and I know what I'm looking at, even when it's made of glass. There's a hall on the east side of the cavern with cradles in it, in rows, and each one's just the right size and just the right shape, and there's a hollow in the middle that's still warm. Somebody sat with these. I want to get close enough to measure one, but the Nursery Attendant puts me back outside every time. It isn't rough about it. It tucks my scarf in. Clear me a way to the middle row, please.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "understory",
+          "target_x": 124,
+          "target_y": 34,
+          "radius": 5,
+          "label": "Get to the middle of the Nursery"
+        },
+        {
+          "type": "kill",
+          "target": "Nursery Attendant",
+          "count": 6,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "If one of them starts to hum at you, then don't sit down, however much you'd like to.",
+      "turn_in_text": "I got my hand flat in the hollow, and it's warm, and it's been worn smooth. You don't wear glass smooth in one season.\n\nI used to tell my students that a nest is the only fossil of a feeling. I've waited my whole life to be this right about something.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Nest-Finder's Cloak",
+          "slot": "back",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 5
+          },
+          "armor_value": 42,
+          "required_level": 54,
+          "sell_price": 5713,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Nest-Finder's Cuffs",
+          "slot": "wrist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 47,
+          "required_level": 54,
+          "sell_price": 5193,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Nest-Finder's Legplates",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 331,
+          "required_level": 54,
+          "sell_price": 10387,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_what_they_never_let_out",
+      "title": "What They Never Let Out",
+      "giver_npc_id": "rfg_torwa",
+      "zone": "marshals_refuge",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "There's a smell on the wind from the old gate, and I've been sleeping badly. I followed it down, and there's a wood of white mushrooms in the south of that cavern as tall as trees, and nothing sings in it. The Lampless Stalker hunts there. It's got no eyes, and it had its head turned to me before I'd put my foot down. I've hunted raptors since I was a calf, and I've never had one listen to my heart. Go down to the Understory and hunt the Pale Wood, before they find out how far that stair goes up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lampless Stalker",
+          "count": 8,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "Make up your mind before you go in, because they'll hear you doing it.",
+      "turn_in_text": "You've come back quiet. I did too, and I went and stood in the sun for an hour.\n\nSomebody raised those, and looked at them, and shut the door. I've been angry with the Titans about a good many things. I think that door was the kindest thing they ever built.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Pathfinder's Cap",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 116,
+          "required_level": 54,
+          "sell_price": 8310,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_51"
+        },
+        {
+          "name": "Pathfinder's Band",
+          "slot": "ring",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 6232,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        },
+        {
+          "name": "Pathfinder's Gauntlets",
+          "slot": "hands",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 152,
+          "required_level": 54,
+          "sell_price": 6752,
+          "identity": "crusader_crit",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_neighbours",
+      "title": "Neighbours",
+      "giver_npc_id": "ugu_lamp_keeper",
+      "zone": "understory",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "I've got to talk to you about the neighbours. The hive's come through the wall at the south-east end, right where the gallery stops, and they've knocked out two of my lamps doing it. Those lamps have been lit since before there were dwarves. The Gorishi Wallbreaker's still chewing at the hole, and the Gorishi Vanguard stands in front of it and looks at me. I've got a tent, a chalk, and a professor who thinks they're fascinating. Please go down to the Broken Wall and make them less so.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gorishi Wallbreaker",
+          "count": 6,
+          "zone": "understory"
+        },
+        {
+          "type": "kill",
+          "target": "Gorishi Vanguard",
+          "count": 6,
+          "zone": "understory"
+        }
+      ],
+      "accept_text": "They fight side by side in the gap, so don't go straight at the middle of them.",
+      "turn_in_text": "That's bought us some peace, and I've been up a ladder and got one of the lamps going again.\n\nIt's a funny thing. The drones came along behind you and tidied up what you'd left, and they swept round the hole in the wall as if it had always been there.",
+      "next_quest_id": null,
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Lampwright's Staff",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21,
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "spell_power": 42
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 13484,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Lampwright's Jerkin",
+          "slot": "chest",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 9
+          },
+          "armor_value": 140,
+          "required_level": 54,
+          "sell_price": 10788,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Lampwright's Waistguard",
+          "slot": "waist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 233,
+          "required_level": 54,
+          "sell_price": 5933,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_06"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "ugx_forty_empty_cells",
+      "title": "Forty Empty Cells (Elite)",
+      "giver_npc_id": "rfg_ferrante",
+      "zone": "marshals_refuge",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Ines has been reading me the signs off the doors down there, and I want you to hear this one. There's a row of cells in the Hall of Sorting. Forty of them are empty, and each has a little plate that says what was in it and why it was let go. The last cell's locked, and there's no plate. Somebody's just carved the same mark over and over, all round the door, and Brunna says that it means 'sorry'. The hive's digging straight at it. Go into the Hall of Sorting and end it for Specimen Forty-One, before they let it out.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Specimen Forty-One",
+          "count": 1,
+          "zone": "hall_of_sorting"
+        }
+      ],
+      "accept_text": "It's never seen anything but that room, so whatever it does, please don't be angry with it.",
+      "turn_in_text": "Thank you for telling me all of it, and I did want to know.\n\nWe've got drawers like that back home, you know, in the basement, with things in them that somebody was ashamed of. I'm going to write it a plate, and I'll say that it had beautiful wings.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6060,
+      "reward_gold": 23850,
+      "unique_item_defs": [
+        {
+          "name": "Bone-Yard Mantle",
+          "slot": "shoulder",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "spell_hit_rating": 11
+          },
+          "armor_value": 79,
+          "required_level": 55,
+          "sell_price": 13435,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shoulder_12"
+        },
+        {
+          "name": "Bone-Yard Breeches",
+          "slot": "legs",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 31,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 187,
+          "required_level": 55,
+          "sell_price": 16794,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Bone-Yard Vambraces",
+          "slot": "wrist",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 310,
+          "required_level": 55,
+          "sell_price": 8397,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_01"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_the_drones_step_round_her",
+      "title": "The Drones Step Round Her (Elite)",
+      "giver_npc_id": "rfg_karna",
+      "zone": "marshals_refuge",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "I was a girl in this crater, and I've been frightened of a good many things in it, but I always knew where I stood. The gorillas don't like you, and the raptors do. The silithids are different. I watched one walk up to a drone, and the drone moved over. Brunna's found out they've got right into the Hall of Sorting, under the crater, and there's one in charge of it called Vanguard Ix'zara. If that hall's deciding who gets to live here, I don't want her standing next to it when it does.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Vanguard Ix'zara",
+          "count": 1,
+          "zone": "hall_of_sorting"
+        }
+      ],
+      "accept_text": "Watch the swarm when she calls it, because it'll go for whoever's keeping the rest of you alive.",
+      "turn_in_text": "She's dead, and I slept in the cave last night with the door open, the way we used to.\n\nIt doesn't tell us why the drones like them. Father always said that when you can't find the answer, you've got to write the question down properly, so I have, and I've pinned it over the stove.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6060,
+      "reward_gold": 23850,
+      "unique_item_defs": [
+        {
+          "name": "Karna's Shield",
+          "slot": "off_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 27,
+            "haste": 7
+          },
+          "armor_value": 348,
+          "required_level": 55,
+          "sell_price": 13435,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 40
+        },
+        {
+          "name": "Karna's Greaves",
+          "slot": "feet",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 9
+          },
+          "armor_value": 207,
+          "required_level": 55,
+          "sell_price": 10916,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Karna's Robe",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 44
+          },
+          "armor_value": 93,
+          "required_level": 55,
+          "sell_price": 16794,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_cloth_12"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "ugx_both",
+      "title": "Both (Elite)",
+      "giver_npc_id": "rfg_pylon_reader",
+      "zone": "marshals_refuge",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Here it is, then. There's a judge at the top of the Hall of Sorting, and it's called the Arbiter of Kinds, and the pylons have been asking it the one question for weeks. Do the people from Earth belong here or not? It's stuck, and I'll tell you why. Every time it gets hold of a rule that puts Doctor Falk on one side, it puts me there with her. A Titan machine that can't sort something throws it away. It's going to strike out the column with all of us in it. Take your friends, go up to its seat, and don't let it finish.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Arbiter of Kinds",
+          "count": 1,
+          "zone": "hall_of_sorting"
+        }
+      ],
+      "accept_text": "If it asks what you are, then you tell it the truth, and I'd like to see its face.",
+      "turn_in_text": "I've been out to the First Pylon to look. The column's got a heading at last, one word long, and I sat down on the grass and laughed until my ribs hurt.\n\nThere are two marks for where a thing belongs. It's never once used them together before. It says 'both'.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "ugx_the_old_way_down"
+      ],
+      "reward_exp": 6060,
+      "reward_gold": 23850,
+      "unique_item_defs": [
+        {
+          "name": "Runekeeper's Shield",
+          "slot": "off_hand",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 12,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 11
+          },
+          "armor_value": 581,
+          "required_level": 55,
+          "sell_price": 13435,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 67
+        },
+        {
+          "name": "Runekeeper's Leggings",
+          "slot": "legs",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 23,
+            "agility": 15
+          },
+          "secondary_stats": {
+            "dodge_rating": 12
+          },
+          "armor_value": 187,
+          "required_level": 55,
+          "sell_price": 16794,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Runekeeper's Gloves",
+          "slot": "hands",
+          "item_level": 57,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 33
+          },
+          "armor_value": 64,
+          "required_level": 55,
+          "sell_price": 10916,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "rare"
+    }
+  ]
+}

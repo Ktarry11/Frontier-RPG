@@ -131,6 +131,8 @@ DUNGEONS = [
     "Maraudon: The Wicked Grotto", "Maraudon: Foulspore Cavern", "Maraudon: Earth Song Falls",   # Desolace South's,
     "Dire Maul: The Warpwood Quarter", "Dire Maul: The Capital Gardens", "Dire Maul: The Gordok Commons",
     "Dire Maul: The Evening Before",         # the High Wilderness's, 58-60, four runs off one mouth (21 Dec 2026)
+    "The Hall of Sorting",                   # under Un'Goro, the Titans' ruin, 53-55 (21 Dec 2026)
+    "The Plume's Throat",                    # inside Un'Goro's volcano, 52-55 (21 Dec 2026)
     "The Hollow Below: The Ancient Burial Grounds", "The Hollow Below: The Hidden Depths",
     "The Hollow Below: The Forgotten Sanctuary",   # under the Bone Fields, 60, heroic only (20 Dec 2026)
                                      # three wings off one mouth, counted separately like Scarlet Monastery (20 Dec 2026)

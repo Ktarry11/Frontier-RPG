@@ -495,6 +495,7 @@ ZONE_POPULATION_MIX = {
     "marshals_refuge": [("human", 55), ("dwarf", 15), ("goblin", 10), ("tauren", 10), ("gnome", 10)],
     "the_lakkari_basin": [("human", 40), ("goblin", 30), ("dwarf", 30)],
     "the_terror_run": [("human", 60), ("goblin", 20), ("dwarf", 20)],
+    "the_understory": [("dwarf", 50), ("human", 50)],
     "fire_plume_ridge": [("human", 40), ("goblin", 30), ("dwarf", 30)],
     "the_twin_colossals": [("night_elf", 70), ("tauren", 30)],
     # the salvage crews out at Eldarath and the Font, and the odd Timbermaw scout

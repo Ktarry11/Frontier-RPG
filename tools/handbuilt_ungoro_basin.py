@@ -35,7 +35,7 @@ DOORS = {(186, 14): ("The Abyssal Sands", (184, 19)), (96, 12): ("Marshal's Refu
          (3, 92): ("The Terror Run", (7, 92)), (96, 167): ("Fire Plume Ridge", (96, 163)),
          (188, 82): ("The Dripping Seep", (185, 85))}
 #: the doors whose maps exist; the rest are carved but shut (qa_portals fails a door that leads nowhere)
-BUILT = {"The Abyssal Sands", "Marshal's Refuge", "The Terror Run", "Fire Plume Ridge"}
+BUILT = {"The Abyssal Sands", "Marshal's Refuge", "The Terror Run", "Fire Plume Ridge", "The Dripping Seep"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
