@@ -20,8 +20,8 @@ How this file works:
   `docs/mulgore_act7_plan.md`. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
   Underforge of the First House are in `data/raids/raids.json`.
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
-  the Atlas. The class books, the tribute run and thirteen crafting patterns are in too. Still to come: its secrets
-  and achievements, its own fight backdrops, and icon sheet CB4 (29 of its pictures are stand-ins) (`docs/dire_maul_brief.md`).
+  the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
+  come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
 - **Un'Goro Crater.** Nothing exists yet.
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 

@@ -585,6 +585,16 @@ def _challenges(out, runs):
     """CHALLENGES (Kyle: "challenges / harder achievements are good too"): feats you have to go out of your way for.
     Flawless means nobody in the party is down when the boss falls; alone means nobody but you."""
     heroic = [r for r in runs if r["levels"][1] >= 55]
+    # Dire Maul (21 Dec 2026): the Gordok's tribute (world/gordok_tribute.py) and the library (world/class_books.py)
+    _a(out, "gordok_tribute", "Challenges", "Nobody Got Hurt, Mostly",
+       "Beat King Gordok on heroic with at least three of his guards still standing.", "rare", 1, ("tally", "gordok_tribute"))
+    _a(out, "gordok_tribute_all", "Challenges", "Long Live the King",
+       "Beat King Gordok on heroic with all five of his guards still standing.", "legendary", 1,
+       ("tally", "gordok_tribute_all"), "King of the Gordok")
+    for n, title in ((1, None), (5, None), (15, "the Librarian")):
+        _a(out, f"class_books_{n}", "Challenges", "Returned to the Library" if n == 1 else f"{n} Books Returned",
+           f"Have Lorekeeper Lydros rebind {'a class book' if n == 1 else f'{n} class books'} in Dire Maul.",
+           "rare" if n == 1 else "epic", n, ("tally", "class_book"), title)
     for r in heroic:
         _a(out, f"flawless_{_slug(r['run'])}", "Challenges", f"Flawless: Heroic {r['run']}",
            f"Beat every boss in {r['run']} on heroic with nobody in your party down when each one falls.", "legendary",

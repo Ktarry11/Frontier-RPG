@@ -1839,6 +1839,7 @@ class CombatEngine:
                         extra, gifts, line = _gordok.pay(_gordok.standing())
                         if line:
                             self.combat_log.append(line)
+                            _gordok.note(_gordok.standing())
                             drops.extend(gifts)
                             more = frontier_mark(extra)
                             if more is not None:

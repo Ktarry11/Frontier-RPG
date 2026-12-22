@@ -205,7 +205,7 @@ Row 4:
 
 Row 5:
 25. BORROWED HOUR: a rolled parchment scroll tied with blue ribbon, a glowing golden clock hand floating in front of it
-26. SHEN'DRALAR RUNE OF FOCUS: an oval violet runestone in a silver elven frame, one bright glowing dot at its centre with thin rings round it
+26. SHEN'DRALAR RUNE OF PATIENCE: an oval violet runestone in a silver elven frame, a glowing hourglass shape carved at its centre
 27. ELIXIR OF THE LONG EVENING: a slim faceted bottle of deep blue elixir with golden motes drifting up through it
 28. KREEG'S BAR SNACKS: a wooden bowl of fried strips, big pickles and one suspicious piece of boot leather
 29. UNFADED GILT: a small loose pile of bright gold leaf flakes curling up off a scrap of blue ceiling plaster
