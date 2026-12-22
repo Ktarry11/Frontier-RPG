@@ -62,8 +62,27 @@ the Searing Gorge, Winterspring and Desolace.
 | The Hollow of Masks | The last rack's empty, and there's a mirror next to it, and it's hung at your height |
 | The Slave Tunnels | They've been digging behind the hide in the pen, and it comes up in the overseer's office |
 | The Seam Below | You fight it on an island in a lake of fire, and you walk in on the road they bring its dinner down |
+| The Folly Grottoes | The lion's been leaving presents by his gate for the family, for when they come home |
+| The Levy Vaults | The council table's got eleven chairs, and he sits in all of them in turn |
+| The Spore Gallery | The warden hung a lantern at every turn on his way in, and you follow them, and they stop |
+| The Chain Socket | There's four hundred years of the keepers' log, and every line says "Holding." |
+| The Wardens' Deep | Every warden's sword is stuck in the floor where they stood, in a half ring round the hole, with a gap in the middle |
+| The Wellstone Cistern | The Lens has hung a cloth over every single gauge so nobody has to see |
+| The Shardlight Grotto | She's got every lamp that's gone missing off the island stood round her, lit |
+| The Old Workings | They've got a meeting room, with a ring of odd chairs and a show of hands chalked up, and they've voted him in every time |
+| The Seam Heart | It's all lit up till you get to a line across the floor, and past it the colour's been eaten |
+| The Glimmerpools | You've got a shadow at the bottom, and the pools go out as you climb, and the last light left is his |
+| Rootmother's Hollow | She's planted the cutters' tools in rows, and they've come up |
+| The Underhang | You look down through the floor and there's sky, and somebody's put a chair by it |
+| The Bonded Vaults | They've confiscated a whole cottage, and a windmill, and there's a number on both of them |
+| The Specimen Vaults | Eight of the cases were opened from the inside, and the ninth was opened from the outside |
+| The Undercroft | There's a blackboard at every station with a number on it, and it's one less every time |
+
+## After every batch
+`tools/build_recruit_quests.py` and `tools/build_unmapped_clips.py`, because recruits' scenes and the Unmapped's stretches are placed on
+these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in the push check).
 
 ## Next
-The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then
-Winterspring's. After the caves, the dungeons by the same list: Khaz Varun, the
+Winterspring's three, then the odd ones: the Storm-Well, the Knothollow, the Ashvent, Shriekhollow, the Hollow Engine, the Wellspring,
+Dustbelch Grotto, the Zukk'ash Hive, the Drowned Pens, Thelgen Rock, Windshear Mine, the Venture Co. Mine and the Keel. After the caves, the dungeons by the same list: Khaz Varun, the
 Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.

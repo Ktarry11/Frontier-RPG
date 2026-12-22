@@ -91,6 +91,23 @@ THE SEARING GORGE
   Lathoric the Black     Grace Before Dinner: (interrupt it); Marked for the Lake: a doom (dispel the magic).
   Emberwyrm              Cinders Under the Skin: jumps (dispel the disease); Out of the Vents: they go for the healer (pull them off).
   Obsidion               The Lake Comes Up: on a row (brace); Glazed Over: a healing absorb (heal them free).
+CAELORA: THE CROWNLANDS, THE ROOTDARK, THE WHITE EXPANSE
+  Sovereign              The Others Come Out: more of them (kill them); Not His Family: a warned blow (brace).
+  Lord-Warden Ilvane Kes Burns a Seal: (interrupt it); Voted Down: slows the healer (dispel the curse).
+  The Sporebound Warden  Grown Over: takes somebody (burst them free); It Gets In the Lungs: jumps (dispel the disease).
+  Old Linkjaw            Chews Right Through: stacks on the tank (cover them); The Chain Goes Slack: shared by everyone (all brace).
+  Hesk the Wardenbane    Where the Line Broke: on a row (brace); Up From the Breach: they go for the healer (pull them off).
+  The Wellstone's Warden Stands Its Post: every blow that lands is answered (stop hitting); Draws on the Stone: mends the boss (interrupt it).
+  The Crystal Queen      They Fetch for Her: more of them (kill them); Not for Sharing: a warned blow (brace).
+CAELORA: THE SHARDCUT, THE CANOPY, THE COFFER RING, THE LENSWOLD
+  "Crowbar" Dunn         Everybody Down Tools: (interrupt it); A Show of Hands: more of them (kill them).
+  The Seam-Eater         Eats the Colour: a healing absorb (heal them free); Bites Down on the Vein: a warned blow (brace).
+  Lanternjaw             Drinks You In: takes somebody (burst them free); Your Light Next: a doom (dispel the magic).
+  The Rootmother         Comes Up Everywhere: jumps (dispel the disease); Up Through the Loam: they go for the healer (pull them off).
+  The Rim-Eater          Takes the Edge Off: stacks on the tank (cover them); The Ledge Goes: shared by everyone (all brace).
+  Depot-Marshal Hadria V Books You In: (interrupt it); A Number On You: slows the healer (dispel the magic).
+  Specimen Nine          Back in the Case: every blow that lands is answered (stop hitting); It's in the Bite: jumps (dispel the disease).
+  The Meridian Engine    All Down the Line: on a row (brace); Counts Back Up: mends the boss (interrupt it).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -571,3 +588,99 @@ class Obsidion(OldCaveBoss):
     MECHS = [M("row", "The Lake Comes Up", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="fire"),
              M("absorb", "Glazed Over", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
                punish=(3, 8))]
+
+# ============================================================================== CAELORA: THE CROWNLANDS, THE ROOTDARK, THE WHITE EXPANSE
+@boss("Sovereign")
+class Sovereign(OldCaveBoss):
+    MECHS = [M("summon", "The Others Come Out", creature="Grotto Lynx", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "Not His Family", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Lord-Warden Ilvane Kestrane")
+class LordWardenIlvaneKestrane(OldCaveBoss):
+    KIT = (0.66, 0.66)
+    MECHS = [M("cast", "Burns a Seal", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="fire", punish=(3, 8)),
+             M("slow", "Voted Down", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse")]
+
+
+@boss("The Sporebound Warden")
+class TheSporeboundWarden(OldCaveBoss):
+    KIT = (0.55, 0.55)
+    MECHS = [M("remove", "Grown Over", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("spread", "It Gets In the Lungs", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Old Linkjaw")
+class OldLinkjaw(OldCaveBoss):
+    MECHS = [M("vuln", "Chews Right Through", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("soak", "The Chain Goes Slack", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="physical")]
+
+
+@boss("Hesk the Wardenbane")
+class HeskTheWardenbane(OldCaveBoss):
+    MECHS = [M("row", "Where the Line Broke", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical"),
+             M("fixate", "Up From the Breach", every=(5, 4), first=3, creatures=["Breach Broodling"])]
+
+
+@boss("The Wellstone's Warden")
+class TheWellstonesWarden(FirstCaveBoss):
+    MECHS = [M("wall", "Stands Its Post", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("cast", "Draws on the Stone", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="arcane")]
+
+
+@boss("The Crystal Queen")
+class TheCrystalQueen(FirstCaveBoss):
+    MECHS = [M("summon", "They Fetch for Her", creature="Shardlight Mite", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "Not for Sharing", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+# ============================================================================== CAELORA: THE SHARDCUT, THE CANOPY, THE COFFER RING, THE LENSWOLD
+@boss('"Crowbar" Dunn')
+class CrowbarDunn(OldCaveBoss):
+    KIT = (0.66, 0.66)
+    MECHS = [M("cast", "Everybody Down Tools", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="physical", punish=(3, 8)),
+             M("summon", "A Show of Hands", creature="Splitstone Tunneler", every=(7, 6), first=2, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("The Seam-Eater")
+class TheSeamEater(OldCaveBoss):
+    MECHS = [M("absorb", "Eats the Colour", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="arcane",
+               punish=(3, 8)),
+             M("blow", "Bites Down on the Vein", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Lanternjaw")
+class Lanternjaw(OldCaveBoss):
+    KIT = (0.66, 0.66)
+    MECHS = [M("remove", "Drinks You In", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("doom", "Your Light Next", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
+               school="nature", punish=(4, 8))]
+
+
+@boss("The Rootmother")
+class TheRootmother(OldCaveBoss):
+    MECHS = [M("spread", "Comes Up Everywhere", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature"),
+             M("fixate", "Up Through the Loam", every=(5, 4), first=3, creatures=["Hollow Gnawer"])]
+
+
+@boss("The Rim-Eater")
+class TheRimEater(OldCaveBoss):
+    MECHS = [M("vuln", "Takes the Edge Off", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8)),
+             M("soak", "The Ledge Goes", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="physical")]
+
+
+@boss("Depot-Marshal Hadria Vence")
+class DepotMarshalHadriaVence(OldCaveBoss):
+    MECHS = [M("cast", "Books You In", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
+             M("slow", "A Number On You", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="magic")]
+
+
+@boss("Specimen Nine")
+class SpecimenNine(OldCaveBoss):
+    MECHS = [M("wall", "Back in the Case", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("spread", "It's in the Bite", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("The Meridian Engine")
+class TheMeridianEngine(OldCaveBoss):
+    MECHS = [M("row", "All Down the Line", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="arcane"),
+             M("cast", "Counts Back Up", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="arcane")]

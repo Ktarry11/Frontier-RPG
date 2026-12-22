@@ -86,6 +86,7 @@ P_BELOW = _plan(
     floors={"scoria": (ST + "scoria", .72), "glass": (ST + "obsidian", .84), "cult": (CS + "rf_cult_floor_a", .76)},
     walls={"wall": (CS + "rf_basalt_wall_a", .72), "wall_hot": (CS + "rf_lava_wall_a", .66)},
     pools=[(51, 50, 17, 11, 0), (97, 50, 17, 11, 0), (51, 83, 17, 11, 0), (97, 83, 17, 11, 0)],
+    solid_pools=True,
     water=(ST + "obsidian", .62, CS + "rf_lava_floor_a", 1.05), glows=[("pool", (255, 120, 34), 3.4, .36)],
     bosses=[(LX, LY, "Obsidion"), (LX, 19, "Lathoric the Black"), (17, 66, "Emberwyrm")], final="Obsidion", chests=[(144, 60), (10, 58), (98, 16)],
     edge=_VENT, bits=[("den_rock_rubble", 1)],

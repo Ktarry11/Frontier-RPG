@@ -1,372 +1,145 @@
 """
-Hand-built underground of the Rootdark (project doc claude/caelora_24_48_brief.md). Kyle's standing rules: rooms with
-loops, no hallway simulators, no blobs, shapes that vary from the caves before (the Fields had a grid of drawer-stacks,
-a zigzag tear and a spiral; the Coffer Ring a hanging pocket and a comb; the Crownlands a serpentine and a wheel), and
-"zones in zones": each cave has a part that doesn't look like the rest.
+Hand-built underground of the Rootdark (project doc claude/caelora_24_48_brief.md). Rebuilt 22 Dec 2026 (Kyle: "make them
+more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE SPORE GALLERY  off the Glowcap Shelves (24,80), 27, a cave: one boss.
-                     NATURAL, IT GREW. The Hangfolk's spore beds ran wild here generations ago, and the cave grew the
-                     way a fungus grows: one trunk in from the Shelves, branching and branching again into round
-                     fruiting chambers, the branches rejoining round the Weeping Gallery in the middle where the spore
-                     drips glow blue. The far west has gone black: the Black Bloom, rot where the bloom turned, and in
-                     it a warden who went in to burn it out and never came back the same.
+  THE SPORE GALLERY  off the Glowcap Shelves (24,80), 27. THE FRUITING. One big glowing gallery with beds of fungus grown out of it on every
+                     side, and past them the Black Bloom, where it's rotted. What you remember: the warden's lanterns. He hung one
+                     at every turn on his way in, so he'd find his way out, and you follow them, and they stop.
+  THE CHAIN SOCKET   off the Chainwood (228,120), 28. THE SQUARES. Two square galleries round the socket, one inside the other, and the
+                     Breach the Gnawers chewed straight through both. What you remember: the keepers' log. There's four hundred years
+                     of it on the shelves, and every page says "Holding."
+  THE WARDENS' DEEP  under Wardens' Hollow (80,19), 30-31. THE LAST STAND. The processional with its oath alcoves, the Oath Chamber, and
+                     past it the Breach. What you remember: every warden's sword is stuck in the floor where they stood, in a half
+                     ring round the hole, and there's a gap in the middle.
 
-  THE CHAIN SOCKET   off the Chainwood (228,120), 28, a cave: one boss.
-                     MAN-MADE, NESTED RINGS. One of the old anchor sockets, bored into the rock to hold the island's
-                     chain: three square galleries one inside the next, stepping down to the socket itself where the
-                     chain's last link still hangs. The keepers walked the galleries to tend it, and the ways between
-                     them are on alternating sides, so the descent winds. The Gnawers didn't bother with the doors:
-                     they chewed a straight breach in from the east through every ring, crystal grit all down it.
-
-  THE WARDENS' DEEP  under Wardens' Hollow (80,19), 30-31, the Rootdark's story cave: one boss.
-                     MAN-MADE, THEN BROKEN. The wardens' own deep: a processional hall running north with oath alcoves
-                     either side, a service passage behind each row so the hall loops, and the Oath Chamber at the
-                     top where every warden swore on the root. Past it the floor gave way. The Breach is where the
-                     Gnawers came up through the rock, ragged and chewed, and where the wardens made their last stand.
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Spore Gallery   (90,36) <-> the Rootdark (24,80)
-  the Chain Socket    (1,46)  <-> the Rootdark (228,120)
-  the Wardens' Deep   (48,69) <-> the Rootdark (80,19)
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-import os
+import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 PARENT = "The Rootdark"
-SPORE = "The Spore Gallery"
-SOCKET = "The Chain Socket"
-DEEP = "The Wardens' Deep"
-
-_PROP_INDEX = {}
+SPORE, SOCKET, DEEP = "The Spore Gallery", "The Chain Socket", "The Wardens' Deep"
+CS, SK, UD = "caelora/ground/", "sky/ground/", "underdark/materials/"
 
 
-def _dir(name):
-    for d in ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/"):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    if not _PROP_INDEX:
-        import glob
-        for path in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(path)[:-4], os.path.dirname(path) + "/")
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/caelora/baked_{slug}", seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
+def _air(shade, light, breathe, sprites, count, size, fall, wind, sway, spin=0):
+    return dict(shade={"layer": "shade_cave_vignette", "strength": shade}, light={"layer": "light_crystal_cave", "strength": light, "breathe": breathe},
+                particles={"sprites": sprites, "count": count, "size": size, "fall": fall, "wind": wind, "sway": sway, "spin": spin})
 
 
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
+_FUNGUS = [("ud_fungal_shelf", 4), ("ud_shroom_cluster_blue", 4), ("ud_fungal_node", 4), ("ud_shroom_canopy", 5), ("ud_shelf_fungus", 3), ("ud_shroom_small", 2), ("ud_lichen_boulder", 3)]
+P_SPORE = _plan(
+    "spore_gallery", 1081, size=(148, 132), door=(120, 131), start=(120, 127),
+    desc="The Hangfolk's old spore beds, gone wild. Everything in here is growing, and most of it's lit. Somebody's hung a lantern by the way in, "
+         "and there's another one further on, and another after that.",
+    rooms={
+        "The Trunk": room(lobes((118, 112, 17, 11)), "moss"),
+        "The Weeping Gallery": room(lobes((80, 74, 33, 22)), "lichen"),
+        "The Blue Beds": room(lobes((126, 72, 14, 17)), "moss"),
+        "The Moth Loft": room(lobes((104, 26, 22, 14)), "moss"),
+        "The Old Racks": room(lobes((62, 114, 22, 11)), "mat", edge=[]),
+        "The Black Bloom": room(lobes((27, 50, 20, 24)), "black", "wall_black", []),
+    },
+    links=[([(112, 106), (98, 88)], 11, "moss"), ([(124, 102), (127, 86)], 9, "moss"), ([(104, 72), (116, 72)], 9, "moss"), ([(122, 58), (114, 36)], 9, "moss"), ([(94, 56), (100, 36)], 11, "moss"),
+           ([(102, 114), (80, 114)], 9, "mat"), ([(66, 106), (70, 92)], 9, "mat"), ([(52, 68), (36, 58)], 12, "black"), ([(84, 24), (52, 24), (32, 34)], 9, "black"), ([(44, 110), (28, 92), (26, 70)], 9, "black")],
+    floors={"moss": (UD + "ud_spore_moss", .74), "lichen": (UD + "ud_glow_lichen", .78), "mat": (UD + "ud_fungal_mat", .72), "black": (UD + "ud_cavern_dark", .56)},
+    walls={"wall": (UD + "ud_shelf_wall", .54), "wall_black": (UD + "ud_bloom_wall", .42)},
+    pools=[(66, 72, 8, 5, 0), (92, 80, 8, 5, 0), (128, 74, 5, 6, 0)], water=(UD + "ud_lumen_shallow", .86, UD + "ud_lumen_deep", .80), glows=[("pool", (90, 210, 255), 3.0, .42)],
+    effects=_air(0.42, 0.22, 0.30, ["p_seed_glow"], 9, 0.35, -4, 2, 6),
+    bosses=[(27, 48, "The Sporebound Warden")], final="The Sporebound Warden", chests=[(134, 64), (56, 118), (110, 20)],
+    edge=_FUNGUS, bits=[("ud_shroom_small", 1), ("cs_glow_lilies", 1)],
+    dressing=[
+        # his lanterns, all the way in, and then not
+        *[("ps_bog_lantern_post", x, y, 4, "core") for x, y in ((114, 121), (108, 98), (97, 94), (102, 66), (80, 60), (58, 78))], ("ps_fallen_lantern", 45, 57, 2, "core"),
+        ("ud_shroom_tall_violet", 80, 76, 8, "core"), ("ud_shroom_canopy", 70, 86, 6, "core"), ("ud_moss_curtain", 78, 56, 4, "core"), ("ud_moss_curtain", 88, 56, 4, "core"),
+        # what they grew on
+        *[("cs_herb_drying_rack", x, y, 3, "core") for x, y in ((50, 108), (58, 108), (74, 119), (52, 120))], ("cs_fruit_baskets", 66, 120, 2, "core"), ("dh_bedrolls", 72, 109, 2, "core"),
+        # the bloom
+        *[("ud_cocooned_shape", x, y, 4, "core") for x, y in ((14, 44), (40, 40), (15, 60))], ("cs_rot_stump", 27, 32, 5, "core"), ("dw_tumour_growth", 38, 64, 5, "core"), ("dw_tumour_growth", 16, 36, 4, "core"),
+        ("ud_spore_vent", 33, 38, 3, "core"), ("ud_spore_vent", 20, 66, 3, "core"),
+    ])
+
+_KEEP = [("cs_chain_anchor", 4), ("ab_chain_coil", 2), ("cs_gnawed_crystal_boulder", 3), ("cs_crystal_dark", 3), ("cs_lamp_sign", 4), ("cs_chain_pile", 2)]
+P_SOCKET = _plan(
+    "chain_socket", 1087, size=(144, 138), door=(66, 137), start=(66, 133),
+    desc="One of the old anchor sockets, bored square into the rock. The keepers' log's by the door. It goes back four hundred years, one line a "
+         "day, and every line says the same thing. \"Holding.\"",
+    rooms={
+        "The Keepers' Room": room(rect(52, 112, 80, 126, 1), "paving", edge=[]),
+        "The Outer Gallery": room(rect(10, 12, 122, 106, 4), "bored", edge=[]),
+        "The Inner Gallery": room(rect(32, 32, 100, 86, 3), "paving", edge=[]),
+        "The Socket": room(rect(50, 46, 82, 72, 6), "socket", edge=[]),
+        "The Breach": room(lobes((124, 60, 14, 13)), "chewed", "wall_chewed", [("cs_gnawer_burrow", 3), ("cs_mite_eggs", 2), ("cs_gnawed_crystal_boulder", 3), ("cs_spoil_pile", 2)]),
+    },
+    links=[([(66, 116), (66, 98)], 11, "paving"), ([(122, 60), (76, 60)], 12, "chewed")],
+    floors={"bored": (CS + "cs_bored_rock", .66), "paving": (SK + "kh_gravity_paving_clean", .72), "socket": (SK + "sk_ancient_bronze", .72), "chewed": (CS + "cs_chewed_crystal", .74)},
+    walls={"wall": (CS + "cs_wall_cut_face", .54), "wall_chewed": (CS + "cs_tooth_etched_stone", .60)},
+    # the walls between the galleries: a way through north, south and west, and the Breach's own way through the east
+    rocks=[(24, 26, 58, 30), (74, 26, 108, 30), (24, 88, 58, 92), (74, 88, 108, 92), (24, 31, 28, 52), (24, 67, 28, 87), (104, 31, 108, 53), (104, 67, 108, 87)],
+    effects=_air(0.44, 0.24, 0.16, ["p_mote_arcane"], 4, 0.35, 4, 2, 4),
+    bosses=[(66, 58, "Old Linkjaw")], final="Old Linkjaw", chests=[(16, 18), (116, 100), (38, 38)],
+    edge=_KEEP, bits=[("cs_spoil_pile", 1), ("den_rock_rubble", 1)],
+    dressing=[
+        # the log
+        ("ab_lectern", 72, 117, 3, "core"), *[("ab_plate_shelves", x, 116, 4, "core") for x in (56, 61, 77)], ("cs_lamp_sign", 58, 124, 4, "core"), ("cs_scroll_crate", 77, 124, 2, "core"),
+        # the chain, coming down to the last link
+        ("sk_sky_chain", 58, 42, 7, "core"), ("sk_sky_chain", 75, 42, 7, "core"), ("cs_chain_pile", 66, 49, 6, "core"), ("cs_chain_pile", 55, 66, 4, "core"), ("cs_chain_pile", 77, 68, 4, "core"),
+        *[("cs_chain_anchor", x, y, 5, "core") for x, y in ((36, 37), (96, 37), (36, 83), (96, 83))], ("cs_crystal_winch", 45, 36, 4, "core"), ("cs_crystal_winch", 88, 36, 4, "core"), ("ab_chain_coil", 40, 62, 3, "core"),
+        # the outer gallery
+        *[("cs_lamp_sign", x, y, 4, "core") for x, y in ((18, 40), (18, 78), (44, 19), (88, 19), (44, 99), (88, 99), (113, 38), (113, 80))], *[("ab_ore_cart", x, y, 3, "core") for x, y in ((30, 19), (17, 96), (103, 19))],
+        ("ae_chain_hoist", 58, 19, 5, "core"), ("ae_chain_hoist", 75, 19, 5, "core"), ("dh_bedrolls", 20, 60, 2, False), ("cs_star_bench", 16, 54, 2, "core"), ("cs_camp_kettle", 17, 66, 3, "core"),
+        # what's been through it
+        ("cs_gnawer_burrow", 112, 52, 3, "core"), ("cs_gnawed_crystal_boulder", 92, 70, 3, "core"), ("cs_gnawed_crystal_boulder", 88, 50, 3, "core"), ("cs_spoil_pile", 114, 70, 3, "core"),
+    ])
+
+BX, BY = 74, 24
+#: a sword for every warden, in a half ring round the hole, and a gap where it came through
+_swords = [("sk_giant_sword", round(BX + 27 * math.cos(math.radians(a))), round(BY + 1 + 16 * math.sin(math.radians(a))), 4, "core") for a in (4, 20, 36, 52, 68, 112, 128, 144, 160, 176)]
+_ALCOVE = []
+for _y in (64, 78, 92, 106):
+    _ALCOVE += [("cs_guardian_statue", 33, _y, 5, "core"), ("cs_guardian_statue", 115, _y, 5, "core"), ("ae_candelabra", 45, _y + 1, 4, "core"), ("ae_candelabra", 103, _y + 1, 4, "core")]
+P_DEEP = _plan(
+    "wardens_deep", 1091, size=(148, 138), door=(74, 137), start=(74, 133),
+    desc="The wardens' own deep, where every one of them came down and swore on the root. The lamps have been kept lit. Past the Oath Chamber the "
+         "floor's gone, and there's a line of swords standing up in front of the hole.",
+    rooms={
+        "The Processional": room(rect(60, 58, 88, 128, 1), "paving", edge=[]),
+        "The West Alcoves": room(rect(28, 58, 50, 114, 2), "vault", edge=[]),
+        "The East Alcoves": room(rect(98, 58, 120, 114, 2), "vault", edge=[]),
+        "The Oath Chamber": room(lobes((74, 58, 22, 12)), "oath", edge=[]),
+        "The Breach": room(lobes((74, 24, 46, 19), (112, 18, 18, 12), (34, 20, 18, 12)), "chewed", "wall_breach", []),
+    },
+    links=[*[([(44, y), (66, y)], 8, "vault") for y in (70, 100)], *[([(82, y), (104, y)], 8, "vault") for y in (70, 100)], ([(74, 54), (74, 34)], 16, "paving"),
+           ([(36, 62), (30, 44), (36, 28)], 9, "chewed"), ([(112, 62), (118, 44), (112, 28)], 9, "chewed")],
+    floors={"paving": (CS + "cs_blue_flagstones", .62), "vault": (CS + "cs_vault_floor", .66), "oath": (CS + "cs_rune_circle_marble", .64), "chewed": (CS + "cs_tooth_etched_stone", .62)},
+    walls={"wall": (CS + "cs_wall_vault", .52), "wall_breach": (UD + "ud_rock_wall", .52)},
+    effects=_air(0.44, 0.20, 0.14, ["p_dust_mote"], 5, 0.35, 3, 1, 3),
+    bosses=[(74, 22, "Hesk the Wardenbane")], final="Hesk the Wardenbane", chests=[(34, 110), (114, 110), (118, 14)], bits=[("den_rock_rubble", 1)],
+    dressing=_swords + _ALCOVE + [
+        ("cs_root_heart", 74, 50, 6, "core"), ("cs_banner_pole", 60, 53, 5, "core"), ("cs_banner_pole", 88, 53, 5, "core"),
+        *[("ae_lamp_post", x, y, 4, "core") for x in (63, 86) for y in (78, 92, 108, 122)], *[("cs_star_bench", x, 85, 2, "core") for x in (63, 85)],
+        ("ab_armour_rack", 40, 86, 4, "core"), ("dh_weapon_rack", 108, 86, 3, "core"), ("cs_armour_pile", 40, 108, 2, "core"), ("cs_name_memorial", 40, 63, 4, "core"), ("cs_name_memorial", 108, 63, 4, "core"),
+        # the hole, and what came out of it
+        ("cs_gnawer_burrow", 74, 11, 5, "core"), ("cs_gnawer_burrow", 60, 12, 4, "core"), ("cs_gnawer_burrow", 89, 12, 4, "core"), ("cs_mite_eggs", 108, 12, 3, "core"), ("cs_mite_eggs", 122, 20, 3, "core"), ("cs_mite_eggs", 28, 14, 3, "core"),
+        ("cs_armour_pile", 66, 33, 2, "core"), ("cs_armour_pile", 84, 33, 2, "core"), ("cs_armour_pile", 42, 28, 2, "core"), ("bone_pile", 100, 27, 2, "core"), ("cs_gnawed_crystal_boulder", 22, 22, 4, "core"),
+    ])
+
+KIT = CaveKit("caelora_rootdark", {SPORE: P_SPORE, SOCKET: P_SOCKET, DEEP: P_DEEP})
 
 
-def _octagon(b, cx, cy, r):
-    k = r * 0.42
-    for y in range(int(cy - r), int(cy + r) + 1):
-        for x in range(int(cx - r), int(cx + r) + 1):
-            dx, dy = abs(x - cx), abs(y - cy)
-            if dx <= r and dy <= r and dx + dy <= r + k:
-                b._open(x, y)
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-# ============================================================================================ THE SPORE GALLERY
-SPORE_SIZE = (92, 72)
-SPORE_PORTAL = (90, 36)
-SPORE_BAKED = "assets/tiles/caelora/baked_spore_gallery"
-SPORE_BOSSES = {}
-SPORE_CHESTS = []
-SPORE_ROOMS = {}
-#: the fruiting chambers: (cx, cy, rx, ry, rot)
-FRUIT = {
-    "The North Caps":     (40, 13, 9, 6, 12),
-    "The Puffball Room":  (62, 14, 7, 5, -10),
-    "The South Caps":     (36, 59, 10, 7, -14),
-    "The Gill Room":      (62, 58, 7, 5, 18),
-}
-WEEPING = (47, 36, 11, 8, 6)
-BLOOM = (14, 36, 11, 11, 0)
-
-
-def build_spore():
-    W, H = SPORE_SIZE
-    zone = Tilemap(SPORE, W, H, "Spore beds gone wild: a cave that grew like a fungus, branching into fruiting "
-                                "chambers round a gallery where the spore drips glow, and a far end gone black.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SPORE_PORTAL
-    L = CaveLayout(zone, (px - 3, py))
-    b = L.b
-    tube(b, [SPORE_PORTAL, (80, 36), (70, 35), (60, 35)], 4.0, 3.6, ph=0.3)      # the trunk, in from the Shelves
-    cavern(b, *WEEPING, ph=0.9)                                                   # the Weeping Gallery
-    for i, (cx, cy, rx, ry, rot) in enumerate(FRUIT.values()):
-        cavern(b, cx, cy, rx, ry, rot, 1.3 + 0.7 * i)
-    # the branches: north and south off the trunk, each splitting in two, rejoining round the gallery
-    tube(b, [(66, 34), (64, 24), (62, 18)], 3.2, 3.2, ph=1.7)
-    tube(b, [(56, 31), (48, 22), (42, 17)], 3.2, 3.2, ph=2.1)
-    tube(b, [(55, 14), (48, 13)], 3.2, 3.2, ph=2.5)
-    tube(b, [(66, 38), (64, 48), (62, 54)], 3.2, 3.2, ph=2.9)
-    tube(b, [(54, 41), (46, 50), (40, 54)], 3.2, 3.2, ph=3.3)
-    tube(b, [(55, 58), (46, 59)], 3.2, 3.2, ph=3.6)
-    # west to the Black Bloom: three ways in, so it can't be cut off
-    tube(b, [(32, 13), (22, 20), (16, 27)], 3.2, 3.2, ph=4.0)
-    tube(b, [(27, 58), (20, 50), (16, 45)], 3.2, 3.2, ph=4.4)
-    tube(b, [(37, 36), (26, 36)], 3.2, 3.2, ph=4.8)
-    cavern(b, *BLOOM, ph=5.2)                                                     # the Black Bloom
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {n: (int(cx - rx), int(cy - ry), int(2 * rx), int(2 * ry)) for n, (cx, cy, rx, ry, _r) in FRUIT.items()}
-    rooms["The Weeping Gallery"] = (WEEPING[0] - 11, WEEPING[1] - 8, 22, 16)
-    rooms["The Black Bloom"] = (BLOOM[0] - 11, BLOOM[1] - 11, 22, 22)
-    rooms["The Trunk"] = (60, 31, 31, 9)
-    _place(zone, L, SPORE, "The Sporebound Warden", (12, 36), [(64, 12), (64, 60), (34, 62)],
-           rooms, SPORE_BOSSES, SPORE_CHESTS, SPORE_ROOMS)
-    return zone, L
-
-
-def dress_spore(zone, L):
-    """Caps and shelves in the fruiting chambers, spore vents along the branches, glow pools and moss curtains in the
-    Weeping Gallery, and black growth and a fallen warden's lantern in the Bloom."""
-    P = _snapped(zone, L)
-    P("ud_shroom_canopy", 40, 10, 7)                 # the North Caps
-    P("ud_shroom_small", 46, 14, 3)
-    P("ud_shroom_cluster_blue", 58, 16, 4)           # the Puffball Room
-    P("ud_shroom_tall_violet", 40, 62, 7)            # the South Caps
-    P("ud_fungal_shelf", 42, 58, 5)
-    P("ud_fungal_node", 60, 56, 4)                   # the Gill Room
-    P("ud_spore_vent", 64, 26, 3, solid=False)       # the branches
-    P("ud_spore_vent", 50, 48, 3, solid=False)
-    P("ud_glow_pool", 47, 36, 3, solid=False)        # the Weeping Gallery
-    P("ud_moss_curtain", 40, 30, 5)
-    P("cs_glow_moss_curtain", 54, 31, 5)
-    P("cs_lantern_fungus", 52, 41, 5)
-    P("ud_cocooned_shape", 10, 28, 4)                # the Black Bloom
-    P("ud_cocooned_shape", 20, 44, 4)
-    P("ff_fallen_lantern", 18, 34, 3)
-    P("ud_spore_vent", 8, 40, 3, solid=False)
-    return zone, L
-
-
-def build_spore_full():
-    zone, L = build_spore()
-    dress_spore(zone, L)
-    L.finish([SPORE_PORTAL] + list(SPORE_BOSSES.values()) + SPORE_CHESTS)
-    return zone, L
-
-
-SPORE_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
-                     light={"layer": "light_crystal_cave", "strength": 0.22, "breathe": 0.30},
-                     particles={"sprites": ["p_seed_glow"], "count": 6, "size": 0.35, "fall": -4,
-                                "wind": 2, "sway": 6, "spin": 0})
-
-
-def generate_spore():
-    zone, _L = build_spore_full()
-    register_baked(zone, SPORE_BAKED)
-    for k, v in SPORE_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE CHAIN SOCKET
-SOCKET_SIZE = (92, 92)
-SOCKET_PORTAL = (1, 46)
-SOCKET_BAKED = "assets/tiles/caelora/baked_chain_socket"
-SOCKET_BOSSES = {}
-SOCKET_CHESTS = []
-SOCKET_ROOMS = {}
-SC = (48, 46)
-#: the three galleries' half-sizes, outermost first; the socket in the middle
-RINGS = (37, 26, 15)
-SOCKET_R = 7
-
-
-def _ring(b, s, w=2):
-    cx, cy = SC
-    for y in range(cy - s - w, cy + s + w + 1):
-        for x in range(cx - s - w, cx + s + w + 1):
-            if s - w <= max(abs(x - cx), abs(y - cy)) <= s + w:
-                b._open(x, y)
-
-
-def build_socket():
-    W, H = SOCKET_SIZE
-    zone = Tilemap(SOCKET, W, H, "An old anchor socket bored into the rock: three galleries one inside the next, "
-                                 "stepping down to where the chain's last link still hangs, and a breach the Gnawers "
-                                 "chewed straight through all of them.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SOCKET_PORTAL
-    L = CaveLayout(zone, (px + 3, py))
-    b = L.b
-    cx, cy = SC
-    tube(b, [SOCKET_PORTAL, (6, 46), (9, 46)], 3.2, 3.2, ph=0.4)                 # in from the Chainwood
-    for s in RINGS:
-        _ring(b, s)
-    _octagon(b, cx, cy, SOCKET_R)                                                 # the socket
-    # the ways down between the galleries, on alternating sides so the descent winds; two each, so each gallery loops
-    _rect(b, cx + 8, cy - 37, cx + 11, cy - 26)          # outer to middle: north, east of centre
-    _rect(b, cx - 37, cy + 14, cx - 26, cy + 17)         # and west, low down
-    _rect(b, cx - 11, cy + 15, cx - 8, cy + 26)          # middle to inner: south, west of centre
-    _rect(b, cx + 15, cy - 11, cx + 26, cy - 8)          # and east, high up
-    _rect(b, cx - 15, cy - 2, cx - SOCKET_R + 1, cy + 2)  # inner to the socket: west
-    # the Gnawers' breach: chewed straight in from the east through every ring, with a nest where it broke in
-    tube(b, [(86, 70), (76, 62), (66, 54), (55, 48)], 3.2, 3.2, ph=1.6)
-    cavern(b, 84, 74, 6, 6, 20, ph=2.0)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Outer Gallery": (cx - 39, cy - 39, 79, 79), "The Middle Gallery": (cx - 28, cy - 28, 57, 57),
-             "The Inner Gallery": (cx - 17, cy - 17, 35, 35), "The Socket": (cx - 7, cy - 7, 15, 15),
-             "The Breach": (62, 46, 28, 34)}
-    _place(zone, L, SOCKET, "Old Linkjaw", (cx, cy + 2), [(cx + 37, cy + 37), (cx - 26, cy - 26), (84, 76)],
-           rooms, SOCKET_BOSSES, SOCKET_CHESTS, SOCKET_ROOMS)
-    return zone, L
-
-
-def dress_socket(zone, L):
-    """The chain coming down into the socket, the keepers' winches and lanterns round the galleries, chain heaps where
-    links were cut away, and the Gnawers' nest and chewed crystal down the breach."""
-    P = _snapped(zone, L)
-    cx, cy = SC
-    P("sk_sky_chain", cx, cy - 3, 9)                 # the last link, hanging into the socket
-    P("cs_chain_anchor", cx + 4, cy + 4, 5)
-    P("cs_crystal_winch", cx - 37, cy - 37, 4)       # the outer gallery's corners
-    P("cs_crystal_winch", cx + 37, cy - 37, 4)
-    P("cs_crystal_lantern", cx - 37, cy + 37, 4)
-    P("cs_chain_pile", cx + 26, cy + 26, 3)          # the middle gallery
-    P("ab_chain_coil", cx - 26, cy - 10, 3)
-    P("cs_cut_crystal_lantern", cx + 15, cy + 15, 4)  # the inner gallery
-    P("cs_gnawer_burrow", 84, 72, 3, solid=False)    # the breach
-    P("cs_gnawed_crystal_boulder", 74, 60, 3)
-    P("dw_bone_nest", 80, 70, 3)
-    return zone, L
-
-
-def build_socket_full():
-    zone, L = build_socket()
-    dress_socket(zone, L)
-    L.finish([SOCKET_PORTAL] + list(SOCKET_BOSSES.values()) + SOCKET_CHESTS)
-    return zone, L
-
-
-SOCKET_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                      light={"layer": "light_crystal_cave", "strength": 0.24, "breathe": 0.16},
-                      particles={"sprites": ["p_mote_arcane"], "count": 4, "size": 0.35, "fall": 4,
-                                 "wind": 2, "sway": 4, "spin": 0})
-
-
-def generate_socket():
-    zone, _L = build_socket_full()
-    register_baked(zone, SOCKET_BAKED)
-    for k, v in SOCKET_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE WARDENS' DEEP
-DEEP_SIZE = (96, 72)
-DEEP_PORTAL = (48, 69)
-DEEP_BAKED = "assets/tiles/caelora/baked_wardens_deep"
-DEEP_BOSSES = {}
-DEEP_CHESTS = []
-DEEP_ROOMS = {}
-ALCOVE_Y = (24, 33, 42, 51)
-OATH = (48, 12, 8)
-BREACH = (80, 16, 12, 9, 14)
-
-
-def build_deep():
-    W, H = DEEP_SIZE
-    zone = Tilemap(DEEP, W, H, "The wardens' deep under their hall: a processional with oath alcoves either side, "
-                               "the chamber where every warden swore on the root, and past it the breach where the "
-                               "floor gave way and they made their last stand.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = DEEP_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    _rect(b, 46, 58, 50, 69)                                      # the stair down from the hall
-    _rect(b, 41, 18, 55, 59)                                      # the Processional
-    for y in ALCOVE_Y:                                            # the oath alcoves, both sides
-        _rect(b, 31, y, 40, y + 4)
-        _rect(b, 56, y, 65, y + 4)
-    _rect(b, 25, 24, 30, 55)                                      # the service passages behind them
-    _rect(b, 66, 24, 71, 55)
-    for y in (ALCOVE_Y[0], ALCOVE_Y[-1]):                         # the end alcoves open onto them: loops
-        _rect(b, 29, y + 1, 32, y + 3)
-        _rect(b, 64, y + 1, 67, y + 3)
-    _octagon(b, OATH[0], OATH[1], OATH[2])                        # the Oath Chamber
-    _rect(b, 45, 18, 51, 21)
-    # the Breach: ragged and chewed, in through the Oath Chamber's east wall and back down to the east passage
-    tube(b, [(55, 12), (62, 13), (70, 15)], 3.2, 3.2, ph=1.2)
-    cavern(b, *BREACH, ph=1.8)
-    tube(b, [(80, 24), (76, 30), (71, 34)], 3.2, 3.2, ph=2.4)
-    tube(b, [(90, 20), (92, 34), (84, 46), (72, 50)], 3.2, 3.2, ph=3.1)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Processional": (41, 18, 15, 42), "The Oath Chamber": (OATH[0] - 8, OATH[1] - 8, 17, 17),
-             "The West Alcoves": (25, 22, 16, 36), "The East Alcoves": (56, 22, 16, 36),
-             "The Breach": (BREACH[0] - 12, BREACH[1] - 9, 24, 18)}
-    _place(zone, L, DEEP, "Hesk the Wardenbane", (82, 14), [(32, 25), (64, 52), (90, 32)],
-           rooms, DEEP_BOSSES, DEEP_CHESTS, DEEP_ROOMS)
-    return zone, L
-
-
-def dress_deep(zone, L):
-    """Braziers down the Processional, a statue at each alcove, the oath stone and its root in the chamber, and in the
-    Breach the wardens' last stand: their gate torn down, bones, a banner still up."""
-    P = _snapped(zone, L)
-    for y in (22, 38, 54):
-        P("ud_arcane_brazier", 43, y, 4)
-        P("ud_arcane_brazier", 53, y, 4)
-    P("ud_statue_armless", 36, 33, 5)                # the alcoves
-    P("ud_statue_armless", 63, 33, 5)
-    P("dh_bedrolls", 34, 43, 2)
-    P("dh_weapon_rack", 62, 43, 3)
-    P("ud_rune_stone", 48, 9, 4)                     # the Oath Chamber: the stone they swore on
-    P("cs_root_knot", 44, 14, 4)
-    P("cs_root_knot", 52, 14, 4)
-    P("cs_chained_gate", 66, 14, 4)                  # the Breach: their gate, torn down
-    P("dw_bone_heap", 76, 20, 3)
-    P("bone_pile", 86, 12, 3)
-    P("cs_banner_pole", 72, 18, 5)
-    P("cs_gnawer_burrow", 88, 20, 3, solid=False)
-    P("cs_gnawed_crystal_boulder", 78, 26, 3)
-    return zone, L
-
-
-def build_deep_full():
-    zone, L = build_deep()
-    dress_deep(zone, L)
-    L.finish([DEEP_PORTAL] + list(DEEP_BOSSES.values()) + DEEP_CHESTS)
-    return zone, L
-
-
-DEEP_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                    light={"layer": "light_crystal_cave", "strength": 0.2, "breathe": 0.14},
-                    particles={"sprites": ["p_dust_mote"], "count": 4, "size": 0.35, "fall": 3,
-                               "wind": 1, "sway": 3, "spin": 0})
-
-
-def generate_deep():
-    zone, _L = build_deep_full()
-    register_baked(zone, DEEP_BAKED)
-    for k, v in DEEP_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
+SPORE_SIZE, SPORE_PORTAL, SPORE_BAKED, SPORE_BOSSES, SPORE_CHESTS, SPORE_ROOMS, build_spore_full, generate_spore = _exports(SPORE)
+SOCKET_SIZE, SOCKET_PORTAL, SOCKET_BAKED, SOCKET_BOSSES, SOCKET_CHESTS, SOCKET_ROOMS, build_socket_full, generate_socket = _exports(SOCKET)
+DEEP_SIZE, DEEP_PORTAL, DEEP_BAKED, DEEP_BOSSES, DEEP_CHESTS, DEEP_ROOMS, build_deep_full, generate_deep = _exports(DEEP)
 CAVES = {SPORE: generate_spore, SOCKET: generate_socket, DEEP: generate_deep}
 BUILDS = {SPORE: build_spore_full, SOCKET: build_socket_full, DEEP: build_deep_full}

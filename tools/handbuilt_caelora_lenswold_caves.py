@@ -1,263 +1,110 @@
 """
-Hand-built underground of the Lenswold (docs/lenswold_brief.md): Kyle, 28 Nov 2026, "We can still have 2 caves and a
-dungeon". Kyle's standing rules: rooms with loops, no hallway simulators, no blobs, no shape the game already has.
+Hand-built underground of the Lenswold (docs/lenswold_brief.md): Kyle, 28 Nov 2026, "We can still have 2 caves and a dungeon", and
+"vaults can be 'man made' and more blocky". Rebuilt 22 Dec 2026 (Kyle: "make them
+more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE SPECIMEN VAULTS  off the Specimen Steps (22,118), 16-18, a cave: one boss.
-                       MAN-MADE AND BLOCKY (Kyle, 28 Nov 2026: "vaults can be 'man made' and more blocky"; and "all
-                       circles? Bruh" of the first draft, a wheel). Square-cut labs and cells in white stone, offset
-                       from each other, every room with two doorways so the level is loops, and one ragged breach where
-                       something broke through a wall. Every case was opened from the inside. The biggest room, the
-                       one the scholars labelled with a number instead of a name: Specimen Nine.
+  THE SPECIMEN VAULTS  off the Specimen Steps (22,118), 16-18. THE LABS. Square-cut rooms in white stone, every one with two doorways, and
+                       the vault at the back they gave a number and not a name. What you remember: the row of nine cases. Eight have been
+                       opened from the inside, and the ninth's been opened from the outside.
+  THE UNDERCROFT       under the Athenaeum's terrace (58,188), 19-20. THE RIFT. A great crack running down and away, with a measuring
+                       station bolted on at every turn and the engine at the end. What you remember: the blackboards. There's one number
+                       on each, and it's one less every time.
 
-  THE UNDERCROFT       under the Athenaeum's terrace (58,188), 19-20, the Lenswold's story cave: one boss.
-                       THE RIFT. A natural crack runs down and away under the Athenaeum, jagged. The scholars followed
-                       it down to measure something below Caelora, and bolted square-cut measuring stations onto it as
-                       they went, alternating sides, with service stairs between the stations on each side so each side
-                       loops back to the rift. At the rift's end is the engine they built to measure it and shut down
-                       when they shut the doors. The World Tree's touch has started it again: the Meridian Engine.
+The Stacks and Specimen Nine's Vault are where Florian's scenes stand (tools/recruit_quests_content.py): keep the names.
 
-HARD CONTRACTS (world/portal_manager.py)
-  the Specimen Vaults  (40,73) <-> the Lenswold (22,118)
-  the Undercroft       (44,85) <-> the Lenswold (58,188)
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
-
-SKP = "assets/tiles/sky/props/"
-CSP = "assets/tiles/caelora/props/"
-BLD = "assets/buildings/"
+from tools.cave_kit import CaveKit, poly, rect, room
 
 PARENT = "The Lenswold"
-VAULTS = "The Specimen Vaults"
-UNDERCROFT = "The Undercroft"
+VAULTS, UNDERCROFT = "The Specimen Vaults", "The Undercroft"
+CS, SK, UD = "caelora/ground/", "sky/ground/", "underdark/materials/"
 
 
-def _dir(name):
-    import os
-    for d in (CSP, SKP, BLD):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    raise FileNotFoundError(name)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/caelora/baked_{slug}", seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
+def _air(shade, light, breathe, sprites, count, size, fall, wind, sway, spin=0):
+    return dict(shade={"layer": "shade_cave_vignette", "strength": shade}, light={"layer": "light_crystal_cave", "strength": light, "breathe": breathe},
+                particles={"sprites": sprites, "count": count, "size": size, "fall": fall, "wind": wind, "sway": sway, "spin": spin})
 
 
-# ============================================================================================ THE SPECIMEN VAULTS
-VAULTS_SIZE = (80, 76)
-VAULTS_PORTAL = (40, 73)
-VAULTS_BAKED = "assets/tiles/caelora/baked_specimen_vaults"
-VAULTS_BOSSES = {}
-VAULTS_CHESTS = []
-VAULTS_ROOMS = {}
-#: built rooms, square-cut (Kyle, 28 Nov 2026: "vaults can be 'man made' and more blocky"): (x0, y0, x1, y1)
-LABS = {
-    "The Receiving Room": (32, 58, 48, 68),
-    "The Sorting Hall": (30, 42, 50, 53),
-    "The West Lab": (7, 39, 24, 51),
-    "The East Lab": (56, 37, 73, 48),
-    "The Cell Block": (5, 16, 22, 31),
-    "The Stacks": (28, 21, 43, 33),
-    "Specimen Nine's Vault": (50, 6, 75, 28),
-}
-#: the doorways between them, square-cut too: (x0, y0, x1, y1); every room has two ways in, so the level is loops
-DOORS = [
-    (38, 53, 42, 58),      # receiving to sorting
-    (24, 45, 30, 48),      # sorting to the west lab
-    (50, 43, 56, 46),      # sorting to the east lab
-    (13, 31, 16, 39),      # the west lab to the cell block
-    (35, 33, 38, 42),      # sorting to the stacks
-    (22, 25, 28, 28),      # the stacks to the cell block
-    (63, 28, 66, 37),      # the east lab to Nine's vault
-    (43, 15, 50, 18),      # the stacks round to Nine's vault, by the service passage
-    (43, 15, 46, 21),
-]
-#: and one that isn't a doorway: where something broke through the wall from the receiving room into the west lab
-BREACH = [(32, 64), (24, 60), (18, 55), (16, 51)]
+_LAB = [("cs_lab_bench", 3), ("ud_specimen_rack", 3), ("ae_instrument_shelf", 4), ("cs_assay_table", 3), ("cs_scholar_desk", 3), ("ae_lens_bench", 3)]
+#: the nine
+_cases = [("cs_specimen_case", 74 + 7 * i, 16, 3, "core") for i in range(4)] + [("cs_specimen_case", 74 + 7 * i, 41, 3, "core") for i in range(4)] + [("ab_shield_dome", 126, 28, 6, "core")]
+P_SPEC = _plan(
+    "specimen_vaults", 1151, size=(146, 128), door=(72, 127), start=(72, 123),
+    desc="The Athenaeum's old specimen labs under the Specimen Steps, square and white, with every door open. The cases are open too. They aren't "
+         "broken. They've been unlatched, and the latches are on the inside.",
+    rooms={
+        "The Receiving Room": room(rect(56, 102, 88, 116, 1), "tile", edge=[]),
+        "The Sorting Hall": room(rect(46, 72, 98, 92, 1), "tile", edge=[]),
+        "The West Lab": room(rect(8, 70, 36, 96, 1), "tile", edge=_LAB),
+        "The East Lab": room(rect(108, 70, 136, 96, 1), "tile", edge=_LAB),
+        "The Cell Block": room(rect(8, 12, 36, 56, 1), "vault", edge=[]),
+        "The Stacks": room(rect(44, 42, 62, 62, 1), "vault", edge=[]),
+        "Specimen Nine's Vault": room(rect(68, 9, 136, 56, 3), "vault", "wall_nine", []),
+    },
+    links=[([(72, 106), (72, 86)], 12, "tile"), ([(50, 82), (32, 82)], 9, "tile"), ([(94, 82), (112, 82)], 9, "tile"), ([(22, 74), (22, 52)], 9, "vault"), ([(53, 74), (53, 58)], 9, "vault"), ([(32, 50), (48, 50)], 9, "vault"),
+           ([(58, 50), (72, 48)], 9, "vault"), ([(122, 74), (122, 52)], 10, "vault"), ([(32, 22), (72, 22)], 9, "vault")],
+    floors={"tile": (CS + "cs_lab_tile", .72), "vault": (CS + "cs_vault_floor", .78)},
+    walls={"wall": (CS + "cs_wall_vault", .62), "wall_nine": (CS + "cs_wall_crystal_vault", .56)},
+    effects=_air(0.42, 0.28, 0.25, ["p_mote_arcane"], 5, 0.4, -5, 0, 8),
+    bosses=[(98, 29, "Specimen Nine")], final="Specimen Nine", chests=[(14, 16), (130, 90), (57, 45)], bits=[("den_rock_rubble", 1)],
+    dressing=_cases + [
+        ("ae_crystal_stand", 70, 28, 4, "core"), ("ab_broken_construct", 112, 38, 4, "core"), ("ab_broken_construct", 84, 28, 3, "core"), ("ud_cocooned_shape", 112, 20, 4, "core"), ("den_leg_bones", 104, 36, 2, False), ("ab_test_core", 128, 48, 5, "core"),
+        ("ae_shield_pylon", 78, 28, 5, "core"), ("ab_storm_pillar", 106, 14, 4, "core"), ("ab_storm_pillar", 106, 50, 4, "core"), ("ab_crystal_lathe", 116, 48, 4, "core"), ("ud_specimen_rack", 118, 13, 4, "core"), ("ud_specimen_rack", 130, 13, 4, "core"),
+        ("ae_lamp_post", 72, 13, 4, "core"), ("ae_lamp_post", 72, 52, 4, "core"), ("cs_broken_lens", 94, 24, 4, "core"), ("cs_broken_lens", 90, 34, 3, "core"),
+        # the cells
+        *[("ab_cage", x, y, 4, "core") for y in (17, 28, 39) for x in (13, 31)], ("ab_interrogation_chair", 22, 34, 3, "core"), ("cs_note_board", 22, 14, 4, "core"),
+        # the stacks
+        *[("ab_plate_shelves", x, y, 4, "core") for x, y in ((48, 45), (58, 57))], ("cs_floating_books", 53, 45, 3, "core"), ("cs_scroll_crate", 47, 58, 2, "core"),
+        # the sorting hall and the door
+        *[("ae_council_table", x, 78, 4, "core") for x in (58, 86)], *[("ud_specimen_rack", x, 90, 3, "core") for x in (52, 62, 82, 92)], ("ae_lamp_post", 49, 76, 4, "core"), ("ae_lamp_post", 95, 76, 4, "core"),
+        ("cs_notetaking_desk", 60, 106, 3, "core"), ("cs_note_board", 84, 105, 4, "core"), ("ae_supply_crates", 60, 113, 3, "core"), ("ae_lamp_post", 85, 113, 4, "core"),
+    ])
+
+#: a blackboard at every station, and the number on it
+P_UNDER = _plan(
+    "undercroft", 1153, size=(150, 146), door=(74, 145), start=(74, 141),
+    desc="A crack in the rock that runs down and away under the Athenaeum, with the scholars' measuring stations bolted onto it. There's a blackboard at "
+         "the first one with a number on it. There's another at the next, and it's one less.",
+    rooms={
+        "The Stair Foot": room(rect(58, 120, 90, 134, 1), "star", edge=[("ae_supply_crates", 3), ("cs_scholar_desk", 3), ("ae_lamp_post", 4)]),
+        "The Rift": room(poly((64, 126), (52, 104), (72, 84), (54, 62), (72, 36), (94, 36), (82, 62), (100, 84), (80, 104), (88, 126)), "rift", edge=[]),
+        "The First Station": room(rect(14, 98, 42, 120, 1), "star", "wall_built", []),
+        "The Second Station": room(rect(108, 82, 136, 104, 1), "star", "wall_built", []),
+        "The Third Station": room(rect(14, 54, 42, 76, 1), "star", "wall_built", []),
+        "The Fourth Station": room(rect(106, 42, 134, 64, 1), "star", "wall_built", []),
+        "The Engine": room(rect(46, 7, 104, 34, 5), "obs", "wall_built", []),
+    },
+    links=[([(38, 108), (60, 106)], 9, "star"), ([(94, 88), (112, 92)], 9, "star"), ([(38, 65), (60, 64)], 9, "star"), ([(84, 56), (110, 53)], 9, "star"), ([(28, 102), (28, 72)], 8, "star"), ([(122, 86), (120, 60)], 8, "star"),
+           ([(28, 58), (32, 26), (52, 20)], 8, "star"), ([(120, 46), (116, 24), (98, 20)], 8, "star"), ([(82, 40), (76, 24)], 14, "obs")],
+    floors={"rift": (CS + "cs_fissured_rock", .66), "star": (CS + "cs_star_marble", .68), "obs": (SK + "ae_observatory_floor", .78)},
+    walls={"wall": (UD + "ud_rock_wall", .54), "wall_built": (CS + "cs_wall_crystal_vault", .58)},
+    effects=_air(0.44, 0.30, 0.40, ["p_mote_arcane"], 6, 0.4, 6, 0, 4),
+    bosses=[(75, 22, "The Meridian Engine")], final="The Meridian Engine", chests=[(18, 116), (130, 46), (18, 58)], bits=[("den_rock_rubble", 1)],
+    dressing=[
+        *[("cs_chalkboard", x, y, 4, "core") for x, y in ((28, 103), (122, 87), (28, 59), (120, 47), (62, 12))],
+        *[(n, x, y, h, "core") for n, x, y, h in (("ae_astrolabe", 19, 104, 4), ("ae_gauge_panel", 38, 116, 4), ("ae_star_globe", 131, 88, 4), ("ae_gauge_panel", 112, 100, 4), ("ae_armillary", 19, 72, 4), ("ae_gauge_panel", 38, 58, 4),
+                                                  ("ae_great_telescope", 129, 60, 5), ("ae_gauge_panel", 110, 47, 4))],
+        *[("ab_officer_chair", x, y, 3, "core") for x, y in ((28, 111), (122, 95), (28, 67), (120, 57))], *[("ae_lamp_post", x, y, 4, "core") for x, y in ((37, 102), (113, 86), (37, 74), (111, 62))],
+        # the rift, and the cable down it
+        *[("ae_engine_pylon", x, y, 5, "core") for x, y in ((62, 112), (86, 96), (64, 72), (84, 50))], ("cs_heaved_slab", 78, 114, 3, "core"), ("cs_split_outcrop", 66, 90, 4, "core"), ("cs_split_outcrop", 90, 78, 4, "core"), ("cs_heaved_slab", 72, 58, 3, "core"),
+        # the engine
+        ("ae_heart_engine", 75, 12, 9, "core"), ("ae_gear_bank", 56, 14, 4, "core"), ("ae_gear_bank", 94, 14, 4, "core"), ("ae_engine_pylon", 52, 28, 5, "core"), ("ae_engine_pylon", 98, 28, 5, "core"), ("ae_bridge_console", 88, 12, 4, "core"),
+    ])
+
+KIT = CaveKit("caelora_lenswold", {VAULTS: P_SPEC, UNDERCROFT: P_UNDER})
 
 
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-def build_vaults():
-    W, H = VAULTS_SIZE
-    zone = Tilemap(VAULTS, W, H, "The Athenaeum's old specimen labs under the Specimen Steps: square-cut halls and "
-                                 "cells in white stone, every case opened from the inside.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = VAULTS_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    _rect(b, 38, 68, 42, 75)                                   # the receiving stair, in from the Specimen Steps
-    for r in LABS.values():
-        _rect(b, *r)
-    for d in DOORS:
-        _rect(b, *d)
-    tube(b, BREACH, 3.2, 2.6, ph=0.9)                          # the breach: ragged, not built
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    _place(zone, L, VAULTS, "Specimen Nine", (64, 14), [(10, 20), (70, 42), (30, 24)],
-           dict(LABS), VAULTS_BOSSES, VAULTS_CHESTS, VAULTS_ROOMS)
-    VAULTS_ROOMS.clear()
-    VAULTS_ROOMS.update({k: (x0, y0, x1 - x0 + 1, y1 - y0 + 1) for k, (x0, y0, x1, y1) in LABS.items()})
-    return zone, L
-
-
-def dress_vaults(zone, L):
-    """Cases broken open from the inside, cages bent outward, lab benches and tanks, the stacks' ledgers, and Nine's
-    door chained shut by somebody who didn't trust the lock."""
-    P = _snapped(zone, L)
-    P("cs_specimen_case", 33, 44, 3)                 # the sorting hall: the cases, all opened from the inside
-    P("cs_specimen_case", 47, 44, 3)
-    P("cs_specimen_case", 33, 51, 3)
-    P("cs_lab_bench", 47, 51, 3)
-    P("ae_crystal_stand", 40, 47, 3)
-    P("ab_quench_tank", 9, 41, 4)                    # the west lab
-    P("cs_lab_bench", 20, 49, 3)
-    P("ab_cage", 59, 39, 3)                          # the east lab
-    P("tl_relic_cage", 70, 46, 3)
-    P("cs_crystal_birdcage", 7, 18, 3)               # the cell block
-    P("di_cage", 20, 18, 3)
-    P("ab_cage", 7, 29, 3)
-    P("cs_scroll_crate", 41, 23, 3)                  # the stacks
-    P("cs_floating_books", 36, 26, 2, solid=False)
-    P("ae_candelabra", 42, 31, 3)
-    P("cs_chained_gate", 64, 30, 4)                  # Nine's door, chained from outside, broken from in
-    P("ab_broken_construct", 54, 10, 3)              # what was sent in to feed it
-    P("ff_dead_construct", 72, 24, 3)
-    P("cs_floating_books", 34, 66, 2, solid=False)   # the receiving room's ledgers
-    P("ae_candelabra", 46, 60, 3)
-    return zone, L
-
-
-def build_vaults_full():
-    zone, L = build_vaults()
-    dress_vaults(zone, L)
-    L.finish([VAULTS_PORTAL] + list(VAULTS_BOSSES.values()) + VAULTS_CHESTS)
-    return zone, L
-
-
-def build_vaults_baked():
-    return build_vaults_full()
-
-
-VAULTS_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                      light={"layer": "light_crystal_cave", "strength": 0.28, "breathe": 0.25},
-                      particles={"sprites": ["p_mote_arcane"], "count": 5, "size": 0.4, "fall": -5,
-                                 "wind": 0, "sway": 8, "spin": 0})
-
-
-def generate_vaults():
-    zone, _L = build_vaults_full()
-    register_baked(zone, VAULTS_BAKED)
-    for k, v in VAULTS_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE UNDERCROFT
-UNDER_SIZE = (88, 88)
-UNDER_PORTAL = (44, 85)
-UNDER_BAKED = "assets/tiles/caelora/baked_undercroft"
-UNDER_BOSSES = {}
-UNDER_CHESTS = []
-UNDER_ROOMS = {}
-#: THE RIFT: a natural crack running down and away under the Athenaeum, jagged, which the scholars followed down,
-#: bolting square-cut measuring rooms onto either side of it as they went
-RIFT = [(44, 82), (40, 74), (36, 70), (44, 64), (46, 60), (40, 52), (38, 46), (46, 40), (50, 36), (48, 28),
-        (52, 22), (58, 16)]
-#: the measuring rooms off the rift, alternating sides, (x0, y0, x1, y1), with the doorway that joins each to it
-CHAMBERS = [
-    ("The First Station", (20, 64, 31, 74), (31, 68, 37, 71)),
-    ("The Second Station", (53, 53, 66, 63), (46, 57, 53, 60)),
-    ("The Third Station", (18, 40, 30, 50), (30, 44, 39, 47)),
-    ("The Fourth Station", (57, 30, 72, 41), (49, 34, 57, 37)),
-]
-#: the scholars' service stairs between stations on the same side, so each side is a loop with the rift
-SERVICE = [[(25, 64), (23, 57), (24, 50)], [(60, 53), (64, 47), (64, 41)]]
-ENGINE = (60, 11)
-
-
-def build_undercroft():
-    W, H = UNDER_SIZE
-    zone = Tilemap(UNDERCROFT, W, H, "A rift under the Athenaeum that its scholars followed down to measure something "
-                                     "below Caelora, square-cut stations bolted onto it, and an engine at the bottom "
-                                     "that has started again.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = UNDER_PORTAL
-    L = CaveLayout(zone, (px, py - 2))
-    b = L.b
-    tube(b, [UNDER_PORTAL] + RIFT, 4.4, 3.4, ph=0.3)                     # the rift itself, natural and jagged
-    for _name, room, door in CHAMBERS:
-        _rect(b, *room)
-        _rect(b, *door)
-    for i, pts in enumerate(SERVICE):
-        tube(b, pts, 2.8, 2.8, ph=1.2 + i)
-    cavern(b, ENGINE[0], ENGINE[1], 13, 7, 15, 0.8)                     # the rift's end, where the engine sits
-    _rect(b, 52, 6, 68, 16)                                             # its built floor
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {n: (r[0], r[1], r[2] - r[0] + 1, r[3] - r[1] + 1) for n, r, _d in CHAMBERS}
-    rooms["The Rift"] = (30, 18, 30, 68)
-    rooms["The Engine"] = (44, 2, 32, 18)
-    _place(zone, L, UNDERCROFT, "The Meridian Engine", (60, 10), [(22, 66), (70, 32), (19, 48)],
-           rooms, UNDER_BOSSES, UNDER_CHESTS, UNDER_ROOMS)
-    return zone, L
-
-
-def dress_undercroft(zone, L):
-    """Instruments in every station pointed down the rift, the scholars' desks left where they stopped, a Gnawer
-    burrow broken through the rift wall, the engine's orrery at the bottom."""
-    P = _snapped(zone, L)
-    P("cs_orrery", 60, 14, 5)                        # the engine: the measuring orrery, turning again
-    P("ae_astrolabe", 29, 66, 4)                     # the stations
-    P("cs_scholar_desk", 29, 72, 3)
-    P("cs_lens_telescope", 64, 56, 4)
-    P("cs_glowing_book", 55, 61, 2, solid=False)
-    P("cs_crystal_sundial", 20, 42, 3)
-    P("cs_scholar_desk", 28, 48, 3)
-    P("ae_lens_bench", 70, 39, 3)
-    P("cs_floating_books", 60, 32, 2, solid=False)
-    P("cs_broken_lens", 46, 46, 3)                   # dropped in the rift
-    P("sk_dormant_golem", 38, 58, 4)                 # a measuring construct, still standing its post
-    P("cs_gnawer_burrow", 50, 26, 3, solid=False)    # something came up through the rift wall
-    P("cs_gnawed_root", 66, 18, 4)
-    P("ae_candelabra", 44, 78, 3)
-    return zone, L
-
-
-def build_undercroft_full():
-    zone, L = build_undercroft()
-    dress_undercroft(zone, L)
-    L.finish([UNDER_PORTAL] + list(UNDER_BOSSES.values()) + UNDER_CHESTS)
-    return zone, L
-
-
-def build_undercroft_baked():
-    return build_undercroft_full()
-
-
-UNDER_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.55},
-                     light={"layer": "light_crystal_cave", "strength": 0.30, "breathe": 0.40},
-                     particles={"sprites": ["p_mote_arcane"], "count": 6, "size": 0.4, "fall": 6,
-                                "wind": 0, "sway": 4, "spin": 0})
-
-
-def generate_undercroft():
-    zone, _L = build_undercroft_full()
-    register_baked(zone, UNDER_BAKED)
-    for k, v in UNDER_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
+VAULTS_SIZE, VAULTS_PORTAL, VAULTS_BAKED, VAULTS_BOSSES, VAULTS_CHESTS, VAULTS_ROOMS, build_vaults_full, generate_vaults = _exports(VAULTS)
+UNDER_SIZE, UNDER_PORTAL, UNDER_BAKED, UNDER_BOSSES, UNDER_CHESTS, UNDER_ROOMS, build_undercroft_full, generate_undercroft = _exports(UNDERCROFT)
+CAVES = {VAULTS: generate_vaults, UNDERCROFT: generate_undercroft}

@@ -229,6 +229,9 @@ def main():
     # Recruits' personal quests, the way to Sworn (Kyle, 2 Dec 2026; tools/qa_recruit_quests.py)
     from qa_recruit_quests import findings as recruit_quest_findings
     bad += [f"recruit quests: {x}" for x in recruit_quest_findings()]
+    # Recruit scenes and the Unmapped's stretches still stand on real ground after a cave's rebuilt (tools/qa_cave_spots.py)
+    from qa_cave_spots import findings as cave_spot_findings
+    bad += [f"cave spots: {x}" for x in cave_spot_findings()]
     # World chains: quest chains that leave their zone and build to something (tools/qa_world_chains.py)
     from qa_world_chains import findings as world_chain_findings
     bad += [f"world chains: {x}" for x in world_chain_findings()]
