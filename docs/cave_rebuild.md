@@ -55,8 +55,15 @@ the Searing Gorge, Winterspring and Desolace.
 | The Quiet Vault | There's fresh red leaves on every grave, and there isn't a tree in the place |
 | Saltspine Hollow | They've kept every shell the crab's grown out of, in a row, and the last one's bigger than you |
 | The Lightwell Deep | Every book in the archive's open at the same page, and he's still writing it |
+| Haldarr Den | The magister's got his pocket set out like a study, and his chain reaches everything but the door |
+| Hetaera's Grotto | They've laid the hydra's table, and there's an open clam for every one of her heads |
+| Hoofrock Hollow | There's a racetrack round the war fire, with a finishing post, and it's worn a foot deep |
+| The Salt Sink | The floor by the lake's a mirror, and it shows you a sky that isn't there, with a graveyard stood in it |
+| The Hollow of Masks | The last rack's empty, and there's a mirror next to it, and it's hung at your height |
+| The Slave Tunnels | They've been digging behind the hide in the pen, and it comes up in the overseer's office |
+| The Seam Below | You fight it on an island in a lake of fire, and you walk in on the road they bring its dinner down |
 
 ## Next
-The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then the
-Searing Gorge's, Winterspring's, Desolace's and Azshara's. After the caves, the dungeons by the same list: Khaz Varun, the
+The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then
+Winterspring's. After the caves, the dungeons by the same list: Khaz Varun, the
 Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.

@@ -1,129 +1,37 @@
 """
-Hand-built Desolace caves (claude/desolace_brief.md: "Three, one per map, each its own shape and people"). Caves, not
-dungeons: bosses pinned by the map, trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs.
-Thunder Axe Fortress and Maraudon are their own modules.
+Hand-built Desolace caves (claude/desolace_brief.md: "Three, one per map, each its own shape and people"). Caves, not dungeons:
+three bosses or two pinned by the map, trash rolled from the cave's own table (zone.fixed_spawns = False). Thunder Axe Fortress and
+Maraudon are their own modules, and borrow `chamber` and `rock` from here. Kyle, 20 Dec 2026: "No spirals or half spirals", "Try
+some more creative builds". Rebuilt 22 Dec 2026
+(Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same
+names, bosses, loot and quests.
 
-Kyle, 20 Dec 2026: three caves, one per map, each with real sections and more than one boss. Then, the same day: "No
-spirals or half spirals. Stop that", "Try some more creative builds", and a page of hand-drawn cave maps to take ideas
-from. What those maps share, and what these three are built on: organic chambers made of lobes, jagged walls, fingers
-and islands of rock pushing into the rooms so you can go round them, narrow necks between chambers, side lobes off the
-main way, and low wet ground in places. No symbols, no geometry.
+  HOOFROCK HOLLOW     under the Kolkar's camp in Desolace North (36,30), 32-34. Halls big enough to gallop in, climbing north: the way
+                      in, the war fire, the pens off to the west, the windcaller's spring to the east, and the khan's hall at the
+                      top. What you remember: there's a racetrack round the war fire, with a finishing post, and it's worn a foot deep.
+  THE SALT SINK       under the Saltglass in Desolace Middle (162,150), 35-37. A great flat of salt standing on pillars, a lobe off each
+                      side, and two ways down to a deep brine lake. What you remember: the wet salt down by the lake is a mirror, and what it
+                      shows you is a sky. The Mourner's graveyard stands in the middle of it, with the next stones stacked and ready.
+  THE HOLLOW OF MASKS under the Coven's rim in Desolace South (150,84), 38-40. A face, near enough: the brow, two flooded eyes with a
+                      sister in each, a nose of rock, and the mouth, with racks of masks for teeth. What you remember: the last
+                      rack's empty, there's a mirror stood next to it, and it's hung at your height.
 
-  HOOFROCK HOLLOW     under the Kolkar's camp in Desolace North (36,30), 32-34. A column of chambers climbing north. The
-                      way in opens into a wide entry hall, a neck leads up into the war fire's hall, where two fingers of
-                      rock split the floor into loops, and the pens are a side lobe off its west wall with stalls of rock
-                      between them. The windcaller's spring is a wet lobe to the north-east, reached two ways. A winding
-                      neck climbs from the hall's top to the khan's hall. Three bosses: Gnashmaw in the pens (optional),
-                      Windcaller Teshra at the spring (optional), and Khan Ozhar in the hall.
-  THE SALT SINK       under the Saltglass in Desolace Middle (162,150), 35-37. A great flat of salt with islands of rock
-                      standing in it and brine lying shallow along its low edge, a lobe off each side, and a neck down to
-                      a deep brine lake. The west lobe has its own way down to the lake, so the bottom is a loop. Two
-                      bosses: Old Greyshell in the east lobe (optional), and the Brine Mourner on the lake's shore.
-  THE HOLLOW OF MASKS under the Coven's rim in Desolace South (150,84), 38-40. A brow gallery under the door, then one big
-                      chamber that runs right round a mass of rock in its middle, so you can go either way. Off each side
-                      is a fel-flooded lobe where a sister keeps her mask, and from the chamber's foot a neck goes down to
-                      the long hall where the satyrs hang the rest, with fingers of rock between the racks. Three bosses:
-                      Sister Zyrelle in the west lobe and Sister Qethra in the east (both optional), and the Masklord.
-
-Every way in and out is a portal; you arrive two tiles inside it.
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-
-DP = "assets/tiles/dungeon_props/"
-SN = "assets/tiles/southern_needles/props/"
-DW = "assets/tiles/deadwind/props/"
-DS = "assets/tiles/desolace/props/"
-BLD = "assets/buildings/"
-NA = "assets/tiles/mulgore/props/"
+from tools.cave_kit import CaveKit, lobes, rect, room
+from tools.handbuilt_echo_caves import cavern
 
 HOOF, SINK, MASKS = "Hoofrock Hollow", "The Salt Sink", "The Hollow of Masks"
 CAVES = (HOOF, SINK, MASKS)
 SLUG = {HOOF: "hoofrock_hollow", SINK: "salt_sink", MASKS: "hollow_of_masks"}
 BAKED = {n: f"assets/tiles/desolace/baked_{SLUG[n]}" for n in CAVES}
 PARENT = {HOOF: "Desolace North", SINK: "Desolace Middle", MASKS: "Desolace South"}
-DESC = {
-    HOOF: "The Kolkar's den under their camp: one long horseshoe of tunnel round a core of rock, pens in the walls, and "
-          "the khan's hall at the far foot.",
-    SINK: "A sinkhole that opened in the salt when the graft came through. A ramp winds down its walls to a brine lake "
-          "at the bottom, and something down there has been mining the salt.",
-    MASKS: "The satyrs carved their hollow in the shape of the face they pray to. Its eyes are full of fel, and its "
-           "mouth is where they keep the masks.",
-}
-SIZE = {HOOF: (110, 110), SINK: (120, 104), MASKS: (112, 104)}
-#: the door, and the tile its overworld exit lands one step outside (world/portal_manager.py)
-PORTALS = {HOOF: [(31, 107)], SINK: [(24, 2)], MASKS: [(56, 2)]}
-BOSSES = {n: {} for n in CAVES}
-CHESTS = {n: [] for n in CAVES}
-ROOM_NAMES = {n: {} for n in CAVES}
-POOLS = {n: [] for n in CAVES}
+DS = "desolace/ground/ds_"
 
 
-def _near_walkable(zone, x, y, rad=5, dry=True):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if dry and zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
-
-
-def _snapped(zone, L):
-    def P(name, x, y, h, **kw):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, **kw) if p else L.skipped.append((name, x, y, "no floor near"))
-    return P
-
-
-def _new(name):
-    W, H = SIZE[name]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = PARENT[name]
-    zone.fixed_spawns = False
-    px, py = PORTALS[name][0]
-    start = (px, py - 2) if py > H // 2 else (px, py + 2)
-    return zone, CaveLayout(zone, start)
-
-
-def _place(zone, L, name, bosses, chests, rooms):
-    for (px, py) in PORTALS[name]:
-        zone.collision_layer[py][px] = None
-        L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y, dry=False)
-        assert p, (name, n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES[name].clear()
-    BOSSES[name].update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[name][:] = []
-    for (x, y) in chests:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, x, y)
-        CHESTS[name].append(p)
-        L.mark("chest", *p)
-    W, H = SIZE[name]
-    zone.add_subzone(name, 0, 0, W, H)
-    ROOM_NAMES[name].clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[name][rname] = (x, y, w, h)
-
-
-# ============================================================================================ organic pieces
+# ============================================================================================ organic pieces, for Maraudon and the rest
 def chamber(b, cx, cy, r, lobes, seed, squash=1.0):
     """An organic chamber: one core and `lobes` overlapping lumps round it, never a clean circle."""
     import random
@@ -156,227 +64,118 @@ def rock(zone, pts, w, seed):
                     zone.set_tile(xx, yy, "dirt", "base")
 
 
-# ============================================================================================ HOOFROCK HOLLOW
-ENTRY = (32, 92)
-FIRE = (50, 58)
-PENS = (16, 50)
-SPRING = (84, 42)
-HALL = (60, 14)
+def _plan(name, seed, **kw):
+    return dict(region=PARENT[name], slug=SLUG[name], baked=BAKED[name], seed=seed, **kw)
 
 
-def build_hoof():
-    name = HOOF
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTALS[name][0], (31, 100)], 3.6, 4.4, ph=0.2)
-    chamber(b, ENTRY[0], ENTRY[1], 13, 5, 101)
-    tube(b, [(36, 82), (40, 76), (44, 70)], 3.0, 3.4, ph=0.8)              # the neck up
-    chamber(b, FIRE[0], FIRE[1], 19, 6, 102, squash=0.85)
-    chamber(b, PENS[0], PENS[1], 11, 4, 103, squash=1.3)
-    tube(b, [(32, 54), (24, 51)], 3.2, 3.2, ph=1.3)
-    chamber(b, SPRING[0], SPRING[1], 12, 4, 104)
-    tube(b, [(66, 56), (76, 48)], 3.0, 3.0, ph=1.6)                         # the spring, the low way
-    tube(b, [(56, 42), (66, 34), (76, 36)], 2.6, 2.6, ph=1.9)               # and the high way: a loop
-    tube(b, [(48, 42), (44, 32), (50, 24), (56, 20)], 2.8, 3.0, ph=2.2)     # the winding neck up to the khan
-    chamber(b, HALL[0], HALL[1], 13, 5, 105, squash=0.75)
-    # fingers of rock: two in the war fire's hall, stalls in the pens, one splitting the khan's hall
-    rock(zone, [(40, 50), (46, 54), (50, 52)], 1.8, 201)
-    rock(zone, [(60, 66), (64, 62), (66, 64)], 1.7, 202)
-    rock(zone, [(8, 44), (13, 45)], 1.3, 203)
-    rock(zone, [(8, 56), (13, 55)], 1.3, 204)
-    rock(zone, [(56, 6), (58, 11)], 1.5, 205)
-    rock(zone, [(24, 92), (28, 96)], 1.5, 206)
-    pools = [(SPRING[0] + 2, SPRING[1] + 2, 6.0, 4.0, 0.4)]
-    POOLS[name][:] = pools
-    _apply_pools(zone, pools, shallow_only=True)
-    _place(zone, L, name, [(HALL[0] + 4, HALL[1], "Khan Ozhar"),
-                           (PENS[0] + 2, PENS[1], "Gnashmaw"),
-                           (SPRING[0] - 6, SPRING[1] - 2, "Windcaller Teshra")],
-           [(PENS[0], PENS[1] - 10), (HALL[0] - 10, HALL[1] + 3), (ENTRY[0] + 10, ENTRY[1] + 2)],
-           {"The Way In": (16, 78, 34, 28), "The War Fire": (30, 40, 42, 34), "The Pens": (2, 36, 26, 28),
-            "The Windcaller's Spring": (70, 28, 30, 28), "The Climb": (40, 18, 20, 26),
-            "The Khan's Hall": (44, 2, 34, 24)})
-    return zone, L
+_KOLKAR = [("ds_magram_stakes", 4), ("vot_hide_rack", 3), ("ds_jars_baskets", 3), ("ds_kodo_spine", 4), ("den_stalagmite_pair", 4), ("ds_magram_banner", 4), ("vot_beast_ribcage", 4)]
+#: the finishing straight, and the drums that keep the time
+P_HOOF = _plan(
+    HOOF, 1051, size=(150, 144), door=(44, 143), start=(44, 139),
+    desc="The Kolkar's den under their camp, and every hall in it is wide enough to turn a charge round in. You can feel the drums through the "
+         "floor. There's a track worn into the rock round the big fire, and there are bones on the bends.",
+    rooms={
+        "The Way In": room(lobes((44, 124, 22, 14)), "ground"),
+        "The War Fire": room(lobes((72, 80, 36, 25)), "track", edge=[]),
+        "_infield": room(lobes((72, 80, 23, 14)), "ground", edge=[]),
+        "The Pens": room(rect(8, 50, 34, 96, 3), "pen", edge=[]),
+        "The Windcaller's Spring": room(lobes((124, 64, 19, 17)), "spring", edge=[("vot_reeds", 3), ("ds_desert_spring", 3), ("vot_spring_boulder", 3), ("ds_desert_gold", 2)]),
+        "The Khan's Hall": room(lobes((78, 24, 34, 17)), "hall", "wall_hall", []),
+    },
+    links=[([(48, 118), (58, 98)], 14, "ground"), ([(30, 76), (42, 78)], 11, "ground"), ([(104, 76), (114, 70)], 11, "ground"), ([(72, 60), (76, 34)], 15, "trail"),
+           ([(122, 52), (106, 32)], 10, "trail"), ([(34, 116), (22, 92)], 10, "ground"), ([(24, 54), (32, 38), (52, 28)], 10, "trail")],
+    floors={"ground": (DS + "hoof_trampled", .82), "track": (DS + "hoof_trail", .92), "trail": (DS + "hoof_trail", .82), "pen": (DS + "dead_grass", .74), "spring": (DS + "spring_mud", .84), "hall": (DS + "grey_pebbles", .80)},
+    walls={"wall": (DS + "grey_cliff", .62), "wall_hall": (DS + "ridge_stone", .58)},
+    rocks=[(8, 65, 20, 66), (8, 80, 20, 81)],
+    pools=[(128, 66, 9, 6.5, 0)], water=(DS + "spring_water", .92, DS + "spring_water", .66), glows=[("pool", (150, 210, 210), 2.0, .22)],
+    bosses=[(78, 24, "Khan Ozhar"), (22, 73, "Gnashmaw"), (118, 58, "Windcaller Teshra")], final="Khan Ozhar", chests=[(14, 56), (50, 24), (60, 128)],
+    edge=_KOLKAR, bits=[("den_leg_bones", 1), ("den_rock_rubble", 1)],
+    dressing=[
+        # the infield: the fire, and the drums that keep the time
+        ("fe_ogre_bonfire", 72, 79, 6, "core"), *[("ds_gelkis_drum", x, y, 4, "core") for x, y in ((60, 74), (84, 74), (60, 86), (84, 86))],
+        ("rf_skull_spears", 66, 71, 3, "core"), ("rf_skull_spears", 78, 71, 3, "core"),
+        # the finishing post, and whoever didn't take the bend
+        ("ds_magram_banner", 68, 92, 5, "core"), ("ds_magram_banner", 76, 92, 5, "core"), ("den_leg_bones", 44, 70, 2, False), ("den_leg_bones", 101, 90, 2, False), ("vot_broken_cart", 97, 66, 3, "core"),
+        # the pens
+        ("di_cage", 12, 60, 4, "core"), ("di_cage", 18, 60, 4, "core"), ("rf_shackle_frame", 12, 72, 4, "core"), ("den_leg_bones", 16, 76, 2, False), ("di_cage", 12, 88, 4, "core"),
+        ("ds_water_trough", 29, 90, 3, "core"), ("ds_kodo_ribcage", 28, 58, 4, "core"), ("vot_hide_rack", 20, 92, 3, "core"),
+        # the spring
+        ("ds_gelkis_totem", 124, 50, 6, "core"), ("ds_spirit_cairn", 137, 58, 4, "core"), ("ds_spirit_cairn", 114, 74, 4, "core"), ("ds_earthmother_shrine", 134, 76, 4, "core"),
+        # the khan's hall
+        ("ds_horn_ring", 78, 13, 6, "core"), ("ds_magram_trophies", 64, 14, 5, "core"), ("ds_magram_trophies", 93, 14, 5, "core"), ("ds_gelkis_stones", 54, 20, 5, "core"), ("ds_gelkis_stones", 103, 20, 5, "core"),
+        ("fe_ogre_bonfire", 62, 32, 4, "core"), ("fe_ogre_bonfire", 94, 32, 4, "core"), ("ds_kodo_skull_giant", 88, 35, 4, "core"),
+    ])
 
+_SALT = [("ds_salt_pinnacles", 5), ("den_stalagmite_pair", 4), ("ds_salt_pinnacles", 3), ("den_rock_rubble", 2)]
+#: her graveyard: rows of stones cut out of salt, facing the lake
+_stones = [("dh_memorial_stone", x, y, 3, "core") for y in (104, 111, 118) for x in (28, 35, 42)]
+P_SINK = _plan(
+    SINK, 1053, size=(152, 140), door=(76, 139), start=(76, 135),
+    desc="A sinkhole that opened in the salt when the graft came through. It's white all the way down, and very quiet. The salt by the lake "
+         "is wet enough to see yourself in, and there's a sky in it, clouds and all. There isn't one over your head.",
+    rooms={
+        "The Way Down": room(lobes((76, 122, 20, 11)), "crust"),
+        "The Salt Flat": room(lobes((76, 82, 42, 24)), "crust", edge=[]),
+        "The West Lobe": room(rect(18, 96, 50, 124, 3), "mud", edge=[]),
+        "The East Lobe": room(lobes((126, 104, 18, 17)), "crust"),
+        "The Brine Lake": room(lobes((76, 30, 42, 21)), "mud", "wall_deep", []),
+    },
+    links=[([(76, 114), (76, 98)], 14, "crust"), ([(48, 90), (40, 102)], 11, "mud"), ([(60, 124), (46, 118)], 8, "mud"), ([(106, 88), (118, 98)], 11, "crust"), ([(94, 122), (112, 112)], 8, "crust"),
+           ([(54, 66), (50, 44)], 12, "mud"), ([(98, 66), (102, 44)], 12, "mud")],
+    floors={"crust": (DS + "borax_crust", .78), "mud": (DS + "mirror_flat", .70)},
+    walls={"wall": (DS + "salt_cliff", .74), "wall_deep": (DS + "salt_cliff", .56)},
+    pools=[(76, 24, 24, 9, 0), (60, 78, 8, 4, 0), (94, 88, 9, 4, 0), (130, 108, 6, 4.4, 0)], water=(DS + "mirror_pools", .90, DS + "spring_water", .58), glows=[("pool", (190, 225, 240), 2.6, .28)],
+    bosses=[(76, 41, "The Brine Mourner"), (124, 102, "Old Greyshell")], final="The Brine Mourner", chests=[(24, 100), (40, 32), (138, 100)],
+    edge=_SALT, bits=[("den_rock_rubble", 1)],
+    dressing=_stones + [
+        # the next ones
+        ("dw_salt_barrel", 22, 119, 2, "core"), ("dw_salt_barrel", 22, 114, 2, "core"), ("dw_salt_barrel", 46, 120, 2, "core"), ("ds_salt_pinnacles", 22, 106, 4, "core"),
+        # the flat's pillars, in no sort of order
+        *[("ds_salt_pinnacles", x, y, h, "core") for x, y, h in ((48, 74, 7), (66, 66, 5), (80, 74, 7), (100, 72, 6), (74, 92, 5), (52, 90, 4), (108, 84, 5), (88, 64, 4))],
+        ("ds_kodo_ribcage", 66, 86, 4, "core"), ("vot_broken_cart", 112, 78, 3, "core"),
+        # old Greyshell's
+        ("grotto_crab_nest", 116, 114, 3, "core"), ("den_leg_bones", 134, 94, 2, False), ("ds_kodo_spine", 120, 92, 4, "core"),
+        # the shore
+        *[("ds_spirit_cairn", x, y, 4, "core") for x, y in ((44, 36), (62, 44), (91, 44), (108, 36))], *[("ds_salt_pinnacles", x, y, 5, "core") for x, y in ((42, 22), (111, 22), (58, 14), (95, 14))],
+        ("dh_bench", 76, 46, 3, "core"), ("ps_bog_lantern_post", 71, 46, 4, "core"),
+    ])
 
-def dress_hoof(zone, L):
-    P = _snapped(zone, L)
-    P("sn_kodo_skull", 26, 86, 3, where=SN, solid="core")
-    P("den_stalagmite_pair", 40, 94, 4, solid="core")
-    # the war fire: the fire, the drums, spears stood round it
-    P("vot_fire_pit", FIRE[0] + 2, FIRE[1] + 4, 2, solid="core")
-    P("ds_gelkis_drum", FIRE[0] - 10, FIRE[1] + 6, 3, where=DS, solid="core")
-    P("rf_skull_spears", FIRE[0] + 10, FIRE[1] - 6, 4, solid="core")
-    # the pens
-    P("vot_hide_rack", PENS[0] - 4, PENS[1] - 6, 3, solid="core")
-    P("den_leg_bones", PENS[0] + 4, PENS[1] + 6, 2, solid="core")
-    P("ds_water_trough", PENS[0] - 3, PENS[1] + 8, 3, where=DS, solid="core")
-    # the windcaller's spring
-    P("ds_spirit_cairn", SPRING[0] + 8, SPRING[1] - 6, 4, where=DS, solid="core")
-    P("ds_gelkis_totem", SPRING[0] - 2, SPRING[1] - 8, 5, where=DS, solid="core")
-    # the climb
-    P("ds_magram_stakes", 46, 30, 4, where=DS, solid="core")
-    # the khan's hall
-    P("ds_gelkis_stones", HALL[0] + 8, HALL[1] - 4, 5, where=DS, solid="core")
-    P("ds_magram_trophies", HALL[0] - 6, HALL[1] - 5, 4, where=DS, solid="core")
-    P("ds_horn_ring", HALL[0] + 12, HALL[1] + 5, 3, where=DS, solid="core")
-    return zone, L
+_HOLLOW = [("bbc_obsidian_spikes", 4), ("bbc_skull_pile", 2), ("vot_fel_crystals", 4), ("ashx_skull_fence", 3), ("az_satyr_totem", 5), ("den_stalagmite_pair", 4)]
+#: the teeth: every rack's full but the last
+_teeth = [("dw_mask_rack", x, y, 4, "core") for y in (108, 121) for x in (44, 54, 64, 84, 94, 104)]
+P_MASKS = _plan(
+    MASKS, 1057, size=(148, 134), door=(74, 0), start=(74, 5),
+    desc="The satyrs carved their hollow in the shape of the face they pray to. Its eyes are full of fel, and its mouth is where they hang the "
+         "masks. All of the masks are looking at the way in.",
+    rooms={
+        "The Brow": room(lobes((74, 17, 40, 11)), "stone"),
+        "The Left Eye": room(lobes((30, 56, 21, 16)), "salt", edge=[]),
+        "The Right Eye": room(lobes((118, 56, 21, 16)), "salt", edge=[]),
+        "The Ring": room(lobes((74, 58, 21, 28)), "stone", edge=[]),
+        "The Mouth": room(lobes((74, 113, 48, 16)), "mouth", "wall_mouth", []),
+    },
+    links=[([(50, 22), (36, 46)], 11, "stone"), ([(98, 22), (112, 46)], 11, "stone"), ([(74, 24), (74, 36)], 13, "stone"), ([(48, 58), (56, 58)], 9, "stone"), ([(92, 58), (100, 58)], 9, "stone"),
+           ([(34, 68), (40, 86), (48, 104)], 10, "stone"), ([(114, 68), (108, 86), (100, 104)], 10, "stone"), ([(74, 82), (74, 102)], 13, "mouth")],
+    floors={"stone": (DS + "fel_basin", .78), "salt": (DS + "fel_salt", .56), "mouth": (DS + "fel_salt", .48)},
+    walls={"wall": (DS + "grey_cliff", .52), "wall_mouth": (DS + "ridge_stone", .48)},
+    rocks=[(70, 46, 78, 68), (68, 60, 80, 70)],
+    pools=[(26, 57, 9, 7, 0), (122, 57, 9, 7, 0)], water=(DS + "fel_salt", 1.0, "deadwind/ground/dw_toxic_water", 1.0), glows=[("pool", (150, 240, 70), 3.0, .24)],
+    bosses=[(74, 116, "Masklord Xal'thoren"), (38, 58, "Sister Zyrelle"), (110, 58, "Sister Qethra")], final="Masklord Xal'thoren", chests=[(38, 18), (32, 114), (112, 18)],
+    edge=_HOLLOW, bits=[("den_leg_bones", 1), ("den_rock_rubble", 1)],
+    dressing=_teeth + [
+        ("vz_water_mirror", 114, 112, 4, "core"), ("bbc_candelabra", 118, 114, 3, "core"), ("bbc_summon_circle", 74, 122, 6, False), ("bbc_idol", 74, 104, 5, "core"),
+        ("bbc_fel_bonfire", 34, 108, 3, "core"), ("bbc_fel_bonfire", 114, 120, 3, "core"),
+        *[("bbc_fel_brazier", x, y, 4, "core") for x, y in ((60, 12), (88, 12), (58, 46), (90, 46), (58, 72), (90, 72))],
+        ("bbc_fel_pylon", 66, 82, 5, "core"), ("bbc_fel_pylon", 83, 82, 5, "core"),
+        ("vz_water_mirror", 44, 48, 4, "core"), ("vz_water_mirror", 105, 48, 4, "core"), ("vot_fel_crystals", 16, 48, 5, "core"), ("vot_fel_crystals", 132, 48, 5, "core"),
+        ("dw_mask_rack", 26, 45, 3, "core"), ("dw_mask_rack", 122, 45, 3, "core"), ("ashx_satyr_tent", 22, 68, 5, "core"), ("ashx_satyr_tent", 127, 68, 5, "core"),
+    ])
 
-
-# ============================================================================================ THE SALT SINK
-ENTRY_S = (24, 14)
-FLAT = (58, 42)
-WEST_L = (18, 52)
-EAST_L = (98, 30)
-LAKE = (62, 84)
-
-
-def build_sink():
-    name = SINK
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTALS[name][0], (24, 6)], 3.6, 4.0, ph=0.2)
-    chamber(b, ENTRY_S[0], ENTRY_S[1], 10, 4, 301)
-    tube(b, [(28, 18), (36, 26), (44, 32)], 3.4, 4.0, ph=0.6)
-    chamber(b, FLAT[0], FLAT[1], 24, 7, 302, squash=0.8)                    # the great flat
-    chamber(b, WEST_L[0], WEST_L[1], 11, 4, 303, squash=1.2)
-    tube(b, [(36, 46), (26, 50)], 3.0, 3.0, ph=1.1)
-    chamber(b, EAST_L[0], EAST_L[1], 12, 5, 304)
-    tube(b, [(72, 38), (82, 34), (92, 30)], 3.0, 3.2, ph=1.4)
-    tube(b, [(62, 60), (60, 68), (62, 72)], 3.0, 3.4, ph=1.7)               # the neck down to the lake
-    tube(b, [(16, 62), (22, 74), (40, 82), (48, 84)], 2.8, 3.2, ph=2.0)     # the west lobe's own way down
-    chamber(b, LAKE[0], LAKE[1], 15, 5, 305, squash=0.75)
-    # islands of rock standing in the flat, a spur in the east lobe
-    rock(zone, [(48, 34), (52, 30), (56, 32)], 2.2, 401)
-    rock(zone, [(66, 46), (70, 50), (74, 48)], 2.0, 402)
-    rock(zone, [(56, 52), (58, 54)], 1.6, 403)
-    rock(zone, [(100, 24), (104, 28)], 1.6, 404)
-    # brine lying shallow along the flat's low edge, in the west lobe, and the deep lake at the bottom
-    shallows = [(50, 52, 9.0, 3.4, 0.4), (72, 54, 7.0, 3.0, 0.4), (16, 58, 4.0, 3.0, 0.4)]
-    lake = [(LAKE[0] + 2, LAKE[1] + 3, 8.0, 4.5, 0.6)]
-    POOLS[name][:] = shallows + lake
-    _apply_pools(zone, shallows, shallow_only=True)          # wade the brine on the flat
-    _apply_pools(zone, lake, shallow_only=False)             # but not the lake
-    _place(zone, L, name, [(LAKE[0] - 9, LAKE[1] - 3, "The Brine Mourner"),
-                           (EAST_L[0] + 2, EAST_L[1] + 2, "Old Greyshell")],
-           [(WEST_L[0] - 4, WEST_L[1] - 6), (ENTRY_S[0] - 6, ENTRY_S[1]), (LAKE[0] + 12, LAKE[1] - 2)],
-           {"The Way Down": (10, 2, 30, 26), "The Salt Flat": (32, 20, 54, 42), "The West Lobe": (4, 38, 26, 28),
-            "The East Lobe": (84, 16, 28, 28), "The Brine Lake": (44, 70, 38, 28)})
-    return zone, L
-
-
-def dress_sink(zone, L):
-    P = _snapped(zone, L)
-    P("fz_crystal_pillar", ENTRY_S[0] + 6, ENTRY_S[1] - 3, 4, solid="core")
-    P("ds_salt_pinnacles", FLAT[0] - 16, FLAT[1] - 6, 5, where=DS, solid="core")
-    P("ds_salt_pinnacles", FLAT[0] + 16, FLAT[1] - 8, 5, where=DS, solid="core")
-    P("fz_crystal_pillar", FLAT[0] + 4, FLAT[1] - 12, 4, solid="core")
-    P("ds_salt_pinnacles", FLAT[0] - 4, FLAT[1] + 2, 4, where=DS, solid="core")
-    # the west lobe: someone's been cutting blocks out of the salt
-    P("rf_supply_crates", WEST_L[0] + 2, WEST_L[1] - 4, 3, solid="core")
-    P("ds_salt_pinnacles", WEST_L[0] - 5, WEST_L[1] + 2, 4, where=DS, solid="core")
-    # the east lobe: Greyshell's bones
-    P("den_leg_bones", EAST_L[0] - 4, EAST_L[1] + 6, 2, solid="core")
-    # the lake: the mourner's cairn, pinnacles round the shore
-    P("ds_spirit_cairn", LAKE[0] - 4, LAKE[1] - 8, 4, where=DS, solid="core")
-    P("ds_salt_pinnacles", LAKE[0] + 13, LAKE[1] + 4, 5, where=DS, solid="core")
-    P("ds_salt_pinnacles", LAKE[0] - 13, LAKE[1] + 5, 5, where=DS, solid="core")
-    return zone, L
-
-
-# ============================================================================================ THE HOLLOW OF MASKS
-BROW = (56, 14)
-RING = (56, 46)
-EYE_L, EYE_R = (18, 40), (94, 44)
-MOUTH = (56, 84)
-
-
-def build_masks():
-    name = MASKS
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTALS[name][0], (56, 6)], 3.8, 4.2, ph=0.2)
-    chamber(b, BROW[0], BROW[1], 14, 5, 501, squash=0.55)                    # the brow gallery, wide and low
-    tube(b, [(50, 20), (48, 28)], 3.2, 3.4, ph=0.7)
-    tube(b, [(62, 20), (66, 28)], 3.0, 3.0, ph=0.9)
-    chamber(b, RING[0], RING[1], 24, 7, 502, squash=0.85)                    # the chamber round the rock
-    chamber(b, EYE_L[0], EYE_L[1], 10, 4, 503)
-    tube(b, [(34, 44), (26, 42)], 3.0, 3.0, ph=1.4)
-    chamber(b, EYE_R[0], EYE_R[1], 10, 4, 504)
-    tube(b, [(78, 48), (86, 46)], 3.0, 3.0, ph=1.7)
-    tube(b, [(52, 64), (54, 70), (56, 74)], 3.2, 3.6, ph=2.0)                # the neck down
-    chamber(b, MOUTH[0], MOUTH[1], 20, 6, 505, squash=0.5)                   # the mask hall, long and low
-    # the mass of rock in the middle of the big chamber: the floor runs right round it
-    rock(zone, [(48, 44), (54, 40), (62, 44), (60, 50), (52, 50)], 4.2, 601)
-    rock(zone, [(50, 46), (58, 46)], 4.0, 605)                               # solid all through
-    # fingers between the mask racks, and one in the brow
-    rock(zone, [(42, 86), (46, 82)], 1.6, 602)
-    rock(zone, [(70, 86), (66, 82)], 1.6, 603)
-    rock(zone, [(44, 12), (46, 16)], 1.4, 604)
-    pools = [(EYE_L[0] - 2, EYE_L[1] + 2, 5.0, 3.5, 0.4), (EYE_R[0] + 2, EYE_R[1] + 2, 5.0, 3.5, 0.4)]
-    POOLS[name][:] = pools
-    _apply_pools(zone, pools, shallow_only=True)
-    _place(zone, L, name, [(MOUTH[0], MOUTH[1] + 1, "Masklord Xal'thoren"),
-                           (EYE_L[0] + 5, EYE_L[1] - 3, "Sister Zyrelle"),
-                           (EYE_R[0] - 5, EYE_R[1] - 3, "Sister Qethra")],
-           [(BROW[0] - 14, BROW[1]), (MOUTH[0] - 16, MOUTH[1] - 1), (MOUTH[0] + 16, MOUTH[1] - 1)],
-           {"The Brow": (36, 4, 40, 20), "The Ring": (30, 24, 54, 42), "The Left Eye": (4, 28, 28, 26),
-            "The Right Eye": (80, 32, 28, 26), "The Mouth": (32, 72, 50, 24)})
-    return zone, L
-
-
-def dress_masks(zone, L):
-    P = _snapped(zone, L)
-    P("bbc_fel_brazier", BROW[0] - 8, BROW[1] + 3, 4, solid="core")
-    P("bbc_fel_brazier", BROW[0] + 8, BROW[1] + 3, 4, solid="core")
-    P("bbc_banner", BROW[0] + 14, BROW[1] - 1, 4, solid="core")
-    # the ring round the rock: pylons and bonfires on the way round
-    P("bbc_fel_pylon", RING[0] - 18, RING[1] + 2, 5, solid="core")
-    P("bbc_fel_pylon", RING[0] + 18, RING[1] + 4, 5, solid="core")
-    P("bbc_skull_pile", RING[0] - 4, RING[1] + 14, 2, solid="core")
-    # the eyes: fel crystals in the pools
-    P("vot_fel_crystals", EYE_L[0] - 6, EYE_L[1] - 5, 4, solid="core")
-    P("vot_fel_crystals", EYE_R[0] + 6, EYE_R[1] - 5, 4, solid="core")
-    P("fr_fel_mushrooms", EYE_L[0] + 4, EYE_L[1] + 6, 2, solid=False)
-    P("fr_fel_mushrooms", EYE_R[0] - 4, EYE_R[1] + 6, 2, solid=False)
-    # the mask hall: racks of masks, the summoning circle, the bonfire
-    P("dw_mask_rack", MOUTH[0] - 20, MOUTH[1] - 3, 4, where=BLD, solid="core")
-    P("dw_mask_rack", MOUTH[0] + 20, MOUTH[1] - 3, 4, where=BLD, solid="core")
-    P("bbc_summon_circle", MOUTH[0], MOUTH[1] + 4, 4, solid=False)
-    P("bbc_fel_bonfire", MOUTH[0] - 8, MOUTH[1] + 3, 2, solid="core")
-    return zone, L
-
-
-BUILD = {HOOF: (build_hoof, dress_hoof), SINK: (build_sink, dress_sink), MASKS: (build_masks, dress_masks)}
-
-
-def build(name):
-    zone, L = BUILD[name][0]()
-    BUILD[name][1](zone, L)
-    L.finish(list(PORTALS[name]) + list(BOSSES[name].values()) + CHESTS[name])
-    return zone, L
-
-
-def generate(name):
-    zone, _L = build(name)
-    register_baked(zone, BAKED[name])
-    return zone
-
-
-def build_hoof_baked():
-    return build(HOOF)
-
-
-def build_sink_baked():
-    return build(SINK)
-
-
-def build_masks_baked():
-    return build(MASKS)
-
-
-if __name__ == "__main__":
-    for n in CAVES:
-        z, L = build(n)
-        walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES[n], "| skipped", L.skipped)
+KIT = CaveKit("desolace", {HOOF: P_HOOF, SINK: P_SINK, MASKS: P_MASKS})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+SIZE = {n: p["size"] for n, p in KIT.plans.items()}
+DESC = {n: p["desc"] for n, p in KIT.plans.items()}
+PORTAL = {n: p["door"] for n, p in KIT.plans.items()}
+PORTALS = {n: [d] for n, d in PORTAL.items()}
+START = {n: p["start"] for n, p in KIT.plans.items()}
+build, generate = KIT.build, KIT.generate
