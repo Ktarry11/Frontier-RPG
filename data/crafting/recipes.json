@@ -5840,6 +5840,73 @@
           ],
           "source": "drop",
           "found_on": "Glasskeeper Naevrin"
+        },
+        "ugp_brew_open_bloom": {
+          "name": "Elixir of the Open Bloom",
+          "inputs": {
+            "ug_bloodpetal": 2,
+            "herb_dreamfoil": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 268,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_elixir_open_bloom",
+            "count": 2
+          },
+          "skill_range": [
+            268,
+            278,
+            288,
+            298
+          ],
+          "source": "drop",
+          "found_on": "The Vinemother"
+        },
+        "ugp_brew_thick_hide": {
+          "name": "Elixir of Thick Hide",
+          "inputs": {
+            "ug_jungle_tar": 2,
+            "herb_golden_sansam": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 280,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_elixir_thick_hide",
+            "count": 2
+          },
+          "skill_range": [
+            280,
+            290,
+            300,
+            310
+          ],
+          "source": "drop",
+          "found_on": "Smotherpitch"
+        },
+        "ugp_brew_power_crystal": {
+          "name": "Power-Crystal Tonic",
+          "inputs": {
+            "ug_yellow_power_crystal": 1,
+            "herb_dreamfoil": 2,
+            "herb_blindweed": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 286,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_elixir_power_crystal",
+            "count": 2
+          },
+          "skill_range": [
+            286,
+            296,
+            306,
+            316
+          ],
+          "source": "drop",
+          "found_on": "Cindershriek"
         }
       }
     },
@@ -20604,6 +20671,110 @@
           ],
           "source": "drop",
           "found_on": "Lethtendris"
+        },
+        "ugp_hawk_feather_robe": {
+          "name": "Hawk-Feathered Robe",
+          "inputs": {
+            "bolt_soulcloth": 10,
+            "ug_yellow_power_crystal": 4,
+            "thread_silken": 3
+          },
+          "skill_required": 274,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "soulcloth",
+            "identity": "caster_crit",
+            "flavor": "The feathers lie flat until you're angry.",
+            "fixed_item_level": true,
+            "required_level": 52,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Hawk-Feathered Robe",
+              "slot": "chest",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "spell_power": 33,
+                "crit_chance_spell": 13
+              },
+              "armor_value": 90,
+              "required_level": 52,
+              "sell_price": 15580,
+              "flavor_text": "The feathers lie flat until you're angry.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_shirt_guildtabard_01"
+            }
+          },
+          "skill_range": [
+            274,
+            279,
+            284,
+            289
+          ],
+          "source": "drop",
+          "found_on": "Two Sisters' Mother"
+        },
+        "ugp_lamp_moth_slippers": {
+          "name": "Lamp-Moth Slippers",
+          "inputs": {
+            "bolt_soulcloth": 7,
+            "ug_green_power_crystal": 3,
+            "ug_bloodpetal": 2
+          },
+          "skill_required": 282,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "spi_healer",
+            "item_level": 57,
+            "rarity": "rare",
+            "material_tier": "soulcloth",
+            "identity": "high_healer",
+            "flavor": "They glow, faintly, so you can always find them in the morning.",
+            "fixed_item_level": true,
+            "required_level": 54,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Lamp-Moth Slippers",
+              "slot": "feet",
+              "item_level": 57,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 7,
+                "spirit": 6
+              },
+              "secondary_stats": {
+                "healing_power": 31
+              },
+              "armor_value": 64,
+              "required_level": 54,
+              "sell_price": 10916,
+              "flavor_text": "They glow, faintly, so you can always find them in the morning.",
+              "identity": "high_healer",
+              "icon_id": "gear_inv_boots_plate_04"
+            }
+          },
+          "skill_range": [
+            282,
+            287,
+            292,
+            297
+          ],
+          "source": "drop",
+          "found_on": "The Glasswing Matron"
         }
       }
     },
@@ -37402,6 +37573,118 @@
           ],
           "source": "drop",
           "found_on": "Zevrim Thornhoof"
+        },
+        "ugp_magnolia_staff": {
+          "name": "Magnolia Staff",
+          "inputs": {
+            "plank_starleaf": 10,
+            "ug_bloodpetal": 4,
+            "resin": 2
+          },
+          "skill_required": 272,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "starleaf",
+            "identity": "healer",
+            "flavor": "It's cut from a tree nobody's seen in leaf for sixty six million years, and it flowers in spring.",
+            "fixed_item_level": true,
+            "required_level": 52,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Magnolia Staff",
+              "slot": "main_hand",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 19,
+                "intellect": 15
+              },
+              "secondary_stats": {
+                "healing_power": 81
+              },
+              "armor_value": 0,
+              "required_level": 52,
+              "sell_price": 19476,
+              "flavor_text": "It's cut from a tree nobody's seen in leaf for sixty six million years, and it flowers in spring.",
+              "identity": "healer",
+              "icon_id": "gear_inv_staff_30",
+              "weapon_damage_min": 53,
+              "weapon_damage_max": 71,
+              "attack_speed": 3.0,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            272,
+            277,
+            282,
+            287
+          ],
+          "source": "drop",
+          "found_on": "Grandmother Simmer"
+        },
+        "ugp_wing_spine_longbow": {
+          "name": "Wing-Spine Longbow",
+          "inputs": {
+            "plank_starleaf": 8,
+            "ug_devilsaur_hide": 2,
+            "resin": 2
+          },
+          "skill_required": 278,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 56,
+            "rarity": "rare",
+            "material_tier": "starleaf",
+            "identity": "marksman",
+            "flavor": "The limbs come off the longest finger of the largest thing that ever flew.",
+            "fixed_item_level": true,
+            "required_level": 53,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Wing-Spine Longbow",
+              "slot": "ranged",
+              "item_level": 56,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 9
+              },
+              "secondary_stats": {
+                "attack_power": 25,
+                "haste": 8
+              },
+              "armor_value": 0,
+              "required_level": 53,
+              "sell_price": 12945,
+              "flavor_text": "The limbs come off the longest finger of the largest thing that ever flew.",
+              "identity": "marksman",
+              "icon_id": "gear_inv_weapon_bow_07",
+              "weapon_damage_min": 83,
+              "weapon_damage_max": 112,
+              "attack_speed": 2.9,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            278,
+            283,
+            288,
+            293
+          ],
+          "source": "drop",
+          "found_on": "The Long Shadow"
         }
       }
     },
@@ -46947,6 +47230,224 @@
           ],
           "source": "drop",
           "found_on": "Starwright Ilthalas"
+        },
+        "ugp_tar_sealed_longrifle": {
+          "name": "Tar-Sealed Longrifle",
+          "inputs": {
+            "bar_thorium": 6,
+            "ug_jungle_tar": 6,
+            "part_precision_sight": 1,
+            "part_wooden_stock": 1
+          },
+          "skill_required": 274,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 55,
+            "rarity": "rare",
+            "material_tier": "thorium",
+            "identity": "hunter",
+            "flavor": "You can fire it underwater. Somebody's plainly had to.",
+            "fixed_item_level": true,
+            "required_level": 52,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Tar-Sealed Longrifle",
+              "slot": "ranged",
+              "item_level": 55,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 7,
+                "intellect": 6
+              },
+              "secondary_stats": {
+                "attack_power": 23
+              },
+              "armor_value": 0,
+              "required_level": 52,
+              "sell_price": 12464,
+              "flavor_text": "You can fire it underwater. Somebody's plainly had to.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_weapon_rifle_09",
+              "weapon_damage_min": 82,
+              "weapon_damage_max": 111,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            274,
+            279,
+            284,
+            289
+          ],
+          "source": "drop",
+          "found_on": "The Swallowed"
+        },
+        "ugp_drones_eye_monocle": {
+          "name": "Drone's-Eye Monocle",
+          "inputs": {
+            "ug_blue_power_crystal": 4,
+            "ug_yellow_power_crystal": 4,
+            "part_precision_sight": 1,
+            "bar_thorium": 2
+          },
+          "skill_required": 284,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 58,
+            "rarity": "rare",
+            "material_tier": "thorium",
+            "identity": "precise_caster",
+            "flavor": "It puts a little mark over everybody you look at. You've stopped looking in mirrors.",
+            "fixed_item_level": true,
+            "required_level": 55,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Drone's-Eye Monocle",
+              "slot": "head",
+              "item_level": 58,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 8
+              },
+              "secondary_stats": {
+                "spell_power": 29,
+                "spell_hit_rating": 11
+              },
+              "armor_value": 80,
+              "required_level": 55,
+              "sell_price": 13935,
+              "flavor_text": "It puts a little mark over everybody you look at. You've stopped looking in mirrors.",
+              "identity": "precise_caster",
+              "icon_id": "gear_inv_helmet_02"
+            }
+          },
+          "skill_range": [
+            284,
+            289,
+            294,
+            299
+          ],
+          "source": "drop",
+          "found_on": "The Twin Weights"
+        },
+        "ugp_plume_walkers_goggles": {
+          "name": "Plume-Walker's Goggles",
+          "inputs": {
+            "ug_red_power_crystal": 4,
+            "ug_jungle_tar": 4,
+            "part_glass_lens": 2,
+            "leather_rugged": 4
+          },
+          "skill_required": 288,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 59,
+            "rarity": "rare",
+            "material_tier": "thorium",
+            "identity": "assassin",
+            "flavor": "Smoked glass and a tar seal. They keep the ash out and the sweat in.",
+            "fixed_item_level": true,
+            "required_level": 56,
+            "armor_type": "leather",
+            "item": {
+              "name": "Plume-Walker's Goggles",
+              "slot": "head",
+              "item_level": 59,
+              "rarity": "rare",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 11
+              },
+              "secondary_stats": {
+                "attack_power": 27,
+                "hit_rating": 11
+              },
+              "armor_value": 163,
+              "required_level": 56,
+              "sell_price": 14444,
+              "flavor_text": "Smoked glass and a tar seal. They keep the ash out and the sweat in.",
+              "identity": "assassin",
+              "icon_id": "gear_inv_helmet_25"
+            }
+          },
+          "skill_range": [
+            288,
+            293,
+            298,
+            303
+          ],
+          "source": "drop",
+          "found_on": "Clinkerback"
+        },
+        "ugp_pylon_regulator": {
+          "name": "Pylon Regulator",
+          "inputs": {
+            "ug_red_power_crystal": 2,
+            "ug_blue_power_crystal": 2,
+            "ug_green_power_crystal": 2,
+            "ug_yellow_power_crystal": 2,
+            "part_resonant_core": 1,
+            "bar_arcanite": 2
+          },
+          "skill_required": 280,
+          "output": {
+            "kind": "armor",
+            "slot": "trinket",
+            "stat_template": "int_caster",
+            "item_level": 57,
+            "rarity": "rare",
+            "material_tier": "thorium",
+            "identity": "haste_caster",
+            "flavor": "There's one crystal in each corner. If you line all four up, it asks you a question.",
+            "fixed_item_level": true,
+            "required_level": 54,
+            "armor_type": "accessory",
+            "item": {
+              "name": "Pylon Regulator",
+              "slot": "trinket",
+              "item_level": 57,
+              "rarity": "rare",
+              "armor_type": "accessory",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "spell_power": 26,
+                "haste": 8
+              },
+              "armor_value": 0,
+              "required_level": 54,
+              "sell_price": 11756,
+              "flavor_text": "There's one crystal in each corner. If you line all four up, it asks you a question.",
+              "identity": "haste_caster",
+              "icon_id": "gear_inv_jewelry_talisman_05"
+            }
+          },
+          "skill_range": [
+            280,
+            285,
+            290,
+            295
+          ],
+          "source": "drop",
+          "found_on": "The Intake Warden"
         }
       }
     },
@@ -51513,6 +52014,70 @@
           ],
           "source": "drop",
           "found_on": "Stomper Kreeg"
+        },
+        "ugp_cook_dinosaur_steak": {
+          "name": "Dinosaur Steak",
+          "inputs": {
+            "meat_select": 3,
+            "salt": 1
+          },
+          "skill_required": 262,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_meal_dinosaur_steak",
+            "count": 2
+          },
+          "skill_range": [
+            262,
+            272,
+            282,
+            292
+          ],
+          "source": "trainer"
+        },
+        "ugp_cook_large_chicken": {
+          "name": "Very Large Chicken Dinner",
+          "inputs": {
+            "meat_select": 3,
+            "cook_roots": 1,
+            "cook_spice": 1
+          },
+          "skill_required": 276,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_meal_very_large_chicken",
+            "count": 2
+          },
+          "skill_range": [
+            276,
+            286,
+            296,
+            306
+          ],
+          "source": "drop",
+          "found_on": "The Discard"
+        },
+        "ugp_cook_fire_run_ribs": {
+          "name": "Fire Run Ribs",
+          "inputs": {
+            "meat_select": 3,
+            "cook_honey": 1,
+            "cook_spice": 1
+          },
+          "skill_required": 284,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "ug_meal_fire_run_ribs",
+            "count": 2
+          },
+          "skill_range": [
+            284,
+            294,
+            304,
+            314
+          ],
+          "source": "drop",
+          "found_on": "Blazerunner"
         }
       }
     }

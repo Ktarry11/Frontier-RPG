@@ -8203,6 +8203,30 @@
       "tool": [
         "runed_arcanite_rod"
       ]
+    },
+    "ugp_enchant_boots_tar_walker": {
+      "name": "Enchant Boots: Tar-Walker",
+      "inputs": {
+        "illusion_dust": 6,
+        "greater_eternal_essence": 2,
+        "ug_jungle_tar": 4
+      },
+      "skill_required": 278,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_tar_walker"
+      },
+      "skill_range": [
+        278,
+        283,
+        288,
+        293
+      ],
+      "source": "drop",
+      "found_on": "The One That Listens",
+      "tool": [
+        "runed_truesilver_rod"
+      ]
     }
   }
 }

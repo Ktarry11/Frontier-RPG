@@ -22309,6 +22309,277 @@
       ],
       "source": "drop",
       "found_on": "Guard Mol'dar"
+    },
+    "ugp_crystal_edged_greatsword": {
+      "name": "Crystal-Edged Greatsword",
+      "inputs": {
+        "bar_thorium": 12,
+        "ug_red_power_crystal": 4,
+        "flux_strong": 2
+      },
+      "skill_required": 272,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 55,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "strength_crit",
+        "flavor": "A strip of red crystal's set along each edge. It hums a little higher when it's about to hit something.",
+        "fixed_item_level": true,
+        "required_level": 52,
+        "weapon_type": "sword_2h",
+        "item": {
+          "name": "Crystal-Edged Greatsword",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 22
+          },
+          "secondary_stats": {
+            "attack_power": 55,
+            "crit_chance_physical": 22
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 19476,
+          "flavor_text": "A strip of red crystal's set along each edge. It hums a little higher when it's about to hit something.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_sword_01",
+          "weapon_damage_min": 130,
+          "weapon_damage_max": 176,
+          "attack_speed": 3.2,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        272,
+        277,
+        282,
+        287
+      ],
+      "source": "drop",
+      "found_on": "Blackmouth"
+    },
+    "ugp_power_crystal_warhelm": {
+      "name": "Power-Crystal Warhelm",
+      "inputs": {
+        "bar_thorium": 10,
+        "ug_green_power_crystal": 4,
+        "flux_strong": 2
+      },
+      "skill_required": 276,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 56,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "tank",
+        "flavor": "The crystal over the brow glows whenever something large is behind you, which makes it hard to relax in.",
+        "fixed_item_level": true,
+        "required_level": 53,
+        "armor_type": "plate",
+        "item": {
+          "name": "Power-Crystal Warhelm",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 20,
+            "strength": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 373,
+          "required_level": 53,
+          "sell_price": 12945,
+          "flavor_text": "The crystal over the brow glows whenever something large is behind you, which makes it hard to relax in.",
+          "identity": "tank",
+          "icon_id": "gear_inv_helmet_36"
+        }
+      },
+      "skill_range": [
+        276,
+        281,
+        286,
+        291
+      ],
+      "source": "drop",
+      "found_on": "Drone Forty"
+    },
+    "ugp_pylon_blue_gauntlets": {
+      "name": "Pylon-Blue Gauntlets",
+      "inputs": {
+        "bar_thorium": 8,
+        "ug_blue_power_crystal": 4,
+        "flux_strong": 2
+      },
+      "skill_required": 282,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 58,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "plate_healer",
+        "flavor": "They're cold inside, and people with fevers keep asking you to hold their heads.",
+        "fixed_item_level": true,
+        "required_level": 55,
+        "armor_type": "plate",
+        "item": {
+          "name": "Pylon-Blue Gauntlets",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 316,
+          "required_level": 55,
+          "sell_price": 11322,
+          "flavor_text": "They're cold inside, and people with fevers keep asking you to hold their heads.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      },
+      "skill_range": [
+        282,
+        287,
+        292,
+        297
+      ],
+      "source": "drop",
+      "found_on": "Pebblecount"
+    },
+    "ugp_stegoplate_shield": {
+      "name": "Stegoplate Shield",
+      "inputs": {
+        "bar_thorium": 8,
+        "ug_jungle_tar": 3,
+        "ug_yellow_power_crystal": 2
+      },
+      "skill_required": 268,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 54,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "shield_tank",
+        "flavor": "It's one plate off a stegodon's back in a thorium rim. The stegodon had plenty.",
+        "fixed_item_level": true,
+        "required_level": 51,
+        "weapon_type": "shield",
+        "item": {
+          "name": "Stegoplate Shield",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 11
+          },
+          "armor_value": 550,
+          "required_level": 51,
+          "sell_price": 11993,
+          "flavor_text": "It's one plate off a stegodon's back in a thorium rim. The stegodon had plenty.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 64
+        }
+      },
+      "skill_range": [
+        268,
+        273,
+        278,
+        283
+      ],
+      "source": "trainer"
+    },
+    "ugp_slagheart_hammer": {
+      "name": "Slagheart Hammer",
+      "inputs": {
+        "bar_thorium": 10,
+        "ug_red_power_crystal": 3,
+        "ug_jungle_tar": 2,
+        "flux_strong": 2
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 59,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "strength",
+        "flavor": "Tap it on a stone and it rings for a full minute, and the dog leaves.",
+        "fixed_item_level": true,
+        "required_level": 56,
+        "weapon_type": "mace_1h",
+        "item": {
+          "name": "Slagheart Hammer",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 33
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 17153,
+          "flavor_text": "Tap it on a stone and it rings for a full minute, and the dog leaves.",
+          "identity": "strength",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 103,
+          "weapon_damage_max": 139,
+          "attack_speed": 2.8,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        288,
+        293,
+        298,
+        303
+      ],
+      "source": "drop",
+      "found_on": "Gutterflame"
     }
   }
 }

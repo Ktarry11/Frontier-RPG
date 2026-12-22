@@ -182,6 +182,7 @@ def audit(quests, drop_rows):
     ids = {q["quest_id"] for q in quests}
     Z = _zones()
     npcs = {r["npc_id"]: r for r in json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))["npcs"]}
+    npcs.update({r["vendor_id"]: r for r in json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]})
     item_source = {iid: cre for (cre, iid) in drop_rows}
     mats = json.loads((ROOT / "data/gathering/materials.json").read_text(encoding="utf-8"))["materials"]
     givers = collections.Counter(q["giver_npc_id"] for q in quests if not q["giver_npc_id"].startswith("item:"))
@@ -216,7 +217,7 @@ def audit(quests, drop_rows):
                     bad.append(f"{qid}: sends you to {oz}, which this pass can't check")
                 elif o["target"] not in Z[oz][1]:
                     bad.append(f"{qid}: {o['target']} doesn't spawn in {oz}")
-                if o["target"] not in text:
+                if o["target"].lower() not in text.lower():      # "the Plume" mid-sentence names The Plume
                     bad.append(f"{qid}: never names {o['target']}")
                 if oz in CAVES and q["giver_npc_id"] not in SQ.HUB_GIVERS:
                     bad.append(f"{qid}: a cave or dungeon quest that isn't given in a hub")

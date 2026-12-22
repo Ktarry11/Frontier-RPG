@@ -65,6 +65,9 @@ OUT_OF = [
     (r"^Dire Maul: The Gordok Commons$", ["ent_exit_ogre_hall"]),         # Dire Maul (21 Dec 2026)
     (r"^Dire Maul: The Warpwood Quarter$", ["ent_exit_root_hollow"]),
     (r"^Dire Maul", ["ent_exit_stone_stairs"]),
+    (r"^The Hall of Sorting$", ["ent_exit_dwarven_vault"]),              # Un'Goro (21 Dec 2026)
+    (r"^The Plume's Throat$|^The Glass Pipes$", ["ent_exit_lava_fissure"]),
+    (r"^The Dripping Seep$|^The Steaming Hollow$", ["ent_exit_fern_cavern"]),
     (r"^Maraudon", ["ent_exit_crystal"]),                                # Maraudon, the mouth and every wing
     (r"^The Hollow Below: The Ancient Burial Grounds$", ["ent_exit_crypt_stairs"]),   # the Hollow Below (20 Dec 2026)
     (r"^The Hollow Below: The Hidden Depths$", ["ent_exit_crystal"]),

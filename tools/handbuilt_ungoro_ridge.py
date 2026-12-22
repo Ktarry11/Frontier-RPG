@@ -34,7 +34,7 @@ W, H = 200, 170
 DOORS = {(104, 3): ("The Lakkari Basin", (104, 7)), (50, 3): ("The Terror Run", (50, 7)),
          (100, 90): ("The Plume's Throat", (100, 95)), (191, 102): ("The Glass Pipes", (187, 104)),
          (130, 150): ("The Understory", (126, 146)), (3, 128): ("Silithus", (7, 128))}
-BUILT = {"The Lakkari Basin", "The Terror Run"}
+BUILT = {"The Lakkari Basin", "The Terror Run", "The Plume's Throat", "The Glass Pipes", "The Understory"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}

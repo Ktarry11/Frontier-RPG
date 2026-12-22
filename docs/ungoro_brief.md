@@ -53,7 +53,7 @@ This is a new system (a creature that moves on the map), built once and usable a
 
 **The Hall of Sorting** (the Titan ruin, down in the Understory, 53-55 and heroic). Seven bosses and one more on heroic. It
 keeps asking the party what they are: the Intake Warden, Curator Threnn, the Discard (everything it ever rejected, in one
-heap), Specimen Nine, the hive's vanguard, the Twin Weights, and the Arbiter of Kinds, who decides.
+heap), Specimen Forty-One, the hive's vanguard, the Twin Weights, and the Arbiter of Kinds, who decides.
 
 **The Plume's Throat** (inside the volcano, 52-55 and heroic). Six bosses and one more on heroic: a vent-nesting
 Quetzalcoatlus, Blazerunner, an armoured beast with lava set in its plates, a thing made of burning tar, a hive-breaker

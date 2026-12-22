@@ -117,6 +117,7 @@ ZONES = {
     "worldtree_great_settlement": "tools.handbuilt_worldtree_great_settlement",
     "marshals_refuge": "tools.handbuilt_marshals_refuge",
     "ungoro_basin": "tools.handbuilt_ungoro_basin",
+    "ungoro_understory": "tools.handbuilt_ungoro_understory",
     "ungoro_run": "tools.handbuilt_ungoro_run",
     "ungoro_ridge": "tools.handbuilt_ungoro_ridge",
     "feralas_high_wilderness": "tools.handbuilt_feralas_high_wilderness",

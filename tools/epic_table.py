@@ -698,6 +698,8 @@ FINAL_BOSSES = {
     "Prince Tortheldrin": ("Dire Maul: The Capital Gardens", 0.05),
     "King Gordok": ("Dire Maul: The Gordok Commons", 0.05),
     "Prince Tortheldrin, the Evening Before": ("Dire Maul: The Evening Before", 0.05),
+    "The Arbiter of Kinds": ("The Hall of Sorting", 0.05),     # Un'Goro (21 Dec 2026)
+    "The Plume": ("The Plume's Throat", 0.05),
     "Celebras the Cursed": ("Maraudon: The Wicked Grotto", 0.05),     # Maraudon's three wings (20 Dec 2026)
     "The Foulspore Heart": ("Maraudon: Foulspore Cavern", 0.05),
     "Princess Theradras": ("Maraudon: Earth Song Falls", 0.05),
@@ -891,6 +893,20 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- the Hall of Sorting (the Arbiter of Kinds, 55)
+    ("Libram of the Last Column", "ranged", "weapon", "libram", 58, "str_int_hybrid",
+     "The pylons' newest column, copied out by hand. The last line just says 'both'.",
+     "gear_epic_libram_3", "The Arbiter of Kinds"),
+    ("Balance-Beam Greatstaff", "two_hand", "weapon", "staff", 58, "int_caster",
+     "It weighs exactly nothing at the middle and rather a lot at both ends.",
+     "gear_epic_staff_1", "The Arbiter of Kinds"),
+    # ---- the Plume's Throat (the Plume, 55)
+    ("Fire Plume Gauntlets", "hands", "armor", "mail", 58, "agi_physical",
+     "The inside's lined with asbestos cloth from Montana. The person who sewed it in asked not to be told what it was for.",
+     "gear_epic_hands_mail_1", "The Plume"),
+    ("Mantle of the Open Roof", "shoulder", "armor", "cloth", 58, "spi_healer",
+     "For one second the roof of the mountain cracked and the daylight came in, and this is what it landed on.",
+     "gear_epic_shoulder_cloth_1", "The Plume"),
     # ---- Dire Maul: the Warpwood Quarter (Alzzin the Wildshaper, 60)
     ("Idol of the Last Shape", "ranged", "weapon", "idol", 63, "agi_int_hybrid",
      "Carved with a wolf, a bear, a cat and a stag, and one face at the bottom that's been scratched out.",

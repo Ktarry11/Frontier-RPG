@@ -1473,6 +1473,12 @@
        "x": 96,
        "y": 12,
        "kind": "town"
+      },
+      {
+       "to": "The Dripping Seep",
+       "x": 188,
+       "y": 82,
+       "kind": "cave"
       }
      ],
      "next": [
@@ -1504,7 +1510,14 @@
       52
      ],
      "thumb": "the_terror_run.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Steaming Hollow",
+       "x": 120,
+       "y": 10,
+       "kind": "cave"
+      }
+     ],
      "next": [
       {
        "to": "Fire Plume Ridge",
@@ -1528,7 +1541,20 @@
       54
      ],
      "thumb": "fire_plume_ridge.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "The Plume's Throat",
+       "x": 100,
+       "y": 90,
+       "kind": "dungeon"
+      },
+      {
+       "to": "The Glass Pipes",
+       "x": 191,
+       "y": 102,
+       "kind": "cave"
+      }
+     ],
      "next": [
       {
        "to": "The Terror Run",
@@ -4814,6 +4840,18 @@
    "y": 104,
    "continent": "eastern_kingdoms"
   },
+  "The Plume's Throat": {
+   "zone": "Fire Plume Ridge",
+   "x": 100,
+   "y": 90,
+   "continent": "kalimdor"
+  },
+  "The Glass Pipes": {
+   "zone": "Fire Plume Ridge",
+   "x": 191,
+   "y": 102,
+   "continent": "kalimdor"
+  },
   "The Mother Vein": {
    "zone": "Glittervein",
    "x": 86,
@@ -5288,6 +5326,12 @@
    "y": 12,
    "continent": "kalimdor"
   },
+  "The Dripping Seep": {
+   "zone": "The Lakkari Basin",
+   "x": 188,
+   "y": 82,
+   "continent": "kalimdor"
+  },
   "The Specimen Vaults": {
    "zone": "The Lenswold",
    "x": 22,
@@ -5509,6 +5553,12 @@
    "x": 178,
    "y": 63,
    "continent": "caelora"
+  },
+  "The Steaming Hollow": {
+   "zone": "The Terror Run",
+   "x": 120,
+   "y": 10,
+   "continent": "kalimdor"
   },
   "The Anchor Pit": {
    "zone": "The Tilting Fields",

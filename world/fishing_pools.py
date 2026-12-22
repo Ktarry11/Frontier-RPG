@@ -132,6 +132,7 @@ ZONE_POOLS = {
     "shadowprey_village": ("pool_coast",),                 # off the pier
     "lakkari_basin": ("pool_river", "pool_reeds"),          # the marsh and the slow river
     "terror_run": ("pool_river", "pool_bubbling"),         # Hell Creek, and the hot springs
+    "understory": ("pool_cave", "pool_glowing"),           # the Blind Water
     "fire_plume_ridge": ("pool_river", "pool_reeds"),
     "desolace_north": ("pool_coast", "pool_bubbling"),     # the grey sea off Ethel Rethor, and the last springs
     "badlands_north": ("pool_river", "pool_oasis"),        # the canyon river and the seeps under the mesas

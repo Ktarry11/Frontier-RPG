@@ -21611,6 +21611,214 @@
       ],
       "source": "drop",
       "found_on": "Illyanna Ravenoak"
+    },
+    "ugp_devilsaur_gauntlets": {
+      "name": "Devilsaur Gauntlets",
+      "inputs": {
+        "ug_devilsaur_hide": 6,
+        "leather_rugged": 6,
+        "thread_silken": 2
+      },
+      "skill_required": 286,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 58,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "rogue_crit",
+        "flavor": "Old Tarrow's own pattern. He says the trick is to be rude to the hide until it gives up.",
+        "fixed_item_level": true,
+        "required_level": 55,
+        "armor_type": "leather",
+        "item": {
+          "name": "Devilsaur Gauntlets",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 131,
+          "required_level": 55,
+          "sell_price": 11322,
+          "flavor_text": "Old Tarrow's own pattern. He says the trick is to be rude to the hide until it gives up.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      },
+      "skill_range": [
+        286,
+        291,
+        296,
+        301
+      ],
+      "source": "drop",
+      "found_on": "Uhk'loc's Heir"
+    },
+    "ugp_devilsaur_leggings": {
+      "name": "Devilsaur Leggings",
+      "inputs": {
+        "ug_devilsaur_hide": 10,
+        "leather_rugged": 8,
+        "thread_silken": 3
+      },
+      "skill_required": 290,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 58,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "rogue_crit",
+        "flavor": "They creak when you sit down, and nobody's ever laughed about it twice.",
+        "fixed_item_level": true,
+        "required_level": 55,
+        "armor_type": "leather",
+        "item": {
+          "name": "Devilsaur Leggings",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 31,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 190,
+          "required_level": 55,
+          "sell_price": 17419,
+          "flavor_text": "They creak when you sit down, and nobody's ever laughed about it twice.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_09"
+        }
+      },
+      "skill_range": [
+        290,
+        295,
+        300,
+        305
+      ],
+      "source": "drop",
+      "found_on": "Kilnback"
+    },
+    "ugp_frillback_hauberk": {
+      "name": "Frillback Hauberk",
+      "inputs": {
+        "ug_devilsaur_hide": 5,
+        "leather_rugged": 10,
+        "bar_thorium": 2
+      },
+      "skill_required": 274,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 55,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "hunter_crit",
+        "flavor": "The shoulders flare out like a frill. It's meant to make you look bigger, and it does.",
+        "fixed_item_level": true,
+        "required_level": 52,
+        "armor_type": "mail",
+        "item": {
+          "name": "Frillback Hauberk",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 30,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 288,
+          "required_level": 52,
+          "sell_price": 15580,
+          "flavor_text": "The shoulders flare out like a frill. It's meant to make you look bigger, and it does.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_10"
+        }
+      },
+      "skill_range": [
+        274,
+        279,
+        284,
+        289
+      ],
+      "source": "drop",
+      "found_on": "Rampart"
+    },
+    "ugp_mossback_boots": {
+      "name": "Mossback Wading Boots",
+      "inputs": {
+        "ug_jungle_tar": 4,
+        "ug_green_power_crystal": 3,
+        "leather_mossback": 6
+      },
+      "skill_required": 280,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 56,
+        "rarity": "rare",
+        "material_tier": "rugged",
+        "identity": "mender",
+        "flavor": "Tar on the outside, moss on the inside. Your feet have never been so happy.",
+        "fixed_item_level": true,
+        "required_level": 53,
+        "armor_type": "leather",
+        "item": {
+          "name": "Mossback Wading Boots",
+          "slot": "feet",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 27,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 127,
+          "required_level": 53,
+          "sell_price": 10518,
+          "flavor_text": "Tar on the outside, moss on the inside. Your feet have never been so happy.",
+          "identity": "mender",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      },
+      "skill_range": [
+        280,
+        285,
+        290,
+        295
+      ],
+      "source": "drop",
+      "found_on": "Moss-and-Lantern"
     }
   }
 }

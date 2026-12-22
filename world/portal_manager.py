@@ -966,16 +966,32 @@ class PortalManager:
                 (96, 12): ("Marshal's Refuge", 56, 86),     # the Refuge's gate: arrive (56,86)
                 (3, 92): ("The Terror Run", 193, 92),       # west: arrive (193,92)
                 (96, 167): ("Fire Plume Ridge", 104, 7),    # south: arrive (104,7)
+                (188, 82): ("The Dripping Seep", 4, 46),
             },
             "Marshal's Refuge": {(56, 90): ("The Lakkari Basin", 96, 17)},   # out the gate: arrive (96,17)
             "The Terror Run": {
                 (197, 92): ("The Lakkari Basin", 7, 92),    # east: arrive (7,92)
                 (150, 167): ("Fire Plume Ridge", 50, 7),    # south: arrive (50,7)
+                (8, 42): ("The Understory", 13, 18),        # the old way down
+                (120, 10): ("The Steaming Hollow", 56, 87),
             },
             "Fire Plume Ridge": {
                 (104, 3): ("The Lakkari Basin", 96, 163),   # north: arrive (96,163)
                 (50, 3): ("The Terror Run", 150, 163),      # north-west: arrive (150,163)
+                (100, 90): ("The Plume's Throat", 90, 171), # into the volcano
+                (191, 102): ("The Glass Pipes", 4, 42),
+                (130, 150): ("The Understory", 150, 126),   # down the hive's hole
             },
+            "The Understory": {
+                (10, 14): ("The Terror Run", 12, 45),
+                (154, 130): ("Fire Plume Ridge", 126, 146),
+                (152, 16): ("The Hall of Sorting", 104, 163),
+            },
+            "The Hall of Sorting": {(104, 167): ("The Understory", 149, 20)},
+            "The Plume's Throat": {(90, 175): ("Fire Plume Ridge", 100, 95)},
+            "The Dripping Seep": {(0, 46): ("The Lakkari Basin", 185, 85)},
+            "The Steaming Hollow": {(56, 91): ("The Terror Run", 120, 14)},
+            "The Glass Pipes": {(0, 42): ("Fire Plume Ridge", 187, 104)},
             # DESOLACE (claude/desolace_brief.md, tools/handbuilt_desolace_*.py)
             "Desolace North": {
                 (197, 120): ("Stonetalon West", 6, 150),    # east up the road to Stonetalon: arrive (6,150)

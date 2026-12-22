@@ -33,7 +33,7 @@ W, H = 200, 170
 
 DOORS = {(197, 92): ("The Lakkari Basin", (193, 92)), (150, 167): ("Fire Plume Ridge", (150, 163)),
          (8, 42): ("The Understory", (12, 45)), (120, 10): ("The Steaming Hollow", (120, 14))}
-BUILT = {"The Lakkari Basin", "Fire Plume Ridge"}
+BUILT = {"The Lakkari Basin", "Fire Plume Ridge", "The Understory", "The Steaming Hollow"}
 PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest in BUILT}
 ARRIVALS = [a for _xy, (dest, a) in DOORS.items() if dest in BUILT]
 LATER_PORTALS = {xy: dest for xy, (dest, _a) in DOORS.items() if dest not in BUILT}
