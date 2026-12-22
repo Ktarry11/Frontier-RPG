@@ -184,7 +184,7 @@ GROUP = {
   "g_fire_back": ["Keep going, vella. My uncles at the dominoes table have been roasting me since I was six, and they're better at it.",
                   "Is that your best? Dritan said worse about my coffee every morning for eleven years and still drank three."],
   "g_pile_on": ["Continue, please, I'm enjoying this with my coffee.",
-                "That's the polite half, believe me."],
+                "That's the half I can say out loud, believe me."],
   "g_peacemake": ["Chairs, both of you, and cups. Arguments go better sitting down."],
   "g_take_side": ["Listen to {name}, my table. That's the right road, and I'd give besa on it."],
   "g_left_out": ["Go on without me, the shadow and I will keep an eye on the road."],

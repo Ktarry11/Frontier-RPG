@@ -93,7 +93,7 @@ LAYERS = {
                         "twelve coffees. He came through onto the Hollow Stair in the Stonefallen holding the tray, and no bus.",
             "acquaintance": "He drank three of the coffees on the Stair that first night to stay warm, and he still feels bad about "
                             "it. Lookout Daria Quell found him at dawn standing in the tunnel mouth with the other nine frozen in "
-                            "the tray, and he asked her very politely if she'd seen a bus.",
+                            "the tray, and he asked her if she'd seen a bus.",
             "companion": "The dark power came to him the way checking always had, by standing in front of something bigger than "
                          "him. A coal thief swung an iron bar at Matt Delgado's head on the span, Edgars stepped in front of it, "
                          "and the bar bent.",
@@ -202,7 +202,7 @@ LAYERS = {
     "kesten_the_catalogued": {
         "before": {
             "stranger": "Kesten was an archivist at the Tallinn City Archive for twenty-six years. He's from Kalamaja, the old "
-                        "wooden-house district by the harbour. He's polite, exact and a bit cold, and most people decide he's "
+                        "wooden-house district by the harbour. He's exact and a bit cold, and most people decide he's "
                         "unfriendly, and they're wrong.",
             "acquaintance": "His father drove a crane at the harbour and his mother typed for a ministry. As a teenager he stood "
                             "in a singing crowd on the independence days of 1991, which he calls the most Estonian thing he can "

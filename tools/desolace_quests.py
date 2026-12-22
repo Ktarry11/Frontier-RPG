@@ -623,7 +623,7 @@ def build():
         [fetch("dsq_lizard_tail", 6)],
         "They drop the tail and run if you frighten them, so it's quicker if you don't let them see you coming.",
         "That's a whole pot of tails, and they're still gold with the pollen.\\n\\nRoast lizard on the beach tonight. "
-        "The trolls will love it, the tauren will be polite about it, and the Earthborn will ask what they're eating "
+        "The trolls will love it, the tauren will chew it for a very long time, and the Earthborn will ask what they're eating "
         "and then have seconds.",
         zone=TOWN))
     A(Q("dsx_goldwing_dust", "Goldwing Dust", VASHIRA, 34, 34, "Vashira's",

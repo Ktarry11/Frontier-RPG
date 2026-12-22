@@ -301,7 +301,7 @@ def underdark():
         [fetch("shard_core", 12)],
         "Twelve cores, and take them out of the lattice sentries rather than off the ground. Ground stock is "
         "half shell and the Reagent-Keeper sends it back with a note.\n\nThe sentries will let you walk out "
-        "there. They object when you start cutting. There is no way to do this politely and I have stopped "
+        "there. They object when you start cutting. There is no way to do this gently and I have stopped "
         "looking for one.",
         "Twelve, weighed, and I will weigh them again at the gate.\n\nIf they come out lighter up there, "
         "it is not you. It has been happening for a year and the Codex's explanation is the scales."))
@@ -542,7 +542,7 @@ def bastion():
         "cannot miss it because it is the only open ground in the town. People will want to look at you. We "
         "have had four hundred and nine arrivals in three years and I can tell you the number because I "
         "wrote all of them down.",
-        "Four hundred and ten.\n\nYou will find the Codex polite. Do not mistake it for welcome - we arrived "
+        "Four hundred and ten.\n\nYou will find that the Codex offers you a chair. Do not mistake it for welcome - we arrived "
         "the same year you did and nobody here has worked out what that makes us to each other."))
     A.append(Q("kb_index_failing", "Columns We Do Not Have", NESS, KB, 34, 35, "archive",
         "Eleven thousand entries in three years, and the Codex's index is a good one: every object down here "

@@ -414,7 +414,7 @@ EPIC_FLAVOUR = {
     'og_bulwark_of_the_valley': 'Every orc learns to stand in the Valley of Trials. Some never stop.',
     'og_farseers_ancestral_mace': "Carved with every farseer's name back to Draenor. There's room for yours.",
     'ds_spear_of_the_last_island': 'Cut from the last island the Darkspear held. They want the rest back.',
-    'ds_kangaris_hexing_staff': "The spirits don't take orders. They do take requests, if you ask politely.",
+    'ds_kangaris_hexing_staff': "The spirits don't take orders. They do take requests, if you buy a round first.",
     'ds_senjin_throwing_axes': 'They always come back. The trick is being there to catch them.',
     'fs_banshees_lament': 'The string sighs when you draw it. The target never hears it.',
     'fs_blade_of_the_wakened': 'Taken from the Scourge by the first of the dead to wake. It never went back.',

@@ -1641,7 +1641,7 @@ def add_epic(CHAINS, T):
             dict(id="wc_31_chillies", title="Chillies for the Chilean", giver="mg_gardener", turn_in="dw_innkeeper",
                  zone="Moonglade", level=57, grant=["wc_31_chillies"],
                  desc=("In the summer Mei-Lin Zhou had a letter from Ariden's Watch in Deadwind, from a man who'd heard "
-                       "she grew chillies in Moonglade and asked, very politely, if she could spare a few. He said his wife "
+                       "she grew chillies in Moonglade and asked if she could spare a few. He said his wife "
                        "loved them and he'd promised her some, and he signed it I.V. Mei-Lin has grown a twist of small red "
                        "chillies for him, the best she's managed. She never found anyone going that way. Take them to the "
                        "innkeeper at Ariden's Watch, who'll know who sent for them."),
@@ -3994,7 +3994,7 @@ def add_epic(CHAINS, T):
                      "the_kitchen": T(
                          "Did Bosun come to you?",
                          "He comes every time he's in port, and he sits by the stove and looks at me, and I give him a plate. "
-                         "I give him what I'd give my husband, and he eats it more politely. He's the only customer I've ever "
+                         "I give him what I'd give my husband, and he eats it with a fork. He's the only customer I've ever "
                          "given a ten. Don't tell anybody, especially not that Gorza."),
                      "the_road": T(
                          "Why did he go out on the road?",
@@ -4523,7 +4523,7 @@ def add_epic(CHAINS, T):
                          "Because it says so, inside, in German, for Lotte, so you know how much longer, and because I asked. "
                          "The surveyors of the Patient Lens found it before me, on an empty island, and they'd read the "
                          "inscription. They said there's an Earthborn woman called Lotte in their annex. They thought it might "
-                         "be hers, and they're too polite to ask."),
+                         "be hers, and they don't like to ask."),
                      "the_survey": T(
                          "Why didn't they give it to her?",
                          "Because the surveyor-captain measured it for a month first, he couldn't help himself, and then he "

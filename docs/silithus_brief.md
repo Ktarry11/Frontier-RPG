@@ -32,8 +32,16 @@ Everything below this line is a proposal for Kyle to change.
 | Silithus West | 58-60 | The hive's own country, crystals and all, up to the shut gate |
 
 ## The voice
-The hives say "we", and they've learned to talk from the people they've listened to. They aren't angry. They're polite, and
-that's worse. The breakaway hive says "I", badly, and it's frightened of the word.
+Kyle, 22 Dec 2026: "Treat silithis as something learning the language. Like a bug trying. Some are smart and some are
+dumb." So nothing with six legs talks like a person, and how well one talks tells you what you're dealing with:
+
+- **The small ones** have a word or two, and usually the wrong ones. They say them the way you'd press a button.
+- **The middling ones** put words in a row and guess at the order. They get names, numbers and hunger right first.
+- **The old ones and the bosses** are close to fluent, and it's the last bit they get wrong: who "you" is, what "sorry" is
+  for, why a question goes up at the end.
+- **They learn from whoever they've heard**, so one hive has picked up a salt trader's haggling, and another one has only
+  ever heard people shouting for help.
+- The hives say "we". The breakaway hive is trying to say "I", and it's frightened of the word.
 
 ## People
 - **Cenarion Hold:** the druids who never left, and everybody who came to help hold the line.

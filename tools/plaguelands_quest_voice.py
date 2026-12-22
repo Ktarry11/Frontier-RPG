@@ -124,8 +124,7 @@ VOICE.update({
         "up on the Mulgore side of the mountain with nobody calling them. Nobody stirring a cauldron, nobody "
         "chanting, they just get up.\n\nI think it's the same sickness as the cauldrons. I'd like to be wrong. "
         "Merrow will know.\n\nTake the zeppelin from Tirisfal to Orgrimmar and a wind rider to Sun Rock. She'll be "
-        "the only Forsaken there. Keep the case upright, and don't let the tauren open it, however politely they "
-        "ask.",
+        "the only Forsaken there. Keep the case upright, and don't let the tauren open it, however nicely they ask.",
         "These are Dorian's samples, all right. He always did label everything twice.\n\nThis one, from the Haunt, "
         "moves the way the dead on the Rim move. I'll write to him tonight, and I'm afraid of what I'll be "
         "writing."),

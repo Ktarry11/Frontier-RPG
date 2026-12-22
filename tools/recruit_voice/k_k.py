@@ -19,7 +19,7 @@ VOICE = {
             "the whole desert by how long each route takes at each hour of the day. It's the first thing he does "
             "anywhere, and he's stopped being surprised that nobody else does it.",
         "forward":
-            "Kiet wants a standing arrangement with somebody who'll pay for information and ask for it politely. "
+            "Kiet wants a standing arrangement with somebody who'll pay for information and say please. "
             "He's had three offers so far, and all three came from people he'd rather owe nothing to. He's careful "
             "to let very few people work out that listening is a skill. He thinks about his grandmother every time "
             "he climbs a flight of stairs.",

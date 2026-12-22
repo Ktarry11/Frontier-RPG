@@ -99,8 +99,7 @@ LAYERS = {
                             "character, the way he'd learned five kilns in his life. He says this one's the hardest and"
                             " the hottest, and it hasn't cracked him yet.",
             "companion": "Fire answers him here. He feels a fire the way other people feel a draught, and he's careful "
-                         "with heat in a way almost nobody else is. He's burned off three people's eyebrows being "
-                         "polite, and he tells that joke at every fire.",
+                         "with heat in a way almost nobody else is. He's burned off three people's eyebrows being careful, and he tells that joke at every fire.",
             "friend": "Lupe was at the market. He's never said more than that. He's said the word market perhaps twice "
                       "in three years, and both times he changed the subject before the end of the sentence, usually to"
                       " glaze.",

@@ -143,7 +143,7 @@ def build():
         "written them a proper answer. Take it across with me and give it to Boatwright Illyen on the pier.",
         "A letter from the trolls on the tree. I wondered when they'd write.\n\nWe see it from here on a clear "
         "evening, you know, a dark shape on the sea where the sun goes down. The Sentinels argue about whether it's "
-        "a tree at all. I'll tell them it is, and that the people living in it are polite.",
+        "a tree at all. I'll tell them it is, and that the people living in it waved.",
         turn_in_npc_id=ILLYEN,
         grant_items=carry("rw_q_letter_to_zoram", "Zula's Letter to Zoram", "A letter sealed with a smear of gold sap, "
                           "addressed to whoever's in charge on the night elves' pier.")))

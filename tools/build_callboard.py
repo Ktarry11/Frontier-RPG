@@ -91,7 +91,7 @@ BOARD_LOCAL = {
     "Orgrimmar": "Someone's carved a grunt's rude opinion of the Alliance into the frame.",
     "Undercity": "The paper's gone a little damp down here, and the ink's run on the oldest notices.",
     "Aurelion": "The frame is gilded, because of course it is, and the pins are silver.",
-    "Moonglade": "A druid has politely asked, on a small card, that nobody pin anything to the tree behind it.",
+    "Moonglade": "A druid has asked, on a small card, that nobody pin anything to the tree behind it.",
     "The Pale Watch": "Frost has crept in under the notices, and they crackle when the wind gets at them.",
     "Talrendis Landing": "A goblin's price list has been nailed over the top corner, and nobody's moved it.",
     "Timbermaw Hold": "The furbolgs have tied a knotted cord to the frame for every notice they've posted.",

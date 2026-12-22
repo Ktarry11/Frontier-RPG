@@ -266,6 +266,9 @@ def main():
     # Dropped crafting materials can be crafted with, and dropped quest starters start (tools/qa_dropped_materials.py)
     from qa_dropped_materials import findings as dropped_findings
     bad += [f"dropped materials: {x}" for x in dropped_findings()]
+    # Words the writing leans on too hard (tools/qa_worn_words.py)
+    from qa_worn_words import findings as worn_findings
+    bad += [f"worn words: {x}" for x in worn_findings()]
     # The creatures that walk the open world: their loops, their eyes, and getting away from them (tools/qa_roaming.py)
     from qa_roaming import findings as roaming_findings
     bad += [f"roaming: {x}" for x in roaming_findings()]

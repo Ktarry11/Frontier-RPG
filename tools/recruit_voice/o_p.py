@@ -83,7 +83,7 @@ VOICE = {
             "hide. She reports every find to the tauren at Freewind Post. She signs none of the reports.",
         "forward":
             "Ratih wants a proper place on the Freewind guard, rostered and briefed and part of a line instead of a "
-            "woman alone on the salt. She's asked twice, and both answers were polite. She's going to ask a third "
+            "woman alone on the salt. She's asked twice, and both answers were short. She's going to ask a third "
             "time. She's already decided what she'll say if the answer is the same.",
     },
     "raul_barbarian": {

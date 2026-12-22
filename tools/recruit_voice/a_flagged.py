@@ -128,7 +128,7 @@ VOICE = {
         "adjustment":
             "He woke up on a sky island north of Aurelion and, before anyone had even asked his name, lifted a "
             "fallen cart off an Aetherian child. The Aetherians had never seen anyone lift that much, and the "
-            "Ascendancy asked him to join them within a week. He said no, very politely, because he didn't like the "
+            "Ascendancy asked him to join them within a week. He said no, because he didn't like the "
             "way they talked about people. The first time he was cut in a fight, the blood didn't run out of him. "
             "It stopped, and then it pulled him back up onto his feet.",
         "now":

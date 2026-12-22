@@ -28,7 +28,7 @@ PEOPLE = [
     ("fms_tf_grove_bowyer", "Bowyer Sylvara", "night_elf", F, "The Bowyers' Grove",
      "Every bow in the stronghold starts as a branch from this grove. A good bow takes a year to season, and a great one takes ten."),
     ("fms_tf_grove_treehouse", "Old Thaeron", "night_elf", M, "The Bowyers' Grove",
-     "The treehouse in the grove has been home for longer than the stronghold has stood. The Sentinels built round me, and they were very polite about it."),
+     "The treehouse in the grove has been home for longer than the stronghold has stood. The Sentinels built round me, and they left a gap for my deckchair."),
     ("fms_tf_well_priestess", "Acolyte Shalara", "night_elf", F, "The Moonwell Court",
      "The moonwell gets cleared of leaves at every dawn and every dusk. The water should always show the sky, the priestesses say, and it always does."),
     ("fms_tf_well_child", "Little Nerys", "night_elf", F, "The Moonwell Court",

@@ -107,7 +107,7 @@ SOUTHSHORE_AMBIENT = {
         "Keep walking. The militia hasn't decided whether you're worth the arrows yet."),
     "hbw_ss_sentry_ivy": (
         "Sentry Ivy Coombs", "human", "female", 5,
-        "One step past this post and we stop being polite. We've only just started being polite."),
+        "One step past this post and we stop talking. We've only just started saying good morning."),
     "hbw_ss_captain_callard": (
         "Militia Captain Ros Callard", "human", "female", 9,
         "Southshore stands because people like me stand at its gate. Remember that if you're thinking of trying it."),

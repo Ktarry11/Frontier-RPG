@@ -330,7 +330,7 @@ def build():
         "tell me.",
         [explore(*WATCHTOWER, "Check on the man in the Boneshelf's watchtower")],
         "Knock before you go in, because if he's anything like the museum people I've met, he'll want warning.",
-        "Matthias, his name is, and he was polite and he hadn't eaten since Tuesday.\n\nI'll send something out with "
+        "Matthias, his name is, and he had good manners and he hadn't eaten since Tuesday.\n\nI'll send something out with "
         "the crews. Bones, though, and he names every one of them. Well, I've known odder people in A and E, and most "
         "of them were the staff.",
         zone=AH))
@@ -436,9 +436,8 @@ def build():
         "before another island comes loose. Go west off the Chainwalk over the Cutters' Span, and follow the haul road "
         "down the gorge. Low Hoist's where the gorge turns.",
         [deliver("srq_quota_order", "Take Odile's order to Quarrymaster Imogen Stirrat in Low Hoist")],
-        "If you find Osric Bellamy, tell him I'd like him to stop waiting politely.",
-        "Odile's seal, and another order I can't fill.\n\nYour warden's here, don't worry, and he's been about as "
-        "polite as a falling rock. I'd give him every block I've got if they were any good, but half of them ring dull "
+        "If you find Osric Bellamy, tell him I'd like him to stop waiting to be asked.",
+        "Odile's seal, and another order I can't fill.\n\nYour warden's here, don't worry, and he's been about as gentle as a falling rock. I'd give him every block I've got if they were any good, but half of them ring dull "
         "when the assayer strikes them. Stay a while and help me find out why.",
         grant_items=carry("srq_quota_order", "Anchorhold's Quota Order", "A folded order for crystal, the Holdfast's "
                           "anchor measured out in a careful hand and sealed with the warden's wax."),

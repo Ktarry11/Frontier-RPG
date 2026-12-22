@@ -8,7 +8,7 @@ STORY = {
         "I sit by de broken mural and tie a knot in dis cord for every climber who comes up through de wall. De war-leader wants to know how many spears he's got, and he wants every one of dem who can fight. Spearhold is west of here, at de back of de crown, where de trolls camp. I've tied two hundred knots since de seal cracked, mon. Take him de tally, and take yourself wit' it.",
         "Rakkuzi counts de knots twice. Don't let him see you laugh when he does."),
     'scq_spears_on_the_crown': (
-        "De sky people walked onto our tree and called it a meetin', and den their soldiers fell on de meetin'. Every Ascendancy Legionary on de north arm, north-east of Spearhold, stands in one line wit' his shield locked, like de tree is a wall dey're guardin'. Zan'kaji sent me up here to throw dem off it. Go up de arm and break dat line. I want dem to know de Highbough don't ask politely.",
+        "De sky people walked onto our tree and called it a meetin', and den their soldiers fell on de meetin'. Every Ascendancy Legionary on de north arm, north-east of Spearhold, stands in one line wit' his shield locked, like de tree is a wall dey're guardin'. Zan'kaji sent me up here to throw dem off it. Go up de arm and break dat line. I want dem to know de Highbough don't ask twice.",
         "Hit de line where de shields meet. Dat's where it bends."),
     'scq_centurion_valeth_krane': (
         "Your envoy proved de scholars didn't call de soldiers down, and fine, I believe him. Dey're still on my tree. Centurion Valeth Krane holds de north arm, north-east of Spearhold, and while he stands, his line stands. I lost nine spears to dat line. Go up dere and put him down.",

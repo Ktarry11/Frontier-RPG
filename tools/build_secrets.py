@@ -303,7 +303,7 @@ SELLERS = [
       ("Boulderfist Club", "main_hand", "of Strength", "weapon", "mace_2h", "Two rocks and a tree. Ogre craftsmanship."),
       ("Coldwater Shield", "off_hand", "of the Defender", "weapon", "shield", "Still damp from the river she pulled it out of.")]),
     ("secret_spnorth_moll", "Silverpine North", "Gravedigger Moll", "forsaken", "female",
-     "The dead don't need their boots. I've asked them, very politely.",
+     "The dead don't need their boots. I've asked them, and I said please.",
      ["leatherworking", "tailoring"],
      [("Dead Man's Boots", "feet", "of the Tiger", "armor", "leather", "Broken in. Thoroughly."),
       ("Pyrewood Shroud", "back", "of the Necromancer", "armor", None, "It smells faintly of smoke and somebody's grandmother."),

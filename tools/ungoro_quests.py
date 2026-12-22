@@ -457,7 +457,7 @@ def build():
         "there looking at the lamp as if they're proud of it. I'd find it sweet if they hadn't started on my tent. The Garden "
         "Sorting Drone works all round the Lamp Garden and up the Old Stair. Break a few of them so I can finish my count.",
         [k("Garden Sorting Drone", 7, UNDER)],
-        "They're polite right up until you're in the way, and you'll be in the way.",
+        "They'll step round you right up until you're in the way, and you'll be in the way.",
         "Four hundred and nineteen lamps, and I've counted every one of them twice with nobody helping.\n\nHalf of them are still "
         "burning. I've no idea on what. When I was an apprentice I couldn't get a lamp to last a week, and I had a great deal to "
         "say about it.",

@@ -210,7 +210,7 @@ GROUP = {
   "g_loved": ["Enough, please, or I'll have to go and check a timber with wet eyes.",
               "Dobre, that's kind, and it goes in my pocket beside the lamp."],
   "g_hate_sharp": ["{name} cuts people with their tongue and calls it clever. In my town we called it something shorter."],
-  "g_hate_kind": ["{name} is so polite they'd hold the cage door for a rockfall."],
+  "g_hate_kind": ["{name} would hold the cage door for a rockfall."],
   "g_hate_funny": ["{name} cracks jokes over the injured. Underground, we laugh after the stretcher's up."],
   "g_hate_brave": ["{name} goes to the face before the timbers are in. I've dug out men who did that."],
   "g_hate_steady": ["{name} dawdles with the water rising. Calm, they call it, and the water calls it something else."],

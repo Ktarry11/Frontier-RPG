@@ -163,7 +163,7 @@ QUEST_DROPS = {
     "Bristleback Battleboar": [qd("battleboar_tusk", "Battleboar Tusk",
                                   "A yellowed tusk with a notch cut in it for every fight the boar won. There are a lot of notches.", 0.5)],
     "Riverbank Snapper": [qd("snapper_shell_plate", "Snapper Shell Plate",
-                             "A palm-wide plate of river-turtle shell, thick as a sword guard and a good deal less polite.", 0.5)],
+                             "A palm-wide plate of river-turtle shell, thick as a sword guard and a good deal sharper.", 0.5)],
     "Dreadmist Imp": [qd("smouldering_imp_heart", "Smouldering Imp-Heart",
                          "A cinder the size of a plum. It is still warm, and it still, faintly, giggles.", 0.5)],
 }

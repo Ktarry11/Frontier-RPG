@@ -214,7 +214,7 @@ def build():
         "Thank you for even asking me. Back home nobody ever asked, they'd just do whatever they thought was best and "
         "tell me afterwards.",
         "He's still now, and he's facing west, toward Red Rocks, where he walked all those circles.\n\nThe prayer got "
-        "said twice, once for him and once for whoever buried him. Merrit's angry, but he was polite about it, which "
+        "said twice, once for him and once for whoever buried him. Merrit's angry, but he thanked me anyway, which "
         "almost made it worse. Tonight this goes in the letter. My mom would have done the same, and I'd like her to "
         "know I did too.",
         requires_quests=["mq2_a_living_specimen"], excludes_quests=["mq2_for_the_apothecary"]))
@@ -228,7 +228,7 @@ def build():
         "camp will ever see. Bring me their crystal, and wrap it well, because the hum gets worse the more of it you "
         "carry together.",
         [fetch("mq_rift_crystal", 8)],
-        "Bondar will try to stop you on the way back. Be polite, keep walking, and she'll shout at me instead.",
+        "Bondar will try to stop you on the way back. Nod to her, keep walking, and she'll shout at me instead.",
         "Good, these are better than the last batch, and warmer.\n\nAnd here she comes, of course, straight across "
         "the camp with her readings in her fist. Stand there a moment, would you? She shouts less when there's a "
         "witness, and I'd like to finish this sentence before she starts. The door will open, Halyna, whatever your "

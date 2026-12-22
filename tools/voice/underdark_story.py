@@ -20,7 +20,7 @@ STORY = {
         "Break the clusters up before they close ranks, or you'll be fighting the whole grove at once.",
     ),
     'ud_shard_crates': (
-        "Bring me cores, and take them out of the lattice sentries rather than off the ground. Ground stock is half shell, and the Reagent-Keeper sends it back with a note.\n\nThe sentries will let you walk out there. They object when you start cutting. There's no way to do this politely, and I've stopped looking for one.",
+        "Bring me cores, and take them out of the lattice sentries rather than off the ground. Ground stock is half shell, and the Reagent-Keeper sends it back with a note.\n\nThe sentries will let you walk out there. They object when you start cutting. There's no way to do this gently, and I've stopped looking for one.",
         'Cut close to the core and leave the shell. The Reagent-Keeper weighs everything.',
     ),
     'ud_silver_bars': (
@@ -121,7 +121,7 @@ STORY = {
     ),
     'kb_the_question': (
         "I'd like you to go and stand in the Weeping Colonnade. It's south of the gate, and it's full of Dalaran stonework that nobody brought down here. While you're there, bring me some worked fragments from the revenants.\n\nWhen you come back I want to ask you something. You came to this world three years ago, and we came down here the same year, when this cavern first opened. I want to know whether the Colonnade feels to you like something we found, or something that was left here for whoever came first.",
-        "Take your time out there. I'd rather have a slow answer than a polite one.",
+        "Take your time out there. I'd rather have a slow answer than a nice one.",
     ),
     'kb_sealed_entry': (
         "Everyone in the Bastion has an entry in the Codex, and we keep adding to them. I've never closed one. I'd like to close yours, and seal it, because of what you've done down here.\n\nBring me something from each of the places you've been. Worked fragments from the revenants in the Weeping Colonnade, south of the gate. Druses from the Druse Crawlers in the Hollow Geode, east past the Lattice. Leaves from the Shelf-Grown in the Deep Bloom, whose door is in the Dim Reaches to the south-west.\n\nAnd press some frostpine pages yourself for the entry. The Archive can't spare the paper.",

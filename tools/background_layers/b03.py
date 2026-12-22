@@ -236,8 +236,7 @@ LAYERS = {
                         "among the Forsaken, with his grandmother's chimichurri recipe in his wallet on a card in her "
                         "handwriting, stained with oil.",
             "acquaintance": "The Forsaken don't eat much. He says it was the hardest thing he's ever had to accept, and he "
-                            "says it with a straight face. He spent his first month cooking for people who politely couldn't "
-                            "taste it.",
+                            "says it with a straight face. He spent his first month cooking for people who said it was lovely and couldn't taste a thing.",
             "companion": "Blood magic came easily. He'd been reading blood on a grill his whole life, and he knows when it's "
                          "ready. The Forsaken find his magic deeply unsettling, mostly since he's so cheerful about it, and "
                          "he doesn't understand what the fuss is about.",
@@ -305,8 +304,7 @@ LAYERS = {
             "acquaintance": "He'll tell you the first year was fine. Anybody who was there with him will tell you it wasn't. "
                             "He was first awake every morning with the fire made before anybody else got up, and he offered "
                             "that as proof he was managing.",
-            "companion": "The sky started answering when he spoke to it. He was frightened of it from the start and polite "
-                         "about being frightened. He's bossy in exactly one way. If he says get down, you get down, since "
+            "companion": "The sky started answering when he spoke to it. He was frightened of it from the start and never raised his voice about it. He's bossy in exactly one way. If he says get down, you get down, since "
                          "sailing taught him that the asking is what gets people killed.",
             "friend": "In his second year the wind did something he hadn't asked for, and a barn went over with people inside. "
                       "Not one person died. A girl of about fifteen broke her leg, and he carried her out himself. He's never been "
@@ -317,7 +315,7 @@ LAYERS = {
         },
         "now": {
             "stranger": "He lives on the high open ground near the Scarlet Crypt, where he can see weather coming for an "
-                        "hour before it arrives. He's tall, polite and friendly, with something careful behind the eyes. He "
+                        "hour before it arrives. He's tall and friendly, with something careful behind the eyes. He "
                         "tells you to get down before you know why.",
             "acquaintance": "He keeps a little distance from everyone, since he thinks distance is safer for other people. "
                             "He's funny when he forgets to be careful, in a dry Norwegian way. He sleeps badly, and he's "

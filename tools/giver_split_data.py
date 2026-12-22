@@ -58,7 +58,7 @@ MOVES = {
           "He thinks it's the same sickness as the cauldrons. I've stitched up enough of what comes out of those "
           "fields to think he's right, and I'd like us both to be wrong.\n\n"
           "Take the zeppelin from Tirisfal to Orgrimmar and a wind rider to Sun Rock. Merrow will be the only Forsaken "
-          "there. Keep the case upright, and don't let the tauren open it, however politely they ask."),
+          "there. Keep the case upright, and don't let the tauren open it, however nicely they ask."),
     "pls_the_school_under_the_island": dict(
         giver="wpl_pf_knight", why="Callahan over the cap; Holt knew the Barovs and already sends you to Caer Darrow",
         A="You've seen the island in Darrowmere, the one with the dead trees and the lit windows. That's Caer Darrow. "
@@ -1197,7 +1197,7 @@ MOVES.update({
           "She's been a long time without good news and has learned not to spend any of it in advance. But the "
           "drivers all described the same ramp, and people inventing a city don't agree about the ramp.",
         A="Take this down the pass and put it in the hand of whoever speaks for that place.\n\n"
-          "It's one question, and it isn't a polite one. The Elder wants to know if they're holding, or if they're "
+          "It's one question, and it isn't a kind one. The Elder wants to know if they're holding, or if they're "
           "three rocks with people standing on them waiting for somebody to notice."),
 
     # ==== The Valley of Trials =======================================================================================

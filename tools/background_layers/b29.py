@@ -48,7 +48,7 @@ LAYERS = {
                          "to the tauren of Freewind Post and signs none of the reports. The tauren have started leaving"
                          " water at the foot of her rise.",
             "friend": "She wants the Freewind guard to take her on properly: rostered, briefed, part of a line. She's "
-                      "asked twice. The answers were polite. She's going to ask a third time, and she's decided what "
+                      "asked twice. The answers were short. She's going to ask a third time, and she's decided what "
                       "she'll say if the answer is the same.",
             "sworn": "She found the one wrong thing that mattered: tracks on the salt leading to a smuggling ring "
                      "trapping creatures to sell and hiding weapons for raiders under the Flats. You followed them with"

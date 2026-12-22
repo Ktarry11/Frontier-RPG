@@ -456,7 +456,7 @@ BATCH = {
     forward=(
         "She wants the Sentinels to take her on properly. Rostered, briefed, part of a line "
         "instead of a woman in the woods.\n\n"
-        "She has asked twice. The answers were polite. She is going to ask a third time and she "
+        "She has asked twice. The answers were short. She is going to ask a third time and she "
         "has decided what she will say if the answer is the same."),
     now=(
         "Northern Ashenvale, walking a route she drew herself, looking for the one wrong "

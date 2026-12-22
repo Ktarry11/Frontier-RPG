@@ -141,7 +141,7 @@ VOICE = {
         "now":
             "He keeps to the high open ground near the Scarlet Crypt, where he can see weather coming an hour before "
             "it arrives. He sleeps badly. He's first awake every morning and has the fire going before anyone else "
-            "is up, and he offers that as proof he's fine. He's polite about being frightened of himself, but you can "
+            "is up, and he offers that as proof he's fine. He makes jokes about being frightened of himself, but you can "
             "still see it.",
         "forward":
             "Sondre wants control, not power, because he has plenty of power, and that's the whole problem. He's "

@@ -168,7 +168,7 @@ def inbound():
         "drivers all described the same ramp, and people inventing a city do not agree about the ramp.",
         [deliver("longstand_query", "Carry Longstand's question to High Elder Namka Windhollow")],
         "Take this down the pass and put it in the hand of whoever speaks for that place.\n\nIt is one "
-        "question and it is not a polite one. I want to know if they are holding, or if they are three "
+        "question and it is not a kind one. I want to know if they are holding, or if they are three "
         "rocks with people standing on them waiting for somebody to notice.",
         "She asks the question I would have been too careful to ask. Tell her we are holding.\n\nTell her "
         "we are holding and that the ramp is the problem and always has been.",

@@ -305,7 +305,7 @@ ZONES["anchorfields"] = dict(name="The Anchorfields", sets=[
              done=("The crawlers have stopped coming for now, and the wardens got a full day's work done. Marks are in "
                    "the box, from Siran.")),
         dict(id="cb_af_estates", title="The Estate's Gardens",
-             desc=("Pinned by House Vaelith's steward, who's very polite about it: the estate's old garden machines "
+             desc=("Pinned by House Vaelith's steward, on paper that cost more than the garden: the estate's old garden machines "
                    "have stopped tending and started guarding, and nobody can get in. The sentinels stand at every "
                    "gate, the repair-drones prune anything that moves and the orchard fowl have gone feral in the "
                    "trees. The hares have dug up the whole south lawn. Clear the gardens so the house can be lived in "

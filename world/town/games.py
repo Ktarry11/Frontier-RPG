@@ -550,7 +550,7 @@ JUDGE_SAYS = [
     (38, "{judge} goes back for seconds without being asked, which is the best thing a judge can do."),
     (30, "{judge} chews for a long time and says it's honest food, and they mean it as praise."),
     (20, "{judge} says it's a brave dish, which is what judges say when they can't think of anything else."),
-    (0, "{judge} eats one bite, smiles very politely and reaches for a drink."),
+    (0, "{judge} eats one bite, smiles with their mouth shut and reaches for a drink."),
 ]
 
 

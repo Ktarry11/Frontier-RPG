@@ -69,8 +69,7 @@ PEOPLE = [
      "The Academy archive holds eight hundred years of lecture notes. Most of them disagree with each other, "
      "which the faculty considers a sign of good health."),
     ("au_tf_human_scholar", "Priya Nair", "human", F, "The Academies",
-     "Chemistry at a university in Kerala, and now the Academy's lectures, where everyone is politely "
-     "confusing. Never so happily lost in my life."),
+     "Chemistry at a university in Kerala, and now the Academy's lectures, where I understand every word and none of the sentences. Never so happily lost in my life."),
     ("au_tf_garden_apprentice", "Pim Ashgrove", "aetherian", M, "The Gardens",
      "My aunt Tamsin runs the Gardens, and I count the gold apples every morning. There were three hundred and"
      " twelve today. If there are fewer tomorrow, I'll know it was you."),
@@ -96,8 +95,7 @@ PEOPLE = [
      "The Conclave sent me to open talks with the High Houses. My people kept records for seven thousand "
      "years, and we're still the young ones in this room."),
     ("au_tf_embassy_transplant", "Daniel Okonkwo", "human", M, "The Ground Embassy",
-     "A schoolteacher from Leeds, explaining the ground to the council. Two hours last week describing a cow, "
-     "and they were very polite about it."),
+     "A schoolteacher from Leeds, explaining the ground to the council. Two hours last week describing a cow, and nobody interrupted me once."),
     ("au_tf_dock_rigger", "Rigger Tamsen Hale", "aetherian", F, "The Skydocks",
      "The long-haulers are older than my grandmother, and they creak like her too. Not once have they dropped "
      "anyone off the rigging."),

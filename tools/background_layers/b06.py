@@ -209,7 +209,7 @@ LAYERS = {
                             "voice carry what his pulse was doing.",
             "companion": "He married Hoa at twenty-seven, and their daughter Linh came two years later. The marriage ended "
                          "when Linh was fourteen, mostly since he was never home, and when he was, he was still in the radar "
-                         "room in his head. Hoa remarried, and they stayed polite.",
+                         "room in his head. Hoa remarried, and they still sent each other cards at new year.",
             "friend": "Linh played the violin, and he took her to every lesson he could. When she was twenty she went to "
                       "Melbourne to study music. She gave him her tuning fork on a cord so he'd have her A-note with him, "
                       "and he wore it to work every night.",

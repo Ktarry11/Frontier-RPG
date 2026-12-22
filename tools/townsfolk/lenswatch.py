@@ -8,8 +8,7 @@ M, F = "male", "female"
 
 PEOPLE = [
     ("lw_tf_cargo_hand", "Cargo Hand Tobias Venn", "aetherian", M, "The Landing",
-     "Mostly trolls with questions come over the gangway from the crown these days. They're polite once "
-     "they've decided you won't shoot them, and that goes both ways."),
+     "Mostly trolls with questions come over the gangway from the crown these days. They'll nod to you once they've decided you won't shoot them, and that goes both ways."),
     ("lw_tf_guest_maid", "Calla Wren", "aetherian", F, "The Guesthouse",
      "The House built the guesthouse for visitors from the ground, and for two years nobody came. Now every "
      "bed's full, and half the guests sleep on the floor because they don't trust a bed that soft."),

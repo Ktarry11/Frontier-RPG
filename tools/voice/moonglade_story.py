@@ -52,7 +52,7 @@ STORY = {
         'Bring a bit extra if you can. Tomas will ruin the first batch, and he knows it.',
     ),
     'mg_a_lantern_for_the_longhouse': (
-        "Keeper Remulos has told me about Ingrid Sandvik's transcript, and I've decided the Circle owes the Wakened more than politeness. I'm sending them a moon lantern lit from the great moonwell, the same kind that hangs over every druid's door in Nighthaven. Take it to Dr. Sandvik at the longhouse, and hang it over the door if she'll let you. It means the Wakened are welcome in any druid's house in Kalimdor, and that we'd like to be welcome in theirs. We should have done it three years ago.",
+        "Keeper Remulos has told me about Ingrid Sandvik's transcript, and I've decided the Circle owes the Wakened more than kind words. I'm sending them a moon lantern lit from the great moonwell, the same kind that hangs over every druid's door in Nighthaven. Take it to Dr. Sandvik at the longhouse, and hang it over the door if she'll let you. It means the Wakened are welcome in any druid's house in Kalimdor, and that we'd like to be welcome in theirs. We should have done it three years ago.",
         "Carry it by the base, not the ring. The flame doesn't like being swung.",
     ),
     'mg_satyrs_in_the_green': (

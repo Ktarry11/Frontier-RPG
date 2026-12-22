@@ -477,7 +477,7 @@ ZONES["sunlit_canopy"] = dict(name="The Sunlit Canopy", sets=[
              desc=("The Weaver of the Mat's notice, translated by a goblin in a hurry: the strands between the "
                    "frond mats are the weavers' work, and things keep breaking them. Crabs cut them, rays tangle in "
                    "them, jellies sting the weavers who mend them, and the murlocs steal the thread. The weaver asks "
-                   "for help in a pattern of light the goblins call very polite. Signed for the Weaver of the Mat."),
+                   "for help in a pattern of light the goblins call lovely. Signed for the Weaver of the Mat."),
              objectives=[K("Kelp Crab", 4, CAN, "Kelp Crabs on the strands"),
                          K("Frond Ray", 3, CAN, "Frond Rays tangled in the strands"),
                          K("Bladder Jelly", 3, CAN, "Bladder Jellies in the Bladder Fields"),

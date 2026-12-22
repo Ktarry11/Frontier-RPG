@@ -205,7 +205,7 @@ LAYERS = {
             "companion": "His bird was Hurra, a saker falcon he raised from a fledgling and flew for eleven years. He had a mews "
                          "behind his parents' house, a glove and weekends in the desert. He says Hurra was the only colleague "
                          "he ever really trusted.",
-            "friend": "He never married. His mother had a list of suitable women and he kept politely failing to meet them. He "
+            "friend": "He never married. His mother had a list of suitable women and he kept finding reasons not to meet them. He "
                       "says he was waiting for someone who'd get up at four to fly a bird, and his mother said such a woman "
                       "didn't exist.",
             "sworn": "He applied for a job abroad once, flying birds for a reserve in Morocco, and got it. He turned it down "

@@ -481,7 +481,7 @@ ZONES["east_azshara"] = dict(name="East Azshara", sets=[
                                      "old Highborne style and crusted with ten thousand years of salt.",
                                      ["Promenade Noble", "Promenade Handmaiden", "Court Tormented"])},
              accept=("The Promenade and the Drowned Court are where the old city stands up out of the water. The dead "
-                     "there don't know they're dead, so don't expect them to stay down politely."),
+                     "there don't know they're dead, so don't expect them to stay down when you knock them over."),
              done=("A comb with a name engraved on the back, from before the Sundering. I'll be up all night with this. "
                    "Thank you, truly, and the marks are under the board, from Lyrenne.")),
         dict(id="cb_ea_highborne_roads", title="The Old Roads of the Highborne",

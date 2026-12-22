@@ -174,7 +174,7 @@ TOPICS = {
                 "What does Kundaraz mean?",
                 "Da water comin' up. Not da sea, because da sea has its own word and it ain't a nice one. Kundaraz is "
                 "water risin' to where you put it, because you put it dere. Everyone in dat port calls it da ruin, "
-                "and when dey want to be polite dey call it da drowned place, which is da same insult in a nicer "
+                "and when dey want to be nice dey call it da drowned place, which is da same insult in a nicer "
                 "hat. A drowned place is somewhere somethin' happened to. Zul'Kundaraz is named for da thing "
                 "happenin'. Da masons signed dere work in da name, and den da water rose over da signature. I think "
                 "dey'd have found dat funny."),
@@ -208,7 +208,7 @@ TOPICS = {
                 "Who comes asking after it?",
                 "Three kinds, and I can tell which before they finish their first sentence. Insurers, who want a "
                 "ship. Families, who want a name, usually get one, and almost never thank me. And then the third "
-                "kind, who ask very politely for everybody who arrived in a particular season. Not a name, a season. "
+                "kind, who ask for everybody who arrived in a particular season. Not a name, a season. "
                 "I've been asked that four times, and every one of them had a good reason ready before I opened my "
                 "mouth. That's how I knew. A man with a good reason to want a list of strangers has already thought "
                 "about what he'll do with it."),

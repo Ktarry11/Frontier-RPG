@@ -217,7 +217,7 @@ GROUP = {
   "g_hate_kind": ["{name} is so polite they'd thank a scorpion for the sting."],
   "g_hate_funny": ["Somebody's poisoned and {name} is joking. At my counter we laugh once the patient's home."],
   "g_hate_brave": ["{name} grabs at everything with no gloves on. I've treated people like that for weeks."],
-  "g_hate_steady": ["The venom's spreading and {name} is ambling, as if poison waited politely."],
+  "g_hate_steady": ["The venom's spreading and {name} is ambling, as if poison stopped for a chat."],
   "g_hate_clever": ["{name} explains every symptom after the patient's collapsed, and venom doesn't attend lectures."],
   "g_hate_honest": ["Whatever {name} thinks comes out undiluted. Some words want a little water first."],
   "g_hate_quiet": ["{name} sees somebody going pale and says nothing. In a pharmacy, that kind of quiet kills."],
