@@ -1888,20 +1888,20 @@ class PortalManager:
             "Western Plaguelands South": {
                 (3, 84): ("The Bulwark", 97, 40),
                 (96, 3): ("Western Plaguelands North", 96, 133),
-                (150, 53): ("The Writhing Deep", 48, 84),           # the zone's cave (tools/handbuilt_plaguelands_caves.py)
+                (150, 53): ("The Writhing Deep", 66, 119),           # the zone's cave (tools/handbuilt_plaguelands_caves.py)
                 (156, 128): ("Scholomance", 60, 97),                # down under Caer Darrow
             },
             "Western Plaguelands North": {
                 (96, 137): ("Western Plaguelands South", 96, 7),
                 (176, 70): ("Eastern Plaguelands West", 7, 80),     # over the Thondroril
-                (146, 28): ("The Weeping Cave", 10, 60),
+                (146, 28): ("The Weeping Cave", 16, 99),
                 (80, 112): ("The Pale Watch", 82, 36),
                 (100, 6): ("Hearthglen", 70, 109),                  # the gate at the top of the King's Road
             },
             "Eastern Plaguelands West": {
                 (3, 80): ("Western Plaguelands North", 172, 70),
                 (167, 80): ("Eastern Plaguelands East", 7, 80),
-                (66, 122): ("The Marris Crypt", 45, 76),
+                (66, 122): ("The Marris Crypt", 62, 119),
                 (40, 5): ("Stratholme", 25, 108),                   # the Main Gate: the Scarlet side
                 (88, 5): ("Stratholme: Service Entrance", 130, 97),  # the service gate: the Scourge's side
             },
@@ -1935,14 +1935,14 @@ class PortalManager:
             },
             "Eastern Plaguelands East": {
                 (3, 80): ("Eastern Plaguelands West", 163, 80),
-                (106, 60): ("The Bone Mines", 10, 90),
+                (106, 60): ("The Bone Mines", 78, 155),
                 (128, 72): ("Light's Hope Chapel", 48, 74),
             },
             # the Plaguelands' caves: one door each, back out to the mouth (arrive two tiles north of it)
-            "The Writhing Deep": {(48, 84): ("Western Plaguelands South", 150, 53)},
-            "The Weeping Cave": {(10, 60): ("Western Plaguelands North", 146, 28)},
-            "The Marris Crypt": {(45, 76): ("Eastern Plaguelands West", 66, 122)},
-            "The Bone Mines": {(10, 90): ("Eastern Plaguelands East", 106, 60)},
+            "The Writhing Deep": {(66, 123): ("Western Plaguelands South", 150, 53)},
+            "The Weeping Cave": {(16, 103): ("Western Plaguelands North", 146, 28)},
+            "The Marris Crypt": {(62, 123): ("Eastern Plaguelands West", 66, 122)},
+            "The Bone Mines": {(78, 159): ("Eastern Plaguelands East", 106, 60)},
             "Scourge Cave": {
                 (45, 68): ("Eastern Tirisfal", 52, 116),
             },
