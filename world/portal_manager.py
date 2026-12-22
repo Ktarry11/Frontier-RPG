@@ -1245,7 +1245,7 @@ class PortalManager:
             },
             "The Upper Boughs": {
                 (74, 86): ("The Middle Boughs", 20, 20),            # down the Root Stair: arrive (20,18) on the terraces
-                (68, 66): ("The Stormsplit", 40, 6),                # into the lightning split: arrive (40,4)
+                (68, 66): ("The Stormsplit", 52, 6),                # into the lightning split
                 (90, 52): ("The Cloudbreak", 32, 118),              # up the Cloud Way: arrive (32,116) on the last branches
                 (90, 105): ("Highrest", 48, 8),                     # out over the cloud: arrive (48,6) at the Windgate
             },
@@ -1253,7 +1253,7 @@ class PortalManager:
                 (48, 2): ("The Upper Boughs", 90, 103),             # back to the ring: arrive (90,101) on the platform
             },
             "The Stormsplit": {
-                (40, 2): ("The Upper Boughs", 65, 70),              # out of the split: arrive (65,68) on the ring
+                (52, 1): ("The Upper Boughs", 65, 70),              # out of the split: arrive (65,68) on the ring
             },
             "The Cloudbreak": {
                 (32, 120): ("The Upper Boughs", 90, 57),            # back down the Cloud Way: arrive (90,55) on the ring
@@ -1366,9 +1366,9 @@ class PortalManager:
                 (231, 140): ("The Stormbelt", 5, 88),            # back east into the storm
                 (154, 100): ("Wardenrise", 124, 48),            # in at Wardenrise's east gate
                 (124, 100): ("Wardenrise", 5, 48),              # in at the west gate, from the Trenches
-                (139, 8): ("The Sallyports", 44, 4),            # down the North Bastion's sally stair
-                (139, 188): ("The Bastion Undercroft", 44, 4),  # down under the Fallen Bastion
-                (24, 14): ("The Hollow Nest", 44, 85),          # into the foot of the tallest spire
+                (139, 8): ("The Sallyports", 70, 6),            # down the North Bastion's sally stair
+                (139, 188): ("The Bastion Undercroft", 60, 6),  # down under the Fallen Bastion
+                (24, 14): ("The Hollow Nest", 64, 135),          # into the foot of the tallest spire
                 (196, 0): ("The Drydock Reach", 5, 40),         # north out of the Supply Yards to the shipyards
                 (139, 150): ("The Sundered Bastion: The Keep", 80, 6),       # in at the keep's gate
                 (131, 178): ("The Sundered Bastion: The Footings", 75, 6),   # down the stair to the footings
@@ -1382,9 +1382,9 @@ class PortalManager:
                 (75, 0): ("The Veyrward March", 131, 183),       # back up the stair
                 (149, 128): ("The Veyrward March", 131, 183),    # the fast exit past the Engineer-Commander
             },
-            "The Sallyports": {(44, 1): ("The Veyrward March", 139, 12)},
-            "The Bastion Undercroft": {(44, 1): ("The Veyrward March", 139, 183)},
-            "The Hollow Nest": {(44, 88): ("The Veyrward March", 24, 18)},
+            "The Sallyports": {(70, 1): ("The Veyrward March", 139, 12)},
+            "The Bastion Undercroft": {(60, 1): ("The Veyrward March", 139, 183)},
+            "The Hollow Nest": {(64, 139): ("The Veyrward March", 24, 18)},
             # Wardenrise (tools/handbuilt_caelora_wardenrise.py): the fortress in the wall, a gate on each side
             "Wardenrise": {
                 (129, 48): ("The Veyrward March", 160, 100),     # out of the east gate into the Supply Yards' side
@@ -1395,16 +1395,16 @@ class PortalManager:
                 (0, 40): ("The Veyrward March", 196, 5),         # back down the road to the March's Supply Yards
                 (225, 96): ("The Celestial Expanse", 5, 136),    # east, off the Foundry, to the Silent Forge
                 (66, 100): ("Ribhold", 137, 42),                # up the bow's gangway into Ribhold
-                (14, 186): ("The Hollow Bole", 6, 5),           # into the fallen trunk at the Felling's foot
-                (110, 4): ("The Ballast Hold", 48, 4),          # up the condemned hull's gangway
-                (219, 126): ("The Slag Run", 44, 4),            # down the drain-keepers' stair
+                (14, 186): ("The Hollow Bole", 10, 6),           # into the fallen trunk at the Felling's foot
+                (110, 4): ("The Ballast Hold", 74, 6),          # up the condemned hull's gangway
+                (219, 126): ("The Slag Run", 72, 6),            # down the drain-keepers' stair
                 (104, 193): ("The Admiralty Yards: The Slipways", 75, 124),    # under the yard's furnace hall
                 (150, 189): ("The Admiralty Yards: The Flagship", 85, 104),    # up into the Rootcutter's cradle
             },
             "Ribhold": {(143, 42): ("The Drydock Reach", 71, 100)},  # down the bow's gangway onto the Long Slips
-            "The Hollow Bole": {(6, 2): ("The Drydock Reach", 14, 181)},
-            "The Ballast Hold": {(48, 1): ("The Drydock Reach", 110, 9)},
-            "The Slag Run": {(44, 1): ("The Drydock Reach", 214, 124)},
+            "The Hollow Bole": {(10, 1): ("The Drydock Reach", 14, 181)},
+            "The Ballast Hold": {(74, 1): ("The Drydock Reach", 110, 9)},
+            "The Slag Run": {(72, 1): ("The Drydock Reach", 214, 124)},
             # the Admiralty Yards (tools/handbuilt_admiralty_slipways.py, tools/handbuilt_admiralty_flagship.py):
             # two wings, two doors on the Great Slip, a fast exit out of each past its last boss
             "The Admiralty Yards: The Slipways": {

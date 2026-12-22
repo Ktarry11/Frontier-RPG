@@ -42,6 +42,16 @@ THE WHALE FALL
   Gnawmaw                Her young go for the healer (pull them off); Bored Into, a doom (cure the disease).
   Morrow                 The Long Hook, takes somebody (burst them free); Working the Line, a row (brace).
   What Ate the Whale     Swallowed Whole, a healing absorb (heal them free); Closes Its Mouth, shared by everyone (all brace).
+THE WORLD TREE'S STORMSPLIT
+  Old Charwing           Struck Twice jumps (dispel the magic); Can't Fold Its Wings, on a row (brace).
+  The Caught Storm       Goes Round Again (interrupt it); Looking for a Way Out, stacks on the tank (cover them).
+CAELORA, a boss a cave
+  Gnashmother            Another Door Goes, her drones (kill them); Bites Through, a warned blow (brace).
+  Warleader Kaskra       Pinned to the Crossing, takes somebody (burst them free); Bring the Warband Down, on a row (brace).
+  Mother Skreeva         Her brood goes for the healer (pull them off); Off the Ledge, shared by everyone (all brace).
+  Grandfather Pith       Once Upon a Time slows the healer (remove the curse); Breathes Out jumps (cure the disease).
+  Idris Kade             Chained to the Keel, takes somebody (burst them free); Marks You Down, stacks on the tank (cover them).
+  Clinkerhide            Skin of Clinker: every blow that lands is answered (stop hitting it); Sets Round Your Feet, a healing absorb.
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -239,3 +249,55 @@ class WhatAteTheWhale(OldCaveBoss):
     MECHS = [M("absorb", "Swallowed Whole", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="shadow",
                punish=(3, 8)),
              M("soak", "Closes Its Mouth", every=(6, 5), first=4, turns=2, power=(1.4, 2.6), school="shadow")]
+
+
+# ============================================================================== THE STORMSPLIT
+@boss("Old Charwing")
+class OldCharwing(OldCaveBoss):
+    MECHS = [M("spread", "Struck Twice", every=(4, 3), first=2, power=(0.2, 0.4), dispel="magic", school="nature"),
+             M("row", "Can't Fold Its Wings", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="nature")]
+
+
+@boss("The Caught Storm")
+class TheCaughtStorm(OldCaveBoss):
+    MECHS = [M("cast", "Goes Round Again", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="nature", punish=(3, 8)),
+             M("vuln", "Looking for a Way Out", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4),
+               punish=(4, 8))]
+
+
+# ============================================================================== CAELORA: THE MARCH AND THE REACH
+@boss("Gnashmother")
+class Gnashmother(OldCaveBoss):
+    MECHS = [M("summon", "Another Door Goes", every=(7, 6), first=2, creature="Sallyport Drone", count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6)),
+             M("blow", "Bites Through", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Warleader Kaskra Bloodcrest")
+class WarleaderKaskra(OldCaveBoss):
+    MECHS = [M("remove", "Pinned to the Crossing", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("row", "Bring the Warband Down", every=(5, 4), first=3, turns=2, power=(0.45, 1.1), school="physical")]
+
+
+@boss("Mother Skreeva")
+class MotherSkreeva(OldCaveBoss):
+    MECHS = [M("fixate", "From Every Cell", every=(5, 4), first=2, creatures=["Nest Fledgling"]),
+             M("soak", "Off the Ledge", every=(6, 5), first=3, turns=2, power=(1.3, 2.4), school="nature")]
+
+
+@boss("Grandfather Pith")
+class GrandfatherPith(OldCaveBoss):
+    MECHS = [M("slow", "Once Upon a Time", every=(6, 5), first=3, at="healer", power=(45, 60), turns=(4, 4), dispel="curse"),
+             M("spread", "Breathes Out", every=(4, 3), first=2, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+@boss("Salvage-Master Idris Kade")
+class SalvageMasterIdrisKade(OldCaveBoss):
+    MECHS = [M("remove", "Chained to the Keel", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="physical"),
+             M("vuln", "Marks You Down", every=(3, 2), first=2, cap=(5, 4), per=(0.08, 0.13), power=(0.7, 1.2), spill=(0.3, 0.4), punish=(4, 8))]
+
+
+@boss("Clinkerhide")
+class Clinkerhide(OldCaveBoss):
+    MECHS = [M("wall", "Skin of Clinker", every=(6, 5), first=4, power=(-0.6, -0.7), turns=2, thorns=(0.12, 0.25)),
+             M("absorb", "Sets Round Your Feet", every=(7, 6), first=2, fill=(0.16, 0.26), turns=(4, 4), burst=(0.25, 0.6), school="fire",
+               punish=(3, 8))]

@@ -1,344 +1,149 @@
 """
-Hand-built underground of the Veyrward March (project doc claude/caelora_24_48_brief.md). Kyle's standing rules: rooms
-with loops, no hallway simulators, no blobs, shapes that vary from the caves before (drawer-stacks, a zigzag tear, a
-spiral, a branching growth, nested rings, a processional, a switchback, a ladder, a braided channel, a starburst, a
-herringbone, a circuit), and "zones in zones": each cave has a part that doesn't look like the rest.
+Hand-built underground of the Veyrward March (project doc claude/caelora_24_48_brief.md). Rebuilt 22 Dec 2026 (Kyle: "make them more
+unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE SALLYPORTS      under the North Bastion, 37: one boss.
-                      MAN-MADE, A COMB. The wall's sally tunnels: one long gallery running under the wall, and the
-                      sally tunnels going off it in a row like the teeth of a comb, each ending at a hidden door the
-                      garrison used to slip out behind the Veyr. The Gnawers have come up from below and chewed round
-                      burrows between the teeth, so the comb loops through their warren (the zone in the zone).
+  THE SALLYPORTS      under the North Bastion, 37. A COMB. One long gallery under the wall with the sally tunnels going off it, and
+                      the Gnawers' burrows chewed through between them. What you remember: every one of those tunnels ended in a
+                      hidden door, and all the doors are gone. She's got them. Her nest is made of them.
+  THE BASTION UNDERCROFT under the Fallen Bastion, 38-39. A FIGURE EIGHT. Two cloisters round one crossing, the south one open to the
+                      sky where the Veyr came through. What you remember: the garrison's armour. The warleader's had every suit of
+                      it stood up along the chapel walls, and it's been polished.
+  THE HOLLOW NEST     inside the Roost Spires, 40-41. A SHAFT. One great draught going up the middle of the spire, and the war-birds'
+                      cells all round it. What you remember: there's a row of perches along the edge of it, smallest first, and
+                      it takes a moment to see that it's a queue.
 
-  THE BASTION UNDERCROFT under the Fallen Bastion, 38-39, the March's story cave: one boss.
-                      MAN-MADE, A FIGURE EIGHT. The bastion's stores and chapel: two square cloisters of vaults sharing
-                      one crossing in the middle. The Veyr broke in through the roof of the south cloister when the
-                      bastion fell, and its middle is open to the sky now, nests built in the rubble (the zone in the
-                      zone). Their warleader holds the crossing.
-
-  THE HOLLOW NEST     inside the Roost Spires, 40-41: one boss.
-                      NATURAL, A HONEYCOMB. The biggest spire is hollow, and the Veyr's war-birds have nested in it
-                      for generations: round cells packed together, each opening into its neighbours, and at the top
-                      the matriarch's cell, bigger than the rest, where the brood is raised.
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Sallyports      (44,1)  <-> the March (139,8), the North Bastion's tip
-  the Bastion Undercroft (44,1)  <-> the March (139,188), the Fallen Bastion
-  the Hollow Nest     (44,88) <-> the March (24,14), the Roost Spires
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
 import math
-import os
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
+from tools.cave_kit import CaveKit, lobes, poly, rect, room
 
 PARENT = "The Veyrward March"
-SALLY = "The Sallyports"
-CROFT = "The Bastion Undercroft"
-NEST = "The Hollow Nest"
-
-_PROP_INDEX = {}
+SALLY, CROFT, NEST = "The Sallyports", "The Bastion Undercroft", "The Hollow Nest"
+SK, UD, GZ, DW = "sky/ground/", "underdark/materials/", "gallery_zero/ground/", "deadwind/ground/"
 
 
-def _dir(name):
-    for d in ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/"):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    if not _PROP_INDEX:
-        import glob
-        for path in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(path)[:-4], os.path.dirname(path) + "/")
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
-
-
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
-
-
-def _seg(b, a, z, w):
-    """A cut tunnel: straight, square-ish, the width w."""
-    (ax, ay), (zx, zy) = a, z
-    if ax == zx:
-        _rect(b, int(ax - w // 2), min(ay, zy), int(ax + (w - 1) // 2), max(ay, zy))
-    elif ay == zy:
-        _rect(b, min(ax, zx), int(ay - w // 2), max(ax, zx), int(ay + (w - 1) // 2))
-    else:
-        tube(b, [a, z], w / 2, w / 2, ph=0.0)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/sky/baked_{slug}", seed=seed, **kw)
 
 
 # ============================================================================================ THE SALLYPORTS
-SALLY_SIZE = (92, 72)
-SALLY_PORTAL = (44, 1)
-SALLY_BAKED = "assets/tiles/sky/baked_sallyports"
-SALLY_BOSSES = {}
-SALLY_CHESTS = []
-SALLY_ROOMS = {}
-SPINE_Y = 14
-TEETH_X = [10, 24, 38, 52, 66, 80]
-TOOTH_END = 56
-#: the Gnawers' burrows, chewed between the teeth: (x, y, r)
-BURROWS = [(17, 30, 5), (31, 44, 5), (45, 28, 6), (59, 42, 5), (73, 30, 5), (45, 50, 7)]
-GNAW_LAIR = (45, 50)
+_WALLWORK = [("ff_lance_rack", 3), ("ff_barricade", 3), ("ab_plate_shelves", 4), ("ab_rivet_bin", 3), ("sk_cold_brazier", 3), ("ff_artillery_post", 4)]
+_CHEWED = [("den_rock_rubble", 3), ("den_nest_mound", 3), ("bone_pile", 3), ("den_stalagmites", 3)]
+_TEETH = (16, 48, 92, 124)
+P_SALLY = _plan(
+    "sallyports", 931, size=(140, 116), door=(70, 1), start=(70, 6),
+    desc="The North Bastion's sally tunnels: one long gallery under the wall, and the sallies going off it to where the hidden doors used "
+         "to be. The doors have gone. Something's been chewing through from one tunnel to the next.",
+    rooms={
+        "The Guard Stair": room(rect(58, 4, 82, 15, 1), "paving"),
+        "The Long Gallery": room(rect(6, 20, 134, 34, 1), "paving"),
+        **{f"The {n} Sally": room(rect(x - 7, 34, x + 7, 88, 1), "paving", edge=_WALLWORK if i % 2 else [("ff_lance_rack", 3), ("ab_armour_rack", 4), ("sk_cold_brazier", 3)])
+           for i, (n, x) in enumerate(zip(("West", "Inner West", "Inner East", "East"), _TEETH))},
+        "The First Burrow": room(lobes((32, 60, 9, 9)), "mud", "wall_raw", _CHEWED),
+        "The Second Burrow": room(lobes((108, 60, 9, 9)), "mud", "wall_raw", _CHEWED),
+        "The Nest of Doors": room(lobes((70, 84, 25, 20), (70, 60, 13, 12)), "mud", "wall_raw", []),
+    },
+    links=[([(70, 13), (70, 24)], 9, "paving"), ([(20, 58), (44, 62)], 7, "mud"), ([(96, 62), (120, 58)], 7, "mud"),
+           ([(48, 82), (60, 86)], 7, "mud"), ([(92, 82), (80, 86)], 7, "mud"), ([(16, 84), (30, 96), (52, 94)], 7, "mud"),
+           ([(124, 84), (110, 96), (88, 94)], 7, "mud")],
+    floors={"paving": (SK + "ae_grand_paving", .60), "mud": (GZ + "gz_dig_mud", .90)},
+    walls={"wall": (SK + "sk_storm_rock", .50), "wall_raw": (UD + "ud_wet_rock", .56)},
+    bosses=[(70, 86, "Gnashmother")], final="Gnashmother", chests=[(16, 84), (124, 84), (70, 56)],
+    edge=_WALLWORK, bits=[("den_rock_rubble", 1), ("skull_pile", 1), ("ab_chain_coil", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.34}, light={"layer": "light_ember_underglow", "strength": 0.12, "breathe": 0.2}),
+    dressing=[
+        # her nest
+        *[("ab_vault_door", round(70 + 19 * math.cos(math.radians(a))), round(86 + 14 * math.sin(math.radians(a))), 4, "core") for a in (0, 35, 70, 110, 145, 180, 215, 325)],
+        ("den_nest_mound", 62, 80, 4, "core"), ("den_nest_mound", 79, 80, 4, "core"), ("den_egg_cluster", 60, 94, 3, "core"), ("den_egg_cluster", 80, 94, 3, "core"),
+        *[("ae_candelabra", x, 23, 3, "core") for x in (30, 60, 80, 110)], ("ae_sigil_banner", 62, 8, 4, "core"), ("ae_sigil_banner", 78, 8, 4, "core"),
+        ("ab_war_table", 38, 28, 4, "core"), ("ab_training_dummy", 102, 27, 3, "core"),
+        *[("sk_ruin_corner", x, 85, 4, "core") for x in _TEETH[1:3]],
+    ])
 
-
-def build_sally():
-    W, H = SALLY_SIZE
-    zone = Tilemap(SALLY, W, H, "The North Bastion's sally tunnels: one long gallery under the wall and the sallies going "
-                                "off it like the teeth of a comb, each to a hidden door, and between them the round "
-                                "burrows the Gnawers have chewed up from below.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SALLY_PORTAL
-    L = CaveLayout(zone, (px, py + 3))
-    b = L.b
-    _seg(b, (px, 0), (px, SPINE_Y), 4)                                       # the stair down from the bastion
-    _rect(b, 6, SPINE_Y - 3, 84, SPINE_Y + 2)                                # the gallery
-    for x in TEETH_X:
-        _seg(b, (x, SPINE_Y), (x, TOOTH_END), 4)                             # the sallies
-        _rect(b, x - 3, TOOTH_END - 2, x + 3, TOOTH_END + 4)                 # each one's hidden door
-    for (x, y, r) in BURROWS:
-        cavern(b, x, y, r, r - 1, 20, ph=x * 0.1)
-    # the burrows chew through the teeth either side, so the comb loops
-    for (x, y, r) in BURROWS[:5]:
-        tube(b, [(x - 8, y), (x + 8, y)], 2.4, 2.4, ph=y * 0.2)
-    tube(b, [(45, 28), (45, 50)], 2.6, 2.6, ph=1.3)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Gallery": (6, SPINE_Y - 3, 78, 6), "The Warren": (10, 22, 70, 36)}
-    for i, x in enumerate(TEETH_X):
-        rooms[f"Sally Door {i + 1}"] = (x - 3, TOOTH_END - 2, 6, 6)
-    chests = [(TEETH_X[0], TOOTH_END + 2), (TEETH_X[-1], TOOTH_END + 2), (24, 20)]
-    _place(zone, L, SALLY, "Gnashmother", GNAW_LAIR, chests, rooms, SALLY_BOSSES, SALLY_CHESTS, SALLY_ROOMS)
-    return zone, L
-
-
-def dress_sally(zone, L):
-    """The garrison's kit along the gallery, barricades at the hidden doors, the Gnawers' mess in the burrows."""
-    P = _snapped(zone, L)
-    for x in (16, 44, 72):
-        P("ae_crystal_crates", x, SPINE_Y - 1, 3)
-    for x in TEETH_X[1::2]:
-        P("ff_barricade", x, TOOTH_END + 2, 3)
-    for (x, y, r) in BURROWS[::2]:
-        P("fe_bone_pile", x + 2, y, 2, solid=False)
-    P("cs_gnawer_burrow", 48, 52, 3)
-    return zone, L
-
-
-def build_sally_full():
-    zone, L = build_sally()
-    dress_sally(zone, L)
-    L.finish([SALLY_PORTAL] + list(SALLY_BOSSES.values()) + SALLY_CHESTS)
-    return zone, L
-
-
-SALLY_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                     light={"layer": "light_ember_underglow", "strength": 0.14, "breathe": 0.2})
-
-
-def generate_sally():
-    zone, _L = build_sally_full()
-    register_baked(zone, SALLY_BAKED)
-    for k, v in SALLY_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
-# ============================================================================================ THE UNDERCROFT
-CROFT_SIZE = (88, 96)
-CROFT_PORTAL = (44, 1)
-CROFT_BAKED = "assets/tiles/sky/baked_undercroft"
-CROFT_BOSSES = {}
-CROFT_CHESTS = []
-CROFT_ROOMS = {}
-#: the two cloisters: (x0, y0, x1, y1), each a ring of vaults round a solid middle
-NORTH_CLOISTER = (14, 10, 74, 46)
-SOUTH_CLOISTER = (14, 50, 74, 88)
-CROSSING = (44, 48)
-#: the hole the Veyr broke in through: the south cloister's middle, open to the sky
-BREAK_IN = (44, 70, 12)
-
-
-def _cloister(b, box, w=6):
-    x0, y0, x1, y1 = box
-    _rect(b, x0, y0, x1, y0 + w - 1)
-    _rect(b, x0, y1 - w + 1, x1, y1)
-    _rect(b, x0, y0, x0 + w - 1, y1)
-    _rect(b, x1 - w + 1, y0, x1, y1)
-
-
-def build_croft():
-    W, H = CROFT_SIZE
-    zone = Tilemap(CROFT, W, H, "The Fallen Bastion's undercroft: two cloisters of vaults sharing one crossing, the "
-                                "south one's roof broken in where the Veyr came through, their nests in the rubble.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = CROFT_PORTAL
-    L = CaveLayout(zone, (px, py + 3))
-    b = L.b
-    _seg(b, (px, 0), (px, NORTH_CLOISTER[1] + 2), 4)                          # down the bastion's stair
-    _cloister(b, NORTH_CLOISTER)
-    _cloister(b, SOUTH_CLOISTER)
-    _rect(b, CROSSING[0] - 5, NORTH_CLOISTER[3] - 6, CROSSING[0] + 5, SOUTH_CLOISTER[1] + 6)   # the crossing
-    _seg(b, (CROSSING[0], NORTH_CLOISTER[1] + 6), (CROSSING[0], NORTH_CLOISTER[3] - 6), 4)    # the north nave
-    # the vaults off the north cloister's outer walls: stores and a chapel
-    for (x, y) in [(8, 20), (8, 36), (80, 20), (80, 36)]:
-        _rect(b, 4, y - 3, 16, y + 3) if x < 40 else _rect(b, 72, y - 3, 84, y + 3)
-    # the break-in: the south cloister's middle, opened up to the sky
-    cavern(b, BREAK_IN[0], BREAK_IN[1], BREAK_IN[2], BREAK_IN[2] - 2, 0, ph=0.7)
-    for (x, y) in [(20, 70), (68, 70)]:
-        tube(b, [(x, y), (BREAK_IN[0], BREAK_IN[1])], 2.6, 2.6, ph=x * 0.1)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The North Cloister": (NORTH_CLOISTER[0], NORTH_CLOISTER[1], 60, 36),
-             "The Crossing": (CROSSING[0] - 5, NORTH_CLOISTER[3] - 6, 10, 12),
-             "The South Cloister": (SOUTH_CLOISTER[0], SOUTH_CLOISTER[1], 60, 38),
-             "The Break-In": (BREAK_IN[0] - 12, BREAK_IN[1] - 12, 24, 24),
-             "The Chapel Vault": (76, 33, 8, 7), "The Bolt Store": (4, 17, 8, 7)}
-    chests = [(6, 36), (82, 20), (44, 84)]
-    _place(zone, L, CROFT, "Warleader Kaskra Bloodcrest", CROSSING, chests, rooms, CROFT_BOSSES, CROFT_CHESTS,
-           CROFT_ROOMS)
-    return zone, L
-
-
-def dress_croft(zone, L):
-    """The garrison's stores in the north cloister, the Veyr's nests and totems in the broken south."""
-    P = _snapped(zone, L)
-    for (x, y) in [(18, 14), (70, 14), (18, 42), (70, 42)]:
-        P("ae_crystal_crates", x, y, 3)
-    P("ae_banner", 82, 36, 5)
-    P("vy_feather_banner", 44, 52, 5)
-    for (x, y) in [(36, 64), (52, 76), (40, 78)]:
-        P("vy_nest_bowl", x, y, 3)
-    P("vy_clan_totem", 52, 64, 5)
-    P("vy_talon_brazier", 34, 74, 3, solid=False)
-    return zone, L
-
-
-def build_croft_full():
-    zone, L = build_croft()
-    dress_croft(zone, L)
-    L.finish([CROFT_PORTAL] + list(CROFT_BOSSES.values()) + CROFT_CHESTS)
-    return zone, L
-
-
-CROFT_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.44},
-                     light={"layer": "light_cave_skylight", "strength": 0.22, "breathe": 0.1})
-
-
-def generate_croft():
-    zone, _L = build_croft_full()
-    register_baked(zone, CROFT_BAKED)
-    for k, v in CROFT_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
+# ============================================================================================ THE BASTION UNDERCROFT
+_STORES = [("ab_plate_shelves", 4), ("ff_salvage", 3), ("wt_sap_barrels", 3), ("sk_cold_brazier", 3), ("ab_rivet_bin", 3), ("sk_broken_column", 4)]
+_ROOST = [("wt_harpy_nest", 3), ("wt_harpy_nest", 3), ("sk_ruin_corner", 4), ("wt_wind_charms", 4), ("sk_rubble_flowers", 3)]
+P_CROFT = _plan(
+    "undercroft", 937, size=(120, 140), door=(60, 1), start=(60, 6),
+    desc="The Fallen Bastion's undercroft: two cloisters of vaults and one crossing between them, with the south roof broken in where the "
+         "Veyr came through. The garrison's armour's all been stood up along the walls. Somebody's been looking after it.",
+    rooms={
+        "The Stores": room(rect(12, 12, 108, 26, 2), "paving"),
+        "The West Vaults": room(rect(12, 26, 28, 52, 1), "paving"),
+        "The East Vaults": room(rect(92, 26, 108, 52, 1), "paving"),
+        "The Chapel": room(rect(40, 32, 80, 56, 2), "chapel", edge=[]),
+        "The Crossing": room(poly((40, 60), (80, 60), (88, 71), (80, 82), (40, 82), (32, 71)), "paving", edge=[]),
+        "The West Walk": room(rect(12, 88, 28, 128, 2), "broken", "wall_veyr", _ROOST),
+        "The East Walk": room(rect(92, 88, 108, 128, 2), "broken", "wall_veyr", _ROOST),
+        "The Fallen Roof": room(lobes((60, 110, 23, 18)), "nest", "wall_veyr", []),
+    },
+    links=[([(60, 6), (60, 16)], 9, "paving"), ([(60, 24), (60, 34)], 8, "paving"), ([(20, 50), (24, 62), (38, 68)], 8, "paving"),
+           ([(100, 50), (96, 62), (82, 68)], 8, "paving"), ([(60, 54), (60, 62)], 9, "chapel"), ([(60, 80), (60, 94)], 9, "broken"),
+           ([(42, 76), (24, 92)], 8, "broken"), ([(78, 76), (96, 92)], 8, "broken"), ([(26, 112), (40, 112)], 8, "broken"), ([(80, 112), (94, 112)], 8, "broken")],
+    floors={"paving": (SK + "ae_grand_paving", .66), "chapel": (GZ + "gz_mosaic_worn", .70), "broken": (DW + "dw_broken_cobble", .80), "nest": (SK + "vy_nest_floor", .86)},
+    walls={"wall": (SK + "sk_storm_rock", .50), "wall_veyr": (SK + "vy_carved_wall", .54)},
+    bosses=[(60, 71, "Warleader Kaskra Bloodcrest")], final="Warleader Kaskra Bloodcrest", chests=[(18, 18), (102, 18), (60, 122)],
+    edge=_STORES, bits=[("den_rock_rubble", 1), ("wt_fallen_leaf", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.28}, light={"layer": "light_cave_skylight", "strength": 0.2, "breathe": 0.1}),
+    dressing=[
+        # the garrison, stood to attention
+        *[("ab_armour_rack", x, y, 4, "core") for x in (44, 76) for y in (38, 45, 52)], *[("ab_knight_statue", x, y, 4, "core") for x in (50, 70) for y in (36,)],
+        ("ae_winged_guardian", 60, 38, 6, "core"), ("ae_candelabra", 54, 41, 3, "core"), ("ae_candelabra", 66, 41, 3, "core"), ("ab_scroll_brazier", 52, 53, 3, "core"),
+        ("ab_scroll_brazier", 69, 53, 3, "core"),
+        # the crossing: whose it was, and whose it is
+        ("ae_sigil_banner", 44, 64, 4, "core"), ("ae_sigil_banner", 76, 64, 4, "core"), ("wt_skull_rack", 44, 80, 4, "core"), ("wt_skull_rack", 76, 80, 4, "core"),
+        ("wt_war_totem", 38, 72, 4, "core"), ("wt_war_totem", 82, 72, 4, "core"),
+        # the hole in the roof
+        ("wt_wyvern_nest", 48, 104, 5, "core"), ("wt_wyvern_nest", 72, 104, 5, "core"), ("sk_fallen_column", 52, 118, 4, "core"), ("sk_dome_fragment", 72, 119, 5, "core"),
+        ("sk_float_cluster", 60, 101, 4, "core"), ("wt_skull_bonfire", 60, 113, 3, "core"), ("sk_heather_clump", 44, 112, 3, "core"),
+        *[("sk_stone_lantern", x, y, 4, "core") for x in (20, 100) for y in (30, 46)],
+    ])
 
 # ============================================================================================ THE HOLLOW NEST
-NEST_SIZE = (88, 92)
-NEST_PORTAL = (44, 88)
-NEST_BAKED = "assets/tiles/sky/baked_hollow_nest"
-NEST_BOSSES = {}
-NEST_CHESTS = []
-NEST_ROOMS = {}
-CELL_R = 5
-#: the honeycomb: cells on a hex grid, rising from the way in at the bottom to the matriarch's cell at the top
-CELL_STEP = 17.0
-MATRIARCH = (44, 16, 10)
+_CELL = [("wt_harpy_nest", 3), ("wt_wind_charms", 4), ("wt_dead_stub", 4), ("sk_column_nest", 4), ("wt_fork_boulder", 3), ("wt_wyvern_nest", 4)]
+SX, SY = 64, 72                                              # the shaft
+_ring = [(round(SX + 44 * math.cos(math.radians(a)), 1), round(SY + 36 * math.sin(math.radians(a)), 1)) for a in range(90, 451, 20)]
+P_NEST = _plan(
+    "hollow_nest", 941, size=(128, 140), door=(64, 139), start=(64, 135),
+    desc="The hollow inside the tallest of the Roost Spires. There's a draught going up the middle of it that'd take your hat, and the "
+         "war-birds' cells are all round the edge. There's a line of small perches by the drop, and they're all in order.",
+    rooms={
+        "The Foot of the Spire": room(lobes((64, 124, 16, 11)), "nest"),
+        "The Draught": room(lobes((SX, SY, 24, 18)), "ledge", edge=[]),
+        "The Low Cells": room(lobes((24, 98, 15, 12), (104, 98, 15, 12)), "nest"),
+        "The Keepers' Cells": room(lobes((17, 64, 13, 13), (111, 64, 13, 13)), "nest", edge=[("wt_bamboo_cage", 4), ("wt_harpy_nest", 3), ("wt_rope_hooks", 3), ("ff_salvage", 3)]),
+        "The High Cells": room(lobes((29, 34, 14, 11), (99, 34, 14, 11)), "nest"),
+        "The Matriarch's Cell": room(lobes((64, 20, 24, 16)), "down", "wall_down", []),
+    },
+    links=[(_ring, 8, "nest"), ([(64, 114), (64, 86)], 8, "ledge"), ([(22, 72), (44, 72)], 7, "ledge"), ([(84, 72), (106, 72)], 7, "ledge"),
+           ([(64, 58), (64, 32)], 8, "ledge"), ([(40, 30), (48, 24)], 7, "down"), ([(88, 30), (80, 24)], 7, "down")],
+    floors={"nest": (SK + "vy_nest_floor", .80), "ledge": (SK + "vy_feather_ledge", .76), "down": (SK + "vy_down_floor", .74)},
+    walls={"wall": (SK + "vy_spire_wall", .54), "wall_down": (SK + "vy_nest_wall", .58)},
+    bosses=[(64, 21, "Mother Skreeva")], final="Mother Skreeva", chests=[(18, 100), (112, 60), (28, 32)],
+    edge=_CELL, bits=[("wt_fallen_leaf", 1), ("den_leg_bones", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.26}, light={"layer": "light_cave_skylight", "strength": 0.2, "breathe": 0.12}),
+    dressing=[
+        # the draught, and the queue for it
+        ("lk_updraft", 64, 74, 7, "core"), ("lk_wind_v", 56, 68, 5, False), ("lk_wind_v", 73, 68, 5, False),
+        *[("sk_column_nest", x, 86, h, "core") for x, h in zip((47, 51, 55, 72, 76, 81), (2, 2, 3, 3, 4, 5))],
+        ("wt_wind_charms", 44, 64, 5, "core"), ("wt_wind_charms", 84, 64, 5, "core"),
+        # hers
+        ("wt_wyvern_nest", 64, 12, 7, "core"), ("wt_harpy_nest", 50, 16, 4, "core"), ("wt_harpy_nest", 79, 16, 4, "core"), ("den_egg_cluster", 54, 27, 3, "core"),
+        ("den_egg_cluster", 75, 27, 3, "core"), ("bone_pile", 48, 25, 3, "core"), ("bone_pile", 82, 25, 3, "core"),
+        ("sk_stone_lantern", 56, 118, 4, "core"), ("sk_stone_lantern", 73, 118, 4, "core"),
+    ])
+
+KIT = CaveKit("veyrward_march", {SALLY: P_SALLY, CROFT: P_CROFT, NEST: P_NEST})
 
 
-def _cells():
-    out = []
-    for row in range(4):
-        y = 78 - row * CELL_STEP * 0.87
-        n = 5 if row % 2 == 0 else 4
-        x0 = 44 - (n - 1) * CELL_STEP / 2
-        for i in range(n):
-            out.append((x0 + i * CELL_STEP, y, row))
-    return out
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-def build_nest():
-    W, H = NEST_SIZE
-    zone = Tilemap(NEST, W, H, "The hollow inside the tallest of the Roost Spires: the war-birds' cells packed like a "
-                               "honeycomb, each opening into the next, and at the top the matriarch's cell, where the "
-                               "brood is raised.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = NEST_PORTAL
-    L = CaveLayout(zone, (px, py - 3))
-    b = L.b
-    cells = _cells()
-    for (x, y, row) in cells:
-        cavern(b, x, y, CELL_R, CELL_R - 1, 30 * row, ph=x * 0.07 + row)
-    # each cell opens into its neighbours
-    for i, (x, y, _r) in enumerate(cells):
-        for (x2, y2, _r2) in cells[i + 1:]:
-            if math.hypot(x2 - x, y2 - y) < CELL_STEP * 1.05:
-                tube(b, [(x, y), (x2, y2)], 1.7, 1.7, ph=x * 0.05)
-    cavern(b, MATRIARCH[0], MATRIARCH[1], MATRIARCH[2], MATRIARCH[2] - 2, 0, ph=0.4)
-    top = [c for c in cells if c[2] == 3]
-    for (x, y, _r) in top:
-        if abs(x - MATRIARCH[0]) < 12:
-            tube(b, [(x, y), (MATRIARCH[0], MATRIARCH[1])], 2.0, 2.0, ph=y * 0.1)
-    tube(b, [(px, py), (px, 78)], 2.2, 2.2, ph=0.1)                          # in at the spire's foot
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Matriarch's Cell": (MATRIARCH[0] - 11, MATRIARCH[1] - 11, 22, 22)}
-    for i, (x, y, row) in enumerate(cells):
-        rooms[f"Cell {i + 1}"] = (int(x - CELL_R), int(y - CELL_R), 2 * CELL_R, 2 * CELL_R)
-    chests = [(int(cells[0][0]), int(cells[0][1])), (int(cells[4][0]), int(cells[4][1])),
-              (int(cells[-1][0]), int(cells[-1][1]))]
-    _place(zone, L, NEST, "Mother Skreeva", MATRIARCH[:2], chests, rooms, NEST_BOSSES, NEST_CHESTS, NEST_ROOMS)
-    return zone, L
-
-
-def dress_nest(zone, L):
-    """Nests in the cells, the matriarch's great nest, bones everywhere."""
-    P = _snapped(zone, L)
-    for i, (x, y, _row) in enumerate(_cells()):
-        if i % 3 == 1:
-            P("vy_nest_bowl", int(x), int(y) + 2, 3)
-        elif i % 3 == 2:
-            P("fe_bone_pile", int(x) + 2, int(y), 2, solid=False)
-    P("vy_war_roost", MATRIARCH[0] + 6, MATRIARCH[1] - 4, 6)
-    P("vy_clan_totem", MATRIARCH[0] - 7, MATRIARCH[1] - 3, 5)
-    return zone, L
-
-
-def build_nest_full():
-    zone, L = build_nest()
-    dress_nest(zone, L)
-    L.finish([NEST_PORTAL] + list(NEST_BOSSES.values()) + NEST_CHESTS)
-    return zone, L
-
-
-NEST_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.4},
-                    light={"layer": "light_cave_skylight", "strength": 0.18, "breathe": 0.12})
-
-
-def generate_nest():
-    zone, _L = build_nest_full()
-    register_baked(zone, NEST_BAKED)
-    for k, v in NEST_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
+SALLY_SIZE, SALLY_PORTAL, SALLY_BAKED, SALLY_BOSSES, SALLY_CHESTS, SALLY_ROOMS, build_sally_full, generate_sally = _exports(SALLY)
+CROFT_SIZE, CROFT_PORTAL, CROFT_BAKED, CROFT_BOSSES, CROFT_CHESTS, CROFT_ROOMS, build_croft_full, generate_croft = _exports(CROFT)
+NEST_SIZE, NEST_PORTAL, NEST_BAKED, NEST_BOSSES, NEST_CHESTS, NEST_ROOMS, build_nest_full, generate_nest = _exports(NEST)
 CAVES = {SALLY: generate_sally, CROFT: generate_croft, NEST: generate_nest}

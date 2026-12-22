@@ -1,359 +1,157 @@
 """
-Hand-built underground of the Drydock Reach (project doc claude/caelora_24_48_brief.md). Kyle's standing rules: rooms
-with loops, no hallway simulators, no blobs, shapes that vary from the caves before (drawer-stacks, a zigzag tear, a
-spiral, a branching growth, nested rings, a processional, a switchback, a ladder, a braided channel, a starburst, a
-herringbone, a circuit, a comb, a figure eight, a honeycomb), and "zones in zones": each cave has a part that doesn't
-look like the rest.
+Hand-built underground of the Drydock Reach (project doc claude/caelora_24_48_brief.md). Rebuilt 22 Dec 2026 (Kyle: "make them more
+unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same names, bosses and quests.
 
-  THE HOLLOW BOLE     under the Felling, 41-42: one boss.
-                      NATURAL, A FALLEN TRUNK AND ITS TANGLE. The biggest windwood on the Reach fell before anyone
-                      could cut it, and it's hollow: one long trunk running corner to corner, swelling into knot
-                      chambers where branches broke off, the stubs of those branches reaching off it, and at its foot
-                      the root ball, a tangle of root tunnels crossing over and under each other (the zone in the
-                      zone) where the thing that hollowed it lives.
+  THE HOLLOW BOLE     under the Felling, 41-42. A FALLEN TRUNK. The biggest windwood on the Reach, hollow from end to end, with a
+                      chamber at every knot and the root ball at its foot. What you remember: Grandfather Pith has got rows of
+                      rot sacs sat round him on stumps, and it's perfectly clear that he's in the middle of a story.
+  THE BALLAST HOLD    inside a condemned hull in the Breakers' Yard, 43-44. A HULL ON ITS SIDE. A deck cut up by its bulkheads
+                      and the long dark hold under it. What you remember: he's kept the bell off every ship he's stripped, and
+                      they're hung in a row down the hold, and you have to walk past all of them.
+  THE SLAG RUN        under the Foundry, 44-45. A FAN. Five drains running down into the old casting pit. What you remember: the
+                      two drain-keepers. They're sat by their fire with their lunch, and they've been there for a week, and
+                      they're made of slag.
 
-  THE BALLAST HOLD    inside a condemned hull in the Breakers' Yard, 43-44, the Reach's story cave: one boss.
-                      MAN-MADE, TWO DECKS. A hull the breakers haven't got to yet, laid on its keel: the upper deck
-                      cut into compartments by its bulkheads, each opening into the next, and below it the hold, one
-                      long dark space, the hatches joining them. Salvagers have taken the hold over (the zone in the
-                      zone), and they aren't the breakers.
-
-  THE SLAG RUN        under the Foundry, 44-45: one boss.
-                      MAN-MADE, A FAN. Every furnace on the Foundry drains its slag down a channel cut in the rock,
-                      and the channels run together as they fall, a fan of narrow runs joining into one broad run that
-                      pools in the old casting pit at the bottom (the zone in the zone), where the slag never cools.
-
-HARD CONTRACTS (world/portal_manager.py)
-  the Hollow Bole     (6,2)   <-> the Reach (14,186), the Felling's foot
-  the Ballast Hold    (48,1)  <-> the Reach (110,4), the Breakers' north tip
-  the Slag Run        (44,1)  <-> the Reach (219,126), the Foundry's south-east corner
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan. THE BUILDING is tools/cave_kit.py.
 """
-import math
-import os
-
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-from tools.handbuilt_caelora_canopy_caves import _near_walkable, _place
+from tools.cave_kit import CaveKit, lobes, poly, room
 
 PARENT = "The Drydock Reach"
-BOLE = "The Hollow Bole"
-HOLD = "The Ballast Hold"
-SLAG = "The Slag Run"
-
-_PROP_INDEX = {}
+BOLE, HOLD, SLAG = "The Hollow Bole", "The Ballast Hold", "The Slag Run"
+WT, SK, UF, GZ = "worldtree/ground/", "sky/ground/", "underforge/ground/", "gallery_zero/ground/"
 
 
-def _dir(name):
-    for d in ("assets/tiles/sky/props/", "assets/tiles/caelora/props/", "assets/buildings/"):
-        if os.path.exists(f"{d}{name}.png"):
-            return d
-    if not _PROP_INDEX:
-        import glob
-        for path in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(path)[:-4], os.path.dirname(path) + "/")
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _snapped(zone, L):
-    def P(name, x, y, h, solid="core"):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, where=_dir(name), solid=solid) if p else L.skipped.append((name, x, y))
-    return P
-
-
-def _rect(b, x0, y0, x1, y1):
-    for y in range(y0, y1 + 1):
-        for x in range(x0, x1 + 1):
-            b._open(x, y)
-
-
-def _seg(b, a, z, w):
-    """A cut passage: straight, square-ish, the width w."""
-    (ax, ay), (zx, zy) = a, z
-    if ax == zx:
-        _rect(b, int(ax - w // 2), min(ay, zy), int(ax + (w - 1) // 2), max(ay, zy))
-    elif ay == zy:
-        _rect(b, min(ax, zx), int(ay - w // 2), max(ax, zx), int(ay + (w - 1) // 2))
-    else:
-        tube(b, [a, z], w / 2, w / 2, ph=0.0)
+def _plan(slug, seed, **kw):
+    return dict(region=PARENT, slug=slug, baked=f"assets/tiles/sky/baked_{slug}", seed=seed, **kw)
 
 
 # ============================================================================================ THE HOLLOW BOLE
-BOLE_SIZE = (96, 88)
-BOLE_PORTAL = (6, 2)
-BOLE_BAKED = "assets/tiles/sky/baked_hollow_bole"
-BOLE_BOSSES = {}
-BOLE_CHESTS = []
-BOLE_ROOMS = {}
-#: the trunk, from where it broke (the way in, north-west) to the root ball (south-east)
-TRUNK = [(8, 8), (26, 22), (46, 38), (62, 52), (72, 62)]
-#: the knot chambers along the trunk, where branches tore off: (x, y, r)
-#: (x, y, r): each bulges off the trunk's north-east side, where a branch tore out and took the wall with it
-KNOTS = [(30, 14, 7), (50, 30, 8), (64, 42, 6)]
-#: the broken branch stubs, each running off a knot and thinning out: (start, end)
-STUBS = [((22, 24), (8, 46)), ((30, 14), (46, 4)), ((40, 42), (26, 66)), ((50, 30), (74, 16)),
-         ((56, 56), (44, 80))]
-#: the root ball: root tunnels crossing over each other round the heart of it
-ROOT_HEART = (76, 68)
-ROOTS = [[(64, 58), (80, 62), (90, 76)], [(68, 78), (76, 58), (88, 56)], [(62, 70), (78, 74), (86, 84)],
-         [(70, 56), (72, 84)], [(80, 56), (82, 82), (66, 84)]]
-
-
-def build_bole():
-    W, H = BOLE_SIZE
-    zone = Tilemap(BOLE, W, H, "The inside of the biggest windwood on the Reach, fallen and hollow: one long trunk "
-                               "swelling into knot chambers where branches broke off, the stubs reaching off it, and "
-                               "at its foot the root ball, a tangle of root tunnels round its rotten heart.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = BOLE_PORTAL
-    L = CaveLayout(zone, (px + 2, py + 3))
-    b = L.b
-    tube(b, [(px, py), TRUNK[0]], 6.0, 6.0, ph=0.2)                         # in where the trunk broke open
-    tube(b, TRUNK, 12.0, 9.0, ph=0.6)                                         # the trunk: wide, wobbling, hollow
-    for (x, y, r) in KNOTS:
-        cavern(b, x, y, r + 1, r, 40, ph=x * 0.09)
-    for (a, z) in STUBS:
-        tube(b, [a, z], 5.6, 4.0, ph=a[0] * 0.13)                            # each stub thins as it goes out
-        cavern(b, z[0], z[1], 5, 4, 0, ph=z[1] * 0.1)                        # and ends in a little hollow
-    for pts in ROOTS:
-        tube(b, pts, 5.6, 5.0, ph=pts[0][0] * 0.11)
-    cavern(b, ROOT_HEART[0], ROOT_HEART[1], 7, 6, 20, ph=0.9)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Trunk": (6, 6, 60, 50), "The Root Ball": (60, 54, 34, 32), "The Pith": (68, 61, 16, 14)}
-    for i, (x, y, r) in enumerate(KNOTS):
-        rooms[f"Knot {i + 1}"] = (x - r, y - r, 2 * r, 2 * r)
-    chests = [STUBS[0][1], STUBS[3][1], STUBS[4][1]]
-    _place(zone, L, BOLE, "Grandfather Pith", ROOT_HEART, chests, rooms, BOLE_BOSSES, BOLE_CHESTS, BOLE_ROOMS)
-    return zone, L
-
-
-def dress_bole(zone, L):
-    """Fungus in the knots, sap and splinters, the root ball's glowing rot."""
-    P = _snapped(zone, L)
-    for (x, y, _r) in KNOTS:
-        P("stv_stump_fungus", x + 3, y + 2, 3)
-    for (a, z) in STUBS[::2]:
-        P("cs_rot_stump", z[0], z[1] + 1, 3)
-    P("wt_lightning_stump", 46, 38, 4)
-    P("fe_shelf_stump", ROOT_HEART[0] + 6, ROOT_HEART[1] - 3, 4)
-    P("stv_stump_fungus", ROOT_HEART[0] - 6, ROOT_HEART[1] + 2, 3)
-    return zone, L
-
-
-def build_bole_full():
-    zone, L = build_bole()
-    dress_bole(zone, L)
-    L.finish([BOLE_PORTAL] + list(BOLE_BOSSES.values()) + BOLE_CHESTS)
-    return zone, L
-
-
-BOLE_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.44},
-                    light={"layer": "light_golden_canopy", "strength": 0.12, "breathe": 0.12})
-
-
-def generate_bole():
-    zone, _L = build_bole_full()
-    register_baked(zone, BOLE_BAKED)
-    for k, v in BOLE_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
+_KNOT = [("wt_shelf_fungus", 3), ("wt_pale_mushrooms", 3), ("wt_root_knuckle", 3), ("wt_sap_drip", 3), ("wt_rot_fungus", 3), ("wt_dead_stub", 4)]
+_LISTENERS = [(80, 90), (85, 84), (93, 80), (103, 80), (111, 84), (116, 90)]
+P_BOLE = _plan(
+    "hollow_bole", 951, size=(136, 124), door=(10, 1), start=(10, 6),
+    desc="The inside of the biggest windwood on the Reach, fallen and hollow. It's one long trunk with a room at every knot, and it runs "
+         "down to the root ball, where somebody's got the little ones sat round him.",
+    rooms={
+        "The Broken End": room(lobes((14, 13, 12, 10)), "wood"),
+        "The Trunk": room(poly((16, 12), (28, 6), (92, 62), (78, 76)), "wood"),
+        "The First Knot": room(lobes((58, 16, 14, 11)), "pith"),
+        "The Low Knot": room(lobes((22, 54, 14, 12)), "pith"),
+        "The Sap Knot": room(lobes((92, 34, 15, 12)), "sap"),
+        "The Dry Stub": room(lobes((42, 88, 16, 11)), "wood"),
+        "The Root Ball": room(lobes((98, 94, 28, 21)), "roots", "wall_moss", []),
+    },
+    links=[([(46, 24), (40, 28)], 8, "wood"), ([(30, 46), (36, 36)], 8, "wood"), ([(80, 42), (70, 50)], 8, "wood"),
+           ([(70, 18), (82, 28)], 7, "pith"), ([(28, 64), (36, 80)], 7, "pith"), ([(56, 88), (72, 92)], 8, "roots"),
+           ([(96, 46), (112, 62), (112, 76)], 7, "sap"), ([(84, 68), (90, 78)], 9, "roots")],
+    floors={"wood": (WT + "wt_heartwood_floor", .74), "pith": (WT + "wt_root_moss", .72), "sap": (WT + "wt_sap_seep", .74),
+            "roots": (WT + "wt_root_mat", .74)},
+    walls={"wall": (WT + "wt_root_bark", .54), "wall_moss": (WT + "wt_bark_moss", .56)},
+    pools=[(97, 32, 5, 3.6, 0)], water=(WT + "wt_sap_seep", .9, WT + "wt_sap_pool", 1.0), glows=[("pool", (255, 186, 70), 3.0, .50)],
+    bosses=[(98, 97, "Grandfather Pith")], final="Grandfather Pith", chests=[(62, 12), (36, 92), (18, 58)],
+    edge=_KNOT, bits=[("wt_fallen_leaf", 1), ("wt_lichen_tuft", 1), ("wt_pale_mushrooms", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.3}, light={"layer": "light_golden_canopy", "strength": 0.12, "breathe": 0.12}),
+    dressing=[
+        # story time
+        ("wt_root_arch", 98, 105, 5, "core"), ("wt_root_offerings", 88, 104, 3, "core"), ("wt_root_offerings", 108, 104, 3, "core"),
+        *[("wt_rot_sac", x, y, 3, "core") for x, y in _LISTENERS], *[("stv_stump_fungus", x + 3, y + 5, 2, "core") for x, y in _LISTENERS[1:5:3]],
+        ("wt_rot_pit", 78, 104, 4, "core"), ("wt_rot_pit", 120, 102, 4, "core"), ("wt_vine_curtain", 98, 76, 4, "wall"),
+        ("wt_root_coral", 86, 111, 4, "core"), ("wt_root_coral", 110, 111, 4, "core"),
+        # along the trunk
+        ("wt_sap_tap", 86, 40, 4, "core"), ("wt_sap_barrels", 100, 40, 3, "core"), ("wt_sap_blister", 48, 40, 4, "core"),
+        ("wt_sap_blister", 66, 56, 4, "core"), ("wt_glow_ferns", 58, 20, 3, "core"), ("wt_glow_ferns", 22, 60, 3, "core"),
+        ("wt_lightning_stump", 32, 20, 4, "core"), ("wt_glow_ferns", 48, 84, 3, "core"),
+    ])
 
 # ============================================================================================ THE BALLAST HOLD
-HOLD_SIZE = (96, 80)
-HOLD_PORTAL = (48, 1)
-HOLD_BAKED = "assets/tiles/sky/baked_ballast_hold"
-HOLD_BOSSES = {}
-HOLD_CHESTS = []
-HOLD_ROOMS = {}
-#: the two decks, each the hull's plan: the upper deck on top, the hold under it (drawn below it on the map)
-DECK_Y, HOLD_Y = 22, 58
-DECK_HALF, HOLD_HALF = 11, 9
-STERN_X, BOW_X = 8, 88
-#: the upper deck's bulkheads, each with a doorway through it
-BULKHEADS = [22, 36, 50, 64, 76]
-#: the hatches down into the hold
-HATCHES = [16, 44, 70]
-SALVAGE_BOSS = (60, HOLD_Y)
-
-
-def _hull_half(x, half):
-    t = (x - STERN_X) / (BOW_X - STERN_X)
-    return half * (0.75 + 0.25 * math.sin(math.pi * min(t, 0.6) / 0.6)) if t < 0.6 else half * (1 - ((t - 0.6) / 0.4) ** 1.6)
-
-
-def _deck(b, y_mid, half, bulkheads=()):
-    for x in range(STERN_X, BOW_X + 1):
-        h = _hull_half(x, half)
-        if h < 1.0:
-            continue
-        if any(abs(x - bx) <= 1 for bx in bulkheads):
-            _rect(b, x, int(y_mid - 2), x, int(y_mid + 2))                    # the bulkhead's doorway, through 3 tiles of timber
-            continue
-        _rect(b, x, int(round(y_mid - h)), x, int(round(y_mid + h)))
-
-
-def build_hold():
-    W, H = HOLD_SIZE
-    zone = Tilemap(HOLD, W, H, "A condemned hull in the Breakers' Yard, laid on its keel: the upper deck cut into "
-                               "compartments by its bulkheads, and below it the hold, one long dark space, the "
-                               "hatches joining them. Salvagers have taken the hold.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = HOLD_PORTAL
-    L = CaveLayout(zone, (px, py + 3))
-    b = L.b
-    _seg(b, (px, 0), (px, DECK_Y - DECK_HALF + 2), 6)                         # down the gangway onto the deck
-    _deck(b, DECK_Y, DECK_HALF, BULKHEADS)
-    _deck(b, HOLD_Y, HOLD_HALF)
-    for x in HATCHES:
-        _seg(b, (x, DECK_Y), (x, HOLD_Y), 6)                                  # the hatches and their ladders
-    # the hold's bilge: a lower run under the keel at the bow end, where the salvagers keep what they've taken
-    tube(b, [(52, HOLD_Y + 6), (60, HOLD_Y + 12), (68, HOLD_Y + 14), (80, HOLD_Y + 8)], 6.4, 6.0, ph=0.4)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Upper Deck": (STERN_X, DECK_Y - DECK_HALF, BOW_X - STERN_X, 2 * DECK_HALF),
-             "The Hold": (STERN_X, HOLD_Y - HOLD_HALF, BOW_X - STERN_X, 2 * HOLD_HALF),
-             "The Bilge": (50, HOLD_Y + 2, 32, 16)}
-    edges = [STERN_X] + BULKHEADS + [BOW_X]
-    for i in range(len(edges) - 1):
-        rooms[f"Compartment {i + 1}"] = (edges[i], DECK_Y - DECK_HALF, edges[i + 1] - edges[i], 2 * DECK_HALF)
-    chests = [(12, DECK_Y + 6), (82, DECK_Y), (66, HOLD_Y + 13)]
-    _place(zone, L, HOLD, "Salvage-Master Idris Kade", SALVAGE_BOSS, chests, rooms, HOLD_BOSSES, HOLD_CHESTS,
-           HOLD_ROOMS)
-    return zone, L
-
-
-def dress_hold(zone, L):
-    """Cargo and old fittings on the deck, the salvagers' camp in the hold: crates, chain, what they've stripped."""
-    P = _snapped(zone, L)
-    for x in (14, 30, 58, 72):
-        P("ae_crystal_crates", x, DECK_Y - 6, 3)
-    P("ab_chain_coil", 42, DECK_Y + 6, 2)
-    P("ab_rivet_bin", 28, DECK_Y + 6, 3)
-    P("shipwreck_fragment", 82, DECK_Y - 2, 3)
-    for x in (22, 38, 74):
-        P("ab_ore_cart", x, HOLD_Y + 3, 3)
-    P("ae_crystal_crates", 60, HOLD_Y + 12, 3)
-    P("ab_cage", 70, HOLD_Y + 10, 4)
-    P("ab_war_table", 52, HOLD_Y - 4, 3)
-    return zone, L
-
-
-def build_hold_full():
-    zone, L = build_hold()
-    dress_hold(zone, L)
-    L.finish([HOLD_PORTAL] + list(HOLD_BOSSES.values()) + HOLD_CHESTS)
-    return zone, L
-
-
-HOLD_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.5},
-                    light={"layer": "light_ember_underglow", "strength": 0.10, "breathe": 0.16})
-
-
-def generate_hold():
-    zone, _L = build_hold_full()
-    register_baked(zone, HOLD_BAKED)
-    for k, v in HOLD_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
+_CARGO = [("ff_salvage", 3), ("ab_rivet_bin", 3), ("wt_sap_barrels", 3), ("ab_chain_coil", 2), ("ff_salvage", 4), ("wt_rope_hooks", 3)]
+P_HOLD = _plan(
+    "ballast_hold", 957, size=(148, 116), door=(74, 1), start=(74, 6),
+    desc="A condemned hull in the Breakers' Yard, laid on its keel. The deck's cut up by its bulkheads, and the hold runs the length of "
+         "her underneath. Salvagers have taken it over, and somebody's hung up a row of bells.",
+    rooms={
+        "The Gangway": room(poly((62, 3), (86, 3), (88, 16), (60, 16)), "deck"),
+        "The Stern Cabins": room(poly((10, 26), (40, 20), (40, 46), (10, 42)), "deck"),
+        "The Mess Deck": room(poly((46, 20), (72, 20), (72, 46), (46, 46)), "deck"),
+        "The Chart Deck": room(poly((78, 20), (104, 20), (104, 46), (78, 46)), "pale"),
+        "The Bow Lockers": room(poly((110, 21), (140, 32), (110, 45)), "deck"),
+        "The Ballast Hold": room(poly((10, 62), (40, 58), (116, 58), (142, 72), (116, 88), (40, 88), (10, 82)), "hold", "wall", []),
+        "The Bilge": room(poly((44, 97), (106, 97), (98, 111), (52, 111)), "bilge", edge=[("ab_chain_coil", 2), ("wt_root_driftwood", 2)]),
+    },
+    links=[([(68, 14), (60, 24)], 7, "deck"), ([(82, 14), (90, 24)], 7, "deck"), ([(38, 33), (48, 33)], 7, "deck"), ([(70, 33), (80, 33)], 7, "deck"),
+           ([(102, 33), (112, 33)], 7, "deck"),
+           # the hatches
+           ([(24, 42), (26, 64)], 7, "hold"), ([(75, 40), (75, 62)], 7, "hold"), ([(118, 40), (116, 64)], 7, "hold"),
+           ([(58, 86), (60, 99)], 7, "bilge"), ([(94, 86), (92, 99)], 7, "bilge")],
+    floors={"deck": (SK + "sk_deck_planks", .70), "pale": (SK + "sk_deck_pale", .68), "hold": (UF + "uf_soot_stone", .74),
+            "bilge": (GZ + "gz_dig_mud", .78)},
+    walls={"wall": (UF + "uf_timber_wall", .58)},
+    pools=[(75, 104, 9, 3.6, 0)], water=(GZ + "gz_dig_mud", .5, GZ + "gz_black_water", .9),
+    bosses=[(118, 73, "Salvage-Master Idris Kade")], final="Salvage-Master Idris Kade", chests=[(16, 32), (134, 33), (52, 108)],
+    edge=_CARGO, bits=[("ab_chain_coil", 1), ("wt_root_driftwood", 1)],
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.32}, light={"layer": "light_ember_underglow", "strength": 0.10, "breathe": 0.16}),
+    dressing=[
+        # the bells, one off every ship
+        *[(n, x, 66, 4, "core") for x, n in zip(range(22, 104, 10), ("sk_ancient_bell", "sk_temple_bell", "sk_ancient_bell") * 3)],
+        *[(n, x, 82, 4, "core") for x, n in zip(range(27, 100, 14), ("sk_temple_bell", "sk_ancient_bell", "sk_ancient_bell") * 3)],
+        # his end of it: the ledger, the desk, the chain, and a cage for whoever argues
+        ("ab_lectern", 126, 68, 3, "core"), ("ab_war_table", 124, 79, 4, "core"), ("ab_plate_shelves", 112, 64, 4, "core"),
+        ("ab_cage", 110, 84, 4, "core"), ("ab_chain_coil", 119, 82, 3, "core"), ("ae_candelabra", 131, 74, 3, "core"), ("ae_candelabra", 106, 62, 3, "core"),
+        # the decks: the beds are still made
+        ("wt_hammock", 18, 30, 3, "core"), ("wt_hammock", 28, 28, 3, "core"), ("wt_hammock", 18, 39, 3, "core"), ("wt_hammock", 30, 41, 3, "core"),
+        ("ab_banquet_table", 58, 38, 4, "core"), ("wt_cook_shelter", 66, 25, 4, "core"), ("ab_war_table", 91, 34, 4, "core"), ("ab_lectern", 84, 26, 3, "core"),
+        ("ab_ship_ribs", 128, 32, 5, "core"), ("ff_wrecked_skiff", 74, 74, 5, "core"), ("ae_candelabra", 74, 24, 3, "core"),
+        ("ff_wrecked_skiff", 88, 107, 4, "core"), ("ff_camp_fire", 46, 74, 3, "core"),
+    ])
 
 # ============================================================================================ THE SLAG RUN
-SLAG_SIZE = (92, 84)
-SLAG_PORTAL = (44, 1)
-SLAG_BAKED = "assets/tiles/sky/baked_slag_run"
-SLAG_BOSSES = {}
-SLAG_CHESTS = []
-SLAG_ROOMS = {}
-#: the furnace mouths along the top, each draining down its own channel
-MOUTHS = [(8, 10), (24, 6), (44, 8), (64, 6), (82, 10)]
-#: where the channels join: pairs meet, then the pairs meet, then the broad run goes down to the pit
-JOINS = [(18, 30), (44, 28), (70, 30), (34, 48), (58, 48)]
-RUN = [(46, 56), (46, 66)]
-CASTING_PIT = (46, 72, 11)
+_FORGE = [("ab_slag_heap", 3), ("ab_casting_mould", 3), ("ab_ore_cart", 3), ("ab_rivet_bin", 3), ("ff_cold_forge", 4)]
+_DRAINS = (18, 45, 72, 99, 126)
+P_SLAG = _plan(
+    "slag_run", 963, size=(144, 128), door=(72, 1), start=(72, 6),
+    desc="The Foundry's slag drains: a gallery of furnace mouths, five channels cut down from it, and all of them running together into the "
+         "old casting pit, where the slag never cools. There's somebody sat by a fire, and they don't look round.",
+    rooms={
+        "The Drain-Keepers' Gallery": room(poly((6, 9), (138, 9), (138, 22), (6, 22)), "brick", "wall_brick"),
+        "The West Join": room(lobes((37, 58, 15, 11)), "soot"),
+        "The East Join": room(lobes((107, 58, 15, 11)), "soot"),
+        "The Keepers' Fire": room(lobes((16, 88, 13, 11)), "soot", edge=[]),
+        "The Cold Moulds": room(lobes((128, 88, 13, 11)), "brick", edge=[("ab_casting_mould", 3), ("ab_crane", 5), ("ab_rivet_bin", 3)]),
+        "The Broad Run": room(poly((60, 48), (84, 48), (86, 84), (58, 84)), "slag"),
+        "The Casting Pit": room(lobes((72, 102, 34, 21)), "slag", "wall_brick", []),
+    },
+    links=[([(18, 20), (28, 52)], 8, "slag"), ([(45, 20), (42, 50)], 8, "slag"), ([(72, 20), (72, 50)], 9, "slag"),
+           ([(99, 20), (102, 50)], 8, "slag"), ([(126, 20), (116, 52)], 8, "slag"),
+           ([(48, 60), (62, 66)], 9, "slag"), ([(96, 60), (82, 66)], 9, "slag"), ([(30, 66), (20, 80)], 7, "soot"), ([(114, 66), (124, 80)], 7, "soot"),
+           ([(26, 92), (42, 98)], 7, "soot"), ([(118, 92), (102, 98)], 7, "soot")],
+    floors={"brick": (UF + "uf_foundry_brick", .72), "soot": (UF + "uf_soot_stone", .80), "slag": (UF + "uf_slag_floor", .86)},
+    walls={"wall": (SK + "sk_storm_rock", .46), "wall_brick": (UF + "uf_foundry_brick", .50)},
+    pools=[(56, 110, 8, 5, 0), (88, 110, 8, 5, 0), (72, 60, 3.5, 7, 0)], water=(UF + "uf_molten_crust", .85, UF + "uf_hot_iron", 1.05),
+    glows=[("pool", (255, 120, 40), 3.6, .66)],
+    bosses=[(72, 99, "Clinkerhide")], final="Clinkerhide", chests=[(10, 92), (134, 92), (12, 14)],
+    edge=_FORGE, bits=[("ab_chain_coil", 1), ("den_rock_rubble", 1)], cfg=dict(foam_col=(255, 170, 80), lip_col=(0.95, 0.6, 0.35)),
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.3}, light={"layer": "light_ember_underglow", "strength": 0.2, "breathe": 0.24}),
+    dressing=[
+        *[("ab_crucible", x, 12, 5, "core") for x in _DRAINS if x != 72], *[("ab_furnace", x, 12, 5, "core") for x in (31, 58, 86, 113)],
+        # lunch
+        ("ff_camp_fire", 16, 89, 3, "core"), ("ab_broken_construct", 11, 87, 3, "core"), ("ab_broken_construct", 21, 87, 3, "core"),
+        ("wt_sap_barrels", 11, 95, 2, "core"), ("ab_rivet_bin", 23, 94, 2, "core"), ("sk_stone_lantern", 16, 80, 3, "core"),
+        ("ab_quench_tank", 30, 54, 4, "core"), ("ab_quench_tank", 114, 54, 4, "core"), ("ab_gantry_pillar", 62, 52, 5, "core"),
+        ("ab_gantry_pillar", 82, 52, 5, "core"), ("ab_crane", 48, 92, 6, "core"), ("ab_crane", 96, 92, 6, "core"),
+        ("ab_slag_heap", 60, 88, 4, "core"), ("ab_slag_heap", 84, 88, 4, "core"), ("ab_slag_heap", 72, 118, 4, "core"),
+        ("rf_lava_stalagmite", 44, 106, 5, "core"), ("rf_lava_stalagmite", 100, 106, 5, "core"),
+    ])
+
+KIT = CaveKit("drydock_reach", {BOLE: P_BOLE, HOLD: P_HOLD, SLAG: P_SLAG})
 
 
-def build_slag():
-    W, H = SLAG_SIZE
-    zone = Tilemap(SLAG, W, H, "The Foundry's slag drains: a fan of narrow channels cut from the furnace mouths, "
-                               "running together as they fall into one broad run that pools in the old casting pit, "
-                               "where the slag never cools.")
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    px, py = SLAG_PORTAL
-    L = CaveLayout(zone, (px, py + 3))
-    b = L.b
-    _seg(b, (px, 0), (px, 8), 6)                                              # down the drain-keepers' stair
-    _rect(b, 4, 5, 88, 12)                                                    # the furnace gallery along the top
-    for (x, y) in MOUTHS:
-        cavern(b, x, y, 3, 3, 0, ph=x * 0.1)
-    # the fan: each mouth drains to a first join, the first joins to the second, the second to the run
-    first = {0: 0, 1: 0, 2: 1, 3: 2, 4: 2}
-    for i, (x, y) in enumerate(MOUTHS):
-        tube(b, [(x, y), JOINS[first[i]]], 5.0, 4.6, ph=x * 0.07)
-    tube(b, [JOINS[0], JOINS[3]], 5.4, 5.2, ph=0.3)
-    tube(b, [JOINS[1], JOINS[3]], 5.4, 5.2, ph=0.5)
-    tube(b, [JOINS[1], JOINS[4]], 5.4, 5.2, ph=0.7)
-    tube(b, [JOINS[2], JOINS[4]], 5.4, 5.2, ph=0.9)
-    for (x, y) in JOINS:
-        cavern(b, x, y, 4, 3, 20, ph=y * 0.1)
-    tube(b, [JOINS[3], RUN[0]], 6.0, 6.0, ph=0.2)
-    tube(b, [JOINS[4], RUN[0]], 6.0, 6.0, ph=0.4)
-    tube(b, RUN, 9.0, 9.0, ph=0.6)                                           # the broad run
-    cavern(b, CASTING_PIT[0], CASTING_PIT[1], CASTING_PIT[2], CASTING_PIT[2] - 3, 0, ph=1.1)
-    # a ledge round the pit's east side, cut for the old casting crews, back up to the gallery
-    tube(b, [(56, 76), (64, 72), (72, 66), (80, 60), (82, 50), (84, 40), (84, 30), (83, 20), (82, 12)], 5.2, 5.0,
-         ph=1.4)
-    zone.collision_layer[py][px] = None
-    L.mark("portal", px, py)
-    rooms = {"The Furnace Gallery": (6, 4, 80, 9), "The Casting Pit": (CASTING_PIT[0] - 11, CASTING_PIT[1] - 9, 22, 18),
-             "The Broad Run": (40, 50, 12, 18), "The Founders' Ledge": (76, 14, 10, 50)}
-    for i, (x, y) in enumerate(JOINS):
-        rooms[f"Join {i + 1}"] = (x - 4, y - 3, 8, 6)
-    chests = [(8, 10), (82, 10), (82, 32)]
-    _place(zone, L, SLAG, "Clinkerhide", CASTING_PIT[:2], chests, rooms, SLAG_BOSSES, SLAG_CHESTS, SLAG_ROOMS)
-    return zone, L
+def _exports(name):
+    p = KIT.plans[name]
+    return (p["size"], p["door"], p["baked"], KIT.BOSSES[name], KIT.CHESTS[name], KIT.ROOM_NAMES[name],
+            lambda: KIT.build(name), lambda: KIT.generate(name))
 
 
-def dress_slag(zone, L):
-    """Slag heaps and old moulds down the channels, crucibles at the gallery, the pit's rim."""
-    P = _snapped(zone, L)
-    for (x, y) in JOINS[::2]:
-        P("ab_slag_heap", x + 3, y + 1, 3)
-    P("ab_crucible", 24, 9, 4)
-    P("ab_crucible", 64, 9, 4)
-    P("ab_casting_mould", 36, 48, 3)
-    P("ab_slag_heap", 58, 78, 3)
-    P("ab_quench_tank", 80, 46, 3)
-    return zone, L
-
-
-def build_slag_full():
-    zone, L = build_slag()
-    dress_slag(zone, L)
-    L.finish([SLAG_PORTAL] + list(SLAG_BOSSES.values()) + SLAG_CHESTS)
-    return zone, L
-
-
-SLAG_EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.46},
-                    light={"layer": "light_ember_underglow", "strength": 0.22, "breathe": 0.24})
-
-
-def generate_slag():
-    zone, _L = build_slag_full()
-    register_baked(zone, SLAG_BAKED)
-    for k, v in SLAG_EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
+BOLE_SIZE, BOLE_PORTAL, BOLE_BAKED, BOLE_BOSSES, BOLE_CHESTS, BOLE_ROOMS, build_bole_full, generate_bole = _exports(BOLE)
+HOLD_SIZE, HOLD_PORTAL, HOLD_BAKED, HOLD_BOSSES, HOLD_CHESTS, HOLD_ROOMS, build_hold_full, generate_hold = _exports(HOLD)
+SLAG_SIZE, SLAG_PORTAL, SLAG_BAKED, SLAG_BOSSES, SLAG_CHESTS, SLAG_ROOMS, build_slag_full, generate_slag = _exports(SLAG)
 CAVES = {BOLE: generate_bole, HOLD: generate_hold, SLAG: generate_slag}
