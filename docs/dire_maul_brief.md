@@ -10,7 +10,7 @@ Kyle, 21 Dec 2026: "Let's do dire maul, then ugoro (4 maps)". His answers the sa
 | Canon | **The classic cast plus new ones**: Alzzin, Tendris, Immol'thar, Tortheldrin and King Gordok stay, and the gaps are ours |
 | The Integration's mark | **Time slipped inside**: parts of the city are still the day before it fell, and the Highborne there don't know it's over |
 | The tribute run (leave the ogre bosses alive, beat the king, be crowned) | **Yes, but heroic only** |
-| Reasons to come back | **Feathermoon Sentinels rep, class books in the Highborne library, unique crafting patterns** (not T0 tokens) |
+| Reasons to come back | **Feathermoon Sentinels rep, class books in the Highborne library, unique crafting patterns**. Since then: each wing is a second home for one T0 token slot, and the books take work ("a bit of a task to get") |
 | First | **Fix the double-counted stat talents and rebalance**, so the bosses are tuned on the right numbers |
 
 The gate is on the High Wilderness at (84, 62) (`fe_dire_maul_gate`), and nine Feralas quests already build to it: the
