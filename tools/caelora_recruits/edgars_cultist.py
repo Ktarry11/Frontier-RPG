@@ -213,7 +213,7 @@ GROUP = {
   "g_loved": ["Stop, please, or the span gets a very large man with wet eyes.",
               "Paldies, that goes in my pocket, next to the coffee tray."],
   "g_hate_sharp": ["{name} chirps everybody from the bench and thinks it's funny. In Riga that's how you get your teeth loosened."],
-  "g_hate_kind": ["{name} is so polite they'd say sorry to a slapshot for being in its way."],
+  "g_hate_kind": ["{name} would stand in front of a slapshot and ask it about its day."],
   "g_hate_funny": ["{name} jokes while somebody's down on the ice. We laugh in the dressing room after the doctor's gone."],
   "g_hate_brave": ["{name} goes up the middle alone every time. I've visited players like that in the hospital."],
   "g_hate_steady": ["{name} glides around while the clock runs down, and the scoreboard doesn't wait for anybody."],

@@ -36,7 +36,7 @@ PEOPLE = [
     ("mgl_tf_market_herbalist", "Gatherer Isilwen", "night_elf", F, "The Market Green",
      "Herbs from Moonglade are gathered by hand, one leaf at a time, and only what the plant can spare. The herb stall sells out by noon, because nothing grows faster for being rushed."),
     ("mgl_tf_market_tauren", "Trader Hashi Longmane", "tauren", M, "The Market Green",
-     "Hides from the plains and honey from Mulgore, traded for moonsilk and herbs. The night elves bargain very politely, and they always win."),
+     "Hides from the plains and honey from Mulgore, traded for moonsilk and herbs. The night elves bargain in whispers, and they always win."),
     ("mgl_tf_market_pilgrim", "Dorvan Ashwood", "human", M, "The Market Green",
      "A pilgrim from Lordaeron, before it fell, and the glade was the only place that ever felt peaceful after. Coming back once a year is all I ask of the world now."),
     ("mgl_tf_stable_hand", "Stablehand Nimra", "night_elf", F, "The Market Green",

@@ -234,7 +234,7 @@ LAYERS = {
                          "writes it up and has his lunch. The routine holds him together, and he knows it, and he's not"
                          " ashamed of it. His father ran the business the same way through every bad year.",
             "friend": "He asks every healer he meets about Mariam, since she'd have ended up near the sick. He's asked "
-                      "hundreds. He's polite every time, and he describes her the same way, and he always mentions that"
+                      "hundreds. He takes his hat off first, and he describes her the same way, and he always mentions that"
                       " she'll correct their dosages.",
             "sworn": "Some nights the calm runs out. He sits in the hive's first chamber, alone, and lets the bees "
                      "crawl on his hands. He says it's the only time he can think about Mariam without someone watching"

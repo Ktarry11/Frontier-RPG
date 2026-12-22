@@ -2807,7 +2807,7 @@ PARKED_ZONES["The Lowfold"] = dict(
 
 PARKED_NPCS["hz_lowfold_maud"] = dict(name="Maud Ellery", zone="The Lowfold", race="human", gender="female",
                                greeting="Everyone else I've met woke up on solid ground, and I woke up down here, with "
-                                        "the dead. They're polite, mostly. I kept bees in Shropshire, and their "
+                                        "the dead. They mostly say hello. I kept bees in Shropshire, and their "
                                         "orchard's the only thing up here that still makes any sense to me.")
 PARKED_NODE_PARENT["The Lowfold"] = "shattered_reaches"
 #: REVIVED (28 Nov 2026): the Shattered Reaches is built, so the Lowfold comes back in with its levels and its parent
@@ -2830,7 +2830,7 @@ def lowfold_quests():
            [{"type": "kill", "target": "Lowfold Harpy", "count": 8}, {"type": "kill", "target": "Cloudfold Jackal", "count": 6}],
            "My name's Maud Ellery. I kept bees in Shropshire, and I woke up three years ago in a field that's been "
            "sitting on a cloud for longer than anyone remembers. The fold slid off its island centuries ago, and it's "
-           "been down here on the cloud ever since.\n\nThe fold's people are dead, and they're polite about it, but "
+           "been down here on the cloud ever since.\n\nThe fold's people are dead, and they keep to themselves, but "
            "the Lowfold Harpies and the Cloudfold Jackals aren't. They've taken the slipped rows for their own, and I "
            "can't get to the hives at the bottom of the fold. Clear them out of the rows for me.",
            "Mind the hedge by the hives when you're down there. The bees don't know you yet, and they won't thank you for trampling it.",

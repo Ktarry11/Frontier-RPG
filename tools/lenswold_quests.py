@@ -327,7 +327,7 @@ def build():
         [k("Warden Line Legionary", 8), k("Warden Line Lancer", 4)],
         "The lancers charge in straight lines, so stand by a wall and make them turn. They're slow to come round.",
         "There's a gap in the line wide enough for one reader with a satchel, and she's already through it.\n\nThole "
-        "will complain to the capital, and the capital will complain to me, and I'll write back very politely. Go up "
+        "will complain to the capital, and the capital will complain to me, and I'll write back on my best paper. Go up "
         "and find the Reader. She's at the foot of the Athenaeum, reading.",
         zone=LS))
     A(Q("lzx_daces_inventory", "Dace's Inventory", LIBRARIAN, 19, 20, "Inventory",

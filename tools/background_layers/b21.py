@@ -25,7 +25,7 @@ LAYERS = {
                         "through underground, which he says was the one thing about it that made sense, with his brass "
                         "carbide headlamp hanging from his belt.",
             "acquaintance": "The first stone that lifted itself into his hand frightened him badly, and he dropped it "
-                            "and backed into a wall. The second one he asked politely. The earth answers him now, and "
+                            "and backed into a wall. The second one he asked for its name. The earth answers him now, and "
                             "he says that's only fair after all the years he spent listening to it.",
             "companion": "The Dark Iron of Onyxhollow took to him quickly, since he hears the rock the way they do. "
                          "He's teaching their apprentices to timber a drift the way his father did, with the joints cut"
@@ -56,7 +56,7 @@ LAYERS = {
         },
         "forward": {
             "stranger": "He wants to know what happened to Potosí, the city and the mountain both. He asks every "
-                        "Earthborn he meets whether they've heard of it, very politely, and he writes their answers in "
+                        "Earthborn he meets whether they've heard of it, and he writes their answers in "
                         "a small book.",
             "acquaintance": "After a shift in Potosí there'd be coca tea, his daughters and a football match on the "
                             "radio. Sonia always shouted at the referee, and he used to pay her to stop. He says he'd "
@@ -95,8 +95,7 @@ LAYERS = {
                         "Plaguelands with his fob watch still pinned upside down to his chest, and he says his first "
                         "thought was for the man.",
             "acquaintance": "He spent the first year nursing whoever needed it, living or otherwise, and the second "
-                            "year learning why the Forsaken didn't need it. He says the Forsaken were the most polite "
-                            "patients he's ever had, and the least grateful.",
+                            "year learning why the Forsaken didn't need it. He says the Forsaken were the quietest patients he's ever had, and the least grateful.",
             "companion": "Affliction came to him easily, and that bothered him more than anything else here. He sat "
                          "with it a long while before he used it. Then he worked out it's the same patience pointed the"
                          " other way, a slow ending, attended to.",
@@ -164,7 +163,7 @@ LAYERS = {
             "stranger": "He woke on a sky island north of Aurelion and lifted a fallen cart off an Aetherian child "
                         "before anyone had asked his name. The child's mother tried to pay him, and he asked for a cup "
                         "of tea instead.",
-            "acquaintance": "The Ascendancy asked him to join within a week, and he said no very politely, three times."
+            "acquaintance": "The Ascendancy asked him to join within a week, and he said no thank you, three times."
                             " They wanted his size and his strength. He says he could tell from their boots they'd "
                             "never carried anything for anybody.",
             "companion": "When he was first cut in a fight, the blood didn't run. It stopped, and it pulled him back "

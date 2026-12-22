@@ -298,7 +298,7 @@ def build():
     # ======================================================================================= 3. THE CIRCLE'S WATCH
     A(Q("mg_a_lantern_for_the_longhouse", "A Lantern for the Longhouse", RABINE, 58, 58, "Lanternlit",
         "Keeper Remulos has told Rabine Saturna about Ingrid Sandvik's transcript, and Rabine has decided the Circle "
-        "owes the Wakened more than politeness. He's sending them a moon lantern lit from the great moonwell, the "
+        "owes the Wakened more than kind words. He's sending them a moon lantern lit from the great moonwell, the "
         "same kind that hangs over every druid's door in Nighthaven.",
         [deliver("mg_q_moon_lantern", "Take the Circle's moon lantern to Dr. Ingrid Sandvik at the longhouse")],
         "Hang it over the longhouse door if she'll let you. It means the Wakened are welcome in any druid's house in "

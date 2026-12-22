@@ -179,7 +179,7 @@ def build():
         "The goblins in the Venture mine have had their barricade up for three years, and every scout I send gets "
         "turned away at the yard. Their foreman's called Gazzik, and he says everyone inside's alive. If that's "
         "true, it's the only pocket out west that is, and I'd like to know how. Walk in through the yard and see for "
-        "yourself, all the way down to the Earthborn at the far end. Be polite, because they've been there longer "
+        "yourself, all the way down to the Earthborn at the far end. Take your hat off, because they've been there longer "
         "than we have.",
         [explore(MINE_YARD, "Get past the lookouts in the mine yard", zone=WE),
          explore(HALL, "Reach the goblins' hall inside the mine", zone=VM),

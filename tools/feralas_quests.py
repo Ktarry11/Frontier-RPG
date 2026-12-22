@@ -437,11 +437,10 @@ def build():
         "know someone dug a road to their door.", nxt="fe_through_to_the_other_side", zone=MJ))
     A(Q("fe_through_to_the_other_side", "Through to the Other Side", ORWIN, 48, 49, "Deepwalker's",
         "The Zukk'ash tunnel comes out in the Dry Deep under the Abyssal Sands. Orwin wants the Dark Iron of "
-        "Onyxhollow warned, and he's written a letter he thinks is polite.",
+        "Onyxhollow warned, and he's written a letter he thinks is friendly.",
         [deliver("fe_q_orwin_letter", "Take Orwin's letter to Geomancer Vigdis Stonesong in Onyxhollow")],
         "Walk the tunnel past where Zix'tal was digging and you'll come out in the Dry Deep. Onyxhollow's below "
-        "it, at the end of the descent. Give my letter to their geomancer, Vigdis Stonesong. Be polite, she's a "
-        "dwarf.",
+        "it, at the end of the descent. Give my letter to their geomancer, Vigdis Stonesong. Mind your manners, she's a dwarf.",
         "A goblin's letter, carried through a silithid tunnel all the way from Feralas. I've seen everything now.\n\n"
         "He's right, though. If the Zukk'ash dug this far, the ones in the deep sand can follow it back. We'll "
         "watch the Seep.", turn_in_npc_id=VIGDIS, zone=MJ,
@@ -881,7 +880,7 @@ def build():
         "to trade for some. She's never spoken to a settler.",
         [deliver("fe_q_shyria_offer", "Take Shyria's offer to Walt Hollis in Cedar Hollow")],
         "Every Sentinel who's walked past the transplants' hollow comes back talking about the smell from that smokehouse. "
-        "I'd like to trade for it, wine for elk. Take my offer to Walt Hollis, and be polite. I'm told he's a "
+        "I'd like to trade for it, wine for elk. Take my offer to Walt Hollis, and shake his hand. I'm told he's a "
         "proud man.",
         "Elven wine for my smoked elk? I'd have given her the elk for nothing, just for asking.\n\nTell her yes. "
         "Tell her to send the wine on the next boat, and that she's welcome at the hollow any time.",

@@ -209,7 +209,7 @@ GROUP = {
   "g_loved": ["Stop it, please, guides aren't allowed to blush, it's in the contract.",
               "Joj, that's kind. Officially I didn't hear it, and unofficially it's going in my diary."],
   "g_hate_sharp": ["{name} is clever in the way that makes tourists cry. I've seen better guides sacked for less."],
-  "g_hate_kind": ["{name} would let the whole group off the path to be polite. Polite gets people lost."],
+  "g_hate_kind": ["{name} would let the whole group off the path sooner than speak up. Keeping quiet gets people lost."],
   "g_hate_funny": ["{name} makes jokes when someone's hurt. Even I wait until they're on the stretcher."],
   "g_hate_brave": ["{name} climbs over the rope every time. There's one tourist like that a week, and I've carried most of them out."],
   "g_hate_steady": ["{name} won't move faster even with the water rising. In a cave, water doesn't wait for anybody."],

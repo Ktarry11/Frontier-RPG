@@ -7,6 +7,12 @@ seems broken again, the guard named beside it is the first place to look.
 
 Secrets stay counts and names only here too.
 
+## 22 Dec 2026
+
+| What was wrong | What fixed it | Guard |
+|---|---|---|
+| Kyle: "why do you always use the tic 'politely'". It was in the game 329 times, nearly always as the punchline | About 280 lines rewritten one at a time, in the game and in the files that build it | `tools/qa_worn_words.py`, in the gate |
+
 ## 21 Dec 2026 (with Un'Goro Crater)
 
 | What was wrong | What fixed it | Guard |

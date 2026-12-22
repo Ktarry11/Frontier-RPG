@@ -901,8 +901,7 @@ def build():
         "once Winnow writes it down it is a fact about this town forever.\n\nEight of the crews, six plates, four bars. That is what they left behind and I want it accounted for.",
         "Accounted for, and I am going to tell you something I have not told Winnow.\n\nThey did not "
         "take anything the second time. They put something back. A crate of plate, our pattern, better "
-        "made than ours.\n\nSo either somebody out there is paying a debt nobody recorded, or they are "
-        "being polite, and I have no column for either.\n\nTake what you are owed. The stock was never "
+        "made than ours.\n\nSo either somebody out there is paying a debt nobody recorded, or they are being kind, and I have no column for either.\n\nTake what you are owed. The stock was never "
         "going to move and at least it is moving."))
 
     # ===============================================================================================

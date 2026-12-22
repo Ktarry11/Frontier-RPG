@@ -38,7 +38,7 @@ STORY = {
         "Most of what I treat is burns from the storm guns, and I've run out of salve. Every Smoke Jelly drifting in the Ashwake, south of the wreck, carries a cool gel inside it. It's better than anything Aurelion ever sent me, and I wish I'd found it years ago. The last pot went on a lancer's hands two nights ago. Bring me as much as you can carry.",
         "Scoop the gel out with something that isn't your hand. It numbs for an hour."),
     'abq_the_ash_mother': (
-        "The scouts say there's something big out in the Ashwake, deep in the smoke south of here, and the jellies drift out of it in clouds. They call it The Ash-Mother. It's thickened the smoke round the wreck until you can't see the bow from the stern, and half my patients are coughing again. I've stopped being polite about it. I want it dead.",
+        "The scouts say there's something big out in the Ashwake, deep in the smoke south of here, and the jellies drift out of it in clouds. They call it The Ash-Mother. It's thickened the smoke round the wreck until you can't see the bow from the stern, and half my patients are coughing again. I've stopped being patient about it. I want it dead.",
         'Follow the jellies upwind. They all drift away from her.'),
     'abq_ash_in_the_lungs': (
         "The citadel's chimneys never stop, and every Forge-Ash Wisp that comes out of them drifts down onto the wreck. Half the camp coughs all night, and the coughing keeps the other half awake. I ran the Dawnspear's mess for eleven years, and I can't keep a pot of stew clean with ash falling in it. I can't fix the chimneys. You can thin out the ash, though.",

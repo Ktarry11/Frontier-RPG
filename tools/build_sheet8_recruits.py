@@ -107,7 +107,7 @@ KITS = {
                                crit_chance_spell=4, shadow_resistance=10), [
         A("matthias_necromancer", "Asks First", "'He has very firm rules about when he asks.'",
           "live: summon_pet", "summon_pet", "self", 15, 5, 60,
-          "He asks the bones under the ground, politely, and something long dead gets up to fight beside him.",
+          "He asks the bones under the ground, and something long dead gets up to fight beside him.",
           summon_pet_template="ghoul"),
         A("matthias_necromancer", "A Skeleton Is a Story", "'To him a skeleton is a story: how someone walked, what they ate'",
           "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,

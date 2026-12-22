@@ -139,7 +139,7 @@ LAYERS = {
     "owen_cultist": {
         "before": {
             "stranger": "Owen drove long-haul lorries out of Cardiff for eight years, mostly nights. He grew up in Barry, down "
-                        "the coast. He's quiet, polite and a bit haunted, and he'll tell you up front that something in the "
+                        "the coast. He's quiet and a bit haunted, and he'll tell you up front that something in the "
                         "dark talks to him.",
             "acquaintance": "His father left when he was three. His mother worked in a bakery and sang in a chapel choir, and "
                             "she sang to him every night. He drove buses and then vans, and got his HGV licence at thirty-nine.",
@@ -172,7 +172,7 @@ LAYERS = {
         "now": {
             "stranger": "He lives deep in the Azurelode Mine in Western Hillsbrad, where the air is heavy and most people get "
                         "headaches and leave. He gets sentences. He stays, and he tanks for anyone who needs a wall.",
-            "acquaintance": "He's polite in an old-fashioned Welsh way. People who won't say what they mean irritate him, and "
+            "acquaintance": "He stands up when anybody comes into a room, in an old-fashioned Welsh way. People who won't say what they mean irritate him, and "
                             "so do people who treat the lonely like they're odd. He loves being useful and finds it harder "
                             "and harder to be useful somewhere with daylight.",
             "companion": "Rhys, a ranger from Brecon, recognised his Barry voice. Rui, a cultist from Portugal, has the same "

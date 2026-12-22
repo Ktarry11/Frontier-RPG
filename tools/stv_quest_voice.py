@@ -974,8 +974,7 @@ NORTH = {
         "drowned doing it. By every account, that hasn't stopped him. Go down to the sump and finish him, and bring "
         "me whatever he's carrying.",
         "Knotted cord, soaked through, and three years of it by the length. I gave it to the attache. She read it "
-        "in front of me, rolled it up, and told me it wasn't for me. Three years I've held this camp, and I've just "
-        "been told politely, in my own hall, that what I paid for isn't mine to read. Ask her about it when you're "
+        "in front of me, rolled it up, and told me it wasn't for me. Three years I've held this camp, and I've just been told, in my own hall, that what I paid for isn't mine to read. Ask her about it when you're "
         "further south. She won't tell me twice.",
     ),
     "stn_keep_to_it": (

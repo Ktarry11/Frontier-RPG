@@ -19,7 +19,7 @@ VOICE = {
             "He woke up on a cloud above the World Tree, decided he must have died, and took it very well. The "
             "Aetherian survey found him and wrote him down as a ward, then asked him a great many questions about "
             "funerals. He answered every one of them at length, with diagrams. The first time something died near "
-            "him on the cloud, he felt it go, so he asked it politely to stay a while, and it did.",
+            "him on the cloud, he felt it go, so he asked it to stay a while, and it did.",
         "now":
             "He's at the Annex on the Sunward Crown with the survey's other guests from Earth, keeping the peace "
             "between them. He's gentle with the grieving and funny with everyone else, and death has never frightened "

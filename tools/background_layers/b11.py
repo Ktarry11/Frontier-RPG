@@ -302,8 +302,7 @@ LAYERS = {
                         "tourists waiting. He came out from under it onto the salt flats of Thousand Needles with the "
                         "wrench still in his hand.",
             "acquaintance": "He asked the land for permission in his own language, and something answered. He mentions "
-                            "this rarely, and only to people who've shared water with him. He says it was polite, and a"
-                            " little surprised.",
+                            "this rarely, and only to people who've shared water with him. He says it sounded a little surprised.",
             "companion": "The rest of the adjustment was practical: new stars, new seasons and a year of getting the "
                          "distances right. He says a desert is a desert, and the sand here lies in the same ways sand "
                          "lies at home.",

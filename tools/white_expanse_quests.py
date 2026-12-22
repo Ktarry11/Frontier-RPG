@@ -144,7 +144,7 @@ def build():
         "this one the moment you're out of sight, so you might as well take it.",
         [deliver("wex_q_anselm_note", "Take Anselm's note to Elder Teodora in Lumen Reach")],
         "Follow the path downhill. If you get to the stream, you've gone too far.",
-        "One of Anselm's, then. Welcome to Lumen Reach.\n\nHe's written that you woke up angry and stayed polite, "
+        "One of Anselm's, then. Welcome to Lumen Reach.\n\nHe's written that you woke up angry and still said thank you, "
         "which is high praise from Anselm. This house takes in everyone the terraces give us, and we teach them, and "
         "one day we let them go. There's room for you here.",
         grant_items=carry("wex_q_anselm_note", "Anselm's Note", "A folded note in a scholar's tidy hand: found on the "
@@ -154,7 +154,7 @@ def build():
     # ============================================================================== SETTLING (Lumen Reach)
     A(Q("wex_two_houses", "Two Houses", TEODORA, 1, 2, "Register",
         "There are two houses in Lumen Reach, and I'd rather you heard about the other one from me before anybody "
-        "else. The House of the Quiet Lens studies the Earthborn, politely and thoroughly, and they keep a register "
+        "else. The House of the Quiet Lens studies the Earthborn, very thoroughly, and they keep a register "
         "of every one of you, down to the shape of your hands. I don't love it, but they keep the wellstone that "
         "waters this town, and they've kept it for eight hundred years. Take this page to Lens-Keeper Severin Hale, "
         "across the green in the cold blue hall. Let him write you down, and then come back to us, and we'll start "

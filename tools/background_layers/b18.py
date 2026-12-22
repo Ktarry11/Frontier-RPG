@@ -114,7 +114,7 @@ LAYERS = {
             "companion": "Silas, the Antwerp dock guard, noticed him, which nobody does, and told him so. Kiet said Silas notices "
                          "everything and turns it into a joke. They carry their worst things next to each other now, without "
                          "talking about them much.",
-            "friend": "He wants a standing arrangement with somebody who pays for information and asks for it politely. He's had "
+            "friend": "He wants a standing arrangement with somebody who pays for information and says please. He's had "
                       "three offers, and all three were from people he'd rather owe nothing to. He's turned them all down and "
                       "kept listening.",
             "sworn": "He overheard one of the three would-be patrons planning to rob and burn a caravan of refugees crossing the "
@@ -122,7 +122,7 @@ LAYERS = {
                      "the desert by his routes and reached the caravan first.",
         },
         "forward": {
-            "stranger": "He'd like a patron worth working for, someone who pays fairly, asks politely and never once talks about "
+            "stranger": "He'd like a patron worth working for, someone who pays fairly, says please and never once talks about "
                         "him as if he isn't in the room. He says he's waited three years and he can wait three more.",
             "acquaintance": "Street food at midnight, a fast route through traffic and his grandmother's stories before sleep are "
                             "what he'd take back. He says the noise of Bangkok at midnight was the best lullaby in the world.",
@@ -224,7 +224,7 @@ LAYERS = {
                       "he can't do. He's almost unbearably gentle. He apologises for everything and would rather go without than "
                       "trouble anyone.",
             "sworn": "He sleeps nearest the fire, and he's never said why. Nobody's worked out that it isn't the cold. In the dark "
-                     "the thing in him is louder, and it talks, very politely and very patiently, about what it would like him to do.",
+                     "the thing in him is louder, and it talks, softly and very patiently, about what it would like him to do.",
         },
         "now": {
             "stranger": "He's at the Lashings on the coast of Northern Tanaris, as near the sea as he can get. In a party he's "

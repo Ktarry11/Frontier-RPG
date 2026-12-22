@@ -210,7 +210,7 @@ GROUP = {
   "g_loved": ["Ja, all right, enough of that, my ears are going red.",
               "That's kind of you. I'll chew on it while I check the props."],
   "g_hate_sharp": ["{name} says hard things and calls it clever. In my village we had a shorter word."],
-  "g_hate_kind": ["{name} is so polite they'd hold the gate open for the fox."],
+  "g_hate_kind": ["{name} would hold the gate open for the fox and ask after its children."],
   "g_hate_funny": ["{name} cracks jokes over somebody bleeding. Jokes keep fine till the bandages are on."],
   "g_hate_brave": ["{name} goes over the edge first and looks down after. I've pulled heifers out of ditches who did that, and buried some."],
   "g_hate_steady": ["{name} stands chewing on it while the ground goes. Calm, they call it, and I call it a stubborn cow."],

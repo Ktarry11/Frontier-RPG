@@ -64,7 +64,7 @@ PEOPLE = [
      "Who died and came back this week, that's the news worth having in this market. It's the same news as "
      "when I was alive, only now it has a happier ending."),
     ("ucf_tf_bank_waiter", "Cuthbert Lane", "forsaken", M, "The Trade Ring",
-     "An hour I've been waiting for MerchantTusk to open my account. He's very polite about it, and very slow,"
+     "An hour I've been waiting for MerchantTusk to open my account. He apologises for it, and he's very slow,"
      " and I'm certain both are on purpose."),
     ("ucf_tf_goblin_buyer", "Grinny Twistlock", "goblin", M, "The Trade Ring",
      "The auction hall down here has the best prices in the Horde, because the Forsaken don't haggle. They "

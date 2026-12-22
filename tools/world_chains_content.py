@@ -474,7 +474,7 @@ CHAINS["crown_and_lance"] = dict(
              objectives=[{"type": "fight", "target": "wc_crown_tithe", "count": 1,
                           "label": "Take the tally-master's book from the Tithe Yards"}],
              accept=("The Tithe Yards are on the Ring's far side, past the Wrack Shore. The tally-master keeps his book under "
-                     "an awning at the end of the yard. They'll fight for it, newcomer, so don't expect a polite handover."),
+                     "an awning at the end of the yard. They'll fight for it, newcomer, so don't expect a handshake."),
              done=("Two hundred and eleven lines, and my two hundred and eleven carts, date for date. Look at the last column, "
                    "though. Not one of these went to the capital's engines. Every one of them went to the Levy Vaults in the "
                    "Crownlands. They're not using it, newcomer. They're keeping it.")),

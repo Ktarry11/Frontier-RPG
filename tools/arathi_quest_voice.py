@@ -300,7 +300,7 @@ VOICE.update({
         "stopped being one before I ever arrived. The Boulderfist Maulers and Boulderfist Shamans hold the ground "
         "round it, so you'll have to go through them to count.",
         "So most of it's gone, and the stones that are left are the ones too big to carry.\n\nThen there was never "
-        "a conversation. I've spent a year asking politely of people who'd finished answering before I came. "
+        "a conversation. I've spent a year asking questions of people who'd finished answering before I came. "
         "Thank you for counting. Go and tell the Overlord the Envoy withdraws her objection. He'll know which plan "
         "I mean."),
     # ---------------------------------------------------------------- Apothecary Dellwyn Voss, Hammerfall

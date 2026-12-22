@@ -33,7 +33,7 @@ VOICE = {
     "alonso_pyromancer": {
         "greeting":
             "Give me room when I work, and then give me a bit more than that. I've burnt three people's eyebrows off "
-            "being polite about it.",
+            "being careful.",
         "before":
             "Alonso ran the kiln at his family's Talavera pottery workshop in Puebla for twenty-two years, the same "
             "kiln his grandfather had fired for forty years before him. A whole year's work turned on four hours of "

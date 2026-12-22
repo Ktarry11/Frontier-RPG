@@ -63,5 +63,5 @@ PEOPLE = [
      "bit further every week, and she watches it like the North Sea."),
     ("kl_tf_tilt_nurse", "Aiko Tanaka", "human", F, "The Tilt Quarter",
      "Sprained ankles, mostly, because nobody up here's used to a floor that slopes. Kyoto trained me well, "
-     "and the Aetherians are very polite about their bruises."),
+     "and the Aetherians bow to me before they go and find some ice."),
 ]

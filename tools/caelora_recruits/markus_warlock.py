@@ -215,7 +215,7 @@ GROUP = {
   "g_hate_kind": ["With {name}'s manners, even a charge would get a please before the match."],
   "g_hate_funny": ["{name} cracks jokes while somebody's hurt. At the quarry we laugh after the ambulance leaves."],
   "g_hate_brave": ["{name} walks onto the face before the all clear every time. I've carried people like that off a quarry floor."],
-  "g_hate_steady": ["{name} strolls about with the fuse burning, as if the charge were going to wait politely."],
+  "g_hate_steady": ["{name} strolls about with the fuse burning, as if the charge were going to hold the door."],
   "g_hate_clever": ["One question to {name} gets a lecture back, and rock has never sat through a lecture in its life."],
   "g_hate_honest": ["Every hard thought {name} has goes off right away, no fuse at all. Some things should wait for the all clear."],
   "g_hate_quiet": ["{name} sees a misfire and says nothing. At the face, that kind of quiet kills people."],

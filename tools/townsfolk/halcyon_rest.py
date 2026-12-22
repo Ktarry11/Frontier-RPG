@@ -38,8 +38,7 @@ PEOPLE = [
      "My feet know every step from the skiff dock to the kiosks. The crates are lighter this year because "
      "there's less in them, and that says something about the river."),
     ("hr_tf_steps_haggler", "Efua Mensah", "human", F, "The Market Steps",
-     "I sold fabric in Makola Market in Accra, and the haggling here is exactly the same, only slower and more"
-     " polite. The Aetherians think I'm rude, and I think they're overpaying, so we get on very well."),
+     "I sold fabric in Makola Market in Accra, and the haggling here is exactly the same, only slower, and nobody insults your mother. The Aetherians think I'm rude, and I think they're overpaying, so we get on very well."),
     ("hr_tf_dock_hand", "Dockhand Rennic Faye", "aetherian", M, "The Skiff Dock",
      "Every skiff's crystal gets hooded before it flies and unhooded when it lands. Forget one, and the old "
      "stones see it from three islands away, and then it's a short flight."),

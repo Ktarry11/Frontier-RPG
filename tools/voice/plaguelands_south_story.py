@@ -40,7 +40,7 @@ STORY = {
         "Pick your ground before the banshees come, and don't stand in the open.",
     ),
     'pls_what_the_plague_is_made_of': (
-        "Dorian's packed your samples into a case, and he's asked me to send it on, because he won't leave his bench while the Haunt's sample is still moving. He studied under Apothecary Merrow Vane. She's at Sun Rock Retreat in Stonetalon now, watching the dead get up on the Mulgore side of the mountain with nobody calling them.\n\nHe thinks it's the same sickness as the cauldrons. I've stitched up enough of what comes out of those fields to think he's right, and I'd like us both to be wrong.\n\nTake the zeppelin from Tirisfal to Orgrimmar and a wind rider to Sun Rock. Merrow will be the only Forsaken there. Keep the case upright, and don't let the tauren open it, however politely they ask.",
+        "Dorian's packed your samples into a case, and he's asked me to send it on, because he won't leave his bench while the Haunt's sample is still moving. He studied under Apothecary Merrow Vane. She's at Sun Rock Retreat in Stonetalon now, watching the dead get up on the Mulgore side of the mountain with nobody calling them.\n\nHe thinks it's the same sickness as the cauldrons. I've stitched up enough of what comes out of those fields to think he's right, and I'd like us both to be wrong.\n\nTake the zeppelin from Tirisfal to Orgrimmar and a wind rider to Sun Rock. Merrow will be the only Forsaken there. Keep the case upright, and don't let the tauren open it, however nicely they ask.",
         "Keep the case upright, and don't let anyone open it, however politely they ask.",
     ),
     'pls_cult_couriers': (

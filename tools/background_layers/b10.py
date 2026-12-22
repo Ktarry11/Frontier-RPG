@@ -296,7 +296,7 @@ LAYERS = {
         "now": {
             "stranger": "He props the Warrens in the Rootdark with whatever timber the Hangfolk can lower to him, set by set, the "
                         "old way. Scout Ferra Quill says the tunnels haven't stood so well since the wardens fell.",
-            "acquaintance": "He's polite to everyone and lets no one whistle. He counts heads at every entrance before anybody "
+            "acquaintance": "He's kind to everyone and lets no one whistle. He counts heads at every entrance before anybody "
                             "goes through, and he counts them out again. He says a crew that isn't counted is only a crowd, and a crowd doesn't come home.",
             "companion": "Urška, the caver from Postojna, knocked on the tunnel wall before walking in, and he decided she was the "
                          "only other person in the Rootdark with sense. Ramiro, a silver miner from Potosí, touches the timber "

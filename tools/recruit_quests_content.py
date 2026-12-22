@@ -823,7 +823,7 @@ RECRUITS["diego_tinker"] = dict(
                      "He's winding the springsteel into a coil so tight you could set a clock by it, and he's seated "
                      "it in the governor so the governor lets it out one tick at a time, forever. I've been in this "
                      "trade forty years, and I've never seen anybody do it by hand. Undermine would pay him a "
-                     "fortune for it. He'd tell them no, and he'd be polite about it, and then he'd go and fix "
+                     "fortune for it. He'd tell them no, and he'd mean it, and then he'd go and fix "
                      "somebody's kettle for free."),
                  "a_workshop": T(
                      "Where's he going to work after this?",
@@ -1152,7 +1152,7 @@ RECRUITS["carolina_shaman"] = dict(
                    "time, you know, like she's taking its pulse. I've never seen a newcomer do that. I've only ever "
                    "seen my grandmother do it."),
              line=("Ask him where it runs and how it moves. I'll be at the end of his jetty, saying hello to his "
-                   "lake, because it's only polite."),
+                   "lake, because somebody should."),
              topics={
                  "the_river": T(
                      "Tell me about Ashenvale's great river.",
@@ -2094,7 +2094,7 @@ RECRUITS["lucia_suncleric"] = dict(
                    "her saint's medal, says something quick to it in Portuguese, and lights up like a lamp."),
             between=["Their boarhounds come round both sides of the road, and Lucia keeps praying out loud the whole "
                      "time, louder, like she's trying to drown them out.",
-                     "A seer up on the rocks starts chanting back at her, and Lucia tells him, very politely, that "
+                     "A seer up on the rocks starts chanting back at her, and Lucia tells him, between two spells, that "
                      "she can keep this up all day."],
             won=("The ridge goes quiet. Lucia finds two of Taurajo's scouts in the thorns, cut up and furious, and "
                  "she's already got her hands on the worse one before he can tell her to go away."),
@@ -2269,7 +2269,7 @@ RECRUITS["marcus_stormbringer"] = dict(
     quests=[
         dict(id="rq_marcus_notes", title="Pressure's Dropping", giver="razorhill_elder_orc",
              turn_in="razorhill_elder_orc", zone="Razor Hill",
-             desc=("Marcus forecast weather in Toronto for fifteen years, and he learned there to be ignored politely. "
+             desc=("Marcus forecast weather in Toronto for fifteen years, and he learned there to be ignored by a whole city at once. "
                    "He'd write a warning, people would thank him, and then they'd do nothing until it was too late. "
                    "Here the storms answer him when he calls, and for the first time in his life he can do something "
                    "about the sky. For nine days the pressure's been dropping on the Durotar coast in a pattern he "
@@ -2278,7 +2278,7 @@ RECRUITS["marcus_stormbringer"] = dict(
                    "talks the town listens. Marcus would like you to show her his notes, because he says he's very "
                    "bad at being believed."),
              objectives=[{"type": "dialogue", "topics": ["the_notes", "what_it_takes", "the_old_shaman"]}],
-             accept=("The polite newcomer with the notebook. He's been standing at the edge of my yard all morning, "
+             accept=("The quiet newcomer with the notebook. He's been standing at the edge of my yard all morning, "
                      "apologising to the clouds."),
              done=("Bring me the crag's numbers and Ghanna's word, then, and I'll put both in front of the whole hill "
                    "myself. I'll tell you something, though. I've seen three great storms on this coast in my life. "
@@ -2568,7 +2568,7 @@ RECRUITS["sondre_stormbringer"] = dict(
                    "about a settlement of Norwegians on the Arathi coast, some of them from Bergen. Clerk Josiah Pell "
                    "took the message down, and Sondre would like to hear it read out properly."),
              objectives=[{"type": "dialogue", "topics": ["the_message", "the_settlement", "the_road"]}],
-             accept=("The polite young man from the crypt, with the hands that hum. Sit, I've got your message here, "
+             accept=("The soft spoken young man from the crypt, with the hands that hum. Sit, I've got your message here, "
                      "and I've read it to myself twice already."),
              done=("Take the copy, then, and take the road east with a caravan if you can find one, it's safer. The "
                    "Arathi moors are open country, and the weather comes off that sea without asking anybody's "
@@ -2879,7 +2879,7 @@ RECRUITS["sophia_mage"] = dict(
                    "Your father's outside, in the sun. Go slowly with him, my love. Go very slowly."),
              line=("I'm not going to doubt myself on this road. If I start to, tell me, and I'll stop. I mean that."),
              topics={}),
-        dict(id="rq_sophia_her_father", title="A Polite Visitor", giver="rq_eleni_dias", turn_in="rq_eleni_dias",
+        dict(id="rq_sophia_her_father", title="A Visitor in the Sun", giver="rq_eleni_dias", turn_in="rq_eleni_dias",
              zone="Southshore",
              desc=("Eleni Dias is thin and tired and so glad to see her daughter that she couldn't speak for a long time, "
                    "and then couldn't stop. Joao Dias is sitting on a chair outside the house in the sun, with a blanket "
@@ -4275,7 +4275,7 @@ RECRUITS["giorgi_primalist"] = dict(
              done=("Go and find them, then, and if he brings my sheep home, I'll give him the whole flock to keep for the "
                    "summer, on the high pasture, the way he's been asking. The Forsaken won't go up there, and my sister's "
                    "lads are useless with sheep. He's never once asked me for anything else, you know, in three years. He "
-                   "just asks for the flock, every spring, very politely, and every spring I say no."),
+                   "just asks for the flock, every spring, and he takes his hat off to do it, and every spring I say no."),
              line=("You ask him, please. When I ask, he hears a foreigner who talks slow. When you ask, he hears a question."),
              topics={
                  "the_losses": T(
@@ -4686,7 +4686,7 @@ RECRUITS["orlando_witchdoctor"] = dict(
              objectives=[{"type": "dialogue", "topics": ["the_rail", "his_family", "what_now"]}],
              accept=("Take one of these cups to him, would you? I can't bring myself to. I keep thinking he'll ask me if I'm sure about what I "
                      "saw."),
-             done=("He drank the coffee and gave me the cup back and said thank you, very politely, and then he said he was "
+             done=("He drank the coffee and gave me the cup back and said thank you, and then he said he was "
                    "going back to Fenris Isle to take the next building anybody offered him. He's been offered six, he told me, "
                    "and turned every one down, because taking a building meant he wasn't going home. He held his hands out and "
                    "looked at them, and they weren't shaking. He's going to call it Casa Rivera, after his mother's house, and "
@@ -6059,8 +6059,7 @@ RECRUITS["henrik_mage"] = dict(
                      "You'll be frozen to the marrow."),
              done=("You've come up out of the Frostward, both of you, and he's carrying his notebook like a newborn. He asked "
                    "me where I'd come from, and I said Copenhagen, and his face changed. I've a list from a camp of Danes, by the "
-                   "sea, people from the city, a good many from the university. He asked if he could read it. He asked very "
-                   "politely, the way people do when they're frightened. I've given it to him."),
+                   "sea, people from the city, a good many from the university. He asked if he could read it. He asked in a whisper, the way people do when they're frightened. I've given it to him."),
              line=("I'll work right at the limit. If my hands start to frost, tell me, once, clearly, and I'll stop. I'd "
                    "like to trust you with that."),
              topics={}),
@@ -6308,7 +6307,7 @@ RECRUITS["driss_shaman"] = dict(
              done=("He found a spring in the Deep Pan. Cold water, he says, and he's marked it with salt blocks you can see from a mile "
                    "off. That's the route open, all the way, in summer, for the first time in the history of the Flats. He's "
                    "already sent word south to the camp in Tanaris. I'll eat the maps tomorrow, I promise."),
-             line=("Quiet, now, while I listen. The land's polite, but it doesn't like to be hurried. Yallah, when I say."),
+             line=("Quiet, now, while I listen. The land'll listen, but it doesn't like to be hurried. Yallah, when I say."),
              topics={}),
         dict(id="rq_driss_caravan", title="Mint Tea for Ninety", giver="rq_nixxa_brightbolt",
              turn_in="rq_khadija_alaoui", zone="Freewind Post",
@@ -7215,7 +7214,7 @@ RECRUITS["kourosh_mage"] = dict(
                    "that within a month it'll be dangerous to everyone near it. Nobody will move on his say so, and he says "
                    "that's quite reasonable. Overseer Greyquill will want to hear what proof would look like."),
              objectives=[{"type": "dialogue", "topics": ["the_change", "the_proof", "the_notebooks"]}],
-             accept=("Behzadi's sent you? He's sent me eleven memoranda this week, each more polite than the last. Sit down, "
+             accept=("Behzadi's sent you? He's sent me eleven memoranda this week, each longer than the last. Sit down, "
                      "I'll hear him out through you."),
              done=("Very well, then. One set of measurements from the heart of the Lattice, under load, and if they match his "
                    "curve I'll clear the whole Shardfields, the harvesters and my diggers too. If they don't, he owes me an "
@@ -7548,7 +7547,7 @@ RECRUITS["ziad_felsworn"] = dict(
              objectives=[{"type": "dialogue", "topics": ["the_asking", "the_warning", "the_arithmetic"]}],
              accept=("Go after him, please. He saved four of mine, and the fifth wasn't his fault, and he'll never believe "
                      "that."),
-             done=("It's done, an' da green's back in his eyes, darker dan before. He thanked me, very polite, an' he went "
+             done=("It's done, an' da green's back in his eyes, darker dan before. He thanked me, an' he went "
                    "straight back across da camp to see to da four. He didn't argue nothin' wit' me. I miss dat, mon, da "
                    "arguing. He just work now."),
              line=("Don't, habibi, please. I know what you're going to say, and you're right, and I'm doing it anyway."),
@@ -8089,7 +8088,7 @@ RECRUITS["karim_felsworn"] = dict(
                    "for a long time, and he hasn't moved. Ask Salwa what's on it."),
              objectives=[{"type": "dialogue", "topics": ["the_list", "sami", "the_plumb_bob"]}],
              accept=("He's still standing there, look. Come and sit with me, and I'll tell you what he's reading."),
-             done=("He gave me back the list very politely and asked if he could copy one line. Then he went out to the scar and "
+             done=("He gave me back the list and asked if he could copy one line. Then he went out to the scar and "
                    "finished his survey, every measurement, three times over, with great care. He's marked it on his map with his "
                    "brother's name. He told me, very flatly, that it turns out he did have somebody to grieve. Then he didn't say "
                    "anything else, and I didn't ask him to."),
@@ -8387,7 +8386,7 @@ RECRUITS["pieter_guardian"] = dict(
                    "Cartel says they chose the job, and he's pulled nine men out in three years. He's written a set of rules for "
                    "the dig sites and submitted them every season for four seasons, and Foreman Grabwhistle has ignored every one. "
                    "Now the Cartel is digging a deep new pit in the Gadgetzan ruins, fast, with no shoring. Hear the foreman out, "
-                   "because Pieter has stopped being polite about it."),
+                   "because Pieter has started throwing things."),
              objectives=[{"type": "dialogue", "topics": ["the_pit", "the_rules", "fizzik"]}],
              accept=("The safety man again, with a friend? Fine, five minutes, and then I've got a pit to dig."),
              done=("Look, pal, I hear him, I do, and I've heard him four seasons running. Shoring costs, harnesses cost, and the "
@@ -9185,7 +9184,7 @@ RECRUITS["nizar_chronomancer"] = dict(
              accept=("The professor from the boat? He looked at me like I'd hit him when I said doctor. Sit down, I'll tell you "
                      "all of it."),
              done=("The camp's on the Caravan Road in northern Tanaris, above the scar where the Amman hub came down. Hard country, "
-                   "raptors and hyenas, and further than it looks. Your friend asked me eleven questions, very politely, in order, "
+                   "raptors and hyenas, and further than it looks. Your friend asked me eleven questions, in order, "
                    "and wrote every answer in a notebook. I hope I've done right, telling him. He went very pale at the last one."),
              line=("You ask, please. I'll listen and write it down. I find I'm not entirely steady, which is unusual."),
              topics={
@@ -9525,7 +9524,7 @@ RECRUITS["ramiro_primalist"] = dict(
             intro=("The old tunnels open off the Last Water, and the timbering is exactly his father's, the same joints, the same "
                    "wedges. Ramiro puts his hand flat on the rock and listens for a long time. Then he says the mountain's "
                    "unhappy, and things have been living in his tunnels."),
-            between=["Ramiro lifts the rock itself between you and the lurkers, politely, and the tunnel groans. He swears "
+            between=["Ramiro lifts the rock itself between you and the lurkers, and the tunnel groans. He swears "
                      "quietly in Spanish and holds the roof up with his other hand.",
                      "Further in, the props are rotten and the ceiling's coming down by inches. Ramiro walks under every one "
                      "first, listening, and tells you exactly where to step."],
@@ -12666,8 +12665,7 @@ RECRUITS["matthias_necromancer"] = dict(
             intro=("The burial terrace is cracking at its edge, a stone a minute falling into the cloud, and Matthias is on his knees "
                    "copying names with chalk and paper as fast as he can. The scavengers come over the far bridge with crowbars and "
                    "sacks. Then the ground under the graves stirs, and the terrace's dead start to rise on their own."),
-            between=["Matthias looks at the dead standing up out of their graves, and he doesn't command them. He asks them, quietly, "
-                     "politely, in German, and then in the old Aetherian he's been learning. They turn toward the scavengers.",
+            between=["Matthias looks at the dead standing up out of their graves, and he doesn't command them. He asks them, quietly, in German, and then in the old Aetherian he's been learning. They turn toward the scavengers.",
                      "A thug goes for the paper in Matthias's hands. One of the terrace's dead steps between them, unbidden, and "
                      "Matthias says thank you to it, out loud."],
             won=("The scavengers have run back over the bridge, those who can. The terrace's dead stand among their graves for a "
@@ -12896,7 +12894,7 @@ RECRUITS["lukas_starcaller"] = dict(
                  "lukas": T(
                      "How did Lukas take it?",
                      "He went white and asked what colour the jacket was, twice, and then he asked if it had a white cross on the back. "
-                     "I couldn't tell him. He thanked me very politely, and then he stood on the ledge all night looking at the "
+                     "I couldn't tell him. He thanked me, and then he stood on the ledge all night looking at the "
                      "Workings. He said patrol jackets are red."),
              }),
         dict(id="rq_lukas_workings", title="Follow the Signal", giver="rq_agnes_rudd", turn_in="rq_agnes_rudd",
@@ -13230,7 +13228,7 @@ RECRUITS["rafael_tinker"] = dict(
                  "the_scholars": T(
                      "What do the scholars say?",
                      "That it can't be fixed, that the craft that built it died out ages ago, that the runes are dead and nobody can wake them. "
-                     "Three of them told him so in the Quad, quite loudly. He listened very politely and then asked if any of them had "
+                     "Three of them told him so in the Quad, quite loudly. He let them finish and then asked if any of them had "
                      "ever fixed a phone. None of them knew what a phone was."),
                  "the_parts": T(
                      "What does he need?",
@@ -13590,7 +13588,7 @@ RECRUITS["valeria_cultist"] = dict(
              objectives=[{"type": "dialogue", "topics": ["the_temple", "the_wardens", "valeria"]}],
              accept=("The Earthborn who hears voices? Sit, newcomer, though I'll warn you I don't trust her one bit."),
              done=("She's at the foot of the Crown Stair already with her notebook, head on one side, humming. I said she couldn't go "
-                   "in, and she told me very politely that I was being an idiot. I've decided to let her try. Bring my wardens back, "
+                   "in, and she told me to my face that I was being an idiot. I've decided to let her try. Bring my wardens back, "
                    "if they're in there."),
              line=("Ask the warden, cielo. He doesn't like me, which makes him honest, and that's useful."),
              topics={
@@ -15519,7 +15517,7 @@ RECRUITS["ulises_druid"] = dict(
                    "weed in my yard, and I let him, because he's lonely and he's sweet. He told me about his mama, "
                    "the one who stopped knowing him. My Pierre went the same way, at the end. You go and help him "
                    "with his trees, cher, and then you bring him back here to me."),
-             line=("The harbourmaster will tell you it's hopeless, and he'll be very polite about it. Listen anyway, "
+             line=("The harbourmaster will tell you it's hopeless, and he'll pour you a drink first. Listen anyway, "
                    "and then I'll tell you why he's wrong."),
              topics={
                  "the_tide": T("What's the tide doing to the harbour?",
@@ -15707,7 +15705,7 @@ RECRUITS["gilberto_paladin"] = dict(
                    ["Shadowforge Warrior", "Shadowforge Warrior", "Angor Warden"]],
             intro=("The carts are inside Angor's outer yard, still loaded, a dozen long pine beams stacked by the "
                    "forge doors with the bark still on them. Gilberto looks at them the way another man would look at "
-                   "his children. He says, very politely, that those are his, and then he draws his sword."),
+                   "his children. He says that those are his, and then he draws his sword."),
             between=["The first Shadowforge go down in the dust of the yard, and Gilberto steps over them and lays "
                      "his hand on the nearest beam, as if checking it for cracks. He doesn't hurry.",
                      "The flame keepers come out of the forge with fire in their hands, and the gold light rises off "
@@ -15768,7 +15766,7 @@ RECRUITS["gilberto_paladin"] = dict(
                      "mason won't keep low. I can tell already."),
              done=("Twelve beams, one old human, and a lot of Shadowforge who'll be telling stories about him. The "
                    "Warlord's going to lend him two kodos to haul them back, because I asked, and because I've never "
-                   "seen anyone walk into Angor that politely. He wants you at the chapel when the roof goes on."),
+                   "seen anyone walk into Angor and wipe his feet first. He wants you at the chapel when the roof goes on."),
              line=("They're only beams of wood to anyone else. To me they're the roof my grandfather's grandfather "
                    "slept under. Stay close, and I'll do the rest."),
              topics={}),
@@ -16406,7 +16404,7 @@ RECRUITS["doina_starcaller"] = dict(
                    "mills with you, and take it, and the far end of the yard will have me counting saws all afternoon."),
              objectives=[{"type": "fight", "target": "rq_doina_yard_office", "count": 1,
                           "label": "Take the salvage ledger from the yard office with Doina"}],
-             accept=("The crew on the step won't hand it over politely. I'd say I'm sorry about that, but I'm not, much."),
+             accept=("The crew on the step won't just hand it over. I'd say I'm sorry about that, but I'm not, much."),
              done=("It's Kwame you want for this part. She came back down from the Yards with a lanyard round her wrist and a ledger page folded "
                    "in her pocket, and she's sitting at the end of the Lip with her feet over the drop. I took her a "
                    "glass, and she poured it out over the edge, very slowly. I think there's one more thing she needs to "
@@ -17009,7 +17007,7 @@ RECRUITS["edgars_cultist"] = dict(
                    "a time. Edgars went very quiet, and now he asks me about Gethin every morning and never goes to see him. "
                    "Go to the Rimefields and ask Gethin what he saw, so one of us can tell Edgars the truth."),
              objectives=[{"type": "dialogue", "topics": ["the_lights", "the_night_of_the_breath", "the_line_in_the_rows"]}],
-             accept=("Gethin's out on the Rimefields with his frozen barley. He'll be polite, he's always polite, and then "
+             accept=("Gethin's out on the Rimefields with his frozen barley. He'll offer you tea, he always does, and then "
                      "he'll tell you more than you asked."),
              done=("I've known what it was for a long time, and I've never gone down to look. I'm a sheep farmer, not a "
                    "brave man. Tell your defenceman I'll show him the way, if he wants it, and I'll walk the first part "
@@ -17038,7 +17036,7 @@ RECRUITS["edgars_cultist"] = dict(
         dict(id="rq_edgars_the_team_bus", title="The Bus", giver="sf_rime_farmer", turn_in="sf_rime_farmer",
              zone="The Stonefallen",
              desc=("Your defenceman came out to my door at first light and stood there a long while without knocking. "
-                   "When I opened it, he asked me, very politely, if I'd show him the lowest terrace. The shardlings and "
+                   "When I opened it, he asked me if I'd show him the lowest terrace. The shardlings and "
                    "worse have been thick in the furrows down there since the Breath, and there's a thing in the barley "
                    "that walks. Take him down to the end of the line in the rows, and keep them off him, and let him go in "
                    "alone if he wants to. Bring him back up to my door after, and I'll have the stove hot."),
@@ -17229,7 +17227,7 @@ RECRUITS["markus_warlock"] = dict(
                                       "One of my loaders, for about a month now, since the bastion fell and I lost the "
                                       "man who used to do the lists. She writes them neater than anyone in the garrison and "
                                       "asks for things I've never heard of. Fuse cord, she says, and a firing key. I keep "
-                                      "telling her we don't have those here, and she keeps asking, very politely."),
+                                      "telling her we don't have those here, and she keeps asking."),
                  "the_loader": T("Who is she?",
                                  "Lena, an Earthborn, twenty years old and the best ballista hand I've ever had, quicker than "
                                  "any veteran on the wall. She stripped and rebuilt a seized winch in an afternoon and told "
@@ -17405,8 +17403,7 @@ RECRUITS["andreas_venomancer"] = dict(
                    "floor starts to move."),
             between=["The crawlers go back into the slag, and Andreas is already at the storehouse door reading the labels "
                      "through the bars, muttering doses under his breath in Greek.",
-                     "Something huge and molten pours itself up out of the main furnace, and Andreas says Christe mou, very "
-                     "politely, and uncorks a bottle that smells of the end of the world."],
+                     "Something huge and molten pours itself up out of the main furnace, and Andreas says Christe mou under his breath, and uncorks a bottle that smells of the end of the world."],
             won=("The storehouse holds forty crates of the Guild's own burn salve, fever bark and clean linen, bought with the "
                  "crews' wages and stamped for officers' use only. Andreas walks the shelves with a pencil, counting, "
                  "labelling, and when he reaches the last crate he sits down on it and puts his face in his hands for a "
@@ -17639,7 +17636,7 @@ RECRUITS["nuwan_tideweaver"] = dict(
                    "Tarna Swiftwave saw a red and yellow board out in the Lost Fleet wrecks, and I told him, because I'm "
                    "not a monster. He went the colour of a dead fish. Take him across to Tarna and let him ask her "
                    "himself, before he swims. He thanked me "
-                   "afterwards, very politely, and then he stood at the end of the dock for an hour."),
+                   "afterwards, and then he stood at the end of the dock for an hour."),
              objectives=[{"type": "dialogue", "topics": ["the_board", "the_wrecks", "the_woman"]}],
              accept=("Tarna fishes off the orc camp on the Echo Isles. Zulraka's boat goes over every week, so get on "
                      "it and keep him out of the water."),
@@ -17677,8 +17674,7 @@ RECRUITS["nuwan_tideweaver"] = dict(
                           "label": "Bring the board out of the Lost Fleet with Nuwan"}],
              accept=("The wrecks are on the reef at the north end of the island. Wade out on the low tide, and stay "
                      "close to him, because he won't watch his own back."),
-             done=("He came back up the beach carrying it like a child, and he put it down on the sand and asked me, very "
-                   "politely, where the yellow haired woman was. I told him Zathra's hut in the troll camp. He hasn't "
+             done=("He came back up the beach carrying it like a child, and he put it down on the sand and asked me where the yellow haired woman was. I told him Zathra's hut in the troll camp. He hasn't "
                    "put the board down since, and I don't think he's going to."),
              line=("That's Kasun's board, I'd know it anywhere, and nobody's touching it but me. Stay behind me, please."),
              topics={}),
@@ -17787,7 +17783,7 @@ RECRUITS["jogvan_tideweaver"] = dict(
              accept=("The point's just past the ferry landing, the narrow bit of shingle with the oar in it. Go at "
                      "dusk, when they come up."),
              done=("He came back up the landing with his hands cut from the stones and sat down on my dock without a "
-                   "word, and I didn't make him talk. Then he asked me, very politely, if I'd stand with him tomorrow at "
+                   "word, and I didn't make him talk. Then he asked me if I'd stand with him tomorrow at "
                    "the oar while he sang something. I said I would. I've not stood at a grave in a long time, newcomer, "
                    "and I find I want to."),
              line=("He's there, under the oar, I'd know it. Nobody touches those stones tonight but me."),

@@ -484,7 +484,7 @@ def build():
         "Don't let them choose the ground. They're trained to fight on a parade ground, and they're worse anywhere "
         "else.",
         "There were no cadets in the Dry Berth last night, and the crews sang till the third bell.\n\nThe cadets will be back, "
-        "I'm sure, but maybe they'll be politer when they come. Your drink's on the house, every night you're in "
+        "I'm sure, but maybe they'll wipe their feet when they come. Your drink's on the house, every night you're in "
         "Ribhold.",
         zone=TOWN))
     A(Q("ddx_storm_callers", "Storm-Callers", BRAM, 44, 45, "Bram's",

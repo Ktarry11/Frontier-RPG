@@ -167,7 +167,7 @@ EPICS = {
     "blacksmithing": [
         ("sylvanite_warhelm", "Sylvanite Warhelm", "head", "armor", "plate", "tank", "Sylvanite rings like a bell when it's struck, so you always know who's hitting you."),
         ("sylvanite_breastplate", "Sylvanite Breastplate", "chest", "armor", "plate", "strength", "Green-silver, light as oak, harder than the anvil it was made on."),
-        ("sylvanite_greataxe", "Sylvanite Greataxe", "main_hand", "weapon", "axe_2h", "strength_crit", "It chops through the first thing and keeps going out of politeness."),
+        ("sylvanite_greataxe", "Sylvanite Greataxe", "main_hand", "weapon", "axe_2h", "strength_crit", "It chops through the first thing and keeps going out of habit."),
         ("sylvanite_aegis", "Sylvanite Aegis", "off_hand", "weapon", "shield", "shield_tank", "Engraved with every name it's protected. There's room for more."),
         ("sylvanite_bastion_legplates", "Sylvanite Bastion Legplates", "legs", "armor", "plate", "earthen", "Holy words run down each leg. The plate stands up straighter for them."),
         ("sylvanite_crusaders_hammer", "Sylvanite Crusader's Hammer", "main_hand", "weapon", "mace_1h", "crusader", "Light in the hand, terrible on the landing."),

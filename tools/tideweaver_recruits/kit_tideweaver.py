@@ -242,7 +242,7 @@ GROUP = {
   "arg_always_their_side": ["Backing {name}'s plan for the umpteenth time, {player}? Every decision goes in my logbook, professional habit."],
   "arg_wallflower": ["If nobody's flying, I'll take the controls, and the crew can file complaints in writing."],
   "arg_reject": ["Sorry, {player}, no. I'll fly most places for you, but not into that."],
-  "arg_grumble": ["Fine, their plan. If it goes wrong I'm writing a very polite report."],
+  "arg_grumble": ["Fine, their plan. If it goes wrong I'm writing a very long report."],
   "arg_settled": ["Copy, mission set. Back to work, everyone."],
   "seen_listens": ["Before calling a dive, {player} lets every pilot speak. The best mission leads I worked with did that."],
   "seen_truth": ["{player} gives you the bad readings straight, no rounding. I'd fly under that lead any day."],

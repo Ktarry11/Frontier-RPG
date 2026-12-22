@@ -65,7 +65,7 @@ LAYERS = {
             "friend": "He's afraid of finding Conor and seeing his own face looking back, disappointed. He's afraid he can't "
                       "change, only describe himself more accurately. He'd like to be the man Nora wanted, even for one "
                       "day, and he isn't sure he'd recognise it.",
-            "sworn": "Conor's a medic with a Horde unit, tall, polite and steady. He told Ryan he was glad he was alive and "
+            "sworn": "Conor's a medic with a Horde unit, tall and steady. He told Ryan he was glad he was alive and "
                      "didn't want a father now. Ryan writes once a month, and the letters don't come back. He's out of the "
                      "business, and his watch is yours.",
         },

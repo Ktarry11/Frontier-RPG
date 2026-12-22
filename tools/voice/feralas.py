@@ -272,10 +272,9 @@ VOICE = {
     ),
     "fe_through_to_the_other_side": (
         "The Zukk'ash tunnel comes out in the Dry Deep, under the Abyssal Sands. The Dark Iron of Onyxhollow live below "
-        "it, and they ought to know somebody's dug a road to their door. I've written their geomancer a letter, and I "
-        "think it's polite. Walk the tunnel past where Zix'tal was digging, and you'll come out in the Dry Deep. "
+        "it, and they ought to know somebody's dug a road to their door. I've written their geomancer a letter, and I think it's friendly. Walk the tunnel past where Zix'tal was digging, and you'll come out in the Dry Deep. "
         "Onyxhollow's at the end of the descent, and the letter's for Vigdis Stonesong.",
-        "Be polite, she's a dwarf. Hand it over before you tell her a goblin wrote it.",
+        "Mind your manners, she's a dwarf. Hand it over before you tell her a goblin wrote it.",
         None,
     ),
     # --- Cedar Hollow: the transplants ---
@@ -374,7 +373,7 @@ VOICE = {
         "I'm told a settler named Walt Hollis smokes the best elk on the coast. I've never spoken to a settler in my "
         "life, but I keep an inn, and an inn needs meat. I'd like to trade, my wine for his elk. Take him my offer in "
         "Cedar Hollow.",
-        "Be polite with him. I'm told he's a proud man, and I'd rather we didn't start badly.",
+        "Go easy with him. I'm told he's a proud man, and I'd rather we didn't start badly.",
         None,
     ),
     # --- Feathermoon and the Hatecrest ---

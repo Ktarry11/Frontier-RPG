@@ -26,7 +26,7 @@ VOICE = {
     ),
     "ud_shard_crates": (
         None,
-        "Bring me cores, and take them out of the lattice sentries rather than off the ground. Ground stock is half shell, and the Reagent-Keeper sends it back with a note.\n\nThe sentries will let you walk out there. They object when you start cutting. There's no way to do this politely, and I've stopped looking for one.",
+        "Bring me cores, and take them out of the lattice sentries rather than off the ground. Ground stock is half shell, and the Reagent-Keeper sends it back with a note.\n\nThe sentries will let you walk out there. They object when you start cutting. There's no way to do this gently, and I've stopped looking for one.",
         "They're weighed, and I'll weigh them again at the gate.\n\nIf they come out lighter up there, it isn't you. It's been happening for a year, and the Codex's explanation is the scales.",
     ),
     "ud_silver_bars": (

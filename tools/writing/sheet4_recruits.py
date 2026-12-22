@@ -100,8 +100,7 @@ BATCH = {
         "He has two daughters, and the elder wanted to be a geologist. He was saving for it."),
     adjustment=(
         "He came through underground, which was the one thing that made sense.\n\n"
-        "The first stone that lifted itself into his hand frightened him badly. The second one he asked "
-        "politely."),
+        "The first stone that lifted itself into his hand frightened him badly. The second one he asked for its name."),
     forward=(
         "He wants to find out whether Potosí came through, and whether anyone is still underneath it.\n\n"
         "He's teaching the Onyxhollow apprentices to timber a drift the way his father did, and they've stopped "

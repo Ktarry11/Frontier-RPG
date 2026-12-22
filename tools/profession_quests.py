@@ -198,7 +198,7 @@ QUESTS = [
      "says leather won't do. Leather blisters in the heat, and the haulers' hands are raw. She wants a pair of "
      "Frostweave Gloves, which stay cool even with the sun on the mesas. Make them at your own needle and bring "
      "them to her. If they last a week on the ropes, she'll order a dozen.",
-     "Reinforce the palms. A rope eats cloth faster than a moth, and it's far less polite about it.",
+     "Reinforce the palms. A rope eats cloth faster than a moth, and you won't hear it chewing.",
      "Cool to the touch and strong at the palm. If these last the week, you'll be sewing for me all summer. Here's "
      "a pattern to start you off."),
     ("pq_tailoring_4", "pt_gs_cloth", "tailoring", 42, ("p300_ta_starweave_hands", 1, "Starweave Gloves"),
@@ -961,7 +961,7 @@ CODA = {
     "pq_tailoring_1": "The watch changes at dusk, and he'd like to have something to hand them when it does.",
     "pq_tailoring_2": "The next new moon isn't far off, and the priestesses have noticed.",
     "pq_cooking_1": "The braves have already started eyeing the pot.",
-    "pq_cooking_2": "The boats come in at sundown, and the fishers won't wait politely.",
+    "pq_cooking_2": "The boats come in at sundown, and the fishers won't wait their turn.",
     "pq_cooking_4": "He's already cracked one to show you, and it filled a whole pan.",
     "pq_engineering_3": "The next flight leaves when the wind drops, and nobody wants to ride it squinting.",
     "pq_engineering_4": "So far the climbers have only poked it with a stick, and it hummed louder.",

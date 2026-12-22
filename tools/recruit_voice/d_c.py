@@ -121,7 +121,7 @@ VOICE = {
         "forward":
             "Connor wants to sail something on this world, a skiff, a cloud, anything at all, out into weather "
             "nobody else will go near. He'd also like a decent pint, and he's told the trolls in great detail how to "
-            "brew one. So far the results have been mixed. He drinks them anyway, out of politeness.",
+            "brew one. So far the results have been mixed. He drinks them anyway, and says they're lovely.",
     },
     "cristobal_knight": {
         "before":

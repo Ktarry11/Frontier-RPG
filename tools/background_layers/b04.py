@@ -74,7 +74,7 @@ LAYERS = {
     "matthias_necromancer": {
         "before": {
             "stranger": "Matthias was an osteologist at the natural history museum in Leipzig, rebuilding skeletons for "
-                        "display. He's tall, thin and polite, with round glasses and ink on his fingers, and a voice so "
+                        "display. He's tall and thin, with round glasses and ink on his fingers, and a voice so "
                         "quiet you lean in to hear it.",
             "acquaintance": "He grew up above his mother's piano studio, listening to beginners play scales through the "
                             "floor. He studied in Jena and gave Sunday talks to school groups at the museum. Children "
@@ -277,7 +277,7 @@ LAYERS = {
     "esteban_bloodmage": {
         "before": {
             "stranger": "Esteban was a vascular and trauma surgeon at the city hospital in Valparaíso for nineteen years. "
-                        "He's calm, polite and a little unsettling, and he'll tell you exactly what something will cost before "
+                        "He's calm and a little unsettling, and he'll tell you exactly what something will cost before "
                         "he does it.",
             "acquaintance": "Home was Cerro Barón, above the old lift, where the houses lean down toward the harbour. "
                             "His father worked the docks and his mother was a seamstress. He was the first in the family to "

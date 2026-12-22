@@ -467,7 +467,7 @@ def build():
         "I've heard enough from Graz about the Drowned Pens to know the Dragonmaw are breeding whelps down there. "
         "The pens belong to Pen-Master Grukhar, and he's broken more dragons than anyone in Grim Batol. He's the "
         "one who put the brand on Mokra's shoulder, too, and I've watched her rub at it when she thinks nobody's "
-        "looking. I'm a grunt and not an envoy, so I don't have to be polite about it. Go down into the Drowned "
+        "looking. I'm a grunt and not an envoy, so I'll say it straight. Go down into the Drowned "
         "Pens, past the cells and through to the handlers' barracks, and kill Pen-Master Grukhar. I'll buy the "
         "first round when you're back.",
         [boss("Pen-Master Grukhar", PENS)],

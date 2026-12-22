@@ -264,7 +264,7 @@ STORY = {
         "needed on the chutes. She's been a long time without good news and won't spend any of it in advance, but the "
         "drivers all described the same ramp, and people inventing a city don't agree about the ramp. Take this down the "
         "pass to High Elder Namka Windhollow, whoever speaks for that place. She's the one the Elder means.",
-        "It's one question, and it isn't a polite one. She wants to know if they're holding.",
+        "It's one question, and it isn't a kind one. She wants to know if they're holding.",
     ),
 }
 for _qid, (_d, _a) in STORY.items():

@@ -182,7 +182,7 @@ BATCH = {
                       "The cold came into his hands the first time he dug a scout out of a Gnawer collapse, and the "
                       "mace he picked up after has never once felt heavy.",
         "now": "He props the Warrens with whatever timber the Hangfolk can lower to him, set by set, the old way, and "
-               "Ferra says the tunnels haven't stood so well since the wardens fell. He's polite to everyone and lets "
+               "Ferra says the tunnels haven't stood so well since the wardens fell. He's kind to everyone and lets "
                "no one whistle.\n\n"
                "He carries a brass carbide lamp with a dented reflector. It was Rudo's, and Rudo lent it to him that "
                "morning because his own was out of carbide.",
@@ -325,7 +325,7 @@ BATCH = {
                   "it, and nobody stopped him.",
         "adjustment": "He drank three of the coffees on the Hollow Stair that first night to stay warm, and he still "
                       "feels bad about it. Lookout Daria Quell found him at dawn standing in the tunnel mouth with the "
-                      "other nine frozen in the tray, and he asked her very politely if she'd seen a bus.\n\n"
+                      "other nine frozen in the tray, and he asked her if she'd seen a bus.\n\n"
                       "The dark power came to him the way checking always had, by standing in front of something "
                       "bigger than him. A coal thief swung an iron bar at Matt Delgado's head on the span, Edgars "
                       "stepped in front of it, and the bar bent and something cold and heavy settled in his chest and "

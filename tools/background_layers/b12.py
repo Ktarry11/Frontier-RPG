@@ -116,7 +116,7 @@ LAYERS = {
                             "which. He loves good coffee and cycling, and he misses the bicycle.",
             "companion": "He's calm and dry, with a very quiet, very Danish sense of humour. Recklessness annoys him, "
                          "and so do bad data, people who skip the safety margin and being asked to guess. He'll refuse "
-                         "to guess, politely, every time.",
+                         "to guess, every time.",
             "friend": "He wants a standard, a published figure other casters can work to, so the next person doesn't "
                       "have to find the limit with their own body. He's watched two young mages find it. One kept her "
                       "hand, and one didn't.",

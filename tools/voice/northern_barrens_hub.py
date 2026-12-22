@@ -153,7 +153,7 @@ VOICE = {
         "Vrek's dead, and the Rampart can't see us for a day or two.\n\nThat may be all we need.",
     ),
     "nb_pickets_past_the_wall": (
-        "I'm Captain Korvash. I've come down off the Rampart for an hour, and I'll be back up on it by dark.\n\nThe Rampart is the Horde's wall against the Kaldorei, and here's what nobody puts in a dispatch: it's a wall with a very thin side, and the strip just north of the gate is it. Sentinel Pickets hold the strip and Sentinel Archers cover them from the cliffs, and between them they shoot anything that comes within a hundred paces of our own gate. We aren't holding a wall, we're living behind one.\n\nI've been polite about it for two seasons, and I've sent letters. I'm done being polite. Clear the strip, and take the archers first if you can. Don't be proud about the order. Proud is how the last two went.",
+        "I'm Captain Korvash. I've come down off the Rampart for an hour, and I'll be back up on it by dark.\n\nThe Rampart is the Horde's wall against the Kaldorei, and here's what nobody puts in a dispatch: it's a wall with a very thin side, and the strip just north of the gate is it. Sentinel Pickets hold the strip and Sentinel Archers cover them from the cliffs, and between them they shoot anything that comes within a hundred paces of our own gate. We aren't holding a wall, we're living behind one.\n\nI've been patient about it for two seasons, and I've sent letters. I'm done being patient. Clear the strip, and take the archers first if you can. Don't be proud about the order. Proud is how the last two went.",
         None,
         "The strip's quiet for now.\n\nThey'll send more. They always send more.",
     ),

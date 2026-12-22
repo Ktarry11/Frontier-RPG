@@ -236,7 +236,7 @@ def build():
         "of Rosa's broth and sealed it hot, and if it goes out in your pack it'll still be warm when you find him. He's "
         "usually between the Hollow Stair and the camp, hauling. Take it to him, and tell him the Last Coal misses him.",
         [deliver("sfq_broth_jar", "Take the jar of broth to Fuel Runner Matt Delgado")],
-        "Don't let him tell you he's not hungry. He's from Texas, and they say that to be polite.",
+        "Don't let him tell you he's not hungry. He's from Texas, and they say that to everybody.",
         "Broth from the Last Coal, still hot? Corwin sent this?\n\nI haven't had anything hot since I don't "
         "remember when. Tell him I'll come in for supper when the runs are done. Tell him it might be a while, "
         "because they're never done.",

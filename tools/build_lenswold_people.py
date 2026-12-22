@@ -28,7 +28,7 @@ from tools import handbuilt_caelora_lowstair as LS  # noqa: E402
 AMBIENT = {
     # the Horde envoy (Kyle, 29 Nov 2026: "a sprinkle" of other races)
     "ls_envoy": (LS, "Apothecary Halloran Pike", "forsaken", M, 4, "down",
-        "The Undercity sent me to trade notes with the Lenswold's scholars. They've been very polite about not staring at me, and I've been very polite about staring at their specimens.", {}),
+        "The Undercity sent me to trade notes with the Lenswold's scholars. They're trying hard not to stare at me, and I'm not trying at all not to stare at their specimens.", {}),
     # ---- out on the slope
     "lz_landing_porter": (LZ, "Porter Ewan Tarrow", "aetherian", M, 8, "down",
                           "Welcome to the Lenswold. Lowstair's through the gatehouse on your right, and the climb's "

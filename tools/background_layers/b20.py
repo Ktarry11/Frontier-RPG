@@ -164,7 +164,7 @@ LAYERS = {
             "acquaintance": "The Aetherians wrote him down as a ward. He filled in the form beautifully, in his best "
                             "hand, and asked whether they had a style guide. They didn't, and he offered to write one, "
                             "and they let him. It's forty pages, and the scholars still use it.",
-            "companion": "The first time something died near him, he felt it go and asked it politely to stay a while, "
+            "companion": "The first time something died near him, he felt it go and asked it to stay a while, "
                          "and it did. He's entirely at ease with death. He says the dead are the most reasonable "
                          "clients he's ever had, since they never argue about the price.",
             "friend": "He answers every question at length, with diagrams. He's gentle with the grieving, funny with "
@@ -303,8 +303,7 @@ LAYERS = {
                         "grandfather's pocket watch still ticking in his waistcoat, at exactly the right time, which "
                         "pleased him more than it should have.",
             "acquaintance": "The Aetherian scholars found the watch so interesting they took it apart. He made them put"
-                            " it back together in front of him, piece by piece, and corrected them twice. They've been "
-                            "very polite to him since.",
+                            " it back together in front of him, piece by piece, and corrected them twice. They've held doors open for him ever since.",
             "companion": "The first time he held a bleeding man's wrist, he felt the moment slip, and he wound it back "
                          "a few seconds. The bleeding stopped. He sat down very carefully afterwards and checked his "
                          "own pulse for an hour, then went back and checked the patient's.",

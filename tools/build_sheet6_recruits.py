@@ -135,7 +135,7 @@ KITS = {
           "live: death_prevent", "buff", "self", 15, 4, 100,
           "For 4 turns, a blow that would kill Mauricio leaves him at 20% health instead.",
           death_prevent={"pct": 20, "lethal_only": False}),
-        A("mauricio_reaper", "Asked It to Stay", "'He asked it politely to stay a while, and it did.'",
+        A("mauricio_reaper", "Asked It to Stay", "'He asked it to stay a while, and it did.'",
           "live: summon_pet", "summon_pet", "self", 15, 0, 40,
           "Asks something that died nearby to stay a while and fight beside him.", summon_pet_template="ghoul"),
         A("mauricio_reaper", "The Biggest Altar in the Barrio", "'he built the biggest altar in the barrio'",

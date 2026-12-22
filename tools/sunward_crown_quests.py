@@ -159,8 +159,7 @@ def build():
         "Legionary they could spare is holding the line across the north arm.",
         [k("Ascendancy Legionary", 8)],
         "Every Ascendancy Legionary on the north arm is standing in one line with his shield locked, like the tree is "
-        "a wall they're guarding. Go up the arm and break that line. I want them to know the Highbough doesn't ask "
-        "politely.",
+        "a wall they're guarding. Go up the arm and break that line. I want them to know the Highbough doesn't ask twice.",
         "They bleed like anyone else, then, and I'd been wondering.\n\nThe envoy from Orgrimmar will tell you that was a "
         "mistake. Go and listen to him if you want, but come back to me when he's finished.",
         nxt="scq_both_sides_of_the_stones"))
