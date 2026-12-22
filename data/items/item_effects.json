@@ -2020,17 +2020,17 @@
     },
     "Scale-Pan of the Arbiter": {
       "proc": {
-        "trigger": "on_heal_cast",
-        "chance": 15,
+        "trigger": "on_crit",
+        "chance": 50,
         "icd": 3,
         "grant_resource": {
           "resource": "mana",
-          "pct_max": 0.04
+          "pct_max": 0.03
         },
-        "describe": "Your heals have a chance to give back 4% of your mana."
+        "describe": "Your critical strikes and crits with spells have a chance to give back 3% of your mana."
       },
       "slot": "trinket",
-      "kind": "mana_heal"
+      "kind": "mana_crit"
     },
     "Blazerunner's Heel": {
       "use": {
