@@ -1,321 +1,213 @@
 """
-Hand-built Burning Steppes caves (claude/badlands_gorge_steppes_brief.md). Caves, not dungeons: bosses pinned by the
-map, trash rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Blackrock Mountain stays a sealed
-door (Kyle: "we set it up but no dungeon yet").
+Hand-built Burning Steppes caves (claude/badlands_gorge_steppes_brief.md). Caves, not dungeons: bosses pinned by the map, trash
+rolled from the cave's own table (zone.fixed_spawns = False), no set packs. Blackrock Mountain stays a sealed door.
 
-Kyle, 8 Dec 2026: "Dont make them bare bones", "still want quality". One cave on each of the Steppes' three maps, each
-with real sections and more than one boss, in a shape not already in the game (the fan, the paw, the arch, the roots,
-the shell, the web, the ladder, the grid, the switchback, the trident, the cell row, the hourglass, the fishbone, the
-chain, the ring):
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", and of the way they're
+walked, "keep in mind movement when possible. That's why I don't like tight spirals"). Same names, bosses, loot and quests.
 
-  THE DREADMAUL DEN   under Dreadmaul Rock in the East Steppes (168,20), 53-54. THE SPIRAL. The ogres dug down and round
-                      and round, one long tunnel winding inward to the warlord's hall in the middle, with the odd
-                      shortcut knocked through between turns where somebody got impatient. Three bosses: Old Spit, the
-                      cook, on the first turn (optional); Stormcaller Mok'gash, who works the Altar, on the second
-                      (optional); and Warlord Krull Dreadmaul at the centre.
-  THE KURGAN          under the kurgan field in the West Steppes (22,124), 56-57. THE CROSS. A burial mound: a long
-                      entrance passage, a square central tomb, and four chambers off it like the arms of a cross, each
-                      a grave of its own. Three bosses: the Balbal Warden in the west chamber (optional), the Horse Queen
-                      in the south chamber (optional), and Tarqitai, the Gilded Rider, in the central tomb.
-  THE EMBER CLUTCH    under the brood's rise on the Scorch (176,18), 59-60. THE HONEYCOMB. Small round egg-chambers
-                      packed together in the hot rock, each opening into its neighbours by a short throat, so there's no
-                      one way through. Three bosses: Scaldmaw the Clutchkeeper (optional), the Ashwing Twins (optional),
-                      and Vaelathra, Brood of the Scorch, in the hottest chamber at the back.
+  THE DREADMAUL DEN   under Dreadmaul Rock in the East Steppes (168,20), 53-54. THE COIL. It still winds round and down like the
+                      scouts said, but it's a road wide enough for a cart, and there's a hole knocked through on every side
+                      where somebody got impatient. What you remember: the warlord's toy village. It's made of real tents.
+  THE KURGAN          under the kurgan field in the West Steppes (22,124), 56-57. THE CROSS. A long passage with a stone rider
+                      every few steps and all of them turned to look at you, a square tomb with a whole herd buried standing
+                      up round it, facing in, and a grave at the end of every arm.
+  THE EMBER CLUTCH    under the brood's rise on the Scorch (176,18), 59-60. THE HONEYCOMB. Egg-chambers packed together in the
+                      hot rock, each opening into its neighbours, so there's no one way through. What you remember: one egg's
+                      gone cold, and somebody's built fires round it and wrapped it up in stolen blankets.
 
-Every way in and out is a portal; you arrive two tiles inside it.
+THE BUILDING is tools/cave_kit.py. Bake: PYTHONPATH=. python3 tools/cave_kit.py bake tools.handbuilt_burning_steppes_caves
+HARD CONTRACTS (world/portal_manager.py): the door and the start in each plan.
 """
 import math
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
-
-DP = "assets/tiles/dungeon_props/"
-SR = "assets/tiles/skull_rock/props/"
-ST = "assets/tiles/stonetalon/props/"
-BLD = "assets/buildings/"
+from tools.cave_kit import CaveKit, lobes, rect, room
 
 DEN, KURGAN, CLUTCH = "The Dreadmaul Den", "The Kurgan", "The Ember Clutch"
 CAVES = (DEN, KURGAN, CLUTCH)
 SLUG = {DEN: "dreadmaul_den", KURGAN: "kurgan", CLUTCH: "ember_clutch"}
 BAKED = {n: f"assets/tiles/burning_steppes/baked_{SLUG[n]}" for n in CAVES}
 PARENT = {DEN: "The East Steppes", KURGAN: "The West Steppes", CLUTCH: "The Scorch"}
-DESC = {
-    DEN: "The Dreadmaul ogres' den under their rock: one long tunnel winding round and round and down to the warlord's "
-         "hall in the middle. It smells of smoke and old meat.",
-    KURGAN: "A burial mound that came through with the steppe: a long passage in, a square tomb, and four graves off "
-            "it like the arms of a cross. The dead in it are awake.",
-    CLUTCH: "The black dragonflight's egg-chambers in the hot rock under the brood's rise, packed together like a "
-            "honeycomb. The eggs are warm, and some of them are moving.",
-}
-SIZE = {DEN: (120, 110), KURGAN: (120, 110), CLUTCH: (130, 110)}
-PORTALS = {DEN: [(60, 107)], KURGAN: [(60, 107)], CLUTCH: [(10, 100)]}
-BOSSES = {n: {} for n in CAVES}
-CHESTS = {n: [] for n in CAVES}
-ROOM_NAMES = {n: {} for n in CAVES}
-POOLS = {n: [] for n in CAVES}
+CS, ST, BD = "caves/seamless/", "stonetalon/materials/st_", "badlands/materials/"
 
 
-def _near_walkable(zone, x, y, rad=5, dry=True):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if dry and zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
+def _plan(name, seed, **kw):
+    return dict(region=PARENT[name], slug=SLUG[name], baked=BAKED[name], seed=seed, **kw)
 
 
-def _snapped(zone, L):
-    def P(name, x, y, h, **kw):
-        p = _near_walkable(zone, x, y, rad=3)
-        return L.prop(name, p[0], p[1], h, **kw) if p else L.skipped.append((name, x, y, "no floor near"))
-    return P
-
-
-def _new(name):
-    W, H = SIZE[name]
-    zone = Tilemap(name, W, H, DESC[name])
-    zone.is_cave = True
-    zone.region = PARENT[name]
-    zone.fixed_spawns = False
-    px, py = PORTALS[name][0]
-    start = (px, py - 2) if py > H // 2 else (px + 2, py)
-    return zone, CaveLayout(zone, start)
-
-
-def _place(zone, L, name, bosses, chests, rooms):
-    for (px, py) in PORTALS[name]:
-        zone.collision_layer[py][px] = None
-        L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in bosses:
-        p = _near_walkable(zone, x, y, dry=False)
-        assert p, (name, n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES[name].clear()
-    BOSSES[name].update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[name][:] = []
-    for (x, y) in chests:
-        p = _near_walkable(zone, x, y)
-        assert p, (name, x, y)
-        CHESTS[name].append(p)
-        L.mark("chest", *p)
-    W, H = SIZE[name]
-    zone.add_subzone(name, 0, 0, W, H)
-    ROOM_NAMES[name].clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[name][rname] = (x, y, w, h)
-
-
-def _ring(b, cx, cy, rx, ry, w, rot, ph):
-    """An oval gallery dug round a pillar left standing in the middle: a band rx/ry out from the centre, w wide."""
-    pts = []
-    for i in range(25):
-        a = 2 * math.pi * i / 24
-        c, s = math.cos(math.radians(rot)), math.sin(math.radians(rot))
-        dx, dy = rx * math.cos(a), ry * math.sin(a)
-        pts.append((cx + c * dx - s * dy, cy + s * dx + c * dy))
-    tube(b, pts, w, w, ph=ph)
-
+def _arc(cx, cy, rx, ry, a0, a1, step=15):
+    n = max(2, int(abs(a1 - a0) / step) + 1)
+    return [(round(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * i / (n - 1))), 1),
+             round(cy + ry * math.sin(math.radians(a0 + (a1 - a0) * i / (n - 1))), 1)) for i in range(n)]
 
 
 # ============================================================================================ THE DREADMAUL DEN
-SPIRAL_C = (60, 52)
-
-
-def _spiral_pts(cx, cy, r0, r1, turns, start_deg):
-    pts, n = [], int(28 * turns)
-    for i in range(n + 1):
-        t = i / n
-        r = r0 + (r1 - r0) * t
-        a = math.radians(start_deg + 360 * turns * t)
-        pts.append((cx + r * math.cos(a), cy + r * 0.82 * math.sin(a)))
-    return pts
-
-
-def build_den():
-    name = DEN
-    zone, L = _new(name)
-    b = L.b
-    cx, cy = SPIRAL_C
-    # in from the mound: straight up to the outer turn
-    tube(b, [PORTALS[name][0], (60, 100), (60, 92)], 4.0, 4.0, ph=0.2)
-    # the spiral: from the outer turn (radius 46) round two and a half times to the hall (radius 10)
-    pts = _spiral_pts(cx, cy, 48, 11, 2.5, 90)
-    for i in range(0, len(pts) - 1, 4):                 # in short pieces so the tube breathes along its length
-        tube(b, pts[i:i + 6] if len(pts[i:i + 6]) > 1 else pts[i:i + 2], 4.6, 4.2, ph=0.3 * i)
-    # the warlord's hall in the middle
-    cavern(b, cx, cy, 10, 8, 0, 1.4)
-    # where somebody got impatient: two shortcuts knocked through between turns
-    tube(b, [(cx + 30, cy + 6), (cx + 18, cy + 4)], 3.0, 3.0, ph=2.0)
-    tube(b, [(cx - 22, cy - 22), (cx - 14, cy - 12)], 3.0, 3.0, ph=2.6)
-    # the cook's pit on the first turn, the stormcaller's shelf on the second
-    cavern(b, cx + 46, cy - 18, 7, 6, 0, 2.2)
-    tube(b, [(cx + 27, cy - 22), (cx + 38, cy - 20), (cx + 44, cy - 18)], 3.4, 3.4, ph=2.4)
-    cavern(b, cx - 30, cy + 4, 6, 5, 0, 3.1)
-    POOLS[name][:] = []
-    _place(zone, L, name, [(cx, cy, "Warlord Krull Dreadmaul"),
-                           (cx + 46, cy - 18, "Old Spit"),
-                           (cx - 30, cy + 4, "Stormcaller Mok'gash")],
-           [(cx + 50, cy - 14), (cx - 34, cy + 8), (cx + 6, cy + 6)],
-           {"The Mound Door": (48, 86, 24, 24), "The Outer Turn": (2, 2, 116, 92),
-            "The Cook's Pit": (96, 24, 22, 20), "The Middle Turn": (20, 18, 80, 68),
-            "The Storm Shelf": (20, 46, 20, 18), "The Warlord's Hall": (46, 40, 28, 24)})
-    return zone, L
-
-
-def dress_den(zone, L):
-    P = _snapped(zone, L)
-    cx, cy = SPIRAL_C
-    P("dw_ogre_cookpot", cx + 46, cy - 22, 3, where="assets/tiles/deadwind/props/", solid="core")
-    P("bone_pile", cx + 42, cy - 12, 2, where=SR, solid="core")
-    P("ritual_brazier", cx - 34, cy + 2, 3, where=SR, solid="core")
-    P("fe_ogre_skull_totem", cx - 26, cy + 8, 4, where="assets/tiles/feralas/props/", solid="core")
-    P("dw_ogre_banner", cx - 6, cy - 6, 4, where="assets/tiles/deadwind/props/", solid="core")
-    P("dw_ogre_banner", cx + 6, cy - 6, 4, where="assets/tiles/deadwind/props/", solid="core")
-    P("bone_pile", cx + 8, cy + 6, 2, where=SR, solid="core")
-    for (x, y) in _spiral_pts(cx, cy, 44, 20, 1.5, 120)[::14]:
-        P("rf_tool_rack", x, y, 3, solid="core")
-    return zone, L
-
+CX, CY = 74, 60
+_OGRE = [("bone_pile", 3), ("dw_ogre_banner", 4), ("fe_ogre_skull_totem", 4), ("fe_woodpile", 3), ("dw_carcass_heap", 3),
+         ("loot_crate_barrel", 3), ("dw_ogre_hut", 5), ("dw_skull_totem", 4)]
+#: the coil's own wall, lit as you go: a brazier or a heap every so often, on the inside of the bend
+_road = []
+for _i, (_x, _y) in enumerate(_arc(CX, CY, 47, 39, 78, 395, 17)):
+    _road.append((("ritual_brazier", 4), ("bone_pile", 2), ("fe_woodpile", 3), ("ritual_brazier", 4), ("dw_ogre_banner", 4))[_i % 5])
+    _road[-1] = (_road[-1][0], round(_x), round(_y), _road[-1][1], "core")
+P_DEN = _plan(
+    DEN, 781, size=(148, 128), door=(74, 127), start=(74, 123),
+    desc="The Dreadmaul ogres' den under their rock. The road winds round and down to the warlord's hall in the middle, unless "
+         "you use the holes in the walls, which is what the ogres do. It smells of smoke and old meat.",
+    rooms={
+        "The First Turn": room(lobes((74, 108, 18, 10)), "dirt"),
+        "Old Spit's Kitchen": room(lobes((24, 48, 15, 17), (32, 34, 9, 8)), "ash", edge=[]),
+        "The Kennels": room(lobes((74, 16, 22, 10)), "straw", edge=[]),
+        "The Storm Shelf": room(lobes((124, 52, 15, 16)), "dark", edge=[]),
+        "The Warlord's Hall": room(lobes((74, 60, 20, 15)), "hall", "wall_hall", []),
+        "The Little Village": room(lobes((108, 96, 14, 11)), "grass", edge=[]),
+    },
+    links=[(_arc(CX, CY, 52, 44, 90, 380), 10, "dirt"),                  # the first turn, nearly all the way round
+           (_arc(CX, CY, 34, 28, 20, 275), 9, "dirt"),                   # the second, back round to the north
+           ([(121, 76), (106, 70)], 8, "dirt"), ([(76, 33), (75, 48)], 8, "hall"),
+           # the holes in the walls
+           ([(74, 102), (74, 86)], 6, "dirt"), ([(36, 62), (44, 62)], 6, "dirt"), ([(74, 24), (74, 34)], 6, "dirt"),
+           ([(55, 62), (44, 64)], 6, "hall"), ([(92, 60), (112, 54)], 6, "dirt"),
+           ([(90, 108), (100, 102)], 7, "dirt"), ([(112, 88), (118, 80)], 7, "dirt")],
+    floors={"dirt": (CS + "rf_trogg_floor_a", .92), "ash": (CS + "rf_ash_floor_a", .95), "straw": (CS + "keep_kennel_a", .86),
+            "dark": (CS + "castle_floor_a", .70), "hall": (CS + "rf_scaffold_floor_a", .82), "grass": ("tirisfal/materials/tf_withered_meadow", .80)},
+    walls={"wall": (CS + "cave_wall_2_a", .66), "wall_hall": (CS + "dg_wall_a", .74)},
+    pools=[(22, 46, 5.5, 3.6, 0)], water=(CS + "rf_ash_floor_a", .60, CS + "rf_lava_floor_a", 1.0),
+    glows=[("pool", (255, 120, 40), 3.2, .60)],
+    bosses=[(30, 54, "Old Spit"), (124, 50, "Stormcaller Mok'gash"), (74, 58, "Warlord Krull Dreadmaul")],
+    final="Warlord Krull Dreadmaul", chests=[(66, 12), (132, 62), (112, 101)],
+    edge=_OGRE, bits=[("bone_pile", 1), ("skull_pile", 1), ("den_leg_bones", 1), ("den_rock_rubble", 1)],
+    dressing=_road + [
+        # the kitchen: three spits over one fire pit, and the pantry
+        ("fe_ogre_spit", 18, 41, 5, "core"), ("fe_ogre_spit", 28, 40, 5, "core"), ("fe_ogre_spit", 16, 55, 5, "core"),
+        ("dw_ogre_cookpot", 36, 44, 4, "core"), ("dw_carcass_heap", 22, 61, 3, "core"), ("dw_carcass_heap", 34, 32, 3, "core"),
+        ("pl_butcher_block", 32, 62, 3, "core"), ("fe_smokehouse", 26, 32, 5, "core"),
+        # the kennels
+        ("kennel_cage_worg", 58, 13, 3, "core"), ("kennel_cage_empty", 64, 20, 3, "core"), ("kennel_cage_worg", 84, 13, 3, "core"),
+        ("kennel_cage_worg", 90, 19, 3, "core"), ("dw_bone_nest", 80, 21, 2, "core"), ("den_nest_mound", 68, 12, 2, "core"),
+        # the altar and what it calls down
+        ("fz_rune_stone", 116, 44, 4, "core"), ("fz_rune_stone", 132, 44, 4, "core"), ("fr_ritual_circle", 124, 60, 4, False),
+        ("dw_skull_totem", 116, 60, 4, "core"), ("dw_skull_totem", 133, 58, 4, "core"), ("ritual_brazier", 120, 40, 4, "core"),
+        ("ritual_brazier", 129, 40, 4, "core"),
+        # the hall: his chair, his table, and his dinner
+        ("bbc_throne", 74, 51, 5, "core"), ("banquet_table", 64, 60, 4, "core"), ("dw_ogre_banner", 68, 50, 5, "core"),
+        ("dw_ogre_banner", 81, 50, 5, "core"), ("dw_carcass_heap", 84, 60, 4, "core"), ("fe_ogre_bonfire", 62, 68, 4, "core"),
+        ("fe_ogre_bonfire", 86, 68, 4, "core"), ("bone_pile", 90, 56, 3, "core"),
+        # the little village: every tent he's ever stolen, set out in a street, with a fence round it and a horse in the yard
+        ("nb_ger_small", 100, 92, 3, "core"), ("nb_ger_small", 106, 89, 3, "core"), ("nb_ger_small", 112, 90, 3, "core"),
+        ("nb_ger_large", 117, 96, 4, "core"), ("nb_corral", 101, 101, 3, "core"), ("nb_cart", 108, 104, 2, "core"),
+        ("nb_nine_banners", 108, 96, 2, "core"), ("dw_horse_skeleton", 115, 103, 2, "core"), ("nb_felt_rack", 98, 97, 2, "core"),
+    ])
 
 # ============================================================================================ THE KURGAN
-TOMB = (60, 46)
-
-
-def build_kurgan():
-    name = KURGAN
-    zone, L = _new(name)
-    b = L.b
-    cx, cy = TOMB
-    # the dromos: the long straight passage in from the door
-    tube(b, [PORTALS[name][0], (60, 90), (60, 74), (60, cy + 12)], 4.2, 4.0, ph=0.2)
-    # the square central tomb (a cavern with a flattened edge)
-    cavern(b, cx, cy, 12, 10, 0, 0.4)
-    cavern(b, cx, cy, 10, 10, 45, 1.0)
-    # the four arms of the cross, each a grave
-    for (dx, dy, ph) in ((0, -1, 1.6), (-1, 0, 2.2), (1, 0, 2.8)):
-        ex, ey = cx + dx * 34, cy + dy * 30
-        tube(b, [(cx + dx * 10, cy + dy * 9), (ex - dx * 8, ey - dy * 6)], 3.6, 3.4, ph=ph)
-        cavern(b, ex, ey, 9, 7, 0, ph + 0.5)
-    # the south arm sits either side of the dromos: two small graves off it
-    for sx, ph in ((-1, 3.4), (1, 3.9)):
-        tube(b, [(60, 74), (60 + sx * 18, 78)], 3.2, 3.2, ph=ph)
-        cavern(b, 60 + sx * 26, 80, 8, 6, 0, ph + 0.3)
-    POOLS[name][:] = []
-    _place(zone, L, name, [(cx, cy, "Tarqitai, the Gilded Rider"),
-                           (cx - 34, cy, "The Balbal Warden"),
-                           (60 + 26, 80, "The Horse Queen")],
-           [(cx, cy - 30), (cx + 34, cy), (60 - 26, 80)],
-           {"The Dromos": (50, 60, 20, 50), "The Central Tomb": (44, 32, 32, 28), "The North Grave": (48, 6, 24, 20),
-            "The West Grave": (12, 36, 24, 20), "The East Grave": (84, 36, 24, 20),
-            "The Horse Grave": (74, 70, 26, 20), "The Child's Grave": (20, 70, 26, 20)})
-    return zone, L
-
-
-def dress_kurgan(zone, L):
-    P = _snapped(zone, L)
-    cx, cy = TOMB
-    MUL = "assets/tiles/mulgore/props/"
-    DW = "assets/tiles/deadwind/props/"
-    P("mu_rr_standing_stone", cx - 40, cy - 4, 4, where=MUL, solid="core")
-    P("mu_rr_standing_stone", cx - 40, cy + 4, 4, where=MUL, solid="core")
-    P("dw_horse_skeleton", 60 + 22, 84, 3, where=DW, solid="core")
-    P("dw_horse_skeleton", 60 + 30, 76, 3, where=DW, solid="core")
-    P("dw_graves", cx, cy - 30, 3, where=DW, solid="core")
-    P("dw_graves", 60 - 26, 82, 3, where=DW, solid="core")
-    P("bone_pile", cx + 36, cy + 3, 2, where=SR, solid="core")
-    P("ritual_brazier", cx - 6, cy - 6, 3, where=SR, solid="core")
-    P("ritual_brazier", cx + 6, cy - 6, 3, where=SR, solid="core")
-    return zone, L
-
+TX, TY = 70, 62
+_GRAVE = [("dw_gravestone", 3), ("bone_pile", 2), ("dw_horse_skeleton", 3), ("fz_rune_stone", 4), ("candelabra", 3), ("nb_felt_rack", 3)]
+#: the herd: standing up, all the way round him, facing in
+_herd = [("dw_horse_skeleton", round(x), round(y), 4, "core") for x, y in _arc(TX, TY + 1, 17, 14, 20, 160, 28) + _arc(TX, TY + 1, 17, 14, 200, 340, 28)]
+#: the stone riders down the passage, one either side every few steps
+_stones = [(n, x, y, 4, "core") for y, n in zip(range(94, 124, 7), ("fz_rune_stone", "dw_warning_cairn", "fz_rune_stone",
+                                                                     "fz_rune_stone", "dw_warning_cairn")) for x in (65, 76)]
+P_KURGAN = _plan(
+    KURGAN, 787, size=(140, 132), door=(70, 131), start=(70, 127),
+    desc="A burial mound that came through with the steppe: a long passage in, a square tomb, and graves off it like the arms of a "
+         "cross. The stones along the passage have all been turned round to look at you.",
+    rooms={
+        "The Dromos": room(rect(61, 88, 79, 128, 1), "flag", edge=[]),
+        "The Central Tomb": room(rect(47, 42, 93, 82, 3), "stone", "wall_tomb", []),
+        "_the dais": room(rect(62, 54, 78, 69, 3), "gold", "wall_tomb"),
+        "The North Grave": room(lobes((70, 15, 19, 11)), "earth", "wall_tomb"),
+        "The West Grave": room(lobes((18, 62, 14, 14)), "earth", "wall_tomb", []),
+        "The East Grave": room(lobes((122, 62, 14, 14)), "earth", "wall_tomb"),
+        "The Horse Grave": room(lobes((112, 104, 18, 13)), "grass", edge=[]),
+        "The Child's Grave": room(lobes((29, 104, 14, 11)), "grass", edge=[]),
+    },
+    links=[([(70, 80), (70, 90)], 9, "flag"), ([(70, 44), (70, 22)], 8, "stone"), ([(49, 62), (28, 62)], 8, "stone"),
+           ([(91, 62), (112, 62)], 8, "stone"),
+           # the holes the riders come and go by, from grave to grave behind the tomb
+           ([(20, 50), (28, 30), (54, 16)], 7, "earth"), ([(120, 50), (112, 30), (86, 16)], 7, "earth"),
+           ([(20, 74), (26, 96)], 7, "earth"), ([(120, 74), (114, 94)], 7, "earth"),
+           ([(40, 106), (62, 108)], 6, "flag"), ([(78, 108), (96, 106)], 6, "flag")],
+    floors={"flag": (CS + "castle_floor_a", .74), "stone": (CS + "castle_floor_b_a", .80), "earth": ("tirisfal/materials/tf_graveyard_earth", .74),
+            "gold": ("sky/ground/ae_gold_floor", .66), "grass": ("tirisfal/materials/tf_withered_meadow", .66)},
+    walls={"wall": (CS + "cave_wall_1_b", .62), "wall_tomb": (CS + "castle_wall_dark_a", .84)},
+    bosses=[(18, 60, "The Balbal Warden"), (112, 102, "The Horse Queen"), (70, 62, "Tarqitai, the Gilded Rider")],
+    final="Tarqitai, the Gilded Rider", chests=[(70, 10), (130, 60), (24, 108)],
+    edge=_GRAVE, bits=[("den_leg_bones", 1), ("skull_pile", 1), ("den_rock_rubble", 1)],
+    dressing=_herd + _stones + [
+        ("vz_treasure_pile", 63, 56, 3, "core"), ("vz_treasure_pile", 77, 56, 3, "core"), ("ritual_brazier", 51, 48, 4, "core"),
+        ("ritual_brazier", 89, 48, 4, "core"), ("ritual_brazier", 51, 79, 4, "core"), ("ritual_brazier", 89, 79, 4, "core"),
+        ("sm_sarcophagus", 70, 57, 3, "core"),
+        # the warden's grave: a ring of empty places where the others stood
+        ("fz_rune_stone", 9, 56, 5, "core"), ("fz_rune_stone", 9, 68, 5, "core"), ("fz_rune_stone", 18, 51, 5, "core"),
+        ("fz_rune_stone", 18, 74, 5, "core"), ("den_torch", 26, 55, 2, "core"), ("den_torch", 26, 70, 2, "core"),
+        # the queen's: her horses, her tent, her cart
+        ("nb_ger_large", 122, 98, 5, "core"), ("dw_horse_skeleton", 103, 99, 3, "core"), ("dw_horse_skeleton", 103, 107, 3, "core"),
+        ("dw_horse_skeleton", 110, 113, 3, "core"), ("dw_horse_skeleton", 119, 111, 3, "core"), ("nb_cart", 125, 106, 3, "core"),
+        ("nb_nine_banners", 112, 95, 4, "core"),
+        # the small one: somebody's kept a lamp lit here, and nothing in the mound comes near it
+        ("dw_gravestone", 29, 98, 2, "core"), ("ps_bog_lantern_post", 25, 100, 3, "core"), ("nb_ovoo", 35, 100, 4, "core"),
+        ("ps_ivory_figurine", 29, 103, 2, "core"), ("fe_flower_shrub", 22, 104, 2, "core"),
+        ("fz_collapsed_support", 64, 91, 4, "core"), ("fz_collapsed_support", 77, 91, 4, "core"),
+    ])
 
 # ============================================================================================ THE EMBER CLUTCH
-#: the cells of the honeycomb, from the door: (cx, cy, r)
-CELLS = [(18, 92, 8), (34, 80, 8), (20, 70, 7), (50, 92, 7), (52, 68, 8), (36, 56, 8), (70, 80, 8), (70, 56, 7),
-         (54, 44, 7), (88, 68, 8), (86, 44, 8), (70, 32, 7), (104, 52, 8), (102, 30, 8), (116, 40, 7), (88, 20, 7)]
+#: the cells: (x, y, rx, ry). Six to a neighbour, less the ones that are full of fire
+CELLS = [(22, 114, 13, 11), (52, 114, 13, 11), (82, 114, 13, 11), (112, 114, 13, 11),
+         (37, 90, 13, 11), (67, 90, 13, 11), (97, 90, 13, 11), (127, 90, 13, 11),
+         (22, 66, 13, 11), (52, 66, 13, 11), (82, 66, 13, 11), (112, 66, 14, 11),
+         (37, 42, 13, 11), (67, 42, 13, 11), (127, 42, 13, 11), (22, 19, 13, 11)]
+_FIRE = (5, 10, 14)                                         # cells with a pool of it in the middle
+_necks = []
+for _i, _a in enumerate(CELLS):
+    for _b in CELLS[_i + 1:]:
+        if math.hypot(_a[0] - _b[0], (_a[1] - _b[1]) * 1.05) < 32:
+            _necks.append(([_a[:2], _b[:2]], 7, "ash"))
+_eggs = []
+for _i, (_x, _y, _rx, _ry) in enumerate(CELLS):
+    if _i in (0, 3, 12, 11) or _i in _FIRE:                 # the way in, the cold cell, and the bosses' own
+        continue
+    _eggs += [("fe_egg_cluster" if _i % 2 else "den_egg_cluster", _x - 7, _y + 4, 3, "core"),
+              ("den_egg_cluster" if _i % 3 else "fe_egg_cluster", _x + 7, _y - 4, 3, "core"),
+              ("rf_lava_stalagmite", _x + (6 if _i % 2 else -6), _y + (6 if _i % 2 else -6), 4, "core")]
+P_CLUTCH = _plan(
+    CLUTCH, 793, size=(148, 132), door=(22, 131), start=(22, 127),
+    desc="The black dragonflight's egg-chambers in the hot rock under the brood's rise, packed together like a honeycomb. The eggs "
+         "are warm, and some of them are moving. Only one of them isn't.",
+    rooms={
+        **{f"_cell {i}": room(lobes(c), "ash" if c[1] > 80 else "basalt", "wall" if c[1] > 80 else "wall_hot") for i, c in enumerate(CELLS)},
+        "The Throat": room(lobes((22, 114, 13, 11)), "ash", edge=[("rf_obsidian_spikes", 3), ("dw_ember_ash", 2)]),
+        "The Warm Cells": room(lobes((67, 90, 13, 11)), "ash", edge=[]),
+        "The Cold Cell": room(lobes((112, 114, 13, 11)), "cold", edge=[]),
+        "Scaldmaw's Watch": room(lobes((37, 42, 13, 11)), "basalt", "wall_hot", edge=[("dw_bone_nest", 3), ("dw_carcass_heap", 3), ("rf_obsidian_spikes", 4)]),
+        "The Twins' Roost": room(lobes((112, 66, 14, 11)), "basalt", "wall_hot", edge=[("fe_hippogryph_nest", 4), ("dw_carcass_heap", 3)]),
+        "The Brood Chamber": room(lobes((94, 24, 27, 16)), "glass", "wall_hot", []),
+    },
+    links=_necks + [([(67, 42), (80, 30)], 8, "basalt"), ([(127, 42), (112, 30)], 8, "basalt"), ([(34, 19), (68, 20)], 7, "basalt")],
+    floors={"ash": (CS + "rf_ash_floor_a", .92), "basalt": (CS + "rf_basalt_floor_a", .95), "cold": (ST + "ash_plain", .74),
+            "glass": (ST + "obsidian", .78)},
+    walls={"wall": (CS + "rf_obsidian_wall_a", .80), "wall_hot": (CS + "rf_lava_wall_a", .70)},
+    pools=[(67, 90, 6, 4.6, 0), (82, 66, 6.4, 4.8, 0), (127, 42, 6, 4.6, 0), (76, 14, 6, 4, 0), (112, 14, 6, 4, 0)],
+    water=(ST + "obsidian", .80, CS + "rf_molten_floor_a", 1.05), glows=[("pool", (255, 116, 34), 3.6, .72)],
+    bosses=[(37, 42, "Scaldmaw the Clutchkeeper"), (112, 66, "The Ashwing Twins"), (94, 25, "Vaelathra, Brood of the Scorch")],
+    final="Vaelathra, Brood of the Scorch", chests=[(22, 18), (138, 90), (52, 118)],
+    bits=[("den_eggshell_pile", 1), ("bone_pile", 1), ("den_rock_rubble", 1)], edge=[],
+    cfg=dict(foam_col=(255, 170, 80), lip_col=(0.95, 0.55, 0.3)),
+    dressing=_eggs + [
+        # the cold cell: one egg, four fires, and every blanket she's ever stolen
+        ("fe_egg_cluster", 112, 113, 2, "core"), ("campfire_ring", 105, 109, 3, "core"),
+        ("campfire_ring", 119, 109, 3, "core"), ("campfire_ring", 105, 119, 3, "core"), ("campfire_ring", 119, 119, 3, "core"),
+        ("nb_felt_rack", 108, 106, 3, "core"), ("nb_felt_rack", 116, 106, 3, "core"), ("nb_felt_rack", 122, 114, 3, "core"),
+        ("si_rug_cushions", 112, 117, 3, "core"),
+        # the brood chamber: the last of them, banked up along the back wall
+        *[("fe_egg_cluster", x, 13, 4, "core") for x in (84, 94, 104)], ("den_egg_cluster", 89, 11, 3, "core"), ("den_egg_cluster", 99, 11, 3, "core"),
+        ("rf_lava_stalagmite", 72, 28, 5, "core"), ("rf_lava_stalagmite", 116, 28, 5, "core"), ("rf_obsidian_spikes", 80, 35, 4, "core"),
+        ("rf_obsidian_spikes", 108, 35, 4, "core"), ("dw_bone_heap", 86, 34, 3, "core"), ("dw_carcass_heap", 102, 34, 3, "core"),
+        ("lava_spikes", 62, 86, 3, "core"), ("lava_spikes", 88, 62, 3, "core"), ("dw_fume_vent", 121, 38, 3, "core"),
+    ])
 
-
-def build_clutch():
-    name = CLUTCH
-    zone, L = _new(name)
-    b = L.b
-    tube(b, [PORTALS[name][0], (14, 96)], 3.6, 3.6, ph=0.2)
-    for i, (x, y, r) in enumerate(CELLS):
-        cavern(b, x, y, r, r * 0.85, (i * 37) % 90, 0.4 * i)
-    # throats between neighbouring cells (closer than 23 tiles)
-    for i, (x1, y1, r1) in enumerate(CELLS):
-        for (x2, y2, r2) in CELLS[i + 1:]:
-            if (x1 - x2) ** 2 + (y1 - y2) ** 2 < 23 ** 2:
-                mx, my = (x1 + x2) / 2, (y1 + y2) / 2
-                tube(b, [((x1 + mx) / 2, (y1 + my) / 2), ((x2 + mx) / 2, (y2 + my) / 2)], 3.0, 3.0, ph=x1 * 0.1)
-    POOLS[name][:] = [(102, 30, 4, 3, 0.4), (36, 56, 3, 2, 1.0), (70, 80, 3, 2, 2.0)]
-    _apply_pools(zone, POOLS[name], shallow_only=False)
-    _place(zone, L, name, [(102, 34, "Vaelathra, Brood of the Scorch"),
-                           (52, 68, "Scaldmaw the Clutchkeeper"),
-                           (86, 44, "The Ashwing Twins")],
-           [(20, 70), (116, 40), (54, 44)],
-           {"The Throat": (2, 84, 28, 24), "The Cold Cells": (8, 60, 50, 46), "The Warm Cells": (40, 36, 46, 56),
-            "The Hot Cells": (76, 10, 52, 70), "The Brood Chamber": (92, 18, 24, 24)})
-    return zone, L
-
-
-def dress_clutch(zone, L):
-    P = _snapped(zone, L)
-    DW = "assets/tiles/deadwind/props/"
-    for i, (x, y, r) in enumerate(CELLS):
-        if i in (4, 10, 13):                                # the bosses' cells keep their floor
-            continue
-        if i % 2 == 0:
-            P("dw_egg_sacs", x + r * 0.4, y - r * 0.3, 3, where=DW, solid="core")
-        else:
-            P("rf_lava_stalagmite", x - r * 0.5, y + r * 0.2, 3, solid="core")
-    P("dw_bone_nest", 98, 26, 3, where=DW, solid="core")
-    P("bone_pile", 110, 36, 2, where=SR, solid="core")
-    P("rf_obsidian_spikes", 116, 44, 3, solid="core")
-    return zone, L
-
-
-BUILD = {DEN: (build_den, dress_den), KURGAN: (build_kurgan, dress_kurgan), CLUTCH: (build_clutch, dress_clutch)}
-
-
-def build(name):
-    zone, L = BUILD[name][0]()
-    BUILD[name][1](zone, L)
-    L.finish(list(PORTALS[name]) + list(BOSSES[name].values()) + CHESTS[name])
-    return zone, L
-
-
-def generate(name):
-    zone, _L = build(name)
-    register_baked(zone, BAKED[name])
-    return zone
-
-
-def build_den_baked():
-    return build(DEN)
-
-
-def build_kurgan_baked():
-    return build(KURGAN)
-
-
-def build_clutch_baked():
-    return build(CLUTCH)
-
-
-if __name__ == "__main__":
-    for n in CAVES:
-        z, L = build(n)
-        walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-        print(n, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES[n], "| skipped", L.skipped)
+KIT = CaveKit("burning_steppes", {DEN: P_DEN, KURGAN: P_KURGAN, CLUTCH: P_CLUTCH})
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES, KIT.CHESTS, KIT.ROOM_NAMES
+SIZE = {n: p["size"] for n, p in KIT.plans.items()}
+DESC = {n: p["desc"] for n, p in KIT.plans.items()}
+PORTALS = {n: [p["door"]] for n, p in KIT.plans.items()}
+START = {n: p["start"] for n, p in KIT.plans.items()}
+build, generate = KIT.build, KIT.generate

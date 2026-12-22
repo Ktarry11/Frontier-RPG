@@ -54,15 +54,15 @@ WARM, BLUE, GREEN, VIOLET, RED = (255, 176, 84), (110, 170, 255), (120, 225, 90)
 LIGHTS = {"warm": (WARM, 2.2, .34), "blue": (BLUE, 2.2, .34), "green": (GREEN, 2.4, .34), "violet": (VIOLET, 2.4, .32),
           "red": (RED, 2.2, .34)}
 SHINES = {
-    "warm": ("den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
+    "warm": ("campfire_ring", "fe_ogre_bonfire", "dw_iron_lamp", "sn_campfire", "den_torch", "sm_candelabra", "candelabra", "ql_lantern_post", "dg_chandelier", "dg_wall_torch", "ps_stone_hearth",
              "ps_elven_lamp_post", "rf_brazier", "vot_fire_pit", "bbc_candelabra", "sm_altar", "den_campfire_ashes", "si_tea_fire",
              "strat_ziggurat_brazier"),
     "blue": ("ps_bog_lantern_post", "ps_fallen_lantern", "den_glow_mushrooms", "grotto_blue_brazier", "spirit_brazier", "grotto_glow_coral",
              "glow_coral_cluster", "ps_crystal_wardstone", "fr_crystal_vein"),
-    "green": ("pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
+    "green": ("dw_fume_vent", "dw_ooze_cauldron", "dw_glow_crater", "dw_seep_pool", "dw_slag_crystals", "pl_cauldron_live", "bbc_fel_brazier", "bbc_fel_bonfire", "bbc_fel_pylon", "scholo_alchemy_table", "pl_plague_mushrooms",
               "vot_fel_crystals", "fr_fel_mushrooms"),
-    "violet": ("scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
-    "red": ("rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
+    "violet": ("fz_rune_stone", "dw_glass_spire", "dw_air_tear", "dw_stopped_fire", "scholo_ritual_stone", "pl_necro_obelisk", "ps_scourge_obelisk", "rf_void_crystals", "fr_ritual_circle", "ritual_circle"),
+    "red": ("ritual_brazier", "rf_lava_stalagmite", "lava_spikes", "dw_ember_ash", "rf_lava_pool", "rf_lava_fissure", "bbc_lava_pool", "fz_slag_pool", "rf_summoning_circle", "rf_cult_circle"),
 }
 SHINE = {prop: k for k, props in SHINES.items() for prop in props}
 
