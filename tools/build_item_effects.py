@@ -314,7 +314,7 @@ TABLE = {
     "Idol of the Last Shape": ("relic_buff", "Every Shape at Once", ("DRUID_CAT", "attack_power")),
     # Un'Goro (21 Dec 2026)
     "Lock of the Forty-First Cell": ("tank_use", "Locked In", None),
-    "Scale-Pan of the Arbiter": ("mana_heal", "Balanced", None),
+    "Scale-Pan of the Arbiter": ("mana_crit", "Balanced", None),
     "Blazerunner's Heel": ("agi_use", "One More Lap", None),
     "Lap-Marker Totem": ("relic_buff", "Running Fire", ("TOTEM_SHOCK", "spell_power")),
     "Idol of the Broken Wall": ("relic_buff", "Through the Wall", ("DRUID_CAT", "attack_power")),
