@@ -694,6 +694,10 @@ FINAL_BOSSES = {
     "The Wound's Heart": ("The Exclusion Zone: The Foot", 0.05),
     "The Warheart": ("The Gravity Foundry: The Keelworks", 0.05),
     "Exarch Lucan Thessaly": ("The Ascendant Spire: The Command Spire", 0.05),
+    "Alzzin the Wildshaper": ("Dire Maul: The Warpwood Quarter", 0.05),     # Dire Maul (21 Dec 2026)
+    "Prince Tortheldrin": ("Dire Maul: The Capital Gardens", 0.05),
+    "King Gordok": ("Dire Maul: The Gordok Commons", 0.05),
+    "Prince Tortheldrin, the Evening Before": ("Dire Maul: The Evening Before", 0.05),
     "Celebras the Cursed": ("Maraudon: The Wicked Grotto", 0.05),     # Maraudon's three wings (20 Dec 2026)
     "The Foulspore Heart": ("Maraudon: Foulspore Cavern", 0.05),
     "Princess Theradras": ("Maraudon: Earth Song Falls", 0.05),
@@ -887,6 +891,34 @@ DUNGEON = [
     ("Breastplate of the Anchor-Bearer", "chest", "armor", "plate", 63, "str_physical",
      "Worn by the Ascendancy's anchor crews, who carried the cutting gear down three floors under the palace and "
      "never meant to carry it back up.", "gear_wow_chest_plate05", "Hierarch Cassius Morvaine"),
+    # ---- Dire Maul: the Warpwood Quarter (Alzzin the Wildshaper, 60)
+    ("Idol of the Last Shape", "ranged", "weapon", "idol", 63, "agi_int_hybrid",
+     "Carved with a wolf, a bear, a cat and a stag, and one face at the bottom that's been scratched out.",
+     "gear_wow_idol_idolofferocity", "Alzzin the Wildshaper"),
+    ("Robe of the Watered Garden", "chest", "armor", "cloth", 63, "spi_healer",
+     "The hem's still wet. It belonged to a gardener who hasn't finished her rounds yet.",
+     "gear_inv_chest_cloth_45", "Alzzin the Wildshaper"),
+    # ---- Dire Maul: the Capital Gardens (Prince Tortheldrin, 60)
+    ("Sceptre of the Five Pylons", "main_hand", "weapon", "mace_1h", 63, "int_caster",
+     "Five blue stones run up the handle. Four of them have gone dark, and the last one flickers when you hold it.",
+     "gear_inv_mace_15", "Prince Tortheldrin"),
+    ("Sabatons of the Long Avenue", "feet", "armor", "plate", 63, "str_physical",
+     "The prince's own guard walked the avenue in these every night for ten thousand years, and the soles show it.",
+     "gear_wow_feet_plate_01", "Prince Tortheldrin"),
+    # ---- Dire Maul: the Gordok Commons (King Gordok, 60)
+    ("Gordok's Big Mantle", "shoulder", "armor", "mail", 63, "agi_physical",
+     "It's a rug. It was a very good rug before the king cut a hole in it for his head.",
+     "gear_epic_shoulder_mail_1", "King Gordok"),
+    ("The Clan's Good Shield", "off_hand", "weapon", "shield", 63, "str_physical",
+     "The Gordok only have one good shield. It's been passed down from king to king, usually by hitting the last one "
+     "with it.", "gear_epic_shield_2", "King Gordok"),
+    # ---- Dire Maul: the Evening Before (Prince Tortheldrin, 60)
+    ("Lamplight Greatstaff", "two_hand", "weapon", "staff", 63, "int_caster",
+     "The lamp at the top was lit ten thousand years ago this evening, and nobody's needed to light it since.",
+     "gear_epic_staff_2", "Prince Tortheldrin, the Evening Before"),
+    ("Circlet of the Unbroken City", "head", "armor", "cloth", 63, "spi_healer",
+     "Tortheldrin was going to give it to his sister in the morning.",
+     "gear_inv_crown_02", "Prince Tortheldrin, the Evening Before"),
     # ---- Maraudon: the Wicked Grotto (Celebras the Cursed, 47)
     ("Mantle of the Penitent Son", "back", "armor", "accessory", 50, "str_physical",
      "A keeper's cloak from Zaetar's grove. Celebras was still wearing it when the curse chained him there.",

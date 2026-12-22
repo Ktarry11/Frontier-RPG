@@ -269,6 +269,13 @@ def pattern_text(enc, m):
                  f"to each party member in it.")
     elif k == "soak":
         t.append(f"After {turns(p('turns', 2))}, deals {n(sd(p('power')))} {sc} damage shared evenly across the party.")
+    elif k == "steal":
+        t.append(f"Marks {AT.get(m.kw.get('at', 'other'), 'a party member')}. {turns(p('turns', 2))} later it takes their "
+                 f"next turn and uses it itself. Someone who's braced keeps their turn.")
+    elif k == "company":
+        t.append(f"Fights beside {' and '.join(m.kw['creatures'])}. Once one of them falls, any still standing after "
+                 f"{turns(p('grace', 3))} recovers {n(p('mend', 0.3) * 100)}% of its health and deals "
+                 f"{n(p('per', 30))}% more damage for each one that's dead.")
     elif k == "cast":
         eff, w = m.kw.get("effect", "aoe"), turns(p("window", 2))
         if eff == "aoe":
@@ -279,6 +286,8 @@ def pattern_text(enc, m):
             t.append(f"Casts for {w}, then heals {enc.boss.name} for {n(enc.boss.max_health * p('power'))}.")
         elif eff == "silence":
             t.append(f"Casts for {w}, then silences every spellcaster in the party for {turns(p('turns', 2))}.")
+        elif eff == "rewind":
+            t.append(f"Casts for {w}, then returns to the health it had {turns(p('turns', 3))} earlier.")
         elif eff == "sleep":
             t.append(f"Casts for {w}, then puts {p('count', 2)} party members to sleep for {turns(p('turns', 1))}.")
         elif eff == "mana":

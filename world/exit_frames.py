@@ -62,6 +62,9 @@ OUT_OF = [
     (r"^The Sundered Bastion: The Keep$", ["ent_exit_keep_gate"]),      # the March (17 Dec 2026)
     (r"^The Sundered Bastion: The Footings$", ["ent_exit_stone_stairs"]),
     (r"^Thunder Axe Fortress$", ["ent_exit_keep_gate"]),                 # Desolace North (20 Dec 2026)
+    (r"^Dire Maul: The Gordok Commons$", ["ent_exit_ogre_hall"]),         # Dire Maul (21 Dec 2026)
+    (r"^Dire Maul: The Warpwood Quarter$", ["ent_exit_root_hollow"]),
+    (r"^Dire Maul", ["ent_exit_stone_stairs"]),
     (r"^Maraudon", ["ent_exit_crystal"]),                                # Maraudon, the mouth and every wing
     (r"^The Hollow Below: The Ancient Burial Grounds$", ["ent_exit_crypt_stairs"]),   # the Hollow Below (20 Dec 2026)
     (r"^The Hollow Below: The Hidden Depths$", ["ent_exit_crystal"]),
@@ -330,6 +333,11 @@ def _first(table, name):
 #: change what they are on the way down). (src, dest) -> sprite. First in choose().
 #: the sea's ways through (sheet SE1)
 SEA_PAIRS = {
+    # the two boats off Feathermoon's pier, and their far ends (21 Dec 2026)
+    ("Feathermoon Stronghold", "The Forgotten Coast"): "ent_dock_nightelf",
+    ("The Forgotten Coast", "Feathermoon Stronghold"): "ent_dock_nightelf",
+    ("Feathermoon Stronghold", "Shadowprey Village"): "ent_dock_troll",
+    ("Shadowprey Village", "Feathermoon Stronghold"): "ent_dock_troll",
     ("Pearlwatch", "The Pearl Lagoon"): "ent_sea_dive_platform",
     ("The Pearl Lagoon", "Pearlwatch"): "ent_sea_anchor_line",
     ("The Pearl Lagoon", "The Outer Reef"): "ent_sea_lagoon_mouth",

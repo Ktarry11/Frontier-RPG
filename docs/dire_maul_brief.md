@@ -96,7 +96,7 @@ the dungeon. It's harder than the wings and sits just under heroic. Four bosses 
 |---|---|---|
 | Captain Thalendir of the Eventide Watch | Halt: he takes the next turn of whoever acted last; Locked Gate on a row (brace) | He calls the same guard back every time you kill him |
 | Starwright Ilthalas | Wind It Back: he returns to the health he had three turns ago unless he's interrupted; Slow Hour on the healer (dispel the magic) | The whole room goes back with him |
-| The Three at Supper | Three nobles sharing one table: kill them within a few turns of each other or the last one takes everything they had | They start feeding each other |
+| The Host at Supper | Three nobles sharing one table: kill them within a few turns of each other or the last one takes everything they had | They start feeding each other |
 | Prince Tortheldrin, the Evening Before | You've already killed what he turned into. He's young here, he hasn't done any of it yet, and he asks you how it ends. Three phases, and none of them are his choice | He remembers the last time you won |
 | The Unspent Hour (heroic only) | | What's been holding the evening still. It moves the turn order |
 

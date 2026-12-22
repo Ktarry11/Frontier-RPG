@@ -1451,7 +1451,21 @@ class PortalManager:
                 (160, 86): ("Camp Mojache", 62, 93),                # arrive (62,91), inside the gate
                 (4, 110): ("The Forgotten Coast", 193, 112),        # arrive (193,110)
                 (176, 142): ("The Zukk'ash Hive", 52, 6),           # arrive (52,4), on the mouth's landing
+                (84, 61): ("Dire Maul", 52, 80),                    # through the gate: arrive in the Broken Court
             },
+            # DIRE MAUL (tools/handbuilt_dire_maul.py, 21 Dec 2026): the mouth, its three wings and the evening under the
+            # city, each its own run. The great stair is a story door (world/zone_gates.PORTAL_NEEDS_QUEST).
+            "Dire Maul": {
+                (52, 83): ("The High Wilderness", 84, 65),          # back out of the gate
+                (103, 44): ("Dire Maul: The Warpwood Quarter", 5, 98),
+                (0, 44): ("Dire Maul: The Capital Gardens", 214, 128),
+                (30, 0): ("Dire Maul: The Gordok Commons", 100, 171),
+                (52, 18): ("Dire Maul: The Evening Before", 98, 163),
+            },
+            "Dire Maul: The Warpwood Quarter": {(0, 98): ("Dire Maul", 98, 45)},
+            "Dire Maul: The Capital Gardens": {(219, 128): ("Dire Maul", 5, 45)},
+            "Dire Maul: The Gordok Commons": {(100, 175): ("Dire Maul", 30, 5)},
+            "Dire Maul: The Evening Before": {(98, 167): ("Dire Maul", 52, 23)},
             "Camp Mojache": {(62, 95): ("The High Wilderness", 160, 91)},       # arrive (160,89), outside the gate
             "The Forgotten Coast": {
                 (196, 110): ("The High Wilderness", 7, 112),        # arrive (7,110)
@@ -1459,7 +1473,7 @@ class PortalManager:
                 (62, 118): ("Feathermoon Stronghold", 111, 54),     # the boat: arrive (111,52) on the pier
             },
             "Feathermoon Stronghold": {(116, 52): ("The Forgotten Coast", 65, 120),
-                                       (116, 50): ("Shadowprey Village", 12, 50)},  # the Shadowprey boat (20 Dec 2026)   # the boat back: arrive (65,118)
+                                       (109, 50): ("Shadowprey Village", 12, 50)},  # the Shadowprey boat (20 Dec 2026)   # the boat back: arrive (65,118)
             "The Twin Colossals": {(112, 216): ("The Forgotten Coast", 112, 9),        # arrive (112,7)
                                    (60, 2): ("Desolace South", 155, 165)},       # north up the coast into Desolace
             "The Zukk'ash Hive": {

@@ -294,6 +294,13 @@ def bake_spec(key, preview=None):
             S[k] = np.full_like(n_big, -1.0)
             continue
         S[k] = (-0.8 + 2.6 * region(P, wp, ell) * smoothstep(0.30, 0.58, n_mid + 0.15 * n_fine)).astype(np.float32)
+    # EXACT REGIONS (Dire Maul, 21 Dec 2026): floor_masks and wall_masks are {key: tile grid of bools}, for a built place
+    # whose floor changes at a doorway rather than fading out in a blob. Later keys win where two overlap.
+    masks = {**spec.get("floor_masks", {}), **spec.get("glow_masks", {})}
+    for group, base, keys in (("floor_masks", 0.0, fk), ("wall_masks", 0.0, wk)):
+        for i, (k, grid) in enumerate(spec.get(group, {}).items()):
+            soft = P.tile_mask(grid, 0.5, spec.get("mask_noise", 0.05), key + "_" + k, sigma=0.55, soft=True)
+            S[k] = np.where(soft > 0, 1.2 + 0.02 * i + 6 * np.clip(soft, 0, 0.3), -1.0).astype(np.float32)
     S = finish_scores(S, fk, wk, wall_f, d_in, n_big)
 
     fields = dict(wall_f=wall_f.astype(np.float32), d_in=d_in.astype(np.float32),
@@ -305,6 +312,10 @@ def bake_spec(key, preview=None):
     # its rooms from whatever material is actually in them.
     for gk in spec.get("glow_floors", ()):
         ell = spec["floors"].get(gk, [])
+        if gk in masks:                                             # an exact region (glow_masks), measured the same way
+            m = (P.tile_mask(masks[gk], 0.5, 0.05, key + "_glow_" + gk, sigma=0.8)) & (wall_f <= 0.1)
+            fields[f"d_{gk}"] = ndi.gaussian_filter(P.edt(~m) / MASK_PX, 1.0).astype(np.float32)
+            continue
         if not ell:
             continue
         # MASKED TO ACTUAL FLOOR. A floors rect is a box, and the parts of it that fall inside

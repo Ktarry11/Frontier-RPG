@@ -1,0 +1,1690 @@
+{
+  "quests": [
+    {
+      "quest_id": "dm_the_door_is_open",
+      "title": "The Door Is Open",
+      "giver_npc_id": "mj_tf_orc_warrior",
+      "zone": "camp_mojache",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Krueg's been watching the ogres' gate for longer than I've been in this camp, and yesterday it was open. Nobody opened it. The Gordunni who were digging at it ran, and I've never seen a Gordunni run from anything that wasn't bigger than he was. There's a court on the other side with a clock in it, Krueg says, and the clock's stopped. He's sent Grathok in to hold it. Go through the gate of Dire Maul, have a look at the court, and see if Grathok needs anything.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "dire_maul",
+          "target_x": 52,
+          "target_y": 60,
+          "radius": 4,
+          "label": "Go through the gate into Dire Maul's Broken Court"
+        }
+      ],
+      "accept_text": "It's north of the camp and up the old stone road, and you'll smell the ogres before you see it.",
+      "turn_in_text": "Krueg sent you, did he? Good, because I've got an elf on one side of me and a stair that goes nowhere on the other.\\n\\nThere's a way east into some gardens, a way west with lamps on it, and the north way's full of ogres. Pick whichever one you like least and start there.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "dmq_grathok",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Zarga's Staff",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "spell_power": 56
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 15046,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 43,
+          "weapon_damage_max": 58,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Zarga's Jerkin",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "haste": 11
+          },
+          "armor_value": 148,
+          "required_level": 58,
+          "sell_price": 12037,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Zarga's Waistguard",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 246,
+          "required_level": 58,
+          "sell_price": 6620,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_what_shandris_asked",
+      "title": "What Shandris Asked",
+      "giver_npc_id": "fm_shandris",
+      "zone": "feathermoon_stronghold",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "I was a young woman when the doors of Eldre'Thalas closed. The people inside chose to keep their magic and lose the rest of the world, and we never heard from them again. Now the gate's standing open, and I'd like to know which of us was right. Sentinel Elyndra went in two days ago and hasn't written, which isn't like her. Find her in the Broken Court, behind Dire Maul's gate, and take her my orders.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dmq_shandris_orders",
+          "count": 1,
+          "label": "Take Shandris's orders to Sentinel Elyndra in Dire Maul's Broken Court"
+        }
+      ],
+      "accept_text": "She'll tell you she's fine, and I'd like you to look at her when she says it.",
+      "turn_in_text": "I'm fine, and I can see from your face that the General told you I'd say that.\\n\\nI couldn't leave, that's all. There's a clock in this court that's been stopped since before my mother was born, and last night I heard it tick.",
+      "next_quest_id": "dm_the_stopped_clock",
+      "turn_in_npc_id": "dmq_elyndra",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "dmq_shandris_orders",
+            "name": "Shandris's Orders",
+            "description": "A folded sheet of Sentinel orders. The seal's a crescent moon, and there's a second, smaller note inside that isn't an order at all.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Shandris's Mantle",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "spell_power": 18,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 62,
+          "required_level": 58,
+          "sell_price": 9630,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_shoulder_18"
+        },
+        {
+          "name": "Shandris's Breeches",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 148,
+          "required_level": 58,
+          "sell_price": 12037,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Shandris's Vambraces",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 10,
+            "dodge_rating": 7
+          },
+          "armor_value": 246,
+          "required_level": 58,
+          "sell_price": 6018,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_the_stopped_clock",
+      "title": "The Stopped Clock (Elite)",
+      "giver_npc_id": "dmq_elyndra",
+      "zone": "dire_maul",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "The stair behind this clock goes down to the old palace, and it won't let anybody down it, because I've tried it myself. You walk down and you're standing back up here. All three of the clock's hands are gone, and I think the stair's waiting for them. The satyrs' druid in the Warpwood Quarter has one, the prince in the Capital Gardens wears another, and the king of the Gordok's got the last one, though I don't suppose he knows what it is. Bring me the hands Alzzin the Wildshaper, Prince Tortheldrin and King Gordok are carrying, and we'll see what the clock says then.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dmq_hour_hand",
+          "count": 1
+        },
+        {
+          "type": "fetch",
+          "target": "dmq_minute_hand",
+          "count": 1
+        },
+        {
+          "type": "fetch",
+          "target": "dmq_second_hand",
+          "count": 1
+        }
+      ],
+      "accept_text": "They'll each be at the far end of their own part of the city, and they won't be giving anything away.",
+      "turn_in_text": "Hold it steady while I set them. The big one goes first.\\n\\nThere. Do you hear that? It's running, and it's running at supper time. I can smell candles coming up that stair, and somebody's playing a harp.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "dm_what_shandris_asked"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Duskwatch Shield",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 31,
+            "haste": 9
+          },
+          "armor_value": 412,
+          "required_level": 58,
+          "sell_price": 16030,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 48
+        },
+        {
+          "name": "Duskwatch Greaves",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 58,
+          "sell_price": 13024,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_08"
+        },
+        {
+          "name": "Duskwatch Robe",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 44
+          },
+          "armor_value": 110,
+          "required_level": 58,
+          "sell_price": 20037,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_red_01"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_the_imp_with_the_key",
+      "title": "The Imp With the Key (Elite)",
+      "giver_npc_id": "mj_tf_kodo_herder",
+      "zone": "camp_mojache",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "A little red imp ran through my herd last week with a key round his neck as long as his leg, laughing the whole way. Three of my kodo are still limping. I followed him as far as the ogres' gate, and he turned round and waved at me. I don't care about the key, but I'd like him to stop laughing. He's called Pusillin, he told everybody so, and he's gone to ground in the Warpwood Quarter in Dire Maul. Go in there and kill Pusillin.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Pusillin",
+          "count": 1,
+          "zone": "dire_maul:_the_warpwood_quarter"
+        }
+      ],
+      "accept_text": "He'll run and he'll throw things, and he'll have family with him, so don't chase him into a corner on your own.",
+      "turn_in_text": "So he's dead, and I hope he wasn't laughing when you did it.\\n\\nOne of the kodo put her weight on the bad leg this morning. I told her what you did, and I think she liked it.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6420,
+      "reward_gold": 25200,
+      "unique_item_defs": [
+        {
+          "name": "Takoda's Shield",
+          "slot": "off_hand",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "block_value": 12
+          },
+          "armor_value": 612,
+          "required_level": 58,
+          "sell_price": 14963,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_01",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 71
+        },
+        {
+          "name": "Takoda's Breeches",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 25,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "dodge_rating": 12
+          },
+          "armor_value": 196,
+          "required_level": 58,
+          "sell_price": 18704,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Takoda's Gloves",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 35
+          },
+          "armor_value": 68,
+          "required_level": 58,
+          "sell_price": 12158,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_seeds_that_bite",
+      "title": "Seeds That Bite",
+      "giver_npc_id": "pt_moj_herbs",
+      "zone": "camp_mojache",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "Every garden in that city went bad, and I want to know how. The Whip Lashers in the Warpwood Quarter were flowers once. Kindal Moonweaver over at Feathermoon says they were white and came up to your ankle, and the ladies wore them in their hair. If I had some of their seed I could grow one in a pot, a long way from anything it could eat, and see what went wrong with it. Go into the Warpwood Quarter in Dire Maul and bring me the striped seeds the Whip Lashers carry.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dmq_lasher_seed",
+          "count": 8
+        }
+      ],
+      "accept_text": "Don't keep them in a pocket you're fond of, because they've been known to chew.",
+      "turn_in_text": "Look at that, they're still turning over. I'll plant them behind the camp with a wall round them.\\n\\nIf one comes up white, I'm sending it to Feathermoon. If one comes up the other way, I'm sending it to somebody I don't like.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Windsong's Spear",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 22,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 15587,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_07",
+          "weapon_damage_min": 108,
+          "weapon_damage_max": 146,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Windsong's Hood",
+          "slot": "head",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 63,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Windsong's Grips",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 104,
+          "required_level": 58,
+          "sell_price": 8105,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_the_weaver_of_hate",
+      "title": "The Weaver of Hate (Elite)",
+      "giver_npc_id": "fm_kindal",
+      "zone": "feathermoon_stronghold",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "There's a blood elf in the Warpwood Quarter weaving a web out of hatred, and I mean that exactly as I say it. The birds came and told me, and they were so angry they could hardly get it out. That's how it works. It catches whatever you've got and makes more of it. I felt it myself, two days' walk away, and I snapped at a child. I haven't done that in four hundred years. Go into the Warpwood Quarter in Dire Maul and stop Lethtendris before the web's any bigger.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lethtendris",
+          "count": 1,
+          "zone": "dire_maul:_the_warpwood_quarter"
+        }
+      ],
+      "accept_text": "If you find yourself furious with the people beside you, that's her, so go for the web and not for them.",
+      "turn_in_text": "It's gone quiet. I didn't know how loud it was until just now.\\n\\nI've apologised to the child. She'd forgotten all about it, and she gave me a shell.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "unique_item_defs": [
+        {
+          "name": "Moonweaver's Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "nature_spell_power": 49,
+            "haste": 14
+          },
+          "armor_value": 333,
+          "required_level": 59,
+          "sell_price": 19365,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_05"
+        },
+        {
+          "name": "Moonweaver's Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 27
+          },
+          "armor_value": 64,
+          "required_level": 59,
+          "sell_price": 10651,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Moonweaver's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 35
+          },
+          "armor_value": 423,
+          "required_level": 59,
+          "sell_price": 15492,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_20"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_what_the_garden_was",
+      "title": "What the Garden Was (Elite)",
+      "giver_npc_id": "fms_tf_grove_treehouse",
+      "zone": "feathermoon_stronghold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I walked in those gardens when I was a boy. You came in under white arches, and there was a glasshouse so big it had its own rain. My father was one of the druids who planted it. A friend of his called Alzzin planted it with him, and he knew every shape a living thing could take, and he let me ride on his back when he was a stag. The satyrs have him now, or he's one of them. I'm too old to walk that far, and I'm glad of it. Go into the Warpwood Quarter in Dire Maul and end it for Alzzin the Wildshaper.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Alzzin the Wildshaper",
+          "count": 1,
+          "zone": "dire_maul:_the_warpwood_quarter"
+        }
+      ],
+      "accept_text": "He'll change on you, bark first and then the wolf, and at the end he won't be anything I'd know.",
+      "turn_in_text": "Thank you. I'd rather remember the stag.\\n\\nWas there anything left? You saw the glasshouse whole? With the beds in flower? Sit down, please, and tell me what was growing in them.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Thaeron's Staff",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 33,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 85
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Thaeron's Belt",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Thaeron's Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_15"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_names_on_ribbons",
+      "title": "Names on Ribbons",
+      "giver_npc_id": "fms_tf_hall_scribe",
+      "zone": "feathermoon_stronghold",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "I keep the rolls of our people, the living and the dead, and there's a page that's been blank for ten thousand years. It's headed Eldre'Thalas, and there's nothing under it, because nobody came out to tell us who was in there. The Shen'dralar Ancients on the avenue still wear their supper ribbons, with their names stitched on. They won't answer to them any more. I'd still like to write them down. Go into the Capital Gardens in Dire Maul and bring me the ribbons the Shen'dralar Ancients wear.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dmq_name_ribbon",
+          "count": 10
+        }
+      ],
+      "accept_text": "Some of them might still know what the ribbon's for, so be quick about it, and be as kind as they'll let you.",
+      "turn_in_text": "Vaelorn, and Ilsariel, and this one's only got a flower on it, so perhaps she was very small when they made it.\\n\\nI'll write the flower down too. It's somebody's name, and it's the only one we've got.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Ithelis's Breastplate",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 361,
+          "required_level": 59,
+          "sell_price": 12469,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate01"
+        },
+        {
+          "name": "Ithelis's Slippers",
+          "slot": "feet",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_value": 52,
+          "required_level": 59,
+          "sell_price": 8105,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Ithelis's Wristguards",
+          "slot": "wrist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 166,
+          "required_level": 59,
+          "sell_price": 6235,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_ten_thousand_years_of_supper",
+      "title": "Ten Thousand Years of Supper (Elite)",
+      "giver_npc_id": "fms_tf_hall_veteran",
+      "zone": "feathermoon_stronghold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "People keep asking how the Highborne in that city lived so long without the Well. I've stood on this wall for three hundred years, and I can tell you nobody lives on nothing. They've got a demon in there. They built a prison round him and pylons round the prison, and they've been drinking him ever since. His name's Immol'thar. The pylons are failing, and when the last one goes he'll walk out through that gate, and the first thing he'll come to is Camp Mojache. Go into the Capital Gardens in Dire Maul and kill Immol'thar.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Immol'thar",
+          "count": 1,
+          "zone": "dire_maul:_the_capital_gardens"
+        }
+      ],
+      "accept_text": "His eyes come off and go hunting by themselves, so keep somebody near whoever's looking after you.",
+      "turn_in_text": "So he's dead, and there's nothing left for them to drink. I wonder if they knew that when they came at you.\\n\\nI'll sleep better, and so will Mojache, and I doubt anybody will tell them why.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Aerith's Longbow",
+          "slot": "ranged",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_02",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 133,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Aerith's Coif",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_52"
+        },
+        {
+          "name": "Aerith's Leggings",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "spell_power": 47
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_the_prince_of_nobody",
+      "title": "The Prince of Nobody (Elite)",
+      "giver_npc_id": "fm_shandris",
+      "zone": "feathermoon_stronghold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Elyndra's written at last, and I've read it more than once. There were hundreds of them when the doors closed. There's a handful now. When the demon's strength ran short, their prince decided who'd go without, and he went on deciding for ten thousand years. I've sent sisters to their deaths, and I know every one of their names. I don't believe he knows a single one of his. Go into the Capital Gardens in Dire Maul, and put an end to Prince Tortheldrin.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Prince Tortheldrin",
+          "count": 1,
+          "zone": "dire_maul:_the_capital_gardens"
+        }
+      ],
+      "accept_text": "He'll tell you he did it for them, and he might even believe it, so don't stand there and argue.",
+      "turn_in_text": "Then it's finished, and nobody's left to be prince of.\\n\\nI knew him a little, before. He was kind to servants, and he couldn't dance. I've been trying all morning to work out which day it was that he changed.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Moonfeather Knife",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19036,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Moonfeather Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 187,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Moonfeather Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_fabric_01"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_green_grog",
+      "title": "Green Grog",
+      "giver_npc_id": "mj_tf_old_camp_cook",
+      "zone": "camp_mojache",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "You'll think I'm mad, and my daughter does already. The ogres up in Dire Maul drink something green, and one of them dropped a bottle by the river. I put a drop of it in a stew to see what would happen, and that stew fed the whole camp and two people cried. I need more of it, and I'm not walking up there with a ladle. The Gordok Brutes in the Gordok Commons all carry it. Go up to Dire Maul and get me their grog.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dmq_gordok_grog",
+          "count": 8
+        }
+      ],
+      "accept_text": "Don't drink any on the way back, because I'll be able to tell, and so will everybody else.",
+      "turn_in_text": "That's the stuff, and it's still fizzing. Stand back a little.\\n\\nYou'll have the first bowl. If your tongue goes numb, that's only the grog saying hello, and it wears off by the evening.",
+      "next_quest_id": null,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Hania's Tome",
+          "slot": "off_hand",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 7222,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Hania's Handguards",
+          "slot": "hands",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 246,
+          "required_level": 58,
+          "sell_price": 7824,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Hania's Girdle",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 164,
+          "required_level": 58,
+          "sell_price": 6620,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_the_drum_and_the_horn",
+      "title": "The Drum and the Horn (Elite)",
+      "giver_npc_id": "mj_tf_drummer",
+      "zone": "camp_mojache",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "I play the camp to sleep, and I've done it every night since we walked out of Mulgore. For the last week an ogre's been blowing a horn up at Dire Maul the moment I start. He isn't even in time. The little ones wake up crying, and they think it's the thing we ran from. They call him Guard Fengus, and he keeps the king's dogs in the Gordok Commons. I'm not asking for much. I'd like one quiet night. Go into Dire Maul and stop Guard Fengus's horn.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Guard Fengus",
+          "count": 1,
+          "zone": "dire_maul:_the_gordok_commons"
+        }
+      ],
+      "accept_text": "He'll set the dogs on somebody first and blow the horn after, and you'll want to stop him at the horn.",
+      "turn_in_text": "I played last night, all the way to the end, and nobody woke up.\\n\\nI'd forgotten how that song finishes. It's a good ending, and I'll teach it to you if you've got the time.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "unique_item_defs": [
+        {
+          "name": "Achak's Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 42
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 18397,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 110,
+          "weapon_damage_max": 149,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Achak's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 208,
+          "required_level": 59,
+          "sell_price": 19365,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Achak's Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 11619,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_whoever_beats_the_king",
+      "title": "Whoever Beats the King (Elite)",
+      "giver_npc_id": "dmq_grathok",
+      "zone": "dire_maul",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've been listening to them through the north door, and I've worked out how it goes. Whoever beats the king is the king. That's all the law they've got, and I've served under worse. The one they've got now is planning to come out of the gate and see what's for dinner in Camp Mojache. I'd do it myself, but if I left this court the elf would say she held it alone. Go into the Gordok Commons and beat King Gordok.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "King Gordok",
+          "count": 1,
+          "zone": "dire_maul:_the_gordok_commons"
+        }
+      ],
+      "accept_text": "He's got a clever one with two heads standing behind him, so don't leave either of them on his own for long.",
+      "turn_in_text": "So you're the king of the ogres. I thought you'd look different.\\n\\nThey'll have picked another one by tomorrow, but he'll be thinking about you when he does, and he'll stay on his side of the gate.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Gatebreaker's Greatsword",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 33,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 85
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_30",
+          "weapon_damage_min": 157,
+          "weapon_damage_max": 212,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Gatebreaker's Bracers",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Gatebreaker's Hood",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "spell_power": 39
+          },
+          "armor_value": 93,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_08"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_the_last_good_evening",
+      "title": "The Last Good Evening (Elite)",
+      "giver_npc_id": "dmq_lydros",
+      "zone": "dire_maul:_the_capital_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've been down the stair, then. I can smell the candles on you. I was there, you know. I was at that supper, third table from the end, and I left early because I had a book I wanted to finish. It's the only reason I wasn't in the palace when it happened. I've never gone back down. I'd only stand in the doorway and look at everybody. The captain on the gate that night was Thalendir, and he won't let anyone past him who isn't on the list. Go down into the Evening Before and get past Captain Thalendir for me.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Captain Thalendir",
+          "count": 1,
+          "zone": "dire_maul:_the_evening_before"
+        }
+      ],
+      "accept_text": "He was the most reliable man I ever met, so please don't expect him to look the other way.",
+      "turn_in_text": "Of course he didn't let you by. He once turned the prince away for being out of uniform.\\n\\nHe'll be back on that gate the next time you go down. They all will. I can't decide if that's the worst thing I've ever heard or the kindest.",
+      "next_quest_id": "dm_the_sky_that_stopped",
+      "requires_quests": [
+        "dm_the_stopped_clock"
+      ],
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Lydros's Hauberk",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 353,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Lydros's Sash",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 32
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Lydros's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_the_sky_that_stopped",
+      "title": "The Sky That Stopped (Elite)",
+      "giver_npc_id": "dmq_lydros",
+      "zone": "dire_maul:_the_capital_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The palace astronomer was a friend of mine, Ilthalas, and he'll have noticed the stars have stopped, because he notices everything up there and nothing down here. He'll be going mad over it. The magisters copied out his almanac every night, and tonight's would show the exact moment it all came loose. I'd like to know when that was. I'd like to know what I was reading. Go down to the Evening Before, take the leaves the Evening Magisters are carrying, and be careful of Starwright Ilthalas.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "dmq_star_leaf",
+          "count": 6
+        },
+        {
+          "type": "kill_boss",
+          "target": "Starwright Ilthalas",
+          "count": 1,
+          "zone": "dire_maul:_the_evening_before"
+        }
+      ],
+      "accept_text": "He'll try to wind the evening back if it goes against him, and you mustn't let him finish.",
+      "turn_in_text": "Here it is. Every star's where it should be until a little after the second course, and then he's written the same line eleven times.\\n\\nI was on page forty. I remember it, because somebody shouted in the avenue, and I was annoyed at losing my place.",
+      "next_quest_id": "dm_how_it_ends",
+      "elite": true,
+      "requires_quests": [
+        "dm_the_last_good_evening"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Almanac-Keeper's Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Almanac-Keeper's Spaulders",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Almanac-Keeper's Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_how_it_ends",
+      "title": "How It Ends (Elite)",
+      "giver_npc_id": "dmq_lydros",
+      "zone": "dire_maul:_the_capital_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's one more person down there I should've spoken to. You've met the prince up here, and what's left of him. Down there he's thirty years from being crowned and he still thinks he'll be good at it. He's quick, and he'll look at your clothes and your face and work out where you've come from. Then he'll ask you what he does. I've had ten thousand years to think of an answer, and I haven't got one. Go down to the Evening Before and face Prince Tortheldrin, the Evening Before.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Prince Tortheldrin, the Evening Before",
+          "count": 1,
+          "zone": "dire_maul:_the_evening_before"
+        }
+      ],
+      "accept_text": "You don't have to tell him the truth, and I won't ask you what you said.",
+      "turn_in_text": "He made you do it, didn't he? He worked out what he'd become, and he decided he'd rather you stopped him there.\\n\\nThat's the boy I remember. I've hated him for such a long time that I'd forgotten there was somebody else to miss. Thank you, and please take something from the shelf, I'd like you to have it.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "dm_the_sky_that_stopped"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Evening's Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "hit_rating": 7
+          },
+          "armor_value": 68,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Evening's Cuffs",
+          "slot": "wrist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 10019,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Evening's Legplates",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 530,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "dm_a_letter_for_the_morning",
+      "title": "A Letter for the Morning",
+      "giver_npc_id": "item:dmq_letter_for_morning",
+      "zone": "dire_maul",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "The Lamplighter had a letter in his coat, folded twice and still warm. It's addressed to Lydros at the library, and it says he isn't to open it until morning. There hasn't been a morning. I should take it to Lorekeeper Lydros, in the library in the Capital Gardens.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "dmq_letter_for_morning",
+          "count": 1,
+          "label": "Take the letter to Lorekeeper Lydros in the Shen'dralar Library"
+        }
+      ],
+      "accept_text": "It's only a letter, and it's ten thousand years late, so another hour won't hurt.",
+      "turn_in_text": "That's my sister's hand. She'd have given it to a servant on her way in to supper, so I couldn't argue with her about it.\\n\\nIt says I'm to stop reading at the table, and that she's asked the cook to save me a pear. That's all it says. I'm going to sit down for a minute, if you don't mind.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "dmq_lydros",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lamplighter's Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 58,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_28"
+        },
+        {
+          "name": "Lamplighter's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_27"
+        },
+        {
+          "name": "Lamplighter's Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 58,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "dm_the_wrong_trees",
+      "title": "The Wrong Trees",
+      "giver_npc_id": "fms_tf_earth_visitor",
+      "zone": "feathermoon_stronghold",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "I came through with the redwoods, and I know how it feels to look at a forest and have it be the wrong one. A Sentinel told me there are people in that palace who think it's still their own evening, with their own trees outside the window. I haven't stopped thinking about it. Nobody told me anything either, the night it happened to us. I'd want to be told. I'd want somebody to at least go and look at me. Would you go down the stair in Dire Maul, stand in the Moon Garden for a minute, and tell me what it's like?",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "dire_maul:_the_evening_before",
+          "target_x": 98,
+          "target_y": 82,
+          "radius": 6,
+          "label": "Stand in the Moon Garden, in the Evening Before"
+        }
+      ],
+      "accept_text": "You needn't say anything to them, because I don't think there's anything you could say.",
+      "turn_in_text": "Lamps in the water, and a harp, and nobody looking up. All right.\\n\\nWe had a barbecue, the night before ours. My brother burned everything, and we stayed out until it got cold. I think I'd have liked to be told, and I think I'd have asked for one more hour first.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "dm_the_stopped_clock"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Elena's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Elena's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 58,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Elena's Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 58,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_35"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

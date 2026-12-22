@@ -40,6 +40,14 @@ class M:
               the tank, the blow spills onto the front row, and the stacks start over.
       absorb  a captive held inside a healing absorb: they can't act until healing fills it. Unfilled when it runs
               out, the rest bursts across the party. Answer: the healer heals someone at full health.
+    Built for Dire Maul's evening (21 Dec 2026), free for any boss after it:
+      steal   marks someone, and `turns` boss turns later takes their next turn and uses it: they slide a whole turn
+              back on the timeline and the boss moves up one. Answer: be braced when it lands and they keep it.
+      company the boss doesn't fight alone. `creatures` stand with it from the start (hp and damage are shares of the
+              boss's), and they're meant to fall together: once one of the company is dead the rest have `grace` rounds,
+              and any still standing then takes what the dead one had (`per` more damage, `mend` of their health back).
+              Answer: bring them down evenly.
+      cast with effect="rewind"  if it isn't interrupted, the boss goes back to the health it had `turns` boss turns ago.
     Options:
       spill=  on blow: unbraced, that share of the damage carries to everyone else in the target's row.
       punish= on blow, row, cast, doom, vuln and absorb: every miss leaves the boss permanently stronger by that much damage
@@ -94,6 +102,11 @@ class Patterned(Encounter):
         self.carrier = {}                             # spread: mechanic key -> who carries it now
         self.timer_turns = 0
         self.misses = 0                               # punish=: answers the party has missed so far
+        self.was = []                                 # the boss's health at each of its turns (effect="rewind")
+        self.company = {}                             # company: mechanic key -> who's in it, and the grace that's left
+        for m in self.MECHS:
+            if m.kind == "company" and self.live(m):
+                self._gather_company(m)
 
     # ---------------------------------------------------------------- helpers
     def p(self, m, k, default=None):
@@ -146,8 +159,46 @@ class Patterned(Encounter):
                        stat_mods={"damage_dealt_pct": per * self.misses}, kind="buff")
         self.say(f"{self.boss.name} grows bolder.")
 
+    def _gather_company(self, m):
+        made = []
+        names = m.kw["creatures"]
+        for c in names:
+            made += self.summon(c, 1, role=m.key, hp=self.p(m, "hp", 0.3), damage=self.p(m, "damage", 0.6),
+                                row=m.kw.get("row"))
+        self.company[m.key] = {"all": [self.boss] + made, "dead": 0, "left": None}
+        warn(self.engine, m.key, f"{m.name}: " + m.kw.get("answer", "bring them down together"), quiet=True)
+
+    def _tick_company(self, m, actor):
+        """Counted on the party's turns, not the boss's, so it runs on after the boss itself has fallen."""
+        c = self.company.get(m.key)
+        if not c:
+            return
+        up = [e for e in c["all"] if e.is_alive()]
+        gone = len(c["all"]) - len(up)
+        if not up or not gone:
+            return
+        if gone > c["dead"]:                          # another one's down: the rest get a fresh stretch of grace
+            c["dead"] = gone
+            c["left"] = self.p(m, "grace", 3) * max(1, len(self.allies()))
+            self.say(m.kw.get("line", "One of them is down, and the others have noticed."))
+        if c["left"] is None or actor not in self.allies():
+            return
+        c["left"] -= 1
+        rounds = -(-c["left"] // max(1, len(self.allies())))
+        if c["left"] > 0:
+            warn(self.engine, m.key, f"{m.name}: finish the rest", rounds)
+            return
+        c["left"] = None
+        unwarn(self.engine, m.key)
+        for e in up:
+            e.current_health = min(e.max_health, e.current_health + int(e.max_health * self.p(m, "mend", 0.3)))
+            self.effect_on(e, f"enc_{m.key}", m.name, 999, kind="buff",
+                           stat_mods={"damage_dealt_pct": self.p(m, "per", 30) * c["dead"]})
+        self.say(m.kw.get("anger", "The ones still standing take everything the dead one had."))
+
     # ---------------------------------------------------------------- the fight
     def boss_turn(self):
+        self.was.append(self.boss.current_health)
         for i, line in enumerate(self.PHASES):
             if self.crossed(line, f"p{i + 2}"):
                 self.phase = i + 2
@@ -158,7 +209,7 @@ class Patterned(Encounter):
         # mechanic whose cycle always met an earlier one's never ran at all (166 of 1,571 mechanic slots, 94 bosses)
         owed = self.__dict__.setdefault("_owed", [])
         for m in self.MECHS:
-            if self.live(m) and m.kind not in ("adds", "ramp", "timer") and self.due(m) and m not in owed:
+            if self.live(m) and m.kind not in ("adds", "ramp", "timer", "company") and self.due(m) and m not in owed:
                 owed.append(m)
         # a held cast lands first
         held = self.gathered()
@@ -169,7 +220,7 @@ class Patterned(Encounter):
             return True
         # telegraphs land
         for m in self.MECHS:
-            if m.kind in ("blow", "row", "soak") and self.telegraphed(m.key) and self.tele_due_once(m):
+            if m.kind in ("blow", "row", "soak", "steal") and self.telegraphed(m.key) and self.tele_due_once(m):
                 return True
         # per-turn upkeep
         for m in self.MECHS:
@@ -197,6 +248,19 @@ class Patterned(Encounter):
                     self.hit(a, each, m.kw.get("school", "physical"))
                 self.say(f"{m.name} lands across the whole party, {each} each ({ready} of {len(pool)} ready).")
             return True
+        if m.kind == "steal":
+            t = due["target"]
+            if t is not None and t.is_alive() and t in self.allies():
+                if braced(t):
+                    self.say(f"{self.boss.name} reaches for {t.name}'s next moment, and {t.name} holds on to it.")
+                else:
+                    from config import TURN_THRESHOLD
+                    share = self.p(m, "power", 1.0)
+                    t.turn_meter = max(-TURN_THRESHOLD, t.turn_meter - TURN_THRESHOLD * share)
+                    self.boss.turn_meter = min(TURN_THRESHOLD * 1.5, self.boss.turn_meter + TURN_THRESHOLD * share)
+                    self._missed(m)
+                    self.say(f"{m.name}! {self.boss.name} takes {t.name}'s next turn.")
+            return False                              # taking a turn doesn't spend the boss's own
         if m.kind == "blow":
             t = due["target"]
             if t.is_alive() and t in self.allies():
@@ -240,6 +304,14 @@ class Patterned(Encounter):
             row = random.choice(["front", "back"])
             self.telegraph(m.key, None, self.p(m, "turns", 2), f"{m.name} on the {row} row: brace")
             self.__dict__["_tele"][m.key]["row"] = row
+            return False
+        if k == "steal":
+            if self.telegraphed(m.key):
+                return False
+            t = self.target(m.kw.get("at", "other"))
+            if t is None:
+                return False
+            self.telegraph(m.key, t, self.p(m, "turns", 2), f"{m.name} at {t.name}: be ready, or lose your next turn")
             return False
         if k == "cast":
             if self.casting():
@@ -575,6 +647,12 @@ class Patterned(Encounter):
             if t is not None and t.is_alive() and t in self.allies():
                 dealt = self.strike(t, self.p(m, "power"), m.kw.get("school", "shadow"))
                 self.say(f"{m.name} lands on {t.name} ({dealt})!")
+        elif effect == "rewind":
+            back = self.p(m, "turns", 3)
+            then = self.was[-1 - back] if len(self.was) > back else self.boss.max_health
+            gained = max(0, int(then) - int(self.boss.current_health))
+            self.boss.current_health = min(self.boss.max_health, self.boss.current_health + gained)
+            self.say(f"{m.name}: {self.boss.name} is back where they were {back} turns ago (+{gained}).")
         elif effect == "sleep":
             for a in self.some(self.p(m, "count", 2)):
                 self.effect_on(a, f"enc_{m.key}", m.name, self.p(m, "turns", 1), is_stun=True, dispel="magic")
@@ -590,7 +668,9 @@ class Patterned(Encounter):
                 if m.kind == "cast":
                     unwarn(self.engine, m.key)
         for m in self.MECHS:
-            if m.kind == "adds" and self.live(m):
+            if m.kind == "company" and self.live(m):
+                self._tick_company(m, actor)
+            elif m.kind == "adds" and self.live(m):
                 adds = self.kit_adds(*m.kw["creatures"])
                 eid = f"enc_{m.key}"
                 if adds and self.boss.is_alive():
@@ -616,7 +696,14 @@ class Patterned(Encounter):
         if self.casting():
             out["interrupt"].append(self.boss)
         for m in self.MECHS:
-            if m.kind in ("blow",):
+            if m.kind == "company":
+                c = self.company.get(m.key)
+                up = [e for e in c["all"] if e.is_alive()] if c else []
+                if len(up) > 1:                       # evenly: whoever has the most of their health left
+                    out["focus"] += [max(up, key=lambda e: e.current_health / max(1, e.max_health))]
+                elif up:
+                    out["focus"] += up
+            elif m.kind in ("blow", "steal"):
                 s = self.telegraphed(m.key)
                 if s:
                     out["defend"].append(s["target"])

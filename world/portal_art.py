@@ -28,7 +28,9 @@ _ENTRANCE = re.compile(
     # the Scarlet Monastery's cemetery gate in Eastern Tirisfal, and the Plaguelands' dungeon fronts
     r"ek_cemetery_gate|sm_facade|strat_gates|scholo_entrance|hearthglen_gatehouse|hearthglen_keep_gate|"
     # Gallery Zero's shaft: the Breach Seal over it in Kael's Bastion, the headframe at its foot in the raid
-    r"gz_breach_seal|gz_shaft_winch)"
+    r"gz_breach_seal|gz_shaft_winch|"
+    # the Highborne city's own gate in the High Wilderness: the door to Dire Maul stands in it
+    r"fe_dire_maul_gate)"
 )
 
 

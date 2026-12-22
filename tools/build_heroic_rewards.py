@@ -686,6 +686,21 @@ HEROIC_ONLY = {
     "Warlord Kazhrok": ("hb_pit_scorched_pauldrons", "Pit-Scorched Pauldrons", "shoulder", "armor", "plate",
                         "strength_haste", "Kazhrok's own pauldrons, scorched green on the side he kept turned to the "
                         "pit.", "gear_wow_shoulder_80"),
+    # Dire Maul (21 Dec 2026): its three wings and the evening under the city
+    "Alzzin the Wildshaper": ("hb_barkskin_of_the_wildshaper", "Barkskin of the Wildshaper", "chest", "armor",
+                              "leather", "skirmisher", "It's warm to the touch, and in spring it buds along the seams. "
+                              "Whatever Alzzin was wearing it as, he left it behind in a hurry.",
+                              "gear_epic_chest_leather_1"),
+    "Prince Tortheldrin": ("hb_pylonglass_girdle", "Pylonglass Girdle", "waist", "armor", "mail", "mail_caster",
+                           "The clasp is a splinter of the last pylon. It's still trying to hold something in.",
+                           "gear_epic_waist_mail_1"),
+    "King Gordok": ("hb_breastplate_of_the_challenger", "Breastplate of the Challenger", "chest", "armor", "plate",
+                    "warden", "The Gordok hammered this together out of a palace gate for whoever beats their king. "
+                    "They were very surprised when somebody did.", "gear_epic_chest_plate_1"),
+    "Prince Tortheldrin, the Evening Before": ("hb_evening_dyed_vestments", "Evening-Dyed Vestments", "chest",
+                                               "armor", "cloth", "caster", "The blue is the exact colour of the "
+                                               "sky over Eldre'Thalas at the moment it stopped.",
+                                               "gear_epic_chest_cloth_1"),
     # Maraudon's three wings (20 Dec 2026), one piece each from the wing's last boss
     "Celebras the Cursed": ("hb_hood_of_the_grey_grove", "Hood of the Grey Grove", "head", "armor", "leather",
                             "wildheart", "Celebras wore this hood through all the years his grove lay cursed. The "

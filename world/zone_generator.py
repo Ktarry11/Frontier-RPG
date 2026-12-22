@@ -6515,6 +6515,9 @@ def _build_all_zones():
     from tools import handbuilt_maraudon as dmara               # Desolace South's dungeon: the mouth and three wings, 44-52
     for _floor in dmara.FLOORS:
         zones[_floor] = dmara.generate_floor(_floor)
+    from tools import handbuilt_dire_maul as ddm                # the High Wilderness's dungeon: the mouth, three wings
+    for _floor in ddm.FLOORS:                                   # and the evening under the city, 58-60 (21 Dec 2026)
+        zones[_floor] = ddm.generate_floor(_floor)
     from tools import handbuilt_hollow_below as dhollow         # under the Bone Fields: three layers, 60, heroic only
     for _floor in dhollow.FLOORS:
         zones[_floor] = dhollow.generate_floor(_floor)

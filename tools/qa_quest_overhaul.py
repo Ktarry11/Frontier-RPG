@@ -255,6 +255,11 @@ def main():
     # "X% of a stat as Y" pays once, and every pet can pay for its own abilities (tools/qa_stat_conversions.py)
     from qa_stat_conversions import findings as conversion_findings
     bad += [f"stat conversions: {x}" for x in conversion_findings()]
+    # The compact tile lookups, which keep the world's memory near 1 GB instead of 5 (tools/qa_chunk_grid.py)
+    import subprocess as _sp
+    _cg = _sp.run([sys.executable, "tools/qa_chunk_grid.py"], capture_output=True, text=True)
+    if _cg.returncode:
+        bad.append("chunk grid: " + _cg.stdout.strip()[-300:])
     # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
     from qa_boss_loot_spread import findings as spread_findings
     bad += [f"boss loot spread: {x}" for x in spread_findings()]

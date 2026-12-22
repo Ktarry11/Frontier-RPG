@@ -40,7 +40,12 @@ def main():
     T = set_tokens.data()
     bad = []
     # the T0 token bosses; the T1 raids' tokens ("tier": "T1", a list of slots) are tools/qa_raid_loot.py's
-    order = [n for n, v in T["bosses"].items() if v.get("tier", "T0") == "T0"]
+    order = [n for n, v in T["bosses"].items() if v.get("tier", "T0") == "T0" and not v.get("second_home")]
+    # every slot's second home (tools/build_second_token_homes.py, 21 Dec 2026): one run each, one last boss each
+    second = [n for n, v in T["bosses"].items() if v.get("second_home")]
+    ends = sorted(T["bosses"][n]["slot"] for n in second if T["bosses"][n]["guaranteed"])
+    if ends != sorted(("head", "shoulder", "chest", "wrist", "hands", "waist", "legs", "feet")):
+        bad.append(f"the second homes' last bosses carry {ends}, wanted each of the eight slots once")
     # 19 on Tempest Isle, 5 in the Royal Hive (shoulders) and 8 in Jaedenar (hands), 14 Nov 2026; then the
     # Plaguelands, 16 Nov 2026: 12 in Scholomance (heads), 14 in Stratholme (chests), 10 in Hearthglen (feet)
     # and Deadwind's Exclusion Zone, 18 Nov 2026: 6 (the bracers, moved there from Khaz Varun)
@@ -79,7 +84,7 @@ def main():
 
     # 3, 4
     rng = random.Random(11)
-    for name in order:
+    for name in order + second:
         spec = T["bosses"][name]
         n = 4000
         drops = [d for _ in range(n) for d in set_tokens.roll(name, rng)]

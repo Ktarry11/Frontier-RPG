@@ -31583,6 +31583,93 @@
       }
     },
     {
+      "quest_id": "cbd_dire_maul:_the_capital_gardens",
+      "title": "The Heart of Dire Maul: The Capital Gardens",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dire_maul:_the_capital_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Capital Gardens has filled up again. They want Prince Tortheldrin brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Prince Tortheldrin",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Prince Tortheldrin on a heroic run of Dire Maul: The Capital Gardens"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Dire Maul: The Capital Gardens. Only a heroic run counts, and only Prince Tortheldrin, at the end of it.",
+      "turn_in_text": "Prince Tortheldrin is dead again, and Dire Maul: The Capital Gardens is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Dire Maul: The Capital Gardens",
+        "marks": 6
+      }
+    },
+    {
+      "quest_id": "cbd_dire_maul:_the_gordok_commons",
+      "title": "Heroic: Dire Maul: The Gordok Commons",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dire_maul:_the_gordok_commons",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: King Gordok has been seen at the heart of Dire Maul: The Gordok Commons again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "King Gordok",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat King Gordok on a heroic run of Dire Maul: The Gordok Commons"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Dire Maul: The Gordok Commons. Only a heroic run counts, and only King Gordok, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: King Gordok is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Dire Maul: The Gordok Commons",
+        "marks": 6
+      }
+    },
+    {
+      "quest_id": "cbd_dire_maul:_the_warpwood_quarter",
+      "title": "Heroic: Dire Maul: The Warpwood Quarter",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dire_maul:_the_warpwood_quarter",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: Alzzin the Wildshaper has been seen at the heart of Dire Maul: The Warpwood Quarter again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Alzzin the Wildshaper",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Alzzin the Wildshaper on a heroic run of Dire Maul: The Warpwood Quarter"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Dire Maul: The Warpwood Quarter. Only a heroic run counts, and only Alzzin the Wildshaper, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: Alzzin the Wildshaper is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Dire Maul: The Warpwood Quarter",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_hearthglen",
       "title": "The Heart of Hearthglen",
       "giver_npc_id": "callboard",
@@ -31613,13 +31700,13 @@
     },
     {
       "quest_id": "cbd_mazthoril",
-      "title": "Heroic: Mazthoril",
+      "title": "The Heart of Mazthoril",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "mazthoril",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Azurmaw, Eldest of Mazthoril has been seen at the heart of Mazthoril again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Mazthoril has filled up again. They want Azurmaw, Eldest of Mazthoril brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31630,7 +31717,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Mazthoril. Only a heroic run counts, and only Azurmaw, Eldest of Mazthoril, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Azurmaw, Eldest of Mazthoril is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Azurmaw, Eldest of Mazthoril is dead again, and Mazthoril is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31642,13 +31729,13 @@
     },
     {
       "quest_id": "cbd_stratholme:_service_entrance",
-      "title": "Heroic: Stratholme: Service Entrance",
+      "title": "The Heart of Stratholme: Service Entrance",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "stratholme:_service_entrance",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Baron Rivendare has been seen at the heart of Stratholme: Service Entrance again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Stratholme: Service Entrance has filled up again. They want Baron Rivendare brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31659,7 +31746,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Stratholme: Service Entrance. Only a heroic run counts, and only Baron Rivendare, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Baron Rivendare is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Baron Rivendare is dead again, and Stratholme: Service Entrance is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31728,6 +31815,35 @@
       }
     },
     {
+      "quest_id": "cbd_dire_maul:_the_evening_before",
+      "title": "The Heart of Dire Maul: The Evening Before",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "dire_maul:_the_evening_before",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Dire Maul: The Evening Before has filled up again. They want Prince Tortheldrin, the Evening Before brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Prince Tortheldrin, the Evening Before",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Prince Tortheldrin, the Evening Before on a heroic run of Dire Maul: The Evening Before"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Dire Maul: The Evening Before. Only a heroic run counts, and only Prince Tortheldrin, the Evening Before, at the end of it.",
+      "turn_in_text": "Prince Tortheldrin, the Evening Before is dead again, and Dire Maul: The Evening Before is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Dire Maul: The Evening Before",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_ascendant_spire",
       "title": "The Heart of The Ascendant Spire",
       "giver_npc_id": "callboard",
@@ -31787,13 +31903,13 @@
     },
     {
       "quest_id": "cbd_coral_throne",
-      "title": "The Heart of The Coral Throne",
+      "title": "Heroic: The Coral Throne",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "coral_throne",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Coral Throne has filled up again. They want Queen Sythara brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Queen Sythara has been seen at the heart of The Coral Throne again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31804,7 +31920,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Coral Throne. Only a heroic run counts, and only Queen Sythara, at the end of it.",
-      "turn_in_text": "Queen Sythara is dead again, and The Coral Throne is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Queen Sythara is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -31873,14 +31989,43 @@
       }
     },
     {
+      "quest_id": "cbd_hollow_below:_the_ancient_burial_grounds",
+      "title": "Heroic: The Hollow Below: The Ancient Burial Grounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hollow_below:_the_ancient_burial_grounds",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: The Heart Below has been seen at the heart of The Hollow Below: The Ancient Burial Grounds again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Heart Below",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat The Heart Below on a heroic run of The Hollow Below: The Ancient Burial Grounds"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Hollow Below: The Ancient Burial Grounds. Only a heroic run counts, and only The Heart Below, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: The Heart Below is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Hollow Below: The Ancient Burial Grounds",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_spires_root",
-      "title": "The Heart of The Spire's Root",
+      "title": "Heroic: The Spire's Root",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "spires_root",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Spire's Root has filled up again. They want Hierarch Cassius Morvaine brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Hierarch Cassius Morvaine has been seen at the heart of The Spire's Root again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -31891,7 +32036,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Spire's Root. Only a heroic run counts, and only Hierarch Cassius Morvaine, at the end of it.",
-      "turn_in_text": "Hierarch Cassius Morvaine is dead again, and The Spire's Root is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Hierarch Cassius Morvaine is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,

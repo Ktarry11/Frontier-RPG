@@ -503,6 +503,16 @@ _set("desolace_ds1", 6, 6, "tools/building_sheets/desolace_ds1_tiles.png", "asse
      "ds_fel_salt ds_fel_basin ds_badland_cliff ds_grey_cliff ds_salt_cliff ds_ridge_stone",
      rows_y=[0, 209, 418, 627, 836, 1045, 1254])
 
+#: DIRE MAUL (docs/dire_maul_art_prompts.md DM1, Kyle 21 Dec 2026): most surfaces twice, ruined (_r) then whole (_w)
+_set("dire_maul_dm1", 6, 6, "tools/building_sheets/dire_maul_dm1_tiles.png", "assets/tiles/dire_maul/ground",
+     "dm_marble_r dm_marble_w dm_checker_r dm_checker_w dm_teal_r dm_teal_w "
+     "dm_path_r dm_path_w dm_soil_r dm_soil_w dm_pond_r dm_pond_w "
+     "dm_roots dm_moss dm_leaves dm_channel dm_glass dm_lawn "
+     "dm_prison_live dm_prison_dead dm_bloodstone dm_herringbone dm_carpet_r dm_carpet_w "
+     "dm_ogre_straw dm_ogre_dirt dm_ogre_hides dm_ogre_planks dm_ogre_ash dm_ogre_ale "
+     "dm_wall_r dm_wall_w dm_wall_roots dm_hedge dm_wall_ogre dm_plaster",
+     rows_y=[0, 209, 418, 627, 836, 1045, 1254])
+
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     keys = [a for a in sys.argv[1:] if a in SETS] or list(SETS)

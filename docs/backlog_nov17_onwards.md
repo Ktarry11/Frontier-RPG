@@ -19,8 +19,9 @@ How this file works:
   bosses are drawn and sliced (`assets/creatures/_src/mulgore/`, `fb_`), plan in `docs/raid_tier1_design.md` and
   `docs/mulgore_act7_plan.md`. It's the last of the four tier 1 raids: Gallery Zero, the Sunless Call and the
   Underforge of the First House are in `data/raids/raids.json`.
-- **Dire Maul** (Feralas, 58-60). Being built now: three wings and a deep floor, 6 bosses a wing. Kyle's calls are in
-  `docs/dire_maul_brief.md`.
+- **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
+  the Atlas. Still to come: the class books in the library, the heroic tribute run, the crafting patterns, its secrets
+  and achievements, and its own fight backdrops (`docs/dire_maul_brief.md`).
 - **Un'Goro Crater.** Nothing exists yet.
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 
@@ -67,8 +68,6 @@ How this file works:
 - **Three water textures show a seam when tiled** (`qa_water_tiles_wrap`).
 - **Working out every achievement takes 69 ms** against a limit of 60, a small hitch every four seconds
   (`qa_quest_marker_speed`).
-- **Three checks need more than 8 GB of memory** (`qa_exits_framed`, `qa_map_vendor_icons`, `qa_start_zones`): they load
-  all 446 maps at once and have no result.
 - **Opening the auction house for the first time takes about 7 seconds** on the test machine, and co-op calls a friend
   lost after 10 silent ones. Worth starting the market on a loading screen.
 - **About 390 sets of low-level items still share stats under different names**, nearly all under item level 23, where

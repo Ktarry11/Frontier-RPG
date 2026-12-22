@@ -69,6 +69,7 @@ def _load():
     from combat.encounters import sundered_bastion  # noqa: F401  (the Veyrward March's dungeon, 39-43, two wings)
     from combat.encounters import thunder_axe_fortress  # noqa: F401  (Desolace North's dungeon, 34-38)
     from combat.encounters import maraudon  # noqa: F401  (Desolace South's dungeon, 44-52, three wings)
+    from combat.encounters import dire_maul  # noqa: F401  (Dire Maul, 58-60, three wings and the evening)
     from combat.encounters import hollow_below  # noqa: F401  (under the Bone Fields, 60, heroic only, three layers)
 
 
