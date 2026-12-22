@@ -180144,6 +180144,232 @@
           "attack_power": 72
         }
       }
+    ],
+    "hidden_aisle_drone": [
+      {
+        "name": "Numbering Beam",
+        "kind": "damage",
+        "amount": 212,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Mislabelled",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16,
+          "intellect": -16
+        }
+      },
+      {
+        "name": "Put That Back",
+        "kind": "damage",
+        "amount": 297,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "hidden_hungry_trunk": [
+      {
+        "name": "Lid",
+        "kind": "damage",
+        "amount": 223,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Splinters",
+        "kind": "dot",
+        "amount": 89,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Double Locked",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_library_book_overdue": [
+      {
+        "name": "Paper Cut",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Whole Shelf",
+        "kind": "damage",
+        "amount": 321,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Lost Your Place",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -18,
+          "spirit": -18
+        }
+      }
+    ],
+    "hidden_empty_armour": [
+      {
+        "name": "Somebody Else's Sword",
+        "kind": "damage",
+        "amount": 214,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Nobody Inside",
+        "kind": "damage",
+        "amount": 342,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Still Standing Guard",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_forwarding_clerk": [
+      {
+        "name": "Stamp",
+        "kind": "damage",
+        "amount": 394,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Return to Sender",
+        "kind": "damage",
+        "amount": 709,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "No Such Address",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "Closed for Lunch",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 100,
+          "magic_resistance": 60
+        },
+        "self_only": true
+      },
+      {
+        "name": "Final Notice",
+        "kind": "damage",
+        "amount": 394,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      }
+    ],
+    "hidden_what_nobody_came_back_for": [
+      {
+        "name": "All of It at Once",
+        "kind": "damage",
+        "amount": 394,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Avalanche of Coats",
+        "kind": "damage",
+        "amount": 709,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Somebody's Name on the Collar",
+        "kind": "dot",
+        "amount": 197,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4
+      },
+      {
+        "name": "Heavier Than It Looks",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "strength": -20
+        }
+      },
+      {
+        "name": "Remember Me",
+        "kind": "damage",
+        "amount": 512,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
     ]
   }
 }

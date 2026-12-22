@@ -983,6 +983,12 @@ def own_epic_icons(items):
                 src = spare
         if src.exists():
             used.add(_hash(src))
+            if (gear / f"{own}.png").exists():
+                from PIL import Image, ImageChops
+                a, b = (Image.open(q).convert("RGBA") for q in (src, gear / f"{own}.png"))
+                if a.size == b.size and ImageChops.difference(a.convert("RGBa"), b.convert("RGBa")).getbbox() is None:
+                    d["icon_id"] = own          # the same picture already, only packed smaller
+                    continue
             shutil.copyfile(src, gear / f"{own}.png")
             d["icon_id"] = own
 

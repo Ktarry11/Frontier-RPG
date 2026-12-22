@@ -1898,7 +1898,7 @@ def write_people():
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
-             + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests())
+             + steppes_hidden_quests() + sea_hidden_quests() + desolace_hidden_quests() + ungoro_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -5375,6 +5375,133 @@ def desolace_hidden_quests():
     ]
 
 
+# ============================================================================ UN'GORO (22 Dec 2026)
+# Where the crater's machines put what they can't sort. Placed blind (Kyle is never told where).
+_LP = (54, 56)
+
+ZONES["Lost Property"] = dict(
+    kind="skull", parent="The Understory", levels=_LP,
+    creatures={
+        "Aisle Drone": _creature("elemental_caster", 54, False, "ug_sorting_drone", DMG("Numbering Beam", sch="arcane"),
+                                 DEB("Mislabelled", agility=-16, intellect=-16), DMG("Put That Back", 1.4, 3, "arcane")),
+        "Hungry Trunk": _creature("beast_large", 54, False, "um_hollow_chest", DMG("Lid", 1.05),
+                                  DOT("Splinters", 0.42), BUF("Double Locked", armor=70)),
+        "Library Book, Overdue": _creature("beast_fast", 55, False, "dw_book_flock", DMG("Paper Cut", sch="shadow"),
+                                           DMG("Whole Shelf", 1.5, 3, "shadow"), DEB("Lost Your Place", intellect=-18, spirit=-18)),
+        "Empty Armour": _creature("humanoid_warrior", 55, False, "noble_armoured", DMG("Somebody Else's Sword"),
+                                  DMG("Nobody Inside", 1.6, 3), BUF("Still Standing Guard", armor=80)),
+        "The Forwarding Clerk": _creature("elemental_caster", 56, True, "cs_archive_sentinel",
+            DMG("Stamp", sch="arcane"), DMG("Return to Sender", 1.8, 3, "arcane"),
+            DEB("No Such Address", agility=-22, intellect=-22), BUF("Closed for Lunch", sch="arcane", armor=100, magic_resistance=60),
+            DMG("Final Notice", 1.0, 5, "arcane")),
+        "What Nobody Came Back For": _creature("elemental_bruiser", 56, True, "cs_page_golem",
+            DMG("All of It at Once"), DMG("Avalanche of Coats", 1.8, 3), DOT("Somebody's Name on the Collar", 0.5, sch="shadow", d=4),
+            DEB("Heavier Than It Looks", agility=-20, strength=-20), DMG("Remember Me", 1.3, 4, "shadow")),
+    },
+    encounters=_skull_table("Lost Property", {"Aisle Drone": 3, "Hungry Trunk": 2}, {
+        "Lost Property": {"Aisle Drone": 3, "Hungry Trunk": 2},
+        "The Counter": {"Aisle Drone": 3},
+        "Lights": {"Aisle Drone": 2, "Library Book, Overdue": 3},
+        "Small Things": {"Hungry Trunk": 4, "Library Book, Overdue": 2},
+        "Things That Went": {"Hungry Trunk": 3, "Aisle Drone": 2},
+        "Likenesses": {"Empty Armour": 4, "Library Book, Overdue": 2},
+        "The Long Wait": {"Empty Armour": 3, "Hungry Trunk": 2, "What Nobody Came Back For": 0},
+        "The Last Bay": {"Aisle Drone": 3, "Empty Armour": 2, "The Forwarding Clerk": 0}}),
+    weights={},
+    loot={
+        "The Forwarding Clerk": [
+            ("Mantle of the Returned", "shoulder", "of the Sorcerer", "It's been sent to nine addresses, and it isn't creased.", "cloth", None, "epic"),
+            ("Clerk's Bronze Greaves", "legs", "of the Defender", "There's a number stamped inside the left knee.", "plate", None),
+            ("Sorting-Hall Grips", "hands", "of the Monkey", "The fingertips are worn smooth from turning labels.", "leather", None),
+            ("Forwarded Hauberk", "chest", "of the Hunt", "Somebody's mended it twice, in two different colours.", "mail", None),
+            ("Ring of No Fixed Address", "ring", "of the Prophet", "There are initials inside it, and they aren't yours.", None, None),
+        ],
+        "What Nobody Came Back For": [
+            ("Everybody's Coat", "back", "of the Champion", "Forty different coats, sewn into one. It's still got things in the pockets.", None, None, "epic"),
+            ("Someone's Good Boots", "feet", "of the Tiger", "They'd only been worn the once.", "leather", None),
+            ("Helm From the High Shelf", "head", "of the Bear", "The dust on it was thicker than the steel.", "plate", None),
+            ("Unmatched Gauntlets", "hands", "of the Hunt", "Two hands, two makers, and a perfect fit.", "mail", None),
+            ("Locket With Two Portraits", "neck", "of the Prophet", "Both of them are smiling at whoever held it last.", None, None),
+        ],
+    },
+)
+NPCS["hz_lost_winnie"] = dict(name="Winnie Oduya", zone="Lost Property", race="human", gender="female", variant=6,
+                              greeting="Hello, love, are you collecting? No, nobody ever is. Sit down for a minute anyway, and "
+                                       "mind the trunk on your left, because it bites.")
+DROPS["Hungry Trunk"] = ("lost_name_tape", "Sewn-In Name Tape", "A strip of cloth out of somebody's collar, with a name on it "
+                                                                "in red thread. The stitches are very small and very neat.",
+                         0.75)
+NODE_PARENT.update({"Lost Property": "understory"})
+UNGORO_LEVELS = {"Lost Property": list(_LP)}
+
+
+def ungoro_hidden_quests():
+    lp = "lost_property"
+    return [
+        Q("hz_lost_minding", "Minding the Counter", "hz_lost_winnie", lp, _LP[0],
+          [{"type": "kill", "target": "Aisle Drone", "count": 6},
+           {"type": "kill", "target": "Hungry Trunk", "count": 6}],
+          "I'm Winnie, and I ran the lost property office at a big railway station for twenty six years. Then there was a very "
+          "bright light, and I was still sitting on my stool, only my stool was here. I thought that I'd died, to be honest "
+          "with you, and I thought it was a bit on the nose. The machines bring down whatever they can't find a place for, "
+          "and they put a number on it, and nobody ever comes. It's no way to run an office. The Aisle Drones keep moving "
+          "my shelves about, and half of the trunks have started biting. Clear me some room, and I'll get this place "
+          "straight.",
+          "If a trunk's got its lid open and it's smiling at you, then it isn't a trunk any more.",
+          "That's better, I can see the floor.\n\nDo you know, in twenty six years I gave back eleven thousand umbrellas. "
+          "People always looked so pleased. It was never about the umbrella.",
+          R(_LP[0], ("Counter-Minder's Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Swept-Aisle Slippers", "feet", "of the Prophet", "cloth", None, "Cloth Boots (Int/Spi/Healing)"),
+            ("Trunk-Hide Vambraces", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)")),
+          nxt="hz_lost_names"),
+        Q("hz_lost_names", "In Red Thread", "hz_lost_winnie", lp, _LP[0] + 1,
+          [{"type": "fetch", "target": "lost_name_tape", "count": 6}],
+          "My mum sewed my name into everything I owned, down to my socks. I was so embarrassed. She said to me, one day "
+          "you'll lose this, Winifred, and somebody kind will want to know who to give it to. Everything down here's got a "
+          "number on it, and the machines think that's the same thing, and it isn't. I've been going through the coats, and there "
+          "were names in some of them, but the Hungry Trunks have been eating the collars. Bring me whatever name tapes you "
+          "can get back out of them, because I'm going to write a proper list.",
+          "They'll be at the bottom, under the teeth. I'm ever so sorry about the teeth.",
+          "Look at that one, there's a little boat sewn next to the name. Somebody sat up late over that.\n\nI've put them all "
+          "in the book. It's only a list, but now if anybody does come, I can say yes, we've been expecting you.",
+          R(_LP[0] + 1, ("Listkeeper's Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+            ("Red-Thread Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
+            ("Name-Taped Leggings", "legs", "of the Hunt", "mail", None, "Mail Legs (Agi/Int/AP)")),
+          nxt="hz_lost_clerk"),
+        Q("hz_lost_clerk", "Item Forty Thousand and Six", "hz_lost_winnie", lp, _LP[1],
+          [{"type": "kill", "target": "The Forwarding Clerk", "count": 1},
+           {"type": "kill", "target": "Library Book, Overdue", "count": 5}],
+          "I've had a visit from the head office, love. There's a tall one in white that works in the Last Bay, up at the top of "
+          "the aisle, and he's called the Forwarding Clerk. He's been down with his stamp. He looked at my stool, and he "
+          "looked at me, and he wrote something on a label, and he tied it on my wrist. It says that I'm item forty thousand "
+          "and six. I've worn it all morning, and I don't mind telling you that it upset me. I'm not lost. I know exactly "
+          "where I am. Go and see the Clerk for me, and mind the overdue books on your way, because they've got very sharp.",
+          "If he starts to write you a label, then don't stand there and let him finish it.",
+          "I've cut it off, and I've put it in the bin, and then I took it out of the bin and I wrote my name on the back.\n\n"
+          "I'm keeping it. You should always keep one thing to remind you.",
+          R(_LP[1], ("Item Forty Thousand and Six", "ring", "of the Bear", None, None, "Ring (Str/Sta)"),
+            ("Clerk-Stamped Robe", "chest", "of the Sorcerer", "cloth", None, "Cloth Chest (Int/Sta)"),
+            ("Last Bay Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
+          nxt="hz_lost_coats", elite=True),
+        Q("hz_lost_coats", "What Nobody Came Back For", "hz_lost_winnie", lp, _LP[1],
+          [{"type": "kill", "target": "What Nobody Came Back For", "count": 1}],
+          "There was always one shelf at the back. Every office has got one. It's where you put the things that are never "
+          "going to be collected, and you can tell which ones they are, and you put them there anyway, just in case. Well, "
+          "the machines have got a whole bay like that, at the end of the long one with the statues in. Everything in it "
+          "has been waiting so long that it's got up. I can hear it at night, walking about, and I think it's looking for "
+          "someone. I went and stood at the end of the bay last week, and I couldn't make myself go in. Will you go and "
+          "see to What Nobody Came Back For, please? Do it kindly, if there's a kind way.",
+          "It'll say names while you're fighting it. I don't think it means you any harm by them.",
+          "I heard it stop. It's so quiet, isn't it?\n\nI walked down there after, and I hung them all up, every coat, with the "
+          "names facing out. It took me most of the night. I'm going to stay on a while. Somebody ought to be on the counter, "
+          "just in case.",
+          R(_LP[1], ("Kindly Meant", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Coat-Hook Cudgel", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)"),
+            ("Vestments of the Long Wait", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")),
+          elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -5416,6 +5543,7 @@ def main():
     lv["zones"].update(STEPPES_LEVELS)
     lv["zones"].update(SEA_LEVELS)
     lv["zones"].update(DESOLACE_LEVELS)
+    lv["zones"].update(UNGORO_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

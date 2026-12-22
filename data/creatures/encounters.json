@@ -14281,6 +14281,74 @@
           }
         }
       }
+    },
+    "Lost Property": {
+      "open_zone": {
+        "name": "Lost Property",
+        "creatures": {
+          "Aisle Drone": 3,
+          "Hungry Trunk": 2
+        }
+      },
+      "subzones": {
+        "Lost Property": {
+          "name": "Lost Property",
+          "creatures": {
+            "Aisle Drone": 3,
+            "Hungry Trunk": 2
+          }
+        },
+        "The Counter": {
+          "name": "The Counter",
+          "creatures": {
+            "Aisle Drone": 3
+          }
+        },
+        "Lights": {
+          "name": "Lights",
+          "creatures": {
+            "Aisle Drone": 2,
+            "Library Book, Overdue": 3
+          }
+        },
+        "Small Things": {
+          "name": "Small Things",
+          "creatures": {
+            "Hungry Trunk": 4,
+            "Library Book, Overdue": 2
+          }
+        },
+        "Things That Went": {
+          "name": "Things That Went",
+          "creatures": {
+            "Hungry Trunk": 3,
+            "Aisle Drone": 2
+          }
+        },
+        "Likenesses": {
+          "name": "Likenesses",
+          "creatures": {
+            "Empty Armour": 4,
+            "Library Book, Overdue": 2
+          }
+        },
+        "The Long Wait": {
+          "name": "The Long Wait",
+          "creatures": {
+            "Empty Armour": 3,
+            "Hungry Trunk": 2,
+            "What Nobody Came Back For": 0
+          }
+        },
+        "The Last Bay": {
+          "name": "The Last Bay",
+          "creatures": {
+            "Aisle Drone": 3,
+            "Empty Armour": 2,
+            "The Forwarding Clerk": 0
+          }
+        }
+      }
     }
   }
 }

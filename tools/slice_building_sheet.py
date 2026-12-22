@@ -49,6 +49,14 @@ _set("desolace_ds2", 6, 5, "assets/tiles/desolace/props", """
     ds_kodo_skull_giant ds_kodo_ribcage ds_kodo_spine ds_burial_marker ds_horn_ring ds_spirit_cairn
     ds_gelkis_totem ds_gelkis_stones ds_gelkis_drum ds_magram_banner ds_magram_trophies ds_magram_stakes
     ds_unclaimed_tent ds_earthmother_shrine ds_water_trough ds_jars_baskets ds_watch_post ds_desert_spring""")
+#: LOST PROPERTY (docs/archive/lost_property_props_prompt.md LP1, Kyle 21 Dec 2026): Earth's things, in one hidden place only
+_set("lost_property_lp1", 6, 5, "assets/tiles/lost_property/props", """
+    lp_phone_box lp_city_bus lp_taxi lp_traffic_light lp_bus_shelter lp_street_lamp
+    lp_bicycle lp_bicycle_heap lp_shopping_trolley lp_pram lp_motor_scooter lp_exercise_bike
+    lp_suitcase_wall lp_suitcase_open lp_umbrella_rack lp_umbrella_heap lp_coat_rail lp_shoe_heap
+    lp_piano lp_guitar_case lp_rocking_horse lp_teddy_shelf lp_dolls_house lp_gumball
+    lp_vending_machine lp_rotary_phone lp_television lp_washing_machine lp_grandfather_clock lp_counter""")
+
 #: DIRE MAUL (docs/dire_maul_art_prompts.md DM2, Kyle 21 Dec 2026): ruined (_r) and whole (_w) pairs
 _set("dire_maul_dm2", 6, 5, "assets/tiles/dire_maul/props", """
     dm_column_r dm_column_w dm_lamp_r dm_lamp_w dm_fountain_r dm_fountain_w

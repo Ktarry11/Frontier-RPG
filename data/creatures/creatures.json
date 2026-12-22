@@ -43099,6 +43099,58 @@
         "health": 2.0,
         "damage": 6.5
       }
+    },
+    "Aisle Drone": {
+      "template": "elemental_caster",
+      "level_range": [
+        54,
+        54
+      ],
+      "ability_kit": "hidden_aisle_drone"
+    },
+    "Hungry Trunk": {
+      "template": "beast_large",
+      "level_range": [
+        54,
+        54
+      ],
+      "ability_kit": "hidden_hungry_trunk"
+    },
+    "Library Book, Overdue": {
+      "template": "beast_fast",
+      "level_range": [
+        55,
+        55
+      ],
+      "ability_kit": "hidden_library_book_overdue"
+    },
+    "Empty Armour": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        55,
+        55
+      ],
+      "ability_kit": "hidden_empty_armour"
+    },
+    "The Forwarding Clerk": {
+      "template": "elemental_caster",
+      "level_range": [
+        56,
+        56
+      ],
+      "ability_kit": "hidden_the_forwarding_clerk",
+      "is_boss": true,
+      "boss_multiplier": 2.5
+    },
+    "What Nobody Came Back For": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        56,
+        56
+      ],
+      "ability_kit": "hidden_what_nobody_came_back_for",
+      "is_boss": true,
+      "boss_multiplier": 2.5
     }
   }
 }
