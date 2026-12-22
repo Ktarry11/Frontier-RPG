@@ -2248,7 +2248,45 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"marshals_refuge": UNGORO_REFUGE_SHEET, "ungoro_basin": UNGORO_SHEET, "ungoro_run": UNGORO_RUN_SHEET, "ungoro_understory": UNGORO_UNDER_SHEET, "ungoro_ridge": UNGORO_RIDGE_SHEET, "desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "desolace_south": DESOLACE_SHEET, "shadowprey_village": SHADOWPREY_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+#: SILITHUS (tools/handbuilt_silithus_*.py, docs/silithus_brief.md): Tanaris's sand, the Flats' hive and resin
+_SFM = T / "shimmering_flats" / "materials"
+SILITHUS_SHEET = dict(DESOLACE_SHEET)
+SILITHUS_SHEET.update({
+    "av_forest_floor":   _ug(_SFM / "tan_sand_pebble.png"),
+    "av_forest_grass":   _ug(_SFM / "tan_scrub_sand.png"),
+    "av_fern_floor":     _ug(_SFM / "tan_sand_gold.png"),
+    "av_root_earth":     _ug(_SFM / "tan_hardpan_orange.png"),
+    "av_needle_mulch":   _ug(_SFM / "tan_sand_gold.png", 0.3),
+    "av_bluebell":       _ug(_SFM / "tan_scrub_sand.png", 0.3),
+    "av_road_centre":    _ug(_SFM / "tan_sandstone_floor.png"),
+    "av_road_edge":      _ug(_SFM / "tan_sandstone_floor.png", 0.3),
+    "av_elven_paving":   _ug(_SFM / "tan_flagstone_buried.png"),
+    "av_mossy_cobble":   _ug(_SFM / "tan_flagstone_buried.png", 0.3),
+    "av_plaza_stone":    _ug(_SFM / "tan_paving_carved.png"),
+    "av_rocky_ground":   _ug(_SFM / "tan_rubble_sandstone.png"),
+    "av_stream_bed":     _ug(_SFM / "tan_wadi_gravel.png"),
+    "av_lake_mud":       _ug(_SFM / "tan_wadi_gravel.png", 0.3),
+    "av_moon_water":     _ug(_SFM / "sf_resin_grit.png"),
+    "av_moon_deep":      _ug(_SFM / "sf_resin_poured.png"),
+    "av_moon_rim":       _ug(_SFM / "sf_hive_floor.png"),
+    "av_cliff_a":        _ug(_SN / "sn_layered_stone.png"),
+    "av_cliff_b":        _ug(_SN / "sn_layered_stone.png", 0.2),
+    "av_canopy":         _ug(_SFM / "tan_rubble_sandstone.png", 0.3),
+    "av_corrupt_ground": _ug(_SFM / "sf_tunnel_spoil.png"),
+    "av_satyr_earth":    _ug(_SFM / "tan_sandstone_floor.png"),
+    "av_scorched":       _ug(_SFM / "sf_salt_glazed.png"),
+    "av_burned_forest":  _ug(_SFM / "sf_salt_glazed.png", 0.3),
+})
+#: the Drowned Dunes: gold sand over everything, and paler rock
+SILITHUS_DUNE_SHEET = dict(SILITHUS_SHEET)
+SILITHUS_DUNE_SHEET.update({
+    "av_forest_floor":   _ug(_SFM / "tan_sand_gold.png"),
+    "av_root_earth":     _ug(_SFM / "tan_sand_pebble.png"),
+    "av_cliff_a":        _ug(_SN / "sn_sandstone_pale.png"),
+    "av_cliff_b":        _ug(_SN / "sn_sandstone_pale.png", 0.2),
+})
+ZONE_SHEETS = {"cenarion_hold": SILITHUS_SHEET, "silithus_east": SILITHUS_SHEET, "silithus_south": SILITHUS_DUNE_SHEET, "silithus_west": SILITHUS_SHEET,
+               "marshals_refuge": UNGORO_REFUGE_SHEET, "ungoro_basin": UNGORO_SHEET, "ungoro_run": UNGORO_RUN_SHEET, "ungoro_understory": UNGORO_UNDER_SHEET, "ungoro_ridge": UNGORO_RIDGE_SHEET, "desolace_north": DESOLACE_SHEET, "desolace_middle": DESOLACE_SHEET, "desolace_south": DESOLACE_SHEET, "shadowprey_village": SHADOWPREY_SHEET, "pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "sea_bellmoor": BELLMOOR_SHEET, "sea_tidelight": TIDELIGHT_SHEET, "sea_lastglow": LASTGLOW_SHEET, "sea_white_reef": SHALLOWS_SHEET, "sea_bakunawa_cradle": HALLS_SHEET, "sea_ryugu_ruin": GARDENS_SHEET, "sea_taniwha_deep": TRENCH_SHEET, "sea_challenger_deep": LASTGLOW_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
@@ -2844,7 +2882,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("ungoro_", "sea_", "feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_", "wetlands_", "badlands_", "gorge_", "the_cauldron", "east_steppes", "west_steppes", "the_scorch", "desolace_")):
+    elif zone.startswith(("silithus_", "ungoro_", "sea_", "feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_", "wetlands_", "badlands_", "gorge_", "the_cauldron", "east_steppes", "west_steppes", "the_scorch", "desolace_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -2914,7 +2952,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("ungoro_basin", "ungoro_understory", "ungoro_run", "ungoro_ridge", "desolace_north", "desolace_middle", "desolace_south", "sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_veyrward_march", "caelora_drydock_reach", "caelora_ribhold", "caelora_wardenrise", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("silithus_east", "silithus_south", "silithus_west", "ungoro_basin", "ungoro_understory", "ungoro_run", "ungoro_ridge", "desolace_north", "desolace_middle", "desolace_south", "sea_pearl_lagoon", "sea_outer_reef", "sea_sunlit_canopy", "sea_kelp_halls", "sea_holdfasts", "sea_reef_wall", "sea_coral_gardens", "sea_brine_marches", "sea_glow_plains", "sea_lantern_trench", "sea_bellmoor", "sea_tidelight", "sea_lastglow", "sea_white_reef", "sea_bakunawa_cradle", "sea_ryugu_ruin", "sea_taniwha_deep", "sea_challenger_deep", "east_steppes", "west_steppes", "the_scorch", "the_cauldron", "gorge_rim", "badlands_north", "badlands_south", "wetlands_north", "wetlands_south", "caelora_ardenhall", "caelora_tilting_fields", "caelora_rootdark", "caelora_stonefallen", "caelora_stormbelt", "caelora_veyrward_march", "caelora_drydock_reach", "caelora_ribhold", "caelora_wardenrise", "caelora_rodhaven", "caelora_kindlewatch", "caelora_lanternhang", "caelora_bracewell", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

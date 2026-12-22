@@ -87,9 +87,9 @@ def pylon(P, x, y):
     P["wt"]("wt_crystal_shard", x + 6, y + 2, 4, solid="core", nudge=5)
 
 
-def build(M, desc, seed, spacing=6.2, grove_keep=0.5, trees=None, clutter=CLUTTER):
+def build(M, desc, seed, spacing=6.2, grove_keep=0.5, trees=None, clutter=CLUTTER, region=REGION):
     """Terrain, doors, dressing, trees, clutter, chests and place names, in the order every open zone does them."""
-    AL = E.make_layout_class(M.SPEC, M.NAME, desc, REGION, M.PORTALS, M.ARRIVALS, M.NPC_POSITIONS)
+    AL = E.make_layout_class(M.SPEC, M.NAME, desc, region, M.PORTALS, M.ARRIVALS, M.NPC_POSITIONS)
     L = AL()
     E.terrain(L)
     E.place_portals(L, M.PORTALS, M.ARRIVALS, M.CAVES)

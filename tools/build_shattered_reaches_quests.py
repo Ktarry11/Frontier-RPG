@@ -202,7 +202,7 @@ def audit(quests, drop_rows):
         for key in ("accept_text", "turn_in_text", "description"):
             for p in voice_problems(q[key]):
                 bad.append(f"{qid} {key}: {p}")
-        if "'" not in q["accept_text"]:
+        if q["giver_npc_id"] not in getattr(SQ, "UNJOINED", ()) and "'" not in q["accept_text"]:
             bad.append(f"{qid}: no contraction in the accept line")
         if q.get("turn_in_npc_id") and q["turn_in_npc_id"] not in npcs:
             bad.append(f"{qid}: turns in to {q['turn_in_npc_id']}, who doesn't exist")

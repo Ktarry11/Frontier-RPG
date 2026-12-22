@@ -5591,6 +5591,7 @@
         "sprite": "assets/creatures/crawler_shell_3.png",
         "worn_by": [
           "Carapace Crusher",
+          "Dry Wash Pincer",
           "Pan-Crawler Drone",
           "Thawbone Crawler",
           "Young Nightcrawler"
@@ -18840,11 +18841,13 @@
           "Ash Hyena",
           "Boneyard Hyena",
           "Broken Tooth",
+          "Dry Wash Hyena",
           "Dustmane Hyena",
           "Dustwind Jackal",
           "Grey Hyena",
           "Old Splitjaw",
-          "Rustfang Hyena"
+          "Rustfang Hyena",
+          "Tax Collector"
         ]
       },
       "icon_id": "col_charm_elemental",
@@ -20808,18 +20811,20 @@
     },
     {
       "id": "form_mountain_giant_sandstone",
-      "name": "Charm of the Anathemus",
+      "name": "Charm of the Column Watcher",
       "kind": "form",
-      "price": 2140000,
+      "price": 3420000,
       "rarity": "rare",
-      "blurb": "Walk the map as an Anathemus.",
+      "blurb": "Walk the map as a Column Watcher.",
       "effect": {
         "form_id": "form_mountain_giant_sandstone",
-        "form_name": "Anathemus",
+        "form_name": "Column Watcher",
         "sprite": "assets/creatures/mountain_giant_sandstone.png",
         "worn_by": [
           "Anathemus",
-          "Sandstone Colossus"
+          "Column Watcher",
+          "Sandstone Colossus",
+          "The Leaning Watcher"
         ]
       },
       "icon_id": "col_charm_wolf",
@@ -27117,6 +27122,7 @@
           "Breaks Dust Devil",
           "Flash-Flood Dust Devil",
           "Heap Dust Devil",
+          "Salt Devil",
           "Singing Dune Whirl",
           "Wash Dust Devil",
           "Yard Dust Devil"
@@ -28211,6 +28217,7 @@
           "Butte Scorpid",
           "Cave Scorpid",
           "Crustback Scorpid",
+          "Glass Scorpid",
           "Gobi Scorpion",
           "Kargath Road Scorpid",
           "Labyrinth Scorpion",
@@ -28218,6 +28225,7 @@
           "Old Stinger",
           "Redstone Scorpid",
           "Rimstalker Scorpid",
+          "Saltback Scorpid",
           "Sandbiter",
           "Sandscour Scorpid",
           "Scorpid Worker",
@@ -30200,6 +30208,254 @@
       },
       "icon_id": "col_charm_insect",
       "art": "col_form_sg_slag_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_addax",
+      "name": "Charm of the Dune Addax",
+      "kind": "form",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Dune Addax.",
+      "effect": {
+        "form_id": "form_si_addax",
+        "form_name": "Dune Addax",
+        "sprite": "assets/creatures/si_addax.png",
+        "worn_by": [
+          "Crown-of-Dusk",
+          "Dune Addax"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_addax",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_borrowed_guard",
+      "name": "Charm of the Borrowed Watchman",
+      "kind": "form",
+      "price": 2450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Borrowed Watchman.",
+      "effect": {
+        "form_id": "form_si_borrowed_guard",
+        "form_name": "Borrowed Watchman",
+        "sprite": "assets/creatures/si_borrowed_guard.png",
+        "worn_by": [
+          "Borrowed Watchman",
+          "Constable Same",
+          "Street Constable"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_borrowed_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_borrowed_man",
+      "name": "Charm of the Borrowed Neighbour",
+      "kind": "form",
+      "price": 2290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Borrowed Neighbour.",
+      "effect": {
+        "form_id": "form_si_borrowed_man",
+        "form_name": "Borrowed Neighbour",
+        "sprite": "assets/creatures/si_borrowed_man.png",
+        "worn_by": [
+          "Borrowed Neighbour",
+          "Street Neighbour",
+          "The Helpful One"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_borrowed_man",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_boss_dune_worm",
+      "name": "Charm of The Landlord",
+      "kind": "form",
+      "price": 3140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Landlord, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_si_boss_dune_worm",
+        "form_name": "The Landlord",
+        "sprite": "assets/creatures/si_boss_dune_worm.png",
+        "worn_by": [
+          "The Landlord"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_boss_dune_worm",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_digger",
+      "name": "Charm of the Post Digger",
+      "kind": "form",
+      "price": 3000000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Post Digger.",
+      "effect": {
+        "form_id": "form_si_digger",
+        "form_name": "Post Digger",
+        "sprite": "assets/creatures/si_digger.png",
+        "worn_by": [
+          "Hive Digger",
+          "Post Digger",
+          "Row-Keeper Ixith"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_digger",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_haboob",
+      "name": "Charm of the Haboob",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Haboob.",
+      "effect": {
+        "form_id": "form_si_haboob",
+        "form_name": "Haboob",
+        "sprite": "assets/creatures/si_haboob.png",
+        "worn_by": [
+          "Glass Devil",
+          "Glasswake",
+          "Haboob"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_haboob",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_longleg",
+      "name": "Charm of the Dune Longleg",
+      "kind": "form",
+      "price": 3460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Dune Longleg.",
+      "effect": {
+        "form_id": "form_si_longleg",
+        "form_name": "Dune Longleg",
+        "sprite": "assets/creatures/si_longleg.png",
+        "worn_by": [
+          "Dune Longleg",
+          "Hive Longleg",
+          "The Lodger"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_longleg",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_scuttler",
+      "name": "Charm of the Post Scuttler",
+      "kind": "form",
+      "price": 2920000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Post Scuttler.",
+      "effect": {
+        "form_id": "form_si_scuttler",
+        "form_name": "Post Scuttler",
+        "sprite": "assets/creatures/si_scuttler.png",
+        "worn_by": [
+          "Hive Scuttler",
+          "Post Scuttler",
+          "Roof Scuttler"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_scuttler",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_shieldhead",
+      "name": "Charm of the Hive Shieldhead",
+      "kind": "form",
+      "price": 2680000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hive Shieldhead.",
+      "effect": {
+        "form_id": "form_si_shieldhead",
+        "form_name": "Hive Shieldhead",
+        "sprite": "assets/creatures/si_shieldhead.png",
+        "worn_by": [
+          "Hive Shieldhead",
+          "Shut-the-Door"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_shieldhead",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_spitter",
+      "name": "Charm of the Post Spitter",
+      "kind": "form",
+      "price": 2760000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Post Spitter.",
+      "effect": {
+        "form_id": "form_si_spitter",
+        "form_name": "Post Spitter",
+        "sprite": "assets/creatures/si_spitter.png",
+        "worn_by": [
+          "Post Spitter",
+          "Row Spitter",
+          "Second Word"
+        ]
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_si_spitter",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_viper",
+      "name": "Charm of the Road Viper",
+      "kind": "form",
+      "price": 3270000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Road Viper.",
+      "effect": {
+        "form_id": "form_si_viper",
+        "form_name": "Road Viper",
+        "sprite": "assets/creatures/si_viper.png",
+        "worn_by": [
+          "Dune Viper",
+          "Mother of Knots",
+          "Road Viper"
+        ]
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_si_viper",
+      "needs_art": false
+    },
+    {
+      "id": "form_si_wasp",
+      "name": "Charm of the Post Wasp",
+      "kind": "form",
+      "price": 2570000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Post Wasp.",
+      "effect": {
+        "form_id": "form_si_wasp",
+        "form_name": "Post Wasp",
+        "sprite": "assets/creatures/si_wasp.png",
+        "worn_by": [
+          "Hive Wasp",
+          "Post Wasp",
+          "The Loud One"
+        ]
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_si_wasp",
       "needs_art": false
     },
     {
@@ -37312,6 +37568,7 @@
           "Gorge Buzzard",
           "Gullmother Shrike",
           "King Vulture",
+          "Pan Vulture",
           "Pink Cliff Condor",
           "Salt Vulture",
           "Scorched Vulture",

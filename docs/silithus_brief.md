@@ -24,12 +24,22 @@ Everything below this line is a proposal for Kyle to change.
 
 ---
 
-## The three maps
-| Map | Levels | What it is |
-|---|---|---|
-| Silithus East | 55-57 | Down from Un'Goro's pass. The salt road, the first Tuareg wells, and Cenarion Hold on its rock |
-| Silithus South | 56-58 | The Sahara that came: a dune sea, a town buried to its rooftops, and the breakaway hive's quiet mounds |
-| Silithus West | 58-60 | The hive's own country, crystals and all, up to the shut gate |
+## The three maps (built 22 Dec 2026)
+| Map | Levels | What it is | Module |
+|---|---|---|---|
+| The Salt Road | 55-57 | Down from Un'Goro's pass. The salt road, First Well, the White Pans, the Listening Posts, the Hold's gate | tools/handbuilt_silithus_east.py |
+| The Drowned Dunes | 56-58 | The Sahara that came: the Caravan, the Buried Town's roofs, the Glass Field, the Quiet Mounds, and the Landlord walking the Long Dunes | tools/handbuilt_silithus_south.py |
+| The Hivelands | 58-60 | The hive's country: the Copied Street, the Crystal Rows, the Practice Wall, the Throat, the Shut Gate | tools/handbuilt_silithus_west.py |
+| Cenarion Hold | town | The hub, on the Salt Road's north rim | tools/handbuilt_cenarion_hold.py |
+
+**Built so far:** the maps, 41 creatures (12 rares and one giant that walks), 52 rare items, the Hold's and the desert's
+36 people and 19 residents, and 28 quests. Rebuild with `tools/build_silithus_all.py`.
+
+**Still to build:** the two dungeons and their quests, the Unjoined's reputation (standing, quartermaster, rewards), materials
+and recipes, the callboard and its dailies, secrets, recruit lines, achievements.
+
+**What the art changed:** the listener and the caller came off the sheet white, so they're the Unjoined's. The Thing in the
+Well is wearing the Unjoined's blue rags, so it's one of theirs that got left down there.
 
 ## The voice
 Kyle, 22 Dec 2026: "Treat silithis as something learning the language. Like a bug trying. Some are smart and some are

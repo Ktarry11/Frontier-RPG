@@ -417,6 +417,10 @@ ZONE_BIOME = {
     "The Understory": "mythical_forest",
     "Marshal's Refuge": "mythical_forest",
     "Fire Plume Ridge": "mythical_forest",
+    "The Salt Road": "desert",
+    "Cenarion Hold": "desert",
+    "The Drowned Dunes": "desert",
+    "The Hivelands": "desert",
     "The High Wilderness": "mythical_forest",     # Feralas: painted ground (baked); the biome only names the fallback
     "The Forgotten Coast": "mythical_forest",
     "The Twin Colossals": "mythical_forest",

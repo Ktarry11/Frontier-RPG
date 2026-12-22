@@ -889,11 +889,12 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 15,
-            "stamina": 9
+            "agility": 20,
+            "stamina": 12
           },
           "secondary_stats": {
-            "attack_power": 40
+            "attack_power": 28,
+            "haste": 9
           },
           "armor_value": 0,
           "required_level": 60,
@@ -914,11 +915,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 10,
-            "intellect": 8
+            "spirit": 14,
+            "intellect": 12
           },
           "secondary_stats": {
-            "healing_power": 45
+            "healing_power": 38,
+            "haste": 9
           },
           "armor_value": 187,
           "required_level": 60,
@@ -935,11 +937,12 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 6
+            "strength": 15,
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 31
+            "attack_power": 20,
+            "hit_rating": 7
           },
           "armor_value": 367,
           "required_level": 60,

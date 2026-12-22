@@ -136,8 +136,8 @@ ZONES["fire_plume_ridge"] = dict(name="Fire Plume Ridge", sets=[
                    "the marks there's a napkin.")),
         dict(id="cb_fp_three_views", title="What the Pass Looks Like Today",
              desc=("In a tauren hunter's careful hand, with a paw print at the bottom that isn't his: I like to know "
-                   "who's come in by the back gate. Go down and look at the Silithus Pass, and don't try the way "
-                   "through, because it's shut. Look over the edge of the Slithering Scar on your way back and see "
+                   "who's come in by the back gate. Go down and look at the Silithus Pass, and see who's "
+                   "been through since they dug it out. Look over the edge of the Slithering Scar on your way back and see "
                    "whether they've dug it any wider. Then climb up to the Third Pylon, where you can see the lot of it "
                    "at once. Signed, Torwa Pathfinder, Marshal's Refuge."),
              objectives=[X(RIDGE, "The Silithus Pass", "Look at the Silithus Pass"),

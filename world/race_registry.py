@@ -497,6 +497,10 @@ ZONE_POPULATION_MIX = {
     "the_terror_run": [("human", 60), ("goblin", 20), ("dwarf", 20)],
     "the_understory": [("dwarf", 50), ("human", 50)],
     "fire_plume_ridge": [("human", 40), ("goblin", 30), ("dwarf", 30)],
+    "cenarion_hold": [("night_elf", 35), ("tauren", 25), ("human", 25), ("orc", 10), ("dwarf", 5)],
+    "the_salt_road": [("human", 60), ("tauren", 20), ("night_elf", 20)],
+    "the_drowned_dunes": [("human", 80), ("goblin", 20)],
+    "the_hivelands": [("night_elf", 40), ("human", 40), ("orc", 20)],
     "the_twin_colossals": [("night_elf", 70), ("tauren", 30)],
     # the salvage crews out at Eldarath and the Font, and the odd Timbermaw scout
     "central_azshara": [("orc", 45), ("blood_elf", 35), ("human", 10), ("furbolg", 10)],

@@ -847,6 +847,16 @@
         20
       ],
       "continent": "kalimdor"
+    },
+    "cenarion_hold": {
+      "name": "Cenarion Hold",
+      "zone": "Cenarion Hold",
+      "master": "chd_flightmaster",
+      "pos": [
+        92,
+        20
+      ],
+      "continent": "kalimdor"
     }
   },
   "flight_cost": {
@@ -1385,6 +1395,12 @@
       "inn"
     ],
     "rfg_flightmaster": [
+      "flight"
+    ],
+    "chd_innkeeper": [
+      "inn"
+    ],
+    "chd_flightmaster": [
       "flight"
     ]
   }

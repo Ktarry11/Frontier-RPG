@@ -1,6 +1,15 @@
 {
   "_notes": "Creatures that walk the open world where you can see them (world/roaming.py). maps: map -> the points its loop passes through, in order; the way between them is found on the real map. With more than one map it spends `stays` seconds of play on each in turn. walk and chase are tiles a second (a hero runs 10). sight, tires, back_after: see the module. The screen shows about eight tiles to each side and six up and down, so sight stays inside that: you always see it first. tiles: how tall it's drawn. Checked by tools/qa_roaming.py.",
   "roamers": {
+    "The Landlord": {
+      "tiles": 5.6, "walk": 2.7, "chase": 12.5, "sight": 6.5, "tires": 10, "back_after": 1800, "stays": 900,
+      "near": "The sand's humming under your boots. The Landlord is moving somewhere to the {way}.",
+      "seen": "The Landlord has felt you walking. Run for the rocks!",
+      "lost": "The sand goes quiet, and the Landlord sinks back to its rounds.",
+      "maps": {
+        "The Drowned Dunes": [[158, 60], [169, 80], [172, 104], [161, 126], [140, 139], [114, 141], [100, 132], [104, 116], [128, 114], [146, 110], [150, 92], [138, 72]]
+      }
+    },
     "King Mosh": {
       "tiles": 5.6, "walk": 2.6, "chase": 12.5, "sight": 6.5, "tires": 10, "back_after": 1800, "stays": 900,
       "near": "The ground's shaking. King Mosh is walking somewhere to the {way}.",

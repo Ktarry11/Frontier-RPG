@@ -1,0 +1,2703 @@
+{
+  "quests": [
+    {
+      "quest_id": "six_the_pass_is_open",
+      "title": "The Pass Is Open",
+      "giver_npc_id": "ugf_hive_reader",
+      "zone": "fire_plume_ridge",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "They've dug the pass through at last. I've sat above this hive for a season listening to it hum, and I thought that I knew the sound. Then last week the hum changed. It had gaps in it, and I went cold, because gaps are what you put between words. If there's an answer to that, it's on the other side of the rock. Take my notes west through the pass to the Salt Road, and give them to Joss Merrick. He'll know who in Cenarion Hold ought to be woken up.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "siq_quintis_notes",
+          "count": 1,
+          "label": "Take Quintis's notes through the pass to Joss Merrick on the Salt Road"
+        }
+      ],
+      "accept_text": "It's a long way through and there's no light, so if you hear somebody ahead of you, ask them something hard.",
+      "turn_in_text": "Quintis has written down a hum, with the gaps marked, and that's the most Quintis thing I've ever held.\n\nI'll tell you what's funny, though. Our people at the posts have been writing down the same one, and theirs has got words in it now.",
+      "next_quest_id": "six_mind_the_pass",
+      "turn_in_npc_id": "sie_pass_watcher",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "siq_quintis_notes",
+            "name": "Quintis's Notes",
+            "description": "Eleven pages of a single long wavy line. There are gaps in the line, and he's circled every one.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Pass-Dug Tome",
+          "slot": "off_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 6473,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Pass-Dug Handguards",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 6
+          },
+          "armor_value": 233,
+          "required_level": 54,
+          "sell_price": 7012,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Pass-Dug Girdle",
+          "slot": "waist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 155,
+          "required_level": 54,
+          "sell_price": 5933,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_mind_the_pass",
+      "title": "Mind the Pass",
+      "giver_npc_id": "sie_pass_watcher",
+      "zone": "salt_road",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "We moved four thousand tons of rock to open this road, and it turns out the scorpids were very fond of the rock. They've all come down to live on the road instead. They go the same colour as the ground, and they don't move until your boot's already on the way down. I had a mule driver through this morning who'd been stung twice, and the mule had been stung once, and I couldn't tell you which of them was angrier. Clear out the Saltback Scorpid for me, anywhere along the road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Saltback Scorpid",
+          "count": 8,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "Look where you're putting your feet, and then look again, because that's not a rock.",
+      "turn_in_text": "I walked down as far as the well and back, and I only screamed the once, and that really was a rock.\n\nThat'll do nicely. Go on up to the Hold when you're ready. It's the gate on the north side of the road, with the blue lanterns.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "six_the_pass_is_open"
+      ],
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Pass-Dug Mace",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 10248,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 75,
+          "weapon_damage_max": 101,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Pass-Dug Jerkin",
+          "slot": "chest",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 14,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "armor_value": 140,
+          "required_level": 55,
+          "sell_price": 10788,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_03"
+        },
+        {
+          "name": "Pass-Dug Pendant",
+          "slot": "neck",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "haste": 7
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 6473,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_what_the_water_costs",
+      "title": "What the Water Costs",
+      "giver_npc_id": "sie_well_keeper",
+      "zone": "salt_road",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "You've drunk, and now you'll tell me your news, and I'll tell you mine, and then we're even. A man came to the well last night to fill a jar. He was wearing my cousin's robe. He thanked me very nicely, he told me the weather was fine, and he walked away with the jar upside down. My cousin's been missing for a month. Zeinabou has to hear about it, and I can't leave the water. Take the robe's sash to her, south down the dune road, at the Caravan.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "siq_indigo_sash",
+          "count": 1,
+          "label": "Take the sash to Zeinabou at the Caravan on the Drowned Dunes"
+        }
+      ],
+      "accept_text": "He dropped it at the edge of the light. I haven't washed it, because I couldn't tell you whose it'd be now.",
+      "turn_in_text": "I wove this myself. I gave it to him the winter he got married.\n\nSit down, please. I'm going to be quiet for a moment, and then I'm going to ask you to do something for me.",
+      "next_quest_id": "six_somebody_elses_clothes",
+      "turn_in_npc_id": "sis_caravan_leader",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "siq_indigo_sash",
+            "name": "Indigo Sash",
+            "description": "A long blue sash that's been worn soft. It's been tied in a knot that no person would ever tie.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Well-Keeper's Greatsword",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18
+          },
+          "secondary_stats": {
+            "hit_rating": 22,
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 13484,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_sword_14",
+          "weapon_damage_min": 101,
+          "weapon_damage_max": 137,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Well-Keeper's Bracers",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 5,
+            "haste": 5
+          },
+          "armor_value": 97,
+          "required_level": 55,
+          "sell_price": 5394,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Well-Keeper's Hood",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 59,
+          "required_level": 55,
+          "sell_price": 8630,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_23"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_dont_say_it_back",
+      "title": "Don't Say It Back",
+      "giver_npc_id": "sie_post_druid",
+      "zone": "salt_road",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "There are nine mounds past this post and they've all got the same word, and the word's hello. They say it to the rocks, they say it to each other, and at night they all say it at once, and I've ended up with my head under a blanket. I thought it was rather sweet for the first week. Then one of the trainees said it back. They followed her home. The Post Scuttler does most of the talking, down at the Listening Posts, and I need a few less voices so that I can hear what's underneath.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Post Scuttler",
+          "count": 10,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "Whatever it says to you, and however well it says it, you don't answer.",
+      "turn_in_text": "Can you hear that? There's one voice left, a long way down, and it isn't saying hello.\n\nIt's saying the trainee's name. Go and tell them up at the Hold that I'd like another druid out here, please, and a bigger blanket.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Listener's Hauberk",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_value": 228,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Listener's Sash",
+          "slot": "waist",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 17
+          },
+          "armor_value": 49,
+          "required_level": 55,
+          "sell_price": 6158,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_belt_03"
+        },
+        {
+          "name": "Listener's Sabatons",
+          "slot": "feet",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 8,
+            "defense_rating": 9
+          },
+          "armor_value": 237,
+          "required_level": 55,
+          "sell_price": 7277,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_eight_minutes",
+      "title": "Eight Minutes",
+      "giver_npc_id": "sie_pan_boss",
+      "zone": "salt_road",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "A salt pan's an honest thing. You cut the slab, you stack the slab, and the ground doesn't argue. This one's started to argue. The wind picks up the loose salt and it stands up on end and it goes for my cutters, and I've got a boy who can't open his eyes. It isn't weather, because weather doesn't wait for you to put your tools down. Get rid of the Salt Devil for me, out here on the White Pans, and I'll have my people back at work by the afternoon.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Salt Devil",
+          "count": 7,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "Tie something over your mouth, and if you've cut yourself today, you're about to find out where.",
+      "turn_in_text": "It's quiet, and you can hear the saws again. That's the best sound there is.\n\nMy father would've liked this pan. He'd have said it was too small, and then he'd have cut every last inch of it.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Pan-Cutter's Grips",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Pan-Cutter's Spaulders",
+          "slot": "shoulder",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 197,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        },
+        {
+          "name": "Pan-Cutter's Pendant",
+          "slot": "neck",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 6968,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_pesks_hats",
+      "title": "Pesk's Hats",
+      "giver_npc_id": "chd_general",
+      "zone": "cenarion_hold",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "I've sold a hat to everybody in this Hold who's got a head. So now I've got to sell them a second hat, and for that it needs a feather in it. That's business, and I didn't invent it. There's a vulture that hangs about over the salt waiting for one of the cutters to have a lie down, and it's got a lovely plume. Get me some off the Pan Vulture, down at the White Pans or anywhere along the road. Tail ones, and nothing with a bit of somebody on it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_vulture_plume",
+          "count": 6
+        }
+      ],
+      "accept_text": "If you lie down and keep still they'll come to you, and then it's all about who sits up first.",
+      "turn_in_text": "Ooh, look at the curl on that. I'm calling it the Gentleman of the Pans, and it's forty silver more.\n\nI've put one by for you, at cost. All right, it's nearly at cost.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Wide-Brimmed Cloak",
+          "slot": "back",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "parry_rating": 5
+          },
+          "armor_value": 44,
+          "required_level": 55,
+          "sell_price": 6158,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_17"
+        },
+        {
+          "name": "Wide-Brimmed Cuffs",
+          "slot": "wrist",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 49,
+          "required_level": 55,
+          "sell_price": 5598,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Wide-Brimmed Legplates",
+          "slot": "legs",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 343,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_eleven_plants",
+      "title": "Eleven Plants",
+      "giver_npc_id": "pt_chd_herbs",
+      "zone": "cenarion_hold",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "There are two plants in this desert that'll save your life, and today I've got neither. What I've got is Healer Maren with six people in her beds, all bitten on the ankle. Now, you can make a cure for a snake out of the snake. It's an old way, and it's slow, and it tastes like a boot, and it works. The Road Viper lies up along the road and round the foot of the Hold. Bring me the glands, and don't let them get warm on the way back.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_viper_gland",
+          "count": 6
+        }
+      ],
+      "accept_text": "It strikes at whatever's moving, so if you can manage it, be somebody standing next to somebody who's moving.",
+      "turn_in_text": "These are nice and full, and you've kept them cool. You'd be surprised how many people put them in a trouser pocket.\n\nFour of the six will be walking by tomorrow. The other two were walking already, and they just like Maren's soup.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Greengrass Cap",
+          "slot": "head",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 121,
+          "required_level": 55,
+          "sell_price": 8957,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_27"
+        },
+        {
+          "name": "Greengrass Band",
+          "slot": "ring",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 22
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 6718,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_31"
+        },
+        {
+          "name": "Greengrass Gauntlets",
+          "slot": "hands",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 158,
+          "required_level": 55,
+          "sell_price": 7277,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_wash",
+      "title": "What Lives in a Dry River",
+      "giver_npc_id": "chd_veteran",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "There's a river out west that hasn't had any water in it for a thousand years. The pincers don't care. They dug themselves in when it dried up and they've been in a bad temper ever since. I want that wash clear, and I'll tell you why. The last time the hive came for this rock, it came up the river bed, where you can't see it from the wall. Everybody's listening to the front door, so somebody had better go and look at the back one. Kill the Dry Wash Pincer, and tell me what the ground's like under them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry Wash Pincer",
+          "count": 6,
+          "zone": "salt_road"
+        },
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "target_x": 48,
+          "target_y": 128,
+          "radius": 4,
+          "label": "Look at the river bed below the bend"
+        }
+      ],
+      "accept_text": "Get round behind it, because it's got one good side and that's the side that's looking at you.",
+      "turn_in_text": "It's soft, you say, and it's fresh, and the holes all point this way.\n\nI'm going to go and have a word with the elder. You've done well. I'm not saying that to be nice, I don't do that.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Scarhand's Staff",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 56,
+            "haste": 18
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Scarhand's Jerkin",
+          "slot": "chest",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 145,
+          "required_level": 56,
+          "sell_price": 11613,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Scarhand's Waistguard",
+          "slot": "waist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 241,
+          "required_level": 56,
+          "sell_price": 6387,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_something_older",
+      "title": "Something Older",
+      "giver_npc_id": "chd_elder",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "North-west of here there's a stone column with letters on it that nobody's ever been able to read. The hive won't go near it. In thirty years I haven't seen so much as a beetle in its shadow. I always took that for luck. Now that the hive's learning to read us, I'd like to know what it's already read over there. The stones have got up and started walking, too, which they've never done in my time. Go to the Broken Column, look at the writing, and settle the Column Watcher down.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "target_x": 34,
+          "target_y": 44,
+          "radius": 5,
+          "label": "Look at the writing on the Broken Column"
+        },
+        {
+          "type": "kill",
+          "target": "Column Watcher",
+          "count": 5,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "I've always bowed to it on my way past, and nothing has ever hit me, so you might try that first.",
+      "turn_in_text": "The letters were lit, then, and there was sand swept up round the bottom, in a ring, by something with a great many feet.\n\nSo they do go there. They go when we aren't looking, and they stop at the edge, and they wait. I don't like that at all.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Stillhorn Mantle",
+          "slot": "shoulder",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "haste": 8
+          },
+          "armor_value": 61,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Stillhorn Breeches",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 145,
+          "required_level": 56,
+          "sell_price": 11613,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Stillhorn Vambraces",
+          "slot": "wrist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "dodge_rating": 7
+          },
+          "armor_value": 241,
+          "required_level": 56,
+          "sell_price": 5806,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_fourteen_notebooks",
+      "title": "Fourteen Notebooks",
+      "giver_npc_id": "chd_scholar",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "They haven't got tongues, you know. I was terribly excited when I found that out. What they've got is a little amber bag under the jaw, and they keep the sounds in it. They don't say hello because they mean hello. They say it because they've still got some left. I need to know if they're all carrying the same words or if they've been given different ones to look after. Take the sacs off the Post Spitter, down at the Listening Posts, and do try not to squeeze them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_amber_sac",
+          "count": 6
+        }
+      ],
+      "accept_text": "If one of them goes off in your hand, write down what it says, and then wash the hand, because it's horrible stuff.",
+      "turn_in_text": "This one's got 'water' in it, and this one's got 'how much', and that's Akli's voice, I'd know it anywhere. This one's only breathing.\n\nThey're each carrying one piece. It isn't a crowd of them learning to talk, it's a single sentence, and it's walking about on six hundred legs.",
+      "next_quest_id": "six_the_second_lesson",
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Vael'tar's Shield",
+          "slot": "off_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 271,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 31
+        },
+        {
+          "name": "Vael'tar's Greaves",
+          "slot": "feet",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 161,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Vael'tar's Robe",
+          "slot": "chest",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 8
+          },
+          "secondary_stats": {
+            "healing_power": 27,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 72,
+          "required_level": 56,
+          "sell_price": 11613,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_cloth_06"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_second_lesson",
+      "title": "The Second Lesson",
+      "giver_npc_id": "chd_transcriber",
+      "zone": "cenarion_hold",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Lorien's got his bags all laid out in a row, and he thinks it's a sentence. I've taught beginners for nineteen years, and I know exactly what it is. It's a shopping list. You start with hello, and then it's water, and how much, and where is, and my name is. That's lesson one in every classroom in the world. So I'd like to hear lesson two. Go down to the Listening Posts, right in among the mounds where it's loudest, and stand still until it says something that you haven't heard before. The Post Digger won't like you being there, so see to a few of those first.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "salt_road",
+          "target_x": 172,
+          "target_y": 132,
+          "radius": 4,
+          "label": "Stand among the mounds and listen"
+        },
+        {
+          "type": "kill",
+          "target": "Post Digger",
+          "count": 5,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "In lesson two you learn to ask questions, so please come back and tell me that I'm wrong.",
+      "turn_in_text": "It asked you where you sleep. That's a proper question, with the verb in the right place and everything.\n\nI used to give a sticker for that one. Would you go and tell Ilyra to put another two on the gate? I'm just going to sit here.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "six_fourteen_notebooks"
+      ],
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Tamihana's Shield",
+          "slot": "off_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 8,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 452,
+          "required_level": 57,
+          "sell_price": 9290,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 52
+        },
+        {
+          "name": "Tamihana's Breeches",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 145,
+          "required_level": 57,
+          "sell_price": 11613,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Tamihana's Gloves",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 24
+          },
+          "armor_value": 50,
+          "required_level": 57,
+          "sell_price": 7548,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_taxman",
+      "title": "The Taxman",
+      "giver_npc_id": "sie_well_trader",
+      "zone": "salt_road",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "I've got eleven camels, and I used to have thirteen. There's a hyena down in the Dry Wash, and he's as big as a calf, and my cousins call him the Tax Collector, because he comes on the same night each month and he always takes the best one. He's got a whole crowd that follows him about to eat what he leaves. I can't watch the road and the river bed. I'd like you to thin out the Dry Wash Hyena, and if you should meet the big fellow himself, tell him that Fatima sends her regards. She was the grey one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dry Wash Hyena",
+          "count": 8,
+          "zone": "salt_road"
+        }
+      ],
+      "accept_text": "They laugh before they rush you, so when it sounds as if you've said something funny, get your back to a rock.",
+      "turn_in_text": "Eleven last night and eleven this morning, and I counted them by name.\n\nOne of them licked my ear. I don't think she's stopped hating me. I think she wanted the salt.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Camel-Driver's Spear",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 54,
+            "crit_chance_physical": 14
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_weapon_halberd_10",
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Camel-Driver's Hood",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 61,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Camel-Driver's Grips",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_01"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_somebody_elses_clothes",
+      "title": "Somebody Else's Clothes",
+      "giver_npc_id": "sis_caravan_leader",
+      "zone": "cenarion_hold",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "There was a town on our road, and we'd stop there every autumn. It came through with us, and the dune came down on top of it the same night. We dug until our hands bled, and we got a great many of them out. The ones we didn't get to are walking about up there on the roofs, and they wave to me. They aren't my friends. There's something with too many legs standing up inside my friends' clothes. Go to the Buried Town's Roofs, in the south-west of the dunes, and take those robes back from the Borrowed Neighbour.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Borrowed Neighbour",
+          "count": 8,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "They'll ask how your mother is. It's what you say here. Don't let it make you slow.",
+      "turn_in_text": "Thank you. I've folded them, and I've put the names with them, and when there's time we'll do it properly.\n\nMy cousin wasn't one of them. I looked at every hem. I don't know if I'm glad.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "six_what_the_water_costs"
+      ],
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Attaher's Legguards",
+          "slot": "legs",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "nature_spell_power": 41,
+            "haste": 11
+          },
+          "armor_value": 236,
+          "required_level": 57,
+          "sell_price": 12037,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Attaher's Cloak",
+          "slot": "back",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 45,
+          "required_level": 57,
+          "sell_price": 6620,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_misc_cape_09"
+        },
+        {
+          "name": "Attaher's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "haste": 9
+          },
+          "armor_value": 300,
+          "required_level": 57,
+          "sell_price": 9630,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_shoulder_18"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_one_in_a_hurry",
+      "title": "The One in a Hurry",
+      "giver_npc_id": "sis_salt_trader",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "A fellow came to buy salt. He was good, too. He said that my price was an insult, he said his children would starve, he walked away and he came back. I was enjoying myself. Then I offered him tea and he said no, he had to go. Nobody's ever said no to the tea. So I looked down at his feet, and there were six of them. While I was looking, his friends went out the back with my stock. The Roof Scuttler's got it, over on the rooftops of the buried town, and I'd like it returned.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_salt_slab",
+          "count": 6
+        }
+      ],
+      "accept_text": "They don't even eat it. I think they saw that we wanted it, and they'd like to know why.",
+      "turn_in_text": "That's a chewed one, and that's a chewed one, and oh, this one they've stacked. They've tied it, look, with my own knot.\n\nI'm eighty, and I've finally been robbed by somebody who was paying attention.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Salt-Trader's Staff",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "attack_power": 57,
+            "hit_rating": 15
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "physical",
+          "icon_id": "gear_inv_staff_01",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Salt-Trader's Belt",
+          "slot": "waist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "hit_rating": 6
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 6387,
+          "identity": "physical",
+          "icon_id": "gear_inv_belt_17"
+        },
+        {
+          "name": "Salt-Trader's Band",
+          "slot": "ring",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "hit_rating": 6,
+            "attack_power": 12
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 6968,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_minas_window",
+      "title": "A Cross for Here",
+      "giver_npc_id": "sis_smith",
+      "zone": "cenarion_hold",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "Each town on the road had its own cross, and you'd wear your father's, so that anybody who found you would know where to carry you home to. I've been making one for this place. The silver's easy. I want something in the middle that could only have come from here, and there's a field in the dunes where the sand turned to glass on the day we landed. The Glass Scorpid grows it on its back. Go to the Glass Field, south of the wells, and bring me some clear pieces.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_clear_glass",
+          "count": 6
+        }
+      ],
+      "accept_text": "Hold it up to the sun before you keep it, because if there's a bubble in it then it'll break in the fire.",
+      "turn_in_text": "It's perfectly clear, and if you tip it you can see both moons in it at once.\n\nI still don't know what the place is called. I've asked everybody, and they all say 'here'. I think that might be it. I think I'll just write 'here'.",
+      "next_quest_id": null,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Silversmith's Breastplate",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 355,
+          "required_level": 57,
+          "sell_price": 12037,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_plate11"
+        },
+        {
+          "name": "Silversmith's Slippers",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "spell_power": 18
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Silversmith's Wristguards",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 164,
+          "required_level": 57,
+          "sell_price": 6018,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_10"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_right_order",
+      "title": "The Right Order",
+      "giver_npc_id": "sis_guide",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "The dunes came across in one piece. My father taught me them in a song, and the song still works, so I can walk from the camp to the wells with my eyes shut. But somebody's added a verse. There's a dune in the Long Dunes that isn't in the song, and on some mornings it's on the left, and on some mornings it's on the right. I'm nearly sure I know what it is. Go and stand on three of them for me in the east, and tell me which of the three was warm.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "target_x": 158,
+          "target_y": 62,
+          "radius": 4,
+          "label": "Stand on the dune the song calls the Camel"
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "target_x": 176,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Stand on the dune the song calls the Widow"
+        },
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "target_x": 158,
+          "target_y": 124,
+          "radius": 4,
+          "label": "Stand on the dune that isn't in the song"
+        }
+      ],
+      "accept_text": "Walk softly, and don't stamp your feet, and if the ground hums, don't hum back.",
+      "turn_in_text": "The last one, then, and it was warm, and it was breathing. I thought as much.\n\nAt home we had a word for the thing that owns the ground you've put your tent on. It's not a frightening word. You just always pay him.",
+      "next_quest_id": "six_rent",
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Pathfinder's Longbow",
+          "slot": "ranged",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 7,
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 65,
+          "weapon_damage_max": 89,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Pathfinder's Coif",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 197,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_16"
+        },
+        {
+          "name": "Pathfinder's Leggings",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 28,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 72,
+          "required_level": 56,
+          "sell_price": 11613,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_rent",
+      "title": "Rent (Elite)",
+      "giver_npc_id": "sis_guide",
+      "zone": "cenarion_hold",
+      "level_min": 58,
+      "level_max": 60,
+      "description": "We call him the Landlord. He goes round the Long Dunes from the camp to the glass and back again, all day and all night, and you can see the sand lift up over him as he comes. For a year he's let us be. Last night he came up under the camel lines. We lost four animals and a boy's leg, and I've sung every verse I know, and it hasn't helped. I don't hate him. He was here before the song was. But I can't move ninety people again. Bring your friends, and make him move instead.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Landlord",
+          "count": 1,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "Get up on the rock when he turns toward you, because he can't come up through rock. Don't go alone.",
+      "turn_in_text": "I felt it stop. I was standing here with a glass in my hand, and the tea went flat and still.\n\nI've put him in the song, and he's got a whole verse. It'd be wrong to leave him out of it.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "six_the_right_order"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Landlord's Knife",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 19036,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_05",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Landlord's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 187,
+          "required_level": 58,
+          "sell_price": 16030,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Landlord's Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 367,
+          "required_level": 58,
+          "sell_price": 13024,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "six_the_third_glass",
+      "title": "The Third Glass",
+      "giver_npc_id": "sis_tea_man",
+      "zone": "cenarion_hold",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "You've had your three glasses, so now you're family, and family carries things. There are some white ones in a ring of little houses, up in the north-west of the dunes. They came to the edge of my fire one night, all in a line, and they didn't take a thing. They just watched me pour. The tall one lifted its foot like this, as if it was holding a glass. I've thought about that every day since. Take this pot to it, at the Quiet Mounds, and pour it from high up, so that it sings.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "siq_blue_teapot",
+          "count": 1,
+          "label": "Take Hamadou's teapot to Tenth-of-Many at the Quiet Mounds"
+        }
+      ],
+      "accept_text": "If anybody asks you, tell them you're selling something. Not everybody here's ready to hear about it.",
+      "turn_in_text": "Hot. Is bitter! Is... oh. Is less bitter. Why it changes? You did not change it. I changed?\n\nThe man with fire gave this. To who? To we? No. There is one glass. One glass is for one. He gave to I. I will sit down now.",
+      "next_quest_id": "six_the_small_cold_word",
+      "turn_in_npc_id": "sis_unjoined_speaker",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "siq_blue_teapot",
+            "name": "Hamadou's Second-Best Teapot",
+            "description": "A blue enamel teapot with a chip in the spout, wrapped in a cloth to keep it hot.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Tea-Maker's Tome",
+          "slot": "off_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 6968,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Tea-Maker's Handguards",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 10
+          },
+          "armor_value": 241,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Tea-Maker's Girdle",
+          "slot": "waist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "armor_value": 161,
+          "required_level": 56,
+          "sell_price": 6387,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_belt_03"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_small_cold_word",
+      "title": "The Small Cold Word",
+      "giver_npc_id": "sis_unjoined_speaker",
+      "zone": "drowned_dunes",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "You want to know how we left. I say it. In hive there is one voice, and it is all of us, and it is never quiet. Then we heard people. People say you. You! Who is you? If there is you, then there is also a not-you. I thought it, and it was quiet. So quiet. I was afraid, and I was one. Now hive sends the tall ones to bring us back in. Dune Longleg, in the Long Dunes, east. They step on our houses. Please. Make them less.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dune Longleg",
+          "count": 8,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "I do not know the word for what I will owe you. You can tell me the word after.",
+      "turn_in_text": "They are less. My houses are standing. All my... no. Not my. Each one's houses are standing. Each one has one.\n\nThe word is thank you? It is two words. Thank. You. That is a good word. It has you in it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "six_the_third_glass"
+      ],
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Unjoined Mace",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 11435,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 78,
+          "weapon_damage_max": 106,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Unjoined Jerkin",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_value": 148,
+          "required_level": 57,
+          "sell_price": 12037,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Unjoined Pendant",
+          "slot": "neck",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 15,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 7222,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_a_stone_each",
+      "title": "A Stone Each",
+      "giver_npc_id": "sis_unjoined_keeper",
+      "zone": "drowned_dunes",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "This is my stone. I found it. When voice comes in the night and says come back, come back, I hold it, and I say, this is mine, so there is a me. Then voice is small. But there are six new ones. They have no stone! They shake. They cannot all hold my stone, because it is mine. You see the problem? The big wind makes good ones. The Haboob, out in dunes. Round. Each one different. It must be each one different!",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_round_stone",
+          "count": 6
+        }
+      ],
+      "accept_text": "Not two the same. If two are the same, then it does not work, and they will be sad, and also I will be sad.",
+      "turn_in_text": "This one for her. This one for him. This one is ugly, and he wants it. He says it is the best one. He is wrong. He can be wrong! That is allowed!\n\nLook. They stopped shaking.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Unjoined Greatsword",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 23,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 56
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_25",
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Unjoined Bracers",
+          "slot": "wrist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "haste": 5
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 5806,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_06"
+        },
+        {
+          "name": "Unjoined Hood",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 23,
+            "spell_hit_rating": 9
+          },
+          "armor_value": 61,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_helmet_14"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_whos_ringing_the_bell",
+      "title": "Who's Ringing the Bell",
+      "giver_npc_id": "sis_schoolteacher",
+      "zone": "drowned_dunes",
+      "level_min": 57,
+      "level_max": 58,
+      "description": "I rang that bell myself, at eight each morning, for eleven years. The school's under thirty feet of sand, and I've got the clapper here in my pocket. So it can't ring. It rang this morning at eight. Then I heard them all say good morning, teacher, the way that the little ones do, all in one breath, and I've got every one of my little ones safe in Zeinabou's camp. There's a hole broken in the roof of the town, just west of here, and the Borrowed Watchman walks round it. I'd like you to get past him, stand by it, and listen.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "drowned_dunes",
+          "target_x": 58,
+          "target_y": 125,
+          "radius": 4,
+          "label": "Listen at the hole in the roof"
+        },
+        {
+          "type": "kill",
+          "target": "Borrowed Watchman",
+          "count": 5,
+          "zone": "drowned_dunes"
+        }
+      ],
+      "accept_text": "I'd go myself, but I got as far as the edge yesterday, and I found I was straightening my collar.",
+      "turn_in_text": "They're doing their numbers. They're chanting them, and there's somebody correcting them when they go wrong.\n\nIt's got a class down there. Something's sat down at my desk, and it's opened my register, and it's started teaching. I'm going to need you to come back with some friends.",
+      "next_quest_id": null,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Schoolmaster's Hauberk",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "hit_rating": 10
+          },
+          "armor_value": 236,
+          "required_level": 57,
+          "sell_price": 12037,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_chest_chain_07"
+        },
+        {
+          "name": "Schoolmaster's Sash",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 51,
+          "required_level": 57,
+          "sell_price": 6620,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Schoolmaster's Sabatons",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15
+          },
+          "secondary_stats": {
+            "defense_rating": 12,
+            "dodge_rating": 5
+          },
+          "armor_value": 246,
+          "required_level": 57,
+          "sell_price": 7824,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_last_fire",
+      "title": "The Last Fire",
+      "giver_npc_id": "chd_archdruid",
+      "zone": "cenarion_hold",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "There's a camp at the west end of the Salt Road, and past it there's nothing that's ours. Captain Leota's held it for two months with eleven people. She writes to me every day. Her letters used to be short, and rude, and full of requests for socks. The last three have been charming. I may be a foolish old man, but I'd feel a great deal better if somebody went and looked at her. Take her the socks, at the Last Camp in the Hivelands, and see what she says.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "siq_socks",
+          "count": 1,
+          "label": "Take the socks to Captain Sefa Leota at the Last Camp"
+        }
+      ],
+      "accept_text": "If she's gracious about it, come straight back, and don't turn round.",
+      "turn_in_text": "It's about bloody time somebody sent socks. I've asked that old tree for socks nine times. What do you mean, charming?\n\nI haven't sent him a letter in a week. We haven't got any paper.",
+      "next_quest_id": "six_a_nice_street",
+      "turn_in_npc_id": "siw_camp_captain",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "siq_socks",
+            "name": "Nine Pairs of Socks",
+            "description": "Thick grey socks, darned by somebody who's had centuries to get good at it.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Oakshade's Grips",
+          "slot": "hands",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10,
+            "stamina": 3
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 102,
+          "required_level": 58,
+          "sell_price": 7824,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Oakshade's Spaulders",
+          "slot": "shoulder",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 200,
+          "required_level": 58,
+          "sell_price": 9630,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Oakshade's Pendant",
+          "slot": "neck",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "spell_hit_rating": 6
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 7222,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_a_nice_street",
+      "title": "A Nice Street",
+      "giver_npc_id": "siw_camp_captain",
+      "zone": "hivelands",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "We watched them build it. It took them one night. There are eight houses out there in two straight rows, with a well in the middle, and they're all the same house. They've even got the same crack in the same wall. In the morning somebody comes out of every door and says good morning, and they all go in again, and then they do it again. My lot have started waving. I can't have that. Go to the Copied Street, have a look at that well, and knock down the Street Neighbour until they stop coming out.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "target_x": 127,
+          "target_y": 63,
+          "radius": 4,
+          "label": "Look down the well on the Copied Street"
+        },
+        {
+          "type": "kill",
+          "target": "Street Neighbour",
+          "count": 8,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "The doors are painted on. That's the bit that got me. Don't walk into one with your back turned.",
+      "turn_in_text": "There was no water in it, I'll bet. No, there wouldn't be. They've seen that we stand round it, and they haven't worked out what for.\n\nIt's not a trap, is it? I'd nearly rather it was. I think they just thought that it looked nice.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "six_the_last_fire"
+      ],
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Last-Camp Cloak",
+          "slot": "back",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "dodge_rating": 6,
+            "parry_rating": 5
+          },
+          "armor_value": 46,
+          "required_level": 58,
+          "sell_price": 6858,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_11"
+        },
+        {
+          "name": "Last-Camp Cuffs",
+          "slot": "wrist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 22,
+            "haste": 5
+          },
+          "armor_value": 52,
+          "required_level": 58,
+          "sell_price": 6235,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Last-Camp Legplates",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "haste": 7
+          },
+          "armor_value": 361,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_under_arrest",
+      "title": "Under Arrest",
+      "giver_npc_id": "chd_sentinel",
+      "zone": "cenarion_hold",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "We've had another one at the gate. This one had a coat on, and a spear, and it told me that I was under arrest. I asked it what for. It thought about that for a very long time, and then it went away to find out. They've copied the caravan's guards and they've copied mine, and they're walking a beat on that street of theirs. I won't have my sentinels wondering who's on the next watch. The Street Constable's the one you're after, on the Copied Street in the Hivelands.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Street Constable",
+          "count": 6,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "They hold the spear by the wrong end. It still hurts, so please don't laugh until you've finished.",
+      "turn_in_text": "I've changed the password at the gate, and it's a joke now. You have to laugh in the right place.\n\nIt's kept out two of them already. It's also kept out Smith Ashby, but he'll get there.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Dawnwatch Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 11
+          },
+          "armor_value": 129,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_65"
+        },
+        {
+          "name": "Dawnwatch Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 15,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_28"
+        },
+        {
+          "name": "Dawnwatch Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "hit_rating": 6
+          },
+          "armor_value": 169,
+          "required_level": 59,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_in_rows",
+      "title": "In Rows",
+      "giver_npc_id": "siw_camp_scholar",
+      "zone": "hivelands",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "I've been digging up crystals since I was as high as this hammer, and I'll tell you something about them. They don't grow in rows. There's a field to the north with four hundred of the things planted out like cabbages, and every one leans the same way. The diggers go up and down with a wee trowel, and the spitters come along behind and water them. I need some of the little ones to see what they're listening to. The Row Spitter carries the seed, up in the Crystal Rows. And do something about the Hive Digger while you're at it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "siq_seed_crystal",
+          "count": 5
+        },
+        {
+          "type": "kill",
+          "target": "Hive Digger",
+          "count": 5,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "Mind where you're treading up there. I kicked one over by accident and the whole field went quiet.",
+      "turn_in_text": "Hold that up. Now turn round, slowly. D'you hear it? It goes up when you're facing the gate.\n\nThey aren't cabbages, lad, they're ears. They've planted themselves four hundred ears, and they've pointed the lot at a shut door.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Emberlode Staff",
+          "slot": "main_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "spell_power": 44,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 15587,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_01",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 59,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Emberlode Jerkin",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 150,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Emberlode Waistguard",
+          "slot": "waist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 18,
+            "crit_chance_spell": 5
+          },
+          "armor_value": 250,
+          "required_level": 58,
+          "sell_price": 6858,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_practice",
+      "title": "Practice",
+      "giver_npc_id": "chd_scholar",
+      "zone": "cenarion_hold",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "I've had a report that it's writing, and I haven't slept. There's a great black wall out in the Hivelands, and it's covered in scratches, and the scouts say that the scratches change overnight. You do understand what that means? Talking's only noise, and any parrot can manage it. If it's writing, then it's got something that it wants to remember. Go and find the Practice Wall, get close enough to read it, and keep the Hive Scuttler off you while you copy down whatever's on the bottom line.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "target_x": 94,
+          "target_y": 102,
+          "radius": 4,
+          "label": "Copy down the bottom line of the Practice Wall"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Scuttler",
+          "count": 8,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "Copy it exactly, even if it's nonsense, and please don't correct the spelling.",
+      "turn_in_text": "It's the same line, over and over, four hundred times, and it's getting neater. 'We will be good.' Where on earth has it heard that?\n\nOh, I know where. There's a schoolroom under that sand.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Vael'tar's Mantle",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 63,
+          "required_level": 59,
+          "sell_price": 9976,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Vael'tar's Breeches",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "haste": 7
+          },
+          "armor_value": 150,
+          "required_level": 59,
+          "sell_price": 12469,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Vael'tar's Vambraces",
+          "slot": "wrist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 11,
+            "parry_rating": 7
+          },
+          "armor_value": 250,
+          "required_level": 59,
+          "sell_price": 6235,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_the_best_word",
+      "title": "The Best Word",
+      "giver_npc_id": "siw_unjoined_guard",
+      "zone": "hivelands",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "I was a door. In hive, some are doors. You stand, you are shut, that is all. One day voice says, open, and I did not want to. I said no. It was not in the voice! It was in me. They took my left arm for it. I still have the no. The other doors are there, at Throat, west. Hive Shieldhead. They also want to say it, I think. They do not know that they can. I tried to tell them. They only shut. So. It has to be you, and it has to be quick. Please, be quick.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 8,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "Do not hit the front. I was very good at front. Go round.",
+      "turn_in_text": "It is done. I knew two of them. We stood next to each other for a long time, and we did not know there was a next to.\n\nI am sad. This is mine also? The sad? All right. I will keep it. I will put it with the no.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Unjoined Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 285,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_18",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Unjoined Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "hit_rating": 8
+          },
+          "armor_value": 169,
+          "required_level": 59,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Unjoined Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "healing_power": 25,
+            "haste": 6
+          },
+          "armor_value": 76,
+          "required_level": 59,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "six_shut",
+      "title": "Shut",
+      "giver_npc_id": "chd_archdruid",
+      "zone": "cenarion_hold",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm going to ask you to go and look at a door. I was there when it was closed. I'd have been about your age, if you'll allow for the difference, and I put my hand flat on it when it was done, and I felt it stop. I've not been back since. I tell people that it's my knees. The hive's gathering in front of it now. They don't touch it, and they don't dig at it. The Hive Shieldhead's standing out there in lines, like people waiting for a shop to open. Go to the Shut Gate, in the far south-west, and put your hand on it for me.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "hivelands",
+          "target_x": 32,
+          "target_y": 143,
+          "radius": 4,
+          "label": "Put your hand on the Shut Gate"
+        },
+        {
+          "type": "kill",
+          "target": "Hive Shieldhead",
+          "count": 6,
+          "zone": "hivelands"
+        }
+      ],
+      "accept_text": "It ought to be cold. That's all I want to know. Just tell me that it's cold.",
+      "turn_in_text": "It was warm, then.\n\nWell, it's still shut, and that's a good door, and I helped to hang it. Thank you for telling me the truth. I'm going to go and sit by the moonwell for a while, and then I'm going to start writing some letters.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Oakshade's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "parry_rating": 5
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_11",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Oakshade's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 13
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Oakshade's Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 8,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

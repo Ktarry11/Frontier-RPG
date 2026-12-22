@@ -981,6 +981,23 @@ class PortalManager:
                 (100, 90): ("The Plume's Throat", 90, 171), # into the volcano
                 (191, 102): ("The Glass Pipes", 4, 42),
                 (130, 150): ("The Understory", 150, 126),   # down the hive's hole
+                (3, 128): ("The Salt Road", 193, 52),       # west through the pass to Silithus
+            },
+            # SILITHUS (docs/silithus_brief.md, tools/handbuilt_silithus_*.py)
+            "The Salt Road": {
+                (197, 52): ("Fire Plume Ridge", 7, 128),    # east: arrive (7,128)
+                (92, 14): ("Cenarion Hold", 56, 86),        # the Hold's gate: arrive (56,86)
+                (120, 167): ("The Drowned Dunes", 120, 7),  # south: arrive (120,7)
+                (3, 96): ("The Hivelands", 193, 96),        # west: arrive (193,96)
+            },
+            "Cenarion Hold": {(56, 90): ("The Salt Road", 92, 19)},          # out the gate: arrive (92,19)
+            "The Drowned Dunes": {
+                (120, 3): ("The Salt Road", 120, 163),      # north: arrive (120,163)
+                (3, 84): ("The Hivelands", 142, 163),       # west: arrive (142,163)
+            },
+            "The Hivelands": {
+                (197, 96): ("The Salt Road", 7, 96),        # east: arrive (7,96)
+                (142, 167): ("The Drowned Dunes", 7, 84),   # south: arrive (7,84)
             },
             "The Understory": {
                 (10, 14): ("The Terror Run", 12, 45),

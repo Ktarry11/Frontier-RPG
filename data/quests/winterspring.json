@@ -5291,10 +5291,11 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 15
           },
           "secondary_stats": {
-            "healing_power": 33
+            "healing_power": 21,
+            "crit_chance_spell": 5
           },
           "armor_value": 197,
           "required_level": 56,
@@ -7687,11 +7688,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "spell_hit_rating": 7
+            "spell_power": 20
           },
           "armor_value": 45,
           "required_level": 58,
