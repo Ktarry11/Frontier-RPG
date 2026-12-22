@@ -294,10 +294,14 @@ def _run():
     placed = 0
     for seed in range(60):
         run.event = None
-        ev = run._place_event(zm.current_zone, run.clip, random.Random(seed))
+        # a fresh stretch each time: sixty events on the one map soon filled it up
+        from world.unmapped import clips as _clips
+        spot = random.Random(seed + 900).choice(_clips.usable())
+        fresh = _clips.build(spot, zm, 2, rng=random.Random(seed))
+        ev = run._place_event(fresh, fresh.clip_used, random.Random(seed))
         if ev:
             placed += 1
-            check(zm.current_zone.is_walkable(ev["sx"], ev["sy"]), f"{ev['id']}: you can't stand where it's used")
+            check(fresh.is_walkable(ev["sx"], ev["sy"]), f"{ev['id']}: you can't stand where it's used")
     check(10 <= placed <= 40, f"an event turned up on {placed} of 60 depths")
 
     def try_event(eid, choice, seed=1):

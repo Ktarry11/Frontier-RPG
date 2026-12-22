@@ -99,8 +99,12 @@ def main():
     with quiet():
         for key, build in (("trunk", ES.build_trunk_baked), ("crown", ES.build_crown_baked)):
             z, L = build()
-            seen = L._reach()
-            lost = [c for c in L.critical if c not in seen]
+            if key == "trunk":                      # on the cave kit since 22 Dec 2026
+                seen = ES.KIT.E._reach(z, ES.TRUNK_PLAN["start"])
+                need = list(ES.BOSSES[key].values()) + ES.CHESTS[key] + [ES.T_PORTAL, ES.T_UP]
+            else:
+                seen, need = L._reach(), L.critical
+            lost = [c for c in need if tuple(c) not in seen]
             check(not lost, f"{z.name}: {len(lost)} bosses, chests or doors can't be reached")
     check(links.get("Stonetalon West", {}).get((96, 70), ("",))[0] == ES.TRUNK, "the West has no door into the tree")
     check(links.get(ES.TRUNK, {}).get(ES.T_UP, ("",))[0] == ES.CROWN, "the trunk's top doesn't lead onto the crown")
