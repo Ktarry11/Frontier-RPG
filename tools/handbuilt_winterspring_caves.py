@@ -113,7 +113,7 @@ P_DEEPS = _plan(
     },
     links=[([(146, 143), (146, 139), (144, 118)], 6, "earth"), ([(44, 104), (66, 88)], 12, "rot"), ([(136, 104), (114, 88)], 12, "rot"), ([(28, 74), (30, 64)], 12, "earth"), ([(152, 74), (150, 64)], 12, "frost"),
            ([(56, 122), (70, 122)], 10, "earth"), ([(124, 122), (110, 122)], 10, "earth"), ([(90, 114), (90, 100)], 11, "rot"), ([(90, 68), (90, 34)], 15, "frost"), ([(42, 50), (54, 32)], 10, "frost"), ([(138, 50), (126, 32)], 10, "frost")],
-    floors={"earth": (STM + "camp_earth", .66), "rot": (AZ + "felrot_soil", .72), "ice": (UD + "ice_floor", .72), "frost": (UD + "frost_rock", .74)},
+    floors={"earth": ("silverpine/materials/sp_root_earth", .70), "rot": (AZ + "felrot_soil", .72), "ice": (UD + "ice_floor", .72), "frost": (UD + "frost_rock", .74)},
     walls={"wall": (UD + "rock_wall", .60), "wall_rot": (UD + "rock_wall", .46), "wall_ice": (UD + "ice_wall", .70)},
     pools=[(66, 20, 9, 6, 0), (114, 20, 9, 6, 0)], water=(UD + "frozen_water", .92, UD + "frozen_water", .68), glows=[("pool", (150, 205, 255), 2.2, .24)],
     bosses=[(90, 20, "High Chieftain Snowmaw"), (90, 82, "Grumbar the Rot-Speaker"), (90, 53, "Rimecaller Vosh"), (29, 54, "Den-Warden Ursok"), (151, 54, "The Thaw-Mother")], final="High Chieftain Snowmaw",

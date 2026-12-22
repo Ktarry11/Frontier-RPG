@@ -555,7 +555,7 @@ class PortalManager:
                 # "at the end of the descent" (Kyle): the last room, and the stair in it
                 (98, 40): ("The Black Strand", 20, 14),
                 # the Zukk'ash tunnel from Feralas, in the Brine Seep's west wall (19 Nov 2026): arrive (52,119)
-                (3, 37): ("The Zukk'ash Hive", 52, 121),
+                (3, 37): ("The Zukk'ash Hive", 74, 141),
             },
             # Under the Dry Deep, and the town behind its gate.
             "The Black Strand": {
@@ -952,7 +952,7 @@ class PortalManager:
             # ===== STONETALON (docs/stonetalon_brief.md): south of Ashenvale West, west of Northern Barrens =====
             "Stonetalon East": {
                 (4, 118): ("Stonetalon West", 196, 118),         # the Cutline
-                (188, 44): ("Windshear Mine", 45, 76),
+                (188, 44): ("Windshear Mine", 72, 131),
                 (196, 96): ("Northern Barrens", 4, 92),
                 (172, 4): ("Ashenvale West", 68, 196),
                 (144, 93): ("Sun Rock Retreat", 3, 46),
@@ -1100,7 +1100,7 @@ class PortalManager:
                 (74, 135): ("Stonetalon West", 150, 40),
             },
             "Windshear Mine": {
-                (45, 76): ("Stonetalon East", 188, 44),
+                (72, 135): ("Stonetalon East", 188, 44),
             },
             "Astranaar": {
                 (55, 85): ("Ashenvale West", 110, 160),
@@ -1485,7 +1485,7 @@ class PortalManager:
             },
             "The Anchorfields": {
                 (3, 74): ("The Celestial Expanse", 290, 32),        # back west along the arm: arrive (290,30) on the Spillway
-                (188, 206): ("The Keel", 42, 6),                    # down into the third anchor's keel: arrive (42,4)
+                (188, 206): ("The Keel", 74, 5),                    # down into the third anchor's keel: arrive (74,5)
                 (168, 88): ("Keelstone", 60, 94),                  # through Keelstone's gate: arrive (60,92) at the Gate Stair
             },
             "Keelstone": {
@@ -1499,14 +1499,14 @@ class PortalManager:
                 (74, 0): ("The Golem Vault", 70, 137),               # back up the Deep Stair: arrive (70,137)
             },
             "The Keel": {
-                (42, 2): ("The Anchorfields", 188, 212),            # back up to the Slipping Anchor: arrive (188,210)
+                (74, 0): ("The Anchorfields", 188, 212),            # back up to the Slipping Anchor: arrive (188,210)
             },
             # ===== FERALAS (docs/feralas_brief.md, 19 Nov 2026): the arrival is always two tiles north of the target =====
             "The High Wilderness": {
                 (216, 80): ("The Aspen Wilderness", 6, 154),        # back up the descent: arrive (6,152)
                 (160, 86): ("Camp Mojache", 62, 93),                # arrive (62,91), inside the gate
                 (4, 110): ("The Forgotten Coast", 193, 112),        # arrive (193,110)
-                (176, 142): ("The Zukk'ash Hive", 52, 6),           # arrive (52,4), on the mouth's landing
+                (176, 142): ("The Zukk'ash Hive", 74, 5),           # arrive (74,5), on the mouth's landing
                 (84, 61): ("Dire Maul", 52, 80),                    # through the gate: arrive in the Broken Court
             },
             # DIRE MAUL (tools/handbuilt_dire_maul.py, 21 Dec 2026): the mouth, its three wings and the evening under the
@@ -1533,8 +1533,8 @@ class PortalManager:
             "The Twin Colossals": {(112, 216): ("The Forgotten Coast", 112, 9),        # arrive (112,7)
                                    (60, 2): ("Desolace South", 155, 165)},       # north up the coast into Desolace
             "The Zukk'ash Hive": {
-                (52, 2): ("The High Wilderness", 176, 142),         # up and out (leaving a cave lands a step south)
-                (52, 121): ("The Dry Deep", 6, 39),                 # through the tunnel: arrive (6,37) in the Brine Seep
+                (74, 0): ("The High Wilderness", 176, 142),         # up and out (leaving a cave lands a step south)
+                (74, 145): ("The Dry Deep", 6, 39),                 # through the tunnel: arrive (6,37) in the Brine Seep
             },
             "Moonglade": {
                 # The druids' valley (tools/handbuilt_moonglade.py, 18 Nov 2026): one way in, up from the tunnel.
@@ -1555,13 +1555,13 @@ class PortalManager:
             "Arathi West": {
                 (4, 118): ("Eastern Hillsbrad", 136, 150),   # back through the wall
                 (176, 84): ("Arathi Central", 6, 86),
-                (44, 34): ("Boulder'gor", 30, 46),           # the ogre hold on the moor
+                (44, 34): ("Boulder'gor", 70, 123),           # the ogre hold on the moor
                 (36, 140): ("Stromgarde Keep", 84, 144),     # the ruined archway, 31-34
             },
             "Arathi Central": {
                 (4, 84): ("Arathi West", 174, 86),
                 (186, 92): ("Arathi East", 6, 94),
-                (38, 40): ("Boulderfist Hall", 32, 50),
+                (38, 40): ("Boulderfist Hall", 74, 133),
                 (170, 114): ("Drywhisker Deeps", 76, 154),   # the kobold mine, 37-40
                 # The Hammerfall gate. The town used to BE this patch of moor; now it is
                 # a door in it, which is the whole point of giving it its own zone.
@@ -1570,15 +1570,15 @@ class PortalManager:
             },
             "Arathi East": {
                 (4, 92): ("Arathi Central", 184, 94),
-                (34, 38): ("The Drowned Barrow", 30, 52),
-                (150, 60): ("Wrackline Hold", 28, 48),       # sea cave, under Gallowmast
-                (160, 132): ("The Tidewrack", 34, 50),       # sea cave, the southern rocks
+                (34, 38): ("The Drowned Barrow", 71, 129),
+                (150, 60): ("Wrackline Hold", 30, 131),       # sea cave, under Gallowmast
+                (160, 132): ("The Tidewrack", 72, 121),       # sea cave, the southern rocks
                 # Saltspur became its own zone on 7 Nov; the beachhead is a door now.
                 (50, 96): ("Saltspur Landing", 2, 28),
             },
             # Leaving a cave arrives at the destination tile +3, which is why each of these sits three
             # tiles north of the overworld mouth it came out of.
-            "Boulder'gor": {(30, 46): ("Arathi West", 44, 31)},
+            "Boulder'gor": {(70, 127): ("Arathi West", 44, 31)},
             # ===== THE WETLANDS (claude/wetlands_plan.md, 8 Dec 2026): North 30-33, Menethil, South 33-37 =====
             # Menethil Harbor, Wetlands South and Thelgen Rock go in as each map is built; until then their tiles
             # on this map fail safe, the same as Thoradin's Wall did.
@@ -1586,7 +1586,7 @@ class PortalManager:
                 (150, 2): ("Arathi Central", 128, 165),      # back over the Thandol Span: arrive (128,165)
                 (2, 112): ("Menethil Harbor", 145, 52),      # Menethil's east gate: arrive (145,52)
                 (124, 168): ("Wetlands South", 124, 5),      # the south road into the bayou: arrive (124,5)
-                (96, 44): ("Thelgen Rock", 55, 87),          # down under the crag: arrive (55,87)
+                (96, 44): ("Thelgen Rock", 73, 129),          # down under the crag: arrive (73,129)
             },
             "Menethil Harbor": {
                 (148, 52): ("Wetlands North", 5, 112),       # out of the east gate: arrive (5,112)
@@ -1595,12 +1595,12 @@ class PortalManager:
             "Wetlands South": {
                 (124, 2): ("Wetlands North", 124, 165),      # up the north road: arrive (124,165)
                 (2, 30): ("Menethil Harbor", 112, 105),      # Menethil's south gate: arrive (112,105)
-                (168, 70): ("The Drowned Pens", 16, 50),     # down into the pens: arrive (16,50)
+                (168, 70): ("The Drowned Pens", 5, 66),     # down into the pens: arrive (5,66)
                 (196, 150): ("Badlands North", 5, 80),       # east through the Dun Algaz pass: arrive (5,80)
             },
             # the Wetlands' caves (tools/handbuilt_wetlands_caves.py)
-            "Thelgen Rock": {(55, 89): ("Wetlands North", 96, 47)},
-            "The Drowned Pens": {(14, 50): ("Wetlands South", 168, 73)},
+            "Thelgen Rock": {(73, 133): ("Wetlands North", 96, 47)},
+            "The Drowned Pens": {(0, 66): ("Wetlands South", 168, 73)},
             # ===== THE BADLANDS (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): North 35-41, Kargath, South =====
             # Kargath, Uldaman and the Dustbelch Grotto go in as each map is built; until then their tiles fail safe.
             "Badlands North": {
@@ -1746,10 +1746,10 @@ class PortalManager:
                 (2, 42): ("The Ashen Reach", 173, 98),
             },
 
-            "Boulderfist Hall": {(32, 50): ("Arathi Central", 38, 37)},
-            "The Drowned Barrow": {(30, 52): ("Arathi East", 34, 35)},
-            "Wrackline Hold": {(28, 48): ("Arathi East", 150, 57)},
-            "The Tidewrack": {(34, 50): ("Arathi East", 160, 129)},
+            "Boulderfist Hall": {(74, 137): ("Arathi Central", 38, 37)},
+            "The Drowned Barrow": {(71, 133): ("Arathi East", 34, 35)},
+            "Wrackline Hold": {(30, 135): ("Arathi East", 150, 57)},
+            "The Tidewrack": {(72, 125): ("Arathi East", 160, 129)},
             "Stromgarde Keep": {(84, 144): ("Arathi West", 36, 137)},
             "Drywhisker Deeps": {(76, 154): ("Arathi Central", 170, 111)},
 

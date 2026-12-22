@@ -1,154 +1,63 @@
 """
-Hand-built The Keel (96x96): the root of the Anchorfields' third anchor, inside the shelf, 53-54.
+Hand-built The Keel, 53-54: the root of the Anchorfields' third anchor, inside the shelf. Kyle, 20 Nov 2026: "hallway simulators are boring
+and uninspired", "aurelion is ancient, we are new". Rebuilt 22 Dec 2026
+(Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"). Same
+names, bosses, loot and quests.
 
-Kyle, 20 Nov 2026: "Also hallway simulators are boring and uninspired", "remember that this is high level zone", and
-"aurelion is ancient, we are new". Every anchor has a keel: the crystal it's grown round, set into the shelf's stone a
-thousand years ago with the anchor chain dropping through a shaft beside it to whatever holds the other end. The third
-anchor is slipping because its keel is cracking, and the Anchor-Wardens who went down to tend it a long time ago never
-came back up.
+THE CHAINWELL. A round hall with a shaft in the floor and the anchor chain going down it into open sky, the Ballast Halls west, the Wardens'
+Last Post east, and the keel itself at the bottom, cracked. What you remember: the captain's got a bed made up and a lamp lit for whoever's
+coming to relieve him, and by the look of the lamp he's been filling it every night.
 
-Rooms, each with its own thing, joined by short wide ways, and two ways round:
-    the way in (42,2) <- the Slipping Anchor's door on the Anchorfields
-    THE ROOT STAIR: down from the door into the first hall
-    THE CHAINWELL: a round hall round the shaft, the anchor chain going down into open sky; walk the rim either way
-    THE BALLAST HALLS: west, the great stone weights the wardens hung to keep the shelf level, and what lives in them
-    THE WARDENS' LAST POST: east, the post the lost wardens held, and the captain who still holds it (optional)
-    THE CRYSTAL KEEL: the bottom, the keel itself, cracked, and the thing grown out of the crack
+The Crystal Keel is where Oliver cuts his glass (tools/recruit_quests_content.py): keep the name.
 
-You arrive two tiles inside.
+HARD CONTRACTS (world/portal_manager.py): the door(s) and the start(s). THE BUILDING is tools/cave_kit.py.
 """
-import math
+from tools.cave_kit import CaveKit, lobes, rect, room
 
-from world.tilemap import Tilemap
-from tools.handbuilt_vot_caves import CaveLayout, register_baked, _apply_pools  # noqa: F401
-from tools.handbuilt_echo_caves import cavern, tube
+NAME, PARENT = "The Keel", "The Anchorfields"
+BAKED = BAKED_DIR = "assets/tiles/sky/baked_keel"
+SK = "sky/ground/"
 
-NAME = "The Keel"
-W, H = 96, 96
-BAKED = "assets/tiles/sky/baked_keel"
-BAKED_DIR = BAKED
-PARENT = "The Anchorfields"
-DESC = ("The root of the third anchor, inside the shelf: the crystal keel it was grown round a thousand years ago, "
-        "cracking, and the chain going down past it into the open sky.")
-SKP = "assets/tiles/sky/props/"
-BLD = "assets/buildings/"
-ENT = "assets/tiles/cave_entrances/"
+PLAN = dict(
+    region=PARENT, slug="keel", baked=BAKED, seed=1277, size=(148, 140), door=(74, 0), start=(74, 5),
+    desc="The root of the third anchor, inside the shelf: the crystal keel it was grown round a thousand years ago, and the shaft the chain goes down. There's a "
+         "wind coming up it. Every so often the whole place drops about an inch.",
+    rooms={
+        "The Root Stair": room(rect(60, 6, 88, 18, 1), "slab", edge=[]),
+        "The Chainwell": room(lobes((74, 46, 44, 27)), "stone", edge=[]),
+        "The Ballast Halls": room(rect(6, 60, 38, 108, 2), "granite", "wall_bronze", [("kh_quarry_blocks", 4), ("kh_quarry_blocks", 3), ("kh_chain_anchor", 4)]),
+        "The Wardens' Last Post": room(rect(108, 60, 142, 108, 2), "slab", edge=[]),
+        "The Crystal Keel": room(lobes((74, 110, 38, 21)), "vein", "wall_keel", []),
+    },
+    links=[([(74, 14), (74, 28)], 14, "slab"), ([(42, 56), (26, 70)], 13, "granite"), ([(106, 56), (122, 70)], 13, "slab"), ([(34, 100), (48, 106)], 13, "granite"), ([(112, 100), (100, 106)], 13, "slab"), ([(74, 70), (74, 94)], 14, "vein")],
+    floors={"slab": (SK + "ae_marble_cobbles", .72), "stone": (SK + "ae_engraved_stone", .74), "granite": (SK + "kh_quartz_granite", .72), "vein": (SK + "sk_crystal_veins", .82)},
+    walls={"wall": (SK + "sk_ancient_wall", .62), "wall_bronze": (SK + "kh_bronze_wall", .60), "wall_keel": (SK + "ab_wall_crystal", .60)},
+    solid_pools=0.96, pools=[(74, 46, 19, 12, 0)], water=(SK + "sk_cloud_thin", .90, SK + "sk_cloud_thin", .76), glows=[("pool", (150, 200, 255), 2.6, .30), ("vein", (110, 170, 255), 1.0, .14)],
+    bosses=[(74, 112, "The Keel-Heart"), (126, 82, "Warden-Captain Oris Hale")], final="The Keel-Heart", chests=[(12, 104), (136, 104), (100, 34)], bits=[("den_rock_rubble", 1)],
+    dressing=[
+        # the chain
+        *[("kh_chain_anchor", x, y, 6, "core") for x, y in ((50, 34), (98, 34), (50, 60), (98, 60))], ("ae_chain_hoist", 62, 28, 6, "core"), ("ae_chain_hoist", 87, 28, 6, "core"), ("sk_sky_chain", 40, 46, 6, "core"), ("sk_sky_chain", 109, 46, 6, "core"),
+        # the ballast
+        *[("kh_gravity_sled", x, y, 5, "core") for x, y in ((22, 76), (22, 92))], ("kh_crane", 14, 68, 5, "core"),
+        # the post: eleven beds nobody's slept in, and one that's been turned down
+        *[("dh_bedrolls", x, y, 2, "core") for y in (92, 98, 104) for x in (114, 120, 132)], ("ae_soldier_tent", 136, 68, 5, "core"), ("dh_bedrolls", 114, 70, 3, "core"), ("ae_lamp_post", 118, 69, 4, "core"), ("ae_captain_chair", 126, 70, 3, "core"), ("ae_chart_desk", 126, 66, 4, "core"),
+        ("ae_banner", 111, 80, 5, "core"), ("ae_banner", 139, 80, 5, "core"), ("ab_lance_rack", 138, 90, 4, "core"), ("ae_supply_crates", 112, 86, 3, "core"),
+        # the keel
+        ("sk_crystal_spire", 74, 98, 9, "core"), ("sk_crystal_blue", 56, 102, 6, "core"), ("sk_crystal_blue", 93, 102, 6, "core"), ("sk_crystal_dim", 50, 116, 5, "core"), ("sk_crystal_dim", 98, 116, 5, "core"), ("ae_failing_pylon", 62, 124, 5, "core"), ("ae_failing_pylon", 87, 124, 5, "core"),
+        ("ud_crystal_float", 66, 108, 4, "core"), ("ud_crystal_float", 83, 108, 4, "core"),
+    ])
 
-PORTAL = (42, 2)
+KIT = CaveKit("keel", {NAME: PLAN})
+W, H = PLAN["size"]
+DESC, PORTAL = PLAN["desc"], PLAN["door"]
+BOSSES, CHESTS, ROOM_NAMES = KIT.BOSSES[NAME], KIT.CHESTS[NAME], KIT.ROOM_NAMES[NAME]
 PORTALS = {PORTAL: "The Anchorfields"}
-ARRIVALS = {PORTAL: (42, 4)}
-
-STAIR = [(42, 2), (43, 22)]
-CHAINWELL = (44, 32, 22, 14)        # the round hall
-SHAFT = (44, 33, 11.0, 8.0, 0.6)    # the shaft in its middle: the pool's deep core is open sky
-BALLAST = (14, 58, 11, 13)          # the Ballast Halls, west
-POST = (78, 56, 11, 11)             # the Wardens' Last Post, east
-KEEL = (46, 80, 21, 12)             # the Crystal Keel, the bottom
-WAYS = [[(26, 40), (16, 48)], [(64, 40), (74, 48)], [(20, 70), (32, 78)], [(72, 66), (62, 76)],
-        [(44, 46), (44, 68)]]
-
-BOSSES = {}
-CHESTS = []
-ROOM_NAMES = {}
-
-
-def _near_walkable(zone, x, y, rad=5):
-    best = None
-    for dy in range(-rad, rad + 1):
-        for dx in range(-rad, rad + 1):
-            xx, yy = int(x) + dx, int(y) + dy
-            if not zone.is_walkable(xx, yy):
-                continue
-            if zone.base_layer[yy][xx] in ("shallow_water", "deep_water"):
-                continue
-            d = dx * dx + dy * dy
-            if best is None or d < best[0]:
-                best = (d, xx, yy)
-    return None if best is None else (best[1], best[2])
+ARRIVALS = {PORTAL: PLAN["start"]}
 
 
 def build_keel_baked():
-    zone = Tilemap(NAME, W, H, DESC)
-    zone.is_cave = True
-    zone.region = PARENT
-    zone.fixed_spawns = False
-    L = CaveLayout(zone, ARRIVALS[PORTAL])
-    b = L.b
-    tube(b, STAIR, 10.0, 11.0, ph=0.4)
-    cavern(b, *CHAINWELL, 0, 0.9)
-    cavern(b, *BALLAST, 6, 1.7)
-    cavern(b, *POST, -6, 2.3)
-    cavern(b, *KEEL, 0, 3.0)
-    for i, way in enumerate(WAYS):
-        tube(b, way, 10.0, 10.0, ph=0.5 + 0.6 * i)
-    # the shaft: the deep core is open sky (not walkable), the shallow edge a walkable lip
-    _apply_pools(zone, [SHAFT])
-    for (px, py) in PORTALS:
-        zone.collision_layer[py][px] = None
-        L.mark("portal", px, py)
-    fixed = []
-    for (x, y, n) in [(KEEL[0], KEEL[1] + 2, "The Keel-Heart"), (POST[0] + 2, POST[1], "Warden-Captain Oris Hale")]:
-        p = _near_walkable(zone, x, y)
-        assert p, (n, x, y)
-        fixed.append((p[0], p[1], n))
-        L.mark("boss_marker", p[0], p[1])
-    BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed})
-    zone.boss_position = (fixed[0][0], fixed[0][1])
-    zone.boss_positions = list(fixed)
-    CHESTS[:] = []
-    for (x, y) in [(6, 64), (86, 52), (24, 30), (70, 86)]:
-        p = _near_walkable(zone, x, y)
-        assert p, (x, y)
-        CHESTS.append(p)
-        L.mark("chest", *p)
-    zone.add_subzone(NAME, 0, 0, W, H)
-    rooms = {"The Root Stair": (32, 0, 22, 16), "The Chainwell": (18, 16, 54, 32), "The Ballast Halls": (0, 44, 32, 30),
-             "The Wardens' Last Post": (60, 42, 36, 28), "The Crystal Keel": (20, 66, 54, 30)}
-    ROOM_NAMES.clear()
-    for rname, (x, y, w, h) in rooms.items():
-        zone.add_subzone(rname, x, y, w, h)
-        ROOM_NAMES[rname] = (x, y, w, h)
-    dress(zone, L)
-    L.finish(list(PORTALS) + list(BOSSES.values()) + CHESTS)
-    return zone, L
-
-
-def dress(zone, L):
-    """The anchor chain's hoists round the shaft, the ballast stones, the lost wardens' post, the keel's crystal."""
-    def P(name, x, y, h, where=SKP, **kw):
-        p = _near_walkable(zone, x, y, rad=2)
-        return L.prop(name, p[0], p[1], h, where=where, **kw) if p else L.skipped.append((name, x, y, "no floor"))
-    P("ent_exit_crypt_stairs", PORTAL[0], PORTAL[1] + 2, 5, where=ENT, near_ok=True)
-    sx, sy = SHAFT[0], SHAFT[1]
-    for a in (210, 330):                                  # the chain's hoists either side of the shaft
-        P("ae_chain_hoist", int(sx + 17 * math.cos(math.radians(a))), int(sy + 12 * math.sin(math.radians(a))) + 2, 5,
-          where=BLD, solid="core")
-    P("kh_chain_anchor", sx - 16, sy + 6, 4, where=BLD, solid="core")
-    P("kh_chain_anchor", sx + 16, sy + 6, 4, where=BLD, solid="core")
-    # the Ballast Halls: the great weights in rows, the aisle between them clear
-    for (x, y) in [(8, 52), (20, 52), (8, 64), (20, 64)]:
-        P("kh_quarry_blocks", x, y, 4, where=BLD, solid="core")
-    # the Wardens' Last Post: their tents and crates, a standard still up
-    P("ae_soldier_tent", POST[0] - 5, POST[1] - 4, 5, where=BLD, solid="core")
-    P("ae_supply_crates", POST[0] + 6, POST[1] + 5, 3, where=BLD, solid="core")
-    P("ae_banner", POST[0] - 6, POST[1] + 5, 5, where=BLD, solid="core")
-    # the Crystal Keel: the keel itself behind the boss, cracked, and the light coming out of the crack
-    P("kh_lightning_core", KEEL[0], KEEL[1] - 6, 7, where=BLD, solid="core")
-    P("sk_crystal_blue", KEEL[0] - 14, KEEL[1] + 2, 4, solid="core")
-    P("sk_crystal_blue", KEEL[0] + 14, KEEL[1] + 2, 4, solid="core")
-    P("ae_failing_pylon", KEEL[0] + 16, KEEL[1] - 6, 7, where=BLD, solid="core")
+    return KIT.build(NAME)
 
 
 def generate_keel():
-    zone, _L = build_keel_baked()
-    import os
-    if os.path.isdir(BAKED) and any(os.path.exists(f"{BAKED}/ground_0_0.{e}") for e in ("jpg", "png", "webp")):
-        register_baked(zone, BAKED)
-    return zone
-
-
-if __name__ == "__main__":
-    z, L = build_keel_baked()
-    walk = sum(1 for y in range(z.height) for x in range(z.width) if z.is_walkable(x, y))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", BOSSES, "| skipped", L.skipped)
+    return KIT.generate(NAME)
