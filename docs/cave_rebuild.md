@@ -5,6 +5,7 @@ throughout the game." "make them more unique or beautiful etc. Make them memorab
 one." "keep in mind movement when possible. That's why I don't like tight spirals." "Dungeons can be multiple levels / floors too."
 
 ## How it's done
+The standard every one of them is held to, and the checks before it's pushed: `docs/place_standard.md`.
 - **The order** comes from `tools/audit_interiors.py`, worst first. It counts how much stands on the floor, how much is bare, how
   narrow it is, how many ways round there are, and which bosses have a fight of their own. The look on the screen decides.
 - **The building** is `tools/cave_kit.py`: one plan a cave, holding its shape, ground, walls, water, light, props and bosses. No
@@ -110,6 +111,8 @@ these maps. `tools/qa_cave_spots.py` says whether any were left behind (it's in 
 | Darkwhisper Gorge | There's a chair in front of every crack in the wall, and downstairs there are five doors one behind the other, all broken from the far side |
 | The Royal Hive | The Hive-Mother's kept every shell she's ever grown out of, lined up along the back wall from the littlest to the last |
 | The Eldest Sequoia | The goblins have sold the tree already, room by room, and the roc's nest at the top has a pay cart in it and somebody's boat |
+| Vorgrun Hall: The Upper Hall | There's a giant kneeling at every pillar the whole length of the hall, and one of them's got up |
+| Vorgrun Hall: The Frozen Deep | Four chains as thick as you are run across the floor and straight through the rock to him |
 
 ## Next
 The last few: the Venture Co. Mine, the Survivors' Cave, Serena's Hollow, Azurelode, Night Web's Hollow, the Den, Dustwind Cave, Skull Rock and

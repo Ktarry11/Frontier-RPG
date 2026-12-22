@@ -2,7 +2,9 @@
 """Rank every dungeon and cave from the one that needs rebuilding most to the best (Kyle, 22 Dec 2026: "revamping old
 Dungeons and caves. Like all of them throughout the game").
 
-    PYTHONPATH=. python3 tools/audit_interiors.py [--csv OUT] [--plans DIR]
+    PYTHONPATH=. python3 tools/audit_interiors.py [--csv OUT] [--plans DIR] [--check]
+
+--check fails if a map scores under 75 and isn't waiting its turn in data/dev/interiors_waiting.json (docs/place_standard.md).
 
 What it counts: how much floor there is, how much of it's dressed and with how many different things, whether the ground
 is painted or laid in tiles, how much of the floor is corridor, whether there's more than one way round, how many bosses
@@ -109,6 +111,17 @@ def main():
             w = csv.DictWriter(f, cols)
             w.writeheader()
             w.writerows(rows)
+    if "--check" in sys.argv:
+        import json
+        waiting = json.loads((ROOT / "data/dev/interiors_waiting.json").read_text(encoding="utf-8"))["waiting"]
+        low = [r for r in rows if r["score"] < 75 and r["name"] not in waiting]
+        done = [r["name"] for r in rows if r["score"] >= 75 and r["name"] in waiting]
+        for r in low:
+            print(f"  - {r['name']}: {r['score']}, under the standard (docs/place_standard.md)")
+        if done:
+            print("  up to standard, take them off the waiting list:", ", ".join(done))
+        print(f"interiors: {'OK' if not low else 'FAIL'} ({len(rows)} maps, {len(waiting)} waiting)")
+        sys.exit(bool(low))
     for r in rows:
         print("ROW", " | ".join(str(r[c]) for c in cols))
     print(f"{len(rows)} interiors ({sum(r['kind'] == 'dungeon' for r in rows)} dungeon floors)")
