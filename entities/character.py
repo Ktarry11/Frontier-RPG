@@ -5009,6 +5009,14 @@ class Character(StatusEffectMixin):
         char.consumables = [Consumable.from_dict(c) for c in data.get("consumables", [])]
         from entities.material import Material
         char.materials = [Material.from_dict(m) for m in data.get("materials", [])]
+        # Crafting materials that used to drop as plain loot (Eclipse Scrap, before 21 Dec 2026) join the others here
+        for stack in [i for i in char.inventory if getattr(i, "category", None) == "material"]:
+            from world.gathering_manager import get_gathering_node_manager
+            mat = get_gathering_node_manager().make_material_instance(stack.item_id)
+            if mat is not None:
+                mat.quantity = stack.quantity
+                char.add_material(mat)
+                char.inventory.remove(stack)
         char.profession_skills = data.get("profession_skills", {"herbalism": 0, "mining": 0, "woodcutting": 0, "skinning": 0})
         # Skinning was added after this field shipped, so a save written before
         # it exists has the key missing rather than zero. setdefault rather than

@@ -21507,6 +21507,110 @@
       ],
       "source": "vendor",
       "faction": "the_unclaimed"
+    },
+    "dmp_grove_keepers_leggings": {
+      "name": "Grove-Keeper's Leggings",
+      "inputs": {
+        "leather_chimera": 10,
+        "unfaded_gilt": 8,
+        "gem_sylvan_emerald": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "spi_healer",
+        "item_level": 69,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "mender",
+        "flavor": "Stitched with bark fibre. They creak a little when you're standing still, like a tree does.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Grove-Keeper's Leggings",
+          "slot": "legs",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "healing_power": 88,
+            "crit_chance_spell": 22
+          },
+          "armor_value": 430,
+          "required_level": 60,
+          "sell_price": 43479,
+          "flavor_text": "Stitched with bark fibre. They creak a little when you're standing still, like a tree does.",
+          "identity": "mender",
+          "icon_id": "gear_epic_legs_leather_1"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Tendris Warpwood"
+    },
+    "dmp_bear_handlers_wraps": {
+      "name": "Bear-Handler's Wraps",
+      "inputs": {
+        "leather_chimera": 8,
+        "unfaded_gilt": 6,
+        "gem_sylvan_emerald": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "agi_physical",
+        "item_level": 69,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "They're double-thick on the left, because that's the side Ferra likes to hold hands with.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Bear-Handler's Wraps",
+          "slot": "wrist",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 18
+          },
+          "secondary_stats": {
+            "attack_power": 47,
+            "crit_chance_physical": 18
+          },
+          "armor_value": 476,
+          "required_level": 60,
+          "sell_price": 21740,
+          "flavor_text": "They're double-thick on the left, because that's the side Ferra likes to hold hands with.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_epic_wrist_mail_1"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Illyanna Ravenoak"
     }
   }
 }

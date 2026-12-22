@@ -4636,6 +4636,24 @@
       "stat_bonuses": {
         "stamina": 20
       }
+    },
+    {
+      "consumable_id": "dm_elixir_long_evening",
+      "name": "Elixir of the Long Evening",
+      "consumable_type": "elixir",
+      "description": "+24 Haste Rating for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 900,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "haste": 24
+      }
     }
   ],
   "food": [
@@ -10598,6 +10616,25 @@
       "stat_bonuses": {
         "agility": 26,
         "stamina": 26
+      }
+    },
+    {
+      "consumable_id": "dm_meal_kreegs_bar_snacks",
+      "name": "Kreeg's Bar Snacks",
+      "consumable_type": "meal",
+      "description": "Something fried, something pickled, and something that might be a boot. Restores health over 30 seconds while you rest, and leaves you well fed (+14 Haste Rating, +16 Stamina) for 30 minutes.",
+      "effect_value": 2400,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "haste": 14,
+        "stamina": 16
       }
     }
   ],

@@ -166,3 +166,56 @@ Row 6:
 36. THE KING'S OWN CHAIR LEG: a long carved white elven throne leg used as a staff, a blue crystal glowing at its top
 ```
 
+## CB4: the trinkets added since, the crafted pieces, and seven finds for Un'Goro
+
+```
+Generate ONE sprite sheet image, 2048x2048, a strict 6 columns x 6 rows grid = 36 separate game icons (each cell about 341x341). Flat pure #FF00FF magenta background everywhere. Each icon is ONE single object, centred in its own cell and filling about 75% of it, with a WIDE empty margin on every side: nothing touches a neighbour or the image edge. Long objects sit diagonally from lower left to upper right so they fit their cell. Painterly semi-realistic WoW Classic inventory-icon style matching the attached reference icons exactly: rich materials, ornate detail, a faint glow of the item's own element, strong silhouette readable at 40 pixels, soft dark outline, lighting from the top-left, slight 3/4 view. No people, no hands, no faces, no mannequins. Every icon is a clearly DIFFERENT shape and colour from its neighbours. No text, no letters, no numbers, no labels, no grid lines, no frames, no borders, no ground or scenery. No magenta or pink inside any icon. Icons 1 to 15 are EPIC trinkets, small curious treasures from an old elven library, each one with a sense of humour. Icons 16 to 29 are things made by craftsmen in a lost elven city, every piece of clothing or armour empty and on its own. Icons 30 to 36 are finds from a prehistoric jungle crater. Row by row, left to right:
+
+Row 1:
+1. CURSED THIMBLE: a dented silver thimble with one drop of blood on its tip and a faint red glow inside
+2. WHETSTONE THAT HUMS ALONG: a worn grey whetstone with a purple rune glowing in its groove and small curved sound-wave shapes of violet light
+3. BALL OF VERY GOOD YARN: a round ball of teal yarn with cat claw snags in it and one loose curling thread
+4. BLINDFOLD WITH TWO HOLES IN: a black cloth blindfold with two ragged holes burnt through it, green fire at the edges
+5. LYNX'S FAVOURITE STICK: a short chewed wooden stick covered in tooth marks with one fresh green leaf
+6. HIGHWAYMAN'S POLITE NOTE: a small folded cream note pinned to a dagger, a little red heart drawn on it
+
+Row 2:
+7. FOLDING RUNE-RAZOR: an open folding razor of blue-black steel with glowing blue runes along the blade
+8. THUNDERER'S LEFT GLOVE: a single empty heavy brown leather glove with copper studs and blue lightning crawling over its knuckles
+9. WARDEN'S LOOSE SHADOW: a folded square of dark see-through shadow like black silk, held by a silver crescent-moon pin
+10. FEATHER OFF A FALLING VALKYR: one long pure white feather with a golden glowing quill
+11. KNUCKLE OF THE FIRST MECHSUIT: one big riveted brass and steel robot knuckle joint with a small steam puff
+12. EIGHT-FINGERED GLOVE: a single empty dark green leather glove with eight fingers, each tipped with a tiny claw
+
+Row 3:
+13. SNOW GLOBE OF A KINDER WINTER: a glass snow globe on a wooden base with a tiny cottage hospital inside, its windows lit warm yellow
+14. PET BOULDER ON A STRING: a round grey boulder with a red leash tied round it like a pet
+15. LAST SILVER BOLT: one shining silver crossbow bolt with a small holy symbol on its head
+16. PALACE-GATE VISOR: a heavy plate helm whose face is a golden elven palace gate grille on tiny hinges
+17. GORDOK DOORSTOP: a huge crude shield made from a carved elven table-top bound with ogre iron
+18. SUPPER-GUEST'S MANTLE: elegant evening-blue cloth shoulder mantles with silver stars along the hems
+
+Row 4:
+19. GLOVES OF BOUND SILK: a pair of empty pale silk gloves with fine glowing spider-web patterns
+20. GROVE-KEEPER'S LEGGINGS: green-brown leather leggings with bark plates on the thighs and small living leaves
+21. BEAR-HANDLER'S WRAPS: a pair of mail wrist guards, the left one double-thick and padded with bear fur
+22. UNWARPED SHEPHERD'S CROOK: a tall smooth wooden shepherd's crook with one green leaf growing from the curl and a soft green glow
+23. THE STOPPED CLOCK, RESTARTED: an ornate golden elven pocket clock with its back open, cogs spinning and blue sparks flying
+24. LOCKET OF THE LAST GOOD EVENING: an open golden locket on a chain with a warm candle-lit glow inside
+
+Row 5:
+25. BORROWED HOUR: a rolled parchment scroll tied with blue ribbon, a glowing golden clock hand floating in front of it
+26. SHEN'DRALAR RUNE OF FOCUS: an oval violet runestone in a silver elven frame, one bright glowing dot at its centre with thin rings round it
+27. ELIXIR OF THE LONG EVENING: a slim faceted bottle of deep blue elixir with golden motes drifting up through it
+28. KREEG'S BAR SNACKS: a wooden bowl of fried strips, big pickles and one suspicious piece of boot leather
+29. UNFADED GILT: a small loose pile of bright gold leaf flakes curling up off a scrap of blue ceiling plaster
+30. RED POWER CRYSTAL: a cluster of three sharp glowing red crystals growing from a lump of dark jungle soil
+
+Row 6:
+31. BLUE POWER CRYSTAL: a single tall twisted glowing blue crystal wrapped in a thin green vine
+32. GREEN POWER CRYSTAL: a flat fan of glowing green crystal shards
+33. YELLOW POWER CRYSTAL: a round knobbly geode split open to show glowing yellow crystal inside
+34. JUNGLE TAR: a clay pot of shiny black tar with a small bone sticking out of it
+35. DEVILSAUR HIDE: a thick folded piece of dark purple-brown dinosaur hide with big scales and pale stripes
+36. BLOODPETAL: a carnivorous red jungle flower head with teeth along its petals, cut from its stem
+```

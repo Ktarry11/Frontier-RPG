@@ -4758,6 +4758,29 @@
       ],
       "source": "drop",
       "raid": "sunless_call"
+    },
+    "rc_rune_patience_3": {
+      "name": "Shen'dralar Rune of Patience",
+      "inputs": {
+        "rune_ink_illusion": 2,
+        "greater_eternal_essence": 5,
+        "nexus_crystal": 1,
+        "unfaded_gilt": 6
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "rune_patience_3"
+      },
+      "count": 1,
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Captain Thalendir"
     }
   }
 }

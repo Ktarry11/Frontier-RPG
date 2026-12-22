@@ -22201,6 +22201,114 @@
       ],
       "source": "vendor",
       "faction": "the_unclaimed"
+    },
+    "dmp_palace_gate_visor": {
+      "name": "Palace-Gate Visor",
+      "inputs": {
+        "bar_sylvanite": 10,
+        "unfaded_gilt": 7,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_physical",
+        "item_level": 69,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength_crit",
+        "flavor": "The grille's off the palace gate, and it opens and shuts. Kromcrush wanted one that made him look like a building.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Palace-Gate Visor",
+          "slot": "head",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 22
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "crit_chance_physical": 22
+          },
+          "armor_value": 874,
+          "required_level": 60,
+          "sell_price": 34784,
+          "flavor_text": "The grille's off the palace gate, and it opens and shuts. Kromcrush wanted one that made him look like a building.",
+          "identity": "strength_crit",
+          "icon_id": "gear_epic_head_plate_1"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Captain Kromcrush"
+    },
+    "dmp_gordok_doorstop": {
+      "name": "Gordok Doorstop",
+      "inputs": {
+        "bar_sylvanite": 10,
+        "unfaded_gilt": 6,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "weapon",
+        "slot": "off_hand",
+        "stat_template": "str_physical",
+        "item_level": 69,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "shield_tank",
+        "flavor": "The first one was a table. This is a better table.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "shield",
+        "item": {
+          "name": "Gordok Doorstop",
+          "slot": "off_hand",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 28,
+            "strength": 10
+          },
+          "secondary_stats": {
+            "block_value": 25
+          },
+          "armor_value": 1338,
+          "required_level": 60,
+          "sell_price": 34784,
+          "flavor_text": "The first one was a table. This is a better table.",
+          "identity": "shield_tank",
+          "icon_id": "gear_epic_shield_2",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 156
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Guard Mol'dar"
     }
   }
 }

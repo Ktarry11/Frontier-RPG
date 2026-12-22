@@ -9654,6 +9654,58 @@
       "source": "drop",
       "raid": "sunless_call",
       "tool": "jewelers_kit"
+    },
+    "dmp_evening_locket": {
+      "name": "Locket of the Last Good Evening",
+      "inputs": {
+        "bar_sylvanite": 3,
+        "unfaded_gilt": 6,
+        "gem_glacier_sapphire": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 69,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "haste_caster",
+        "flavor": "Hold it to your ear and you can hear a room full of people having a lovely time.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "accessory",
+        "item": {
+          "name": "Locket of the Last Good Evening",
+          "slot": "neck",
+          "item_level": 69,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "spell_power": 58,
+            "haste": 16
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 26088,
+          "flavor_text": "Hold it to your ear and you can hear a room full of people having a lovely time.",
+          "identity": "haste_caster",
+          "icon_id": "gear_epic_neck_3"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "found_on": "Chamberlain Ilveran"
     }
   }
 }

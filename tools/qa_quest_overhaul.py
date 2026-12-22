@@ -263,6 +263,9 @@ def main():
     # Dire Maul's class books and the Gordok's tribute, every trade made (tools/qa_class_books.py)
     from qa_class_books import findings as class_book_findings
     bad += [f"class books: {x}" for x in class_book_findings()]
+    # Dropped crafting materials can be crafted with, and dropped quest starters start (tools/qa_dropped_materials.py)
+    from qa_dropped_materials import findings as dropped_findings
+    bad += [f"dropped materials: {x}" for x in dropped_findings()]
     # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
     from qa_boss_loot_spread import findings as spread_findings
     bad += [f"boss loot spread: {x}" for x in spread_findings()]

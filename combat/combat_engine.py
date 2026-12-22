@@ -1978,6 +1978,17 @@ class CombatEngine:
                     from world.quest_manager import get_quest_manager
                     if not get_quest_manager().still_needs_item(self.player, item_id):
                         continue
+                # A CRAFTING MATERIAL goes in the material bag, where the benches and barter stalls look. Dropped as loot
+                # it could be carried and never used: Mulgore's Eclipse Scrap was (21 Dec 2026).
+                if drop_def.get("category") == "material":
+                    from world.gathering_manager import get_gathering_node_manager
+                    _mat = get_gathering_node_manager().make_material_instance(item_id)
+                    if _mat is not None:
+                        _mat.quantity = drop_def.get("amount", 1)
+                        self.player.add_material(_mat)
+                        self.loot_gained.append(_mat)
+                        self.combat_log.append(f"{enemy.name} dropped: {_mat.name}!")
+                        continue
                 from entities.loot_item import LootItem, add_loot_item
                 fit = add_loot_item(
                     self.player, item_id, drop_def["name"],

@@ -1960,6 +1960,21 @@
       "slot": "trinket",
       "kind": "sp_use"
     },
+    "The Stopped Clock, Restarted": {
+      "use": {
+        "is_instant": true,
+        "cooldown": 10,
+        "effect_type": "buff",
+        "duration": 3,
+        "stat_mods": {
+          "spell_power": 111
+        },
+        "name": "Catching Up",
+        "describe": "Use: gain 111 spell power for 3 turns. A free action, every 10 turns."
+      },
+      "slot": "trinket",
+      "kind": "sp_use"
+    },
     "Idol of the Last Shape": {
       "proc": {
         "trigger": "on_cast",

@@ -80,6 +80,9 @@ def main():
         rows.sort(key=lambda r: r["rank"])
         # a raid's rank four (Kyle, 14 Dec 2026: "Rank 4 of old families") sits on top: raid only, level 60
         four = [r for r in rows if r["rank"] == 4]
+        if len(rows) == 1 and rows[0].get("dungeon"):       # a rune that's only found in one place, with no ladder
+            check(rows[0]["level"] == 60, f"{fam}: a dungeon's own rune below level 60")
+            continue
         check([r["rank"] for r in rows] in ([1, 2, 3], [1, 2, 3, 4]), f"{fam}: ranks {[r['rank'] for r in rows]}")
         check(all(r.get("raid") and r["level"] == 60 and not r["capstone"] for r in four),
               f"{fam}: a rank four that isn't a raid's level 60 rune")
