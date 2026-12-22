@@ -41,7 +41,7 @@ are the same ones, moved into the new walls. Anything he's signed off isn't touc
 2. Walk it in code: with each required boss's room shut, can you still get to the last one? You shouldn't be able to.
 3. `tools/cave_kit.py secrets`, `tools/build_recruit_quests.py`, `tools/build_unmapped_clips.py`, `tools/qa_cave_spots.py`, `tools/qa_portals.py`,
    `tools/qa_dungeon_packs.py`, `tools/qa_secrets.py`.
-4. `tools/audit_interiors.py --check`. Every map scores 75 or better unless it's on the waiting list in `data/dev/interiors_waiting.json`. That list only
+4. `tools/audit_interiors.py --check`. Every map scores 75 or better unless it's on the waiting list in `docs/lists/interiors_waiting.json`. That list only
    gets shorter: take a map off it when it's rebuilt.
 5. Simulate any boss whose fight is new or changed (`tools/sim_dungeon_bosses.py`): a smart party wins 80 to 100% on normal.
 6. Write its line in `docs/cave_rebuild.md`, and take it off the open list and onto the fixed one in the same commit.

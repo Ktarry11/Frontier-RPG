@@ -4,7 +4,7 @@ Dungeons and caves. Like all of them throughout the game").
 
     PYTHONPATH=. python3 tools/audit_interiors.py [--csv OUT] [--plans DIR] [--check]
 
---check fails if a map scores under 75 and isn't waiting its turn in data/dev/interiors_waiting.json (docs/place_standard.md).
+--check fails if a map scores under 75 and isn't waiting its turn in docs/lists/interiors_waiting.json (docs/place_standard.md).
 
 What it counts: how much floor there is, how much of it's dressed and with how many different things, whether the ground
 is painted or laid in tiles, how much of the floor is corridor, whether there's more than one way round, how many bosses
@@ -113,7 +113,7 @@ def main():
             w.writerows(rows)
     if "--check" in sys.argv:
         import json
-        waiting = json.loads((ROOT / "data/dev/interiors_waiting.json").read_text(encoding="utf-8"))["waiting"]
+        waiting = json.loads((ROOT / "docs/lists/interiors_waiting.json").read_text(encoding="utf-8"))["waiting"]
         low = [r for r in rows if r["score"] < 75 and r["name"] not in waiting]
         done = [r["name"] for r in rows if r["score"] >= 75 and r["name"] in waiting]
         for r in low:

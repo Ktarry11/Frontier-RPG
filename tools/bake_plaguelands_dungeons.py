@@ -1,5 +1,5 @@
 """
-Bake Scholomance's two floors, Stratholme's three and Hearthglen's two.
+Bake Scholomance's two floors, and Stratholme's three. Hearthglen has its own (tools/bake_hearthglen.py).
 
     PYTHONPATH=. python3 tools/bake_plaguelands_dungeons.py [upper lower live service slaughter town keep] [--preview DIR]
 
@@ -19,7 +19,6 @@ from tools import bake_durotar_caves as BD
 from tools.bake_durotar_caves import M
 from tools import handbuilt_scholomance as SCH
 from tools import handbuilt_stratholme as STR
-from tools import handbuilt_hearthglen as HG
 
 _L = "durotar_caves/materials/"
 
@@ -69,7 +68,6 @@ _CFG = dict(ao=0.46, depth=0.90, lip=12, lip_col=(0.55, 0.50, 0.48), deep_dark=0
             glows=[])
 SU, SL = SCH.FLOOR[SCH.UPPER], SCH.FLOOR[SCH.LOWER]
 LV, D1, D2 = STR.FLOOR[STR.LIVE], STR.FLOOR[STR.DEAD_1], STR.FLOOR[STR.DEAD_2]
-HT, HK = HG.FLOOR[HG.TOWN], HG.FLOOR[HG.KEEP]
 
 SPECS = {
     "upper": dict(
@@ -120,28 +118,11 @@ SPECS = {
         floors={"hall": rooms(D2, "The Slaughterhouse"), "grate": rooms(D2, "The Portcullis Yard"),
                 "street": rooms(D2, "The West Houses", "The East Houses")},
         walls={}, pools=[], cfg=_CFG),
-    "town": dict(
-        build="build_town_baked", seed=926, slug="hg_town", wall_tile="wall",
-        materials={"floor": M(_dg("hg_cobble")), "square": M(_dg("strat_market")), "stone": M(_dg("mh_flag")),
-                   "kennel": M(_dg("mh_kennel")), "wood": M(_dg("hg_barracks")), "gravel": M(_dg("hg_gravel")),
-                   "wall": M(_dg("mh_wall"))},
-        floor_keys=["floor", "square", "stone", "kennel", "wood", "gravel"], wall_keys=["wall"],
-        floors={"square": rooms(HT, "The Town Square"), "stone": rooms(HT, "The Chapel of the Flame"),
-                "kennel": rooms(HT, "The Kennels"), "wood": rooms(HT, "The Infirmary", "The Barbican"),
-                "gravel": rooms(HT, "The Hearthglen Gate")},
-        walls={}, pools=[], cfg=_CFG),
-    "keep": dict(
-        build="build_keep_baked", seed=927, slug="hg_keep", wall_tile="wall",
-        materials={"floor": M(_dg("mh_flag")), "yard": M(_dg("hg_gravel")), "ash": M(_dg("strat_ash")),
-                   "wood": M(_dg("hg_barracks")), "cobble": M(_dg("hg_cobble")), "wall": M(_dg("mh_wall"))},
-        floor_keys=["floor", "yard", "ash", "wood", "cobble"], wall_keys=["wall"],
-        floors={"yard": rooms(HK, "The Muster Yard"), "ash": rooms(HK, "The Armoury", "The Barracks"),
-                "wood": rooms(HK, "The Great Hall"), "cobble": rooms(HK, "The Tower Top")},
-        walls={}, pools=[], cfg=_CFG),
+    # Hearthglen has been tools/bake_hearthglen.py since its rebuild (22 Dec 2026)
 }
 FLOOR_OF = {"upper": SCH.UPPER, "lower": SCH.LOWER, "live": STR.LIVE, "service": STR.DEAD_1,
-            "slaughter": STR.DEAD_2, "town": HG.TOWN, "keep": HG.KEEP}
-BAKED = {**SCH.BAKED, **STR.BAKED, **HG.BAKED}
+            "slaughter": STR.DEAD_2}
+BAKED = {**SCH.BAKED, **STR.BAKED}
 
 
 class _Shim:
@@ -150,8 +131,7 @@ class _Shim:
         fns = {"build_upper_baked": SCH.build_upper_baked, "build_lower_baked": SCH.build_lower_baked,
                "build_live_baked": lambda: STR.build_baked(STR.LIVE),
                "build_service_baked": lambda: STR.build_baked(STR.DEAD_1),
-               "build_slaughter_baked": lambda: STR.build_baked(STR.DEAD_2),
-               "build_town_baked": lambda: HG.build_baked(HG.TOWN), "build_keep_baked": lambda: HG.build_baked(HG.KEEP)}
+               "build_slaughter_baked": lambda: STR.build_baked(STR.DEAD_2)}
         setattr(self, build_name, fns[build_name])
 
 

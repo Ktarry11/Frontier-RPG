@@ -1895,7 +1895,7 @@ class PortalManager:
                 (176, 70): ("Eastern Plaguelands West", 7, 80),     # over the Thondroril
                 (146, 28): ("The Weeping Cave", 16, 99),
                 (80, 112): ("The Pale Watch", 82, 36),
-                (100, 6): ("Hearthglen", 70, 109),                  # the gate at the top of the King's Road
+                (100, 6): ("Hearthglen", 70, 105),                  # the gate at the top of the King's Road
             },
             "Eastern Plaguelands West": {
                 (3, 80): ("Western Plaguelands North", 172, 70),
@@ -1925,11 +1925,11 @@ class PortalManager:
                 (72, 12): ("Eastern Plaguelands West", 88, 10),      # past the Baron, one way out
             },
             "Hearthglen": {
-                (70, 109): ("Western Plaguelands North", 100, 10),
-                (112, 12): ("Hearthglen: Mardenholde Keep", 60, 97),  # up to the keep
+                (70, 111): ("Western Plaguelands North", 100, 10),
+                (112, 12): ("Hearthglen: Mardenholde Keep", 60, 93),  # up to the keep
             },
             "Hearthglen: Mardenholde Keep": {
-                (60, 97): ("Hearthglen", 112, 12),
+                (60, 99): ("Hearthglen", 112, 16),
                 (108, 10): ("Western Plaguelands North", 100, 10),   # past Hale, one way out
             },
             "Eastern Plaguelands East": {
