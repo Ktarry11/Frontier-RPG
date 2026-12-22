@@ -49,8 +49,14 @@ the Searing Gorge, Winterspring and Desolace.
 | The Seedvault | It's eaten a thousand years of farming and learned how, and it's put up a scarecrow |
 | Slip Hollow | An orchard fell in whole, and the swing's still there and the washing's still out |
 | The Anchor Pit | There's a board in the canteen with the islands on it, and they've been running a book |
+| The Widows' Nest | There's a coach in there with the horses still in front of it, all wrapped up for later |
+| The Drowned Seep | There's a street lamp at the bottom of the drain, and it's lit, and something's keeping it clean |
+| Brinecoil Grotto | Somebody told the naga what the town's mailbox was for, and she's been posting things in it |
+| The Quiet Vault | There's fresh red leaves on every grave, and there isn't a tree in the place |
+| Saltspine Hollow | They've kept every shell the crab's grown out of, in a row, and the last one's bigger than you |
+| The Lightwell Deep | Every book in the archive's open at the same page, and he's still writing it |
 
 ## Next
-The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then Deadwind's, Dawnhaven's,
-the Searing Gorge's, Winterspring's, Desolace's and Azshara's. After the caves, the dungeons by the same list: Khaz Varun, the
+The rest of Caelora's caves (the Crownlands, Rootdark, the White Expanse, the Shardcut, the Coffer Ring), then the
+Searing Gorge's, Winterspring's, Desolace's and Azshara's. After the caves, the dungeons by the same list: Khaz Varun, the
 Emberdeep, Mazthoril's Deep Lair, the Eldest's Crown, the Royal Hive, Vorgrun Hall.

@@ -61,6 +61,15 @@ CAELORA, a boss a cave
   The Pale Shoot         Drinks the Dark mends it (interrupt it); Planted, takes somebody (burst them free).
   Rook Hallam            Mind the Roof, a warned blow that carries (brace); Stone Dust jumps (cure the disease).
   Venna Crale            Through the Root (interrupt it); The Weight Comes Off, a doom (dispel the magic).
+DEADWIND AND DAWNHAVEN (Dawnhaven's are the first bosses anyone meets, 3-9, so they hit softly and ask one plain thing at a time)
+  The Silk Mother        Put By, takes somebody (burst them free); One Last Egg, hatchlings (kill them).
+  The Drowned Thing      Down the Drain, takes somebody (burst them free); What It's Made Of jumps (cure the disease).
+  Tidecaller Sszelith    Taking It Down (interrupt it); Special Delivery, crabs (kill them).
+  Warden Isilien         Back Where You Belong, takes somebody (burst them free); Nobody Comes In, a warned blow (brace).
+  Sea-Witch Ilthessa     Another Sip mends her (interrupt it); Down the Terraces, on a row (brace).
+  Old Saltspine          Pulls His Legs In: every blow that lands is answered (stop hitting him); the little ones go for the healer (pull them off).
+  The Starved Light      Any Light at All, a healing absorb (heal them free); Goes Dark, shared by everyone (all brace).
+  Archivist Lorethas     The Same Page (interrupt it); See Below, shades (kill them).
 """
 from combat.encounters import boss
 from combat.encounters.patterns import M, Patterned
@@ -315,6 +324,7 @@ class Clinkerhide(OldCaveBoss):
 # ============================================================================== CAELORA: THE REACHES, THE FIELDS, THE BELT, THE STONEFALLEN
 @boss("The Root-Gnawer")
 class TheRootGnawer(OldCaveBoss):
+    KIT = (0.6, 0.6)
     MECHS = [M("cast", "Grinds Its Teeth", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="physical", punish=(3, 8)),
              M("blow", "Straight Through", at="tank", every=(5, 4), first=3, turns=2, power=(1.0, 1.8), spill=(0.3, 0.4), punish=(4, 8))]
 
@@ -327,6 +337,7 @@ class TheFulgurite(OldCaveBoss):
 
 @boss("Overseer Kalla Venn")
 class OverseerKallaVenn(OldCaveBoss):
+    KIT = (0.62, 0.62)
     MECHS = [M("cast", "Hand on the Wheel", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="frost", punish=(3, 8)),
              M("remove", "Under You Go", every=(6, 6), first=3, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="frost")]
 
@@ -352,6 +363,7 @@ class Linkbreaker(OldCaveBoss):
 
 @boss("The Pale Shoot")
 class ThePaleShoot(OldCaveBoss):
+    KIT = (0.6, 0.6)
     MECHS = [M("cast", "Drinks the Dark", every=(6, 5), first=3, window=2, effect="heal", power=(0.08, 0.12), school="nature"),
              M("remove", "Planted", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature")]
 
@@ -367,3 +379,58 @@ class MasterSapperVennaCrale(OldCaveBoss):
     MECHS = [M("cast", "Through the Root", every=(5, 4), first=2, window=2, power=(0.4, 0.9), school="arcane", punish=(3, 8)),
              M("doom", "The Weight Comes Off", every=(6, 5), first=2, turns=(3, 3), power=(0.5, 1.0), spill=(0.3, 0.4), dispel="magic",
                school="arcane", punish=(4, 8))]
+
+
+# ============================================================================== DEADWIND
+@boss("The Silk Mother")
+class TheSilkMother(OldCaveBoss):
+    MECHS = [M("remove", "Put By", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("summon", "One Last Egg", creature="Nest Hatchlings", every=(7, 6), first=3, count=(2, 2), hp=(0.05, 0.05), damage=(0.5, 0.6))]
+
+
+@boss("The Drowned Thing")
+class TheDrownedThing(OldCaveBoss):
+    MECHS = [M("remove", "Down the Drain", every=(6, 6), first=2, turns=(3, 3), free=(0.08, 0.13), dot=(0.35, 0.7), school="nature"),
+             M("spread", "What It's Made Of", every=(4, 3), first=3, power=(0.2, 0.4), dispel="disease", school="nature")]
+
+
+# ============================================================================== DAWNHAVEN
+class FirstCaveBoss(OldCaveBoss):
+    KIT = (0.6, 0.6)
+
+
+@boss("Tidecaller Sszelith")
+class TidecallerSszelith(FirstCaveBoss):
+    MECHS = [M("cast", "Taking It Down", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="frost", punish=(3, 8)),
+             M("summon", "Special Delivery", creature="Grotto Crab", every=(8, 6), first=4, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6))]
+
+
+@boss("Warden Isilien")
+class WardenIsilien(FirstCaveBoss):
+    MECHS = [M("remove", "Back Where You Belong", every=(7, 6), first=3, turns=(2, 3), free=(0.06, 0.13), dot=(0.2, 0.7), school="shadow"),
+             M("blow", "Nobody Comes In", at="tank", every=(6, 4), first=2, turns=2, power=(0.8, 1.8), spill=(0.2, 0.4), punish=(3, 8))]
+
+
+@boss("Sea-Witch Ilthessa")
+class SeaWitchIlthessa(FirstCaveBoss):
+    MECHS = [M("cast", "Another Sip", every=(6, 5), first=3, window=2, effect="heal", power=(0.06, 0.12), school="arcane"),
+             M("row", "Down the Terraces", every=(5, 4), first=2, turns=2, power=(0.35, 1.1), school="frost")]
+
+
+@boss("Old Saltspine")
+class OldSaltspine(FirstCaveBoss):
+    MECHS = [M("wall", "Pulls His Legs In", every=(6, 5), first=4, power=(-0.5, -0.7), turns=2, thorns=(0.08, 0.25)),
+             M("fixate", "The Little Ones", every=(6, 4), first=2, creatures=["Hollow Crab"])]
+
+
+@boss("The Starved Light")
+class TheStarvedLight(FirstCaveBoss):
+    MECHS = [M("absorb", "Any Light at All", every=(7, 6), first=2, fill=(0.12, 0.26), turns=(4, 4), burst=(0.15, 0.6), school="arcane",
+               punish=(3, 8)),
+             M("soak", "Goes Dark", every=(6, 5), first=4, turns=2, power=(1.0, 2.4), school="shadow")]
+
+
+@boss("Archivist Lorethas")
+class ArchivistLorethas(FirstCaveBoss):
+    MECHS = [M("cast", "The Same Page", every=(5, 4), first=2, window=2, power=(0.3, 0.9), school="arcane", punish=(3, 8)),
+             M("summon", "See Below", creature="Lorebound Shade", every=(8, 6), first=4, count=(1, 2), hp=(0.05, 0.05), damage=(0.4, 0.6))]
