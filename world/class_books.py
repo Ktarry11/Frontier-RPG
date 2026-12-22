@@ -106,4 +106,9 @@ def redeem(player, book, item_id):
     remove_loot_items(player, book, 1)
     for pid, p in data()["pieces"].items():
         remove_loot_items(player, pid, p["count"])
+    try:
+        from world.atlas import record
+        record().bump("class_book")
+    except Exception:          # noqa: BLE001     a tally never costs anybody a trinket
+        pass
     return True, f"{d['name']} is back on its shelf, and {item.name} is yours."

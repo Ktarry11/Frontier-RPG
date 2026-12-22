@@ -61,3 +61,12 @@ def pay(alive, rng=random):
         who = " and ".join(alive)
         line = f"{who} never had to fight you. {'They bring' if n > 1 else 'He brings'} you something for the king's chair."
     return n * MARKS_EACH, items, line
+
+
+def note(alive):
+    """The achievements' counts (world/achievements.py)."""
+    from world.atlas import record
+    if len(alive) >= 3:
+        record().bump("gordok_tribute")
+    if len(alive) >= len(GUARDS):
+        record().bump("gordok_tribute_all")

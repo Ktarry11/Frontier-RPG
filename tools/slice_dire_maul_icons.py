@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dire Maul's icons, sheets CB1 to CB3 (claude/dire_maul_icon_prompts.md): 108 icons, 6 x 6 a sheet.
+"""Dire Maul's icons, sheets CB1 to CB4 (claude/dire_maul_icon_prompts.md): 144 icons, 6 x 6 a sheet.
 
     PYTHONPATH=. python3 tools/slice_dire_maul_icons.py
 
@@ -21,11 +21,30 @@ BOOKS = [f"cb_book_{c.lower().replace(' ', '_')}" for c in B.BOOKS] + list(B.PIE
 TRINKETS = ["gear_epic_cb_" + slug(r[2]) for r in B.ROWS if r[2] not in B.LATER]
 TRIBUTE = [("gear_epic_cb_" if rows is G.CROWN else "gear_cb_") + slug(r[1]) for rows in (G.COURT, G.CROWN) for r in rows]
 
+#: sheet CB4: the later trinkets, the crafted pieces (tools/build_dire_maul_patterns.py), then what isn't gear and
+#: lives elsewhere, and seven finds for Un'Goro
+def cb4():
+    import build_dire_maul_patterns as P
+    from build_crafted_gear import epic_icon_id
+    late = ["gear_epic_cb_" + slug(r[2]) for r in B.ROWS if r[2] in B.LATER]
+    made = [epic_icon_id(g[2]) for g in P.GEAR]
+    away = {P.SCROLL_ICON: [("assets/gathering_nodes/enchanting", 96)], P.RUNE_ID: [("assets/gathering_nodes/runes", 128)],
+            P.ELIXIR["consumable_id"]: [("assets/icons/consumables", 32)],
+            P.SNACKS["consumable_id"]: [("assets/icons/consumables", 32)],
+            P.GILT_ID: [("assets/icons/materials", 96), ("assets/gathering_nodes/mob_reagents", 96)]}
+    away.update({n: [("assets/icons/materials", 96)] for n in (
+        "ug_red_power_crystal", "ug_blue_power_crystal", "ug_green_power_crystal", "ug_yellow_power_crystal",
+        "ug_jungle_tar", "ug_devilsaur_hide", "ug_bloodpetal")})
+    return late + made + list(away), away
+
+
 #: soft glows and smoke that were painted over the magenta: the pink mixed into them is taken back out. Only these,
 #: because a purple flame on another icon is meant to be purple.
 GLOWS = ["cb_book_sun_cleric", "cb_book_pyromancer", "cb_book_knight_of_xoroth", "cb_book_chronomancer",
          "cb_book_barbarian", "gear_epic_cb_horseshoe__still_warm", "gear_epic_cb_somebody_s_warm_windowsill",
-         "gear_epic_cb_tomorrow_s_bookmark", "gear_epic_cb_first_light__bottled"]
+         "gear_epic_cb_tomorrow_s_bookmark", "gear_epic_cb_first_light__bottled",
+         "gear_epic_cb_feather_off_a_falling_valkyr", "enchant_scroll_weapon_borrowed_hour", "dm_elixir_long_evening",
+         "gear_epic_crafted_unwarped_shepherd_s_crook"]
 
 
 def unpink(name):
@@ -49,8 +68,19 @@ def main():
     CE.epic_icon_id = lambda n: n
     for k in range(3):
         CE.slice_sheet(f"tools/icon_sheets/dire_maul_cb{k + 1}.png", names[k * 36:k * 36 + 36], cols=6, rows=6)
+    more, away = cb4()
+    assert len(more) == 36, len(more)
+    CE.slice_sheet("tools/icon_sheets/dire_maul_cb4.png", more, cols=6, rows=6)
     for n in GLOWS:
         unpink(n)
+    from PIL import Image
+    for n, places in away.items():
+        src = os.path.join(CE.OUT, n + ".png")
+        im = Image.open(src).convert("RGBA")
+        for folder, size in places:
+            im.resize((size, size), Image.LANCZOS).save(os.path.join(folder, n + ".png"))
+        os.remove(src)
+    names += more
     print(f"wrote {len(names)} icons to {CE.OUT}")
 
 

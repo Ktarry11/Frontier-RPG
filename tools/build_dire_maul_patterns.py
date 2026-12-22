@@ -2,7 +2,9 @@
 """Dire Maul's crafting patterns, one or more for every trade. Idempotent.
 
     SDL_VIDEODRIVER=dummy PYTHONPATH=. python3 tools/build_dire_maul_patterns.py
-    then: PYTHONPATH=. python3 tools/build_crafted_sets.py; PYTHONPATH=. python3 tools/build_recipe_finds.py
+
+It places its own patterns in data/professions/recipe_finds.json. Don't follow it with tools/build_recipe_finds.py: that
+deals every pattern in the world out again and drops the raids' flasks.
 
 Kyle, 21 Dec 2026, on what brings people back to Dire Maul: "unique crafting patterns". Thirteen, each on its own boss
 ("found_on": one kill in eight, one in four on heroic, world/recipe_finds.py) and taught nowhere: nine epics at item
@@ -63,6 +65,7 @@ INPUTS = {
     "jewelcrafting": {"bar_sylvanite": 4, GILT_ID: 8, "gem_glacier_sapphire": 2},
 }
 ENCHANT_ID = "enchant_weapon_borrowed_hour"
+SCROLL_ICON = "enchant_scroll_weapon_borrowed_hour"
 ENCHANT = {"name": "Enchant Weapon: Borrowed Hour", "title": "Borrowed Hour", "group": "weapon",
            "family": "dm_borrowed_hour", "tier": 6, "rank": 1, "level": 60, "skill": SKILL, "stats": {}, "hybrid": False,
            "proc": {"trigger": "on_damage_cast", "chance": 10, "icd": 4,
@@ -116,6 +119,9 @@ def main():
     mats = SR.load("data/gathering/materials.json")
     M = mats["materials"]
     M[GILT_ID] = dict(GILT)
+    for g in GEAR:                                   # each wears its own picture, sheet CB4
+        picks["icons"][g[2]] = C.epic_icon_id(g[2])
+    C._ASSIGNED = picks["icons"]
     known = set(M) | {"vial_crystal", "salt", "cook_spice", "cook_water"}
     creatures = SR.load("data/creatures/creatures.json")["creatures"]
     for (rid, trade, name, slot, kind, typ, ident, boss, flav) in GEAR:
@@ -136,7 +142,7 @@ def main():
     en["enchants"][ENCHANT_ID] = ENCHANT
     M[ENCHANT_ID] = {"name": ENCHANT["name"], "material_type": "enchant_scroll", "profession": "enchanting",
                      "tier": "endgame", "stack_limit": 20, "sell_price": 2400,
-                     "icon_id": M["enchant_weapon_lure_light"]["icon_id"],
+                     "icon_id": SCROLL_ICON,
                      "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant "
                                     "button in your bags."}
     runes, books = SR.load("data/runecrafting/runes.json"), SR.load("data/runecrafting/recipes.json")
@@ -163,9 +169,14 @@ def main():
         drops["drops"][n] = rows
     stand_in("assets/gathering_nodes/mob_reagents", GILT_ID, "storm_forged_ingot")
     stand_in("assets/icons/materials", GILT_ID, "storm_forged_ingot")
+    stand_in("assets/gathering_nodes/enchanting", SCROLL_ICON, "enchant_scroll_weapon_sp_greater")
     stand_in("assets/gathering_nodes/runes", RUNE_ID, "rune_serenity_3")
     stand_in("assets/icons/consumables", ELIXIR["consumable_id"], "sea_elixir_tides")
     stand_in("assets/icons/consumables", SNACKS["consumable_id"], "sea_meal_coral_trout")
+    finds = SR.load("data/professions/recipe_finds.json")
+    mine = {g[7]: g[0] for g in GEAR} | {o[6]: o[0] for o in OTHER} | {RUNE_RECIPE[2]: RUNE_RECIPE[0]}
+    finds["creatures"] = dict(sorted({**finds["creatures"], **mine}.items()))
+    finds["exclusive"] = sorted(set(finds["exclusive"]) | {g[0] for g in GEAR})
     if bad:
         print("FAILED:\n  - " + "\n  - ".join(bad))
         return 1
@@ -176,6 +187,8 @@ def main():
                  ("data/runecrafting/recipes.json", books), ("data/consumables/consumable_types.json", cons),
                  ("data/creatures/quest_drops.json", drops)):
         SR.save(p, d)
+    (ROOT / "data/professions/recipe_finds.json").write_text(json.dumps(finds, indent=1, ensure_ascii=False) + "\n",
+                                                             encoding="utf-8")
     print(f"{len(GEAR) + len(OTHER) + 1} Dire Maul patterns, and Unfaded Gilt")
     return 0
 
