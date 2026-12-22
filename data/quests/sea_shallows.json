@@ -3313,11 +3313,11 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 18
           },
           "secondary_stats": {
-            "spell_power": 31,
-            "haste": 9
+            "spell_power": 23,
+            "crit_chance_spell": 7
           },
           "armor_value": 412,
           "required_level": 60,
@@ -3338,11 +3338,12 @@
           "weapon_type": null,
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 9
+            "agility": 13,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 245,
           "required_level": 60,
@@ -3359,11 +3360,12 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 16,
-            "intellect": 16
+            "spirit": 14,
+            "intellect": 14
           },
           "secondary_stats": {
-            "healing_power": 44
+            "healing_power": 39,
+            "crit_chance_spell": 10
           },
           "armor_value": 110,
           "required_level": 60,
