@@ -22,8 +22,8 @@ How this file works:
 - **Dire Maul** (Feralas, 58-60). The city is in: the mouth, three wings, the deep floor, 26 bosses, 18 quests, loot and
   the Atlas. The class books, the tribute run, thirteen crafting patterns, its secrets and its achievements are in too. Still to
   come, waiting on art: its own fight backdrops (`docs/dire_maul_brief.md`).
-- **Un'Goro Crater, what's left of it** (`docs/ungoro_brief.md`): hidden finds (counts only), and recruits talking about
-  the place.
+- **Un'Goro Crater, what's left of it** (`docs/ungoro_brief.md`): a hidden zone and Easter eggs (Kyle, 21 Dec 2026:
+  "secrets can be zones, Easter eggs....not always caches").
 - **Silithus.** Nothing exists yet. The Zukk'ash Hive and the Dry Deep already hint at the silithids digging.
 
 ## 2. Dungeons whose doors are already on the map

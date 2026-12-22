@@ -124,6 +124,11 @@
         {
           "text": "Give me a day and I'll know what hunts here at night.",
           "kind": "open"
+        },
+        {
+          "text": "It's just like the first week of the season back home. Everything's looking at us, and the important ones are the ones we can't see.",
+          "kind": "open",
+          "zone": "The Terror Run"
         }
       ],
       "boss_down": [
@@ -153,6 +158,18 @@
         {
           "text": "It went for the weakest one, like they always do. Stay closer next time.",
           "kind": "reply"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "She's not cruel, she's hungry, and I've never been so tired of being right about that. Get to the trees!",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "You'll remember that all your life. Guests used to pay me four hundred dollars a day and never get half as close.",
+          "kind": "open"
         }
       ]
     },
@@ -404,6 +421,12 @@
           "text": "No roads, no signs, no timetable. This world has very low standards.",
           "kind": "open"
         }
+      ],
+      "giant_seen": [
+        {
+          "text": "My tram weighed eighteen tons, and it always stopped when I asked it to.",
+          "kind": "open"
+        }
       ]
     },
     "asher_coleman": {
@@ -559,6 +582,11 @@
         {
           "text": "The marks change out here, but the same hand did them. You can see it.",
           "kind": "open"
+        },
+        {
+          "text": "Each lamp was placed by the same hand. You can see where that hand grew old.",
+          "kind": "open",
+          "zone": "The Understory"
         }
       ]
     },
@@ -642,6 +670,11 @@
         {
           "text": "Something venomous lives here. I'll have found it by tomorrow.",
           "kind": "open"
+        },
+        {
+          "text": "Everything in here's going to look angry at you, and nearly all of it's only frightened. The trick's working out which ones are the nearly.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
         }
       ],
       "close_call": [
@@ -661,6 +694,18 @@
           "text": "Back home I'd get a call every week about a snake in somebody's pool. Nobody here's asked me about a single snake, and it's a bit hurtful.",
           "kind": "open",
           "topic": "cities"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "Right, that one isn't frightened, so I'd like us all to run now!",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "That's the most beautiful animal I've ever seen, and I need to sit down.",
+          "kind": "open"
         }
       ]
     },
@@ -768,6 +813,11 @@
         {
           "text": "Oh, look at that fern. I've never seen one like it. Wait for me, please.",
           "kind": "open"
+        },
+        {
+          "text": "That's a tree fern, and that's a cycad, and that one has tried to bite me. I've thirty one years of lecture notes, and I'm going to have to add a page.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
         }
       ],
       "town_arrive": [
@@ -790,6 +840,12 @@
       "close_call": [
         {
           "text": "You pushed past where you had anything left. A field does that once and then it's gone.",
+          "kind": "reply"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "If anybody would like to stand quietly and look at a fern now, I'd find that very restful.",
           "kind": "reply"
         }
       ]
@@ -989,6 +1045,11 @@
         {
           "text": "Somebody fought over this ground once. You can see where the old walls stood, if you look.",
           "kind": "open"
+        },
+        {
+          "text": "I had a boy in my third row who knew every one of these by heart, and he never knew one date for me. I'd give anything for him to see this.",
+          "kind": "open",
+          "zone": "The Terror Run"
         }
       ],
       "town_arrive": [
@@ -1077,6 +1138,12 @@
         {
           "text": "All of you landed safely, and in order. Thank you.",
           "kind": "reply"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "I've got it coming in fast from behind, and I've got trees at two o'clock. Turn now, please.",
+          "kind": "open"
         }
       ]
     },
@@ -1472,6 +1539,12 @@
           "text": "Somebody died in that room a long time ago and nobody marked it.",
           "kind": "reply"
         }
+      ],
+      "giant_lost": [
+        {
+          "text": "Everybody show me ten fingers, please. Good, and now breathe out, because you've all stopped.",
+          "kind": "open"
+        }
       ]
     },
     "alvaro_venomancer": {
@@ -1525,7 +1598,7 @@
       ],
       "dungeon_clear": [
         {
-          "text": "Course complete, my patients, and nobody needs a second prescription. Yia mas!",
+          "text": "Course complete, my patients, and nobody needs a second prescription. Yia mas, and the first round's on me!",
           "kind": "open"
         }
       ],
@@ -1708,6 +1781,17 @@
         {
           "text": "Look at all that water. I'd bet my boat something in there has teeth.",
           "kind": "open"
+        },
+        {
+          "text": "Hot, wet, and full of things with teeth. I'll be honest with y'all, it's the first place out here that's smelled like home.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "My daughter had a poster of that on her door. I'm gonna tell her about this one day.",
+          "kind": "reply"
         }
       ]
     },
@@ -1780,6 +1864,11 @@
         {
           "text": "Stand still a moment. Something under the sand is deciding whether we're food.",
           "kind": "open"
+        },
+        {
+          "text": "Those wasps down in the hole have a stinger as long as my arm. I'd need a bigger pair of tweezers, and I'd need a much bigger jar.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ],
       "town_arrive": [
@@ -1799,6 +1888,12 @@
         {
           "text": "Did anyone get stung? Tell me now, not in an hour.",
           "kind": "reply"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "I like an animal I can pick up with tweezers. I don't like it when it's the other way round!",
+          "kind": "open"
         }
       ]
     },
@@ -1830,6 +1925,18 @@
         {
           "text": "Too slow, you were too slow. Move, next time, don't think about it.",
           "kind": "reply"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "It needs four metres to turn round, and I need one. Follow me and don't be slow.",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "It's fine, I've had worse from a bus.",
+          "kind": "open"
         }
       ]
     },
@@ -1868,6 +1975,11 @@
           "text": "Oh, these trees are ancient. Look at the bark on that one.",
           "kind": "open",
           "topic": "outdoors"
+        },
+        {
+          "text": "I'd love to take a core out of one of these. I think that the rings would just say 'fine, fine, fine' for ten thousand years, and then there'd be a very strange one.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
         }
       ]
     },
@@ -1954,6 +2066,11 @@
         {
           "text": "Soil's a little better here. I'll take a sample when we stop.",
           "kind": "open"
+        },
+        {
+          "text": "There's one of these in the ground two counties over from us. We drove out to see it when I was nine. It didn't move around so much.",
+          "kind": "open",
+          "zone": "The Terror Run"
         }
       ],
       "dungeon_clear": [
@@ -1966,6 +2083,12 @@
         {
           "text": "That came down like a full head of wheat in a good wind.",
           "kind": "reply"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "I believe we ought to be going, folks.",
+          "kind": "open"
         }
       ]
     },
@@ -2013,29 +2136,29 @@
     "djeni_tideweaver": {
       "town_arrive": [
         {
-          "text": "Okay, first something to eat, then the beach, then I'll tell you if this place is any good.",
+          "text": "Okay, first something to eat, then the beach, and after that I'll give you my verdict on the town.",
           "kind": "open"
         },
         {
-          "text": "And if there's no beach, I'm complaining to somebody important.",
+          "text": "No beach here would be a crime, and I'll be complaining to somebody important.",
           "kind": "reply"
         }
       ],
       "dungeon_clear": [
         {
-          "text": "We're out and everybody's still on the board, so that's a good session. No stress!",
+          "text": "We're out and everybody's still on the board, so that's a good session. I told you there was nothing to stress about!",
           "kind": "open"
         }
       ],
       "boss_down": [
         {
-          "text": "Down it goes like a beginner in a gust! Who's next?",
+          "text": "Flat on its face, like a beginner in a gust! Who wants to go next?",
           "kind": "reply"
         }
       ],
       "close_call": [
         {
-          "text": "Hold on to something, everybody, here comes a big one!",
+          "text": "Brace yourselves, everybody, here comes a big one!",
           "kind": "open"
         }
       ],
@@ -2065,7 +2188,7 @@
       ],
       "boss_down": [
         {
-          "text": "Down it goes, like a bad barrel down the cellar steps! Noroc, everybody!",
+          "text": "Over it rolls, like a bad barrel down the cellar steps! Noroc, everybody, and well done!",
           "kind": "reply"
         }
       ],
@@ -2151,6 +2274,11 @@
         {
           "text": "Look at the steam on that, everybody. There's enough heat under this ground to warm a whole city.",
           "kind": "open"
+        },
+        {
+          "text": "Don't mind the smoke, it's the steam you want to watch. I grew up next to one of these, and it was a very good neighbour, right up until it wasn't.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ]
     },
@@ -2300,6 +2428,12 @@
           "text": "Feel that chill? Somebody here likes the cold as much as I do.",
           "kind": "open",
           "topic": "weather"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "That's bigger than my Zamboni, and it corners better!",
+          "kind": "open"
         }
       ]
     },
@@ -2641,6 +2775,18 @@
           "text": "Ha, too close! Have a drink, it helps, trust me.",
           "kind": "reply"
         }
+      ],
+      "giant_seen": [
+        {
+          "text": "Would you LOOK at the size of that thing! Oh, now it's looking at us.",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "I'm naming a beer after that. It'll be strong, and you'll regret it.",
+          "kind": "reply"
+        }
       ]
     },
     "hector_witchdoctor": {
@@ -2708,6 +2854,12 @@
           "text": "Lots of open ground here, and that means lots of ways in. I'll take the open side.",
           "kind": "open"
         }
+      ],
+      "giant_seen": [
+        {
+          "text": "I've stood in front of big strikers. None of them had a tail.",
+          "kind": "open"
+        }
       ]
     },
     "iker_guardian": {
@@ -2737,6 +2889,18 @@
         },
         {
           "text": "Is there a wall in this town I could hit a ball against? I'm asking for a friend, it's me.",
+          "kind": "open"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "Get those knees up, come on, this is what all the running was for!",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "Good lap, everybody. Shake your legs out, and I want to see some water going in.",
           "kind": "open"
         }
       ]
@@ -2801,6 +2965,11 @@
         {
           "text": "Feel how hard this soil is. Whatever grows here has had to fight for it.",
           "kind": "open"
+        },
+        {
+          "text": "Somebody planted this. Look at the spacing! They must have come round every single day with a watering can, for years, and then one day they didn't.",
+          "kind": "open",
+          "zone": "The Understory"
         }
       ]
     },
@@ -2934,11 +3103,11 @@
     "jogvan_tideweaver": {
       "town_arrive": [
         {
-          "text": "Somewhere warm, first, and something hot to drink, and then I'll look at the town.",
+          "text": "Somewhere warm first, and something hot to drink, and after that I'll go and see the town.",
           "kind": "open"
         },
         {
-          "text": "And if it has a harbour, I'll be there by evening, so don't wait for me.",
+          "text": "If it has a harbour, I'll be down there by evening, so nobody needs to save me a seat.",
           "kind": "reply"
         }
       ],
@@ -2998,17 +3167,17 @@
     "karmenu_runemaster": {
       "town_arrive": [
         {
-          "text": "Mela, first a church, then a baker, then I'll tell you if this place is any good.",
+          "text": "Mela, first a church, then a baker, and then I can judge the place properly.",
           "kind": "open"
         },
         {
-          "text": "And if there's no church, the baker will do for both.",
+          "text": "If the town hasn't got a church, the baker will do for both.",
           "kind": "reply"
         }
       ],
       "dungeon_clear": [
         {
-          "text": "Back in harbour, the whole crew, and every boat with its eyes open. Sahha!",
+          "text": "Back in harbour, the whole crew, and every boat with its eyes open. Sahha, my friends, that's how it's done!",
           "kind": "open"
         }
       ],
@@ -3036,6 +3205,11 @@
         {
           "text": "Good sky here, lots of birds. I like this place already.",
           "kind": "open"
+        },
+        {
+          "text": "Look at those wings. I'd need a glove up to my shoulder, and I'd need another shoulder.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ],
       "town_arrive": [
@@ -3054,6 +3228,12 @@
       "close_call": [
         {
           "text": "That was exciting. I asked for boring. Next time, walk where I walk.",
+          "kind": "reply"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "A falcon gives up when the chase costs more than the meat. I'm glad it's the same all the way up.",
           "kind": "reply"
         }
       ]
@@ -3329,7 +3509,7 @@
     "markus_warlock": {
       "town_arrive": [
         {
-          "text": "Mahlzeit, everybody! Somewhere to eat, somewhere to sleep, and somewhere quiet for my ears.",
+          "text": "Mahlzeit, everybody, I'm starving! Somewhere to eat, somewhere to sleep, and somewhere quiet for my ears.",
           "kind": "open"
         },
         {
@@ -3339,7 +3519,7 @@
       ],
       "dungeon_clear": [
         {
-          "text": "All clear, the crew! Everybody counted, nobody short, beautiful.",
+          "text": "All clear, the crew! Headcount's right and nobody's short, which is beautiful.",
           "kind": "open"
         }
       ],
@@ -3357,7 +3537,7 @@
       ],
       "zone_arrive": [
         {
-          "text": "Look at that rock face, the crew. I'd love to know what it's made of, and then I'd love to blow it up.",
+          "text": "Look at that rock face, the crew. First I want to find out what it's made of, and then I want to blow it up.",
           "kind": "open"
         }
       ]
@@ -3394,6 +3574,17 @@
       "zone_arrive": [
         {
           "text": "Watch the ground here. Rock like this moves when you're not looking at it.",
+          "kind": "open"
+        },
+        {
+          "text": "Two kilometres down, we had a lunchroom with a microwave. I'm only saying that whoever built this had their priorities all wrong.",
+          "kind": "open",
+          "zone": "The Understory"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "Oh, tabarnak, it's seen us! Get everybody moving!",
           "kind": "open"
         }
       ]
@@ -3458,6 +3649,23 @@
         {
           "text": "There are graves here somewhere, very old ones. I can feel them under my feet.",
           "kind": "open"
+        },
+        {
+          "text": "I put one of those together in Leipzig, you know, from about sixty percent of it. We guessed the rest. Give me a minute, please, because I'd like to see what we got wrong.",
+          "kind": "open",
+          "zone": "The Terror Run"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "I know every bone in that animal by name. That isn't helping me at all.",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "The way the hip turned! We had it mounted wrong for thirty years, and I'll never be able to write and tell them.",
+          "kind": "open"
         }
       ]
     },
@@ -3505,19 +3713,19 @@
           "kind": "open"
         },
         {
-          "text": "And if there is no tea stall, somebody must open one.",
+          "text": "Somebody must open a tea stall here, if nobody has yet.",
           "kind": "reply"
         }
       ],
       "dungeon_clear": [
         {
-          "text": "Everybody out and everybody counted, alhamdulillah. That is a good day's work.",
+          "text": "We're out with nobody missing, alhamdulillah. That's a fine day's work.",
           "kind": "open"
         }
       ],
       "boss_down": [
         {
-          "text": "Down it goes, like a palm in a signal ten wind!",
+          "text": "It's falling like a palm in a signal ten wind!",
           "kind": "reply"
         }
       ],
@@ -3621,6 +3829,12 @@
         {
           "text": "Half-life of about four seconds, that one.",
           "kind": "reply"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "I'll put that down as a near miss. There's a form for it, or there was.",
+          "kind": "open"
         }
       ]
     },
@@ -3956,6 +4170,11 @@
         {
           "text": "Too much sky out here, compadre. I'll be happier under a roof of rock.",
           "kind": "open"
+        },
+        {
+          "text": "My father used to put his hand flat on the wall and wait. So I'm waiting. This one's talking a lot, and it isn't talking to us yet.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ],
       "town_arrive": [
@@ -4007,6 +4226,18 @@
           "kind": "open",
           "topic": "road"
         }
+      ],
+      "giant_seen": [
+        {
+          "text": "All I'd need up there's eight seconds, I swear to you, just eight seconds!",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "I could've ridden it. Don't anybody laugh, I could have!",
+          "kind": "open"
+        }
       ]
     },
     "reka_necromancer": {
@@ -4033,6 +4264,11 @@
         {
           "text": "Plenty of bones out here. My crow wants friends.",
           "kind": "open"
+        },
+        {
+          "text": "The first film I ever loved had one of these in it, made of wire and rubber, moved by hand. It took him a year. This one's just walking about for free.",
+          "kind": "open",
+          "zone": "The Terror Run"
         }
       ]
     },
@@ -4071,6 +4307,18 @@
           "text": "Oh, look at that drop. I want to jump it so badly.",
           "kind": "open"
         }
+      ],
+      "giant_seen": [
+        {
+          "text": "They'd have done this bit with a tennis ball on a stick. Where's the man with the stick?",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "Can we go again? I'm joking, or at least I'm mostly joking.",
+          "kind": "open"
+        }
       ]
     },
     "reto_priest": {
@@ -4086,7 +4334,7 @@
       ],
       "dungeon_clear": [
         {
-          "text": "Everyone off the mountain, and everyone counted. That's a good day.",
+          "text": "Down off the mountain with the whole rope team. I'll take that every time.",
           "kind": "open"
         }
       ],
@@ -4151,6 +4399,11 @@
         {
           "text": "Good open country here. Tegan's going to have a lovely time.",
           "kind": "open"
+        },
+        {
+          "text": "I used to fly a hawk down the aisle with the rings on. I'm looking at that thing on the rocks, and I'm thinking about the size of the church.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ],
       "town_arrive": [
@@ -4371,6 +4624,11 @@
         {
           "text": "I've never seen half the animals out here. I'm already thinking about a marinade.",
           "kind": "open"
+        },
+        {
+          "text": "You see that one with the plates on its back? The rib on that would feed a whole street on a Sunday. I'm not saying anything, I'm just looking.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
         }
       ]
     },
@@ -4405,7 +4663,7 @@
       ],
       "zone_arrive": [
         {
-          "text": "New ground, my friends. Stay close to me and let me go first, I'm the biggest door you've got.",
+          "text": "New ground, my friends. Get behind me and let me go first, I'm the biggest door you've got.",
           "kind": "open"
         }
       ]
@@ -4452,6 +4710,11 @@
           "text": "Can you smell that? That's dry scrub, and it's waiting for an excuse.",
           "kind": "open",
           "topic": "fire"
+        },
+        {
+          "text": "Wind's going round to the west, so we stay on the black bits and we don't stop for a chat. That hill's got a mood on.",
+          "kind": "open",
+          "zone": "Fire Plume Ridge"
         }
       ],
       "town_arrive": [
@@ -4525,13 +4788,13 @@
       ],
       "dungeon_clear": [
         {
-          "text": "Line's dead, job's done, and every one of you came down off the tower. Bravo.",
+          "text": "Line's dead, job's done, and the whole crew came down off the tower. Bravo, my lads.",
           "kind": "open"
         }
       ],
       "boss_down": [
         {
-          "text": "Earthed it. That's the last time it hums.",
+          "text": "I've earthed it, and that's the last time it hums.",
           "kind": "reply"
         }
       ],
@@ -4560,6 +4823,11 @@
         {
           "text": "Stay on the path, please. Kashtan's nose is twitching, and that's never good.",
           "kind": "open"
+        },
+        {
+          "text": "I know this kind of quiet. The lights are on, the beds are made, and nobody's coming back. Please don't touch the toys.",
+          "kind": "open",
+          "zone": "The Understory"
         }
       ],
       "dungeon_clear": [
@@ -4652,7 +4920,7 @@
       ],
       "dungeon_clear": [
         {
-          "text": "End of shift, my friends, and every one of you came up. Zdar Boh.",
+          "text": "End of shift, my friends, and the whole crew came up. Zdar Boh, as we say at the pithead.",
           "kind": "open"
         }
       ],
@@ -4664,7 +4932,7 @@
       ],
       "close_call": [
         {
-          "text": "Back from the face, now! Everybody back!",
+          "text": "Back from the face, now! Everybody get back!",
           "kind": "open"
         }
       ],
@@ -4735,6 +5003,11 @@
         {
           "text": "Look at that ground, everybody. Something wonderful grows here, and I want to find it.",
           "kind": "open"
+        },
+        {
+          "text": "Nobody go near the water for a second. There's crabs down there with no eyes, and I've counted eleven, and I think they've counted us.",
+          "kind": "open",
+          "zone": "The Understory"
         }
       ]
     },
@@ -4751,7 +5024,7 @@
       ],
       "dungeon_clear": [
         {
-          "text": "End of the tour, everyone, and the whole group's accounted for. Bravo.",
+          "text": "End of the tour, everyone, and the whole group's accounted for. You were a wonderful group.",
           "kind": "open"
         }
       ],
@@ -4866,6 +5139,12 @@
           "text": "Too close, bre. Sit down and eat something before you fall down.",
           "kind": "reply"
         }
+      ],
+      "giant_lost": [
+        {
+          "text": "I looked at it, and I thought about the oven I'd need. Then I thought about how it was looking at me, and it was having the same idea.",
+          "kind": "open"
+        }
       ]
     },
     "wade_barbarian": {
@@ -4900,6 +5179,23 @@
       "zone_arrive": [
         {
           "text": "Good country for tracking. Soft ground, and the wind's in our faces.",
+          "kind": "open"
+        },
+        {
+          "text": "I had a fella once offer me fifty thousand for a grizzly. I'd love to see his face right now.",
+          "kind": "open",
+          "zone": "The Lakkari Basin"
+        }
+      ],
+      "giant_seen": [
+        {
+          "text": "I've told people for thirty years that you never run. I take it all back.",
+          "kind": "open"
+        }
+      ],
+      "giant_lost": [
+        {
+          "text": "That one's welcome to the whole valley. I'm not even going to argue.",
           "kind": "open"
         }
       ]
