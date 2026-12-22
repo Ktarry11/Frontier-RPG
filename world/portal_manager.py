@@ -827,12 +827,12 @@ class PortalManager:
             "The Sleeping Tomb": {(64, 139): ("The Stonefallen", 150, 22)},
             # Vorgrun Hall (tools/handbuilt_vorgrun_upper.py, tools/handbuilt_vorgrun_deep.py): two wings, two doors
             "Vorgrun Hall: The Upper Hall": {
-                (75, 137): ("The Stonefallen", 40, 31),          # back out of the great doors
+                (75, 139): ("The Stonefallen", 40, 31),          # back out of the great doors
                 (148, 26): ("The Stonefallen", 40, 31),          # the fast exit past Queen Asvra
             },
             "Vorgrun Hall: The Frozen Deep": {
                 (75, 1): ("The Stonefallen", 26, 70),            # back up the Breath's throat
-                (75, 89): ("The Stonefallen", 26, 70),           # the fast exit from the Binding, past Hrimthal
+                (75, 91): ("The Stonefallen", 26, 70),           # the fast exit from the Binding, past Hrimthal
             },
             "The Rime Cellars": {(66, 1): ("The Stonefallen", 176, 192)},
             "The Snapped Chain": {(1, 58): ("The Stonefallen", 70, 124)},

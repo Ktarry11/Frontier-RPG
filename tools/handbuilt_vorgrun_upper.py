@@ -22,263 +22,92 @@ A BASILICA, the only cross-shaped plan on the route:
 The arms loop: the tomb galleries and the chain forge each reach the throne hall by their own stair, as well as the
 long hall itself, so a party can take the middle bosses in either order.
 
+Rebuilt 22 Dec 2026 (Kyle: "make them more unique or beautiful etc. Make them memorable when possible", "keep in mind movement when possible"):
+the same plan, wider, on tools/cave_kit.py. What you remember: there's a giant kneeling at every pillar the whole length of the hall, both sides,
+and one of them's got up.
+
 HARD CONTRACTS (world/portal_manager.py)
-  DOOR (75,137) <-> the Stonefallen (40,26)
+  DOOR (75,139) <-> the Stonefallen (40,26)
   FAST_EXIT (148,26) -> the Stonefallen, past Queen Asvra
 """
-import os
-from collections import deque
+from tools.cave_kit import CaveKit, lobes, rect, room
 
-from world.tilemap import Tilemap
-from tools.dungeon_builder import Builder
-
-NAME = "Vorgrun Hall: The Upper Hall"
+NAME, REGION = "Vorgrun Hall: The Upper Hall", "The Stonefallen"
 BAKED = "assets/tiles/sky/baked_vorgrun_upper"
-REGION = "The Stonefallen"
-DOOR = (75, 137)
 FAST_EXIT = (148, 26)
-_DIRS = ("assets/tiles/caelora/props/", "assets/tiles/sky/props/", "assets/buildings/")
-_PROP_INDEX = {}
+SK, CL = "sky/ground/", "cold_lands/ground/"
+_ICE = [("ashx_ice_stalagmites", 4), ("kh_urn", 3), ("ashx_icicle_pillar", 5), ("ud_ice_stalagmites", 4)]
+#: kneeling, all the way up both sides. One of them isn't.
+_kneeling = [("kh_kneeling_statue", x, y, 6, "core") for y in (56, 66, 76, 86, 96) for x in (64, 86) if (x, y) != (86, 66)] + [("kh_ancestor_statue", 80, 69, 7, "core"), ("kh_quarry_blocks", 88, 66, 3, "core")]
+_niches = [("ashx_frost_sarcophagus", x, y, 3, "core") for x in (13, 23, 33, 43) for y in (75, 101)] + [("ashx_burial_niche_wall", x, 69, 5, "core") for x in (12, 38)]
+PLAN = dict(
+    region=REGION, slug="vorgrun_upper", baked=BAKED, seed=771, size=(150, 140), door=(75, 139), start=(75, 132), more_doors=[FAST_EXIT],
+    desc="The Kharad's great hall at a giant's scale: a gatehall, a long pillared hall, the chain-singers' tombs on one arm and the chain forge on the other, and "
+         "the kings' throne hall at the top, all of it frozen and its dead standing up.",
+    rooms={"The Gatehall": room(rect(48, 113, 102, 135, 3), "floor", edge=_ICE), "The Long Hall": room(rect(58, 46, 92, 114, 0), "floor", edge=[]), "The Tomb Galleries": room(rect(5, 64, 50, 107, 2), "tombs", edge=[]),
+           "The Chain Forge": room(lobes((122, 88, 20, 17), (138, 70, 10, 9)), "forge", "forge_w", edge=[("kh_urn", 3), ("kh_quarry_blocks", 4), ("ab_chain_coil", 3)]),
+           "The Throne Hall": room(rect(38, 7, 112, 41, 4), "throne", "throne_w", edge=[])},
+    links=[([(75, 120), (75, 100)], 18, "floor"), ([(75, 60), (75, 34)], 16, "floor"), ([(46, 88), (64, 88)], 11, "tombs"), ([(86, 88), (108, 88)], 11, "forge"), ([(22, 70), (22, 48), (46, 28)], 9, "floor"), ([(134, 70), (130, 48), (104, 28)], 9, "floor"), ([(106, 26), (148, 26)], 8, "floor")],
+    floors={"floor": (CL + "cl_stone_frost", .62), "tombs": (SK + "kh_temple_floor_clean", .68), "forge": (SK + "kh_gravity_cracks", .62), "throne": (SK + "kh_gold_marble", .70)},
+    walls={"wall": (SK + "sk_ancient_wall", .42), "forge_w": (SK + "kh_bronze_wall", .48), "throne_w": (SK + "sk_ancient_wall", .46)}, cfg=dict(ao=0.44, lip_col=(0.86, 0.93, 1.0), deep_dark=0.38),
+    effects=dict(shade={"layer": "shade_cave_vignette", "strength": 0.42}, light={"layer": "light_winter_sun", "strength": 0.16, "breathe": 0.10},
+                 particles={"sprites": ["p_snow_soft"], "count": 4, "size": 0.32, "fall": 4, "wind": 1, "sway": 4, "spin": 10}),
+    bosses=[(75, 111, "Hallwarden Bjarnok"), (28, 88, "The Tomb-Choir"), (122, 90, "Keeper Saldrun"), (75, 19, "Queen Asvra the Frostcrowned")], heroic_bosses=[(75, 74, "The Coldhearth")], final="Queen Asvra the Frostcrowned",
+    chests=[(9, 86), (138, 66), (44, 12)], bits=[("den_rock_rubble", 1)],
+    packs=[
+        (35, [(66, 124, "Vorgrun Honour Guard"), (70, 126, "Vorgrun Honour Guard"), (68, 120, "Hall Shardling"), (64, 128, "Hall Shardling")]),
+        (35, [(84, 124, "Vorgrun Honour Guard"), (80, 126, "Hall Sentinel"), (82, 120, "Hall Shardling"), (86, 128, "Hall Shardling")]),
+        (35, [(72, 100, "Vorgrun Honour Guard"), (78, 100, "Vorgrun Honour Guard"), (75, 96, "Tomb-Chanter"), (73, 104, "Hall Shardling")]),
+        (36, [(72, 80, "Hall Sentinel"), (78, 80, "Vorgrun Honour Guard"), (75, 76, "Tomb-Chanter"), (74, 84, "Hall Shardling"), (77, 84, "Hall Shardling")]),
+        (36, [(72, 60, "Vorgrun Honour Guard"), (78, 60, "Hall Sentinel"), (75, 56, "Tomb-Chanter"), (75, 64, "Vorgrun Honour Guard")]),
+        (36, [(20, 80, "Tomb-Chanter"), (24, 78, "Tomb-Chanter"), (18, 84, "Vorgrun Honour Guard"), (22, 86, "Hall Shardling")]),
+        (36, [(40, 96, "Tomb-Chanter"), (44, 94, "Vorgrun Honour Guard"), (38, 92, "Tomb-Chanter"), (42, 100, "Hall Shardling"), (46, 98, "Hall Shardling")]),
+        (36, [(22, 60, "Vorgrun Honour Guard"), (26, 56, "Tomb-Chanter"), (20, 56, "Hall Shardling"), (24, 64, "Hall Shardling")]),
+        (36, [(110, 82, "Hall Sentinel"), (114, 80, "Hall Sentinel"), (108, 86, "Hall Shardling"), (112, 88, "Hall Shardling")]),
+        (36, [(128, 98, "Hall Sentinel"), (132, 92, "Vorgrun Honour Guard"), (124, 100, "Hall Shardling"), (130, 102, "Hall Shardling"), (126, 94, "Vorgrun Honour Guard")]),
+        (36, [(126, 60, "Hall Sentinel"), (124, 54, "Vorgrun Honour Guard"), (128, 56, "Hall Shardling"), (126, 64, "Hall Shardling")]),
+        (37, [(56, 30, "Vorgrun Honour Guard"), (60, 28, "Vorgrun Honour Guard"), (58, 34, "Tomb-Chanter"), (54, 26, "Hall Sentinel")]),
+        (37, [(94, 30, "Vorgrun Honour Guard"), (90, 28, "Hall Sentinel"), (92, 34, "Tomb-Chanter"), (96, 26, "Vorgrun Honour Guard"), (88, 32, "Hall Shardling")]),
+        (37, [(66, 24, "Vorgrun Honour Guard"), (84, 24, "Vorgrun Honour Guard"), (70, 30, "Tomb-Chanter"), (80, 30, "Tomb-Chanter")]),
+    ],
+    dressing=_kneeling + _niches + [
+        ("kh_standard", 54, 118, 6, "core"), ("kh_standard", 96, 118, 6, "core"), ("kh_brazier", 64, 131, 4, "core"), ("kh_brazier", 87, 131, 4, "core"), ("kh_bench", 56, 126, 3, "core"), ("kh_bench", 94, 126, 3, "core"), ("ashx_frozen_warrior", 62, 122, 3, "core"),
+        ("kh_lantern", 60, 50, 5, "core"), ("kh_lantern", 90, 50, 5, "core"), ("kh_lantern", 60, 109, 5, "core"), ("kh_lantern", 90, 109, 5, "core"),
+        # three stands in the galleries and nobody at them
+        ("kh_ancestor_shrine", 27, 71, 8, "core"), ("ab_lectern", 22, 94, 3, "core"), ("ab_lectern", 28, 95, 3, "core"), ("ab_lectern", 34, 94, 3, "core"), ("kh_lantern", 8, 104, 5, "core"), ("kh_lantern", 47, 104, 5, "core"),
+        ("ff_cold_forge", 124, 81, 8, "core"), ("kh_forge", 134, 92, 8, "core"), ("kh_chain_anchor", 110, 82, 6, "core"), ("kh_chain_anchor", 112, 99, 6, "core"), ("kh_crane", 126, 101, 7, "core"),
+        # the kings' hall: a table laid for giants, and her
+        ("kh_throne", 75, 15, 9, "core"), ("kh_obelisk", 60, 14, 7, "core"), ("kh_obelisk", 90, 14, 7, "core"), ("kh_table", 54, 24, 5, "core"), ("kh_table", 54, 33, 5, "core"), ("kh_table", 96, 24, 5, "core"), ("kh_table", 96, 33, 5, "core"),
+        ("kh_standard", 44, 14, 6, "core"), ("kh_standard", 106, 14, 6, "core"), ("kh_standard", 66, 38, 6, "core"), ("kh_standard", 85, 38, 6, "core"), ("ashx_icicle_pillar", 43, 37, 6, "core"), ("ashx_icicle_pillar", 107, 37, 6, "core"),
+        ("ashx_spirit_brazier", 67, 24, 4, "core"), ("ashx_spirit_brazier", 84, 24, 4, "core"),
+    ])
 
-SPEC = dict(
-    size=(150, 140), start=(75, 132),
-    rooms={
-        "The Gatehall":        ("rect", 55, 114, 95, 133, 3),
-        "The Long Hall":       ("rect", 63, 48, 87, 113, 0),
-        "The Tomb Galleries":  ("rect", 12, 70, 50, 104, 2),
-        "The Chain Forge":     ("lobes", [(120, 88, 18, 15), (134, 74, 8, 7)]),
-        "The Throne Hall":     ("rect", 44, 10, 106, 42, 4),
-    },
-    passages=[([(75, 139), (75, 133)], 3),                   # in from Vorgrun's doors
-              ([(62, 88), (51, 88)], 3),                     # the long hall to the tomb galleries
-              ([(88, 88), (103, 88)], 3),                    # the long hall to the chain forge
-              ([(75, 47), (75, 43)], 4),                     # the long hall up into the throne hall
-              ([(24, 69), (24, 50), (43, 30)], 2),           # the tomb galleries' stair up to the throne hall
-              ([(126, 73), (126, 50), (107, 30)], 2),        # the chain forge's stair up to the throne hall
-              ([(107, 26), (148, 26)], 2)],                  # past the queen: the fast exit
-    #: the singers' niches along the tomb galleries' west and south walls
-    cells=[(4, 74, 10, 80), (4, 86, 10, 92), (4, 98, 10, 104), (18, 106, 26, 112), (34, 106, 42, 112)],
-    cell_links=[([(10, 77), (13, 77)], 1), ([(10, 89), (13, 89)], 1), ([(10, 101), (13, 101)], 1),
-                ([(22, 106), (22, 103)], 1), ([(38, 106), (38, 103)], 1)],
-    #: the long hall's two rows of pillars, and the gatehall's four
-    pillars=[(67, y) for y in range(54, 110, 8)] + [(82, y) for y in range(54, 110, 8)]
-            + [(61, 118), (88, 118), (61, 128), (88, 128)],
-    bosses=[(75, 110, "Hallwarden Bjarnok"), (30, 88, "The Tomb-Choir"), (122, 90, "Keeper Saldrun"),
-            (75, 16, "Queen Asvra the Frostcrowned")],
-    final="Queen Asvra the Frostcrowned",
-    heroic_bosses=[(67, 81, "The Coldhearth")],              # heroic only (tools/build_route_heroic_bosses.py)
-    doors=[DOOR, FAST_EXIT],
-    dressing=[("kh_standard", 58, 116, 6, True), ("kh_standard", 92, 116, 6, True),
-              ("kh_brazier", 64, 130, 4, True), ("kh_brazier", 86, 130, 4, True),
-              ("kh_ancestor_statue", 16, 74, 7, True), ("kh_kneeling_statue", 46, 74, 6, True),
-              ("kh_urn", 20, 100, 3, True), ("kh_urn", 44, 100, 3, True),
-              ("ashx_frost_sarcophagus", 30, 80, 3, True),
-              ("kh_forge", 132, 96, 9, True), ("kh_chain_anchor", 108, 80, 6, True),
-              ("na_chain_heap", 114, 100, 3, False), ("ab_chain_coil", 134, 78, 3, False),
-              ("kh_ore_pile", 104, 96, 3, True),
-              ("kh_throne", 75, 13, 7, True), ("kh_obelisk", 52, 18, 6, True), ("kh_obelisk", 98, 18, 6, True),
-              ("kh_standard", 60, 36, 6, True), ("kh_standard", 90, 36, 6, True),
-              ("ashx_ice_stalagmites", 48, 38, 4, True), ("ud_ice_stalagmites", 102, 38, 4, True),
-              ("ud_ice_stalagmites", 70, 66, 3, True), ("ud_ice_stalagmites", 80, 98, 3, True)],
-)
-
+KIT = CaveKit("vorgrun_upper", {NAME: PLAN})
+DOOR, SKIPPED = PLAN["door"], KIT.E.SKIPPED
 BOSSES = {}
-#: props that found no floor (the content check fails on any)
-SKIPPED = []
-
-
-def _path(name):
-    for d in _DIRS:
-        if os.path.exists(f"{d}{name}.png"):
-            return f"{d}{name}.png"
-    if not _PROP_INDEX:
-        import glob
-        for p in glob.glob("assets/tiles/*/props/*.png"):
-            _PROP_INDEX.setdefault(os.path.basename(p)[:-4], p)
-    if name in _PROP_INDEX:
-        return _PROP_INDEX[name]
-    raise FileNotFoundError(name)
-
-
-def _shape(b, spec):
-    if spec[0] == "rect":
-        _k, x0, y0, x1, y1 = spec[:5]
-        b.rect(x0, y0, x1, y1, chamfer=(spec[5] if len(spec) > 5 else 0))
-    else:
-        b.lobes(spec[1])
-
-
-def _reach(zone, start):
-    seen, q = {start}, deque([start])
-    while q:
-        x, y = q.popleft()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            n = (x + dx, y + dy)
-            if n not in seen and 0 <= n[0] < zone.width and 0 <= n[1] < zone.height and zone.is_walkable(*n):
-                seen.add(n)
-                q.append(n)
-    return seen
-
-
-def _seal(zone, start):
-    seen = _reach(zone, start)
-    for y in range(zone.height):
-        for x in range(zone.width):
-            if (x, y) not in seen and zone.is_walkable(x, y):
-                zone.collision_layer[y][x] = "rock"
-
-
-def _dress(b, spec):
-    z = b.zone
-    for (name, x, y, h, solid) in spec["dressing"]:
-        spot = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-3, 4) for dx in range(-3, 4)
-                    if z.is_walkable(x + dx, y + dy)), default=None)
-        if spot is None:
-            SKIPPED.append((name, x, y))
-            continue
-        b.prop(_path(name), spot[1], spot[2], h, solid=solid, fraction=0.3)
 
 
 def build():
-    spec = SPEC
-    W, H = spec["size"]
-    zone = Tilemap(NAME, W, H, "The Kharad's great hall at a giant's scale: a gatehall, a long pillared hall, the "
-                               "chain-singers' tombs on one arm and the chain forge on the other, and the kings' throne "
-                               "hall at the top, all of it frozen and its dead standing up.")
-    zone.is_cave = True
-    zone.region = REGION
-    b = Builder(zone, wall_id="rock", floor_id="stone")
-    for r in spec["rooms"].values():
-        _shape(b, r)
-    for (x0, y0, x1, y1) in spec["cells"]:
-        b.rect(x0, y0, x1, y1, chamfer=1)
-    for pts, wdt in spec["passages"] + spec["cell_links"]:
-        b.corridor(pts, width=wdt)
-    for (x, y) in spec["pillars"]:
-        for yy in range(y, y + 2):
-            for xx in range(x, x + 2):
-                zone.collision_layer[yy][xx] = "rock"
-    for (dx, dy) in spec["doors"]:
-        for yy in (dy - 1, dy, dy + 1):
-            if 0 <= yy < H:
-                zone.collision_layer[yy][dx] = None
-    _seal(zone, spec["start"])
-    SKIPPED.clear()
-    _dress(b, spec)
-    _seal(zone, spec["start"])
-    fixed = []
-    for (x, y, n) in spec["bosses"]:
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "boss standing in rock", n, x, y))
-        fixed.append((x, y, n))
-    # heroic-only bosses (Kyle, 17 Dec 2026: "an extra boss or two in Dungeons" on heroic): they join the boss list
-    # only on a heroic run (world/zone_manager.heroic_boss_positions)
-    heroic = []
-    for (x, y, n) in spec.get("heroic_bosses", ()):
-        if not zone.is_walkable(x, y):
-            raise AssertionError((NAME, "heroic boss standing in rock", n, x, y))
-        heroic.append((x, y, n))
-    zone.heroic_boss_positions = heroic
+    zone, b = KIT.build(NAME)
     BOSSES.clear()
-    BOSSES.update({n: (x, y) for (x, y, n) in fixed + heroic})
-    final = next(f for f in fixed if f[2] == spec["final"])
-    zone.boss_position = final[:2]
-    zone.boss_positions = list(fixed)
-    zone.chest_spots = [((x0 + x1) // 2, (y0 + y1) // 2) for (x0, y0, x1, y1) in spec["cells"][::2]]
-    seen = _reach(zone, spec["start"])
-    missing = [t for t in fixed + heroic + [(x, y, "chest") for (x, y) in zone.chest_spots]
-               + [(d[0], d[1], "door") for d in spec["doors"]] if (t[0], t[1]) not in seen]
-    if missing:
-        raise AssertionError((NAME, "unreachable", missing))
-    zone.add_subzone(NAME, 0, 0, W, H)
-    for rname, r in spec["rooms"].items():
-        if r[0] == "rect":
-            zone.add_subzone(rname, r[1], r[2], r[3] - r[1] + 1, r[4] - r[2] + 1)
-        else:
-            lb = r[1]
-            x0 = min(cx - rx for (cx, cy, rx, ry) in lb)
-            y0 = min(cy - ry for (cx, cy, rx, ry) in lb)
-            x1 = max(cx + rx for (cx, cy, rx, ry) in lb)
-            y1 = max(cy + ry for (cx, cy, rx, ry) in lb)
-            zone.add_subzone(rname, x0, y0, x1 - x0 + 1, y1 - y0 + 1)
+    BOSSES.update({n: (x, y) for (x, y, n) in zone.boss_positions + zone.heroic_boss_positions})
     return zone, b
 
 
-def build_baked():
-    return build()[0], None
+def generate():
+    build()
+    return KIT.generate(NAME)
 
 
 def trash():
-    """Packs of four and five (Kyle: dungeon trash comes in packs of 4-5), climbing 35 to 37."""
-    T = []
-
-    def pack(lvl, *spots):
-        T.append([(x, y, m, lvl) for (x, y, m) in spots])
-
-    G, C, S, D = "Vorgrun Honour Guard", "Tomb-Chanter", "Hall Sentinel", "Hall Shardling"
-    # the Gatehall
-    pack(35, (66, 124, G), (70, 126, G), (68, 120, D), (64, 128, D))
-    pack(35, (84, 124, G), (80, 126, S), (82, 120, D), (86, 128, D))
-    # the Long Hall
-    pack(35, (72, 100, G), (78, 100, G), (75, 96, C), (73, 104, D))
-    pack(36, (72, 80, S), (78, 80, G), (75, 76, C), (74, 84, D), (77, 84, D))
-    pack(36, (72, 60, G), (78, 60, S), (75, 56, C), (75, 64, G))
-    # the Tomb Galleries
-    pack(36, (20, 80, C), (24, 78, C), (18, 84, G), (22, 86, D))
-    pack(36, (40, 96, C), (44, 94, G), (38, 92, C), (42, 100, D), (46, 98, D))
-    pack(36, (22, 60, G), (26, 56, C), (20, 56, D), (24, 64, D))
-    # the Chain Forge
-    pack(36, (110, 82, S), (114, 80, S), (108, 86, D), (112, 88, D))
-    pack(36, (128, 98, S), (132, 92, G), (124, 100, D), (130, 102, D), (126, 94, G))
-    pack(36, (126, 60, S), (124, 54, G), (128, 56, D), (126, 64, D))
-    # the Throne Hall
-    pack(37, (56, 30, G), (60, 28, G), (58, 34, C), (54, 26, S))
-    pack(37, (94, 30, G), (90, 28, S), (92, 34, C), (96, 26, G), (88, 32, D))
-    pack(37, (66, 24, G), (84, 24, G), (70, 30, C), (80, 30, C))
-    return T
+    """The packs as (x, y, creature, level), for the content builders."""
+    return [[(x, y, m, lvl) for (x, y, m) in spots] for lvl, spots in PLAN["packs"]]
 
 
 def trash_names():
     return {m for p in trash() for (_x, _y, m, _l) in p}
 
 
-def _snap(zone, spots, rad=8):
-    out = []
-    for (x, y, m, lvl) in spots:
-        if zone.is_walkable(x, y):
-            out.append((x, y, m, lvl))
-            continue
-        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dy in range(-rad, rad + 1) for dx in range(-rad, rad + 1)
-                    if 0 <= x + dx < zone.width and 0 <= y + dy < zone.height and zone.is_walkable(x + dx, y + dy)),
-                   default=None)
-        if best is None:
-            raise AssertionError(("trash with no floor within reach", zone.name, m, x, y))
-        out.append((best[1], best[2], m, lvl))
-    return out
-
-
-EFFECTS = dict(shade={"layer": "shade_cave_vignette", "strength": 0.42},
-               light={"layer": "light_winter_sun", "strength": 0.16, "breathe": 0.10},
-               particles={"sprites": ["p_snow_soft"], "count": 4, "size": 0.32, "fall": 4, "wind": 1,
-                          "sway": 4, "spin": 10})
-
-
-def generate():
-    zone, _b = build()
-    from world.dungeon_packs import attach_packs
-    avoid = list(SPEC["doors"]) + [tuple(b[:2]) for b in zone.boss_positions + zone.heroic_boss_positions]
-    attach_packs(zone, [_snap(zone, p) for p in trash()], avoid=avoid)
-    from tools.handbuilt_vot_caves import register_baked
-    register_baked(zone, BAKED)
-    for (x, y) in zone.chest_spots:
-        if zone.get_tile(x, y, "interaction") is None:
-            zone.set_tile(x, y, "chest", "interaction")
-    for k, v in EFFECTS.items():
-        setattr(zone, k, dict(v))
-    return zone
-
-
 if __name__ == "__main__":
-    z, _b = build()
-    walk = sum(z.is_walkable(x, y) for y in range(z.height) for x in range(z.width))
-    print(NAME, z.width, "x", z.height, "| walkable", walk, "| bosses", len(z.boss_positions), "| skipped", SKIPPED)
+    z = generate()
+    print(z.name, z.width, "x", z.height, "| bosses", len(z.boss_positions), "| trash", len(z.trash_spawns), "| skipped", SKIPPED)
